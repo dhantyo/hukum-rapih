@@ -1,0 +1,81 @@
+id: pp_1_1994
+akn: /akn/id/act/pp/1994/1
+type: pp
+number: '1'
+year: 1994
+title: Peraturan Pemerintah Nomor 1 Tahun 1994 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor Tentang Pemberhentian Pegawai Negeri Sipil
+tentang: Perubahan Atas Peraturan Pemerintah Nomor Tentang Pemberhentian Pegawai Negeri
+  Sipil
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57158/pp-no-1-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46611/PP%20No.%201%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1994_1994-02-02
+  kind: asli
+  source: official
+  date: '1994-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_1_1994_1994-02-02.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ef396c3a64e7782585700667a57555dc8ff7ac490b344d28ce6fd61228c964db
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9925
+tanggal_pengundangan: '1994-02-02'
+tanggal_berlaku: '1994-02-02'
+lembaran_negara: 'LN. 1994 No. 1, LL Setkab : 4 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 57158
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46611/PP%20No.%201%20Th%201994.pdf
+    bpk_file_id: 46611
+    filename: PP No. 1 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_1_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ef396c3a64e7782585700667a57555dc8ff7ac490b344d28ce6fd61228c964db
+    bytes: 29644
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_19_2013
+      citation: PP No. 19 Tahun 2013
+      tentang: Perubahan Keempat Atas Peraturan Pemerintah Nomor 32 Tahun 1979 Tentang
+        Pemberhentian Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5351/pp-no-19-tahun-2013
+      note: null
+    - id: pp_44_2011
+      citation: PP No. 44 Tahun 2011
+      tentang: Perubahan Ketiga Atas Peraturan Pemerintah Nomor 32 Tahun 1979 Tentang
+        Pemberhentian Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5177/pp-no-44-tahun-2011
+      note: null
+    - id: pp_65_2008
+      citation: PP No. 65 Tahun 2008
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 32 Tahun 1979 Tentang
+        Pemberhentian Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/4882/pp-no-65-tahun-2008
+      note: null
+    Mengubah:
+    - id: pp_32_1979
+      citation: PP No. 32 Tahun 1979
+      tentang: Pemberhentian Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/66832/pp-no-32-tahun-1979
+      note: null
+uji_materi: null

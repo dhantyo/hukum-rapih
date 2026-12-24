@@ -1,0 +1,64 @@
+id: pp_44_1993
+akn: /akn/id/act/pp/1993/44
+type: pp
+number: '44'
+year: 1993
+title: Peraturan Pemerintah Nomor 44 Tahun 1993 tentang Kendaraan Dan Pengemudi
+tentang: Kendaraan Dan Pengemudi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1993-07-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57553/pp-no-44-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/47012/PP%20No.%2044%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_1993_1993-07-14
+  kind: asli
+  source: official
+  date: '1993-07-14'
+  date_basis: tanggal_penetapan
+  text: pp_44_1993_1993-07-14.txt
+  pasal_count: 248
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f54348ecbf3a416510043b160a73f664ba5f60375096bce184d55910509c375d
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 134->235 235->136 187->189
+    - name: missed_heading
+      detail: body 2
+    word_coverage: 0.9999
+tanggal_pengundangan: '1993-07-14'
+tanggal_berlaku: '1993-09-17'
+lembaran_negara: 'LN. 1993 No. 64 , TLN No. 3530, LL Setkeb : 121 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA - LALU LINTAS, JALAN
+bpk:
+  id: 57553
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47012/PP%20No.%2044%20Th%201993.pdf
+    bpk_file_id: 47012
+    filename: PP No. 44 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_44_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f54348ecbf3a416510043b160a73f664ba5f60375096bce184d55910509c375d
+    bytes: 326237
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_55_2012
+      citation: PP No. 55 Tahun 2012
+      tentang: Kendaraan
+      url: https://peraturan.bpk.go.id/Details/5268/pp-no-55-tahun-2012
+      note: null
+uji_materi: null

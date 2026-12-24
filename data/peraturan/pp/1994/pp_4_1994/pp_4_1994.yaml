@@ -1,0 +1,56 @@
+id: pp_4_1994
+akn: /akn/id/act/pp/1994/4
+type: pp
+number: '4'
+year: 1994
+title: Peraturan Pemerintah Nomor 4 Tahun 1994 tentang Persyaratan Dan Tata Cara Pengesahan
+  Akta Pendirian Dan Perubahan Anggaran Dasar Koperasi
+tentang: Persyaratan Dan Tata Cara Pengesahan Akta Pendirian Dan Perubahan Anggaran
+  Dasar Koperasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-03-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57178/pp-no-4-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46631/PP%20No.%204%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1994_1994-03-02
+  kind: asli
+  source: official
+  date: '1994-03-02'
+  date_basis: tanggal_penetapan
+  text: pp_4_1994_1994-03-02.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0d3a749507c8d2177357b6b19cc2162dae158888bc4926d6c47fdc40cf83707a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '1994-03-02'
+tanggal_berlaku: '1994-03-02'
+lembaran_negara: 'LN. 1994 No. 8, TLN No. 3540, LL SETNEG : 12 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA
+bpk:
+  id: 57178
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46631/PP%20No.%204%20Th%201994.pdf
+    bpk_file_id: 46631
+    filename: PP No. 4 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_4_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0d3a749507c8d2177357b6b19cc2162dae158888bc4926d6c47fdc40cf83707a
+    bytes: 59959
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

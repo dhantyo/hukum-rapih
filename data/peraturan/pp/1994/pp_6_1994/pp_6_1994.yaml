@@ -1,0 +1,58 @@
+id: pp_6_1994
+akn: /akn/id/act/pp/1994/6
+type: pp
+number: '6'
+year: 1994
+title: Peraturan Pemerintah Nomor 6 Tahun 1994 tentang Penyelanggaraan Usaha Perfilman
+tentang: Penyelanggaraan Usaha Perfilman
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-03-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57180/pp-no-6-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46633/PP%20No.%206%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1994_1994-03-03
+  kind: asli
+  source: official
+  date: '1994-03-03'
+  date_basis: tanggal_penetapan
+  text: pp_6_1994_1994-03-03.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3123af6d68307a83c4ea04bddcc647829727612bd590b855b22d405d48aaaef8
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 8->10
+    - name: missed_heading
+      detail: body 17
+    word_coverage: 0.9996
+tanggal_pengundangan: '1994-03-03'
+tanggal_berlaku: '1994-03-03'
+lembaran_negara: 'LN. 1994 No. 11, TLN No. 3541, LL SETNEG : 34 HLM'
+subjek: PERS, POS, DAN PERIKLANAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 57180
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46633/PP%20No.%206%20Th%201994.pdf
+    bpk_file_id: 46633
+    filename: PP No. 6 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_6_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3123af6d68307a83c4ea04bddcc647829727612bd590b855b22d405d48aaaef8
+    bytes: 114143
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

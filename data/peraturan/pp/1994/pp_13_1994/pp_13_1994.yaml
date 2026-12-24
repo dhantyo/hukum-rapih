@@ -1,0 +1,55 @@
+id: pp_13_1994
+akn: /akn/id/act/pp/1994/13
+type: pp
+number: '13'
+year: 1994
+title: Peraturan Pemerintah Nomor 13 Tahun 1994 tentang Perburuan Satwa Buru
+tentang: Perburuan Satwa Buru
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-04-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57192/pp-no-13-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46646/PP%20No.%2013%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1994_1994-04-16
+  kind: asli
+  source: official
+  date: '1994-04-16'
+  date_basis: tanggal_penetapan
+  text: pp_13_1994_1994-04-16.txt
+  pasal_count: 45
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 18de0d82d2d6fa05b682c5e0d5f94ff5c7c1c649f0bbb997011be2d55566eaa2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1981-06-16'
+tanggal_berlaku: '1994-04-16'
+lembaran_negara: 'LN. 1994 No. 19, TLN No. 3544, LL SETNEG : 26 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 57192
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46646/PP%20No.%2013%20Th%201994.pdf
+    bpk_file_id: 46646
+    filename: PP No. 13 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_13_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 18de0d82d2d6fa05b682c5e0d5f94ff5c7c1c649f0bbb997011be2d55566eaa2
+    bytes: 92847
+    archive_url: null
+  status_peraturan: null
+  tanggal_pengundangan: '1994-04-16'
+uji_materi: null

@@ -1,0 +1,72 @@
+id: pp_50_1993
+akn: /akn/id/act/pp/1993/50
+type: pp
+number: '50'
+year: 1993
+title: Peraturan Pemerintah Nomor 50 Tahun 1993 tentang Persyaratan Pemilikan Saham
+  Dalam Perusahaan Penanaman Modal Asing
+tentang: Persyaratan Pemilikan Saham Dalam Perusahaan Penanaman Modal Asing
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1993-10-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57614/pp-no-50-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/47077/PP%20No.%2050%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_50_1993_1993-10-23
+  kind: asli
+  source: official
+  date: '1993-10-23'
+  date_basis: tanggal_penetapan
+  text: pp_50_1993_1993-10-23.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 14a94fc80c47337f634efcf03e3bd1dbdbc7389116af1d4749837ef196a75e9a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9981
+lembaran_negara: 'LN. 1993 No.83 , TLN No. 3537, LL Setkeb : 7 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 57614
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47077/PP%20No.%2050%20Th%201993.pdf
+    bpk_file_id: 47077
+    filename: PP No. 50 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_50_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 14a94fc80c47337f634efcf03e3bd1dbdbc7389116af1d4749837ef196a75e9a
+    bytes: 42594
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_20_1994
+      citation: PP No. 20 Tahun 1994
+      tentang: Pemilikan Saham Dalam Perusahaan Yang Didirikan Dalam Rangka Penanaman
+        Modal Asing
+      url: https://peraturan.bpk.go.id/Details/57205/pp-no-20-tahun-1994
+      note: null
+    Mencabut:
+    - id: pp_7_1993
+      citation: PP No. 7 Tahun 1993
+      tentang: Perubahan Peraturan Pemerintah Nomor 17 Tahun 1992 Tentang Persyaratan
+        Pemilikan Saham Dalam Perusahaan Penanaman Modal Asing
+      url: https://peraturan.bpk.go.id/Details/57452/pp-no-7-tahun-1993
+      note: null
+    - id: pp_17_1992
+      citation: PP No. 17 Tahun 1992
+      tentang: Persyaratan Pemilikan Saham Dalam Perusahaan Penanaman Modal Asing
+      url: https://peraturan.bpk.go.id/Details/57682/pp-no-17-tahun-1992
+      note: null
+uji_materi: null

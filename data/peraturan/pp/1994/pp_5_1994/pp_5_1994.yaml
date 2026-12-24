@@ -1,0 +1,58 @@
+id: pp_5_1994
+akn: /akn/id/act/pp/1994/5
+type: pp
+number: '5'
+year: 1994
+title: Peraturan Pemerintah Nomor 5 Tahun 1994 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Perusahaan Umum (Perum) Pengembangan Keuangan
+  Koperasi
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Perusahaan
+  Umum (Perum) Pengembangan Keuangan Koperasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-03-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57179/pp-no-5-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46632/PP%20No.%205%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1994_1994-03-03
+  kind: asli
+  source: official
+  date: '1994-03-03'
+  date_basis: tanggal_penetapan
+  text: pp_5_1994_1994-03-03.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 058094329e8f168d06f072c7773c2276b69441e07204f7f7dee7eb03da7d2a71
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9938
+tanggal_pengundangan: '1994-03-03'
+tanggal_berlaku: '1994-03-03'
+lembaran_negara: 'LN. 1994 No. 9, LL Setkab : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 57179
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46632/PP%20No.%205%20Th%201994.pdf
+    bpk_file_id: 46632
+    filename: PP No. 5 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_5_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 058094329e8f168d06f072c7773c2276b69441e07204f7f7dee7eb03da7d2a71
+    bytes: 30128
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

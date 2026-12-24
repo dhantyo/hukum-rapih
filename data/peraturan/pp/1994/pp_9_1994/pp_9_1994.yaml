@@ -1,0 +1,57 @@
+id: pp_9_1994
+akn: /akn/id/act/pp/1994/9
+type: pp
+number: '9'
+year: 1994
+title: Peraturan Pemerintah Nomor 9 Tahun 1994 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Adhi Karya
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Adhi Karya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-03-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57187/pp-no-9-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46641/PP%20No.%209%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_1994_1994-03-18
+  kind: asli
+  source: official
+  date: '1994-03-18'
+  date_basis: tanggal_penetapan
+  text: pp_9_1994_1994-03-18.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e4f9e38e50bd26cba125d52d2a34965922be87563d9f313d650fe5159956a827
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9951
+tanggal_pengundangan: '1994-03-18'
+tanggal_berlaku: '1994-03-18'
+lembaran_negara: 'LN. 1994 No. 14, LL Setkab : 5 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 57187
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46641/PP%20No.%209%20Th%201994.pdf
+    bpk_file_id: 46641
+    filename: PP No. 9 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_9_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e4f9e38e50bd26cba125d52d2a34965922be87563d9f313d650fe5159956a827
+    bytes: 31662
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

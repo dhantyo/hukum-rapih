@@ -1,0 +1,62 @@
+id: pp_40_1993
+akn: /akn/id/act/pp/1993/40
+type: pp
+number: '40'
+year: 1993
+title: Peraturan Pemerintah Nomor 40 Tahun 1993 tentang Pemberian Hak Guna Bangunan
+  Atas Tanah Dalam Kawasan-Kawasan Tertentu Di Propinsi Riau
+tentang: Pemberian Hak Guna Bangunan Atas Tanah Dalam Kawasan-Kawasan Tertentu Di
+  Propinsi Riau
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1993-06-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57544/pp-no-40-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/47002/PP%20No.%2040%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1993_1993-06-17
+  kind: asli
+  source: official
+  date: '1993-06-17'
+  date_basis: tanggal_penetapan
+  text: pp_40_1993_1993-06-17.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6b6929e94c084527ab15751cd676424662dd1d07e649d58843b641cd0c9d222d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9976
+tanggal_pengundangan: '1993-06-17'
+tanggal_berlaku: '1993-06-17'
+lembaran_negara: 'LN. 1993 No. 57 , TLN No. 3526, LL Setkeb : 6 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG
+bpk:
+  id: 57544
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47002/PP%20No.%2040%20Th%201993.pdf
+    bpk_file_id: 47002
+    filename: PP No. 40 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_40_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6b6929e94c084527ab15751cd676424662dd1d07e649d58843b641cd0c9d222d
+    bytes: 40232
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_40_1996
+      citation: PP No. 40 Tahun 1996
+      tentang: Hak Guna Usaha, Hak Guna Bangunan Dan Hak Atas Tanah
+      url: https://peraturan.bpk.go.id/Details/56716/pp-no-40-tahun-1996
+      note: null
+uji_materi: null

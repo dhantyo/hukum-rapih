@@ -1,0 +1,56 @@
+id: pp_11_1994
+akn: /akn/id/act/pp/1994/11
+type: pp
+number: '11'
+year: 1994
+title: Peraturan Pemerintah Nomor 11 Tahun 1994 tentang Penyertaan Modal Negara Republik
+  Indonesia Kedalam Modal Saham Perseroan Terbatas Bank Bukopin
+tentang: Penyertaan Modal Negara Republik Indonesia Kedalam Modal Saham Perseroan
+  Terbatas Bank Bukopin
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-03-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57189/pp-no-11-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46643/PP%20No.%2011%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1994_1994-03-18
+  kind: asli
+  source: official
+  date: '1994-03-18'
+  date_basis: tanggal_penetapan
+  text: pp_11_1994_1994-03-18.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0d8f108a41f2ffa69052b4bb32bbb6465dc1778bd3bff2cd510714e73fcd73ac
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9943
+tanggal_pengundangan: '1994-03-18'
+tanggal_berlaku: '1994-03-18'
+lembaran_negara: 'LN. 1994 No. 16, LL Setkab : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 57189
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46643/PP%20No.%2011%20Th%201994.pdf
+    bpk_file_id: 46643
+    filename: PP No. 11 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_11_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0d8f108a41f2ffa69052b4bb32bbb6465dc1778bd3bff2cd510714e73fcd73ac
+    bytes: 30309
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

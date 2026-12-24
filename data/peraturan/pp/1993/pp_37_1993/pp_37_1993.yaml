@@ -1,0 +1,56 @@
+id: pp_37_1993
+akn: /akn/id/act/pp/1993/37
+type: pp
+number: '37'
+year: 1993
+title: Peraturan Pemerintah Nomor 37 Tahun 1993 tentang Penetapan Pensiun Pokok Pensiunan
+  Pegawai Negeri Sipil Dan Janda/Dudanya
+tentang: Penetapan Pensiun Pokok Pensiunan Pegawai Negeri Sipil Dan Janda/Dudanya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1993-06-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57541/pp-no-37-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/46999/PP%20No.%2037%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_1993_1993-06-10
+  kind: asli
+  source: official
+  date: '1993-06-10'
+  date_basis: tanggal_penetapan
+  text: pp_37_1993_1993-06-10.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3e6b237ed666eef3525cd52ad7763a0b7bde85e04b72969be483681bc6e776bf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_pengundangan: '1993-06-10'
+tanggal_berlaku: '1993-06-10'
+lembaran_negara: 'LN. 1993 No. 54 , LL Setkab : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 57541
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46999/PP%20No.%2037%20Th%201993.pdf
+    bpk_file_id: 46999
+    filename: PP No. 37 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_37_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3e6b237ed666eef3525cd52ad7763a0b7bde85e04b72969be483681bc6e776bf
+    bytes: 34927
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

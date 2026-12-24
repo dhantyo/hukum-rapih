@@ -1,0 +1,69 @@
+id: pp_12_1994
+akn: /akn/id/act/pp/1994/12
+type: pp
+number: '12'
+year: 1994
+title: Peraturan Pemerintah Nomor 12 Tahun 1994 tentang Penetapan Besarnya Persentase
+  Nilai Jual Kena Pajak Pada Pajak Bumi Dan Bangunan
+tentang: Penetapan Besarnya Persentase Nilai Jual Kena Pajak Pada Pajak Bumi Dan Bangunan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-03-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57190/pp-no-12-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46644/PP%20No.%2012%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1994_1994-03-18
+  kind: asli
+  source: official
+  date: '1994-03-18'
+  date_basis: tanggal_penetapan
+  text: pp_12_1994_1994-03-18.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 808c7262173a0b7b2686ee07d9940d2c3938ed82f76d911da88fdc81d613c054
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9953
+tanggal_pengundangan: '1994-03-18'
+tanggal_berlaku: '1994-03-18'
+lembaran_negara: 'LN. 1994 No. 17, TLN No. 3542, LL SETNEG : 3 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 57190
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46644/PP%20No.%2012%20Th%201994.pdf
+    bpk_file_id: 46644
+    filename: PP No. 12 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_12_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 808c7262173a0b7b2686ee07d9940d2c3938ed82f76d911da88fdc81d613c054
+    bytes: 31868
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_48_1997
+      citation: PP No. 48 Tahun 1997
+      tentang: Penetapan Besarnya Nilai Jual Kena Pajak Untuk Penghitungan Pajak Bumi
+        Dan Bangunan
+      url: https://peraturan.bpk.go.id/Details/56387/pp-no-48-tahun-1997
+      note: null
+    Mencabut:
+    - id: pp_46_1985
+      citation: PP No. 46 Tahun 1985
+      tentang: Penetapan Besarnya Persentase Nilai Jual Kena Pajak Pada Pajak Bumi
+        dan Bangunan
+      url: https://peraturan.bpk.go.id/Details/64685/pp-no-46-tahun-1985
+      note: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: pp_46_1993
+akn: /akn/id/act/pp/1993/46
+type: pp
+number: '46'
+year: 1993
+title: Peraturan Pemerintah Nomor 46 Tahun 1993 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 15 Tahun 1990 Tentang Usaha Perikanan
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 15 Tahun 1990 Tentang Usaha Perikanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1993-08-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57559/pp-no-46-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/47018/PP%20No.%2046%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_1993_1993-08-05
+  kind: asli
+  source: official
+  date: '1993-08-05'
+  date_basis: tanggal_penetapan
+  text: pp_46_1993_1993-08-05.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3871f45d5861fd9ad92e7832dbcd2e177a584156f81db54e8790fef1a6e3a8de
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9946
+tanggal_pengundangan: '1993-08-05'
+tanggal_berlaku: '1993-08-05'
+lembaran_negara: 'LN. 1993 No. 73 , TLN No. 3536, LL Setkeb : 4 HLM'
+subjek: PERIKANAN DAN KELAUTAN
+bpk:
+  id: 57559
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47018/PP%20No.%2046%20Th%201993.pdf
+    bpk_file_id: 47018
+    filename: PP No. 46 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_46_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3871f45d5861fd9ad92e7832dbcd2e177a584156f81db54e8790fef1a6e3a8de
+    bytes: 30901
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_141_2000
+      citation: PP No. 141 Tahun 2000
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 15 Tahun 1990 Tentang
+        Usaha Perikanan
+      url: https://peraturan.bpk.go.id/Details/54023/pp-no-141-tahun-2000
+      note: null
+    Mengubah:
+    - id: pp_15_1990
+      citation: PP No. 15 Tahun 1990
+      tentang: Usaha Perikanan
+      url: https://peraturan.bpk.go.id/Details/58848/pp-no-15-tahun-1990
+      note: null
+uji_materi: null

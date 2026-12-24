@@ -1,0 +1,61 @@
+id: pp_14_1994
+akn: /akn/id/act/pp/1994/14
+type: pp
+number: '14'
+year: 1994
+title: Peraturan Pemerintah Nomor 14 Tahun 1994 tentang Pendidikan Dan Pelatihan Jabatan
+  Pegawai Negeri Sipil
+tentang: Pendidikan Dan Pelatihan Jabatan Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-04-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57193/pp-no-14-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46647/PP%20No.%2014%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1994_1994-04-18
+  kind: asli
+  source: official
+  date: '1994-04-18'
+  date_basis: tanggal_penetapan
+  text: pp_14_1994_1994-04-18.txt
+  pasal_count: 32
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c10dc456fc69a832a6012309d6b6dbcb016c9b9e235b75d0ed182a6589c0598f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1994-04-18'
+tanggal_berlaku: '1994-04-18'
+lembaran_negara: 'LN. 1994 No. 20, TLN No. 3545, LL SETNEG : 16 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 57193
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46647/PP%20No.%2014%20Th%201994.pdf
+    bpk_file_id: 46647
+    filename: PP No. 14 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_14_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c10dc456fc69a832a6012309d6b6dbcb016c9b9e235b75d0ed182a6589c0598f
+    bytes: 74153
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_101_2000
+      citation: PP No. 101 Tahun 2000
+      tentang: Pendidikan Dan Pelatihan Jabatan Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/53673/pp-no-101-tahun-2000
+      note: null
+uji_materi: null

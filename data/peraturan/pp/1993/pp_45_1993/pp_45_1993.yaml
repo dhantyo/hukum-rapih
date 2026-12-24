@@ -1,0 +1,56 @@
+id: pp_45_1993
+akn: /akn/id/act/pp/1993/45
+type: pp
+number: '45'
+year: 1993
+title: Peraturan Pemerintah Nomor 45 Tahun 1993 tentang Pemindahan Sisa Kredit Anggaran
+  Pembangunan Tahun Anggaran 1992/93 Ke Tahun Anggaran 1993/94
+tentang: Pemindahan Sisa Kredit Anggaran Pembangunan Tahun Anggaran 1992/93 Ke Tahun
+  Anggaran 1993/94
+short_name: null
+status: berlaku
+tanggal_penetapan: '1993-08-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57556/pp-no-45-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/47015/PP%20No.%2045%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_1993_1993-08-02
+  kind: asli
+  source: official
+  date: '1993-08-02'
+  date_basis: tanggal_penetapan
+  text: pp_45_1993_1993-08-02.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7c56c884ff2df4f9d2f55a62f982c76664a9b84b428ab87cc27c867974a4c9ba
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1993-08-02'
+tanggal_berlaku: '1993-04-01'
+lembaran_negara: 'LN. 1993 No. 70 , TLN No. 3535, LL Setkeb : 4 HLM'
+subjek: APBN
+bpk:
+  id: 57556
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47015/PP%20No.%2045%20Th%201993.pdf
+    bpk_file_id: 47015
+    filename: PP No. 45 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_45_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7c56c884ff2df4f9d2f55a62f982c76664a9b84b428ab87cc27c867974a4c9ba
+    bytes: 33624
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

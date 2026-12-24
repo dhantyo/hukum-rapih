@@ -1,0 +1,65 @@
+id: pp_38_1993
+akn: /akn/id/act/pp/1993/38
+type: pp
+number: '38'
+year: 1993
+title: Peraturan Pemerintah Nomor 38 Tahun 1993 tentang Perubahan Peraturan Pemerintah
+  Nomor 19 Tahun 1985 Tentang Penyesuaian Pensiun Pokok Bekas Pimpinan Majelis Permusyawaratan
+  Rakyat Sementara Dan Janda/Dudanya
+tentang: Perubahan Peraturan Pemerintah Nomor 19 Tahun 1985 Tentang Penyesuaian Pensiun
+  Pokok Bekas Pimpinan Majelis Permusyawaratan Rakyat Sementara Dan Janda/Dudanya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1993-06-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57542/pp-no-38-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/47000/PP%20No.%2038%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_1993_1993-06-10
+  kind: asli
+  source: official
+  date: '1993-06-10'
+  date_basis: tanggal_penetapan
+  text: pp_38_1993_1993-06-10.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3b3ce23d0d3deadad77c79bbea35af116cf505f95513214a38efb5bfc7be6e40
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9942
+tanggal_pengundangan: '1993-06-10'
+tanggal_berlaku: '1993-06-10'
+lembaran_negara: 'LN. 1993 No. 55 , LL Setkab : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 57542
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47000/PP%20No.%2038%20Th%201993.pdf
+    bpk_file_id: 47000
+    filename: PP No. 38 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_38_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3b3ce23d0d3deadad77c79bbea35af116cf505f95513214a38efb5bfc7be6e40
+    bytes: 29875
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_19_1985
+      citation: PP No. 19 Tahun 1985
+      tentang: Penyesuaian Pensiun Pokok Bekas Pimpinan Majelis Permusyawaratan Rakyat
+        Sementara dan Janda/Dudanya
+      url: https://peraturan.bpk.go.id/Details/64573/pp-no-19-tahun-1985
+      note: null
+uji_materi: null

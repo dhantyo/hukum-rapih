@@ -1,0 +1,57 @@
+id: pp_10_1994
+akn: /akn/id/act/pp/1994/10
+type: pp
+number: '10'
+year: 1994
+title: Peraturan Pemerintah Nomor 10 Tahun 1994 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Rajawali Nusantara Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Rajawali Nusantara Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-03-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57188/pp-no-10-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46642/PP%20No.%2010%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1994_1994-03-18
+  kind: asli
+  source: official
+  date: '1994-03-18'
+  date_basis: tanggal_penetapan
+  text: pp_10_1994_1994-03-18.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 846ea7c27f70fc6bde524fdc925c3b536f6bc8931b219699173714676104c7fe
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+tanggal_pengundangan: '1994-03-18'
+tanggal_berlaku: '1994-03-18'
+lembaran_negara: 'LN. 1994 No. 15, LL Setkab : 5 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 57188
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46642/PP%20No.%2010%20Th%201994.pdf
+    bpk_file_id: 46642
+    filename: PP No. 10 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_10_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 846ea7c27f70fc6bde524fdc925c3b536f6bc8931b219699173714676104c7fe
+    bytes: 32454
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

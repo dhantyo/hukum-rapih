@@ -1,0 +1,60 @@
+id: pp_41_1993
+akn: /akn/id/act/pp/1993/41
+type: pp
+number: '41'
+year: 1993
+title: Peraturan Pemerintah Nomor 41 Tahun 1993 tentang Angkutan Jalan
+tentang: Angkutan Jalan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1993-07-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57546/pp-no-41-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/47005/PP%20No.%2041%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_1993_1993-07-05
+  kind: asli
+  source: official
+  date: '1993-07-05'
+  date_basis: tanggal_penetapan
+  text: pp_41_1993_1993-07-05.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 58389ec9ceb287b82483e84a5c7f42ed2099787f29d238a65c5fe8a4e5201e23
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '1993-07-05'
+tanggal_berlaku: '1993-07-05'
+lembaran_negara: 'LN. 1993 No. 59 , TLN No. 3527, LL Setkeb : 33 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA - LALU LINTAS, JALAN
+bpk:
+  id: 57546
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47005/PP%20No.%2041%20Th%201993.pdf
+    bpk_file_id: 47005
+    filename: PP No. 41 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_41_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 58389ec9ceb287b82483e84a5c7f42ed2099787f29d238a65c5fe8a4e5201e23
+    bytes: 111717
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_74_2014
+      citation: PP No. 74 Tahun 2014
+      tentang: Angkutan Jalan
+      url: https://peraturan.bpk.go.id/Details/5516/pp-no-74-tahun-2014
+      note: null
+uji_materi: null

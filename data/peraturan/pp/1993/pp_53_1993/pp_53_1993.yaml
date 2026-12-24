@@ -1,0 +1,67 @@
+id: pp_53_1993
+akn: /akn/id/act/pp/1993/53
+type: pp
+number: '53'
+year: 1993
+title: Peraturan Pemerintah Nomor 53 Tahun 1993 tentang Pembubaran Perusahaan Perseroan
+  (Persero) PT. Perkebunaan XVII Dan Penambahan Penyertaan Modal Negara Republik Indonesia
+  Yang Berasal Dari Sebagian Kekayaan Negara Hasil Likuidasi Perusahaan Perseroan
+  (Persero) PT. Perkebunan XVII Ke Dalam Modal Saham Perusahaan Perseroan (Persero)
+  PT Perkebunan XV - XVI
+tentang: Pembubaran Perusahaan Perseroan (Persero) PT. Perkebunaan XVII Dan Penambahan
+  Penyertaan Modal Negara Republik Indonesia Yang Berasal Dari Sebagian Kekayaan Negara
+  Hasil Likuidasi Perusahaan Perseroan (Persero) PT. Perkebunan XVII Ke Dalam Modal
+  Saham Perusahaan Perseroan (Persero) PT Perkebunan XV - XVI
+short_name: null
+status: berlaku
+tanggal_penetapan: '1993-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57620/pp-no-53-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/47084/PP%20No.%2053%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_1993_1993-11-30
+  kind: asli
+  source: official
+  date: '1993-11-30'
+  date_basis: tanggal_penetapan
+  text: pp_53_1993_1993-11-30.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5c3ec69e2f92dd2ecd62d126f8a2dba3bd8246a509c38c879ecde2999837d969
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_berlaku: '1991-09-18'
+lembaran_negara: 'LN. 1993 No. 94 , LL Setkab : 6 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 57620
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47084/PP%20No.%2053%20Th%201993.pdf
+    bpk_file_id: 47084
+    filename: PP No. 53 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_53_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5c3ec69e2f92dd2ecd62d126f8a2dba3bd8246a509c38c879ecde2999837d969
+    bytes: 34028
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_23_1974
+      citation: PP No. 23 Tahun 1974
+      tentang: Pengalihan Bentuk Perusahaan Negara Perkebunan XVII Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/67927/pp-no-23-tahun-1974
+      note: null
+uji_materi: null

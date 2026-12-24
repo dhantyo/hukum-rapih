@@ -1,0 +1,64 @@
+id: pp_3_1994
+akn: /akn/id/act/pp/1994/3
+type: pp
+number: '3'
+year: 1994
+title: Peraturan Pemerintah Nomor 3 Tahun 1994 tentang Pembayaran Pajak Penghasilan
+  Dalam Tahun Berjalan Atas Penghasilan Dari Pengalihan Hak Atas Tanah Atau Tanah
+  Dan Bangunan
+tentang: Pembayaran Pajak Penghasilan Dalam Tahun Berjalan Atas Penghasilan Dari Pengalihan
+  Hak Atas Tanah Atau Tanah Dan Bangunan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-03-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57176/pp-no-3-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46629/PP%20No.%203%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1994_1994-03-02
+  kind: asli
+  source: official
+  date: '1994-03-02'
+  date_basis: tanggal_penetapan
+  text: pp_3_1994_1994-03-02.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b07cf563650264314dd8e5926d2b939b85b6d3fc9b516463e765ca956a920f1d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1994-03-02'
+tanggal_berlaku: '1994-03-02'
+lembaran_negara: 'LN. 1994 No. 7, TLN No. 3539, LL SETNEG : 10 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG
+bpk:
+  id: 57176
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46629/PP%20No.%203%20Th%201994.pdf
+    bpk_file_id: 46629
+    filename: PP No. 3 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_3_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b07cf563650264314dd8e5926d2b939b85b6d3fc9b516463e765ca956a920f1d
+    bytes: 56697
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_48_1994
+      citation: PP No. 48 Tahun 1994
+      tentang: Pembayaran Pajak Penghasilan Atas Penghasilan Dari Pengalihan Hak Atas
+        Tanah Dan/Atau Bangunan
+      url: https://peraturan.bpk.go.id/Details/57288/pp-no-48-tahun-1994
+      note: null
+uji_materi: null

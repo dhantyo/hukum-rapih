@@ -1,0 +1,56 @@
+id: pp_2_1994
+akn: /akn/id/act/pp/1994/2
+type: pp
+number: '2'
+year: 1994
+title: Peraturan Pemerintah Nomor 2 Tahun 1994 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Perusahaan Umum (Perum) Pos Dan Giro
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Perusahaan
+  Umum (Perum) Pos Dan Giro
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-02-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57175/pp-no-2-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46628/PP%20No.%202%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1994_1994-02-28
+  kind: asli
+  source: official
+  date: '1994-02-28'
+  date_basis: tanggal_penetapan
+  text: pp_2_1994_1994-02-28.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b77eaf588f4e47ccf1a1ebb7284379dff7ec5956567d1454f6f11c1d6950a909
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.994
+tanggal_pengundangan: '1994-02-28'
+tanggal_berlaku: '1994-02-28'
+lembaran_negara: 'LN. 1994 No. 2, LL Setkab : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 57175
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46628/PP%20No.%202%20Th%201994.pdf
+    bpk_file_id: 46628
+    filename: PP No. 2 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_2_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b77eaf588f4e47ccf1a1ebb7284379dff7ec5956567d1454f6f11c1d6950a909
+    bytes: 30045
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

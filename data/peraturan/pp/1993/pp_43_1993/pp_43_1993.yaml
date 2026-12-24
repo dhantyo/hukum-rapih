@@ -1,0 +1,61 @@
+id: pp_43_1993
+akn: /akn/id/act/pp/1993/43
+type: pp
+number: '43'
+year: 1993
+title: Peraturan Pemerintah Nomor 43 Tahun 1993 tentang Prasarana Dan Lalu Lintas
+  Jalan
+tentang: Prasarana Dan Lalu Lintas Jalan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1993-07-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57551/pp-no-43-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/47010/PP%20No.%2043%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1993_1993-07-14
+  kind: asli
+  source: official
+  date: '1993-07-14'
+  date_basis: tanggal_penetapan
+  text: pp_43_1993_1993-07-14.txt
+  pasal_count: 103
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c2e1319086aaf862de9cc73682e4c95441a4cd70a55d8f066aad1ed61840c340
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+tanggal_pengundangan: '1993-07-14'
+tanggal_berlaku: '1993-09-17'
+lembaran_negara: 'LN. 1993 No. 43 , TLN No. 3529, LL Setkeb : 54 HLM'
+subjek: LALU LINTAS, JALAN
+bpk:
+  id: 57551
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47010/PP%20No.%2043%20Th%201993.pdf
+    bpk_file_id: 47010
+    filename: PP No. 43 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_43_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c2e1319086aaf862de9cc73682e4c95441a4cd70a55d8f066aad1ed61840c340
+    bytes: 174553
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_79_2013
+      citation: PP No. 79 Tahun 2013
+      tentang: Jaringan Lalu Lintas Dan Angkutan Jalan
+      url: https://peraturan.bpk.go.id/Details/5414/pp-no-79-tahun-2013
+      note: null
+uji_materi: null
