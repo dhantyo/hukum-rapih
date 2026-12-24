@@ -1,0 +1,86 @@
+id: pp_4_1968
+akn: /akn/id/act/pp/1968/4
+type: pp
+number: '4'
+year: 1968
+title: Peraturan Pemerintah Nomor 4 Tahun 1968 tentang Perobahan Dan Penambahan Atas
+  Peraturan Pemerintah No 12 Tahun 1967 (Lembaran Negara Tahun 1967 No. 24, Tambahan
+  Lembaran Negara No. 2833) Tentang Peraturan Gaji Pegawai Negeri Sipil Republik Indonesia
+  Tahun 1968 (P.G.P.S. 1968) Sebagaimana Telah Dirobah Dan Ditambah Dengan Peraturan
+  Pemerintah No.1 Tahun 1968 (Lembaran Negara Tahun 1968 No. 5)
+tentang: Perobahan Dan Penambahan Atas Peraturan Pemerintah No 12 Tahun 1967 (Lembaran
+  Negara Tahun 1967 No. 24, Tambahan Lembaran Negara No. 2833) Tentang Peraturan Gaji
+  Pegawai Negeri Sipil Republik Indonesia Tahun 1968 (P.G.P.S. 1968) Sebagaimana Telah
+  Dirobah Dan Ditambah Dengan Peraturan Pemerintah No.1 Tahun 1968 (Lembaran Negara
+  Tahun 1968 No. 5)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1968-02-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70286/pp-no-4-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/60720/pp%20no%20004%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1968_1968-02-21
+  kind: asli
+  source: official
+  date: '1968-02-21'
+  date_basis: tanggal_penetapan
+  text: pp_4_1968_1968-02-21.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6029c33bf244899c1bef1fac3ac85c775a9c8b66f4b1fdfb1aaa0e75388ea56c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-02-21'
+tanggal_berlaku: '1968-02-21'
+lembaran_negara: 'LN. 1968/ No 8 , LL Bphn : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 70286
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60720/pp%20no%20004%20tahun%201968.pdf
+    bpk_file_id: 60720
+    filename: pp no 004 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_4_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6029c33bf244899c1bef1fac3ac85c775a9c8b66f4b1fdfb1aaa0e75388ea56c
+    bytes: 68050
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_3_1980
+      citation: PP No. 3 Tahun 1980
+      tentang: Pengangkatan Dalam Pangkat Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/66526/pp-no-3-tahun-1980
+      note: null
+    Mengubah:
+    - id: pp_12_1967
+      citation: PP No. 12 Tahun 1967
+      tentang: Peraturan Gaji Pegawai Negeri Sipil Republik Indonesia Tahun 1968 (P.G.P.S.
+        1968)
+      url: https://peraturan.bpk.go.id/Details/70788/pp-no-12-tahun-1967
+      note: null
+    - id: null
+      citation: PP No. 12 Tahun 1967
+      tentang: null
+      url: null
+      note: null
+    - id: null
+      citation: PP No. 1 Tahun 1968
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

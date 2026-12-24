@@ -1,0 +1,103 @@
+id: pp_22_1968
+akn: /akn/id/act/pp/1968/22
+type: pp
+number: '22'
+year: 1968
+title: Peraturan Pemerintah Nomor 22 Tahun 1968 tentang Pendirian Perusahaan Negara
+  Aneka Tambang
+tentang: Pendirian Perusahaan Negara Aneka Tambang
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1968-07-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70629/pp-no-22-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/61087/pp%20no%20022%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1968_1968-07-05
+  kind: asli
+  source: official
+  date: '1968-07-05'
+  date_basis: tanggal_penetapan
+  text: pp_22_1968_1968-07-05.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f46cd1a982f554bace3756d3cf3decf2d58f424428539901949b9d8ca21058db
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-07-05'
+tanggal_berlaku: '1968-07-05'
+lembaran_negara: 'LN. 1968/ No 36 , LL Bphn : 9 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70629
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61087/pp%20no%20022%20tahun%201968.pdf
+    bpk_file_id: 61087
+    filename: pp no 022 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_22_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f46cd1a982f554bace3756d3cf3decf2d58f424428539901949b9d8ca21058db
+    bytes: 26557
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_26_1974
+      citation: PP No. 26 Tahun 1974
+      tentang: Pengalihan Bentuk Perusahaan Negara Aneka Tambang Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/67932/pp-no-26-tahun-1974
+      note: null
+    Mencabut:
+    - id: pp_30_1962
+      citation: PP No. 30 Tahun 1962
+      tentang: Perubahan dan Penambahan Peraturan Pemerintah No. 88 Tahun 1961 Tentang
+        Pendirian Badan Pimpinan Umum Perusahaan Tambang Umum Negara
+      url: https://peraturan.bpk.go.id/Details/72484/pp-no-30-tahun-1962
+      note: null
+    - id: pp_29_1962
+      citation: PP No. 29 Tahun 1962
+      tentang: Perubahan dan Penambahan Peraturan Pemerintah No. 218 Tahun 1961 Tentang
+        Pendirian Perusahaan Negara Logam Mulia
+      url: https://peraturan.bpk.go.id/Details/72483/pp-no-29-tahun-1962
+      note: null
+    - id: pp_91_1961
+      citation: PP No. 91 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Tambang Emas Cikotok
+      url: https://peraturan.bpk.go.id/Details/72915/pp-no-91-tahun-1961
+      note: null
+    - id: pp_89_1961
+      citation: PP No. 89 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Tambang Bauksit Indonesia
+      url: https://peraturan.bpk.go.id/Details/72911/pp-no-89-tahun-1961
+      note: null
+    - id: pp_88_1961
+      citation: PP No. 88 Tahun 1961
+      tentang: Pendirian Badan Pimpinan Umum Perusahaan-Perusahaan Tambang Umum Negara
+      url: https://peraturan.bpk.go.id/Details/72907/pp-no-88-tahun-1961
+      note: null
+    - id: pp_218_1961
+      citation: PP No. 218 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Logam Mulia
+      url: https://peraturan.bpk.go.id/Details/75870/pp-no-218-tahun-1961
+      note: null
+    - id: null
+      citation: Surat Keputusan Presidium Kabinet Dwikora Nomor Aa/E/90/66, jo Nomor
+        Aa/E/89/66 jo Surat Keputusan Presiden Republik Indonesia Nomor 11 tahun 1966
+        serta Surat-surat Keputusan Direktur Jenderal Pertambangan Nomor 4/SK-DD/Pertamb/66
+        dan Surat Keputusan Menteri Pertambangan Nomor Ol/Kpts/Pertamb/66
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

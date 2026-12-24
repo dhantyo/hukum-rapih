@@ -1,0 +1,77 @@
+id: pp_5_1968
+akn: /akn/id/act/pp/1968/5
+type: pp
+number: '5'
+year: 1968
+title: Peraturan Pemerintah Nomor 5 Tahun 1968 tentang Perobahan Dan Penambahan Atas
+  Peraturan Pemerintah Nomor 14 Tahun 1967 (Lembaran Negara Tahun 1967 Nomor 26, Tambahan
+  Lembaran Negara Nomor 2834) Tentang Peraturan Gaji Anggota Angkatan Bersenjata Sebagaimana
+  Telah Dirobah Dan Ditambah Dengan Peraturan Pemerintah Nomor 2 Tahun 1968
+tentang: Perobahan Dan Penambahan Atas Peraturan Pemerintah Nomor 14 Tahun 1967 (Lembaran
+  Negara Tahun 1967 Nomor 26, Tambahan Lembaran Negara Nomor 2834) Tentang Peraturan
+  Gaji Anggota Angkatan Bersenjata Sebagaimana Telah Dirobah Dan Ditambah Dengan Peraturan
+  Pemerintah Nomor 2 Tahun 1968
+short_name: null
+status: berlaku
+tanggal_penetapan: '1968-02-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70287/pp-no-5-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/60721/pp%20no%20005%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1968_1968-02-21
+  kind: asli
+  source: official
+  date: '1968-02-21'
+  date_basis: tanggal_penetapan
+  text: pp_5_1968_1968-02-21.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3ce4ad421bb640f3f70907beac558f9bd0d0f65fc90db7354d14ecec3b572829
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-02-21'
+tanggal_berlaku: '1968-02-21'
+lembaran_negara: 'LN. 1968/ No 9 , LL Bphn : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 70287
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60721/pp%20no%20005%20tahun%201968.pdf
+    bpk_file_id: 60721
+    filename: pp no 005 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_5_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3ce4ad421bb640f3f70907beac558f9bd0d0f65fc90db7354d14ecec3b572829
+    bytes: 67584
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_14_1967
+      citation: PP No. 14 Tahun 1967
+      tentang: Peraturan Gaji Anggota Angkatan Bersenjata Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/70794/pp-no-14-tahun-1967
+      note: null
+    - id: null
+      citation: PP No. 12 Tahun 1967
+      tentang: null
+      url: null
+      note: null
+    - id: null
+      citation: PP No. 2 Tahun 1968
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

@@ -1,0 +1,66 @@
+id: pp_10_1968
+akn: /akn/id/act/pp/1968/10
+type: pp
+number: '10'
+year: 1968
+title: Peraturan Pemerintah Nomor 10 Tahun 1968 tentang Perobahan Dan Penambahan Atas
+  Peraturan Pemerintah Nomor 18 Tahun 1967 (Lembaran Negara Tahun 1967 Nomor 30, Tambahan
+  Lembaran Negara Nomor 2838) Tentang Perbaikan Penghasilan Pensiun Bekas Pegawai
+  Negeri Sipil
+tentang: Perobahan Dan Penambahan Atas Peraturan Pemerintah Nomor 18 Tahun 1967 (Lembaran
+  Negara Tahun 1967 Nomor 30, Tambahan Lembaran Negara Nomor 2838) Tentang Perbaikan
+  Penghasilan Pensiun Bekas Pegawai Negeri Sipil
+short_name: null
+status: berlaku
+tanggal_penetapan: '1968-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70296/pp-no-10-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/60731/pp%20no%20010%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1968_1968-03-27
+  kind: asli
+  source: official
+  date: '1968-03-27'
+  date_basis: tanggal_penetapan
+  text: pp_10_1968_1968-03-27.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e750fed07bc761d8c2cf7ce5cb075a48986e11a32f6bf9ba21dcea0d590b712b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-03-27'
+tanggal_berlaku: '1968-03-27'
+lembaran_negara: 'LN. 1968/ No 19 , LL Bphn : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 70296
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60731/pp%20no%20010%20tahun%201968.pdf
+    bpk_file_id: 60731
+    filename: pp no 010 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_10_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e750fed07bc761d8c2cf7ce5cb075a48986e11a32f6bf9ba21dcea0d590b712b
+    bytes: 67752
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_18_1967
+      citation: PP No. 18 Tahun 1967
+      tentang: Perbaikan penghasilan Pensiunan Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/70807/pp-no-18-tahun-1967
+      note: null
+uji_materi: null

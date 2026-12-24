@@ -1,0 +1,66 @@
+id: pp_18_1967
+akn: /akn/id/act/pp/1967/18
+type: pp
+number: '18'
+year: 1967
+title: Peraturan Pemerintah Nomor 18 Tahun 1967 tentang Perbaikan penghasilan Pensiunan
+  Pegawai Negeri Sipil
+tentang: Perbaikan penghasilan Pensiunan Pegawai Negeri Sipil
+short_name: null
+status: berlaku
+tanggal_penetapan: '1967-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70807/pp-no-18-tahun-1967
+source_pdf_url: https://peraturan.bpk.go.id/Download/61270/pp%20no%20018%20tahun%201967.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1967_1967-12-28
+  kind: asli
+  source: official
+  date: '1967-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_18_1967_1967-12-28.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8b860a659e310ae45e586d4cdbb1f6fb1f6bf39a231debc46b2e79622430421d
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 1.0
+tanggal_pengundangan: '1967-12-28'
+tanggal_berlaku: '1968-01-01'
+lembaran_negara: 'LN. 1967/ No 30, TLN No. 2838, LL Bphn : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 70807
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61270/pp%20no%20018%20tahun%201967.pdf
+    bpk_file_id: 61270
+    filename: pp no 018 tahun 1967.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1967/pp_18_1967.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8b860a659e310ae45e586d4cdbb1f6fb1f6bf39a231debc46b2e79622430421d
+    bytes: 81961
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_10_1968
+      citation: PP No. 10 Tahun 1968
+      tentang: Perobahan Dan Penambahan Atas Peraturan Pemerintah Nomor 18 Tahun 1967
+        (Lembaran Negara Tahun 1967 Nomor 30, Tambahan Lembaran Negara Nomor 2838)
+        Tentang Perbaikan Penghasilan Pensiun Bekas Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/70296/pp-no-10-tahun-1968
+      note: null
+uji_materi: null

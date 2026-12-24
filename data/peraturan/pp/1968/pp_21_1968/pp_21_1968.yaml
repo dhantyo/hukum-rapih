@@ -1,0 +1,92 @@
+id: pp_21_1968
+akn: /akn/id/act/pp/1968/21
+type: pp
+number: '21'
+year: 1968
+title: Peraturan Pemerintah Nomor 21 Tahun 1968 tentang Pendirian Perusahaan Negara
+  Tambang Timah
+tentang: Pendirian Perusahaan Negara Tambang Timah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1968-07-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70489/pp-no-21-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/60922/pp%20no%20021%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_1968_1968-07-05
+  kind: asli
+  source: official
+  date: '1968-07-05'
+  date_basis: tanggal_penetapan
+  text: pp_21_1968_1968-07-05.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 42ededccce54033b72690ea5ac3019cbbfaefad6af657b5230201ebb2c6871c6
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 1->3 12->15
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-07-05'
+tanggal_berlaku: '1968-07-05'
+lembaran_negara: 'LN. 1968/ No 35 , LL Bphn : 8 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERTAMBANGAN MIGAS,
+  MINERAL DAN ENERGI
+bpk:
+  id: 70489
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60922/pp%20no%20021%20tahun%201968.pdf
+    bpk_file_id: 60922
+    filename: pp no 021 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_21_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 42ededccce54033b72690ea5ac3019cbbfaefad6af657b5230201ebb2c6871c6
+    bytes: 96384
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_3_1976
+      citation: PP No. 3 Tahun 1976
+      tentang: Pengalihan Bentuk Perusahaan Negara Tambang Timah Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/67418/pp-no-3-tahun-1976
+      note: null
+    Mencabut:
+    - id: pp_97_1961
+      citation: PP No. 97 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Tambang Timah Singkep
+      url: https://peraturan.bpk.go.id/Details/73012/pp-no-97-tahun-1961
+      note: null
+    - id: pp_96_1961
+      citation: PP No. 96 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Tambang Timah Bangka
+      url: https://peraturan.bpk.go.id/Details/73005/pp-no-96-tahun-1961
+      note: null
+    - id: pp_95_1961
+      citation: PP No. 95 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Tambang Timah Belitung
+      url: https://peraturan.bpk.go.id/Details/73003/pp-no-95-tahun-1961
+      note: null
+    - id: pp_87_1961
+      citation: PP No. 87 Tahun 1961
+      tentang: Pendirian Badan Pimpinan Umum Perusahaan-Perusahaan Tambang Timah Negara
+      url: https://peraturan.bpk.go.id/Details/72905/pp-no-87-tahun-1961
+      note: null
+    - id: null
+      citation: Surat Keputusan Menteri Perdatam Nomor 2493/M/Perdatam 1961 tanggal
+        19 Agustus 1961
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

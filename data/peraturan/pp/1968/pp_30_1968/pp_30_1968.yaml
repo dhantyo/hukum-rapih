@@ -1,0 +1,61 @@
+id: pp_30_1968
+akn: /akn/id/act/pp/1968/30
+type: pp
+number: '30'
+year: 1968
+title: Peraturan Pemerintah Nomor 30 Tahun 1968 tentang Pembubaran B.P.U. Perusahaan
+  Dagang Negara
+tentang: Pembubaran B.P.U. Perusahaan Dagang Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1968-09-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70605/pp-no-30-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/61057/pp%20no%20030%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_1968_1968-09-28
+  kind: asli
+  source: official
+  date: '1968-09-28'
+  date_basis: tanggal_penetapan
+  text: pp_30_1968_1968-09-28.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4de804d8602ad33bd6805e84efb85130c909192e633871659d2029b978c2cd2e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-09-28'
+tanggal_berlaku: '1968-02-29'
+lembaran_negara: 'LN. 1968/ No 48 , LL Bphn : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70605
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61057/pp%20no%20030%20tahun%201968.pdf
+    bpk_file_id: 61057
+    filename: pp no 030 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_30_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4de804d8602ad33bd6805e84efb85130c909192e633871659d2029b978c2cd2e
+    bytes: 65755
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_68_1961
+      citation: PP No. 68 Tahun 1961
+      tentang: Pendirian Badan Pimpinan Umum Perusahaan Dagang Negara
+      url: https://peraturan.bpk.go.id/Details/72880/pp-no-68-tahun-1961
+      note: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: pp_17_1968
+akn: /akn/id/act/pp/1968/17
+type: pp
+number: '17'
+year: 1968
+title: Peraturan Pemerintah Nomor 17 Tahun 1968 tentang Satyalencana Widya Sistha
+tentang: Satyalencana Widya Sistha
+short_name: null
+status: berlaku
+tanggal_penetapan: '1968-06-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70473/pp-no-17-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/60906/pp%20no%20017%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1968_1968-06-24
+  kind: asli
+  source: official
+  date: '1968-06-24'
+  date_basis: tanggal_penetapan
+  text: pp_17_1968_1968-06-24.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c1fc481194485af1e3c16558dd8b33c0c008da2b7a3590e1eaa3fc33b96cf487
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-06-24'
+tanggal_berlaku: '1968-06-24'
+lembaran_negara: 'LN. 1968/ No 28, LL Bphn : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 70473
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60906/pp%20no%20017%20tahun%201968.pdf
+    bpk_file_id: 60906
+    filename: pp no 017 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_17_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c1fc481194485af1e3c16558dd8b33c0c008da2b7a3590e1eaa3fc33b96cf487
+    bytes: 72775
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_5_1966
+      citation: PP No. 5 Tahun 1966
+      tentang: Tanda Penghargaan Untuk Penjabat Guru/Instruktur Angkatan Bersenjata
+      url: https://peraturan.bpk.go.id/Details/70860/pp-no-5-tahun-1966
+      note: null
+uji_materi: null

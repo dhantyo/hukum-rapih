@@ -1,0 +1,85 @@
+id: pp_27_1968
+akn: /akn/id/act/pp/1968/27
+type: pp
+number: '27'
+year: 1968
+title: Peraturan Pemerintah Nomor 27 Tahun 1968 tentang Pendirian Perusahaan Negara
+  Pertambangan Minjak Dan Gas Bumi Nasional (P.N. Pertamina)
+tentang: Pendirian Perusahaan Negara Pertambangan Minjak Dan Gas Bumi Nasional (P.N.
+  Pertamina)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1968-08-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70601/pp-no-27-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/61053/pp%20no%20027%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_1968_1968-08-20
+  kind: asli
+  source: official
+  date: '1968-08-20'
+  date_basis: tanggal_penetapan
+  text: pp_27_1968_1968-08-20.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e913ebeefb1601f015e77aa90cbb322c4eb7ae8782a667080dbff6ecefe260e2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-08-20'
+tanggal_berlaku: '1968-08-20'
+lembaran_negara: 'LN. 1968/ No 44, LL Bphn : 8 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERTAMBANGAN
+  MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 70601
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61053/pp%20no%20027%20tahun%201968.pdf
+    bpk_file_id: 61053
+    filename: pp no 027 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_27_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e913ebeefb1601f015e77aa90cbb322c4eb7ae8782a667080dbff6ecefe260e2
+    bytes: 98653
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_72_1971
+      citation: PP No. 72 Tahun 1971
+      tentang: Pelaksanaan Berlakunya Undang-Undang Nomor 8 Tahun 1971 Secara Effektif
+      url: https://peraturan.bpk.go.id/Details/69563/pp-no-72-tahun-1971
+      note: null
+    Mencabut:
+    - id: pp_3_1961
+      citation: PP No. 3 Tahun 1961
+      tentang: Pendirian Perusahaan Negara "Pertambangan Minyak Indonesia" (PERTAMINA)
+      url: https://peraturan.bpk.go.id/Details/72641/pp-no-3-tahun-1961
+      note: null
+    - id: pp_3_1961
+      citation: PP No. 3 Tahun 1961
+      tentang: Pendirian Perusahaan Negara "Pertambangan Minyak Indonesia" (PERTAMINA)
+      url: https://peraturan.bpk.go.id/Details/72641/pp-no-3-tahun-1961
+      note: null
+    - id: pp_198_1961
+      citation: PP No. 198 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Pertambangan Minyak Nasional
+      url: https://peraturan.bpk.go.id/Details/75452/pp-no-198-tahun-1961
+      note: null
+    - id: null
+      citation: Peraturan-peraturan Menteri Pertambangan dan Migas Nomor 90/M/P. Migas/66
+        dan Nomor 91/M/P. Migas/66.
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

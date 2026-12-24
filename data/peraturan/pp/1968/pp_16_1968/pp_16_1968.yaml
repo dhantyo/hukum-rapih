@@ -1,0 +1,61 @@
+id: pp_16_1968
+akn: /akn/id/act/pp/1968/16
+type: pp
+number: '16'
+year: 1968
+title: Peraturan Pemerintah Nomor 16 Tahun 1968 tentang Status Dan Organisasi Biro
+  Pusat Statistik
+tentang: Status Dan Organisasi Biro Pusat Statistik
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1968-05-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70469/pp-no-16-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/60902/pp%20no%20016%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_1968_1968-05-29
+  kind: asli
+  source: official
+  date: '1968-05-29'
+  date_basis: tanggal_penetapan
+  text: pp_16_1968_1968-05-29.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f4b98140bbbc0261b15cde61702d1d555a61d06ff461514b4bd9c982304d747f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-05-29'
+tanggal_berlaku: '1968-05-29'
+lembaran_negara: 'LN. 1968/ No 25 , TLN No 2848, LL Bphn : 6 HLM'
+subjek: STRUKTUR ORGANISASI
+bpk:
+  id: 70469
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60902/pp%20no%20016%20tahun%201968.pdf
+    bpk_file_id: 60902
+    filename: pp no 016 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_16_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f4b98140bbbc0261b15cde61702d1d555a61d06ff461514b4bd9c982304d747f
+    bytes: 100677
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_6_1980
+      citation: PP No. 6 Tahun 1980
+      tentang: Organisasi Biro Pusat Statistik
+      url: https://peraturan.bpk.go.id/Details/66539/pp-no-6-tahun-1980
+      note: null
+uji_materi: null

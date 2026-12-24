@@ -1,0 +1,63 @@
+id: pp_37_1968
+akn: /akn/id/act/pp/1968/37
+type: pp
+number: '37'
+year: 1968
+title: Peraturan Pemerintah Nomor 37 Tahun 1968 tentang Pembubaran Badan Pusat Penjelengaraan
+  Perusahaan-Perusahaan Industri Dan Tambang
+tentang: Pembubaran Badan Pusat Penjelengaraan Perusahaan-Perusahaan Industri Dan
+  Tambang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1968-12-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70615/pp-no-37-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/61068/pp%20no%20037%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_1968_1968-12-07
+  kind: asli
+  source: official
+  date: '1968-12-07'
+  date_basis: tanggal_penetapan
+  text: pp_37_1968_1968-12-07.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6d7e342874a1594f1f6df0b53edda592c8073a76fc20192b736da46979fe4eab
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-12-07'
+tanggal_berlaku: '1968-12-07'
+lembaran_negara: 'LN. 1968/ No 65 , LL Bphn : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70615
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61068/pp%20no%20037%20tahun%201968.pdf
+    bpk_file_id: 61068
+    filename: pp no 037 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_37_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6d7e342874a1594f1f6df0b53edda592c8073a76fc20192b736da46979fe4eab
+    bytes: 66464
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_10_1958
+      citation: PP No. 10 Tahun 1958
+      tentang: Pembentukan Badan Pusat Penguasa Perusahaan-Perusahaan Industri dan
+        Tambang Belanda
+      url: https://peraturan.bpk.go.id/Details/76191/pp-no-10-tahun-1958
+      note: null
+uji_materi: null

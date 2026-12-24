@@ -1,0 +1,83 @@
+id: pp_7_1968
+akn: /akn/id/act/pp/1968/7
+type: pp
+number: '7'
+year: 1968
+title: Peraturan Pemerintah Nomor 7 Tahun 1968 tentang Perobahan Dan Tambahan Atas
+  Peraturan Pemerintah Tentang Kedudukan Keuangan Ketua, Wakil Ketua Dan Anggota D.P.R.G.R.
+  Sebagaimana Diatur Dengan Peraturan Pemerintah No.209 Tahun 1961 Dan Yang Telah
+  Dirobah Dan Ditambah Terakhir Dengan Peraturan Pemerintah No 15 Tahun 1967 (Lembaran-Negara
+  Tahun 1967 Nomor 27, Tambahan Lembaran Negara Nomor 2835)
+tentang: Perobahan Dan Tambahan Atas Peraturan Pemerintah Tentang Kedudukan Keuangan
+  Ketua, Wakil Ketua Dan Anggota D.P.R.G.R. Sebagaimana Diatur Dengan Peraturan Pemerintah
+  No.209 Tahun 1961 Dan Yang Telah Dirobah Dan Ditambah Terakhir Dengan Peraturan
+  Pemerintah No 15 Tahun 1967 (Lembaran-Negara Tahun 1967 Nomor 27, Tambahan Lembaran
+  Negara Nomor 2835)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1968-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70292/pp-no-7-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/60727/pp%20no%20007%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1968_1968-03-27
+  kind: asli
+  source: official
+  date: '1968-03-27'
+  date_basis: tanggal_penetapan
+  text: pp_7_1968_1968-03-27.txt
+  pasal_count: 1
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: daaf1605fd30d0d3e5147349350fc381ee6c0bc9df2da3cc502f7f05c5ccb0f4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-03-27'
+tanggal_berlaku: '1968-03-27'
+lembaran_negara: 'LN. 1968/ No 16 , LL Bphn : 2 HLM'
+subjek: PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 70292
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60727/pp%20no%20007%20tahun%201968.pdf
+    bpk_file_id: 60727
+    filename: pp no 007 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_7_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: daaf1605fd30d0d3e5147349350fc381ee6c0bc9df2da3cc502f7f05c5ccb0f4
+    bytes: 72293
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_47_1971
+      citation: PP No. 47 Tahun 1971
+      tentang: Perobahan Ayat (5) Pasal 3 Peraturan Pemerintah No. 209 Tahun 1961
+        Lembaran-Negara Republik Indonesia Tahun 1961 No. 250; Tambahan Lembaran-Negara
+        Republik Indonesia No. 2294)
+      url: https://peraturan.bpk.go.id/Details/69213/pp-no-47-tahun-1971
+      note: null
+    Mengubah:
+    - id: pp_15_1967
+      citation: PP No. 15 Tahun 1967
+      tentang: Mengubah Peraturan Pemerintah Nomor 209 Tahun 1961 Tentang Kedudukan
+        Keuangan Ketua, Wakil Ketua Dan Anggota Dewan Perwakilan Rakyat Gotong Royong
+      url: https://peraturan.bpk.go.id/Details/70796/pp-no-15-tahun-1967
+      note: null
+    - id: pp_209_1961
+      citation: PP No. 209 Tahun 1961
+      tentang: Kedudukan Keuangan Ketua, Wakil Ketua Dan Anggota Dewan Perwakilan
+        Rakyat Gotong-Royong
+      url: https://peraturan.bpk.go.id/Details/75740/pp-no-209-tahun-1961
+      note: null
+uji_materi: null

@@ -1,0 +1,56 @@
+id: pp_25_1968
+akn: /akn/id/act/pp/1968/25
+type: pp
+number: '25'
+year: 1968
+title: Peraturan Pemerintah Nomor 25 Tahun 1968 tentang Pelaksanaan Persetujuan Keanggotaan
+  Republik Indonesia Pada International Development Association
+tentang: Pelaksanaan Persetujuan Keanggotaan Republik Indonesia Pada International
+  Development Association
+short_name: null
+status: berlaku
+tanggal_penetapan: '1968-08-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70597/pp-no-25-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/61049/pp%20no%20025%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_1968_1968-08-03
+  kind: asli
+  source: official
+  date: '1968-08-03'
+  date_basis: tanggal_penetapan
+  text: pp_25_1968_1968-08-03.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a4cb1d8fda4f3bbdba36863fc290a1bd468fb5b1f0ec731a3cb0e9e34ed09cb6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-08-03'
+tanggal_berlaku: '1968-08-03'
+lembaran_negara: 'LN. 1968/ No 41 , TLN No 2857, LL Bphn : 2 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 70597
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61049/pp%20no%20025%20tahun%201968.pdf
+    bpk_file_id: 61049
+    filename: pp no 025 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_25_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a4cb1d8fda4f3bbdba36863fc290a1bd468fb5b1f0ec731a3cb0e9e34ed09cb6
+    bytes: 74787
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

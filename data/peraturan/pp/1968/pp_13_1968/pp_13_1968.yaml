@@ -1,0 +1,57 @@
+id: pp_13_1968
+akn: /akn/id/act/pp/1968/13
+type: pp
+number: '13'
+year: 1968
+title: Peraturan Pemerintah Nomor 13 Tahun 1968 tentang Pembubaran B.P.U. P.P.N. Gula
+  Dan Karung Goni, B.P.U. P.P.N. Karet, B.P.U. P.P.N. Aneka Tanaman Dan B.P.U. P.P.N.
+  Tembakau
+tentang: Pembubaran B.P.U. P.P.N. Gula Dan Karung Goni, B.P.U. P.P.N. Karet, B.P.U.
+  P.P.N. Aneka Tanaman Dan B.P.U. P.P.N. Tembakau
+short_name: null
+status: berlaku
+tanggal_penetapan: '1968-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70299/pp-no-13-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/60734/pp%20no%20013%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1968_1968-03-27
+  kind: asli
+  source: official
+  date: '1968-03-27'
+  date_basis: tanggal_penetapan
+  text: pp_13_1968_1968-03-27.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a94a352fd8794111611abb05178bfe91e6ac2f696cc166a96edd3cd9f2a94052
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-03-27'
+tanggal_berlaku: '1968-03-27'
+lembaran_negara: 'LN. 1968/ No 22 , LL Bphn : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70299
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60734/pp%20no%20013%20tahun%201968.pdf
+    bpk_file_id: 60734
+    filename: pp no 013 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_13_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a94a352fd8794111611abb05178bfe91e6ac2f696cc166a96edd3cd9f2a94052
+    bytes: 66346
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

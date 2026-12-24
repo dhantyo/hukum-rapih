@@ -1,0 +1,91 @@
+id: pp_23_1968
+akn: /akn/id/act/pp/1968/23
+type: pp
+number: '23'
+year: 1968
+title: Peraturan Pemerintah Nomor 23 Tahun 1968 tentang Pendirian Perusahaan Negara
+  Tambang Batu Bara
+tentang: Pendirian Perusahaan Negara Tambang Batu Bara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1968-07-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70493/pp-no-23-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/60926/pp%20no%20023%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1968_1968-07-05
+  kind: asli
+  source: official
+  date: '1968-07-05'
+  date_basis: tanggal_penetapan
+  text: pp_23_1968_1968-07-05.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b50f6460027f6eecb00c737843353dc671d5c89a7cf6064227609860db0e75b8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-07-05'
+tanggal_berlaku: '1968-07-05'
+lembaran_negara: 'LN. 1968/ No 37 , LL Bphn : 8 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERTAMBANGAN MIGAS,
+  MINERAL DAN ENERGI
+bpk:
+  id: 70493
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60926/pp%20no%20023%20tahun%201968.pdf
+    bpk_file_id: 60926
+    filename: pp no 023 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_23_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b50f6460027f6eecb00c737843353dc671d5c89a7cf6064227609860db0e75b8
+    bytes: 97186
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_1984
+      citation: PP No. 28 Tahun 1984
+      tentang: Pengalihan Bentuk Perusahaan Negara Tambang Batubara Menjadi Perusahaan
+        Umum (Perum)
+      url: https://peraturan.bpk.go.id/Details/71385/pp-no-28-tahun-1984
+      note: null
+    Mencabut:
+    - id: pp_43_1963
+      citation: PP No. 43 Tahun 1963
+      tentang: Perubahan dan Tambahan Peraturan Pemerintah No. 34 Tahun 1962 Tentang
+        Pendirian Perusahaan Negara Tambang Batubara Sebuku
+      url: https://peraturan.bpk.go.id/Details/72304/pp-no-43-tahun-1963
+      note: null
+    - id: pp_34_1962
+      citation: PP No. 34 Tahun 1962
+      tentang: Pendirian Perusahaan Negara Tambang Batubara Sebuku/Loakulu
+      url: https://peraturan.bpk.go.id/Details/72526/pp-no-34-tahun-1962
+      note: null
+    - id: pp_93_1961
+      citation: PP No. 93 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Tambang Batubara Bukit Asam
+      url: https://peraturan.bpk.go.id/Details/72919/pp-no-93-tahun-1961
+      note: null
+    - id: pp_92_1961
+      citation: PP No. 92 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Tambang Batubara Ombilin
+      url: https://peraturan.bpk.go.id/Details/72918/pp-no-92-tahun-1961
+      note: null
+    - id: pp_86_1961
+      citation: PP No. 86 Tahun 1961
+      tentang: Pendirian Badan Pimpinan Umum Perusahaan-Perusahaan Tambang Batubara
+        Negara
+      url: https://peraturan.bpk.go.id/Details/72902/pp-no-86-tahun-1961
+      note: null
+uji_materi: null

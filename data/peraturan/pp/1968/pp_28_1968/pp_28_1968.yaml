@@ -1,0 +1,62 @@
+id: pp_28_1968
+akn: /akn/id/act/pp/1968/28
+type: pp
+number: '28'
+year: 1968
+title: Peraturan Pemerintah Nomor 28 Tahun 1968 tentang Pembubaran Perusahaan Peternakan
+  Negara
+tentang: Pembubaran Perusahaan Peternakan Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1968-08-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70603/pp-no-28-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/61055/pp%20no%20028%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_1968_1968-08-27
+  kind: asli
+  source: official
+  date: '1968-08-27'
+  date_basis: tanggal_penetapan
+  text: pp_28_1968_1968-08-27.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3f07c9ef9799d38ef9313be92677150be374671d62084b6727ea27a15b1fc210
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-08-27'
+tanggal_berlaku: '1968-08-27'
+lembaran_negara: 'LN. 1968/ No 45 , LL Bphn : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PANGAN, PERTANIAN
+  DAN PETERNAKAN
+bpk:
+  id: 70603
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61055/pp%20no%20028%20tahun%201968.pdf
+    bpk_file_id: 61055
+    filename: pp no 028 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_28_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3f07c9ef9799d38ef9313be92677150be374671d62084b6727ea27a15b1fc210
+    bytes: 65799
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_31_1961
+      citation: PP No. 31 Tahun 1961
+      tentang: Pendirian Perusahaan Peternakan Negara
+      url: https://peraturan.bpk.go.id/Details/72750/pp-no-31-tahun-1961
+      note: null
+uji_materi: null

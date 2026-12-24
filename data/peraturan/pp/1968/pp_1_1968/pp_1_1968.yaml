@@ -1,0 +1,79 @@
+id: pp_1_1968
+akn: /akn/id/act/pp/1968/1
+type: pp
+number: '1'
+year: 1968
+title: Peraturan Pemerintah Nomor 1 Tahun 1968 tentang Perobahan Dan Penambahan Atas
+  Peraturan Pemerintah Nomor 12 Tahun 1967 (Lembaran Negara Tahun 1967 Nomor 24, Tambahan
+  Lembaran Negara Nomor 2833) Tentang Peraturan Gaji Pegawai Negeri Sipil Republik
+  Indonesia Tahun 1968 (P.G.P.S. 1968)
+tentang: Perobahan Dan Penambahan Atas Peraturan Pemerintah Nomor 12 Tahun 1967 (Lembaran
+  Negara Tahun 1967 Nomor 24, Tambahan Lembaran Negara Nomor 2833) Tentang Peraturan
+  Gaji Pegawai Negeri Sipil Republik Indonesia Tahun 1968 (P.G.P.S. 1968)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1968-02-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70262/pp-no-1-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/73491/PP%201_1968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1968_1968-02-01
+  kind: asli
+  source: official
+  date: '1968-02-01'
+  date_basis: tanggal_penetapan
+  text: pp_1_1968_1968-02-01.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 91261c22e47d5eb1ad3c830c14e15ba9eeb943b9f1dbf36cf4f3d81cf0819795
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-02-01'
+tanggal_berlaku: '1968-02-01'
+lembaran_negara: 'LN. 1968/ No 5 , LL Bphn : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 70262
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73491/PP%201_1968.pdf
+    bpk_file_id: 73491
+    filename: PP 1_1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_1_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 91261c22e47d5eb1ad3c830c14e15ba9eeb943b9f1dbf36cf4f3d81cf0819795
+    bytes: 93026
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_3_1980
+      citation: PP No. 3 Tahun 1980
+      tentang: Pengangkatan Dalam Pangkat Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/66526/pp-no-3-tahun-1980
+      note: null
+    Mengubah:
+    - id: pp_12_1970
+      citation: PP No. 12 Tahun 1970
+      tentang: Perubahan Atas Peraturan Pemerintah No. 14 Tahun 1967 (P.G. Abri) Dan
+        Peraturan Pemerintah No. 35 Tahun 1968
+      url: https://peraturan.bpk.go.id/Details/69619/pp-no-12-tahun-1970
+      note: null
+    - id: pp_12_1967
+      citation: PP No. 12 Tahun 1967
+      tentang: Peraturan Gaji Pegawai Negeri Sipil Republik Indonesia Tahun 1968 (P.G.P.S.
+        1968)
+      url: https://peraturan.bpk.go.id/Details/70788/pp-no-12-tahun-1967
+      note: null
+uji_materi: null

@@ -1,0 +1,65 @@
+id: pp_36_1968
+akn: /akn/id/act/pp/1968/36
+type: pp
+number: '36'
+year: 1968
+title: Peraturan Pemerintah Nomor 36 Tahun 1968 tentang Pemberian Pensiun Kepada Warakawuri,
+  Tundjangan Kepada Anak Jatim/Piatu Dan Anak Jatim-Piatu Militer Sukarela
+tentang: Pemberian Pensiun Kepada Warakawuri, Tundjangan Kepada Anak Jatim/Piatu Dan
+  Anak Jatim-Piatu Militer Sukarela
+short_name: null
+status: berlaku
+tanggal_penetapan: '1968-11-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70614/pp-no-36-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/61067/pp%20no%20036%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1968_1968-11-26
+  kind: asli
+  source: official
+  date: '1968-11-26'
+  date_basis: tanggal_penetapan
+  text: pp_36_1968_1968-11-26.txt
+  pasal_count: 15
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 172ad807bb6f0e0980c8e76f2469021d0efbfef61746621330d6a196b395300b
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 1
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-11-26'
+tanggal_berlaku: '1966-11-01'
+lembaran_negara: 'LN. 1968/ No 61 , TLN No 2863, LL Bphn : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 70614
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61067/pp%20no%20036%20tahun%201968.pdf
+    bpk_file_id: 61067
+    filename: pp no 036 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_36_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 172ad807bb6f0e0980c8e76f2469021d0efbfef61746621330d6a196b395300b
+    bytes: 111533
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_51_1970
+      citation: PP No. 51 Tahun 1970
+      tentang: Perubahan/Penambahan Pasal 5 Peraturan Pemerintah Nomor 36 Tahun 1968
+      url: https://peraturan.bpk.go.id/Details/70179/pp-no-51-tahun-1970
+      note: Mengubah Pasal 5
+uji_materi: null

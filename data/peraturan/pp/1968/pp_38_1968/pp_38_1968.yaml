@@ -1,0 +1,62 @@
+id: pp_38_1968
+akn: /akn/id/act/pp/1968/38
+type: pp
+number: '38'
+year: 1968
+title: Peraturan Pemerintah Nomor 38 Tahun 1968 tentang Penambahan Modal Perusahaan
+  Negara "Pelayaran Nasional Indonesia"
+tentang: Penambahan Modal Perusahaan Negara "Pelayaran Nasional Indonesia"
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1968-12-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71956/pp-no-38-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/75315/pp%20no%20038%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_1968_1968-12-10
+  kind: asli
+  source: official
+  date: '1968-12-10'
+  date_basis: tanggal_penetapan
+  text: pp_38_1968_1968-12-10.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 72c5522fb8d604ed68d1a9907c697eaa94c94d8b0c684a5ca036f9038a878d74
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-12-10'
+tanggal_berlaku: '1968-12-10'
+lembaran_negara: 'LN. 1968/No. 66, LL BPHN : 2 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 71956
+  files:
+  - url: https://peraturan.bpk.go.id/Download/75315/pp%20no%20038%20tahun%201968.pdf
+    bpk_file_id: 75315
+    filename: pp no 038 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_38_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 72c5522fb8d604ed68d1a9907c697eaa94c94d8b0c684a5ca036f9038a878d74
+    bytes: 8775
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_9_1973
+      citation: PP No. 9 Tahun 1973
+      tentang: Pengalihan Bentuk Perusahaan Negara "Pelayaran Nasional Indonesia"
+        Menjadi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/68078/pp-no-9-tahun-1973
+      note: null
+uji_materi: null

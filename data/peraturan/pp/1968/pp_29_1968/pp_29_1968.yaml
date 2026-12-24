@@ -1,0 +1,55 @@
+id: pp_29_1968
+akn: /akn/id/act/pp/1968/29
+type: pp
+number: '29'
+year: 1968
+title: Peraturan Pemerintah Nomor 29 Tahun 1968 tentang Pengembalian N.V. Essence
+  Indonesia Kepada Pemiliknya
+tentang: Pengembalian N.V. Essence Indonesia Kepada Pemiliknya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1968-09-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70604/pp-no-29-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/61056/pp%20no%20029%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_29_1968_1968-09-07
+  kind: asli
+  source: official
+  date: '1968-09-07'
+  date_basis: tanggal_penetapan
+  text: pp_29_1968_1968-09-07.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 76796bb7063dab24e0b6e9bb375523fa9af63cbd556441db7c439fdfa39e0ee5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-09-07'
+tanggal_berlaku: '1968-09-07'
+lembaran_negara: 'LN. 1968/ No 46, LL Bphn : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70604
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61056/pp%20no%20029%20tahun%201968.pdf
+    bpk_file_id: 61056
+    filename: pp no 029 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_29_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 76796bb7063dab24e0b6e9bb375523fa9af63cbd556441db7c439fdfa39e0ee5
+    bytes: 71704
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

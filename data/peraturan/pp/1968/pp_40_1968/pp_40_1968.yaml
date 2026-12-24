@@ -1,0 +1,57 @@
+id: pp_40_1968
+akn: /akn/id/act/pp/1968/40
+type: pp
+number: '40'
+year: 1968
+title: Peraturan Pemerintah Nomor 40 Tahun 1968 tentang Pelepasan Aktivitas Komersiil
+  Dari Cabang-Cabang Bank Indonesia Di Wilayah Irian Barat
+tentang: Pelepasan Aktivitas Komersiil Dari Cabang-Cabang Bank Indonesia Di Wilayah
+  Irian Barat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1968-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70619/pp-no-40-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/61072/pp%20no%20040%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1968_1968-12-27
+  kind: asli
+  source: official
+  date: '1968-12-27'
+  date_basis: tanggal_penetapan
+  text: pp_40_1968_1968-12-27.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7f2cf0a86c0919e4ec64dc94f368dae19e877599a29717fb6f321cbe9456f564
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-12-31'
+tanggal_berlaku: '1968-12-31'
+lembaran_negara: 'LN. 1968/ No 77 , TLN No 2877, LL Bphn : 2 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 70619
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61072/pp%20no%20040%20tahun%201968.pdf
+    bpk_file_id: 61072
+    filename: pp no 040 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_40_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7f2cf0a86c0919e4ec64dc94f368dae19e877599a29717fb6f321cbe9456f564
+    bytes: 70591
+    archive_url: null
+  status_peraturan: null
+  tanggal_pengundangan: '1968-12-27'
+uji_materi: null

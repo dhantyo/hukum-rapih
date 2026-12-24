@@ -1,0 +1,55 @@
+id: pp_32_1968
+akn: /akn/id/act/pp/1968/32
+type: pp
+number: '32'
+year: 1968
+title: Peraturan Pemerintah Nomor 32 Tahun 1968 tentang Pemberian Kelonggaran Perpajakan
+  Kepada N.V. Billiton Maatschappij
+tentang: Pemberian Kelonggaran Perpajakan Kepada N.V. Billiton Maatschappij
+short_name: null
+status: berlaku
+tanggal_penetapan: '1968-10-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70607/pp-no-32-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/61059/pp%20no%20032%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1968_1968-10-11
+  kind: asli
+  source: official
+  date: '1968-10-11'
+  date_basis: tanggal_penetapan
+  text: pp_32_1968_1968-10-11.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e5151e9f70b4b5b427da28dd839d5cd1806003dd849586e5c0e385eeef5e90e3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-10-11'
+tanggal_berlaku: '1968-10-11'
+lembaran_negara: 'LN. 1968/ No 52 , TLN No 2859, LL Bphn : 2 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 70607
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61059/pp%20no%20032%20tahun%201968.pdf
+    bpk_file_id: 61059
+    filename: pp no 032 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_32_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e5151e9f70b4b5b427da28dd839d5cd1806003dd849586e5c0e385eeef5e90e3
+    bytes: 73207
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

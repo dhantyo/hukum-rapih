@@ -1,0 +1,68 @@
+id: pp_11_1968
+akn: /akn/id/act/pp/1968/11
+type: pp
+number: '11'
+year: 1968
+title: Peraturan Pemerintah Nomor 11 Tahun 1968 tentang Perobahan Dan Penambahan Atas
+  Peraturan Pemerintah Nomor 19 Tahun 1967 (Lembaran Negara Nomor 1967 Nomor 31, Tambahan
+  Lembaran Negara Nomor 2839 Tentang Perbaikan Penghasilan Bekas Menteri Negara Republik
+  Indonesia, Ketua/Wakil Ketua Serta Anggota D.P.R.G.R.
+tentang: Perobahan Dan Penambahan Atas Peraturan Pemerintah Nomor 19 Tahun 1967 (Lembaran
+  Negara Nomor 1967 Nomor 31, Tambahan Lembaran Negara Nomor 2839 Tentang Perbaikan
+  Penghasilan Bekas Menteri Negara Republik Indonesia, Ketua/Wakil Ketua Serta Anggota
+  D.P.R.G.R.
+short_name: null
+status: berlaku
+tanggal_penetapan: '1968-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70297/pp-no-11-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/60732/pp%20no%20011%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1968_1968-03-27
+  kind: asli
+  source: official
+  date: '1968-03-27'
+  date_basis: tanggal_penetapan
+  text: pp_11_1968_1968-03-27.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5045578c866ecba4f98198f33200fc4485a6197e3c31d3b4abe81141b2a05390
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-03-27'
+tanggal_berlaku: '1968-03-27'
+lembaran_negara: 'LN. 1968/ No 20 , LL Bphn : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 70297
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60732/pp%20no%20011%20tahun%201968.pdf
+    bpk_file_id: 60732
+    filename: pp no 011 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_11_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5045578c866ecba4f98198f33200fc4485a6197e3c31d3b4abe81141b2a05390
+    bytes: 68154
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_19_1967
+      citation: PP No. 19 Tahun 1967
+      tentang: Perbaikan penghasilan Pensiun Bekas menteri Negara Republik Indonesia,
+        Ketua/Wakil Ketua Serta Anggota D.P.R.G.R. Kami.
+      url: https://peraturan.bpk.go.id/Details/70809/pp-no-19-tahun-1967
+      note: null
+uji_materi: null

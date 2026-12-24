@@ -1,0 +1,62 @@
+id: pp_18_1968
+akn: /akn/id/act/pp/1968/18
+type: pp
+number: '18'
+year: 1968
+title: Peraturan Pemerintah Nomor 18 Tahun 1968 tentang Penertiban Pemasukan Barang-Barang/Alat-Alat
+  Angkatan Bersenjata Republik Indonesia
+tentang: Penertiban Pemasukan Barang-Barang/Alat-Alat Angkatan Bersenjata Republik
+  Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1968-06-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70476/pp-no-18-tahun-1968
+source_pdf_url: https://peraturan.bpk.go.id/Download/60909/pp%20no%20018%20tahun%201968.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1968_1968-06-25
+  kind: asli
+  source: official
+  date: '1968-06-25'
+  date_basis: tanggal_penetapan
+  text: pp_18_1968_1968-06-25.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ae6f5fc9ff52b881ed4af9e34ca66b71a24ff31599fae776c4d1a3f6a46b7194
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-06-25'
+tanggal_berlaku: '1968-06-25'
+lembaran_negara: 'LN. 1968/ No 29 , LL Bphn : 2 HLM'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 70476
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60909/pp%20no%20018%20tahun%201968.pdf
+    bpk_file_id: 60909
+    filename: pp no 018 tahun 1968.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1968/pp_18_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ae6f5fc9ff52b881ed4af9e34ca66b71a24ff31599fae776c4d1a3f6a46b7194
+    bytes: 67358
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_30_1952
+      citation: PP No. 30 Tahun 1952
+      tentang: Perubahan Peraturan Pemerintah 3 Juli 1916 No. 2 (Staatsblad No. 475)
+      url: https://peraturan.bpk.go.id/Details/77794/pp-no-30-tahun-1952
+      note: null
+uji_materi: null
