@@ -1,0 +1,60 @@
+id: pp_42_2017
+akn: /akn/id/act/pp/2017/42
+type: pp
+number: '42'
+year: 2017
+title: Peraturan Pemerintah Nomor 42 Tahun 2017 tentang Kawasan Ekonomi Khusus Galang
+  Batang
+tentang: Kawasan Ekonomi Khusus Galang Batang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-10-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51729/pp-no-42-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/41015/PP%20Nomor%2042%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_2017_2017-10-11
+  kind: asli
+  source: official
+  date: '2017-10-11'
+  date_basis: tanggal_penetapan
+  text: pp_42_2017_2017-10-11.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 824a9f35dcba462e763d9a116141b32bcc214b0dec8c0fc969998889384e1b5e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+    ocr_unknown_rate: 0.0149
+tanggal_pengundangan: '2017-10-12'
+tanggal_berlaku: '2017-10-12'
+lembaran_negara: 'LN. 2017 No. 217, TLN No. 6130, LL SETNEG : 5 HLM'
+subjek: PEREKONOMIAN - KAWASAN EKONOMI KHUSUS / KEK
+bpk:
+  id: 51729
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41015/PP%20Nomor%2042%20Tahun%202017.pdf
+    bpk_file_id: 41015
+    filename: PP Nomor 42 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_42_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 824a9f35dcba462e763d9a116141b32bcc214b0dec8c0fc969998889384e1b5e
+    bytes: 3353301
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

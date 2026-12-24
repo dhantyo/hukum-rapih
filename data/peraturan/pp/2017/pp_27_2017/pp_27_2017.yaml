@@ -1,0 +1,77 @@
+id: pp_27_2017
+akn: /akn/id/act/pp/2017/27
+type: pp
+number: '27'
+year: 2017
+title: Peraturan Pemerintah Nomor 27 Tahun 2017 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 79 Tahun 2010 tentang Biaya Operasi yang Dapat Dikembalikan dan Perlakuan
+  Pajak Penghasilan di Bidang Usaha Hulu Minyak dan Gas Bumi
+tentang: Perubahan atas Peraturan Pemerintah Nomor 79 Tahun 2010 tentang Biaya Operasi
+  yang Dapat Dikembalikan dan Perlakuan Pajak Penghasilan di Bidang Usaha Hulu Minyak
+  dan Gas Bumi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-06-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51526/pp-no-27-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40805/PP%2027%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_2017_2017-06-15
+  kind: asli
+  source: official
+  date: '2017-06-15'
+  date_basis: tanggal_penetapan
+  text: pp_27_2017_2017-06-15.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d3293f8b796320d86aca6493664b3a07819f4f177f19ec536a559163f3032db8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0019
+tanggal_pengundangan: '2017-06-19'
+tanggal_berlaku: '2017-06-19'
+lembaran_negara: 'LN. 2017 No. 118, TLN No. 6066, LL SETNEG : 27 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - PERPAJAKAN
+bpk:
+  id: 51526
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40805/PP%2027%20Tahun%202017.pdf
+    bpk_file_id: 40805
+    filename: PP 27 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_27_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d3293f8b796320d86aca6493664b3a07819f4f177f19ec536a559163f3032db8
+    bytes: 2436969
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_93_2021
+      citation: PP No. 93 Tahun 2021
+      tentang: Perlakuan Pajak Penghasilan atas Pengalihan Partisipasi Interes pada
+        Kegiatan Usaha Hulu Minyak dan Gas Bumi
+      url: https://peraturan.bpk.go.id/Details/176199/pp-no-93-tahun-2021
+      note: null
+    Mengubah:
+    - id: pp_79_2010
+      citation: PP No. 79 Tahun 2010
+      tentang: Biaya Operasi Yang Dapat Dikembalikan Dan Perlakuan Pajak Penghasilan
+        Di Bidang Usaha Hulu Minyak Dan Gas Bumi
+      url: https://peraturan.bpk.go.id/Details/5103/pp-no-79-tahun-2010
+      note: null
+uji_materi: null

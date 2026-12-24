@@ -1,0 +1,69 @@
+id: pp_3_2018
+akn: /akn/id/act/pp/2018/3
+type: pp
+number: '3'
+year: 2018
+title: Peraturan Pemerintah Nomor 3 Tahun 2018 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kementerian Keuangan
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Kementerian Keuangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-01-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67032/pp-no-3-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/57363/PP%20Nomor%203%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_2018_2018-01-04
+  kind: asli
+  source: official
+  date: '2018-01-04'
+  date_basis: tanggal_penetapan
+  text: pp_3_2018_2018-01-04.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 25503d7493ed68d52a8877c102dce96bc0d4518ec31067cb8d7dbf924df59a20
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 47
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+    ocr_unknown_rate: 0.0086
+tanggal_pengundangan: '2018-01-05'
+tanggal_berlaku: '2018-02-03'
+lembaran_negara: 'LN. 2018/ No. 3, TLN No. 6179, LL Setkab : 7 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 67032
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57363/PP%20Nomor%203%20Tahun%202018.pdf
+    bpk_file_id: 57363
+    filename: PP Nomor 3 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_3_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 25503d7493ed68d52a8877c102dce96bc0d4518ec31067cb8d7dbf924df59a20
+    bytes: 3033505
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_62_2020
+      citation: PP No. 62 Tahun 2020
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 3 Tahun 2018 tentang Jenis
+        dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian
+        Keuangan
+      url: https://peraturan.bpk.go.id/Details/151079/pp-no-62-tahun-2020
+      note: null
+uji_materi: null

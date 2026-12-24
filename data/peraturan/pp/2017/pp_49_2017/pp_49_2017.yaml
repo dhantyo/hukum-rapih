@@ -1,0 +1,62 @@
+id: pp_49_2017
+akn: /akn/id/act/pp/2017/49
+type: pp
+number: '49'
+year: 2017
+title: Peraturan Pemerintah Nomor 49 Tahun 2017 tentang Surplus dan Tingkat Likuiditas
+  Lembaga Penjamin Simpanan Serta Pinjaman dari Pemerintah kepada Lembaga Penjamin
+  Simpanan
+tentang: Surplus dan Tingkat Likuiditas Lembaga Penjamin Simpanan Serta Pinjaman dari
+  Pemerintah kepada Lembaga Penjamin Simpanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-12-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64709/pp-no-49-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/54925/PP%20Nomor%2049%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_49_2017_2017-12-04
+  kind: asli
+  source: official
+  date: '2017-12-04'
+  date_basis: tanggal_penetapan
+  text: pp_49_2017_2017-12-04.txt
+  pasal_count: 30
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 321d710e99df57113e7d632581eb7c1196ede373d2d02917a2799979d5a5b71b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0012
+tanggal_pengundangan: '2017-12-07'
+tanggal_berlaku: '2017-12-07'
+lembaran_negara: 'LN.2017/NO. 248, TLN NO.6144, LL SETNEG : 17 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN - PEREKONOMIAN
+bpk:
+  id: 64709
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54925/PP%20Nomor%2049%20Tahun%202017.pdf
+    bpk_file_id: 54925
+    filename: PP Nomor 49 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_49_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 321d710e99df57113e7d632581eb7c1196ede373d2d02917a2799979d5a5b71b
+    bytes: 1669222
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

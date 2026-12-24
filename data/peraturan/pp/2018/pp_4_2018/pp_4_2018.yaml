@@ -1,0 +1,60 @@
+id: pp_4_2018
+akn: /akn/id/act/pp/2018/4
+type: pp
+number: '4'
+year: 2018
+title: Peraturan Pemerintah Nomor 4 Tahun 2018 tentang Pengamanan Wilayah Udara Republik
+  Indonesia
+tentang: Pengamanan Wilayah Udara Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-02-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70219/pp-no-4-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/60647/PP%20Nomor%204%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_2018_2018-02-13
+  kind: asli
+  source: official
+  date: '2018-02-13'
+  date_basis: tanggal_penetapan
+  text: pp_4_2018_2018-02-13.txt
+  pasal_count: 40
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d4249a7c01079aa63d275d9546d3011db4f822f45d826daf965800427916d96f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 29
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0051
+tanggal_pengundangan: '2018-02-19'
+tanggal_berlaku: '2018-02-19'
+lembaran_negara: 'LN.2018/NO.12, TLN NO.6181, LL SETKAB : 24 HLM.'
+subjek: TERITORIAL INDONESIA - PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 70219
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60647/PP%20Nomor%204%20Tahun%202018.pdf
+    bpk_file_id: 60647
+    filename: PP Nomor 4 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_4_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d4249a7c01079aa63d275d9546d3011db4f822f45d826daf965800427916d96f
+    bytes: 2715620
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

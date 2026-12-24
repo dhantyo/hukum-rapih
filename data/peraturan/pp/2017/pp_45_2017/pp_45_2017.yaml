@@ -1,0 +1,60 @@
+id: pp_45_2017
+akn: /akn/id/act/pp/2017/45
+type: pp
+number: '45'
+year: 2017
+title: Peraturan Pemerintah Nomor 45 Tahun 2017 tentang Partisipasi Masyarakat dalam
+  Penyelenggaraan Pemerintahan Daerah
+tentang: Partisipasi Masyarakat dalam Penyelenggaraan Pemerintahan Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-11-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64699/pp-no-45-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/54915/PP%20Nomor%2045%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_2017_2017-11-01
+  kind: asli
+  source: official
+  date: '2017-11-01'
+  date_basis: tanggal_penetapan
+  text: pp_45_2017_2017-11-01.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dd61a3d4c428d5a67b7fa449892ba308f8b2141b77ef055091c419b98fbbd399
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+    ocr_unknown_rate: 0.0013
+tanggal_pengundangan: '2017-11-02'
+tanggal_berlaku: '2017-11-02'
+lembaran_negara: 'LN.2017/No. 225, TLN NO.6133, LL SETNEG : 8 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 64699
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54915/PP%20Nomor%2045%20Tahun%202017.pdf
+    bpk_file_id: 54915
+    filename: PP Nomor 45 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_45_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dd61a3d4c428d5a67b7fa449892ba308f8b2141b77ef055091c419b98fbbd399
+    bytes: 1347762
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

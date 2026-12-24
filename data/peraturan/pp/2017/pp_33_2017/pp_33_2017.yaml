@@ -1,0 +1,69 @@
+id: pp_33_2017
+akn: /akn/id/act/pp/2017/33
+type: pp
+number: '33'
+year: 2017
+title: Peraturan Pemerintah Nomor 33 Tahun 2017 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Lembaga Penyiaran Publik Televisi
+  Republik Indonesia
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Lembaga Penyiaran Publik Televisi Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-09-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51619/pp-no-33-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40902/PP%20Nomor%2033%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_2017_2017-09-06
+  kind: asli
+  source: official
+  date: '2017-09-06'
+  date_basis: tanggal_penetapan
+  text: pp_33_2017_2017-09-06.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 03d26b1e27055e03fbe4886fe2e81804997fcf5319f3e7dd6fd79aae7dcf2746
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+    ocr_unknown_rate: 0.0027
+tanggal_pengundangan: '2017-09-11'
+tanggal_berlaku: '2017-09-25'
+lembaran_negara: 'LN. 2017 No. 199, TLN No. 6117 LL SETNEG : 8 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 51619
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40902/PP%20Nomor%2033%20Tahun%202017.pdf
+    bpk_file_id: 40902
+    filename: PP Nomor 33 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_33_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 03d26b1e27055e03fbe4886fe2e81804997fcf5319f3e7dd6fd79aae7dcf2746
+    bytes: 2369155
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_66_2020
+      citation: PP No. 66 Tahun 2020
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Lembaga Penyiaran Publik Televisi Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/151693/pp-no-66-tahun-2020
+      note: null
+uji_materi: null

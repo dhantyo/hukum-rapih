@@ -1,0 +1,59 @@
+id: pp_44_2017
+akn: /akn/id/act/pp/2017/44
+type: pp
+number: '44'
+year: 2017
+title: Peraturan Pemerintah Nomor 44 Tahun 2017 tentang Pelaksanaan Pengasuhan Anak
+tentang: Pelaksanaan Pengasuhan Anak
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-10-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51737/pp-no-44-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/41024/PP%20Nomor%2044%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_2017_2017-10-16
+  kind: asli
+  source: official
+  date: '2017-10-16'
+  date_basis: tanggal_penetapan
+  text: pp_44_2017_2017-10-16.txt
+  pasal_count: 45
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dc1c0f986e6ac195065558e9b48357f1e1abd9a6c1a1e0ba77bef36d4b86131e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0023
+tanggal_pengundangan: '2017-10-17'
+tanggal_berlaku: '2017-10-17'
+lembaran_negara: 'LN. 2017 No. 220, TLN No. 6132, LL SETNEG : 23 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 51737
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41024/PP%20Nomor%2044%20Tahun%202017.pdf
+    bpk_file_id: 41024
+    filename: PP Nomor 44 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_44_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dc1c0f986e6ac195065558e9b48357f1e1abd9a6c1a1e0ba77bef36d4b86131e
+    bytes: 1970253
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

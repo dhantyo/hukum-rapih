@@ -1,0 +1,67 @@
+id: pp_52_2017
+akn: /akn/id/act/pp/2017/52
+type: pp
+number: '52'
+year: 2017
+title: Peraturan Pemerintah Nomor 52 Tahun 2017 tentang Peraturan Pelaksanaan Undang-Undang
+  Nomor 20 Tahun 2013 tentang Pendidikan Kedokteran
+tentang: Peraturan Pelaksanaan Undang-Undang Nomor 20 Tahun 2013 tentang Pendidikan
+  Kedokteran
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64760/pp-no-52-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/54976/PP%20Nomor%2052%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_52_2017_2017-12-27
+  kind: asli
+  source: official
+  date: '2017-12-27'
+  date_basis: tanggal_penetapan
+  text: pp_52_2017_2017-12-27.txt
+  pasal_count: 50
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5c87dea50a1f9138143a842e7c4d374f99f7198172cbe9578e23f28794fa73f7
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 68
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+    ocr_unknown_rate: 0.0133
+tanggal_pengundangan: '2017-12-28'
+tanggal_berlaku: '2017-12-28'
+lembaran_negara: 'LN.2017/NO. 303, TLN NO.6171, LL SETNEG : 27 HLM'
+subjek: PENDIDIKAN - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 64760
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54976/PP%20Nomor%2052%20Tahun%202017.pdf
+    bpk_file_id: 54976
+    filename: PP Nomor 52 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_52_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5c87dea50a1f9138143a842e7c4d374f99f7198172cbe9578e23f28794fa73f7
+    bytes: 2496112
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+uji_materi: null

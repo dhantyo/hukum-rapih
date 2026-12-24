@@ -1,0 +1,64 @@
+id: pp_66_2017
+akn: /akn/id/act/pp/2017/66
+type: pp
+number: '66'
+year: 2017
+title: Peraturan Pemerintah Nomor 66 Tahun 2017 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 70 Tahun 2015 Tentang Jaminan Kecelakaan Kerja Dan Jaminan Kematian Bagi Pegawai
+  Aparatur Sipil Negara
+tentang: Perubahan atas Peraturan Pemerintah Nomor 70 Tahun 2015 Tentang Jaminan Kecelakaan
+  Kerja Dan Jaminan Kematian Bagi Pegawai Aparatur Sipil Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/96706/pp-no-66-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/87274/PP%20Nomor%2066%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_66_2017_2017-12-29
+  kind: asli
+  source: official
+  date: '2017-12-29'
+  date_basis: tanggal_penetapan
+  text: pp_66_2017_2017-12-29.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0d41795e7e193c9412791b31ab265e51361d6d499002e8d16471197b8e1274b1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2017-12-29'
+tanggal_berlaku: '2017-12-29'
+lembaran_negara: 'LN.2017/NO.317, peraturan.bpk.go.id : 6 HLM.'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 96706
+  files:
+  - url: https://peraturan.bpk.go.id/Download/87274/PP%20Nomor%2066%20Tahun%202017.pdf
+    bpk_file_id: 87274
+    filename: PP Nomor 66 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_66_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0d41795e7e193c9412791b31ab265e51361d6d499002e8d16471197b8e1274b1
+    bytes: 151447
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_70_2015
+      citation: PP No. 70 Tahun 2015
+      tentang: Jaminan Kecelakaan Kerja Dan Jaminan Kematian Bagi Pegawai Aparatur
+        Sipil Negara
+      url: https://peraturan.bpk.go.id/Details/5647/pp-no-70-tahun-2015
+      note: null
+uji_materi: null

@@ -1,0 +1,59 @@
+id: pp_28_2017
+akn: /akn/id/act/pp/2017/28
+type: pp
+number: '28'
+year: 2017
+title: Peraturan Pemerintah Nomor 28 Tahun 2017 tentang Pembudidayaan Ikan
+tentang: Pembudidayaan Ikan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-07-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51590/pp-no-28-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40873/PP%2028%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_2017_2017-07-21
+  kind: asli
+  source: official
+  date: '2017-07-21'
+  date_basis: tanggal_penetapan
+  text: pp_28_2017_2017-07-21.txt
+  pasal_count: 74
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a793ab3d98167a9c2c2ecafa3cea45f6f4433eb11acf183cbb804ba8dce2deb2
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 49
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0048
+tanggal_pengundangan: '2017-07-24'
+tanggal_berlaku: '2017-07-24'
+lembaran_negara: 'LN. 2017 No. 166, TLN No. 6101, LL SETNEG : 43 HLM'
+subjek: PERIKANAN DAN KELAUTAN
+bpk:
+  id: 51590
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40873/PP%2028%20Tahun%202017.pdf
+    bpk_file_id: 40873
+    filename: PP 28 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_28_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a793ab3d98167a9c2c2ecafa3cea45f6f4433eb11acf183cbb804ba8dce2deb2
+    bytes: 3644335
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,59 @@
+id: pp_38_2017
+akn: /akn/id/act/pp/2017/38
+type: pp
+number: '38'
+year: 2017
+title: Peraturan Pemerintah Nomor 38 Tahun 2017 tentang Inovasi Daerah
+tentang: Inovasi Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-09-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51722/pp-no-38-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/41008/PP%20Nomor%2038%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_2017_2017-09-14
+  kind: asli
+  source: official
+  date: '2017-09-14'
+  date_basis: tanggal_penetapan
+  text: pp_38_2017_2017-09-14.txt
+  pasal_count: 36
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 063ad8ee93f37e27e3576af0d95c3a8cff2f045ef6e5736f2d32ac5c841eec50
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 14
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0029
+tanggal_pengundangan: '2017-09-15'
+tanggal_berlaku: '2017-09-15'
+lembaran_negara: 'LN. 2017 No. 206, TLN No. 6123, LL SETNEG : 24 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 51722
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41008/PP%20Nomor%2038%20Tahun%202017.pdf
+    bpk_file_id: 41008
+    filename: PP Nomor 38 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_38_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 063ad8ee93f37e27e3576af0d95c3a8cff2f045ef6e5736f2d32ac5c841eec50
+    bytes: 2618313
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

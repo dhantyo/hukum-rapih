@@ -1,0 +1,62 @@
+id: pp_65_2017
+akn: /akn/id/act/pp/2017/65
+type: pp
+number: '65'
+year: 2017
+title: Peraturan Pemerintah Nomor 65 Tahun 2017 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Umum (PERUM) Produksi
+  Film Negara
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Umum (PERUM) Produksi Film Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/332745/pp-no-65-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/394822/PP%20Nomor%2065%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_65_2017_2017-12-29
+  kind: asli
+  source: official
+  date: '2017-12-29'
+  date_basis: tanggal_penetapan
+  text: pp_65_2017_2017-12-29.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cd0afa740dbe503965058e09f153591c36c69d6072ebc2f47a2b76b5e6d6685e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+    ocr_unknown_rate: 0.0054
+tanggal_pengundangan: '2017-12-29'
+tanggal_berlaku: '2017-12-29'
+lembaran_negara: 'LN 2017 (316): 4 hlm.; jdih.setneg.go.id'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 332745
+  files:
+  - url: https://peraturan.bpk.go.id/Download/394822/PP%20Nomor%2065%20Tahun%202017.pdf
+    bpk_file_id: 394822
+    filename: PP Nomor 65 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_65_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cd0afa740dbe503965058e09f153591c36c69d6072ebc2f47a2b76b5e6d6685e
+    bytes: 398480
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

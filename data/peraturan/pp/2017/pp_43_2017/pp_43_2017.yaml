@@ -1,0 +1,60 @@
+id: pp_43_2017
+akn: /akn/id/act/pp/2017/43
+type: pp
+number: '43'
+year: 2017
+title: Peraturan Pemerintah Nomor 43 Tahun 2017 tentang Pelaksanaan Restitusi Bagi
+  Anak yang Menjadi Korban Tindak Pidana
+tentang: Pelaksanaan Restitusi Bagi Anak yang Menjadi Korban Tindak Pidana
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-10-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51733/pp-no-43-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/41019/PP%20Nomor%2043%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_2017_2017-10-16
+  kind: asli
+  source: official
+  date: '2017-10-16'
+  date_basis: tanggal_penetapan
+  text: pp_43_2017_2017-10-16.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4040a09d84a4b6bdd9824ef5cb1c6cc1cc5c59326ebbb474687cb80f3fceabca
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 16
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+    ocr_unknown_rate: 0.0064
+tanggal_pengundangan: '2017-10-16'
+tanggal_berlaku: '2017-10-16'
+lembaran_negara: 'LN. 2017 No. 219, TLN No. 6131, LL SETNEG : 11 HLM'
+subjek: HAK ASASI MANUSIA - HUKUM PIDANA, PERDATA, DAN DAGANG - KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 51733
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41019/PP%20Nomor%2043%20Tahun%202017.pdf
+    bpk_file_id: 41019
+    filename: PP Nomor 43 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_43_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4040a09d84a4b6bdd9824ef5cb1c6cc1cc5c59326ebbb474687cb80f3fceabca
+    bytes: 1270795
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

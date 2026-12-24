@@ -1,0 +1,61 @@
+id: pp_61_2017
+akn: /akn/id/act/pp/2017/61
+type: pp
+number: '61'
+year: 2017
+title: Peraturan Pemerintah Nomor 61 Tahun 2017 tentang Perubahan Nama Kabupaten Mamuju
+  Utara Menjadi Kabupaten Pasangkayu di Provinsi Sulawesi Barat
+tentang: Perubahan Nama Kabupaten Mamuju Utara Menjadi Kabupaten Pasangkayu di Provinsi
+  Sulawesi Barat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64780/pp-no-61-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/54996/PP%20Nomor%2061%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_2017_2017-12-28
+  kind: asli
+  source: official
+  date: '2017-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_61_2017_2017-12-28.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 57a5aa30e6a4324580de7cb2e336b9d557896064fe127dd48b631df381bb7e70
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 35
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+    ocr_unknown_rate: 0.0355
+tanggal_pengundangan: '2017-12-29'
+tanggal_berlaku: '2017-12-29'
+lembaran_negara: 'LN.2017/NO. 312, TLN NO.6175, LL SETNEG : 4 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 64780
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54996/PP%20Nomor%2061%20Tahun%202017.pdf
+    bpk_file_id: 54996
+    filename: PP Nomor 61 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_61_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 57a5aa30e6a4324580de7cb2e336b9d557896064fe127dd48b631df381bb7e70
+    bytes: 577647
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_64_2017
+akn: /akn/id/act/pp/2017/64
+type: pp
+number: '64'
+year: 2017
+title: Peraturan Pemerintah Nomor 64 Tahun 2017 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  ASDP Indonesia Ferry
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT ASDP Indonesia Ferry
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/332744/pp-no-64-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/394820/PP%20Nomor%2064%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_64_2017_2017-12-29
+  kind: asli
+  source: official
+  date: '2017-12-29'
+  date_basis: tanggal_penetapan
+  text: pp_64_2017_2017-12-29.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b0c95bf9a854708182a83aae23e275aedbb997554ca310ef8a067ffeb596af42
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 28
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+    ocr_unknown_rate: 0.0226
+tanggal_pengundangan: '2017-12-29'
+tanggal_berlaku: '2017-12-29'
+lembaran_negara: 'LN 2017 (315): 4 hlm.; jdih.setneg.go.id'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 332744
+  files:
+  - url: https://peraturan.bpk.go.id/Download/394820/PP%20Nomor%2064%20Tahun%202017.pdf
+    bpk_file_id: 394820
+    filename: PP Nomor 64 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_64_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b0c95bf9a854708182a83aae23e275aedbb997554ca310ef8a067ffeb596af42
+    bytes: 706183
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

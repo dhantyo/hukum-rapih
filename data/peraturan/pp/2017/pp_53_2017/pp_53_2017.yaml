@@ -1,0 +1,71 @@
+id: pp_53_2017
+akn: /akn/id/act/pp/2017/53
+type: pp
+number: '53'
+year: 2017
+title: Peraturan Pemerintah Nomor 53 Tahun 2017 tentang Perlakuan Perpajakan pada
+  Kegiatan Usaha Hulu Minyak dan Gas Bumi dengan Kontrak Bagi Hasil Gross Split
+tentang: Perlakuan Perpajakan pada Kegiatan Usaha Hulu Minyak dan Gas Bumi dengan
+  Kontrak Bagi Hasil Gross Split
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/127658/pp-no-53-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/118662/PP%20Nomor%2053%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_2017_2017-12-27
+  kind: asli
+  source: official
+  date: '2017-12-27'
+  date_basis: tanggal_penetapan
+  text: pp_53_2017_2017-12-27.txt
+  pasal_count: 34
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: da05e669ba43cdb3385ef2b496b80f3f64f3145a475dd8b7012a997c7d630431
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2017-12-28'
+tanggal_berlaku: '2017-12-28'
+lembaran_negara: 'LN.2017/NO.304, TLN NO.6172, PERATURAN.GO.ID : 26 HLM.'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - PERPAJAKAN
+bpk:
+  id: 127658
+  files:
+  - url: https://peraturan.bpk.go.id/Download/118662/PP%20Nomor%2053%20Tahun%202017.pdf
+    bpk_file_id: 118662
+    filename: PP Nomor 53 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_53_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: da05e669ba43cdb3385ef2b496b80f3f64f3145a475dd8b7012a997c7d630431
+    bytes: 383914
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/118663/PP%20Nomor%2053%20Tahun%202017%20-%20penj.pdf
+    bpk_file_id: 118663
+    filename: PP Nomor 53 Tahun 2017 - penj.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_53_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6638efd6ab48b80ec21df6bd703c974f10f7b62138beebd5b9f19bf8ff93be0c
+    bytes: 231886
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_93_2021
+      citation: PP No. 93 Tahun 2021
+      tentang: Perlakuan Pajak Penghasilan atas Pengalihan Partisipasi Interes pada
+        Kegiatan Usaha Hulu Minyak dan Gas Bumi
+      url: https://peraturan.bpk.go.id/Details/176199/pp-no-93-tahun-2021
+      note: null
+uji_materi: null

@@ -1,0 +1,59 @@
+id: pp_54_2017
+akn: /akn/id/act/pp/2017/54
+type: pp
+number: '54'
+year: 2017
+title: Peraturan Pemerintah Nomor 54 Tahun 2017 tentang Badan Usaha Milik Daerah
+tentang: Badan Usaha Milik Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64765/pp-no-54-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/394754/PP%20Nomor%2054%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_2017_2017-12-27
+  kind: asli
+  source: official
+  date: '2017-12-27'
+  date_basis: tanggal_penetapan
+  text: pp_54_2017_2017-12-27.txt
+  pasal_count: 141
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 70aaa828aa5843a4e7f55fc4f1eb2b54737713156ec7f937c610a3b7494e3d5d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 29
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0021
+tanggal_pengundangan: '2017-12-28'
+tanggal_berlaku: '2017-12-28'
+lembaran_negara: 'LN.2017/NO. 305, TLN NO.6173, LL SETNEG : 84 HLM'
+subjek: BUMD / BADAN USAHA MILIK DAERAH
+bpk:
+  id: 64765
+  files:
+  - url: https://peraturan.bpk.go.id/Download/394754/PP%20Nomor%2054%20Tahun%202017.pdf
+    bpk_file_id: 394754
+    filename: PP Nomor 54 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_54_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 70aaa828aa5843a4e7f55fc4f1eb2b54737713156ec7f937c610a3b7494e3d5d
+    bytes: 6528219
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

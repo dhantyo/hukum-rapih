@@ -1,0 +1,62 @@
+id: pp_5_2018
+akn: /akn/id/act/pp/2018/5
+type: pp
+number: '5'
+year: 2018
+title: Peraturan Pemerintah Nomor 5 Tahun 2018 tentang Pelaksanaan Undang-Undang Nomor
+  34 Tahun 2014 tentang Pengelolaan Keuangan Haji
+tentang: Pelaksanaan Undang-Undang Nomor 34 Tahun 2014 tentang Pengelolaan Keuangan
+  Haji
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-02-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70228/pp-no-5-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/60656/PP%20Nomor%205%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_2018_2018-02-13
+  kind: asli
+  source: official
+  date: '2018-02-13'
+  date_basis: tanggal_penetapan
+  text: pp_5_2018_2018-02-13.txt
+  pasal_count: 45
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 73c48e443b36dd7e2e7d8ee6dde2ed59defac2e35246d240393834119fcf80c8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 72
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+    ocr_unknown_rate: 0.0135
+tanggal_pengundangan: '2018-02-19'
+tanggal_berlaku: '2018-02-19'
+lembaran_negara: 'LN.2018/No. 13, TLN No.6182, LL SETNEG : 29 HLM'
+subjek: KEAGAMAAN, IBADAH, DAN PENYELENGGARAAN HAJI - DASAR PEMBENTUKAN KEMENTERIAN
+  / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 70228
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60656/PP%20Nomor%205%20Tahun%202018.pdf
+    bpk_file_id: 60656
+    filename: PP Nomor 5 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_5_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 73c48e443b36dd7e2e7d8ee6dde2ed59defac2e35246d240393834119fcf80c8
+    bytes: 2461031
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

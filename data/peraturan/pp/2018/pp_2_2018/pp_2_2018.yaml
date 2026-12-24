@@ -1,0 +1,66 @@
+id: pp_2_2018
+akn: /akn/id/act/pp/2018/2
+type: pp
+number: '2'
+year: 2018
+title: Peraturan Pemerintah Nomor 2 Tahun 2018 tentang Standar Pelayanan Minimal
+tentang: Standar Pelayanan Minimal
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-01-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67029/pp-no-2-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/57360/PP%20Nomor%202%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_2018_2018-01-04
+  kind: asli
+  source: official
+  date: '2018-01-04'
+  date_basis: tanggal_penetapan
+  text: pp_2_2018_2018-01-04.txt
+  pasal_count: 26
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8abb93c79c341f543b253406c37ab0c4c783200c0e90522a5bcf97b22075a4f3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+    ocr_unknown_rate: 0.0026
+tanggal_pengundangan: '2018-01-05'
+tanggal_berlaku: '2019-01-01'
+lembaran_negara: 'LN. 2018/ No. 2, TLN No. 6178, LL Setkab : 27 HLM'
+subjek: PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 67029
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57360/PP%20Nomor%202%20Tahun%202018.pdf
+    bpk_file_id: 57360
+    filename: PP Nomor 2 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_2_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8abb93c79c341f543b253406c37ab0c4c783200c0e90522a5bcf97b22075a4f3
+    bytes: 2332239
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_65_2005
+      citation: PP No. 65 Tahun 2005
+      tentang: Pedoman Penyusunan Dan Penerapan Standar Pelayanan Minimal
+      url: https://peraturan.bpk.go.id/Details/49844/pp-no-65-tahun-2005
+      note: null
+  tanggal_pengundangan: '2018-01-04'
+uji_materi: null

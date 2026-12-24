@@ -1,0 +1,81 @@
+id: pp_47_2017
+akn: /akn/id/act/pp/2017/47
+type: pp
+number: '47'
+year: 2017
+title: Peraturan Pemerintah Nomor 47 Tahun 2017 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Indonesia Asahan Aluminium
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Indonesia Asahan Aluminium
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-11-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64703/pp-no-47-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/54919/PP%20Nomor%2047%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_2017_2017-11-10
+  kind: asli
+  source: official
+  date: '2017-11-10'
+  date_basis: tanggal_penetapan
+  text: pp_47_2017_2017-11-10.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eb3febc25b478e8435ad17cd256a054cbdc191ada6bea3670e64b2439886af10
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+    ocr_unknown_rate: 0.0088
+tanggal_pengundangan: '2017-11-13'
+tanggal_berlaku: '2017-11-13'
+lembaran_negara: 'LN.2017/No. 209, LL SETNEG : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 64703
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54919/PP%20Nomor%2047%20Tahun%202017.pdf
+    bpk_file_id: 54919
+    filename: PP Nomor 47 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_47_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eb3febc25b478e8435ad17cd256a054cbdc191ada6bea3670e64b2439886af10
+    bytes: 539884
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_42_1980
+      citation: PP No. 42 Tahun 1980
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan (Persero) Tambang Batubara Bukit Asam.
+      url: https://peraturan.bpk.go.id/Details/66644/pp-no-42-tahun-1980
+      note: null
+    - id: pp_3_1976
+      citation: PP No. 3 Tahun 1976
+      tentang: Pengalihan Bentuk Perusahaan Negara Tambang Timah Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/67418/pp-no-3-tahun-1976
+      note: null
+    - id: pp_26_1974
+      citation: PP No. 26 Tahun 1974
+      tentang: Pengalihan Bentuk Perusahaan Negara Aneka Tambang Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/67932/pp-no-26-tahun-1974
+      note: null
+uji_materi: null

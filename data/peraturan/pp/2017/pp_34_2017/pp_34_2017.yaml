@@ -1,0 +1,73 @@
+id: pp_34_2017
+akn: /akn/id/act/pp/2017/34
+type: pp
+number: '34'
+year: 2017
+title: Peraturan Pemerintah Nomor 34 Tahun 2017 tentang Pajak Penghasilan atas Penghasilan
+  dari Persewaan Tanah dan/atau Bangunan
+tentang: Pajak Penghasilan atas Penghasilan dari Persewaan Tanah dan/atau Bangunan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-09-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64693/pp-no-34-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/54909/PP%20Nomor%2034%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_2017_2017-09-06
+  kind: asli
+  source: official
+  date: '2017-09-06'
+  date_basis: tanggal_penetapan
+  text: pp_34_2017_2017-09-06.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2f5af8d0c92628fa4f1a0607b41bc20a25cc76b74878dc678b2a24f0f29ddad6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+    ocr_unknown_rate: 0.0018
+tanggal_pengundangan: '2017-09-11'
+tanggal_berlaku: '2018-01-02'
+lembaran_negara: 'LN.2017/No. 200, TLN NO.6118, LL SETNEG : 8 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - PERPAJAKAN
+bpk:
+  id: 64693
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54909/PP%20Nomor%2034%20Tahun%202017.pdf
+    bpk_file_id: 54909
+    filename: PP Nomor 34 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_34_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2f5af8d0c92628fa4f1a0607b41bc20a25cc76b74878dc678b2a24f0f29ddad6
+    bytes: 1114110
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_5_2002
+      citation: PP No. 5 Tahun 2002
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 29 Tahun 1996 Tentang Pembayaran
+        Pajak Penghasilan Atas Penghasilan Dari Persewaan Tanah Dan/Atau Bangunan
+      url: https://peraturan.bpk.go.id/Details/52369/pp-no-5-tahun-2002
+      note: null
+    - id: pp_29_1996
+      citation: PP No. 29 Tahun 1996
+      tentang: Pembayaran Pajak Penghasilan Atas Penghasilan Dari Persewaan Tanah
+        Dan/Atau Bangunan
+      url: https://peraturan.bpk.go.id/Details/56580/pp-no-29-tahun-1996
+      note: null
+uji_materi: null

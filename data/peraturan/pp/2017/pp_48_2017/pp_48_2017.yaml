@@ -1,0 +1,63 @@
+id: pp_48_2017
+akn: /akn/id/act/pp/2017/48
+type: pp
+number: '48'
+year: 2017
+title: Peraturan Pemerintah Nomor 48 Tahun 2017 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 21 Tahun 2011 tentang Pembentukan, Susunan, dan Tata Kerja Perwakilan Ombudsman
+  Republik Indonesia di Daerah
+tentang: Perubahan atas Peraturan Pemerintah Nomor 21 Tahun 2011 tentang Pembentukan,
+  Susunan, dan Tata Kerja Perwakilan Ombudsman Republik Indonesia di Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-12-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64707/pp-no-48-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/54923/PP%20Nomor%2048%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_2017_2017-12-04
+  kind: asli
+  source: official
+  date: '2017-12-04'
+  date_basis: tanggal_penetapan
+  text: pp_48_2017_2017-12-04.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9d6f1348ac10ee8e66284ef27198d98394b5ea0ae26d10b69d96ecd6e6eef7ba
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+    ocr_unknown_rate: 0.0053
+tanggal_pengundangan: '2017-12-06'
+tanggal_berlaku: '2017-12-06'
+lembaran_negara: 'LN.2017/NO. 246, TLN NO.6143, LL SETNEG : 3 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 64707
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54923/PP%20Nomor%2048%20Tahun%202017.pdf
+    bpk_file_id: 54923
+    filename: PP Nomor 48 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_48_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9d6f1348ac10ee8e66284ef27198d98394b5ea0ae26d10b69d96ecd6e6eef7ba
+    bytes: 306777
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: pp_7_2018
+akn: /akn/id/act/pp/2018/7
+type: pp
+number: '7'
+year: 2018
+title: Peraturan Pemerintah Nomor 7 Tahun 2018 tentang Pemberian Kompensasi, Restitusi,
+  dan Bantuan Kepada Saksi dan Korban
+tentang: Pemberian Kompensasi, Restitusi, dan Bantuan Kepada Saksi dan Korban
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-03-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70238/pp-no-7-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/60667/PP%20Nomor%207%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_2018_2018-03-01
+  kind: asli
+  source: official
+  date: '2018-03-01'
+  date_basis: tanggal_penetapan
+  text: pp_7_2018_2018-03-01.txt
+  pasal_count: 49
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f0de7873d6f6a68a3f3c09c35cefa3e3d4360d3a796892f8ea752563fa753546
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.0022
+tanggal_pengundangan: '2018-03-05'
+tanggal_berlaku: '2018-03-05'
+lembaran_negara: 'LN.2018/No.24, TLN No.6184, LL SETNEG : 24 HLM'
+subjek: HAK ASASI MANUSIA - HUKUM PIDANA, PERDATA, DAN DAGANG
+bpk:
+  id: 70238
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60667/PP%20Nomor%207%20Tahun%202018.pdf
+    bpk_file_id: 60667
+    filename: PP Nomor 7 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_7_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f0de7873d6f6a68a3f3c09c35cefa3e3d4360d3a796892f8ea752563fa753546
+    bytes: 1891657
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_35_2020
+      citation: PP No. 35 Tahun 2020
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 7 Tahun 2018 tentang Pemberian
+        Kompensasi, Restitusi, dan Bantuan kepada Saksi dan Korban
+      url: https://peraturan.bpk.go.id/Details/141401/pp-no-35-tahun-2020
+      note: null
+uji_materi: null

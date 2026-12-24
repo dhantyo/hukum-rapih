@@ -1,0 +1,63 @@
+id: pp_36_2017
+akn: /akn/id/act/pp/2017/36
+type: pp
+number: '36'
+year: 2017
+title: Peraturan Pemerintah Nomor 36 Tahun 2017 tentang Pengenaan Pajak Penghasilan
+  Atas Penghasilan Atas Penghasilan Tertentu Berupa Harta Bersih Yang Diperlakukan
+  Atau Dianggap Sebagai Penhasilan
+tentang: Pengenaan Pajak Penghasilan Atas Penghasilan Atas Penghasilan Tertentu Berupa
+  Harta Bersih Yang Diperlakukan Atau Dianggap Sebagai Penhasilan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-09-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51635/pp-no-36-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/244279/PP%20Nomor%2036%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_2017_2017-09-06
+  kind: asli
+  source: official
+  date: '2017-09-06'
+  date_basis: tanggal_penetapan
+  text: pp_36_2017_2017-09-06.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 336f61b601a34a43ff3083ea77b5277efbaf5753286244de70843f02b9b2e486
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0005
+tanggal_pengundangan: '2017-09-11'
+tanggal_berlaku: '2017-09-11'
+lembaran_negara: 'LN. 2017 No. 202, TLN No. 6120, LL SETNEG : 10 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - PERPAJAKAN
+bpk:
+  id: 51635
+  files:
+  - url: https://peraturan.bpk.go.id/Download/244279/PP%20Nomor%2036%20Tahun%202017.pdf
+    bpk_file_id: 244279
+    filename: PP Nomor 36 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_36_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 336f61b601a34a43ff3083ea77b5277efbaf5753286244de70843f02b9b2e486
+    bytes: 1345793
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

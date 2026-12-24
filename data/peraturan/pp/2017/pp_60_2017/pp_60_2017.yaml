@@ -1,0 +1,62 @@
+id: pp_60_2017
+akn: /akn/id/act/pp/2017/60
+type: pp
+number: '60'
+year: 2017
+title: Peraturan Pemerintah Nomor 60 Tahun 2017 tentang Tata Cara Perizinan dan Pengawasan
+  Kegiatan Keramaian Umum, Kegiatan Masyarakat Lainnya, dan Pemberitahuan Kegiatan
+  Politik
+tentang: Tata Cara Perizinan dan Pengawasan Kegiatan Keramaian Umum, Kegiatan Masyarakat
+  Lainnya, dan Pemberitahuan Kegiatan Politik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64779/pp-no-60-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/54995/PP%20Nomor%2060%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_60_2017_2017-12-28
+  kind: asli
+  source: official
+  date: '2017-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_60_2017_2017-12-28.txt
+  pasal_count: 28
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 052afb99cd84f33aba895de6faa6c956e7f00fb10f9fa70e106f1f285af07a9c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2017-12-29'
+tanggal_berlaku: '2017-12-29'
+lembaran_negara: 'LN.2017/NO. 311, LL SETNEG : 4 HLM'
+subjek: PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 64779
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54995/PP%20Nomor%2060%20Tahun%202017.pdf
+    bpk_file_id: 54995
+    filename: PP Nomor 60 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_60_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 052afb99cd84f33aba895de6faa6c956e7f00fb10f9fa70e106f1f285af07a9c
+    bytes: 1261140
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
