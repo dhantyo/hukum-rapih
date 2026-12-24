@@ -1,0 +1,72 @@
+id: perpres_82_2007
+akn: /akn/id/act/perpres/2007/82
+type: perpres
+number: '82'
+year: 2007
+title: Peraturan Presiden Nomor 82 Tahun 2007 tentang Badan Perencanaan Pembangunan
+  Nasional
+tentang: Badan Perencanaan Pembangunan Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-07-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42135/perpres-no-82-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70827/PERPRES%20NO%2082%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_82_2007_2007-07-21
+  kind: asli
+  source: official
+  date: '2007-07-21'
+  date_basis: tanggal_penetapan
+  text: perpres_82_2007_2007-07-21.txt
+  pasal_count: 55
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3102b4ae8fc80fbb6ae56fb18473fb12922c1c4cc1877542b87eef4a315e505b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_berlaku: '2007-07-21'
+lembaran_negara: 'LLSETKAB : 18 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 42135
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70827/PERPRES%20NO%2082%20TH%202007.pdf
+    bpk_file_id: 70827
+    filename: PERPRES NO 82 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_82_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3102b4ae8fc80fbb6ae56fb18473fb12922c1c4cc1877542b87eef4a315e505b
+    bytes: 89619
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_66_2015
+      citation: PERPRES No. 66 Tahun 2015
+      tentang: Badan Perencanaan Pembangunan Nasional
+      url: https://peraturan.bpk.go.id/Details/41805/perpres-no-66-tahun-2015
+      note: null
+    Mengubah sebagian:
+    - id: null
+      citation: Keppres No. 110 Tahun 2001
+      tentang: Unit Organisasi Dan Tugas Eselon I Lembaga Pemerintah Non Departemen
+      url: https://peraturan.bpk.go.id/Details/57352/keppres-no-110-tahun-2001-unit-organisasi-dan-tugas-eselon-i-lembaga-pemerintah
+      note: null
+    - id: null
+      citation: Keppres No. 103 Tahun 2001
+      tentang: Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata
+        Kerja Lembaga Pemerintah Non Departemen
+      url: https://peraturan.bpk.go.id/Details/57340/keppres-no-103-tahun-2001-kedudukan-tugas-fungsi-kewenangan-susunan-organisasi-d
+      note: null
+uji_materi: null

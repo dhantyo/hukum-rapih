@@ -1,0 +1,67 @@
+id: perpres_64_2007
+akn: /akn/id/act/perpres/2007/64
+type: perpres
+number: '64'
+year: 2007
+title: Peraturan Presiden Nomor 64 Tahun 2007 tentang Tunjangan Jabatan Fungsional
+  Penyuluh Keluarga Berencana
+tentang: Tunjangan Jabatan Fungsional Penyuluh Keluarga Berencana
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-06-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42120/perpres-no-64-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70783/PERPRES%20NO%2064%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_64_2007_2007-06-28
+  kind: asli
+  source: official
+  date: '2007-06-28'
+  date_basis: tanggal_penetapan
+  text: perpres_64_2007_2007-06-28.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d32a03846a9682509dacd9b6b842ec386c6e9d1f13ba3d5d23c18474955f6da9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9945
+tanggal_berlaku: '2007-06-28'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42120
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70783/PERPRES%20NO%2064%20TH%202007.pdf
+    bpk_file_id: 70783
+    filename: PERPRES NO 64 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_64_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d32a03846a9682509dacd9b6b842ec386c6e9d1f13ba3d5d23c18474955f6da9
+    bytes: 32504
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_26_2014
+      citation: PERPRES No. 26 Tahun 2014
+      tentang: Tunjangan Jabatan Fungsional Penyuluh Keluarga Berencana
+      url: https://peraturan.bpk.go.id/Details/41512/perpres-no-26-tahun-2014
+      note: null
+    Mencabut:
+    - id: perpres_57_2006
+      citation: PERPRES No. 57 Tahun 2006
+      tentang: Tunjangan Jabatan Fungsional Penyuluh Keluarga Berencana
+      url: https://peraturan.bpk.go.id/Details/41993/perpres-no-57-tahun-2006
+      note: null
+uji_materi: null

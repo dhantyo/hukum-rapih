@@ -1,0 +1,73 @@
+id: perpres_86_2007
+akn: /akn/id/act/perpres/2007/86
+type: perpres
+number: '86'
+year: 2007
+title: Peraturan Presiden Nomor 86 Tahun 2007 tentang Badan Pusat Statistik
+tentang: Badan Pusat Statistik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2007-08-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42158/perpres-no-86-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70832/PERPRES%20NO%2086%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_86_2007_2007-08-26
+  kind: asli
+  source: official
+  date: '2007-08-26'
+  date_basis: tanggal_penetapan
+  text: perpres_86_2007_2007-08-26.txt
+  pasal_count: 42
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6cf4f57d3da08f610156f0b4a1cf2c9303c722ebda32f7bd912ee9833c493666
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_berlaku: '2007-08-26'
+lembaran_negara: 'LLSETKAB : 13 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 42158
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70832/PERPRES%20NO%2086%20TH%202007.pdf
+    bpk_file_id: 70832
+    filename: PERPRES NO 86 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_86_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6cf4f57d3da08f610156f0b4a1cf2c9303c722ebda32f7bd912ee9833c493666
+    bytes: 70096
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_1_2025
+      citation: Perpres No. 1 Tahun 2025
+      tentang: Perubahan atas Peraturan Presiden Nomor 86 Tahun 2007 tentang Badan
+        Pusat Statistik
+      url: https://peraturan.bpk.go.id/Details/314632/perpres-no-1-tahun-2025
+      note: null
+    Mengubah sebagian:
+    - id: null
+      citation: Keppres No. 110 Tahun 2001
+      tentang: Unit Organisasi Dan Tugas Eselon I Lembaga Pemerintah Non Departemen
+      url: https://peraturan.bpk.go.id/Details/57352/keppres-no-110-tahun-2001-unit-organisasi-dan-tugas-eselon-i-lembaga-pemerintah
+      note: null
+    - id: null
+      citation: Keppres No. 103 Tahun 2001
+      tentang: Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata
+        Kerja Lembaga Pemerintah Non Departemen
+      url: https://peraturan.bpk.go.id/Details/57340/keppres-no-103-tahun-2001-kedudukan-tugas-fungsi-kewenangan-susunan-organisasi-d
+      note: null
+uji_materi: null

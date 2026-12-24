@@ -1,0 +1,56 @@
+id: perpres_102_2007
+akn: /akn/id/act/perpres/2007/102
+type: perpres
+number: '102'
+year: 2007
+title: Peraturan Presiden Nomor 102 Tahun 2007 tentang Pengesahan Convention On Technical
+  and Vocational Education (Konvensi mengenai Pendidikan Teknik dan Kejuruan)
+tentang: Pengesahan Convention On Technical and Vocational Education (Konvensi mengenai
+  Pendidikan Teknik dan Kejuruan)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2007-11-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42186/perpres-no-102-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70913/PERPRES%20NO%20102%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_102_2007_2007-11-16
+  kind: asli
+  source: official
+  date: '2007-11-16'
+  date_basis: tanggal_penetapan
+  text: perpres_102_2007_2007-11-16.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a3218932c65084899cf1db20ede6407a85b035ebc217055524242dd76e38c00a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9912
+tanggal_pengundangan: '2007-11-16'
+tanggal_berlaku: '2007-11-16'
+lembaran_negara: 'LN. 2007/No. 140, LLSETKAB : 3 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 42186
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70913/PERPRES%20NO%20102%20TH%202007.pdf
+    bpk_file_id: 70913
+    filename: PERPRES NO 102 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_102_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a3218932c65084899cf1db20ede6407a85b035ebc217055524242dd76e38c00a
+    bytes: 33156
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

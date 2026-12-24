@@ -1,0 +1,78 @@
+id: perpres_97_2007
+akn: /akn/id/act/perpres/2007/97
+type: perpres
+number: '97'
+year: 2007
+title: Peraturan Presiden Nomor 97 Tahun 2007 tentang Perubahan Peraturan Presiden
+  Nomor 40 Tahun 2005 Tentang Staf Khusus Presiden
+tentang: Perubahan Peraturan Presiden Nomor 40 Tahun 2005 Tentang Staf Khusus Presiden
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-10-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42147/perpres-no-97-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70871/PERPRES%20NO%2097%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_97_2007_2007-10-31
+  kind: asli
+  source: official
+  date: '2007-10-31'
+  date_basis: tanggal_penetapan
+  text: perpres_97_2007_2007-10-31.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8e1ccf9cfd70f5fa2a2c94df25f1479a72e71b6152ab98e6d4db4a627624ea0a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9951
+tanggal_berlaku: '2007-10-31'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 42147
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70871/PERPRES%20NO%2097%20TH%202007.pdf
+    bpk_file_id: 70871
+    filename: PERPRES NO 97 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_97_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8e1ccf9cfd70f5fa2a2c94df25f1479a72e71b6152ab98e6d4db4a627624ea0a
+    bytes: 31914
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_3_2011
+      citation: Perpres No. 3 Tahun 2011
+      tentang: Staf Khusus Presiden dan Staf Khusus Wakil Presiden
+      url: https://peraturan.bpk.go.id/Details/41139/perpres-no-3-tahun-2011-staf-khusus-presiden-dan-staf-khusus-wakil-presiden
+      note: null
+    Diubah dengan:
+    - id: perpres_9_2008
+      citation: PERPRES No. 9 Tahun 2008
+      tentang: Perubahan Kedua Perpres Nomor 40 Tahun 2005 Tentang Staf Khusus Presiden
+      url: https://peraturan.bpk.go.id/Details/42196/perpres-no-9-tahun-2008
+      note: null
+    - id: perpres_56_2008
+      citation: PERPRES No. 56 Tahun 2008
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 40 Tahun 2005 tentang
+        Staf Khusus Presiden
+      url: https://peraturan.bpk.go.id/Details/42231/perpres-no-56-tahun-2008
+      note: null
+    Mengubah:
+    - id: perpres_40_2005
+      citation: PERPRES No. 40 Tahun 2005
+      tentang: Staf Khusus Presiden
+      url: https://peraturan.bpk.go.id/Details/42572/perpres-no-40-tahun-2005
+      note: null
+uji_materi: null

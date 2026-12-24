@@ -1,0 +1,59 @@
+id: perpres_85_2007
+akn: /akn/id/act/perpres/2007/85
+type: perpres
+number: '85'
+year: 2007
+title: Peraturan Presiden Nomor 85 Tahun 2007 tentang Jaringan Data Spasial Nasional
+tentang: Jaringan Data Spasial Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-08-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42137/perpres-no-85-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70831/PERPRES%20NO%2085%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_85_2007_2007-08-03
+  kind: asli
+  source: official
+  date: '2007-08-03'
+  date_basis: tanggal_penetapan
+  text: perpres_85_2007_2007-08-03.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a5f605b81c7c046929efe2a09cd6687486cf8696d0438f3de1d1b649b38c32b1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_berlaku: '2007-08-03'
+lembaran_negara: 'LLSETKAB : 8 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET
+bpk:
+  id: 42137
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70831/PERPRES%20NO%2085%20TH%202007.pdf
+    bpk_file_id: 70831
+    filename: PERPRES NO 85 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_85_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a5f605b81c7c046929efe2a09cd6687486cf8696d0438f3de1d1b649b38c32b1
+    bytes: 54540
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_27_2014
+      citation: PERPRES No. 27 Tahun 2014
+      tentang: Jaringan Informasi Geospasial Nasional
+      url: https://peraturan.bpk.go.id/Details/41513/perpres-no-27-tahun-2014
+      note: null
+uji_materi: null
