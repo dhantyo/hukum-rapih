@@ -1,0 +1,56 @@
+id: pp_27_2003
+akn: /akn/id/act/pp/2003/27
+type: pp
+number: '27'
+year: 2003
+title: Peraturan Pemerintah Nomor 27 Tahun 2003 tentang Penjualan Saham Milik Negara
+  Republik Indonesia Pada Perusahaan Perseroan (Persero) PT. Bank Mandiri
+tentang: Penjualan Saham Milik Negara Republik Indonesia Pada Perusahaan Perseroan
+  (Persero) PT. Bank Mandiri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2003-06-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52311/pp-no-27-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41641/PP%2027%20Tahun%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_2003_2003-06-02
+  kind: asli
+  source: official
+  date: '2003-06-02'
+  date_basis: tanggal_penetapan
+  text: pp_27_2003_2003-06-02.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5b5c5570667c74162385719f3a3d9cc4d604bf47f60fe6d17744970ffe937501
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-06-02'
+tanggal_berlaku: '2003-06-02'
+lembaran_negara: 'LN. 2003 No. 61 , LL SETNEG : 3 HLM'
+subjek: BUMN - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 52311
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41641/PP%2027%20Tahun%202003.pdf
+    bpk_file_id: 41641
+    filename: PP 27 Tahun 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_27_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5b5c5570667c74162385719f3a3d9cc4d604bf47f60fe6d17744970ffe937501
+    bytes: 26043
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

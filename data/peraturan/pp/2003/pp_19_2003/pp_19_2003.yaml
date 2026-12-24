@@ -1,0 +1,67 @@
+id: pp_19_2003
+akn: /akn/id/act/pp/2003/19
+type: pp
+number: '19'
+year: 2003
+title: Peraturan Pemerintah Nomor 19 Tahun 2003 tentang Pengamanan Rokok Bagi Kesehatan
+tentang: Pengamanan Rokok Bagi Kesehatan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2003-03-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52180/pp-no-19-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41489/PP%20No.19%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_2003_2003-03-10
+  kind: asli
+  source: official
+  date: '2003-03-10'
+  date_basis: tanggal_penetapan
+  text: pp_19_2003_2003-03-10.txt
+  pasal_count: 42
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8943ca88942d938f5b264aad33382e7bd93966b25124e4e3e0a9239ae0af4182
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-03-10'
+tanggal_berlaku: '2003-03-10'
+lembaran_negara: 'LN. 2003 No. 36, TLN No. 4276, LL SETNEG : 14 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 52180
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41489/PP%20No.19%20TH%202003.pdf
+    bpk_file_id: 41489
+    filename: PP No.19 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_19_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8943ca88942d938f5b264aad33382e7bd93966b25124e4e3e0a9239ae0af4182
+    bytes: 130968
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_109_2012
+      citation: PP No. 109 Tahun 2012
+      tentang: Pengamanan Bahan Yang Mengandung Zat Adiktif Berupa Produk Tembakau
+        Bagi Kesehatan
+      url: https://peraturan.bpk.go.id/Details/5324/pp-no-109-tahun-2012
+      note: null
+    Mencabut:
+    - id: pp_81_1999
+      citation: PP No. 81 Tahun 1999
+      tentang: Pengamanan Rokok Bagi Kesehatan
+      url: https://peraturan.bpk.go.id/Details/54579/pp-no-81-tahun-1999
+      note: null
+uji_materi: null

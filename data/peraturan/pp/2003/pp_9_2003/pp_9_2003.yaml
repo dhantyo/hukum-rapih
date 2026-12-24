@@ -1,0 +1,75 @@
+id: pp_9_2003
+akn: /akn/id/act/pp/2003/9
+type: pp
+number: '9'
+year: 2003
+title: Peraturan Pemerintah Nomor 9 Tahun 2003 tentang Wewenang Pengangkatan, Pemindahan,
+  Dan Pemberhentian Pegawai Negeri Sipil
+tentang: Wewenang Pengangkatan, Pemindahan, Dan Pemberhentian Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2003-02-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52113/pp-no-9-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41407/PP%20No.9%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_2003_2003-02-17
+  kind: asli
+  source: official
+  date: '2003-02-17'
+  date_basis: tanggal_penetapan
+  text: pp_9_2003_2003-02-17.txt
+  pasal_count: 36
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e6452e8fddca3825d1dfb40a958fb4c3903ae3e7845901a5d3472bb86c09df10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-02-17'
+tanggal_berlaku: '2003-02-17'
+lembaran_negara: 'LN. 2003 No. 15, TLN No. 4263, LL SETNEG : 17 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 52113
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41407/PP%20No.9%20TH%202003.pdf
+    bpk_file_id: 41407
+    filename: PP No.9 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_9_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e6452e8fddca3825d1dfb40a958fb4c3903ae3e7845901a5d3472bb86c09df10
+    bytes: 137870
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_11_2017
+      citation: PP No. 11 Tahun 2017
+      tentang: Manajemen Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5831/pp-no-11-tahun-2017
+      note: null
+    Diubah dengan:
+    - id: pp_63_2009
+      citation: PP No. 63 Tahun 2009
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 9 Tahun 2003 Tentang Wewenang
+        Pengangkutan Pemindahan Dan Pemberhentian Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/4989/pp-no-63-tahun-2009
+      note: null
+    Mencabut:
+    - id: pp_96_2000
+      citation: PP No. 96 Tahun 2000
+      tentang: Wewenang Pengangkatan, Pemindahan Dan Pemberhentian Pegawai Negeri
+        Sipil
+      url: https://peraturan.bpk.go.id/Details/53660/pp-no-96-tahun-2000
+      note: null
+uji_materi: null

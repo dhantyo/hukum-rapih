@@ -1,0 +1,61 @@
+id: pp_55_2003
+akn: /akn/id/act/pp/2003/55
+type: pp
+number: '55'
+year: 2003
+title: Peraturan Pemerintah Nomor 55 Tahun 2003 tentang Tanda Kehormatan Satyalancana
+  Pendidikan
+tentang: Tanda Kehormatan Satyalancana Pendidikan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2003-11-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52274/pp-no-55-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41600/PP%20No.55%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_2003_2003-11-04
+  kind: asli
+  source: official
+  date: '2003-11-04'
+  date_basis: tanggal_penetapan
+  text: pp_55_2003_2003-11-04.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3526053e80ec7440bef10b1fad95f58d9fd39a516b8230438eb381c23237b49f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-11-04'
+tanggal_berlaku: '2003-11-04'
+lembaran_negara: 'LN. 2003 No. 123, TLN No. 4333, LL SETNEG : 10 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 52274
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41600/PP%20No.55%20TH%202003.pdf
+    bpk_file_id: 41600
+    filename: PP No.55 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_55_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3526053e80ec7440bef10b1fad95f58d9fd39a516b8230438eb381c23237b49f
+    bytes: 285308
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_5_1984
+      citation: PP No. 5 Tahun 1984
+      tentang: Tanda Kehormatan Satyalancana Pendidikan
+      url: https://peraturan.bpk.go.id/Details/71348/pp-no-5-tahun-1984
+      note: null
+uji_materi: null

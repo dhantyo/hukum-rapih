@@ -1,0 +1,77 @@
+id: pp_45_2003
+akn: /akn/id/act/pp/2003/45
+type: pp
+number: '45'
+year: 2003
+title: Peraturan Pemerintah Nomor 45 Tahun 2003 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Departemen Energi Dan Sumber Daya Mineral
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+  Energi Dan Sumber Daya Mineral
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2003-07-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52266/pp-no-45-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41591/PP%20No.45%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_2003_2003-07-31
+  kind: asli
+  source: official
+  date: '2003-07-31'
+  date_basis: tanggal_penetapan
+  text: pp_45_2003_2003-07-31.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6f91e402a4f369d78d3d6bc6059dcd1c98457c6ea68bc19d6f590feb1787f976
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-07-31'
+tanggal_berlaku: '2003-07-31'
+lembaran_negara: 'LN. 2003 No. 96, TLN No. 4314, LL SETNEG : 8 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 52266
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41591/PP%20No.45%20TH%202003.pdf
+    bpk_file_id: 41591
+    filename: PP No.45 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_45_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6f91e402a4f369d78d3d6bc6059dcd1c98457c6ea68bc19d6f590feb1787f976
+    bytes: 466612
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_9_2012
+      citation: PP No. 9 Tahun 2012
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Energi Dan Sumber Daya Mineral
+      url: https://peraturan.bpk.go.id/Details/5221/pp-no-9-tahun-2012
+      note: null
+    Mencabut:
+    - id: pp_13_2000
+      citation: PP No. 13 Tahun 2000
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 58 Tahun 1998 Tentang Tarif
+        Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Pertambangan
+        Dan Energi Di Bidang Pertambangan Umum
+      url: https://peraturan.bpk.go.id/Details/53166/pp-no-13-tahun-2000
+      note: null
+    - id: pp_58_1998
+      citation: PP No. 58 Tahun 1998
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Pertambangan Dan Energi Di Bidang Pertambangan Umum
+      url: https://peraturan.bpk.go.id/Details/55302/pp-no-58-tahun-1998
+      note: null
+uji_materi: null

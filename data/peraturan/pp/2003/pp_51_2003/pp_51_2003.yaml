@@ -1,0 +1,57 @@
+id: pp_51_2003
+akn: /akn/id/act/pp/2003/51
+type: pp
+number: '51'
+year: 2003
+title: Peraturan Pemerintah Nomor 51 Tahun 2003 tentang Penambahan Penyertaan Modal
+  Negara RI ke dalam Modal Saham Perusahaan Perseroan (Persero) PT Pelabuhan Indonesia
+  II
+tentang: Penambahan Penyertaan Modal Negara RI ke dalam Modal Saham Perusahaan Perseroan
+  (Persero) PT Pelabuhan Indonesia II
+short_name: null
+status: berlaku
+tanggal_penetapan: '2003-10-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68555/pp-no-51-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/58948/PP%20No.51%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_2003_2003-10-27
+  kind: asli
+  source: official
+  date: '2003-10-27'
+  date_basis: tanggal_penetapan
+  text: pp_51_2003_2003-10-27.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e54ba1d1bcab5f1965399b37b9013b2bc63c236fa72cc36bfaf195c1498a4eac
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-10-27'
+tanggal_berlaku: '2003-10-27'
+lembaran_negara: 'LN.2003/NO.117, LL SETNEG : 3 HLM.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 68555
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58948/PP%20No.51%20TH%202003.pdf
+    bpk_file_id: 58948
+    filename: PP No.51 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_51_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e54ba1d1bcab5f1965399b37b9013b2bc63c236fa72cc36bfaf195c1498a4eac
+    bytes: 27688
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

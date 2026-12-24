@@ -1,0 +1,65 @@
+id: pp_28_2003
+akn: /akn/id/act/pp/2003/28
+type: pp
+number: '28'
+year: 2003
+title: Peraturan Pemerintah Nomor 28 Tahun 2003 tentang Subsidi Dan Iuran Pemerintah
+  Dalam Penyelenggaraan Asuransi Kesehatan Bagi Pegawai Negeri Sipil Dan Penerima
+  Pensiun
+tentang: Subsidi Dan Iuran Pemerintah Dalam Penyelenggaraan Asuransi Kesehatan Bagi
+  Pegawai Negeri Sipil Dan Penerima Pensiun
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2003-06-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52193/pp-no-28-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41501/PP%20No.28%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_2003_2003-06-09
+  kind: asli
+  source: official
+  date: '2003-06-09'
+  date_basis: tanggal_penetapan
+  text: pp_28_2003_2003-06-09.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3add5e3fd8ebae7e84311ef594d227c05e67cb6b7d354d374f4c90288315718c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-06-09'
+tanggal_berlaku: '2003-06-09'
+lembaran_negara: 'LN. 2003 No. 62, TLN No. 4294, LL SETNEG : 5 HLM'
+subjek: ASURANSI - KEPEGAWAIAN, APARATUR NEGARA - KESEHATAN
+bpk:
+  id: 52193
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41501/PP%20No.28%20TH%202003.pdf
+    bpk_file_id: 41501
+    filename: PP No.28 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_28_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3add5e3fd8ebae7e84311ef594d227c05e67cb6b7d354d374f4c90288315718c
+    bytes: 40038
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_90_2013
+      citation: PP No. 90 Tahun 2013
+      tentang: Pencabutan Peraturan Pemerintah Nomor 28 Tahun 2003 Tentang Subsidi
+        Dan Iuran Pemerintah Dalam Penyelenggaraan Asuransi Kesehatan Bagi Pegawai
+        Negeri Sipil Dan Penerima Pensiun
+      url: https://peraturan.bpk.go.id/Details/5426/pp-no-90-tahun-2013
+      note: null
+uji_materi: null

@@ -1,0 +1,57 @@
+id: pp_10_2003
+akn: /akn/id/act/pp/2003/10
+type: pp
+number: '10'
+year: 2003
+title: Peraturan Pemerintah Nomor 10 Tahun 2003 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Asuransi Ekspor Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Asuransi Ekspor Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2003-02-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52116/pp-no-10-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41411/PP%20No.10%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_2003_2003-02-17
+  kind: asli
+  source: official
+  date: '2003-02-17'
+  date_basis: tanggal_penetapan
+  text: pp_10_2003_2003-02-17.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 788cd6000dd75cc7eeef08e9b1a970df79e7cdb83016765580688310f087d904
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-02-17'
+tanggal_berlaku: '2003-02-17'
+lembaran_negara: 'LN. 2003 No. 16, LL SETNEG : 4 HLM'
+subjek: ASURANSI - BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 52116
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41411/PP%20No.10%20TH%202003.pdf
+    bpk_file_id: 41411
+    filename: PP No.10 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_10_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 788cd6000dd75cc7eeef08e9b1a970df79e7cdb83016765580688310f087d904
+    bytes: 30183
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

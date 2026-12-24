@@ -1,0 +1,61 @@
+id: pp_30_2003
+akn: /akn/id/act/pp/2003/30
+type: pp
+number: '30'
+year: 2003
+title: Peraturan Pemerintah Nomor 30 Tahun 2003 tentang Perusahaan Umum Kehutanan
+  Negara (Perum Perhutani)
+tentang: Perusahaan Umum Kehutanan Negara (Perum Perhutani)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2003-06-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52197/pp-no-30-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41508/PP%20No.30%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_2003_2003-06-11
+  kind: asli
+  source: official
+  date: '2003-06-11'
+  date_basis: tanggal_penetapan
+  text: pp_30_2003_2003-06-11.txt
+  pasal_count: 77
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4819ba77f8a103ce9be58e12b8719ef85a2c1da81449827e8f7e3a3abfaeb40d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-06-11'
+tanggal_berlaku: '2003-06-11'
+lembaran_negara: 'LN. 2003 No. 67, LL SETNEG : 33 HLM'
+subjek: BUMN
+bpk:
+  id: 52197
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41508/PP%20No.30%20TH%202003.pdf
+    bpk_file_id: 41508
+    filename: PP No.30 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_30_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4819ba77f8a103ce9be58e12b8719ef85a2c1da81449827e8f7e3a3abfaeb40d
+    bytes: 84971
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_53_1999
+      citation: PP No. 53 Tahun 1999
+      tentang: Perusahaan Umum Kehutanan Negara (Perum Perhutani)
+      url: https://peraturan.bpk.go.id/Details/54374/pp-no-53-tahun-1999
+      note: null
+uji_materi: null

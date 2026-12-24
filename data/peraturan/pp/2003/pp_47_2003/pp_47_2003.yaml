@@ -1,0 +1,56 @@
+id: pp_47_2003
+akn: /akn/id/act/pp/2003/47
+type: pp
+number: '47'
+year: 2003
+title: Peraturan Pemerintah Nomor 47 Tahun 2003 tentang Pajak Penghasilan Atas Penghasilan
+  Ditanggung Oleh Pemerintah Atas Penghasilan Pekerja Dari Pekerjaan
+tentang: Pajak Penghasilan Atas Penghasilan Ditanggung Oleh Pemerintah Atas Penghasilan
+  Pekerja Dari Pekerjaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2003-09-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52322/pp-no-47-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41653/PP%20No.47%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_2003_2003-09-21
+  kind: asli
+  source: official
+  date: '2003-09-21'
+  date_basis: tanggal_penetapan
+  text: pp_47_2003_2003-09-21.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1e9cdc81287ad60c90461564ed20197f7f115d3052168163d7f2c6d4bb5ad5bd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-09-21'
+tanggal_berlaku: '2003-09-21'
+lembaran_negara: 'LN. 2003 No. 106, TLN No. 4323, LL SETNEG : 2 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 52322
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41653/PP%20No.47%20TH%202003.pdf
+    bpk_file_id: 41653
+    filename: PP No.47 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_47_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1e9cdc81287ad60c90461564ed20197f7f115d3052168163d7f2c6d4bb5ad5bd
+    bytes: 27970
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

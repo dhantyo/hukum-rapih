@@ -1,0 +1,56 @@
+id: pp_57_2003
+akn: /akn/id/act/pp/2003/57
+type: pp
+number: '57'
+year: 2003
+title: Peraturan Pemerintah Nomor 57 Tahun 2003 tentang Tata Cara Perlindungan Khusus
+  Bagi Pelapor Dan Saksi Tindak Pidana Pencucian Uang
+tentang: Tata Cara Perlindungan Khusus Bagi Pelapor Dan Saksi Tindak Pidana Pencucian
+  Uang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2003-11-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52278/pp-no-57-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41604/PP%20No.57%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_2003_2003-11-11
+  kind: asli
+  source: official
+  date: '2003-11-11'
+  date_basis: tanggal_penetapan
+  text: pp_57_2003_2003-11-11.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6b6137bf272fde527d1b42baafc8b1be064d8d66ed033e94e95a4d18da23eb8e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-11-11'
+tanggal_berlaku: '2003-11-11'
+lembaran_negara: 'LN. 2003 No. 126, TLN No. 4335, LL SETNEG : 7 HLM'
+subjek: PENCUCIAN UANG
+bpk:
+  id: 52278
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41604/PP%20No.57%20TH%202003.pdf
+    bpk_file_id: 41604
+    filename: PP No.57 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_57_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6b6137bf272fde527d1b42baafc8b1be064d8d66ed033e94e95a4d18da23eb8e
+    bytes: 33153
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,69 @@
+id: pp_22_2003
+akn: /akn/id/act/pp/2003/22
+type: pp
+number: '22'
+year: 2003
+title: Peraturan Pemerintah Nomor 22 Tahun 2003 tentang Pembatalan Peraturan Pemerintah
+  Nomor 29 Tahun 1998 Tentang Penambahan Penyertaan Modal Negara Republik Indonesia
+  Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT. Dharma Niaga Dan Penggabungan
+  Perusahaan Perseroan (Persero) PT Pantja Niaga Dan Perusahaan Perseroan (Persero)
+  PT Dharma Niaga Ke Dalam Perusahaan Perseroan (Persero) PT Cipta Niaga
+tentang: Pembatalan Peraturan Pemerintah Nomor 29 Tahun 1998 Tentang Penambahan Penyertaan
+  Modal Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero)
+  PT. Dharma Niaga Dan Penggabungan Perusahaan Perseroan (Persero) PT Pantja Niaga
+  Dan Perusahaan Perseroan (Persero) PT Dharma Niaga Ke Dalam Perusahaan Perseroan
+  (Persero) PT Cipta Niaga
+short_name: null
+status: berlaku
+tanggal_penetapan: '2003-03-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52183/pp-no-22-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41492/PP%20No.22%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_2003_2003-03-31
+  kind: asli
+  source: official
+  date: '2003-03-31'
+  date_basis: tanggal_penetapan
+  text: pp_22_2003_2003-03-31.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 064944e88afa7f824edffce432effa65012bd03f63b5d89cd00e7bf2f09ef49e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-03-31'
+tanggal_berlaku: '2003-03-31'
+lembaran_negara: 'LN. 2003/NO.43, LL SETNEG : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 52183
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41492/PP%20No.22%20TH%202003.pdf
+    bpk_file_id: 41492
+    filename: PP No.22 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_22_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 064944e88afa7f824edffce432effa65012bd03f63b5d89cd00e7bf2f09ef49e
+    bytes: 70507
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_22_1970
+      citation: PP No. 22 Tahun 1970
+      tentang: Pengalihan Bentuk Perusahaan Negara (P.N.) Darma Niaga Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/69632/pp-no-22-tahun-1970
+      note: null
+uji_materi: null

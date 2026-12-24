@@ -1,0 +1,57 @@
+id: pp_42_2003
+akn: /akn/id/act/pp/2003/42
+type: pp
+number: '42'
+year: 2003
+title: Peraturan Pemerintah Nomor 42 Tahun 2003 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Perusahaan Umum (Perum) Pengangkutan Penumpang
+  Djakarta
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Perusahaan
+  Umum (Perum) Pengangkutan Penumpang Djakarta
+short_name: null
+status: berlaku
+tanggal_penetapan: '2003-07-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52260/pp-no-42-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41584/PP%20No.42%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_2003_2003-07-22
+  kind: asli
+  source: official
+  date: '2003-07-22'
+  date_basis: tanggal_penetapan
+  text: pp_42_2003_2003-07-22.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c0c5db6b6685c87d96cb45d56e991044ad52196853c1af5d651c754afdcb145b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-07-22'
+tanggal_berlaku: '2003-07-22'
+lembaran_negara: 'LN. 2003 No. 89, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 52260
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41584/PP%20No.42%20TH%202003.pdf
+    bpk_file_id: 41584
+    filename: PP No.42 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_42_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c0c5db6b6685c87d96cb45d56e991044ad52196853c1af5d651c754afdcb145b
+    bytes: 35204
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

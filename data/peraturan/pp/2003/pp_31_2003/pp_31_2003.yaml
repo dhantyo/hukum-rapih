@@ -1,0 +1,57 @@
+id: pp_31_2003
+akn: /akn/id/act/pp/2003/31
+type: pp
+number: '31'
+year: 2003
+title: Peraturan Pemerintah Nomor 31 Tahun 2003 tentang Pengalihan Bentuk Perusahaan
+  Pertambangan Minyak Dan Gas Bumi Negara (Pertamina) Menjadi Perusahaan Perseroan
+  (Persero)
+tentang: Pengalihan Bentuk Perusahaan Pertambangan Minyak Dan Gas Bumi Negara (Pertamina)
+  Menjadi Perusahaan Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2003-06-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52312/pp-no-31-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41642/PP%2031%20Tahun%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_2003_2003-06-18
+  kind: asli
+  source: official
+  date: '2003-06-18'
+  date_basis: tanggal_penetapan
+  text: pp_31_2003_2003-06-18.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 697d5a1b666819e33965f1fe27990dbd60d1b645e16484435230845ce51e2224
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-06-18'
+tanggal_berlaku: '2003-06-18'
+lembaran_negara: 'LN. 2003 No. 69 , LL SETNEG : 5 HLM'
+subjek: BUMN - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 52312
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41642/PP%2031%20Tahun%202003.pdf
+    bpk_file_id: 41642
+    filename: PP 31 Tahun 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_31_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 697d5a1b666819e33965f1fe27990dbd60d1b645e16484435230845ce51e2224
+    bytes: 30533
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
