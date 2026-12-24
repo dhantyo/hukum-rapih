@@ -1,0 +1,63 @@
+id: pp_34_1994
+akn: /akn/id/act/pp/1994/34
+type: pp
+number: '34'
+year: 1994
+title: Peraturan Pemerintah Nomor 34 Tahun 1994 tentang Fasilitas Perpajakan Atas
+  Penanaman Modal Di Bidang-Bidang Usaha Tertentu Dan /Atau Di Daerah-Daerah Tertentu
+tentang: Fasilitas Perpajakan Atas Penanaman Modal Di Bidang-Bidang Usaha Tertentu
+  Dan /Atau Di Daerah-Daerah Tertentu
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-11-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57237/pp-no-34-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46693/PP%20No.%2034%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_1994_1994-11-16
+  kind: asli
+  source: official
+  date: '1994-11-16'
+  date_basis: tanggal_penetapan
+  text: pp_34_1994_1994-11-16.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 02e4f00cd8486dc90d70c12a04ca462768580e25791dff490c3aed1995ddc20e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_pengundangan: '1994-11-16'
+tanggal_berlaku: '1994-11-16'
+lembaran_negara: 'LN. 1994 No. 63, TLN No. 3570, LL SETNEG : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERPAJAKAN
+bpk:
+  id: 57237
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46693/PP%20No.%2034%20Th%201994.pdf
+    bpk_file_id: 46693
+    filename: PP No. 34 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_34_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 02e4f00cd8486dc90d70c12a04ca462768580e25791dff490c3aed1995ddc20e
+    bytes: 37862
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_148_2000
+      citation: PP No. 148 Tahun 2000
+      tentang: Fasilitas Pajak Penghasilan Untuk Penanaman Modal Di Bidang-Bidang
+        Usaha Tertentu Dan Atau Di Daerah-Daerah Tertentu
+      url: https://peraturan.bpk.go.id/Details/54033/pp-no-148-tahun-2000
+      note: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_19_1994
+akn: /akn/id/act/pp/1994/19
+type: pp
+number: '19'
+year: 1994
+title: Peraturan Pemerintah Nomor 19 Tahun 1994 tentang Pengelolaan Limbah Berbahaya
+  Dan Beracun
+tentang: Pengelolaan Limbah Berbahaya Dan Beracun
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-04-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57203/pp-no-19-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46657/PP%20No.%2019%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1994_1994-04-30
+  kind: asli
+  source: official
+  date: '1994-04-30'
+  date_basis: tanggal_penetapan
+  text: pp_19_1994_1994-04-30.txt
+  pasal_count: 42
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8ef5f149304a138ee44c5d54e4c482b785f9ff9716aa3cd513da572936e03746
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '1994-04-30'
+tanggal_berlaku: '1994-04-30'
+lembaran_negara: 'LN. 1994 No. 26, TLN No. 3551, LL SETNEG : 25 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 57203
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46657/PP%20No.%2019%20Th%201994.pdf
+    bpk_file_id: 46657
+    filename: PP No. 19 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_19_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8ef5f149304a138ee44c5d54e4c482b785f9ff9716aa3cd513da572936e03746
+    bytes: 109159
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_12_1995
+      citation: PP No. 12 Tahun 1995
+      tentang: Perubahan Peraturan Pemerintah Nomor 19 Tahun 1994 Tentang Pengelolaan
+        Limbah Bahan Berbahaya Dan Beracun
+      url: https://peraturan.bpk.go.id/Details/57039/pp-no-12-tahun-1995
+      note: null
+uji_materi: null

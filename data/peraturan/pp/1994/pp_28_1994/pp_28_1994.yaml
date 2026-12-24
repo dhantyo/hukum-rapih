@@ -1,0 +1,58 @@
+id: pp_28_1994
+akn: /akn/id/act/pp/1994/28
+type: pp
+number: '28'
+year: 1994
+title: Peraturan Pemerintah Nomor 28 Tahun 1994 tentang Pemindahan Sisa Kredit Anggaran
+  Pembangunan Tahun Anggaran 1993/94 Ke Tahun Anggaran 1994/95
+tentang: Pemindahan Sisa Kredit Anggaran Pembangunan Tahun Anggaran 1993/94 Ke Tahun
+  Anggaran 1994/95
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-09-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57222/pp-no-28-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46676/PP%20No.%2028%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_1994_1994-09-20
+  kind: asli
+  source: official
+  date: '1994-09-20'
+  date_basis: tanggal_penetapan
+  text: pp_28_1994_1994-09-20.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d964f22e811a4d1ca3754e4fe3be5423600849ab83dbe68b30c0d02c3d2e8228
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9964
+tanggal_pengundangan: '1994-09-20'
+tanggal_berlaku: '1994-09-20'
+lembaran_negara: 'LN. 1994 No. 51, TLN No. 3560, LL SETNEG : 4 HLM'
+subjek: APBN
+bpk:
+  id: 57222
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46676/PP%20No.%2028%20Th%201994.pdf
+    bpk_file_id: 46676
+    filename: PP No. 28 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_28_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d964f22e811a4d1ca3754e4fe3be5423600849ab83dbe68b30c0d02c3d2e8228
+    bytes: 33549
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

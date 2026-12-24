@@ -1,0 +1,56 @@
+id: pp_8_1995
+akn: /akn/id/act/pp/1995/8
+type: pp
+number: '8'
+year: 1995
+title: Peraturan Pemerintah Nomor 8 Tahun 1995 tentang Penyerahan Sebagian Urusan
+  Pemerintahan Kepada 26 (Dua Puluh Enam) Daerah Tingkat II Percontohan
+tentang: Penyerahan Sebagian Urusan Pemerintahan Kepada 26 (Dua Puluh Enam) Daerah
+  Tingkat II Percontohan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1995-04-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57026/pp-no-8-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46480/PP%20No.%208%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_1995_1995-04-21
+  kind: asli
+  source: official
+  date: '1995-04-21'
+  date_basis: tanggal_penetapan
+  text: pp_8_1995_1995-04-21.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 190fd1526a334bdf91e578943cb7b660c9afb6315082f7411b74652cb84dc8e5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+tanggal_pengundangan: '1995-04-21'
+tanggal_berlaku: '1995-04-21'
+lembaran_negara: 'LN. 1995 No. 18, TLN No. 3590, LL Setkab : 12 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 57026
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46480/PP%20No.%208%20Th%201995.pdf
+    bpk_file_id: 46480
+    filename: PP No. 8 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_8_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 190fd1526a334bdf91e578943cb7b660c9afb6315082f7411b74652cb84dc8e5
+    bytes: 55891
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

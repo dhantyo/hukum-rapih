@@ -1,0 +1,151 @@
+id: pp_50_1994
+akn: /akn/id/act/pp/1994/50
+type: pp
+number: '50'
+year: 1994
+title: Peraturan Pemerintah Nomor 50 Tahun 1994 tentang Pelaksanaan Undang-Undang
+  Nomor 8 Tahun 1983 Tentang Pajak Pertambahannilai Barang Dan Jasa Dan Pajak Penjualan
+  Atas Barang Mewah Sebagaimana Telah Diubah Dengan Undang-Undang Nomor 11 Tahun 1994
+tentang: Pelaksanaan Undang-Undang Nomor 8 Tahun 1983 Tentang Pajak Pertambahannilai
+  Barang Dan Jasa Dan Pajak Penjualan Atas Barang Mewah Sebagaimana Telah Diubah Dengan
+  Undang-Undang Nomor 11 Tahun 1994
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57293/pp-no-50-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46749/PP%20No.%2050%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_50_1994_1994-12-28
+  kind: asli
+  source: official
+  date: '1994-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_50_1994_1994-12-28.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 59f8dfaad50174b6cf905e07ddbefa1b2b2552b1ff519a6a99e54342e4f27454
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 17->19
+    - name: missed_heading
+      detail: body 8
+    word_coverage: 0.9996
+tanggal_pengundangan: '1994-12-28'
+tanggal_berlaku: '1995-01-01'
+lembaran_negara: 'LN. 1994 No. 79 , TLN No. 3851, LL SETNEG : 30 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 57293
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46749/PP%20No.%2050%20Th%201994.pdf
+    bpk_file_id: 46749
+    filename: PP No. 50 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_50_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 59f8dfaad50174b6cf905e07ddbefa1b2b2552b1ff519a6a99e54342e4f27454
+    bytes: 108743
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_143_2000
+      citation: PP No. 143 Tahun 2000
+      tentang: Pelaksanaan Undang-Undang Nomor 8 Tahun 1983 Tentang Pajak Pertambahan
+        Nilai Barang Dan Jasa Dan Pajak Penjualan Atas Barang Mewah Sebagaimana Telah
+        Beberapa Kali Diubah Terakhir Dengan Undang-Undang Nomor 18 Tahun 2000
+      url: https://peraturan.bpk.go.id/Details/54025/pp-no-143-tahun-2000
+      note: null
+    Diubah dengan:
+    - id: pp_59_1999
+      citation: PP No. 59 Tahun 1999
+      tentang: Perubahan Ketiga Atas Peraturan Pemerintah Nomor 50 Tahun 1994 Tentang
+        Pelaksanaan Undang-Undang Nomor 8 Tahun 1983 Tentang Pajak Pertambahan Nilai
+        Barang Dan Jasa Dan Pajak Penjualan Atas Barang Mewah, Sebagaimana Telah Diubah
+        Dengan Undang-Undang Nomor 11 Tahun 1994
+      url: https://peraturan.bpk.go.id/Details/54381/pp-no-59-tahun-1999
+      note: null
+    - id: pp_14_1998
+      citation: PP No. 14 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 50 Tahun 1994 Tentang Pelaksanaan
+        Undang-Undang Nomor 8 Tahun 1983 Tentang Pajak Pertambahan Nilai Barang Dan
+        Jasa Dan Pajak Penjualan Atas Barang Mewah Sebagaimana Telah Diubah Dengan
+        Undang-Undang Nomor 11 Tahun 1994, Sebagaimana Telah Diubah Terakhir Dengan
+        Peraturan Pemerintah Nomor 36 Tahun 1996
+      url: https://peraturan.bpk.go.id/Details/54776/pp-no-14-tahun-1998
+      note: null
+    - id: pp_36_1996
+      citation: PP No. 36 Tahun 1996
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 50 Tahun 1994 Tentang Pelaksanaan
+        Undang-Undang Nomor 8 Tahun 1983 Tentang Pajak Pertambahan Nilai Barang Dan
+        Jasa Dan Pajak Penjualan Atas Barang Mewah Sebagaimana Telah Diubah Dengan
+        Undang-Undang Nomor 11 Tahun 1994, Sebagaimana Telah Diubah Dengan Peraturan
+        Pemerintah Nomor 20 Tahun 1996
+      url: https://peraturan.bpk.go.id/Details/56678/pp-no-36-tahun-1996
+      note: null
+    - id: pp_20_1996
+      citation: PP No. 20 Tahun 1996
+      tentang: Perubahan Atas Peraturan Pemerintah Republik Indonesia Nomor 50 Tahun
+        1994 Tentang Pelaksanaan Undang-Undang Nomor 8 Tahun 1983 Tentang Pajak Pertambahan
+        Nilai Barang Dan Jasa Dan Pajak Penjualan Atas Barang Mewah Sebagaimana Telah
+        Diubah Dengan Undang-Undang Nomor 11 Tahun 1994
+      url: https://peraturan.bpk.go.id/Details/56510/pp-no-20-tahun-1996
+      note: null
+    Mencabut:
+    - id: pp_36_1993
+      citation: PP No. 36 Tahun 1993
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 22 Tahun 1985 Tentangpelaksanaan
+        Undang-Undang Pajak Pertambahan Nilai 1984 Sebagaimana Telah Beberapa Kali
+        Diubah Terakhir Dengan Peraturan Pemerintah Nomor 76 Tahun 1991
+      url: https://peraturan.bpk.go.id/Details/57538/pp-no-36-tahun-1993
+      note: null
+    - id: pp_76_1991
+      citation: PP No. 76 Tahun 1991
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 22 Tahun 1985 Tentang Pelaksanaan
+        Undang-Undang Pajak Pertambahan Nilai 1984 Sebagaimana Telah Beberapa Kali
+        Diubah Terakhir Dengan Peraturan Pemerintah Nomor 65 Tahun 1991
+      url: https://peraturan.bpk.go.id/Details/58431/pp-no-76-tahun-1991
+      note: null
+    - id: pp_75_1991
+      citation: PP No. 75 Tahun 1991
+      tentang: Pengenaan Pajak Pertambahan Nilai Atas Penyerahan Barang Kena Pajak
+        Yang Dilakukan Oleh Pedagang Eceran Besar
+      url: https://peraturan.bpk.go.id/Details/58428/pp-no-75-tahun-1991
+      note: null
+    - id: pp_65_1991
+      citation: PP No. 65 Tahun 1991
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 22 Tahun 1985 Tentang Pelaksanaan
+        Undang-Undang Pajak Pertambahan Nilai 1984 Sebagaimana Telah Diubah Dengan
+        Peraturan Pemerintah Nomor 29 Tahun 1988
+      url: https://peraturan.bpk.go.id/Details/58400/pp-no-65-tahun-1991
+      note: null
+    - id: pp_29_1988
+      citation: PP No. 29 Tahun 1988
+      tentang: Perubahan Atas Pasal 16 Peraturan Pemerintah Nomor 22 Tahun 1985 Tentang
+        Pelaksanaan Undang-Undang Pajak Pertambahan Nilai 1984
+      url: https://peraturan.bpk.go.id/Details/63928/pp-no-29-tahun-1988
+      note: null
+    - id: pp_28_1988
+      citation: PP No. 28 Tahun 1988
+      tentang: Pengenaan Pajak Pertambahan Nilai Atas Penyerahan Barang Kena Pajak
+        Yang Dilakukan Oleh Pedagang Besar Dan Penyerahan Jasa Kena Pajak Disamping
+        Yang Dilakukan Oleh Pemborong
+      url: https://peraturan.bpk.go.id/Details/63922/pp-no-28-tahun-1988
+      note: null
+    - id: pp_22_1985
+      citation: PP No. 22 Tahun 1985
+      tentang: Pelaksanaan Undang-Undang Pajak Pertambahan Nilai 1984
+      url: https://peraturan.bpk.go.id/Details/64580/pp-no-22-tahun-1985
+      note: null
+uji_materi: null

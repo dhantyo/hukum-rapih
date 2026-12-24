@@ -1,0 +1,62 @@
+id: pp_21_1994
+akn: /akn/id/act/pp/1994/21
+type: pp
+number: '21'
+year: 1994
+title: Peraturan Pemerintah Nomor 21 Tahun 1994 tentang Penyelenggaraan Pembangunan
+  Keluarga Sejahtera
+tentang: Penyelenggaraan Pembangunan Keluarga Sejahtera
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-06-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57208/pp-no-21-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46662/PP%20No.%2021%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_1994_1994-06-01
+  kind: asli
+  source: official
+  date: '1994-06-01'
+  date_basis: tanggal_penetapan
+  text: pp_21_1994_1994-06-01.txt
+  pasal_count: 27
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d3bde1c0b40e4a8e2d4daddc64782e1bb70b09ae0131ac4d1db47becd1858def
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1994-06-01'
+tanggal_berlaku: '1994-06-01'
+lembaran_negara: 'LN. 1994 No. 30, TLN No. 3553, LL SETNEG : 15 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 57208
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46662/PP%20No.%2021%20Th%201994.pdf
+    bpk_file_id: 46662
+    filename: PP No. 21 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_21_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d3bde1c0b40e4a8e2d4daddc64782e1bb70b09ae0131ac4d1db47becd1858def
+    bytes: 69091
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_87_2014
+      citation: PP No. 87 Tahun 2014
+      tentang: Perkembangan Kependudukan Dan Pembangunan Keluarga Keluarga Berencana
+        Dan Sistem Informasi Keluarga
+      url: https://peraturan.bpk.go.id/Details/5531/pp-no-87-tahun-2014
+      note: null
+uji_materi: null

@@ -1,0 +1,69 @@
+id: pp_20_1994
+akn: /akn/id/act/pp/1994/20
+type: pp
+number: '20'
+year: 1994
+title: Peraturan Pemerintah Nomor 20 Tahun 1994 tentang Pemilikan Saham Dalam Perusahaan
+  Yang Didirikan Dalam Rangka Penanaman Modal Asing
+tentang: Pemilikan Saham Dalam Perusahaan Yang Didirikan Dalam Rangka Penanaman Modal
+  Asing
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-05-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57205/pp-no-20-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46659/PP%20No.%2020%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1994_1994-05-19
+  kind: asli
+  source: official
+  date: '1994-05-19'
+  date_basis: tanggal_penetapan
+  text: pp_20_1994_1994-05-19.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7f964f1f7e7f6df597a87f02c50d197c45e2ab36a10467a75a692f02fb6aab31
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9984
+tanggal_pengundangan: '1994-05-19'
+tanggal_berlaku: '1994-05-19'
+lembaran_negara: 'LN. 1994 No. 28, TLN No. 3552, LL SETNEG : 7 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 57205
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46659/PP%20No.%2020%20Th%201994.pdf
+    bpk_file_id: 46659
+    filename: PP No. 20 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_20_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7f964f1f7e7f6df597a87f02c50d197c45e2ab36a10467a75a692f02fb6aab31
+    bytes: 45377
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_83_2001
+      citation: PP No. 83 Tahun 2001
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 20 Tahun 1994 Tentang Pemilikan
+        Saham Dalam Perusahaan Yang Didirikan Dalam Rangka Penanaman Modal Asing
+      url: https://peraturan.bpk.go.id/Details/53108/pp-no-83-tahun-2001
+      note: null
+    Mencabut:
+    - id: pp_50_1993
+      citation: PP No. 50 Tahun 1993
+      tentang: Persyaratan Pemilikan Saham Dalam Perusahaan Penanaman Modal Asing
+      url: https://peraturan.bpk.go.id/Details/57614/pp-no-50-tahun-1993
+      note: null
+uji_materi: null

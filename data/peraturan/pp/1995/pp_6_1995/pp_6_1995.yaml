@@ -1,0 +1,61 @@
+id: pp_6_1995
+akn: /akn/id/act/pp/1995/6
+type: pp
+number: '6'
+year: 1995
+title: Peraturan Pemerintah Nomor 6 Tahun 1995 tentang Perlindungan Tanaman
+tentang: Perlindungan Tanaman
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1995-02-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57024/pp-no-6-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46478/PP%20No.%206%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1995_1995-02-28
+  kind: asli
+  source: official
+  date: '1995-02-28'
+  date_basis: tanggal_penetapan
+  text: pp_6_1995_1995-02-28.txt
+  pasal_count: 29
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d01d04d9220d8173eec449336e4183919b43366933cb5036434a996dc4d1446d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1995-02-28'
+tanggal_berlaku: '1995-02-28'
+lembaran_negara: 'LN. 1995 No. 12, TLN No. 3585, LL Setkab : 17 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - LINGKUNGAN HIDUP
+bpk:
+  id: 57024
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46478/PP%20No.%206%20Th%201995.pdf
+    bpk_file_id: 46478
+    filename: PP No. 6 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_6_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d01d04d9220d8173eec449336e4183919b43366933cb5036434a996dc4d1446d
+    bytes: 79245
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2026
+      citation: PP No. 7 Tahun 2026
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 22 Tahun 2019 tentang Sistem
+        Budi Daya Pertanian Berkelanjutan
+      url: https://peraturan.bpk.go.id/Details/347926/pp-no-7-tahun-2026
+      note: null
+uji_materi: null

@@ -1,0 +1,80 @@
+id: pp_40_1994
+akn: /akn/id/act/pp/1994/40
+type: pp
+number: '40'
+year: 1994
+title: Peraturan Pemerintah Nomor 40 Tahun 1994 tentang Rumah Negara
+tentang: Rumah Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-12-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57260/pp-no-40-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46716/PP%20No.%2040%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1994_1994-12-09
+  kind: asli
+  source: official
+  date: '1994-12-09'
+  date_basis: tanggal_penetapan
+  text: pp_40_1994_1994-12-09.txt
+  pasal_count: 28
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c62b541ffdfec1f8e430553458b49e83c0c397626822b2c97747be4f08c3e576
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1994-12-09'
+tanggal_berlaku: '1994-12-09'
+lembaran_negara: 'LN. 1994 No. 69, TLN No. 3573, LL SETNEG : 17 HLM'
+subjek: PENGELOLAAN BARANG MILIK NEGARA / DAERAH
+bpk:
+  id: 57260
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46716/PP%20No.%2040%20Th%201994.pdf
+    bpk_file_id: 46716
+    filename: PP No. 40 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_40_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c62b541ffdfec1f8e430553458b49e83c0c397626822b2c97747be4f08c3e576
+    bytes: 68604
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_31_2005
+      citation: PP No. 31 Tahun 2005
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 40 Tahun 1994 Tentang Rumah
+        Negara
+      url: https://peraturan.bpk.go.id/Details/49471/pp-no-31-tahun-2005
+      note: null
+    Mencabut:
+    - id: pp_3_1990
+      citation: PP No. 3 Tahun 1990
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 16 Tahun 1974 Tentang Pelaksanaan
+        Penjualan Rumah Negeri Sebagaimana Telah Diubah Dengan Peraturan Pemerintah
+        Nomor 38 Tahun 1982
+      url: https://peraturan.bpk.go.id/Details/58531/pp-no-3-tahun-1990
+      note: null
+    - id: pp_38_1982
+      citation: PP No. 38 Tahun 1982
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 16 Tahun 1974 Tentang Pelaksanaan
+        Penjualan Rumah Negeri
+      url: https://peraturan.bpk.go.id/Details/65204/pp-no-38-tahun-1982
+      note: null
+    - id: pp_16_1974
+      citation: PP No. 16 Tahun 1974
+      tentang: Pelaksanaan Penjualan Rumah Negeri
+      url: https://peraturan.bpk.go.id/Details/67885/pp-no-16-tahun-1974
+      note: null
+uji_materi: null

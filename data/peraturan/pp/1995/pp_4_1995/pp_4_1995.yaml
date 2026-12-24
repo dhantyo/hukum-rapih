@@ -1,0 +1,57 @@
+id: pp_4_1995
+akn: /akn/id/act/pp/1995/4
+type: pp
+number: '4'
+year: 1995
+title: Peraturan Pemerintah Nomor 4 Tahun 1995 tentang Pajak Penghasilan Atas Penghasilan
+  Perusahaan Modal Ventura Dari Transaksi Penjualan Saham Atau Pengalihan Penyertaan
+  Modal Pada Perusahaan Pasangan Usahanya
+tentang: Pajak Penghasilan Atas Penghasilan Perusahaan Modal Ventura Dari Transaksi
+  Penjualan Saham Atau Pengalihan Penyertaan Modal Pada Perusahaan Pasangan Usahanya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1995-02-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57021/pp-no-4-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46475/PP%20No.%204%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1995_1995-02-08
+  kind: asli
+  source: official
+  date: '1995-02-08'
+  date_basis: tanggal_penetapan
+  text: pp_4_1995_1995-02-08.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6fe9487578a44f1b30c7116b585d5992f1f0a9266b06ff1708ef3b110cc25dee
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_pengundangan: '1995-02-08'
+tanggal_berlaku: '1995-02-08'
+lembaran_negara: 'LN. 1995 No. 9, TLN No. 3585, LL Setkab : 4 HLM'
+subjek: PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI - PERPAJAKAN
+bpk:
+  id: 57021
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46475/PP%20No.%204%20Th%201995.pdf
+    bpk_file_id: 46475
+    filename: PP No. 4 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_4_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6fe9487578a44f1b30c7116b585d5992f1f0a9266b06ff1708ef3b110cc25dee
+    bytes: 36923
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

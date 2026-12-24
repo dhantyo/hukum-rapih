@@ -1,0 +1,68 @@
+id: pp_7_1995
+akn: /akn/id/act/pp/1995/7
+type: pp
+number: '7'
+year: 1995
+title: Peraturan Pemerintah Nomor 7 Tahun 1995 tentang Perubahan Tarif Bea Meterai
+tentang: Perubahan Tarif Bea Meterai
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1995-04-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57025/pp-no-7-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46479/PP%20No.%207%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1995_1995-04-21
+  kind: asli
+  source: official
+  date: '1995-04-21'
+  date_basis: tanggal_penetapan
+  text: pp_7_1995_1995-04-21.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6306d70e6cb66e49f09045ae1c416d0b31918e2d0b39c15a11e17f6dfbb8f756
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9949
+tanggal_pengundangan: '1995-04-21'
+tanggal_berlaku: '1995-04-21'
+lembaran_negara: 'LN. 1995 No. 17, LL Setkab : 4 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 57025
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46479/PP%20No.%207%20Th%201995.pdf
+    bpk_file_id: 46479
+    filename: PP No. 7 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_7_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6306d70e6cb66e49f09045ae1c416d0b31918e2d0b39c15a11e17f6dfbb8f756
+    bytes: 30736
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_24_2000
+      citation: PP No. 24 Tahun 2000
+      tentang: Perubahan Tarif Bea Meterai Dan Besarnya Batas Pengenaan Harga Nominal
+        Yang Dikenakan Bea Meterai
+      url: https://peraturan.bpk.go.id/Details/53201/pp-no-24-tahun-2000
+      note: null
+    Mencabut:
+    - id: pp_13_1989
+      citation: PP No. 13 Tahun 1989
+      tentang: Perubahan Besarnya Tarif Bea Meterai Dan Besarnya Batas Harga Nominal
+        Yang Dikenakan Bea Meterai Atas Cek Dan Bilyet Giro
+      url: https://peraturan.bpk.go.id/Details/63631/pp-no-13-tahun-1989
+      note: null
+uji_materi: null

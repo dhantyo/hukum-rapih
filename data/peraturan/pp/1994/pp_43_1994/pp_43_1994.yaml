@@ -1,0 +1,73 @@
+id: pp_43_1994
+akn: /akn/id/act/pp/1994/43
+type: pp
+number: '43'
+year: 1994
+title: Peraturan Pemerintah Nomor 43 Tahun 1994 tentang Pencabutan Atas Peraturan
+  Pemerintah Republik Indonesia Nomor 35 Tahun 1983 Tentang Pendaftaran, Pemberian
+  Nomor Pokok Wajib Pajak, Penyampaian Surat Pemberitahuan, Dan Persyaratan Pengajuan
+  Keberatan, Dan Atas Peraturan Pemerintah Republik Indonesia Nomor 31 Tahun 1986
+  Tentang Tata Cara Pemeriksaan Di Bidang Perpajakan
+tentang: Pencabutan Atas Peraturan Pemerintah Republik Indonesia Nomor 35 Tahun 1983
+  Tentang Pendaftaran, Pemberian Nomor Pokok Wajib Pajak, Penyampaian Surat Pemberitahuan,
+  Dan Persyaratan Pengajuan Keberatan, Dan Atas Peraturan Pemerintah Republik Indonesia
+  Nomor 31 Tahun 1986 Tentang Tata Cara Pemeriksaan Di Bidang Perpajakan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-12-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57267/pp-no-43-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46723/PP%20No.%2043%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1994_1994-12-23
+  kind: asli
+  source: official
+  date: '1994-12-23'
+  date_basis: tanggal_penetapan
+  text: pp_43_1994_1994-12-23.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2534b64da0b702448fa4d6454e7b7a12a31ebeb395ea8a5b271385da1b4e71ca
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9911
+tanggal_pengundangan: '1994-12-23'
+tanggal_berlaku: '1995-01-01'
+lembaran_negara: 'LN. 1994 No. 72, LL SETNEG : 3 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 57267
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46723/PP%20No.%2043%20Th%201994.pdf
+    bpk_file_id: 46723
+    filename: PP No. 43 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_43_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2534b64da0b702448fa4d6454e7b7a12a31ebeb395ea8a5b271385da1b4e71ca
+    bytes: 28245
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_31_1986
+      citation: PP No. 31 Tahun 1986
+      tentang: Tata Cara Pemeriksaan di Bidang Perpajakan
+      url: https://peraturan.bpk.go.id/Details/71129/pp-no-31-tahun-1986
+      note: null
+    - id: pp_35_1983
+      citation: PP No. 35 Tahun 1983
+      tentang: Pendaftaran, Pemberian Nomor Pokok Wajib Pajak, Penyampaian Surat Pemberitahuan,
+        dan Persyaratan Pengajuan Keberatan
+      url: https://peraturan.bpk.go.id/Details/71908/pp-no-35-tahun-1983
+      note: null
+uji_materi: null

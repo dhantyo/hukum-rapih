@@ -1,0 +1,62 @@
+id: pp_23_1994
+akn: /akn/id/act/pp/1994/23
+type: pp
+number: '23'
+year: 1994
+title: Peraturan Pemerintah Nomor 23 Tahun 1994 tentang Pengalihan Bentuk Perusahaan
+  Umum (Perum) Listrik Negara Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Listrik Negara Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-06-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57212/pp-no-23-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46666/PP%20No.%2023%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1994_1994-06-16
+  kind: asli
+  source: official
+  date: '1994-06-16'
+  date_basis: tanggal_penetapan
+  text: pp_23_1994_1994-06-16.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 63c53d8a3ae95cd2907f63d503df8b93dba032046bb80bfba395ff407668df8f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1994-06-16'
+tanggal_berlaku: '1994-06-16'
+lembaran_negara: 'LN. 1994 No. 34, LL Setkab : 7HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 57212
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46666/PP%20No.%2023%20Th%201994.pdf
+    bpk_file_id: 46666
+    filename: PP No. 23 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_23_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 63c53d8a3ae95cd2907f63d503df8b93dba032046bb80bfba395ff407668df8f
+    bytes: 35512
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_17_1990
+      citation: PP No. 17 Tahun 1990
+      tentang: Perusahaan Umum (Perum) Listrik Negara
+      url: https://peraturan.bpk.go.id/Details/60487/pp-no-17-tahun-1990
+      note: null
+uji_materi: null

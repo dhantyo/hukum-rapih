@@ -1,0 +1,61 @@
+id: pp_36_1994
+akn: /akn/id/act/pp/1994/36
+type: pp
+number: '36'
+year: 1994
+title: Peraturan Pemerintah Nomor 36 Tahun 1994 tentang Surat Perjalanan Republik
+  Indonesia
+tentang: Surat Perjalanan Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-10-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57245/pp-no-36-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46701/PP%20No.%2036%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1994_1994-10-14
+  kind: asli
+  source: official
+  date: '1994-10-14'
+  date_basis: tanggal_penetapan
+  text: pp_36_1994_1994-10-14.txt
+  pasal_count: 45
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2bd6622bbe9b4b72d4b617143f405549f7056e189d56eddaa6c6024b221bf774
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1994-11-22'
+tanggal_berlaku: '1994-11-22'
+lembaran_negara: 'LN. 1994 No. 65, TLN No. 3572, LL SETNEG : 21 HLM'
+subjek: KEWARGANEGARAAN DAN IMIGRASI
+bpk:
+  id: 57245
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46701/PP%20No.%2036%20Th%201994.pdf
+    bpk_file_id: 46701
+    filename: PP No. 36 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_36_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2bd6622bbe9b4b72d4b617143f405549f7056e189d56eddaa6c6024b221bf774
+    bytes: 70335
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_31_2013
+      citation: PP No. 31 Tahun 2013
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 6 Tahun 2011 tentang Keimigrasian
+      url: https://peraturan.bpk.go.id/Details/5363/pp-no-31-tahun-2013
+      note: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: pp_30_1994
+akn: /akn/id/act/pp/1994/30
+type: pp
+number: '30'
+year: 1994
+title: Peraturan Pemerintah Nomor 30 Tahun 1994 tentang Tata Cara Pelaksanaan Pencegahan
+  Dan Penangkalan
+tentang: Tata Cara Pelaksanaan Pencegahan Dan Penangkalan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-10-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57227/pp-no-30-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46681/PP%20No.%2030%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_1994_1994-10-14
+  kind: asli
+  source: official
+  date: '1994-10-14'
+  date_basis: tanggal_penetapan
+  text: pp_30_1994_1994-10-14.txt
+  pasal_count: 20
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f57d87a55d07fec1a5e4ed44f206fb3a4794dab9093c3426a6453581eb830ec2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '1994-10-14'
+tanggal_berlaku: '1994-10-14'
+lembaran_negara: 'LN. 1994 No. 53, TLN No. 3561, LL SETNEG : 12 HLM'
+subjek: KEWARGANEGARAAN DAN IMIGRASI
+bpk:
+  id: 57227
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46681/PP%20No.%2030%20Th%201994.pdf
+    bpk_file_id: 46681
+    filename: PP No. 30 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_30_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f57d87a55d07fec1a5e4ed44f206fb3a4794dab9093c3426a6453581eb830ec2
+    bytes: 57734
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_31_2013
+      citation: PP No. 31 Tahun 2013
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 6 Tahun 2011 tentang Keimigrasian
+      url: https://peraturan.bpk.go.id/Details/5363/pp-no-31-tahun-2013
+      note: null
+uji_materi: null

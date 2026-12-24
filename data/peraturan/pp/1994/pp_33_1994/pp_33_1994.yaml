@@ -1,0 +1,62 @@
+id: pp_33_1994
+akn: /akn/id/act/pp/1994/33
+type: pp
+number: '33'
+year: 1994
+title: Peraturan Pemerintah Nomor 33 Tahun 1994 tentang Peraturan Gaji Hakim
+tentang: Peraturan Gaji Hakim
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-11-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57233/pp-no-33-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46689/PP%20No.%2033%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1994_1994-11-01
+  kind: asli
+  source: official
+  date: '1994-11-01'
+  date_basis: tanggal_penetapan
+  text: pp_33_1994_1994-11-01.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 55e6eb8b3c9664a4d7eec59b11892e9c1eb7f8da14a607f9573e33eea42ae1ba
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+tanggal_pengundangan: '1994-11-01'
+tanggal_berlaku: '1995-01-01'
+lembaran_negara: 'LN. 1994 No. 56, LL Setkab : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 57233
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46689/PP%20No.%2033%20Th%201994.pdf
+    bpk_file_id: 46689
+    filename: PP No. 33 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_33_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 55e6eb8b3c9664a4d7eec59b11892e9c1eb7f8da14a607f9573e33eea42ae1ba
+    bytes: 34502
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_8_2000
+      citation: PP No. 8 Tahun 2000
+      tentang: Peraturan Gaji Hakim Peradilan Umum, Peradilan Tata Usaha Negara Dan
+        Peradilan Agama
+      url: https://peraturan.bpk.go.id/Details/53154/pp-no-8-tahun-2000
+      note: null
+uji_materi: null

@@ -1,0 +1,78 @@
+id: pp_31_1994
+akn: /akn/id/act/pp/1994/31
+type: pp
+number: '31'
+year: 1994
+title: Peraturan Pemerintah Nomor 31 Tahun 1994 tentang Pengawasan Orang Asing Dan
+  Tindakan Keimigrasian
+tentang: Pengawasan Orang Asing Dan Tindakan Keimigrasian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-10-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57229/pp-no-31-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46685/PP%20No.%2031%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1994_1994-10-14
+  kind: asli
+  source: official
+  date: '1994-10-14'
+  date_basis: tanggal_penetapan
+  text: pp_31_1994_1994-10-14.txt
+  pasal_count: 35
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 04f74aa68a045217728f4080031d5e159b9c7ef1b279a329ee561f2fd9bb27b3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1994-10-14'
+tanggal_berlaku: '1994-10-14'
+lembaran_negara: 'LN. 1994 No. 54, TLN No. 3562, LL SETNEG : 17 HLM'
+subjek: KEWARGANEGARAAN DAN IMIGRASI
+bpk:
+  id: 57229
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46685/PP%20No.%2031%20Th%201994.pdf
+    bpk_file_id: 46685
+    filename: PP No. 31 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_31_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 04f74aa68a045217728f4080031d5e159b9c7ef1b279a329ee561f2fd9bb27b3
+    bytes: 66081
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_31_2013
+      citation: PP No. 31 Tahun 2013
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 6 Tahun 2011 tentang Keimigrasian
+      url: https://peraturan.bpk.go.id/Details/5363/pp-no-31-tahun-2013
+      note: null
+    Mencabut:
+    - id: pp_26_1970
+      citation: PP No. 26 Tahun 1970
+      tentang: Koordinasi Pengawasan Orang Asing Yang Berkunjung Di Indonesia Dengan
+        Fasilitas Bebas Visa Tujuh Hari
+      url: https://peraturan.bpk.go.id/Details/70087/pp-no-26-tahun-1970
+      note: null
+    - id: pp_45_1954
+      citation: PP No. 45 Tahun 1954
+      tentang: Pelaksanaan Pengawasan terhadap Orang Asing yang Berada di Indonesia
+      url: https://peraturan.bpk.go.id/Details/77601/pp-no-45-tahun-1954
+      note: null
+    - id: pp_32_1954
+      citation: PP No. 32 Tahun 1954
+      tentang: Pendaftaran Orang Asing
+      url: https://peraturan.bpk.go.id/Details/77546/pp-no-32-tahun-1954
+      note: null
+uji_materi: null

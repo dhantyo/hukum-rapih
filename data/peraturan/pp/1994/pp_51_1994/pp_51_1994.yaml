@@ -1,0 +1,70 @@
+id: pp_51_1994
+akn: /akn/id/act/pp/1994/51
+type: pp
+number: '51'
+year: 1994
+title: Peraturan Pemerintah Nomor 51 Tahun 1994 tentang Pajak Penghasilan atas Bunga
+  Deposito dan Tabungan Serta Diskonto Sertifikat Bank Indonesia
+tentang: Pajak Penghasilan atas Bunga Deposito dan Tabungan Serta Diskonto Sertifikat
+  Bank Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57295/pp-no-51-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46751/PP%20No.%2051%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_1994_1994-12-29
+  kind: asli
+  source: official
+  date: '1994-12-29'
+  date_basis: tanggal_penetapan
+  text: pp_51_1994_1994-12-29.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c8718465b8c8035a9590a424c50e9bf49db60bc59e18c2ab6e6aeb24a0d5256f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '1994-12-29'
+tanggal_berlaku: '1995-01-01'
+lembaran_negara: 'LN.1994/No.80, TLN No.3582, LL SETNEG : 6 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN - PERPAJAKAN
+bpk:
+  id: 57295
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46751/PP%20No.%2051%20Th%201994.pdf
+    bpk_file_id: 46751
+    filename: PP No. 51 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_51_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c8718465b8c8035a9590a424c50e9bf49db60bc59e18c2ab6e6aeb24a0d5256f
+    bytes: 47193
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_131_2000
+      citation: PP No. 131 Tahun 2000
+      tentang: Pajak Penghasilan Atas Bunga Deposito Dan Tabungan Serta Diskonto Sertifikat
+        Bank Indonesia
+      url: https://peraturan.bpk.go.id/Details/53960/pp-no-131-tahun-2000
+      note: null
+    Mencabut:
+    - id: pp_74_1991
+      citation: PP No. 74 Tahun 1991
+      tentang: Pajak Penghasilan Atas Bunga Deposito Berjangka, Sertifikat Bank Indonesia,
+        Sertifikat Deposito Dan Tabungan
+      url: https://peraturan.bpk.go.id/Details/58425/pp-no-74-tahun-1991
+      note: null
+uji_materi: null

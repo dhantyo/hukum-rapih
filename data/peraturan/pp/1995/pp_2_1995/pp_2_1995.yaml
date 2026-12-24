@@ -1,0 +1,56 @@
+id: pp_2_1995
+akn: /akn/id/act/pp/1995/2
+type: pp
+number: '2'
+year: 1995
+title: Peraturan Pemerintah Nomor 2 Tahun 1995 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Bogor Dan Kabupaten Daerah Tingkat II Bogor
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Bogor Dan Kabupaten Daerah
+  Tingkat II Bogor
+short_name: null
+status: berlaku
+tanggal_penetapan: '1995-02-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57018/pp-no-2-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46472/PP%20No.%202%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1995_1995-02-06
+  kind: asli
+  source: official
+  date: '1995-02-06'
+  date_basis: tanggal_penetapan
+  text: pp_2_1995_1995-02-06.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cc9044bb1b8b8b0629a4a9ac632cd752a2e214a16aefe32f6fcdfd331e876fe7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9984
+tanggal_pengundangan: '1995-02-06'
+tanggal_berlaku: '1995-02-06'
+lembaran_negara: 'LN. 1995 No. 7, LL Setkab : 16 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 57018
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46472/PP%20No.%202%20Th%201995.pdf
+    bpk_file_id: 46472
+    filename: PP No. 2 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_2_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cc9044bb1b8b8b0629a4a9ac632cd752a2e214a16aefe32f6fcdfd331e876fe7
+    bytes: 47556
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

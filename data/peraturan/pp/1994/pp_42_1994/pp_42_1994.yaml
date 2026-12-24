@@ -1,0 +1,61 @@
+id: pp_42_1994
+akn: /akn/id/act/pp/1994/42
+type: pp
+number: '42'
+year: 1994
+title: Peraturan Pemerintah Nomor 42 Tahun 1994 tentang Pajak Penghasilan Atas Hadiah
+  Undian
+tentang: Pajak Penghasilan Atas Hadiah Undian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-12-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57265/pp-no-42-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46721/PP%20No.%2042%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_1994_1994-12-23
+  kind: asli
+  source: official
+  date: '1994-12-23'
+  date_basis: tanggal_penetapan
+  text: pp_42_1994_1994-12-23.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ae5c769aa2aac3a2acdc58605f25f4bb6933637f5a1708240bcc837b55b3a52a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_pengundangan: '1994-12-23'
+tanggal_berlaku: '1994-12-23'
+lembaran_negara: 'LN. 1994 No. 71, TLN No. 3575, LL SETNEG : 3 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 57265
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46721/PP%20No.%2042%20Th%201994.pdf
+    bpk_file_id: 46721
+    filename: PP No. 42 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_42_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ae5c769aa2aac3a2acdc58605f25f4bb6933637f5a1708240bcc837b55b3a52a
+    bytes: 32598
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_132_2000
+      citation: PP No. 132 Tahun 2000
+      tentang: Pajak Penghasilan Atas Hadiah Undian
+      url: https://peraturan.bpk.go.id/Details/53963/pp-no-132-tahun-2000
+      note: null
+uji_materi: null

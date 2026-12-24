@@ -1,0 +1,76 @@
+id: pp_32_1994
+akn: /akn/id/act/pp/1994/32
+type: pp
+number: '32'
+year: 1994
+title: Peraturan Pemerintah Nomor 32 Tahun 1994 tentang Visa, Izin, Masuk, Dan Izin
+  Keimigrasian
+tentang: Visa, Izin, Masuk, Dan Izin Keimigrasian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-10-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57231/pp-no-32-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46687/PP%20No.%2032%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1994_1994-10-14
+  kind: asli
+  source: official
+  date: '1994-10-14'
+  date_basis: tanggal_penetapan
+  text: pp_32_1994_1994-10-14.txt
+  pasal_count: 55
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 577e4767a78db2ac03f5e4f990ac61bca5d9e86429147d9b27a63d9cfce7588e
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 51->53
+    word_coverage: 0.9993
+tanggal_pengundangan: '1994-10-14'
+tanggal_berlaku: '1994-10-14'
+lembaran_negara: 'LN. 1994 No. 55, TLN No. 3563, LL SETNEG : 22 HLM'
+subjek: KEWARGANEGARAAN DAN IMIGRASI
+bpk:
+  id: 57231
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46687/PP%20No.%2032%20Th%201994.pdf
+    bpk_file_id: 46687
+    filename: PP No. 32 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_32_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 577e4767a78db2ac03f5e4f990ac61bca5d9e86429147d9b27a63d9cfce7588e
+    bytes: 76293
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_31_2013
+      citation: PP No. 31 Tahun 2013
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 6 Tahun 2011 tentang Keimigrasian
+      url: https://peraturan.bpk.go.id/Details/5363/pp-no-31-tahun-2013
+      note: null
+    Diubah dengan:
+    - id: pp_38_2005
+      citation: PP No. 38 Tahun 2005
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 32 Tahun 1994 tentang
+        Visa, Izin Masuk, dan Izin Keimigrasian
+      url: https://peraturan.bpk.go.id/Details/49499/pp-no-38-tahun-2005
+      note: null
+    - id: pp_18_2005
+      citation: PP No. 18 Tahun 2005
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 32 Tahun 1994 Tentang Visa,
+        Izin Masuk, Dan Izin Keimigrasian
+      url: https://peraturan.bpk.go.id/Details/49364/pp-no-18-tahun-2005
+      note: null
+uji_materi: null

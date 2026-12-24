@@ -1,0 +1,57 @@
+id: pp_24_1994
+akn: /akn/id/act/pp/1994/24
+type: pp
+number: '24'
+year: 1994
+title: Peraturan Pemerintah Nomor 24 Tahun 1994 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Wijaya Karya
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Wijaya Karya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-07-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57213/pp-no-24-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46667/PP%20No.%2024%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1994_1994-07-19
+  kind: asli
+  source: official
+  date: '1994-07-19'
+  date_basis: tanggal_penetapan
+  text: pp_24_1994_1994-07-19.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: aeecafe1ba335cc68e0bb5cfb13137456f38025f3758fbbab1e0f2eb95b49903
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+tanggal_pengundangan: '1994-07-19'
+tanggal_berlaku: '1994-07-19'
+lembaran_negara: 'LN. 1994 No. 36, LL Setkab : 5 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 57213
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46667/PP%20No.%2024%20Th%201994.pdf
+    bpk_file_id: 46667
+    filename: PP No. 24 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_24_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aeecafe1ba335cc68e0bb5cfb13137456f38025f3758fbbab1e0f2eb95b49903
+    bytes: 32341
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

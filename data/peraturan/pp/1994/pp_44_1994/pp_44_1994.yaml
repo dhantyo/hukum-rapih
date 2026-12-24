@@ -1,0 +1,79 @@
+id: pp_44_1994
+akn: /akn/id/act/pp/1994/44
+type: pp
+number: '44'
+year: 1994
+title: Peraturan Pemerintah Nomor 44 Tahun 1994 tentang Penghunian Rumah Oleh Bukan
+  Pemilik
+tentang: Penghunian Rumah Oleh Bukan Pemilik
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-12-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57275/pp-no-44-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46731/PP%20No.%2044%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_1994_1994-12-26
+  kind: asli
+  source: official
+  date: '1994-12-26'
+  date_basis: tanggal_penetapan
+  text: pp_44_1994_1994-12-26.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 502111e5d56ef873ceeea0387889aef1e5e5c58114a8008f6f43e1d8d533e800
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_pengundangan: '1994-12-26'
+tanggal_berlaku: '1994-12-26'
+lembaran_negara: 'LN. 1994 No. 74, TLN No. 3576, LL SETNEG : 12 HLM'
+subjek: PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 57275
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46731/PP%20No.%2044%20Th%201994.pdf
+    bpk_file_id: 46731
+    filename: PP No. 44 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_44_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 502111e5d56ef873ceeea0387889aef1e5e5c58114a8008f6f43e1d8d533e800
+    bytes: 55594
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_14_2016
+      citation: PP No. 14 Tahun 2016
+      tentang: Penyelenggaraan Perumahan dan Kawasan Permukiman
+      url: https://peraturan.bpk.go.id/Details/5735/pp-no-14-tahun-2016
+      note: null
+    Mencabut:
+    - id: pp_55_1981
+      citation: PP No. 55 Tahun 1981
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 49 Tahun 1963 Tentang Hubungan
+        Sewa-Menyewa Perumahan
+      url: https://peraturan.bpk.go.id/Details/66473/pp-no-55-tahun-1981
+      note: null
+    - id: pp_49_1963
+      citation: PP No. 49 Tahun 1963
+      tentang: Hubungan Sewa Menyewa Perumahan
+      url: https://peraturan.bpk.go.id/Details/72319/pp-no-49-tahun-1963
+      note: null
+    - id: pp_17_1963
+      citation: PP No. 17 Tahun 1963
+      tentang: Pokok-Pokok Pelaksanaan Peraturan Pemerintah Pengganti Undang-Undang
+        Perumahan
+      url: https://peraturan.bpk.go.id/Details/72142/pp-no-17-tahun-1963
+      note: null
+uji_materi: null

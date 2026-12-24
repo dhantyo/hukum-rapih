@@ -1,0 +1,60 @@
+id: pp_13_1995
+akn: /akn/id/act/pp/1995/13
+type: pp
+number: '13'
+year: 1995
+title: Peraturan Pemerintah Nomor 13 Tahun 1995 tentang Izin Usaha Industri
+tentang: Izin Usaha Industri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1995-05-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57041/pp-no-13-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46495/PP%20No.%2013%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1995_1995-05-23
+  kind: asli
+  source: official
+  date: '1995-05-23'
+  date_basis: tanggal_penetapan
+  text: pp_13_1995_1995-05-23.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c55d12735e32325c6662c90a6a4d91935fa14f264410a2267a4ad46860793026
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_pengundangan: '1995-05-23'
+tanggal_berlaku: '1995-05-23'
+lembaran_negara: 'LN. 1995 No. 25, TLN No. 3596, LL Setkab : 8 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 57041
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46495/PP%20No.%2013%20Th%201995.pdf
+    bpk_file_id: 46495
+    filename: PP No. 13 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_13_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c55d12735e32325c6662c90a6a4d91935fa14f264410a2267a4ad46860793026
+    bytes: 47824
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_107_2015
+      citation: PP No. 107 Tahun 2015
+      tentang: Izin Usaha Industri
+      url: https://peraturan.bpk.go.id/Details/5686/pp-no-107-tahun-2015
+      note: null
+uji_materi: null

@@ -1,0 +1,93 @@
+id: pp_48_1994
+akn: /akn/id/act/pp/1994/48
+type: pp
+number: '48'
+year: 1994
+title: Peraturan Pemerintah Nomor 48 Tahun 1994 tentang Pembayaran Pajak Penghasilan
+  Atas Penghasilan Dari Pengalihan Hak Atas Tanah Dan/Atau Bangunan
+tentang: Pembayaran Pajak Penghasilan Atas Penghasilan Dari Pengalihan Hak Atas Tanah
+  Dan/Atau Bangunan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57288/pp-no-48-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46744/PP%20No.%2048%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_1994_1994-12-27
+  kind: asli
+  source: official
+  date: '1994-12-27'
+  date_basis: tanggal_penetapan
+  text: pp_48_1994_1994-12-27.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3a537637ca26120650d40415732cdd0ca787e482c653e7eb50a04c1896f0db91
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1994-12-27'
+tanggal_berlaku: '1995-01-01'
+lembaran_negara: 'LN. 1994 No. 77 , TLN No. 3580, LL SETNEG : 10 HLM'
+subjek: PAJAK DAN RETRIBUSI DAERAH - PERPAJAKAN
+bpk:
+  id: 57288
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46744/PP%20No.%2048%20Th%201994.pdf
+    bpk_file_id: 46744
+    filename: PP No. 48 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_48_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3a537637ca26120650d40415732cdd0ca787e482c653e7eb50a04c1896f0db91
+    bytes: 62197
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_34_2016
+      citation: PP No. 34 Tahun 2016
+      tentang: Pajak Penghasilan Atas Penghasilan Dari Pengalihan Hak Atas Tanah dan/atau
+        Bangunan dan Perjanjian Pengikatan Jual Beli atas Tanah dan/atau Bangunan
+        Beserta Perubahannya
+      url: https://peraturan.bpk.go.id/Details/5755/pp-no-34-tahun-2016
+      note: null
+    Diubah dengan:
+    - id: pp_71_2008
+      citation: PP No. 71 Tahun 2008
+      tentang: Perubahan Ketiga Atas Peraturan Pemerintah Nomor 48 Tahun 1994 Tentang
+        Pembayaran Pajak Penghasilan Atas Penghasilan Dari Pengalihan Hak Atas Tanah
+        Dan Atau Bangunan
+      url: https://peraturan.bpk.go.id/Details/4888/pp-no-71-tahun-2008
+      note: null
+    - id: pp_79_1999
+      citation: PP No. 79 Tahun 1999
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 48 Tahun 1994 Tentang
+        Pembayaran Pajak Penghasilan Atas Penghasilan Dari Pengalihan Hak Atas Tanah
+        Dan/Atau Bangunan
+      url: https://peraturan.bpk.go.id/Details/54569/pp-no-79-tahun-1999
+      note: null
+    - id: pp_27_1996
+      citation: PP No. 27 Tahun 1996
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 48 Tahun 1994 Tentang Pembayaran
+        Pajak Penghasilan Atas Penghasilan Dari Pengalihan Hak Atas Tanah Dan/Atau
+        Bangunan
+      url: https://peraturan.bpk.go.id/Details/56573/pp-no-27-tahun-1996
+      note: null
+    Mencabut:
+    - id: pp_3_1994
+      citation: PP No. 3 Tahun 1994
+      tentang: Pembayaran Pajak Penghasilan Dalam Tahun Berjalan Atas Penghasilan
+        Dari Pengalihan Hak Atas Tanah Atau Tanah Dan Bangunan
+      url: https://peraturan.bpk.go.id/Details/57176/pp-no-3-tahun-1994
+      note: null
+uji_materi: null

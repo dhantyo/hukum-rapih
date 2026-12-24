@@ -1,0 +1,63 @@
+id: pp_18_1994
+akn: /akn/id/act/pp/1994/18
+type: pp
+number: '18'
+year: 1994
+title: Peraturan Pemerintah Nomor 18 Tahun 1994 tentang Pengusahaan Pariwisata Alam
+  Di Zona Pemanfaatan Taman Nasional, Taman Hutan Raya, Dan Taman Wisata Alam
+tentang: Pengusahaan Pariwisata Alam Di Zona Pemanfaatan Taman Nasional, Taman Hutan
+  Raya, Dan Taman Wisata Alam
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1994-04-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57200/pp-no-18-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46654/PP%20No.%2018%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1994_1994-04-21
+  kind: asli
+  source: official
+  date: '1994-04-21'
+  date_basis: tanggal_penetapan
+  text: pp_18_1994_1994-04-21.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dabe8fa395bcf71293cd7f6dbdb18f403c2107eefaf53e1c3fd77db3e26bd1bb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '1994-04-21'
+tanggal_berlaku: '1994-04-21'
+lembaran_negara: 'LN. 1994 No. 25, TLN No. 3549, LL SETNEG : 13 HLM'
+subjek: PARIWISATA DAN KEBUDAYAAN
+bpk:
+  id: 57200
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46654/PP%20No.%2018%20Th%201994.pdf
+    bpk_file_id: 46654
+    filename: PP No. 18 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_18_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dabe8fa395bcf71293cd7f6dbdb18f403c2107eefaf53e1c3fd77db3e26bd1bb
+    bytes: 60999
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_36_2010
+      citation: PP No. 36 Tahun 2010
+      tentang: Pengusahaan Pariwisata Alam Di Suaka Margasatwa Taman Nasional Taman
+        Hutan Raya Dan Taman Wisata Alam
+      url: https://peraturan.bpk.go.id/Details/5048/pp-no-36-tahun-2010
+      note: null
+uji_materi: null

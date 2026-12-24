@@ -1,0 +1,55 @@
+id: pp_9_1995
+akn: /akn/id/act/pp/1995/9
+type: pp
+number: '9'
+year: 1995
+title: Peraturan Pemerintah Nomor 9 Tahun 1995 tentang Pelaksanaan Kegiatan Usaha
+  Simpan Pinjam I Oleh Koperasi
+tentang: Pelaksanaan Kegiatan Usaha Simpan Pinjam I Oleh Koperasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1995-04-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57029/pp-no-9-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46483/PP%20No.%209%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_1995_1995-04-21
+  kind: asli
+  source: official
+  date: '1995-04-21'
+  date_basis: tanggal_penetapan
+  text: pp_9_1995_1995-04-21.txt
+  pasal_count: 40
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 092064e0d77d1f06ae5e7f3dfd1dd7351e59bf3eae27df55215c4259be077e09
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1995-04-21'
+tanggal_berlaku: '1995-04-21'
+lembaran_negara: 'LN. 1995 No. 19, TLN No. 3591, LL Setkab : 23 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PEREKONOMIAN
+bpk:
+  id: 57029
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46483/PP%20No.%209%20Th%201996.pdf
+    bpk_file_id: 46483
+    filename: PP No. 9 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_9_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 092064e0d77d1f06ae5e7f3dfd1dd7351e59bf3eae27df55215c4259be077e09
+    bytes: 94019
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

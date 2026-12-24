@@ -1,0 +1,61 @@
+id: pp_27_1994
+akn: /akn/id/act/pp/1994/27
+type: pp
+number: '27'
+year: 1994
+title: Peraturan Pemerintah Nomor 27 Tahun 1994 tentang Pengelolaan Perkembangan Kependudukan
+tentang: Pengelolaan Perkembangan Kependudukan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1994-09-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57220/pp-no-27-tahun-1994
+source_pdf_url: https://peraturan.bpk.go.id/Download/46674/PP%20No.%2027%20Th%201994.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_1994_1994-09-03
+  kind: asli
+  source: official
+  date: '1994-09-03'
+  date_basis: tanggal_penetapan
+  text: pp_27_1994_1994-09-03.txt
+  pasal_count: 26
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d7eec4499fc9d583be2d608b14ff9a250bdc77a9eb0546bcc47d4e1f808ff309
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1994-09-03'
+tanggal_berlaku: '1994-09-03'
+lembaran_negara: 'LN. 1994 No. 49, TLN No. 3559, LL SETNEG : 15 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 57220
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46674/PP%20No.%2027%20Th%201994.pdf
+    bpk_file_id: 46674
+    filename: PP No. 27 Th 1994.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1994/pp_27_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d7eec4499fc9d583be2d608b14ff9a250bdc77a9eb0546bcc47d4e1f808ff309
+    bytes: 66744
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_57_2009
+      citation: PP No. 57 Tahun 2009
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 27 Tahun 1994 Tentang Pengelolaan
+        Perkembangan Kependudukan
+      url: https://peraturan.bpk.go.id/Details/4983/pp-no-57-tahun-2009
+      note: null
+uji_materi: null
