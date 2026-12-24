@@ -1,0 +1,68 @@
+id: pp_45_1998
+akn: /akn/id/act/pp/1998/45
+type: pp
+number: '45'
+year: 1998
+title: Peraturan Pemerintah Nomor 45 Tahun 1998 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 20 Tahun 1997 Tentang Retribusi Daerah
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 20 Tahun 1997 Tentang Retribusi
+  Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-03-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55087/pp-no-45-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44533/PP%20No.%2045%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_1998_1998-03-23
+  kind: asli
+  source: official
+  date: '1998-03-23'
+  date_basis: tanggal_penetapan
+  text: pp_45_1998_1998-03-23.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fb639e52fe8ceffbb2f1be836c68355520841fc1b698f7a2fbf892801f4decc0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_pengundangan: '1998-03-23'
+tanggal_berlaku: '1998-03-23'
+lembaran_negara: 'LN. 1998 No. 73, TLN No. 3755, LL Setkab : 4 HLM'
+subjek: PAJAK DAN RETRIBUSI DAERAH
+bpk:
+  id: 55087
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44533/PP%20No.%2045%20Tahun%201998.pdf
+    bpk_file_id: 44533
+    filename: PP No. 45 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_45_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fb639e52fe8ceffbb2f1be836c68355520841fc1b698f7a2fbf892801f4decc0
+    bytes: 36155
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_66_2001
+      citation: PP No. 66 Tahun 2001
+      tentang: Retribusi Daerah
+      url: https://peraturan.bpk.go.id/Details/53063/pp-no-66-tahun-2001
+      note: null
+    Mengubah:
+    - id: pp_20_1997
+      citation: PP No. 20 Tahun 1997
+      tentang: Retribusi Daerah
+      url: https://peraturan.bpk.go.id/Details/56258/pp-no-20-tahun-1997
+      note: null
+uji_materi: null

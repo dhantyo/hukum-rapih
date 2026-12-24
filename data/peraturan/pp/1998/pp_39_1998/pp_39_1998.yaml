@@ -1,0 +1,64 @@
+id: pp_39_1998
+akn: /akn/id/act/pp/1998/39
+type: pp
+number: '39'
+year: 1998
+title: Peraturan Pemerintah Nomor 39 Tahun 1998 tentang Perlakuan Pajak Pertambahan
+  Nilai Dan Pajak Penjualan Atas Barang Mewah Di Kawasan Berikat (Bonded Zone) Daerah
+  Industri Pulau Batam
+tentang: Perlakuan Pajak Pertambahan Nilai Dan Pajak Penjualan Atas Barang Mewah Di
+  Kawasan Berikat (Bonded Zone) Daerah Industri Pulau Batam
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-03-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55065/pp-no-39-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44511/PP%20No.%2039%20tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_1998_1998-03-09
+  kind: asli
+  source: official
+  date: '1998-03-09'
+  date_basis: tanggal_penetapan
+  text: pp_39_1998_1998-03-09.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f3851efe918312b7a783c2b7f8023dfc271e2df3b111343371de7c3889a1c946
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '1998-03-09'
+tanggal_berlaku: '1998-03-09'
+lembaran_negara: 'LN. 1998 No. 54, TLN No. 3748, LL Setkab : 4 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 55065
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44511/PP%20No.%2039%20tahun%201998.pdf
+    bpk_file_id: 44511
+    filename: PP No. 39 tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_39_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f3851efe918312b7a783c2b7f8023dfc271e2df3b111343371de7c3889a1c946
+    bytes: 32501
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_63_2003
+      citation: PP No. 63 Tahun 2003
+      tentang: Perlakuan Pajak Pertambahan Nilai Dan Pajak Penjualan Atas Barang Mewah
+        Di Kawasan Berikat (Bonded Zone) Daerah Industri Pulau Batam
+      url: https://peraturan.bpk.go.id/Details/52342/pp-no-63-tahun-2003
+      note: null
+uji_materi: null

@@ -1,0 +1,59 @@
+id: pp_35_1998
+akn: /akn/id/act/pp/1998/35
+type: pp
+number: '35'
+year: 1998
+title: Peraturan Pemerintah Nomor 35 Tahun 1998 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan (Persero) Di Bidang Industri
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  (Persero) Di Bidang Industri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-03-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55048/pp-no-35-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44491/PP%20No.%2035%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_35_1998_1998-03-05
+  kind: asli
+  source: official
+  date: '1998-03-05'
+  date_basis: tanggal_penetapan
+  text: pp_35_1998_1998-03-05.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c45a7fc1447a56105dbee00699f0b241075b89a8e277c9029732f0d29885349a
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 3->5
+    word_coverage: 0.9966
+tanggal_pengundangan: '1998-03-05'
+tanggal_berlaku: '1998-03-05'
+lembaran_negara: 'LN. 1998 No. 50, LL Setkab : 7 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 55048
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44491/PP%20No.%2035%20Tahun%201998.pdf
+    bpk_file_id: 44491
+    filename: PP No. 35 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_35_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c45a7fc1447a56105dbee00699f0b241075b89a8e277c9029732f0d29885349a
+    bytes: 34157
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,63 @@
+id: pp_18_1998
+akn: /akn/id/act/pp/1998/18
+type: pp
+number: '18'
+year: 1998
+title: Peraturan Pemerintah Nomor 18 Tahun 1998 tentang Pengeluaran Atau Pemasukan
+  Mata Uang Rupiah Dari Atau Kedalam Wilayah Republik Indonesia
+tentang: Pengeluaran Atau Pemasukan Mata Uang Rupiah Dari Atau Kedalam Wilayah Republik
+  Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54790/pp-no-18-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44231/PP%20No.%2018%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1998_1998-02-02
+  kind: asli
+  source: official
+  date: '1998-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_18_1998_1998-02-02.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 05761c2b3af8078fd264d0f365d251b10a1ee574103f40dbc8eb4da49f4e0162
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9932
+tanggal_pengundangan: '1998-02-02'
+tanggal_berlaku: '1998-02-02'
+lembaran_negara: 'LN. 1998 No. 30, LL Setkab : 3 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN - PEREKONOMIAN
+bpk:
+  id: 54790
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44231/PP%20No.%2018%20Tahun%201998.pdf
+    bpk_file_id: 44231
+    filename: PP No. 18 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_18_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 05761c2b3af8078fd264d0f365d251b10a1ee574103f40dbc8eb4da49f4e0162
+    bytes: 27899
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_71_2001
+      citation: PP No. 71 Tahun 2001
+      tentang: Pencabutan Peraturan Pemerintah Nomor 18 Tahun 1998 Tentang Pengeluaran
+        Atau Pemasukan Mata Uang Rupiah Dari Atau Ke Dalam Wilayah Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/53073/pp-no-71-tahun-2001
+      note: null
+uji_materi: null

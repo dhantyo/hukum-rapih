@@ -1,0 +1,64 @@
+id: pp_23_1998
+akn: /akn/id/act/pp/1998/23
+type: pp
+number: '23'
+year: 1998
+title: Peraturan Pemerintah Nomor 23 Tahun 1998 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Cipta Niaga
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Cipta Niaga
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-02-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54815/pp-no-23-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44256/PP%20No.%2023%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1998_1998-02-13
+  kind: asli
+  source: official
+  date: '1998-02-13'
+  date_basis: tanggal_penetapan
+  text: pp_23_1998_1998-02-13.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8e30472d657c644ff0dc9f5504273760363e6bdbda2224fd93752d4c88ef4f78
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9943
+tanggal_pengundangan: '1998-02-13'
+tanggal_berlaku: '1998-02-13'
+lembaran_negara: 'LN. 1998 No. 55 ,LL Setkab : 6 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 54815
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44256/PP%20No.%2023%20Tahun%201998.pdf
+    bpk_file_id: 44256
+    filename: PP No. 23 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_23_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8e30472d657c644ff0dc9f5504273760363e6bdbda2224fd93752d4c88ef4f78
+    bytes: 30757
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_31_1970
+      citation: PP No. 31 Tahun 1970
+      tentang: Pengalihan Bentuk Perusahaan Negara (P.N.) Karya Tjotas dan Perusahaan
+        Negara (P.N.) Permata Nusantara Menjadi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/70102/pp-no-31-tahun-1970
+      note: null
+uji_materi: null

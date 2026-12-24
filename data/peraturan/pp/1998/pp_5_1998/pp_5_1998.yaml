@@ -1,0 +1,63 @@
+id: pp_5_1998
+akn: /akn/id/act/pp/1998/5
+type: pp
+number: '5'
+year: 1998
+title: Peraturan Pemerintah Nomor 5 Tahun 1998 tentang Penyanderaan Dalam Rangka Penagihan
+  Pajak Dengan Surat Paksa
+tentang: Penyanderaan Dalam Rangka Penagihan Pajak Dengan Surat Paksa
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-01-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54746/pp-no-5-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44181/PP%20No.%205%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1998_1998-01-07
+  kind: asli
+  source: official
+  date: '1998-01-07'
+  date_basis: tanggal_penetapan
+  text: pp_5_1998_1998-01-07.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5e161d56ebfc686523d4a1df2b0145fdb12eae214740d4e32c683c58434d24f7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '1998-01-07'
+tanggal_berlaku: '1998-01-07'
+lembaran_negara: 'LN. 1998 No. 6, TLN No. 3727, LL Setkab : 11 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 54746
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44181/PP%20No.%205%20Tahun%201998.pdf
+    bpk_file_id: 44181
+    filename: PP No. 5 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_5_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5e161d56ebfc686523d4a1df2b0145fdb12eae214740d4e32c683c58434d24f7
+    bytes: 52591
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_137_2000
+      citation: PP No. 137 Tahun 2000
+      tentang: Tempat Dan Tata Cara Penyanderaan, Rehabilitasi Nama Baik Penanggung
+        Pajak, Dan Pemberian Ganti Rugi Dalam Rangka Penagihan Pajak Dengan Surat
+        Paksa
+      url: https://peraturan.bpk.go.id/Details/54017/pp-no-137-tahun-2000
+      note: null
+uji_materi: null

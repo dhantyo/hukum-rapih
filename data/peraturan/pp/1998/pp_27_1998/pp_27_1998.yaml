@@ -1,0 +1,57 @@
+id: pp_27_1998
+akn: /akn/id/act/pp/1998/27
+type: pp
+number: '27'
+year: 1998
+title: Peraturan Pemerintah Nomor 27 Tahun 1998 tentang Penggabungan, Peleburan, Dan
+  Pengambilalihan Perseroan Terbatas
+tentang: Penggabungan, Peleburan, Dan Pengambilalihan Perseroan Terbatas
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-02-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54837/pp-no-27-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44278/PP%20No.%2027%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_1998_1998-02-24
+  kind: asli
+  source: official
+  date: '1998-02-24'
+  date_basis: tanggal_penetapan
+  text: pp_27_1998_1998-02-24.txt
+  pasal_count: 37
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f838586839652b25ab682c0378918394eb04db69fc8a1863bc8b5760683d353a
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9992
+tanggal_pengundangan: '1998-02-24'
+tanggal_berlaku: '1998-02-24'
+lembaran_negara: 'LN. 1998 No. 40, TLN No. 3741, LL Setkab : 20 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 54837
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44278/PP%20No.%2027%20Tahun%201998.pdf
+    bpk_file_id: 44278
+    filename: PP No. 27 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_27_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f838586839652b25ab682c0378918394eb04db69fc8a1863bc8b5760683d353a
+    bytes: 71534
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

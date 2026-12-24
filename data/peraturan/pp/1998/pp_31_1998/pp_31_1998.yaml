@@ -1,0 +1,56 @@
+id: pp_31_1998
+akn: /akn/id/act/pp/1998/31
+type: pp
+number: '31'
+year: 1998
+title: Peraturan Pemerintah Nomor 31 Tahun 1998 tentang Penyerahan Sebagian Urusan
+  Pemerintahan Di Bidang Penyelenggaraan Pendaftaran Penduduk Kepada Daerah
+tentang: Penyerahan Sebagian Urusan Pemerintahan Di Bidang Penyelenggaraan Pendaftaran
+  Penduduk Kepada Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-02-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55036/pp-no-31-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44481/PP%20No.%2031%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1998_1998-02-28
+  kind: asli
+  source: official
+  date: '1998-02-28'
+  date_basis: tanggal_penetapan
+  text: pp_31_1998_1998-02-28.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 95fdfd1dcaa7c642da0386b684e2b9e9b00760315e6f0af608786d4414f50473
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_pengundangan: '1998-02-28'
+tanggal_berlaku: '1998-02-28'
+lembaran_negara: 'LN. 1998 No. 45, TLN No. 3742, LL Setkab : 12 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 55036
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44481/PP%20No.%2031%20Tahun%201998.pdf
+    bpk_file_id: 44481
+    filename: PP No. 31 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_31_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 95fdfd1dcaa7c642da0386b684e2b9e9b00760315e6f0af608786d4414f50473
+    bytes: 48018
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

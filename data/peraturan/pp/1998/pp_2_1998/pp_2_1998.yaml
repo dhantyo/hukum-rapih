@@ -1,0 +1,57 @@
+id: pp_2_1998
+akn: /akn/id/act/pp/1998/2
+type: pp
+number: '2'
+year: 1998
+title: Peraturan Pemerintah Nomor 2 Tahun 1998 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Perusahaan Listrik Negara
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Perusahaan Listrik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-01-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54704/pp-no-2-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44132/PP%20No.%202%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1998_1998-01-07
+  kind: asli
+  source: official
+  date: '1998-01-07'
+  date_basis: tanggal_penetapan
+  text: pp_2_1998_1998-01-07.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9c712bd79a2cb5515ae9880429ff0dd35725c7741fcbecc21a8dc596dfa0951f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_pengundangan: '1998-01-07'
+tanggal_berlaku: '1998-01-07'
+lembaran_negara: 'LN. 1998 No. 4, LL Setkab : 6 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 54704
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44132/PP%20No.%202%20Tahun%201998.pdf
+    bpk_file_id: 44132
+    filename: PP No. 2 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_2_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9c712bd79a2cb5515ae9880429ff0dd35725c7741fcbecc21a8dc596dfa0951f
+    bytes: 31741
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

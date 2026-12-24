@@ -1,0 +1,63 @@
+id: pp_47_1998
+akn: /akn/id/act/pp/1998/47
+type: pp
+number: '47'
+year: 1998
+title: Peraturan Pemerintah Nomor 47 Tahun 1998 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan (Persero) Di Bidang Pengelolaan Kekayaan
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  (Persero) Di Bidang Pengelolaan Kekayaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-04-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55096/pp-no-47-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44542/PP%20No.%2047%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_1998_1998-04-08
+  kind: asli
+  source: official
+  date: '1998-04-08'
+  date_basis: tanggal_penetapan
+  text: pp_47_1998_1998-04-08.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 41452bec6bec6967ea1fc6fb7f0d36beb60a87349ef231ea2b72f76c93beb19c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9942
+tanggal_pengundangan: '1998-04-08'
+tanggal_berlaku: '1998-04-08'
+lembaran_negara: 'LN. 1998 No. 78, LL Setkab : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 55096
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44542/PP%20No.%2047%20Tahun%201998.pdf
+    bpk_file_id: 44542
+    filename: PP No. 47 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_47_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 41452bec6bec6967ea1fc6fb7f0d36beb60a87349ef231ea2b72f76c93beb19c
+    bytes: 30399
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_10_2004
+      citation: PP No. 10 Tahun 2004
+      tentang: Pendirian Perusahaan Perseroan (Persero) Di Bidang Pengelolaan Aset
+      url: https://peraturan.bpk.go.id/Details/51779/pp-no-10-tahun-2004
+      note: null
+uji_materi: null

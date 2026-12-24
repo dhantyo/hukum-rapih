@@ -1,0 +1,65 @@
+id: pp_28_1998
+akn: /akn/id/act/pp/1998/28
+type: pp
+number: '28'
+year: 1998
+title: Peraturan Pemerintah Nomor 28 Tahun 1998 tentang Pembubaran Perusahaan Perseroan
+  (Persero) PT Kerta Niaga Dan Penambahan Penyertaan Modal Negara Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Dharma Niaga
+tentang: Pembubaran Perusahaan Perseroan (Persero) PT Kerta Niaga Dan Penambahan Penyertaan
+  Modal Negara Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT Dharma Niaga
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-02-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54930/pp-no-28-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44377/PP%20No.%2028%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_1998_1998-02-25
+  kind: asli
+  source: official
+  date: '1998-02-25'
+  date_basis: tanggal_penetapan
+  text: pp_28_1998_1998-02-25.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cff3f45d4fbc49ff3b710b3497558cafdf3ec0e71753d5c5c4f81c581794323d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9948
+tanggal_pengundangan: '1998-02-25'
+tanggal_berlaku: '1998-02-25'
+lembaran_negara: 'LN. 1998 No. 41 ,LL Setkab : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 54930
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44377/PP%20No.%2028%20Tahun%201998.pdf
+    bpk_file_id: 44377
+    filename: PP No. 28 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_28_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cff3f45d4fbc49ff3b710b3497558cafdf3ec0e71753d5c5c4f81c581794323d
+    bytes: 30514
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_32_1970
+      citation: PP No. 32 Tahun 1970
+      tentang: Pengalihan Bentuk Perusahaan Negara (P.N.) Kerta Niaga Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/70103/pp-no-32-tahun-1970
+      note: null
+uji_materi: null

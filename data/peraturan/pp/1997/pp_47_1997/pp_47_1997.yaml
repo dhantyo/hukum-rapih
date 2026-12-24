@@ -1,0 +1,61 @@
+id: pp_47_1997
+akn: /akn/id/act/pp/1997/47
+type: pp
+number: '47'
+year: 1997
+title: Peraturan Pemerintah Nomor 47 Tahun 1997 tentang Rencana Tata Ruang Wilayah
+  Nasional
+tentang: Rencana Tata Ruang Wilayah Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1997-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56384/pp-no-47-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45885/PP%20No.%2047%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_1997_1997-12-30
+  kind: asli
+  source: official
+  date: '1997-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_47_1997_1997-12-30.txt
+  pasal_count: 66
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 36f21c14e225cb089ad7f24463ef9a435437b571de7971c43af8cde6ceaf4fdf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+tanggal_pengundangan: '1997-12-30'
+tanggal_berlaku: '1997-12-30'
+lembaran_negara: 'LN. 1997 No. 96, TLN No. 3721, LL Setkab : 44 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 56384
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45885/PP%20No.%2047%20Th%201997.pdf
+    bpk_file_id: 45885
+    filename: PP No. 47 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_47_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 36f21c14e225cb089ad7f24463ef9a435437b571de7971c43af8cde6ceaf4fdf
+    bytes: 176319
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_26_2008
+      citation: PP No. 26 Tahun 2008
+      tentang: Rencana Tata Ruang Wilayah Nasional
+      url: https://peraturan.bpk.go.id/Details/4839/pp-no-26-tahun-2008
+      note: null
+uji_materi: null

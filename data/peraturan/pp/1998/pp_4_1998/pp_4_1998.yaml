@@ -1,0 +1,64 @@
+id: pp_4_1998
+akn: /akn/id/act/pp/1998/4
+type: pp
+number: '4'
+year: 1998
+title: Peraturan Pemerintah Nomor 4 Tahun 1998 tentang Tata Cara Penjualan Barang
+  Sitaan Yang Dikecualikan Dari Penjualan Secara Lelang Dalam Rangka Penagihan Pajak
+  Dengan Surat Paksa
+tentang: Tata Cara Penjualan Barang Sitaan Yang Dikecualikan Dari Penjualan Secara
+  Lelang Dalam Rangka Penagihan Pajak Dengan Surat Paksa
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-01-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54713/pp-no-4-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44141/PP%20No.%204%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1998_1998-01-07
+  kind: asli
+  source: official
+  date: '1998-01-07'
+  date_basis: tanggal_penetapan
+  text: pp_4_1998_1998-01-07.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8cf58d76c3480a1a5744f63e069360040cd6d99e7360bf913265fdc4a2c9a23c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9966
+tanggal_pengundangan: '1998-01-07'
+tanggal_berlaku: '1998-01-07'
+lembaran_negara: 'LN. 1998 No. 6, LL Setkab : 7 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 54713
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44141/PP%20No.%204%20Tahun%201998.pdf
+    bpk_file_id: 44141
+    filename: PP No. 4 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_4_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8cf58d76c3480a1a5744f63e069360040cd6d99e7360bf913265fdc4a2c9a23c
+    bytes: 33768
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_136_2000
+      citation: PP No. 136 Tahun 2000
+      tentang: Tata Cara Penjualan Barang Sitaan Yang Dikecualikan Dari Penjualan
+        Secara Lelang Dalam Rangka Penagihan Pajak Dengan Surat Paksa
+      url: https://peraturan.bpk.go.id/Details/54016/pp-no-136-tahun-2000
+      note: null
+uji_materi: null

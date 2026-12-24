@@ -1,0 +1,69 @@
+id: pp_43_1998
+akn: /akn/id/act/pp/1998/43
+type: pp
+number: '43'
+year: 1998
+title: Peraturan Pemerintah Nomor 43 Tahun 1998 tentang Upaya Peningkatan Kesejahteraan
+  Sosial Penyandang Cacat
+tentang: Upaya Peningkatan Kesejahteraan Sosial Penyandang Cacat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-03-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55074/pp-no-43-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44520/PP%20No.%2043%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1998_1998-03-21
+  kind: asli
+  source: official
+  date: '1998-03-21'
+  date_basis: tanggal_penetapan
+  text: pp_43_1998_1998-03-21.txt
+  pasal_count: 60
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b9685cceab4da142201a84442a3b6f3c75b837c73d30ad3fc568292a12f1e01d
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 20
+    word_coverage: 0.9995
+tanggal_pengundangan: '1998-03-21'
+tanggal_berlaku: '1998-03-21'
+lembaran_negara: 'LN. 1998 No. 70, TLN No. 3754, LL Setkab : 32 HLM'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 55074
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44520/PP%20No.%2043%20Tahun%201998.pdf
+    bpk_file_id: 44520
+    filename: PP No. 43 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_43_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b9685cceab4da142201a84442a3b6f3c75b837c73d30ad3fc568292a12f1e01d
+    bytes: 101540
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_52_2019
+      citation: PP No. 52 Tahun 2019
+      tentang: Penyelenggaraan Kesejahteraan Sosial Bagi Penyandang Disabilitas
+      url: https://peraturan.bpk.go.id/Details/116978/pp-no-52-tahun-2019
+      note: null
+    Mencabut:
+    - id: pp_36_1980
+      citation: PP No. 36 Tahun 1980
+      tentang: Usaha Kesejahteraan Sosial Bagi Penderita Cacat
+      url: https://peraturan.bpk.go.id/Details/66638/pp-no-36-tahun-1980
+      note: null
+uji_materi: null

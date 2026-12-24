@@ -1,0 +1,101 @@
+id: pp_12_1998
+akn: /akn/id/act/pp/1998/12
+type: pp
+number: '12'
+year: 1998
+title: Peraturan Pemerintah Nomor 12 Tahun 1998 tentang Perusahaan Perseroan (Persero)
+tentang: Perusahaan Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-01-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54766/pp-no-12-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44201/PP%20No.%2012%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1998_1998-01-17
+  kind: asli
+  source: official
+  date: '1998-01-17'
+  date_basis: tanggal_penetapan
+  text: pp_12_1998_1998-01-17.txt
+  pasal_count: 42
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4d4b7e195389d98c209db45b4929ea32a8b34787c2f9c67c0ee0f2a8af7b49eb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '1998-01-17'
+tanggal_berlaku: '1998-01-17'
+lembaran_negara: 'LN. 1998 No. 15, TLN No. 3731, LL Setkab : 21 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 54766
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44201/PP%20No.%2012%20Tahun%201998.pdf
+    bpk_file_id: 44201
+    filename: PP No. 12 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_12_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4d4b7e195389d98c209db45b4929ea32a8b34787c2f9c67c0ee0f2a8af7b49eb
+    bytes: 92963
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_64_2001
+      citation: PP No. 64 Tahun 2001
+      tentang: Pengalihan Kedudukan, Tugas dan Kewenangan Menteri Keuangan Pada Perusahaan
+        Perseroan (Persero), Perusahaan Umum (Perum) dan Perusahaan Jawatan (Perjan)
+        Kepada Menteri Negara Badan Usaha Milik Negara
+      url: https://peraturan.bpk.go.id/Details/53042/pp-no-64-tahun-2001
+      note: null
+    Diubah dengan:
+    - id: pp_45_2001
+      citation: PP No. 45 Tahun 2001
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 12 Tahun 1998 Tentang Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/52851/pp-no-45-tahun-2001
+      note: null
+    Mencabut:
+    - id: pp_59_1996
+      citation: PP No. 59 Tahun 1996
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 55 Tahun 1990 Tentang Perusahaan
+        Perseroan (Persero) Yang Menjual Sahamnya Kepada Masyarakat Melalui Pasar
+        Modal
+      url: https://peraturan.bpk.go.id/Details/56762/pp-no-59-tahun-1996
+      note: null
+    - id: pp_55_1990
+      citation: PP No. 55 Tahun 1990
+      tentang: Perusahaan Perseroan (Persero) Yang Menjual Sahamnya Kepada Masyarakat
+        Melalui Pasar Modal
+      url: https://peraturan.bpk.go.id/Details/63570/pp-no-55-tahun-1990
+      note: null
+    - id: pp_3_1983
+      citation: PP No. 3 Tahun 1983
+      tentang: Tata Cara Pembinaan dan Pengawasan Perusahaan Jawatan (Perjan), Perusahaan
+        Umum (Perum) dan Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/71851/pp-no-3-tahun-1983
+      note: null
+    - id: pp_28_1983
+      citation: PP No. 28 Tahun 1983
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 3 Tahun 1983 Tentang Tata
+        Cara Pembinaan dan Pengawasan Perusahaan Jawatan (Perjan), Perusahaan Umum
+        (Perum), dan Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/71888/pp-no-28-tahun-1983
+      note: null
+    - id: pp_12_1969
+      citation: PP No. 12 Tahun 1969
+      tentang: Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/70210/pp-no-12-tahun-1969
+      note: null
+uji_materi: null

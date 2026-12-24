@@ -1,0 +1,60 @@
+id: pp_6_1998
+akn: /akn/id/act/pp/1998/6
+type: pp
+number: '6'
+year: 1998
+title: Peraturan Pemerintah Nomor 6 Tahun 1998 tentang Polisi Pamong Praja
+tentang: Polisi Pamong Praja
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-01-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54748/pp-no-6-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44183/PP%20No.%206%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1998_1998-01-07
+  kind: asli
+  source: official
+  date: '1998-01-07'
+  date_basis: tanggal_penetapan
+  text: pp_6_1998_1998-01-07.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1d743c04a2a305801f2a4509e8b52bb9deb279642370e6b319265e0c8648ac83
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1998-01-07'
+tanggal_berlaku: '1998-01-07'
+lembaran_negara: 'LN. 1998 No. 8, TLN No. 3728, LL Setkab : 8 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 54748
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44183/PP%20No.%206%20Tahun%201998.pdf
+    bpk_file_id: 44183
+    filename: PP No. 6 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_6_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1d743c04a2a305801f2a4509e8b52bb9deb279642370e6b319265e0c8648ac83
+    bytes: 42368
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_32_2004
+      citation: PP No. 32 Tahun 2004
+      tentang: Pedoman Satuan Polisi Pamong Praja
+      url: https://peraturan.bpk.go.id/Details/65684/pp-no-32-tahun-2004
+      note: null
+uji_materi: null

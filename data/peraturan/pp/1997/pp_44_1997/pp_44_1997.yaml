@@ -1,0 +1,61 @@
+id: pp_44_1997
+akn: /akn/id/act/pp/1997/44
+type: pp
+number: '44'
+year: 1997
+title: Peraturan Pemerintah Nomor 44 Tahun 1997 tentang Kemitraan
+tentang: Kemitraan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1997-11-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56380/pp-no-44-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45881/PP%20No.%2044%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_1997_1997-11-17
+  kind: asli
+  source: official
+  date: '1997-11-17'
+  date_basis: tanggal_penetapan
+  text: pp_44_1997_1997-11-17.txt
+  pasal_count: 30
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: af36f1073ebb82d613f099a97699e9c9c1395c7b20a086aedaf7b48595a835a6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1997-11-17'
+tanggal_berlaku: '1997-11-17'
+lembaran_negara: 'LN. 1997 No. 91, TLN No. 3718, LL Setkab : 12 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 56380
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45881/PP%20No.%2044%20Th%201997.pdf
+    bpk_file_id: 45881
+    filename: PP No. 44 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_44_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: af36f1073ebb82d613f099a97699e9c9c1395c7b20a086aedaf7b48595a835a6
+    bytes: 63783
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_17_2013
+      citation: PP No. 17 Tahun 2013
+      tentang: Pelaksanaan Undang-undang Nomor 20 Tahun 2008 tentang Usaha Mikro Kecil
+        dan Menengah
+      url: https://peraturan.bpk.go.id/Details/5349/pp-no-17-tahun-2013
+      note: null
+uji_materi: null

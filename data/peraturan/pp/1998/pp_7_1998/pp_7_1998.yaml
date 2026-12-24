@@ -1,0 +1,61 @@
+id: pp_7_1998
+akn: /akn/id/act/pp/1998/7
+type: pp
+number: '7'
+year: 1998
+title: Peraturan Pemerintah Nomor 7 Tahun 1998 tentang Pemindahan Ibukota Kabupaten
+  Daerah Tingkat II Tapanuli Tengah Dari Wilayah Kotamadya Daerah Tingkat II Sibolga
+  Ke Kota Pandan Di Wilayah Kecamatan Sibolga Kabupaten Darah Tingkat II Tapanuli
+  Tengah
+tentang: Pemindahan Ibukota Kabupaten Daerah Tingkat II Tapanuli Tengah Dari Wilayah
+  Kotamadya Daerah Tingkat II Sibolga Ke Kota Pandan Di Wilayah Kecamatan Sibolga
+  Kabupaten Darah Tingkat II Tapanuli Tengah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-01-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54753/pp-no-7-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44188/PP%20No.%207%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1998_1998-01-07
+  kind: asli
+  source: official
+  date: '1998-01-07'
+  date_basis: tanggal_penetapan
+  text: pp_7_1998_1998-01-07.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 51b6564ecf3e98245bae6fdfc43611e7c828304ffd8e0024c150ade124e2f2f5
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9973
+tanggal_pengundangan: '1998-01-07'
+tanggal_berlaku: '1998-01-07'
+lembaran_negara: 'LN. 1998 No. 8, TLN No. 3727, LL Setkab : 6 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 54753
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44188/PP%20No.%207%20Tahun%201998.pdf
+    bpk_file_id: 44188
+    filename: PP No. 7 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_7_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 51b6564ecf3e98245bae6fdfc43611e7c828304ffd8e0024c150ade124e2f2f5
+    bytes: 38532
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

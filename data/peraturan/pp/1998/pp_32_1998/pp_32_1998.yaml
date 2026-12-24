@@ -1,0 +1,62 @@
+id: pp_32_1998
+akn: /akn/id/act/pp/1998/32
+type: pp
+number: '32'
+year: 1998
+title: Peraturan Pemerintah Nomor 32 Tahun 1998 tentang Pembinaan Dan Pengembangan
+  Usaha Kecil
+tentang: Pembinaan Dan Pengembangan Usaha Kecil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-02-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55038/pp-no-32-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44483/PP%20No.%2032%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1998_1998-02-28
+  kind: asli
+  source: official
+  date: '1998-02-28'
+  date_basis: tanggal_penetapan
+  text: pp_32_1998_1998-02-28.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9f1dde9d1cfecc7188b7b0ff2117d321bee64ee1c3029af86e7bf8fa89e27e52
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '1998-02-28'
+tanggal_berlaku: '1998-02-28'
+lembaran_negara: 'LN. 1998 No. 46, TLN No. 3743, LL Setkab : 14 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PEREKONOMIAN
+bpk:
+  id: 55038
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44483/PP%20No.%2032%20Tahun%201998.pdf
+    bpk_file_id: 44483
+    filename: PP No. 32 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_32_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9f1dde9d1cfecc7188b7b0ff2117d321bee64ee1c3029af86e7bf8fa89e27e52
+    bytes: 59237
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_17_2013
+      citation: PP No. 17 Tahun 2013
+      tentang: Pelaksanaan Undang-undang Nomor 20 Tahun 2008 tentang Usaha Mikro Kecil
+        dan Menengah
+      url: https://peraturan.bpk.go.id/Details/5349/pp-no-17-tahun-2013
+      note: null
+uji_materi: null

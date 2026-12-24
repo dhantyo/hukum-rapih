@@ -1,0 +1,57 @@
+id: pp_10_1998
+akn: /akn/id/act/pp/1998/10
+type: pp
+number: '10'
+year: 1998
+title: Peraturan Pemerintah Nomor 10 Tahun 1998 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Kedalam Modal Saham Perusahaan Perseroan (Persero) Angkasa
+  Pura II
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Kedalam Modal Saham
+  Perusahaan Perseroan (Persero) Angkasa Pura II
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-01-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54759/pp-no-10-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44194/PP%20No.%2010%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1998_1998-01-09
+  kind: asli
+  source: official
+  date: '1998-01-09'
+  date_basis: tanggal_penetapan
+  text: pp_10_1998_1998-01-09.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2d9cf09985b6715900d5d7500bfb01127b802a2a32df75f26bab2ec809bff719
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1998-01-09'
+tanggal_berlaku: '1998-01-09'
+lembaran_negara: 'LN. 1998 No. 12, LL Setkab : 6 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 54759
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44194/PP%20No.%2010%20Tahun%201998.pdf
+    bpk_file_id: 44194
+    filename: PP No. 10 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_10_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2d9cf09985b6715900d5d7500bfb01127b802a2a32df75f26bab2ec809bff719
+    bytes: 34578
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

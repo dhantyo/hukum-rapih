@@ -1,0 +1,84 @@
+id: pp_15_1998
+akn: /akn/id/act/pp/1998/15
+type: pp
+number: '15'
+year: 1998
+title: Peraturan Pemerintah Nomor 15 Tahun 1998 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 36 Tahun 1977 tentang Pengakhiran Kegiatan Usaha Asing dalam Bidang Perdagangan
+  Sebagaimana Telah Diubah Terakhir Dengan Peraturan Pemerintah Nomor 41 Tahun 1997
+tentang: Perubahan atas Peraturan Pemerintah Nomor 36 Tahun 1977 tentang Pengakhiran
+  Kegiatan Usaha Asing dalam Bidang Perdagangan Sebagaimana Telah Diubah Terakhir
+  Dengan Peraturan Pemerintah Nomor 41 Tahun 1997
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-01-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54780/pp-no-15-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44220/PP%20No.%2015%20tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1998_1998-01-21
+  kind: asli
+  source: official
+  date: '1998-01-21'
+  date_basis: tanggal_penetapan
+  text: pp_15_1998_1998-01-21.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 00395b2cd53e65dab9dee16f32c3e9b8ff5d885f3e01d40b2da87590438f8a82
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9945
+tanggal_pengundangan: '1998-01-21'
+tanggal_berlaku: '1998-03-31'
+lembaran_negara: 'LN. 1998/No.25, TLN No. 3734, LL Setkab : 25 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 54780
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44220/PP%20No.%2015%20tahun%201998.pdf
+    bpk_file_id: 44220
+    filename: PP No. 15 tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_15_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 00395b2cd53e65dab9dee16f32c3e9b8ff5d885f3e01d40b2da87590438f8a82
+    bytes: 30055
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_41_1997
+      citation: PP No. 41 Tahun 1997
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 36 Tahun 1977 Tentang Pengakhiran
+        Kegiatan Usaha Asing Dalam Bidang Perdagangan Sebagaimana Telah Beberapa Kali
+        Diubah Terakhir Dengan Peraturan Pemerintah Nomor 35 Tahun 1996
+      url: https://peraturan.bpk.go.id/Details/56377/pp-no-41-tahun-1997
+      note: null
+    - id: pp_35_1996
+      citation: PP No. 35 Tahun 1996
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 36 Tahun 1977 Tentang Pengakhiran
+        Kegiatan Usaha Asing Dalam Bidang Perdagangan Sebagaimana Telah Diubah Dengan
+        Peraturan Pemerintah Nomor 19 Tahun 1988
+      url: https://peraturan.bpk.go.id/Details/56600/pp-no-35-tahun-1996
+      note: null
+    - id: pp_19_1988
+      citation: PP No. 19 Tahun 1988
+      tentang: Perubahan Peraturan Pemerintah Nomor 36 Tahun 1977 Tentang Pengakhiran
+        Kegiatan Usaha Asing Dalam Bidang Perdagangan
+      url: https://peraturan.bpk.go.id/Details/63887/pp-no-19-tahun-1988
+      note: null
+    - id: pp_36_1977
+      citation: PP No. 36 Tahun 1977
+      tentang: Pengakhiran Kegiatan Usaha Asing Dalam Bidang Perdagangan
+      url: https://peraturan.bpk.go.id/Details/67395/pp-no-36-tahun-1977
+      note: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: pp_13_1998
+akn: /akn/id/act/pp/1998/13
+type: pp
+number: '13'
+year: 1998
+title: Peraturan Pemerintah Nomor 13 Tahun 1998 tentang Perusahaan Umum (Perum)
+tentang: Perusahaan Umum (Perum)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-01-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54771/pp-no-13-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44211/PP%20No.%2013%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1998_1998-01-17
+  kind: asli
+  source: official
+  date: '1998-01-17'
+  date_basis: tanggal_penetapan
+  text: pp_13_1998_1998-01-17.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c75798cb4598270a8fb8170f45b1e8b0b3b5b686ff1f9fcbc8fd807b54a2443a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1998-01-17'
+tanggal_berlaku: '1998-01-17'
+lembaran_negara: 'LN. 1998 No. 16, TLN No. 3732, LL Setkab : 26 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 54771
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44211/PP%20No.%2013%20Tahun%201998.pdf
+    bpk_file_id: 44211
+    filename: PP No. 13 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_13_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c75798cb4598270a8fb8170f45b1e8b0b3b5b686ff1f9fcbc8fd807b54a2443a
+    bytes: 91597
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_3_1983
+      citation: PP No. 3 Tahun 1983
+      tentang: Tata Cara Pembinaan dan Pengawasan Perusahaan Jawatan (Perjan), Perusahaan
+        Umum (Perum) dan Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/71851/pp-no-3-tahun-1983
+      note: null
+    - id: pp_28_1983
+      citation: PP No. 28 Tahun 1983
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 3 Tahun 1983 Tentang Tata
+        Cara Pembinaan dan Pengawasan Perusahaan Jawatan (Perjan), Perusahaan Umum
+        (Perum), dan Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/71888/pp-no-28-tahun-1983
+      note: null
+uji_materi: null

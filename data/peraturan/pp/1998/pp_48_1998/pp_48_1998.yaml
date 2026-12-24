@@ -1,0 +1,69 @@
+id: pp_48_1998
+akn: /akn/id/act/pp/1998/48
+type: pp
+number: '48'
+year: 1998
+title: Peraturan Pemerintah Nomor 48 Tahun 1998 tentang Pendirian Perusahaan Perseroan
+  (Persero) Di Bidang Perbankan
+tentang: Pendirian Perusahaan Perseroan (Persero) Di Bidang Perbankan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-04-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55098/pp-no-48-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44544/PP%20No.%2048%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_1998_1998-04-08
+  kind: asli
+  source: official
+  date: '1998-04-08'
+  date_basis: tanggal_penetapan
+  text: pp_48_1998_1998-04-08.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 919dd0042294471d0a108a5bb43edc0c57431ba1b6295646d6ca6d8e884d5da3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_pengundangan: '1998-04-08'
+tanggal_berlaku: '1998-04-08'
+lembaran_negara: 'LN. 1998 No. 79, LL Setkab : 5 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 55098
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44544/PP%20No.%2048%20Tahun%201998.pdf
+    bpk_file_id: 44544
+    filename: PP No. 48 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_48_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 919dd0042294471d0a108a5bb43edc0c57431ba1b6295646d6ca6d8e884d5da3
+    bytes: 31161
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_25_1992
+      citation: PP No. 25 Tahun 1992
+      tentang: Penyesuaian Bentuk Hukum Bank Pembangunan Indonesia Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/57697/pp-no-25-tahun-1992
+      note: null
+    - id: pp_23_1992
+      citation: PP No. 23 Tahun 1992
+      tentang: Penyesuaian Bentuk Hukum Bank Bumi Daya Menjadi Perusahaan Perseroan
+        (Persero)
+      url: https://peraturan.bpk.go.id/Details/57693/pp-no-23-tahun-1992
+      note: null
+uji_materi: null

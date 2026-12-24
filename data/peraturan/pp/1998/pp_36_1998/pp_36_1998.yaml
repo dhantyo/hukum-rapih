@@ -1,0 +1,61 @@
+id: pp_36_1998
+akn: /akn/id/act/pp/1998/36
+type: pp
+number: '36'
+year: 1998
+title: Peraturan Pemerintah Nomor 36 Tahun 1998 tentang Penertiban Dan Pendayagunaan
+  Tanah Terlantar
+tentang: Penertiban Dan Pendayagunaan Tanah Terlantar
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-03-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55054/pp-no-36-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44498/PP%20No.%2036%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1998_1998-03-05
+  kind: asli
+  source: official
+  date: '1998-03-05'
+  date_basis: tanggal_penetapan
+  text: pp_36_1998_1998-03-05.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d744eab4463c2f589614384ef4f2fd4b1c4210b199810c3b407be329d03a0495
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1998-03-05'
+tanggal_berlaku: '1998-03-05'
+lembaran_negara: 'LN. 1998 No. 51, TLN No. 3745, LL Setkab : 15 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG
+bpk:
+  id: 55054
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44498/PP%20No.%2036%20Tahun%201998.pdf
+    bpk_file_id: 44498
+    filename: PP No. 36 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_36_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d744eab4463c2f589614384ef4f2fd4b1c4210b199810c3b407be329d03a0495
+    bytes: 64849
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_11_2010
+      citation: PP No. 11 Tahun 2010
+      tentang: Penertiban Dan Pendayagunaan Tanah Terlantar
+      url: https://peraturan.bpk.go.id/Details/5018/pp-no-11-tahun-2010
+      note: null
+uji_materi: null
