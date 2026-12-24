@@ -1,0 +1,57 @@
+id: pp_4_2001
+akn: /akn/id/act/pp/2001/4
+type: pp
+number: '4'
+year: 2001
+title: Peraturan Pemerintah Nomor 4 Tahun 2001 tentang Pengendalian Kerusakan dan
+  atau Pencemaran Lingkungan Hidup yang Berkaitan Dengan Kebakaran Hutan dan atau
+  Lahan
+tentang: Pengendalian Kerusakan dan atau Pencemaran Lingkungan Hidup yang Berkaitan
+  Dengan Kebakaran Hutan dan atau Lahan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-02-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52709/pp-no-4-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42076/PP%20NO%204%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_2001_2001-02-05
+  kind: asli
+  source: official
+  date: '2001-02-05'
+  date_basis: tanggal_penetapan
+  text: pp_4_2001_2001-02-05.txt
+  pasal_count: 55
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8437ad701106f65e46f2013e021045e0b8a41d80cba404260c41b14e850144d8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '2001-02-05'
+tanggal_berlaku: '2001-02-05'
+lembaran_negara: 'LN. 2001 No. 10, TLN No. 4076, LL SETNEG : 51 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 52709
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42076/PP%20NO%204%20TH%202001.pdf
+    bpk_file_id: 42076
+    filename: PP NO 4 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_4_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8437ad701106f65e46f2013e021045e0b8a41d80cba404260c41b14e850144d8
+    bytes: 141191
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

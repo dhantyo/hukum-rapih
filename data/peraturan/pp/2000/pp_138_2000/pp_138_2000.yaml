@@ -1,0 +1,69 @@
+id: pp_138_2000
+akn: /akn/id/act/pp/2000/138
+type: pp
+number: '138'
+year: 2000
+title: Peraturan Pemerintah Nomor 138 Tahun 2000 tentang Penghitungan Penghasilan
+  Kena Pajak Dan Pelunasan Pajak Penghasilan Dalam Tahun Berjalan
+tentang: Penghitungan Penghasilan Kena Pajak Dan Pelunasan Pajak Penghasilan Dalam
+  Tahun Berjalan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-12-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54019/pp-no-138-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43423/PP%20No.138%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_138_2000_2000-12-21
+  kind: asli
+  source: official
+  date: '2000-12-21'
+  date_basis: tanggal_penetapan
+  text: pp_138_2000_2000-12-21.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f31b789a92262f14181c25eb5250859b4b7d01d59b7cbe8ff9304ef5d630e6bb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '2000-12-21'
+tanggal_berlaku: '2001-01-01'
+lembaran_negara: 'LN. 2000 No. 253, TLN No. 4055, LL SETNEG : 7 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 54019
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43423/PP%20No.138%20TH%202000.pdf
+    bpk_file_id: 43423
+    filename: PP No.138 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_138_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f31b789a92262f14181c25eb5250859b4b7d01d59b7cbe8ff9304ef5d630e6bb
+    bytes: 83437
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_83_1998
+      citation: PP No. 83 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 47 Tahun 1994 Tentang Penghitungan
+        Penghasilan Kena Pajak Dan Pelunasan Pajak Penghasilan Dalam Tahun Berjalan
+      url: https://peraturan.bpk.go.id/Details/56044/pp-no-83-tahun-1998
+      note: null
+    - id: pp_47_1994
+      citation: PP No. 47 Tahun 1994
+      tentang: Penghitungan Penghasilan Kena Pajak Dan Pelunasan Pajak Penghasilan
+        Dalam Tahun Berjalan
+      url: https://peraturan.bpk.go.id/Details/57285/pp-no-47-tahun-1994
+      note: null
+uji_materi: null

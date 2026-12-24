@@ -1,0 +1,57 @@
+id: pp_10_2001
+akn: /akn/id/act/pp/2001/10
+type: pp
+number: '10'
+year: 2001
+title: Peraturan Pemerintah Nomor 10 Tahun 2001 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Indonesia Farma
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Indonesia Farma
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-02-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52721/pp-no-10-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42091/PP%20NO%2010%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_2001_2001-02-19
+  kind: asli
+  source: official
+  date: '2001-02-19'
+  date_basis: tanggal_penetapan
+  text: pp_10_2001_2001-02-19.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f49b82f0d45e8993569cfcb1a35a14788cab4311ca17600be976ba094ad18c99
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_pengundangan: '2001-02-19'
+tanggal_berlaku: '2001-02-19'
+lembaran_negara: 'LN. 2001 No. 16, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 52721
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42091/PP%20NO%2010%20TH%202001.pdf
+    bpk_file_id: 42091
+    filename: PP NO 10 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_10_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f49b82f0d45e8993569cfcb1a35a14788cab4311ca17600be976ba094ad18c99
+    bytes: 71513
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

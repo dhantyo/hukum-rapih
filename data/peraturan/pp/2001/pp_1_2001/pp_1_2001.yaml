@@ -1,0 +1,61 @@
+id: pp_1_2001
+akn: /akn/id/act/pp/2001/1
+type: pp
+number: '1'
+year: 2001
+title: Peraturan Pemerintah Nomor 1 Tahun 2001 tentang Pedoman Penyusunan Tata Tertib
+  Dewan Perwakilan Rakyat Daerah
+tentang: Pedoman Penyusunan Tata Tertib Dewan Perwakilan Rakyat Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2001-01-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52693/pp-no-1-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42057/PP%20NO%201%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2001_2001-01-03
+  kind: asli
+  source: official
+  date: '2001-01-03'
+  date_basis: tanggal_penetapan
+  text: pp_1_2001_2001-01-03.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 731008cda4841119242b699120b827157f6d684bccc090c5efb9590f1ce6cec1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '2001-01-03'
+tanggal_berlaku: '2001-01-03'
+lembaran_negara: 'LN. 2001 No. 1, TLN No. 4070, LL SETNEG : 21 HLM'
+subjek: PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 52693
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42057/PP%20NO%201%20TH%202001.pdf
+    bpk_file_id: 42057
+    filename: PP NO 1 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_1_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 731008cda4841119242b699120b827157f6d684bccc090c5efb9590f1ce6cec1
+    bytes: 121154
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_25_2004
+      citation: PP No. 25 Tahun 2004
+      tentang: Pedoman Penyusunan Peraturan Tata Tertib Dewan Perwakilan Rakyat Daerah
+      url: https://peraturan.bpk.go.id/Details/51981/pp-no-25-tahun-2004
+      note: null
+uji_materi: null

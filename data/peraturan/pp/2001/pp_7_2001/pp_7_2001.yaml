@@ -1,0 +1,58 @@
+id: pp_7_2001
+akn: /akn/id/act/pp/2001/7
+type: pp
+number: '7'
+year: 2001
+title: Peraturan Pemerintah Nomor 7 Tahun 2001 tentang Pemberian Keringanan Pajak
+  Penghasilan Kepada Wajib Pajak Yang Melakukan Restrukturisasi Utang Usaha Melalui
+  Lembaga Khusus Yang Dibentuk Pemerintah
+tentang: Pemberian Keringanan Pajak Penghasilan Kepada Wajib Pajak Yang Melakukan
+  Restrukturisasi Utang Usaha Melalui Lembaga Khusus Yang Dibentuk Pemerintah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-02-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52715/pp-no-7-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42082/PP%20NO%207%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_2001_2001-02-14
+  kind: asli
+  source: official
+  date: '2001-02-14'
+  date_basis: tanggal_penetapan
+  text: pp_7_2001_2001-02-14.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c7082f0bac459884b62d6cf890f20bbb803124f5144d832b105e2da6b0f33c05
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '2001-02-14'
+tanggal_berlaku: '2001-02-14'
+lembaran_negara: 'LN. 2001 No. 13, TLN No. 4078, LL SETNEG : 5 HLM'
+subjek: FIDUSIA DAN LEMBAGA PEMBIAYAAN - PIUTANG, UTANG, DAN HIBAH NEGARA / DAERAH
+  - PERPAJAKAN
+bpk:
+  id: 52715
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42082/PP%20NO%207%20TH%202001.pdf
+    bpk_file_id: 42082
+    filename: PP NO 7 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_7_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c7082f0bac459884b62d6cf890f20bbb803124f5144d832b105e2da6b0f33c05
+    bytes: 88734
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: pp_155_2000
+akn: /akn/id/act/pp/2000/155
+type: pp
+number: '155'
+year: 2000
+title: Peraturan Pemerintah Nomor 155 Tahun 2000 tentang Penetapan Institut Teknologi
+  Bandung Sebagai Badan Hukum Milik Negara
+tentang: Penetapan Institut Teknologi Bandung Sebagai Badan Hukum Milik Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-12-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54060/pp-no-155-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43465/PP%20No.155%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_155_2000_2000-12-26
+  kind: asli
+  source: official
+  date: '2000-12-26'
+  date_basis: tanggal_penetapan
+  text: pp_155_2000_2000-12-26.txt
+  pasal_count: 71
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a7262adbfd8cf39ecb3a8e0026fffa6e1c10a2620dbdf9feaa4e359267d82fc3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '2000-12-26'
+tanggal_berlaku: '2000-12-26'
+lembaran_negara: 'LN. 2000 No. 273, LL SETNEG : 30 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 54060
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43465/PP%20No.155%20TH%202000.pdf
+    bpk_file_id: 43465
+    filename: PP No.155 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_155_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a7262adbfd8cf39ecb3a8e0026fffa6e1c10a2620dbdf9feaa4e359267d82fc3
+    bytes: 113480
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_65_2013
+      citation: PP No. 65 Tahun 2013
+      tentang: Statuta Universitas Institut Teknologi Bandung
+      url: https://peraturan.bpk.go.id/Details/5400/pp-no-65-tahun-2013
+      note: null
+uji_materi: null

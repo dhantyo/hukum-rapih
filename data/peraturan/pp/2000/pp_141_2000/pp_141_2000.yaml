@@ -1,0 +1,68 @@
+id: pp_141_2000
+akn: /akn/id/act/pp/2000/141
+type: pp
+number: '141'
+year: 2000
+title: Peraturan Pemerintah Nomor 141 Tahun 2000 tentang Perubahan Kedua Atas Peraturan
+  Pemerintah Nomor 15 Tahun 1990 Tentang Usaha Perikanan
+tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 15 Tahun 1990 Tentang Usaha
+  Perikanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-12-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54023/pp-no-141-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43427/PP%20No.141%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_141_2000_2000-12-21
+  kind: asli
+  source: official
+  date: '2000-12-21'
+  date_basis: tanggal_penetapan
+  text: pp_141_2000_2000-12-21.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cb7bb54e5c51ae42a1d0381128ff4df2be398b8a79111de71689122d975c82c9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+tanggal_pengundangan: '2000-12-21'
+tanggal_berlaku: '2000-12-21'
+lembaran_negara: 'LN. 2000 No. 256, LL SETNEG : 9 HLM'
+subjek: PERIKANAN DAN KELAUTAN
+bpk:
+  id: 54023
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43427/PP%20No.141%20TH%202000.pdf
+    bpk_file_id: 43427
+    filename: PP No.141 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_141_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cb7bb54e5c51ae42a1d0381128ff4df2be398b8a79111de71689122d975c82c9
+    bytes: 66457
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_46_1993
+      citation: PP No. 46 Tahun 1993
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 15 Tahun 1990 Tentang Usaha
+        Perikanan
+      url: https://peraturan.bpk.go.id/Details/57559/pp-no-46-tahun-1993
+      note: null
+    - id: pp_15_1990
+      citation: PP No. 15 Tahun 1990
+      tentang: Usaha Perikanan
+      url: https://peraturan.bpk.go.id/Details/58848/pp-no-15-tahun-1990
+      note: null
+uji_materi: null

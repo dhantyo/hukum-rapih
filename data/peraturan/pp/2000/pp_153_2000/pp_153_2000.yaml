@@ -1,0 +1,63 @@
+id: pp_153_2000
+akn: /akn/id/act/pp/2000/153
+type: pp
+number: '153'
+year: 2000
+title: Peraturan Pemerintah Nomor 153 Tahun 2000 tentang Penetapan Universitas Gadjah
+  Mada Sebagai Badan Hukum Milik Negara
+tentang: Penetapan Universitas Gadjah Mada Sebagai Badan Hukum Milik Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-12-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54047/pp-no-153-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43452/PP%20No.153%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_153_2000_2000-12-26
+  kind: asli
+  source: official
+  date: '2000-12-26'
+  date_basis: tanggal_penetapan
+  text: pp_153_2000_2000-12-26.txt
+  pasal_count: 50
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2441a400046110eb72b5e3374f1af8943687165c9a00f31f7a17b03bbc43369f
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 2
+    word_coverage: 0.9994
+tanggal_pengundangan: '2000-12-26'
+tanggal_berlaku: '2000-12-26'
+lembaran_negara: 'LN. 2000 No. 271, LL SETNEG : 24 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 54047
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43452/PP%20No.153%20TH%202000.pdf
+    bpk_file_id: 43452
+    filename: PP No.153 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_153_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2441a400046110eb72b5e3374f1af8943687165c9a00f31f7a17b03bbc43369f
+    bytes: 100940
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_67_2013
+      citation: PP No. 67 Tahun 2013
+      tentang: Statuta Universitas Gadjah Mada
+      url: https://peraturan.bpk.go.id/Details/5402/pp-no-67-tahun-2013
+      note: null
+uji_materi: null

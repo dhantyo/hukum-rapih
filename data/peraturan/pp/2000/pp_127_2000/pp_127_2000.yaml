@@ -1,0 +1,55 @@
+id: pp_127_2000
+akn: /akn/id/act/pp/2000/127
+type: pp
+number: '127'
+year: 2000
+title: Peraturan Pemerintah Nomor 127 Tahun 2000 tentang Pendirian Perusahaan Jawatan
+  Rumah Sakit Anak Dan Bersalin Harapan Kita Jakarta
+tentang: Pendirian Perusahaan Jawatan Rumah Sakit Anak Dan Bersalin Harapan Kita Jakarta
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53936/pp-no-127-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43338/PP%20No.127%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_127_2000_2000-12-12
+  kind: asli
+  source: official
+  date: '2000-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_127_2000_2000-12-12.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7e0474dc8a5861d5d5f176f4c971d6bf55345a1668315ae2a97e0712e96ce197
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2000-12-12'
+tanggal_berlaku: '2000-12-12'
+lembaran_negara: 'LN. 2000 No. 230, LL SETNEG : 21 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 53936
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43338/PP%20No.127%20TH%202000.pdf
+    bpk_file_id: 43338
+    filename: PP No.127 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_127_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7e0474dc8a5861d5d5f176f4c971d6bf55345a1668315ae2a97e0712e96ce197
+    bytes: 92433
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

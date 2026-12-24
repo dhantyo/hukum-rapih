@@ -1,0 +1,55 @@
+id: pp_3_2001
+akn: /akn/id/act/pp/2001/3
+type: pp
+number: '3'
+year: 2001
+title: Peraturan Pemerintah Nomor 3 Tahun 2001 tentang Keamanan Dan Keselamatan Penerbangan
+tentang: Keamanan Dan Keselamatan Penerbangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-02-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52707/pp-no-3-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42074/PP%20NO%203%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_2001_2001-02-05
+  kind: asli
+  source: official
+  date: '2001-02-05'
+  date_basis: tanggal_penetapan
+  text: pp_3_2001_2001-02-05.txt
+  pasal_count: 104
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fe1c90252fba1d8f81a6a49dff1b295d9bf40f916059309c5f923d0573b03719
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+tanggal_pengundangan: '2001-02-05'
+tanggal_berlaku: '2001-02-05'
+lembaran_negara: 'LN. 2001 No. 9, TLN No. 4075, LL SETNEG : 51 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA - PERTAHANAN DAN KEAMANAN, MILITER - PERIZINAN,
+  PELAYANAN PUBLIK
+bpk:
+  id: 52707
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42074/PP%20NO%203%20TH%202001.pdf
+    bpk_file_id: 42074
+    filename: PP NO 3 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_3_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fe1c90252fba1d8f81a6a49dff1b295d9bf40f916059309c5f923d0573b03719
+    bytes: 228740
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: pp_119_2000
+akn: /akn/id/act/pp/2000/119
+type: pp
+number: '119'
+year: 2000
+title: Peraturan Pemerintah Nomor 119 Tahun 2000 tentang Pendirian Perusahaan Jawatan
+  Rumah Sakit Dr. Hasan Sadikin Bandung
+tentang: Pendirian Perusahaan Jawatan Rumah Sakit Dr. Hasan Sadikin Bandung
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53914/pp-no-119-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43315/PP%20No.119%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_119_2000_2000-12-12
+  kind: asli
+  source: official
+  date: '2000-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_119_2000_2000-12-12.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0d2877e2baf9e3d31bba6912ad4a5b60c834519ea91837e796f84e4c42bb92be
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2000-12-12'
+tanggal_berlaku: '2000-12-12'
+lembaran_negara: 'LN. 2000 No. 222, LL SETNEG : 20 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 53914
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43315/PP%20No.119%20TH%202000.pdf
+    bpk_file_id: 43315
+    filename: PP No.119 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_119_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0d2877e2baf9e3d31bba6912ad4a5b60c834519ea91837e796f84e4c42bb92be
+    bytes: 91648
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: null
+      citation: Keppres No. 9 Tahun 1985
+      tentang: Jenjang Pangkat Dan Tunjangan Jabatan Struktural
+      url: https://peraturan.bpk.go.id/Details/64913/keppres-no-9-tahun-1985-jenjang-pangkat-dan-tunjangan-jabatan-struktural
+      note: null
+uji_materi: null

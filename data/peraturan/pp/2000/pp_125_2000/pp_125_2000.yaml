@@ -1,0 +1,55 @@
+id: pp_125_2000
+akn: /akn/id/act/pp/2000/125
+type: pp
+number: '125'
+year: 2000
+title: Peraturan Pemerintah Nomor 125 Tahun 2000 tentang Pendirian Perusahaan Jawatan
+  Rumah Sakit Dr. Wahidin Sudirohusodo Makassar
+tentang: Pendirian Perusahaan Jawatan Rumah Sakit Dr. Wahidin Sudirohusodo Makassar
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53929/pp-no-125-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43331/PP%20No.125%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_125_2000_2000-12-12
+  kind: asli
+  source: official
+  date: '2000-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_125_2000_2000-12-12.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 94d51f2aab753d73b9fc4e3c5b123f9573389fd55181cb8e17032c9faa9f1c50
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2000-12-12'
+tanggal_berlaku: '2000-12-12'
+lembaran_negara: 'LN. 2000 No. 228, LL SETNEG : 21 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 53929
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43331/PP%20No.125%20TH%202000.pdf
+    bpk_file_id: 43331
+    filename: PP No.125 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_125_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 94d51f2aab753d73b9fc4e3c5b123f9573389fd55181cb8e17032c9faa9f1c50
+    bytes: 92435
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

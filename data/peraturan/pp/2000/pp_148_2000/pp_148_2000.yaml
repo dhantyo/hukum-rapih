@@ -1,0 +1,77 @@
+id: pp_148_2000
+akn: /akn/id/act/pp/2000/148
+type: pp
+number: '148'
+year: 2000
+title: Peraturan Pemerintah Nomor 148 Tahun 2000 tentang Fasilitas Pajak Penghasilan
+  Untuk Penanaman Modal Di Bidang-Bidang Usaha Tertentu Dan Atau Di Daerah-Daerah
+  Tertentu
+tentang: Fasilitas Pajak Penghasilan Untuk Penanaman Modal Di Bidang-Bidang Usaha
+  Tertentu Dan Atau Di Daerah-Daerah Tertentu
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-12-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54033/pp-no-148-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43438/PP%20No.148%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_148_2000_2000-12-23
+  kind: asli
+  source: official
+  date: '2000-12-23'
+  date_basis: tanggal_penetapan
+  text: pp_148_2000_2000-12-23.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 067c86c2276e7fc54331cf41d4b37f84325ab7265c44d087dcaf9a1b92d133eb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_pengundangan: '2000-12-23'
+tanggal_berlaku: '2001-01-01'
+lembaran_negara: 'LN. 2000 No. 265, TLN No. 4066, LL SETNEG : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERPAJAKAN
+bpk:
+  id: 54033
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43438/PP%20No.148%20TH%202000.pdf
+    bpk_file_id: 43438
+    filename: PP No.148 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_148_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 067c86c2276e7fc54331cf41d4b37f84325ab7265c44d087dcaf9a1b92d133eb
+    bytes: 63126
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_1_2007
+      citation: PP No. 1 Tahun 2007
+      tentang: Fasilitas Pajak Penghasilan Untuk Penanaman Modal Di Bidang Bidang
+        Usaha Tertentu Dan Atau Di Daerah Daerah Tertentu
+      url: https://peraturan.bpk.go.id/Details/4721/pp-no-1-tahun-2007
+      note: null
+    Mencabut:
+    - id: pp_45_1996
+      citation: PP No. 45 Tahun 1996
+      tentang: Pajak Penghasilan Atas Penghasilan Wajib Pajak Badan Untuk Usaha Industri
+        Tertentu
+      url: https://peraturan.bpk.go.id/Details/56737/pp-no-45-tahun-1996
+      note: null
+    - id: pp_34_1994
+      citation: PP No. 34 Tahun 1994
+      tentang: Fasilitas Perpajakan Atas Penanaman Modal Di Bidang-Bidang Usaha Tertentu
+        Dan /Atau Di Daerah-Daerah Tertentu
+      url: https://peraturan.bpk.go.id/Details/57237/pp-no-34-tahun-1994
+      note: null
+uji_materi: null

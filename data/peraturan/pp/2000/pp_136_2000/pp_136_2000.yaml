@@ -1,0 +1,63 @@
+id: pp_136_2000
+akn: /akn/id/act/pp/2000/136
+type: pp
+number: '136'
+year: 2000
+title: Peraturan Pemerintah Nomor 136 Tahun 2000 tentang Tata Cara Penjualan Barang
+  Sitaan Yang Dikecualikan Dari Penjualan Secara Lelang Dalam Rangka Penagihan Pajak
+  Dengan Surat Paksa
+tentang: Tata Cara Penjualan Barang Sitaan Yang Dikecualikan Dari Penjualan Secara
+  Lelang Dalam Rangka Penagihan Pajak Dengan Surat Paksa
+short_name: null
+status: berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54016/pp-no-136-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43420/PP%20No.136%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_136_2000_2000
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: pp_136_2000_2000.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4f1d3b60a9dfba7b313656c498f87819e2eaecb9d514bbaf6339ed3236581c3a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_berlaku: '2001-01-01'
+lembaran_negara: 'LN. 2000 No. 248, LL SETNEG : 6 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 54016
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43420/PP%20No.136%20TH%202000.pdf
+    bpk_file_id: 43420
+    filename: PP No.136 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_136_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4f1d3b60a9dfba7b313656c498f87819e2eaecb9d514bbaf6339ed3236581c3a
+    bytes: 58241
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_4_1998
+      citation: PP No. 4 Tahun 1998
+      tentang: Tata Cara Penjualan Barang Sitaan Yang Dikecualikan Dari Penjualan
+        Secara Lelang Dalam Rangka Penagihan Pajak Dengan Surat Paksa
+      url: https://peraturan.bpk.go.id/Details/54713/pp-no-4-tahun-1998
+      note: null
+uji_materi: null

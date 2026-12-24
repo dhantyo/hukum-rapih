@@ -1,0 +1,55 @@
+id: pp_128_2000
+akn: /akn/id/act/pp/2000/128
+type: pp
+number: '128'
+year: 2000
+title: Peraturan Pemerintah Nomor 128 Tahun 2000 tentang Pendirian Perusahaan Jawatan
+  Rumah Sakit Kanker Dharmais Jakarta
+tentang: Pendirian Perusahaan Jawatan Rumah Sakit Kanker Dharmais Jakarta
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53939/pp-no-128-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43341/PP%20No.128%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_128_2000_2000-12-12
+  kind: asli
+  source: official
+  date: '2000-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_128_2000_2000-12-12.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eb48cabb82b6d6c49cfa7d6546f3edb0a68665f3f539bca1accfefcaf373196e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2000-12-12'
+tanggal_berlaku: '2000-12-12'
+lembaran_negara: 'LN. 2000 No. 231, LL SETNEG : 21 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 53939
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43341/PP%20No.128%20TH%202000.pdf
+    bpk_file_id: 43341
+    filename: PP No.128 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_128_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eb48cabb82b6d6c49cfa7d6546f3edb0a68665f3f539bca1accfefcaf373196e
+    bytes: 92361
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

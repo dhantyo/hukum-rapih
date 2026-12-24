@@ -1,0 +1,65 @@
+id: pp_144_2000
+akn: /akn/id/act/pp/2000/144
+type: pp
+number: '144'
+year: 2000
+title: Peraturan Pemerintah Nomor 144 Tahun 2000 tentang Jenis Barang Dan Jasa Yang
+  Tidak Dikenakan Pajak Pertambahan Nilai
+tentang: Jenis Barang Dan Jasa Yang Tidak Dikenakan Pajak Pertambahan Nilai
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-12-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54027/pp-no-144-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43431/PP%20No.144%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_144_2000_2000-12-22
+  kind: asli
+  source: official
+  date: '2000-12-22'
+  date_basis: tanggal_penetapan
+  text: pp_144_2000_2000-12-22.txt
+  pasal_count: 18
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 582cbf1d795003a0bc70aec1dcb53cb61212ff193c92259c0ac12ebda43575c5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+tanggal_pengundangan: '2000-12-22'
+tanggal_berlaku: '2001-01-01'
+lembaran_negara: 'LN. 2000 No. 260, TLN No. 4062, LL SETNEG : 6 HLM'
+subjek: PENGADAAN BARANG / JASA - PERPAJAKAN
+bpk:
+  id: 54027
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43431/PP%20No.144%20TH%202000.pdf
+    bpk_file_id: 43431
+    filename: PP No.144 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_144_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 582cbf1d795003a0bc70aec1dcb53cb61212ff193c92259c0ac12ebda43575c5
+    bytes: 62320
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_1_2012
+      citation: PP No. 1 Tahun 2012
+      tentang: Pelaksanaan Undang-undang Nomor 8 Tahun 1983 tentang Pajak Pertambahan
+        Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah Sebagaimana Telah
+        Beberapa Kali Diubah Terakhir dengan Undang-undang Nomor 42 Tahun 2009 tentang
+        Perubahan Ketiga atas Undang-undang Nomor 8 Tahun 1983 tentang Pajak Pertambahan
+        Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah
+      url: https://peraturan.bpk.go.id/Details/5213/pp-no-1-tahun-2012
+      note: null
+uji_materi: null

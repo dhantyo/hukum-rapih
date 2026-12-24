@@ -1,0 +1,68 @@
+id: pp_133_2000
+akn: /akn/id/act/pp/2000/133
+type: pp
+number: '133'
+year: 2000
+title: Peraturan Pemerintah Nomor 133 Tahun 2000 tentang Perusahaan Umum (Perum) Percetakan
+  Negara Republik Indonesia
+tentang: Perusahaan Umum (Perum) Percetakan Negara Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-12-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53968/pp-no-133-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43371/PP%20No.133%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_133_2000_2000-12-18
+  kind: asli
+  source: official
+  date: '2000-12-18'
+  date_basis: tanggal_penetapan
+  text: pp_133_2000_2000-12-18.txt
+  pasal_count: 71
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a6bcd44111ac5395bb3e100e8a501bd5e153fb81bb589701e998a5da5c6524f0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2000-12-18'
+tanggal_berlaku: '2000-12-18'
+lembaran_negara: 'LN. 2000 No. 238, LL SETNEG : 24 HLM'
+subjek: BUMN
+bpk:
+  id: 53968
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43371/PP%20No.133%20TH%202000.pdf
+    bpk_file_id: 43371
+    filename: PP No.133 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_133_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a6bcd44111ac5395bb3e100e8a501bd5e153fb81bb589701e998a5da5c6524f0
+    bytes: 98412
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_72_2012
+      citation: PP No. 72 Tahun 2012
+      tentang: Perusahaan Umum Perum Percetakan Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/5285/pp-no-72-tahun-2012
+      note: null
+    Mencabut:
+    - id: pp_46_1991
+      citation: PP No. 46 Tahun 1991
+      tentang: Pengalihan Bentuk Perusahaan Negara Percetakan Negara Republik Indonesia
+        Menjadi Perusahaan Umum (Perum)
+      url: https://peraturan.bpk.go.id/Details/58361/pp-no-46-tahun-1991
+      note: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: pp_149_2000
+akn: /akn/id/act/pp/2000/149
+type: pp
+number: '149'
+year: 2000
+title: Peraturan Pemerintah Nomor 149 Tahun 2000 tentang Pemotongan Pajak Penghasilan
+  Pasal 21 Atas Penghasilan Berupa Uang Pesangon, Uang Tebusan Pensiun, Dan Tunjangan
+  Hari Tua Atau Jaminan Hari Tua Presiden Republik Indonesia,
+tentang: Pemotongan Pajak Penghasilan Pasal 21 Atas Penghasilan Berupa Uang Pesangon,
+  Uang Tebusan Pensiun, Dan Tunjangan Hari Tua Atau Jaminan Hari Tua Presiden Republik
+  Indonesia,
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-12-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54037/pp-no-149-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43442/PP%20No.149%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_149_2000_2000-12-23
+  kind: asli
+  source: official
+  date: '2000-12-23'
+  date_basis: tanggal_penetapan
+  text: pp_149_2000_2000-12-23.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 387b606f1f35252e6ea24cbc7d6346c38caadd5770a584cc73c6f0dab30dced9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_pengundangan: '2001-12-23'
+tanggal_berlaku: '2001-01-01'
+lembaran_negara: 'LN. 2000 No. 266, TLN No. 4067, LL SETNEG : 3 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 54037
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43442/PP%20No.149%20TH%202000.pdf
+    bpk_file_id: 43442
+    filename: PP No.149 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_149_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 387b606f1f35252e6ea24cbc7d6346c38caadd5770a584cc73c6f0dab30dced9
+    bytes: 55801
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_68_2009
+      citation: PP No. 68 Tahun 2009
+      tentang: Tarif Pajak Penghasilan Pasal 21 Atas Penghasilan Berupa Uang Pesangon
+        Uang Manfaat Pensiun Tunjangan Hari Tua Dan Jaminan Hari Tua Yang Dibayarkan
+        Sekaligus
+      url: https://peraturan.bpk.go.id/Details/4994/pp-no-68-tahun-2009
+      note: null
+  tanggal_pengundangan: '2000-12-23'
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_124_2000
+akn: /akn/id/act/pp/2000/124
+type: pp
+number: '124'
+year: 2000
+title: Peraturan Pemerintah Nomor 124 Tahun 2000 tentang Pendirian Perusahaan Jawatan
+  Rumah Sakit Sanglah Denpasar
+tentang: Pendirian Perusahaan Jawatan Rumah Sakit Sanglah Denpasar
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53925/pp-no-124-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43327/PP%20No.124%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_124_2000_2000-12-12
+  kind: asli
+  source: official
+  date: '2000-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_124_2000_2000-12-12.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7d9e55f509919734b5bf7bc75cbf46ba620a904d87e973dce7b0eb77de0863e8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2000-12-12'
+tanggal_berlaku: '2000-12-12'
+lembaran_negara: 'LN. 2000 No. 227, LL SETNEG : 21 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 53925
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43327/PP%20No.124%20TH%202000.pdf
+    bpk_file_id: 43327
+    filename: PP No.124 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_124_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7d9e55f509919734b5bf7bc75cbf46ba620a904d87e973dce7b0eb77de0863e8
+    bytes: 92399
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

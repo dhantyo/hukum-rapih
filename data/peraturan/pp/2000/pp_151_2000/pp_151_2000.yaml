@@ -1,0 +1,56 @@
+id: pp_151_2000
+akn: /akn/id/act/pp/2000/151
+type: pp
+number: '151'
+year: 2000
+title: Peraturan Pemerintah Nomor 151 Tahun 2000 tentang Tatacara Pemilihan, Pengesahan,
+  Dan Pemberhentian Kepala Daerah Dan Wakil Kepala Daerah
+tentang: Tatacara Pemilihan, Pengesahan, Dan Pemberhentian Kepala Daerah Dan Wakil
+  Kepala Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-12-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54042/pp-no-151-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43447/PP%20No.151%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_151_2000_2000-12-26
+  kind: asli
+  source: official
+  date: '2000-12-26'
+  date_basis: tanggal_penetapan
+  text: pp_151_2000_2000-12-26.txt
+  pasal_count: 43
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 449077a904bbe98b04ccd9f0e6984d63e91e3e4ede6364fd54dfcc18b9899aa0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '2000-12-26'
+tanggal_berlaku: '2000-12-26'
+lembaran_negara: 'LN. 2000 No. 269, TLN No. 4069, LL SETNEG : 18 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 54042
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43447/PP%20No.151%20TH%202000.pdf
+    bpk_file_id: 43447
+    filename: PP No.151 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_151_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 449077a904bbe98b04ccd9f0e6984d63e91e3e4ede6364fd54dfcc18b9899aa0
+    bytes: 103206
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

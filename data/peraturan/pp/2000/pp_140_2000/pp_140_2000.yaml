@@ -1,0 +1,61 @@
+id: pp_140_2000
+akn: /akn/id/act/pp/2000/140
+type: pp
+number: '140'
+year: 2000
+title: Peraturan Pemerintah Nomor 140 Tahun 2000 tentang Pajak Penghasilan Atas Penghasilan
+  Dari Usaha Jasa Konstruksi
+tentang: Pajak Penghasilan Atas Penghasilan Dari Usaha Jasa Konstruksi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-12-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54022/pp-no-140-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43426/PP%20No.140%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_140_2000_2000-12-20
+  kind: asli
+  source: official
+  date: '2000-12-20'
+  date_basis: tanggal_penetapan
+  text: pp_140_2000_2000-12-20.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7276a4f80c2441e381e388d13039c1e899f8f753a3dc7aba26a0c4fcc8b84ef6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_pengundangan: '2000-12-20'
+tanggal_berlaku: '2001-01-01'
+lembaran_negara: 'LN. 2000 No. 255, TLN No. 4057, LL SETNEG : 4 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 54022
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43426/PP%20No.140%20TH%202000.pdf
+    bpk_file_id: 43426
+    filename: PP No.140 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_140_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7276a4f80c2441e381e388d13039c1e899f8f753a3dc7aba26a0c4fcc8b84ef6
+    bytes: 58826
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_51_2008
+      citation: PP No. 51 Tahun 2008
+      tentang: Pajak Penghasilan Atas Penghasilan Dari Usaha Jasa Konstruksi
+      url: https://peraturan.bpk.go.id/Details/4865/pp-no-51-tahun-2008
+      note: null
+uji_materi: null

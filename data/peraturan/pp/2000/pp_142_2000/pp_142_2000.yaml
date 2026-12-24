@@ -1,0 +1,63 @@
+id: pp_142_2000
+akn: /akn/id/act/pp/2000/142
+type: pp
+number: '142'
+year: 2000
+title: Peraturan Pemerintah Nomor 142 Tahun 2000 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Departemen Kelautan Dan Perikanan
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+  Kelautan Dan Perikanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-12-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54024/pp-no-142-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43428/PP%20No.142%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_142_2000_2000-12-21
+  kind: asli
+  source: official
+  date: '2000-12-21'
+  date_basis: tanggal_penetapan
+  text: pp_142_2000_2000-12-21.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f29e3a11597ac6abb5c33e44f73ae43804fead604e609e0a68881b092fb26172
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9976
+tanggal_pengundangan: '2000-12-21'
+tanggal_berlaku: '2000-12-21'
+lembaran_negara: 'LN. 2000 No. 257, LL SETNEG : 6 HLM'
+subjek: PERIKANAN DAN KELAUTAN - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 54024
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43428/PP%20No.142%20TH%202000.pdf
+    bpk_file_id: 43428
+    filename: PP No.142 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_142_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f29e3a11597ac6abb5c33e44f73ae43804fead604e609e0a68881b092fb26172
+    bytes: 59446
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_62_2002
+      citation: PP No. 62 Tahun 2002
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Kelautan Dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/52598/pp-no-62-tahun-2002
+      note: null
+uji_materi: null

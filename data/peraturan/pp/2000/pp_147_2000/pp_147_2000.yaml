@@ -1,0 +1,69 @@
+id: pp_147_2000
+akn: /akn/id/act/pp/2000/147
+type: pp
+number: '147'
+year: 2000
+title: Peraturan Pemerintah Nomor 147 Tahun 2000 tentang Perubahan Atas Peraturan
+  Pemerintah Nomor 20 Tahun 2000 Tentang Perlakuan Perpajakan Di Kawasan Pengembangan
+  Ekonomi Terpadu
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 20 Tahun 2000 Tentang Perlakuan
+  Perpajakan Di Kawasan Pengembangan Ekonomi Terpadu
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-12-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54032/pp-no-147-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43437/PP%20No.147%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_147_2000_2000-12-25
+  kind: asli
+  source: official
+  date: '2000-12-25'
+  date_basis: tanggal_penetapan
+  text: pp_147_2000_2000-12-25.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7f2125780741c822ac7b76ce6d32f82aafb94a82c7c3c592b78308cf4ffcdcd4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+tanggal_pengundangan: '2000-12-23'
+tanggal_berlaku: '2001-01-01'
+lembaran_negara: 'LN. 2000 No. 264, TLN No. 4065, LL SETNEG : 4 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 54032
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43437/PP%20No.147%20TH%202000.pdf
+    bpk_file_id: 43437
+    filename: PP No.147 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_147_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7f2125780741c822ac7b76ce6d32f82aafb94a82c7c3c592b78308cf4ffcdcd4
+    bytes: 57806
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_20_2000
+      citation: PP No. 20 Tahun 2000
+      tentang: Perlakuan Perpajakan Di Kawasan Pengembangan Ekonomi Terpadu
+      url: https://peraturan.bpk.go.id/Details/53196/pp-no-20-tahun-2000
+      note: null
+    - id: pp_64_1992
+      citation: PP No. 64 Tahun 1992
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) Pelabuhan I
+      url: https://peraturan.bpk.go.id/Details/57905/pp-no-64-tahun-1992
+      note: null
+uji_materi: null

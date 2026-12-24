@@ -1,0 +1,61 @@
+id: pp_8_2001
+akn: /akn/id/act/pp/2001/8
+type: pp
+number: '8'
+year: 2001
+title: Peraturan Pemerintah Nomor 8 Tahun 2001 tentang Pupuk Budidaya Tanaman
+tentang: Pupuk Budidaya Tanaman
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2001-02-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52718/pp-no-8-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42085/PP%20NO%208%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_2001_2001-02-19
+  kind: asli
+  source: official
+  date: '2001-02-19'
+  date_basis: tanggal_penetapan
+  text: pp_8_2001_2001-02-19.txt
+  pasal_count: 27
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1ac406648dc0c4a97f6bc1e0f32be678344a043159bb2b355e16cdeb64fad127
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '2001-02-19'
+tanggal_berlaku: '2001-02-19'
+lembaran_negara: 'LN. 2001 No. 14, TLN No. 4079, LL SETNEG : 12 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI
+bpk:
+  id: 52718
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42085/PP%20NO%208%20TH%202001.pdf
+    bpk_file_id: 42085
+    filename: PP NO 8 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_8_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1ac406648dc0c4a97f6bc1e0f32be678344a043159bb2b355e16cdeb64fad127
+    bytes: 109806
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2026
+      citation: PP No. 7 Tahun 2026
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 22 Tahun 2019 tentang Sistem
+        Budi Daya Pertanian Berkelanjutan
+      url: https://peraturan.bpk.go.id/Details/347926/pp-no-7-tahun-2026
+      note: null
+uji_materi: null

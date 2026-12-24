@@ -1,0 +1,55 @@
+id: pp_122_2000
+akn: /akn/id/act/pp/2000/122
+type: pp
+number: '122'
+year: 2000
+title: Peraturan Pemerintah Nomor 122 Tahun 2000 tentang Pendirian Perusahaan Jawatan
+  Rumah Sakit Dr. Mohammad Hoesin Palembang
+tentang: Pendirian Perusahaan Jawatan Rumah Sakit Dr. Mohammad Hoesin Palembang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53920/pp-no-122-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43322/PP%20No.122%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_122_2000_2000-12-12
+  kind: asli
+  source: official
+  date: '2000-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_122_2000_2000-12-12.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 09919da7daf44e51a5a00f632a951d0afa3982513e9a69a6348321239c0ebcd4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2000-12-12'
+tanggal_berlaku: '2000-12-12'
+lembaran_negara: 'LN. 2000 No. 225, LL SETNEG : 21 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 53920
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43322/PP%20No.122%20TH%202000.pdf
+    bpk_file_id: 43322
+    filename: PP No.122 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_122_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 09919da7daf44e51a5a00f632a951d0afa3982513e9a69a6348321239c0ebcd4
+    bytes: 92530
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

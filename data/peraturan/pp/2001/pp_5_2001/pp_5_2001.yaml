@@ -1,0 +1,65 @@
+id: pp_5_2001
+akn: /akn/id/act/pp/2001/5
+type: pp
+number: '5'
+year: 2001
+title: Peraturan Pemerintah Nomor 5 Tahun 2001 tentang Pemberhentian Pegawai Negeri
+  Dan Pembatalan Surat Keputusan Pensiun Pegawai Negeri Pada Bekas Propinsi Timor
+  Timur
+tentang: Pemberhentian Pegawai Negeri Dan Pembatalan Surat Keputusan Pensiun Pegawai
+  Negeri Pada Bekas Propinsi Timor Timur
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-02-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52711/pp-no-5-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42078/PP%20NO%205%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_2001_2001-02-09
+  kind: asli
+  source: official
+  date: '2001-02-09'
+  date_basis: tanggal_penetapan
+  text: pp_5_2001_2001-02-09.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9d7a9f8b2458d22ec2b119d214b707afae3fec6f8192a6c6c339025d539185a3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+tanggal_pengundangan: '2001-02-09'
+tanggal_berlaku: '2001-02-09'
+lembaran_negara: 'LN. 2001 No. 11, LL SETNEG : 7 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 52711
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42078/PP%20NO%205%20TH%202001.pdf
+    bpk_file_id: 42078
+    filename: PP NO 5 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_5_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9d7a9f8b2458d22ec2b119d214b707afae3fec6f8192a6c6c339025d539185a3
+    bytes: 79467
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_69_2013
+      citation: PP No. 69 Tahun 2013
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 5 Tahun 2001 Tentang Pemberhentian
+        Pegawai Negeri Dan Pembatalan Surat Keputusan Pensiun Pegawai Negeri Pada
+        Bekas Propinsi Timor Timor
+      url: https://peraturan.bpk.go.id/Details/5404/pp-no-69-tahun-2013
+      note: null
+uji_materi: null

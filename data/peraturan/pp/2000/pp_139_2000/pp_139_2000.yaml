@@ -1,0 +1,62 @@
+id: pp_139_2000
+akn: /akn/id/act/pp/2000/139
+type: pp
+number: '139'
+year: 2000
+title: Peraturan Pemerintah Nomor 139 Tahun 2000 tentang Pajak Penghasilan Atas Penghasilan
+  Dari Obligasi Yang Diperdagangkan Di Bursa Efek
+tentang: Pajak Penghasilan Atas Penghasilan Dari Obligasi Yang Diperdagangkan Di Bursa
+  Efek
+short_name: null
+status: berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54020/pp-no-139-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43424/PP%20No.139%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_139_2000_2000
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: pp_139_2000_2000.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9870b6dc6b52eb2db0837017ae0b872cf90d0fe0f19dca5dfc99b156c20d567a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_berlaku: '2001-01-01'
+lembaran_negara: 'LN. 2000 No. 254, TLN No. 4056, LL SETNEG : 5 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 54020
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43424/PP%20No.139%20TH%202000.pdf
+    bpk_file_id: 43424
+    filename: PP No.139 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_139_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9870b6dc6b52eb2db0837017ae0b872cf90d0fe0f19dca5dfc99b156c20d567a
+    bytes: 64956
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_46_1996
+      citation: PP No. 46 Tahun 1996
+      tentang: Tentang Pajak Penghasilan Atas Penghasilan Berupa Bunga Atau Diskonto
+        Obligasi Yang Dijual Di Bursa Efek
+      url: https://peraturan.bpk.go.id/Details/56738/pp-no-46-tahun-1996
+      note: null
+uji_materi: null
