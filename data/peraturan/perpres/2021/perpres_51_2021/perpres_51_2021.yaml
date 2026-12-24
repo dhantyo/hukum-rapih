@@ -1,0 +1,61 @@
+id: perpres_51_2021
+akn: /akn/id/act/perpres/2021/51
+type: perpres
+number: '51'
+year: 2021
+title: Peraturan Presiden Nomor 51 Tahun 2021 tentang Tunjangan Jabatan Fungsional
+  Pengawas Alat dan Mesin Pertanian
+tentang: Tunjangan Jabatan Fungsional Pengawas Alat dan Mesin Pertanian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-05-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/168681/perpres-no-51-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/161718/Perpres%20Nomor%2051%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_51_2021_2021-05-31
+  kind: asli
+  source: official
+  date: '2021-05-31'
+  date_basis: tanggal_penetapan
+  text: perpres_51_2021_2021-05-31.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 68c13276974881fb9bcb98024255232674fa8e0ca27d366af15f914806f66cc9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+    ocr_unknown_rate: 0.011
+tanggal_pengundangan: '2021-06-02'
+tanggal_berlaku: '2021-06-02'
+lembaran_negara: 'LN.2021/No.131, jdih.setneg.go.id : 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 168681
+  files:
+  - url: https://peraturan.bpk.go.id/Download/161718/Perpres%20Nomor%2051%20Tahun%202021.pdf
+    bpk_file_id: 161718
+    filename: Perpres Nomor 51 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_51_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 68c13276974881fb9bcb98024255232674fa8e0ca27d366af15f914806f66cc9
+    bytes: 334842
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,79 @@
+id: perpres_23_2021
+akn: /akn/id/act/perpres/2021/23
+type: perpres
+number: '23'
+year: 2021
+title: Peraturan Presiden Nomor 23 Tahun 2021 tentang Perubahan atas Peraturan Presiden
+  Nomor 9 Tahun 2016 tentang Percepatan Pelaksanaan Kebijakan Satu Peta pada Tingkat
+  Ketelitian Peta Skala 1:50.000
+tentang: Perubahan atas Peraturan Presiden Nomor 9 Tahun 2016 tentang Percepatan Pelaksanaan
+  Kebijakan Satu Peta pada Tingkat Ketelitian Peta Skala 1:50.000
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-04-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/164964/perpres-no-23-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/157843/Perpres%20Nomor%2023%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_23_2021_2021-04-01
+  kind: asli
+  source: official
+  date: '2021-04-01'
+  date_basis: tanggal_penetapan
+  text: perpres_23_2021_2021-04-01.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2e70396e1f05ae76f41457c2daf8047b153d84b528c723518d80d0afef58e8f7
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 26
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0094
+tanggal_pengundangan: '2021-04-06'
+tanggal_berlaku: '2021-04-06'
+lembaran_negara: 'LN.2021/No.92, jdih.setkab.go.id : 16 hlm.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - TERITORIAL
+  INDONESIA - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 164964
+  files:
+  - url: https://peraturan.bpk.go.id/Download/157843/Perpres%20Nomor%2023%20Tahun%202021.pdf
+    bpk_file_id: 157843
+    filename: Perpres Nomor 23 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_23_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2e70396e1f05ae76f41457c2daf8047b153d84b528c723518d80d0afef58e8f7
+    bytes: 803118
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/157844/Perpres%20Nomor%2023%20Tahun%202021%20-%20Lampiran.pdf
+    bpk_file_id: 157844
+    filename: Perpres Nomor 23 Tahun 2021 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_23_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3bf70412a6bdf138d2a2712f616b3a7462ca7d37d0500c5a00067fa0374988e8
+    bytes: 6656335
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_9_2016
+      citation: PERPRES No. 9 Tahun 2016
+      tentang: Percepatan Pelaksanaan Kebijakan Satu Peta Pada Tingkat Ketelitian
+        Peta Skala 1:50.000
+      url: https://peraturan.bpk.go.id/Details/38518/perpres-no-9-tahun-2016
+      note: null
+uji_materi: null

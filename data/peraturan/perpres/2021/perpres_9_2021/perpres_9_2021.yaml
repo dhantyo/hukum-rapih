@@ -1,0 +1,62 @@
+id: perpres_9_2021
+akn: /akn/id/act/perpres/2021/9
+type: perpres
+number: '9'
+year: 2021
+title: Peraturan Presiden Nomor 9 Tahun 2021 tentang Badan Percepatan Penyelenggaraan
+  Perumahan
+tentang: Badan Percepatan Penyelenggaraan Perumahan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161805/perpres-no-9-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154473/Perpres%20Nomor%209%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_9_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: perpres_9_2021_2021-02-02.txt
+  pasal_count: 56
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e2fc663778747268776a5439edc26b83c1fb49069035defcf35dfac21bd4daa5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0015
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.60, jdih.setneg.go.id : 31 hlm.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+  - PERUMAHAN, PERMUKIMAN
+bpk:
+  id: 161805
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154473/Perpres%20Nomor%209%20Tahun%202021.pdf
+    bpk_file_id: 154473
+    filename: Perpres Nomor 9 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_9_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e2fc663778747268776a5439edc26b83c1fb49069035defcf35dfac21bd4daa5
+    bytes: 1484208
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

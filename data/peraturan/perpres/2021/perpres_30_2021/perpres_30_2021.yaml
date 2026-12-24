@@ -1,0 +1,67 @@
+id: perpres_30_2021
+akn: /akn/id/act/perpres/2021/30
+type: perpres
+number: '30'
+year: 2021
+title: Peraturan Presiden Nomor 30 Tahun 2021 tentang Tunjangan Jabatan Fungsional
+  Penggerak Swadaya Masyarakat
+tentang: Tunjangan Jabatan Fungsional Penggerak Swadaya Masyarakat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-04-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/166279/perpres-no-30-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/159196/Perpres%20Nomor%2030%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_30_2021_2021-04-28
+  kind: asli
+  source: official
+  date: '2021-04-28'
+  date_basis: tanggal_penetapan
+  text: perpres_30_2021_2021-04-28.txt
+  pasal_count: 8
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 92394268d6afd28a3635176df8077087998b8cf432cf53cca196d91933384c74
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0087
+tanggal_pengundangan: '2021-04-28'
+tanggal_berlaku: '2021-04-28'
+lembaran_negara: 'LN.2021/No.104, jdih.setneg.go.id : 5 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 166279
+  files:
+  - url: https://peraturan.bpk.go.id/Download/159196/Perpres%20Nomor%2030%20Tahun%202021.pdf
+    bpk_file_id: 159196
+    filename: Perpres Nomor 30 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_30_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 92394268d6afd28a3635176df8077087998b8cf432cf53cca196d91933384c74
+    bytes: 275053
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_63_2007
+      citation: PERPRES No. 63 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Penggerak Swadaya Masyarakat
+      url: https://peraturan.bpk.go.id/Details/42119/perpres-no-63-tahun-2007
+      note: null
+uji_materi: null

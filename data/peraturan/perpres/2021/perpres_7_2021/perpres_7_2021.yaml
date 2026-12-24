@@ -1,0 +1,70 @@
+id: perpres_7_2021
+akn: /akn/id/act/perpres/2021/7
+type: perpres
+number: '7'
+year: 2021
+title: Peraturan Presiden Nomor 7 Tahun 2021 tentang Rencana Aksi Nasional Pencegahan
+  dan Penanggulangan Ekstremisme Berbasis Kekerasan yang Mengarah pada Terorisme Tahun
+  2020-2024
+tentang: Rencana Aksi Nasional Pencegahan dan Penanggulangan Ekstremisme Berbasis
+  Kekerasan yang Mengarah pada Terorisme Tahun 2020-2024
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-01-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/157948/perpres-no-7-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/150424/Perpres%20Nomor%207%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_7_2021_2021-01-06
+  kind: asli
+  source: official
+  date: '2021-01-06'
+  date_basis: tanggal_penetapan
+  text: perpres_7_2021_2021-01-06.txt
+  pasal_count: 12
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e63e52a510f1d468bd8e1b2adb3e6a57efbe02669c0bd6cfc8457b479aee5edb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2021-01-07'
+tanggal_berlaku: '2021-01-07'
+lembaran_negara: 'LN.2021/No.9, jdih.setkab.go.id : 9 hlm.'
+subjek: TERORISME
+bpk:
+  id: 157948
+  files:
+  - url: https://peraturan.bpk.go.id/Download/150424/Perpres%20Nomor%207%20Tahun%202021.pdf
+    bpk_file_id: 150424
+    filename: Perpres Nomor 7 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_7_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e63e52a510f1d468bd8e1b2adb3e6a57efbe02669c0bd6cfc8457b479aee5edb
+    bytes: 404723
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/150425/Perpres%20Nomor%207%20Tahun%202021%20-%20Lampiran.pdf
+    bpk_file_id: 150425
+    filename: Perpres Nomor 7 Tahun 2021 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_7_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7c3ae0bf48c4af44707d599b3ff7f243306a57cc52b3021bfdea2df4026d2341
+    bytes: 4884229
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,70 @@
+id: perpres_6_2021
+akn: /akn/id/act/perpres/2021/6
+type: perpres
+number: '6'
+year: 2021
+title: Peraturan Presiden Nomor 6 Tahun 2021 tentang Tunjangan Jabatan Fungsional
+  Pranata Keuangan Anggaran Pendapatan dan Belanja Negara
+tentang: Tunjangan Jabatan Fungsional Pranata Keuangan Anggaran Pendapatan dan Belanja
+  Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-01-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/157703/perpres-no-6-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/150174/Perpres%20Nomor%206%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_6_2021_2021-01-06
+  kind: asli
+  source: official
+  date: '2021-01-06'
+  date_basis: tanggal_penetapan
+  text: perpres_6_2021_2021-01-06.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dacf9664f8a6434936c2478c2582104c8613aabc9b06ae8def2b0f69df78a741
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0031
+tanggal_pengundangan: '2021-01-07'
+tanggal_berlaku: '2021-01-07'
+lembaran_negara: 'LN.2021/No.8, jdih.setkab.go.id : 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 157703
+  files:
+  - url: https://peraturan.bpk.go.id/Download/150174/Perpres%20Nomor%206%20Tahun%202021.pdf
+    bpk_file_id: 150174
+    filename: Perpres Nomor 6 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_6_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dacf9664f8a6434936c2478c2582104c8613aabc9b06ae8def2b0f69df78a741
+    bytes: 188741
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/150175/Perpres%20Nomor%206%20Tahun%202021%20-%20Lampiran.pdf
+    bpk_file_id: 150175
+    filename: Perpres Nomor 6 Tahun 2021 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_6_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f2efae8758d49721a99df3d63a2c5718e72b614608e6e5bda97cb427c8dcc694
+    bytes: 46498
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

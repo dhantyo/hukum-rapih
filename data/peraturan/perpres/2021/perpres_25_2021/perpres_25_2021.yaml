@@ -1,0 +1,76 @@
+id: perpres_25_2021
+akn: /akn/id/act/perpres/2021/25
+type: perpres
+number: '25'
+year: 2021
+title: Peraturan Presiden Nomor 25 Tahun 2021 tentang Kebijakan Kabupaten/Kota Layak
+  Anak
+tentang: Kebijakan Kabupaten/Kota Layak Anak
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-04-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/165693/perpres-no-25-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/158588/Perpres%20Nomor%2025%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_25_2021_2021-04-06
+  kind: asli
+  source: official
+  date: '2021-04-06'
+  date_basis: tanggal_penetapan
+  text: perpres_25_2021_2021-04-06.txt
+  pasal_count: 14
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1262943527b9c6c32bef0c0a4a5edb083d3bf56b130860e259bd959201db4162
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.003
+tanggal_pengundangan: '2021-04-07'
+tanggal_berlaku: '2021-04-07'
+lembaran_negara: 'LN.2021/No.96, jdih.setkab.go.id : 7 hlm.'
+subjek: HAK ASASI MANUSIA - KELUARGA, PERLINDUNGAN ANAK, PEREMPUAN / WANITA
+bpk:
+  id: 165693
+  files:
+  - url: https://peraturan.bpk.go.id/Download/158588/Perpres%20Nomor%2025%20Tahun%202021.pdf
+    bpk_file_id: 158588
+    filename: Perpres Nomor 25 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_25_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1262943527b9c6c32bef0c0a4a5edb083d3bf56b130860e259bd959201db4162
+    bytes: 461224
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/158589/Perpres%20Nomor%2025%20Tahun%202021%20-%20Lampiran%20I.pdf
+    bpk_file_id: 158589
+    filename: Perpres Nomor 25 Tahun 2021 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_25_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9b1a5816f360db917d4de9e429c7446541c22595405fc43063cda46647e91a95
+    bytes: 864724
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/158590/Perpres%20Nomor%2025%20Tahun%202021%20-%20Lampiran%20II.pdf
+    bpk_file_id: 158590
+    filename: Perpres Nomor 25 Tahun 2021 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_25_2021_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a65a2ede789197516bbea3ed474a00745ecc409969c8e03b7985b8326f125ac4
+    bytes: 3727412
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

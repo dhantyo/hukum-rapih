@@ -1,0 +1,69 @@
+id: perpres_5_2021
+akn: /akn/id/act/perpres/2021/5
+type: perpres
+number: '5'
+year: 2021
+title: Peraturan Presiden Nomor 5 Tahun 2021 tentang Tunjangan Jabatan Fungsional
+  Analis Perbendaharaan Negara
+tentang: Tunjangan Jabatan Fungsional Analis Perbendaharaan Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-01-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/157700/perpres-no-5-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/150170/Perpres%20Nomor%205%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_5_2021_2021-01-06
+  kind: asli
+  source: official
+  date: '2021-01-06'
+  date_basis: tanggal_penetapan
+  text: perpres_5_2021_2021-01-06.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b6378be73359406223a236c312ac248597a2249cf0e6a623f168af90afa8e3fc
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2021-01-07'
+tanggal_berlaku: '2021-01-07'
+lembaran_negara: 'LN.2021/No.7, jdih.setkab.go.id : 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 157700
+  files:
+  - url: https://peraturan.bpk.go.id/Download/150170/Perpres%20Nomor%205%20Tahun%202021.pdf
+    bpk_file_id: 150170
+    filename: Perpres Nomor 5 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_5_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b6378be73359406223a236c312ac248597a2249cf0e6a623f168af90afa8e3fc
+    bytes: 186011
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/150171/Perpres%20Nomor%205%20Tahun%202021%20-%20Lampiran.pdf
+    bpk_file_id: 150171
+    filename: Perpres Nomor 5 Tahun 2021 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_5_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9bae881fe2f43897bed99441030f72be14608486250caa25ebf266d1dec07b69
+    bytes: 43481
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,71 @@
+id: perpres_18_2021
+akn: /akn/id/act/perpres/2021/18
+type: perpres
+number: '18'
+year: 2021
+title: Peraturan Presiden Nomor 18 Tahun 2021 tentang Kementerian Kesehatan
+tentang: Kementerian Kesehatan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2021-03-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/164062/perpres-no-18-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/156871/Perpres%20Nomor%2018%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_18_2021_2021-03-17
+  kind: asli
+  source: official
+  date: '2021-03-17'
+  date_basis: tanggal_penetapan
+  text: perpres_18_2021_2021-03-17.txt
+  pasal_count: 50
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e9fdaaf0c41b99233aba819f1f2c040d340e16650321a62b1317e36ae95c85fb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0035
+tanggal_pengundangan: '2021-03-19'
+tanggal_berlaku: '2021-03-19'
+lembaran_negara: 'LN.2021/No.83, jdih.setkab.go.id : 22 hlm.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 164062
+  files:
+  - url: https://peraturan.bpk.go.id/Download/156871/Perpres%20Nomor%2018%20Tahun%202021.pdf
+    bpk_file_id: 156871
+    filename: Perpres Nomor 18 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_18_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e9fdaaf0c41b99233aba819f1f2c040d340e16650321a62b1317e36ae95c85fb
+    bytes: 1040262
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_161_2024
+      citation: Perpres No. 161 Tahun 2024
+      tentang: Kementerian Kesehatan
+      url: https://peraturan.bpk.go.id/Details/306704/perpres-no-161-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_35_2015
+      citation: PERPRES No. 35 Tahun 2015
+      tentang: Kementerian Kesehatan
+      url: https://peraturan.bpk.go.id/Details/41762/perpres-no-35-tahun-2015
+      note: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: perpres_42_2021
+akn: /akn/id/act/perpres/2021/42
+type: perpres
+number: '42'
+year: 2021
+title: Peraturan Presiden Nomor 42 Tahun 2021 tentang Universitas Islam Negeri Raden
+  Mas Said Surakarta
+tentang: Universitas Islam Negeri Raden Mas Said Surakarta
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-05-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/167773/perpres-no-42-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/160708/Perpres%20Nomor%2042%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_42_2021_2021-05-11
+  kind: asli
+  source: official
+  date: '2021-05-11'
+  date_basis: tanggal_penetapan
+  text: perpres_42_2021_2021-05-11.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b248b6bda5dae34fada1c59f3b04cfe590624815b1ddb517a8f52dc7aedb3708
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0069
+tanggal_pengundangan: '2021-05-11'
+tanggal_berlaku: '2021-05-11'
+lembaran_negara: 'LN.2021/No.121, jdih.setneg.go.id : 5 hlm.'
+subjek: PENDIDIKAN
+bpk:
+  id: 167773
+  files:
+  - url: https://peraturan.bpk.go.id/Download/160708/Perpres%20Nomor%2042%20Tahun%202021.pdf
+    bpk_file_id: 160708
+    filename: Perpres Nomor 42 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_42_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b248b6bda5dae34fada1c59f3b04cfe590624815b1ddb517a8f52dc7aedb3708
+    bytes: 303599
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_1_2011
+      citation: PERPRES No. 1 Tahun 2011
+      tentang: Perubahan Sekolah Tinggi Agama Islam Negeri Surakarta Menjadi Institut
+        Agama Islam Negeri Surakarta
+      url: https://peraturan.bpk.go.id/Details/41137/perpres-no-1-tahun-2011
+      note: null
+uji_materi: null

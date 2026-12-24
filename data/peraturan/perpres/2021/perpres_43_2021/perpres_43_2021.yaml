@@ -1,0 +1,67 @@
+id: perpres_43_2021
+akn: /akn/id/act/perpres/2021/43
+type: perpres
+number: '43'
+year: 2021
+title: Peraturan Presiden Nomor 43 Tahun 2021 tentang Universitas Islam Negeri Sultan
+  Aji Muhammad Idris Samarinda
+tentang: Universitas Islam Negeri Sultan Aji Muhammad Idris Samarinda
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-05-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/167775/perpres-no-43-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/160710/Perpres%20Nomor%2043%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_43_2021_2021-05-11
+  kind: asli
+  source: official
+  date: '2021-05-11'
+  date_basis: tanggal_penetapan
+  text: perpres_43_2021_2021-05-11.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 847feeed63aa01fc73b1a57b7d6c08183572fd703b42be12e4cd340876198c8e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0067
+tanggal_pengundangan: '2021-05-11'
+tanggal_berlaku: '2021-05-11'
+lembaran_negara: 'LN.2021/No.122, jdih.setneg.go.id : 5 hlm.'
+subjek: PENDIDIKAN
+bpk:
+  id: 167775
+  files:
+  - url: https://peraturan.bpk.go.id/Download/160710/Perpres%20Nomor%2043%20Tahun%202021.pdf
+    bpk_file_id: 160710
+    filename: Perpres Nomor 43 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_43_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 847feeed63aa01fc73b1a57b7d6c08183572fd703b42be12e4cd340876198c8e
+    bytes: 236028
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_140_2014
+      citation: PERPRES No. 140 Tahun 2014
+      tentang: Perubahan Sekolah Tinggi Agama Islam Negeri Samarinda Menjadi Institut
+        Agama Islam Negeri Samarinda
+      url: https://peraturan.bpk.go.id/Details/41649/perpres-no-140-tahun-2014
+      note: null
+uji_materi: null

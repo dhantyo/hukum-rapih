@@ -1,0 +1,62 @@
+id: perpres_11_2021
+akn: /akn/id/act/perpres/2021/11
+type: perpres
+number: '11'
+year: 2021
+title: Peraturan Presiden Nomor 11 Tahun 2021 tentang Kerja Sama antara Pemerintah
+  Pusat dengan Badan Usaha Milik Negara dalam Penyelenggaraan Geospasial Dasar
+tentang: Kerja Sama antara Pemerintah Pusat dengan Badan Usaha Milik Negara dalam
+  Penyelenggaraan Geospasial Dasar
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161827/perpres-no-11-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154496/Perpres%20Nomor%2011%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_11_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: perpres_11_2021_2021-02-02.txt
+  pasal_count: 33
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e2b76b426be148bfae7b651e7c4c67a7f882451dd735b639ce9016d2ce7c8064
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 11
+  ocr_unknown: 61
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0168
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.62, jdih.setneg.go.id : 22 hlm.'
+subjek: BUMN - PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN -
+  TERITORIAL INDONESIA
+bpk:
+  id: 161827
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154496/Perpres%20Nomor%2011%20Tahun%202021.pdf
+    bpk_file_id: 154496
+    filename: Perpres Nomor 11 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_11_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e2b76b426be148bfae7b651e7c4c67a7f882451dd735b639ce9016d2ce7c8064
+    bytes: 2329147
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

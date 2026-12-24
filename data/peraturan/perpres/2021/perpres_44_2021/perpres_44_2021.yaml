@@ -1,0 +1,67 @@
+id: perpres_44_2021
+akn: /akn/id/act/perpres/2021/44
+type: perpres
+number: '44'
+year: 2021
+title: Peraturan Presiden Nomor 44 Tahun 2021 tentang Universitas Islam Negeri Kiai
+  Haji Achmad Siddiq Jember
+tentang: Universitas Islam Negeri Kiai Haji Achmad Siddiq Jember
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-05-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/167777/perpres-no-44-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/160712/Perpres%20Nomor%2044%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_44_2021_2021-05-11
+  kind: asli
+  source: official
+  date: '2021-05-11'
+  date_basis: tanggal_penetapan
+  text: perpres_44_2021_2021-05-11.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1bdfaf9bca8f2b6a5a47f7f62ddd14a69c3f5002bbe45445166eda41e9e2b3b0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 24
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0402
+tanggal_pengundangan: '2021-05-11'
+tanggal_berlaku: '2021-05-11'
+lembaran_negara: 'LN.2021/No.123, jdih.setneg.go.id : 5 hlm.'
+subjek: PENDIDIKAN
+bpk:
+  id: 167777
+  files:
+  - url: https://peraturan.bpk.go.id/Download/160712/Perpres%20Nomor%2044%20Tahun%202021.pdf
+    bpk_file_id: 160712
+    filename: Perpres Nomor 44 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_44_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1bdfaf9bca8f2b6a5a47f7f62ddd14a69c3f5002bbe45445166eda41e9e2b3b0
+    bytes: 224885
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_142_2014
+      citation: PERPRES No. 142 Tahun 2014
+      tentang: Perubahan Sekolah Tinggi Agama Islam Negeri Jember Menjadi Institut
+        Agama Islam Negeri Jember
+      url: https://peraturan.bpk.go.id/Details/41653/perpres-no-142-tahun-2014
+      note: null
+uji_materi: null

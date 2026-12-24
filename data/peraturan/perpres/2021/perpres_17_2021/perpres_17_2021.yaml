@@ -1,0 +1,61 @@
+id: perpres_17_2021
+akn: /akn/id/act/perpres/2021/17
+type: perpres
+number: '17'
+year: 2021
+title: Peraturan Presiden Nomor 17 Tahun 2021 tentang Tunjangan Jabatan Fungsional
+  Penguji Keselamatan dan Kesehatan Kerja
+tentang: Tunjangan Jabatan Fungsional Penguji Keselamatan dan Kesehatan Kerja
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-03-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/163389/perpres-no-17-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/156136/Perpres%20Nomor%2017%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_17_2021_2021-03-03
+  kind: asli
+  source: official
+  date: '2021-03-03'
+  date_basis: tanggal_penetapan
+  text: perpres_17_2021_2021-03-03.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b59c14c29ae72779ce64b7504db22b1af7d7f0f8ca5c8f6cf9f42bb2183af0f9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0095
+tanggal_pengundangan: '2021-03-04'
+tanggal_berlaku: '2021-03-04'
+lembaran_negara: 'LN.2021/No.74, jdih.setkab.go.id : 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 163389
+  files:
+  - url: https://peraturan.bpk.go.id/Download/156136/Perpres%20Nomor%2017%20Tahun%202021.pdf
+    bpk_file_id: 156136
+    filename: Perpres Nomor 17 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_17_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b59c14c29ae72779ce64b7504db22b1af7d7f0f8ca5c8f6cf9f42bb2183af0f9
+    bytes: 330315
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

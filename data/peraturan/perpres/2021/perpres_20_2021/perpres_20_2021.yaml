@@ -1,0 +1,69 @@
+id: perpres_20_2021
+akn: /akn/id/act/perpres/2021/20
+type: perpres
+number: '20'
+year: 2021
+title: Peraturan Presiden Nomor 20 Tahun 2021 tentang Hak Keuangan dan Fasilitas Bagi
+  Ketua, Wakil Ketua, dan Anggota Badan Nasional Sertifikasi Profesi
+tentang: Hak Keuangan dan Fasilitas Bagi Ketua, Wakil Ketua, dan Anggota Badan Nasional
+  Sertifikasi Profesi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-03-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/164850/perpres-no-20-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/157727/Perpres%20Nomor%2020%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_20_2021_2021-03-31
+  kind: asli
+  source: official
+  date: '2021-03-31'
+  date_basis: tanggal_penetapan
+  text: perpres_20_2021_2021-03-31.txt
+  pasal_count: 8
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c9a38159dc535a1eca82e89ce80211bd07c95b522a147db784fb50d3bd25da90
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2021-04-06'
+tanggal_berlaku: '2021-04-06'
+lembaran_negara: 'LN.2021/No.89, jdih.setkab.go.id : 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 164850
+  files:
+  - url: https://peraturan.bpk.go.id/Download/157727/Perpres%20Nomor%2020%20Tahun%202021.pdf
+    bpk_file_id: 157727
+    filename: Perpres Nomor 20 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_20_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c9a38159dc535a1eca82e89ce80211bd07c95b522a147db784fb50d3bd25da90
+    bytes: 364962
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_110_2006
+      citation: PERPRES No. 110 Tahun 2006
+      tentang: Honorarium Bagi Ketua, Wakil Ketua, dan Anggota Badan Nasional Sertifikasi
+        Profesi
+      url: https://peraturan.bpk.go.id/Details/42039/perpres-no-110-tahun-2006
+      note: null
+uji_materi: null

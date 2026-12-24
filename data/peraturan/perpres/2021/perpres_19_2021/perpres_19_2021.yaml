@@ -1,0 +1,69 @@
+id: perpres_19_2021
+akn: /akn/id/act/perpres/2021/19
+type: perpres
+number: '19'
+year: 2021
+title: Peraturan Presiden Nomor 19 Tahun 2021 tentang Pengelolaan Taman Mini Indonesia
+  Indah
+tentang: Pengelolaan Taman Mini Indonesia Indah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-03-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/164520/perpres-no-19-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/157344/Perpres%20Nomor%2019%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_19_2021_2021-03-31
+  kind: asli
+  source: official
+  date: '2021-03-31'
+  date_basis: tanggal_penetapan
+  text: perpres_19_2021_2021-03-31.txt
+  pasal_count: 9
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 64b9a556501712ab12af1bde765acf57e3a5195e3178a84d0a573968959a93f9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0071
+tanggal_pengundangan: '2021-04-01'
+tanggal_berlaku: '2021-04-01'
+lembaran_negara: 'LN.2021/No.88, jdih.setkab.go.id : 5 hlm.'
+subjek: PARIWISATA DAN KEBUDAYAAN - PENDIDIKAN - PENGELOLAAN BARANG MILIK NEGARA /
+  DAERAH
+bpk:
+  id: 164520
+  files:
+  - url: https://peraturan.bpk.go.id/Download/157344/Perpres%20Nomor%2019%20Tahun%202021.pdf
+    bpk_file_id: 157344
+    filename: Perpres Nomor 19 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_19_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 64b9a556501712ab12af1bde765acf57e3a5195e3178a84d0a573968959a93f9
+    bytes: 255688
+    archive_url: null
+  status_peraturan:
+    Mencabut sebagian:
+    - id: null
+      citation: KEPPRES No. 51 Tahun 1977
+      tentang: TAMAN MINI INDONESIA INDAH DIMILIKI NEGARA DAN DIKELOLA OLEH YAYASAN
+        HARAPAN KITA
+      url: https://peraturan.bpk.go.id/Details/78802/keppres-no-51-tahun-1977
+      note: Pada saat Perpres ini mulai berlaku, Diktum Kedua dan Diktum Ketiga Keppres
+        Nomor 51 Tahun 1977, dicabut dan dinyatakan tidak berlaku.
+uji_materi: null

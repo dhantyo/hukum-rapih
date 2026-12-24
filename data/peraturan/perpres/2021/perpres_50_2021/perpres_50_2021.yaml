@@ -1,0 +1,93 @@
+id: perpres_50_2021
+akn: /akn/id/act/perpres/2021/50
+type: perpres
+number: '50'
+year: 2021
+title: Peraturan Presiden Nomor 50 Tahun 2021 tentang Perubahan Kedua atas Peraturan
+  Presiden Nomor 99 Tahun 2020 tentang Pengadaan Vaksin dan Pelaksanaan Vaksinasi
+  Dalam Rangka Penanggulangan Pandemi Corona Virus Disease 2019 (COVID-19)
+tentang: Perubahan Kedua atas Peraturan Presiden Nomor 99 Tahun 2020 tentang Pengadaan
+  Vaksin dan Pelaksanaan Vaksinasi Dalam Rangka Penanggulangan Pandemi Corona Virus
+  Disease 2019 (COVID-19)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2021-05-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/167788/perpres-no-50-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/160723/Perpres%20Nomor%2050%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_50_2021_2021-05-25
+  kind: asli
+  source: official
+  date: '2021-05-25'
+  date_basis: tanggal_penetapan
+  text: perpres_50_2021_2021-05-25.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d70c6391c5972ff61afa8993cd7ef74ac97b76b2e1cf12a298bfec8433a86b1a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0086
+tanggal_pengundangan: '2021-05-25'
+tanggal_berlaku: '2021-05-25'
+lembaran_negara: 'LN.2021/No.129, jdih.setneg.go.id : 5 hlm.'
+subjek: KESEHATAN - PENGADAAN BARANG / JASA - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+  - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA - COVID-19
+  / CORONA
+bpk:
+  id: 167788
+  files:
+  - url: https://peraturan.bpk.go.id/Download/160723/Perpres%20Nomor%2050%20Tahun%202021.pdf
+    bpk_file_id: 160723
+    filename: Perpres Nomor 50 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_50_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d70c6391c5972ff61afa8993cd7ef74ac97b76b2e1cf12a298bfec8433a86b1a
+    bytes: 362317
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_48_2023
+      citation: PERPRES No. 48 Tahun 2023
+      tentang: Pengakhiran Penanganan Pandemi Corona Virus Disease 2019 (Covid-19)
+      url: https://peraturan.bpk.go.id/Details/257684/perpres-no-48-tahun-2023
+      note: null
+    Diubah dengan:
+    - id: perpres_33_2022
+      citation: PERPRES No. 33 Tahun 2022
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 99 Tahun 2020 tentang
+        Pengadaan Vaksin dan Pelaksanaan Vaksinasi dalam Rangka Penanggulangan Pandemi
+        Corona Virus Disease 2019 (Covid-19)
+      url: https://peraturan.bpk.go.id/Details/199376/perpres-no-33-tahun-2022
+      note: null
+    Mengubah:
+    - id: perpres_14_2021
+      citation: PERPRES No. 14 Tahun 2021
+      tentang: Perubahan atas Peraturan Presiden Nomor 99 Tahun 2020 tentang Pengadaan
+        Vaksin dan Pelaksanaan Vaksinasi Dalam Rangka Penanggulangan Pandemi Corona
+        Virus Disease 2019 (Covid-19)
+      url: https://peraturan.bpk.go.id/Details/161210/perpres-no-14-tahun-2021
+      note: null
+    - id: perpres_99_2020
+      citation: PERPRES No. 99 Tahun 2020
+      tentang: Pengadaan Vaksin dan Pelaksanaan Vaksinasi dalam Rangka Penanggulangan
+        Pandemi Corona Virus Disease 2019 (Covid-19)
+      url: https://peraturan.bpk.go.id/Details/147944/perpres-no-99-tahun-2020
+      note: null
+uji_materi: null
