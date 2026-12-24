@@ -72,11 +72,11 @@ def _articles(nodes: list[Node], found: list[tuple[Node, list[Node]]]) -> list[t
     return found
 
 
-def _wording(laws: Laws, change: dict) -> dict | None:
-    """The new wording of the pasal that ``change`` made, as its amending law prints it."""
+def _wording(laws: Laws, change: dict, target: str) -> dict | None:
+    """The new wording of the pasal of ``target`` that ``change`` made, as its amending law prints it."""
     if change.get("instruction") is None:
         return None
-    data = laws.amending_law(change["by"])
+    data = laws.amending_law(change["by"], target)
     instruction = next((i for i in data["instructions"] if i["n"] == change["instruction"]), None) \
         if data else None
     return next((p for p in instruction["pasal"] if p["num"] == change["pasal"]), None) \
@@ -116,7 +116,7 @@ def merged_doc(laws: Laws, koleksi: Koleksi, point_id: str, original: Document) 
         pasal, by = change["pasal"], change["by"]
         everything = _articles(body, [])
         found = next((a[0] for a in everything if a[0].get("num") == pasal), None)
-        wording = _wording(laws, change)
+        wording = _wording(laws, change, koleksi.base.id)
         if change["type"] == "dihapus":
             kind = "dihapus"
             if found:
@@ -138,7 +138,7 @@ def merged_doc(laws: Laws, koleksi: Koleksi, point_id: str, original: Document) 
             unreadable[pasal] = None
         elif not (wording or {}).get("ayat"):    # new wording of some ayat leaves the rest unread
             unreadable.pop(pasal, None)
-        href = laws.href(by)
+        href = laws.change_href(by, koleksi.base.id)
         notes.setdefault(pasal, []).append({
             "kind": kind, "label": cite_id(by), "href": UNDEFINED if href is None else href,
             "by": by})

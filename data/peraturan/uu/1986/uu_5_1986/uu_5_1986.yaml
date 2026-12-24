@@ -456,14 +456,13 @@ history:
     - uu_51_2009
     order: 2
     counts:
-      diubah: 26
+      diubah: 25
       disisipkan: 15
       dihapus: 1
     missing_before: 0
-    unreadable:
-    - '144'
+    unreadable: []
     not_applied: []
-    complete: false
+    complete: true
   changes:
   - pasal: '2'
     type: diubah
@@ -957,9 +956,3 @@ history:
     instruction: 32
     point: uu_5_1986_2009-10-29
     wording: read
-  - pasal: '144'
-    type: diubah
-    by: uu_51_2009
-    instruction: 32
-    point: uu_5_1986_2009-10-29
-    wording: unreadable

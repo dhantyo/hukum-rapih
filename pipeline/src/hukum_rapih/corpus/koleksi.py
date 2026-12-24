@@ -82,8 +82,14 @@ class Collections:
         self._of: dict[str, Koleksi] = {koleksi.base.id: koleksi for koleksi in self.all}
         for koleksi in self.all:
             for member in self.members(koleksi):
-                if member.role != "pendahulu":
+                if member.role != "pendahulu" and not self._is_omnibus(member.law):
                     self._of.setdefault(member.id, koleksi)
+
+    def _is_omnibus(self, law: Regulation | None) -> bool:
+        """An omnibus law, or the law enacting one, belongs to none of the laws it amends."""
+        return law is not None and any(
+            other is not None and other.omnibus
+            for other in (law, *map(self.regulations.get, law.relationships["enacts"])))
 
     def _named(self, data_dir: Path) -> list[Koleksi]:
         found = []

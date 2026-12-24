@@ -17,6 +17,9 @@ relationships:
   amends: []
   amended_by:
   - uu_3_2020
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   - uu_2_2025
   revokes:
   - uu_11_1967
@@ -265,6 +268,37 @@ history:
         sehingga berbunyi sebagai berikut:'
       affects_wording: false
     complete: true
+  - id: uu_4_2009_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 2
+    counts:
+      diubah: 1
+      disisipkan: 1
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_4_2009_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 3
+    counts:
+      diubah: 1
+      disisipkan: 1
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
   - id: uu_4_2009_2025-03-19
     kind: gabungan
     date: '2025-03-19'
@@ -276,14 +310,14 @@ history:
       diubah: 21
       disisipkan: 8
       dihapus: 0
-    missing_before: 2
+    missing_before: 0
     unreadable: []
     not_applied:
     - by: uu_2_2025
       instruction: 8
       header: Penjelasan Pasal 38 huruf a diubah sebagaimana tercantum dalam penjelasan.
       affects_wording: false
-    complete: false
+    complete: true
   changes:
   - pasal: '1'
     type: diubah
@@ -1172,6 +1206,30 @@ history:
     by: uu_3_2020
     instruction: 124
     point: uu_4_2009_2020-06-10
+    wording: read
+  - pasal: 128A
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 1
+    point: uu_4_2009_2020-11-02
+    wording: read
+  - pasal: '162'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_4_2009_2020-11-02
+    wording: read
+  - pasal: 128A
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_4_2009_2022-12-30
+    wording: read
+  - pasal: '162'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_4_2009_2022-12-30
     wording: read
   - pasal: '1'
     type: diubah

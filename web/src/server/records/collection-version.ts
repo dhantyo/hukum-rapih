@@ -1,13 +1,17 @@
 import * as v from "valibot";
 
 import { parseRecord } from "../../lib/parse-record.ts";
-import { internalLink, unreadChange } from "../../lib/schemas.ts";
+import {
+  amendingLawLink,
+  internalLink,
+  unreadChange,
+} from "../../lib/schemas.ts";
 import { readActiveReleaseText } from "../corpus.ts";
 import { readerText } from "./reader-text.ts";
 
 const citation = v.object({
   label: v.string(),
-  href: v.optional(internalLink),
+  href: v.optional(amendingLawLink),
 });
 
 const collectionVersion = v.object({
@@ -46,7 +50,7 @@ const collectionVersion = v.object({
       v.object({
         kind: v.picklist(["diubah", "disisipkan", "dihapus", "unreadable"]),
         label: v.string(),
-        href: v.optional(internalLink),
+        href: v.optional(amendingLawLink),
         by: v.string(),
       })
     )

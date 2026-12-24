@@ -113,6 +113,18 @@ class Regulation:
     struck: Ruling | None = None    # the dated MK ruling that the whole of it does not bind
 
     @property
+    def omnibus(self) -> bool:
+        """Whether it changes other laws from pasal of its own (Cipta Kerja), so that it is a law of
+        its own beside being an amendment of each (decision 0084)."""
+        return any(a.get("at") for a in self.relationships["amends"])
+
+    @property
+    def listed_amends(self) -> list[dict]:
+        """The ``amends`` its page and its row list: none for an omnibus law while the changes to
+        some laws are not read, since the others would pass for all it amends (decision 0084)."""
+        return [] if self.omnibus and self.unread_changes else self.relationships["amends"]
+
+    @property
     def path(self) -> str:
         """The law's site path without the leading slash: ``uu/4/2009/``, or ``uud/1945/`` for
         a regulation with no number."""
@@ -225,7 +237,8 @@ def _from_record(rec: dict, folder: Path, archived: dict[str, str]) -> Regulatio
         repeals=_repeals(rec.get("relations")),
         unread_changes={rel["target"]: rel["at"].removeprefix("Pasal ")
                         for rel in rec.get("relations") or ()
-                        if rel["type"] == "substitution" and rel["confidence"] == "clean"},
+                        if rel["type"] == "substitution" and rel["confidence"] == "clean"
+                        and rel["target"] not in {a["id"] for a in rec["relationships"]["amends"]}},
         struck=struck,
     )
 
@@ -338,11 +351,15 @@ class Regulations:
         """How many times a law was amended: the laws we know, or more when an amending law's
         title says so ("perubahan keempat" while we only know two)."""
         orders = []
-        for by_id in law.relationships["amended_by"]:
+        amended_by = law.relationships["amended_by"]
+        for by_id in amended_by:
             by = self.get(by_id)
+            # the law enacting a Perppu that amended it is no amendment of its own (history.py)
+            if by and set(by.relationships["enacts"]) & set(amended_by):
+                continue
             order = (amends_entry(by, law.id) or {}).get("order")
             orders.append(1 if order is None else order)
-        return max(len(law.relationships["amended_by"]), *orders, 0)
+        return max(len(orders), *orders, 0)
 
 
 def _by_folders(path: Path) -> tuple[str, ...]:

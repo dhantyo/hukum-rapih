@@ -48,7 +48,7 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from . import amendments
+from . import amendments, omnibus
 from .records import load_record, save_record
 from .relations import _pasal_numbers
 
@@ -156,7 +156,7 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
         relationships = (amending or {}).get("relationships") or {}
         entry = next((a for a in relationships.get("amends") or [] if a.get("id") == rec["id"]), None)
         text = _text(amending, folders[by]) if amending else ""
-        found = amendments.instructions(text) if text else []
+        found = omnibus.instructions_for(text, entry) if text else []
         # A law that makes a Perppu which amended this law a law ("Penetapan Peraturan Pemerintah
         # Pengganti Undang-Undang Nomor 1 Tahun 2016 ... menjadi Undang-Undang") adds no change
         # of its own: the Perppu's are merged at the Perppu's point. It joins that point and

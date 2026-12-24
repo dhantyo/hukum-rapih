@@ -31,8 +31,9 @@ LEVELS = {"uud": "a", "uud-perubahan": "a", "uu": "c", "perppu": "c", "pp": "d",
 
 
 def is_change(law: Regulation) -> bool:
-    """A law that amends another or enacts a Perppu: a change to a text, not a line of its own."""
-    return bool(law.relationships["amends"] or law.relationships["enacts"])
+    """A law that amends another or enacts a Perppu: a change to a text, not a line of its own. An
+    omnibus law has a line of its own too."""
+    return bool(law.relationships["amends"] and not law.omnibus or law.relationships["enacts"])
 
 
 class Lines:

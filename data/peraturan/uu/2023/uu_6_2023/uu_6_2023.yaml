@@ -16,7 +16,10 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/246523/uu-no-6-tahun-2023
 source_pdf_url: https://peraturan.bpk.go.id/Download/302681/UU%20Nomor%206%20Tahun%202023.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_4_2009
+  - id: uu_13_2003
+  - id: uu_40_2007
   amended_by: []
   revokes: []
   revoked_by: []
