@@ -1,0 +1,61 @@
+id: pp_35_1953
+akn: /akn/id/act/pp/1953/35
+type: pp
+number: '35'
+year: 1953
+title: Peraturan Pemerintah Nomor 35 Tahun 1953 tentang Susunan dan Pimpinan Kementerian
+  Pertahanan
+tentang: Susunan dan Pimpinan Kementerian Pertahanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1953-11-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77798/pp-no-35-tahun-1953
+source_pdf_url: https://peraturan.bpk.go.id/Download/69058/PP%20No.%20035%20Tahun%201953.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_35_1953_1953-11-02
+  kind: asli
+  source: official
+  date: '1953-11-02'
+  date_basis: tanggal_penetapan
+  text: pp_35_1953_1953-11-02.txt
+  pasal_count: 8
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2ff7cd0eaaca7248cd077ae91d5b268aadb4dbdc7d2843be3291e380fc571957
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1953-11-03'
+tanggal_berlaku: '1953-11-03'
+lembaran_negara: 'LN. 1953/No. 65, TLN. No. 464, LLBPHN : 3 HLM'
+subjek: STRUKTUR ORGANISASI
+bpk:
+  id: 77798
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69058/PP%20No.%20035%20Tahun%201953.pdf
+    bpk_file_id: 69058
+    filename: PP No. 035 Tahun 1953.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1953/pp_35_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2ff7cd0eaaca7248cd077ae91d5b268aadb4dbdc7d2843be3291e380fc571957
+    bytes: 29691
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_1957
+      citation: PP No. 7 Tahun 1957
+      tentang: Susunan Kementerian Pertahanan
+      url: https://peraturan.bpk.go.id/Details/76660/pp-no-7-tahun-1957
+      note: null
+uji_materi: null

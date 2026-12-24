@@ -1,0 +1,64 @@
+id: pp_20_1953
+akn: /akn/id/act/pp/1953/20
+type: pp
+number: '20'
+year: 1953
+title: Peraturan Pemerintah Nomor 20 Tahun 1953 tentang Pengeluaran Uang Kertas Pemerintah
+tentang: Pengeluaran Uang Kertas Pemerintah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1953-05-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77756/pp-no-20-tahun-1953
+source_pdf_url: https://peraturan.bpk.go.id/Download/69007/PP%20No.%20020%20tahun%201953.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1953_1953-05-11
+  kind: asli
+  source: official
+  date: '1953-05-11'
+  date_basis: tanggal_penetapan
+  text: pp_20_1953_1953-05-11.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 136f88ac06c2cd4318805f237afd2c69807f80b19eedcfffd8456903c71da3b8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1953-05-12'
+lembaran_negara: 'LN. 1953/No. 34, TLN. No. 402, LLBPHN : 2 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN - PEREKONOMIAN
+bpk:
+  id: 77756
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69007/PP%20No.%20020%20tahun%201953.pdf
+    bpk_file_id: 69007
+    filename: PP No. 020 tahun 1953.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1953/pp_20_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 136f88ac06c2cd4318805f237afd2c69807f80b19eedcfffd8456903c71da3b8
+    bytes: 26968
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_22_1955
+      citation: PP No. 22 Tahun 1955
+      tentang: Tambahan Pengeluaran Uang Kertas Pemerintah
+      url: https://peraturan.bpk.go.id/Details/77132/pp-no-22-tahun-1955
+      note: null
+    - id: pp_38_1954
+      citation: PP No. 38 Tahun 1954
+      tentang: Tambahan Pengeluaran Uang Kertas Pemerintah
+      url: https://peraturan.bpk.go.id/Details/77557/pp-no-38-tahun-1954
+      note: null
+uji_materi: null

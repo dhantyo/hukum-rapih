@@ -1,0 +1,56 @@
+id: pp_31_1953
+akn: /akn/id/act/pp/1953/31
+type: pp
+number: '31'
+year: 1953
+title: Peraturan Pemerintah Nomor 31 Tahun 1953 tentang Penetapan Kedudukan Pegawai
+  Pada Jawatan Kereta Api, yang Berasal dari Perusahaan Kereta Api Partikelir
+tentang: Penetapan Kedudukan Pegawai Pada Jawatan Kereta Api, yang Berasal dari Perusahaan
+  Kereta Api Partikelir
+short_name: null
+status: berlaku
+tanggal_penetapan: '1953-08-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77783/pp-no-31-tahun-1953
+source_pdf_url: https://peraturan.bpk.go.id/Download/69034/PP%20No.%20031%20Tahun%201953.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1953_1953-08-07
+  kind: asli
+  source: official
+  date: '1953-08-07'
+  date_basis: tanggal_penetapan
+  text: pp_31_1953_1953-08-07.txt
+  pasal_count: 8
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 56e32b6fd6bd1619c6d02491853f7ccab0afc91a439cc46ca4344b3317f89be8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1953-09-02'
+tanggal_berlaku: '1953-09-02'
+lembaran_negara: 'LN. 1953/No. 60, TLN. No. 449, LLBPHN : 4 HLM'
+subjek: KETENAGAKERJAAN
+bpk:
+  id: 77783
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69034/PP%20No.%20031%20Tahun%201953.pdf
+    bpk_file_id: 69034
+    filename: PP No. 031 Tahun 1953.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1953/pp_31_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 56e32b6fd6bd1619c6d02491853f7ccab0afc91a439cc46ca4344b3317f89be8
+    bytes: 32042
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,57 @@
+id: pp_25_1953
+akn: /akn/id/act/pp/1953/25
+type: pp
+number: '25'
+year: 1953
+title: Peraturan Pemerintah Nomor 25 Tahun 1953 tentang Pemberian Penggantian Pembayaran
+  Uang Penginapan dan Uang Makan di Rumah Penginapan Umum Bagi Menteri Republik Indonesia
+tentang: Pemberian Penggantian Pembayaran Uang Penginapan dan Uang Makan di Rumah
+  Penginapan Umum Bagi Menteri Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1953-05-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77769/pp-no-25-tahun-1953
+source_pdf_url: https://peraturan.bpk.go.id/Download/69020/PP%20No.%20025%20Tahun%201953.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_1953_1953-05-18
+  kind: asli
+  source: official
+  date: '1953-05-18'
+  date_basis: tanggal_penetapan
+  text: pp_25_1953_1953-05-18.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6558ebbd231a15c848c8bb6598e9a33b6cb0a5ad01c65b959a51998baea63c67
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1953-06-11'
+tanggal_berlaku: '1953-01-01'
+lembaran_negara: LN. 1953/No. 49, TLN. No. 420, LLBPHN ; 3 HLM
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 77769
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69020/PP%20No.%20025%20Tahun%201953.pdf
+    bpk_file_id: 69020
+    filename: PP No. 025 Tahun 1953.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1953/pp_25_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6558ebbd231a15c848c8bb6598e9a33b6cb0a5ad01c65b959a51998baea63c67
+    bytes: 27264
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

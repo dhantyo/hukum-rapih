@@ -1,0 +1,64 @@
+id: pp_3_1954
+akn: /akn/id/act/pp/1954/3
+type: pp
+number: '3'
+year: 1954
+title: Peraturan Pemerintah Nomor 3 Tahun 1954 tentang Perubahan Peraturan Pemerintah
+  No. 14 Tahun 1953 (Lembaran-Negara No. 24 Tahun 1953) Tentang Penyelenggaraan "Ordonnantie
+  Op De Loonbelasting"
+tentang: Perubahan Peraturan Pemerintah No. 14 Tahun 1953 (Lembaran-Negara No. 24
+  Tahun 1953) Tentang Penyelenggaraan "Ordonnantie Op De Loonbelasting"
+short_name: null
+status: berlaku
+tanggal_penetapan: '1953-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77267/pp-no-3-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68271/PP%20No.%20003%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1954_1953-12-28
+  kind: asli
+  source: official
+  date: '1953-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_3_1954_1953-12-28.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ae732a003e34b329b2e836474fdfca22b33fc81974331b922bbee465ab85bbfd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-01-04'
+tanggal_berlaku: '1953-09-01'
+lembaran_negara: 'LN. 1954/No. 4, TLN. No. 494, LLBPHN : 2 HLM'
+subjek: PERS, POS, DAN PERIKLANAN
+bpk:
+  id: 77267
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68271/PP%20No.%20003%20Tahun%201954.pdf
+    bpk_file_id: 68271
+    filename: PP No. 003 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_3_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ae732a003e34b329b2e836474fdfca22b33fc81974331b922bbee465ab85bbfd
+    bytes: 24178
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_14_1953
+      citation: PP No. 14 Tahun 1953
+      tentang: Perubahan Peraturan Peraturan Penyelenggaraan "Ordonnantie Op De Loon
+        Belasting"
+      url: https://peraturan.bpk.go.id/Details/77739/pp-no-14-tahun-1953
+      note: null
+uji_materi: null

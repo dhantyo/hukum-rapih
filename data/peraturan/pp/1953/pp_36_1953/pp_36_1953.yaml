@@ -1,0 +1,71 @@
+id: pp_36_1953
+akn: /akn/id/act/pp/1953/36
+type: pp
+number: '36'
+year: 1953
+title: Peraturan Pemerintah Nomor 36 Tahun 1953 tentang Mengubah Lagi Peraturan Pemerintah
+  Nomor 4 Tahun 1950 (Lembaran-Negara Nomor 15 Tahun 1950)
+tentang: Mengubah Lagi Peraturan Pemerintah Nomor 4 Tahun 1950 (Lembaran-Negara Nomor
+  15 Tahun 1950)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1953-10-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77800/pp-no-36-tahun-1953
+source_pdf_url: https://peraturan.bpk.go.id/Download/69060/PP%20No.%20036%20Tahun%201953.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1953_1953-10-12
+  kind: asli
+  source: official
+  date: '1953-10-12'
+  date_basis: tanggal_penetapan
+  text: pp_36_1953_1953-10-12.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 421c3f7e33e455a878ba7841c8204db0693ad36b6e8bee8bca59138191fda6e8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1953-11-07'
+tanggal_berlaku: '1953-11-07'
+lembaran_negara: 'LN. 1953/No. 66, LLBPHN : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 77800
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69060/PP%20No.%20036%20Tahun%201953.pdf
+    bpk_file_id: 69060
+    filename: PP No. 036 Tahun 1953.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1953/pp_36_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 421c3f7e33e455a878ba7841c8204db0693ad36b6e8bee8bca59138191fda6e8
+    bytes: 23281
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_12_1959
+      citation: UU No. 12 Tahun 1959
+      tentang: Kedudukan Keuangan Perdana Menteri, Wakil-Wakil Perdana Menteri, Menteri
+        dan Menteri Muda Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/51412/uu-no-12-tahun-1959
+      note: null
+    Mengubah:
+    - id: pp_4_1950
+      citation: PP No. 4 Tahun 1950
+      tentang: Peraturan Sementara Tentang Gaji, Biaya Penginapan Dan Lain-Lain Tunjangan
+        Bagi Presiden. Perdana Menteri Dan Menteri-Menteri Republik Indonesia Serikat
+      url: https://peraturan.bpk.go.id/Details/77043/pp-no-4-tahun-1950
+      note: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: pp_26_1953
+akn: /akn/id/act/pp/1953/26
+type: pp
+number: '26'
+year: 1953
+title: Peraturan Pemerintah Nomor 26 Tahun 1953 tentang Pengubahan Peraturan Pemerintah
+  Nomor 8 Tahun 1952 (Lembaran-Negara Nomor 13 Tahun 1952), Mengenai Pemberhentian
+  dari Pekerjaan Untuk Sementara Waktu dan Pemberhentian dari Jabatan Negeri Sambil
+  Menunggu Keputusan Lebih Lanjut Bagi Pegawai Negeri Sipil
+tentang: Pengubahan Peraturan Pemerintah Nomor 8 Tahun 1952 (Lembaran-Negara Nomor
+  13 Tahun 1952), Mengenai Pemberhentian dari Pekerjaan Untuk Sementara Waktu dan
+  Pemberhentian dari Jabatan Negeri Sambil Menunggu Keputusan Lebih Lanjut Bagi Pegawai
+  Negeri Sipil
+short_name: null
+status: berlaku
+tanggal_penetapan: '1953-05-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77772/pp-no-26-tahun-1953
+source_pdf_url: https://peraturan.bpk.go.id/Download/69023/PP%20No.%20026%20Tahun%201953.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1953_1953-05-28
+  kind: asli
+  source: official
+  date: '1953-05-28'
+  date_basis: tanggal_penetapan
+  text: pp_26_1953_1953-05-28.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fba4f1d4ab23dc3c77f1e2136f36a830d7ae18dd8c459e908caebe74241d5ece
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9936
+tanggal_pengundangan: '1953-06-05'
+tanggal_berlaku: '1953-06-05'
+lembaran_negara: 'LN. 1953/No. 50, TLN. No. 421, LLBPHN : 3 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77772
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69023/PP%20No.%20026%20Tahun%201953.pdf
+    bpk_file_id: 69023
+    filename: PP No. 026 Tahun 1953.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1953/pp_26_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fba4f1d4ab23dc3c77f1e2136f36a830d7ae18dd8c459e908caebe74241d5ece
+    bytes: 519506
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_8_1952
+      citation: PP No. 8 Tahun 1952
+      tentang: Pemberhentian Dari Pekerjaan Untuk Sementara Waktu Dan Pemberhentian
+        Dari Jabatan Negeri Sambil Menunggu Keputusan Lebih Lanjut Bagi Pegwai Negeri
+        Sipil
+      url: https://peraturan.bpk.go.id/Details/77520/pp-no-8-tahun-1952
+      note: null
+uji_materi: null

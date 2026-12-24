@@ -1,0 +1,72 @@
+id: pp_19_1953
+akn: /akn/id/act/pp/1953/19
+type: pp
+number: '19'
+year: 1953
+title: Peraturan Pemerintah Nomor 19 Tahun 1953 tentang Pengubahan Beberapa Pasal
+  dari Reglemen Dewan-Dewan Perumahan yang Tercantum dalam Staatsblad 1948 Nomor 33,
+  Sebagaimana Telah diubah dan ditambah Yang Terakhir dengan Keputusan di dalam Staatsblad
+  1948 Nomor 217
+tentang: Pengubahan Beberapa Pasal dari Reglemen Dewan-Dewan Perumahan yang Tercantum
+  dalam Staatsblad 1948 Nomor 33, Sebagaimana Telah diubah dan ditambah Yang Terakhir
+  dengan Keputusan di dalam Staatsblad 1948 Nomor 217
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1953-04-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77754/pp-no-19-tahun-1953
+source_pdf_url: https://peraturan.bpk.go.id/Download/69005/PP%20No.%20019%20Tahun%201953.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1953_1953-04-10
+  kind: asli
+  source: official
+  date: '1953-04-10'
+  date_basis: tanggal_penetapan
+  text: pp_19_1953_1953-04-10.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eabbc23f8fc7ecce06afd3eba425472561e152b3140247d55caafc0391c5dc08
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1953-04-23'
+tanggal_berlaku: '1953-04-23'
+lembaran_negara: 'LN. 1953/No. 32, LLBPHN : 2 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 77754
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69005/PP%20No.%20019%20Tahun%201953.pdf
+    bpk_file_id: 69005
+    filename: PP No. 019 Tahun 1953.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1953/pp_19_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eabbc23f8fc7ecce06afd3eba425472561e152b3140247d55caafc0391c5dc08
+    bytes: 24935
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_6_1958
+      citation: PP No. 6 Tahun 1958
+      tentang: Penyerahan Tugas Urusan Perumahan kepada Daerah Tingkat ke-I
+      url: https://peraturan.bpk.go.id/Details/76188/pp-no-6-tahun-1958
+      note: null
+    Mengubah:
+    - id: null
+      citation: ''
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

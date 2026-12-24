@@ -1,0 +1,64 @@
+id: pp_42_1953
+akn: /akn/id/act/pp/1953/42
+type: pp
+number: '42'
+year: 1953
+title: Peraturan Pemerintah Nomor 42 Tahun 1953 tentang Perubahan Status Daerah Bahagian
+  Kota Manado Menjadi Daerah Manado yang Berhak Mengatur dan Mengurus Rumah Tangganya
+  Sendiri
+tentang: Perubahan Status Daerah Bahagian Kota Manado Menjadi Daerah Manado yang Berhak
+  Mengatur dan Mengurus Rumah Tangganya Sendiri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1953-12-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77820/pp-no-42-tahun-1953
+source_pdf_url: https://peraturan.bpk.go.id/Download/69081/PP%20No.%20042%20Tahun%201953.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_1953_1953-12-26
+  kind: asli
+  source: official
+  date: '1953-12-26'
+  date_basis: tanggal_penetapan
+  text: pp_42_1953_1953-12-26.txt
+  pasal_count: 42
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cbd446c3f7e2e03d373000c68b7e17bf1c7e8a386a1417edb6d11f01453837ba
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1953-12-30'
+tanggal_berlaku: '1953-12-30'
+lembaran_negara: 'LN. 1953/No. 87, TLN. No. 491, LLBPHN : 11 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 77820
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69081/PP%20No.%20042%20Tahun%201953.pdf
+    bpk_file_id: 69081
+    filename: PP No. 042 Tahun 1953.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1953/pp_42_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cbd446c3f7e2e03d373000c68b7e17bf1c7e8a386a1417edb6d11f01453837ba
+    bytes: 57109
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_56_1954
+      citation: PP No. 56 Tahun 1954
+      tentang: Pengubahan Peraturan Pemerintah No. 42 Tahun 1953 (Lembaran-Negara
+        No. 87 Tahun 1953)
+      url: https://peraturan.bpk.go.id/Details/77671/pp-no-56-tahun-1954
+      note: null
+uji_materi: null

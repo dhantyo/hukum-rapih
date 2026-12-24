@@ -1,0 +1,55 @@
+id: pp_10_1953
+akn: /akn/id/act/pp/1953/10
+type: pp
+number: '10'
+year: 1953
+title: Peraturan Pemerintah Nomor 10 Tahun 1953 tentang Pelanjutan Pemungutan Opsenten
+  Atas Bea Keluar Atas Karet Rakyat
+tentang: Pelanjutan Pemungutan Opsenten Atas Bea Keluar Atas Karet Rakyat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1953-01-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77720/pp-no-10-tahun-1953
+source_pdf_url: https://peraturan.bpk.go.id/Download/68971/PP%20No.%20010%20Tahun%201953.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1953_1953-01-31
+  kind: asli
+  source: official
+  date: '1953-01-31'
+  date_basis: tanggal_penetapan
+  text: pp_10_1953_1953-01-31.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b53f9ce3671f825ca2364ccee8ea73f34ff6c8dd4e52af87e997f14467149d7e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1953-02-12'
+tanggal_berlaku: '1953-01-01'
+lembaran_negara: 'LN. 1953/No. 16, TLN. No. 366, LLBPHN : 2 HLM'
+subjek: PAJAK DAN RETRIBUSI DAERAH
+bpk:
+  id: 77720
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68971/PP%20No.%20010%20Tahun%201953.pdf
+    bpk_file_id: 68971
+    filename: PP No. 010 Tahun 1953.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1953/pp_10_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b53f9ce3671f825ca2364ccee8ea73f34ff6c8dd4e52af87e997f14467149d7e
+    bytes: 25969
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

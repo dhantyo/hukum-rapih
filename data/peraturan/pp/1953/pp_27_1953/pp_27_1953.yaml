@@ -1,0 +1,56 @@
+id: pp_27_1953
+akn: /akn/id/act/pp/1953/27
+type: pp
+number: '27'
+year: 1953
+title: Peraturan Pemerintah Nomor 27 Tahun 1953 tentang Penunjukan Rumah-Rumah Sakit
+  Partikelir yang Merawat Orang-Orang Miskin dan Orang-Orang yang Kurang Mampu
+tentang: Penunjukan Rumah-Rumah Sakit Partikelir yang Merawat Orang-Orang Miskin dan
+  Orang-Orang yang Kurang Mampu
+short_name: null
+status: berlaku
+tanggal_penetapan: '1953-07-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77775/pp-no-27-tahun-1953
+source_pdf_url: https://peraturan.bpk.go.id/Download/69026/PP%20No.%20027%20Tahun%201953.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_1953_1953-07-17
+  kind: asli
+  source: official
+  date: '1953-07-17'
+  date_basis: tanggal_penetapan
+  text: pp_27_1953_1953-07-17.txt
+  pasal_count: 12
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e70fa6808913f289550dbd25530b443142697a79ba91f536ca172193afb1a310
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1953-06-25'
+tanggal_berlaku: '1953-06-25'
+lembaran_negara: 'LN. 1953/No. 52, TLN. No. 425, LLBPHN : 5 HLM'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 77775
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69026/PP%20No.%20027%20Tahun%201953.pdf
+    bpk_file_id: 69026
+    filename: PP No. 027 Tahun 1953.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1953/pp_27_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e70fa6808913f289550dbd25530b443142697a79ba91f536ca172193afb1a310
+    bytes: 34039
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
