@@ -1,0 +1,60 @@
+id: pp_39_1960
+akn: /akn/id/act/pp/1960/39
+type: pp
+number: '39'
+year: 1960
+title: Peraturan Pemerintah Nomor 39 Tahun 1960 tentang Penggolongan Bahan-Bahan Galian
+tentang: Penggolongan Bahan-Bahan Galian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1960-10-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74989/pp-no-39-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/76252/pp%20no%20039%20%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_1960_1960-10-15
+  kind: asli
+  source: official
+  date: '1960-10-15'
+  date_basis: tanggal_penetapan
+  text: pp_39_1960_1960-10-15.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a0f61d259188775e656dcb61fd33f41bedc99d8d42259e0cbe232e84341541b2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-10-15'
+tanggal_berlaku: '1960-10-15'
+lembaran_negara: 'LN. 1960/No. 126, TLN. No. 2064, LL : 3 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - SUMBER DAYA ALAM
+bpk:
+  id: 74989
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76252/pp%20no%20039%20%20tahun%201960.pdf
+    bpk_file_id: 76252
+    filename: pp no 039  tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_39_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a0f61d259188775e656dcb61fd33f41bedc99d8d42259e0cbe232e84341541b2
+    bytes: 12397
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_25_1964
+      citation: PP No. 25 Tahun 1964
+      tentang: Penggolongan Bahan-Bahan Galian
+      url: https://peraturan.bpk.go.id/Details/71464/pp-no-25-tahun-1964
+      note: null
+uji_materi: null

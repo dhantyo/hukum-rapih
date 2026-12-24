@@ -1,0 +1,74 @@
+id: pp_27_1960
+akn: /akn/id/act/pp/1960/27
+type: pp
+number: '27'
+year: 1960
+title: Peraturan Pemerintah Nomor 27 Tahun 1960 tentang Perubahan Peraturan Pemerintah
+  No. 27 Tahun 1960, Tentang Perubahan Peraturan Pemerintah No. 38 Tahun 1958 Setelah
+  Diubah dan Ditambah dengan Peraturan Pemerintah No. 15 Tahun 1959 Tentang Pendaftaran,
+  Penyaringan dan Pengakuan Veteran Pejuang Kemerdekaan Republik Indoensia
+tentang: Perubahan Peraturan Pemerintah No. 27 Tahun 1960, Tentang Perubahan Peraturan
+  Pemerintah No. 38 Tahun 1958 Setelah Diubah dan Ditambah dengan Peraturan Pemerintah
+  No. 15 Tahun 1959 Tentang Pendaftaran, Penyaringan dan Pengakuan Veteran Pejuang
+  Kemerdekaan Republik Indoensia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-06-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74892/pp-no-27-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65396/pp%20no%20027%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_1960_1960-06-09
+  kind: asli
+  source: official
+  date: '1960-06-09'
+  date_basis: tanggal_penetapan
+  text: pp_27_1960_1960-06-09.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9832dac11d24e384fe8c47181e048eb4018b030c5a0544e01dda401c35fd5dda
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-06-09'
+tanggal_berlaku: '1960-06-09'
+lembaran_negara: 'LN. 1960/No. 75, LL : 2 HLM'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 74892
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65396/pp%20no%20027%20tahun%201960.pdf
+    bpk_file_id: 65396
+    filename: pp no 027 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_27_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9832dac11d24e384fe8c47181e048eb4018b030c5a0544e01dda401c35fd5dda
+    bytes: 23481
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_15_1959
+      citation: PP No. 15 Tahun 1959
+      tentang: Pengubahan dan Penambahan Peraturan Pemerintah No. 38 Tahun 1958 Tentang
+        Pendaftaran, Penyaringan dan Pengakuan Veteran Pejuang Kemerdekaan Republik
+        Indonesia
+      url: https://peraturan.bpk.go.id/Details/75733/pp-no-15-tahun-1959
+      note: null
+    - id: pp_38_1958
+      citation: PP No. 38 Tahun 1958
+      tentang: Pendaftaran Penyaringan dan Pengakuan Veteran Pejuang Kementerian Republik
+        Indonesia
+      url: https://peraturan.bpk.go.id/Details/76328/pp-no-38-tahun-1958
+      note: null
+uji_materi: null

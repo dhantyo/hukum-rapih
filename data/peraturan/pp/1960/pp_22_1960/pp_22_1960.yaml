@@ -1,0 +1,68 @@
+id: pp_22_1960
+akn: /akn/id/act/pp/1960/22
+type: pp
+number: '22'
+year: 1960
+title: Peraturan Pemerintah Nomor 22 Tahun 1960 tentang Perbaikan Penghasilan Pegawai
+  Negeri Bangsa Asing
+tentang: Perbaikan Penghasilan Pegawai Negeri Bangsa Asing
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-04-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74855/pp-no-22-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65359/pp%20no%20022%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1960_1960-04-23
+  kind: asli
+  source: official
+  date: '1960-04-23'
+  date_basis: tanggal_penetapan
+  text: pp_22_1960_1960-04-23.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e4e1dcf6f9e6c449f232a1451c8b3860bcce9d276239c8cbe74c1261cfe277d5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-04-23'
+tanggal_berlaku: '1960-04-01'
+lembaran_negara: 'LN. 1960/No. 54, TLN. No. 1979, LL : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 74855
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65359/pp%20no%20022%20tahun%201960.pdf
+    bpk_file_id: 65359
+    filename: pp no 022 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_22_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e4e1dcf6f9e6c449f232a1451c8b3860bcce9d276239c8cbe74c1261cfe277d5
+    bytes: 27443
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_12_1953
+      citation: PP No. 12 Tahun 1953
+      tentang: Perubahan Peraturan Pemerintah Nomor 10 Tahun 1951 (Lembaran-Negara
+        Nomor 20 Tahun 1951)
+      url: https://peraturan.bpk.go.id/Details/77730/pp-no-12-tahun-1953
+      note: null
+    - id: pp_10_1951
+      citation: PP No. 10 Tahun 1951
+      tentang: Pemberian Tunjangan Luar-Biasa Kepada Para Pegawai Bangsa Asing
+      url: https://peraturan.bpk.go.id/Details/77405/pp-no-10-tahun-1951
+      note: null
+uji_materi: null

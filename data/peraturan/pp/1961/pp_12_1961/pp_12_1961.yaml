@@ -1,0 +1,58 @@
+id: pp_12_1961
+akn: /akn/id/act/pp/1961/12
+type: pp
+number: '12'
+year: 1961
+title: Peraturan Pemerintah Nomor 12 Tahun 1961 tentang Pelaksanaan Undang-Undang
+  Nomor 1 Tahun 1961 Tentang Penetapan Semua Undang-Undang dan Semua Peraturan Pemerintah
+  Pengganti Undang-Undang yang Sudah Ada Sebelum Tanggal 1 Januari 1961 Menjadi Undang-Undang
+tentang: Pelaksanaan Undang-Undang Nomor 1 Tahun 1961 Tentang Penetapan Semua Undang-Undang
+  dan Semua Peraturan Pemerintah Pengganti Undang-Undang yang Sudah Ada Sebelum Tanggal
+  1 Januari 1961 Menjadi Undang-Undang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-03-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72705/pp-no-12-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63188/pp%20no%20012%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1961_1961-03-24
+  kind: asli
+  source: official
+  date: '1961-03-24'
+  date_basis: tanggal_penetapan
+  text: pp_12_1961_1961-03-24.txt
+  pasal_count: 9
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: badfc8236e8ce225b7f4c5e5dfd6a3b4cd2d67b5d3c1b2b0601db9285f833b35
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-03-24'
+tanggal_berlaku: '1961-03-24'
+lembaran_negara: 'LN. 1961/No. 33, TLN. No. 2223, LL : 3 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 72705
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63188/pp%20no%20012%20tahun%201961.pdf
+    bpk_file_id: 63188
+    filename: pp no 012 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_12_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: badfc8236e8ce225b7f4c5e5dfd6a3b4cd2d67b5d3c1b2b0601db9285f833b35
+    bytes: 33607
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

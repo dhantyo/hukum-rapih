@@ -1,0 +1,56 @@
+id: pp_30_1960
+akn: /akn/id/act/pp/1960/30
+type: pp
+number: '30'
+year: 1960
+title: Peraturan Pemerintah Nomor 30 Tahun 1960 tentang Penentuan Perusahaan Dagang
+  Milik Belanda Beserta Cabang-Cabang yang dikenakan Nasionalisasi
+tentang: Penentuan Perusahaan Dagang Milik Belanda Beserta Cabang-Cabang yang dikenakan
+  Nasionalisasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-08-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74960/pp-no-30-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65480/pp%20no%20030%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_1960_1960-08-22
+  kind: asli
+  source: official
+  date: '1960-08-22'
+  date_basis: tanggal_penetapan
+  text: pp_30_1960_1960-08-22.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 397930202a5204a6edefcfbae77dccbea6828170c656cf7ef1a7339c7dde45d8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-08-22'
+tanggal_berlaku: '1957-12-03'
+lembaran_negara: 'LN. 1960/No. 60, TLN. No. 2027, LL : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 74960
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65480/pp%20no%20030%20tahun%201960.pdf
+    bpk_file_id: 65480
+    filename: pp no 030 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_30_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 397930202a5204a6edefcfbae77dccbea6828170c656cf7ef1a7339c7dde45d8
+    bytes: 10544
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

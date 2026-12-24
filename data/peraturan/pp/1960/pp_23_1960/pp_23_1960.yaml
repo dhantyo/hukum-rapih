@@ -1,0 +1,68 @@
+id: pp_23_1960
+akn: /akn/id/act/pp/1960/23
+type: pp
+number: '23'
+year: 1960
+title: Peraturan Pemerintah Nomor 23 Tahun 1960 tentang Perubahan Peraturan Pemerintah
+  No. 47 Tahun 1959 (Lembaran Negara Tahun 1959 No. 117), Tentang Kedudukan dan Kedudukan
+  Keuangan Ketua, Wakil Ketua dan Para Anggota Badan Pengawas Kegaiatan Aparatur Negara
+  (Bapekan)
+tentang: Perubahan Peraturan Pemerintah No. 47 Tahun 1959 (Lembaran Negara Tahun 1959
+  No. 117), Tentang Kedudukan dan Kedudukan Keuangan Ketua, Wakil Ketua dan Para Anggota
+  Badan Pengawas Kegaiatan Aparatur Negara (Bapekan)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-04-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74863/pp-no-23-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65367/pp%20no%20023%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1960_1960-04-27
+  kind: asli
+  source: official
+  date: '1960-04-27'
+  date_basis: tanggal_penetapan
+  text: pp_23_1960_1960-04-27.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8cf96824f7a6208371e11c3245a9d908913021930b252eac3edfed46e1b80a12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-04-27'
+tanggal_berlaku: '1960-04-27'
+lembaran_negara: 'LN. 1960/No. 55, TLN. No. 1986, LL : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN
+  KOMISI / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA
+bpk:
+  id: 74863
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65367/pp%20no%20023%20tahun%201960.pdf
+    bpk_file_id: 65367
+    filename: pp no 023 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_23_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8cf96824f7a6208371e11c3245a9d908913021930b252eac3edfed46e1b80a12
+    bytes: 29884
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_47_1959
+      citation: PP No. 47 Tahun 1959
+      tentang: Kedudukan dan Kedudukan Keuangan Ketua, Wakil Ketua dan Para Anggota
+        Badan Pengawas Kegiatan Aparatur Negara
+      url: https://peraturan.bpk.go.id/Details/76095/pp-no-47-tahun-1959
+      note: null
+uji_materi: null

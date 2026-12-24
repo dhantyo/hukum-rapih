@@ -1,0 +1,55 @@
+id: pp_51_1960
+akn: /akn/id/act/pp/1960/51
+type: pp
+number: '51'
+year: 1960
+title: Peraturan Pemerintah Nomor 51 Tahun 1960 tentang Peruntukan dan Penggunaan
+  Tanah Ancol
+tentang: Peruntukan dan Penggunaan Tanah Ancol
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-12-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75293/pp-no-51-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65800/pp%20no%20051%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_1960_1960-12-23
+  kind: asli
+  source: official
+  date: '1960-12-23'
+  date_basis: tanggal_penetapan
+  text: pp_51_1960_1960-12-23.txt
+  pasal_count: 8
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2a84d308e2e0ea620a14a7947fef435cff1cda0cf6edb1318421cfa1bff65d32
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-12-23'
+tanggal_berlaku: '1960-12-23'
+lembaran_negara: 'LN. 1960/No. 167, TLN. No. 2110, LL : 3 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG
+bpk:
+  id: 75293
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65800/pp%20no%20051%20tahun%201960.pdf
+    bpk_file_id: 65800
+    filename: pp no 051 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_51_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2a84d308e2e0ea620a14a7947fef435cff1cda0cf6edb1318421cfa1bff65d32
+    bytes: 17310
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

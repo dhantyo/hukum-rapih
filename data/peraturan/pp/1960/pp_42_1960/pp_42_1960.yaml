@@ -1,0 +1,54 @@
+id: pp_42_1960
+akn: /akn/id/act/pp/1960/42
+type: pp
+number: '42'
+year: 1960
+title: Peraturan Pemerintah Nomor 42 Tahun 1960 tentang Pendirian Universitas Sriwijaya
+tentang: Pendirian Universitas Sriwijaya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-10-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74997/pp-no-42-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/76253/pp%20no%20042%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_1960_1960-10-29
+  kind: asli
+  source: official
+  date: '1960-10-29'
+  date_basis: tanggal_penetapan
+  text: pp_42_1960_1960-10-29.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cec8f9a288f6e33a87ae45a3d35ecb07cfd78ee9cdf63e7660a9ffb8aa6af9e4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-10-29'
+tanggal_berlaku: '1960-11-03'
+lembaran_negara: 'LN. 1960/No. 135, TLN. No. 2072, LL : 2 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 74997
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76253/pp%20no%20042%20tahun%201960.pdf
+    bpk_file_id: 76253
+    filename: pp no 042 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_42_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cec8f9a288f6e33a87ae45a3d35ecb07cfd78ee9cdf63e7660a9ffb8aa6af9e4
+    bytes: 12369
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

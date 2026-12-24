@@ -1,0 +1,66 @@
+id: pp_45_1960
+akn: /akn/id/act/pp/1960/45
+type: pp
+number: '45'
+year: 1960
+title: Peraturan Pemerintah Nomor 45 Tahun 1960 tentang Pemberian Tunjangan Kepada
+  Veteran Pejuang Kemerdekaan Republik Indonesia yang Berhubung Perikehidupannya Membutuhkan
+  Bantuan
+tentang: Pemberian Tunjangan Kepada Veteran Pejuang Kemerdekaan Republik Indonesia
+  yang Berhubung Perikehidupannya Membutuhkan Bantuan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1960-11-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75012/pp-no-45-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65530/pp%20no%20045%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_1960_1960-11-29
+  kind: asli
+  source: official
+  date: '1960-11-29'
+  date_basis: tanggal_penetapan
+  text: pp_45_1960_1960-11-29.txt
+  pasal_count: 9
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: db77e8686476039a9d710819121282f321d31b145efdf3ea78776992c16d7ecd
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 1
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-11-29'
+tanggal_berlaku: '1960-11-29'
+lembaran_negara: 'LN. 1960/No. 143, TLN. No. 2095, LL : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 75012
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65530/pp%20no%20045%20tahun%201960.pdf
+    bpk_file_id: 65530
+    filename: pp no 045 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_45_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: db77e8686476039a9d710819121282f321d31b145efdf3ea78776992c16d7ecd
+    bytes: 18722
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_3_1966
+      citation: PP No. 3 Tahun 1966
+      tentang: Pemberian Tunjangan Kepada Veteran Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/70880/pp-no-3-tahun-1966
+      note: null
+uji_materi: null

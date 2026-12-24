@@ -1,0 +1,63 @@
+id: pp_21_1960
+akn: /akn/id/act/pp/1960/21
+type: pp
+number: '21'
+year: 1960
+title: Peraturan Pemerintah Nomor 21 Tahun 1960 tentang Perubahan Keputusan Pemerintah
+  No. 1Z Tahun 1940 (STAATSBLAD 1940 NO. 379) Mengenai Peraturan Devisen
+tentang: Perubahan Keputusan Pemerintah No. 1Z Tahun 1940 (STAATSBLAD 1940 NO. 379)
+  Mengenai Peraturan Devisen
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-04-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74852/pp-no-21-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65356/pp%20no%20021%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_1960_1960-04-14
+  kind: asli
+  source: official
+  date: '1960-04-14'
+  date_basis: tanggal_penetapan
+  text: pp_21_1960_1960-04-14.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 906b03ddd2b51304fe53fe043a97031be548a119a8048a32d37526f83410b77d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-04-14'
+tanggal_berlaku: '1959-08-25'
+lembaran_negara: 'LN. 1960/No. , LL : 2 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 74852
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65356/pp%20no%20021%20tahun%201960.pdf
+    bpk_file_id: 65356
+    filename: pp no 021 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_21_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 906b03ddd2b51304fe53fe043a97031be548a119a8048a32d37526f83410b77d
+    bytes: 23347
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_4_1954
+      citation: PP No. 4 Tahun 1954
+      tentang: Mengubah Keputusan Pemerintah Tanggal 15 Juli 1940 No.1 (Staatsblad
+        1940 No. 379) Mengenai Peraturan Devisen
+      url: https://peraturan.bpk.go.id/Details/77271/pp-no-4-tahun-1954
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_2_1961
+akn: /akn/id/act/pp/1961/2
+type: pp
+number: '2'
+year: 1961
+title: Peraturan Pemerintah Nomor 2 Tahun 1961 tentang Penentuan Perusahaan-Perusahaan
+  Belanda Yang Dikenakan Nasionalisasi
+tentang: Penentuan Perusahaan-Perusahaan Belanda Yang Dikenakan Nasionalisasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-01-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72542/pp-no-2-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/76264/pp%20no%20002%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1961_1961-01-05
+  kind: asli
+  source: official
+  date: '1961-01-05'
+  date_basis: tanggal_penetapan
+  text: pp_2_1961_1961-01-05.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f2d6e1e7a53490538f41121cfb8dcd53d76752f87237179a3a822fb9a2cec678
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-01-05'
+tanggal_berlaku: '1957-12-03'
+lembaran_negara: 'LN. 1961/ 2, TLN No 2123, LL BPHN : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72542
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76264/pp%20no%20002%20tahun%201961.pdf
+    bpk_file_id: 76264
+    filename: pp no 002 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_2_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f2d6e1e7a53490538f41121cfb8dcd53d76752f87237179a3a822fb9a2cec678
+    bytes: 13400
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

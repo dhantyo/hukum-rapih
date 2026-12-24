@@ -1,0 +1,64 @@
+id: pp_44_1960
+akn: /akn/id/act/pp/1960/44
+type: pp
+number: '44'
+year: 1960
+title: Peraturan Pemerintah Nomor 44 Tahun 1960 tentang Penambahan Peraturan Pemerintah
+  No. 13 Tahun 1960 (Lembaran Negara Tahun 1960 No. 35) Tentang Penentuan Perusahaan
+  Bank Di Indonesia Milik Belanda Yang Dikenakan Nasionalisasi
+tentang: Penambahan Peraturan Pemerintah No. 13 Tahun 1960 (Lembaran Negara Tahun
+  1960 No. 35) Tentang Penentuan Perusahaan Bank Di Indonesia Milik Belanda Yang Dikenakan
+  Nasionalisasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-11-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75008/pp-no-44-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65525/pp%20no%20044%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_1960_1960-11-29
+  kind: asli
+  source: official
+  date: '1960-11-29'
+  date_basis: tanggal_penetapan
+  text: pp_44_1960_1960-11-29.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 48f293fd0a03c821642705d2968a99b1ab9f63d1f0d2fcd8969709b5bc5365b6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-11-29'
+tanggal_berlaku: '1957-12-03'
+lembaran_negara: 'LN. 1960/No. 142. TLN. No. 2099, LL : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 75008
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65525/pp%20no%20044%20tahun%201960.pdf
+    bpk_file_id: 65525
+    filename: pp no 044 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_44_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 48f293fd0a03c821642705d2968a99b1ab9f63d1f0d2fcd8969709b5bc5365b6
+    bytes: 10603
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_16_1960
+      citation: PP No. 16 Tahun 1960
+      tentang: Permintaan dan Pelaksanaan Bantuan Militer
+      url: https://peraturan.bpk.go.id/Details/74569/pp-no-16-tahun-1960
+      note: null
+uji_materi: null

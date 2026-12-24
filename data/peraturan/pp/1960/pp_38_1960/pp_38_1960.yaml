@@ -1,0 +1,55 @@
+id: pp_38_1960
+akn: /akn/id/act/pp/1960/38
+type: pp
+number: '38'
+year: 1960
+title: Peraturan Pemerintah Nomor 38 Tahun 1960 tentang Penetapan Retribusi Untuk
+  Ijin Ekspor Kapok Buat Tahun Lisensi 1960/1961
+tentang: Penetapan Retribusi Untuk Ijin Ekspor Kapok Buat Tahun Lisensi 1960/1961
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-10-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74983/pp-no-38-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65503/pp%20no%20038%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_1960_1960-10-14
+  kind: asli
+  source: official
+  date: '1960-10-14'
+  date_basis: tanggal_penetapan
+  text: pp_38_1960_1960-10-14.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2407b0d384a43c8d9e808335e50a08d0a75e3c638634c1cfecb76aa0ad05e0ed
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-10-14'
+tanggal_berlaku: '1960-09-01'
+lembaran_negara: 'LN. 1960/No. 122, LL : 2 HLM'
+subjek: PAJAK DAN RETRIBUSI DAERAH
+bpk:
+  id: 74983
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65503/pp%20no%20038%20tahun%201960.pdf
+    bpk_file_id: 65503
+    filename: pp no 038 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_38_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2407b0d384a43c8d9e808335e50a08d0a75e3c638634c1cfecb76aa0ad05e0ed
+    bytes: 8518
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

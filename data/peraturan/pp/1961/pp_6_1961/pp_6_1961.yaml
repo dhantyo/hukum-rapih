@@ -1,0 +1,56 @@
+id: pp_6_1961
+akn: /akn/id/act/pp/1961/6
+type: pp
+number: '6'
+year: 1961
+title: Peraturan Pemerintah Nomor 6 Tahun 1961 tentang Pelaksanaan Pemberian Satyalancana
+  Jasa-Darma Angkatan Laut
+tentang: Pelaksanaan Pemberian Satyalancana Jasa-Darma Angkatan Laut
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-03-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72673/pp-no-6-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63158/pp%20no%20006%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1961_1961-03-14
+  kind: asli
+  source: official
+  date: '1961-03-14'
+  date_basis: tanggal_penetapan
+  text: pp_6_1961_1961-03-14.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 44e65b4b9a3d06b2a7679ca4f8270c89ad1549d45d30e9be0a77474e77af62e0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-03-14'
+tanggal_berlaku: '1961-03-14'
+lembaran_negara: 'LN. 1961/No. 24, TLN. No. 2162, LL : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 72673
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63158/pp%20no%20006%20tahun%201961.pdf
+    bpk_file_id: 63158
+    filename: pp no 006 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_6_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 44e65b4b9a3d06b2a7679ca4f8270c89ad1549d45d30e9be0a77474e77af62e0
+    bytes: 15655
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
