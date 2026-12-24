@@ -1,0 +1,56 @@
+id: perpres_6_1966
+akn: /akn/id/act/perpres/1966/6
+type: perpres
+number: '6'
+year: 1966
+title: Peraturan Presiden Nomor 6 Tahun 1966 tentang Penghapusan Pengadilan Adat/Swapraja
+  dan Pembentukan Pengadilan Pengadilan Negeri di Irian Barat
+tentang: Penghapusan Pengadilan Adat/Swapraja dan Pembentukan Pengadilan Pengadilan
+  Negeri di Irian Barat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1966-04-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42538/perpres-no-6-tahun-1966
+source_pdf_url: https://peraturan.bpk.go.id/Download/73307/Perpres%20No.%206%20Tahun%201966.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_6_1966_1966-04-12
+  kind: asli
+  source: official
+  date: '1966-04-12'
+  date_basis: tanggal_penetapan
+  text: perpres_6_1966_1966-04-12.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ec20a3ca802d99929a760505149fcbb26c10b3fe93c6494d1b9b3712b77c0466
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1966-04-12'
+tanggal_berlaku: '1965-07-01'
+lembaran_negara: 'LN. 1966/No. 18, TLN. No. 2802, LLSETKAB : 3 HLM'
+subjek: HUKUM ACARA DAN PERADILAN
+bpk:
+  id: 42538
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73307/Perpres%20No.%206%20Tahun%201966.pdf
+    bpk_file_id: 73307
+    filename: Perpres No. 6 Tahun 1966.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1966/perpres_6_1966.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ec20a3ca802d99929a760505149fcbb26c10b3fe93c6494d1b9b3712b77c0466
+    bytes: 20083
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

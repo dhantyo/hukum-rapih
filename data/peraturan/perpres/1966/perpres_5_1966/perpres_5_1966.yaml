@@ -1,0 +1,57 @@
+id: perpres_5_1966
+akn: /akn/id/act/perpres/1966/5
+type: perpres
+number: '5'
+year: 1966
+title: Peraturan Presiden Nomor 5 Tahun 1966 tentang Penyedian Devisa Untuk Perusahaan-Perusahaan
+  Negara (P.N.-P.N.) dan Unit-Unit Lainnya dalam Lingkungan Departemen Pertambangan
+  dari Hasil Ekspor yang diselenggarakannya
+tentang: Penyedian Devisa Untuk Perusahaan-Perusahaan Negara (P.N.-P.N.) dan Unit-Unit
+  Lainnya dalam Lingkungan Departemen Pertambangan dari Hasil Ekspor yang diselenggarakannya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1966-03-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42540/perpres-no-5-tahun-1966
+source_pdf_url: https://peraturan.bpk.go.id/Download/73303/Perpres%20No.%205%20Tahun%201966.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_5_1966_1966-03-09
+  kind: asli
+  source: official
+  date: '1966-03-09'
+  date_basis: tanggal_penetapan
+  text: perpres_5_1966_1966-03-09.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2cfc67531c32fd2854866871bf0e53d5b040b8b3b4c1dab737af8a571e707d56
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1966-03-09'
+tanggal_berlaku: '1966-03-09'
+lembaran_negara: 'LN. 1966/No. 16, LLSETKAB : 3 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 42540
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73303/Perpres%20No.%205%20Tahun%201966.pdf
+    bpk_file_id: 73303
+    filename: Perpres No. 5 Tahun 1966.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1966/perpres_5_1966.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2cfc67531c32fd2854866871bf0e53d5b040b8b3b4c1dab737af8a571e707d56
+    bytes: 11957
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

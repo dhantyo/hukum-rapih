@@ -1,0 +1,56 @@
+id: perpres_2_1966
+akn: /akn/id/act/perpres/1966/2
+type: perpres
+number: '2'
+year: 1966
+title: Peraturan Presiden Nomor 2 Tahun 1966 tentang Otoritas Jalan Raya Jagorawi
+tentang: Otoritas Jalan Raya Jagorawi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1966-01-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42535/perpres-no-2-tahun-1966
+source_pdf_url: https://peraturan.bpk.go.id/Download/73299/Perpres%20No.%202%20Tahun%201966.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_2_1966_1966-01-27
+  kind: asli
+  source: official
+  date: '1966-01-27'
+  date_basis: tanggal_penetapan
+  text: perpres_2_1966_1966-01-27.txt
+  pasal_count: 20
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0157a1b3833c476b84094842f4e095809faf39bf1144a570f4c5c0a9bae3af50
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 10->12
+    word_coverage: 0.9994
+tanggal_pengundangan: '1966-01-27'
+tanggal_berlaku: '1966-01-27'
+lembaran_negara: 'LN. 1966/No. 6, LLSETKAB : 8 HLM'
+subjek: LALU LINTAS, JALAN
+bpk:
+  id: 42535
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73299/Perpres%20No.%202%20Tahun%201966.pdf
+    bpk_file_id: 73299
+    filename: Perpres No. 2 Tahun 1966.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1966/perpres_2_1966.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0157a1b3833c476b84094842f4e095809faf39bf1144a570f4c5c0a9bae3af50
+    bytes: 31297
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

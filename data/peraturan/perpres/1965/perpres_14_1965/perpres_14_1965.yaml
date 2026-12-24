@@ -1,0 +1,54 @@
+id: perpres_14_1965
+akn: /akn/id/act/perpres/1965/14
+type: perpres
+number: '14'
+year: 1965
+title: Peraturan Presiden Nomor 14 Tahun 1965 tentang Majelis Pendidikan Nasional
+tentang: Majelis Pendidikan Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '1965-08-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42513/perpres-no-14-tahun-1965
+source_pdf_url: https://peraturan.bpk.go.id/Download/73328/Perpres%20No.14%20Tahun%201965.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_14_1965_1965-08-25
+  kind: asli
+  source: official
+  date: '1965-08-25'
+  date_basis: tanggal_penetapan
+  text: perpres_14_1965_1965-08-25.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1ef20da8f8faa7b056b3bd3949eac9d44a9a63689dfe4eed8cff0e2a02d3d8f2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1965-08-25'
+tanggal_berlaku: '1965-08-25'
+lembaran_negara: 'LN. 1965/No. 80, LLSETKAB : 4 HLM'
+subjek: PENDIDIKAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 42513
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73328/Perpres%20No.14%20Tahun%201965.pdf
+    bpk_file_id: 73328
+    filename: Perpres No.14 Tahun 1965.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1965/perpres_14_1965.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1ef20da8f8faa7b056b3bd3949eac9d44a9a63689dfe4eed8cff0e2a02d3d8f2
+    bytes: 11767
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
