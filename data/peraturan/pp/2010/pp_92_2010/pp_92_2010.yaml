@@ -1,0 +1,75 @@
+id: pp_92_2010
+akn: /akn/id/act/pp/2010/92
+type: pp
+number: '92'
+year: 2010
+title: Peraturan Pemerintah Nomor 92 Tahun 2010 tentang Perubahan Kedua Atas Peraturan
+  Pemerintah Nomor 28 Tahun 2000 Tentang Usaha Dan Peran Masyarakat Jasa Konstruksi
+tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 28 Tahun 2000 Tentang Usaha
+  Dan Peran Masyarakat Jasa Konstruksi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5117/pp-no-92-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/36180/PP%2092%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_92_2010_2010-12-27
+  kind: asli
+  source: official
+  date: '2010-12-27'
+  date_basis: tanggal_penetapan
+  text: pp_92_2010_2010-12-27.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 310811998ed4a770650d47e754f2f901388f10735586a129e16d6c33684d9baa
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9984
+tanggal_pengundangan: '2010-12-29'
+tanggal_berlaku: '2010-12-29'
+lembaran_negara: 'LN. 2010 No. 157, LL SETNEG : 4 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR
+bpk:
+  id: 5117
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36180/PP%2092%20Tahun%202010.pdf
+    bpk_file_id: 36180
+    filename: PP 92 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_92_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 310811998ed4a770650d47e754f2f901388f10735586a129e16d6c33684d9baa
+    bytes: 37920
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_22_2020
+      citation: PP No. 22 Tahun 2020
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 2 Tahun 2017 tentang Jasa
+        Konstruksi
+      url: https://peraturan.bpk.go.id/Details/137561/pp-no-22-tahun-2020
+      note: null
+    Mengubah:
+    - id: pp_4_2010
+      citation: PP No. 4 Tahun 2010
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 28 Tahun 2000 Tentang Usaha
+        Dan Peran Masyarakat Jasa Kontruksi
+      url: https://peraturan.bpk.go.id/Details/5009/pp-no-4-tahun-2010
+      note: null
+    - id: pp_28_2000
+      citation: PP No. 28 Tahun 2000
+      tentang: Usaha Dan Peran Masyarakat Jasa Konstruksi
+      url: https://peraturan.bpk.go.id/Details/53208/pp-no-28-tahun-2000
+      note: null
+uji_materi: null

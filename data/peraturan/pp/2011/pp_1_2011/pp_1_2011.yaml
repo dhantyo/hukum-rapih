@@ -1,0 +1,55 @@
+id: pp_1_2011
+akn: /akn/id/act/pp/2011/1
+type: pp
+number: '1'
+year: 2011
+title: Peraturan Pemerintah Nomor 1 Tahun 2011 tentang Penetapan Dan Alih Fungsi Lahan
+  Pertanian Pangan Berkelanjutan
+tentang: Penetapan Dan Alih Fungsi Lahan Pertanian Pangan Berkelanjutan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-01-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5121/pp-no-1-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35422/PP%20No.1%20TH%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2011_2011-01-05
+  kind: asli
+  source: official
+  date: '2011-01-05'
+  date_basis: tanggal_penetapan
+  text: pp_1_2011_2011-01-05.txt
+  pasal_count: 51
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c9e49e4ff234f91f7449bd690f6d92eec3ecfff1ab4ced897d95893b37186655
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-01-05'
+tanggal_berlaku: '2011-01-05'
+lembaran_negara: 'LN. 2011 No. 2, TLN No. 5185, LL SETNEG : 22 HLM'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 5121
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35422/PP%20No.1%20TH%202011.pdf
+    bpk_file_id: 35422
+    filename: PP No.1 TH 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_1_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c9e49e4ff234f91f7449bd690f6d92eec3ecfff1ab4ced897d95893b37186655
+    bytes: 131250
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

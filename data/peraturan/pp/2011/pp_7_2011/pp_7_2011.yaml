@@ -1,0 +1,66 @@
+id: pp_7_2011
+akn: /akn/id/act/pp/2011/7
+type: pp
+number: '7'
+year: 2011
+title: Peraturan Pemerintah Nomor 7 Tahun 2011 tentang Pelayanan Darah
+tentang: Pelayanan Darah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-02-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5129/pp-no-7-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35792/PP%20No.7%20TH%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_2011_2011-02-04
+  kind: asli
+  source: official
+  date: '2011-02-04'
+  date_basis: tanggal_penetapan
+  text: pp_7_2011_2011-02-04.txt
+  pasal_count: 52
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bea5e14754315513e6aef1e0945f97443343ddae1a0ba5815e10055b197ecfd1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+tanggal_pengundangan: '2011-02-04'
+tanggal_berlaku: '2011-02-04'
+lembaran_negara: 'LN. 2011 No. 18, TLN No. 5197, LL SETNEG : 5 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 5129
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35792/PP%20No.7%20TH%202011.pdf
+    bpk_file_id: 35792
+    filename: PP No.7 TH 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_7_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bea5e14754315513e6aef1e0945f97443343ddae1a0ba5815e10055b197ecfd1
+    bytes: 290247
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+    Mencabut:
+    - id: pp_18_1980
+      citation: PP No. 18 Tahun 1980
+      tentang: Transfusi Darah
+      url: https://peraturan.bpk.go.id/Details/66579/pp-no-18-tahun-1980
+      note: null
+uji_materi: null

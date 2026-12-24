@@ -1,0 +1,62 @@
+id: pp_91_2010
+akn: /akn/id/act/pp/2010/91
+type: pp
+number: '91'
+year: 2010
+title: Peraturan Pemerintah Nomor 91 Tahun 2010 tentang Jenis Pajak Daerah Yang Dipungut
+  Berdasarkan Penetapan Kepala Daerah Atau Dibayar Sendiri Oleh Wajib Pajak
+tentang: Jenis Pajak Daerah Yang Dipungut Berdasarkan Penetapan Kepala Daerah Atau
+  Dibayar Sendiri Oleh Wajib Pajak
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5116/pp-no-91-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/36178/PP%2091%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_91_2010_2010-12-27
+  kind: asli
+  source: official
+  date: '2010-12-27'
+  date_basis: tanggal_penetapan
+  text: pp_91_2010_2010-12-27.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 910892041cc60e64c654235efd1cfbb7fb14942741ad2b55d113fbf038debbbc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2010-12-27'
+tanggal_berlaku: '2010-12-27'
+lembaran_negara: 'LN. 2010 No. 153, TLN No. 5179, LL SETNEG : 4 HLM'
+subjek: PAJAK DAN RETRIBUSI DAERAH
+bpk:
+  id: 5116
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36178/PP%2091%20Tahun%202010.pdf
+    bpk_file_id: 36178
+    filename: PP 91 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_91_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 910892041cc60e64c654235efd1cfbb7fb14942741ad2b55d113fbf038debbbc
+    bytes: 58863
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_55_2016
+      citation: PP No. 55 Tahun 2016
+      tentang: Ketentuan Umum Dan Tata Cara Pemungutan Pajak Daerah
+      url: https://peraturan.bpk.go.id/Details/5776/pp-no-55-tahun-2016
+      note: null
+uji_materi: null

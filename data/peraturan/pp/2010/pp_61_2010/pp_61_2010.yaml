@@ -1,0 +1,56 @@
+id: pp_61_2010
+akn: /akn/id/act/pp/2010/61
+type: pp
+number: '61'
+year: 2010
+title: Peraturan Pemerintah Nomor 61 Tahun 2010 tentang Pelaksanaan Undang Undang
+  Nomor 14 Tahun 2008 Tentang Keterbukaan Informasi Publik
+tentang: Pelaksanaan Undang Undang Nomor 14 Tahun 2008 Tentang Keterbukaan Informasi
+  Publik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-08-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5084/pp-no-61-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/36040/PP%2061%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_2010_2010-08-20
+  kind: asli
+  source: official
+  date: '2010-08-20'
+  date_basis: tanggal_penetapan
+  text: pp_61_2010_2010-08-20.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ab34fb0b6fd2a920c697608e953532c351779dc236aa3364c9b5998b7a1c5b76
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '2010-08-23'
+tanggal_berlaku: '2010-08-23'
+lembaran_negara: 'LN. 2010 No. 99, TLN No. 5149, LL SETNEG : 12 HLM'
+subjek: PERS, POS, DAN PERIKLANAN - INFORMASI PUBLIK
+bpk:
+  id: 5084
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36040/PP%2061%20Tahun%202010.pdf
+    bpk_file_id: 36040
+    filename: PP 61 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_61_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ab34fb0b6fd2a920c697608e953532c351779dc236aa3364c9b5998b7a1c5b76
+    bytes: 105169
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

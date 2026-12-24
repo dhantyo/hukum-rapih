@@ -1,0 +1,60 @@
+id: pp_71_2010
+akn: /akn/id/act/pp/2010/71
+type: pp
+number: '71'
+year: 2010
+title: Peraturan Pemerintah Nomor 71 Tahun 2010 tentang Standar Akuntansi Pemerintahan
+tentang: Standar Akuntansi Pemerintahan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-10-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5095/pp-no-71-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/126861/PP%20Nomor%2071%20Tahun%202010_satu%20file.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_71_2010_2010-10-22
+  kind: asli
+  source: official
+  date: '2010-10-22'
+  date_basis: tanggal_penetapan
+  text: pp_71_2010_2010-10-22.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7b118eacfb229f83e6c4eb7184ddc8940ef58c8d43ef676131867d2e9a45560f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2010-10-22'
+tanggal_berlaku: '2010-10-22'
+lembaran_negara: 'LN. 2010 No. 123, TLN No. 5165, LL SETNEG : 7 HLM'
+subjek: KEBIJAKAN AKUNTANSI
+bpk:
+  id: 5095
+  files:
+  - url: https://peraturan.bpk.go.id/Download/126861/PP%20Nomor%2071%20Tahun%202010_satu%20file.pdf
+    bpk_file_id: 126861
+    filename: PP Nomor 71 Tahun 2010_satu file.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_71_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7b118eacfb229f83e6c4eb7184ddc8940ef58c8d43ef676131867d2e9a45560f
+    bytes: 5286585
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_24_2005
+      citation: PP No. 24 Tahun 2005
+      tentang: Standar Akuntansi Pemerintahan
+      url: https://peraturan.bpk.go.id/Details/49447/pp-no-24-tahun-2005
+      note: null
+uji_materi: null

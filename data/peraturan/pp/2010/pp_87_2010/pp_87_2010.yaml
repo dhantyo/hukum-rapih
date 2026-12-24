@@ -1,0 +1,56 @@
+id: pp_87_2010
+akn: /akn/id/act/pp/2010/87
+type: pp
+number: '87'
+year: 2010
+title: Peraturan Pemerintah Nomor 87 Tahun 2010 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham PT Bahana Usaha Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  PT Bahana Usaha Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5112/pp-no-87-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/36137/PP%2087%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_87_2010_2010-12-27
+  kind: asli
+  source: official
+  date: '2010-12-27'
+  date_basis: tanggal_penetapan
+  text: pp_87_2010_2010-12-27.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9ba65334b36ba91fda60f2c2138dadbb562749efbfca610b51b64920d70cbd33
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2010-12-27'
+tanggal_berlaku: '2010-12-27'
+lembaran_negara: 'LN. 2010 No. 149, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5112
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36137/PP%2087%20Tahun%202010.pdf
+    bpk_file_id: 36137
+    filename: PP 87 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_87_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9ba65334b36ba91fda60f2c2138dadbb562749efbfca610b51b64920d70cbd33
+    bytes: 49933
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

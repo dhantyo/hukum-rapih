@@ -1,0 +1,62 @@
+id: pp_68_2010
+akn: /akn/id/act/pp/2010/68
+type: pp
+number: '68'
+year: 2010
+title: Peraturan Pemerintah Nomor 68 Tahun 2010 tentang Bentuk Dan Tata Cara Peran
+  Masyarakat Dalam Penataan Ruang
+tentang: Bentuk Dan Tata Cara Peran Masyarakat Dalam Penataan Ruang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-10-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5092/pp-no-68-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/36056/PP%2068%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_68_2010_2010-10-11
+  kind: asli
+  source: official
+  date: '2010-10-11'
+  date_basis: tanggal_penetapan
+  text: pp_68_2010_2010-10-11.txt
+  pasal_count: 28
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 46a3b5f05e90bc797ed10c4f4c150d8c5b61f6a91f7734f4cf8d95149a215115
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 20->22
+    - name: missed_heading
+      detail: body 1
+    - name: page_furniture
+      detail: page-turn 1, page no. 1
+    word_coverage: 1.0
+tanggal_pengundangan: '2010-10-11'
+tanggal_berlaku: '2010-10-11'
+lembaran_negara: 'LN. 2010 No. 118, TLN No. 5160, LL SETNEG : 12 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - LINGKUNGAN HIDUP
+  - OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 5092
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36056/PP%2068%20Tahun%202010.pdf
+    bpk_file_id: 36056
+    filename: PP 68 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_68_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 46a3b5f05e90bc797ed10c4f4c150d8c5b61f6a91f7734f4cf8d95149a215115
+    bytes: 117755
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

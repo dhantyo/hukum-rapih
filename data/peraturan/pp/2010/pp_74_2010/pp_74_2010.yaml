@@ -1,0 +1,57 @@
+id: pp_74_2010
+akn: /akn/id/act/pp/2010/74
+type: pp
+number: '74'
+year: 2010
+title: Peraturan Pemerintah Nomor 74 Tahun 2010 tentang Perubahan Struktur Kepemilikan
+  Saham Negara Melalui Penerbitan Dan Penjualan Saham Baru Pada Perusahaan Perseroan
+  Persero PT Bank Negara Indonesia Tbk
+tentang: Perubahan Struktur Kepemilikan Saham Negara Melalui Penerbitan Dan Penjualan
+  Saham Baru Pada Perusahaan Perseroan Persero PT Bank Negara Indonesia Tbk
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-11-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5098/pp-no-74-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/36091/PP%2074%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_74_2010_2010-11-20
+  kind: asli
+  source: official
+  date: '2010-11-20'
+  date_basis: tanggal_penetapan
+  text: pp_74_2010_2010-11-20.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a708a95602d964db174738efef448a7d17f390aef23ad8d8dc2810b2253a45e6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2010-11-20'
+tanggal_berlaku: '2010-11-20'
+lembaran_negara: 'LN. 2010 No. 128, LL SETNEG : 5 HLM'
+subjek: BUMN - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 5098
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36091/PP%2074%20Tahun%202010.pdf
+    bpk_file_id: 36091
+    filename: PP 74 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_74_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a708a95602d964db174738efef448a7d17f390aef23ad8d8dc2810b2253a45e6
+    bytes: 28631
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

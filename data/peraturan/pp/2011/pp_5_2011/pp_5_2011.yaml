@@ -1,0 +1,84 @@
+id: pp_5_2011
+akn: /akn/id/act/pp/2011/5
+type: pp
+number: '5'
+year: 2011
+title: Peraturan Pemerintah Nomor 5 Tahun 2011 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 46 Tahun 2007 Tentang Kawasan Perdagangan Bebas Dan Pelabuhan Bebas Batam
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 46 Tahun 2007 Tentang Kawasan Perdagangan
+  Bebas Dan Pelabuhan Bebas Batam
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-02-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5127/pp-no-5-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35690/PP%20No.5%20TH%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_2011_2011-02-04
+  kind: asli
+  source: official
+  date: '2011-02-04'
+  date_basis: tanggal_penetapan
+  text: pp_5_2011_2011-02-04.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 296d29ae049a7807fbef8be2809b3a11fee2b474c6464c0a9ecffef7c48f6bdd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-02-04'
+tanggal_berlaku: '2011-02-04'
+lembaran_negara: 'LN. 2011 No.16, TLN No. 5195, LL SETNEG : 8 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 5127
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35690/PP%20No.5%20TH%202011.pdf
+    bpk_file_id: 35690
+    filename: PP No.5 TH 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_5_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 296d29ae049a7807fbef8be2809b3a11fee2b474c6464c0a9ecffef7c48f6bdd
+    bytes: 310335
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_39_2024
+      citation: PP No. 39 Tahun 2024
+      tentang: Kawasan Ekonomi Khusus Pariwisata dan Kesehatan Internasional Batam
+      url: https://peraturan.bpk.go.id/Details/303318/pp-no-39-tahun-2024
+      note: null
+    - id: pp_68_2021
+      citation: PP No. 68 Tahun 2021
+      tentang: Kawasan Ekonomi Khusus Nongsa
+      url: https://peraturan.bpk.go.id/Details/169057/pp-no-68-tahun-2021
+      note: null
+    - id: pp_67_2021
+      citation: PP No. 67 Tahun 2021
+      tentang: Kawasan Ekonomi Khusus Batam Aero Technic
+      url: https://peraturan.bpk.go.id/Details/169055/pp-no-67-tahun-2021
+      note: null
+    - id: pp_62_2019
+      citation: PP No. 62 Tahun 2019
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 46 Tahun 2007 tentang
+        Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam
+      url: https://peraturan.bpk.go.id/Details/120629/pp-no-62-tahun-2019
+      note: null
+    Mengubah:
+    - id: pp_46_2007
+      citation: PP No. 46 Tahun 2007
+      tentang: Kawasan Perdagangan Bebas Dan Pelabuhan Bebas Batam
+      url: https://peraturan.bpk.go.id/Details/4768/pp-no-46-tahun-2007
+      note: null
+uji_materi: null

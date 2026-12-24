@@ -1,0 +1,56 @@
+id: pp_55_2010
+akn: /akn/id/act/pp/2010/55
+type: pp
+number: '55'
+year: 2010
+title: Peraturan Pemerintah Nomor 55 Tahun 2010 tentang Pembinaan Dan Pengawasan Penyelenggaraan
+  Pengelolaan Dan Pelaksanaan Usaha Pertambangan Mineral Dan Batubara
+tentang: Pembinaan Dan Pengawasan Penyelenggaraan Pengelolaan Dan Pelaksanaan Usaha
+  Pertambangan Mineral Dan Batubara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-07-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5077/pp-no-55-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/156267/PP%2055%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_2010_2010-07-05
+  kind: asli
+  source: official
+  date: '2010-07-05'
+  date_basis: tanggal_penetapan
+  text: pp_55_2010_2010-07-05.txt
+  pasal_count: 39
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c77846b73cef29b3acf1130ec196ef341e99adb03accb84d5bb91e36db721665
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '2010-07-05'
+tanggal_berlaku: '2010-07-05'
+lembaran_negara: 'LN. 2010 No. 85, TLN No. 5142, LL SETNEG : 17 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 5077
+  files:
+  - url: https://peraturan.bpk.go.id/Download/156267/PP%2055%20Tahun%202010.pdf
+    bpk_file_id: 156267
+    filename: PP 55 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_55_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c77846b73cef29b3acf1130ec196ef341e99adb03accb84d5bb91e36db721665
+    bytes: 115640
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_64_2010
+akn: /akn/id/act/pp/2010/64
+type: pp
+number: '64'
+year: 2010
+title: Peraturan Pemerintah Nomor 64 Tahun 2010 tentang Mitigasi Bencana Di Wilayah
+  Pesisir Dan Pulau Pulau Kecil
+tentang: Mitigasi Bencana Di Wilayah Pesisir Dan Pulau Pulau Kecil
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-08-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5088/pp-no-64-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/36045/PP%2064%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_64_2010_2010-08-27
+  kind: asli
+  source: official
+  date: '2010-08-27'
+  date_basis: tanggal_penetapan
+  text: pp_64_2010_2010-08-27.txt
+  pasal_count: 26
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 08d111bf06d5bc6aa66c81f92a4113f625f3358dd584a457560e7ca53293fafb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2010-08-30'
+tanggal_berlaku: '2010-08-30'
+lembaran_negara: 'LN. 2010 No. 109, TLN No. 5154, LL SETNEG : 16 HLM'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 5088
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36045/PP%2064%20Tahun%202010.pdf
+    bpk_file_id: 36045
+    filename: PP 64 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_64_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 08d111bf06d5bc6aa66c81f92a4113f625f3358dd584a457560e7ca53293fafb
+    bytes: 142883
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: pp_72_2010
+akn: /akn/id/act/pp/2010/72
+type: pp
+number: '72'
+year: 2010
+title: Peraturan Pemerintah Nomor 72 Tahun 2010 tentang Perusahaan Umum Perum Kehutanan
+  Negara
+tentang: Perusahaan Umum Perum Kehutanan Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-10-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5096/pp-no-72-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/36085/pp%2072%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_72_2010_2010-10-22
+  kind: asli
+  source: official
+  date: '2010-10-22'
+  date_basis: tanggal_penetapan
+  text: pp_72_2010_2010-10-22.txt
+  pasal_count: 109
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 42f56efe95ba03dd036453e4d195ed7e48b14eb316447c066c538c14c9571516
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2010-10-22'
+tanggal_berlaku: '2010-10-22'
+lembaran_negara: 'LN. 2010 No. 124, LL SETNEG : 55 HLM'
+subjek: BUMN
+bpk:
+  id: 5096
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36085/pp%2072%20Tahun%202010.pdf
+    bpk_file_id: 36085
+    filename: pp 72 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_72_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 42f56efe95ba03dd036453e4d195ed7e48b14eb316447c066c538c14c9571516
+    bytes: 158495
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_23_2021
+      citation: PP No. 23 Tahun 2021
+      tentang: Penyelenggaraan Kehutanan
+      url: https://peraturan.bpk.go.id/Details/161853/pp-no-23-tahun-2021
+      note: null
+uji_materi: null
