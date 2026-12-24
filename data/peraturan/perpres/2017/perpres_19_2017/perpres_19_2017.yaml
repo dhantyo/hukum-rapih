@@ -1,0 +1,59 @@
+id: perpres_19_2017
+akn: /akn/id/act/perpres/2017/19
+type: perpres
+number: '19'
+year: 2017
+title: Peraturan Presiden Nomor 19 Tahun 2017 tentang Otoritas Nasional Senjata Kimia
+tentang: Otoritas Nasional Senjata Kimia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-02-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62175/perpres-no-19-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/250975/Perpres%20Nomor%2019%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_19_2017_2017-02-22
+  kind: asli
+  source: official
+  date: '2017-02-22'
+  date_basis: tanggal_penetapan
+  text: perpres_19_2017_2017-02-22.txt
+  pasal_count: 18
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 76e50f1a497045003c9028ee85edb029de4d8a1ac1e7131c0e1826a0b099fd67
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+    ocr_unknown_rate: 0.0027
+tanggal_pengundangan: '2017-02-24'
+tanggal_berlaku: '2017-02-24'
+lembaran_negara: 'LN. 2017/ No. 34 , LL : 9 HLM'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 62175
+  files:
+  - url: https://peraturan.bpk.go.id/Download/250975/Perpres%20Nomor%2019%20Tahun%202017.pdf
+    bpk_file_id: 250975
+    filename: Perpres Nomor 19 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_19_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 76e50f1a497045003c9028ee85edb029de4d8a1ac1e7131c0e1826a0b099fd67
+    bytes: 2812610
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

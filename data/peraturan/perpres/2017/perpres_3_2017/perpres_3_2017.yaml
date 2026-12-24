@@ -1,0 +1,68 @@
+id: perpres_3_2017
+akn: /akn/id/act/perpres/2017/3
+type: perpres
+number: '3'
+year: 2017
+title: Peraturan Presiden Nomor 3 Tahun 2017 tentang Rencana Aksi Percepatan Pembangunan
+  Industri Perikanan Nasional
+tentang: Rencana Aksi Percepatan Pembangunan Industri Perikanan Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-01-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62146/perpres-no-3-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/52195/Perpres%20Nomor%203%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_3_2017_2017-01-11
+  kind: asli
+  source: official
+  date: '2017-01-11'
+  date_basis: tanggal_penetapan
+  text: perpres_3_2017_2017-01-11.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7940db6cfb0b176847004c9c365c35fab8e33f28c060c2def22e6d44899d34d1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9942
+    ocr_unknown_rate: 0.0127
+tanggal_pengundangan: '2017-01-13'
+tanggal_berlaku: '2017-01-13'
+lembaran_negara: 'LN. 2017/ No. 12 , LL : 5 HLM'
+subjek: PERIKANAN DAN KELAUTAN
+bpk:
+  id: 62146
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52195/Perpres%20Nomor%203%20Tahun%202017.pdf
+    bpk_file_id: 52195
+    filename: Perpres Nomor 3 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_3_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7940db6cfb0b176847004c9c365c35fab8e33f28c060c2def22e6d44899d34d1
+    bytes: 1125208
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/52196/Perpres%20Nomor%203%20Tahun%202017%20-%20Lampiran.pdf
+    bpk_file_id: 52196
+    filename: Perpres Nomor 3 Tahun 2017 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_3_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4db15415129b6c541d2402462608c95ff5ccfe3696293b1526ac261b59961a98
+    bytes: 6276663
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

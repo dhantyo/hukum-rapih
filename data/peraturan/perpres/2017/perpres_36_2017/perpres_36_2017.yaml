@@ -1,0 +1,60 @@
+id: perpres_36_2017
+akn: /akn/id/act/perpres/2017/36
+type: perpres
+number: '36'
+year: 2017
+title: Peraturan Presiden Nomor 36 Tahun 2017 tentang UNIVERSITAS ISLAM NEGERI ANTASARI
+  BANJARMASIN
+tentang: UNIVERSITAS ISLAM NEGERI ANTASARI BANJARMASIN
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-04-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62206/perpres-no-36-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/52260/Perpres%20Nomor%2036%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_36_2017_2017-04-03
+  kind: asli
+  source: official
+  date: '2017-04-03'
+  date_basis: tanggal_penetapan
+  text: perpres_36_2017_2017-04-03.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 09aa8fece91b7c4303a45f110e34e077f6b6cfef635120ab9c3dcafb73b60a6d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9945
+    ocr_unknown_rate: 0.033
+tanggal_pengundangan: '2017-04-07'
+tanggal_berlaku: '2017-04-07'
+lembaran_negara: 'LN. 2017/ No. 69 , LL : 5 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI
+bpk:
+  id: 62206
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52260/Perpres%20Nomor%2036%20Tahun%202017.pdf
+    bpk_file_id: 52260
+    filename: Perpres Nomor 36 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_36_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 09aa8fece91b7c4303a45f110e34e077f6b6cfef635120ab9c3dcafb73b60a6d
+    bytes: 243283
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: perpres_124_2016
+akn: /akn/id/act/perpres/2016/124
+type: perpres
+number: '124'
+year: 2016
+title: Peraturan Presiden Nomor 124 Tahun 2016 tentang Perubahan Atas Peraturan Presiden
+  Nomor 75 Tahun 2006 Tentang Komisi Penanggulangan Aids Nasional
+tentang: Perubahan Atas Peraturan Presiden Nomor 75 Tahun 2006 Tentang Komisi Penanggulangan
+  Aids Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41028/perpres-no-124-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33139/Perpres%20Nomor%20124%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_124_2016_2016-12-31
+  kind: asli
+  source: official
+  date: '2016-12-31'
+  date_basis: tanggal_penetapan
+  text: perpres_124_2016_2016-12-31.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9ae80b57a57cc4de1edd138604b8404cb57bbb2831eb0b5bb413d469ff9005e9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+    ocr_unknown_rate: 0.0043
+tanggal_pengundangan: '2016-12-31'
+tanggal_berlaku: '2016-12-31'
+lembaran_negara: LN No. 367/2016
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 41028
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33139/Perpres%20Nomor%20124%20Tahun%202016.pdf
+    bpk_file_id: 33139
+    filename: Perpres Nomor 124 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_124_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9ae80b57a57cc4de1edd138604b8404cb57bbb2831eb0b5bb413d469ff9005e9
+    bytes: 667359
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_75_2006
+      citation: Perpres No. 75 Tahun 2006
+      tentang: Komisi Penanggulangan AIDS Nasional
+      url: https://peraturan.bpk.go.id/Details/42009/perpres-no-75-tahun-2006-komisi-penanggulangan-aids-nasional
+      note: null
+uji_materi: null

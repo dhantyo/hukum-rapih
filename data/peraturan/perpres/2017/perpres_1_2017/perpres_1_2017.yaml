@@ -1,0 +1,62 @@
+id: perpres_1_2017
+akn: /akn/id/act/perpres/2017/1
+type: perpres
+number: '1'
+year: 2017
+title: Peraturan Presiden Nomor 1 Tahun 2017 tentang Pengesahan Final Acts of the
+  world conference on International Telecommunications,Dubai,2012(akta-akta akhir
+  konferensi sedunia tentang telekomunikasi internasional,dubai 2012)
+tentang: Pengesahan Final Acts of the world conference on International Telecommunications,Dubai,2012(akta-akta
+  akhir konferensi sedunia tentang telekomunikasi internasional,dubai 2012)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-01-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62141/perpres-no-1-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/250943/Perpres%20Nomor%201%20Tahun%202017.PDF
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_2017_2017-01-05
+  kind: asli
+  source: official
+  date: '2017-01-05'
+  date_basis: tanggal_penetapan
+  text: perpres_1_2017_2017-01-05.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 371f35bfa452ccfae9defdeb8c923114e4f08a37994946929f3e0584351826a8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9966
+    ocr_unknown_rate: 0.0143
+tanggal_pengundangan: '2017-01-10'
+tanggal_berlaku: '2017-01-10'
+lembaran_negara: 'LN. 2017/ No. 3 , LL : 3 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 62141
+  files:
+  - url: https://peraturan.bpk.go.id/Download/250943/Perpres%20Nomor%201%20Tahun%202017.PDF
+    bpk_file_id: 250943
+    filename: Perpres Nomor 1 Tahun 2017.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_1_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 371f35bfa452ccfae9defdeb8c923114e4f08a37994946929f3e0584351826a8
+    bytes: 2650449
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

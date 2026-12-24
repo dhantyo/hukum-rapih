@@ -1,0 +1,68 @@
+id: perpres_7_2017
+akn: /akn/id/act/perpres/2017/7
+type: perpres
+number: '7'
+year: 2017
+title: Peraturan Presiden Nomor 7 Tahun 2017 tentang Tunjangan Jabatan Fungsional
+  Analis Ketahanan Pangan
+tentang: Tunjangan Jabatan Fungsional Analis Ketahanan Pangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-01-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62152/perpres-no-7-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/52202/Perpres%20Nomor%207%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_7_2017_2017-01-17
+  kind: asli
+  source: official
+  date: '2017-01-17'
+  date_basis: tanggal_penetapan
+  text: perpres_7_2017_2017-01-17.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c832c8c62c403531dc733dbe4b5bc0e6cf0b094ed673ae3440d5e2bfac9eb033
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9951
+    ocr_unknown_rate: 0.0031
+tanggal_pengundangan: '2017-01-19'
+tanggal_berlaku: '2017-01-17'
+lembaran_negara: 'LN. 2017/ No. 16 , LL : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 62152
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52202/Perpres%20Nomor%207%20Tahun%202017.pdf
+    bpk_file_id: 52202
+    filename: Perpres Nomor 7 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_7_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c832c8c62c403531dc733dbe4b5bc0e6cf0b094ed673ae3440d5e2bfac9eb033
+    bytes: 307058
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_21_2021
+      citation: PERPRES No. 21 Tahun 2021
+      tentang: Tunjangan Jabatan Fungsional Analis Ketahanan Pangan
+      url: https://peraturan.bpk.go.id/Details/164851/perpres-no-21-tahun-2021
+      note: null
+  tanggal_pengundangan: '2017-01-17'
+uji_materi: null

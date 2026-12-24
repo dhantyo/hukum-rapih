@@ -1,0 +1,66 @@
+id: perpres_24_2017
+akn: /akn/id/act/perpres/2017/24
+type: perpres
+number: '24'
+year: 2017
+title: Peraturan Presiden Nomor 24 Tahun 2017 tentang Pengesahan Protokol Perubahan
+  Persetujuan Antara Pemerintahan Republik Indonesia Dan Pemerintah Kerajaan Belanda
+  Untuk Penghindaran Pajak Berganda Dan Pencegahan Pengelakan Pajak Yang Berkenan
+  Dengan Pajak Atas Penghasilan Dan Protokolnya Yang Ditandatangani Di Jakarta Pada
+  Tanggal 29 Januari 2002
+tentang: Pengesahan Protokol Perubahan Persetujuan Antara Pemerintahan Republik Indonesia
+  Dan Pemerintah Kerajaan Belanda Untuk Penghindaran Pajak Berganda Dan Pencegahan
+  Pengelakan Pajak Yang Berkenan Dengan Pajak Atas Penghasilan Dan Protokolnya Yang
+  Ditandatangani Di Jakarta Pada Tanggal 29 Januari 2002
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-03-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62183/perpres-no-24-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/262324/Perpres%20Nomor%2024%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_24_2017_2017-03-06
+  kind: asli
+  source: official
+  date: '2017-03-06'
+  date_basis: tanggal_penetapan
+  text: perpres_24_2017_2017-03-06.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 47f3bb804316d2d5c711062b54e0fd4048a104fdf71c3bc6a54e91363f3cf936
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+    ocr_unknown_rate: 0.0041
+tanggal_pengundangan: '2017-03-09'
+tanggal_berlaku: '2017-03-09'
+lembaran_negara: 'LN. 2017/ No. 42 , LL SETNEG : 4HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 62183
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262324/Perpres%20Nomor%2024%20Tahun%202017.pdf
+    bpk_file_id: 262324
+    filename: Perpres Nomor 24 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_24_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 47f3bb804316d2d5c711062b54e0fd4048a104fdf71c3bc6a54e91363f3cf936
+    bytes: 2156165
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

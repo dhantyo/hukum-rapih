@@ -1,0 +1,60 @@
+id: perpres_38_2017
+akn: /akn/id/act/perpres/2017/38
+type: perpres
+number: '38'
+year: 2017
+title: Peraturan Presiden Nomor 38 Tahun 2017 tentang Universitas Islam Negeri Raden
+  Intan Bandung
+tentang: Universitas Islam Negeri Raden Intan Bandung
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-04-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62209/perpres-no-38-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/52263/Perpres%20Nomor%2038%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_38_2017_2017-04-03
+  kind: asli
+  source: official
+  date: '2017-04-03'
+  date_basis: tanggal_penetapan
+  text: perpres_38_2017_2017-04-03.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d64d4b0216956c42eb8b27334cef5c94517eccbfe688b437fdb85c4efe95d3be
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0017
+tanggal_pengundangan: '2017-04-07'
+tanggal_berlaku: '2017-04-07'
+lembaran_negara: 'LN. 2017/ No. 71 , LL SETNEG : 5 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 62209
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52263/Perpres%20Nomor%2038%20Tahun%202017.pdf
+    bpk_file_id: 52263
+    filename: Perpres Nomor 38 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_38_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d64d4b0216956c42eb8b27334cef5c94517eccbfe688b437fdb85c4efe95d3be
+    bytes: 243876
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

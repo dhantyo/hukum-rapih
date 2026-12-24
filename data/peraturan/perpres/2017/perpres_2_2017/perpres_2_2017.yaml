@@ -1,0 +1,68 @@
+id: perpres_2_2017
+akn: /akn/id/act/perpres/2017/2
+type: perpres
+number: '2'
+year: 2017
+title: Peraturan Presiden Nomor 2 Tahun 2017 tentang Perubahan Atas Peraturan Presiden
+  No 63 Tahun 2015 Tentang Kementerian Kelautan dan Perikanan
+tentang: Perubahan Atas Peraturan Presiden No 63 Tahun 2015 Tentang Kementerian Kelautan
+  dan Perikanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-01-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62144/perpres-no-2-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/52193/Perpres%20Nomor%202%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_2_2017_2017-01-10
+  kind: asli
+  source: official
+  date: '2017-01-10'
+  date_basis: tanggal_penetapan
+  text: perpres_2_2017_2017-01-10.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0e618459aa8684d6113f53dc564722765a0ddd06e948b81e6809450275c14b54
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.997
+    ocr_unknown_rate: 0.0075
+tanggal_pengundangan: '2017-01-11'
+tanggal_berlaku: '2017-01-11'
+lembaran_negara: 'LN. 2017/ No. 5 , LL : 7 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 62144
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52193/Perpres%20Nomor%202%20Tahun%202017.pdf
+    bpk_file_id: 52193
+    filename: Perpres Nomor 2 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_2_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0e618459aa8684d6113f53dc564722765a0ddd06e948b81e6809450275c14b54
+    bytes: 601278
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_38_2023
+      citation: PERPRES No. 38 Tahun 2023
+      tentang: Kementerian Kelautan dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/250833/perpres-no-38-tahun-2023
+      note: null
+uji_materi: null

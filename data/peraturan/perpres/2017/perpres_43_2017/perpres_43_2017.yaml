@@ -1,0 +1,61 @@
+id: perpres_43_2017
+akn: /akn/id/act/perpres/2017/43
+type: perpres
+number: '43'
+year: 2017
+title: Peraturan Presiden Nomor 43 Tahun 2017 tentang Percepatan Pembangunan Dan Pengoperasian
+  Terminal Kijing Pelabuhan Pontianak Di Kalimantan Barat
+tentang: Percepatan Pembangunan Dan Pengoperasian Terminal Kijing Pelabuhan Pontianak
+  Di Kalimantan Barat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-04-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62230/perpres-no-43-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/52325/Perpres%20Nomor%2043%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_43_2017_2017-04-07
+  kind: asli
+  source: official
+  date: '2017-04-07'
+  date_basis: tanggal_penetapan
+  text: perpres_43_2017_2017-04-07.txt
+  pasal_count: 17
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ee682f069e6c430eea3eb037410aedad0041412e73a2bf435c114e14fbf783be
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9981
+    ocr_unknown_rate: 0.0049
+tanggal_pengundangan: '2017-04-12'
+tanggal_berlaku: '2017-04-12'
+lembaran_negara: 'LN. 2017/ No. 81 , LL SETNEG : 12 HLM'
+subjek: PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 62230
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52325/Perpres%20Nomor%2043%20Tahun%202017.pdf
+    bpk_file_id: 52325
+    filename: Perpres Nomor 43 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_43_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ee682f069e6c430eea3eb037410aedad0041412e73a2bf435c114e14fbf783be
+    bytes: 2947039
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

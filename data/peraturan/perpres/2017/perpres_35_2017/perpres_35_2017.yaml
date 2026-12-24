@@ -1,0 +1,60 @@
+id: perpres_35_2017
+akn: /akn/id/act/perpres/2017/35
+type: perpres
+number: '35'
+year: 2017
+title: Peraturan Presiden Nomor 35 Tahun 2017 tentang Universitas IsLAm Negeri Imam
+  Bonjol Padang
+tentang: Universitas IsLAm Negeri Imam Bonjol Padang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-04-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62205/perpres-no-35-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/52259/Perpres%20Nomor%2035%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_35_2017_2017-04-03
+  kind: asli
+  source: official
+  date: '2017-04-03'
+  date_basis: tanggal_penetapan
+  text: perpres_35_2017_2017-04-03.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 61b92a53ab15c5fbf1509bdc9f455d8dbfe487f5e547c875df799684c22cdcde
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2017-04-07'
+tanggal_berlaku: '2017-04-07'
+lembaran_negara: 'LN. 2017/ No. 68 , LL SETNEG : 5 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 62205
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52259/Perpres%20Nomor%2035%20Tahun%202017.pdf
+    bpk_file_id: 52259
+    filename: Perpres Nomor 35 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_35_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 61b92a53ab15c5fbf1509bdc9f455d8dbfe487f5e547c875df799684c22cdcde
+    bytes: 266973
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

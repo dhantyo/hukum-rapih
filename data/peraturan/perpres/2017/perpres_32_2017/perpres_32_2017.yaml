@@ -1,0 +1,64 @@
+id: perpres_32_2017
+akn: /akn/id/act/perpres/2017/32
+type: perpres
+number: '32'
+year: 2017
+title: Peraturan Presiden Nomor 32 Tahun 2017 tentang Pengesahan Persetujuaan Antara
+  Pemerintah Republik Indonesia dan Pemerintah Kerajaan Yordania Hasyimiah Mengenai
+  Pembebasan Visa Bagi Pemegang Paspor Diplomatik dan Dinas
+tentang: Pengesahan Persetujuaan Antara Pemerintah Republik Indonesia dan Pemerintah
+  Kerajaan Yordania Hasyimiah Mengenai Pembebasan Visa Bagi Pemegang Paspor Diplomatik
+  dan Dinas
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-03-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62200/perpres-no-32-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/52253/Perpres%20Nomor%2032%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_32_2017_2017-03-22
+  kind: asli
+  source: official
+  date: '2017-03-22'
+  date_basis: tanggal_penetapan
+  text: perpres_32_2017_2017-03-22.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 943c147c75ff6ccc13a1b79ae586fb45c48ea39c9c176ff263cf4150162832b8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 14
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9942
+    ocr_unknown_rate: 0.0257
+tanggal_pengundangan: '2017-03-23'
+tanggal_berlaku: '2017-03-23'
+lembaran_negara: 'LN. 2017/ No. 60 , LL SETNEG : 4 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 62200
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52253/Perpres%20Nomor%2032%20Tahun%202017.pdf
+    bpk_file_id: 52253
+    filename: Perpres Nomor 32 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_32_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 943c147c75ff6ccc13a1b79ae586fb45c48ea39c9c176ff263cf4150162832b8
+    bytes: 246329
+    archive_url: null
+  status_peraturan: null
+  tanggal_pengundangan: '2017-02-23'
+uji_materi: null

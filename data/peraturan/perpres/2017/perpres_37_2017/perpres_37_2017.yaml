@@ -1,0 +1,62 @@
+id: perpres_37_2017
+akn: /akn/id/act/perpres/2017/37
+type: perpres
+number: '37'
+year: 2017
+title: Peraturan Presiden Nomor 37 Tahun 2017 tentang Universitas Islam Negeri Sulthan
+  Thana Saifrudin Jambi
+tentang: Universitas Islam Negeri Sulthan Thana Saifrudin Jambi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-04-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62207/perpres-no-37-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/52261/Perpres%20Nomor%2037%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_37_2017_2017-04-03
+  kind: asli
+  source: official
+  date: '2017-04-03'
+  date_basis: tanggal_penetapan
+  text: perpres_37_2017_2017-04-03.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 86aea9920bc6fb8628890049faee14570efc246ab4eceaf8680a469377571b45
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 53
+  checks:
+    version: 3
+    failed:
+    - name: ocr_unknown
+      detail: 0.088 > 0.05
+    word_coverage: 0.9947
+    ocr_unknown_rate: 0.088
+tanggal_pengundangan: '2017-04-07'
+tanggal_berlaku: '2017-04-07'
+lembaran_negara: 'LN. 2017/ No. 70 , LL : 5 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 62207
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52261/Perpres%20Nomor%2037%20Tahun%202017.pdf
+    bpk_file_id: 52261
+    filename: Perpres Nomor 37 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_37_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 86aea9920bc6fb8628890049faee14570efc246ab4eceaf8680a469377571b45
+    bytes: 250178
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

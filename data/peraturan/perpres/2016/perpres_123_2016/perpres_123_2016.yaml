@@ -1,0 +1,60 @@
+id: perpres_123_2016
+akn: /akn/id/act/perpres/2016/123
+type: perpres
+number: '123'
+year: 2016
+title: Peraturan Presiden Nomor 123 Tahun 2016 tentang Petunjuk Teknis Dana Alokasi
+  Khusus Fisik
+tentang: Petunjuk Teknis Dana Alokasi Khusus Fisik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41027/perpres-no-123-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33140/Perpres%20Nomor%20123%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_123_2016_2016-12-30
+  kind: asli
+  source: official
+  date: '2016-12-30'
+  date_basis: tanggal_penetapan
+  text: perpres_123_2016_2016-12-30.txt
+  pasal_count: 16
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8d261d33681767220195fc9ed4e0c6c495a4483586e9f638abf8b531ba298ba9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 574
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.016
+tanggal_pengundangan: '2016-12-30'
+tanggal_berlaku: '2016-12-30'
+lembaran_negara: LN No. 364/2016
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 41027
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33140/Perpres%20Nomor%20123%20Tahun%202016.pdf
+    bpk_file_id: 33140
+    filename: Perpres Nomor 123 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_123_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8d261d33681767220195fc9ed4e0c6c495a4483586e9f638abf8b531ba298ba9
+    bytes: 15021024
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

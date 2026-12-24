@@ -1,0 +1,67 @@
+id: perpres_44_2017
+akn: /akn/id/act/perpres/2017/44
+type: perpres
+number: '44'
+year: 2017
+title: Peraturan Presiden Nomor 44 Tahun 2017 tentang Perubahan atas Peraturan Presiden
+  No.12 Tahun 2010 tentang Badan Nasional Pengelola Perbatasan
+tentang: Perubahan atas Peraturan Presiden No.12 Tahun 2010 tentang Badan Nasional
+  Pengelola Perbatasan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62231/perpres-no-44-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/52326/Perpres%20Nomor%2044%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_44_2017_2017-04-11
+  kind: asli
+  source: official
+  date: '2017-04-11'
+  date_basis: tanggal_penetapan
+  text: perpres_44_2017_2017-04-11.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ae3aab285bc20ba99414209cd96b2614902e4797e519e7b43491455b89d547ae
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 17
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+    ocr_unknown_rate: 0.0109
+tanggal_pengundangan: '2017-04-12'
+tanggal_berlaku: '2017-04-12'
+lembaran_negara: 'LN. 2017/ No. 79 , LL SETNEG : 11 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 62231
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52326/Perpres%20Nomor%2044%20Tahun%202017.pdf
+    bpk_file_id: 52326
+    filename: Perpres Nomor 44 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_44_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ae3aab285bc20ba99414209cd96b2614902e4797e519e7b43491455b89d547ae
+    bytes: 614257
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_12_2010
+      citation: PERPRES No. 12 Tahun 2010
+      tentang: Badan Nasional Pengelola Perbatasan
+      url: https://peraturan.bpk.go.id/Details/41036/perpres-no-12-tahun-2010
+      note: null
+uji_materi: null

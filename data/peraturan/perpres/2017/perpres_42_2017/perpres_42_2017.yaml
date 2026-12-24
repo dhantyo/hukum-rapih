@@ -1,0 +1,60 @@
+id: perpres_42_2017
+akn: /akn/id/act/perpres/2017/42
+type: perpres
+number: '42'
+year: 2017
+title: Peraturan Presiden Nomor 42 Tahun 2017 tentang Jabatan Fungsional Anggota Kepolisian
+  Negara Republik Indonesia
+tentang: Jabatan Fungsional Anggota Kepolisian Negara Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-04-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62229/perpres-no-42-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/52324/Perpres%20Nomor%2042%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_42_2017_2017-04-05
+  kind: asli
+  source: official
+  date: '2017-04-05'
+  date_basis: tanggal_penetapan
+  text: perpres_42_2017_2017-04-05.txt
+  pasal_count: 23
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 226ca9ec9c9e620e1dfdcfdc75dc42f946a49ac7ed22b5b110a77fec07e4a89b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+    ocr_unknown_rate: 0.0011
+tanggal_pengundangan: '2017-04-07'
+tanggal_berlaku: '2017-04-07'
+lembaran_negara: 'LN. 2017/ No. 75 , LL SETNEG : 13 HLM'
+subjek: JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 62229
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52324/Perpres%20Nomor%2042%20Tahun%202017.pdf
+    bpk_file_id: 52324
+    filename: Perpres Nomor 42 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_42_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 226ca9ec9c9e620e1dfdcfdc75dc42f946a49ac7ed22b5b110a77fec07e4a89b
+    bytes: 737638
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

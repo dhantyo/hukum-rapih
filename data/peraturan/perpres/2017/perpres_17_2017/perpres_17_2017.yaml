@@ -1,0 +1,74 @@
+id: perpres_17_2017
+akn: /akn/id/act/perpres/2017/17
+type: perpres
+number: '17'
+year: 2017
+title: Peraturan Presiden Nomor 17 Tahun 2017 tentang Sekretaris Jenderal Dewan Perwakilan
+  Daerah Republik Indonesia
+tentang: Sekretaris Jenderal Dewan Perwakilan Daerah Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-02-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62171/perpres-no-17-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/250963/Perpres%20Nomor%2017%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_17_2017_2017-02-20
+  kind: asli
+  source: official
+  date: '2017-02-20'
+  date_basis: tanggal_penetapan
+  text: perpres_17_2017_2017-02-20.txt
+  pasal_count: 46
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a1d72bbd752f3a5bced25fef6534575bea0449a0909f26cce7d28a079f0d52b7
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+    ocr_unknown_rate: 0.0005
+tanggal_pengundangan: '2017-02-24'
+tanggal_berlaku: '2017-02-24'
+lembaran_negara: 'LN. 2017/ No. 33 , LL : 17 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 62171
+  files:
+  - url: https://peraturan.bpk.go.id/Download/250963/Perpres%20Nomor%2017%20Tahun%202017.pdf
+    bpk_file_id: 250963
+    filename: Perpres Nomor 17 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_17_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a1d72bbd752f3a5bced25fef6534575bea0449a0909f26cce7d28a079f0d52b7
+    bytes: 5694237
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_26_2023
+      citation: PERPRES No. 26 Tahun 2023
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 17 Tahun 2017 tentang
+        Sekretariat Jenderal Dewan Perwakilan Daerah Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/249824/perpres-no-26-tahun-2023
+      note: null
+    - id: perpres_57_2021
+      citation: PERPRES No. 57 Tahun 2021
+      tentang: Perubahan atas Peraturan Presiden Nomor 17 Tahun 2017 tentang Sekretariat
+        Jenderal Dewan Perwakilan Daerah Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/170229/perpres-no-57-tahun-2021
+      note: null
+uji_materi: null

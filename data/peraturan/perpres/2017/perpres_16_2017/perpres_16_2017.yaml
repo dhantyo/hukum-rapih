@@ -1,0 +1,67 @@
+id: perpres_16_2017
+akn: /akn/id/act/perpres/2017/16
+type: perpres
+number: '16'
+year: 2017
+title: Peraturan Presiden Nomor 16 Tahun 2017 tentang Kebijakan Kelautan Indonesia
+tentang: Kebijakan Kelautan Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-02-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62168/perpres-no-16-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/52218/Perpres%20Nomor%2016%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_16_2017_2017-02-20
+  kind: asli
+  source: official
+  date: '2017-02-20'
+  date_basis: tanggal_penetapan
+  text: perpres_16_2017_2017-02-20.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3b37b297c72bf1d0812bc0d9209897f72af33f41ebf0b4e5de6a54e8e7aec34a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+    ocr_unknown_rate: 0.0012
+tanggal_pengundangan: '2017-02-23'
+tanggal_berlaku: '2017-02-23'
+lembaran_negara: 'LN. 2017/ No. 32 , LL : 7 HLM'
+subjek: PERIKANAN DAN KELAUTAN
+bpk:
+  id: 62168
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52218/Perpres%20Nomor%2016%20Tahun%202017.pdf
+    bpk_file_id: 52218
+    filename: Perpres Nomor 16 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_16_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3b37b297c72bf1d0812bc0d9209897f72af33f41ebf0b4e5de6a54e8e7aec34a
+    bytes: 579776
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/52219/Perpres%20Nomor%2016%20Tahun%202017%20-%20Lampiran.pdf
+    bpk_file_id: 52219
+    filename: Perpres Nomor 16 Tahun 2017 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_16_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 376e0e2263bb9634535dc41cc26369bcec89f25cec9a793625da7ef37e74bfc2
+    bytes: 10238403
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

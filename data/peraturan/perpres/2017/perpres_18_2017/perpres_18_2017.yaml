@@ -1,0 +1,62 @@
+id: perpres_18_2017
+akn: /akn/id/act/perpres/2017/18
+type: perpres
+number: '18'
+year: 2017
+title: Peraturan Presiden Nomor 18 Tahun 2017 tentang Tata Cara Penerimaan dan Pemberian
+  Sumbangan oleh Organisasi Kemasyarakatan Dalam Pencegahan Tindak Pidana Pendanaan
+  Terorisme
+tentang: Tata Cara Penerimaan dan Pemberian Sumbangan oleh Organisasi Kemasyarakatan
+  Dalam Pencegahan Tindak Pidana Pendanaan Terorisme
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-02-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62173/perpres-no-18-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/59181/Perpres%20Nomor%2018%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_18_2017_2017-02-22
+  kind: asli
+  source: official
+  date: '2017-02-22'
+  date_basis: tanggal_penetapan
+  text: perpres_18_2017_2017-02-22.txt
+  pasal_count: 20
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4d4489947178fb3309e12bc294815ce1792e1dd81c5038a749f179679ac8c152
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+    ocr_unknown_rate: 0.001
+tanggal_pengundangan: '2017-02-23'
+tanggal_berlaku: '2017-02-23'
+lembaran_negara: 'LN. 2017/ No. 31 , LL : 14 HLM'
+subjek: TERORISME
+bpk:
+  id: 62173
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59181/Perpres%20Nomor%2018%20Tahun%202017.pdf
+    bpk_file_id: 59181
+    filename: Perpres Nomor 18 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_18_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4d4489947178fb3309e12bc294815ce1792e1dd81c5038a749f179679ac8c152
+    bytes: 804331
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

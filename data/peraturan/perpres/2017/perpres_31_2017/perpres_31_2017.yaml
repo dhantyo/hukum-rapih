@@ -1,0 +1,71 @@
+id: perpres_31_2017
+akn: /akn/id/act/perpres/2017/31
+type: perpres
+number: '31'
+year: 2017
+title: Peraturan Presiden Nomor 31 Tahun 2017 tentang Pengesahan Persetujuan Antara
+  Pemerintah Republik Indonesia Dan Pemerintah Republik Ceko Mengenai Pembebasan Visa
+  Bagi Pemegang Paspor Diplomatik Atau Paspor Dinas
+tentang: Pengesahan Persetujuan Antara Pemerintah Republik Indonesia Dan Pemerintah
+  Republik Ceko Mengenai Pembebasan Visa Bagi Pemegang Paspor Diplomatik Atau Paspor
+  Dinas
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-03-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62198/perpres-no-31-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/52250/Perpres%20Nomor%2031%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_31_2017_2017-03-22
+  kind: asli
+  source: official
+  date: '2017-03-22'
+  date_basis: tanggal_penetapan
+  text: perpres_31_2017_2017-03-22.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: edcac6ff7456d25d135bc19999de99e7c7f21491faa6ff1fdafd8d64921771fe
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9942
+    ocr_unknown_rate: 0.0018
+tanggal_pengundangan: '2017-03-23'
+tanggal_berlaku: '2017-03-23'
+lembaran_negara: 'LN. 2017/ No. 59 , LL SETNEG : 4 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 62198
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52250/Perpres%20Nomor%2031%20Tahun%202017.pdf
+    bpk_file_id: 52250
+    filename: Perpres Nomor 31 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_31_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: edcac6ff7456d25d135bc19999de99e7c7f21491faa6ff1fdafd8d64921771fe
+    bytes: 226313
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/262326/Perpres%20Nomor%2031%20Tahun%202017%20-%20Lampiran.pdf
+    bpk_file_id: 262326
+    filename: Perpres Nomor 31 Tahun 2017 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_31_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 428f9963416b9e5d3c49376852c7e782aab308b2a9c0aa6d246287c43e6c6aa7
+    bytes: 12854656
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

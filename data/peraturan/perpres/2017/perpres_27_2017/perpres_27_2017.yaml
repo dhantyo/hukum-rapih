@@ -1,0 +1,61 @@
+id: perpres_27_2017
+akn: /akn/id/act/perpres/2017/27
+type: perpres
+number: '27'
+year: 2017
+title: Peraturan Presiden Nomor 27 Tahun 2017 tentang Tunjangan Jabatan Fungsional
+  Penyuluh Hukum
+tentang: Tunjangan Jabatan Fungsional Penyuluh Hukum
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-03-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62189/perpres-no-27-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/52241/Perpres%20Nomor%2027%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_27_2017_2017-03-16
+  kind: asli
+  source: official
+  date: '2017-03-16'
+  date_basis: tanggal_penetapan
+  text: perpres_27_2017_2017-03-16.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4b35721a4bb9d3c9709a35f02ab9faefccca3366b1c1887ba992774d580c5e1c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9953
+    ocr_unknown_rate: 0.0045
+tanggal_pengundangan: '2017-03-20'
+tanggal_berlaku: '2017-03-20'
+lembaran_negara: 'LN. 2017/ No. 53 , LL SETNEG : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 62189
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52241/Perpres%20Nomor%2027%20Tahun%202017.pdf
+    bpk_file_id: 52241
+    filename: Perpres Nomor 27 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_27_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4b35721a4bb9d3c9709a35f02ab9faefccca3366b1c1887ba992774d580c5e1c
+    bytes: 295418
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

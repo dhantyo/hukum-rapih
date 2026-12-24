@@ -1,0 +1,75 @@
+id: perpres_22_2017
+akn: /akn/id/act/perpres/2017/22
+type: perpres
+number: '22'
+year: 2017
+title: Peraturan Presiden Nomor 22 Tahun 2017 tentang Rencana Umum Energi Nasional
+tentang: Rencana Umum Energi Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-03-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68772/perpres-no-22-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/254584/Perpres%20Nomor%2022%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_22_2017_2017-03-02
+  kind: asli
+  source: official
+  date: '2017-03-02'
+  date_basis: tanggal_penetapan
+  text: perpres_22_2017_2017-03-02.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 405f458df634fdc3f9811aa5b8329d40d2c10113e2ec1b61e6a43b3b949b47a3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 16
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9966
+    ocr_unknown_rate: 0.0171
+tanggal_pengundangan: '2017-03-13'
+tanggal_berlaku: '2017-03-13'
+lembaran_negara: 'LN. 2017/ No. 43, LL SETNEG : 6 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 68772
+  files:
+  - url: https://peraturan.bpk.go.id/Download/254584/Perpres%20Nomor%2022%20Tahun%202017.pdf
+    bpk_file_id: 254584
+    filename: Perpres Nomor 22 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_22_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 405f458df634fdc3f9811aa5b8329d40d2c10113e2ec1b61e6a43b3b949b47a3
+    bytes: 966024
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/254586/Perpres%20Nomor%2022%20Tahun%202017%20-%20Lampiran%20I.pdf
+    bpk_file_id: 254586
+    filename: Perpres Nomor 22 Tahun 2017 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_22_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a7d069fb08d1948780be016b94657cad4c85466166471bc53a792d3ef03cacbc
+    bytes: 20572354
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/254587/Perpres%20Nomor%2022%20Tahun%202017%20-%20Lampiran%20II.pdf
+    bpk_file_id: 254587
+    filename: Perpres Nomor 22 Tahun 2017 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_22_2017_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a8b32dc2dd43837be87e7b1e154c3fe2259d77f4fab48bc9f848880b3836148f
+    bytes: 18874647
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

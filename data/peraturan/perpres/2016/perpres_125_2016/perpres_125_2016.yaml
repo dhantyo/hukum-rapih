@@ -1,0 +1,60 @@
+id: perpres_125_2016
+akn: /akn/id/act/perpres/2016/125
+type: perpres
+number: '125'
+year: 2016
+title: Peraturan Presiden Nomor 125 Tahun 2016 tentang Penanganan Pengungsi Dari Luar
+  Negeri
+tentang: Penanganan Pengungsi Dari Luar Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41029/perpres-no-125-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33141/Perpres%20Nomor%20125%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_125_2016_2016-12-31
+  kind: asli
+  source: official
+  date: '2016-12-31'
+  date_basis: tanggal_penetapan
+  text: perpres_125_2016_2016-12-31.txt
+  pasal_count: 45
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 724566b4d36708682b7a7dfbec7dfa8ed825fc02dc98ae9f242dc9b2930b3a9b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 22
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.0062
+tanggal_pengundangan: '2016-12-31'
+tanggal_berlaku: '2016-12-31'
+lembaran_negara: LN No. 368/2016
+subjek: KEWARGANEGARAAN DAN IMIGRASI
+bpk:
+  id: 41029
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33141/Perpres%20Nomor%20125%20Tahun%202016.pdf
+    bpk_file_id: 33141
+    filename: Perpres Nomor 125 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_125_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 724566b4d36708682b7a7dfbec7dfa8ed825fc02dc98ae9f242dc9b2930b3a9b
+    bytes: 1273211
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
