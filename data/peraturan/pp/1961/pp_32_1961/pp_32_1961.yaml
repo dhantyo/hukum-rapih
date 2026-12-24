@@ -1,0 +1,63 @@
+id: pp_32_1961
+akn: /akn/id/act/pp/1961/32
+type: pp
+number: '32'
+year: 1961
+title: Peraturan Pemerintah Nomor 32 Tahun 1961 tentang Pendirian Badan Pimpinan Umum
+  Perusahaan Pertanian Negara
+tentang: Pendirian Badan Pimpinan Umum Perusahaan Pertanian Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-03-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72768/pp-no-32-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63252/pp%20no%20032%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1961_1961-03-29
+  kind: asli
+  source: official
+  date: '1961-03-29'
+  date_basis: tanggal_penetapan
+  text: pp_32_1961_1961-03-29.txt
+  pasal_count: 25
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 44c03bf247b913ce73094a313dc1aa4d45fab1662f8e5f6fa736d3899b9e08d4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-03-29'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/No. 53, TLN. No. 2187, LL : 8 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+  - PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 72768
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63252/pp%20no%20032%20tahun%201961.pdf
+    bpk_file_id: 63252
+    filename: pp no 032 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_32_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 44c03bf247b913ce73094a313dc1aa4d45fab1662f8e5f6fa736d3899b9e08d4
+    bytes: 34883
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_13_1963
+      citation: PP No. 13 Tahun 1963
+      tentang: Pendirian Badan Pimpinan Umum Perusahaan Mekanisasi Pertanian Negara
+      url: https://peraturan.bpk.go.id/Details/72134/pp-no-13-tahun-1963
+      note: null
+uji_materi: null

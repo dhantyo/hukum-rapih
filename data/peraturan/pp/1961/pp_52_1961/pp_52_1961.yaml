@@ -1,0 +1,61 @@
+id: pp_52_1961
+akn: /akn/id/act/pp/1961/52
+type: pp
+number: '52'
+year: 1961
+title: Peraturan Pemerintah Nomor 52 Tahun 1961 tentang Pendirian Perusahaan Perikanan
+  Negara Sumatera Utara
+tentang: Pendirian Perusahaan Perikanan Negara Sumatera Utara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-03-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72805/pp-no-52-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63289/pp%20no%20052%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_52_1961_1961-03-29
+  kind: asli
+  source: official
+  date: '1961-03-29'
+  date_basis: tanggal_penetapan
+  text: pp_52_1961_1961-03-29.txt
+  pasal_count: 26
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1ca0028a9385e7e2e4f416df914148e2fb3531a4b46b9b12004b9b4033958ab4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-03-29'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/No. 73, TLN. No. 2207, LL : 8 HLM'
+subjek: PERIKANAN DAN KELAUTAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72805
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63289/pp%20no%20052%20tahun%201961.pdf
+    bpk_file_id: 63289
+    filename: pp no 052 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_52_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1ca0028a9385e7e2e4f416df914148e2fb3531a4b46b9b12004b9b4033958ab4
+    bytes: 35275
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_14_1979
+      citation: PP No. 14 Tahun 1979
+      tentang: Pembubaran Perusahaan Perikanan Negara Sumatera Utara
+      url: https://peraturan.bpk.go.id/Details/66788/pp-no-14-tahun-1979
+      note: null
+uji_materi: null

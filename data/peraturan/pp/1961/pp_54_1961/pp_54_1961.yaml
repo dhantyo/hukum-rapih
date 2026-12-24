@@ -1,0 +1,55 @@
+id: pp_54_1961
+akn: /akn/id/act/pp/1961/54
+type: pp
+number: '54'
+year: 1961
+title: Peraturan Pemerintah Nomor 54 Tahun 1961 tentang Pendirian Perusahaan Perikanan
+  Negara Irian Barat
+tentang: Pendirian Perusahaan Perikanan Negara Irian Barat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-03-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72816/pp-no-54-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63300/pp%20no%20054%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_1961_1961-03-29
+  kind: asli
+  source: official
+  date: '1961-03-29'
+  date_basis: tanggal_penetapan
+  text: pp_54_1961_1961-03-29.txt
+  pasal_count: 25
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bfd03959973b8b8254a7323da82c9430f8b05e5816224655871801cf528488fd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-03-29'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/No. 75, TLN. No. 2209, LL : 7 HLM'
+subjek: PERIKANAN DAN KELAUTAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72816
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63300/pp%20no%20054%20tahun%201961.pdf
+    bpk_file_id: 63300
+    filename: pp no 054 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_54_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bfd03959973b8b8254a7323da82c9430f8b05e5816224655871801cf528488fd
+    bytes: 34813
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

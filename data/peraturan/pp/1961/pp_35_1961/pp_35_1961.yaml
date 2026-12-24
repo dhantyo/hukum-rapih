@@ -1,0 +1,62 @@
+id: pp_35_1961
+akn: /akn/id/act/pp/1961/35
+type: pp
+number: '35'
+year: 1961
+title: Peraturan Pemerintah Nomor 35 Tahun 1961 tentang Pendirian Perusahaan Pertanian
+  Negara Kesatuan Jawa Barat
+tentang: Pendirian Perusahaan Pertanian Negara Kesatuan Jawa Barat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-03-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72771/pp-no-35-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63255/pp%20no%20035%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_35_1961_1961-03-29
+  kind: asli
+  source: official
+  date: '1961-03-29'
+  date_basis: tanggal_penetapan
+  text: pp_35_1961_1961-03-29.txt
+  pasal_count: 24
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a366477b3e5897d7c31e8dfcf4cf32b85405d2d97a1502b7b00dca26e9bfc139
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-03-29'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/No. 56, TLN. No. 2190, LL : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PANGAN, PERTANIAN
+  DAN PETERNAKAN
+bpk:
+  id: 72771
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63255/pp%20no%20035%20tahun%201961.pdf
+    bpk_file_id: 63255
+    filename: pp no 035 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_35_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a366477b3e5897d7c31e8dfcf4cf32b85405d2d97a1502b7b00dca26e9bfc139
+    bytes: 22720
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_12_1963
+      citation: PP No. 12 Tahun 1963
+      tentang: Pendirian Perusahaan Pertanian Negara
+      url: https://peraturan.bpk.go.id/Details/72130/pp-no-12-tahun-1963
+      note: null
+uji_materi: null

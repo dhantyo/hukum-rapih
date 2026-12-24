@@ -1,0 +1,62 @@
+id: pp_26_1961
+akn: /akn/id/act/pp/1961/26
+type: pp
+number: '26'
+year: 1961
+title: Peraturan Pemerintah Nomor 26 Tahun 1961 tentang Pendirian Perusahaan Kehutanan
+  Negara Kalimantan Tengah
+tentang: Pendirian Perusahaan Kehutanan Negara Kalimantan Tengah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-03-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72741/pp-no-26-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63224/pp%20no%20026%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1961_1961-03-29
+  kind: asli
+  source: official
+  date: '1961-03-29'
+  date_basis: tanggal_penetapan
+  text: pp_26_1961_1961-03-29.txt
+  pasal_count: 26
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0ee93cc111aa707c4636ad8c041e008f835622b8223ddae3da34ab5b3831bb1a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-03-29'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/No. 47, TLN. No. 2181, LL : 7 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72741
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63224/pp%20no%20026%20tahun%201961.pdf
+    bpk_file_id: 63224
+    filename: pp no 026 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_26_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0ee93cc111aa707c4636ad8c041e008f835622b8223ddae3da34ab5b3831bb1a
+    bytes: 23714
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_31_1974
+      citation: PP No. 31 Tahun 1974
+      tentang: Pengalihan Bentuk Perusahaan Kehutanan Negara Kalimantan Tengah Menjadi
+        Perusahaan Perseroan (Pesero)
+      url: https://peraturan.bpk.go.id/Details/67941/pp-no-31-tahun-1974
+      note: null
+uji_materi: null

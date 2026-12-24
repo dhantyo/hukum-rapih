@@ -1,0 +1,73 @@
+id: pp_43_1961
+akn: /akn/id/act/pp/1961/43
+type: pp
+number: '43'
+year: 1961
+title: Peraturan Pemerintah Nomor 43 Tahun 1961 tentang Pendirian Perusahaan Pertanian
+  Negara Kesatuan Nusa Tenggara Timur
+tentang: Pendirian Perusahaan Pertanian Negara Kesatuan Nusa Tenggara Timur
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-03-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72785/pp-no-43-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63269/pp%20no%20043%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1961_1961-03-29
+  kind: asli
+  source: official
+  date: '1961-03-29'
+  date_basis: tanggal_penetapan
+  text: pp_43_1961_1961-03-29.txt
+  pasal_count: 24
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c3098e133b710d9cfd2cbb2ebca3ba6c5f85923dcd4b6f2c8d9de58dfef19584
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-03-29'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/No. 64, TLN. No. 2198, LL : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PANGAN, PERTANIAN
+  DAN PETERNAKAN
+bpk:
+  id: 72785
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63269/pp%20no%20043%20tahun%201961.pdf
+    bpk_file_id: 63269
+    filename: pp no 043 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_43_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c3098e133b710d9cfd2cbb2ebca3ba6c5f85923dcd4b6f2c8d9de58dfef19584
+    bytes: 33112
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_75_1971
+      citation: PP No. 75 Tahun 1971
+      tentang: Pembubaran Badan Pimpinan Umum Perusahaan Mekanisasi Pertanian Negara
+        Dan Perusahaan-Perusahaan Negara Dalam Lingkungannya
+      url: https://peraturan.bpk.go.id/Details/69567/pp-no-75-tahun-1971
+      note: null
+    Diubah dengan:
+    - id: pp_14_1963
+      citation: PP No. 14 Tahun 1963
+      tentang: Perubahan dan Tambahan Peraturan Pemerintah No. 33, No. 34,No. 38,
+        No. 39, No. 40, No. 41 dan No. 43 Tahun 1961 Tentang Pendirian Perusahaan
+        Pertanian Negara, Kesatuan-Kesatuan Sumatera Utara, Sumatera Selatan, Kalimantan
+        Selatan, Sulawesi Selatan/Tenggara, Kalimantan Barat, Kalimantan Tengah dan
+        Nusa Tenggara Timur
+      url: https://peraturan.bpk.go.id/Details/72138/pp-no-14-tahun-1963
+      note: null
+uji_materi: null

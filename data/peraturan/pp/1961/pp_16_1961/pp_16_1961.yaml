@@ -1,0 +1,61 @@
+id: pp_16_1961
+akn: /akn/id/act/pp/1961/16
+type: pp
+number: '16'
+year: 1961
+title: Peraturan Pemerintah Nomor 16 Tahun 1961 tentang Pendirian Perusahaan Negara
+  Asuransi Kerugian Eka Nusa
+tentang: Pendirian Perusahaan Negara Asuransi Kerugian Eka Nusa
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-03-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72715/pp-no-16-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63199/pp%20no%20016%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_1961_1961-03-24
+  kind: asli
+  source: official
+  date: '1961-03-24'
+  date_basis: tanggal_penetapan
+  text: pp_16_1961_1961-03-24.txt
+  pasal_count: 25
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9f8460d5288ac6a5ee9bbcaa6be555864c16a5227be9944173db2bfb7d56d467
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-03-24'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/No. 37, LL : 8 HLM'
+subjek: ASURANSI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72715
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63199/pp%20no%20016%20tahun%201961.pdf
+    bpk_file_id: 63199
+    filename: pp no 016 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_16_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9f8460d5288ac6a5ee9bbcaa6be555864c16a5227be9944173db2bfb7d56d467
+    bytes: 36364
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_10_1965
+      citation: PP No. 10 Tahun 1965
+      tentang: Pendirian Perusahaan Negara Asuransi Kerugian Jasa Aneka
+      url: https://peraturan.bpk.go.id/Details/71294/pp-no-10-tahun-1965
+      note: null
+uji_materi: null

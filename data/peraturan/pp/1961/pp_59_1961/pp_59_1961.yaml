@@ -1,0 +1,62 @@
+id: pp_59_1961
+akn: /akn/id/act/pp/1961/59
+type: pp
+number: '59'
+year: 1961
+title: Peraturan Pemerintah Nomor 59 Tahun 1961 tentang Pendirian Perusahaan Negara
+  "Nindya Karya"
+tentang: Pendirian Perusahaan Negara "Nindya Karya"
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-03-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72824/pp-no-59-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63308/pp%20no%20059%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_59_1961_1961-03-29
+  kind: asli
+  source: official
+  date: '1961-03-29'
+  date_basis: tanggal_penetapan
+  text: pp_59_1961_1961-03-29.txt
+  pasal_count: 26
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7d9a6dfa650abc03752239cb935a21298cd09ac7b26142e24ee65d7bb4b4f6c7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-03-29'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/No. 80, TLN. No. 2214, LL : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72824
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63308/pp%20no%20059%20tahun%201961.pdf
+    bpk_file_id: 63308
+    filename: pp no 059 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_59_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7d9a6dfa650abc03752239cb935a21298cd09ac7b26142e24ee65d7bb4b4f6c7
+    bytes: 33165
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_11_1972
+      citation: PP No. 11 Tahun 1972
+      tentang: Pengalihan Bentuk Perusahaan Bangunan Negara Nindya Karya Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/68570/pp-no-11-tahun-1972
+      note: null
+uji_materi: null

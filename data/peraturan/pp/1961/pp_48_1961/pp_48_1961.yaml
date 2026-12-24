@@ -1,0 +1,55 @@
+id: pp_48_1961
+akn: /akn/id/act/pp/1961/48
+type: pp
+number: '48'
+year: 1961
+title: Peraturan Pemerintah Nomor 48 Tahun 1961 tentang Pendirian Perusahaan Perikanan
+  Negara Kalimantan Selatan
+tentang: Pendirian Perusahaan Perikanan Negara Kalimantan Selatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-03-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72799/pp-no-48-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63283/pp%20no%20048%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_1961_1961-03-29
+  kind: asli
+  source: official
+  date: '1961-03-29'
+  date_basis: tanggal_penetapan
+  text: pp_48_1961_1961-03-29.txt
+  pasal_count: 26
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 40606ad8a6aa5ff08bfcc3e2895129f5f21777be1cf10891a36d4d0f2dd064dd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-03-29'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/No. 69, TLN. No. 2203, LL : 7 HLM'
+subjek: PERIKANAN DAN KELAUTAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72799
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63283/pp%20no%20048%20tahun%201961.pdf
+    bpk_file_id: 63283
+    filename: pp no 048 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_48_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 40606ad8a6aa5ff08bfcc3e2895129f5f21777be1cf10891a36d4d0f2dd064dd
+    bytes: 34911
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
