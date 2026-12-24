@@ -1,0 +1,72 @@
+id: pp_2_1951
+akn: /akn/id/act/pp/1951/2
+type: pp
+number: '2'
+year: 1951
+title: Peraturan Pemerintah Nomor 2 Tahun 1951 tentang Peraturan Pemberian Pensiun
+  Kepada Janda-Janda Dan Onderstan Kepada Anak-Anak Yatim/Piatu Dari Para Anggauta
+  Tentara Angkatan Darat
+tentang: Peraturan Pemberian Pensiun Kepada Janda-Janda Dan Onderstan Kepada Anak-Anak
+  Yatim/Piatu Dari Para Anggauta Tentara Angkatan Darat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1951-01-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77369/pp-no-2-tahun-1951
+source_pdf_url: https://peraturan.bpk.go.id/Download/68373/PP%20No.%202%20Tahun%201951.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1951_1951-01-08
+  kind: asli
+  source: official
+  date: '1951-01-08'
+  date_basis: tanggal_penetapan
+  text: pp_2_1951_1951-01-08.txt
+  pasal_count: 25
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2b531809975062df4e4e83ca05ab813ff21d40c3234092adae6e5a3eda7babae
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1951-01-09'
+tanggal_berlaku: '1950-01-01'
+lembaran_negara: 'LN 1951/NO. 1, bphn.go.id : 11HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77369
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68373/PP%20No.%202%20Tahun%201951.pdf
+    bpk_file_id: 68373
+    filename: PP No. 2 Tahun 1951.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1951/pp_2_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2b531809975062df4e4e83ca05ab813ff21d40c3234092adae6e5a3eda7babae
+    bytes: 64646
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_40_1956
+      citation: PP No. 40 Tahun 1956
+      tentang: Pengubahan/Penambahan Peraturan Pemerintah No. 2 Tahun 1951 (Lembaran-Negara
+        No. 5 Tahun 1951)
+      url: https://peraturan.bpk.go.id/Details/77023/pp-no-40-tahun-1956
+      note: null
+    - id: pp_18_1954
+      citation: PP No. 18 Tahun 1954
+      tentang: Mengubah Peraturan Pemerintah No. 2 Tahun 1951 Tentang Pemberian Pensiun
+        Kepada Janda-Janda dan Onderstan Kepada Anak-Anak Yatim/Piatu dari Para Anggota
+        Tentara Angkatan Darat (Lembaran-Negara Tahun 1951 No.5)
+      url: https://peraturan.bpk.go.id/Details/77402/pp-no-18-tahun-1954
+      note: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_28_1950
+akn: /akn/id/act/pp/1950/28
+type: pp
+number: '28'
+year: 1950
+title: Peraturan Pemerintah Nomor 28 Tahun 1950 tentang Peraturan Perjalanan Dinas
+  Dalam Negeri Buat Pegawai Negeri Sipil
+tentang: Peraturan Perjalanan Dinas Dalam Negeri Buat Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1950-11-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77199/pp-no-28-tahun-1950
+source_pdf_url: https://peraturan.bpk.go.id/Download/68202/PP%20No%2028%20th%201950.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_1950_1950-11-07
+  kind: asli
+  source: official
+  date: '1950-11-07'
+  date_basis: tanggal_penetapan
+  text: pp_28_1950_1950-11-07.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1faa0f1750a5a9a988a36ac4584e38f55b8ee4381f96885588dbaffda372aa44
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1950-11-14'
+tanggal_berlaku: '1950-09-01'
+lembaran_negara: 'LN. 1950 No. 61, LL BPHN : 15 HLM'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 77199
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68202/PP%20No%2028%20th%201950.pdf
+    bpk_file_id: 68202
+    filename: PP No 28 th 1950.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1950/pp_28_1950.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1faa0f1750a5a9a988a36ac4584e38f55b8ee4381f96885588dbaffda372aa44
+    bytes: 136499
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_33_1955
+      citation: PP No. 33 Tahun 1955
+      tentang: Penetapan Peraturan Perjalanan Dinas Dalam Negeri Bagi Pegawai Negeri
+        Sipil
+      url: https://peraturan.bpk.go.id/Details/77168/pp-no-33-tahun-1955
+      note: null
+uji_materi: null

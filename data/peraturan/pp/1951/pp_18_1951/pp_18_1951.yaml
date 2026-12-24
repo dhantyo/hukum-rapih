@@ -1,0 +1,62 @@
+id: pp_18_1951
+akn: /akn/id/act/pp/1951/18
+type: pp
+number: '18'
+year: 1951
+title: Peraturan Pemerintah Nomor 18 Tahun 1951 tentang Peraturan Sementara tentang
+  Rumah Dinas Bagi Ketua Mahkamah Agung, Jaksa Agung dan Ketua Dewan Pengawas Keuangan
+tentang: Peraturan Sementara tentang Rumah Dinas Bagi Ketua Mahkamah Agung, Jaksa
+  Agung dan Ketua Dewan Pengawas Keuangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1951-03-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77422/pp-no-18-tahun-1951
+source_pdf_url: https://peraturan.bpk.go.id/Download/68459/PP%20No.%2018%20Tahun%201951.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1951_1951-03-05
+  kind: asli
+  source: official
+  date: '1951-03-05'
+  date_basis: tanggal_penetapan
+  text: pp_18_1951_1951-03-05.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 75963c5c70c7348e7fb6825cb1a486f89759e27a6662e4ae6b9cb78e7d3d486e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1951-03-06'
+tanggal_berlaku: '1949-12-27'
+lembaran_negara: 'LN 1951/No. 30, bphn.go.id : 2 HLM.'
+subjek: PENGELOLAAN BARANG MILIK NEGARA / DAERAH
+bpk:
+  id: 77422
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68459/PP%20No.%2018%20Tahun%201951.pdf
+    bpk_file_id: 68459
+    filename: PP No. 18 Tahun 1951.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1951/pp_18_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 75963c5c70c7348e7fb6825cb1a486f89759e27a6662e4ae6b9cb78e7d3d486e
+    bytes: 26048
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_36_1952
+      citation: PP No. 36 Tahun 1952
+      tentang: Perubahan Peraturan Pemerintah Nr 18 Tahun 1951
+      url: https://peraturan.bpk.go.id/Details/77851/pp-no-36-tahun-1952
+      note: null
+uji_materi: null

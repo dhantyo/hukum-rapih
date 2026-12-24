@@ -1,0 +1,67 @@
+id: pp_17_1951
+akn: /akn/id/act/pp/1951/17
+type: pp
+number: '17'
+year: 1951
+title: Peraturan Pemerintah Nomor 17 Tahun 1951 tentang Mengubah Peraturan Pemerintah
+  No. 16 Tahun 1950
+tentang: Mengubah Peraturan Pemerintah No. 16 Tahun 1950
+short_name: null
+status: berlaku
+tanggal_penetapan: '1951-03-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77420/pp-no-17-tahun-1951
+source_pdf_url: https://peraturan.bpk.go.id/Download/68457/PP%20No.%2017%20Tahun%201951.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1951_1951-03-01
+  kind: asli
+  source: official
+  date: '1951-03-01'
+  date_basis: tanggal_penetapan
+  text: pp_17_1951_1951-03-01.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e7cc0dbd6e62c3de65a0339b285d6dc48d073bbf365d56caee6d30059536f14c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1951-03-03'
+lembaran_negara: 'LN 1951/No. 29, TLN. No. 94, bphn.go.id : 3 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77420
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68457/PP%20No.%2017%20Tahun%201951.pdf
+    bpk_file_id: 68457
+    filename: PP No. 17 Tahun 1951.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1951/pp_17_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e7cc0dbd6e62c3de65a0339b285d6dc48d073bbf365d56caee6d30059536f14c
+    bytes: 36632
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_64_1951
+      citation: PP No. 64 Tahun 1951
+      tentang: Mengubah Peraturan Pemerintah Nomor 17 Tahun 1951
+      url: https://peraturan.bpk.go.id/Details/77780/pp-no-64-tahun-1951
+      note: null
+    Mengubah:
+    - id: pp_16_1950
+      citation: PP No. 16 Tahun 1950
+      tentang: Penetapan Jabatan dan Gaji Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/77169/pp-no-16-tahun-1950
+      note: null
+uji_materi: null

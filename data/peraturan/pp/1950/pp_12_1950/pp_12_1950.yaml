@@ -1,0 +1,61 @@
+id: pp_12_1950
+akn: /akn/id/act/pp/1950/12
+type: pp
+number: '12'
+year: 1950
+title: Peraturan Pemerintah Nomor 12 Tahun 1950 tentang Mengubah Tabaksaccijns-Verordening
+tentang: Mengubah Tabaksaccijns-Verordening
+short_name: null
+status: berlaku
+tanggal_penetapan: '1950-06-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77146/pp-no-12-tahun-1950
+source_pdf_url: https://peraturan.bpk.go.id/Download/68149/PP%20No%2012%20th%201950.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1950_1950-06-22
+  kind: asli
+  source: official
+  date: '1950-06-22'
+  date_basis: tanggal_penetapan
+  text: pp_12_1950_1950-06-22.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e92f9723a04ed184bdfdd4327ce43d7fea79731be408a1d052a1b0e9a0cd6cce
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1950-06-27'
+tanggal_berlaku: '1950-07-01'
+lembaran_negara: 'LN. 1950, No. 36, TLN. No. 20, LL BPHN : 3 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 77146
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68149/PP%20No%2012%20th%201950.pdf
+    bpk_file_id: 68149
+    filename: PP No 12 th 1950.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1950/pp_12_1950.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e92f9723a04ed184bdfdd4327ce43d7fea79731be408a1d052a1b0e9a0cd6cce
+    bytes: 28430
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_7_1948
+      citation: PP No. 7 Tahun 1948
+      tentang: Peraturan yang menetapkan, Bahwa Beberapa Aturan Dalam Undang Undang
+        Kerja 1948 Dapat Dijalankan
+      url: https://peraturan.bpk.go.id/Details/63014/pp-no-7-tahun-1948
+      note: null
+uji_materi: null

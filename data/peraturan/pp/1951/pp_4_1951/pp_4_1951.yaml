@@ -1,0 +1,59 @@
+id: pp_4_1951
+akn: /akn/id/act/pp/1951/4
+type: pp
+number: '4'
+year: 1951
+title: Peraturan Pemerintah Nomor 4 Tahun 1951 tentang Pernyataan Berlakunya Peraturan
+  Pemerintah Tahun 1948 Nomor 7 Sebagaimana Diubah Dengan Peraturan Pemerintah Tahun
+  1950 Nomor 12 dan Peraturan Pemerintah Tahun 1950 Nomor 13 Dari Republik Indonesia
+  Untuk Seluruh Indonesia
+tentang: Pernyataan Berlakunya Peraturan Pemerintah Tahun 1948 Nomor 7 Sebagaimana
+  Diubah Dengan Peraturan Pemerintah Tahun 1950 Nomor 12 dan Peraturan Pemerintah
+  Tahun 1950 Nomor 13 Dari Republik Indonesia Untuk Seluruh Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1951-01-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/78951/pp-no-4-tahun-1951
+source_pdf_url: https://peraturan.bpk.go.id/Download/70726/PP%20No.%204%20Tahun%201951.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1951_1951-01-06
+  kind: asli
+  source: official
+  date: '1951-01-06'
+  date_basis: tanggal_penetapan
+  text: pp_4_1951_1951-01-06.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4b07421ff9ab48bd52a0fbc590730bbcc8c4f1ff31351f78f6811ddaa48f9d34
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1951-01-08'
+tanggal_berlaku: '1951-01-08'
+lembaran_negara: 'LN 1951/No. 7, bphn.go.id : 5 HLM.'
+subjek: KETENAGAKERJAAN
+bpk:
+  id: 78951
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70726/PP%20No.%204%20Tahun%201951.pdf
+    bpk_file_id: 70726
+    filename: PP No. 4 Tahun 1951.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1951/pp_4_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4b07421ff9ab48bd52a0fbc590730bbcc8c4f1ff31351f78f6811ddaa48f9d34
+    bytes: 41160
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

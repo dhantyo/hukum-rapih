@@ -1,0 +1,64 @@
+id: pp_15_1951
+akn: /akn/id/act/pp/1951/15
+type: pp
+number: '15'
+year: 1951
+title: Peraturan Pemerintah Nomor 15 Tahun 1951 tentang Peraturan yang Mengatur Penghasilan
+  Pegawai Negeri Warga Negara yang Tidak Atas Kemauan Sendiri Diberhentikan Dengan
+  Hormat dari Pekerjaanya
+tentang: Peraturan yang Mengatur Penghasilan Pegawai Negeri Warga Negara yang Tidak
+  Atas Kemauan Sendiri Diberhentikan Dengan Hormat dari Pekerjaanya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1951-03-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77418/pp-no-15-tahun-1951
+source_pdf_url: https://peraturan.bpk.go.id/Download/68455/PP%20No.%2015%20Tahun%201951.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1951_1951-03-01
+  kind: asli
+  source: official
+  date: '1951-03-01'
+  date_basis: tanggal_penetapan
+  text: pp_15_1951_1951-03-01.txt
+  pasal_count: 19
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6635b78fe35fc87709b304b5d76476abba41e51efdaf03c428f51e1bc189be03
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1951-03-03'
+tanggal_berlaku: '1950-09-01'
+lembaran_negara: 'LN 1951/No. 27, TLN. No. 93, bphn.go.id : 6 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77418
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68455/PP%20No.%2015%20Tahun%201951.pdf
+    bpk_file_id: 68455
+    filename: PP No. 15 Tahun 1951.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1951/pp_15_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6635b78fe35fc87709b304b5d76476abba41e51efdaf03c428f51e1bc189be03
+    bytes: 78919
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_32_1979
+      citation: PP No. 32 Tahun 1979
+      tentang: Pemberhentian Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/66832/pp-no-32-tahun-1979
+      note: null
+uji_materi: null

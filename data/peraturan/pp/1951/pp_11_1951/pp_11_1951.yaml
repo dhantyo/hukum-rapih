@@ -1,0 +1,58 @@
+id: pp_11_1951
+akn: /akn/id/act/pp/1951/11
+type: pp
+number: '11'
+year: 1951
+title: Peraturan Pemerintah Nomor 11 Tahun 1951 tentang Penetapan Berlakunya Peraturan
+  Pemerintah Nomor 2 Tahun 1951, Mengenai Pemberian Pensiun Dan Onderstan Untuk Para
+  Anggauta Angkatan Laut Dan Angkatan Udara
+tentang: Penetapan Berlakunya Peraturan Pemerintah Nomor 2 Tahun 1951, Mengenai Pemberian
+  Pensiun Dan Onderstan Untuk Para Anggauta Angkatan Laut Dan Angkatan Udara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1951-02-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77407/pp-no-11-tahun-1951
+source_pdf_url: https://peraturan.bpk.go.id/Download/68436/PP%20No.%2011%20Tahun%201951.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1951_1951-02-05
+  kind: asli
+  source: official
+  date: '1951-02-05'
+  date_basis: tanggal_penetapan
+  text: pp_11_1951_1951-02-05.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 617726f1073b13dbfda28085748c917a6c446b8811dd9321d3d9d49a22bb9d03
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1951-02-06'
+tanggal_berlaku: '1950-01-01'
+lembaran_negara: 'LN 1951/No. 21, bphn.go.id : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77407
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68436/PP%20No.%2011%20Tahun%201951.pdf
+    bpk_file_id: 68436
+    filename: PP No. 11 Tahun 1951.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1951/pp_11_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 617726f1073b13dbfda28085748c917a6c446b8811dd9321d3d9d49a22bb9d03
+    bytes: 25563
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

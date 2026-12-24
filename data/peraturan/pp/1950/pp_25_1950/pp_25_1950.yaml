@@ -1,0 +1,59 @@
+id: pp_25_1950
+akn: /akn/id/act/pp/1950/25
+type: pp
+number: '25'
+year: 1950
+title: Peraturan Pemerintah Nomor 25 Tahun 1950 tentang Mengadakan Perubahan-Perubahan
+  Yang Dapat Menghilangkan Keganjilan-Keganjilan Yang Termaksud Dalam Peraturan Pemerintah
+  Republik Indonesia Serikat Nr 16, Tahun 1950
+tentang: Mengadakan Perubahan-Perubahan Yang Dapat Menghilangkan Keganjilan-Keganjilan
+  Yang Termaksud Dalam Peraturan Pemerintah Republik Indonesia Serikat Nr 16, Tahun
+  1950
+short_name: null
+status: berlaku
+tanggal_penetapan: '1950-10-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77195/pp-no-25-tahun-1950
+source_pdf_url: https://peraturan.bpk.go.id/Download/68198/PP%20No%2025%20th%201950.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_1950_1950-10-09
+  kind: asli
+  source: official
+  date: '1950-10-09'
+  date_basis: tanggal_penetapan
+  text: pp_25_1950_1950-10-09.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d2ebb45e6289618c8724f1af7b1a910888fc0cb771aa8bd470e5735d8a561777
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1950-10-11'
+tanggal_berlaku: '1950-07-01'
+lembaran_negara: 'LN.1950, No. 64, LL BPHN : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77195
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68198/PP%20No%2025%20th%201950.pdf
+    bpk_file_id: 68198
+    filename: PP No 25 th 1950.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1950/pp_25_1950.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d2ebb45e6289618c8724f1af7b1a910888fc0cb771aa8bd470e5735d8a561777
+    bytes: 28264
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

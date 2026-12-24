@@ -1,0 +1,65 @@
+id: pp_40_1950
+akn: /akn/id/act/pp/1950/40
+type: pp
+number: '40'
+year: 1950
+title: Peraturan Pemerintah Nomor 40 Tahun 1950 tentang Perubahan Peraturan Pemerintah
+  No. 35 Tahun 1949
+tentang: Perubahan Peraturan Pemerintah No. 35 Tahun 1949
+short_name: null
+status: berlaku
+tanggal_penetapan: '1950-08-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77289/pp-no-40-tahun-1950
+source_pdf_url: https://peraturan.bpk.go.id/Download/68293/PP%20No%2040%20th%201950.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1950_1950-08-15
+  kind: asli
+  source: official
+  date: '1950-08-15'
+  date_basis: tanggal_penetapan
+  text: pp_40_1950_1950-08-15.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d379cb6ce377f721f177dcb95395da570e5497ab10c278794385f96320ba0e7d
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1950-08-15'
+tanggal_berlaku: '1950-01-01'
+lembaran_negara: 'LN. 1950/ BPHN : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 77289
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68293/PP%20No%2040%20th%201950.pdf
+    bpk_file_id: 68293
+    filename: PP No 40 th 1950.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1950/pp_40_1950.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d379cb6ce377f721f177dcb95395da570e5497ab10c278794385f96320ba0e7d
+    bytes: 119143
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_35_1949
+      citation: PP No. 35 Tahun 1949
+      tentang: Pemberian Pensiun Kepada Janda (Anak-Anaknya) Pegawai Negeri Yang Meninggal
+        Dunia
+      url: https://peraturan.bpk.go.id/Details/64255/pp-no-35-tahun-1949
+      note: null
+uji_materi: null

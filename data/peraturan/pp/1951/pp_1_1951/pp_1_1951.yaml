@@ -1,0 +1,58 @@
+id: pp_1_1951
+akn: /akn/id/act/pp/1951/1
+type: pp
+number: '1'
+year: 1951
+title: Peraturan Pemerintah Nomor 1 Tahun 1951 tentang Pembekuan Dewan Perwakilan
+  Rakyat Propinsi dan Badan Eksekutip Propinsi Sumatera Tengah Dan Cara Bagaimana
+  Mengatur Pemerintahan Daerah Di Propinsi Sumatera Tengah Untuk Sementara Waktu
+tentang: Pembekuan Dewan Perwakilan Rakyat Propinsi dan Badan Eksekutip Propinsi Sumatera
+  Tengah Dan Cara Bagaimana Mengatur Pemerintahan Daerah Di Propinsi Sumatera Tengah
+  Untuk Sementara Waktu
+short_name: null
+status: berlaku
+tanggal_penetapan: '1951-01-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77358/pp-no-1-tahun-1951
+source_pdf_url: https://peraturan.bpk.go.id/Download/68361/PP%20No.%201%20Tahun%201951.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1951_1951-01-05
+  kind: asli
+  source: official
+  date: '1951-01-05'
+  date_basis: tanggal_penetapan
+  text: pp_1_1951_1951-01-05.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a4ef5d36a03bc55b2cfe36d9f55d754a4938751d82ff67b2bffade07153ac36f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1951-01-08'
+tanggal_berlaku: '1951-01-08'
+lembaran_negara: 'LN 1951/NO. 1, bphn.go.id : 3 HLM.'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 77358
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68361/PP%20No.%201%20Tahun%201951.pdf
+    bpk_file_id: 68361
+    filename: PP No. 1 Tahun 1951.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1951/pp_1_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a4ef5d36a03bc55b2cfe36d9f55d754a4938751d82ff67b2bffade07153ac36f
+    bytes: 30076
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

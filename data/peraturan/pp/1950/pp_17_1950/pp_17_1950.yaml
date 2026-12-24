@@ -1,0 +1,61 @@
+id: pp_17_1950
+akn: /akn/id/act/pp/1950/17
+type: pp
+number: '17'
+year: 1950
+title: Peraturan Pemerintah Nomor 17 Tahun 1950 tentang Mengubah Surat Putusan Tanggal
+  6 Januari 1949 No. 2 (Staadblad 1949 No. 2)
+tentang: Mengubah Surat Putusan Tanggal 6 Januari 1949 No. 2 (Staadblad 1949 No. 2)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1950-07-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77173/pp-no-17-tahun-1950
+source_pdf_url: https://peraturan.bpk.go.id/Download/68176/PP%20No%2017%20th%201950.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1950_1950-07-22
+  kind: asli
+  source: official
+  date: '1950-07-22'
+  date_basis: tanggal_penetapan
+  text: pp_17_1950_1950-07-22.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 46b0e00a3d864ef43d932cf237d38fc8836c58edbb51d7851bf52226bf65c05b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1950-07-24'
+tanggal_berlaku: '1950-07-01'
+lembaran_negara: 'LN. 1950, No. 47, LL BPHN : 2 HLM'
+subjek: APBN
+bpk:
+  id: 77173
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68176/PP%20No%2017%20th%201950.pdf
+    bpk_file_id: 68176
+    filename: PP No 17 th 1950.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1950/pp_17_1950.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 46b0e00a3d864ef43d932cf237d38fc8836c58edbb51d7851bf52226bf65c05b
+    bytes: 90548
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_9_1952
+      citation: PP No. 9 Tahun 1952
+      tentang: Daftar Susunan Pangkat Dan Kenaikan Pangkat Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/77521/pp-no-9-tahun-1952
+      note: null
+uji_materi: null

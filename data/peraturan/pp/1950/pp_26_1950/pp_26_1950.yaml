@@ -1,0 +1,71 @@
+id: pp_26_1950
+akn: /akn/id/act/pp/1950/26
+type: pp
+number: '26'
+year: 1950
+title: Peraturan Pemerintah Nomor 26 Tahun 1950 tentang Penetapan Peraturan Sementara
+  Tentang Gaji, Biaya Perjalanan, Biaya Penginapan Dan Lain-Lain Tunjangan Bagi Wakil
+  Presiden Republik Indonesia
+tentang: Penetapan Peraturan Sementara Tentang Gaji, Biaya Perjalanan, Biaya Penginapan
+  Dan Lain-Lain Tunjangan Bagi Wakil Presiden Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1950-11-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77196/pp-no-26-tahun-1950
+source_pdf_url: https://peraturan.bpk.go.id/Download/68199/PP%20No%2026%20th%201950.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1950_1950-11-07
+  kind: asli
+  source: official
+  date: '1950-11-07'
+  date_basis: tanggal_penetapan
+  text: pp_26_1950_1950-11-07.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ddcbcc7992b7494cd03a46359f0a90e2ffcaaa82abb1b05b4e8b89667619fdc9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1950-11-14'
+tanggal_berlaku: '1950-10-14'
+lembaran_negara: 'LN. 1950, NO. 68. LL BPHN : 2 HLM'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 77196
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68199/PP%20No%2026%20th%201950.pdf
+    bpk_file_id: 68199
+    filename: PP No 26 th 1950.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1950/pp_26_1950.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ddcbcc7992b7494cd03a46359f0a90e2ffcaaa82abb1b05b4e8b89667619fdc9
+    bytes: 26156
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_11_1959
+      citation: UU No. 11 Tahun 1959
+      tentang: Kedudukan Keuangan Presiden, Wakil Presiden dan Pejabat Yang Menjalankan
+        Pekerjaan Jabatan Presiden Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/51409/uu-no-11-tahun-1959
+      note: null
+    Diubah dengan:
+    - id: pp_37_1952
+      citation: PP No. 37 Tahun 1952
+      tentang: Peraturan Sementara Penetapan Gaji Pokok Presiden, Wakil Presiden,
+        Perdana Menteri, Wakil-Perdana Menteri Dan Para Menteri Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/77853/pp-no-37-tahun-1952
+      note: null
+uji_materi: null

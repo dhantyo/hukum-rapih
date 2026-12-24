@@ -1,0 +1,55 @@
+id: pp_13_1950
+akn: /akn/id/act/pp/1950/13
+type: pp
+number: '13'
+year: 1950
+title: Peraturan Pemerintah Nomor 13 Tahun 1950 tentang Menyediakan Dana-Dana Kepada
+  Bank Negara Indonesia
+tentang: Menyediakan Dana-Dana Kepada Bank Negara Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1950-07-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77150/pp-no-13-tahun-1950
+source_pdf_url: https://peraturan.bpk.go.id/Download/68153/PP%20No%2013%20th%201950.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1950_1950-07-10
+  kind: asli
+  source: official
+  date: '1950-07-10'
+  date_basis: tanggal_penetapan
+  text: pp_13_1950_1950-07-10.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8701ab694b040be59e6ef7340aa846fd872cdae6b95ac813678632790d233afe
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1950-07-19'
+tanggal_berlaku: '1950-07-19'
+lembaran_negara: 'LN. 1950, No. 42, TLN. No. 25, LL BPHN : 2 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 77150
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68153/PP%20No%2013%20th%201950.pdf
+    bpk_file_id: 68153
+    filename: PP No 13 th 1950.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1950/pp_13_1950.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8701ab694b040be59e6ef7340aa846fd872cdae6b95ac813678632790d233afe
+    bytes: 46254
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

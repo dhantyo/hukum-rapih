@@ -1,0 +1,59 @@
+id: pp_7_1951
+akn: /akn/id/act/pp/1951/7
+type: pp
+number: '7'
+year: 1951
+title: Peraturan Pemerintah Nomor 7 Tahun 1951 tentang Jaminan Uang Kertas Bank, Sisa-Sisa
+  Rekening Koran dan Hutang-hutang Lain Dari De Javasche Bank yang Sekaligus Dapat
+  Ditagih.
+tentang: Jaminan Uang Kertas Bank, Sisa-Sisa Rekening Koran dan Hutang-hutang Lain
+  Dari De Javasche Bank yang Sekaligus Dapat Ditagih.
+short_name: null
+status: berlaku
+tanggal_penetapan: '1951-01-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77384/pp-no-7-tahun-1951
+source_pdf_url: https://peraturan.bpk.go.id/Download/68394/PP%20No.%205%20Tahun%201951.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1951_1951-01-12
+  kind: asli
+  source: official
+  date: '1951-01-12'
+  date_basis: tanggal_penetapan
+  text: pp_7_1951_1951-01-12.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ca6a6150aed63f7de86525ebb5f1b3daa2cd653a1c4ade498fd029f6eba25c29
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 1.0
+tanggal_pengundangan: '1951-01-14'
+tanggal_berlaku: '1950-01-02'
+lembaran_negara: 'LN 1951/No. 8, bphn.go.id : 2 HLM.'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 77384
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68394/PP%20No.%205%20Tahun%201951.pdf
+    bpk_file_id: 68394
+    filename: PP No. 5 Tahun 1951.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1951/pp_7_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ca6a6150aed63f7de86525ebb5f1b3daa2cd653a1c4ade498fd029f6eba25c29
+    bytes: 27860
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
