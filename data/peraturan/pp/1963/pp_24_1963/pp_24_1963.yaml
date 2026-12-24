@@ -1,0 +1,77 @@
+id: pp_24_1963
+akn: /akn/id/act/pp/1963/24
+type: pp
+number: '24'
+year: 1963
+title: Peraturan Pemerintah Nomor 24 Tahun 1963 tentang Perubahan dan Tambahan Peraturan
+  Pemerintah No. 27 Tahun 1959 (Lembaran Negara Tahun 1959 No. 42) Tentang Pos Internasional
+  yang Telah Diubah dan Ditambah dengan Peraturan Pemerintah No. 14 Tahun 1960 (Lembaran
+  Negara Tahun 1960 No. 36)
+tentang: Perubahan dan Tambahan Peraturan Pemerintah No. 27 Tahun 1959 (Lembaran Negara
+  Tahun 1959 No. 42) Tentang Pos Internasional yang Telah Diubah dan Ditambah dengan
+  Peraturan Pemerintah No. 14 Tahun 1960 (Lembaran Negara Tahun 1960 No. 36)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1963-05-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72155/pp-no-24-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/62637/pp%20no%20024%20tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1963_1963-05-25
+  kind: asli
+  source: official
+  date: '1963-05-25'
+  date_basis: tanggal_penetapan
+  text: pp_24_1963_1963-05-25.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e4123429850a06d4bcf96628d7b61ba16a5ee4ef3da94ff9221f9889e074f580
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-05-27'
+tanggal_berlaku: '1963-06-01'
+lembaran_negara: 'LN. 1963/No. 45, TLN. No. 2549, LL : 2 HLM'
+subjek: PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 72155
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62637/pp%20no%20024%20tahun%201963.pdf
+    bpk_file_id: 62637
+    filename: pp no 024 tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1963/pp_24_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e4123429850a06d4bcf96628d7b61ba16a5ee4ef3da94ff9221f9889e074f580
+    bytes: 13692
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_37_1985
+      citation: PP No. 37 Tahun 1985
+      tentang: Penyelenggaraan Pos
+      url: https://peraturan.bpk.go.id/Details/64674/pp-no-37-tahun-1985
+      note: null
+    Mengubah:
+    - id: pp_14_1960
+      citation: PP No. 14 Tahun 1960
+      tentang: Perubahan Peraturan Pemerintah No. 27 Tahun 1959 (Lembaran Negara Tahun
+        1959 No. 42) Tentang Pos Internasional
+      url: https://peraturan.bpk.go.id/Details/74564/pp-no-14-tahun-1960
+      note: null
+    - id: pp_27_1959
+      citation: PP No. 27 Tahun 1959
+      tentang: Pos Internasional
+      url: https://peraturan.bpk.go.id/Details/75779/pp-no-27-tahun-1959
+      note: null
+uji_materi: null

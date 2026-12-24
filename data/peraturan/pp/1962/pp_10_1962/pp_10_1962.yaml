@@ -1,0 +1,54 @@
+id: pp_10_1962
+akn: /akn/id/act/pp/1962/10
+type: pp
+number: '10'
+year: 1962
+title: Peraturan Pemerintah Nomor 10 Tahun 1962 tentang Pengendalian Harga
+tentang: Pengendalian Harga
+short_name: null
+status: berlaku
+tanggal_penetapan: '1962-08-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72357/pp-no-10-tahun-1962
+source_pdf_url: https://peraturan.bpk.go.id/Download/62837/pp%20no%20010%20tahun%201962.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1962_1962-08-03
+  kind: asli
+  source: official
+  date: '1962-08-03'
+  date_basis: tanggal_penetapan
+  text: pp_10_1962_1962-08-03.txt
+  pasal_count: 15
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 23bcd4e48ffc6a0ff1b7fc65efe277086053baf2c98471e928576a4c4bf32ae5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1962-08-03'
+tanggal_berlaku: '1962-08-03'
+lembaran_negara: 'LN. 1962/No. 45, TLN. No. 2472, LL : 4 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72357
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62837/pp%20no%20010%20tahun%201962.pdf
+    bpk_file_id: 62837
+    filename: pp no 010 tahun 1962.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1962/pp_10_1962.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 23bcd4e48ffc6a0ff1b7fc65efe277086053baf2c98471e928576a4c4bf32ae5
+    bytes: 21738
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

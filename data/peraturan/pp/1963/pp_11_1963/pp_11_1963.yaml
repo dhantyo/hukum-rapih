@@ -1,0 +1,62 @@
+id: pp_11_1963
+akn: /akn/id/act/pp/1963/11
+type: pp
+number: '11'
+year: 1963
+title: Peraturan Pemerintah Nomor 11 Tahun 1963 tentang Dana Kesejahteraan Pegawai
+  Negeri
+tentang: Dana Kesejahteraan Pegawai Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1963-04-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72127/pp-no-11-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/62609/pp%20no%20011%20tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1963_1963-04-06
+  kind: asli
+  source: official
+  date: '1963-04-06'
+  date_basis: tanggal_penetapan
+  text: pp_11_1963_1963-04-06.txt
+  pasal_count: 15
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: de13a9c3b58788ddb9852cb3e8f6a6eaaaf05cb50eea428d40d282680f9adab4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-04-06'
+tanggal_berlaku: '1963-01-01'
+lembaran_negara: 'LN. 1963/No. 16, TLN. 2530, LL : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 72127
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62609/pp%20no%20011%20tahun%201963.pdf
+    bpk_file_id: 62609
+    filename: pp no 011 tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1963/pp_11_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: de13a9c3b58788ddb9852cb3e8f6a6eaaaf05cb50eea428d40d282680f9adab4
+    bytes: 33514
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_3_1975
+      citation: PP No. 3 Tahun 1975
+      tentang: Pembubaran Dana Kesejahteraan Pegawai Negeri
+      url: https://peraturan.bpk.go.id/Details/67570/pp-no-3-tahun-1975
+      note: null
+uji_materi: null

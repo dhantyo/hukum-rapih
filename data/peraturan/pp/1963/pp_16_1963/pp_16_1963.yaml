@@ -1,0 +1,63 @@
+id: pp_16_1963
+akn: /akn/id/act/pp/1963/16
+type: pp
+number: '16'
+year: 1963
+title: Peraturan Pemerintah Nomor 16 Tahun 1963 tentang Pembentukan Badan Pimpinan
+  Umum Tabungan Dan Asuransi Pegawai Negeri
+tentang: Pembentukan Badan Pimpinan Umum Tabungan Dan Asuransi Pegawai Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1963-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72141/pp-no-16-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/62623/pp%20no%20016%20tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_1963_1963-04-17
+  kind: asli
+  source: official
+  date: '1963-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_16_1963_1963-04-17.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 54bd212370cc6f256ae7a46702e499558289f39829f1f3d171059f2c2d75b041
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-04-17'
+tanggal_berlaku: '1963-04-17'
+lembaran_negara: 'LN. 1963/No. 22, LL : 5 HLM'
+subjek: ASURANSI - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN
+  / DEWAN / STAF KHUSUS / TIM / PANITIA
+bpk:
+  id: 72141
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62623/pp%20no%20016%20tahun%201963.pdf
+    bpk_file_id: 62623
+    filename: pp no 016 tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1963/pp_16_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 54bd212370cc6f256ae7a46702e499558289f39829f1f3d171059f2c2d75b041
+    bytes: 20407
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_39_1965
+      citation: PP No. 39 Tahun 1965
+      tentang: Pembubaran Badan Pimpinan Umum Asuransi Kerugian, Asuransi Jiwa Serta
+        Dana Tabungan Dan Asuransi Pegawai Negeri
+      url: https://peraturan.bpk.go.id/Details/71440/pp-no-39-tahun-1965
+      note: null
+uji_materi: null

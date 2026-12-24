@@ -1,0 +1,62 @@
+id: pp_31_1962
+akn: /akn/id/act/pp/1962/31
+type: pp
+number: '31'
+year: 1962
+title: Peraturan Pemerintah Nomor 31 Tahun 1962 tentang Pendirian Perusahaan Negara
+  "Bina Karya"
+tentang: Pendirian Perusahaan Negara "Bina Karya"
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1962-11-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72487/pp-no-31-tahun-1962
+source_pdf_url: https://peraturan.bpk.go.id/Download/62967/pp%20no%20031%20tahun%201962.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1962_1962-11-13
+  kind: asli
+  source: official
+  date: '1962-11-13'
+  date_basis: tanggal_penetapan
+  text: pp_31_1962_1962-11-13.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0843883e8eba5bb74ecfb42245ec64e01a0f22ab23f4f4b2d9e8cf551818039b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1962-11-13'
+tanggal_berlaku: '1962-11-13'
+lembaran_negara: 'LN. 1962/No. 85, LL : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72487
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62967/pp%20no%20031%20tahun%201962.pdf
+    bpk_file_id: 62967
+    filename: pp no 031 tahun 1962.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1962/pp_31_1962.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0843883e8eba5bb74ecfb42245ec64e01a0f22ab23f4f4b2d9e8cf551818039b
+    bytes: 27332
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_41_1970
+      citation: PP No. 41 Tahun 1970
+      tentang: Pengalihan Bentuk Perusahaan Negara (PN) Bina Karya Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/70117/pp-no-41-tahun-1970
+      note: null
+uji_materi: null

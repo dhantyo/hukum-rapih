@@ -1,0 +1,55 @@
+id: pp_21_1962
+akn: /akn/id/act/pp/1962/21
+type: pp
+number: '21'
+year: 1962
+title: Peraturan Pemerintah Nomor 21 Tahun 1962 tentang Pencabutan Peraturan Pemerintah
+  No. 55 Tahun 1951 Jang Telah Diubah Dengan Peraturan Pemerintah No. 62 Tahun 1957
+tentang: Pencabutan Peraturan Pemerintah No. 55 Tahun 1951 Jang Telah Diubah Dengan
+  Peraturan Pemerintah No. 62 Tahun 1957
+short_name: null
+status: berlaku
+tanggal_penetapan: '1962-09-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72471/pp-no-21-tahun-1962
+source_pdf_url: https://peraturan.bpk.go.id/Download/62950/pp%20no%20021%20tahun%201962.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions: []
+tanggal_pengundangan: '1962-09-24'
+lembaran_negara: LN. 1962/No. 71, TLN. No. 2501
+subjek: TRANSPORTASI DARAT / LAUT / UDARA - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 72471
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62950/pp%20no%20021%20tahun%201962.pdf
+    bpk_file_id: 62950
+    filename: pp no 021 tahun 1962.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1962/pp_21_1962.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1437081a113ce50432738af7c0b351f479cbabcfeea8dd8b830768053bceaefc
+    bytes: 11551
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_62_1957
+      citation: PP No. 62 Tahun 1957
+      tentang: Perubahan Peraturan Pemerintah No. 55 Tahun 1951 (Lembaran-Negara No.
+        77 Tahun 1951) Mengenai "Peraturan Perbaikan Pelabuhan"
+      url: https://peraturan.bpk.go.id/Details/76908/pp-no-62-tahun-1957
+      note: null
+    - id: pp_55_1951
+      citation: PP No. 55 Tahun 1951
+      tentang: Peraturan Perbaikan Pelabuhan
+      url: https://peraturan.bpk.go.id/Details/77667/pp-no-55-tahun-1951
+      note: null
+uji_materi: null
+pdf_quality: image_only_or_unparsed
+parser_version_tried: 36

@@ -1,0 +1,62 @@
+id: pp_15_1963
+akn: /akn/id/act/pp/1963/15
+type: pp
+number: '15'
+year: 1963
+title: Peraturan Pemerintah Nomor 15 Tahun 1963 tentang Pendirian Perusahaan Negara
+  Dana Tabungan Dan Asuransi Pegawai Negeri
+tentang: Pendirian Perusahaan Negara Dana Tabungan Dan Asuransi Pegawai Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1963-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72139/pp-no-15-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/62621/pp%20no%20015%20tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1963_1963-04-17
+  kind: asli
+  source: official
+  date: '1963-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_15_1963_1963-04-17.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7655a51e01dd4a5fa8317451be33375dd7551c8c7d33cec6c74f7987b25eecd1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-04-17'
+tanggal_berlaku: '1963-04-17'
+lembaran_negara: 'LN. 1963/No. 21, LL : 7 HLM'
+subjek: ASURANSI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72139
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62621/pp%20no%20015%20tahun%201963.pdf
+    bpk_file_id: 62621
+    filename: pp no 015 tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1963/pp_15_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7655a51e01dd4a5fa8317451be33375dd7551c8c7d33cec6c74f7987b25eecd1
+    bytes: 28862
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_26_1981
+      citation: PP No. 26 Tahun 1981
+      tentang: Pengalihan Bentuk Perusahaan Umum Dana Tabungan Dan Asuransi Pegawai
+        Negeri Menjadi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/66333/pp-no-26-tahun-1981
+      note: null
+uji_materi: null

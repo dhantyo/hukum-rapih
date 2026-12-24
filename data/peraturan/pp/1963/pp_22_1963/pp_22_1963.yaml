@@ -1,0 +1,63 @@
+id: pp_22_1963
+akn: /akn/id/act/pp/1963/22
+type: pp
+number: '22'
+year: 1963
+title: Peraturan Pemerintah Nomor 22 Tahun 1963 tentang PENDIRIAN PERUSAHAAN NEGARA
+  KERETA API
+tentang: PENDIRIAN PERUSAHAAN NEGARA KERETA API
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1963-05-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72151/pp-no-22-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/62633/pp%20no%20022%20tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1963_1963-05-25
+  kind: asli
+  source: official
+  date: '1963-05-25'
+  date_basis: tanggal_penetapan
+  text: pp_22_1963_1963-05-25.txt
+  pasal_count: 24
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1e34d0f8607726b7a21484726506a4b5edd314ffe276b7dd904ea1f1521fd799
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-05-27'
+tanggal_berlaku: '1963-05-22'
+lembaran_negara: 'LN. 1963/No. 43, LL : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - TRANSPORTASI DARAT
+  / LAUT / UDARA
+bpk:
+  id: 72151
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62633/pp%20no%20022%20tahun%201963.pdf
+    bpk_file_id: 62633
+    filename: pp no 022 tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1963/pp_22_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1e34d0f8607726b7a21484726506a4b5edd314ffe276b7dd904ea1f1521fd799
+    bytes: 27708
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_61_1971
+      citation: PP No. 61 Tahun 1971
+      tentang: Pengalihan Bentuk Usaha Perusahaan Negara Kereta Api Menjadi Perusahaan
+        Jawatan (Perjan)
+      url: https://peraturan.bpk.go.id/Details/69552/pp-no-61-tahun-1971
+      note: null
+uji_materi: null

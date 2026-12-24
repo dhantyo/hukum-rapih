@@ -1,0 +1,62 @@
+id: pp_38_1962
+akn: /akn/id/act/pp/1962/38
+type: pp
+number: '38'
+year: 1962
+title: Peraturan Pemerintah Nomor 38 Tahun 1962 tentang Pendirian Perusahaan Negara
+  Indra
+tentang: Pendirian Perusahaan Negara Indra
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1962-11-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72538/pp-no-38-tahun-1962
+source_pdf_url: https://peraturan.bpk.go.id/Download/63018/pp%20no%20038%20tahun%201962.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_1962_1962-11-23
+  kind: asli
+  source: official
+  date: '1962-11-23'
+  date_basis: tanggal_penetapan
+  text: pp_38_1962_1962-11-23.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2f244cf9b91b4f155d9caea7c20f2bccdf2996c7ecfc7da565d95e5a8ff49477
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1962-11-23'
+tanggal_berlaku: '1962-06-23'
+lembaran_negara: 'LN. 1962/No. 96, LL : 8 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72538
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63018/pp%20no%20038%20tahun%201962.pdf
+    bpk_file_id: 63018
+    filename: pp no 038 tahun 1962.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1962/pp_38_1962.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2f244cf9b91b4f155d9caea7c20f2bccdf2996c7ecfc7da565d95e5a8ff49477
+    bytes: 29791
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_2_1971
+      citation: PP No. 2 Tahun 1971
+      tentang: Pengalihan Bentuk Perusahaan Negara (P.N) Boma, Perusahaan Negara (P.N)
+        Bisma Dan Perusahaan Negara (P.N) Indra Menjadi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/69329/pp-no-2-tahun-1971
+      note: null
+uji_materi: null
