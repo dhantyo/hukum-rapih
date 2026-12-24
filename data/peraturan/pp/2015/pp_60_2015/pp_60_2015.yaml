@@ -1,0 +1,62 @@
+id: pp_60_2015
+akn: /akn/id/act/pp/2015/60
+type: pp
+number: '60'
+year: 2015
+title: Peraturan Pemerintah Nomor 60 Tahun 2015 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 46 Tahun 2015 Tentang Penyelenggaraan Program Jaminan Hari Tua
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 46 Tahun 2015 Tentang Penyelenggaraan
+  Program Jaminan Hari Tua
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-08-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5634/pp-no-60-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/29100/PP%20Nomor%2060%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_60_2015_2015-08-12
+  kind: asli
+  source: official
+  date: '2015-08-12'
+  date_basis: tanggal_penetapan
+  text: pp_60_2015_2015-08-12.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bea09c25af2de65127e70ac1292666766a1fd34eff2e9d758c00102dc3085918
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-08-12'
+tanggal_berlaku: '2015-08-12'
+lembaran_negara: 'LN. 2015 No. 187, LL SETNEG : 4 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 5634
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29100/PP%20Nomor%2060%20Tahun%202015.pdf
+    bpk_file_id: 29100
+    filename: PP Nomor 60 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_60_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bea09c25af2de65127e70ac1292666766a1fd34eff2e9d758c00102dc3085918
+    bytes: 214792
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_46_2015
+      citation: PP No. 46 Tahun 2015
+      tentang: Penyelenggaraan Program Jaminan Hari Tua
+      url: https://peraturan.bpk.go.id/Details/5614/pp-no-46-tahun-2015
+      note: null
+uji_materi: null

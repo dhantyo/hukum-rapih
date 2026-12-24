@@ -1,0 +1,62 @@
+id: pp_21_2015
+akn: /akn/id/act/pp/2015/21
+type: pp
+number: '21'
+year: 2015
+title: Peraturan Pemerintah Nomor 21 Tahun 2015 tentang Tata Cara Pendaftaran Jaminan
+  Fidusia Dan Biaya Pembuatan Akta Jaminan Fidusia
+tentang: Tata Cara Pendaftaran Jaminan Fidusia Dan Biaya Pembuatan Akta Jaminan Fidusia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-04-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5585/pp-no-21-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28700/PP%20Nomor%2021%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_2015_2015-04-06
+  kind: asli
+  source: official
+  date: '2015-04-06'
+  date_basis: tanggal_penetapan
+  text: pp_21_2015_2015-04-06.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b0c6a43fe3c3d1f46d037e33f045c0a43baa754574e8b799ecbd78b577e00600
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-04-06'
+tanggal_berlaku: '2015-04-06'
+lembaran_negara: 'LN. 2015 No. 80, TLN No. 5691, LL SETNEG : 10 HLM'
+subjek: FIDUSIA DAN LEMBAGA PEMBIAYAAN
+bpk:
+  id: 5585
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28700/PP%20Nomor%2021%20Tahun%202015.pdf
+    bpk_file_id: 28700
+    filename: PP Nomor 21 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_21_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b0c6a43fe3c3d1f46d037e33f045c0a43baa754574e8b799ecbd78b577e00600
+    bytes: 268102
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_86_2000
+      citation: PP No. 86 Tahun 2000
+      tentang: Tata Cara Pendaftaran Jaminan Fidusia Dan Biaya Pembuatan Akta Jaminan
+        Fidusia
+      url: https://peraturan.bpk.go.id/Details/53543/pp-no-86-tahun-2000
+      note: null
+uji_materi: null

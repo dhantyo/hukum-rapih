@@ -1,0 +1,55 @@
+id: pp_54_2015
+akn: /akn/id/act/pp/2015/54
+type: pp
+number: '54'
+year: 2015
+title: Peraturan Pemerintah Nomor 54 Tahun 2015 tentang Statuta Institut Teknologi
+  Sepuluh Nopember
+tentang: Statuta Institut Teknologi Sepuluh Nopember
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-07-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5626/pp-no-54-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28976/PP%20Nomor%2054%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_2015_2015-07-22
+  kind: asli
+  source: official
+  date: '2015-07-22'
+  date_basis: tanggal_penetapan
+  text: pp_54_2015_2015-07-22.txt
+  pasal_count: 94
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c4ecf5f0d45c01e83282d9bbec4666bdd00cc7aa2e16853e7387da76ec2f34df
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-07-22'
+tanggal_berlaku: '2015-07-22'
+lembaran_negara: 'LN. 2015 No. 172, TLN No. 5723, LL SETNEG : 61 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 5626
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28976/PP%20Nomor%2054%20Tahun%202015.pdf
+    bpk_file_id: 28976
+    filename: PP Nomor 54 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_54_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c4ecf5f0d45c01e83282d9bbec4666bdd00cc7aa2e16853e7387da76ec2f34df
+    bytes: 977187
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

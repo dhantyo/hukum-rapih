@@ -1,0 +1,56 @@
+id: pp_15_2015
+akn: /akn/id/act/pp/2015/15
+type: pp
+number: '15'
+year: 2015
+title: Peraturan Pemerintah Nomor 15 Tahun 2015 tentang Perlakuan Pajak Pertambahan
+  Nilai Atas Penyerahan Bahan Bakar Minyak Untuk Kapal Angkutan Laut Luar Negeri
+tentang: Perlakuan Pajak Pertambahan Nilai Atas Penyerahan Bahan Bakar Minyak Untuk
+  Kapal Angkutan Laut Luar Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-03-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5578/pp-no-15-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28619/PP%20Nomor%2015%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_2015_2015-03-12
+  kind: asli
+  source: official
+  date: '2015-03-12'
+  date_basis: tanggal_penetapan
+  text: pp_15_2015_2015-03-12.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3a4b05b4a36c7a824ce8bb74443cc4ce541dc0ae3c3dd74cd984c181ebf4be65
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-03-12'
+tanggal_berlaku: '2015-04-10'
+lembaran_negara: 'LN. 2015 No. 52, TLN No. 5676, LL SETNEG : 5 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PERPAJAKAN
+bpk:
+  id: 5578
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28619/PP%20Nomor%2015%20Tahun%202015.pdf
+    bpk_file_id: 28619
+    filename: PP Nomor 15 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_15_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3a4b05b4a36c7a824ce8bb74443cc4ce541dc0ae3c3dd74cd984c181ebf4be65
+    bytes: 142429
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

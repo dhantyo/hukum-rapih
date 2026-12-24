@@ -1,0 +1,56 @@
+id: pp_59_2015
+akn: /akn/id/act/pp/2015/59
+type: pp
+number: '59'
+year: 2015
+title: Peraturan Pemerintah Nomor 59 Tahun 2015 tentang Keikutsertaan Perancang Peraturan
+  Perundang-undangan dalam Pembentukan Peraturan Perundang-undangan dan Pembinaannya
+tentang: Keikutsertaan Perancang Peraturan Perundang-undangan dalam Pembentukan Peraturan
+  Perundang-undangan dan Pembinaannya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-08-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5633/pp-no-59-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/29018/PP%20Nomor%2059%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_59_2015_2015-08-10
+  kind: asli
+  source: official
+  date: '2015-08-10'
+  date_basis: tanggal_penetapan
+  text: pp_59_2015_2015-08-10.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: df1b3022d29a292cd754e08c267e6be2f1567a96d69595901b83eebe5a48dd96
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-08-10'
+tanggal_berlaku: '2015-08-10'
+lembaran_negara: 'LN.2015/No.186, TLN NO.5729, LL SETNEG : 9 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 5633
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29018/PP%20Nomor%2059%20Tahun%202015.pdf
+    bpk_file_id: 29018
+    filename: PP Nomor 59 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_59_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: df1b3022d29a292cd754e08c267e6be2f1567a96d69595901b83eebe5a48dd96
+    bytes: 138324
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

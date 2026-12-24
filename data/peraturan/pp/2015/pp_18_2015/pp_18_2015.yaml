@@ -1,0 +1,93 @@
+id: pp_18_2015
+akn: /akn/id/act/pp/2015/18
+type: pp
+number: '18'
+year: 2015
+title: Peraturan Pemerintah Nomor 18 Tahun 2015 tentang Fasilitas Pajak Penghasilan
+  Untuk Penanaman Modal Di Bidang-bidang Usaha Tertentu Dan Atau Di Daerah-daerah
+  Tertentu
+tentang: Fasilitas Pajak Penghasilan Untuk Penanaman Modal Di Bidang-bidang Usaha
+  Tertentu Dan Atau Di Daerah-daerah Tertentu
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-04-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5582/pp-no-18-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28685/PP%20Nomor%2018%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_2015_2015-04-06
+  kind: asli
+  source: official
+  date: '2015-04-06'
+  date_basis: tanggal_penetapan
+  text: pp_18_2015_2015-04-06.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 148238c55777b0ce16a8bdb217a898b99353c8cc380a9de7bed6fefb2e881fe4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-04-06'
+tanggal_berlaku: '2015-05-05'
+lembaran_negara: 'LN. 2015 No. 77, TLN No. 5688, LL SETNEG : 13 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5582
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28685/PP%20Nomor%2018%20Tahun%202015.pdf
+    bpk_file_id: 28685
+    filename: PP Nomor 18 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_18_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 148238c55777b0ce16a8bdb217a898b99353c8cc380a9de7bed6fefb2e881fe4
+    bytes: 1081629
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_78_2019
+      citation: PP No. 78 Tahun 2019
+      tentang: Fasilitas Pajak Penghasilan untuk Penanaman Modal di Bidang-Bidang
+        Usaha Tertentu dan/atau di Daerah-Daerah Tertentu
+      url: https://peraturan.bpk.go.id/Details/126141/pp-no-78-tahun-2019
+      note: null
+    Diubah dengan:
+    - id: pp_9_2016
+      citation: PP No. 9 Tahun 2016
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 18 Tahun 2015 tentang Fasilitas
+        Pajak Penghasilan untuk Penanaman Modal di Bidang-Bidang Usaha Tertentu dan/atau
+        di Daerah-daerah Tertentu
+      url: https://peraturan.bpk.go.id/Details/5730/pp-no-9-tahun-2016
+      note: null
+    Mencabut:
+    - id: pp_52_2011
+      citation: PP No. 52 Tahun 2011
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 1 Tahun 2007 Tentang
+        Fasilitas Pajak Penghasilan Untuk Penanaman Modal Di Bidang Bidang Usaha Tertentu
+        Dan Atau Di Daerah Daerah Tertentu
+      url: https://peraturan.bpk.go.id/Details/5185/pp-no-52-tahun-2011
+      note: null
+    - id: pp_62_2008
+      citation: PP No. 62 Tahun 2008
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 1 Tahun 2007 Tentang Fasilitas
+        Pajak Penghasilan Untuk Penanaman Modal Di Bidang Bidang Usaha Tertentu Dan
+        Atau Di Daerah Daerah Tertentu
+      url: https://peraturan.bpk.go.id/Details/4878/pp-no-62-tahun-2008
+      note: null
+    - id: pp_1_2007
+      citation: PP No. 1 Tahun 2007
+      tentang: Fasilitas Pajak Penghasilan Untuk Penanaman Modal Di Bidang Bidang
+        Usaha Tertentu Dan Atau Di Daerah Daerah Tertentu
+      url: https://peraturan.bpk.go.id/Details/4721/pp-no-1-tahun-2007
+      note: null
+uji_materi: null

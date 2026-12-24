@@ -1,0 +1,54 @@
+id: pp_24_2015
+akn: /akn/id/act/pp/2015/24
+type: pp
+number: '24'
+year: 2015
+title: Peraturan Pemerintah Nomor 24 Tahun 2015 tentang Penghimpunan Dana Perkebunan
+tentang: Penghimpunan Dana Perkebunan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-05-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5589/pp-no-24-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28732/PP%20Nomor%2024%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_2015_2015-05-18
+  kind: asli
+  source: official
+  date: '2015-05-18'
+  date_basis: tanggal_penetapan
+  text: pp_24_2015_2015-05-18.txt
+  pasal_count: 28
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b090b6a64a971670c96001dd66fa501e2637a7ad8bc572537df16cc6e577f60e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-05-25'
+tanggal_berlaku: '2015-05-25'
+lembaran_negara: 'LN. 2015 No. 104, TLN No. 5697, LL SETNEG : 14 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 5589
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28732/PP%20Nomor%2024%20Tahun%202015.pdf
+    bpk_file_id: 28732
+    filename: PP Nomor 24 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_24_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b090b6a64a971670c96001dd66fa501e2637a7ad8bc572537df16cc6e577f60e
+    bytes: 219828
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

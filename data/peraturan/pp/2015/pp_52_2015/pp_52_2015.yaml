@@ -1,0 +1,54 @@
+id: pp_52_2015
+akn: /akn/id/act/pp/2015/52
+type: pp
+number: '52'
+year: 2015
+title: Peraturan Pemerintah Nomor 52 Tahun 2015 tentang Statuta Universitas Diponegoro
+tentang: Statuta Universitas Diponegoro
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-07-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5623/pp-no-52-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28965/PP%20Nomor%2052%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_52_2015_2015-07-22
+  kind: asli
+  source: official
+  date: '2015-07-22'
+  date_basis: tanggal_penetapan
+  text: pp_52_2015_2015-07-22.txt
+  pasal_count: 95
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e18507fb3b261320862031bfeeedfca0fe2d530df922e89225e42ef945697b08
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-07-22'
+tanggal_berlaku: '2015-07-22'
+lembaran_negara: 'LN. 2015 No. 170, TLN No. 5721, LL SETNEG : 69 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 5623
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28965/PP%20Nomor%2052%20Tahun%202015.pdf
+    bpk_file_id: 28965
+    filename: PP Nomor 52 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_52_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e18507fb3b261320862031bfeeedfca0fe2d530df922e89225e42ef945697b08
+    bytes: 619597
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

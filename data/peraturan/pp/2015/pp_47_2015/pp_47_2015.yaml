@@ -1,0 +1,90 @@
+id: pp_47_2015
+akn: /akn/id/act/pp/2015/47
+type: pp
+number: '47'
+year: 2015
+title: Peraturan Pemerintah Nomor 47 Tahun 2015 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 43 Tahun 2014 Tentang Peraturan Pelaksanaan Undang-Undang Nomor 6 Tahun 2014
+  Tentang Desa
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 43 Tahun 2014 Tentang Peraturan
+  Pelaksanaan Undang-Undang Nomor 6 Tahun 2014 Tentang Desa
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5617/pp-no-47-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28939/PP%20Nomor%2047%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_2015_2015-06-30
+  kind: asli
+  source: official
+  date: '2015-06-30'
+  date_basis: tanggal_penetapan
+  text: pp_47_2015_2015-06-30.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cfd5a2e1ec3794f52375d1e24cb615542843df2222b71ed138225dccda071a4c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-06-30'
+tanggal_berlaku: '2015-06-30'
+lembaran_negara: 'LN. 2016 No. 157, TLN No. 5717, LL SETNEG : 25 HLM'
+subjek: DESA
+bpk:
+  id: 5617
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28939/PP%20Nomor%2047%20Tahun%202015.pdf
+    bpk_file_id: 28939
+    filename: PP Nomor 47 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_47_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cfd5a2e1ec3794f52375d1e24cb615542843df2222b71ed138225dccda071a4c
+    bytes: 238145
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_16_2026
+      citation: PP No. 16 Tahun 2026
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 6 Tahun 2014 tentang Desa
+      url: https://peraturan.bpk.go.id/Details/349409/pp-no-16-tahun-2026
+      note: null
+    Dicabut sebagian dengan:
+    - id: pp_11_2021
+      citation: PP No. 11 Tahun 2021
+      tentang: Badan Usaha Milik Desa
+      url: https://peraturan.bpk.go.id/Details/161841/pp-no-11-tahun-2021
+      note: BAB VIII tentang Badan Usaha Milik Desa, Pasal 132 sampai dengan Pasal
+        142 PP Nomor 43 Tahun 2014 tentang Peraturan Pelaksanaan Undang-Undang Nomor
+        6 Tahun 2014 tentang Desa sebagaimana telah beberapa kali diubah, terakhir
+        dengan PP Nomor 11 Tahun 2019
+    Diubah dengan:
+    - id: pp_11_2021
+      citation: PP No. 11 Tahun 2021
+      tentang: Badan Usaha Milik Desa
+      url: https://peraturan.bpk.go.id/Details/161841/pp-no-11-tahun-2021
+      note: null
+    - id: pp_11_2019
+      citation: PP No. 11 Tahun 2019
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 43 Tahun 2014 tentang
+        Peraturan Pelaksanaan Undang-Undang Nomor 6 Tahun 2014 tentang Desa
+      url: https://peraturan.bpk.go.id/Details/102675/pp-no-11-tahun-2019
+      note: null
+    Mengubah:
+    - id: pp_43_2014
+      citation: PP No. 43 Tahun 2014
+      tentang: Peraturan Pelaksanaan Undang-undang Nomor 6 Tahun 2014 tentang Desa
+      url: https://peraturan.bpk.go.id/Details/5482/pp-no-43-tahun-2014
+      note: null
+uji_materi: null

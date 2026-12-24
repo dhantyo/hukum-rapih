@@ -1,0 +1,62 @@
+id: pp_46_2015
+akn: /akn/id/act/pp/2015/46
+type: pp
+number: '46'
+year: 2015
+title: Peraturan Pemerintah Nomor 46 Tahun 2015 tentang Penyelenggaraan Program Jaminan
+  Hari Tua
+tentang: Penyelenggaraan Program Jaminan Hari Tua
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5614/pp-no-46-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28934/PP%20Nomor%2046%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_2015_2015-06-30
+  kind: asli
+  source: official
+  date: '2015-06-30'
+  date_basis: tanggal_penetapan
+  text: pp_46_2015_2015-06-30.txt
+  pasal_count: 37
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0c6162a759b25389dd264219d3e03f83b56ca16a0f45a2e673f9e3243cd69c6d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-06-30'
+tanggal_berlaku: '2015-07-01'
+lembaran_negara: 'LN. 2015 No. 156, TLN No. 5716, LL SETNEG : 23 HLM'
+subjek: ASURANSI - KETENAGAKERJAAN
+bpk:
+  id: 5614
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28934/PP%20Nomor%2046%20Tahun%202015.pdf
+    bpk_file_id: 28934
+    filename: PP Nomor 46 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_46_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0c6162a759b25389dd264219d3e03f83b56ca16a0f45a2e673f9e3243cd69c6d
+    bytes: 490541
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_60_2015
+      citation: PP No. 60 Tahun 2015
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 46 Tahun 2015 Tentang Penyelenggaraan
+        Program Jaminan Hari Tua
+      url: https://peraturan.bpk.go.id/Details/5634/pp-no-60-tahun-2015
+      note: null
+uji_materi: null

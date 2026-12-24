@@ -1,0 +1,62 @@
+id: pp_57_2015
+akn: /akn/id/act/pp/2015/57
+type: pp
+number: '57'
+year: 2015
+title: Peraturan Pemerintah Nomor 57 Tahun 2015 tentang Sistem Jaminan Mutu Dan Keamanan
+  Hasil Perikanan Serta Peningkatan Nilai Tambah Produk Hasil Perikanan
+tentang: Sistem Jaminan Mutu Dan Keamanan Hasil Perikanan Serta Peningkatan Nilai
+  Tambah Produk Hasil Perikanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-08-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5631/pp-no-57-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28995/PP%20Nomor%2057%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_2015_2015-08-03
+  kind: asli
+  source: official
+  date: '2015-08-03'
+  date_basis: tanggal_penetapan
+  text: pp_57_2015_2015-08-03.txt
+  pasal_count: 36
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 10f7a2f9c8c583b81f8dd5db4a0c4ddd3ce0d82bacfc03b8ccffe70b2d44a861
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-08-04'
+tanggal_berlaku: '2015-08-04'
+lembaran_negara: 'LN. 2015 No. 181, TLN No. 5726, LL SETNEG : 24 HLM'
+subjek: PERIKANAN DAN KELAUTAN
+bpk:
+  id: 5631
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28995/PP%20Nomor%2057%20Tahun%202015.pdf
+    bpk_file_id: 28995
+    filename: PP Nomor 57 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_57_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 10f7a2f9c8c583b81f8dd5db4a0c4ddd3ce0d82bacfc03b8ccffe70b2d44a861
+    bytes: 303291
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_27_2021
+      citation: PP No. 27 Tahun 2021
+      tentang: Penyelenggaraan Bidang Kelautan dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/161858/pp-no-27-tahun-2021
+      note: null
+uji_materi: null

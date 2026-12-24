@@ -1,0 +1,82 @@
+id: pp_19_2015
+akn: /akn/id/act/pp/2015/19
+type: pp
+number: '19'
+year: 2015
+title: Peraturan Pemerintah Nomor 19 Tahun 2015 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kementerian Agama
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Kementerian Agama
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-04-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5583/pp-no-19-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28689/PP%20Nomor%2019%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_2015_2015-04-06
+  kind: asli
+  source: official
+  date: '2015-04-06'
+  date_basis: tanggal_penetapan
+  text: pp_19_2015_2015-04-06.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7c008f60ffa944cf7bd411bbc9b563f5cf7e494941bdc84bd18f31af9e73691e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-04-06'
+tanggal_berlaku: '2015-05-05'
+lembaran_negara: 'LN. 2015 No. 78, TLN No. 5689, LL SETNEG : 6 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5583
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28689/PP%20Nomor%2019%20Tahun%202015.pdf
+    bpk_file_id: 28689
+    filename: PP Nomor 19 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_19_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7c008f60ffa944cf7bd411bbc9b563f5cf7e494941bdc84bd18f31af9e73691e
+    bytes: 231735
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_59_2018
+      citation: PP No. 59 Tahun 2018
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Kementerian Agama
+      url: https://peraturan.bpk.go.id/Details/99855/pp-no-59-tahun-2018
+      note: null
+    Mencabut:
+    - id: pp_48_2014
+      citation: PP No. 48 Tahun 2014
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 47 Tahun 2004 Tentang Tarif
+        Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Agama
+      url: https://peraturan.bpk.go.id/Details/5487/pp-no-48-tahun-2014
+      note: null
+    - id: pp_48_2014
+      citation: PP No. 48 Tahun 2014
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 47 Tahun 2004 Tentang Tarif
+        Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Agama
+      url: https://peraturan.bpk.go.id/Details/5487/pp-no-48-tahun-2014
+      note: null
+    - id: pp_47_2004
+      citation: PP No. 47 Tahun 2004
+      tentang: Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Departemen
+        Agama
+      url: https://peraturan.bpk.go.id/Details/65667/pp-no-47-tahun-2004
+      note: null
+uji_materi: null

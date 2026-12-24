@@ -1,0 +1,67 @@
+id: pp_64_2015
+akn: /akn/id/act/pp/2015/64
+type: pp
+number: '64'
+year: 2015
+title: Peraturan Pemerintah Nomor 64 Tahun 2015 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 61 Tahun 2009 Tentang Kepelabuhanan
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 61 Tahun 2009 Tentang Kepelabuhanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-08-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5639/pp-no-64-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/29110/PP%20Nomor%2064%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_64_2015_2015-08-19
+  kind: asli
+  source: official
+  date: '2015-08-19'
+  date_basis: tanggal_penetapan
+  text: pp_64_2015_2015-08-19.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a7ea8f503310b08cf6f2209ab6be372d83f744373190e5b4abdb5191db1a59eb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-08-19'
+tanggal_berlaku: '2015-08-19'
+lembaran_negara: 'LN. 2015 No. 193, TLN No. 5731, LL SETNEG : 5 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 5639
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29110/PP%20Nomor%2064%20Tahun%202015.pdf
+    bpk_file_id: 29110
+    filename: PP Nomor 64 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_64_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a7ea8f503310b08cf6f2209ab6be372d83f744373190e5b4abdb5191db1a59eb
+    bytes: 214429
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_31_2021
+      citation: PP No. 31 Tahun 2021
+      tentang: Penyelenggaraan Bidang Pelayaran
+      url: https://peraturan.bpk.go.id/Details/161880/pp-no-31-tahun-2021
+      note: null
+    Mengubah:
+    - id: pp_61_2009
+      citation: PP No. 61 Tahun 2009
+      tentang: Kepelabuhan
+      url: https://peraturan.bpk.go.id/Details/4987/pp-no-61-tahun-2009
+      note: null
+uji_materi: null
