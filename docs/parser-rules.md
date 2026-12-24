@@ -56,6 +56,7 @@ PDF pages to cleaned printed lines, before anything is classified.
 | P24 | A page-turn printed at the end of a text line is cut | UU 1/2009 | `extract._cut_page_turn_tail` | `test_page_furniture::test_page_turn_on_the_same_line_as_text` |
 | P25 | Misread words of scanned pages corrected when the spell check is confident, after cleanup | decision 0013 (v15) | `extract.clean_lines`, `ocr_fix.fix_lines` | `test_ocr_fix.py` |
 | P26 | Further PDFs of the same law (a separate Penjelasan, a treaty, decision 0023) read after it, each cleaned on its own; where each starts goes on to the structure (S34) | UU 19/2003 (v9), UU 13/2014 (v20) | `structure.parse_pdf(extra)`, `structure.parse_files` | `test_penjelasan::test_separate_penjelasan_pdf_is_read_after_the_law`, `test_joined_files.py` |
+| P27 | A page that starts a pasal again from its heading, repeating word for word what the page before printed of it (a retyped page, or a page scanned twice), replaces that copy | 2026-12-24: UU 9/1990 (v38), Pasal 9 on its retyped page 5 and its last page scanned twice; the only file of the text store it changes | `extract._drop_restarted_pasal` | `test_page_furniture::test_a_page_that_starts_a_pasal_again_replaces_the_copy_before_it` |
 
 ## Line classification
 

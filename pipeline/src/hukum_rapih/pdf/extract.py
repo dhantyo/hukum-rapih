@@ -429,7 +429,7 @@ def clean_lines(pages: list[list[str]], stats: dict | None = None) -> list[str]:
         stats.setdefault("ocr_fixes", []).append(fixes)
         for n in scanned:
             cleaned[n], fixed = fixed[:len(cleaned[n])], fixed[len(cleaned[n]):]
-    out = [ln for page in cleaned for ln in page]
+    out = [ln for page in _drop_restarted_pasal(cleaned) for ln in page]
     # Retyped PDFs do not keep the printed page breaks, so a page-turn word can stand anywhere;
     # it is always followed by the words it announces ("Pasal 15…" / "Pasal 15").
     kept = []
@@ -439,6 +439,30 @@ def clean_lines(pages: list[list[str]], stats: dict | None = None) -> list[str]:
             continue
         kept.append(_cut_page_turn_tail(ln, near))
     return [CONTROL_CHAR_RE.sub("\ufffd", ln) for ln in kept]
+
+
+PASAL_HEAD_RE = re.compile(r"Pasal\s+\d+[A-Za-z]?")
+
+
+def _drop_restarted_pasal(pages: list[list[str]]) -> list[list[str]]:
+    """A page that starts a pasal again from its heading, repeating word for word what the page
+    before printed of it, is a retyped page or a page scanned twice: the earlier copy goes, the
+    later page stays (rule P27; 2026-12-24: UU 9/1990's page 5 prints Pasal 9 from its start again,
+    page 4 had it up to point c, and its last page is scanned twice)."""
+    out = [list(page) for page in pages]
+    for k in range(1, len(out)):
+        page, before = out[k], out[k - 1]
+        if not page or not PASAL_HEAD_RE.fullmatch(page[0]) or page[0] not in before:
+            continue
+        start = len(before) - 1 - before[::-1].index(page[0])
+        copy = before[start:]
+        if len(copy) >= 2 and [_words(ln) for ln in copy] == [_words(ln) for ln in page[:len(copy)]]:
+            out[k - 1] = before[:start]
+    return out
+
+
+def _words(line: str) -> str:
+    return " ".join(line.split())
 
 
 def _cut_page_turn_tail(ln: str, near: list[str]) -> str:
