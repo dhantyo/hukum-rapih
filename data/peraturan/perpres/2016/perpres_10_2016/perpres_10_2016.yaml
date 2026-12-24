@@ -1,0 +1,55 @@
+id: perpres_10_2016
+akn: /akn/id/act/perpres/2016/10
+type: perpres
+number: '10'
+year: 2016
+title: Peraturan Presiden Nomor 10 Tahun 2016 tentang Dosen dan Tenaga Kependidikan
+  pada Perguruan Tinggi Negeri Baru
+tentang: Dosen dan Tenaga Kependidikan pada Perguruan Tinggi Negeri Baru
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-02-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/38519/perpres-no-10-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27754/Perpres%20Nomor%2010%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_10_2016_2016-02-01
+  kind: asli
+  source: official
+  date: '2016-02-01'
+  date_basis: tanggal_penetapan
+  text: perpres_10_2016_2016-02-01.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 594551497a04d055f05165f81743793d03aba38f173309412999d590ca66dfec
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-02-03'
+tanggal_berlaku: '2016-02-03'
+lembaran_negara: 'LN.2016/NO.27, LL SETNEG : 10 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 38519
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27754/Perpres%20Nomor%2010%20Tahun%202016.pdf
+    bpk_file_id: 27754
+    filename: Perpres Nomor 10 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_10_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 594551497a04d055f05165f81743793d03aba38f173309412999d590ca66dfec
+    bytes: 67351
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

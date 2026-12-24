@@ -1,0 +1,82 @@
+id: perpres_5_2016
+akn: /akn/id/act/perpres/2016/5
+type: perpres
+number: '5'
+year: 2016
+title: Peraturan Presiden Nomor 5 Tahun 2016 tentang Pengesahan Protokol Persetujuan
+  Antara Pemerintah Republik Indonesia Dan Pemerintah Republik Rakyat Tiongkok Mengenai
+  Penghindaran Pajak Berganda Dan Pencegahan Pengelakan Pajak Yang Berkenaan Dengan
+  Pajak Atas Penghasilan (Protocol To The Agreement Between The Government Of The
+  Republic Of Indonesia And The Government Of The People's Republic Of China For The
+  Avoidance Of Double Taxation And The Prevention Of Fiscal Evasion With Respect To
+  Taxes On Income)
+tentang: Pengesahan Protokol Persetujuan Antara Pemerintah Republik Indonesia Dan
+  Pemerintah Republik Rakyat Tiongkok Mengenai Penghindaran Pajak Berganda Dan Pencegahan
+  Pengelakan Pajak Yang Berkenaan Dengan Pajak Atas Penghasilan (Protocol To The Agreement
+  Between The Government Of The Republic Of Indonesia And The Government Of The People's
+  Republic Of China For The Avoidance Of Double Taxation And The Prevention Of Fiscal
+  Evasion With Respect To Taxes On Income)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-01-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/38239/perpres-no-5-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27411/Perpres%20Nomor%205%20Tahun%202016%20-%20Lampiran.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_5_2016_2016-01-08
+  kind: asli
+  source: official
+  date: '2016-01-08'
+  date_basis: tanggal_penetapan
+  text: perpres_5_2016_2016-01-08.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cb13f6fd5f259a62c7d72f4f8ce7d6992f1dd947be35d556ed54ad03443012bd
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed:
+    - name: front_matter
+      detail: title followed by BODY
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9972
+    ocr_unknown_rate: 0.0085
+tanggal_pengundangan: '2016-01-12'
+tanggal_berlaku: '2016-01-12'
+lembaran_negara: 'LN.2016/No.5, bphn.go.id : 4 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 38239
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27411/Perpres%20Nomor%205%20Tahun%202016%20-%20Lampiran.pdf
+    bpk_file_id: 27411
+    filename: Perpres Nomor 5 Tahun 2016 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_5_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cb13f6fd5f259a62c7d72f4f8ce7d6992f1dd947be35d556ed54ad03443012bd
+    bytes: 1503622
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/59308/Perpres%20Nomor%205%20Tahun%202016.pdf
+    bpk_file_id: 59308
+    filename: Perpres Nomor 5 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_5_2016_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ff025ceed2a57e35ef82754314e00da5e34b0b48adaa39d48312602e80b3c254
+    bytes: 3600861
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

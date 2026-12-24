@@ -1,0 +1,68 @@
+id: perpres_149_2015
+akn: /akn/id/act/perpres/2015/149
+type: perpres
+number: '149'
+year: 2015
+title: Peraturan Presiden Nomor 149 Tahun 2015 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Luar Negeri
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Luar Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41908/perpres-no-149-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/35070/Perpres%20Nomor%20149%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_149_2015_2015-12-28
+  kind: asli
+  source: official
+  date: '2015-12-28'
+  date_basis: tanggal_penetapan
+  text: perpres_149_2015_2015-12-28.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 76617df885cd9076c26d12497ec2a78619e66582d642da4e4fe6b3bc9a8c750b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN.2015/NO.375, LL SETKAB : 9 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41908
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35070/Perpres%20Nomor%20149%20Tahun%202015.pdf
+    bpk_file_id: 35070
+    filename: Perpres Nomor 149 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_149_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 76617df885cd9076c26d12497ec2a78619e66582d642da4e4fe6b3bc9a8c750b
+    bytes: 176078
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_124_2018
+      citation: PERPRES No. 124 Tahun 2018
+      tentang: Tunjangan Kinerja Pegawai Di Lingkungan Kementerian Luar Negeri
+      url: https://peraturan.bpk.go.id/Details/97847/perpres-no-124-tahun-2018
+      note: null
+    Mencabut:
+    - id: perpres_84_2013
+      citation: PERPRES No. 84 Tahun 2013
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Luar Negeri
+      url: https://peraturan.bpk.go.id/Details/41454/perpres-no-84-tahun-2013
+      note: null
+uji_materi: null

@@ -1,0 +1,74 @@
+id: perpres_4_2016
+akn: /akn/id/act/perpres/2016/4
+type: perpres
+number: '4'
+year: 2016
+title: Peraturan Presiden Nomor 4 Tahun 2016 tentang Percepatan Pembangunan Infrastruktur
+  Ketenagalistrikan
+tentang: Percepatan Pembangunan Infrastruktur Ketenagalistrikan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-01-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/38203/perpres-no-4-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/261810/Perpres%20Nomor%204%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_4_2016_2016-01-08
+  kind: asli
+  source: official
+  date: '2016-01-08'
+  date_basis: tanggal_penetapan
+  text: perpres_4_2016_2016-01-08.txt
+  pasal_count: 47
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3ac7c02828ebd8e4ebd5d6f848faa81d2b8681bb6fe4f0376c70c0f68690529f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 113
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0175
+tanggal_pengundangan: '2016-01-19'
+tanggal_berlaku: '2016-01-19'
+lembaran_negara: 'LN.2016/NO.8, LL SETNEG : 40 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - PROGRAM, RENCANA PEMBANGUNAN DAN
+  RENCANA KERJA
+bpk:
+  id: 38203
+  files:
+  - url: https://peraturan.bpk.go.id/Download/261810/Perpres%20Nomor%204%20Tahun%202016.pdf
+    bpk_file_id: 261810
+    filename: Perpres Nomor 4 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_4_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3ac7c02828ebd8e4ebd5d6f848faa81d2b8681bb6fe4f0376c70c0f68690529f
+    bytes: 3720514
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_89_2025
+      citation: Perpres No. 89 Tahun 2025
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 4 Tahun 2016 tentang
+        Percepatan Pembangunan Infrastruktur Ketenagalistrikan
+      url: https://peraturan.bpk.go.id/Details/328989/perpres-no-89-tahun-2025
+      note: null
+    - id: perpres_14_2017
+      citation: PERPRES No. 14 Tahun 2017
+      tentang: Perubahan Atas Peraturan Presiden No 4 Tahun 2016 tentang Percepatan
+        Pembangunan Infrastruktur Ketenagalistrikan
+      url: https://peraturan.bpk.go.id/Details/62164/perpres-no-14-tahun-2017
+      note: null
+uji_materi: null

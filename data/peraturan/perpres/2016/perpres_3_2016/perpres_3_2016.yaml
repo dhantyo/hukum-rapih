@@ -1,0 +1,82 @@
+id: perpres_3_2016
+akn: /akn/id/act/perpres/2016/3
+type: perpres
+number: '3'
+year: 2016
+title: Peraturan Presiden Nomor 3 Tahun 2016 tentang Percepatan Pelaksanaan Proyek
+  Strategis Nasional
+tentang: Percepatan Pelaksanaan Proyek Strategis Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-01-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/38201/perpres-no-3-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27367/Perpres%20Nomor%203%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_3_2016_2016-01-08
+  kind: asli
+  source: official
+  date: '2016-01-08'
+  date_basis: tanggal_penetapan
+  text: perpres_3_2016_2016-01-08.txt
+  pasal_count: 33
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 93ccf8c9a759ae2bf5e521044d7b35759180b6f2a2bca89a0391ffee51a92e9a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-01-12'
+tanggal_berlaku: '2016-01-12'
+lembaran_negara: 'LN.2016/NO.4, LL SETNEG : 27 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 38201
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27367/Perpres%20Nomor%203%20Tahun%202016.pdf
+    bpk_file_id: 27367
+    filename: Perpres Nomor 3 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_3_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 93ccf8c9a759ae2bf5e521044d7b35759180b6f2a2bca89a0391ffee51a92e9a
+    bytes: 131798
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/27368/Perpres%20Nomor%203%20Tahun%202016%20-%20Lampiran.pdf
+    bpk_file_id: 27368
+    filename: Perpres Nomor 3 Tahun 2016 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_3_2016_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c40e8cdefd2f7121766a816008c1f446930b40bd929e11427b8869b22251bd5f
+    bytes: 139002
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_109_2020
+      citation: PERPRES No. 109 Tahun 2020
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 3 Tahun 2016 tentang
+        Percepatan Pelaksanaan Proyek Strategis Nasional
+      url: https://peraturan.bpk.go.id/Details/152706/perpres-no-109-tahun-2020
+      note: null
+    - id: perpres_56_2018
+      citation: PERPRES No. 56 Tahun 2018
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 3 Tahun 2016 tentang
+        Percepatan Pelaksanaan Proyek Strategis Nasional
+      url: https://peraturan.bpk.go.id/Details/88217/perpres-no-56-tahun-2018
+      note: null
+    - id: perpres_58_2017
+      citation: PERPRES No. 58 Tahun 2017
+      tentang: Perubahan atas Peraturan Presiden Nomor 3 Tahun 2016 tentang Percepatan
+        Pelaksanaan Proyek Strategis Nasional
+      url: https://peraturan.bpk.go.id/Details/72972/perpres-no-58-tahun-2017
+      note: null
+uji_materi: null

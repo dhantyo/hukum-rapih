@@ -1,0 +1,61 @@
+id: perpres_1_2016
+akn: /akn/id/act/perpres/2016/1
+type: perpres
+number: '1'
+year: 2016
+title: Peraturan Presiden Nomor 1 Tahun 2016 tentang Badan Restorasi Gambut
+tentang: Badan Restorasi Gambut
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-01-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/38084/perpres-no-1-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27202/Perpres%20Nomor%201%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_2016_2016-01-06
+  kind: asli
+  source: official
+  date: '2016-01-06'
+  date_basis: tanggal_penetapan
+  text: perpres_1_2016_2016-01-06.txt
+  pasal_count: 31
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 98304f948e8d5583731c2f7860a14fee6599f83fa6293165e45ddd2851862065
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-01-06'
+tanggal_berlaku: '2016-01-06'
+lembaran_negara: 'LN.2016/NO.1, LL SETNEG : 16 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 38084
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27202/Perpres%20Nomor%201%20Tahun%202016.pdf
+    bpk_file_id: 27202
+    filename: Perpres Nomor 1 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_1_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 98304f948e8d5583731c2f7860a14fee6599f83fa6293165e45ddd2851862065
+    bytes: 200026
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_120_2020
+      citation: PERPRES No. 120 Tahun 2020
+      tentang: Badan Restorasi Gambut dan Mangrove
+      url: https://peraturan.bpk.go.id/Details/161452/perpres-no-120-tahun-2020
+      note: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: perpres_158_2015
+akn: /akn/id/act/perpres/2015/158
+type: perpres
+number: '158'
+year: 2015
+title: Peraturan Presiden Nomor 158 Tahun 2015 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Lembaga Ketahanan Nasional
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Lembaga Ketahanan Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41917/perpres-no-158-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/35079/Perpres%20Nomor%20158%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_158_2015_2015-12-28
+  kind: asli
+  source: official
+  date: '2015-12-28'
+  date_basis: tanggal_penetapan
+  text: perpres_158_2015_2015-12-28.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6c792c9149cbd00934ebe7598ba7d8a14a156c2968cdd00f3ccf0f4533ef93d2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN.2015/NO.384, LL SETKAB : 9 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41917
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35079/Perpres%20Nomor%20158%20Tahun%202015.pdf
+    bpk_file_id: 35079
+    filename: Perpres Nomor 158 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_158_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6c792c9149cbd00934ebe7598ba7d8a14a156c2968cdd00f3ccf0f4533ef93d2
+    bytes: 149349
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_53_2018
+      citation: PERPRES No. 53 Tahun 2018
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Lembaga Ketahanan Nasional
+      url: https://peraturan.bpk.go.id/Details/85914/perpres-no-53-tahun-2018
+      note: null
+    Mencabut:
+    - id: perpres_113_2012
+      citation: PERPRES No. 113 Tahun 2012
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Lembaga Ketahanan Nasional
+      url: https://peraturan.bpk.go.id/Details/41358/perpres-no-113-tahun-2012
+      note: null
+uji_materi: null

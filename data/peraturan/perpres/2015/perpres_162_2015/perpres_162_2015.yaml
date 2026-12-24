@@ -1,0 +1,71 @@
+id: perpres_162_2015
+akn: /akn/id/act/perpres/2015/162
+type: perpres
+number: '162'
+year: 2015
+title: Peraturan Presiden Nomor 162 Tahun 2015 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Lembaga Kebijakan Pengadaan Barang/Jasa
+  Pemerintah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41921/perpres-no-162-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/35085/Perpres%20Nomor%20162%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_162_2015_2015-12-28
+  kind: asli
+  source: official
+  date: '2015-12-28'
+  date_basis: tanggal_penetapan
+  text: perpres_162_2015_2015-12-28.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ad1a82ce7b309d66ce695b5297e73fc17137bd9e1777c05ac22b7c9782c324ac
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN.2015/NO.388, LL SETKAB : 9 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41921
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35085/Perpres%20Nomor%20162%20Tahun%202015.pdf
+    bpk_file_id: 35085
+    filename: Perpres Nomor 162 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_162_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ad1a82ce7b309d66ce695b5297e73fc17137bd9e1777c05ac22b7c9782c324ac
+    bytes: 149163
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_11_2020
+      citation: PERPRES No. 11 Tahun 2020
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Lembaga Kebijakan Pengadaan
+        Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/131372/perpres-no-11-tahun-2020
+      note: null
+    Mencabut:
+    - id: perpres_117_2012
+      citation: PERPRES No. 117 Tahun 2012
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Lembaga Kebijakan Pengadaan
+        Barang/jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/41362/perpres-no-117-tahun-2012
+      note: null
+uji_materi: null

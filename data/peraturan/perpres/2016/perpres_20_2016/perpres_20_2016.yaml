@@ -1,0 +1,69 @@
+id: perpres_20_2016
+akn: /akn/id/act/perpres/2016/20
+type: perpres
+number: '20'
+year: 2016
+title: Peraturan Presiden Nomor 20 Tahun 2016 tentang Perubahan Atas Peraturan Presiden
+  Nomor 66 Tahun 2015 Tentang Badan Perencanaan Pembangunan Nasional
+tentang: Perubahan Atas Peraturan Presiden Nomor 66 Tahun 2015 Tentang Badan Perencanaan
+  Pembangunan Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-02-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/39835/perpres-no-20-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/29427/Perpres%20Nomor%2020%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_20_2016_2016-02-29
+  kind: asli
+  source: official
+  date: '2016-02-29'
+  date_basis: tanggal_penetapan
+  text: perpres_20_2016_2016-02-29.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 650fe11a05183635b8c25b8d81a0001b94d841584ae8ab351daccc146fd191db
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-03-04'
+tanggal_berlaku: '2016-03-04'
+lembaran_negara: 'LN.2016/NO.43, LL SETNEG : 17 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 39835
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29427/Perpres%20Nomor%2020%20Tahun%202016.pdf
+    bpk_file_id: 29427
+    filename: Perpres Nomor 20 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_20_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 650fe11a05183635b8c25b8d81a0001b94d841584ae8ab351daccc146fd191db
+    bytes: 186479
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_81_2021
+      citation: PERPRES No. 81 Tahun 2021
+      tentang: Badan Perencanaan Pembangunan Nasional
+      url: https://peraturan.bpk.go.id/Details/176802/perpres-no-81-tahun-2021
+      note: null
+    Mengubah:
+    - id: perpres_66_2015
+      citation: PERPRES No. 66 Tahun 2015
+      tentang: Badan Perencanaan Pembangunan Nasional
+      url: https://peraturan.bpk.go.id/Details/41805/perpres-no-66-tahun-2015
+      note: null
+uji_materi: null

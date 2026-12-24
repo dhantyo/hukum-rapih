@@ -1,0 +1,77 @@
+id: perpres_21_2016
+akn: /akn/id/act/perpres/2016/21
+type: perpres
+number: '21'
+year: 2016
+title: Peraturan Presiden Nomor 21 Tahun 2016 tentang Bebas Visa Kunjungan
+tentang: Bebas Visa Kunjungan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-03-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/39891/perpres-no-21-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/225902/Perpres%20Nomor%2021%20Tahun%202016-.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_21_2016_2016-03-02
+  kind: asli
+  source: official
+  date: '2016-03-02'
+  date_basis: tanggal_penetapan
+  text: perpres_21_2016_2016-03-02.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 93fbda7297c7dc961520ef5a7b6c20f9dfbaa3755a0457eedd3f273a8ace1252
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+    ocr_unknown_rate: 0.0042
+tanggal_pengundangan: '2016-03-10'
+tanggal_berlaku: '2016-03-10'
+lembaran_negara: 'LN.2016/No. 44, LL SETNEG : 50 Hlm'
+subjek: KEWARGANEGARAAN DAN IMIGRASI - PARIWISATA DAN KEBUDAYAAN
+bpk:
+  id: 39891
+  files:
+  - url: https://peraturan.bpk.go.id/Download/225902/Perpres%20Nomor%2021%20Tahun%202016-.pdf
+    bpk_file_id: 225902
+    filename: Perpres Nomor 21 Tahun 2016-.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_21_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 93fbda7297c7dc961520ef5a7b6c20f9dfbaa3755a0457eedd3f273a8ace1252
+    bytes: 6487242
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_95_2024
+      citation: Perpres No. 95 Tahun 2024
+      tentang: Bebas Visa Kunjungan
+      url: https://peraturan.bpk.go.id/Details/297164/perpres-no-95-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_69_2015
+      citation: PERPRES No. 69 Tahun 2015
+      tentang: Bebas Visa Kunjungan
+      url: https://peraturan.bpk.go.id/Details/41808/perpres-no-69-tahun-2015
+      note: null
+    - id: perpres_104_2015
+      citation: PERPRES No. 104 Tahun 2015
+      tentang: Perubahan atas Peraturan Presiden Nomor 69 Tahun 2015 tentang Bebas
+        Visa Kunjungan
+      url: https://peraturan.bpk.go.id/Details/41853/perpres-no-104-tahun-2015
+      note: null
+uji_materi: null

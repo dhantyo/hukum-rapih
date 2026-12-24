@@ -1,0 +1,70 @@
+id: perpres_18_2016
+akn: /akn/id/act/perpres/2016/18
+type: perpres
+number: '18'
+year: 2016
+title: Peraturan Presiden Nomor 18 Tahun 2016 tentang Percepatan Pembangunan Pembangkit
+  Listrik Berbasis Sampah di Provinsi DKI Jakarta, Kota Tangerang, Kota Bandung, Kota
+  Semarang, Kota Surakarta, Kota Surabaya dan Kota Makassar
+tentang: Percepatan Pembangunan Pembangkit Listrik Berbasis Sampah di Provinsi DKI
+  Jakarta, Kota Tangerang, Kota Bandung, Kota Semarang, Kota Surakarta, Kota Surabaya
+  dan Kota Makassar
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-02-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/39829/perpres-no-18-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/261821/Perpres%20Nomor%2018%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_18_2016_2016-02-13
+  kind: asli
+  source: official
+  date: '2016-02-13'
+  date_basis: tanggal_penetapan
+  text: perpres_18_2016_2016-02-13.txt
+  pasal_count: 20
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a5d866e136b6a458d077deeda5db5b3ff6e407822805b6241f730c20458b6d02
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+    ocr_unknown_rate: 0.0042
+tanggal_pengundangan: '2016-02-19'
+tanggal_berlaku: '2016-02-19'
+lembaran_negara: LN.2016/NO.35, LL SETNEG ; 14 HLM
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 39829
+  files:
+  - url: https://peraturan.bpk.go.id/Download/261821/Perpres%20Nomor%2018%20Tahun%202016.pdf
+    bpk_file_id: 261821
+    filename: Perpres Nomor 18 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_18_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a5d866e136b6a458d077deeda5db5b3ff6e407822805b6241f730c20458b6d02
+    bytes: 2734967
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_35_2018
+      citation: PERPRES No. 35 Tahun 2018
+      tentang: Percepatan Pembangunan Instalasi Pengolah Sampah Menjadi Energi Listrik
+        Berbasis Teknologi Ramah Lingkungan
+      url: https://peraturan.bpk.go.id/Details/73958/perpres-no-35-tahun-2018
+      note: null
+uji_materi: null

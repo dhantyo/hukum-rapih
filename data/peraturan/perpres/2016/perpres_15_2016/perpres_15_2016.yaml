@@ -1,0 +1,73 @@
+id: perpres_15_2016
+akn: /akn/id/act/perpres/2016/15
+type: perpres
+number: '15'
+year: 2016
+title: Peraturan Presiden Nomor 15 Tahun 2016 tentang Perubahan atas Peraturan Presiden
+  Nomor 22 Tahun 2010 Tentang Program Indonesia Emas
+tentang: Perubahan atas Peraturan Presiden Nomor 22 Tahun 2010 Tentang Program Indonesia
+  Emas
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-02-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/39759/perpres-no-15-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/29341/Perpres%20Nomor%2015%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_15_2016_2016-02-10
+  kind: asli
+  source: official
+  date: '2016-02-10'
+  date_basis: tanggal_penetapan
+  text: perpres_15_2016_2016-02-10.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7aea6348f271338465e0f4257901ab90dbac0df95873a817ced35a2ecf1857fa
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+    ocr_unknown_rate: 0.0046
+tanggal_pengundangan: '2016-02-12'
+tanggal_berlaku: '2016-02-12'
+lembaran_negara: 'LN.2016/No.29, LL SETNEG : 18 HLM'
+subjek: PEMUDA DAN OLAH RAGA - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 39759
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29341/Perpres%20Nomor%2015%20Tahun%202016.pdf
+    bpk_file_id: 29341
+    filename: Perpres Nomor 15 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_15_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7aea6348f271338465e0f4257901ab90dbac0df95873a817ced35a2ecf1857fa
+    bytes: 1121373
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_95_2017
+      citation: PERPRES No. 95 Tahun 2017
+      tentang: Peningkatan Prestasi Olahraga Nasional
+      url: https://peraturan.bpk.go.id/Details/73199/perpres-no-95-tahun-2017
+      note: null
+    Mengubah:
+    - id: perpres_22_2010
+      citation: PERPRES No. 22 Tahun 2010
+      tentang: Program Indonesia Emas
+      url: https://peraturan.bpk.go.id/Details/41041/perpres-no-22-tahun-2010
+      note: null
+uji_materi: null

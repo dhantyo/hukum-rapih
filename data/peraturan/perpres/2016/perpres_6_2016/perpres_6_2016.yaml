@@ -1,0 +1,77 @@
+id: perpres_6_2016
+akn: /akn/id/act/perpres/2016/6
+type: perpres
+number: '6'
+year: 2016
+title: Peraturan Presiden Nomor 6 Tahun 2016 tentang Pengesahan Persetujuan Antara
+  Pemerintah Republik Indonesia Dan Pemerintah Republik India Mengenai Penghindaran
+  Pajak Berganda Dan Pencegahan Pengelakan Pajak Yang Berhubungan Dengan Pajak-Pajak
+  Atas Penghasilan (Agreement Between The Government Of The Republic Of Indonesia
+  And The Government Of The Republic Of India For The Avoidance Of Double Taxation
+  And The Prevention Of Fiscal Evasion With Respect To Taxes On Income)
+tentang: Pengesahan Persetujuan Antara Pemerintah Republik Indonesia Dan Pemerintah
+  Republik India Mengenai Penghindaran Pajak Berganda Dan Pencegahan Pengelakan Pajak
+  Yang Berhubungan Dengan Pajak-Pajak Atas Penghasilan (Agreement Between The Government
+  Of The Republic Of Indonesia And The Government Of The Republic Of India For The
+  Avoidance Of Double Taxation And The Prevention Of Fiscal Evasion With Respect To
+  Taxes On Income)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-01-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/38384/perpres-no-6-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/261812/Perpres%20Nomor%206%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_6_2016_2016-01-08
+  kind: asli
+  source: official
+  date: '2016-01-08'
+  date_basis: tanggal_penetapan
+  text: perpres_6_2016_2016-01-08.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4cd6f9aecb61263031a4ed157202e5359e9358c075de703f97fe6af110ab782c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9945
+    ocr_unknown_rate: 0.0053
+tanggal_pengundangan: '2016-01-12'
+tanggal_berlaku: '2016-01-12'
+lembaran_negara: 'LN.2016/No.6, LL SETNEG : 4 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 38384
+  files:
+  - url: https://peraturan.bpk.go.id/Download/261812/Perpres%20Nomor%206%20Tahun%202016.pdf
+    bpk_file_id: 261812
+    filename: Perpres Nomor 6 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_6_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4cd6f9aecb61263031a4ed157202e5359e9358c075de703f97fe6af110ab782c
+    bytes: 2041404
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/261813/Perpres%20Nomor%206%20Tahun%202016%20-%20Lampiran.pdf
+    bpk_file_id: 261813
+    filename: Perpres Nomor 6 Tahun 2016 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_6_2016_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bc62e4fe764383e4b3c455b8b8b43cb8058c3a39cd53b9ad33a519874381f134
+    bytes: 6636779
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

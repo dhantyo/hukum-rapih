@@ -1,0 +1,75 @@
+id: perpres_152_2015
+akn: /akn/id/act/perpres/2015/152
+type: perpres
+number: '152'
+year: 2015
+title: Peraturan Presiden Nomor 152 Tahun 2015 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Pekerjaan Umum dan Perumahan Rakyat
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pekerjaan Umum dan Perumahan
+  Rakyat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41911/perpres-no-152-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/35083/Perpres%20Nomor%20152%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_152_2015_2015-12-28
+  kind: asli
+  source: official
+  date: '2015-12-28'
+  date_basis: tanggal_penetapan
+  text: perpres_152_2015_2015-12-28.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 375af08e6c020dddb042ed290054d4c16fd7992cd5aeb0fb181a5a21858b1f10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN.2015/NO.378, LL SETKAB : 9 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41911
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35083/Perpres%20Nomor%20152%20Tahun%202015.pdf
+    bpk_file_id: 35083
+    filename: Perpres Nomor 152 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_152_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 375af08e6c020dddb042ed290054d4c16fd7992cd5aeb0fb181a5a21858b1f10
+    bytes: 149490
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_125_2018
+      citation: PERPRES No. 125 Tahun 2018
+      tentang: Tunjangan Kinerja Pegawai Di Lingkungan Kementerian Pekerjaan Umum
+        dan Perumahan Rakyat
+      url: https://peraturan.bpk.go.id/Details/97846/perpres-no-125-tahun-2018
+      note: null
+    Mencabut:
+    - id: perpres_86_2013
+      citation: PERPRES No. 86 Tahun 2013
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pekerjaan Umum
+      url: https://peraturan.bpk.go.id/Details/41456/perpres-no-86-tahun-2013
+      note: null
+    - id: perpres_105_2012
+      citation: PERPRES No. 105 Tahun 2012
+      tentang: Tunjangan Kinerja Pegawai Di Lingkungan Kementerian Perumahan Rakyat
+      url: https://peraturan.bpk.go.id/Details/41350/perpres-no-105-tahun-2012
+      note: null
+uji_materi: null

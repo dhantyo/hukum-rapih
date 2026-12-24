@@ -1,0 +1,83 @@
+id: perpres_16_2016
+akn: /akn/id/act/perpres/2016/16
+type: perpres
+number: '16'
+year: 2016
+title: Peraturan Presiden Nomor 16 Tahun 2016 tentang Tata Cara Pelantikan Gubernur
+  dan Wakil Gubernur, Bupati dan Wakil Bupati, serta Walikota dan Wakil Walikota
+tentang: Tata Cara Pelantikan Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati,
+  serta Walikota dan Wakil Walikota
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-02-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/39763/perpres-no-16-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/29345/Perpres%20Nomor%2016%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_16_2016_2016-02-12
+  kind: asli
+  source: official
+  date: '2016-02-12'
+  date_basis: tanggal_penetapan
+  text: perpres_16_2016_2016-02-12.txt
+  pasal_count: 25
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9140ae805d4bc737e54422b3ad979e9d2b5b9120928dc5d80e080ae7c5cdd5e5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+    ocr_unknown_rate: 0.0
+tanggal_pengundangan: '2016-02-12'
+tanggal_berlaku: '2016-02-12'
+lembaran_negara: 'LN.2016/NO.33, LL SETNEG : 11 HLM'
+subjek: KETATANEGARAAN, KENEGARAAN - PEMILIHAN UMUM DAERAH, DPRD, PEMILIHAN KEPALA
+  DAERAH
+bpk:
+  id: 39763
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29345/Perpres%20Nomor%2016%20Tahun%202016.pdf
+    bpk_file_id: 29345
+    filename: Perpres Nomor 16 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_16_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9140ae805d4bc737e54422b3ad979e9d2b5b9120928dc5d80e080ae7c5cdd5e5
+    bytes: 5676902
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_13_2025
+      citation: Perpres No. 13 Tahun 2025
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 16 Tahun 2016 tentang
+        Tata Cara Pelantikan Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati,
+        serta Walikota dan Wakil Walikota
+      url: https://peraturan.bpk.go.id/Details/313865/perpres-no-13-tahun-2025
+      note: null
+    - id: perpres_80_2024
+      citation: Perpres No. 80 Tahun 2024
+      tentang: Perubahan atas Peraturan Presiden Nomor 16 Tahun 2016 tentang Tata
+        Cara Pelantikan Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati, serta
+        Walikota dan Wakil Walikota
+      url: https://peraturan.bpk.go.id/Details/295708/perpres-no-80-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_167_2014
+      citation: PERPRES No. 167 Tahun 2014
+      tentang: Tata Cara Pelantikan Gubernur, Bupati, dan Walikota
+      url: https://peraturan.bpk.go.id/Details/39768/perpres-no-167-tahun-2014
+      note: dicabut dan dinyatakan tidak berlaku
+uji_materi: null

@@ -1,0 +1,60 @@
+id: perpres_146_2015
+akn: /akn/id/act/perpres/2015/146
+type: perpres
+number: '146'
+year: 2015
+title: Peraturan Presiden Nomor 146 Tahun 2015 tentang Pelaksanaan Pembangunan dan
+  Pengembangan Kilang Minyak di Dalam Negeri
+tentang: Pelaksanaan Pembangunan dan Pengembangan Kilang Minyak di Dalam Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-12-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41932/perpres-no-146-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/262321/Perpres%20Nomor%20146%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_146_2015_2015-12-22
+  kind: asli
+  source: official
+  date: '2015-12-22'
+  date_basis: tanggal_penetapan
+  text: perpres_146_2015_2015-12-22.txt
+  pasal_count: 34
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 042262cff6ab7832e801fb0c1852f215175956e6bc2a892e5f477fd75c04d186
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 36
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+    ocr_unknown_rate: 0.0115
+tanggal_pengundangan: '2015-12-30'
+tanggal_berlaku: '2015-12-30'
+lembaran_negara: 'LN.2015/NO.417, LL SETKAB : 22 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 41932
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262321/Perpres%20Nomor%20146%20Tahun%202015.pdf
+    bpk_file_id: 262321
+    filename: Perpres Nomor 146 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_146_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 042262cff6ab7832e801fb0c1852f215175956e6bc2a892e5f477fd75c04d186
+    bytes: 3909389
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

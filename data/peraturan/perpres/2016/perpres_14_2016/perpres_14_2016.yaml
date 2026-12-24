@@ -1,0 +1,64 @@
+id: perpres_14_2016
+akn: /akn/id/act/perpres/2016/14
+type: perpres
+number: '14'
+year: 2016
+title: Peraturan Presiden Nomor 14 Tahun 2016 tentang Pengesahan Asean Framework Agreement
+  On Multimodal Transport (Persetujuan Kerangka Kerja Asean Tentang Angkutan Multimoda)
+tentang: Pengesahan Asean Framework Agreement On Multimodal Transport (Persetujuan
+  Kerangka Kerja Asean Tentang Angkutan Multimoda)
+short_name: null
+status: berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/39756/perpres-no-14-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/225896/Perpres%20Nomor%2014%20Tahun%202016-.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_14_2016_2016
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: perpres_14_2016_2016.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 73b930dbac517578b0e8af3413c225658b4bc78f056893da5288e68036d120d1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9938
+    ocr_unknown_rate: 0.0078
+tanggal_pengundangan: '2016-02-12'
+tanggal_berlaku: '2016-02-12'
+lembaran_negara: 'LN.2016/NO.32, LL SETNEG : 4 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+  - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 39756
+  files:
+  - url: https://peraturan.bpk.go.id/Download/225896/Perpres%20Nomor%2014%20Tahun%202016-.pdf
+    bpk_file_id: 225896
+    filename: Perpres Nomor 14 Tahun 2016-.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_14_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 73b930dbac517578b0e8af3413c225658b4bc78f056893da5288e68036d120d1
+    bytes: 2037469
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

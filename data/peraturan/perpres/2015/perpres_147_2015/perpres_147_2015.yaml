@@ -1,0 +1,62 @@
+id: perpres_147_2015
+akn: /akn/id/act/perpres/2015/147
+type: perpres
+number: '147'
+year: 2015
+title: Peraturan Presiden Nomor 147 Tahun 2015 tentang Perubahan Sekolah Tinggi Agama
+  Islam Negeri Batusangkar Menjadi Institut Agama Islam Negeri Batusangkar
+tentang: Perubahan Sekolah Tinggi Agama Islam Negeri Batusangkar Menjadi Institut
+  Agama Islam Negeri Batusangkar
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-12-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41906/perpres-no-147-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/71156/Perpres%20Nomor%20147%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_147_2015_2015-12-23
+  kind: asli
+  source: official
+  date: '2015-12-23'
+  date_basis: tanggal_penetapan
+  text: perpres_147_2015_2015-12-23.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d889e6f6bc1fb68ed2d9b023b50815a17edf046f7a78fc23490e292ca04c1a5e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN.2015/NO.343, LL SETKAB : 4 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 41906
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71156/Perpres%20Nomor%20147%20Tahun%202015.pdf
+    bpk_file_id: 71156
+    filename: Perpres Nomor 147 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_147_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d889e6f6bc1fb68ed2d9b023b50815a17edf046f7a78fc23490e292ca04c1a5e
+    bytes: 230326
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_84_2022
+      citation: PERPRES No. 84 Tahun 2022
+      tentang: Universitas Islam Negeri Mahmud Yunus Batusangkar
+      url: https://peraturan.bpk.go.id/Details/211855/perpres-no-84-tahun-2022
+      note: null
+uji_materi: null

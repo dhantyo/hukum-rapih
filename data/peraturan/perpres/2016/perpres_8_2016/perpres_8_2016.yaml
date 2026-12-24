@@ -1,0 +1,65 @@
+id: perpres_8_2016
+akn: /akn/id/act/perpres/2016/8
+type: perpres
+number: '8'
+year: 2016
+title: Peraturan Presiden Nomor 8 Tahun 2016 tentang Komite Ekonomi dan Industri Nasional
+tentang: Komite Ekonomi dan Industri Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-01-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/38406/perpres-no-8-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27611/Perpres%20Nomor%208%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_8_2016_2016-01-19
+  kind: asli
+  source: official
+  date: '2016-01-19'
+  date_basis: tanggal_penetapan
+  text: perpres_8_2016_2016-01-19.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9263b6116b436e2494dbaa1c0659ea5c93e7838105164541c37347b90cc2e9df
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-01-19'
+tanggal_berlaku: '2016-01-19'
+lembaran_negara: 'LN.2016/No.12, LL SETNEG : 6 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 38406
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27611/Perpres%20Nomor%208%20Tahun%202016.pdf
+    bpk_file_id: 27611
+    filename: Perpres Nomor 8 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_8_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9263b6116b436e2494dbaa1c0659ea5c93e7838105164541c37347b90cc2e9df
+    bytes: 142510
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_112_2020
+      citation: PERPRES No. 112 Tahun 2020
+      tentang: Pembubaran Dewan Riset Nasional, Dewan Ketahanan Pangan, Badan Pengembangan
+        Wilayah Surabaya-Madura, Badan Standardisasi dan Akreditasi Nasional Keolahragaan,
+        Komisi Pengawas Haji Indonesia, Komite Ekonomi dan Industri Nasional, Badan
+        Pertimbangan Telekomunikasi, Komisi Nasional Lanjut Usia, Badan Olahraga Profesional
+        Indonesia, dan Badan Regulasi Telekomunikasi Indonesia
+      url: https://peraturan.bpk.go.id/Details/152721/perpres-no-112-tahun-2020
+      note: null
+uji_materi: null
