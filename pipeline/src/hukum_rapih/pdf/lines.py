@@ -260,10 +260,12 @@ RULES = (
          "test_headings::test_a_pasal_named_by_words_is_a_pasal_without_a_number",
          _regex(r"^((?i:pasal\s+(?:tunggal|satu-satunya|penutup|terakhir)|satu-satunya\s+pasal)\.?)$")),
     # a diktum unit of a body without pasal, its text often on the same line: "Pertama: Usaha
-    # pertambangan timah …", "KEDUA." (2026-12-24: PP 13/1958, Perpres 14/1965)
-    Rule(Kind.DIKTUM, ("L30",), "2026-12-24: PP 13/1958, Perpres 14/1965 (v37)",
+    # pertambangan timah …", "KEDUA.", "II. Pasal 2 sub C ditambah:" (2026-12-24: PP 13/1958,
+    # Perpres 14/1965; Roman: PP 28/1949, PP 38/1954, Perpres 27/1963)
+    Rule(Kind.DIKTUM, ("L30",), "2026-12-24: PP 13/1958, Perpres 14/1965 (v37); Roman PP 28/1949 (v38)",
          "test_headings::test_a_body_of_diktum_units_is_read_as_its_units",
-         _regex(rf"^({DIKTUM_WORDS}|{DIKTUM_WORDS.upper()})\s*[:.]\s*(.*)$")),
+         _first(_regex(rf"^({DIKTUM_WORDS}|{DIKTUM_WORDS.upper()})\s*[:.]\s*(.*)$"),
+                _regex(r"^([IVX]{1,4})\.\s*(.*)$"))),
     # a note about the copy (plan section 4): its role is "opens", "head" (opens next to another
     # note line) or "follows" (a note only under a head)
     Rule(Kind.NOTE, ("L27",), "UU 5/1968, UU 14/1969, UU 27/1954 (v23)", "test_notes::test_copy_notes_leave_the_law_text",
