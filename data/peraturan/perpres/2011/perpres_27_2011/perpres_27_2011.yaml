@@ -1,0 +1,74 @@
+id: perpres_27_2011
+akn: /akn/id/act/perpres/2011/27
+type: perpres
+number: '27'
+year: 2011
+title: Peraturan Presiden Nomor 27 Tahun 2011 tentang Penyesuaian Gaji Pokok Pegawai
+  Negeri Sipil Menurut Peraturan Pemerintah Nomor 25 Tahun 2010 ke dalam Gaji Pokok
+  Pegawai Negeri Sipil Menurut Peraturan Pemerintah Nomor 11 Tahun 2011
+tentang: Penyesuaian Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan Pemerintah
+  Nomor 25 Tahun 2010 ke dalam Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan Pemerintah
+  Nomor 11 Tahun 2011
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-05-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41197/perpres-no-27-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69382/Perpres_no_27_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_27_2011_2011-05-09
+  kind: asli
+  source: official
+  date: '2011-05-09'
+  date_basis: tanggal_penetapan
+  text: perpres_27_2011_2011-05-09.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 542b7def96d77b91c8d310490f6d9333c30e1c473119ee641520c6c3c4cd424e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9938
+tanggal_berlaku: '2011-05-09'
+lembaran_negara: 'LL : 4 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 41197
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69382/Perpres_no_27_2011.pdf
+    bpk_file_id: 69382
+    filename: Perpres_no_27_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_27_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 542b7def96d77b91c8d310490f6d9333c30e1c473119ee641520c6c3c4cd424e
+    bytes: 57556
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_38_2012
+      citation: PERPRES No. 38 Tahun 2012
+      tentang: Penyesuaian Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan Pemerintah
+        Nomor 11 Tahun 2011 ke dalam Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan
+        Pemerintah Nomor 15 Tahun 2012
+      url: https://peraturan.bpk.go.id/Details/41282/perpres-no-38-tahun-2012
+      note: null
+    Mencabut:
+    - id: perpres_25_2010
+      citation: PERPRES No. 25 Tahun 2010
+      tentang: Penyesuaian Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan Pemerintah
+        Nomor 8 Tahun 2009 ke dalam Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan
+        Pemerintah Nomor 25 Tahun 2010
+      url: https://peraturan.bpk.go.id/Details/41101/perpres-no-25-tahun-2010
+      note: null
+uji_materi: null

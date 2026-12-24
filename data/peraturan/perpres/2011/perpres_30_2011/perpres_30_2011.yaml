@@ -1,0 +1,64 @@
+id: perpres_30_2011
+akn: /akn/id/act/perpres/2011/30
+type: perpres
+number: '30'
+year: 2011
+title: Peraturan Presiden Nomor 30 Tahun 2011 tentang Pengendalian Zoonosis
+tentang: Pengendalian Zoonosis
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-05-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41196/perpres-no-30-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69393/Perpres_no_30_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_30_2011_2011-05-20
+  kind: asli
+  source: official
+  date: '2011-05-20'
+  date_basis: tanggal_penetapan
+  text: perpres_30_2011_2011-05-20.txt
+  pasal_count: 43
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 625a9a0a81d9ffcce0c94a823c2e9ac516e7490991ed1cf0b9b84817e0ad0f0f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_berlaku: '2011-05-20'
+lembaran_negara: 'LL : 20 HLM.'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 41196
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69393/Perpres_no_30_2011.pdf
+    bpk_file_id: 69393
+    filename: Perpres_no_30_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_30_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 625a9a0a81d9ffcce0c94a823c2e9ac516e7490991ed1cf0b9b84817e0ad0f0f
+    bytes: 99343
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_116_2016
+      citation: PERPRES No. 116 Tahun 2016
+      tentang: Pembubaran Badan Benih Nasional, Badan Pengendalian Bimbingan Massal,
+        Dewan Pemantapan Ketahanan Ekonomi Dan Keuangan, Komite Pengarah Pengembangan
+        Kawasan Ekonomi Khusus Di Pulau Batam, Pulau Bintan, Dan Pulau Karimun, Tim
+        Nasional Pembakuan Nama Rupabumi, Dewan Kelautan Indonesia, Dewan Nasional
+        Kawasan Perdagangan Bebas Dan Pelabuhan Bebas, Badan Koordinasi Penataan Ruang
+        Nasional, Dan Komisi Nasional Pengendalian Zoonosis
+      url: https://peraturan.bpk.go.id/Details/41020/perpres-no-116-tahun-2016
+      note: null
+uji_materi: null

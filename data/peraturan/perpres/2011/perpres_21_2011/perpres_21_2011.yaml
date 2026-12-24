@@ -1,0 +1,66 @@
+id: perpres_21_2011
+akn: /akn/id/act/perpres/2011/21
+type: perpres
+number: '21'
+year: 2011
+title: Peraturan Presiden Nomor 21 Tahun 2011 tentang Honorarium bagi Ketua, Wakil
+  Ketua, dan Anggota Komisi Informasi Pusat
+tentang: Honorarium bagi Ketua, Wakil Ketua, dan Anggota Komisi Informasi Pusat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-03-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41153/perpres-no-21-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/247459/Perpres_no_21_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_21_2011_2011-03-22
+  kind: asli
+  source: official
+  date: '2011-03-22'
+  date_basis: tanggal_penetapan
+  text: perpres_21_2011_2011-03-22.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 976a1b7e2dc0c7705128d76b5b4696786bc905d065993fb17cf7e305b93bf788
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0162
+tanggal_berlaku: '2011-03-22'
+lembaran_negara: 'LL : 3 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41153
+  files:
+  - url: https://peraturan.bpk.go.id/Download/247459/Perpres_no_21_2011.pdf
+    bpk_file_id: 247459
+    filename: Perpres_no_21_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_21_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 976a1b7e2dc0c7705128d76b5b4696786bc905d065993fb17cf7e305b93bf788
+    bytes: 564584
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_5_2019
+      citation: PERPRES No. 5 Tahun 2019
+      tentang: Honorarium Bagi Ketua, Wakil Ketua, dan Anggota Komisi Informasi Pusat
+      url: https://peraturan.bpk.go.id/Details/100983/perpres-no-5-tahun-2019
+      note: null
+uji_materi: null

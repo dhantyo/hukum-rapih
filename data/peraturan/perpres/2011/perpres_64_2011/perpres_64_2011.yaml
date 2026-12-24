@@ -1,0 +1,60 @@
+id: perpres_64_2011
+akn: /akn/id/act/perpres/2011/64
+type: perpres
+number: '64'
+year: 2011
+title: Peraturan Presiden Nomor 64 Tahun 2011 tentang Pemeriksaan Kesehatan dan Psikologi
+  Calon Tenaga Kerja Indonesia
+tentang: Pemeriksaan Kesehatan dan Psikologi Calon Tenaga Kerja Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-09-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41182/perpres-no-64-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69567/Perpres_no_64_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_64_2011_2011-09-20
+  kind: asli
+  source: official
+  date: '2011-09-20'
+  date_basis: tanggal_penetapan
+  text: perpres_64_2011_2011-09-20.txt
+  pasal_count: 35
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b789bd0ac2b9d1e995f480d4476f597282c1d6955090137a35f61538b3241f41
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_berlaku: '2011-09-20'
+lembaran_negara: 'LL SETKAB : 18 HLM'
+subjek: KETENAGAKERJAAN
+bpk:
+  id: 41182
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69567/Perpres_no_64_2011.pdf
+    bpk_file_id: 69567
+    filename: Perpres_no_64_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_64_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b789bd0ac2b9d1e995f480d4476f597282c1d6955090137a35f61538b3241f41
+    bytes: 132840
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_59_2021
+      citation: PP No. 59 Tahun 2021
+      tentang: Pelaksanaan Pelindungan Pekerja Migran Indonesia
+      url: https://peraturan.bpk.go.id/Details/165472/pp-no-59-tahun-2021
+      note: null
+uji_materi: null

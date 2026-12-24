@@ -1,0 +1,79 @@
+id: perpres_55_2011
+akn: /akn/id/act/perpres/2011/55
+type: perpres
+number: '55'
+year: 2011
+title: Peraturan Presiden Nomor 55 Tahun 2011 tentang Rencana Tata Ruang Kawasan Perkotaan
+  Makassar, Maros, Sungguminasa, dan Takalar
+tentang: Rencana Tata Ruang Kawasan Perkotaan Makassar, Maros, Sungguminasa, dan Takalar
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-09-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41174/perpres-no-55-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69532/Perpres_no_55_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_55_2011_2011-09-09
+  kind: asli
+  source: official
+  date: '2011-09-09'
+  date_basis: tanggal_penetapan
+  text: perpres_55_2011_2011-09-09.txt
+  pasal_count: 153
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c9fe80ed41e769ebb05285647cb9f0f1299f39a6a9263a8c263f3f16074ef4cd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+tanggal_pengundangan: '2011-09-09'
+tanggal_berlaku: '2011-09-09'
+lembaran_negara: 'LL SETKAB : 116 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41174
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69532/Perpres_no_55_2011.pdf
+    bpk_file_id: 69532
+    filename: Perpres_no_55_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_55_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c9fe80ed41e769ebb05285647cb9f0f1299f39a6a9263a8c263f3f16074ef4cd
+    bytes: 588365
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/247473/Perpres_no_55_2011%20-%20Lampiran%201.pdf
+    bpk_file_id: 247473
+    filename: Perpres_no_55_2011 - Lampiran 1.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_55_2011_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4e92977591a665b5fbe12d283b19970b19ca88e4ff9879f0b82879d25215f757
+    bytes: 10721436
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/247485/Perpres_no_55_2011%20-%20Lampiran%202.pdf
+    bpk_file_id: 247485
+    filename: Perpres_no_55_2011 - Lampiran 2.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_55_2011_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 46a479fa668c0dd7ffccde12c77f6e06144b0d50e723da3e136cc5a009fba28f
+    bytes: 14844185
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/247495/Perpres_no_55_2011%20-%20Lampiran%203.pdf
+    bpk_file_id: 247495
+    filename: Perpres_no_55_2011 - Lampiran 3.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_55_2011_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 65df6c98b0ce8c73be12e06b70b8731cbd0e0a6ff842862334d8dd303f62c6c2
+    bytes: 13540172
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

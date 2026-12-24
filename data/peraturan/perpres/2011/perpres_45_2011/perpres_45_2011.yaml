@@ -1,0 +1,85 @@
+id: perpres_45_2011
+akn: /akn/id/act/perpres/2011/45
+type: perpres
+number: '45'
+year: 2011
+title: Peraturan Presiden Nomor 45 Tahun 2011 tentang Rencana Tata Ruang Kawasan Perkotaan
+  Denpasar, Badung, Gianyar, dan Tabanan
+tentang: Rencana Tata Ruang Kawasan Perkotaan Denpasar, Badung, Gianyar, dan Tabanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-07-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41166/perpres-no-45-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69506/Perpres_no_45_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_45_2011_2011-07-27
+  kind: asli
+  source: official
+  date: '2011-07-27'
+  date_basis: tanggal_penetapan
+  text: perpres_45_2011_2011-07-27.txt
+  pasal_count: 124
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3e42e5c86a760d89fe95f786c8f5108cd148401d6b3d2f9c44f998bd98335142
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '2011-07-27'
+lembaran_negara: 'LL SETKAB : 94 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41166
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69506/Perpres_no_45_2011.pdf
+    bpk_file_id: 69506
+    filename: Perpres_no_45_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_45_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3e42e5c86a760d89fe95f786c8f5108cd148401d6b3d2f9c44f998bd98335142
+    bytes: 535803
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/262057/Perpres_no_45_2011%20-%20Lampiran%201.pdf
+    bpk_file_id: 262057
+    filename: Perpres_no_45_2011 - Lampiran 1.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_45_2011_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c48443c4442288172b408625e950bb074626df62d2bfa7e8648421ac381a4116
+    bytes: 3891554
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/262059/Perpres_no_45_2011%20-%20Lampiran%203.pdf
+    bpk_file_id: 262059
+    filename: Perpres_no_45_2011 - Lampiran 3.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_45_2011_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0788143cbe994a357061adfd54e3f5660d54a34f7d4f0dac6538f632069316a6
+    bytes: 2779106
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/273467/Perpres_no_45_2011%20-%20Lampiran%202.pdf
+    bpk_file_id: 273467
+    filename: Perpres_no_45_2011 - Lampiran 2.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_45_2011_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aefd7c7857cd957ed4703c3e3e52a86a86593980087aeee4c76c732628d052ed
+    bytes: 3074664
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_51_2014
+      citation: PERPRES No. 51 Tahun 2014
+      tentang: Perubahan atas Peraturan Presiden Nomor 45 Tahun 2011 tentang Rencana
+        Tata Ruang Kawasan Perkotaan Denpasar, Badung, Gianyar, dan Tabanan
+      url: https://peraturan.bpk.go.id/Details/41541/perpres-no-51-tahun-2014
+      note: null
+uji_materi: null

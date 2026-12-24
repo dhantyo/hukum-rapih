@@ -1,0 +1,61 @@
+id: perpres_50_2011
+akn: /akn/id/act/perpres/2011/50
+type: perpres
+number: '50'
+year: 2011
+title: Peraturan Presiden Nomor 50 Tahun 2011 tentang Tata Cara Pelaksanaan Kewenangan
+  Pusat Pelaporan dan Analisis Transaksi Keuangan
+tentang: Tata Cara Pelaksanaan Kewenangan Pusat Pelaporan dan Analisis Transaksi Keuangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-08-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41170/perpres-no-50-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69524/Perpres_no_50_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_50_2011_2011-08-12
+  kind: asli
+  source: official
+  date: '2011-08-12'
+  date_basis: tanggal_penetapan
+  text: perpres_50_2011_2011-08-12.txt
+  pasal_count: 54
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6d3311c72ffd3110f2c30e08da2444b06a48e2b7976266e0c652f2fef6ee5a13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '2011-08-12'
+lembaran_negara: 'LL SETKAB : 43 HLM'
+subjek: STRUKTUR ORGANISASI
+bpk:
+  id: 41170
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69524/Perpres_no_50_2011.pdf
+    bpk_file_id: 69524
+    filename: Perpres_no_50_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_50_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6d3311c72ffd3110f2c30e08da2444b06a48e2b7976266e0c652f2fef6ee5a13
+    bytes: 105315
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 82 Tahun 2003
+      tentang: Tata Cara Pelaksanaan Kewenangan Pusat Pelaporan Dan Analisis Transaksi
+        Keuangan
+      url: https://peraturan.bpk.go.id/Details/56350/keppres-no-82-tahun-2003-tata-cara-pelaksanaan-kewenangan-pusat-pelaporan-dan-an
+      note: null
+uji_materi: null

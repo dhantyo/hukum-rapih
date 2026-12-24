@@ -1,0 +1,86 @@
+id: perpres_35_2011
+akn: /akn/id/act/perpres/2011/35
+type: perpres
+number: '35'
+year: 2011
+title: Peraturan Presiden Nomor 35 Tahun 2011 tentang Perubahan atas Peraturan Presiden
+  Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah
+tentang: Perubahan atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa
+  Pemerintah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41159/perpres-no-35-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69424/Perpres_no_35_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_35_2011_2011-06-30
+  kind: asli
+  source: official
+  date: '2011-06-30'
+  date_basis: tanggal_penetapan
+  text: perpres_35_2011_2011-06-30.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cb87992953304cc8aa2bf687a9d1504e59234b7357001d639f899809790657c2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '2011-06-30'
+lembaran_negara: 'LL : 4 HLM.'
+subjek: PENGADAAN BARANG / JASA
+bpk:
+  id: 41159
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69424/Perpres_no_35_2011.pdf
+    bpk_file_id: 69424
+    filename: Perpres_no_35_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_35_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cb87992953304cc8aa2bf687a9d1504e59234b7357001d639f899809790657c2
+    bytes: 39664
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_16_2018
+      citation: PERPRES No. 16 Tahun 2018
+      tentang: Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/73586/perpres-no-16-tahun-2018
+      note: null
+    Diubah dengan:
+    - id: perpres_4_2015
+      citation: PERPRES No. 4 Tahun 2015
+      tentang: Perubahan Keempat Atas Peraturan Presiden Nomor 54 Tahun 2010 tentang
+        Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/41722/perpres-no-4-tahun-2015
+      note: null
+    - id: perpres_172_2014
+      citation: PERPRES No. 172 Tahun 2014
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 54 Tahun 2010 tentang
+        Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/41690/perpres-no-172-tahun-2014
+      note: null
+    - id: perpres_70_2012
+      citation: PERPRES No. 70 Tahun 2012
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang
+        Pengadaan Barang/jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/41314/perpres-no-70-tahun-2012
+      note: null
+    Mengubah:
+    - id: perpres_54_2010
+      citation: PERPRES No. 54 Tahun 2010
+      tentang: Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/41063/perpres-no-54-tahun-2010
+      note: null
+uji_materi: null

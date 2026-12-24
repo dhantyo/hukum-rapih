@@ -1,0 +1,60 @@
+id: perpres_18_2011
+akn: /akn/id/act/perpres/2011/18
+type: perpres
+number: '18'
+year: 2011
+title: Peraturan Presiden Nomor 18 Tahun 2011 tentang Komisi Kejaksaan Republik Indonesia
+tentang: Komisi Kejaksaan Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-03-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41193/perpres-no-18-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69351/Perpres_no_18_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_18_2011_2011-03-04
+  kind: asli
+  source: official
+  date: '2011-03-04'
+  date_basis: tanggal_penetapan
+  text: perpres_18_2011_2011-03-04.txt
+  pasal_count: 47
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e8c23b894dfc1ccbfd1ba01e0889aab12138536ce391cb647c4e86820266157b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_berlaku: '2011-03-04'
+lembaran_negara: 'LL : 24 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41193
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69351/Perpres_no_18_2011.pdf
+    bpk_file_id: 69351
+    filename: Perpres_no_18_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_18_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e8c23b894dfc1ccbfd1ba01e0889aab12138536ce391cb647c4e86820266157b
+    bytes: 145057
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_18_2005
+      citation: PERPRES No. 18 Tahun 2005
+      tentang: Komisi Kejaksaan Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/42553/perpres-no-18-tahun-2005
+      note: null
+uji_materi: null

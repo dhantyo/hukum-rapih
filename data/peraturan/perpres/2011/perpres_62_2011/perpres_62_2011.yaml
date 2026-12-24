@@ -1,0 +1,78 @@
+id: perpres_62_2011
+akn: /akn/id/act/perpres/2011/62
+type: perpres
+number: '62'
+year: 2011
+title: Peraturan Presiden Nomor 62 Tahun 2011 tentang Rencana Tata Ruang Kawasan Perkotaan
+  Medan, Binjai, Deli Serdang, dan Karo
+tentang: Rencana Tata Ruang Kawasan Perkotaan Medan, Binjai, Deli Serdang, dan Karo
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-09-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41180/perpres-no-62-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69559/Perpres_no_62_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_62_2011_2011-09-20
+  kind: asli
+  source: official
+  date: '2011-09-20'
+  date_basis: tanggal_penetapan
+  text: perpres_62_2011_2011-09-20.txt
+  pasal_count: 148
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0258fb2b99d3d22b062a0f11e89b7b5046d9fa6f1d0146ff7528f91ee0ae7c29
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '2011-09-20'
+lembaran_negara: 'LL SETKAB : 123 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41180
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69559/Perpres_no_62_2011.pdf
+    bpk_file_id: 69559
+    filename: Perpres_no_62_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_62_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0258fb2b99d3d22b062a0f11e89b7b5046d9fa6f1d0146ff7528f91ee0ae7c29
+    bytes: 496050
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/247559/Perpres_no_62_2011%20-%20Lamp.1.pdf
+    bpk_file_id: 247559
+    filename: Perpres_no_62_2011 - Lamp.1.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_62_2011_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c0d1b8c2830d9473a0b3b8c64da08518b89f6167d8199ecad1fd0082b1faecef
+    bytes: 4888570
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/247576/Perpres_no_62_2011%20-%20Lamp.2.pdf
+    bpk_file_id: 247576
+    filename: Perpres_no_62_2011 - Lamp.2.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_62_2011_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2f645f1318e995562ca55fbe037e7e674b048c0e84e11a6782f3faabe33d6752
+    bytes: 7241095
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/247759/Perpres_no_62_2011%20-%20Lamp.3.pdf
+    bpk_file_id: 247759
+    filename: Perpres_no_62_2011 - Lamp.3.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_62_2011_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8269d130de9f2f6238cefc6a1dad5f8a467d78a4a0f94f408f29cbdb9391178d
+    bytes: 14391151
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,54 @@
+id: perpres_29_2011
+akn: /akn/id/act/perpres/2011/29
+type: perpres
+number: '29'
+year: 2011
+title: Peraturan Presiden Nomor 29 Tahun 2011 tentang Rencana Kerja Pemerintah Tahun
+  2012
+tentang: Rencana Kerja Pemerintah Tahun 2012
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-05-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41200/perpres-no-29-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69387/Perpres_no_29_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_29_2011_2011-05-14
+  kind: asli
+  source: official
+  date: '2011-05-14'
+  date_basis: tanggal_penetapan
+  text: perpres_29_2011_2011-05-14.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0c850f7e133e9e56ebaf09bbd3accfc08ae77d1cd98328e986cbd8ecc05c3c9b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_berlaku: '2011-05-14'
+lembaran_negara: 'LL : 6 HLM.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41200
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69387/Perpres_no_29_2011.pdf
+    bpk_file_id: 69387
+    filename: Perpres_no_29_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_29_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0c850f7e133e9e56ebaf09bbd3accfc08ae77d1cd98328e986cbd8ecc05c3c9b
+    bytes: 38066
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,56 @@
+id: perpres_52_2011
+akn: /akn/id/act/perpres/2011/52
+type: perpres
+number: '52'
+year: 2011
+title: Peraturan Presiden Nomor 52 Tahun 2011 tentang Penetapan Pembayaran Gaji Pegawai
+  Negeri, Pejabat Negara, dan Pembayaran Pensiun Bulan September 2011
+tentang: Penetapan Pembayaran Gaji Pegawai Negeri, Pejabat Negara, dan Pembayaran
+  Pensiun Bulan September 2011
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-08-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41172/perpres-no-52-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69527/Perpres_no_52_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_52_2011_2011-08-22
+  kind: asli
+  source: official
+  date: '2011-08-22'
+  date_basis: tanggal_penetapan
+  text: perpres_52_2011_2011-08-22.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7630089855755ec98b9b8155445016b4ff541799950afc85870ceaf5badcf7cd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '2011-08-22'
+lembaran_negara: 'LL SETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41172
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69527/Perpres_no_52_2011.pdf
+    bpk_file_id: 69527
+    filename: Perpres_no_52_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_52_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7630089855755ec98b9b8155445016b4ff541799950afc85870ceaf5badcf7cd
+    bytes: 26036
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

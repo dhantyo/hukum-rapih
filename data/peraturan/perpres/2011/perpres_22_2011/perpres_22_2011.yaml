@@ -1,0 +1,59 @@
+id: perpres_22_2011
+akn: /akn/id/act/perpres/2011/22
+type: perpres
+number: '22'
+year: 2011
+title: Peraturan Presiden Nomor 22 Tahun 2011 tentang Pembukaan Konsulat Jenderal
+  Republik Indonesia di Istanbul, Turki
+tentang: Pembukaan Konsulat Jenderal Republik Indonesia di Istanbul, Turki
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-04-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41154/perpres-no-22-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/262013/Perpres_no_22_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_22_2011_2011-04-01
+  kind: asli
+  source: official
+  date: '2011-04-01'
+  date_basis: tanggal_penetapan
+  text: perpres_22_2011_2011-04-01.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cb12027aa2d07113b093b3e521e691381bd3fc3ba101a0696323a8d7c411ced3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9929
+    ocr_unknown_rate: 0.0224
+tanggal_berlaku: '2011-04-01'
+lembaran_negara: 'LL : 4 HLM.'
+subjek: HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 41154
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262013/Perpres_no_22_2011.pdf
+    bpk_file_id: 262013
+    filename: Perpres_no_22_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_22_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cb12027aa2d07113b093b3e521e691381bd3fc3ba101a0696323a8d7c411ced3
+    bytes: 800740
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

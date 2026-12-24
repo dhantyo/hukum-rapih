@@ -1,0 +1,54 @@
+id: perpres_36_2011
+akn: /akn/id/act/perpres/2011/36
+type: perpres
+number: '36'
+year: 2011
+title: Peraturan Presiden Nomor 36 Tahun 2011 tentang Perubahan atas Tarif Pajak Bahan
+  Bakar Kendaraan Bermotor
+tentang: Perubahan atas Tarif Pajak Bahan Bakar Kendaraan Bermotor
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-07-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41160/perpres-no-36-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69429/Perpres_no_36_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_36_2011_2011-07-04
+  kind: asli
+  source: official
+  date: '2011-07-04'
+  date_basis: tanggal_penetapan
+  text: perpres_36_2011_2011-07-04.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 39e9f90aaef7764cb17d7d6f23799c3c7bca6ec54523fd1cd9d78084226957c0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '2010-09-07'
+lembaran_negara: 'LL : 3 HLM.'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 41160
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69429/Perpres_no_36_2011.pdf
+    bpk_file_id: 69429
+    filename: Perpres_no_36_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_36_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 39e9f90aaef7764cb17d7d6f23799c3c7bca6ec54523fd1cd9d78084226957c0
+    bytes: 38659
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

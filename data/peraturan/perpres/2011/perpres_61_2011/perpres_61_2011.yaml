@@ -1,0 +1,78 @@
+id: perpres_61_2011
+akn: /akn/id/act/perpres/2011/61
+type: perpres
+number: '61'
+year: 2011
+title: Peraturan Presiden Nomor 61 Tahun 2011 tentang Rencana Aksi Nasional Penurunan
+  Emisi Gas Rumah Kaca
+tentang: Rencana Aksi Nasional Penurunan Emisi Gas Rumah Kaca
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-09-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41199/perpres-no-61-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69554/Perpres_no_61_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_61_2011_2011-09-20
+  kind: asli
+  source: official
+  date: '2011-09-20'
+  date_basis: tanggal_penetapan
+  text: perpres_61_2011_2011-09-20.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4b33ebbb8ec370c1eeffdec23d94c7c2a5e84a453a6e13df164d72f4b9495b05
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '2011-09-20'
+lembaran_negara: 'LL SETKAB : 9 HLM'
+subjek: LINGKUNGAN HIDUP - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 41199
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69554/Perpres_no_61_2011.pdf
+    bpk_file_id: 69554
+    filename: Perpres_no_61_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_61_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4b33ebbb8ec370c1eeffdec23d94c7c2a5e84a453a6e13df164d72f4b9495b05
+    bytes: 61245
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/69555/Perpres_no_61_2011%20-%20Lamp.1.pdf
+    bpk_file_id: 69555
+    filename: Perpres_no_61_2011 - Lamp.1.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_61_2011_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3464c53a0ac7d375868ef2ed1c8a6d839065d8f73b8f8f9a5c0d1ba757e3f5be
+    bytes: 123799
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/69556/Perpres_no_61_2011%20-%20Lamp.2.pdf
+    bpk_file_id: 69556
+    filename: Perpres_no_61_2011 - Lamp.2.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_61_2011_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f58645fd26a38c5e43099f628d3b4b232e89d7d8c1e705d034731cff8a31a946
+    bytes: 110908
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_98_2021
+      citation: PERPRES No. 98 Tahun 2021
+      tentang: Penyelenggaraan Nilai Ekonomi Karbon untuk Pencapaian Target Kontribusi
+        yang Ditetapkan Secara Nasional dan Pengendalian Emisi Gas Rumah Kaca dalam
+        Pembangunan Nasional
+      url: https://peraturan.bpk.go.id/Details/187122/perpres-no-98-tahun-2021
+      note: null
+uji_materi: null

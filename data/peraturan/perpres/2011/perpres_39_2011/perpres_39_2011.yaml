@@ -1,0 +1,68 @@
+id: perpres_39_2011
+akn: /akn/id/act/perpres/2011/39
+type: perpres
+number: '39'
+year: 2011
+title: Peraturan Presiden Nomor 39 Tahun 2011 tentang Penghasilan bagi Ketua dan Anggota
+  Dewan Pengawas Radio Republik Indonesia
+tentang: Penghasilan bagi Ketua dan Anggota Dewan Pengawas Radio Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-06-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41162/perpres-no-39-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69443/Perpres_no_39_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_39_2011_2011-06-21
+  kind: asli
+  source: official
+  date: '2011-06-21'
+  date_basis: tanggal_penetapan
+  text: perpres_39_2011_2011-06-21.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8d9cead4f2dc3388b4d5774e766d1089528787906aa78b16a1d359ca4b0f6a84
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9948
+tanggal_berlaku: '2011-06-21'
+lembaran_negara: 'LL : 5 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41162
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69443/Perpres_no_39_2011.pdf
+    bpk_file_id: 69443
+    filename: Perpres_no_39_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_39_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8d9cead4f2dc3388b4d5774e766d1089528787906aa78b16a1d359ca4b0f6a84
+    bytes: 34074
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_101_2017
+      citation: PERPRES No. 101 Tahun 2017
+      tentang: Penghasilan Bagi Ketua dan Anggota Dewan Pengawas Lembaga Penyiaran
+        Publik Radio Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/73391/perpres-no-101-tahun-2017
+      note: null
+    Mencabut:
+    - id: perpres_108_2006
+      citation: PERPRES No. 108 Tahun 2006
+      tentang: Penghasilan Bagi Ketua Dan Anggota Dewan Pengawas Radio Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/42037/perpres-no-108-tahun-2006
+      note: null
+uji_materi: null

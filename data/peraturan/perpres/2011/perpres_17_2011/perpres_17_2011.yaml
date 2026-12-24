@@ -1,0 +1,62 @@
+id: perpres_17_2011
+akn: /akn/id/act/perpres/2011/17
+type: perpres
+number: '17'
+year: 2011
+title: Peraturan Presiden Nomor 17 Tahun 2011 tentang Komisi Kepolisian Nasional
+tentang: Komisi Kepolisian Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-03-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41194/perpres-no-17-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69348/Perpres_no_17_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_17_2011_2011-03-04
+  kind: asli
+  source: official
+  date: '2011-03-04'
+  date_basis: tanggal_penetapan
+  text: perpres_17_2011_2011-03-04.txt
+  pasal_count: 45
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d9a164028d8367e5d358318dd70fd6ca3db4c1a25e6c2c608db03bc83510d869
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_berlaku: '2011-03-04'
+lembaran_negara: 'DJPP.DEPKUMHAM.GO.ID : 18 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41194
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69348/Perpres_no_17_2011.pdf
+    bpk_file_id: 69348
+    filename: Perpres_no_17_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_17_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d9a164028d8367e5d358318dd70fd6ca3db4c1a25e6c2c608db03bc83510d869
+    bytes: 77418
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_17_2005
+      citation: PERPRES No. 17 Tahun 2005
+      tentang: Komisi Kepolisian Nasional
+      url: https://peraturan.bpk.go.id/Details/42552/perpres-no-17-tahun-2005
+      note: null
+uji_materi: null

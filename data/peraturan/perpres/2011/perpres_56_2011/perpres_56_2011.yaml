@@ -1,0 +1,90 @@
+id: perpres_56_2011
+akn: /akn/id/act/perpres/2011/56
+type: perpres
+number: '56'
+year: 2011
+title: Peraturan Presiden Nomor 56 Tahun 2011 tentang Perubahan Kedua atas Peraturan
+  Presiden Nomor 67 Tahun 2005 tentang Kerjasama Pemerintah dengan Badan Usaha dalam
+  Penyediaan Infrastruktur
+tentang: Perubahan Kedua atas Peraturan Presiden Nomor 67 Tahun 2005 tentang Kerjasama
+  Pemerintah dengan Badan Usaha dalam Penyediaan Infrastruktur
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-09-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41175/perpres-no-56-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69541/Perpres_no_56_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_56_2011_2011-09-09
+  kind: asli
+  source: official
+  date: '2011-09-09'
+  date_basis: tanggal_penetapan
+  text: perpres_56_2011_2011-09-09.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1b333fd4065d1c5ee93cb242e51dc92992ce30ad95a27ce0fad4526dbebb1892
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '2011-09-09'
+lembaran_negara: 'LL SETKAB : 13 HLM'
+subjek: BUMN - KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PROGRAM,
+  RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41175
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69541/Perpres_no_56_2011.pdf
+    bpk_file_id: 69541
+    filename: Perpres_no_56_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_56_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1b333fd4065d1c5ee93cb242e51dc92992ce30ad95a27ce0fad4526dbebb1892
+    bytes: 106768
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/69542/Perpres_no_56_2011%20_Lampiran.pdf
+    bpk_file_id: 69542
+    filename: Perpres_no_56_2011 _Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_56_2011_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9088f25939bac0eac1da41b43bdfb362c838c4c6f3a3405529951e6e4fc7c1c2
+    bytes: 91478
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_38_2015
+      citation: PERPRES No. 38 Tahun 2015
+      tentang: Kerjasama Pemerintah dengan Badan Usaha dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/41764/perpres-no-38-tahun-2015
+      note: null
+    Diubah dengan:
+    - id: perpres_66_2013
+      citation: PERPRES No. 66 Tahun 2013
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 67 Tahun 2005 tentang
+        Kerjasama Pemerintah dengan Badan Usaha Dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/41436/perpres-no-66-tahun-2013
+      note: null
+    Mengubah:
+    - id: perpres_13_2010
+      citation: PERPRES No. 13 Tahun 2010
+      tentang: Perubahan atas Peraturan Presiden Nomor 67 Tahun 2005 tentang Kerjasama
+        Pemerintah dengan Badan Usaha dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/41037/perpres-no-13-tahun-2010
+      note: null
+    - id: perpres_67_2005
+      citation: PERPRES No. 67 Tahun 2005
+      tentang: Kerjasama Pemerintah dengan Badan Usaha dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/42594/perpres-no-67-tahun-2005
+      note: null
+uji_materi: null

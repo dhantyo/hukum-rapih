@@ -1,0 +1,64 @@
+id: perpres_19_2011
+akn: /akn/id/act/perpres/2011/19
+type: perpres
+number: '19'
+year: 2011
+title: Peraturan Presiden Nomor 19 Tahun 2011 tentang Pengesahan International Sugar
+  Agreement, 1992 (Persetujuan Gula Internasional, 1992)
+tentang: Pengesahan International Sugar Agreement, 1992 (Persetujuan Gula Internasional,
+  1992)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-03-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41209/perpres-no-19-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69357/Perpres_no_19_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_19_2011_2011-03-11
+  kind: asli
+  source: official
+  date: '2011-03-11'
+  date_basis: tanggal_penetapan
+  text: perpres_19_2011_2011-03-11.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 31a5c4b0bbd9e278c0ad0971fc7ab54c2a00523e904bb3ad59e9b3ace40f71d2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-03-11'
+tanggal_berlaku: '2011-03-11'
+lembaran_negara: 'LN.2011/NO.37, LL SETKAB : 3 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41209
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69357/Perpres_no_19_2011.pdf
+    bpk_file_id: 69357
+    filename: Perpres_no_19_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_19_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 31a5c4b0bbd9e278c0ad0971fc7ab54c2a00523e904bb3ad59e9b3ace40f71d2
+    bytes: 29410
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/247888/Perpres_no_19_2011%20-Lampiran-.pdf
+    bpk_file_id: 247888
+    filename: Perpres_no_19_2011 -Lampiran-.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_19_2011_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a1399759f747b19c79a456cd71ea95e8bcc03a62e1af185ffb5cb99655668b4e
+    bytes: 17037126
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: perpres_33_2011
+akn: /akn/id/act/perpres/2011/33
+type: perpres
+number: '33'
+year: 2011
+title: Peraturan Presiden Nomor 33 Tahun 2011 tentang Kebijakan Nasional Pengelolaan
+  Sumber Daya Air
+tentang: Kebijakan Nasional Pengelolaan Sumber Daya Air
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-06-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41158/perpres-no-33-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69408/Perpres_no_33_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_33_2011_2011-06-20
+  kind: asli
+  source: official
+  date: '2011-06-20'
+  date_basis: tanggal_penetapan
+  text: perpres_33_2011_2011-06-20.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f07c8d4e5b5ca3f8fc4dedc9f4ce2311b80e5cdc725bbb6924336134f0ab282d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '2011-06-20'
+lembaran_negara: 'LL : 4 HLM.'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 41158
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69408/Perpres_no_33_2011.pdf
+    bpk_file_id: 69408
+    filename: Perpres_no_33_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_33_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f07c8d4e5b5ca3f8fc4dedc9f4ce2311b80e5cdc725bbb6924336134f0ab282d
+    bytes: 37818
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/69411/Perpres_no_33_2011%20_Lampiran.pdf
+    bpk_file_id: 69411
+    filename: Perpres_no_33_2011 _Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_33_2011_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e644cfbbe6ae16bc59ac0b494c87a606d086df8de29e627d9bb9036ca0d4abb5
+    bytes: 83082
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_37_2023
+      citation: PERPRES No. 37 Tahun 2023
+      tentang: Kebijakan Nasional Sumber Daya Air
+      url: https://peraturan.bpk.go.id/Details/251996/perpres-no-37-tahun-2023
+      note: null
+uji_materi: null

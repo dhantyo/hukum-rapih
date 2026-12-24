@@ -1,0 +1,69 @@
+id: perpres_41_2011
+akn: /akn/id/act/perpres/2011/41
+type: perpres
+number: '41'
+year: 2011
+title: Peraturan Presiden Nomor 41 Tahun 2011 tentang Tunjangan Kinerja bagi Pegawai
+  di Lingkungan Kejaksaan Republik Indonesia
+tentang: Tunjangan Kinerja bagi Pegawai di Lingkungan Kejaksaan Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-07-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41203/perpres-no-41-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69463/Perpres_no_41_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_41_2011_2011-07-12
+  kind: asli
+  source: official
+  date: '2011-07-12'
+  date_basis: tanggal_penetapan
+  text: perpres_41_2011_2011-07-12.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5f07671bb023dceb93118e9121a46d37178b11201060e9268332f70d4b8c08fd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_berlaku: '2011-07-12'
+lembaran_negara: 'LL : 5 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41203
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69463/Perpres_no_41_2011.pdf
+    bpk_file_id: 69463
+    filename: Perpres_no_41_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_41_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5f07671bb023dceb93118e9121a46d37178b11201060e9268332f70d4b8c08fd
+    bytes: 54583
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/69464/Perpres_no_41_2011%20-%20Lampiran.pdf
+    bpk_file_id: 69464
+    filename: Perpres_no_41_2011 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_41_2011_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6706acb143d82ef5c1d66e5fc82cfbb08261fa7f3d5ff350fa3843fb4ea9e8e0
+    bytes: 46005
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_133_2014
+      citation: PERPRES No. 133 Tahun 2014
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kejaksaan Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/41633/perpres-no-133-tahun-2014
+      note: null
+uji_materi: null
