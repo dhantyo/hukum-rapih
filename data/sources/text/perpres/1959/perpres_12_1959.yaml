@@ -6,8 +6,14 @@ bpk_url: https://peraturan.bpk.go.id/Download/59757/Perpres%20No.12%20Tahun%2019
 sha256: e70f0968724626e527a6d593710484bdc674a92c01f2cfe317f08b950c7fa74d
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-16'
-pages: 0
-verdict: failed
-problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmp5twvti0w/perpres_12_1959.pdf''
-    as type pdf.']
+read_on: '2026-12-24'
+pages: 8
+quality:
+  words: 1400
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

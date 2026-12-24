@@ -6,8 +6,14 @@ bpk_url: https://peraturan.bpk.go.id/Download/59745/Perpres%20No.4%20Tahun%20195
 sha256: bf9b275b4898d6b9e8e5420af8f691f550350a2aee904642b22bd318d34c4452
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-16'
-pages: 0
-verdict: failed
-problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmp5twvti0w/perpres_4_1959.pdf''
-    as type pdf.']
+read_on: '2026-12-24'
+pages: 4
+quality:
+  words: 598
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
