@@ -1,0 +1,78 @@
+id: perpres_102_2014
+akn: /akn/id/act/perpres/2014/102
+type: perpres
+number: '102'
+year: 2014
+title: Peraturan Presiden Nomor 102 Tahun 2014 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Koordinator Bidang Perekonomian
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Koordinator Bidang Perekonomian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41596/perpres-no-102-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66656/Perpres%20Nomor%20102%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_102_2014_2014-09-17
+  kind: asli
+  source: official
+  date: '2014-09-17'
+  date_basis: tanggal_penetapan
+  text: perpres_102_2014_2014-09-17.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 89ff061ef77d2348edce748a2803b0210ec49ce1633b97edfef5bc0b37ae4ea9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-09-18'
+tanggal_berlaku: '2014-09-18'
+lembaran_negara: 'LN.2014/NO.226, LL SETKAB : 10 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41596
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66656/Perpres%20Nomor%20102%20Tahun%202014.pdf
+    bpk_file_id: 66656
+    filename: Perpres Nomor 102 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_102_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 89ff061ef77d2348edce748a2803b0210ec49ce1633b97edfef5bc0b37ae4ea9
+    bytes: 207575
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/262289/Perpres%20Nomor%20102%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 262289
+    filename: Perpres Nomor 102 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_102_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7cb807cceda0abc9c284087743d92cd8d691bc87f590a118f3200444e9fb28ad
+    bytes: 165466
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_118_2017
+      citation: PERPRES No. 118 Tahun 2017
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Koordinator Bidang
+        Perekonomian
+      url: https://peraturan.bpk.go.id/Details/73468/perpres-no-118-tahun-2017
+      note: null
+    Mencabut:
+    - id: perpres_69_2010
+      citation: PERPRES No. 69 Tahun 2010
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Koordinator Bidang
+        Perekonomian
+      url: https://peraturan.bpk.go.id/Details/41111/perpres-no-69-tahun-2010
+      note: null
+uji_materi: null

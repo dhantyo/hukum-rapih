@@ -1,0 +1,78 @@
+id: perpres_106_2014
+akn: /akn/id/act/perpres/2014/106
+type: perpres
+number: '106'
+year: 2014
+title: Peraturan Presiden Nomor 106 Tahun 2014 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Pengawasan Keuangan dan Pembangunan
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Pengawasan Keuangan dan Pembangunan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41601/perpres-no-106-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66670/Perpres%20Nomor%20106%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_106_2014_2014-09-17
+  kind: asli
+  source: official
+  date: '2014-09-17'
+  date_basis: tanggal_penetapan
+  text: perpres_106_2014_2014-09-17.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 220c695fa0af08d3b18879db463625bbc6f538457d062281b2b7e58e4f3f6d5f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-09-18'
+tanggal_berlaku: '2014-09-18'
+lembaran_negara: 'LN.2014/NO.230, LL SETKAB : 10 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41601
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66670/Perpres%20Nomor%20106%20Tahun%202014.pdf
+    bpk_file_id: 66670
+    filename: Perpres Nomor 106 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_106_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 220c695fa0af08d3b18879db463625bbc6f538457d062281b2b7e58e4f3f6d5f
+    bytes: 207734
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/256779/Perpres%20Nomor%20106%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 256779
+    filename: Perpres Nomor 106 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_106_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4d3e4a331d66cefb127786178723d8adf86c4ccee5f74c9737f6f29eb2a6b815
+    bytes: 164278
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_128_2017
+      citation: PERPRES No. 128 Tahun 2017
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Pengawasan Keuangan dan
+        Pembangunan
+      url: https://peraturan.bpk.go.id/Details/73517/perpres-no-128-tahun-2017
+      note: null
+    Mencabut:
+    - id: perpres_77_2010
+      citation: PERPRES No. 77 Tahun 2010
+      tentang: Tunjangan Kinerja Pegawai Negeri di Lingkungan Badan Pengawasan Keuangan
+        dan Pembangunan
+      url: https://peraturan.bpk.go.id/Details/41081/perpres-no-77-tahun-2010
+      note: null
+uji_materi: null

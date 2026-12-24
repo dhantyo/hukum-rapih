@@ -1,0 +1,72 @@
+id: perpres_89_2014
+akn: /akn/id/act/perpres/2014/89
+type: perpres
+number: '89'
+year: 2014
+title: Peraturan Presiden Nomor 89 Tahun 2014 tentang Pengesahan Convention On Temporary
+  Admission (Konvensi Tentang Pemasukan Sementara)
+tentang: Pengesahan Convention On Temporary Admission (Konvensi Tentang Pemasukan
+  Sementara)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-09-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41583/perpres-no-89-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66609/Perpres%20Nomor%2089%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_89_2014_2014-09-01
+  kind: asli
+  source: official
+  date: '2014-09-01'
+  date_basis: tanggal_penetapan
+  text: perpres_89_2014_2014-09-01.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: aa995610ae26803867d66abf7d07681ec4e0a09c0652268fc1fc34d7e0888afa
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-09-03'
+tanggal_berlaku: '2014-09-03'
+lembaran_negara: 'LN.2014/NO.201, LL SETKAB : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41583
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66609/Perpres%20Nomor%2089%20Tahun%202014.pdf
+    bpk_file_id: 66609
+    filename: Perpres Nomor 89 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_89_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aa995610ae26803867d66abf7d07681ec4e0a09c0652268fc1fc34d7e0888afa
+    bytes: 192200
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/66610/Perpres%20Nomor%2089%20Tahun%202014%20-%20Lampiran%20asli.pdf
+    bpk_file_id: 66610
+    filename: Perpres Nomor 89 Tahun 2014 - Lampiran asli.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_89_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 37225856003b205a91a0b5a2d07210c740b527125e0594616c522409c2a02d41
+    bytes: 181724
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/66611/Perpres%20Nomor%2089%20Tahun%202014%20-%20Lampiran%20terjemahan.pdf
+    bpk_file_id: 66611
+    filename: Perpres Nomor 89 Tahun 2014 - Lampiran terjemahan.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_89_2014_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 60b5f87a2dcf13b45b138705066b0b31af5a877b141006aa837287a6ea9d9b69
+    bytes: 185516
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

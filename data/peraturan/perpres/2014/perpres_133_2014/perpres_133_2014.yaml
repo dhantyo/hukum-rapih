@@ -1,0 +1,77 @@
+id: perpres_133_2014
+akn: /akn/id/act/perpres/2014/133
+type: perpres
+number: '133'
+year: 2014
+title: Peraturan Presiden Nomor 133 Tahun 2014 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kejaksaan Republik Indonesia
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kejaksaan Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41633/perpres-no-133-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66983/Perpres%20Nomor%20133%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_133_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_133_2014_2014-10-17.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a0b7a2ef2f97393935339c822841a89c8acf08f645b3a9cb0a3c17e21ff5292a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN.2014/NO.271, LL SETKAB : 9 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41633
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66983/Perpres%20Nomor%20133%20Tahun%202014.pdf
+    bpk_file_id: 66983
+    filename: Perpres Nomor 133 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_133_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a0b7a2ef2f97393935339c822841a89c8acf08f645b3a9cb0a3c17e21ff5292a
+    bytes: 204161
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/256817/Perpres%20Nomor%20133%20Tahun%202014%20-Lampiran.pdf
+    bpk_file_id: 256817
+    filename: Perpres Nomor 133 Tahun 2014 -Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_133_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 76e4b44cb8136b615f1301095e8ea051068980c4955d273a14443fee213b0308
+    bytes: 166690
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_88_2018
+      citation: PERPRES No. 88 Tahun 2018
+      tentang: Perubahan atas Peraturan Presiden Nomor 133 Tahun 2014 tentang Tunjangan
+        Kinerja Pegawai di Lingkungan Kejaksaan Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/94727/perpres-no-88-tahun-2018
+      note: null
+    Mencabut:
+    - id: perpres_41_2011
+      citation: PERPRES No. 41 Tahun 2011
+      tentang: Tunjangan Kinerja bagi Pegawai di Lingkungan Kejaksaan Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/41203/perpres-no-41-tahun-2011
+      note: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: perpres_97_2014
+akn: /akn/id/act/perpres/2014/97
+type: perpres
+number: '97'
+year: 2014
+title: Peraturan Presiden Nomor 97 Tahun 2014 tentang Penyelenggaraan Pelayanan Terpadu
+  Satu Pintu
+tentang: Penyelenggaraan Pelayanan Terpadu Satu Pintu
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-09-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41591/perpres-no-97-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66636/Perpres%20Nomor%2097%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_97_2014_2014-09-15
+  kind: asli
+  source: official
+  date: '2014-09-15'
+  date_basis: tanggal_penetapan
+  text: perpres_97_2014_2014-09-15.txt
+  pasal_count: 35
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6fb8a2afd21ae7968b177f61ed5c69e6e84998b53aa2ff98a525ee6f7e766b94
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-09-18'
+tanggal_berlaku: '2014-09-18'
+lembaran_negara: 'LN.2014/NO.221, LL SETKAB : 23 HLM.'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 41591
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66636/Perpres%20Nomor%2097%20Tahun%202014.pdf
+    bpk_file_id: 66636
+    filename: Perpres Nomor 97 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_97_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6fb8a2afd21ae7968b177f61ed5c69e6e84998b53aa2ff98a525ee6f7e766b94
+    bytes: 267479
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_27_2009
+      citation: Perpres No. 27 Tahun 2009
+      tentang: Pelayanan Terpadu Satu Pintu di Bidang Penanaman Modal
+      url: https://peraturan.bpk.go.id/Details/42307/perpres-no-27-tahun-2009-pelayanan-terpadu-satu-pintu-di-bidang-penanaman-modal
+      note: null
+uji_materi: null

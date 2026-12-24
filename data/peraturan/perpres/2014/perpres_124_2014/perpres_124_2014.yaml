@@ -1,0 +1,55 @@
+id: perpres_124_2014
+akn: /akn/id/act/perpres/2014/124
+type: perpres
+number: '124'
+year: 2014
+title: Peraturan Presiden Nomor 124 Tahun 2014 tentang Pendirian Institut Teknologi
+  Sumatera
+tentang: Pendirian Institut Teknologi Sumatera
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41623/perpres-no-124-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66940/Perpres%20nomor%20124%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_124_2014_2014-10-06
+  kind: asli
+  source: official
+  date: '2014-10-06'
+  date_basis: tanggal_penetapan
+  text: perpres_124_2014_2014-10-06.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cb169453410bc69ca97bcc54896fddfc49bdbef44d3bac16439e3f8805e7dcc3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-09'
+tanggal_berlaku: '2014-10-09'
+lembaran_negara: 'LN.2014/NO.253, LL SETKAB : 4 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 41623
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66940/Perpres%20nomor%20124%20Tahun%202014.pdf
+    bpk_file_id: 66940
+    filename: Perpres nomor 124 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_124_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cb169453410bc69ca97bcc54896fddfc49bdbef44d3bac16439e3f8805e7dcc3
+    bytes: 87127
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

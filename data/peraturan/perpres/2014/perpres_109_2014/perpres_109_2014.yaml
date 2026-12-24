@@ -1,0 +1,72 @@
+id: perpres_109_2014
+akn: /akn/id/act/perpres/2014/109
+type: perpres
+number: '109'
+year: 2014
+title: Peraturan Presiden Nomor 109 Tahun 2014 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Koperasi dan Usaha Kecil dan Menengah
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Koperasi dan Usaha Kecil
+  dan Menengah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41604/perpres-no-109-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66700/Perpres%20Nomor%20109%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_109_2014_2014-09-17
+  kind: asli
+  source: official
+  date: '2014-09-17'
+  date_basis: tanggal_penetapan
+  text: perpres_109_2014_2014-09-17.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8daecc64c2bcdb1c48aa04612f117c7c522972ba11ee47b14ffc2dd4b87fcba6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-09-18'
+tanggal_berlaku: '2014-09-18'
+lembaran_negara: LN.233/2014
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41604
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66700/Perpres%20Nomor%20109%20Tahun%202014.pdf
+    bpk_file_id: 66700
+    filename: Perpres Nomor 109 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_109_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8daecc64c2bcdb1c48aa04612f117c7c522972ba11ee47b14ffc2dd4b87fcba6
+    bytes: 206117
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/256782/Perpres%20Nomor%20109%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 256782
+    filename: Perpres Nomor 109 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_109_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e8baeffa85d197afeca7f0262ba25a7c41b20a63762f5deb99d81ca849d913ff
+    bytes: 163846
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_121_2016
+      citation: PERPRES No. 121 Tahun 2016
+      tentang: Tunjangan Kinerja Pegawai Di Lingkungan Kementerian Koperasi Dan Usaha
+        Kecil Dan Menengah
+      url: https://peraturan.bpk.go.id/Details/41025/perpres-no-121-tahun-2016
+      note: null
+uji_materi: null

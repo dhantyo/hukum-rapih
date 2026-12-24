@@ -1,0 +1,55 @@
+id: perpres_127_2014
+akn: /akn/id/act/perpres/2014/127
+type: perpres
+number: '127'
+year: 2014
+title: Peraturan Presiden Nomor 127 Tahun 2014 tentang Pendirian Institut Seni Budaya
+  Indonesia Tanah Papua
+tentang: Pendirian Institut Seni Budaya Indonesia Tanah Papua
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41627/perpres-no-127-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66947/Perpres%20nomor%20127%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_127_2014_2014-10-06
+  kind: asli
+  source: official
+  date: '2014-10-06'
+  date_basis: tanggal_penetapan
+  text: perpres_127_2014_2014-10-06.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 79a4d8e754ee610a6c3f092ef9841241dbdfb0132ffc71126a077035106c54e0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-09'
+tanggal_berlaku: '2014-10-09'
+lembaran_negara: 'LN.2014/NO.256, LL SETKAB : 4 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 41627
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66947/Perpres%20nomor%20127%20Tahun%202014.pdf
+    bpk_file_id: 66947
+    filename: Perpres nomor 127 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_127_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 79a4d8e754ee610a6c3f092ef9841241dbdfb0132ffc71126a077035106c54e0
+    bytes: 87014
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

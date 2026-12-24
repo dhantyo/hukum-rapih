@@ -1,0 +1,55 @@
+id: perpres_123_2014
+akn: /akn/id/act/perpres/2014/123
+type: perpres
+number: '123'
+year: 2014
+title: Peraturan Presiden Nomor 123 Tahun 2014 tentang Pendirian Universitas Singaperbangsa
+  Karawang
+tentang: Pendirian Universitas Singaperbangsa Karawang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41621/perpres-no-123-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66925/Perpres%20nomor%20123%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_123_2014_2014-10-06
+  kind: asli
+  source: official
+  date: '2014-10-06'
+  date_basis: tanggal_penetapan
+  text: perpres_123_2014_2014-10-06.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a31137ecee13f321cba473b7a8222cabceb69e600a19c816c843f62209e32570
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-09'
+tanggal_berlaku: '2014-10-09'
+lembaran_negara: 'LN.2014/NO.252, LL SETKAB : 6 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 41621
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66925/Perpres%20nomor%20123%20Tahun%202014.pdf
+    bpk_file_id: 66925
+    filename: Perpres nomor 123 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_123_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a31137ecee13f321cba473b7a8222cabceb69e600a19c816c843f62209e32570
+    bytes: 90347
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,78 @@
+id: perpres_105_2014
+akn: /akn/id/act/perpres/2014/105
+type: perpres
+number: '105'
+year: 2014
+title: Peraturan Presiden Nomor 105 Tahun 2014 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Hukum dan Hak Asasi Manusia
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Hukum dan Hak Asasi Manusia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41600/perpres-no-105-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66666/Perpres%20Nomor%20105%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_105_2014_2014-09-17
+  kind: asli
+  source: official
+  date: '2014-09-17'
+  date_basis: tanggal_penetapan
+  text: perpres_105_2014_2014-09-17.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 18b1738e0fad773a953b67016a60bf782bf81eedfef49b1faff2e68968064bba
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-09-18'
+tanggal_berlaku: '2014-09-18'
+lembaran_negara: 'LN.2014/NO.229, LL SETKAB : 10 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41600
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66666/Perpres%20Nomor%20105%20Tahun%202014.pdf
+    bpk_file_id: 66666
+    filename: Perpres Nomor 105 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_105_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 18b1738e0fad773a953b67016a60bf782bf81eedfef49b1faff2e68968064bba
+    bytes: 207683
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/256775/Perpres%20Nomor%20105%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 256775
+    filename: Perpres Nomor 105 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_105_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8cd169a7bdf9d57489ca32e7230de0adbf4c20a9765e0352e2f00781539ce7d5
+    bytes: 155953
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_130_2017
+      citation: PERPRES No. 130 Tahun 2017
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Hukum dan Hak Asasi
+        Manusia
+      url: https://peraturan.bpk.go.id/Details/73519/perpres-no-130-tahun-2017
+      note: null
+    Mencabut:
+    - id: perpres_40_2011
+      citation: PERPRES No. 40 Tahun 2011
+      tentang: Tunjangan Kinerja bagi Pegawai di Lingkungan Kementerian Hukum dan
+        Hak Asasi Manusia
+      url: https://peraturan.bpk.go.id/Details/41204/perpres-no-40-tahun-2011
+      note: null
+uji_materi: null

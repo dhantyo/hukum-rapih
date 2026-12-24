@@ -1,0 +1,75 @@
+id: perpres_94_2014
+akn: /akn/id/act/perpres/2014/94
+type: perpres
+number: '94'
+year: 2014
+title: Peraturan Presiden Nomor 94 Tahun 2014 tentang Pengesahan Persetujuan Antara
+  Pemerintah Republik Indonesia dan Pemerintah Meksiko Serikat Mengenai Pembebasan
+  Visa Bagi Pemegang Paspor Diplomatik Atau Paspor Dinas (Agreement Between The Government
+  Of The Republic Of Indonesia And The Government Of The United Mexican States On
+  Visa Exemption For Holders Of Diplomatic Or Official/Service Passports)
+tentang: Pengesahan Persetujuan Antara Pemerintah Republik Indonesia dan Pemerintah
+  Meksiko Serikat Mengenai Pembebasan Visa Bagi Pemegang Paspor Diplomatik Atau Paspor
+  Dinas (Agreement Between The Government Of The Republic Of Indonesia And The Government
+  Of The United Mexican States On Visa Exemption For Holders Of Diplomatic Or Official/Service
+  Passports)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-09-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41588/perpres-no-94-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/256757/Perpres%20Nomor%2094%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_94_2014_2014-09-12
+  kind: asli
+  source: official
+  date: '2014-09-12'
+  date_basis: tanggal_penetapan
+  text: perpres_94_2014_2014-09-12.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ed486f826deabde15ca9b4315eea2a67ef6570dfefba8256618c06e06bddf766
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9936
+    ocr_unknown_rate: 0.0102
+tanggal_pengundangan: '2014-09-16'
+tanggal_berlaku: '2014-09-16'
+lembaran_negara: 'LN.2014/NO.210, LL SETKAB : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41588
+  files:
+  - url: https://peraturan.bpk.go.id/Download/256757/Perpres%20Nomor%2094%20Tahun%202014.pdf
+    bpk_file_id: 256757
+    filename: Perpres Nomor 94 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_94_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ed486f826deabde15ca9b4315eea2a67ef6570dfefba8256618c06e06bddf766
+    bytes: 427774
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/256758/Perpres%20Nomor%2094%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 256758
+    filename: Perpres Nomor 94 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_94_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a03ab283452af08f6a93ca64a22df9f14914872fa1bd734ac1f08675a792d412
+    bytes: 1601939
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

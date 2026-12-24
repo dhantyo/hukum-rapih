@@ -1,0 +1,56 @@
+id: perpres_131_2014
+akn: /akn/id/act/perpres/2014/131
+type: perpres
+number: '131'
+year: 2014
+title: Peraturan Presiden Nomor 131 Tahun 2014 tentang Perubahan Institut Agama Islam
+  Negeri Sumatera Utara Medan Menjadi Universitas Islam Negeri Sumatera Utara Medan
+tentang: Perubahan Institut Agama Islam Negeri Sumatera Utara Medan Menjadi Universitas
+  Islam Negeri Sumatera Utara Medan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41631/perpres-no-131-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66978/Perpres%20nomor%20131%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_131_2014_2014-10-16
+  kind: asli
+  source: official
+  date: '2014-10-16'
+  date_basis: tanggal_penetapan
+  text: perpres_131_2014_2014-10-16.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b8dcb9d18667975364935f2fb56f537462a1ae1e6ffb526fa1744cc84c35e983
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN.2014/NO.270, LL SETKAB : 6 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 41631
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66978/Perpres%20nomor%20131%20Tahun%202014.pdf
+    bpk_file_id: 66978
+    filename: Perpres nomor 131 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_131_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b8dcb9d18667975364935f2fb56f537462a1ae1e6ffb526fa1744cc84c35e983
+    bytes: 69719
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

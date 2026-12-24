@@ -1,0 +1,55 @@
+id: perpres_125_2014
+akn: /akn/id/act/perpres/2014/125
+type: perpres
+number: '125'
+year: 2014
+title: Peraturan Presiden Nomor 125 Tahun 2014 tentang Pendirian Institut Teknologi
+  Kalimantan
+tentang: Pendirian Institut Teknologi Kalimantan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41624/perpres-no-125-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66941/Perpres%20nomor%20125%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_125_2014_2014-10-06
+  kind: asli
+  source: official
+  date: '2014-10-06'
+  date_basis: tanggal_penetapan
+  text: perpres_125_2014_2014-10-06.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 91b8730ea36854b8ab104d64ac97c0f14aa69faeee269c93fd888fc05c55757c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-09'
+tanggal_berlaku: '2014-10-09'
+lembaran_negara: 'LN.2014/NO.254, LL SETKAB : 4 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 41624
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66941/Perpres%20nomor%20125%20Tahun%202014.pdf
+    bpk_file_id: 66941
+    filename: Perpres nomor 125 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_125_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 91b8730ea36854b8ab104d64ac97c0f14aa69faeee269c93fd888fc05c55757c
+    bytes: 67424
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

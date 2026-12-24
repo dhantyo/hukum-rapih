@@ -1,0 +1,63 @@
+id: perpres_96_2014
+akn: /akn/id/act/perpres/2014/96
+type: perpres
+number: '96'
+year: 2014
+title: Peraturan Presiden Nomor 96 Tahun 2014 tentang Rencana Pitalebar Indonesia
+  2014-2019
+tentang: Rencana Pitalebar Indonesia 2014-2019
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-09-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41590/perpres-no-96-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66634/Perpres%20Nomor%2096%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_96_2014_2014-09-15
+  kind: asli
+  source: official
+  date: '2014-09-15'
+  date_basis: tanggal_penetapan
+  text: perpres_96_2014_2014-09-15.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2389275f72c4745e80ec060ac442e399f9e079050443f81e0422fb8df7d3cd5c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-09-18'
+tanggal_berlaku: '2014-09-18'
+lembaran_negara: 'LN.2014/NO.220, LL SETKAB : 6 HLM.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - PEREKONOMIAN
+bpk:
+  id: 41590
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66634/Perpres%20Nomor%2096%20Tahun%202014.pdf
+    bpk_file_id: 66634
+    filename: Perpres Nomor 96 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_96_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2389275f72c4745e80ec060ac442e399f9e079050443f81e0422fb8df7d3cd5c
+    bytes: 165260
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/66635/Perpres%20Nomor%2096%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 66635
+    filename: Perpres Nomor 96 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_96_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a368b9ed32f26d83df454f80ec988a1677a9ce298210696c3c487bc978044335
+    bytes: 1168480
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

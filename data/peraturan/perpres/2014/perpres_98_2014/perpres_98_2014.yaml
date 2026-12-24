@@ -1,0 +1,63 @@
+id: perpres_98_2014
+akn: /akn/id/act/perpres/2014/98
+type: perpres
+number: '98'
+year: 2014
+title: Peraturan Presiden Nomor 98 Tahun 2014 tentang Perizinan untuk Usaha Mikro
+  dan Kecil
+tentang: Perizinan untuk Usaha Mikro dan Kecil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-09-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41592/perpres-no-98-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66639/Perpres%20Nomor%2098%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_98_2014_2014-09-15
+  kind: asli
+  source: official
+  date: '2014-09-15'
+  date_basis: tanggal_penetapan
+  text: perpres_98_2014_2014-09-15.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: de047780a5ac8e965cb6b8e07c382692cbf9897982a48566455bd0d0a28a6ace
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-09-18'
+tanggal_berlaku: '2014-09-18'
+lembaran_negara: 'LN.2014/NO.222, LL SETKAB : 7 HLM.'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERIZINAN, PELAYANAN
+  PUBLIK - PEREKONOMIAN
+bpk:
+  id: 41592
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66639/Perpres%20Nomor%2098%20Tahun%202014.pdf
+    bpk_file_id: 66639
+    filename: Perpres Nomor 98 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_98_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: de047780a5ac8e965cb6b8e07c382692cbf9897982a48566455bd0d0a28a6ace
+    bytes: 190285
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2021
+      citation: PP No. 7 Tahun 2021
+      tentang: Kemudahan, Pelindungan, dan Pemberdayaan Koperasi dan Usaha Mikro,
+        Kecil, dan Menengah
+      url: https://peraturan.bpk.go.id/Details/161837/pp-no-7-tahun-2021
+      note: null
+uji_materi: null

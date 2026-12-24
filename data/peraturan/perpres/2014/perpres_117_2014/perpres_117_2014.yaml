@@ -1,0 +1,70 @@
+id: perpres_117_2014
+akn: /akn/id/act/perpres/2014/117
+type: perpres
+number: '117'
+year: 2014
+title: Peraturan Presiden Nomor 117 Tahun 2014 tentang Tunjangan Jabatan Fungsional
+  Jaksa
+tentang: Tunjangan Jabatan Fungsional Jaksa
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41613/perpres-no-117-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66904/Perpres%20Nomor%20117%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_117_2014_2014-09-17
+  kind: asli
+  source: official
+  date: '2014-09-17'
+  date_basis: tanggal_penetapan
+  text: perpres_117_2014_2014-09-17.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 90bddbe8243f2b79c7072a90303f44b5c9f2950596e0f16ec153d1a60742045f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-09-18'
+tanggal_berlaku: '2014-09-18'
+lembaran_negara: 'LN.2014/NO.241, LL SETKAB : 6 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41613
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66904/Perpres%20Nomor%20117%20Tahun%202014.pdf
+    bpk_file_id: 66904
+    filename: Perpres Nomor 117 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_117_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 90bddbe8243f2b79c7072a90303f44b5c9f2950596e0f16ec153d1a60742045f
+    bytes: 194830
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/256814/Perpres%20Nomor%20117%20Tahun%202014%20-%20lampiran.pdf
+    bpk_file_id: 256814
+    filename: Perpres Nomor 117 Tahun 2014 - lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_117_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 01f34fe78191f20db2472f6d650c6105f904c76473b6211b91f1333f08d31e88
+    bytes: 152118
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 158 Tahun 2000
+      tentang: Tunjangan Jabatan Fungsional Jaksa
+      url: https://peraturan.bpk.go.id/Details/58253/keppres-no-158-tahun-2000-tunjangan-jabatan-fungsional-jaksa
+      note: null
+uji_materi: null

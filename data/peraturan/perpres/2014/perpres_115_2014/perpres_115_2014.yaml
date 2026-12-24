@@ -1,0 +1,71 @@
+id: perpres_115_2014
+akn: /akn/id/act/perpres/2014/115
+type: perpres
+number: '115'
+year: 2014
+title: Peraturan Presiden Nomor 115 Tahun 2014 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Sekretariat Jenderal Komisi Yudisial
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Komisi Yudisial
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41611/perpres-no-115-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66716/Perpres%20Nomor%20115%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_115_2014_2014-09-17
+  kind: asli
+  source: official
+  date: '2014-09-17'
+  date_basis: tanggal_penetapan
+  text: perpres_115_2014_2014-09-17.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3386ad82a3e732f8050d9eb991f18dd39ee6c36a93ca324d4ae29416d1603d73
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-09-18'
+tanggal_berlaku: '2014-09-18'
+lembaran_negara: 'LN.2014/NO.239, LL SETKAB : 9 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41611
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66716/Perpres%20Nomor%20115%20Tahun%202014.pdf
+    bpk_file_id: 66716
+    filename: Perpres Nomor 115 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_115_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3386ad82a3e732f8050d9eb991f18dd39ee6c36a93ca324d4ae29416d1603d73
+    bytes: 205038
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/256810/Perpres%20Nomor%20115%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 256810
+    filename: Perpres Nomor 115 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_115_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4d505d93c1b28db07c469995482ebcde5f3a4363abd41be2ca419193433c17a9
+    bytes: 163195
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_164_2015
+      citation: PERPRES No. 164 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Komisi
+        Yudisial
+      url: https://peraturan.bpk.go.id/Details/41923/perpres-no-164-tahun-2015
+      note: null
+uji_materi: null

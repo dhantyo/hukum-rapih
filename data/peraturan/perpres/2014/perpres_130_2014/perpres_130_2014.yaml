@@ -1,0 +1,56 @@
+id: perpres_130_2014
+akn: /akn/id/act/perpres/2014/130
+type: perpres
+number: '130'
+year: 2014
+title: Peraturan Presiden Nomor 130 Tahun 2014 tentang Perubahan Institut Agama Islam
+  Negeri Walisongo Semarang Menjadi Universitas Islam Negeri Walisongo Semarang
+tentang: Perubahan Institut Agama Islam Negeri Walisongo Semarang Menjadi Universitas
+  Islam Negeri Walisongo Semarang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41630/perpres-no-130-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66955/Perpres%20nomor%20130%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_130_2014_2014-10-16
+  kind: asli
+  source: official
+  date: '2014-10-16'
+  date_basis: tanggal_penetapan
+  text: perpres_130_2014_2014-10-16.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e44ead49d8906c0006dfe3660624de1c1a38e5e1eb2afa5fba30e94a4956fd98
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN.2014/NO.269, LL SETKAB : 6 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 41630
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66955/Perpres%20nomor%20130%20Tahun%202014.pdf
+    bpk_file_id: 66955
+    filename: Perpres nomor 130 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_130_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e44ead49d8906c0006dfe3660624de1c1a38e5e1eb2afa5fba30e94a4956fd98
+    bytes: 70008
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

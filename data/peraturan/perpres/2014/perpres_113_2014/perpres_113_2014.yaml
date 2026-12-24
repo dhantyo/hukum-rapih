@@ -1,0 +1,72 @@
+id: perpres_113_2014
+akn: /akn/id/act/perpres/2014/113
+type: perpres
+number: '113'
+year: 2014
+title: Peraturan Presiden Nomor 113 Tahun 2014 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Pertanahan Nasional Republik Indonesia
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Pertanahan Nasional Republik
+  Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41609/perpres-no-113-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66708/Perpres%20Nomor%20113%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_113_2014_2014-09-17
+  kind: asli
+  source: official
+  date: '2014-09-17'
+  date_basis: tanggal_penetapan
+  text: perpres_113_2014_2014-09-17.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 789171bf16888d2d8ff6782bc5380de880aa04f0a7e7696754e06549aeb5b16c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-09-18'
+tanggal_berlaku: '2014-09-18'
+lembaran_negara: 'LN.2014/NO.237, LL SETKAB : 9 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41609
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66708/Perpres%20Nomor%20113%20Tahun%202014.pdf
+    bpk_file_id: 66708
+    filename: Perpres Nomor 113 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_113_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 789171bf16888d2d8ff6782bc5380de880aa04f0a7e7696754e06549aeb5b16c
+    bytes: 205283
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/256801/Perpres%20Nomor%20113%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 256801
+    filename: Perpres Nomor 113 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_113_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c69e7e4cdc6aba973cf3f85e7480616ad65ef9fe112426d71c98473cc025b62c
+    bytes: 149985
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_140_2015
+      citation: PERPRES No. 140 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Agraria dan Tata
+        Ruang/Badan Pertanahan Nasional
+      url: https://peraturan.bpk.go.id/Details/41897/perpres-no-140-tahun-2015
+      note: null
+uji_materi: null

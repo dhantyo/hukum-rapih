@@ -1,0 +1,62 @@
+id: perpres_108_2014
+akn: /akn/id/act/perpres/2014/108
+type: perpres
+number: '108'
+year: 2014
+title: Peraturan Presiden Nomor 108 Tahun 2014 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Agama
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Agama
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41603/perpres-no-108-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66699/Perpres%20Nomor%20108%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_108_2014_2014-09-17
+  kind: asli
+  source: official
+  date: '2014-09-17'
+  date_basis: tanggal_penetapan
+  text: perpres_108_2014_2014-09-17.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 82cb5e8ca59503cb1c79f0936526cb220aa2bc05146b815298b0d415af742915
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-09-18'
+tanggal_berlaku: '2014-09-18'
+lembaran_negara: 'LN.2014/NO.232, LL SETKAB : 9 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41603
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66699/Perpres%20Nomor%20108%20Tahun%202014.pdf
+    bpk_file_id: 66699
+    filename: Perpres Nomor 108 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_108_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 82cb5e8ca59503cb1c79f0936526cb220aa2bc05146b815298b0d415af742915
+    bytes: 205058
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_154_2015
+      citation: PERPRES No. 154 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Agama
+      url: https://peraturan.bpk.go.id/Details/41913/perpres-no-154-tahun-2015
+      note: null
+uji_materi: null
