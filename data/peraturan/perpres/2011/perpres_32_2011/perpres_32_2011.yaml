@@ -21,7 +21,21 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_32_2011_2011-05-20
+  kind: asli
+  source: official
+  date: '2011-05-20'
+  date_basis: tanggal_penetapan
+  text: perpres_32_2011_2011-05-20.txt
+  pasal_count: 14
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 43ebde2e85078101b8d24e5777957e3739b1e04177e110ad49ed2fb5a079bf17
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
 tanggal_berlaku: '2011-05-20'
 lembaran_negara: 'LL : 9 HLM.'
 subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
@@ -31,6 +45,11 @@ bpk:
   - url: https://peraturan.bpk.go.id/Download/69399/Perpres_no_32_2011.pdf
     bpk_file_id: 69399
     filename: Perpres_no_32_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_32_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 43ebde2e85078101b8d24e5777957e3739b1e04177e110ad49ed2fb5a079bf17
+    bytes: 135563
+    archive_url: null
   - url: https://peraturan.bpk.go.id/Download/69400/Perpres_no_32_2011_Lampiran.rar
     bpk_file_id: 69400
     filename: Perpres_no_32_2011_Lampiran.rar

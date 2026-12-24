@@ -21,7 +21,21 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_2_2015_2015-01-08
+  kind: asli
+  source: official
+  date: '2015-01-08'
+  date_basis: tanggal_penetapan
+  text: perpres_2_2015_2015-01-08.txt
+  pasal_count: 7
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8e43390d79e6c6b8db8912639754faced68712acd09c169b43bce32b2e3731cd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
 tanggal_pengundangan: '2015-01-08'
 tanggal_berlaku: '2015-01-08'
 lembaran_negara: LN.2015/No. 3
@@ -33,15 +47,35 @@ bpk:
   - url: https://peraturan.bpk.go.id/Download/35149/Perpres%20Nomor%202%20Tahun%202015.pdf
     bpk_file_id: 35149
     filename: Perpres Nomor 2 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_2_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8e43390d79e6c6b8db8912639754faced68712acd09c169b43bce32b2e3731cd
+    bytes: 77183
+    archive_url: null
   - url: https://peraturan.bpk.go.id/Download/35150/Perpres%20Nomor%202%20Tahun%202015%20-%20Buku%20I.pdf
     bpk_file_id: 35150
     filename: Perpres Nomor 2 Tahun 2015 - Buku I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_2_2015_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 044557f8db66c6000eeb84e0734c71b75fe0f19c1edef0069a3af0de8d381d06
+    bytes: 4053403
+    archive_url: null
   - url: https://peraturan.bpk.go.id/Download/35151/Perpres%20Nomor%202%20Tahun%202015%20-%20Buku%20II.rar
     bpk_file_id: 35151
     filename: Perpres Nomor 2 Tahun 2015 - Buku II.rar
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_2_2015_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 874513949b09be100cfb7b32516a6ce4bab0db31291c00d45c7466c7a89b9f06
+    bytes: 35475550
+    archive_url: null
   - url: https://peraturan.bpk.go.id/Download/35152/Perpres%20Nomor%202%20Tahun%202015%20-%20Buku%20III.rar
     bpk_file_id: 35152
     filename: Perpres Nomor 2 Tahun 2015 - Buku III.rar
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_2_2015_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c1057d2336f1709ac1d828202956ff6ce65d5213286b1c77cc70932da627e9f6
+    bytes: 23430425
+    archive_url: null
   - url: https://peraturan.bpk.go.id/Download/35153/Perpres%20Nomor%202%20Tahun%202015%20-%20Buku%20IV.rar
     bpk_file_id: 35153
     filename: Perpres Nomor 2 Tahun 2015 - Buku IV.rar
@@ -51,5 +85,10 @@ bpk:
   - url: https://peraturan.bpk.go.id/Download/35155/Perpres%20Nomor%202%20Tahun%202015%20-%20Buku%20VI.pdf
     bpk_file_id: 35155
     filename: Perpres Nomor 2 Tahun 2015 - Buku VI.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_2_2015_7.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 062145528b796a2d6930da1a6797c4da30c8bbd98f91df6eebcd55011368b77a
+    bytes: 326045
+    archive_url: null
   status_peraturan: null
 uji_materi: null

@@ -21,7 +21,21 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_29_2010_2010-05-14
+  kind: asli
+  source: official
+  date: '2010-05-14'
+  date_basis: tanggal_penetapan
+  text: perpres_29_2010_2010-05-14.txt
+  pasal_count: 7
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a1e6ce34f3387e25c54459e687744c6ab9ffb36c392addfd5351688bf60d7114
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
 tanggal_berlaku: '2010-05-14'
 lembaran_negara: 'LL SETKAB : 6 HLM'
 subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
@@ -31,14 +45,29 @@ bpk:
   - url: https://peraturan.bpk.go.id/Download/69766/Perpres%20No.29%20Tahun%202010.pdf
     bpk_file_id: 69766
     filename: Perpres No.29 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_29_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a1e6ce34f3387e25c54459e687744c6ab9ffb36c392addfd5351688bf60d7114
+    bytes: 32087
+    archive_url: null
   - url: https://peraturan.bpk.go.id/Download/69767/Perpres%20No.29%20Tahun%202010%20-%20BUKU%20I.rar
     bpk_file_id: 69767
     filename: Perpres No.29 Tahun 2010 - BUKU I.rar
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_29_2010_2_9.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 71cf8017632fe138a6a8ca48db1a8b6c70419fc80f6a6823fc353d17566b88e7
+    bytes: 274181
+    archive_url: null
   - url: https://peraturan.bpk.go.id/Download/69768/Perpres%20No.29%20Tahun%202010%20-%20BUKU%20II.rar
     bpk_file_id: 69768
     filename: Perpres No.29 Tahun 2010 - BUKU II.rar
   - url: https://peraturan.bpk.go.id/Download/69769/Perpres%20No.29%20Tahun%202010%20-%20BUKU%20III.rar
     bpk_file_id: 69769
     filename: Perpres No.29 Tahun 2010 - BUKU III.rar
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_29_2010_4_9.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: debd794845aeab031ce28dc3ae8534a8d82d877474dc52f984124376ecf8d69f
+    bytes: 14058
+    archive_url: null
   status_peraturan: null
 uji_materi: null

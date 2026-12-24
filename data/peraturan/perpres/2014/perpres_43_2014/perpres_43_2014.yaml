@@ -21,7 +21,21 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_43_2014_2014-05-16
+  kind: asli
+  source: official
+  date: '2014-05-16'
+  date_basis: tanggal_penetapan
+  text: perpres_43_2014_2014-05-16.txt
+  pasal_count: 7
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 984185f4d4479e8fb71ff3703d93279d5c09d57822da06d4619fd7920becff50
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
 tanggal_pengundangan: '2014-05-17'
 tanggal_berlaku: '2014-05-17'
 lembaran_negara: 'LN.2014/NO.101, LL SETKAB : 7 HLM.'
@@ -32,20 +46,45 @@ bpk:
   - url: https://peraturan.bpk.go.id/Download/66127/Perpres%20Nomor%2043%20Tahun%202014.pdf
     bpk_file_id: 66127
     filename: Perpres Nomor 43 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_43_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 984185f4d4479e8fb71ff3703d93279d5c09d57822da06d4619fd7920becff50
+    bytes: 192282
+    archive_url: null
   - url: https://peraturan.bpk.go.id/Download/66128/Perpres%20Nomor%2043%20Tahun%202014%20-%20b.%20Buku%20II%20RKP%20Tahun%202015.pdf
     bpk_file_id: 66128
     filename: Perpres Nomor 43 Tahun 2014 - b. Buku II RKP Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_43_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 272628fa47f06c1bac2e8940253bb0ee2a424fc9c6316b0d64047f3d2c2e24f9
+    bytes: 14471206
+    archive_url: null
   - url: https://peraturan.bpk.go.id/Download/66129/Perpres%20Nomor%2043%20Tahun%202014%20-%20c.%20Lampiran%20I%20Buku%20II%20Matriks%20Target%20Kinerja%20Pembangunan%20Tahun%202015.pdf
     bpk_file_id: 66129
     filename: Perpres Nomor 43 Tahun 2014 - c. Lampiran I Buku II Matriks Target Kinerja
       Pembangunan Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_43_2014_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e5e10caafc94a3dc7a18e6ee2a366a7db454ae53da9446311f19db2634c6c026
+    bytes: 11945610
+    archive_url: null
   - url: https://peraturan.bpk.go.id/Download/66130/Perpres%20Nomor%2043%20Tahun%202014%20-%20d.%20Rekapitulasi%20Revisi%20Pagu%20Indikatif%20KL.pdf
     bpk_file_id: 66130
     filename: Perpres Nomor 43 Tahun 2014 - d. Rekapitulasi Revisi Pagu Indikatif
       KL.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_43_2014_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a9c03fbdeb0be7e3c74677401ca3d40d8532f107de360509994c5c35337a8051
+    bytes: 376647
+    archive_url: null
   - url: https://peraturan.bpk.go.id/Download/66132/Perpres%20Nomor%2043%20Tahun%202014%20-%20a.%2001_Buku%20I.rar
     bpk_file_id: 66132
     filename: Perpres Nomor 43 Tahun 2014 - a. 01_Buku I.rar
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_43_2014_5_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: af31986f31961ece9e72f5722e7eb8dd1cf2f458f88dbcc44b7fb02f66da4a17
+    bytes: 380555
+    archive_url: null
   - url: https://peraturan.bpk.go.id/Download/66133/Perpres%20Nomor%2043%20Tahun%202014%20-%20e.%20Lampiran%20I%20Buku%20II%20Matriks%20Prioritas%20Nasional%20Bidang%20Tahun%202015.rar
     bpk_file_id: 66133
     filename: Perpres Nomor 43 Tahun 2014 - e. Lampiran I Buku II Matriks Prioritas
@@ -53,5 +92,10 @@ bpk:
   - url: https://peraturan.bpk.go.id/Download/66134/Perpres%20Nomor%2043%20Tahun%202014%20-%20f.%2003_Buku%20III.rar
     bpk_file_id: 66134
     filename: Perpres Nomor 43 Tahun 2014 - f. 03_Buku III.rar
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_43_2014_7_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4916ca7009b024038fda02a8bbd5572823a3d001b0b5fd91ab2b1380531328c8
+    bytes: 938829
+    archive_url: null
   status_peraturan: null
 uji_materi: null
