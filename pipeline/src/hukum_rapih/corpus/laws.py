@@ -224,7 +224,7 @@ class Laws:
 
     def _relations(self, law: Regulation) -> list[dict]:
         related = law.relationships
-        rows = [("mengubah", a["id"], _change_count(a.get("changes")), True) for a in law.listed_amends]
+        rows = [("mengubah", a["id"], _change_count(a.get("changes")), True) for a in self.regulations.listed_amends(law)]
         rows += [("mencabut", i, 0, False) for i in related["revokes"]]
         rows += [("menetapkan menjadi undang-undang", i, 0, False) for i in related["enacts"]]
         rows += [("ditetapkan menjadi undang-undang dengan", i, 0, False)

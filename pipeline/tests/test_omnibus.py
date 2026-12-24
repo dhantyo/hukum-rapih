@@ -133,5 +133,18 @@ def test_each_changed_law_gets_a_version_and_a_link_to_the_pasal_that_changed_it
     assert (found["amended"], found["incomplete"], "unread" in found) == (1, False, False)
     assert {num: [note["kind"] for note in notes] for num, notes in found["notes"].items()} == {
         "1A": ["disisipkan"], "2": ["dihapus"], "41": ["dihapus"]}
-    # neither the omnibus law nor the law enacting it is a member of one of the laws it changes
+    # neither the omnibus law nor the law enacting it is a member of one of the laws it changes, or
+    # lists these two as if they were all
     assert [laws.collections.of(i) for i in ("perppu_2_2022", "uu_6_2023")] == [None, None]
+    assert _listed(laws) == [2, 2]
+    _save(data, "uu_1_1999", _base("Contoh"), "1999-01-01", status="berlaku")
+    text = CIPTA_KERJA.replace("Staatsblad Tahun 1926 Nomor 226 dicabut dan dinyatakan tidak berlaku.",
+                               f"Beberapa ketentuan dalam Undang-Undang Nomor 1 Tahun 1999 tentang Contoh {LN} "
+                               "diubah sebagai berikut: 1. Pasal 2 dihapus.")
+    (data / "peraturan/perppu/2022/perppu_2_2022/perppu_2_2022_2022-12-30.txt").write_text(text)
+    relationships.build(data)
+    assert _listed(Laws(data)) == [0, 0]
+
+
+def _listed(laws: Laws) -> list[int]:
+    return [len(laws.regulations.listed_amends(laws.regulations.get(i))) for i in ("perppu_2_2022", "uu_6_2023")]

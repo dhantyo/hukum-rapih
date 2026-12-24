@@ -22,7 +22,7 @@ of [0083](0083-say-when-an-omnibus-change-is-not-in-the-text.md).
   fourth change of UU 4/2009, after UU 3/2020, UU 11/2020 and the Perppu, so that text has no gap now.
 - **An omnibus law stays a law of its own**: it is in no other law's collection, and it keeps its own
   line on a topic's timeline. Its page and its row list no changed laws until all are merged: three of
-  75 would read as all of them (`listed_amends`).
+  75 would read as all of them (`listed_amends`); nor does UU 6/2023.
 - **Links go to the pasal that makes the change** (`change_href`), as the warning's did.
 
 Two reading errors in every amending law came to light and are fixed in `amendments.py` (rule R7): an

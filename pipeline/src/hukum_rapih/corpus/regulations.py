@@ -119,12 +119,6 @@ class Regulation:
         return any(a.get("at") for a in self.relationships["amends"])
 
     @property
-    def listed_amends(self) -> list[dict]:
-        """The ``amends`` its page and its row list: none for an omnibus law while the changes to
-        some laws are not read, since the others would pass for all it amends (decision 0084)."""
-        return [] if self.omnibus and self.unread_changes else self.relationships["amends"]
-
-    @property
     def path(self) -> str:
         """The law's site path without the leading slash: ``uu/4/2009/``, or ``uud/1945/`` for
         a regulation with no number."""
@@ -305,6 +299,17 @@ class Regulations:
 
     def get(self, law_id: str) -> Regulation | None:
         return self._by_id.get(law_id)
+
+    def omnibus_of(self, law: Regulation) -> Regulation | None:
+        """The omnibus law that ``law`` is or enacts, if any (UU 6/2023: Perppu 2/2022)."""
+        return next((other for other in (law, *map(self.get, law.relationships["enacts"]))
+                     if other is not None and other.omnibus), None)
+
+    def listed_amends(self, law: Regulation) -> list[dict]:
+        """The ``amends`` a law's page and its row list: none for an omnibus law while the changes to
+        some laws are not read, since the others would pass for all it amends (decision 0084)."""
+        source = self.omnibus_of(law)
+        return [] if source and source.unread_changes else law.relationships["amends"]
 
     def page_of_work(self, akn: str) -> str | None:
         """Site page (``/uu/6/2011/``) of the regulation with this Akoma Ntoso Work, if it has one."""
