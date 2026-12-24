@@ -1,0 +1,68 @@
+id: pp_41_2023
+akn: /akn/id/act/pp/2023/41
+type: pp
+number: '41'
+year: 2023
+title: Peraturan Pemerintah Nomor 41 Tahun 2023 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Ketenagakerjaan
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Kementerian Ketenagakerjaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-08-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/258468/pp-no-41-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/315398/PP%20Nomor%2041%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_2023_2023-08-10
+  kind: asli
+  source: official
+  date: '2023-08-10'
+  date_basis: tanggal_penetapan
+  text: pp_41_2023_2023-08-10.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cdb67ed38952c26deb571ac26e4d10ce3b8561920cdfb370a1d5213dbb51ddf9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0025
+tanggal_pengundangan: '2023-08-10'
+tanggal_berlaku: '2023-10-09'
+lembaran_negara: 'LN 2023 (106), TLN (6888): 5 hlm.; jdih.setneg.go.id'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 258468
+  files:
+  - url: https://peraturan.bpk.go.id/Download/315398/PP%20Nomor%2041%20Tahun%202023.pdf
+    bpk_file_id: 315398
+    filename: PP Nomor 41 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2023/pp_41_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cdb67ed38952c26deb571ac26e4d10ce3b8561920cdfb370a1d5213dbb51ddf9
+    bytes: 1418795
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_42_2018
+      citation: PP No. 42 Tahun 2018
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Kementerian Ketenagakerjaan
+      url: https://peraturan.bpk.go.id/Details/92762/pp-no-42-tahun-2018
+      note: null
+uji_materi: null

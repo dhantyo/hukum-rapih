@@ -1,0 +1,62 @@
+id: pp_63_2023
+akn: /akn/id/act/pp/2023/63
+type: pp
+number: '63'
+year: 2023
+title: Peraturan Pemerintah Nomor 63 Tahun 2023 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Len Industri
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Len Industri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/274234/pp-no-63-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/332596/PP%20Nomor%2063%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_63_2023_2023-12-27
+  kind: asli
+  source: official
+  date: '2023-12-27'
+  date_basis: tanggal_penetapan
+  text: pp_63_2023_2023-12-27.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 80d432b4aacc6677a547559818116a5fd284f6550b815e054c0481bb52f40b2a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.015
+tanggal_pengundangan: '2023-12-27'
+tanggal_berlaku: '2023-12-27'
+lembaran_negara: 'LN 2023 (168) : 4 hlm., jdih.setneg.go.id'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 274234
+  files:
+  - url: https://peraturan.bpk.go.id/Download/332596/PP%20Nomor%2063%20Tahun%202023.pdf
+    bpk_file_id: 332596
+    filename: PP Nomor 63 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2023/pp_63_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 80d432b4aacc6677a547559818116a5fd284f6550b815e054c0481bb52f40b2a
+    bytes: 645575
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

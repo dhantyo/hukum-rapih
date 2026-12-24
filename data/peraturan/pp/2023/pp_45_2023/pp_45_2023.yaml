@@ -1,0 +1,66 @@
+id: pp_45_2023
+akn: /akn/id/act/pp/2023/45
+type: pp
+number: '45'
+year: 2023
+title: Peraturan Pemerintah Nomor 45 Tahun 2023 tentang Keselamatan Radiasi Pengion
+  dan Keamanan Zat Radioaktif
+tentang: Keselamatan Radiasi Pengion dan Keamanan Zat Radioaktif
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-09-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/265188/pp-no-45-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/322357/PP%20Nomor%2045%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_2023_2023-09-25
+  kind: asli
+  source: official
+  date: '2023-09-25'
+  date_basis: tanggal_penetapan
+  text: pp_45_2023_2023-09-25.txt
+  pasal_count: 146
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5371cde8be24c3e7c05c75ba7931e437bb7a4cea21f357aac852c0a6e9dd36a0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 115
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0064
+tanggal_pengundangan: '2023-09-25'
+tanggal_berlaku: '2023-09-25'
+lembaran_negara: 'LN 2023 (118), TLN (6890): 66 hlm.; jdih.setneg.go.id'
+subjek: LINGKUNGAN HIDUP - KETENAGANUKLIRAN, NUKLIR
+bpk:
+  id: 265188
+  files:
+  - url: https://peraturan.bpk.go.id/Download/322357/PP%20Nomor%2045%20Tahun%202023.pdf
+    bpk_file_id: 322357
+    filename: PP Nomor 45 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2023/pp_45_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5371cde8be24c3e7c05c75ba7931e437bb7a4cea21f357aac852c0a6e9dd36a0
+    bytes: 6794661
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_33_2007
+      citation: PP No. 33 Tahun 2007
+      tentang: Keselamatan Radiasi Pengion Dan Keamanan Sumber Radioaktif
+      url: https://peraturan.bpk.go.id/Details/4755/pp-no-33-tahun-2007
+      note: null
+uji_materi: null

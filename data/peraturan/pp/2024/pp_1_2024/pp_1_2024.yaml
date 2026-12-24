@@ -1,0 +1,77 @@
+id: pp_1_2024
+akn: /akn/id/act/pp/2024/1
+type: pp
+number: '1'
+year: 2024
+title: Peraturan Pemerintah Nomor 1 Tahun 2024 tentang Harmonisasi Kebijakan Fiskal
+  Nasional
+tentang: Harmonisasi Kebijakan Fiskal Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-01-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/274666/pp-no-1-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/333079/PP%20Nomor%201%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2024_2024-01-02
+  kind: asli
+  source: official
+  date: '2024-01-02'
+  date_basis: tanggal_penetapan
+  text: pp_1_2024_2024-01-02.txt
+  pasal_count: 99
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8366012d19ca3cddeeb3b740264dd56eb8c73f8d10f37a514dc4c0257e21cf32
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 96
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0051
+tanggal_pengundangan: '2024-01-02'
+tanggal_berlaku: '2024-01-02'
+lembaran_negara: 'LN 2024 (2), TLN (6909): 79 hlm.; jdih.setneg.go.id'
+subjek: PERPAJAKAN - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 274666
+  files:
+  - url: https://peraturan.bpk.go.id/Download/333079/PP%20Nomor%201%20Tahun%202024.pdf
+    bpk_file_id: 333079
+    filename: PP Nomor 1 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2024/pp_1_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8366012d19ca3cddeeb3b740264dd56eb8c73f8d10f37a514dc4c0257e21cf32
+    bytes: 9431284
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_56_2018
+      citation: PP No. 56 Tahun 2018
+      tentang: Pinjaman Daerah
+      url: https://peraturan.bpk.go.id/Details/99852/pp-no-56-tahun-2018
+      note: null
+    - id: pp_65_2010
+      citation: PP No. 65 Tahun 2010
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 56 Tahun 2005 Tentang Sistem
+        Informasi Keuangan Daerah
+      url: https://peraturan.bpk.go.id/Details/5089/pp-no-65-tahun-2010
+      note: null
+    - id: pp_56_2005
+      citation: PP No. 56 Tahun 2005
+      tentang: Sistem Informasi Keuangan Daerah
+      url: https://peraturan.bpk.go.id/Details/49722/pp-no-56-tahun-2005
+      note: null
+uji_materi: null

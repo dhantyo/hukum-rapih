@@ -1,0 +1,62 @@
+id: pp_18_2024
+akn: /akn/id/act/pp/2024/18
+type: pp
+number: '18'
+year: 2024
+title: Peraturan Pemerintah Nomor 18 Tahun 2024 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Hutama Karya
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Hutama Karya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-04-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/283614/pp-no-18-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/342633/PP%20Nomor%2018%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_2024_2024-04-25
+  kind: asli
+  source: official
+  date: '2024-04-25'
+  date_basis: tanggal_penetapan
+  text: pp_18_2024_2024-04-25.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 37e17a73e993fe6709069b47a9d334ad526b4aefc250943115c22cef516cf5b5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0079
+tanggal_pengundangan: '2024-04-25'
+tanggal_berlaku: '2024-04-25'
+lembaran_negara: 'LN 2024 (78) : 4 hlm.; jdih.setneg.go.id'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 283614
+  files:
+  - url: https://peraturan.bpk.go.id/Download/342633/PP%20Nomor%2018%20Tahun%202024.pdf
+    bpk_file_id: 342633
+    filename: PP Nomor 18 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2024/pp_18_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 37e17a73e993fe6709069b47a9d334ad526b4aefc250943115c22cef516cf5b5
+    bytes: 491522
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,82 @@
+id: pp_19_2024
+akn: /akn/id/act/pp/2024/19
+type: pp
+number: '19'
+year: 2024
+title: Peraturan Pemerintah Nomor 19 Tahun 2024 tentang Peraturan Pelaksanaan Undang-Undang
+  Nomor 15 Tahun 1997 tentang Ketransmigrasian sebagaimana telah diubah dengan Undang-Undang
+  Nomor 29 Tahun 2009 tentang Perubahan atas Undang-Undang Nomor 15 Tahun 1997 tentang
+  Ketransmigrasian
+tentang: Peraturan Pelaksanaan Undang-Undang Nomor 15 Tahun 1997 tentang Ketransmigrasian
+  sebagaimana telah diubah dengan Undang-Undang Nomor 29 Tahun 2009 tentang Perubahan
+  atas Undang-Undang Nomor 15 Tahun 1997 tentang Ketransmigrasian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-04-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/283615/pp-no-19-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/342637/PP%20Nomor%2019%20Tahun%202024.pdf
+relationships:
+  amends:
+  - id: uu_15_1997
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_2024_2024-04-25
+  kind: asli
+  source: official
+  date: '2024-04-25'
+  date_basis: tanggal_penetapan
+  text: pp_19_2024_2024-04-25.txt
+  pasal_count: 162
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 71b59631350aea5757ec9be381a932e0d0d19dcb6b5aed2a99ff4fff26dccc47
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 82
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0039
+tanggal_pengundangan: '2024-04-25'
+tanggal_berlaku: '2024-04-25'
+lembaran_negara: 'LN 2024 (79), TLN (6915) : 73 hlm.; jdih.setneg.go.id'
+subjek: TRANSMIGRASI, DAERAH TERTINGGAL
+bpk:
+  id: 283615
+  files:
+  - url: https://peraturan.bpk.go.id/Download/342637/PP%20Nomor%2019%20Tahun%202024.pdf
+    bpk_file_id: 342637
+    filename: PP Nomor 19 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2024/pp_19_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 71b59631350aea5757ec9be381a932e0d0d19dcb6b5aed2a99ff4fff26dccc47
+    bytes: 9837945
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_37_2025
+      citation: PP No. 37 Tahun 2025
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 19 Tahun 2024 tentang Peraturan
+        Pelaksanaan Undang-Undang Nomor 15 Tahun 1997 tentang Ketransmigrasian sebagaimana
+        telah diubah dengan Undang-Undang Nomor 29 Tahun 2009 tentang Perubahan atas
+        Undang-Undang Nomor 15 Tahun 1997 tentang Keimigrasian
+      url: https://peraturan.bpk.go.id/Details/331095/pp-no-37-tahun-2025
+      note: null
+    Mencabut:
+    - id: pp_3_2014
+      citation: PP No. 3 Tahun 2014
+      tentang: Pelaksanaan Undang-undang Nomor 15 Tahun 1997 tentang Ketransmigrasian
+        Sebagaimana Telah Diubah dengan Undang-undang Nomor 29 Tahun 2009 tentang
+        Perubahan atas Undang-undang Nomor 15 Tahun 1997 tentang Ketransmigrasian
+      url: https://peraturan.bpk.go.id/Details/65475/pp-no-3-tahun-2014
+      note: null
+uji_materi: null

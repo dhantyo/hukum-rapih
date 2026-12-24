@@ -1,0 +1,68 @@
+id: pp_3_2024
+akn: /akn/id/act/pp/2024/3
+type: pp
+number: '3'
+year: 2024
+title: Peraturan Pemerintah Nomor 3 Tahun 2024 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 12 Tahun 2005 tentang Lembaga Penyiaran Publik Radio Republik Indonesia
+tentang: Perubahan atas Peraturan Pemerintah Nomor 12 Tahun 2005 tentang Lembaga Penyiaran
+  Publik Radio Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-01-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/276420/pp-no-3-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/334938/PP%20Nomor%203%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_2024_2024-01-23
+  kind: asli
+  source: official
+  date: '2024-01-23'
+  date_basis: tanggal_penetapan
+  text: pp_3_2024_2024-01-23.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7bed52c05c3d2b5939a6252e75f2213d311930213f357d75b2ca6a8a6183f53e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0015
+tanggal_pengundangan: '2024-01-23'
+tanggal_berlaku: '2024-01-23'
+lembaran_negara: 'LN 2024 (7), TLN (6908): 16 hlm.; jdih.setneg.go.id'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 276420
+  files:
+  - url: https://peraturan.bpk.go.id/Download/334938/PP%20Nomor%203%20Tahun%202024.pdf
+    bpk_file_id: 334938
+    filename: PP Nomor 3 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2024/pp_3_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7bed52c05c3d2b5939a6252e75f2213d311930213f357d75b2ca6a8a6183f53e
+    bytes: 1916948
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_12_2005
+      citation: PP No. 12 Tahun 2005
+      tentang: Lembaga Penyiaran Publik Radio Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/49342/pp-no-12-tahun-2005
+      note: null
+uji_materi: null

@@ -1,0 +1,74 @@
+id: pp_49_2023
+akn: /akn/id/act/pp/2023/49
+type: pp
+number: '49'
+year: 2023
+title: Peraturan Pemerintah Nomor 49 Tahun 2023 tentang Perubahan Kedua atas Peraturan
+  Pemerintah Nomor 44 Tahun 2015 tentang Penyelenggaraan Program Jaminan Kecelakaan
+  Kerja dan Jaminan Kematian
+tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 44 Tahun 2015 tentang Penyelenggaraan
+  Program Jaminan Kecelakaan Kerja dan Jaminan Kematian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-10-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/266186/pp-no-49-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/323386/PP%20Nomor%2049%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_49_2023_2023-10-06
+  kind: asli
+  source: official
+  date: '2023-10-06'
+  date_basis: tanggal_penetapan
+  text: pp_49_2023_2023-10-06.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 90d80a8b8a21931e778c5af3a830f3edb764f69761b7f57242472220a2a7f838
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 21
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0066
+tanggal_pengundangan: '2023-10-06'
+tanggal_berlaku: '2023-10-06'
+lembaran_negara: 'LN 2023 (128), TLN (6893): 13 hlm.; jdih.setneg.go.id'
+subjek: ASURANSI - KETENAGAKERJAAN
+bpk:
+  id: 266186
+  files:
+  - url: https://peraturan.bpk.go.id/Download/323386/PP%20Nomor%2049%20Tahun%202023.pdf
+    bpk_file_id: 323386
+    filename: PP Nomor 49 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2023/pp_49_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 90d80a8b8a21931e778c5af3a830f3edb764f69761b7f57242472220a2a7f838
+    bytes: 1162341
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_82_2019
+      citation: PP No. 82 Tahun 2019
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 44 Tahun 2015 tentang Penyelenggaraan
+        Program Jaminan Kecelakaan Kerja dan Jaminan Kematian
+      url: https://peraturan.bpk.go.id/Details/127681/pp-no-82-tahun-2019
+      note: null
+    - id: pp_44_2015
+      citation: PP No. 44 Tahun 2015
+      tentang: Penyelenggaraan Program Jaminan Kecelakaan Kerja Dan Jaminan Kematian
+      url: https://peraturan.bpk.go.id/Details/5612/pp-no-44-tahun-2015
+      note: null
+uji_materi: null
