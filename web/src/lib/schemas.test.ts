@@ -54,7 +54,7 @@ describe("the path of a kept Lampiran picture", () => {
     "/gambar/uu/2013/../../active-release",
     "/gambar/uu/2013/uu_12_2013-29.webp/",
     "/gambar/uu/2013/uu_12_2013-0.webp",
-    "/gambar/pp/2013/pp_12_2013-29.webp",
+    "/gambar/perpres/2013/perpres_12_2013-29.webp",
     "/gambar/uu/2013/uu_12_2013-29.png",
   ])("rejects %s", (path) => {
     expect(v.is(picturePath, path)).toBeFalsy();

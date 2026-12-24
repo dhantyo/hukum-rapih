@@ -13,6 +13,12 @@
     "@solidjs/prerender": "./node_modules/@solidjs/prerender/dist/server.js",
   },
   "version_metadata": { "binding": "CF_VERSION_METADATA" },
+  // The overflow Workers (decision 0076): `overflow/wrangler.jsonc`, deployed before this one.
+  "services": [
+    { "binding": "OVERFLOW_0", "service": "web-overflow-0" },
+    { "binding": "OVERFLOW_1", "service": "web-overflow-1" },
+    { "binding": "OVERFLOW_2", "service": "web-overflow-2" },
+  ],
   "r2_buckets": [
     {
       "binding": "CORPUS",

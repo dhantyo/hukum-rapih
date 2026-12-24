@@ -53,15 +53,24 @@ jobs:
           HUKUM_CORPUS_DIR: ${{ runner.temp }}/corpus
         run: pnpm run build
 
+      # The free plan caps the asset files of one Worker version: the files a browser asks for
+      # after the first page go to the overflow Workers (decision 0076).
+      - name: Split the files over the site and overflow Workers
+        run: node scripts/split-assets.ts dist/client dist/overflow
+
       - name: Check the prerendered pages
         run: |
           pages="$(find dist/client -name index.html | wc -l)"
-          files="$(find dist/client -type f | wc -l)"
-          echo "pages=$pages files=$files"
+          echo "pages=$pages"
           test "$pages" -gt 1000
-          test "$files" -lt 20000
-          test -z "$(find dist/client -type f -size +25M)"
-          printf 'Prerendered %s pages, %s asset files.\n' "$pages" "$files" >> "$GITHUB_STEP_SUMMARY"
+          test -z "$(find dist/client dist/overflow -type f -size +25M)"
+          for folder in dist/client dist/overflow/*; do
+            files="$(find "$folder" -type f | wc -l)"
+            echo "$folder files=$files"
+            test "$files" -lt 20000
+            printf '%s: %s asset files.\n' "$folder" "$files" >> "$GITHUB_STEP_SUMMARY"
+          done
+          printf 'Prerendered %s pages.\n' "$pages" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Install rclone
         run: |
@@ -107,6 +116,9 @@ jobs:
         run: |
           : "${CLOUDFLARE_API_TOKEN:?Preview Workers API token is required}"
           export WRANGLER_OUTPUT_FILE_PATH="$RUNNER_TEMP/solid-deploy.jsonl"
+          for shard in 0 1 2; do
+            pnpm exec wrangler deploy --config overflow/wrangler.jsonc --env "shard-$shard"
+          done
           pnpm exec wrangler deploy
           url="$(jq -ers '[.[] | select(.type == "deploy") | .targets[] | select(test("^https://web\\.[a-z0-9-]+\\.workers\\.dev/?$"))] | last' "$WRANGLER_OUTPUT_FILE_PATH")"
           printf 'url=%s\n' "${url%/}" >> "$GITHUB_OUTPUT"

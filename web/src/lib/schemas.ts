@@ -6,7 +6,13 @@ import * as v from "valibot";
  * its label and citation word in `JENIS`) is the web's side of publishing it; the pipeline must write
  * its pages first.
  */
-export const SITE_JENIS = ["uud", "uud-perubahan", "uu", "perppu"] as const;
+export const SITE_JENIS = [
+  "uud",
+  "uud-perubahan",
+  "uu",
+  "perppu",
+  "pp",
+] as const;
 
 export type SiteJenis = (typeof SITE_JENIS)[number];
 

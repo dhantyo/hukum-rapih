@@ -1,0 +1,37 @@
+// The overflow Workers (decision 0076), one env per shard of `src/server/overflow.ts`.
+// Deploy each with `wrangler deploy --config overflow/wrangler.jsonc --env shard-N`, before the site.
+{
+  "name": "web-overflow",
+  "main": "worker.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "env": {
+    "shard-0": {
+      "name": "web-overflow-0",
+      "workers_dev": false,
+      "assets": {
+        "directory": "../dist/overflow/0",
+        "binding": "ASSETS",
+        "run_worker_first": true,
+      },
+    },
+    "shard-1": {
+      "name": "web-overflow-1",
+      "workers_dev": false,
+      "assets": {
+        "directory": "../dist/overflow/1",
+        "binding": "ASSETS",
+        "run_worker_first": true,
+      },
+    },
+    "shard-2": {
+      "name": "web-overflow-2",
+      "workers_dev": false,
+      "assets": {
+        "directory": "../dist/overflow/2",
+        "binding": "ASSETS",
+        "run_worker_first": true,
+      },
+    },
+  },
+}
