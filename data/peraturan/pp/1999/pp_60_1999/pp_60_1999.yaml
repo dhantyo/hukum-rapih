@@ -1,0 +1,74 @@
+id: pp_60_1999
+akn: /akn/id/act/pp/1999/60
+type: pp
+number: '60'
+year: 1999
+title: Peraturan Pemerintah Nomor 60 Tahun 1999 tentang Pendidikan Tinggi
+tentang: Pendidikan Tinggi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1999-06-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54383/pp-no-60-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43801/PP%20No.%2060%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_60_1999_1999-06-24
+  kind: asli
+  source: official
+  date: '1999-06-24'
+  date_basis: tanggal_penetapan
+  text: pp_60_1999_1999-06-24.txt
+  pasal_count: 132
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bda132ebd1a354ccebcac6b4ffc186ecf686ccd84267f7c98ac54d63b04c33cb
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 31->33
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9998
+lembaran_negara: 'LN. 1999 , LL SETNEG : 67 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 54383
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43801/PP%20No.%2060%20th%201999.pdf
+    bpk_file_id: 43801
+    filename: PP No. 60 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_60_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bda132ebd1a354ccebcac6b4ffc186ecf686ccd84267f7c98ac54d63b04c33cb
+    bytes: 195172
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_17_2010
+      citation: PP No. 17 Tahun 2010
+      tentang: Pengelolaan Dan Penyelenggaraan Pendidikan
+      url: https://peraturan.bpk.go.id/Details/5025/pp-no-17-tahun-2010
+      note: null
+    Mencabut:
+    - id: pp_57_1998
+      citation: PP No. 57 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 30 Tahun 1990 Tentang Pendidikan
+        Tinggi
+      url: https://peraturan.bpk.go.id/Details/55251/pp-no-57-tahun-1998
+      note: null
+    - id: pp_30_1990
+      citation: PP No. 30 Tahun 1990
+      tentang: Pendidikan Tinggi
+      url: https://peraturan.bpk.go.id/Details/60869/pp-no-30-tahun-1990
+      note: null
+uji_materi: null

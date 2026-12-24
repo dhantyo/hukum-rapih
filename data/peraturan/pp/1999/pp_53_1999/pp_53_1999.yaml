@@ -1,0 +1,67 @@
+id: pp_53_1999
+akn: /akn/id/act/pp/1999/53
+type: pp
+number: '53'
+year: 1999
+title: Peraturan Pemerintah Nomor 53 Tahun 1999 tentang Perusahaan Umum Kehutanan
+  Negara (Perum Perhutani)
+tentang: Perusahaan Umum Kehutanan Negara (Perum Perhutani)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-06-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54374/pp-no-53-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43792/PP%20No.%2053%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_1999_1999-06-11
+  kind: asli
+  source: official
+  date: '1999-06-11'
+  date_basis: tanggal_penetapan
+  text: pp_53_1999_1999-06-11.txt
+  pasal_count: 73
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2ccdde4e1ebf0a92733cf087d18b9262f5d17cf21e1411746d1be10da761f107
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1999-06-11'
+tanggal_berlaku: '1999-06-11'
+lembaran_negara: 'LN. 1999 No. 105 , LL SETNEG : 20 HLM'
+subjek: BUMN - KEHUTANAN DAN PERKEBUNAN
+bpk:
+  id: 54374
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43792/PP%20No.%2053%20th%201999.pdf
+    bpk_file_id: 43792
+    filename: PP No. 53 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_53_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2ccdde4e1ebf0a92733cf087d18b9262f5d17cf21e1411746d1be10da761f107
+    bytes: 68634
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_30_2003
+      citation: PP No. 30 Tahun 2003
+      tentang: Perusahaan Umum Kehutanan Negara (Perum Perhutani)
+      url: https://peraturan.bpk.go.id/Details/52197/pp-no-30-tahun-2003
+      note: null
+    Mencabut:
+    - id: pp_36_1986
+      citation: PP No. 36 Tahun 1986
+      tentang: Perusahaan Umum Kehutanan Negara (Perum Perhutani)
+      url: https://peraturan.bpk.go.id/Details/71138/pp-no-36-tahun-1986
+      note: null
+uji_materi: null

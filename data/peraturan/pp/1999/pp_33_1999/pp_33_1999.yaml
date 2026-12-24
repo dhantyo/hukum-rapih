@@ -1,0 +1,56 @@
+id: pp_33_1999
+akn: /akn/id/act/pp/1999/33
+type: pp
+number: '33'
+year: 1999
+title: Peraturan Pemerintah Nomor 33 Tahun 1999 tentang Pelaksanaan Undang-Undang
+  Nomor 3 Tahun 1999 Tentang Pemilihan Umum
+tentang: Pelaksanaan Undang-Undang Nomor 3 Tahun 1999 Tentang Pemilihan Umum
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-05-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54306/pp-no-33-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43722/PP%20No.%2033%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1999_1999-05-19
+  kind: asli
+  source: official
+  date: '1999-05-19'
+  date_basis: tanggal_penetapan
+  text: pp_33_1999_1999-05-19.txt
+  pasal_count: 41
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c3051e799b2ff9335d18517e746eac49df5097e41da3dd0ad047d2b9c3c7038a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1999-05-19'
+tanggal_berlaku: '1999-05-19'
+lembaran_negara: 'LN. 1999 No. 71 , TLN No. 3847, LL SETNEG : 19 HLM'
+subjek: PARTAI POLITIK DAN PEMILU - PEMILIHAN UMUM DAERAH, DPRD, PEMILIHAN KEPALA
+  DAERAH
+bpk:
+  id: 54306
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43722/PP%20No.%2033%20th%201999.pdf
+    bpk_file_id: 43722
+    filename: PP No. 33 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_33_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c3051e799b2ff9335d18517e746eac49df5097e41da3dd0ad047d2b9c3c7038a
+    bytes: 116341
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

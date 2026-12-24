@@ -1,0 +1,57 @@
+id: pp_47_1999
+akn: /akn/id/act/pp/1999/47
+type: pp
+number: '47'
+year: 1999
+title: Peraturan Pemerintah Nomor 47 Tahun 1999 tentang Pembentukan Kecamatan Teras
+  Terunjam di Wilayah Kabupaten Daerah Tingkat II Bengkulu Utara dalam Wilayah Propinsi
+  Daerah Tingkat I Bengkulu
+tentang: Pembentukan Kecamatan Teras Terunjam di Wilayah Kabupaten Daerah Tingkat
+  II Bengkulu Utara dalam Wilayah Propinsi Daerah Tingkat I Bengkulu
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54343/pp-no-47-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43761/PP%20No.%2047%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_1999_1999-05-26
+  kind: asli
+  source: official
+  date: '1999-05-26'
+  date_basis: tanggal_penetapan
+  text: pp_47_1999_1999-05-26.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7b96df00767e4dc597a5bb95e0b7903fe0e594e62eb6fdd04a563bd65d2e63e1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9952
+tanggal_pengundangan: '1999-05-26'
+tanggal_berlaku: '1999-05-26'
+lembaran_negara: 'LN. 1999 No. 92 ,LL SETNEG : 5 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 54343
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43761/PP%20No.%2047%20th%201999.pdf
+    bpk_file_id: 43761
+    filename: PP No. 47 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_47_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7b96df00767e4dc597a5bb95e0b7903fe0e594e62eb6fdd04a563bd65d2e63e1
+    bytes: 30330
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

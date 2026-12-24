@@ -1,0 +1,60 @@
+id: pp_41_1999
+akn: /akn/id/act/pp/1999/41
+type: pp
+number: '41'
+year: 1999
+title: Peraturan Pemerintah Nomor 41 Tahun 1999 tentang Pengendalian Pencemaran Udara
+tentang: Pengendalian Pencemaran Udara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1999-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54332/pp-no-41-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43748/PP%20No.%2041%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_1999_1999-05-26
+  kind: asli
+  source: official
+  date: '1999-05-26'
+  date_basis: tanggal_penetapan
+  text: pp_41_1999_1999-05-26.txt
+  pasal_count: 59
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7125f702557586c788edb2d7055a2ed845efe34319d86beb6672c5c218b02610
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1999-05-26'
+tanggal_berlaku: '1999-05-26'
+lembaran_negara: 'LN. 1999 No. 88 , LL SETNEG : 15 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 54332
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43748/PP%20No.%2041%20th%201999.pdf
+    bpk_file_id: 43748
+    filename: PP No. 41 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_41_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7125f702557586c788edb2d7055a2ed845efe34319d86beb6672c5c218b02610
+    bytes: 72082
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_22_2021
+      citation: PP No. 22 Tahun 2021
+      tentang: Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup
+      url: https://peraturan.bpk.go.id/Details/161852/pp-no-22-tahun-2021
+      note: null
+uji_materi: null

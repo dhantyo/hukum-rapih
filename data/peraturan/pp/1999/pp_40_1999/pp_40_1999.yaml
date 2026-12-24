@@ -1,0 +1,57 @@
+id: pp_40_1999
+akn: /akn/id/act/pp/1999/40
+type: pp
+number: '40'
+year: 1999
+title: Peraturan Pemerintah Nomor 40 Tahun 1999 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Angkasa Pura I
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Angkasa Pura I
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54330/pp-no-40-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43746/PP%20No.%2040%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1999_1999-05-26
+  kind: asli
+  source: official
+  date: '1999-05-26'
+  date_basis: tanggal_penetapan
+  text: pp_40_1999_1999-05-26.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b85101b5a644ee13add464da4f481822a9bce9ce33686515d41591b6ac2bd78e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1999-05-26'
+tanggal_berlaku: '1999-05-26'
+lembaran_negara: 'LN. 1999 No. 85 , LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 54330
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43746/PP%20No.%2040%20th%201999.pdf
+    bpk_file_id: 43746
+    filename: PP No. 40 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_40_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b85101b5a644ee13add464da4f481822a9bce9ce33686515d41591b6ac2bd78e
+    bytes: 51714
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

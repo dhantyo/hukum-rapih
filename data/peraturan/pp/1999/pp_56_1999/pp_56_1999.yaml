@@ -1,0 +1,56 @@
+id: pp_56_1999
+akn: /akn/id/act/pp/1999/56
+type: pp
+number: '56'
+year: 1999
+title: Peraturan Pemerintah Nomor 56 Tahun 1999 tentang Penjualan Saham Milik Negara
+  Republik Indonesia PT Telekomunikasi Indonesia Tbk.
+tentang: Penjualan Saham Milik Negara Republik Indonesia PT Telekomunikasi Indonesia
+  Tbk.
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-06-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54377/pp-no-56-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43795/PP%20No.%2056%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_56_1999_1999-06-17
+  kind: asli
+  source: official
+  date: '1999-06-17'
+  date_basis: tanggal_penetapan
+  text: pp_56_1999_1999-06-17.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2b73a88d3c1056475ce8a72252e5e61cad0640bc504fa630f0fab4da4b829a43
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.994
+tanggal_pengundangan: '1999-06-17'
+tanggal_berlaku: '1999-06-17'
+lembaran_negara: 'LN. 1999 No. 109 , LL SETNEG : 4 HLM'
+subjek: BUMN - PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI
+bpk:
+  id: 54377
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43795/PP%20No.%2056%20th%201999.pdf
+    bpk_file_id: 43795
+    filename: PP No. 56 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_56_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2b73a88d3c1056475ce8a72252e5e61cad0640bc504fa630f0fab4da4b829a43
+    bytes: 29179
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

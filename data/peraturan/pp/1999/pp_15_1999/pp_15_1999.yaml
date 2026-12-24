@@ -1,0 +1,57 @@
+id: pp_15_1999
+akn: /akn/id/act/pp/1999/15
+type: pp
+number: '15'
+year: 1999
+title: Peraturan Pemerintah Nomor 15 Tahun 1999 tentang Bentuk-Bentuk Tagihan Tertentu
+  Yang Dapat Dikompensasikan Sebagai Setoran Saham
+tentang: Bentuk-Bentuk Tagihan Tertentu Yang Dapat Dikompensasikan Sebagai Setoran
+  Saham
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-02-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54235/pp-no-15-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43632/PP%20No.%2015%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1999_1999-02-25
+  kind: asli
+  source: official
+  date: '1999-02-25'
+  date_basis: tanggal_penetapan
+  text: pp_15_1999_1999-02-25.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6500b0efc7256e255b037c551226928a621a8ecb10ae19294e91069ef00cde52
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1999-02-25'
+tanggal_berlaku: '1999-02-25'
+lembaran_negara: 'LN. 1999 No. 28 , TLN No. 3812, LL SETNEG : 3 HLM'
+subjek: PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI - PIUTANG, UTANG, DAN HIBAH
+  NEGARA / DAERAH
+bpk:
+  id: 54235
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43632/PP%20No.%2015%20th%201999.pdf
+    bpk_file_id: 43632
+    filename: PP No. 15 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_15_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6500b0efc7256e255b037c551226928a621a8ecb10ae19294e91069ef00cde52
+    bytes: 48216
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

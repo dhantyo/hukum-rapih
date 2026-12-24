@@ -1,0 +1,68 @@
+id: pp_32_1999
+akn: /akn/id/act/pp/1999/32
+type: pp
+number: '32'
+year: 1999
+title: Peraturan Pemerintah Nomor 32 Tahun 1999 tentang Syarat Dan Tata Cara Pelaksanaan
+  Hak Warga Binaan Pemasyarakatan
+tentang: Syarat Dan Tata Cara Pelaksanaan Hak Warga Binaan Pemasyarakatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-05-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54301/pp-no-32-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43717/PP%20No.%2032%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1999_1999-05-19
+  kind: asli
+  source: official
+  date: '1999-05-19'
+  date_basis: tanggal_penetapan
+  text: pp_32_1999_1999-05-19.txt
+  pasal_count: 55
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 057193785108709feeb85a11376646bc384c954cd4313cf09a5b02440b8b7af8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '1999-05-19'
+tanggal_berlaku: '1999-05-19'
+lembaran_negara: 'LN. 1999 No. 69 , TLN No. 3846, LL SETNEG : 24 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 54301
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43717/PP%20No.%2032%20th%201999.pdf
+    bpk_file_id: 43717
+    filename: PP No. 32 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_32_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 057193785108709feeb85a11376646bc384c954cd4313cf09a5b02440b8b7af8
+    bytes: 166896
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_99_2012
+      citation: PP No. 99 Tahun 2012
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 32 Tahun 1999 Tentang
+        Syarat Dan Tata Cara Pelaksanaan Hak Warga Binaan Pemasyaratan
+      url: https://peraturan.bpk.go.id/Details/5314/pp-no-99-tahun-2012
+      note: null
+    - id: pp_28_2006
+      citation: PP No. 28 Tahun 2006
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 32 Tahun 1999 Tentang Syarat
+        Dan Tata Cara Pelaksanaan Hak Warga Binaan Pemasyarakatan
+      url: https://peraturan.bpk.go.id/Details/49105/pp-no-28-tahun-2006
+      note: null
+uji_materi: null

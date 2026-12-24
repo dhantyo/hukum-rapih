@@ -1,0 +1,61 @@
+id: pp_48_1999
+akn: /akn/id/act/pp/1999/48
+type: pp
+number: '48'
+year: 1999
+title: Peraturan Pemerintah Nomor 48 Tahun 1999 tentang Pembentukan 14 (Empat Belas)
+  Kecamatan Di Wilayah Kabupaten Daerah Tingkat II Serang, Tangerang, Pandeglang,
+  Bogor, Subang, Karawang, Ciamis Dan Majalengka Dalam Wilayah Propinsi Daerah Tingkat
+  I Jawa Barat
+tentang: Pembentukan 14 (Empat Belas) Kecamatan Di Wilayah Kabupaten Daerah Tingkat
+  II Serang, Tangerang, Pandeglang, Bogor, Subang, Karawang, Ciamis Dan Majalengka
+  Dalam Wilayah Propinsi Daerah Tingkat I Jawa Barat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54346/pp-no-48-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43764/PP%20No.%2048%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_1999_1999-05-26
+  kind: asli
+  source: official
+  date: '1999-05-26'
+  date_basis: tanggal_penetapan
+  text: pp_48_1999_1999-05-26.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c667b2b7fc5786f80b99155e28cf73be45b2cb9722af5d2104ee9aab9aec40f5
+  checks:
+    version: 3
+    failed:
+    - name: front_matter
+      detail: no title
+    word_coverage: 0.9984
+tanggal_pengundangan: '1999-05-26'
+tanggal_berlaku: '1999-05-26'
+lembaran_negara: 'LN. 1999 No. 93 , LL SETNEG : 15 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 54346
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43764/PP%20No.%2048%20th%201999.pdf
+    bpk_file_id: 43764
+    filename: PP No. 48 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_48_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c667b2b7fc5786f80b99155e28cf73be45b2cb9722af5d2104ee9aab9aec40f5
+    bytes: 45747
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

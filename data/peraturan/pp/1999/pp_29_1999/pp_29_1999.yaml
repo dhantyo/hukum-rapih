@@ -1,0 +1,54 @@
+id: pp_29_1999
+akn: /akn/id/act/pp/1999/29
+type: pp
+number: '29'
+year: 1999
+title: Peraturan Pemerintah Nomor 29 Tahun 1999 tentang Pembelian Saham Bank Umum
+tentang: Pembelian Saham Bank Umum
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-05-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54286/pp-no-29-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43683/PP%20No.%2029%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_29_1999_1999-05-07
+  kind: asli
+  source: official
+  date: '1999-05-07'
+  date_basis: tanggal_penetapan
+  text: pp_29_1999_1999-05-07.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5627d891fffb3f3b1b49cfa7b36d678d3da5aaed8abe0021835a5aafe6d28ec0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_pengundangan: '1999-05-07'
+tanggal_berlaku: '1999-05-07'
+lembaran_negara: 'LN. 1999 No. 62 , TLN No. 3841, LL SETNEG : 6 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 54286
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43683/PP%20No.%2029%20th%201999.pdf
+    bpk_file_id: 43683
+    filename: PP No. 29 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_29_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5627d891fffb3f3b1b49cfa7b36d678d3da5aaed8abe0021835a5aafe6d28ec0
+    bytes: 40119
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

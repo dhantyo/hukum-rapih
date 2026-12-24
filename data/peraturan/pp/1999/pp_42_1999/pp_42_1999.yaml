@@ -1,0 +1,57 @@
+id: pp_42_1999
+akn: /akn/id/act/pp/1999/42
+type: pp
+number: '42'
+year: 1999
+title: Peraturan Pemerintah Nomor 42 Tahun 1999 tentang Pembentukan dan Penataan Beberapa
+  Kecamatan di Wilayah Kabupaten Daerah Tingkat II Maluku Utara dalam Wilayah Propinsi
+  Daerah Tingkat I Maluku
+tentang: Pembentukan dan Penataan Beberapa Kecamatan di Wilayah Kabupaten Daerah Tingkat
+  II Maluku Utara dalam Wilayah Propinsi Daerah Tingkat I Maluku
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54334/pp-no-42-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43750/PP%20No.%2042%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_1999_1999-05-26
+  kind: asli
+  source: official
+  date: '1999-05-26'
+  date_basis: tanggal_penetapan
+  text: pp_42_1999_1999-05-26.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a98f6dc6eef592f0a0fb733dade07b07f34da959ed3b32805c36abeb8c30f858
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+tanggal_pengundangan: '1999-05-26'
+tanggal_berlaku: '1999-05-26'
+lembaran_negara: 'LN. 1999 No. 87 , LL SETNEG : 10 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 54334
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43750/PP%20No.%2042%20th%201999.pdf
+    bpk_file_id: 43750
+    filename: PP No. 42 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_42_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a98f6dc6eef592f0a0fb733dade07b07f34da959ed3b32805c36abeb8c30f858
+    bytes: 36497
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

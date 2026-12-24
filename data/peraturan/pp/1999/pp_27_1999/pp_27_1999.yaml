@@ -1,0 +1,67 @@
+id: pp_27_1999
+akn: /akn/id/act/pp/1999/27
+type: pp
+number: '27'
+year: 1999
+title: Peraturan Pemerintah Nomor 27 Tahun 1999 tentang Analisis Mengenai Dampak Lingkungan
+  Hidup
+tentang: Analisis Mengenai Dampak Lingkungan Hidup
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1999-05-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54280/pp-no-27-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43677/PP%20No.%2027%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_1999_1999-05-07
+  kind: asli
+  source: official
+  date: '1999-05-07'
+  date_basis: tanggal_penetapan
+  text: pp_27_1999_1999-05-07.txt
+  pasal_count: 42
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f33853021aaa1df33886f8be82ff6588a791506cb681d548be3d52fc59ea46c6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1999-05-07'
+tanggal_berlaku: '1999-05-07'
+lembaran_negara: 'LN. 1999 No. 59 , TLN No. 3838, LL SETNEG : 14 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 54280
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43677/PP%20No.%2027%20th%201999.pdf
+    bpk_file_id: 43677
+    filename: PP No. 27 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_27_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f33853021aaa1df33886f8be82ff6588a791506cb681d548be3d52fc59ea46c6
+    bytes: 91963
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_27_2012
+      citation: PP No. 27 Tahun 2012
+      tentang: Izin Lingkungan
+      url: https://peraturan.bpk.go.id/Details/5239/pp-no-27-tahun-2012
+      note: null
+    Mencabut:
+    - id: pp_51_1993
+      citation: PP No. 51 Tahun 1993
+      tentang: Analisis Mengenai Dampak Lingkungan
+      url: https://peraturan.bpk.go.id/Details/57615/pp-no-51-tahun-1993
+      note: null
+uji_materi: null

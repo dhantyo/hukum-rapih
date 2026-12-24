@@ -1,0 +1,56 @@
+id: pp_58_1999
+akn: /akn/id/act/pp/1999/58
+type: pp
+number: '58'
+year: 1999
+title: Peraturan Pemerintah Nomor 58 Tahun 1999 tentang Syarat-Syarat Dan Tata Cara
+  Pelaksanaan Wewenang, Tugas Dan Tanggung Jawab Perawatan Tahanan
+tentang: Syarat-Syarat Dan Tata Cara Pelaksanaan Wewenang, Tugas Dan Tanggung Jawab
+  Perawatan Tahanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-06-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54380/pp-no-58-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43798/PP%20No.%2058%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_58_1999_1999-06-22
+  kind: asli
+  source: official
+  date: '1999-06-22'
+  date_basis: tanggal_penetapan
+  text: pp_58_1999_1999-06-22.txt
+  pasal_count: 50
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b72ecad52950dd9084b3b354a03db34683947710b352505abd32c744bed7fc5d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1999-06-22'
+tanggal_berlaku: '1999-06-22'
+lembaran_negara: 'LN. 1999 No. 112 , TLN No. 3858, LL SETNEG : 23 HLM'
+subjek: HUKUM PIDANA, PERDATA, DAN DAGANG
+bpk:
+  id: 54380
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43798/PP%20No.%2058%20th%201999.pdf
+    bpk_file_id: 43798
+    filename: PP No. 58 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_58_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b72ecad52950dd9084b3b354a03db34683947710b352505abd32c744bed7fc5d
+    bytes: 75765
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_28_1999
+akn: /akn/id/act/pp/1999/28
+type: pp
+number: '28'
+year: 1999
+title: Peraturan Pemerintah Nomor 28 Tahun 1999 tentang Merger, Konsolidasi Dan Akuisisi
+  Bank
+tentang: Merger, Konsolidasi Dan Akuisisi Bank
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-05-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54282/pp-no-28-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43679/PP%20No.%2028%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_1999_1999-05-07
+  kind: asli
+  source: official
+  date: '1999-05-07'
+  date_basis: tanggal_penetapan
+  text: pp_28_1999_1999-05-07.txt
+  pasal_count: 46
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 72352c505aa61a4e474c1cbe0a73ffa02048e4d066ca84c9b12fa471d8699f4c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1999-05-07'
+tanggal_berlaku: '1999-05-07'
+lembaran_negara: 'LN. 1999 No. 61 , LL SETNEG : 13 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 54282
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43679/PP%20No.%2028%20th%201999.pdf
+    bpk_file_id: 43679
+    filename: PP No. 28 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_28_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 72352c505aa61a4e474c1cbe0a73ffa02048e4d066ca84c9b12fa471d8699f4c
+    bytes: 48146
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

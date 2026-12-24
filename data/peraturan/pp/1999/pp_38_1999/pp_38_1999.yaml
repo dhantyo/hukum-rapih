@@ -1,0 +1,64 @@
+id: pp_38_1999
+akn: /akn/id/act/pp/1999/38
+type: pp
+number: '38'
+year: 1999
+title: Peraturan Pemerintah Nomor 38 Tahun 1999 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan (Persero) Dalam Rangka Pengembangan
+  Koperasi, Usaha Kecil Dan Menengah
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  (Persero) Dalam Rangka Pengembangan Koperasi, Usaha Kecil Dan Menengah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1999-05-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54324/pp-no-38-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43740/PP%20No.%2038%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_1999_1999-05-25
+  kind: asli
+  source: official
+  date: '1999-05-25'
+  date_basis: tanggal_penetapan
+  text: pp_38_1999_1999-05-25.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 872a1a4fdf87cbcc14a670b201def246c84f49f0f784033f06452bd783a0419c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9952
+tanggal_pengundangan: '1999-05-25'
+tanggal_berlaku: '1999-05-25'
+lembaran_negara: 'LN. 1999 No. 82 , LL SETNEG : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 54324
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43740/PP%20No.%2038%20th%201999.pdf
+    bpk_file_id: 43740
+    filename: PP No. 38 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_38_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 872a1a4fdf87cbcc14a670b201def246c84f49f0f784033f06452bd783a0419c
+    bytes: 42505
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_73_2021
+      citation: PP No. 73 Tahun 2021
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Bank Rakyat Indonesia Tbk
+      url: https://peraturan.bpk.go.id/Details/171110/pp-no-73-tahun-2021
+      note: null
+uji_materi: null

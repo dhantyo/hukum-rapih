@@ -1,0 +1,63 @@
+id: pp_64_1999
+akn: /akn/id/act/pp/1999/64
+type: pp
+number: '64'
+year: 1999
+title: Peraturan Pemerintah Nomor 64 Tahun 1999 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 24 Tahun 1998 Tentang Informasi Keuangan Tahunan Perusahaan
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 24 Tahun 1998 Tentang Informasi
+  Keuangan Tahunan Perusahaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-07-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54392/pp-no-64-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43811/PP%20No.%2064%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_64_1999_1999-07-09
+  kind: asli
+  source: official
+  date: '1999-07-09'
+  date_basis: tanggal_penetapan
+  text: pp_64_1999_1999-07-09.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 885ac9e182f9136f30a33f2bcb09bd5d48e394fd659a83f13778ccb90ee2c725
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+tanggal_pengundangan: '1999-10-13'
+tanggal_berlaku: '1999-07-09'
+lembaran_negara: 'LN. 1999 No. 123 , TLN No. 3862, LL SETNEG : 5 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 54392
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43811/PP%20No.%2064%20th%201999.pdf
+    bpk_file_id: 43811
+    filename: PP No. 64 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_64_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 885ac9e182f9136f30a33f2bcb09bd5d48e394fd659a83f13778ccb90ee2c725
+    bytes: 36556
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_24_1998
+      citation: PP No. 24 Tahun 1998
+      tentang: Informasi Keuangan Tahunan Perusahaan
+      url: https://peraturan.bpk.go.id/Details/54823/pp-no-24-tahun-1998
+      note: null
+  tanggal_pengundangan: '1999-07-09'
+uji_materi: null

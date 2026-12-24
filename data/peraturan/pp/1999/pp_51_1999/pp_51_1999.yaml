@@ -1,0 +1,76 @@
+id: pp_51_1999
+akn: /akn/id/act/pp/1999/51
+type: pp
+number: '51'
+year: 1999
+title: Peraturan Pemerintah Nomor 51 Tahun 1999 tentang Penyelenggaraan Statistik
+tentang: Penyelenggaraan Statistik
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54353/pp-no-51-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43771/PP%20No.%2051%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_1999_1999-05-26
+  kind: asli
+  source: official
+  date: '1999-05-26'
+  date_basis: tanggal_penetapan
+  text: pp_51_1999_1999-05-26.txt
+  pasal_count: 71
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d8dcc69823aaa5e4b9b59b06067d2c08cde037b95940ceeb2565640d0d9bcebd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1999-05-26'
+tanggal_berlaku: '1999-05-26'
+lembaran_negara: 'LN. 1999 No. 96 , TLN No. 3854, LL SETNEG : 29 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - KEPENDUDUKAN DAN PERKAWINAN - PANGAN, PERTANIAN
+  DAN PETERNAKAN - PEREKONOMIAN
+bpk:
+  id: 54353
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43771/PP%20No.%2051%20th%201999.pdf
+    bpk_file_id: 43771
+    filename: PP No. 51 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_51_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d8dcc69823aaa5e4b9b59b06067d2c08cde037b95940ceeb2565640d0d9bcebd
+    bytes: 89620
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_2_1992
+      citation: PP No. 2 Tahun 1992
+      tentang: Organisasi Biro Pusat Statistik
+      url: https://peraturan.bpk.go.id/Details/57653/pp-no-2-tahun-1992
+      note: null
+    - id: pp_29_1985
+      citation: PP No. 29 Tahun 1985
+      tentang: Sensus Ekonomi
+      url: https://peraturan.bpk.go.id/Details/64609/pp-no-29-tahun-1985
+      note: null
+    - id: pp_2_1983
+      citation: PP No. 2 Tahun 1983
+      tentang: Sensus Pertanian
+      url: https://peraturan.bpk.go.id/Details/71850/pp-no-2-tahun-1983
+      note: null
+    - id: pp_21_1979
+      citation: PP No. 21 Tahun 1979
+      tentang: Pelaksanaan Sensus Penduduk
+      url: https://peraturan.bpk.go.id/Details/66803/pp-no-21-tahun-1979
+      note: null
+uji_materi: null

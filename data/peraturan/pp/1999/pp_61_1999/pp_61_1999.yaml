@@ -1,0 +1,63 @@
+id: pp_61_1999
+akn: /akn/id/act/pp/1999/61
+type: pp
+number: '61'
+year: 1999
+title: Peraturan Pemerintah Nomor 61 Tahun 1999 tentang Penetapan Perguruan Tinggi
+  Negeri Sebagai Badan Hukum
+tentang: Penetapan Perguruan Tinggi Negeri Sebagai Badan Hukum
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1999-06-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54385/pp-no-61-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43803/PP%20No.%2061%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_1999_1999-06-24
+  kind: asli
+  source: official
+  date: '1999-06-24'
+  date_basis: tanggal_penetapan
+  text: pp_61_1999_1999-06-24.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0ff97e2ee91a61346f232184cbeae9be5f0b86f8e646dcd3ea528a07fdf09464
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 1
+    word_coverage: 0.9991
+tanggal_pengundangan: '1999-06-24'
+tanggal_berlaku: '1999-06-24'
+lembaran_negara: 'LN. 1999 No. 116 , TLN No. 3860, LL SETNEG : 18 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 54385
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43803/PP%20No.%2061%20th%201999.pdf
+    bpk_file_id: 43803
+    filename: PP No. 61 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_61_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0ff97e2ee91a61346f232184cbeae9be5f0b86f8e646dcd3ea528a07fdf09464
+    bytes: 67219
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_17_2010
+      citation: PP No. 17 Tahun 2010
+      tentang: Pengelolaan Dan Penyelenggaraan Pendidikan
+      url: https://peraturan.bpk.go.id/Details/5025/pp-no-17-tahun-2010
+      note: null
+uji_materi: null

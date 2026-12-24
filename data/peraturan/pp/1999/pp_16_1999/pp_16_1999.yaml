@@ -1,0 +1,56 @@
+id: pp_16_1999
+akn: /akn/id/act/pp/1999/16
+type: pp
+number: '16'
+year: 1999
+title: Peraturan Pemerintah Nomor 16 Tahun 1999 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Departemen Kehakiman Di Bidang Pengadilan Niaga
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+  Kehakiman Di Bidang Pengadilan Niaga
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-02-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54238/pp-no-16-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43635/PP%20No.%2016%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_1999_1999-02-27
+  kind: asli
+  source: official
+  date: '1999-02-27'
+  date_basis: tanggal_penetapan
+  text: pp_16_1999_1999-02-27.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1af7b4118d69e2d6979d495a3747346f34a18e3cebe0e6ec8724f3d9108b637f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_pengundangan: '1999-02-27'
+tanggal_berlaku: '1999-02-27'
+lembaran_negara: 'LN. 1999 No. 29 , TLN No. 3813, LL SETNEG : 3 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 54238
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43635/PP%20No.%2016%20th%201999.pdf
+    bpk_file_id: 43635
+    filename: PP No. 16 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_16_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1af7b4118d69e2d6979d495a3747346f34a18e3cebe0e6ec8724f3d9108b637f
+    bytes: 44952
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

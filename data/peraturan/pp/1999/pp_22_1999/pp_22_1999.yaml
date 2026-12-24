@@ -1,0 +1,57 @@
+id: pp_22_1999
+akn: /akn/id/act/pp/1999/22
+type: pp
+number: '22'
+year: 1999
+title: Peraturan Pemerintah Nomor 22 Tahun 1999 tentang Pembentukan 3 (Tiga) Kecamatan
+  di Wilayah Kabupaten Daerah Tingkat II Pontianak Dalam Wilayah Propinsi Daerah Tingkat
+  I Kalimantan Barat
+tentang: Pembentukan 3 (Tiga) Kecamatan di Wilayah Kabupaten Daerah Tingkat II Pontianak
+  Dalam Wilayah Propinsi Daerah Tingkat I Kalimantan Barat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-03-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54263/pp-no-22-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43660/PP%20No.%2022%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1999_1999-03-25
+  kind: asli
+  source: official
+  date: '1999-03-25'
+  date_basis: tanggal_penetapan
+  text: pp_22_1999_1999-03-25.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a182c00792af8f03a28c85196b64beea97ab2127d7cad3b0451ff7b94d5ec683
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_pengundangan: '1999-03-25'
+tanggal_berlaku: '1999-03-25'
+lembaran_negara: 'LN. 1999 No. 38 ,LL SETNEG : 5 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 54263
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43660/PP%20No.%2022%20th%201999.pdf
+    bpk_file_id: 43660
+    filename: PP No. 22 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_22_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a182c00792af8f03a28c85196b64beea97ab2127d7cad3b0451ff7b94d5ec683
+    bytes: 46566
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
