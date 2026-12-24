@@ -1,0 +1,61 @@
+id: pp_10_1952
+akn: /akn/id/act/pp/1952/10
+type: pp
+number: '10'
+year: 1952
+title: Peraturan Pemerintah Nomor 10 Tahun 1952 tentang Daftar Pernyataan Kecakapan
+  Pegawai Negeri
+tentang: Daftar Pernyataan Kecakapan Pegawai Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1952-02-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77523/pp-no-10-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/68597/PP%20No.%20010%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1952_1952-02-20
+  kind: asli
+  source: official
+  date: '1952-02-20'
+  date_basis: tanggal_penetapan
+  text: pp_10_1952_1952-02-20.txt
+  pasal_count: 14
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 14009ff3e58e9f077a33e21b1a42dc375fdfe037a817a1575b1c6f0fbc0821fe
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-02-22'
+tanggal_berlaku: '1952-01-01'
+lembaran_negara: 'LN. 1952/15, TLN No 201, LL BPHN : 4 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77523
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68597/PP%20No.%20010%20Tahun%201952.pdf
+    bpk_file_id: 68597
+    filename: PP No. 010 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_10_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 14009ff3e58e9f077a33e21b1a42dc375fdfe037a817a1575b1c6f0fbc0821fe
+    bytes: 38867
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_16_1950
+      citation: PP No. 16 Tahun 1950
+      tentang: Penetapan Jabatan dan Gaji Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/77169/pp-no-16-tahun-1950
+      note: null
+uji_materi: null

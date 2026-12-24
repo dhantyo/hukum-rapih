@@ -1,0 +1,83 @@
+id: pp_41_1952
+akn: /akn/id/act/pp/1952/41
+type: pp
+number: '41'
+year: 1952
+title: Peraturan Pemerintah Nomor 41 Tahun 1952 tentang Kedudukan Pegawai Negeri Selama
+  Menjalankan Sesuatu Kewajiban Negera Diluar Lingkungan Jabatan Yang Dipangkunya.
+tentang: Kedudukan Pegawai Negeri Selama Menjalankan Sesuatu Kewajiban Negera Diluar
+  Lingkungan Jabatan Yang Dipangkunya.
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1952-09-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/78093/pp-no-41-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/69552/PP%20No.%20041%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_1952_1952-09-11
+  kind: asli
+  source: official
+  date: '1952-09-11'
+  date_basis: tanggal_penetapan
+  text: pp_41_1952_1952-09-11.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0b4f76f6a0519a825c4beabd1c1754b2d0e6d209143f7d0f676ddb1e3b6fe134
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-09-18'
+tanggal_berlaku: '1952-09-18'
+lembaran_negara: 'LN. 1952/63, TLN No 281, LL BPHN : 8 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 78093
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69552/PP%20No.%20041%20Tahun%201952.pdf
+    bpk_file_id: 69552
+    filename: PP No. 041 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_41_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0b4f76f6a0519a825c4beabd1c1754b2d0e6d209143f7d0f676ddb1e3b6fe134
+    bytes: 29189
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_4_1976
+      citation: PP No. 4 Tahun 1976
+      tentang: Pegawai Negeri Yang Menjadi Pejabat Negara
+      url: https://peraturan.bpk.go.id/Details/67419/pp-no-4-tahun-1976
+      note: null
+    Diubah dengan:
+    - id: pp_18_1960
+      citation: PP No. 18 Tahun 1960
+      tentang: Perubahan Peraturan Pemerintah No. 41 Tahun 1952 (Lembaran Negara Tahun
+        1952 No. 63) Tentang Kedudukan Pegawai Negeri Selama Menjalankan Sesuatu Kewajiban
+        Negara di luar Lingkungan Jabatan yang dipangkunya
+      url: https://peraturan.bpk.go.id/Details/74580/pp-no-18-tahun-1960
+      note: null
+    - id: pp_37_1956
+      citation: PP No. 37 Tahun 1956
+      tentang: Pengubahan Peraturan Pemerintah No. 41 Tahun 1952 (Lembaran-Negara
+        No. 63 Tahun 1952)
+      url: https://peraturan.bpk.go.id/Details/77018/pp-no-37-tahun-1956
+      note: null
+    Mencabut:
+    - id: pp_15_1950
+      citation: PP No. 15 Tahun 1950
+      tentang: Biro Demobilisasi Nasional
+      url: https://peraturan.bpk.go.id/Details/77166/pp-no-15-tahun-1950
+      note: null
+uji_materi: null

@@ -1,0 +1,58 @@
+id: pp_42_1952
+akn: /akn/id/act/pp/1952/42
+type: pp
+number: '42'
+year: 1952
+title: Peraturan Pemerintah Nomor 42 Tahun 1952 tentang Berlakunya Peraturan Pemerintah
+  Nr 25 Tahun 1952 (Lembaran Negara Nr 34 Tahun 1952) Bagi Para Anggota Angkatan Perang
+  Yang Digaji Menurut Peraturan Pemerintah Nr 50 Tahun 1951
+tentang: Berlakunya Peraturan Pemerintah Nr 25 Tahun 1952 (Lembaran Negara Nr 34 Tahun
+  1952) Bagi Para Anggota Angkatan Perang Yang Digaji Menurut Peraturan Pemerintah
+  Nr 50 Tahun 1951
+short_name: null
+status: berlaku
+tanggal_penetapan: '1952-09-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/78100/pp-no-42-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/69557/PP%20No.%20042%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_1952_1952-09-11
+  kind: asli
+  source: official
+  date: '1952-09-11'
+  date_basis: tanggal_penetapan
+  text: pp_42_1952_1952-09-11.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9f430588124b2db8c981e9ac611b27620f3306e38b0f083a7a01d5dcece70fa0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-09-18'
+tanggal_berlaku: '1952-05-01'
+lembaran_negara: 'LN. 1952/ 64, BPHN : 2 HLM'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 78100
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69557/PP%20No.%20042%20Tahun%201952.pdf
+    bpk_file_id: 69557
+    filename: PP No. 042 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_42_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9f430588124b2db8c981e9ac611b27620f3306e38b0f083a7a01d5dcece70fa0
+    bytes: 23295
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

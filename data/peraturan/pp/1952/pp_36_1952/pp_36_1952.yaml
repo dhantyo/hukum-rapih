@@ -1,0 +1,63 @@
+id: pp_36_1952
+akn: /akn/id/act/pp/1952/36
+type: pp
+number: '36'
+year: 1952
+title: Peraturan Pemerintah Nomor 36 Tahun 1952 tentang Perubahan Peraturan Pemerintah
+  Nr 18 Tahun 1951
+tentang: Perubahan Peraturan Pemerintah Nr 18 Tahun 1951
+short_name: null
+status: berlaku
+tanggal_penetapan: '1952-08-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77851/pp-no-36-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/69126/PP%20No.%20036%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1952_1952-08-07
+  kind: asli
+  source: official
+  date: '1952-08-07'
+  date_basis: tanggal_penetapan
+  text: pp_36_1952_1952-08-07.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: aed3baf57da2dd86977fb56c428ad94ef0fc8a679f32843833326468ba7d4e0f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-08-12'
+tanggal_berlaku: '1952-08-12'
+lembaran_negara: 'LN. 1952/52, TLN No 266, LL BPHN : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 77851
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69126/PP%20No.%20036%20Tahun%201952.pdf
+    bpk_file_id: 69126
+    filename: PP No. 036 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_36_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aed3baf57da2dd86977fb56c428ad94ef0fc8a679f32843833326468ba7d4e0f
+    bytes: 23538
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_18_1951
+      citation: PP No. 18 Tahun 1951
+      tentang: Peraturan Sementara tentang Rumah Dinas Bagi Ketua Mahkamah Agung,
+        Jaksa Agung dan Ketua Dewan Pengawas Keuangan
+      url: https://peraturan.bpk.go.id/Details/77422/pp-no-18-tahun-1951
+      note: null
+uji_materi: null

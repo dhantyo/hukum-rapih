@@ -1,0 +1,64 @@
+id: pp_31_1952
+akn: /akn/id/act/pp/1952/31
+type: pp
+number: '31'
+year: 1952
+title: Peraturan Pemerintah Nomor 31 Tahun 1952 tentang Pencabutan Peraturan Pemerintah
+  Nr 70 Tahun 1951, Mengenai Peraturan Istimewa Bagi Pemindahan Pegawai Negeri Sipil
+  Keluar Jawa
+tentang: Pencabutan Peraturan Pemerintah Nr 70 Tahun 1951, Mengenai Peraturan Istimewa
+  Bagi Pemindahan Pegawai Negeri Sipil Keluar Jawa
+short_name: null
+status: berlaku
+tanggal_penetapan: '1952-07-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77797/pp-no-31-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/69056/PP%20No.%20031%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1952_1952-07-23
+  kind: asli
+  source: official
+  date: '1952-07-23'
+  date_basis: tanggal_penetapan
+  text: pp_31_1952_1952-07-23.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c00fae5e89faee34e826ecc40905f4c75d69965bb3275c2c208666eeba46387c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-08-05'
+tanggal_berlaku: '1953-01-01'
+lembaran_negara: 'LN. 1952/42, TLN No.258, LL BPHN : 2 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77797
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69056/PP%20No.%20031%20Tahun%201952.pdf
+    bpk_file_id: 69056
+    filename: PP No. 031 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_31_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c00fae5e89faee34e826ecc40905f4c75d69965bb3275c2c208666eeba46387c
+    bytes: 23501
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_70_1951
+      citation: PP No. 70 Tahun 1951
+      tentang: Peraturan Istimewa Sementara Bagi Pemindahan Pegawai Negeri Sipil Keluar
+        Jawa
+      url: https://peraturan.bpk.go.id/Details/77830/pp-no-70-tahun-1951
+      note: null
+uji_materi: null

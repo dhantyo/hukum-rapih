@@ -1,0 +1,59 @@
+id: pp_23_1952
+akn: /akn/id/act/pp/1952/23
+type: pp
+number: '23'
+year: 1952
+title: Peraturan Pemerintah Nomor 23 Tahun 1952 tentang Memperpanjang Berlakunya Peraturan
+  Pemerintah Nr 67 Tahun 1951 (Lembaran Negara Republik Indonesia Nr 112 Tahun 1951)
+  Mengenai Pembagian Beras Untuk Pegawai Negeri
+tentang: Memperpanjang Berlakunya Peraturan Pemerintah Nr 67 Tahun 1951 (Lembaran
+  Negara Republik Indonesia Nr 112 Tahun 1951) Mengenai Pembagian Beras Untuk Pegawai
+  Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1952-04-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77742/pp-no-23-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/68993/PP%20No.%20023%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1952_1952-04-15
+  kind: asli
+  source: official
+  date: '1952-04-15'
+  date_basis: tanggal_penetapan
+  text: pp_23_1952_1952-04-15.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6e556db19c4e51af5391ec18459d930aac61aaece32a35726dfb1501553c7cf4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-04-21'
+tanggal_berlaku: '1952-04-01'
+lembaran_negara: 'LN. 1952/31, TLN No 235, LL BPHN : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77742
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68993/PP%20No.%20023%20Tahun%201952.pdf
+    bpk_file_id: 68993
+    filename: PP No. 023 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_23_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6e556db19c4e51af5391ec18459d930aac61aaece32a35726dfb1501553c7cf4
+    bytes: 23368
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

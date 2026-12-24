@@ -1,0 +1,67 @@
+id: pp_26_1952
+akn: /akn/id/act/pp/1952/26
+type: pp
+number: '26'
+year: 1952
+title: Peraturan Pemerintah Nomor 26 Tahun 1952 tentang Pengubahan Jumlah Persentase
+  Tunjangan Kemahalan Daerah
+tentang: Pengubahan Jumlah Persentase Tunjangan Kemahalan Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1952-05-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77770/pp-no-26-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/69021/PP%20No.%20026%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1952_1952-05-09
+  kind: asli
+  source: official
+  date: '1952-05-09'
+  date_basis: tanggal_penetapan
+  text: pp_26_1952_1952-05-09.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 929e6398a644a29289b1ab828d7063fb99b9d21075907665a83f94f55691d674
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-05-10'
+tanggal_berlaku: '1952-05-01'
+lembaran_negara: 'LN. 1952/35, TLN No 241, LL BPHN : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 77770
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69021/PP%20No.%20026%20Tahun%201952.pdf
+    bpk_file_id: 69021
+    filename: PP No. 026 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_26_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 929e6398a644a29289b1ab828d7063fb99b9d21075907665a83f94f55691d674
+    bytes: 23269
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_51_1951
+      citation: PP No. 51 Tahun 1951
+      tentang: Perubahan Rayon Kemahalan
+      url: https://peraturan.bpk.go.id/Details/77656/pp-no-51-tahun-1951
+      note: null
+    - id: pp_16_1950
+      citation: PP No. 16 Tahun 1950
+      tentang: Penetapan Jabatan dan Gaji Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/77169/pp-no-16-tahun-1950
+      note: null
+uji_materi: null

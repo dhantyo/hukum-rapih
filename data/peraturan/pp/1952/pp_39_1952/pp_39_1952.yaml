@@ -1,0 +1,55 @@
+id: pp_39_1952
+akn: /akn/id/act/pp/1952/39
+type: pp
+number: '39'
+year: 1952
+title: Peraturan Pemerintah Nomor 39 Tahun 1952 tentang Peraturan Kendaraan Bermotor
+  Sipil.
+tentang: Peraturan Kendaraan Bermotor Sipil.
+short_name: null
+status: berlaku
+tanggal_penetapan: '1952-09-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/78082/pp-no-39-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/69548/PP%20No.%20039%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_1952_1952-09-11
+  kind: asli
+  source: official
+  date: '1952-09-11'
+  date_basis: tanggal_penetapan
+  text: pp_39_1952_1952-09-11.txt
+  pasal_count: 27
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4f0521437ee809ebbde8e7cff0c53ebbd1f8d60cd10145f827e8a49fe3530843
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '1952-09-13'
+tanggal_berlaku: '1952-10-01'
+lembaran_negara: 'LN. 1952/61, TLN No 278, LL BPHN : 8 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - PENGELOLAAN BARANG MILIK NEGARA / DAERAH
+bpk:
+  id: 78082
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69548/PP%20No.%20039%20Tahun%201952.pdf
+    bpk_file_id: 69548
+    filename: PP No. 039 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_39_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4f0521437ee809ebbde8e7cff0c53ebbd1f8d60cd10145f827e8a49fe3530843
+    bytes: 48259
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

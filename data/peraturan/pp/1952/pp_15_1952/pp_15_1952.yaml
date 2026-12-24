@@ -1,0 +1,61 @@
+id: pp_15_1952
+akn: /akn/id/act/pp/1952/15
+type: pp
+number: '15'
+year: 1952
+title: Peraturan Pemerintah Nomor 15 Tahun 1952 tentang Staf Keamanan
+tentang: Staf Keamanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1952-02-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77563/pp-no-15-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/68651/PP%20No.%20015%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1952_1952-02-20
+  kind: asli
+  source: official
+  date: '1952-02-20'
+  date_basis: tanggal_penetapan
+  text: pp_15_1952_1952-02-20.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c85934e0d4efe7bb52177b53939e71bc88054a8e1866cace6275443d67d2ba46
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-02-26'
+tanggal_berlaku: '1952-01-01'
+lembaran_negara: 'LN. 1952/20, TLN No 232, LL BPHN : 2 HLM'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 77563
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68651/PP%20No.%20015%20Tahun%201952.pdf
+    bpk_file_id: 68651
+    filename: PP No. 015 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_15_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c85934e0d4efe7bb52177b53939e71bc88054a8e1866cace6275443d67d2ba46
+    bytes: 37000
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_1952
+      citation: PP No. 28 Tahun 1952
+      tentang: Pencabutan Kembali Peraturan Pemerintah Nr 15 Tahun 1952 Mengenai Staf
+        Keamanan
+      url: https://peraturan.bpk.go.id/Details/77779/pp-no-28-tahun-1952
+      note: null
+uji_materi: null

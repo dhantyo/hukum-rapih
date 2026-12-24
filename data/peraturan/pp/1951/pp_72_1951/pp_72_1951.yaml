@@ -1,0 +1,66 @@
+id: pp_72_1951
+akn: /akn/id/act/pp/1951/72
+type: pp
+number: '72'
+year: 1951
+title: Peraturan Pemerintah Nomor 72 Tahun 1951 tentang Perubahan-Perubahan Peraturan
+  Pemerintah Nr 50 Tahun 1951 Mengenai Peraturan Sementara Tentang Penetapan Gaji
+  Tentara Angkatan Darat
+tentang: Perubahan-Perubahan Peraturan Pemerintah Nr 50 Tahun 1951 Mengenai Peraturan
+  Sementara Tentang Penetapan Gaji Tentara Angkatan Darat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1951-11-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77839/pp-no-72-tahun-1951
+source_pdf_url: https://peraturan.bpk.go.id/Download/69115/PP%20No.%2072%20Tahun%201951.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_72_1951_1951-11-20
+  kind: asli
+  source: official
+  date: '1951-11-20'
+  date_basis: tanggal_penetapan
+  text: pp_72_1951_1951-11-20.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e11f851faa030c84ac06595fac3fc760e43c694dc39160f8b1507b4b751a0c99
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1951-12-06'
+tanggal_berlaku: '1951-01-01'
+lembaran_negara: 'LN 1951/No. 118, bphn.go.id : 2 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77839
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69115/PP%20No.%2072%20Tahun%201951.pdf
+    bpk_file_id: 69115
+    filename: PP No. 72 Tahun 1951.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1951/pp_72_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e11f851faa030c84ac06595fac3fc760e43c694dc39160f8b1507b4b751a0c99
+    bytes: 26907
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_50_1951
+      citation: PP No. 50 Tahun 1951
+      tentang: Peraturan Sementara Tentang Penetapan Gaji Tentara Angkatan Darat
+      url: https://peraturan.bpk.go.id/Details/77654/pp-no-50-tahun-1951
+      note: null
+uji_materi: null

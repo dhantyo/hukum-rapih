@@ -1,0 +1,61 @@
+id: pp_32_1952
+akn: /akn/id/act/pp/1952/32
+type: pp
+number: '32'
+year: 1952
+title: Peraturan Pemerintah Nomor 32 Tahun 1952 tentang Perubahan Peraturan Pemerintah
+  Nr 11 Tahun 1952 Mengenai Hukuman Jabatan
+tentang: Perubahan Peraturan Pemerintah Nr 11 Tahun 1952 Mengenai Hukuman Jabatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1952-07-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77802/pp-no-32-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/69062/PP%20No.%20032%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1952_1952-07-31
+  kind: asli
+  source: official
+  date: '1952-07-31'
+  date_basis: tanggal_penetapan
+  text: pp_32_1952_1952-07-31.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4fa26cc57bcfdca1370fca8c470528babad8fa659f0fd264cc2aac5bbad6f307
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-08-06'
+tanggal_berlaku: '1952-02-22'
+lembaran_negara: 'LN. 1952/45, TLN No 260, LL BPHN : 2 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 77802
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69062/PP%20No.%20032%20Tahun%201952.pdf
+    bpk_file_id: 69062
+    filename: PP No. 032 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_32_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4fa26cc57bcfdca1370fca8c470528babad8fa659f0fd264cc2aac5bbad6f307
+    bytes: 24698
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_11_1952
+      citation: PP No. 11 Tahun 1952
+      tentang: Hukuman Jabatan
+      url: https://peraturan.bpk.go.id/Details/77524/pp-no-11-tahun-1952
+      note: null
+uji_materi: null

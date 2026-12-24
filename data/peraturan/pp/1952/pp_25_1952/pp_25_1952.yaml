@@ -1,0 +1,56 @@
+id: pp_25_1952
+akn: /akn/id/act/pp/1952/25
+type: pp
+number: '25'
+year: 1952
+title: Peraturan Pemerintah Nomor 25 Tahun 1952 tentang Peraturan Sementara Penetapan
+  Gaji Pokok Pegawai Negeri Sipil Republik Indonesia
+tentang: Peraturan Sementara Penetapan Gaji Pokok Pegawai Negeri Sipil Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1952-05-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77760/pp-no-25-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/69011/PP%20No.%20025%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_1952_1952-05-09
+  kind: asli
+  source: official
+  date: '1952-05-09'
+  date_basis: tanggal_penetapan
+  text: pp_25_1952_1952-05-09.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 76a6ef52ec489662470716b1617a17c79aaa8099bc9198766082e103833d37af
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-05-10'
+tanggal_berlaku: '1952-05-10'
+lembaran_negara: 'LN. 1952/34, TLN No 240, LL BPHN : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77760
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69011/PP%20No.%20025%20Tahun%201952.pdf
+    bpk_file_id: 69011
+    filename: PP No. 025 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_25_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 76a6ef52ec489662470716b1617a17c79aaa8099bc9198766082e103833d37af
+    bytes: 27601
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

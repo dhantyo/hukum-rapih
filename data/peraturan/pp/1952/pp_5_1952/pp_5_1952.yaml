@@ -1,0 +1,59 @@
+id: pp_5_1952
+akn: /akn/id/act/pp/1952/5
+type: pp
+number: '5'
+year: 1952
+title: Peraturan Pemerintah Nomor 5 Tahun 1952 tentang Peraturan Sementara Mengenai
+  Penetapan Jabatan Dan Gaji Pegawai Negeri Sipil Bukan Warganegara
+tentang: Peraturan Sementara Mengenai Penetapan Jabatan Dan Gaji Pegawai Negeri Sipil
+  Bukan Warganegara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1952-01-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77446/pp-no-5-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/68484/PP%20No.%20005%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1952_1952-01-29
+  kind: asli
+  source: official
+  date: '1952-01-29'
+  date_basis: tanggal_penetapan
+  text: pp_5_1952_1952-01-29.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ec37cbb074a4e34306bb81d8a341d60d25af5f78268f67278e5f3e4e3483269a
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-02-01'
+tanggal_berlaku: '1952-01-01'
+lembaran_negara: 'LN. 1952/7, TLN No. 193, LL BPHN : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 77446
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68484/PP%20No.%20005%20Tahun%201952.pdf
+    bpk_file_id: 68484
+    filename: PP No. 005 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_5_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ec37cbb074a4e34306bb81d8a341d60d25af5f78268f67278e5f3e4e3483269a
+    bytes: 30851
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

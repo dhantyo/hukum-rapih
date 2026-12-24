@@ -1,0 +1,80 @@
+id: pp_34_1952
+akn: /akn/id/act/pp/1952/34
+type: pp
+number: '34'
+year: 1952
+title: Peraturan Pemerintah Nomor 34 Tahun 1952 tentang Pembubaran Daerah Sulawesi
+  Selatan Dan Pembagain Wilayahnya Dalam Daerah-Daerah Swatantra
+tentang: Pembubaran Daerah Sulawesi Selatan Dan Pembagain Wilayahnya Dalam Daerah-Daerah
+  Swatantra
+short_name: null
+status: berlaku
+tanggal_penetapan: '1952-08-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77828/pp-no-34-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/69091/PP%20No.%20034%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_1952_1952-08-12
+  kind: asli
+  source: official
+  date: '1952-08-12'
+  date_basis: tanggal_penetapan
+  text: pp_34_1952_1952-08-12.txt
+  pasal_count: 14
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d5cb3e00ef4e20c6459643f3c521d92ece60dea25c048d25532e8daf40497dc2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-08-12'
+tanggal_berlaku: '1952-08-12'
+lembaran_negara: 'LN. 1952/48, TLN No 263 LL BPHN : 8 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 77828
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69091/PP%20No.%20034%20Tahun%201952.pdf
+    bpk_file_id: 69091
+    filename: PP No. 034 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_34_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d5cb3e00ef4e20c6459643f3c521d92ece60dea25c048d25532e8daf40497dc2
+    bytes: 45534
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_2_1953
+      citation: PP No. 2 Tahun 1953
+      tentang: Mengubah Peraturan Pemerintah Nomor 34 Tahun 1952 ("Peraturan Tentang
+        Pembubaran Daerah Sulawesi Selatan dan Pembagian Wilayahnya dalam Daerah-Daerah
+        Swatantra", Lembaran-Negara Tahun 1952 Nomor 48)
+      url: https://peraturan.bpk.go.id/Details/77709/pp-no-2-tahun-1953
+      note: null
+    Mencabut:
+    - id: pp_56_1951
+      citation: PP No. 56 Tahun 1951
+      tentang: Pembekuan Dewan Perwakilan Rakyat Daerah Dan Dewan Pemerintah Daerah
+        Sulawesi-Selatan, Persiapan Pembubaran Daerah Sulawesi-Selatan Dan Pembagian
+        Wilayahnya Dalam Lingkungan Daerah Otonom Propinsi Sulawesi
+      url: https://peraturan.bpk.go.id/Details/77670/pp-no-56-tahun-1951
+      note: null
+    - id: null
+      citation: Peraturan pembentukan Gabungan Sulawesi Selatan atau "Daerah Sulawesi
+        Selatan" tanggal 18 Oktober 1948, yang telah disahkan dengan Penetapan Residen
+        Sulawesi Selatan tanggal 12 Nopember tahun 1948; b. Keputusan Menteri Dalam
+        Negeri tanggal 22 September 1951 Nr Des. 1/ 1 4/4;
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

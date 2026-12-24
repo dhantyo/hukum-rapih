@@ -1,0 +1,64 @@
+id: pp_22_1952
+akn: /akn/id/act/pp/1952/22
+type: pp
+number: '22'
+year: 1952
+title: Peraturan Pemerintah Nomor 22 Tahun 1952 tentang Peraturan Yang Mengatur Penggantian
+  Biaya Perjalanan Dan Biaya Penginapan Dalam Negeri Yang Harus Dikeluarkan Oleh Perdana
+  Menteri, Wakil Perdana Menteri Dan Para Menteri
+tentang: Peraturan Yang Mengatur Penggantian Biaya Perjalanan Dan Biaya Penginapan
+  Dalam Negeri Yang Harus Dikeluarkan Oleh Perdana Menteri, Wakil Perdana Menteri
+  Dan Para Menteri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1952-03-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77736/pp-no-22-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/68987/PP%20No.%20022%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1952_1952-03-29
+  kind: asli
+  source: official
+  date: '1952-03-29'
+  date_basis: tanggal_penetapan
+  text: pp_22_1952_1952-03-29.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0160efc903f557d467864057196fec966936702a731b600ab58fbac93eaa726b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-04-01'
+tanggal_berlaku: '1952-04-01'
+lembaran_negara: 'LN. 1952/30, TLN No 230, LL BPHN : 2 HLM'
+subjek: APBD - APBN
+bpk:
+  id: 77736
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68987/PP%20No.%20022%20Tahun%201952.pdf
+    bpk_file_id: 68987
+    filename: PP No. 022 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_22_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0160efc903f557d467864057196fec966936702a731b600ab58fbac93eaa726b
+    bytes: 24341
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_22_1956
+      citation: PP No. 22 Tahun 1956
+      tentang: Peraturan Perjalanan Dinas Dalam Negeri Bagi Para Menteri
+      url: https://peraturan.bpk.go.id/Details/76993/pp-no-22-tahun-1956
+      note: null
+uji_materi: null

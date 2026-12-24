@@ -1,0 +1,59 @@
+id: pp_3_1952
+akn: /akn/id/act/pp/1952/3
+type: pp
+number: '3'
+year: 1952
+title: Peraturan Pemerintah Nomor 3 Tahun 1952 tentang Peraturan Sementara Mengenai
+  Pemberian Tunjangan (Onderstand) Kepada Pegawai Negeri Dan Janda Serta Anak Piatunya
+tentang: Peraturan Sementara Mengenai Pemberian Tunjangan (Onderstand) Kepada Pegawai
+  Negeri Dan Janda Serta Anak Piatunya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1952-01-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77439/pp-no-3-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/68475/PP%20No.%20003%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1952_1952-01-19
+  kind: asli
+  source: official
+  date: '1952-01-19'
+  date_basis: tanggal_penetapan
+  text: pp_3_1952_1952-01-19.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ac4c32e371731a04ef4dfa3b71a55d423e238dea77570d95064b17b9d8f9f627
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-01-25'
+tanggal_berlaku: '1951-11-01'
+lembaran_negara: 'LN. 1952/5, TLN No 189, LL BPHN : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77439
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68475/PP%20No.%20003%20Tahun%201952.pdf
+    bpk_file_id: 68475
+    filename: PP No. 003 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_3_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ac4c32e371731a04ef4dfa3b71a55d423e238dea77570d95064b17b9d8f9f627
+    bytes: 35079
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

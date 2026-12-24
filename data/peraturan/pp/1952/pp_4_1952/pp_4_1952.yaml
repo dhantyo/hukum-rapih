@@ -1,0 +1,55 @@
+id: pp_4_1952
+akn: /akn/id/act/pp/1952/4
+type: pp
+number: '4'
+year: 1952
+title: Peraturan Pemerintah Nomor 4 Tahun 1952 tentang Pengeluaran Surat Perbendaharaan
+  Untuk Tahun 1952
+tentang: Pengeluaran Surat Perbendaharaan Untuk Tahun 1952
+short_name: null
+status: berlaku
+tanggal_penetapan: '1952-01-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77441/pp-no-4-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/68478/PP%20No.%20004%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1952_1952-01-28
+  kind: asli
+  source: official
+  date: '1952-01-28'
+  date_basis: tanggal_penetapan
+  text: pp_4_1952_1952-01-28.txt
+  pasal_count: 9
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 80bcc0de69d3ca7e6f20f91f2eb9fe198c5411597fe949a0fb599a73d7c0576b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-01-29'
+tanggal_berlaku: '1952-01-29'
+lembaran_negara: 'LN. 1952/6,, TLN. No. 190, LL BPHN : 3 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA
+bpk:
+  id: 77441
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68478/PP%20No.%20004%20Tahun%201952.pdf
+    bpk_file_id: 68478
+    filename: PP No. 004 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_4_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 80bcc0de69d3ca7e6f20f91f2eb9fe198c5411597fe949a0fb599a73d7c0576b
+    bytes: 35026
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,79 @@
+id: pp_11_1952
+akn: /akn/id/act/pp/1952/11
+type: pp
+number: '11'
+year: 1952
+title: Peraturan Pemerintah Nomor 11 Tahun 1952 tentang Hukuman Jabatan
+tentang: Hukuman Jabatan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1952-02-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77524/pp-no-11-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/68598/PP%20No.%20011%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1952_1952-02-20
+  kind: asli
+  source: official
+  date: '1952-02-20'
+  date_basis: tanggal_penetapan
+  text: pp_11_1952_1952-02-20.txt
+  pasal_count: 12
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eaf601108f7bd4429af4965381acb9379d32e675579c70509cdfa2959fe398a4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-02-22'
+tanggal_berlaku: '1952-02-22'
+lembaran_negara: 'LN. 1952/16, TLN No 202, LL BPHN : 4 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77524
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68598/PP%20No.%20011%20Tahun%201952.pdf
+    bpk_file_id: 68598
+    filename: PP No. 011 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_11_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eaf601108f7bd4429af4965381acb9379d32e675579c70509cdfa2959fe398a4
+    bytes: 39173
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_30_1980
+      citation: PP No. 30 Tahun 1980
+      tentang: Peraturan Disiplin Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/66626/pp-no-30-tahun-1980
+      note: null
+    Diubah dengan:
+    - id: pp_32_1952
+      citation: PP No. 32 Tahun 1952
+      tentang: Perubahan Peraturan Pemerintah Nr 11 Tahun 1952 Mengenai Hukuman Jabatan
+      url: https://peraturan.bpk.go.id/Details/77802/pp-no-32-tahun-1952
+      note: null
+    Mencabut:
+    - id: pp_18_1950
+      citation: PP No. 18 Tahun 1950
+      tentang: Pencabutan "Het Werklieden Reglement Marine 1936" Dan Berlakunya Juga
+        M.D.R. 1939 Untuk Para Pekerja Harian Dan Jam-Jaman Dari Penataran Angkatan
+        Laut Dan Jawatan-Jawatan Angkatan Laut Lainnya
+      url: https://peraturan.bpk.go.id/Details/77179/pp-no-18-tahun-1950
+      note: null
+    - id: null
+      citation: Staatsblad 1935 No. 441
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

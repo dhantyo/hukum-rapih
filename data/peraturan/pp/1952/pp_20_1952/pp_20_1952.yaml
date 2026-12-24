@@ -1,0 +1,66 @@
+id: pp_20_1952
+akn: /akn/id/act/pp/1952/20
+type: pp
+number: '20'
+year: 1952
+title: Peraturan Pemerintah Nomor 20 Tahun 1952 tentang Susunan Dan Pimpinan Kementerian-Kementerian
+  Republik Indonesia
+tentang: Susunan Dan Pimpinan Kementerian-Kementerian Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1952-02-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77726/pp-no-20-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/68977/PP%20No.%20020%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1952_1952-02-22
+  kind: asli
+  source: official
+  date: '1952-02-22'
+  date_basis: tanggal_penetapan
+  text: pp_20_1952_1952-02-22.txt
+  pasal_count: 11
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ecf836982e380ac240f323f84f700b5aaddac4df70cc04f389d8eba30c6bc80e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-03-04'
+tanggal_berlaku: '1952-03-04'
+lembaran_negara: 'LN. 1952/26, TLN No. 213, LL BPHN : 3 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA
+bpk:
+  id: 77726
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68977/PP%20No.%20020%20Tahun%201952.pdf
+    bpk_file_id: 68977
+    filename: PP No. 020 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_20_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ecf836982e380ac240f323f84f700b5aaddac4df70cc04f389d8eba30c6bc80e
+    bytes: 32619
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_41_1948
+      citation: PP No. 41 Tahun 1948
+      tentang: Mengadakan Normalisasi Dalam Susunan Kementerian-Kementerian.
+      url: https://peraturan.bpk.go.id/Details/63835/pp-no-41-tahun-1948
+      note: null
+    - id: pp_41_1948
+      citation: PP No. 41 Tahun 1948
+      tentang: Mengadakan Normalisasi Dalam Susunan Kementerian-Kementerian.
+      url: https://peraturan.bpk.go.id/Details/63835/pp-no-41-tahun-1948
+      note: null
+uji_materi: null

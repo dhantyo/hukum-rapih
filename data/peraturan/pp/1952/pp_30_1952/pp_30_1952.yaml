@@ -1,0 +1,70 @@
+id: pp_30_1952
+akn: /akn/id/act/pp/1952/30
+type: pp
+number: '30'
+year: 1952
+title: Peraturan Pemerintah Nomor 30 Tahun 1952 tentang Perubahan Peraturan Pemerintah
+  3 Juli 1916 No. 2 (Staatsblad No. 475)
+tentang: Perubahan Peraturan Pemerintah 3 Juli 1916 No. 2 (Staatsblad No. 475)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1952-06-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77794/pp-no-30-tahun-1952
+source_pdf_url: https://peraturan.bpk.go.id/Download/69049/PP%20No.%20030%20Tahun%201952.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_1952_1952-06-18
+  kind: asli
+  source: official
+  date: '1952-06-18'
+  date_basis: tanggal_penetapan
+  text: pp_30_1952_1952-06-18.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4fb4141f4985f86e9fd4ee38a7b6ff21787effcdc79034b0949c749c6cef3528
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1952-07-03'
+tanggal_berlaku: '1952-07-03'
+lembaran_negara: 'LN. 1952/41, TLN No 251, LL BPHN : 2 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 77794
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69049/PP%20No.%20030%20Tahun%201952.pdf
+    bpk_file_id: 69049
+    filename: PP No. 030 Tahun 1952.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1952/pp_30_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4fb4141f4985f86e9fd4ee38a7b6ff21787effcdc79034b0949c749c6cef3528
+    bytes: 26584
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_18_1968
+      citation: PP No. 18 Tahun 1968
+      tentang: Penertiban Pemasukan Barang-Barang/Alat-Alat Angkatan Bersenjata Republik
+        Indonesia
+      url: https://peraturan.bpk.go.id/Details/70476/pp-no-18-tahun-1968
+      note: null
+    Mengubah:
+    - id: null
+      citation: Bahagian a dari Peraturan Pemerintah 3 Juli 1916 No. 2 (Staatsblad
+        No. 475) yang telah diubah dengan Peraturan Pemerintah 23 Oktober 1940 No.
+        13 (Staatsblad No. 505)
+      tentang: null
+      url: null
+      note: null
+uji_materi: null
