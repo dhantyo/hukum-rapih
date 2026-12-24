@@ -1,0 +1,68 @@
+id: perpres_49_2005
+akn: /akn/id/act/perpres/2005/49
+type: perpres
+number: '49'
+year: 2005
+title: Peraturan Presiden Nomor 49 Tahun 2005 tentang Uang Kehormatan Bagi Hakim Pada
+  Pengadilan Tindak Pidana Korupsi
+tentang: Uang Kehormatan Bagi Hakim Pada Pengadilan Tindak Pidana Korupsi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-07-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42578/perpres-no-49-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73241/PERPRES%20NO%2049%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_49_2005_2005-07-27
+  kind: asli
+  source: official
+  date: '2005-07-27'
+  date_basis: tanggal_penetapan
+  text: perpres_49_2005_2005-07-27.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 11042c0305f9e446fb01816d7b431cab52e8b636eb47b9cea7e88c0806cf748f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_berlaku: '2005-07-27'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42578
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73241/PERPRES%20NO%2049%20TH%202005.pdf
+    bpk_file_id: 73241
+    filename: PERPRES NO 49 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_49_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 11042c0305f9e446fb01816d7b431cab52e8b636eb47b9cea7e88c0806cf748f
+    bytes: 44402
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_5_2013
+      citation: PERPRES No. 5 Tahun 2013
+      tentang: Hak Keuangan dan Fasilitas Hakim Ad Hoc
+      url: https://peraturan.bpk.go.id/Details/41375/perpres-no-5-tahun-2013
+      note: null
+    Diubah dengan:
+    - id: perpres_86_2010
+      citation: PERPRES No. 86 Tahun 2010
+      tentang: Perubahan atas Peraturan Presiden Nomor 49 Tahun 2005 tentang Uang
+        Kehormatan bagi Hakim pada Pengadilan Tindak Pidana Korupsi
+      url: https://peraturan.bpk.go.id/Details/41106/perpres-no-86-tahun-2010
+      note: null
+uji_materi: null

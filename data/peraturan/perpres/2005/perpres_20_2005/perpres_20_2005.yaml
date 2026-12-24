@@ -1,0 +1,61 @@
+id: perpres_20_2005
+akn: /akn/id/act/perpres/2005/20
+type: perpres
+number: '20'
+year: 2005
+title: Peraturan Presiden Nomor 20 Tahun 2005 tentang Tata Cara Permohonan, Pemeriksaan,
+  dan Penyelesaian Banding Merek
+tentang: Tata Cara Permohonan, Pemeriksaan, dan Penyelesaian Banding Merek
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-02-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42554/perpres-no-20-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73210/PERPRES%20NO%2020%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_20_2005_2005-02-23
+  kind: asli
+  source: official
+  date: '2005-02-23'
+  date_basis: tanggal_penetapan
+  text: perpres_20_2005_2005-02-23.txt
+  pasal_count: 19
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9099eb6a3a937b8e7ad3b2144db5a638bc9bec322f99f5275ed5a6e583d00ddc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9981
+tanggal_berlaku: '2005-02-23'
+lembaran_negara: 'LLSETKAB : 12 HLM'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL - HUKUM ACARA DAN PERADILAN
+bpk:
+  id: 42554
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73210/PERPRES%20NO%2020%20TH%202005.pdf
+    bpk_file_id: 73210
+    filename: PERPRES NO 20 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_20_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9099eb6a3a937b8e7ad3b2144db5a638bc9bec322f99f5275ed5a6e583d00ddc
+    bytes: 75670
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_90_2019
+      citation: PP No. 90 Tahun 2019
+      tentang: Tata Cara Permohonan, Pemeriksaan, dan Penyelesaian Banding pada Komisi
+        Banding Merek
+      url: https://peraturan.bpk.go.id/Details/129234/pp-no-90-tahun-2019
+      note: null
+uji_materi: null

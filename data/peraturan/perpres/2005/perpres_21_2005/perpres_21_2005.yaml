@@ -1,0 +1,67 @@
+id: perpres_21_2005
+akn: /akn/id/act/perpres/2005/21
+type: perpres
+number: '21'
+year: 2005
+title: Peraturan Presiden Nomor 21 Tahun 2005 tentang Tunjangan Jabatan Fungsional
+  Pengawas Farmasi Dan Makanan
+tentang: Tunjangan Jabatan Fungsional Pengawas Farmasi Dan Makanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-02-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42555/perpres-no-21-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73213/PERPRES%20NO%2021%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_21_2005_2005-02-23
+  kind: asli
+  source: official
+  date: '2005-02-23'
+  date_basis: tanggal_penetapan
+  text: perpres_21_2005_2005-02-23.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 632121743cd3baaa87257f0b81ac0c0e0d6399714c1f13b107bb7db489cda337
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.994
+tanggal_berlaku: '2005-02-23'
+lembaran_negara: 'LLSETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42555
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73213/PERPRES%20NO%2021%20TH%202005.pdf
+    bpk_file_id: 73213
+    filename: PERPRES NO 21 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_21_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 632121743cd3baaa87257f0b81ac0c0e0d6399714c1f13b107bb7db489cda337
+    bytes: 38038
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_45_2006
+      citation: PERPRES No. 45 Tahun 2006
+      tentang: Tunjangan Jabatan Fungsional Pengawas Farmasi dan Makanan
+      url: https://peraturan.bpk.go.id/Details/41981/perpres-no-45-tahun-2006
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 26 Tahun 2003
+      tentang: Tunjangan Jabatan Fungsional Pengawas Farmasi Dan Makanan
+      url: https://peraturan.bpk.go.id/Details/56110/keppres-no-26-tahun-2003-tunjangan-jabatan-fungsional-pengawas-farmasi-dan-makan
+      note: null
+uji_materi: null

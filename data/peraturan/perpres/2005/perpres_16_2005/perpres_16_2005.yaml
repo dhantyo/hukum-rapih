@@ -1,0 +1,70 @@
+id: perpres_16_2005
+akn: /akn/id/act/perpres/2005/16
+type: perpres
+number: '16'
+year: 2005
+title: Peraturan Presiden Nomor 16 Tahun 2005 tentang Dewan Riset Nasional
+tentang: Dewan Riset Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-02-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42551/perpres-no-16-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73206/PERPRES%20NO%2016%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_16_2005_2005-02-07
+  kind: asli
+  source: official
+  date: '2005-02-07'
+  date_basis: tanggal_penetapan
+  text: perpres_16_2005_2005-02-07.txt
+  pasal_count: 25
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6387845d4d947cc439ae8b55c15db4870d084eb9d5f88ef080b939ce932852b6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_berlaku: '2005-02-07'
+lembaran_negara: 'LLSETKAB : 12 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42551
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73206/PERPRES%20NO%2016%20TH%202005.pdf
+    bpk_file_id: 73206
+    filename: PERPRES NO 16 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_16_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6387845d4d947cc439ae8b55c15db4870d084eb9d5f88ef080b939ce932852b6
+    bytes: 54344
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_112_2020
+      citation: PERPRES No. 112 Tahun 2020
+      tentang: Pembubaran Dewan Riset Nasional, Dewan Ketahanan Pangan, Badan Pengembangan
+        Wilayah Surabaya-Madura, Badan Standardisasi dan Akreditasi Nasional Keolahragaan,
+        Komisi Pengawas Haji Indonesia, Komite Ekonomi dan Industri Nasional, Badan
+        Pertimbangan Telekomunikasi, Komisi Nasional Lanjut Usia, Badan Olahraga Profesional
+        Indonesia, dan Badan Regulasi Telekomunikasi Indonesia
+      url: https://peraturan.bpk.go.id/Details/152721/perpres-no-112-tahun-2020
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 94 Tahun 1999
+      tentang: Dewan Riset Nasional
+      url: https://peraturan.bpk.go.id/Details/58476/keppres-no-94-tahun-1999-dewan-riset-nasional
+      note: null
+uji_materi: null

@@ -1,0 +1,54 @@
+id: perpres_39_2005
+akn: /akn/id/act/perpres/2005/39
+type: perpres
+number: '39'
+year: 2005
+title: Peraturan Presiden Nomor 39 Tahun 2005 tentang Rencana Kerja Pemerintah Tahun
+  2006
+tentang: Rencana Kerja Pemerintah Tahun 2006
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-05-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42571/perpres-no-39-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73231/PERPRES%20NO%2039%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_39_2005_2005-05-18
+  kind: asli
+  source: official
+  date: '2005-05-18'
+  date_basis: tanggal_penetapan
+  text: perpres_39_2005_2005-05-18.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 74a583e6419a27035d8456229bca7776a9abf6d1775fdd57d037bfa4be0f1f3e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9951
+tanggal_berlaku: '2005-05-18'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 42571
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73231/PERPRES%20NO%2039%20TH%202005.pdf
+    bpk_file_id: 73231
+    filename: PERPRES NO 39 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_39_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 74a583e6419a27035d8456229bca7776a9abf6d1775fdd57d037bfa4be0f1f3e
+    bytes: 51416
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

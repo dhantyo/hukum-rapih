@@ -1,0 +1,73 @@
+id: perpres_19_2005
+akn: /akn/id/act/perpres/2005/19
+type: perpres
+number: '19'
+year: 2005
+title: Peraturan Presiden Nomor 19 Tahun 2005 tentang Pembiayaan Sekunder Perumahan
+tentang: Pembiayaan Sekunder Perumahan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-02-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42621/perpres-no-19-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73209/PERPRES%20NO%2019%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_19_2005_2005-02-07
+  kind: asli
+  source: official
+  date: '2005-02-07'
+  date_basis: tanggal_penetapan
+  text: perpres_19_2005_2005-02-07.txt
+  pasal_count: 24
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0048f45cacd3712a26f96d626422a504eab06f2801ffd0f6413629b7d6e6f1a8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '2005-02-07'
+tanggal_berlaku: '2005-02-07'
+lembaran_negara: LN. 2005 No. 21, TLN No. 4479
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 42621
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73209/PERPRES%20NO%2019%20TH%202005.pdf
+    bpk_file_id: 73209
+    filename: PERPRES NO 19 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_19_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0048f45cacd3712a26f96d626422a504eab06f2801ffd0f6413629b7d6e6f1a8
+    bytes: 102886
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_100_2020
+      citation: PERPRES No. 100 Tahun 2020
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 19 Tahun 2005 Tentang
+        Pembiayaan Sekunder Perumahan
+      url: https://peraturan.bpk.go.id/Details/148466/perpres-no-100-tahun-2020
+      note: null
+    - id: perpres_101_2016
+      citation: PERPRES No. 101 Tahun 2016
+      tentang: Perubahan Kedua Atas Peraturan Presiden Nomor 19 Tahun 2005 Tentang
+        Pembiayaan Sekunder Perumahan
+      url: https://peraturan.bpk.go.id/Details/41005/perpres-no-101-tahun-2016
+      note: null
+    - id: perpres_1_2008
+      citation: PERPRES No. 1 Tahun 2008
+      tentang: Perubahan Peraturan Presiden Nomor 19 Tahun 2005 tentang Pembiayaan
+        Sekunder Perumahan
+      url: https://peraturan.bpk.go.id/Details/42189/perpres-no-1-tahun-2008
+      note: null
+uji_materi: null

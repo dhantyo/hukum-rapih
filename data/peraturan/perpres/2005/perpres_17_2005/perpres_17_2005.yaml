@@ -1,0 +1,61 @@
+id: perpres_17_2005
+akn: /akn/id/act/perpres/2005/17
+type: perpres
+number: '17'
+year: 2005
+title: Peraturan Presiden Nomor 17 Tahun 2005 tentang Komisi Kepolisian Nasional
+tentang: Komisi Kepolisian Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-02-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42552/perpres-no-17-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73207/PERPRES%20NO%2017%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_17_2005_2005-02-07
+  kind: asli
+  source: official
+  date: '2005-02-07'
+  date_basis: tanggal_penetapan
+  text: perpres_17_2005_2005-02-07.txt
+  pasal_count: 18
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 541fa1d9ff39060e672f63fa84feecfa1ae68dc3480a6309cc80839665207a09
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_pengundangan: '2005-02-07'
+tanggal_berlaku: '2005-02-07'
+lembaran_negara: 'LLSETKAB : 8 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42552
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73207/PERPRES%20NO%2017%20TH%202005.pdf
+    bpk_file_id: 73207
+    filename: PERPRES NO 17 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_17_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 541fa1d9ff39060e672f63fa84feecfa1ae68dc3480a6309cc80839665207a09
+    bytes: 39663
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_17_2011
+      citation: PERPRES No. 17 Tahun 2011
+      tentang: Komisi Kepolisian Nasional
+      url: https://peraturan.bpk.go.id/Details/41194/perpres-no-17-tahun-2011
+      note: null
+uji_materi: null

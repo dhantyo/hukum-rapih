@@ -1,0 +1,54 @@
+id: perpres_51_2005
+akn: /akn/id/act/perpres/2005/51
+type: perpres
+number: '51'
+year: 2005
+title: Peraturan Presiden Nomor 51 Tahun 2005 tentang Sekretariat Jenderal Dewan Perwakilan
+  Daerah Republik Indonesia
+tentang: Sekretariat Jenderal Dewan Perwakilan Daerah Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-08-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42580/perpres-no-51-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73243/PERPRES%20NO%2051%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_51_2005_2005-08-03
+  kind: asli
+  source: official
+  date: '2005-08-03'
+  date_basis: tanggal_penetapan
+  text: perpres_51_2005_2005-08-03.txt
+  pasal_count: 16
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3a01e888ab6428b29d3813505061ccb54d7adfd5d1ac1afd65cdc7d5858e5f38
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_berlaku: '2005-08-03'
+lembaran_negara: 'LLSETKAB : 7 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 42580
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73243/PERPRES%20NO%2051%20TH%202005.pdf
+    bpk_file_id: 73243
+    filename: PERPRES NO 51 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_51_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3a01e888ab6428b29d3813505061ccb54d7adfd5d1ac1afd65cdc7d5858e5f38
+    bytes: 51518
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

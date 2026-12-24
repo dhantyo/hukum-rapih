@@ -1,0 +1,56 @@
+id: perpres_3_2005
+akn: /akn/id/act/perpres/2005/3
+type: perpres
+number: '3'
+year: 2005
+title: Peraturan Presiden Nomor 3 Tahun 2005 tentang Pengesahan Persetujuan Perdagangan
+  Antara Pemerintah Republik Indonesia dan Pemerintah Republik Tajikistan
+tentang: Pengesahan Persetujuan Perdagangan Antara Pemerintah Republik Indonesia dan
+  Pemerintah Republik Tajikistan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-01-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42616/perpres-no-3-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73192/PERPRES%20NO%203%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_3_2005_2005-01-17
+  kind: asli
+  source: official
+  date: '2005-01-17'
+  date_basis: tanggal_penetapan
+  text: perpres_3_2005_2005-01-17.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 98c5df129c96f28d626fb6031fc0c1e5d01fc85b164b927066d4032fdd7e98dc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9885
+tanggal_pengundangan: '2005-01-17'
+tanggal_berlaku: '2005-01-17'
+lembaran_negara: 'LN. 2005/No. 6, LLSETKAB : 3 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 42616
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73192/PERPRES%20NO%203%20TH%202005.pdf
+    bpk_file_id: 73192
+    filename: PERPRES NO 3 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_3_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 98c5df129c96f28d626fb6031fc0c1e5d01fc85b164b927066d4032fdd7e98dc
+    bytes: 22319
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

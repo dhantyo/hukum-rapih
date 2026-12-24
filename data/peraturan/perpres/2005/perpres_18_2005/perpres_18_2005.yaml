@@ -1,0 +1,60 @@
+id: perpres_18_2005
+akn: /akn/id/act/perpres/2005/18
+type: perpres
+number: '18'
+year: 2005
+title: Peraturan Presiden Nomor 18 Tahun 2005 tentang Komisi Kejaksaan Republik Indonesia
+tentang: Komisi Kejaksaan Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-02-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42553/perpres-no-18-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73208/PERPRES%20NO%2018%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_18_2005_2005-02-07
+  kind: asli
+  source: official
+  date: '2005-02-07'
+  date_basis: tanggal_penetapan
+  text: perpres_18_2005_2005-02-07.txt
+  pasal_count: 29
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9129678453ae8b4b58b8b8c04493084a2bcf85a965751699823331feb0121b81
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+tanggal_berlaku: '2005-02-07'
+lembaran_negara: 'LLSETKAB : 15 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42553
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73208/PERPRES%20NO%2018%20TH%202005.pdf
+    bpk_file_id: 73208
+    filename: PERPRES NO 18 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_18_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9129678453ae8b4b58b8b8c04493084a2bcf85a965751699823331feb0121b81
+    bytes: 85265
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_18_2011
+      citation: PERPRES No. 18 Tahun 2011
+      tentang: Komisi Kejaksaan Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/41193/perpres-no-18-tahun-2011
+      note: null
+uji_materi: null

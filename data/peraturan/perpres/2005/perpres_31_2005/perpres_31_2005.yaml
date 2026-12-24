@@ -1,0 +1,105 @@
+id: perpres_31_2005
+akn: /akn/id/act/perpres/2005/31
+type: perpres
+number: '31'
+year: 2005
+title: Peraturan Presiden Nomor 31 Tahun 2005 tentang Sekretariat Negara dan Sekretariat
+  Kabinet
+tentang: Sekretariat Negara dan Sekretariat Kabinet
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-04-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42565/perpres-no-31-tahun-2005-sekretariat-negara-dan-sekretariat-kabinet
+source_pdf_url: https://peraturan.bpk.go.id/Download/73223/PERPRES%20NO%2031%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_31_2005_2005-04-19
+  kind: asli
+  source: official
+  date: '2005-04-19'
+  date_basis: tanggal_penetapan
+  text: perpres_31_2005_2005-04-19.txt
+  pasal_count: 52
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ec7b9ae608a97877f3a4ead04df65c8ed13a8be4c4682e9164c7c5305d052def
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_berlaku: '2005-04-19'
+lembaran_negara: 'LLSETKAB : 29 HLM'
+subjek: KETATANEGARAAN, KENEGARAAN - STRUKTUR ORGANISASI
+bpk:
+  id: 42565
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73223/PERPRES%20NO%2031%20TH%202005.pdf
+    bpk_file_id: 73223
+    filename: PERPRES NO 31 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_31_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ec7b9ae608a97877f3a4ead04df65c8ed13a8be4c4682e9164c7c5305d052def
+    bytes: 179293
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_19_2007
+      citation: PERPRES No. 19 Tahun 2007
+      tentang: Perubahan atas Peraturan Presiden Nomor 31 Tahun 2005 tentang Sekretariat
+        Negara dan Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/68825/perpres-no-19-tahun-2007
+      note: null
+    Diubah sebagian dengan:
+    - id: perpres_3_2011
+      citation: Perpres No. 3 Tahun 2011
+      tentang: Staf Khusus Presiden dan Staf Khusus Wakil Presiden
+      url: https://peraturan.bpk.go.id/Details/41139/perpres-no-3-tahun-2011-staf-khusus-presiden-dan-staf-khusus-wakil-presiden
+      note: null
+    - id: perpres_82_2010
+      citation: PERPRES No. 82 Tahun 2010
+      tentang: Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/41085/perpres-no-82-tahun-2010
+      note: null
+    - id: perpres_58_2010
+      citation: PERPRES No. 58 Tahun 2010
+      tentang: Kementerian Sekretariat Negara
+      url: https://peraturan.bpk.go.id/Details/41065/perpres-no-58-tahun-2010
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 52 Tahun 2001
+      tentang: Perubahan Atas Keputusan Presiden Nomor 117 Tahun 2000 Tentang Sekretariat
+        Negara
+      url: https://peraturan.bpk.go.id/Details/57198/keppres-no-52-tahun-2001-perubahan-atas-keputusan-presiden-nomor-117-tahun-2000
+      note: null
+    - id: null
+      citation: Keppres No. 68 Tahun 2000
+      tentang: Sekretariat Presiden
+      url: https://peraturan.bpk.go.id/Details/57936/keppres-no-68-tahun-2000-sekretariat-presiden
+      note: null
+    - id: null
+      citation: Keppres No. 117 Tahun 2000
+      tentang: Sekretariat Negara
+      url: https://peraturan.bpk.go.id/Details/58134/keppres-no-117-tahun-2000-sekretariat-negara
+      note: null
+    - id: null
+      citation: Keppres No. 111 Tahun 2000
+      tentang: Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/58049/keppres-no-111-tahun-2000-sekretariat-kabinet
+      note: null
+    - id: null
+      citation: Keppres No. 156 Tahun 1999
+      tentang: Kedudukan, Tugas, Fungsi, Susunan Organisasi Dan Tata Kerja Sekretariat
+        Militer Presiden
+      url: https://peraturan.bpk.go.id/Details/58818/keppres-no-156-tahun-1999-kedudukan-tugas-fungsi-susunan-organisasi-dan-tata-ker
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: perpres_7_2005
+akn: /akn/id/act/perpres/2005/7
+type: perpres
+number: '7'
+year: 2005
+title: Peraturan Presiden Nomor 7 Tahun 2005 tentang Rencana Pembangunan Jangka Menengah
+  Nasional Tahun 2004-2009
+tentang: Rencana Pembangunan Jangka Menengah Nasional Tahun 2004-2009
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-01-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42620/perpres-no-7-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73197/PERPRES%20NO%207%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_7_2005_2005-01-19
+  kind: asli
+  source: official
+  date: '2005-01-19'
+  date_basis: tanggal_penetapan
+  text: perpres_7_2005_2005-01-19.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c70d835d84ffbbaa06b764f24084480f9560c64d641306e2fbc94ae76a188909
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9938
+tanggal_pengundangan: '2005-01-19'
+tanggal_berlaku: '2005-01-19'
+lembaran_negara: 'LN. 2005/No. 11, LLSETKAB : 4 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 42620
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73197/PERPRES%20NO%207%20TH%202005.pdf
+    bpk_file_id: 73197
+    filename: PERPRES NO 7 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_7_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c70d835d84ffbbaa06b764f24084480f9560c64d641306e2fbc94ae76a188909
+    bytes: 28959
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

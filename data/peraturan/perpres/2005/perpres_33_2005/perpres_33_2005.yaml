@@ -1,0 +1,58 @@
+id: perpres_33_2005
+akn: /akn/id/act/perpres/2005/33
+type: perpres
+number: '33'
+year: 2005
+title: Peraturan Presiden Nomor 33 Tahun 2005 tentang Pengesahan Beijing Amendment
+  To The Montreal Protocol On Substances That Deplete The Ozone Layer (Amendemen Beijing
+  atas Protokol Montreal Tentang Bahan-bahan yang Merusak Lapisan Ozon)
+tentang: Pengesahan Beijing Amendment To The Montreal Protocol On Substances That
+  Deplete The Ozone Layer (Amendemen Beijing atas Protokol Montreal Tentang Bahan-bahan
+  yang Merusak Lapisan Ozon)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-04-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42622/perpres-no-33-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73225/PERPRES%20NO%2033%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_33_2005_2005-04-21
+  kind: asli
+  source: official
+  date: '2005-04-21'
+  date_basis: tanggal_penetapan
+  text: perpres_33_2005_2005-04-21.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: df5a821eaf56807c4b0388383f661b6da4568c515a0d16a46defcab6d74f0ff8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9951
+tanggal_pengundangan: '2005-04-21'
+tanggal_berlaku: '2005-04-21'
+lembaran_negara: 'LN. 2005/No. 37, LLSETKAB : 37 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 42622
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73225/PERPRES%20NO%2033%20TH%202005.pdf
+    bpk_file_id: 73225
+    filename: PERPRES NO 33 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_33_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: df5a821eaf56807c4b0388383f661b6da4568c515a0d16a46defcab6d74f0ff8
+    bytes: 56681
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

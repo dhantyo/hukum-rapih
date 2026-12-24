@@ -1,0 +1,66 @@
+id: perpres_22_2005
+akn: /akn/id/act/perpres/2005/22
+type: perpres
+number: '22'
+year: 2005
+title: Peraturan Presiden Nomor 22 Tahun 2005 tentang Harga Jual Eceran Bahan Bakar
+  Minyak Dalam Negeri
+tentang: Harga Jual Eceran Bahan Bakar Minyak Dalam Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-02-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42556/perpres-no-22-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73214/PERPRES%20NO%2022%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_22_2005_2005-02-28
+  kind: asli
+  source: official
+  date: '2005-02-28'
+  date_basis: tanggal_penetapan
+  text: perpres_22_2005_2005-02-28.txt
+  pasal_count: 15
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ff53d23e307f39d9de96ee2eb75cbb2a0fb03f96d00400776424b7818163cc43
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9981
+tanggal_berlaku: '2005-03-01'
+lembaran_negara: 'LLSETKAB : 8 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 42556
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73214/PERPRES%20NO%2022%20TH%202005.pdf
+    bpk_file_id: 73214
+    filename: PERPRES NO 22 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_22_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ff53d23e307f39d9de96ee2eb75cbb2a0fb03f96d00400776424b7818163cc43
+    bytes: 85856
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_55_2005
+      citation: PERPRES No. 55 Tahun 2005
+      tentang: Harga Jual Eceran Bahan Bakar Minyak Dalam Negeri
+      url: https://peraturan.bpk.go.id/Details/42584/perpres-no-55-tahun-2005
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 90 Tahun 2002
+      tentang: Harga Jual Eceran Bahan Bakar Minyak Dalam Negeri
+      url: https://peraturan.bpk.go.id/Details/56868/keppres-no-90-tahun-2002-harga-jual-eceran-bahan-bakar-minyak-dalam-negeri
+      note: null
+uji_materi: null

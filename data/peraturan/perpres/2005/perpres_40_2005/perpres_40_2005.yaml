@@ -1,0 +1,77 @@
+id: perpres_40_2005
+akn: /akn/id/act/perpres/2005/40
+type: perpres
+number: '40'
+year: 2005
+title: Peraturan Presiden Nomor 40 Tahun 2005 tentang Staf Khusus Presiden
+tentang: Staf Khusus Presiden
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-05-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42572/perpres-no-40-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73232/PERPRES%20NO%2040%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_40_2005_2005-05-19
+  kind: asli
+  source: official
+  date: '2005-05-19'
+  date_basis: tanggal_penetapan
+  text: perpres_40_2005_2005-05-19.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d9480086682a48552d1d2796311c62bb2fddeec86b94c1eb5d508561366fe3e1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_berlaku: '2005-05-19'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 42572
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73232/PERPRES%20NO%2040%20TH%202005.pdf
+    bpk_file_id: 73232
+    filename: PERPRES NO 40 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_40_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d9480086682a48552d1d2796311c62bb2fddeec86b94c1eb5d508561366fe3e1
+    bytes: 58665
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_3_2011
+      citation: Perpres No. 3 Tahun 2011
+      tentang: Staf Khusus Presiden dan Staf Khusus Wakil Presiden
+      url: https://peraturan.bpk.go.id/Details/41139/perpres-no-3-tahun-2011-staf-khusus-presiden-dan-staf-khusus-wakil-presiden
+      note: null
+    Diubah dengan:
+    - id: perpres_9_2008
+      citation: PERPRES No. 9 Tahun 2008
+      tentang: Perubahan Kedua Perpres Nomor 40 Tahun 2005 Tentang Staf Khusus Presiden
+      url: https://peraturan.bpk.go.id/Details/42196/perpres-no-9-tahun-2008
+      note: null
+    - id: perpres_56_2008
+      citation: PERPRES No. 56 Tahun 2008
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 40 Tahun 2005 tentang
+        Staf Khusus Presiden
+      url: https://peraturan.bpk.go.id/Details/42231/perpres-no-56-tahun-2008
+      note: null
+    - id: perpres_97_2007
+      citation: PERPRES No. 97 Tahun 2007
+      tentang: Perubahan Peraturan Presiden Nomor 40 Tahun 2005 Tentang Staf Khusus
+        Presiden
+      url: https://peraturan.bpk.go.id/Details/42147/perpres-no-97-tahun-2007
+      note: null
+uji_materi: null

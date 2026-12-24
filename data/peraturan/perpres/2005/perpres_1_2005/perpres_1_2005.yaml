@@ -1,0 +1,69 @@
+id: perpres_1_2005
+akn: /akn/id/act/perpres/2005/1
+type: perpres
+number: '1'
+year: 2005
+title: Peraturan Presiden Nomor 1 Tahun 2005 tentang Tunjangan Jabatan Fungsional
+  Pekerja Sosial
+tentang: Tunjangan Jabatan Fungsional Pekerja Sosial
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-01-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42542/perpres-no-1-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73190/PERPRES%20NO%201%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_2005_2005-01-04
+  kind: asli
+  source: official
+  date: '2005-01-04'
+  date_basis: tanggal_penetapan
+  text: perpres_1_2005_2005-01-04.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 854506481f9011dd444f218e53e8e5fd979bff6609d857d575b1ff4d2dfb189d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.995
+tanggal_berlaku: '2005-01-04'
+lembaran_negara: 'LLSETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42542
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73190/PERPRES%20NO%201%20TH%202005.pdf
+    bpk_file_id: 73190
+    filename: PERPRES NO 1 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_1_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 854506481f9011dd444f218e53e8e5fd979bff6609d857d575b1ff4d2dfb189d
+    bytes: 54923
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_54_2006
+      citation: PERPRES No. 54 Tahun 2006
+      tentang: Tunjangan Jabatan Fungsional Pekerja Sosial
+      url: https://peraturan.bpk.go.id/Details/41990/perpres-no-54-tahun-2006
+      note: null
+    Mengubah sebagian:
+    - id: null
+      citation: Keppres No. 31 Tahun 1993
+      tentang: Tunjangan Penilai Pajak Bumi Dan Bangunan, Pemeriksa Bea Dan Cukai,
+        Pengawas Ketenagakerjaan, Pengamat Meteorologi Dan Geofisika, Penyuluh Kehutanan,
+        Juru Penerang, Pekerja Sosial, Dan Pengawas Keuangan Dan Pembangunan
+      url: https://peraturan.bpk.go.id/Details/62142/keppres-no-31-tahun-1993-tunjangan-penilai-pajak-bumi-dan-bangunan-pemeriksa-bea
+      note: null
+uji_materi: null
