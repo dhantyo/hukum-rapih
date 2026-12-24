@@ -1,11 +1,11 @@
 import { useLocation } from "@solidjs/router";
 import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import { createEffect } from "solid-js";
+import { createEffect, onSettled } from "solid-js";
 
 import { foldAtTop, keepInView } from "../lib/fold-motion.ts";
 import { SKIPPED_BOX, useSkippedSizes } from "../lib/fold-sizes.ts";
-import { holdHash, whenInPage } from "../lib/hash-landing.ts";
+import { holdHash, repeatedHash, whenInPage } from "../lib/hash-landing.ts";
 import { collapse } from "../styles/collapse.ts";
 import { css } from "../styles/css.ts";
 import { fold, foldHead } from "../styles/markers.stylex.ts";
@@ -129,6 +129,25 @@ const revealTarget = (target: Element) => {
   holdHash(target);
 };
 
+const landAgain = (event: MouseEvent) => {
+  const link =
+    event.target instanceof Element ? event.target.closest("a[href]") : null;
+
+  const plain =
+    event.button === 0 &&
+    !(event.metaKey || event.ctrlKey || event.shiftKey || event.altKey);
+
+  const id =
+    plain && link instanceof HTMLAnchorElement
+      ? repeatedHash(link.href, location.href)
+      : undefined;
+
+  if (id !== undefined) {
+    event.preventDefault();
+    whenInPage(id, revealTarget);
+  }
+};
+
 /** One listener each for the whole text, whatever its length. */
 export const useFolds = (
   options: {
@@ -145,6 +164,14 @@ export const useFolds = (
       return id === "" ? undefined : whenInPage(id, revealTarget);
     }
   );
+
+  onSettled(() => {
+    document.addEventListener("click", landAgain, { capture: true });
+
+    return () => {
+      document.removeEventListener("click", landAgain, { capture: true });
+    };
+  });
 
   useSkippedSizes(options);
 };

@@ -12,7 +12,10 @@ export const chapterAt = (
   above: ReadonlySet<string>
 ) => chapters.findLast((id) => above.has(id));
 
-const ABOVE_LINE = "100000% 0px -70% 0px";
+/** How far down the window the reading line is, as a share of its height: the BAB being read is the last whose heading is above it. */
+export const READING_LINE = 0.3;
+
+const ABOVE_LINE = `100000% 0px -${(1 - READING_LINE) * 100}% 0px`;
 
 /** The BAB being read as a key: `here[id]` is true for it and reads nothing else, so a row that
  * reads only its own id re-runs only when its own answer flips. */
