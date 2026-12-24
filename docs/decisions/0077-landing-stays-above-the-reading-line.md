@@ -1,4 +1,4 @@
-# 0076 A landing stays above the reading line, and a repeated click lands again
+# 0077 A landing stays above the reading line, and a repeated click lands again
 
 Date: 2026-12-24 · Decided by the owner ("do all" of the open contents-panel bugs); change by Claude
 
