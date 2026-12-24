@@ -40,8 +40,8 @@ Penjelasan and the Lampiran. The plan keeps this and fills in what the survey fo
 | Bab, Bagian, Paragraf, Pasal, ayat, list items | `chapter`, `part`, `subpart`, `article`, `paragraph`, `point` | CHAPTER, PART, SUBPART, ART, PARA, POINT | done |
 | Buku | `book` | BOOK | not read |
 | Group heading without Bab (`Aturan umum.`) | `crossHeading` | CROSSHEADING | text |
-| Diktum units (`PERTAMA.` …) | `article` numbered `PERTAMA` | ART | not read |
-| Unnumbered Pasal (`Pasal penutup.`) | `article` without `num`, heading kept | ART | partly |
+| Diktum units (`PERTAMA.` …) | `article` without `num`, the word as its `heading` | ART | a body of diktum only (rule S50); Roman `I.` `II.` not read |
+| Unnumbered Pasal (`Pasal penutup.`) | `article` without `num`, heading kept | ART | done (rule S49) |
 | Quoted units in an amendment or omnibus change | `mod` holding `quotedStructure` | QUOTE (Bluebell writes `embeddedStructure`) | flat text |
 | Agar-formula, signatures, approval decisions | `conclusions`: `formula`, `blockContainer` with `signature` (`role`, `person`, `date`, `location`) | CONCLUSIONS | text lines |
 | Penjelasan | `attachment` → `doc name="penjelasan"` | ATTACHMENT | done (decision 0021) |

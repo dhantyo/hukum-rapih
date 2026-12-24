@@ -59,7 +59,10 @@ export const ArticleSection = (props: {
   explanation?: JSX.Element;
   children: JSX.Element;
 }) => {
-  const heading = () => `Pasal ${props.node.num ?? ""}`.trim();
+  const heading = () =>
+    !isPresent(props.node.num) && isPresent(props.node.heading)
+      ? props.node.heading
+      : `Pasal ${props.node.num ?? ""}`.trim();
 
   return (
     <Fold

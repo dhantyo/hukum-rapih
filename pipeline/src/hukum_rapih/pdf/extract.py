@@ -412,6 +412,11 @@ def is_page_turn(line: str) -> bool:
 CATCHWORD_ZONE = 2  # only the last lines of a page
 
 
+# a symbol whose font maps it to a control code: not a character XML can hold, and the printed one
+# is not known, so it is the replacement mark (2026-12-24: the θ of Perpres 38/2014's radio rules)
+CONTROL_CHAR_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
+
+
 def clean_lines(pages: list[list[str]], stats: dict | None = None) -> list[str]:
     """``stats`` from ``page_lines``: misread words of its OCR'd pages (``ocr_scanned``) are
     corrected (ocr_fix.py) once headers and page numbers are gone, so they are judged on the
@@ -433,7 +438,7 @@ def clean_lines(pages: list[list[str]], stats: dict | None = None) -> list[str]:
         if is_page_turn(ln) and any(_announces(ln, o) for o in near):
             continue
         kept.append(_cut_page_turn_tail(ln, near))
-    return kept
+    return [CONTROL_CHAR_RE.sub("\ufffd", ln) for ln in kept]
 
 
 def _cut_page_turn_tail(ln: str, near: list[str]) -> str:

@@ -80,13 +80,20 @@ def _flatten(article: Node) -> list[PasalLine]:
     return lines
 
 
+def article_label(node: Node) -> str:
+    """"Pasal 5", or a pasal named by words as printed ("Pasal tunggal", rule S49)."""
+    if node.get("num") is None and node.get("heading"):
+        return node["heading"]
+    return f"Pasal {_js(node.get('num'))}"
+
+
 def collect_pasal(nodes: list[Node], chapter: str | None = None,
                   out: list[Pasal] | None = None) -> list[Pasal]:
     """Every article of a reader tree in reading order, each with the chapter it sits in."""
     out = [] if out is None else out
     for node in nodes:
         if node["tag"] == "article":
-            out.append(Pasal(f"Pasal {_js(node.get('num'))}", node.get("num") or "",
+            out.append(Pasal(article_label(node), node.get("num") or "",
                              node.get("eId") or "", chapter, _flatten(node)))
         elif node["tag"] != "p":
             nested = f"BAB {_js(node.get('num'))}" if node["tag"] == "chapter" else chapter

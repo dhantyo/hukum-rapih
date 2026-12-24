@@ -126,3 +126,14 @@ def test_a_list_under_memutuskan_and_a_repeated_head_keep_their_parts():
     assert [el.get("class") for el in tree.iter("{*}recitals")] == ["menimbang", "menimbang"]
     assert heads(shown(mark(text)))[2:4] == [("Menimbang", ["blockList"]), ("Menimbang", ["blockList"])]
     assert heads(shown(mark(text)))[-1] == ("MEMUTUSKAN", ["blockList", ("Menetapkan", ["p"])])
+
+
+def test_a_number_printed_again_in_the_mengingat_gets_an_id_of_its_own():        # PP 6/1967
+    mengingat = ("  Mengingat:\n\n  BLOCKLIST\n    ITEM 1.\n      Pasal 5 ayat (2) Undang-undang Dasar;\n\n"
+                 "    ITEM 2.\n      Keputusan Menteri Perindustrian Tekstil:\n\n"
+                 "    ITEM 1.\n      Nomor 45/M/Kpts/XII/65;\n\n")
+    text = TEXT.replace("  Mengingat: Pasal 20, Pasal 21, dan Pasal 22A Undang-Undang Dasar Negara Republik Indonesia "
+                        "Tahun 1945;\n\n", mengingat)
+    citations = next(to_akn_tree(mark(text), URI).iter("{*}citations")).iterfind("{*}citation")
+    assert [c.get("eId") for c in citations] == ["preamble__cits_1__cit_1", "preamble__cits_1__cit_2",
+                                                 "preamble__cits_1__cit_1_2"]
