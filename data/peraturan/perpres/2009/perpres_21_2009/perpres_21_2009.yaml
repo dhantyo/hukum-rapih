@@ -1,0 +1,54 @@
+id: perpres_21_2009
+akn: /akn/id/act/perpres/2009/21
+type: perpres
+number: '21'
+year: 2009
+title: Peraturan Presiden Nomor 21 Tahun 2009 tentang Rencana Kerja Pemerintah Tahun
+  2010
+tentang: Rencana Kerja Pemerintah Tahun 2010
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-05-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42302/perpres-no-21-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70129/PERPRES%20No.21%20th%202009.zip
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_21_2009_2009-05-31
+  kind: asli
+  source: official
+  date: '2009-05-31'
+  date_basis: tanggal_penetapan
+  text: perpres_21_2009_2009-05-31.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7e3fd4e3fdeed9f8cc7479f5013e7965a19a96730f199fe34336ea7c0cd6fb9c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+tanggal_berlaku: '2009-05-31'
+lembaran_negara: 'LL SETKAB : 6 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 42302
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70129/PERPRES%20No.21%20th%202009.zip
+    bpk_file_id: 70129
+    filename: PERPRES No.21 th 2009.zip
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_21_2009_1_6.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7e3fd4e3fdeed9f8cc7479f5013e7965a19a96730f199fe34336ea7c0cd6fb9c
+    bytes: 32112
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

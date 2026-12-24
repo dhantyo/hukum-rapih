@@ -1,0 +1,55 @@
+id: perpres_39_2009
+akn: /akn/id/act/perpres/2009/39
+type: perpres
+number: '39'
+year: 2009
+title: Peraturan Presiden Nomor 39 Tahun 2009 tentang Tunjangan Jabatan Fungsional
+  Pengawas Mutu Hasil Pertanian
+tentang: Tunjangan Jabatan Fungsional Pengawas Mutu Hasil Pertanian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-08-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42313/perpres-no-39-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70187/PERPRES%20No.39%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_39_2009_2009-08-28
+  kind: asli
+  source: official
+  date: '2009-08-28'
+  date_basis: tanggal_penetapan
+  text: perpres_39_2009_2009-08-28.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9c2a5835718c8d2dc027487539ed2a6e146934701bb56d8422242ff65cb45332
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9953
+tanggal_berlaku: '2009-08-28'
+lembaran_negara: 'LL SETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42313
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70187/PERPRES%20No.39%20TH%202009.pdf
+    bpk_file_id: 70187
+    filename: PERPRES No.39 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_39_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9c2a5835718c8d2dc027487539ed2a6e146934701bb56d8422242ff65cb45332
+    bytes: 130035
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

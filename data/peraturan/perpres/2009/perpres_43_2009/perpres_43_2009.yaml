@@ -1,0 +1,55 @@
+id: perpres_43_2009
+akn: /akn/id/act/perpres/2009/43
+type: perpres
+number: '43'
+year: 2009
+title: Peraturan Presiden Nomor 43 Tahun 2009 tentang Pengambilalihan Aktivitas Bisnis
+  Tentara Nasional Indonesia
+tentang: Pengambilalihan Aktivitas Bisnis Tentara Nasional Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-10-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42317/perpres-no-43-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70195/PERPRES%20No.43%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_43_2009_2009-10-11
+  kind: asli
+  source: official
+  date: '2009-10-11'
+  date_basis: tanggal_penetapan
+  text: perpres_43_2009_2009-10-11.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6ec8ff58494bd432e959644751529c219e11efe5b8196e034fd1152fc7ad2002
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+tanggal_berlaku: '2009-10-11'
+lembaran_negara: 'LL SETKAB : 8 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 42317
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70195/PERPRES%20No.43%20TH%202009.pdf
+    bpk_file_id: 70195
+    filename: PERPRES No.43 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_43_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6ec8ff58494bd432e959644751529c219e11efe5b8196e034fd1152fc7ad2002
+    bytes: 55555
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

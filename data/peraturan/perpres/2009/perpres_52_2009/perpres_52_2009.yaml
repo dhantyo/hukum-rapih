@@ -1,0 +1,55 @@
+id: perpres_52_2009
+akn: /akn/id/act/perpres/2009/52
+type: perpres
+number: '52'
+year: 2009
+title: Peraturan Presiden Nomor 52 Tahun 2009 tentang Tambahan Penghasilan bagi Guru
+  Pegawai Negeri Sipil
+tentang: Tambahan Penghasilan bagi Guru Pegawai Negeri Sipil
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-12-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42348/perpres-no-52-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70326/PERPRES%20No.52%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_52_2009_2009-12-01
+  kind: asli
+  source: official
+  date: '2009-12-01'
+  date_basis: tanggal_penetapan
+  text: perpres_52_2009_2009-12-01.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 986ac83939c1f2c3c234d76800b664516f16fce75bd02efc948f9cf384a5d360
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_berlaku: '2009-12-01'
+lembaran_negara: 'LL SETKAB : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 42348
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70326/PERPRES%20No.52%20TH%202009.pdf
+    bpk_file_id: 70326
+    filename: PERPRES No.52 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_52_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 986ac83939c1f2c3c234d76800b664516f16fce75bd02efc948f9cf384a5d360
+    bytes: 34121
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

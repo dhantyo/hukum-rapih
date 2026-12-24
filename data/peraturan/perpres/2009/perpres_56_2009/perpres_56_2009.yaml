@@ -1,0 +1,56 @@
+id: perpres_56_2009
+akn: /akn/id/act/perpres/2009/56
+type: perpres
+number: '56'
+year: 2009
+title: Peraturan Presiden Nomor 56 Tahun 2009 tentang Pembukaan Perutusan Tetap Republik
+  Indonesia untuk Association Of Southeast Asia Nation (ASEAN) di Jakarta
+tentang: Pembukaan Perutusan Tetap Republik Indonesia untuk Association Of Southeast
+  Asia Nation (ASEAN) di Jakarta
+short_name: null
+status: berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42324/perpres-no-56-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70355/PERPRES%20No.56%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_56_2009_2009
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: perpres_56_2009_2009.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0caed482b860e1c06196640d4e2ae310241f687a383cd64c0ac4fcb88df8325c
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9921
+lembaran_negara: 'LL SETKAB : 4 HLM'
+subjek: HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 42324
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70355/PERPRES%20No.56%20TH%202009.pdf
+    bpk_file_id: 70355
+    filename: PERPRES No.56 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_56_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0caed482b860e1c06196640d4e2ae310241f687a383cd64c0ac4fcb88df8325c
+    bytes: 33521
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

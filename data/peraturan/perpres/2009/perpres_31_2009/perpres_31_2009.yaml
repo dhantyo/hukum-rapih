@@ -1,0 +1,73 @@
+id: perpres_31_2009
+akn: /akn/id/act/perpres/2009/31
+type: perpres
+number: '31'
+year: 2009
+title: Peraturan Presiden Nomor 31 Tahun 2009 tentang Biaya Penyelenggaraan Ibadah
+  Haji Tahun 1430 H/2009 M
+tentang: Biaya Penyelenggaraan Ibadah Haji Tahun 1430 H/2009 M
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-07-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42327/perpres-no-31-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70167/PERPRES%20No.31%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_31_2009_2009-07-03
+  kind: asli
+  source: official
+  date: '2009-07-03'
+  date_basis: tanggal_penetapan
+  text: perpres_31_2009_2009-07-03.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 387ec14597187688b7d3d10089ed32e2b5958fc73f704ec474c7ed21b321d507
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_berlaku: '2009-07-03'
+lembaran_negara: 'LL SETKAB : 7 HLM'
+subjek: KEAGAMAAN, IBADAH, DAN PENYELENGGARAAN HAJI
+bpk:
+  id: 42327
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70167/PERPRES%20No.31%20TH%202009.pdf
+    bpk_file_id: 70167
+    filename: PERPRES No.31 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_31_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 387ec14597187688b7d3d10089ed32e2b5958fc73f704ec474c7ed21b321d507
+    bytes: 37543
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_51_2010
+      citation: PERPRES No. 51 Tahun 2010
+      tentang: Biaya Penyelenggaraan Ibadah Haji Tahun 1431H/2010 M
+      url: https://peraturan.bpk.go.id/Details/41060/perpres-no-51-tahun-2010
+      note: null
+    Diubah dengan:
+    - id: perpres_41_2009
+      citation: PERPRES No. 41 Tahun 2009
+      tentang: Perubahan atas Peraturan Presiden Nomor 31 Tahun 2009 tentang Biaya
+        Penyelenggaraan Ibadah Haji Tahun 1430 H / 2009 M
+      url: https://peraturan.bpk.go.id/Details/42315/perpres-no-41-tahun-2009
+      note: null
+    Mencabut:
+    - id: perpres_53_2008
+      citation: PERPRES No. 53 Tahun 2008
+      tentang: Biaya Penyelenggaraan Ibadah Haji Tahun 1429 H/2008 M
+      url: https://peraturan.bpk.go.id/Details/42241/perpres-no-53-tahun-2008
+      note: null
+uji_materi: null

@@ -1,0 +1,59 @@
+id: perpres_51_2009
+akn: /akn/id/act/perpres/2009/51
+type: perpres
+number: '51'
+year: 2009
+title: Peraturan Presiden Nomor 51 Tahun 2009 tentang Rincian Anggaran Belanja Pemerintah
+  Pusat Tahun Anggaran 2010
+tentang: Rincian Anggaran Belanja Pemerintah Pusat Tahun Anggaran 2010
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-11-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42321/perpres-no-51-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/258345/PERPRES%20No.51%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_51_2009_2009-11-27
+  kind: asli
+  source: official
+  date: '2009-11-27'
+  date_basis: tanggal_penetapan
+  text: perpres_51_2009_2009-11-27.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7b4df98b78b6d7dc8e38c30ab6320de6e12ae726b165be1501c5355e1ac22292
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0056
+tanggal_berlaku: '2009-11-27'
+lembaran_negara: 'LL SETKAB : 5 HLM'
+subjek: APBN
+bpk:
+  id: 42321
+  files:
+  - url: https://peraturan.bpk.go.id/Download/258345/PERPRES%20No.51%20TH%202009.pdf
+    bpk_file_id: 258345
+    filename: PERPRES No.51 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_51_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7b4df98b78b6d7dc8e38c30ab6320de6e12ae726b165be1501c5355e1ac22292
+    bytes: 585122
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

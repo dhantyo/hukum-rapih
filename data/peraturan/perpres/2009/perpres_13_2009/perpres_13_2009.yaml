@@ -1,0 +1,67 @@
+id: perpres_13_2009
+akn: /akn/id/act/perpres/2009/13
+type: perpres
+number: '13'
+year: 2009
+title: Peraturan Presiden Nomor 13 Tahun 2009 tentang Koordinasi Penanggulangan Kemiskinan
+tentang: Koordinasi Penanggulangan Kemiskinan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42296/perpres-no-13-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70102/PERPRES%20No.13%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_13_2009_2009-03-27
+  kind: asli
+  source: official
+  date: '2009-03-27'
+  date_basis: tanggal_penetapan
+  text: perpres_13_2009_2009-03-27.txt
+  pasal_count: 41
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4bd2b26f36f0824aae7d42f63f36e77fafc9e7fff081ab803ce7bd1a42fd122a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_berlaku: '2009-03-27'
+lembaran_negara: 'LL SETKAB : 23 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - BANTUAN,
+  SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 42296
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70102/PERPRES%20No.13%20TH%202009.pdf
+    bpk_file_id: 70102
+    filename: PERPRES No.13 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_13_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4bd2b26f36f0824aae7d42f63f36e77fafc9e7fff081ab803ce7bd1a42fd122a
+    bytes: 83118
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_15_2010
+      citation: PERPRES No. 15 Tahun 2010
+      tentang: Percepatan Penanggulangan Kemiskinan
+      url: https://peraturan.bpk.go.id/Details/41038/perpres-no-15-tahun-2010
+      note: null
+    Mencabut:
+    - id: perpres_54_2005
+      citation: PERPRES No. 54 Tahun 2005
+      tentang: Tim Koordinasi Penanggulangan Kemiskinan
+      url: https://peraturan.bpk.go.id/Details/42583/perpres-no-54-tahun-2005
+      note: null
+uji_materi: null

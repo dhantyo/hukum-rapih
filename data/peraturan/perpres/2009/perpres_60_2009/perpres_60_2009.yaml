@@ -1,0 +1,61 @@
+id: perpres_60_2009
+akn: /akn/id/act/perpres/2009/60
+type: perpres
+number: '60'
+year: 2009
+title: Peraturan Presiden Nomor 60 Tahun 2009 tentang Perubahan Sekolah Tinggi Seni
+  Indonesia Padangpanjang Menjadi Institut Seni Indonesia Padangpanjang
+tentang: Perubahan Sekolah Tinggi Seni Indonesia Padangpanjang Menjadi Institut Seni
+  Indonesia Padangpanjang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42347/perpres-no-60-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70367/PERPRES%20No.60%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_60_2009_2009-12-31
+  kind: asli
+  source: official
+  date: '2009-12-31'
+  date_basis: tanggal_penetapan
+  text: perpres_60_2009_2009-12-31.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c3de547ab59e4980ecf54a3068a1dc0babdf191ceee62637e44d2d699c0f1a50
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9918
+tanggal_berlaku: '2009-12-31'
+lembaran_negara: 'LL SETKAB : 4 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 42347
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70367/PERPRES%20No.60%20TH%202009.pdf
+    bpk_file_id: 70367
+    filename: PERPRES No.60 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_60_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c3de547ab59e4980ecf54a3068a1dc0babdf191ceee62637e44d2d699c0f1a50
+    bytes: 46454
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 56 Tahun 1999
+      tentang: Pendirian Sekolah Tinggi Seni Indonesia Padang Panjang
+      url: https://peraturan.bpk.go.id/Details/58379/keppres-no-56-tahun-1999-pendirian-sekolah-tinggi-seni-indonesia-padang-panjang
+      note: null
+uji_materi: null

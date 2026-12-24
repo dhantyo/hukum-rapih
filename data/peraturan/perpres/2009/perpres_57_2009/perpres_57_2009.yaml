@@ -1,0 +1,62 @@
+id: perpres_57_2009
+akn: /akn/id/act/perpres/2009/57
+type: perpres
+number: '57'
+year: 2009
+title: Peraturan Presiden Nomor 57 Tahun 2009 tentang Pembukaan Kedutaan Besar Republik
+  Indonesia untuk Negara Republik Kazakhstan, Negara Republik Azerbaijan, Negara Kerajaan
+  Bahrain, Negara Kesultanan Oman, Negara Republik Mozambique, Negara Republik Panama,
+  Negara Republik Ekuador, Negara Bosnia dan Herzegovina, Negara Republik Kroasia,
+  dan Pembukaan Konsulat Republik Indonesia di Tawau, Malaysia
+tentang: Pembukaan Kedutaan Besar Republik Indonesia untuk Negara Republik Kazakhstan,
+  Negara Republik Azerbaijan, Negara Kerajaan Bahrain, Negara Kesultanan Oman, Negara
+  Republik Mozambique, Negara Republik Panama, Negara Republik Ekuador, Negara Bosnia
+  dan Herzegovina, Negara Republik Kroasia, dan Pembukaan Konsulat Republik Indonesia
+  di Tawau, Malaysia
+short_name: null
+status: berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42325/perpres-no-57-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70358/PERPRES%20No.57%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_57_2009_2009
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: perpres_57_2009_2009.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cb575db3f54b42f3717788d3368c20d64b7d62d3d5f426b72aa39e315a8aab8f
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9969
+lembaran_negara: 'LL SETKAB : 8 HLM'
+subjek: HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 42325
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70358/PERPRES%20No.57%20TH%202009.pdf
+    bpk_file_id: 70358
+    filename: PERPRES No.57 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_57_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cb575db3f54b42f3717788d3368c20d64b7d62d3d5f426b72aa39e315a8aab8f
+    bytes: 40424
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

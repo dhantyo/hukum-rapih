@@ -1,0 +1,62 @@
+id: perpres_58_2009
+akn: /akn/id/act/perpres/2009/58
+type: perpres
+number: '58'
+year: 2009
+title: Peraturan Presiden Nomor 58 Tahun 2009 tentang Peningkatan Konsulat Republik
+  Indonesia di Perth, Australia Menjadi Konsulat Jenderal Republik Indonesia
+tentang: Peningkatan Konsulat Republik Indonesia di Perth, Australia Menjadi Konsulat
+  Jenderal Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42326/perpres-no-58-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70363/PERPRES%20No.58%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_58_2009_2009
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: perpres_58_2009_2009.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e173e062a2482b8a618a93bb63bd4553699eae54b6d381c43ba151badd252417
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9934
+lembaran_negara: 'LL SETKAB : 4 HLM'
+subjek: HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 42326
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70363/PERPRES%20No.58%20TH%202009.pdf
+    bpk_file_id: 70363
+    filename: PERPRES No.58 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_58_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e173e062a2482b8a618a93bb63bd4553699eae54b6d381c43ba151badd252417
+    bytes: 33059
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 44 Tahun 1992
+      tentang: Pembukaan Konsulat Republik Indonesia Di Perth, Australia
+      url: https://peraturan.bpk.go.id/Details/102069/keppres-no-44-tahun-1992-pembukaan-konsulat-republik-indonesia-di-perth-australi
+      note: null
+uji_materi: null

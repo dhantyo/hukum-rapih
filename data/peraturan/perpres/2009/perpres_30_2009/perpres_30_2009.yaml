@@ -1,0 +1,56 @@
+id: perpres_30_2009
+akn: /akn/id/act/perpres/2009/30
+type: perpres
+number: '30'
+year: 2009
+title: Peraturan Presiden Nomor 30 Tahun 2009 tentang Tata Cara Pengangkatan dan Pemberhentian
+  Anggota Lembaga Perlindungan Saksi dan Korban
+tentang: Tata Cara Pengangkatan dan Pemberhentian Anggota Lembaga Perlindungan Saksi
+  dan Korban
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-06-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42349/perpres-no-30-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70158/PERPRES%20No.30%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_30_2009_2009-06-23
+  kind: asli
+  source: official
+  date: '2009-06-23'
+  date_basis: tanggal_penetapan
+  text: perpres_30_2009_2009-06-23.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e57925846cfb41253beb383082dd7b60dae73720976c29b91547d27ba8a798cf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_berlaku: '2009-06-23'
+lembaran_negara: 'LL SETKAB : 9 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - STRUKTUR ORGANISASI
+bpk:
+  id: 42349
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70158/PERPRES%20No.30%20TH%202009.pdf
+    bpk_file_id: 70158
+    filename: PERPRES No.30 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_30_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e57925846cfb41253beb383082dd7b60dae73720976c29b91547d27ba8a798cf
+    bytes: 39425
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

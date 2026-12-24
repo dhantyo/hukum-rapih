@@ -1,0 +1,56 @@
+id: perpres_42_2009
+akn: /akn/id/act/perpres/2009/42
+type: perpres
+number: '42'
+year: 2009
+title: Peraturan Presiden Nomor 42 Tahun 2009 tentang Tunjangan Jabatan Fungsional
+  Psikolog Klinis, Fisikawan Medis, dan Dokter Pendidik Klinis
+tentang: Tunjangan Jabatan Fungsional Psikolog Klinis, Fisikawan Medis, dan Dokter
+  Pendidik Klinis
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-09-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42316/perpres-no-42-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70194/PERPRES%20No.42%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_42_2009_2009-09-23
+  kind: asli
+  source: official
+  date: '2009-09-23'
+  date_basis: tanggal_penetapan
+  text: perpres_42_2009_2009-09-23.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e4f313153a7c62e6fa7184726fe7f21822bd37406cda6b61b54e12bb84a79164
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_berlaku: '2009-09-23'
+lembaran_negara: 'LL SETKAB : 8 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42316
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70194/PERPRES%20No.42%20TH%202009.pdf
+    bpk_file_id: 70194
+    filename: PERPRES No.42 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_42_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e4f313153a7c62e6fa7184726fe7f21822bd37406cda6b61b54e12bb84a79164
+    bytes: 102102
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

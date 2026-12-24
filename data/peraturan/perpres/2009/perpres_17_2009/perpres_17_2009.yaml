@@ -1,0 +1,55 @@
+id: perpres_17_2009
+akn: /akn/id/act/perpres/2009/17
+type: perpres
+number: '17'
+year: 2009
+title: Peraturan Presiden Nomor 17 Tahun 2009 tentang Perpanjangan Batas Usia Pensiun
+  bagi Pegawai Negeri Sipil yang Menduduki Jabatan Fungsional Perencana
+tentang: Perpanjangan Batas Usia Pensiun bagi Pegawai Negeri Sipil yang Menduduki
+  Jabatan Fungsional Perencana
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-04-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42300/perpres-no-17-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70111/PERPRES%20No.17%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_17_2009_2009-04-28
+  kind: asli
+  source: official
+  date: '2009-04-28'
+  date_basis: tanggal_penetapan
+  text: perpres_17_2009_2009-04-28.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9b2d2a7e0c0b17465b2219829d9be0dc8c1a84fc47f85a2c660ceb93ca9fe615
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.993
+tanggal_berlaku: '2009-04-28'
+lembaran_negara: 'LL SETKAB : 4 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 42300
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70111/PERPRES%20No.17%20TH%202009.pdf
+    bpk_file_id: 70111
+    filename: PERPRES No.17 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_17_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9b2d2a7e0c0b17465b2219829d9be0dc8c1a84fc47f85a2c660ceb93ca9fe615
+    bytes: 48591
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

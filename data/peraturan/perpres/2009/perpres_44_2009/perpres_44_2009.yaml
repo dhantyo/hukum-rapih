@@ -1,0 +1,66 @@
+id: perpres_44_2009
+akn: /akn/id/act/perpres/2009/44
+type: perpres
+number: '44'
+year: 2009
+title: Peraturan Presiden Nomor 44 Tahun 2009 tentang Tim Dokter Kepresidenan
+tentang: Tim Dokter Kepresidenan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-10-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42318/perpres-no-44-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70197/PERPRES%20No.44%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_44_2009_2009-10-23
+  kind: asli
+  source: official
+  date: '2009-10-23'
+  date_basis: tanggal_penetapan
+  text: perpres_44_2009_2009-10-23.txt
+  pasal_count: 25
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bc2c687ea93fad99cebb504fadad4653e80c46b772e1ed8184079ea2a0af1e6b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_berlaku: '2009-10-23'
+lembaran_negara: 'LL SETKAB : 12 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42318
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70197/PERPRES%20No.44%20TH%202009.pdf
+    bpk_file_id: 70197
+    filename: PERPRES No.44 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_44_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bc2c687ea93fad99cebb504fadad4653e80c46b772e1ed8184079ea2a0af1e6b
+    bytes: 44554
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_36_2014
+      citation: PERPRES No. 36 Tahun 2014
+      tentang: Dokter Kepresidenan
+      url: https://peraturan.bpk.go.id/Details/41525/perpres-no-36-tahun-2014
+      note: null
+    Mencabut:
+    - id: perpres_25_2005
+      citation: PERPRES No. 25 Tahun 2005
+      tentang: Tim Dokter Kepresidenan
+      url: https://peraturan.bpk.go.id/Details/42559/perpres-no-25-tahun-2005
+      note: null
+uji_materi: null

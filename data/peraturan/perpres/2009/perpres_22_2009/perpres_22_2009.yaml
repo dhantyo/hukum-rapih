@@ -1,0 +1,56 @@
+id: perpres_22_2009
+akn: /akn/id/act/perpres/2009/22
+type: perpres
+number: '22'
+year: 2009
+title: Peraturan Presiden Nomor 22 Tahun 2009 tentang Kebijakan Percepatan Penganekaragaman
+  Konsumsi Pangan Berbasis Sumber Daya Lokal
+tentang: Kebijakan Percepatan Penganekaragaman Konsumsi Pangan Berbasis Sumber Daya
+  Lokal
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-06-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42303/perpres-no-22-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70131/PERPRES%20No.22%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_22_2009_2009-06-06
+  kind: asli
+  source: official
+  date: '2009-06-06'
+  date_basis: tanggal_penetapan
+  text: perpres_22_2009_2009-06-06.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0e3752b5d2419857187fcfff182092972a5520021b98741ca9b1dece04a56f80
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_berlaku: '2009-06-06'
+lembaran_negara: 'LL SETKAB : 18 HLM'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA
+  KERJA
+bpk:
+  id: 42303
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70131/PERPRES%20No.22%20TH%202009.pdf
+    bpk_file_id: 70131
+    filename: PERPRES No.22 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_22_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0e3752b5d2419857187fcfff182092972a5520021b98741ca9b1dece04a56f80
+    bytes: 117445
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

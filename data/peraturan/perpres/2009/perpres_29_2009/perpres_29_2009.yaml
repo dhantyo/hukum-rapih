@@ -1,0 +1,62 @@
+id: perpres_29_2009
+akn: /akn/id/act/perpres/2009/29
+type: perpres
+number: '29'
+year: 2009
+title: Peraturan Presiden Nomor 29 Tahun 2009 tentang Pemberian Jaminan dan Subsidi
+  Bunga oleh Pemerintah Pusat dalam Rangka Percepatan Penyediaan Air Minum
+tentang: Pemberian Jaminan dan Subsidi Bunga oleh Pemerintah Pusat dalam Rangka Percepatan
+  Penyediaan Air Minum
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-06-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42308/perpres-no-29-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70154/PERPRES%20No.29%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_29_2009_2009-06-23
+  kind: asli
+  source: official
+  date: '2009-06-23'
+  date_basis: tanggal_penetapan
+  text: perpres_29_2009_2009-06-23.txt
+  pasal_count: 18
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b93bb1b3973a55a6ec151f6a796456046362a53a77565747288a60e092c308f1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_berlaku: '2009-06-23'
+lembaran_negara: 'LL SETKAB : 12 HLM'
+subjek: PIUTANG, UTANG, DAN HIBAH NEGARA / DAERAH - SUMBER DAYA ALAM
+bpk:
+  id: 42308
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70154/PERPRES%20No.29%20TH%202009.pdf
+    bpk_file_id: 70154
+    filename: PERPRES No.29 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_29_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b93bb1b3973a55a6ec151f6a796456046362a53a77565747288a60e092c308f1
+    bytes: 66862
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_46_2019
+      citation: PERPRES No. 46 Tahun 2019
+      tentang: Pemberian Jaminan dan Subsidi Bunga oleh Pemerintah Pusat dalam Rangka
+        Percepatan Penyediaan Air Minum
+      url: https://peraturan.bpk.go.id/Details/111890/perpres-no-46-tahun-2019
+      note: null
+uji_materi: null

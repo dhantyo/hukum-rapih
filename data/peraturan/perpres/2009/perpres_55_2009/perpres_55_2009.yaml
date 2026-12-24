@@ -1,0 +1,57 @@
+id: perpres_55_2009
+akn: /akn/id/act/perpres/2009/55
+type: perpres
+number: '55'
+year: 2009
+title: Peraturan Presiden Nomor 55 Tahun 2009 tentang Pengesahan Final Acts Of The
+  Plenipotentiary Conference, Antalya, 2006 (Akta-akta Akhir yang Berkuasa Penuh,
+  Antalya, 2006)
+tentang: Pengesahan Final Acts Of The Plenipotentiary Conference, Antalya, 2006 (Akta-akta
+  Akhir yang Berkuasa Penuh, Antalya, 2006)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42365/perpres-no-55-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70351/PERPRES%20No.55%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_55_2009_2009-12-12
+  kind: asli
+  source: official
+  date: '2009-12-12'
+  date_basis: tanggal_penetapan
+  text: perpres_55_2009_2009-12-12.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 50c1428c19793d4a8fc01eb2612cb6d0e5add64869738af1e7537ce2e81a59f2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9921
+tanggal_pengundangan: '2009-12-12'
+tanggal_berlaku: '2009-12-12'
+lembaran_negara: 'LN.2009/NO.177, LL SETKAB : 3 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 42365
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70351/PERPRES%20No.55%20TH%202009.pdf
+    bpk_file_id: 70351
+    filename: PERPRES No.55 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_55_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 50c1428c19793d4a8fc01eb2612cb6d0e5add64869738af1e7537ce2e81a59f2
+    bytes: 31221
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

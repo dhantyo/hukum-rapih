@@ -1,0 +1,74 @@
+id: perpres_53_2010
+akn: /akn/id/act/perpres/2010/53
+type: perpres
+number: '53'
+year: 2010
+title: Peraturan Presiden Nomor 53 Tahun 2010 tentang Perubahan Kedua atas Keputusan
+  Presiden Nomor 42 Tahun 2002 tentang Pedoman Pelaksanaan Anggaran Pendapatan dan
+  Belanja Negara
+tentang: Perubahan Kedua atas Keputusan Presiden Nomor 42 Tahun 2002 tentang Pedoman
+  Pelaksanaan Anggaran Pendapatan dan Belanja Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-08-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41062/perpres-no-53-tahun-2010-perubahan-kedua-atas-keputusan-presiden-nomor-42-tahun
+source_pdf_url: https://peraturan.bpk.go.id/Download/69854/Perpres%20No.53%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_53_2010_2010-08-06
+  kind: asli
+  source: official
+  date: '2010-08-06'
+  date_basis: tanggal_penetapan
+  text: perpres_53_2010_2010-08-06.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c3791c7c5fd9dfdf2cf955c873b2a29e03f6dae1d8cd25adeb0f40cd8523b1b1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9961
+tanggal_berlaku: '2010-08-06'
+lembaran_negara: 'LL SETKAB : 5 HLM'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 41062
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69854/Perpres%20No.53%20Tahun%202010.pdf
+    bpk_file_id: 69854
+    filename: Perpres No.53 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_53_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c3791c7c5fd9dfdf2cf955c873b2a29e03f6dae1d8cd25adeb0f40cd8523b1b1
+    bytes: 46411
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_45_2013
+      citation: PP No. 45 Tahun 2013
+      tentang: Tata Cara Pelaksanaan Anggaran Pendapatan Dan Belanja Negara
+      url: https://peraturan.bpk.go.id/Details/5377/pp-no-45-tahun-2013
+      note: null
+    Mengubah:
+    - id: null
+      citation: Keppres No. 72 Tahun 2004
+      tentang: Perubahan Atas Keputusan Presiden Nomor 42 Tahun 2002 Tentang Pedoman
+        Pelaksanaan Anggaran Pendapatan Dan Belanja Negara
+      url: https://peraturan.bpk.go.id/Details/55755/keppres-no-72-tahun-2004-perubahan-atas-keputusan-presiden-nomor-42-tahun-2002-t
+      note: null
+    - id: null
+      citation: KEPPRES No. 42 Tahun 2002
+      tentang: Pedoman Pelaksanaan Anggaran Pendapatan Dan Belanja Negara
+      url: https://peraturan.bpk.go.id/Details/56675/keppres-no-42-tahun-2002
+      note: null
+uji_materi: null

@@ -1,0 +1,58 @@
+id: perpres_2_2010
+akn: /akn/id/act/perpres/2010/2
+type: perpres
+number: '2'
+year: 2010
+title: Peraturan Presiden Nomor 2 Tahun 2010 tentang Pengesahan ASEAN Trade In Goods
+  Agreement (Persetujuan Perdagangan Dagang ASEAN)
+tentang: Pengesahan ASEAN Trade In Goods Agreement (Persetujuan Perdagangan Dagang
+  ASEAN)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-01-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41114/perpres-no-2-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69701/Perpres%20No.2%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_2_2010_2010-01-05
+  kind: asli
+  source: official
+  date: '2010-01-05'
+  date_basis: tanggal_penetapan
+  text: perpres_2_2010_2010-01-05.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a78908b80fa74642eeb180c9ef9658bd897cf35f1811cbbd7ad042c3321185a3
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 85
+    word_coverage: 0.9998
+tanggal_pengundangan: '2010-01-05'
+tanggal_berlaku: '2010-01-05'
+lembaran_negara: 'LN.2010/NO.2, LL SETKAB : 4 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41114
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69701/Perpres%20No.2%20Tahun%202010.pdf
+    bpk_file_id: 69701
+    filename: Perpres No.2 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_2_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a78908b80fa74642eeb180c9ef9658bd897cf35f1811cbbd7ad042c3321185a3
+    bytes: 313464
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

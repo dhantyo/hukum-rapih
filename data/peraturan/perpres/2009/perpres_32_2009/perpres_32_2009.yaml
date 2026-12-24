@@ -1,0 +1,81 @@
+id: perpres_32_2009
+akn: /akn/id/act/perpres/2009/32
+type: perpres
+number: '32'
+year: 2009
+title: Peraturan Presiden Nomor 32 Tahun 2009 tentang Perubahan atas Peraturan Presiden
+  Nomor 12 Tahun 2009 tentang Tunjangan Kinerja Pegawai di Lingkungan Sekretariat
+  Negara dan Sekretariat Kabinet
+tentang: Perubahan atas Peraturan Presiden Nomor 12 Tahun 2009 tentang Tunjangan Kinerja
+  Pegawai di Lingkungan Sekretariat Negara dan Sekretariat Kabinet
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-03-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42344/perpres-no-32-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70168/PERPRES%20No.32%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_32_2009_2009-03-24
+  kind: asli
+  source: official
+  date: '2009-03-24'
+  date_basis: tanggal_penetapan
+  text: perpres_32_2009_2009-03-24.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 730ac18c7805c66dbbe873dd935076643a1b454553c874dffa8798fac5c1bcb5
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 1.0
+tanggal_berlaku: '2009-03-24'
+lembaran_negara: 'LL BPHN.GO.ID : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42344
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70168/PERPRES%20No.32%20TH%202009.pdf
+    bpk_file_id: 70168
+    filename: PERPRES No.32 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_32_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 730ac18c7805c66dbbe873dd935076643a1b454553c874dffa8798fac5c1bcb5
+    bytes: 103695
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_67_2015
+      citation: PERPRES No. 67 Tahun 2015
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 12 Tahun 2009 tentang
+        Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Negara dan Sekretariat
+        Kabinet
+      url: https://peraturan.bpk.go.id/Details/41806/perpres-no-67-tahun-2015
+      note: null
+    - id: perpres_101_2014
+      citation: PERPRES No. 101 Tahun 2014
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 12 Tahun 2009 tentang
+        Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Negara dan Sekretariat
+        Kabinet
+      url: https://peraturan.bpk.go.id/Details/41595/perpres-no-101-tahun-2014
+      note: null
+    Mengubah:
+    - id: perpres_12_2009
+      citation: PERPRES No. 12 Tahun 2009
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Negara dan Sekretariat
+        Kabinet
+      url: https://peraturan.bpk.go.id/Details/42295/perpres-no-12-tahun-2009
+      note: null
+uji_materi: null

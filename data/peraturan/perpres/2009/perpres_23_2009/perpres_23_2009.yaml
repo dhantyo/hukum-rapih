@@ -1,0 +1,72 @@
+id: perpres_23_2009
+akn: /akn/id/act/perpres/2009/23
+type: perpres
+number: '23'
+year: 2009
+title: Peraturan Presiden Nomor 23 Tahun 2009 tentang Perubahan atas Peraturan Presiden
+  Nomor 27 Tahun 2008 tentang Badan Pengembangan Wilayah Surabaya-Madura
+tentang: Perubahan atas Peraturan Presiden Nomor 27 Tahun 2008 tentang Badan Pengembangan
+  Wilayah Surabaya-Madura
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-06-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42304/perpres-no-23-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70135/PERPRES%20No.23%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_23_2009_2009-06-06
+  kind: asli
+  source: official
+  date: '2009-06-06'
+  date_basis: tanggal_penetapan
+  text: perpres_23_2009_2009-06-06.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ae66538e92a3c8a0dd8eb129b44fd08b01143c1c6fb3ff3286befe34f47391fb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_berlaku: '2009-06-06'
+lembaran_negara: 'LL SETKAB : 5 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42304
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70135/PERPRES%20No.23%20TH%202009.pdf
+    bpk_file_id: 70135
+    filename: PERPRES No.23 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_23_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ae66538e92a3c8a0dd8eb129b44fd08b01143c1c6fb3ff3286befe34f47391fb
+    bytes: 47137
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_112_2020
+      citation: PERPRES No. 112 Tahun 2020
+      tentang: Pembubaran Dewan Riset Nasional, Dewan Ketahanan Pangan, Badan Pengembangan
+        Wilayah Surabaya-Madura, Badan Standardisasi dan Akreditasi Nasional Keolahragaan,
+        Komisi Pengawas Haji Indonesia, Komite Ekonomi dan Industri Nasional, Badan
+        Pertimbangan Telekomunikasi, Komisi Nasional Lanjut Usia, Badan Olahraga Profesional
+        Indonesia, dan Badan Regulasi Telekomunikasi Indonesia
+      url: https://peraturan.bpk.go.id/Details/152721/perpres-no-112-tahun-2020
+      note: null
+    Mengubah:
+    - id: perpres_27_2008
+      citation: PERPRES No. 27 Tahun 2008
+      tentang: Badan Pengembangan Wilayah Surabaya-Madura
+      url: https://peraturan.bpk.go.id/Details/42212/perpres-no-27-tahun-2008
+      note: null
+uji_materi: null

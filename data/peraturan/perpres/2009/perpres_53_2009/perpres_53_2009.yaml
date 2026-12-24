@@ -1,0 +1,62 @@
+id: perpres_53_2009
+akn: /akn/id/act/perpres/2009/53
+type: perpres
+number: '53'
+year: 2009
+title: Peraturan Presiden Nomor 53 Tahun 2009 tentang Dana Alokasi Umum Daerah Provinsi,
+  Kabupaten, dan Kota Tahun 2010
+tentang: Dana Alokasi Umum Daerah Provinsi, Kabupaten, dan Kota Tahun 2010
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-12-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42322/perpres-no-53-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70332/PERPRES%20No.53%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_53_2009_2009-12-07
+  kind: asli
+  source: official
+  date: '2009-12-07'
+  date_basis: tanggal_penetapan
+  text: perpres_53_2009_2009-12-07.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5d45a3d07b598ed459f16d548e960ecc8065bc7688e535962c4f9ebd451a2cbf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_berlaku: '2010-01-01'
+lembaran_negara: 'LL SETKAB : 6 HLM'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 42322
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70332/PERPRES%20No.53%20TH%202009.pdf
+    bpk_file_id: 70332
+    filename: PERPRES No.53 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_53_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5d45a3d07b598ed459f16d548e960ecc8065bc7688e535962c4f9ebd451a2cbf
+    bytes: 122150
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/258356/PERPRES%20No.53%20TH%202009%20-%20Lampiran.pdf
+    bpk_file_id: 258356
+    filename: PERPRES No.53 TH 2009 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_53_2009_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 19660478ca20c36a77d8d52d71fed771f7d5ccecc3cda46e5e236377b0a667e7
+    bytes: 3433163
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

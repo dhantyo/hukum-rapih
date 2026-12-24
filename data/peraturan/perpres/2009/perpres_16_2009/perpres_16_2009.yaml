@@ -1,0 +1,62 @@
+id: perpres_16_2009
+akn: /akn/id/act/perpres/2009/16
+type: perpres
+number: '16'
+year: 2009
+title: Peraturan Presiden Nomor 16 Tahun 2009 tentang Perpanjangan Batas Usia Pensiun
+  bagi Pegawai Negeri Sipil yang Menduduki Jabatan Fungsional Sandiman
+tentang: Perpanjangan Batas Usia Pensiun bagi Pegawai Negeri Sipil yang Menduduki
+  Jabatan Fungsional Sandiman
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-04-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42299/perpres-no-16-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70109/PERPRES%20No.16%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_16_2009_2009-04-22
+  kind: asli
+  source: official
+  date: '2009-04-22'
+  date_basis: tanggal_penetapan
+  text: perpres_16_2009_2009-04-22.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 47598de9cc46ab96ce04bddd8e6d6eadb0c8f59a3bf24209b153fbc55d10f045
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9942
+tanggal_berlaku: '2009-04-22'
+lembaran_negara: 'LL SETKAB : 4 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 42299
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70109/PERPRES%20No.16%20TH%202009.pdf
+    bpk_file_id: 70109
+    filename: PERPRES No.16 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_16_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 47598de9cc46ab96ce04bddd8e6d6eadb0c8f59a3bf24209b153fbc55d10f045
+    bytes: 49315
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 37 Tahun 1995
+      tentang: Perpanjangan Batas Usia Pensiun Bagi Pegawai Negeri Sipil Yang Menduduki
+        Jabatan Sandiman
+      url: https://peraturan.bpk.go.id/Details/60303/keppres-no-37-tahun-1995-perpanjangan-batas-usia-pensiun-bagi-pegawai-negeri-sip
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: perpres_24_2009
+akn: /akn/id/act/perpres/2009/24
+type: perpres
+number: '24'
+year: 2009
+title: Peraturan Presiden Nomor 24 Tahun 2009 tentang Perpanjangan Batas Usia Pensiun
+  bagi Pegawai Negeri Sipil yang Menduduki Jabatan Fungsional Dokter Pendidik Klinis
+tentang: Perpanjangan Batas Usia Pensiun bagi Pegawai Negeri Sipil yang Menduduki
+  Jabatan Fungsional Dokter Pendidik Klinis
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-06-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42305/perpres-no-24-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70137/PERPRES%20No.24%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_24_2009_2009-06-08
+  kind: asli
+  source: official
+  date: '2009-06-08'
+  date_basis: tanggal_penetapan
+  text: perpres_24_2009_2009-06-08.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6c60ffde559d7cdc3723fd0c5f336e004e988941df67e46201a09e523425c1f3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9933
+tanggal_berlaku: '2009-06-08'
+lembaran_negara: 'LL SETKAB : 4 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 42305
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70137/PERPRES%20No.24%20TH%202009.pdf
+    bpk_file_id: 70137
+    filename: PERPRES No.24 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_24_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6c60ffde559d7cdc3723fd0c5f336e004e988941df67e46201a09e523425c1f3
+    bytes: 48534
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
