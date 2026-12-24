@@ -1,0 +1,101 @@
+id: pp_36_1991
+akn: /akn/id/act/pp/1991/36
+type: pp
+number: '36'
+year: 1991
+title: Peraturan Pemerintah Nomor 36 Tahun 1991 tentang Perubahan Peraturan Pemerintah
+  Nomor 18 Tahun 1977 Tentang Peraturan Gaji Anggota Angkatan Bersenjata Republik
+  Indonesia Sebagaimana Telah Dua Kali Diubah, Terakhir Dengan Peraturan Pemerintah
+  Nomor 20 Tahun 1985
+tentang: Perubahan Peraturan Pemerintah Nomor 18 Tahun 1977 Tentang Peraturan Gaji
+  Anggota Angkatan Bersenjata Republik Indonesia Sebagaimana Telah Dua Kali Diubah,
+  Terakhir Dengan Peraturan Pemerintah Nomor 20 Tahun 1985
+short_name: null
+status: berlaku
+tanggal_penetapan: '1991-06-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58176/pp-no-36-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47665/PP%20NO%2036%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1991_1991-06-14
+  kind: asli
+  source: official
+  date: '1991-06-14'
+  date_basis: tanggal_penetapan
+  text: pp_36_1991_1991-06-14.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d2e16c36e86818a2a8a11614cd069baa1614a89142f2f0893747f186f7aa8034
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.991
+tanggal_pengundangan: '1991-06-14'
+tanggal_berlaku: '1991-04-01'
+lembaran_negara: 'LN. 1991, LL Setkab : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 58176
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47665/PP%20NO%2036%20TH%201991.pdf
+    bpk_file_id: 47665
+    filename: PP NO 36 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_36_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d2e16c36e86818a2a8a11614cd069baa1614a89142f2f0893747f186f7aa8034
+    bytes: 21799
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_7_1997
+      citation: PP No. 7 Tahun 1997
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 18 Tahun 1977 tentang Peraturan
+        Gaji Anggota Angkatan Bersenjata Republik Indonesia Sebagaimana Telah Lima
+        Kali Diubah, Terakhir dengan Peraturan Pemerintah Nomor 47 Tahun 1993
+      url: https://peraturan.bpk.go.id/Details/56067/pp-no-7-tahun-1997
+      note: null
+    - id: pp_47_1993
+      citation: PP No. 47 Tahun 1993
+      tentang: Perubahan Peraturan Pemerintah Nomor 18 Tahun 1977 Tentang Peraturan
+        Gaji Anggota Angkatan Bersenjata Republik Indonesia Sebagaimana Telah Empat
+        Kali Diubah, Terakhir Dengan Peraturan Pemerintah Nomor 80 Tahun 1992
+      url: https://peraturan.bpk.go.id/Details/57608/pp-no-47-tahun-1993
+      note: null
+    - id: pp_80_1992
+      citation: PP No. 80 Tahun 1992
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 18 Tahun 1977 Tentang Peraturan
+        Gaji Anggota Angkatan Bersenjata Republik Indonesia Sebagaimana Talah Tiga
+        Kali Diubah Dengan Peraturan Pemerintah Nomor 36 Tahun 1991
+      url: https://peraturan.bpk.go.id/Details/57951/pp-no-80-tahun-1992
+      note: null
+    Mengubah:
+    - id: pp_20_1985
+      citation: PP No. 20 Tahun 1985
+      tentang: Perubahan Peraturan Pemerintah Nomor 18 Tahun 1977 Tentang Peraturan
+        Gaji Anggota Angkatan Bersenjata Republik Indonesia Sebagaimana Telah Diubah
+        Dengan Peraturan Pemerintah Nomor 13 Tahun 1983
+      url: https://peraturan.bpk.go.id/Details/64574/pp-no-20-tahun-1985
+      note: null
+    - id: pp_13_1983
+      citation: PP No. 13 Tahun 1983
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 18 Tahun 1977 Tentang Peraturan
+        Gaji Anggota Angkatan Bersenjata Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/64939/pp-no-13-tahun-1983
+      note: null
+    - id: pp_18_1977
+      citation: PP No. 18 Tahun 1977
+      tentang: Peraturan Gaji Anggota Angkatan Bersenjata Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/67351/pp-no-18-tahun-1977
+      note: null
+uji_materi: null

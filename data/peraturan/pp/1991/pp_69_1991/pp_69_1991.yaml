@@ -1,0 +1,71 @@
+id: pp_69_1991
+akn: /akn/id/act/pp/1991/69
+type: pp
+number: '69'
+year: 1991
+title: Peraturan Pemerintah Nomor 69 Tahun 1991 tentang Pemeliharaan Kesehatan Pegawai
+  Negeri Sipil, Penerima Pensiun, Veteran, Perintis Kemerdekaan Beserta Keluarganya
+tentang: Pemeliharaan Kesehatan Pegawai Negeri Sipil, Penerima Pensiun, Veteran, Perintis
+  Kemerdekaan Beserta Keluarganya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1991-12-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58407/pp-no-69-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47901/PP%20NO%2069%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_69_1991_1991-12-23
+  kind: asli
+  source: official
+  date: '1991-12-23'
+  date_basis: tanggal_penetapan
+  text: pp_69_1991_1991-12-23.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e650884f378912824847b32b44c6fd180eb3d68011ca7bb882345043691b6541
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '1991-12-23'
+tanggal_berlaku: '1991-12-23'
+lembaran_negara: 'LN. 1991, LL Setkab : 9 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 58407
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47901/PP%20NO%2069%20TH%201991.pdf
+    bpk_file_id: 47901
+    filename: PP NO 69 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_69_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e650884f378912824847b32b44c6fd180eb3d68011ca7bb882345043691b6541
+    bytes: 57729
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_89_2013
+      citation: PP No. 89 Tahun 2013
+      tentang: Pencabutan Peraturan Pemerintah Nomor 69 Tahun 1991 Tentang Pemeliharaan
+        Kesehatan Pegawai Negeri Sipil Penerima Pensiun Veteran Perintis Kemerdekaan
+        Beserta Keluarganya
+      url: https://peraturan.bpk.go.id/Details/5425/pp-no-89-tahun-2013
+      note: null
+    Mencabut:
+    - id: pp_22_1984
+      citation: PP No. 22 Tahun 1984
+      tentang: Pemeliharaan Kesehatan Pegawai Negeri Sipil dan Penerima Pensiun Beserta
+        Anggota Keluarganya
+      url: https://peraturan.bpk.go.id/Details/71376/pp-no-22-tahun-1984
+      note: null
+uji_materi: null

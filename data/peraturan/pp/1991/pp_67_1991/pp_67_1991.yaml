@@ -1,0 +1,68 @@
+id: pp_67_1991
+akn: /akn/id/act/pp/1991/67
+type: pp
+number: '67'
+year: 1991
+title: Peraturan Pemerintah Nomor 67 Tahun 1991 tentang Asuransi Sosial Angkatan Bersenjata
+  Republik Indonesia
+tentang: Asuransi Sosial Angkatan Bersenjata Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1991-12-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58402/pp-no-67-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47896/PP%20NO%2067%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_67_1991_1991-12-17
+  kind: asli
+  source: official
+  date: '1991-12-17'
+  date_basis: tanggal_penetapan
+  text: pp_67_1991_1991-12-17.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4f2b0d3303bfd2ff3714d92521ac24bf62051170ce92c877ee54ff001d43f5db
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_pengundangan: '1991-12-17'
+tanggal_berlaku: '1991-12-17'
+lembaran_negara: 'LN. 1991, LL Setkab : 8 HLM'
+subjek: ASURANSI
+bpk:
+  id: 58402
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47896/PP%20NO%2067%20TH%201991.pdf
+    bpk_file_id: 47896
+    filename: PP NO 67 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_67_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4f2b0d3303bfd2ff3714d92521ac24bf62051170ce92c877ee54ff001d43f5db
+    bytes: 46791
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_102_2015
+      citation: PP No. 102 Tahun 2015
+      tentang: Asuransi Sosial Prajurit TNI Anggota POLRI Dan Pegawai Aparatur Sipil
+        Negara Di Lingkungan Kementerian Pertahanan Dan Kepolisian Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/5681/pp-no-102-tahun-2015
+      note: null
+    Mencabut:
+    - id: pp_44_1971
+      citation: PP No. 44 Tahun 1971
+      tentang: Asuransi Sosial Angkatan Bersenjata
+      url: https://peraturan.bpk.go.id/Details/69497/pp-no-44-tahun-1971
+      note: null
+uji_materi: null

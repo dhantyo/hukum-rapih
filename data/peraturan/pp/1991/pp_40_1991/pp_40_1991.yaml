@@ -1,0 +1,61 @@
+id: pp_40_1991
+akn: /akn/id/act/pp/1991/40
+type: pp
+number: '40'
+year: 1991
+title: Peraturan Pemerintah Nomor 40 Tahun 1991 tentang Penanggulangan Wabah Penyakit
+  Menular
+tentang: Penanggulangan Wabah Penyakit Menular
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1991-07-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58188/pp-no-40-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47677/PP%20NO%2040%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1991_1991-07-03
+  kind: asli
+  source: official
+  date: '1991-07-03'
+  date_basis: tanggal_penetapan
+  text: pp_40_1991_1991-07-03.txt
+  pasal_count: 34
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0bf92fa9eb270274d709e0b3c600b5dcf079ee47897615a44a90cb1e918da96b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '1991-07-03'
+tanggal_berlaku: '1991-07-03'
+lembaran_negara: 'LN. 1991, LL Setkab : 15 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 58188
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47677/PP%20NO%2040%20TH%201991.pdf
+    bpk_file_id: 47677
+    filename: PP NO 40 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_40_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0bf92fa9eb270274d709e0b3c600b5dcf079ee47897615a44a90cb1e918da96b
+    bytes: 76986
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+uji_materi: null

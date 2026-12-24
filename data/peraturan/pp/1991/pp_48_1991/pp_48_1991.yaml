@@ -1,0 +1,70 @@
+id: pp_48_1991
+akn: /akn/id/act/pp/1991/48
+type: pp
+number: '48'
+year: 1991
+title: Peraturan Pemerintah Nomor 48 Tahun 1991 tentang Pengalihan Bentuk Perusahaan
+  Umum (Perum) Survai Udara (Penas) Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Survai Udara (Penas) Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1991-08-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58364/pp-no-48-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47858/PP%20NO%2048%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_1991_1991-08-23
+  kind: asli
+  source: official
+  date: '1991-08-23'
+  date_basis: tanggal_penetapan
+  text: pp_48_1991_1991-08-23.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 13a812fe7fdf85d0d71a960d4aab0bc65df8e479acadcc292d1ec7491a232539
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '1991-08-23'
+tanggal_berlaku: '1991-08-23'
+lembaran_negara: 'LN. 1991, LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 58364
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47858/PP%20NO%2048%20TH%201991.pdf
+    bpk_file_id: 47858
+    filename: PP NO 48 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_48_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 13a812fe7fdf85d0d71a960d4aab0bc65df8e479acadcc292d1ec7491a232539
+    bytes: 29704
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_72_2021
+      citation: PP No. 72 Tahun 2021
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 48 Tahun 1991 tentang Pengalihan
+        Bentuk Perusahaan Umum (Perum) Survai Udara (Penas) Menjadi Perusahaan Perseroan
+        (Persero)
+      url: https://peraturan.bpk.go.id/Details/171107/pp-no-72-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_46_1974
+      citation: PP No. 46 Tahun 1974
+      tentang: Perusahaan Umum Survai Udara (Panas)
+      url: https://peraturan.bpk.go.id/Details/67979/pp-no-46-tahun-1974
+      note: null
+uji_materi: null

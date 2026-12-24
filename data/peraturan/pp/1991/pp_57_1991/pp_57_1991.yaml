@@ -1,0 +1,62 @@
+id: pp_57_1991
+akn: /akn/id/act/pp/1991/57
+type: pp
+number: '57'
+year: 1991
+title: Peraturan Pemerintah Nomor 57 Tahun 1991 tentang Pengalihan Bentuk Perusahaan
+  Umum (Perum) Pelabuhan II Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Pelabuhan II Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1991-10-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58384/pp-no-57-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47878/PP%20NO%2057%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_1991_1991-10-19
+  kind: asli
+  source: official
+  date: '1991-10-19'
+  date_basis: tanggal_penetapan
+  text: pp_57_1991_1991-10-19.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 64516ed47f66b656c3fe29cf82b1dc4257d08d68d0f20835f185ff208e60785c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9966
+tanggal_pengundangan: '1991-10-19'
+tanggal_berlaku: '1991-10-19'
+lembaran_negara: 'LN. 1991, LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 58384
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47878/PP%20NO%2057%20TH%201991.pdf
+    bpk_file_id: 47878
+    filename: PP NO 57 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_57_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 64516ed47f66b656c3fe29cf82b1dc4257d08d68d0f20835f185ff208e60785c
+    bytes: 30185
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_5_1985
+      citation: PP No. 5 Tahun 1985
+      tentang: Perusahaan Umum (Perum) Pelabuhan II
+      url: https://peraturan.bpk.go.id/Details/64446/pp-no-5-tahun-1985
+      note: null
+uji_materi: null

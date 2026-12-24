@@ -1,0 +1,63 @@
+id: pp_70_1991
+akn: /akn/id/act/pp/1991/70
+type: pp
+number: '70'
+year: 1991
+title: Peraturan Pemerintah Nomor 70 Tahun 1991 tentang Pelaksanaan Undang-Undang
+  Nomor 4 Tahun 1990 Tentang Serah-Simpan Karya Cetak Dan Karya-Rekam
+tentang: Pelaksanaan Undang-Undang Nomor 4 Tahun 1990 Tentang Serah-Simpan Karya Cetak
+  Dan Karya-Rekam
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1991-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58408/pp-no-70-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47902/PP%20NO%2070%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_70_1991_1991-12-28
+  kind: asli
+  source: official
+  date: '1991-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_70_1991_1991-12-28.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8d69294e9b3d67af6e432a5851bee22800d8225835efa7cff57cd65e967b28f7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '1991-12-28'
+tanggal_berlaku: '1991-12-28'
+lembaran_negara: 'LN. 1991, LL Setkab : 13 HLM'
+subjek: ARSIP - PERS, POS, DAN PERIKLANAN
+bpk:
+  id: 58408
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47902/PP%20NO%2070%20TH%201991.pdf
+    bpk_file_id: 47902
+    filename: PP NO 70 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_70_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8d69294e9b3d67af6e432a5851bee22800d8225835efa7cff57cd65e967b28f7
+    bytes: 65639
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_55_2021
+      citation: PP No. 55 Tahun 2021
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 13 Tahun 2018 tentang Serah
+        Simpan Karya Cetak dan Karya Rekam
+      url: https://peraturan.bpk.go.id/Details/163995/pp-no-55-tahun-2021
+      note: null
+uji_materi: null

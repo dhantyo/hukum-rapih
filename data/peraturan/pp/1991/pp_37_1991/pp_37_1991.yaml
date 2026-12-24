@@ -1,0 +1,61 @@
+id: pp_37_1991
+akn: /akn/id/act/pp/1991/37
+type: pp
+number: '37'
+year: 1991
+title: Peraturan Pemerintah Nomor 37 Tahun 1991 tentang Perlindungan Dan Pengamanan
+  Penyelenggaraan Telekomunikasi
+tentang: Perlindungan Dan Pengamanan Penyelenggaraan Telekomunikasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1991-06-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58179/pp-no-37-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47668/PP%20NO%2037%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_1991_1991-06-15
+  kind: asli
+  source: official
+  date: '1991-06-15'
+  date_basis: tanggal_penetapan
+  text: pp_37_1991_1991-06-15.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 90e124c764c607feeb111ed0d5738b446275f9649b978fbdc47aea78cbd0e534
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+tanggal_pengundangan: '1991-06-15'
+tanggal_berlaku: '1991-06-15'
+lembaran_negara: 'LN. 1991, LL Setkab : 10 HLM'
+subjek: TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET
+bpk:
+  id: 58179
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47668/PP%20NO%2037%20TH%201991.pdf
+    bpk_file_id: 47668
+    filename: PP NO 37 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_37_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 90e124c764c607feeb111ed0d5738b446275f9649b978fbdc47aea78cbd0e534
+    bytes: 55384
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_52_2000
+      citation: PP No. 52 Tahun 2000
+      tentang: Penyelenggaraan Telekomunikasi
+      url: https://peraturan.bpk.go.id/Details/53323/pp-no-52-tahun-2000
+      note: null
+uji_materi: null

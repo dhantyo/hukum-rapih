@@ -1,0 +1,55 @@
+id: pp_64_1991
+akn: /akn/id/act/pp/1991/64
+type: pp
+number: '64'
+year: 1991
+title: Peraturan Pemerintah Nomor 64 Tahun 1991 tentang Pembentukan Kota Administratif
+  Langsa
+tentang: Pembentukan Kota Administratif Langsa
+short_name: null
+status: berlaku
+tanggal_penetapan: '1991-10-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58397/pp-no-64-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47891/PP%20NO%2064%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_64_1991_1991-10-22
+  kind: asli
+  source: official
+  date: '1991-10-22'
+  date_basis: tanggal_penetapan
+  text: pp_64_1991_1991-10-22.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 519e2cc9ecc0c7367bf9939a25917d41e4853d4e0e044c172845d9b3752ca2f4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+tanggal_pengundangan: '1991-10-22'
+tanggal_berlaku: '1991-10-22'
+lembaran_negara: 'LN. 1991, LL Setkab : 13 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 58397
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47891/PP%20NO%2064%20TH%201991.pdf
+    bpk_file_id: 47891
+    filename: PP NO 64 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_64_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 519e2cc9ecc0c7367bf9939a25917d41e4853d4e0e044c172845d9b3752ca2f4
+    bytes: 46427
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

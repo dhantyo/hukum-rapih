@@ -1,0 +1,60 @@
+id: pp_73_1991
+akn: /akn/id/act/pp/1991/73
+type: pp
+number: '73'
+year: 1991
+title: Peraturan Pemerintah Nomor 73 Tahun 1991 tentang Pendidikan Luar Sekolah
+tentang: Pendidikan Luar Sekolah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1991-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58421/pp-no-73-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47915/PP%20NO%2073%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_73_1991_1991-12-31
+  kind: asli
+  source: official
+  date: '1991-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_73_1991_1991-12-31.txt
+  pasal_count: 27
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 73674bf5543358ed857388bfb6ab9f9183785b7bf280d175c6498cd84c4553b3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1991-12-31'
+tanggal_berlaku: '1991-12-31'
+lembaran_negara: 'LN. 1991, LL Setkab : 15 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 58421
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47915/PP%20NO%2073%20TH%201991.pdf
+    bpk_file_id: 47915
+    filename: PP NO 73 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_73_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 73674bf5543358ed857388bfb6ab9f9183785b7bf280d175c6498cd84c4553b3
+    bytes: 77884
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_17_2010
+      citation: PP No. 17 Tahun 2010
+      tentang: Pengelolaan Dan Penyelenggaraan Pendidikan
+      url: https://peraturan.bpk.go.id/Details/5025/pp-no-17-tahun-2010
+      note: null
+uji_materi: null

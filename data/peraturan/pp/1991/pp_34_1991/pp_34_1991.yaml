@@ -1,0 +1,62 @@
+id: pp_34_1991
+akn: /akn/id/act/pp/1991/34
+type: pp
+number: '34'
+year: 1991
+title: Peraturan Pemerintah Nomor 34 Tahun 1991 tentang Tata Cara Permintaan Paten
+tentang: Tata Cara Permintaan Paten
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1991-06-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58174/pp-no-34-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47663/PP%20NO%2034%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_1991_1991-06-11
+  kind: asli
+  source: official
+  date: '1991-06-11'
+  date_basis: tanggal_penetapan
+  text: pp_34_1991_1991-06-11.txt
+  pasal_count: 75
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9effba5af20bef4f0e2d07b6257a150ade9f7ea120315bcc32b3876f7d414846
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '1991-06-11'
+tanggal_berlaku: '1991-06-11'
+lembaran_negara: 'LN. 1991, LL Setkab : 39 HLM'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL
+bpk:
+  id: 58174
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47663/PP%20NO%2034%20TH%201991.pdf
+    bpk_file_id: 47663
+    filename: PP NO 34 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_34_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9effba5af20bef4f0e2d07b6257a150ade9f7ea120315bcc32b3876f7d414846
+    bytes: 193325
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_18_2020
+      citation: PP No. 18 Tahun 2020
+      tentang: Pencabutan Peraturan Pemerintah Nomor 34 Tahun 1991 Tentang Tata Cara
+        Permintaan Paten dan Peraturan Pemerintah Nomor 11 Tahun 1993 Tentang Bentuk
+        dan Isi Surat Paten
+      url: https://peraturan.bpk.go.id/Details/134567/pp-no-18-tahun-2020
+      note: null
+uji_materi: null

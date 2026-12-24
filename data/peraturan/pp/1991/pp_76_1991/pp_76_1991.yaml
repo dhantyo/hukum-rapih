@@ -1,0 +1,94 @@
+id: pp_76_1991
+akn: /akn/id/act/pp/1991/76
+type: pp
+number: '76'
+year: 1991
+title: Peraturan Pemerintah Nomor 76 Tahun 1991 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 22 Tahun 1985 Tentang Pelaksanaan Undang-Undang Pajak Pertambahan Nilai 1984
+  Sebagaimana Telah Beberapa Kali Diubah Terakhir Dengan Peraturan Pemerintah Nomor
+  65 Tahun 1991
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 22 Tahun 1985 Tentang Pelaksanaan
+  Undang-Undang Pajak Pertambahan Nilai 1984 Sebagaimana Telah Beberapa Kali Diubah
+  Terakhir Dengan Peraturan Pemerintah Nomor 65 Tahun 1991
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1991-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58431/pp-no-76-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47925/PP%20NO%2076%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_76_1991_1991-12-31
+  kind: asli
+  source: official
+  date: '1991-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_76_1991_1991-12-31.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: afedcb396a67a7488fdeeb1ac30ab588cc83388864eed634add52ec2b0220a9a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+tanggal_pengundangan: '1991-12-31'
+tanggal_berlaku: '1992-01-01'
+lembaran_negara: 'LN. 1991, LL Setkab : 6 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 58431
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47925/PP%20NO%2076%20TH%201991.pdf
+    bpk_file_id: 47925
+    filename: PP NO 76 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_76_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: afedcb396a67a7488fdeeb1ac30ab588cc83388864eed634add52ec2b0220a9a
+    bytes: 36416
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_50_1994
+      citation: PP No. 50 Tahun 1994
+      tentang: Pelaksanaan Undang-Undang Nomor 8 Tahun 1983 Tentang Pajak Pertambahannilai
+        Barang Dan Jasa Dan Pajak Penjualan Atas Barang Mewah Sebagaimana Telah Diubah
+        Dengan Undang-Undang Nomor 11 Tahun 1994
+      url: https://peraturan.bpk.go.id/Details/57293/pp-no-50-tahun-1994
+      note: null
+    Diubah dengan:
+    - id: pp_36_1993
+      citation: PP No. 36 Tahun 1993
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 22 Tahun 1985 Tentangpelaksanaan
+        Undang-Undang Pajak Pertambahan Nilai 1984 Sebagaimana Telah Beberapa Kali
+        Diubah Terakhir Dengan Peraturan Pemerintah Nomor 76 Tahun 1991
+      url: https://peraturan.bpk.go.id/Details/57538/pp-no-36-tahun-1993
+      note: null
+    Mengubah:
+    - id: pp_65_1991
+      citation: PP No. 65 Tahun 1991
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 22 Tahun 1985 Tentang Pelaksanaan
+        Undang-Undang Pajak Pertambahan Nilai 1984 Sebagaimana Telah Diubah Dengan
+        Peraturan Pemerintah Nomor 29 Tahun 1988
+      url: https://peraturan.bpk.go.id/Details/58400/pp-no-65-tahun-1991
+      note: null
+    - id: pp_29_1988
+      citation: PP No. 29 Tahun 1988
+      tentang: Perubahan Atas Pasal 16 Peraturan Pemerintah Nomor 22 Tahun 1985 Tentang
+        Pelaksanaan Undang-Undang Pajak Pertambahan Nilai 1984
+      url: https://peraturan.bpk.go.id/Details/63928/pp-no-29-tahun-1988
+      note: null
+    - id: pp_22_1985
+      citation: PP No. 22 Tahun 1985
+      tentang: Pelaksanaan Undang-Undang Pajak Pertambahan Nilai 1984
+      url: https://peraturan.bpk.go.id/Details/64580/pp-no-22-tahun-1985
+      note: null
+uji_materi: null

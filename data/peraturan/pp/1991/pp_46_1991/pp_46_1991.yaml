@@ -1,0 +1,68 @@
+id: pp_46_1991
+akn: /akn/id/act/pp/1991/46
+type: pp
+number: '46'
+year: 1991
+title: Peraturan Pemerintah Nomor 46 Tahun 1991 tentang Pengalihan Bentuk Perusahaan
+  Negara Percetakan Negara Republik Indonesia Menjadi Perusahaan Umum (Perum)
+tentang: Pengalihan Bentuk Perusahaan Negara Percetakan Negara Republik Indonesia
+  Menjadi Perusahaan Umum (Perum)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1991-08-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58361/pp-no-46-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47855/PP%20NO%2046%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_1991_1991-08-01
+  kind: asli
+  source: official
+  date: '1991-08-01'
+  date_basis: tanggal_penetapan
+  text: pp_46_1991_1991-08-01.txt
+  pasal_count: 57
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a19a807d378710dfd087341c0716e451f7b17e1fd1af34a943f650c6b3745244
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1991-08-01'
+tanggal_berlaku: '1991-08-01'
+lembaran_negara: 'LN. 1991, LL Setkab : 30 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 58361
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47855/PP%20NO%2046%20TH%201991.pdf
+    bpk_file_id: 47855
+    filename: PP NO 46 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_46_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a19a807d378710dfd087341c0716e451f7b17e1fd1af34a943f650c6b3745244
+    bytes: 86527
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_133_2000
+      citation: PP No. 133 Tahun 2000
+      tentang: Perusahaan Umum (Perum) Percetakan Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/53968/pp-no-133-tahun-2000
+      note: null
+    Mencabut:
+    - id: pp_1_1962
+      citation: PP No. 1 Tahun 1962
+      tentang: Pendirian Badan Pimpinan Umum Perusahaan Percetakan Negara
+      url: https://peraturan.bpk.go.id/Details/72330/pp-no-1-tahun-1962
+      note: null
+uji_materi: null

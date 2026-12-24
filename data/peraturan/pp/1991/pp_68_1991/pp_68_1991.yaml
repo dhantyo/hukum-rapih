@@ -1,0 +1,63 @@
+id: pp_68_1991
+akn: /akn/id/act/pp/1991/68
+type: pp
+number: '68'
+year: 1991
+title: Peraturan Pemerintah Nomor 68 Tahun 1991 tentang Pengalihan Bentuk Perusahaan
+  Umum (Perum) Asuransi Sosial Angkatan Bersenjata Republik Indonesia Menjadi Perusahaan
+  Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Asuransi Sosial Angkatan Bersenjata
+  Republik Indonesia Menjadi Perusahaan Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1991-12-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58405/pp-no-68-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47899/PP%20NO%2068%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_68_1991_1991-12-17
+  kind: asli
+  source: official
+  date: '1991-12-17'
+  date_basis: tanggal_penetapan
+  text: pp_68_1991_1991-12-17.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 232278756abfe298a95eea4f03494e5cc371382d0f34d27253489a6bf8a91ca9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1991-12-17'
+tanggal_berlaku: '1991-12-17'
+lembaran_negara: 'LN. 1991, LL Setkab : 6 HLM'
+subjek: ASURANSI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 58405
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47899/PP%20NO%2068%20TH%201991.pdf
+    bpk_file_id: 47899
+    filename: PP NO 68 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_68_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 232278756abfe298a95eea4f03494e5cc371382d0f34d27253489a6bf8a91ca9
+    bytes: 29205
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_45_1971
+      citation: PP No. 45 Tahun 1971
+      tentang: Pendirian Perusahaan Umum Asuransi Sosial A.B.R.I
+      url: https://peraturan.bpk.go.id/Details/69500/pp-no-45-tahun-1971
+      note: null
+uji_materi: null

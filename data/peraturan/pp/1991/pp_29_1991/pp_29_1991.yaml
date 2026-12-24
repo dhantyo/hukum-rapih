@@ -1,0 +1,62 @@
+id: pp_29_1991
+akn: /akn/id/act/pp/1991/29
+type: pp
+number: '29'
+year: 1991
+title: Peraturan Pemerintah Nomor 29 Tahun 1991 tentang Pengalihan Bentuk Perusahaan
+  Negara Padalarang Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara Padalarang Menjadi Perusahaan Perseroan
+  (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1991-05-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58169/pp-no-29-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47658/PP%20NO%2029%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_29_1991_1991-05-20
+  kind: asli
+  source: official
+  date: '1991-05-20'
+  date_basis: tanggal_penetapan
+  text: pp_29_1991_1991-05-20.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3363e211b409321b3263d90215221483e9bc68f52ce7042171ac50ef4bea697c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_pengundangan: '1991-05-20'
+tanggal_berlaku: '1991-05-20'
+lembaran_negara: 'LN. 1991, LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 58169
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47658/PP%20NO%2029%20TH%201991.pdf
+    bpk_file_id: 47658
+    filename: PP NO 29 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_29_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3363e211b409321b3263d90215221483e9bc68f52ce7042171ac50ef4bea697c
+    bytes: 29287
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_136_1961
+      citation: PP No. 136 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Padalarang
+      url: https://peraturan.bpk.go.id/Details/74551/pp-no-136-tahun-1961
+      note: null
+uji_materi: null

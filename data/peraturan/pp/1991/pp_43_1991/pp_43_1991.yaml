@@ -1,0 +1,55 @@
+id: pp_43_1991
+akn: /akn/id/act/pp/1991/43
+type: pp
+number: '43'
+year: 1991
+title: Peraturan Pemerintah Nomor 43 Tahun 1991 tentang Ganti Rugi Dan Tata Cara Pelaksanaannya
+  Pada Peradilan Tata Usaha Negara
+tentang: Ganti Rugi Dan Tata Cara Pelaksanaannya Pada Peradilan Tata Usaha Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1991-07-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58194/pp-no-43-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47682/PP%20NO%2043%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1991_1991-07-05
+  kind: asli
+  source: official
+  date: '1991-07-05'
+  date_basis: tanggal_penetapan
+  text: pp_43_1991_1991-07-05.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 89ed7af3f57052ac97dc950157d4625e6839efe90aa5557f19835bf57f6b869d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9984
+tanggal_pengundangan: '1991-07-05'
+tanggal_berlaku: '1991-07-05'
+lembaran_negara: 'LN. 1991, LL Setkab : 8 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - HUKUM ACARA DAN PERADILAN
+bpk:
+  id: 58194
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47682/PP%20NO%2043%20TH%201991.pdf
+    bpk_file_id: 47682
+    filename: PP NO 43 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_43_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 89ed7af3f57052ac97dc950157d4625e6839efe90aa5557f19835bf57f6b869d
+    bytes: 49290
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

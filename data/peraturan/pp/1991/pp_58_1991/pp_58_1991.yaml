@@ -1,0 +1,71 @@
+id: pp_58_1991
+akn: /akn/id/act/pp/1991/58
+type: pp
+number: '58'
+year: 1991
+title: Peraturan Pemerintah Nomor 58 Tahun 1991 tentang Pengalihan Bentuk Perusahaan
+  Umum (Perum) Pelabuhan III Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Pelabuhan III Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1991-10-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58387/pp-no-58-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47881/PP%20NO%2058%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_58_1991_1991-10-19
+  kind: asli
+  source: official
+  date: '1991-10-19'
+  date_basis: tanggal_penetapan
+  text: pp_58_1991_1991-10-19.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fe0f3e866299098c8fa4ef9d6177604f3faa0c1b8ff3cc2843b16c8b22d22c60
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9966
+tanggal_pengundangan: '1991-10-19'
+tanggal_berlaku: '1991-10-19'
+lembaran_negara: 'LN. 1991, LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 58387
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47881/PP%20NO%2058%20TH%201991.pdf
+    bpk_file_id: 47881
+    filename: PP NO 58 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_58_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fe0f3e866299098c8fa4ef9d6177604f3faa0c1b8ff3cc2843b16c8b22d22c60
+    bytes: 30054
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_101_2021
+      citation: PP No. 101 Tahun 2021
+      tentang: Penggabungan Perusahaan Perseroan (Persero) PT Pelabuhan Indonesia
+        I, Perusahaan Perseroan (Persero) PT Pelabuhan Indonesia III, dan Perusahaan
+        Perseroan (Persero) PT Pelabuhan Indonesia IV ke dalam Perusahaan Perseroan
+        (Persero) PT Pelabuhan Indonesia II
+      url: https://peraturan.bpk.go.id/Details/179715/pp-no-101-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_6_1985
+      citation: PP No. 6 Tahun 1985
+      tentang: Perusahaan Umum (Perum) Pelabuhan III
+      url: https://peraturan.bpk.go.id/Details/64441/pp-no-6-tahun-1985
+      note: null
+uji_materi: null

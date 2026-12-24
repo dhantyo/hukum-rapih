@@ -1,0 +1,60 @@
+id: pp_27_1991
+akn: /akn/id/act/pp/1991/27
+type: pp
+number: '27'
+year: 1991
+title: Peraturan Pemerintah Nomor 27 Tahun 1991 tentang Rawa
+tentang: Rawa
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1991-05-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58167/pp-no-27-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47656/PP%20NO%2027%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_1991_1991-05-02
+  kind: asli
+  source: official
+  date: '1991-05-02'
+  date_basis: tanggal_penetapan
+  text: pp_27_1991_1991-05-02.txt
+  pasal_count: 37
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ddae5aa386e947441b9fe4a24a579e9ffca891d1220d0c1f19c52ceb19dbdace
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1991-05-02'
+tanggal_berlaku: '1991-05-02'
+lembaran_negara: 'LN. 1991, LL Setkab : 20 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 58167
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47656/PP%20NO%2027%20TH%201991.pdf
+    bpk_file_id: 47656
+    filename: PP NO 27 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_27_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ddae5aa386e947441b9fe4a24a579e9ffca891d1220d0c1f19c52ceb19dbdace
+    bytes: 100293
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_73_2013
+      citation: PP No. 73 Tahun 2013
+      tentang: Rawa
+      url: https://peraturan.bpk.go.id/Details/5408/pp-no-73-tahun-2013
+      note: null
+uji_materi: null

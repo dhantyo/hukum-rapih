@@ -1,0 +1,55 @@
+id: pp_33_1991
+akn: /akn/id/act/pp/1991/33
+type: pp
+number: '33'
+year: 1991
+title: Peraturan Pemerintah Nomor 33 Tahun 1991 tentang Pendaftaran Khusus Konsultan
+  Paten
+tentang: Pendaftaran Khusus Konsultan Paten
+short_name: null
+status: berlaku
+tanggal_penetapan: '1991-06-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58173/pp-no-33-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47662/PP%20NO%2033%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1991_1991-06-11
+  kind: asli
+  source: official
+  date: '1991-06-11'
+  date_basis: tanggal_penetapan
+  text: pp_33_1991_1991-06-11.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 331e3ac937faefe7febb85a9cdf675e540c888d02845af0a951cbdbb512907f3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_pengundangan: '1991-06-11'
+tanggal_berlaku: '1991-06-11'
+lembaran_negara: 'LN. 1991, LL Setkab : 3 HLM'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL
+bpk:
+  id: 58173
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47662/PP%20NO%2033%20TH%201991.pdf
+    bpk_file_id: 47662
+    filename: PP NO 33 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_33_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 331e3ac937faefe7febb85a9cdf675e540c888d02845af0a951cbdbb512907f3
+    bytes: 33050
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
