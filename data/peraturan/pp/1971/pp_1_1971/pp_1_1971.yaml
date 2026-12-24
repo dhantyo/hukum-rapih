@@ -1,0 +1,63 @@
+id: pp_1_1971
+akn: /akn/id/act/pp/1971/1
+type: pp
+number: '1'
+year: 1971
+title: Peraturan Pemerintah Nomor 1 Tahun 1971 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan Dalam Bidang Perasuransian Kredit
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  Dalam Bidang Perasuransian Kredit
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1971-01-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69325/pp-no-1-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59760/PP%20NO%201%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1971_1971-01-11
+  kind: asli
+  source: official
+  date: '1971-01-11'
+  date_basis: tanggal_penetapan
+  text: pp_1_1971_1971-01-11.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8f1be45d949fb32ac156288f272be79abbc747743ab12e5fac2772151c1bdbc4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-01-11'
+tanggal_berlaku: '1971-01-11'
+lembaran_negara: 'LN. 1971/ No 1 , LL Bphn : 3 HLM'
+subjek: ASURANSI - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 69325
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59760/PP%20NO%201%20TH%201971.pdf
+    bpk_file_id: 59760
+    filename: PP NO 1 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_1_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8f1be45d949fb32ac156288f272be79abbc747743ab12e5fac2772151c1bdbc4
+    bytes: 72339
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_20_2020
+      citation: PP No. 20 Tahun 2020
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Bahana Pembinaan Usaha Indonesia
+      url: https://peraturan.bpk.go.id/Details/134809/pp-no-20-tahun-2020
+      note: null
+uji_materi: null

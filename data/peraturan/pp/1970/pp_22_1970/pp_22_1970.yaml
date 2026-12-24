@@ -1,0 +1,73 @@
+id: pp_22_1970
+akn: /akn/id/act/pp/1970/22
+type: pp
+number: '22'
+year: 1970
+title: Peraturan Pemerintah Nomor 22 Tahun 1970 tentang Pengalihan Bentuk Perusahaan
+  Negara (P.N.) Darma Niaga Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara (P.N.) Darma Niaga Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1970-06-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69632/pp-no-22-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60087/pp%20no%20022%20tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1970_1970-06-16
+  kind: asli
+  source: official
+  date: '1970-06-16'
+  date_basis: tanggal_penetapan
+  text: pp_22_1970_1970-06-16.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7bafb18b2b7c91195f5e2662f1d67c95fd0b65e903124688ecbc4fe9a66a75ea
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1970-06-16'
+tanggal_berlaku: '1970-06-16'
+lembaran_negara: 'LN. 1970/ No 32, LL Bphn : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 69632
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60087/pp%20no%20022%20tahun%201970.pdf
+    bpk_file_id: 60087
+    filename: pp no 022 tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_22_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7bafb18b2b7c91195f5e2662f1d67c95fd0b65e903124688ecbc4fe9a66a75ea
+    bytes: 71425
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_22_2003
+      citation: PP No. 22 Tahun 2003
+      tentang: Pembatalan Peraturan Pemerintah Nomor 29 Tahun 1998 Tentang Penambahan
+        Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan
+        Perseroan (Persero) PT. Dharma Niaga Dan Penggabungan Perusahaan Perseroan
+        (Persero) PT Pantja Niaga Dan Perusahaan Perseroan (Persero) PT Dharma Niaga
+        Ke Dalam Perusahaan Perseroan (Persero) PT Cipta Niaga
+      url: https://peraturan.bpk.go.id/Details/52183/pp-no-22-tahun-2003
+      note: null
+    Mencabut:
+    - id: pp_31_1964
+      citation: PP No. 31 Tahun 1964
+      tentang: 'Pendirian Perusahaan-Perusahaan Negara: Aduma Niaga, Aneka Niaga,
+        Panca Niaga, Satya Niaga, dan Pembangunan Niaga'
+      url: https://peraturan.bpk.go.id/Details/72001/pp-no-31-tahun-1964
+      note: null
+uji_materi: null

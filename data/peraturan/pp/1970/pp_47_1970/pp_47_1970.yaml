@@ -1,0 +1,71 @@
+id: pp_47_1970
+akn: /akn/id/act/pp/1970/47
+type: pp
+number: '47'
+year: 1970
+title: Peraturan Pemerintah Nomor 47 Tahun 1970 tentang Pengalihan Bentuk Perusahaan
+  Negara (PN.) Pembangunan Niaga Dan Perusahaan Negara (P.N.) Sapta Motor Menjadi
+  Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara (PN.) Pembangunan Niaga Dan Perusahaan
+  Negara (P.N.) Sapta Motor Menjadi Perusahaan Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1970-10-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70174/pp-no-47-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60602/pp%20no%20047%20tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_1970_1970-10-13
+  kind: asli
+  source: official
+  date: '1970-10-13'
+  date_basis: tanggal_penetapan
+  text: pp_47_1970_1970-10-13.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6a897bdd7f29a3f4845b24a497d7dcbc0f2976588ba3327682f72e7d45b14924
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1970-10-13'
+tanggal_berlaku: '1970-10-13'
+lembaran_negara: 'LN. 1970/ No 65 , LL Bphn : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70174
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60602/pp%20no%20047%20tahun%201970.pdf
+    bpk_file_id: 60602
+    filename: pp no 047 tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_47_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6a897bdd7f29a3f4845b24a497d7dcbc0f2976588ba3327682f72e7d45b14924
+    bytes: 72361
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_32_1965
+      citation: PP No. 32 Tahun 1965
+      tentang: Pendirian Perusahaan-Perusahaan Negara Sapta Motor, Karya Cotas, Fajar
+        Ternak, Mega Electro (Mesin Dan Gaya Electro), Pengolahan Cat Dan Pernis Pabrik
+        Cat "Utama" Dan Permata Nusantara
+      url: https://peraturan.bpk.go.id/Details/71427/pp-no-32-tahun-1965
+      note: null
+    - id: pp_31_1964
+      citation: PP No. 31 Tahun 1964
+      tentang: 'Pendirian Perusahaan-Perusahaan Negara: Aduma Niaga, Aneka Niaga,
+        Panca Niaga, Satya Niaga, dan Pembangunan Niaga'
+      url: https://peraturan.bpk.go.id/Details/72001/pp-no-31-tahun-1964
+      note: null
+uji_materi: null

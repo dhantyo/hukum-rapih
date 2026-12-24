@@ -1,0 +1,62 @@
+id: pp_56_1970
+akn: /akn/id/act/pp/1970/56
+type: pp
+number: '56'
+year: 1970
+title: Peraturan Pemerintah Nomor 56 Tahun 1970 tentang Pengalihan Bentuk Perusahaan
+  Bangunan Negara "Amarta Karya" Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Bangunan Negara "Amarta Karya" Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1970-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70185/pp-no-56-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60613/pp%20no%20056%20tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_56_1970_1970-12-30
+  kind: asli
+  source: official
+  date: '1970-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_56_1970_1970-12-30.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6e4135e5e7426b9d9a7f70161be0179a87e90b4c6011aeb4e5f47bd455c4b555
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1970-12-30'
+tanggal_berlaku: '1970-12-30'
+lembaran_negara: 'LN. 1970/ No 76 , LL Bphn : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70185
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60613/pp%20no%20056%20tahun%201970.pdf
+    bpk_file_id: 60613
+    filename: pp no 056 tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_56_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6e4135e5e7426b9d9a7f70161be0179a87e90b4c6011aeb4e5f47bd455c4b555
+    bytes: 70530
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_9_1962
+      citation: PP No. 9 Tahun 1962
+      tentang: Pendirian Perusahaan Bangunan Negara "Amarta Karya"
+      url: https://peraturan.bpk.go.id/Details/72355/pp-no-9-tahun-1962
+      note: null
+uji_materi: null

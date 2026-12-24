@@ -1,0 +1,63 @@
+id: pp_10_1971
+akn: /akn/id/act/pp/1971/10
+type: pp
+number: '10'
+year: 1971
+title: Peraturan Pemerintah Nomor 10 Tahun 1971 tentang Pengalihan Bentuk Perusahaan
+  Negara (P.N) Satya Noiaga Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara (P.N) Satya Noiaga Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1971-02-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69354/pp-no-10-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59790/PP%20NO%2010%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1971_1971-02-09
+  kind: asli
+  source: official
+  date: '1971-02-09'
+  date_basis: tanggal_penetapan
+  text: pp_10_1971_1971-02-09.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 474b5590f4045013d63786f18a8b27195ab926bf2b424d745b51e082a60f50c9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-02-09'
+tanggal_berlaku: '1971-02-09'
+lembaran_negara: 'LN. 1971/ No 10 , LL Bphn : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 69354
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59790/PP%20NO%2010%20TH%201971.pdf
+    bpk_file_id: 59790
+    filename: PP NO 10 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_10_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 474b5590f4045013d63786f18a8b27195ab926bf2b424d745b51e082a60f50c9
+    bytes: 71911
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_31_1964
+      citation: PP No. 31 Tahun 1964
+      tentang: 'Pendirian Perusahaan-Perusahaan Negara: Aduma Niaga, Aneka Niaga,
+        Panca Niaga, Satya Niaga, dan Pembangunan Niaga'
+      url: https://peraturan.bpk.go.id/Details/72001/pp-no-31-tahun-1964
+      note: null
+uji_materi: null

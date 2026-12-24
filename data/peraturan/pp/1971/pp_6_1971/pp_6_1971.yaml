@@ -1,0 +1,57 @@
+id: pp_6_1971
+akn: /akn/id/act/pp/1971/6
+type: pp
+number: '6'
+year: 1971
+title: Peraturan Pemerintah Nomor 6 Tahun 1971 tentang Pemberian Kelonggaran Perpajakan
+  Terhadap Perusahaan - Perusahaan Negara Yang Dialihkan Bentuk Usahanya Menjadi Perusahaan
+  Jawatan Dan Perusahaan Perseroan
+tentang: Pemberian Kelonggaran Perpajakan Terhadap Perusahaan - Perusahaan Negara
+  Yang Dialihkan Bentuk Usahanya Menjadi Perusahaan Jawatan Dan Perusahaan Perseroan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1971-02-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69341/pp-no-6-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59777/PP%20NO%206%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1971_1971-02-09
+  kind: asli
+  source: official
+  date: '1971-02-09'
+  date_basis: tanggal_penetapan
+  text: pp_6_1971_1971-02-09.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2115b7a9d061acaf283d8fc96035ed818623901c43ccf4ab32578e2e47c25379
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-02-09'
+tanggal_berlaku: '1971-02-09'
+lembaran_negara: 'LN. 1971/ No 6 , TLN No 2953, LL Bphn : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 69341
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59777/PP%20NO%206%20TH%201971.pdf
+    bpk_file_id: 59777
+    filename: PP NO 6 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_6_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2115b7a9d061acaf283d8fc96035ed818623901c43ccf4ab32578e2e47c25379
+    bytes: 75229
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

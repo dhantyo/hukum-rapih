@@ -1,0 +1,72 @@
+id: pp_21_1970
+akn: /akn/id/act/pp/1970/21
+type: pp
+number: '21'
+year: 1970
+title: Peraturan Pemerintah Nomor 21 Tahun 1970 tentang Hak Pengusahaan Hutan Dan
+  Hak Pemungutan Hasil Hutan
+tentang: Hak Pengusahaan Hutan Dan Hak Pemungutan Hasil Hutan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1970-05-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69631/pp-no-21-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60086/pp%20no%20021%20tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_1970_1970-05-23
+  kind: asli
+  source: official
+  date: '1970-05-23'
+  date_basis: tanggal_penetapan
+  text: pp_21_1970_1970-05-23.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f2af5012fc7207c50f06d25eab163df9549bdc4ee8435aef2f6e189863297f13
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 8->10 12->14
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 1.0
+tanggal_pengundangan: '1970-05-23'
+tanggal_berlaku: '1970-05-23'
+lembaran_negara: 'LN. 1970/ No 31 , TLN No 2935, LL Bphn : 7 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - SUMBER DAYA ALAM
+bpk:
+  id: 69631
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60086/pp%20no%20021%20tahun%201970.pdf
+    bpk_file_id: 60086
+    filename: pp no 021 tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_21_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f2af5012fc7207c50f06d25eab163df9549bdc4ee8435aef2f6e189863297f13
+    bytes: 102303
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_6_1999
+      citation: PP No. 6 Tahun 1999
+      tentang: Pengusahaan Hutan Dan Pemungutan Hasil Hutan Pada Hutan Produksi
+      url: https://peraturan.bpk.go.id/Details/54136/pp-no-6-tahun-1999
+      note: null
+    Diubah dengan:
+    - id: pp_18_1975
+      citation: PP No. 18 Tahun 1975
+      tentang: Perubahan Pasal 9 Peraturan Pemerintah Nomor 21 Tahun 1970 Tentang
+        Hak Pengusahaan Hutan Dan Hak Pemungutan Hasil Hutan
+      url: https://peraturan.bpk.go.id/Details/67750/pp-no-18-tahun-1975
+      note: null
+uji_materi: null

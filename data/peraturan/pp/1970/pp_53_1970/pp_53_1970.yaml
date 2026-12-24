@@ -1,0 +1,64 @@
+id: pp_53_1970
+akn: /akn/id/act/pp/1970/53
+type: pp
+number: '53'
+year: 1970
+title: Peraturan Pemerintah Nomor 53 Tahun 1970 tentang Pemisahaan Kekayaan Negara
+  Untuk Penambahan Modal Perusahaan Negara "Jakarta Llyod"
+tentang: Pemisahaan Kekayaan Negara Untuk Penambahan Modal Perusahaan Negara "Jakarta
+  Llyod"
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1970-11-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70181/pp-no-53-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60609/pp%20no%20053%20tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_1970_1970-11-23
+  kind: asli
+  source: official
+  date: '1970-11-23'
+  date_basis: tanggal_penetapan
+  text: pp_53_1970_1970-11-23.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: da4cbdbfbec2c1e975ca744ada97f445d278c725d0c1261bce72b3bb80a0a599
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1970-11-23'
+tanggal_berlaku: '1970-11-23'
+lembaran_negara: 'LN. 1970/ No 71 , TLN No 2949, LL Bphn : 2 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 70181
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60609/pp%20no%20053%20tahun%201970.pdf
+    bpk_file_id: 60609
+    filename: pp no 053 tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_53_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: da4cbdbfbec2c1e975ca744ada97f445d278c725d0c1261bce72b3bb80a0a599
+    bytes: 14434
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_20_1974
+      citation: PP No. 20 Tahun 1974
+      tentang: Pengalihan Bentuk Perusahaan Negara "Djakarta Lloyd" Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/67921/pp-no-20-tahun-1974
+      note: null
+uji_materi: null

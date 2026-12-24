@@ -1,0 +1,77 @@
+id: pp_4_1971
+akn: /akn/id/act/pp/1971/4
+type: pp
+number: '4'
+year: 1971
+title: Peraturan Pemerintah Nomor 4 Tahun 1971 tentang Pengalihan Bentuk Perusahaan
+  Negara (P.N) Asuransi Bendasraya Menajdi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara (P.N) Asuransi Bendasraya Menajdi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1971-01-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69336/pp-no-4-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59772/PP%20NO%204%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1971_1971-01-12
+  kind: asli
+  source: official
+  date: '1971-01-12'
+  date_basis: tanggal_penetapan
+  text: pp_4_1971_1971-01-12.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 208263d650777545e00b0b6ea75d7e61b15c72fcffdc60c863b62297a5b1e330
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-01-12'
+tanggal_berlaku: '1971-01-12'
+lembaran_negara: 'LN. 1971/ No 4 , LL Bphn : 3 HLM'
+subjek: ASURANSI
+bpk:
+  id: 69336
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59772/PP%20NO%204%20TH%201971.pdf
+    bpk_file_id: 59772
+    filename: PP NO 4 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_4_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 208263d650777545e00b0b6ea75d7e61b15c72fcffdc60c863b62297a5b1e330
+    bytes: 16735
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_10_1973
+      citation: PP No. 10 Tahun 1973
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan Dalam Bidang Asuransi Kerugian
+      url: https://peraturan.bpk.go.id/Details/68081/pp-no-10-tahun-1973
+      note: null
+    Mencabut:
+    - id: pp_21_1969
+      citation: PP No. 21 Tahun 1969
+      tentang: Perubahan Dan Penambahan Atas Peraturan Pemerintah No. 40 Tahun 1965
+        (Lembaran Negara Tahun 1965 No. 113) Tentang Pendirian Perusahaan Asuransi
+        Jiwasraya Dan Peraturan Pemerintah No. 41 Tahun 1965 (Lembaran Negara Tahun
+        1965 No. 114) Tentang Pendirian Perusahaan Asuransi Bendasraya
+      url: https://peraturan.bpk.go.id/Details/70226/pp-no-21-tahun-1969
+      note: null
+    - id: pp_41_1965
+      citation: PP No. 41 Tahun 1965
+      tentang: Pedirian Perusahaan Asuransi Bendasraya
+      url: https://peraturan.bpk.go.id/Details/71449/pp-no-41-tahun-1965
+      note: null
+uji_materi: null

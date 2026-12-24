@@ -1,0 +1,81 @@
+id: pp_52_1970
+akn: /akn/id/act/pp/1970/52
+type: pp
+number: '52'
+year: 1970
+title: Peraturan Pemerintah Nomor 52 Tahun 1970 tentang Perubahan Peraturan Pemerintah
+  Nomor 51 Tahun 1961 Tentang Pendirian Perusahaan Perikanan Negara Sulawesi Utara/Tengah
+tentang: Perubahan Peraturan Pemerintah Nomor 51 Tahun 1961 Tentang Pendirian Perusahaan
+  Perikanan Negara Sulawesi Utara/Tengah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1970-11-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70180/pp-no-52-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60608/pp%20no%20052%20tahun%201970%20.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_52_1970_1970-11-19
+  kind: asli
+  source: official
+  date: '1970-11-19'
+  date_basis: tanggal_penetapan
+  text: pp_52_1970_1970-11-19.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7de5ebff2f7fc9f97e70948700f7be9ffcb1aba950929e1afbcc94d1cd6b8ab8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1970-11-19'
+tanggal_berlaku: '1970-11-19'
+lembaran_negara: 'LN. 1970/ No 70 , LL Bphn : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70180
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60608/pp%20no%20052%20tahun%201970%20.pdf
+    bpk_file_id: 60608
+    filename: pp no 052 tahun 1970 .pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_52_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7de5ebff2f7fc9f97e70948700f7be9ffcb1aba950929e1afbcc94d1cd6b8ab8
+    bytes: 70666
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_40_1990
+      citation: PP No. 40 Tahun 1990
+      tentang: Pengalihan Bentuk Perusahaan Perikanan Negara (Pn Perikani) Sulawesi
+        Utara/Tengah Menjadi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/60949/pp-no-40-tahun-1990
+      note: null
+    Diubah dengan:
+    - id: pp_16_1973
+      citation: PP No. 16 Tahun 1973
+      tentang: Perubahan Atas Pasal 7 Ayat-Ayat (1) Dan (2) Peraturan Pemerintah Nomor
+        51 Tahun 1961 Tentang Pendirian Perusahaan Perikanan Negara Sulawesi Utara/Tengah
+        (Lembaran Negara Republik Indonesia Tahun 1961 Nomor 72; Tambahan Lembaran
+        Negara Republik Indonesia Nomor 2206) Sebagaimana Yang Telah Diubah Dan Ditambah
+        Dengan Peraturan Pemerintah Nomor 52 Tahun 1970 (Lembaran Negara Republik
+        Indonesia Tahun 1970 Nomor 70) Dan Peraturan Pemerintah Nomor 32 Tahun 1971
+        (Lembaran Negara Republik Indonesia Tahun 1971 Nomor 41)
+      url: https://peraturan.bpk.go.id/Details/68095/pp-no-16-tahun-1973
+      note: null
+    Mengubah:
+    - id: pp_51_1961
+      citation: PP No. 51 Tahun 1961
+      tentang: Pendirian Perusahaan Perikanan Negara Sulawesi Utara/Tengah
+      url: https://peraturan.bpk.go.id/Details/72804/pp-no-51-tahun-1961
+      note: null
+uji_materi: null

@@ -1,0 +1,56 @@
+id: pp_14_1971
+akn: /akn/id/act/pp/1971/14
+type: pp
+number: '14'
+year: 1971
+title: Peraturan Pemerintah Nomor 14 Tahun 1971 tentang Pengalihan Bentuk Perusahaan
+  Bangunan Negara "Hutama Karya" Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Bangunan Negara "Hutama Karya" Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1971-03-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69401/pp-no-14-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59839/PP%20NO%2014%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1971_1971-03-03
+  kind: asli
+  source: official
+  date: '1971-03-03'
+  date_basis: tanggal_penetapan
+  text: pp_14_1971_1971-03-03.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 704cb69aa8bfb6ddf180cb942a8105021b319562d52a62bc2b257418c6153672
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-03-03'
+tanggal_berlaku: '1971-03-03'
+lembaran_negara: 'LN. 1971/ No 14 , LL Bphn : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 69401
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59839/PP%20NO%2014%20TH%201971.pdf
+    bpk_file_id: 59839
+    filename: PP NO 14 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_14_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 704cb69aa8bfb6ddf180cb942a8105021b319562d52a62bc2b257418c6153672
+    bytes: 72012
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

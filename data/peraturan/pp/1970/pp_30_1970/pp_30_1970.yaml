@@ -1,0 +1,81 @@
+id: pp_30_1970
+akn: /akn/id/act/pp/1970/30
+type: pp
+number: '30'
+year: 1970
+title: Peraturan Pemerintah Nomor 30 Tahun 1970 tentang Perubahan Pasal 11 Ayat 1
+  Peraturan Pemerintah No. 19 Tahun 1965 (Lembaran Negara Republik Indonesia Tahun
+  1965 No. 34) Sebagaimana Yang Telah Diubah Dan Ditambah Dengan Peraturan Pemerintah
+  Republik Indonesia No. 11 Tahun 1969
+tentang: Perubahan Pasal 11 Ayat 1 Peraturan Pemerintah No. 19 Tahun 1965 (Lembaran
+  Negara Republik Indonesia Tahun 1965 No. 34) Sebagaimana Yang Telah Diubah Dan Ditambah
+  Dengan Peraturan Pemerintah Republik Indonesia No. 11 Tahun 1969
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1970-07-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70097/pp-no-30-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60529/pp%20no%20030%20tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_1970_1970-07-31
+  kind: asli
+  source: official
+  date: '1970-07-31'
+  date_basis: tanggal_penetapan
+  text: pp_30_1970_1970-07-31.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2e7db2b75b859d287f529f44bcdc26f7851fdc0243443fe1e0d05ad7f4e4fd0f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1970-07-31'
+tanggal_berlaku: '1970-07-31'
+lembaran_negara: 'LN. 1970/ No 42, LL Bphn : 2 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70097
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60529/pp%20no%20030%20tahun%201970.pdf
+    bpk_file_id: 60529
+    filename: pp no 030 tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_30_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2e7db2b75b859d287f529f44bcdc26f7851fdc0243443fe1e0d05ad7f4e4fd0f
+    bytes: 67310
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_27_1984
+      citation: PP No. 27 Tahun 1984
+      tentang: Pengalihan Bentuk Perusahaan Gas Negara (PGN) Menjadi Perusahaan Umum
+        (Perum)
+      url: https://peraturan.bpk.go.id/Details/71384/pp-no-27-tahun-1984
+      note: null
+    Mengubah:
+    - id: pp_11_1969
+      citation: PP No. 11 Tahun 1969
+      tentang: Perubahan Dan Tambahan Peraturan Pemerintah No. 19 Tahun 1965 (Lembaran
+        Negara Tahun 1965 No. 34) Tentang Pembubaran Badan Pimpinan Umum Perusahaan
+        Listrik Negara Dan Pendirian Perusahaan Listrik Negara (P.L.N.) Dan Perusahaan
+        Gas Negara (P.G.N.)
+      url: https://peraturan.bpk.go.id/Details/70209/pp-no-11-tahun-1969
+      note: null
+    - id: pp_19_1965
+      citation: PP No. 19 Tahun 1965
+      tentang: Pembubaran Badan Pimpinan Umum Perusahaan Listrik Negara Dan Pendirian
+        Perusahaan Listrik Negara (P.L.N.) Dan Perusahaan Gas Negara (P.G.N.)
+      url: https://peraturan.bpk.go.id/Details/71311/pp-no-19-tahun-1965
+      note: null
+uji_materi: null

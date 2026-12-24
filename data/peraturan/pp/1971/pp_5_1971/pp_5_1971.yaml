@@ -1,0 +1,62 @@
+id: pp_5_1971
+akn: /akn/id/act/pp/1971/5
+type: pp
+number: '5'
+year: 1971
+title: Peraturan Pemerintah Nomor 5 Tahun 1971 tentang Pencabutan Peraturan Pemerintah
+  No. 30 Tahun 1957 (L.N. Tahun 1957 No. 74) Tentang Lembaga Administrasi Negara
+tentang: Pencabutan Peraturan Pemerintah No. 30 Tahun 1957 (L.N. Tahun 1957 No. 74)
+  Tentang Lembaga Administrasi Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1971-02-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69205/pp-no-5-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59632/PP%20NO%205%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1971_1971-02-08
+  kind: asli
+  source: official
+  date: '1971-02-08'
+  date_basis: tanggal_penetapan
+  text: pp_5_1971_1971-02-08.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 038b361913af0b676607bc022ec6bfd0b12fd4fbf40fcdc549563d8dc88e7d0b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9865
+tanggal_pengundangan: '1971-02-08'
+tanggal_berlaku: '1971-02-08'
+lembaran_negara: 'LN. 1971/ , LL Setkab : 2 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA
+bpk:
+  id: 69205
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59632/PP%20NO%205%20TH%201971.pdf
+    bpk_file_id: 59632
+    filename: PP NO 5 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_5_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 038b361913af0b676607bc022ec6bfd0b12fd4fbf40fcdc549563d8dc88e7d0b
+    bytes: 25862
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_30_1957
+      citation: PP No. 30 Tahun 1957
+      tentang: Lembaga Administrasi Negara
+      url: https://peraturan.bpk.go.id/Details/76722/pp-no-30-tahun-1957
+      note: null
+uji_materi: null

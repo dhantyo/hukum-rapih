@@ -1,0 +1,55 @@
+id: pp_34_1970
+akn: /akn/id/act/pp/1970/34
+type: pp
+number: '34'
+year: 1970
+title: Peraturan Pemerintah Nomor 34 Tahun 1970 tentang Penambahan Modal Perusahaan
+  Negara (P.N.) Zatas
+tentang: Penambahan Modal Perusahaan Negara (P.N.) Zatas
+short_name: null
+status: berlaku
+tanggal_penetapan: '1970-08-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70107/pp-no-34-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60539/pp%20no%20034%20tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_1970_1970-08-31
+  kind: asli
+  source: official
+  date: '1970-08-31'
+  date_basis: tanggal_penetapan
+  text: pp_34_1970_1970-08-31.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fbbeef2a44d9445220ab37de3328172a8b81e9169da2942dbddd5f09249b48a5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1970-08-31'
+tanggal_berlaku: '1970-08-31'
+lembaran_negara: 'LN. 1970/ No 51 , LL Bphn : 2 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 70107
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60539/pp%20no%20034%20tahun%201970.pdf
+    bpk_file_id: 60539
+    filename: pp no 034 tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_34_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fbbeef2a44d9445220ab37de3328172a8b81e9169da2942dbddd5f09249b48a5
+    bytes: 65772
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

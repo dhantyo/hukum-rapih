@@ -1,0 +1,63 @@
+id: pp_44_1970
+akn: /akn/id/act/pp/1970/44
+type: pp
+number: '44'
+year: 1970
+title: Peraturan Pemerintah Nomor 44 Tahun 1970 tentang Pelaksanaan Berlakunya Pasal
+  15 Undang-Undang No. 4 Tahun 1970 Tentang Pembentukan Daerah Perdangangan Bebas
+  Dan Pelabuhan Bebas Sabang
+tentang: Pelaksanaan Berlakunya Pasal 15 Undang-Undang No. 4 Tahun 1970 Tentang Pembentukan
+  Daerah Perdangangan Bebas Dan Pelabuhan Bebas Sabang
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1970-09-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70131/pp-no-44-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60559/pp%20no%20044%20tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_1970_1970-09-26
+  kind: asli
+  source: official
+  date: '1970-09-26'
+  date_basis: tanggal_penetapan
+  text: pp_44_1970_1970-09-26.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 25f2739b3f536c7d36b9a8dd4c67f5a087fb9220c2453560b09cffc222b403bc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1970-09-26'
+tanggal_berlaku: '1970-09-26'
+lembaran_negara: 'LN. 1970/ No 62 , TLN No 2947, LL Bphn : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70131
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60559/pp%20no%20044%20tahun%201970.pdf
+    bpk_file_id: 60559
+    filename: pp no 044 tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_44_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 25f2739b3f536c7d36b9a8dd4c67f5a087fb9220c2453560b09cffc222b403bc
+    bytes: 66258
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_5_1986
+      citation: PP No. 5 Tahun 1986
+      tentang: Pencabutan Peraturan Pemerintah Nomor 44 Tahun 1970
+      url: https://peraturan.bpk.go.id/Details/64342/pp-no-5-tahun-1986
+      note: null
+uji_materi: null

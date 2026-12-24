@@ -1,0 +1,71 @@
+id: pp_32_1970
+akn: /akn/id/act/pp/1970/32
+type: pp
+number: '32'
+year: 1970
+title: Peraturan Pemerintah Nomor 32 Tahun 1970 tentang Pengalihan Bentuk Perusahaan
+  Negara (P.N.) Kerta Niaga Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara (P.N.) Kerta Niaga Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1970-08-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70103/pp-no-32-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60535/pp%20no%20032%20tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1970_1970-08-19
+  kind: asli
+  source: official
+  date: '1970-08-19'
+  date_basis: tanggal_penetapan
+  text: pp_32_1970_1970-08-19.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a17e9dfb7f810d0d01a965c36cefafdc09bed17c5087df4584584cdfdd7edbcf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1970-08-19'
+tanggal_berlaku: '1970-08-19'
+lembaran_negara: 'LN. 1970/ No 49 , LL Bphn : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70103
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60535/pp%20no%20032%20tahun%201970.pdf
+    bpk_file_id: 60535
+    filename: pp no 032 tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_32_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a17e9dfb7f810d0d01a965c36cefafdc09bed17c5087df4584584cdfdd7edbcf
+    bytes: 70484
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_1998
+      citation: PP No. 28 Tahun 1998
+      tentang: Pembubaran Perusahaan Perseroan (Persero) PT Kerta Niaga Dan Penambahan
+        Penyertaan Modal Negara Ke Dalam Modal Saham Perusahaan Perseroan (Persero)
+        PT Dharma Niaga
+      url: https://peraturan.bpk.go.id/Details/54930/pp-no-28-tahun-1998
+      note: null
+    Mencabut:
+    - id: pp_7_1966
+      citation: PP No. 7 Tahun 1966
+      tentang: Pendirian Perusahaan-Perusahaan Negara Dirga Niaga, Cipta Niaga Dan
+        Kerta Niaga
+      url: https://peraturan.bpk.go.id/Details/70865/pp-no-7-tahun-1966
+      note: null
+uji_materi: null

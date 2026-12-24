@@ -1,0 +1,59 @@
+id: pp_43_1970
+akn: /akn/id/act/pp/1970/43
+type: pp
+number: '43'
+year: 1970
+title: Peraturan Pemerintah Nomor 43 Tahun 1970 tentang Kedudukan Daerah Perdagangan
+  Bebas Dan Pelabuhan Bebas Sebagai Badan Hukum
+tentang: Kedudukan Daerah Perdagangan Bebas Dan Pelabuhan Bebas Sebagai Badan Hukum
+short_name: null
+status: berlaku
+tanggal_penetapan: '1970-09-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70119/pp-no-43-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60551/pp%20no%20043%20tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1970_1970-09-26
+  kind: asli
+  source: official
+  date: '1970-09-26'
+  date_basis: tanggal_penetapan
+  text: pp_43_1970_1970-09-26.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 44ef99be10026f5e13ab5ee7279dfec0e03c8e486f3be7673202d3e3d49d7396
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 7
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1970-09-26'
+tanggal_berlaku: '1970-09-26'
+lembaran_negara: 'LN. 1970/ No 61, TLN No 2946, LL Bphn : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70119
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60551/pp%20no%20043%20tahun%201970.pdf
+    bpk_file_id: 60551
+    filename: pp no 043 tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_43_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 44ef99be10026f5e13ab5ee7279dfec0e03c8e486f3be7673202d3e3d49d7396
+    bytes: 82927
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
