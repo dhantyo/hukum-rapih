@@ -1,0 +1,64 @@
+id: pp_45_2012
+akn: /akn/id/act/pp/2012/45
+type: pp
+number: '45'
+year: 2012
+title: Peraturan Pemerintah Nomor 45 Tahun 2012 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kementerian Perdagangan
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Kementerian Perdagangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-03-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5258/pp-no-45-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/35114/PP%20Nomor%2045%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_2012_2012-03-15
+  kind: asli
+  source: official
+  date: '2012-03-15'
+  date_basis: tanggal_penetapan
+  text: pp_45_2012_2012-03-15.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a107e7d14294af7b5e2e5095eb0d7a40138b2545b4a3293112eee679ce63e30b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-03-19'
+tanggal_berlaku: '2012-04-17'
+lembaran_negara: 'LN. 2012 No. 77, TLN No. 5300, LL SETNEG : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PNBP / PENERIMAAN
+  NEGARA BUKAN PAJAK
+bpk:
+  id: 5258
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35114/PP%20Nomor%2045%20Tahun%202012.pdf
+    bpk_file_id: 35114
+    filename: PP Nomor 45 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_45_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a107e7d14294af7b5e2e5095eb0d7a40138b2545b4a3293112eee679ce63e30b
+    bytes: 90025
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_31_2017
+      citation: PP No. 31 Tahun 2017
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Kementerian Perdagangan
+      url: https://peraturan.bpk.go.id/Details/51600/pp-no-31-tahun-2017
+      note: null
+uji_materi: null

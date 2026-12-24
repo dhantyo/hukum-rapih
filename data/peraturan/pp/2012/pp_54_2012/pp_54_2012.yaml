@@ -1,0 +1,55 @@
+id: pp_54_2012
+akn: /akn/id/act/pp/2012/54
+type: pp
+number: '54'
+year: 2012
+title: Peraturan Pemerintah Nomor 54 Tahun 2012 tentang Keselamatan Dan Keamanan Instalasi
+  Nuklir
+tentang: Keselamatan Dan Keamanan Instalasi Nuklir
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-04-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5267/pp-no-54-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/35168/PP%20Nomor%2054%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_2012_2012-04-23
+  kind: asli
+  source: official
+  date: '2012-04-23'
+  date_basis: tanggal_penetapan
+  text: pp_54_2012_2012-04-23.txt
+  pasal_count: 99
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5073183b0580aafdddd6c92061964b6368170721fc7c051a61d4f15898015e44
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-04-23'
+tanggal_berlaku: '2013-04-23'
+lembaran_negara: 'LN. 2012 No. 107, TLN No. 5313, LL SETNEG : 43 HLM'
+subjek: LINGKUNGAN HIDUP - PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 5267
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35168/PP%20Nomor%2054%20Tahun%202012.pdf
+    bpk_file_id: 35168
+    filename: PP Nomor 54 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_54_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5073183b0580aafdddd6c92061964b6368170721fc7c051a61d4f15898015e44
+    bytes: 377556
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_44_2012
+akn: /akn/id/act/pp/2012/44
+type: pp
+number: '44'
+year: 2012
+title: Peraturan Pemerintah Nomor 44 Tahun 2012 tentang Dana Darurat
+tentang: Dana Darurat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-03-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5257/pp-no-44-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/35112/PP%20Nomor%2044%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_2012_2012-03-15
+  kind: asli
+  source: official
+  date: '2012-03-15'
+  date_basis: tanggal_penetapan
+  text: pp_44_2012_2012-03-15.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bde267311d5eb9ae2d852331a3e90b580af25a65688caa7fe1d24fb448852c46
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-03-19'
+tanggal_berlaku: '2012-03-19'
+lembaran_negara: 'LN. 2012 No. 76, TLN No. 5299, LL SETNEG : 8 HLM'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN,
+  DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 5257
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35112/PP%20Nomor%2044%20Tahun%202012.pdf
+    bpk_file_id: 35112
+    filename: PP Nomor 44 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_44_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bde267311d5eb9ae2d852331a3e90b580af25a65688caa7fe1d24fb448852c46
+    bytes: 118535
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: pp_72_2012
+akn: /akn/id/act/pp/2012/72
+type: pp
+number: '72'
+year: 2012
+title: Peraturan Pemerintah Nomor 72 Tahun 2012 tentang Perusahaan Umum Perum Percetakan
+  Negara Republik Indonesia
+tentang: Perusahaan Umum Perum Percetakan Negara Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-08-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5285/pp-no-72-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/35251/PP%20Nomor%2072%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_72_2012_2012-08-27
+  kind: asli
+  source: official
+  date: '2012-08-27'
+  date_basis: tanggal_penetapan
+  text: pp_72_2012_2012-08-27.txt
+  pasal_count: 101
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b94d1a979cead0e5ad405a2068323929afc25305965e0ebd9d84ddb928ad7ace
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-08-27'
+tanggal_berlaku: '2012-08-27'
+lembaran_negara: 'LN. 2012 No. 167, LL SETNEG : 53 HLM'
+subjek: BUMN
+bpk:
+  id: 5285
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35251/PP%20Nomor%2072%20Tahun%202012.pdf
+    bpk_file_id: 35251
+    filename: PP Nomor 72 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_72_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b94d1a979cead0e5ad405a2068323929afc25305965e0ebd9d84ddb928ad7ace
+    bytes: 295650
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_133_2000
+      citation: PP No. 133 Tahun 2000
+      tentang: Perusahaan Umum (Perum) Percetakan Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/53968/pp-no-133-tahun-2000
+      note: null
+uji_materi: null

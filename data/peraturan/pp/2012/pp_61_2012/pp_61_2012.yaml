@@ -1,0 +1,75 @@
+id: pp_61_2012
+akn: /akn/id/act/pp/2012/61
+type: pp
+number: '61'
+year: 2012
+title: Peraturan Pemerintah Nomor 61 Tahun 2012 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 24 Tahun 2010 Tentang Penggunaan Kawasan Hutan
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 24 Tahun 2010 Tentang Penggunaan
+  Kawasan Hutan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-07-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5274/pp-no-61-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/35226/PP%20Nomor%2061%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_2012_2012-07-06
+  kind: asli
+  source: official
+  date: '2012-07-06'
+  date_basis: tanggal_penetapan
+  text: pp_61_2012_2012-07-06.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f33d4e10322df1b708a9a8576c083991910dc5d0c76d7f3289483738dd340763
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-07-06'
+tanggal_berlaku: '2012-07-06'
+lembaran_negara: 'LN. 2012 No. 140, TLN No. 5483, LL SETNEG : 6 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN
+bpk:
+  id: 5274
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35226/PP%20Nomor%2061%20Tahun%202012.pdf
+    bpk_file_id: 35226
+    filename: PP Nomor 61 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_61_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f33d4e10322df1b708a9a8576c083991910dc5d0c76d7f3289483738dd340763
+    bytes: 115130
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_2021
+      citation: PP No. 23 Tahun 2021
+      tentang: Penyelenggaraan Kehutanan
+      url: https://peraturan.bpk.go.id/Details/161853/pp-no-23-tahun-2021
+      note: null
+    Diubah dengan:
+    - id: pp_105_2015
+      citation: PP No. 105 Tahun 2015
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 24 Tahun 2010 Tentang
+        Penggunaan Kawasaan Hutan
+      url: https://peraturan.bpk.go.id/Details/5684/pp-no-105-tahun-2015
+      note: null
+    Mengubah:
+    - id: pp_24_2010
+      citation: PP No. 24 Tahun 2010
+      tentang: Penggunaan Kawasan Hutan
+      url: https://peraturan.bpk.go.id/Details/5032/pp-no-24-tahun-2010
+      note: null
+uji_materi: null

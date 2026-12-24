@@ -1,0 +1,55 @@
+id: pp_81_2012
+akn: /akn/id/act/pp/2012/81
+type: pp
+number: '81'
+year: 2012
+title: Peraturan Pemerintah Nomor 81 Tahun 2012 tentang Pengelolaan Sampah Rumah Tangga
+  Dan Sampah Sejenis Sampah Rumah Tangga
+tentang: Pengelolaan Sampah Rumah Tangga Dan Sampah Sejenis Sampah Rumah Tangga
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-10-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5295/pp-no-81-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/35278/PP%20Nomor%2081%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_81_2012_2012-10-12
+  kind: asli
+  source: official
+  date: '2012-10-12'
+  date_basis: tanggal_penetapan
+  text: pp_81_2012_2012-10-12.txt
+  pasal_count: 39
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ee75eac47c65b991a74d94986b800bb63263f20588763ffaf450a8827abfcbe9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-10-15'
+tanggal_berlaku: '2012-10-15'
+lembaran_negara: 'LN. 2012 No. 188, TLN No. 5347, LL SETNEG : 21 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 5295
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35278/PP%20Nomor%2081%20Tahun%202012.pdf
+    bpk_file_id: 35278
+    filename: PP Nomor 81 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_81_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ee75eac47c65b991a74d94986b800bb63263f20588763ffaf450a8827abfcbe9
+    bytes: 122842
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: pp_52_2012
+akn: /akn/id/act/pp/2012/52
+type: pp
+number: '52'
+year: 2012
+title: Peraturan Pemerintah Nomor 52 Tahun 2012 tentang Sertifikasi Kompetensi Dan
+  Sertifikasi Usaha Di Bidang Pariwisata
+tentang: Sertifikasi Kompetensi Dan Sertifikasi Usaha Di Bidang Pariwisata
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-04-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5265/pp-no-52-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/35165/PP%20Nomor%2052%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_52_2012_2012-04-23
+  kind: asli
+  source: official
+  date: '2012-04-23'
+  date_basis: tanggal_penetapan
+  text: pp_52_2012_2012-04-23.txt
+  pasal_count: 33
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c8923aa558e46b351e6d14969569436784a124349f48338396e7366cd8a11670
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-04-23'
+tanggal_berlaku: '2012-04-23'
+lembaran_negara: 'LN. 2012 No. 105, TLN No. 5311, LL SETNEG : 17 HLM'
+subjek: PARIWISATA DAN KEBUDAYAAN
+bpk:
+  id: 5265
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35165/PP%20Nomor%2052%20Tahun%202012.pdf
+    bpk_file_id: 35165
+    filename: PP Nomor 52 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_52_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c8923aa558e46b351e6d14969569436784a124349f48338396e7366cd8a11670
+    bytes: 232372
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_24_2023
+      citation: PP No. 24 Tahun 2023
+      tentang: Sertifikasi Kompetensi Kerja di Bidang Kepariwisataan
+      url: https://peraturan.bpk.go.id/Details/249405/pp-no-24-tahun-2023
+      note: null
+uji_materi: null

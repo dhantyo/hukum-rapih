@@ -1,0 +1,61 @@
+id: pp_82_2012
+akn: /akn/id/act/pp/2012/82
+type: pp
+number: '82'
+year: 2012
+title: Peraturan Pemerintah Nomor 82 Tahun 2012 tentang Penyelenggaraan Sistem Dan
+  Transaksi Elektronik
+tentang: Penyelenggaraan Sistem Dan Transaksi Elektronik
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-10-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5296/pp-no-82-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/35329/PP%20Nomor%2082%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_82_2012_2012-10-12
+  kind: asli
+  source: official
+  date: '2012-10-12'
+  date_basis: tanggal_penetapan
+  text: pp_82_2012_2012-10-12.txt
+  pasal_count: 90
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 93dc195377ffca86128bce59ec7102efc103da6a89d934f8d1122bc3a16476a4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-10-15'
+tanggal_berlaku: '2012-10-15'
+lembaran_negara: 'LN. 2012 No. 189, TLN No. 5348, LL SETNEG : 41 HLM'
+subjek: TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET
+bpk:
+  id: 5296
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35329/PP%20Nomor%2082%20Tahun%202012.pdf
+    bpk_file_id: 35329
+    filename: PP Nomor 82 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_82_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 93dc195377ffca86128bce59ec7102efc103da6a89d934f8d1122bc3a16476a4
+    bytes: 634312
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_71_2019
+      citation: PP No. 71 Tahun 2019
+      tentang: Penyelenggaraan Sistem dan Transaksi Elektronik
+      url: https://peraturan.bpk.go.id/Details/122030/pp-no-71-tahun-2019
+      note: null
+uji_materi: null

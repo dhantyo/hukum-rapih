@@ -1,0 +1,62 @@
+id: pp_80_2012
+akn: /akn/id/act/pp/2012/80
+type: pp
+number: '80'
+year: 2012
+title: Peraturan Pemerintah Nomor 80 Tahun 2012 tentang Tata Cara Pemeriksaan Kendaraan
+  Bermotor Di Jalan Dan Penindakan Pelanggaran Lalu Lintas Dan Angkutan Jalan
+tentang: Tata Cara Pemeriksaan Kendaraan Bermotor Di Jalan Dan Penindakan Pelanggaran
+  Lalu Lintas Dan Angkutan Jalan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-10-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5294/pp-no-80-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/35277/PP%20Nomor%2080%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_80_2012_2012-10-12
+  kind: asli
+  source: official
+  date: '2012-10-12'
+  date_basis: tanggal_penetapan
+  text: pp_80_2012_2012-10-12.txt
+  pasal_count: 39
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 431c0d27dc7970c7852b2262c34c848007792e2edd31d0e76beca2868fd22ec4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-10-15'
+tanggal_berlaku: '2012-10-15'
+lembaran_negara: 'LN. 2012 No. 187, TLN No. 5346, LL SETNEG : 23 HLM'
+subjek: LALU LINTAS, JALAN
+bpk:
+  id: 5294
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35277/PP%20Nomor%2080%20Tahun%202012.pdf
+    bpk_file_id: 35277
+    filename: PP Nomor 80 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_80_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 431c0d27dc7970c7852b2262c34c848007792e2edd31d0e76beca2868fd22ec4
+    bytes: 222860
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_42_1993
+      citation: PP No. 42 Tahun 1993
+      tentang: Pemeriksaan Kendaraan Bermotor Di Jalan
+      url: https://peraturan.bpk.go.id/Details/57549/pp-no-42-tahun-1993
+      note: null
+uji_materi: null

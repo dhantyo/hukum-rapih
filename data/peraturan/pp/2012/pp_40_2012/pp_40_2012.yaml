@@ -1,0 +1,61 @@
+id: pp_40_2012
+akn: /akn/id/act/pp/2012/40
+type: pp
+number: '40'
+year: 2012
+title: Peraturan Pemerintah Nomor 40 Tahun 2012 tentang Pembangunan dan Pelestarian
+  Lingkungan Hidup Bandar Udara
+tentang: Pembangunan dan Pelestarian Lingkungan Hidup Bandar Udara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-03-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5252/pp-no-40-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/35104/PP%20Nomor%2040%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_2012_2012-03-05
+  kind: asli
+  source: official
+  date: '2012-03-05'
+  date_basis: tanggal_penetapan
+  text: pp_40_2012_2012-03-05.txt
+  pasal_count: 49
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 64804a75d24afa331b6556bc654899acd4653a3c11df84839c7ed45a78b89774
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-03-05'
+tanggal_berlaku: '2012-03-05'
+lembaran_negara: 'LN. 2012 No. 71, TLN No. 5295, LL SETNEG : 19 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 5252
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35104/PP%20Nomor%2040%20Tahun%202012.pdf
+    bpk_file_id: 35104
+    filename: PP Nomor 40 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_40_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 64804a75d24afa331b6556bc654899acd4653a3c11df84839c7ed45a78b89774
+    bytes: 259759
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_32_2021
+      citation: PP No. 32 Tahun 2021
+      tentang: Penyelenggaraan Bidang Penerbangan
+      url: https://peraturan.bpk.go.id/Details/161888/pp-no-32-tahun-2021
+      note: null
+uji_materi: null

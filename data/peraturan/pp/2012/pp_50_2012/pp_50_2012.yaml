@@ -1,0 +1,55 @@
+id: pp_50_2012
+akn: /akn/id/act/pp/2012/50
+type: pp
+number: '50'
+year: 2012
+title: Peraturan Pemerintah Nomor 50 Tahun 2012 tentang Penerapan Sistem Manajemen
+  Keselamatan Dan Kesehatan Kerja
+tentang: Penerapan Sistem Manajemen Keselamatan Dan Kesehatan Kerja
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-04-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5263/pp-no-50-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/35129/PP%20Nomor%2050%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_50_2012_2012-04-12
+  kind: asli
+  source: official
+  date: '2012-04-12'
+  date_basis: tanggal_penetapan
+  text: pp_50_2012_2012-04-12.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b0ceb98348e6ac1e17e04e71e33f943414fe228baf7ddabc93f6930a3ab4fe88
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-04-12'
+tanggal_berlaku: '2012-04-12'
+lembaran_negara: 'LN. 2012 No. 100, TLN No. 5309, LL SETNEG : 17 HLM'
+subjek: KESEHATAN - KETENAGAKERJAAN
+bpk:
+  id: 5263
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35129/PP%20Nomor%2050%20Tahun%202012.pdf
+    bpk_file_id: 35129
+    filename: PP Nomor 50 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_50_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b0ceb98348e6ac1e17e04e71e33f943414fe228baf7ddabc93f6930a3ab4fe88
+    bytes: 481436
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

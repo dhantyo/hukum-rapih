@@ -1,0 +1,55 @@
+id: pp_42_2012
+akn: /akn/id/act/pp/2012/42
+type: pp
+number: '42'
+year: 2012
+title: Peraturan Pemerintah Nomor 42 Tahun 2012 tentang Jual Beli Tenaga Listrik Lintas
+  Negara
+tentang: Jual Beli Tenaga Listrik Lintas Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-03-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5254/pp-no-42-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/35108/PP%20Nomor%2042%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_2012_2012-03-12
+  kind: asli
+  source: official
+  date: '2012-03-12'
+  date_basis: tanggal_penetapan
+  text: pp_42_2012_2012-03-12.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3e0b9f2573cb03a804e3bdbc5d48deb121ca97a3df2a49cbb084ab34b9cce6f7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-03-12'
+tanggal_berlaku: '2012-03-12'
+lembaran_negara: 'LN. 2012 No. 73, TLN No. 5297, LL SETNEG : 8 HLM'
+subjek: BUMN - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 5254
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35108/PP%20Nomor%2042%20Tahun%202012.pdf
+    bpk_file_id: 35108
+    filename: PP Nomor 42 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_42_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3e0b9f2573cb03a804e3bdbc5d48deb121ca97a3df2a49cbb084ab34b9cce6f7
+    bytes: 94458
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

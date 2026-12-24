@@ -1,0 +1,57 @@
+id: pp_68_2012
+akn: /akn/id/act/pp/2012/68
+type: pp
+number: '68'
+year: 2012
+title: Peraturan Pemerintah Nomor 68 Tahun 2012 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Perusahaan Persero PT Penjaminan Infrastruktur
+  Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Perusahaan
+  Persero PT Penjaminan Infrastruktur Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-08-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5281/pp-no-68-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/35236/PP%20Nomor%2068%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_68_2012_2012-08-10
+  kind: asli
+  source: official
+  date: '2012-08-10'
+  date_basis: tanggal_penetapan
+  text: pp_68_2012_2012-08-10.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1bc911450978c520269858cb4947f6fe55764f5d52368f355b77cf107f530f11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-08-10'
+tanggal_berlaku: '2012-08-10'
+lembaran_negara: 'LN. 2012 No. 161, LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5281
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35236/PP%20Nomor%2068%20Tahun%202012.pdf
+    bpk_file_id: 35236
+    filename: PP Nomor 68 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_68_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1bc911450978c520269858cb4947f6fe55764f5d52368f355b77cf107f530f11
+    bytes: 74255
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
