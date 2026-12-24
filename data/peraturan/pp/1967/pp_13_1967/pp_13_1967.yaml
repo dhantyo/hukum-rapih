@@ -1,0 +1,75 @@
+id: pp_13_1967
+akn: /akn/id/act/pp/1967/13
+type: pp
+number: '13'
+year: 1967
+title: Peraturan Pemerintah Nomor 13 Tahun 1967 tentang Pembatalan Dan Perubahan Beberapa
+  Peraturan Tentang Pemberian Tunjangan, Potongan Wajib Dan Tentang Penghargaan Pengalaman
+  Bekerja Bagi Pegawai Negeri Sipil
+tentang: Pembatalan Dan Perubahan Beberapa Peraturan Tentang Pemberian Tunjangan,
+  Potongan Wajib Dan Tentang Penghargaan Pengalaman Bekerja Bagi Pegawai Negeri Sipil
+short_name: null
+status: berlaku
+tanggal_penetapan: '1967-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70790/pp-no-13-tahun-1967
+source_pdf_url: https://peraturan.bpk.go.id/Download/61253/pp%20no%20013%20tahun%201967.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1967_1967-12-28
+  kind: asli
+  source: official
+  date: '1967-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_13_1967_1967-12-28.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d3f4d9a2088a6f7c5262f454d5da7d9f7a4b413bb10b8308b4ea64ccbe4253fc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1967-12-28'
+tanggal_berlaku: '1968-01-01'
+lembaran_negara: 'LN. 1967/ No 25, LL Bphn : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 70790
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61253/pp%20no%20013%20tahun%201967.pdf
+    bpk_file_id: 61253
+    filename: pp no 013 tahun 1967.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1967/pp_13_1967.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d3f4d9a2088a6f7c5262f454d5da7d9f7a4b413bb10b8308b4ea64ccbe4253fc
+    bytes: 69146
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_38_1964
+      citation: PP No. 38 Tahun 1964
+      tentang: Peraturan Khusus Tentang Penghargaan Pengalaman Bekerja Bagi Pegawai
+        Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/72058/pp-no-38-tahun-1964
+      note: null
+    - id: pp_33_1964
+      citation: PP No. 33 Tahun 1964
+      tentang: Pemberian Tunjangan Lauk-Pauk Kepada Pegawai Negeri/Pejabat Negara
+      url: https://peraturan.bpk.go.id/Details/72005/pp-no-33-tahun-1964
+      note: null
+    - id: pp_32_1964
+      citation: PP No. 32 Tahun 1964
+      tentang: Pemberian Tunjangan Pengabdian Pegawai Negeri/Pejabat Negara
+      url: https://peraturan.bpk.go.id/Details/72003/pp-no-32-tahun-1964
+      note: null
+uji_materi: null

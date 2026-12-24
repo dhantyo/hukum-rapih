@@ -1,0 +1,55 @@
+id: pp_19_1966
+akn: /akn/id/act/pp/1966/19
+type: pp
+number: '19'
+year: 1966
+title: Peraturan Pemerintah Nomor 19 Tahun 1966 tentang Standarisasi Pesawat Udara
+  Dan Matriil Penerbangan Lainnya
+tentang: Standarisasi Pesawat Udara Dan Matriil Penerbangan Lainnya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1966-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70893/pp-no-19-tahun-1966
+source_pdf_url: https://peraturan.bpk.go.id/Download/61352/pp%20no%20019%20tahun%201966.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1966_1966-12-12
+  kind: asli
+  source: official
+  date: '1966-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_19_1966_1966-12-12.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: edb9f10f0b09180b265af7a3a22f5e2f2e4b474d5e61ee0f752b0f0100d5e107
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_pengundangan: '1966-12-12'
+tanggal_berlaku: '1966-12-12'
+lembaran_negara: 'LN. 1966/ No 39, TLN No 2814, LL Bphn : 2 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 70893
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61352/pp%20no%20019%20tahun%201966.pdf
+    bpk_file_id: 61352
+    filename: pp no 019 tahun 1966.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1966/pp_19_1966.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: edb9f10f0b09180b265af7a3a22f5e2f2e4b474d5e61ee0f752b0f0100d5e107
+    bytes: 74597
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

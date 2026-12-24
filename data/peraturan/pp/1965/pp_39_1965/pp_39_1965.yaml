@@ -1,0 +1,72 @@
+id: pp_39_1965
+akn: /akn/id/act/pp/1965/39
+type: pp
+number: '39'
+year: 1965
+title: Peraturan Pemerintah Nomor 39 Tahun 1965 tentang Pembubaran Badan Pimpinan
+  Umum Asuransi Kerugian, Asuransi Jiwa Serta Dana Tabungan Dan Asuransi Pegawai Negeri
+tentang: Pembubaran Badan Pimpinan Umum Asuransi Kerugian, Asuransi Jiwa Serta Dana
+  Tabungan Dan Asuransi Pegawai Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1965-12-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71440/pp-no-39-tahun-1965
+source_pdf_url: https://peraturan.bpk.go.id/Download/61868/pp%20no%20039%20tahun%201965.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_1965_1965-12-24
+  kind: asli
+  source: official
+  date: '1965-12-24'
+  date_basis: tanggal_penetapan
+  text: pp_39_1965_1965-12-24.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8eb257cc003d9e09554fc13fea98c834c1fa4292952c8b1cbba9f3b12c88deed
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1965-12-27'
+tanggal_berlaku: '1965-12-24'
+lembaran_negara: 'LN. 1965/ 112, LL BPHN: 3 HLM'
+subjek: ASURANSI
+bpk:
+  id: 71440
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61868/pp%20no%20039%20tahun%201965.pdf
+    bpk_file_id: 61868
+    filename: pp no 039 tahun 1965.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1965/pp_39_1965.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8eb257cc003d9e09554fc13fea98c834c1fa4292952c8b1cbba9f3b12c88deed
+    bytes: 69413
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_16_1963
+      citation: PP No. 16 Tahun 1963
+      tentang: Pembentukan Badan Pimpinan Umum Tabungan Dan Asuransi Pegawai Negeri
+      url: https://peraturan.bpk.go.id/Details/72141/pp-no-16-tahun-1963
+      note: null
+    - id: pp_213_1961
+      citation: PP No. 213 Tahun 1961
+      tentang: Pembentukan Badan Pimpinan Umum Asuransi Jiwa
+      url: https://peraturan.bpk.go.id/Details/75787/pp-no-213-tahun-1961
+      note: null
+    - id: pp_13_1961
+      citation: PP No. 13 Tahun 1961
+      tentang: Pembentukan Badan Pimpinan Umum Asuransi
+      url: https://peraturan.bpk.go.id/Details/72706/pp-no-13-tahun-1961
+      note: null
+uji_materi: null

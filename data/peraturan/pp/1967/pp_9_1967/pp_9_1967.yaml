@@ -1,0 +1,76 @@
+id: pp_9_1967
+akn: /akn/id/act/pp/1967/9
+type: pp
+number: '9'
+year: 1967
+title: Peraturan Pemerintah Nomor 9 Tahun 1967 tentang Penarikan Kembali Nilai Lawan
+  Rupiah
+tentang: Penarikan Kembali Nilai Lawan Rupiah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1967-07-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70759/pp-no-9-tahun-1967
+source_pdf_url: https://peraturan.bpk.go.id/Download/61222/pp%20no%20009%20tahun%201967.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_1967_1967-07-28
+  kind: asli
+  source: official
+  date: '1967-07-28'
+  date_basis: tanggal_penetapan
+  text: pp_9_1967_1967-07-28.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f1ed2f912796f78c84923209eb89398b010b3735cf6e6519500b381d5eb40377
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1967-07-28'
+tanggal_berlaku: '1967-07-28'
+lembaran_negara: 'LN. 1967/ No 15, LL Bphn : 2 HLM'
+subjek: PEREKONOMIAN
+bpk:
+  id: 70759
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61222/pp%20no%20009%20tahun%201967.pdf
+    bpk_file_id: 61222
+    filename: pp no 009 tahun 1967.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1967/pp_9_1967.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f1ed2f912796f78c84923209eb89398b010b3735cf6e6519500b381d5eb40377
+    bytes: 68460
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_20_1965
+      citation: PERPRES No. 20 Tahun 1965
+      tentang: Premi Ekspor
+      url: https://peraturan.bpk.go.id/Details/42526/perpres-no-20-tahun-1965
+      note: null
+    - id: perpres_13_1964
+      citation: PERPRES No. 13 Tahun 1964
+      tentang: Nilai Transaksi Rupiah dan Perangsang Ekspor
+      url: https://peraturan.bpk.go.id/Details/42473/perpres-no-13-tahun-1964
+      note: null
+    - id: pp_43_1959
+      citation: PP No. 43 Tahun 1959
+      tentang: Penetapan Harga Mata Uang Rupiah
+      url: https://peraturan.bpk.go.id/Details/75805/pp-no-43-tahun-1959
+      note: null
+    - id: null
+      citation: Penetapan Presiden Nomor 28 tahun 1965
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

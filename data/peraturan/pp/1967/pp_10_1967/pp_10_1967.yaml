@@ -1,0 +1,55 @@
+id: pp_10_1967
+akn: /akn/id/act/pp/1967/10
+type: pp
+number: '10'
+year: 1967
+title: Peraturan Pemerintah Nomor 10 Tahun 1967 tentang Penyederhanaan Prosedur Ekspor
+  Dan Impor
+tentang: Penyederhanaan Prosedur Ekspor Dan Impor
+short_name: null
+status: berlaku
+tanggal_penetapan: '1967-07-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70785/pp-no-10-tahun-1967
+source_pdf_url: https://peraturan.bpk.go.id/Download/61248/pp%20no%20010%20tahun%201967.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1967_1967-07-28
+  kind: asli
+  source: official
+  date: '1967-07-28'
+  date_basis: tanggal_penetapan
+  text: pp_10_1967_1967-07-28.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3f851a6267095cc273370ac9d7efbac1c1d37191bd5ae955a4f9cbaef2ab3dbb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1967-07-28'
+tanggal_berlaku: '1967-07-28'
+lembaran_negara: 'LN. 1967/ No 16, LL Bphn : 2 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 70785
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61248/pp%20no%20010%20tahun%201967.pdf
+    bpk_file_id: 61248
+    filename: pp no 010 tahun 1967.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1967/pp_10_1967.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3f851a6267095cc273370ac9d7efbac1c1d37191bd5ae955a4f9cbaef2ab3dbb
+    bytes: 68891
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

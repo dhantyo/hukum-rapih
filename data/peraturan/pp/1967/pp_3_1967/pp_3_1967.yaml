@@ -1,0 +1,58 @@
+id: pp_3_1967
+akn: /akn/id/act/pp/1967/3
+type: pp
+number: '3'
+year: 1967
+title: Peraturan Pemerintah Nomor 3 Tahun 1967 tentang Perbaikan Penghasilan Pegawai
+  Negeri Dan Pejabat Negeri Lainnya Serta Penerima Pensiun Atau Tunjangan Yang Bersifat
+  Pensiun
+tentang: Perbaikan Penghasilan Pegawai Negeri Dan Pejabat Negeri Lainnya Serta Penerima
+  Pensiun Atau Tunjangan Yang Bersifat Pensiun
+short_name: null
+status: berlaku
+tanggal_penetapan: '1967-03-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70747/pp-no-3-tahun-1967
+source_pdf_url: https://peraturan.bpk.go.id/Download/61210/pp%20no%20003%20tahun%201967.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1967_1967-03-17
+  kind: asli
+  source: official
+  date: '1967-03-17'
+  date_basis: tanggal_penetapan
+  text: pp_3_1967_1967-03-17.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5475f792bd627d44a4cda990394220d5fad61b4c0c475fdc207dacd8cd145845
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1967-03-17'
+tanggal_berlaku: '1967-03-17'
+lembaran_negara: 'LN. 1967/ No 5, LL Bphn : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 70747
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61210/pp%20no%20003%20tahun%201967.pdf
+    bpk_file_id: 61210
+    filename: pp no 003 tahun 1967.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1967/pp_3_1967.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5475f792bd627d44a4cda990394220d5fad61b4c0c475fdc207dacd8cd145845
+    bytes: 71135
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

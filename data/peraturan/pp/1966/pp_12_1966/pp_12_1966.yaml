@@ -1,0 +1,55 @@
+id: pp_12_1966
+akn: /akn/id/act/pp/1966/12
+type: pp
+number: '12'
+year: 1966
+title: Peraturan Pemerintah Nomor 12 Tahun 1966 tentang Perubahan Susunan Dewan Lalu
+  Lintas Devisa
+tentang: Perubahan Susunan Dewan Lalu Lintas Devisa
+short_name: null
+status: berlaku
+tanggal_penetapan: '1966-07-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70874/pp-no-12-tahun-1966
+source_pdf_url: https://peraturan.bpk.go.id/Download/61337/pp%20no%20012%20tahun%201966.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1966_1966-07-20
+  kind: asli
+  source: official
+  date: '1966-07-20'
+  date_basis: tanggal_penetapan
+  text: pp_12_1966_1966-07-20.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1ec1eb7719b1f39214583fc499f2a7ca9d99e90187f38ba5b5d07df95080f842
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1966-07-20'
+tanggal_berlaku: '1966-07-20'
+lembaran_negara: 'LN. 1966/ No 25, LL Bphn : 2 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 70874
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61337/pp%20no%20012%20tahun%201966.pdf
+    bpk_file_id: 61337
+    filename: pp no 012 tahun 1966.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1966/pp_12_1966.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1ec1eb7719b1f39214583fc499f2a7ca9d99e90187f38ba5b5d07df95080f842
+    bytes: 66607
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

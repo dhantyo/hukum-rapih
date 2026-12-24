@@ -1,0 +1,61 @@
+id: pp_10_1966
+akn: /akn/id/act/pp/1966/10
+type: pp
+number: '10'
+year: 1966
+title: Peraturan Pemerintah Nomor 10 Tahun 1966 tentang Wajib Simpan Rahasia Kedokteran
+tentang: Wajib Simpan Rahasia Kedokteran
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1966-05-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70871/pp-no-10-tahun-1966
+source_pdf_url: https://peraturan.bpk.go.id/Download/61334/pp%20no%20010%20tahun%201966.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1966_1966-05-21
+  kind: asli
+  source: official
+  date: '1966-05-21'
+  date_basis: tanggal_penetapan
+  text: pp_10_1966_1966-05-21.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f9a0879d61a8c8e1dd27a20dec78dd96830ad6787d2bb68b22cb457dc4f11b4a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1966-05-21'
+tanggal_berlaku: '1966-05-21'
+lembaran_negara: 'LN. 1966/ No 21, TLN No 2803, LL Bphn : 2 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - KESEHATAN - JABATAN / PROFESI / KEAHLIAN
+  / SERTIFIKASI
+bpk:
+  id: 70871
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61334/pp%20no%20010%20tahun%201966.pdf
+    bpk_file_id: 61334
+    filename: pp no 010 tahun 1966.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1966/pp_10_1966.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f9a0879d61a8c8e1dd27a20dec78dd96830ad6787d2bb68b22cb457dc4f11b4a
+    bytes: 76494
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+uji_materi: null

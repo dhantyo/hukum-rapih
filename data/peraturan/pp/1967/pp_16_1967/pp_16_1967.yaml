@@ -1,0 +1,69 @@
+id: pp_16_1967
+akn: /akn/id/act/pp/1967/16
+type: pp
+number: '16'
+year: 1967
+title: Peraturan Pemerintah Nomor 16 Tahun 1967 tentang Mengubah Peraturan Pemerintah
+  Nomor 208 Tahun 1961, Tentang Kedudukan Keuangan Ketua, Wakil Ketua Dan Anggota
+  Majelis Permusyswaratan Rakyat Sementara
+tentang: Mengubah Peraturan Pemerintah Nomor 208 Tahun 1961, Tentang Kedudukan Keuangan
+  Ketua, Wakil Ketua Dan Anggota Majelis Permusyswaratan Rakyat Sementara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1967-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70798/pp-no-16-tahun-1967
+source_pdf_url: https://peraturan.bpk.go.id/Download/61261/pp%20no%20016%20tahun%201967.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_1967_1967-12-28
+  kind: asli
+  source: official
+  date: '1967-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_16_1967_1967-12-28.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f28616ccdea559e396d8d94c286489dd36ea947cf82f2052d0f456891ace8f53
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 1.0
+tanggal_pengundangan: '1967-12-28'
+tanggal_berlaku: '1968-01-01'
+lembaran_negara: 'LN. 1967/ No 28, TLN No 2836, LL Bphn : 3 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA
+bpk:
+  id: 70798
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61261/pp%20no%20016%20tahun%201967.pdf
+    bpk_file_id: 61261
+    filename: pp no 016 tahun 1967.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1967/pp_16_1967.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f28616ccdea559e396d8d94c286489dd36ea947cf82f2052d0f456891ace8f53
+    bytes: 76093
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_8_1968
+      citation: PP No. 8 Tahun 1968
+      tentang: Perobahan Dan Tambahan Atas Peraturan Pemerintah Tentang Kedududkan
+        Keuangan Ketua, Wakil Ketua Dan Anggota M.P.R.S. Sebagaimana Diatur Dengan
+        Peraturan Pemerintah Nomor 208 Tahun 1961 Dan Telah Dirobah Dan Ditambah Terachir
+        Dengan Peraturan Pemerintah Nomor 16 Tahun 1967 (Lembaran Negara Tahun 1967
+        Nomor 28, Tambahan Lembaran Negara Nomor 2836)
+      url: https://peraturan.bpk.go.id/Details/70294/pp-no-8-tahun-1968
+      note: null
+uji_materi: null

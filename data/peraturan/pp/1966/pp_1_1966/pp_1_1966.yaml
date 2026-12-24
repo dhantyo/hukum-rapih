@@ -1,0 +1,61 @@
+id: pp_1_1966
+akn: /akn/id/act/pp/1966/1
+type: pp
+number: '1'
+year: 1966
+title: Peraturan Pemerintah Nomor 1 Tahun 1966 tentang Pembubaran B.P.U. Perusahaan
+  Perikanan Negara
+tentang: Pembubaran B.P.U. Perusahaan Perikanan Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1966-01-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70852/pp-no-1-tahun-1966
+source_pdf_url: https://peraturan.bpk.go.id/Download/61315/pp%20no%20001%20tahun%201966.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1966_1966-01-08
+  kind: asli
+  source: official
+  date: '1966-01-08'
+  date_basis: tanggal_penetapan
+  text: pp_1_1966_1966-01-08.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 817ba039c1a872277136f49670148f9b5fc76d202cbb59f79bb12e49aa1ec03c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1966-01-08'
+tanggal_berlaku: '1966-03-31'
+lembaran_negara: 'LN. 1966/ No 1, LL Bphn : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70852
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61315/pp%20no%20001%20tahun%201966.pdf
+    bpk_file_id: 61315
+    filename: pp no 001 tahun 1966.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1966/pp_1_1966.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 817ba039c1a872277136f49670148f9b5fc76d202cbb59f79bb12e49aa1ec03c
+    bytes: 67038
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_44_1961
+      citation: PP No. 44 Tahun 1961
+      tentang: Pendirian Badan Pimpinan Umum Perusahaan Perikanan Negara
+      url: https://peraturan.bpk.go.id/Details/72787/pp-no-44-tahun-1961
+      note: null
+uji_materi: null

@@ -1,0 +1,70 @@
+id: pp_6_1967
+akn: /akn/id/act/pp/1967/6
+type: pp
+number: '6'
+year: 1967
+title: Peraturan Pemerintah Nomor 6 Tahun 1967 tentang Pendirian Perusahaan Negara
+  Industri Sandang
+tentang: Pendirian Perusahaan Negara Industri Sandang
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1967-07-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70753/pp-no-6-tahun-1967
+source_pdf_url: https://peraturan.bpk.go.id/Download/61216/pp%20no%20006%20tahun%201967.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1967_1967-07-24
+  kind: asli
+  source: official
+  date: '1967-07-24'
+  date_basis: tanggal_penetapan
+  text: pp_6_1967_1967-07-24.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e7527132f325f26a09c2b0382688913350b1f99d2febe67e9e1c53793fe7b203
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1967-07-24'
+tanggal_berlaku: '1967-07-24'
+lembaran_negara: 'LN. 1967/ No 12, LL Bphn : 8 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70753
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61216/pp%20no%20006%20tahun%201967.pdf
+    bpk_file_id: 61216
+    filename: pp no 006 tahun 1967.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1967/pp_6_1967.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e7527132f325f26a09c2b0382688913350b1f99d2febe67e9e1c53793fe7b203
+    bytes: 90155
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_2_1977
+      citation: PP No. 2 Tahun 1977
+      tentang: Pengalihan Bentuk Perusahaan Negara Industri Sandang Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/67065/pp-no-2-tahun-1977
+      note: null
+    Diubah dengan:
+    - id: pp_15_1969
+      citation: PP No. 15 Tahun 1969
+      tentang: Status Proyek/Pabrik Pemintalan Bekasi Dan Pelembang
+      url: https://peraturan.bpk.go.id/Details/70216/pp-no-15-tahun-1969
+      note: null
+uji_materi: null

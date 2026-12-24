@@ -1,0 +1,62 @@
+id: pp_5_1966
+akn: /akn/id/act/pp/1966/5
+type: pp
+number: '5'
+year: 1966
+title: Peraturan Pemerintah Nomor 5 Tahun 1966 tentang Tanda Penghargaan Untuk Penjabat
+  Guru/Instruktur Angkatan Bersenjata
+tentang: Tanda Penghargaan Untuk Penjabat Guru/Instruktur Angkatan Bersenjata
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1966-02-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70860/pp-no-5-tahun-1966
+source_pdf_url: https://peraturan.bpk.go.id/Download/61323/pp%20no%20005%20tahun%201966.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1966_1966-02-14
+  kind: asli
+  source: official
+  date: '1966-02-14'
+  date_basis: tanggal_penetapan
+  text: pp_5_1966_1966-02-14.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3121ac00f0742e0403d622b79e88b390f23e7478aa9d3433dc98ccfca9c522dd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1966-02-14'
+tanggal_berlaku: '1966-02-14'
+lembaran_negara: 'LN. 1966/ No 11, TLN No 2799, LL Bphn : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 70860
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61323/pp%20no%20005%20tahun%201966.pdf
+    bpk_file_id: 61323
+    filename: pp no 005 tahun 1966.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1966/pp_5_1966.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3121ac00f0742e0403d622b79e88b390f23e7478aa9d3433dc98ccfca9c522dd
+    bytes: 72120
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_17_1968
+      citation: PP No. 17 Tahun 1968
+      tentang: Satyalencana Widya Sistha
+      url: https://peraturan.bpk.go.id/Details/70473/pp-no-17-tahun-1968
+      note: null
+uji_materi: null

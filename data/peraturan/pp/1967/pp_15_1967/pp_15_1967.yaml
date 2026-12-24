@@ -1,0 +1,74 @@
+id: pp_15_1967
+akn: /akn/id/act/pp/1967/15
+type: pp
+number: '15'
+year: 1967
+title: Peraturan Pemerintah Nomor 15 Tahun 1967 tentang Mengubah Peraturan Pemerintah
+  Nomor 209 Tahun 1961 Tentang Kedudukan Keuangan Ketua, Wakil Ketua Dan Anggota Dewan
+  Perwakilan Rakyat Gotong Royong
+tentang: Mengubah Peraturan Pemerintah Nomor 209 Tahun 1961 Tentang Kedudukan Keuangan
+  Ketua, Wakil Ketua Dan Anggota Dewan Perwakilan Rakyat Gotong Royong
+short_name: null
+status: berlaku
+tanggal_penetapan: '1967-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70796/pp-no-15-tahun-1967
+source_pdf_url: https://peraturan.bpk.go.id/Download/61259/pp%20no%20015%20tahun%201967.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1967_1967-12-28
+  kind: asli
+  source: official
+  date: '1967-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_15_1967_1967-12-28.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b70c8c9856c9a778a618b65c2c754a6aad9763be4e976357fd0113b5573a2a8d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1967-12-28'
+tanggal_berlaku: '1968-01-01'
+lembaran_negara: 'LN. 1967/ No 27, TLN No 2835, LL Bphn : 3 HLM'
+subjek: PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 70796
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61259/pp%20no%20015%20tahun%201967.pdf
+    bpk_file_id: 61259
+    filename: pp no 015 tahun 1967.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1967/pp_15_1967.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b70c8c9856c9a778a618b65c2c754a6aad9763be4e976357fd0113b5573a2a8d
+    bytes: 75664
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_7_1968
+      citation: PP No. 7 Tahun 1968
+      tentang: Perobahan Dan Tambahan Atas Peraturan Pemerintah Tentang Kedudukan
+        Keuangan Ketua, Wakil Ketua Dan Anggota D.P.R.G.R. Sebagaimana Diatur Dengan
+        Peraturan Pemerintah No.209 Tahun 1961 Dan Yang Telah Dirobah Dan Ditambah
+        Terakhir Dengan Peraturan Pemerintah No 15 Tahun 1967 (Lembaran-Negara Tahun
+        1967 Nomor 27, Tambahan Lembaran Negara Nomor 2835)
+      url: https://peraturan.bpk.go.id/Details/70292/pp-no-7-tahun-1968
+      note: null
+    Mengubah:
+    - id: pp_209_1961
+      citation: PP No. 209 Tahun 1961
+      tentang: Kedudukan Keuangan Ketua, Wakil Ketua Dan Anggota Dewan Perwakilan
+        Rakyat Gotong-Royong
+      url: https://peraturan.bpk.go.id/Details/75740/pp-no-209-tahun-1961
+      note: null
+uji_materi: null

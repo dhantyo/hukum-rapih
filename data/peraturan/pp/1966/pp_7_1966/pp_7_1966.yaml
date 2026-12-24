@@ -1,0 +1,75 @@
+id: pp_7_1966
+akn: /akn/id/act/pp/1966/7
+type: pp
+number: '7'
+year: 1966
+title: Peraturan Pemerintah Nomor 7 Tahun 1966 tentang Pendirian Perusahaan-Perusahaan
+  Negara Dirga Niaga, Cipta Niaga Dan Kerta Niaga
+tentang: Pendirian Perusahaan-Perusahaan Negara Dirga Niaga, Cipta Niaga Dan Kerta
+  Niaga
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1966-02-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70865/pp-no-7-tahun-1966
+source_pdf_url: https://peraturan.bpk.go.id/Download/61328/pp%20no%20007%20tahun%201966.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1966_1966-02-15
+  kind: asli
+  source: official
+  date: '1966-02-15'
+  date_basis: tanggal_penetapan
+  text: pp_7_1966_1966-02-15.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c13362b696f165705ccef152a485ed457d7321239f7eb8795cf6eef4c33a39ac
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1966-02-15'
+tanggal_berlaku: '1966-02-15'
+lembaran_negara: 'LN. 1966/ No 13, LL Bphn : 9 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70865
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61328/pp%20no%20007%20tahun%201966.pdf
+    bpk_file_id: 61328
+    filename: pp no 007 tahun 1966.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1966/pp_7_1966.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c13362b696f165705ccef152a485ed457d7321239f7eb8795cf6eef4c33a39ac
+    bytes: 90292
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_38_1971
+      citation: PP No. 38 Tahun 1971
+      tentang: Pengalihan Bentuk Perusahaan Negara (P.N) Cipta Niaga Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/69494/pp-no-38-tahun-1971
+      note: null
+    - id: pp_36_1971
+      citation: PP No. 36 Tahun 1971
+      tentang: Pengalihan Bentuk Perusahaan Negara (P.N) Dirga Niaga Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/69491/pp-no-36-tahun-1971
+      note: null
+    - id: pp_32_1970
+      citation: PP No. 32 Tahun 1970
+      tentang: Pengalihan Bentuk Perusahaan Negara (P.N.) Kerta Niaga Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/70103/pp-no-32-tahun-1970
+      note: null
+uji_materi: null

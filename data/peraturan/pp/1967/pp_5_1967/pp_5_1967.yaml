@@ -1,0 +1,60 @@
+id: pp_5_1967
+akn: /akn/id/act/pp/1967/5
+type: pp
+number: '5'
+year: 1967
+title: Peraturan Pemerintah Nomor 5 Tahun 1967 tentang Dewan Pers
+tentang: Dewan Pers
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1967-07-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70751/pp-no-5-tahun-1967
+source_pdf_url: https://peraturan.bpk.go.id/Download/61214/pp%20no%20005%20tahun%201967.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1967_1967-07-08
+  kind: asli
+  source: official
+  date: '1967-07-08'
+  date_basis: tanggal_penetapan
+  text: pp_5_1967_1967-07-08.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 732f49a653e55be3dda6f1b0f887e0bb1255d290b7274aef84f8a34463a5af7d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1967-07-08'
+tanggal_berlaku: '1967-07-08'
+lembaran_negara: 'LN. 1967/ No 11, LL Bphn : 4 HLM'
+subjek: PERS, POS, DAN PERIKLANAN
+bpk:
+  id: 70751
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61214/pp%20no%20005%20tahun%201967.pdf
+    bpk_file_id: 61214
+    filename: pp no 005 tahun 1967.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1967/pp_5_1967.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 732f49a653e55be3dda6f1b0f887e0bb1255d290b7274aef84f8a34463a5af7d
+    bytes: 77547
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_19_1970
+      citation: PP No. 19 Tahun 1970
+      tentang: Dewan Pers
+      url: https://peraturan.bpk.go.id/Details/69629/pp-no-19-tahun-1970
+      note: null
+uji_materi: null
