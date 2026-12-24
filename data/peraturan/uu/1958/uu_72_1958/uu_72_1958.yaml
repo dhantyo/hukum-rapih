@@ -29,13 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_72_1958_1958-09-09.txt
   pasal_count: 6
-  parser_version: 35
+  parser_version: 36
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b129e720486a8a85c569e077466153a534d66c7015d75fe433334dead32b5902
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9976
+    word_coverage: 0.9975
 pdf_sha256: d7a3d3b0ad76e6e5a41c4d71d72191cb626a430773c58055414961c0921493f7
 tanggal_pengundangan: '1958-09-15'
 tanggal_berlaku: '1957-01-01'
@@ -69,4 +69,3 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
-recheck: 'parser v36: page furniture (rules P12, P19)'

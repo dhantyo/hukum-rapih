@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_16_1950_1950-08-14.txt
   pasal_count: 7
-  parser_version: 27
+  parser_version: 36
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7b317439a2204ad9a6f659debf5e9e7b8043303113e02b62673bb8a8a5e50dfa
   checks:
@@ -126,4 +126,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/25473/uu-no-16-tahun-1947
       note: null
 uji_materi: null
-recheck: 'parser v36: page furniture (rules P12, P19)'

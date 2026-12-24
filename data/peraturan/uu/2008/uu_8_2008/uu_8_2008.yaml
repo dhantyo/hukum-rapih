@@ -29,13 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_2008_2008-01-04.txt
   pasal_count: 23
-  parser_version: 21
+  parser_version: 36
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3a49bb6e0cf4edeca4ed5b2ea20e1914c22d315b0475cde527f0528d7c6e51d2
   checks:
-    version: 2
+    version: 3
     failed: []
-    word_coverage: 0.9932
+    word_coverage: 0.9992
 pdf_sha256: d4c44171fe9f21b490562c1784925dfeb9a92dd1265727405b615400a80e0d2e
 tanggal_pengundangan: '2008-01-04'
 tanggal_berlaku: '2008-01-04'
@@ -57,4 +57,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: 'parser v36: page furniture (rules P12, P19)'

@@ -33,7 +33,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_73_1958_1958-09-20.txt
   pasal_count: 4
-  parser_version: 27
+  parser_version: 36
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8f0ec2f35317adb3c95d77691fb7f00dcf1b0058837389e7f68f15b89b61abb5
   checks:
@@ -112,4 +112,3 @@ relations:
   - menimbang
   confidence: reported
   note: no Pasal XVI in the target's text
-recheck: 'parser v36: page furniture (rules P12, P19)'

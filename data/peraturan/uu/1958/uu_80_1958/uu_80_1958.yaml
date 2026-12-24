@@ -28,13 +28,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_80_1958_1958-10-23.txt
   pasal_count: 13
-  parser_version: 35
+  parser_version: 36
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 808bb2f61ec758ea6b61de627e5d69339d1d79f801b08ff6bfc23f5ce0ec4f6a
   checks:
     version: 3
     failed: []
-    word_coverage: 0.999
+    word_coverage: 0.9989
 pdf_sha256: d9e5241aee1eb3609b49c47161ea82d990d1f8ec1ad652010e19a5abb3f2650f
 tanggal_pengundangan: '1958-10-31'
 tanggal_berlaku: '1958-10-31'
@@ -57,4 +57,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: 'parser v36: page furniture (rules P12, P19)'

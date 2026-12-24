@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_79_1958_1958-10-19.txt
   pasal_count: 50
-  parser_version: 35
+  parser_version: 36
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 17e3593da80022e6081acfa9297355bd4203c690cc4b89970e4e01cc87e1e1f7
   checks:
@@ -85,4 +85,3 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
-recheck: 'parser v36: page furniture (rules P12, P19)'

@@ -33,13 +33,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_76_1958_1958-10-07.txt
   pasal_count: 2
-  parser_version: 35
+  parser_version: 36
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ae235f757dea38f17e8bc1dda3a157249343824a413d380c714a832fd7ddcaf6
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9961
+    word_coverage: 0.9959
 pdf_sha256: 181666b424e94b0945b5199d6730b7d16fb302b555306fa10dd2761115f4bc85
 tanggal_pengundangan: '1958-10-07'
 lembaran_negara: 'LN. 1958 TLN No. 1346, LL BPHN : 6 HLM'
@@ -60,4 +60,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: 'parser v36: page furniture (rules P12, P19)'

@@ -36,7 +36,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_75_1958_1958-09-02.txt
   pasal_count: 2
-  parser_version: 35
+  parser_version: 36
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9c5d2252d49047e9ab8df7beaf0d4a6721a3ad9b123991802d255e346cd23a75
   checks:
@@ -64,4 +64,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: 'parser v36: page furniture (rules P12, P19)'
