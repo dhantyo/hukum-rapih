@@ -1,0 +1,70 @@
+id: perpres_22_2007
+akn: /akn/id/act/perpres/2007/22
+type: perpres
+number: '22'
+year: 2007
+title: Peraturan Presiden Nomor 22 Tahun 2007 tentang Perubahan Atas Peraturan Presiden
+  Nomor 95 Tahun 2006 Tentang Organisasi Dan Tata Kerja Instansi Vertikal Di Lingkungan
+  Departemen Keuangan
+tentang: Perubahan Atas Peraturan Presiden Nomor 95 Tahun 2006 Tentang Organisasi
+  Dan Tata Kerja Instansi Vertikal Di Lingkungan Departemen Keuangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2007-06-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68835/perpres-no-22-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/59253/PERPRES%20NO%2022%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_22_2007_2007-06-06
+  kind: asli
+  source: official
+  date: '2007-06-06'
+  date_basis: tanggal_penetapan
+  text: perpres_22_2007_2007-06-06.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 10d8939e6da4c66aaa01a9816005251707ebc29855d8cba5933531d4d844b285
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+tanggal_berlaku: '2007-06-06'
+lembaran_negara: 'LN 2007, LL SETNEG : 12 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 68835
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59253/PERPRES%20NO%2022%20TH%202007.pdf
+    bpk_file_id: 59253
+    filename: PERPRES NO 22 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_22_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 10d8939e6da4c66aaa01a9816005251707ebc29855d8cba5933531d4d844b285
+    bytes: 75515
+    archive_url: null
+  status_peraturan:
+    Diubah sebagian dengan:
+    - id: perpres_28_2015
+      citation: PERPRES No. 28 Tahun 2015
+      tentang: Kementerian Keuangan
+      url: https://peraturan.bpk.go.id/Details/41757/perpres-no-28-tahun-2015
+      note: null
+    Mengubah:
+    - id: perpres_95_2006
+      citation: PERPRES No. 95 Tahun 2006
+      tentang: Organisasi dan Tata Kerja Instansi Vertikal di Lingkungan Departemen
+        Keuangan
+      url: https://peraturan.bpk.go.id/Details/42029/perpres-no-95-tahun-2006
+      note: null
+uji_materi: null

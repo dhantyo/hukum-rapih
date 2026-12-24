@@ -1,0 +1,78 @@
+id: perpres_19_2007
+akn: /akn/id/act/perpres/2007/19
+type: perpres
+number: '19'
+year: 2007
+title: Peraturan Presiden Nomor 19 Tahun 2007 tentang Perubahan atas Peraturan Presiden
+  Nomor 31 Tahun 2005 tentang Sekretariat Negara dan Sekretariat Kabinet
+tentang: Perubahan atas Peraturan Presiden Nomor 31 Tahun 2005 tentang Sekretariat
+  Negara dan Sekretariat Kabinet
+short_name: null
+status: berlaku
+tanggal_penetapan: '2007-05-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68825/perpres-no-19-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/59243/PERPRES%20NO%2019%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_19_2007_2007-05-23
+  kind: asli
+  source: official
+  date: '2007-05-23'
+  date_basis: tanggal_penetapan
+  text: perpres_19_2007_2007-05-23.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 310f8ab4f861bd3e88e88fbd9932aa935c5231fa54a7ecd451098bdf359edf1c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9947
+tanggal_berlaku: '2007-05-23'
+lembaran_negara: 'LN 2007, LL SETNEG : 5 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 68825
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59243/PERPRES%20NO%2019%20TH%202007.pdf
+    bpk_file_id: 59243
+    filename: PERPRES NO 19 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_19_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 310f8ab4f861bd3e88e88fbd9932aa935c5231fa54a7ecd451098bdf359edf1c
+    bytes: 49177
+    archive_url: null
+  status_peraturan:
+    Diubah sebagian dengan:
+    - id: perpres_3_2011
+      citation: Perpres No. 3 Tahun 2011
+      tentang: Staf Khusus Presiden dan Staf Khusus Wakil Presiden
+      url: https://peraturan.bpk.go.id/Details/41139/perpres-no-3-tahun-2011-staf-khusus-presiden-dan-staf-khusus-wakil-presiden
+      note: null
+    - id: perpres_82_2010
+      citation: PERPRES No. 82 Tahun 2010
+      tentang: Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/41085/perpres-no-82-tahun-2010
+      note: null
+    - id: perpres_58_2010
+      citation: PERPRES No. 58 Tahun 2010
+      tentang: Kementerian Sekretariat Negara
+      url: https://peraturan.bpk.go.id/Details/41065/perpres-no-58-tahun-2010
+      note: null
+    Mengubah:
+    - id: perpres_31_2005
+      citation: Perpres No. 31 Tahun 2005
+      tentang: Sekretariat Negara dan Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/42565/perpres-no-31-tahun-2005-sekretariat-negara-dan-sekretariat-kabinet
+      note: null
+uji_materi: null

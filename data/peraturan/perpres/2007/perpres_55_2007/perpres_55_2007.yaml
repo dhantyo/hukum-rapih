@@ -1,0 +1,67 @@
+id: perpres_55_2007
+akn: /akn/id/act/perpres/2007/55
+type: perpres
+number: '55'
+year: 2007
+title: Peraturan Presiden Nomor 55 Tahun 2007 tentang Tunjangan Jabatan Fungsional
+  Pranata Nuklir
+tentang: Tunjangan Jabatan Fungsional Pranata Nuklir
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-06-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42111/perpres-no-55-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70770/PERPRES%20NO%2055%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_55_2007_2007-06-28
+  kind: asli
+  source: official
+  date: '2007-06-28'
+  date_basis: tanggal_penetapan
+  text: perpres_55_2007_2007-06-28.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5937efc123cda7d05222d2f6313a05195f7d4b3e1e88bd2c098451cba725a45d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9944
+tanggal_berlaku: '2007-06-28'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42111
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70770/PERPRES%20NO%2055%20TH%202007.pdf
+    bpk_file_id: 70770
+    filename: PERPRES NO 55 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_55_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5937efc123cda7d05222d2f6313a05195f7d4b3e1e88bd2c098451cba725a45d
+    bytes: 31826
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_95_2015
+      citation: PERPRES No. 95 Tahun 2015
+      tentang: Tunjangan Jabatan Fungsional Pranata Nuklir
+      url: https://peraturan.bpk.go.id/Details/41844/perpres-no-95-tahun-2015
+      note: null
+    Mencabut:
+    - id: perpres_48_2006
+      citation: PERPRES No. 48 Tahun 2006
+      tentang: Tunjangan Jabatan Fungsional Pranata Nuklir
+      url: https://peraturan.bpk.go.id/Details/41984/perpres-no-48-tahun-2006
+      note: null
+uji_materi: null

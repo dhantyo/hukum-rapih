@@ -1,0 +1,67 @@
+id: perpres_38_2007
+akn: /akn/id/act/perpres/2007/38
+type: perpres
+number: '38'
+year: 2007
+title: Peraturan Presiden Nomor 38 Tahun 2007 tentang Tunjangan Jabatan Fungsional
+  Penyelidik Bumi
+tentang: Tunjangan Jabatan Fungsional Penyelidik Bumi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-06-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68879/perpres-no-38-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/59294/PERPRES%20NO%2038%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_38_2007_2007-06-28
+  kind: asli
+  source: official
+  date: '2007-06-28'
+  date_basis: tanggal_penetapan
+  text: perpres_38_2007_2007-06-28.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c4f0886983fd05f6cadcf9f3bf794bed1330757ea456719db85d34aff4918cd5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9944
+tanggal_berlaku: '2007-06-28'
+lembaran_negara: 'LN 2007, LL SETNEG : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 68879
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59294/PERPRES%20NO%2038%20TH%202007.pdf
+    bpk_file_id: 59294
+    filename: PERPRES NO 38 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_38_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c4f0886983fd05f6cadcf9f3bf794bed1330757ea456719db85d34aff4918cd5
+    bytes: 30437
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_94_2015
+      citation: PERPRES No. 94 Tahun 2015
+      tentang: Tunjangan Jabatan Fungsional Penyelidik Bumi
+      url: https://peraturan.bpk.go.id/Details/41843/perpres-no-94-tahun-2015
+      note: null
+    Mencabut:
+    - id: perpres_32_2006
+      citation: PERPRES No. 32 Tahun 2006
+      tentang: Tunjangan Jabatan Fungsional Penyelidik Bumi
+      url: https://peraturan.bpk.go.id/Details/41968/perpres-no-32-tahun-2006
+      note: null
+uji_materi: null

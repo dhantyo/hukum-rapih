@@ -1,0 +1,61 @@
+id: perpres_25_2007
+akn: /akn/id/act/perpres/2007/25
+type: perpres
+number: '25'
+year: 2007
+title: Peraturan Presiden Nomor 25 Tahun 2007 tentang Tunjangan Jurusita Dan Jurusita
+  Pengganti
+tentang: Tunjangan Jurusita Dan Jurusita Pengganti
+short_name: null
+status: berlaku
+tanggal_penetapan: '2007-06-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68843/perpres-no-25-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/59262/PERPRES%20NO%2025%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_25_2007_2007-06-11
+  kind: asli
+  source: official
+  date: '2007-06-11'
+  date_basis: tanggal_penetapan
+  text: perpres_25_2007_2007-06-11.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5485ffb20aa1a0b24e3c5a420faf1f85da021f046a74d600188436572470356f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9952
+tanggal_berlaku: '2007-06-11'
+lembaran_negara: 'LN 2007, LL SETNEG : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 68843
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59262/PERPRES%20NO%2025%20TH%202007.pdf
+    bpk_file_id: 59262
+    filename: PERPRES NO 25 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_25_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5485ffb20aa1a0b24e3c5a420faf1f85da021f046a74d600188436572470356f
+    bytes: 42197
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_22_2006
+      citation: PERPRES No. 22 Tahun 2006
+      tentang: Tunjangan Jurusita dan Jurusita Pengganti
+      url: https://peraturan.bpk.go.id/Details/41958/perpres-no-22-tahun-2006
+      note: null
+uji_materi: null
