@@ -1,0 +1,54 @@
+id: perpres_74_2008
+akn: /akn/id/act/perpres/2008/74
+type: perpres
+number: '74'
+year: 2008
+title: Peraturan Presiden Nomor 74 Tahun 2008 tentang Dana Alokasi Umum Daerah Provinsi,
+  Kabupaten, dan Kota Tahun 2009
+tentang: Dana Alokasi Umum Daerah Provinsi, Kabupaten, dan Kota Tahun 2009
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-12-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42238/perpres-no-74-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70742/PERPRES%20NO%2074%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_74_2008_2008-12-24
+  kind: asli
+  source: official
+  date: '2008-12-24'
+  date_basis: tanggal_penetapan
+  text: perpres_74_2008_2008-12-24.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c1af07bbba439a63b99f59583dd065716b692988f36c7164477b39be9f46d23a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_berlaku: '2009-01-01'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 42238
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70742/PERPRES%20NO%2074%20TH%202008.pdf
+    bpk_file_id: 70742
+    filename: PERPRES NO 74 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_74_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c1af07bbba439a63b99f59583dd065716b692988f36c7164477b39be9f46d23a
+    bytes: 247558
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

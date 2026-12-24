@@ -1,0 +1,85 @@
+id: perpres_54_2009
+akn: /akn/id/act/perpres/2009/54
+type: perpres
+number: '54'
+year: 2009
+title: Peraturan Presiden Nomor 54 Tahun 2009 tentang Unit Kerja Presiden Bidang Pengawasan
+  dan Pengendalian Pembangunan
+tentang: Unit Kerja Presiden Bidang Pengawasan dan Pengendalian Pembangunan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-12-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42323/perpres-no-54-tahun-2009-unit-kerja-presiden-bidang-pengawasan-dan-pengendalian
+source_pdf_url: https://peraturan.bpk.go.id/Download/70339/PERPRES%20No.54%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_54_2009_2009-12-08
+  kind: asli
+  source: official
+  date: '2009-12-08'
+  date_basis: tanggal_penetapan
+  text: perpres_54_2009_2009-12-08.txt
+  pasal_count: 30
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eba3d53645cbebcbbb931af48eb661d801f1774d837d6e44d59a8282ba770e1f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_berlaku: '2009-12-08'
+lembaran_negara: 'LL SETKAB : 16 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 42323
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70339/PERPRES%20No.54%20TH%202009.pdf
+    bpk_file_id: 70339
+    filename: PERPRES No.54 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_54_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eba3d53645cbebcbbb931af48eb661d801f1774d837d6e44d59a8282ba770e1f
+    bytes: 95959
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_26_2015
+      citation: PERPRES No. 26 Tahun 2015
+      tentang: Kantor Staf Presiden
+      url: https://peraturan.bpk.go.id/Details/41754/perpres-no-26-tahun-2015
+      note: null
+    Diubah dengan:
+    - id: perpres_84_2014
+      citation: PERPRES No. 84 Tahun 2014
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2009 tentang
+        Unit Kerja Presiden Bidang Pengawasan dan Pengendalian Pembangunan
+      url: https://peraturan.bpk.go.id/Details/41578/perpres-no-84-tahun-2014
+      note: null
+    - id: perpres_10_2012
+      citation: PERPRES No. 10 Tahun 2012
+      tentang: Perubahan atas Peraturan Presiden Nomor 54 Tahun 2009 tentang Unit
+        Kerja Presiden Bidang Pengawasan dan Pengendalian Pembangunan
+      url: https://peraturan.bpk.go.id/Details/41253/perpres-no-10-tahun-2012
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 21 Tahun 2008
+      tentang: Perubahan Atas Keputusan Presiden Nomor 17 Tahun 2006 Tentang Unit
+        Kerja Presiden Pengelola Program Dan Reformasi
+      url: https://peraturan.bpk.go.id/Details/55457/keppres-no-21-tahun-2008-perubahan-atas-keputusan-presiden-nomor-17-tahun-2006-t
+      note: null
+    - id: null
+      citation: Keppres No. 17 Tahun 2006
+      tentang: Unit Kerja Presiden Pengelolaan Program Dan Reformasi
+      url: https://peraturan.bpk.go.id/Details/55513/keppres-no-17-tahun-2006-unit-kerja-presiden-pengelolaan-program-dan-reformasi
+      note: null
+uji_materi: null

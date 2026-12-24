@@ -1,0 +1,55 @@
+id: perpres_55_2008
+akn: /akn/id/act/perpres/2008/55
+type: perpres
+number: '55'
+year: 2008
+title: Peraturan Presiden Nomor 55 Tahun 2008 tentang Kedudukan, Tugas, Fungsi dan
+  Tanggung Jawab Deputi Gubernur Pemerintah Propinsi Daerah Khusus Ibukota Jakarta
+tentang: Kedudukan, Tugas, Fungsi dan Tanggung Jawab Deputi Gubernur Pemerintah Propinsi
+  Daerah Khusus Ibukota Jakarta
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-08-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42230/perpres-no-55-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70716/PERPRES%20NO%2055%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_55_2008_2008-08-12
+  kind: asli
+  source: official
+  date: '2008-08-12'
+  date_basis: tanggal_penetapan
+  text: perpres_55_2008_2008-08-12.txt
+  pasal_count: 19
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3fdacb17d26839a725190f81e5aad32f3ce70b68e41b11a24b43aba026b9ac46
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_berlaku: '2008-08-12'
+lembaran_negara: 'LLSETKAB : 10 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 42230
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70716/PERPRES%20NO%2055%20TH%202008.pdf
+    bpk_file_id: 70716
+    filename: PERPRES NO 55 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_55_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3fdacb17d26839a725190f81e5aad32f3ce70b68e41b11a24b43aba026b9ac46
+    bytes: 71817
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

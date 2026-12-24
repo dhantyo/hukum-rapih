@@ -1,0 +1,56 @@
+id: perpres_62_2008
+akn: /akn/id/act/perpres/2008/62
+type: perpres
+number: '62'
+year: 2008
+title: Peraturan Presiden Nomor 62 Tahun 2008 tentang Penetapan Pembayaran Gaji Pegawai
+  Negeri, Pensiun, dan Dana Alokasi Umum Bulan Oktober 2008
+tentang: Penetapan Pembayaran Gaji Pegawai Negeri, Pensiun, dan Dana Alokasi Umum
+  Bulan Oktober 2008
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-09-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42233/perpres-no-62-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70723/PERPRES%20NO%2062%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_62_2008_2008-09-12
+  kind: asli
+  source: official
+  date: '2008-09-12'
+  date_basis: tanggal_penetapan
+  text: perpres_62_2008_2008-09-12.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a2ee72c646ac16589bacfb57fd22ffc1b041ae97878c4473f831f8b95777191b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9926
+tanggal_berlaku: '2008-09-12'
+lembaran_negara: 'LLSETKAB : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42233
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70723/PERPRES%20NO%2062%20TH%202008.pdf
+    bpk_file_id: 70723
+    filename: PERPRES NO 62 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_62_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a2ee72c646ac16589bacfb57fd22ffc1b041ae97878c4473f831f8b95777191b
+    bytes: 40718
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

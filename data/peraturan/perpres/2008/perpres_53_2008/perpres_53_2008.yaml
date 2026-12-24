@@ -1,0 +1,66 @@
+id: perpres_53_2008
+akn: /akn/id/act/perpres/2008/53
+type: perpres
+number: '53'
+year: 2008
+title: Peraturan Presiden Nomor 53 Tahun 2008 tentang Biaya Penyelenggaraan Ibadah
+  Haji Tahun 1429 H/2008 M
+tentang: Biaya Penyelenggaraan Ibadah Haji Tahun 1429 H/2008 M
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-08-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42241/perpres-no-53-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70714/PERPRES%20NO%2053%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_53_2008_2008-08-08
+  kind: asli
+  source: official
+  date: '2008-08-08'
+  date_basis: tanggal_penetapan
+  text: perpres_53_2008_2008-08-08.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8857e7bf652f832218d2de0da2ab7288433041878e322d8073a2482df0a41a91
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_berlaku: '2008-08-08'
+lembaran_negara: 'LLSETKAB : 7 HLM'
+subjek: KEAGAMAAN, IBADAH, DAN PENYELENGGARAAN HAJI
+bpk:
+  id: 42241
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70714/PERPRES%20NO%2053%20TH%202008.pdf
+    bpk_file_id: 70714
+    filename: PERPRES NO 53 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_53_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8857e7bf652f832218d2de0da2ab7288433041878e322d8073a2482df0a41a91
+    bytes: 55011
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_31_2009
+      citation: PERPRES No. 31 Tahun 2009
+      tentang: Biaya Penyelenggaraan Ibadah Haji Tahun 1430 H/2009 M
+      url: https://peraturan.bpk.go.id/Details/42327/perpres-no-31-tahun-2009
+      note: null
+    Mencabut:
+    - id: perpres_20_2007
+      citation: PERPRES No. 20 Tahun 2007
+      tentang: Biaya Penyelenggaraan Ibadah Haji Tahun 1428 H/2007 M
+      url: https://peraturan.bpk.go.id/Details/68828/perpres-no-20-tahun-2007
+      note: null
+uji_materi: null

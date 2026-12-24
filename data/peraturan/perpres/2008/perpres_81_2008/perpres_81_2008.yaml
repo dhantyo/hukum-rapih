@@ -1,0 +1,68 @@
+id: perpres_81_2008
+akn: /akn/id/act/perpres/2008/81
+type: perpres
+number: '81'
+year: 2008
+title: Peraturan Presiden Nomor 81 Tahun 2008 tentang Organisasi dan Tata Kerja Instansi
+  Vertikal Departemen Agama
+tentang: Organisasi dan Tata Kerja Instansi Vertikal Departemen Agama
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42243/perpres-no-81-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70757/PERPRES%20NO%2081%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_81_2008_2008
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: perpres_81_2008_2008.txt
+  pasal_count: 25
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8b7000eaf51f8a9cf7ff6cea0b11035572eba041d3d0cfeed3e3c8ca3b9d69e2
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9974
+lembaran_negara: 'LLSETKAB : 10 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 42243
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70757/PERPRES%20NO%2081%20TH%202008.pdf
+    bpk_file_id: 70757
+    filename: PERPRES NO 81 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_81_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8b7000eaf51f8a9cf7ff6cea0b11035572eba041d3d0cfeed3e3c8ca3b9d69e2
+    bytes: 56482
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_63_2011
+      citation: PERPRES No. 63 Tahun 2011
+      tentang: Organisasi dan Tata Kerja Instansi Vertikal Kementerian Agama
+      url: https://peraturan.bpk.go.id/Details/41181/perpres-no-63-tahun-2011
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 49 Tahun 2002
+      tentang: Kedudukan, Tugas, Fungsi, Susunan Organisasi, Dan Tata Kerja Instansi
+        Vertikal Departemen Agama
+      url: https://peraturan.bpk.go.id/Details/56699/keppres-no-49-tahun-2002-kedudukan-tugas-fungsi-susunan-organisasi-dan-tata-kerj
+      note: null
+uji_materi: null

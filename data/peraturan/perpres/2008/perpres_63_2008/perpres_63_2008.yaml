@@ -1,0 +1,70 @@
+id: perpres_63_2008
+akn: /akn/id/act/perpres/2008/63
+type: perpres
+number: '63'
+year: 2008
+title: Peraturan Presiden Nomor 63 Tahun 2008 tentang Pengesahan International Coffee
+  Agreement 2007 (Persetujuan Kopi Internasional 2007)
+tentang: Pengesahan International Coffee Agreement 2007 (Persetujuan Kopi Internasional
+  2007)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-10-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42277/perpres-no-63-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70724/PERPRES%20NO%2063%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_63_2008_2008-10-19
+  kind: asli
+  source: official
+  date: '2008-10-19'
+  date_basis: tanggal_penetapan
+  text: perpres_63_2008_2008-10-19.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 19d90a85fa026c69b97d3b2c2044edc5e126b951a6b805f5f5992efd180ed2a4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9907
+tanggal_pengundangan: '2008-10-19'
+tanggal_berlaku: '2008-10-19'
+lembaran_negara: 'LN. 2008/No. 152, LLSETKAB : 3 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 42277
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70724/PERPRES%20NO%2063%20TH%202008.pdf
+    bpk_file_id: 70724
+    filename: PERPRES NO 63 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_63_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 19d90a85fa026c69b97d3b2c2044edc5e126b951a6b805f5f5992efd180ed2a4
+    bytes: 30894
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_30_2026
+      citation: Perpres No. 30 Tahun 2026
+      tentang: Pengesahan International Coffee Agreement 2022 (Persetujuan Kopi Internasional
+        2022)
+      url: https://peraturan.bpk.go.id/Details/349428/perpres-no-30-tahun-2026
+      note: null
+    Mencabut:
+    - id: null
+      citation: KEPPRES No. 32 Tahun 2002
+      tentang: Pengesahan International Coffee Agreement, 2001 (Perjanjian Kopi Internasional,
+        2001)
+      url: https://peraturan.bpk.go.id/Details/56653/keppres-no-32-tahun-2002
+      note: null
+uji_materi: null

@@ -1,0 +1,66 @@
+id: perpres_9_2009
+akn: /akn/id/act/perpres/2009/9
+type: perpres
+number: '9'
+year: 2009
+title: Peraturan Presiden Nomor 9 Tahun 2009 tentang Lembaga Pembiayaan
+tentang: Lembaga Pembiayaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-03-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42292/perpres-no-9-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70091/PERPRES%20No.9%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_9_2009_2009-03-18
+  kind: asli
+  source: official
+  date: '2009-03-18'
+  date_basis: tanggal_penetapan
+  text: perpres_9_2009_2009-03-18.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dedfbfb0a92db89a0fdffa15ef6461843388cfd91593da880539cc672cdd7989
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_berlaku: '2009-03-18'
+lembaran_negara: 'LL SETKAB : 8 HLM'
+subjek: HUKUM PIDANA, PERDATA, DAN DAGANG - PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN
+  USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 42292
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70091/PERPRES%20No.9%20TH%202009.pdf
+    bpk_file_id: 70091
+    filename: PERPRES No.9 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_9_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dedfbfb0a92db89a0fdffa15ef6461843388cfd91593da880539cc672cdd7989
+    bytes: 70101
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_110_2020
+      citation: PERPRES No. 110 Tahun 2020
+      tentang: Pencabutan Peraturan Presiden Nomor 9 Tahun 2009 tentang Lembaga Pembiayaan
+      url: https://peraturan.bpk.go.id/Details/152710/perpres-no-110-tahun-2020
+      note: null
+    Mencabut:
+    - id: null
+      citation: KEPPRES No. 61 Tahun 1988
+      tentang: Lembaga Pembiayaan
+      url: https://peraturan.bpk.go.id/Details/64384/keppres-no-61-tahun-1988
+      note: null
+uji_materi: null

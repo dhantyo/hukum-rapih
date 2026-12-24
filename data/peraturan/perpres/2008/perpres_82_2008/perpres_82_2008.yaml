@@ -1,0 +1,54 @@
+id: perpres_82_2008
+akn: /akn/id/act/perpres/2008/82
+type: perpres
+number: '82'
+year: 2008
+title: Peraturan Presiden Nomor 82 Tahun 2008 tentang Kesekretariatan Lembaga Perlindungan
+  Sanksi dan Korban
+tentang: Kesekretariatan Lembaga Perlindungan Sanksi dan Korban
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42242/perpres-no-82-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70758/PERPRES%20NO%2082%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_82_2008_2008-12-30
+  kind: asli
+  source: official
+  date: '2008-12-30'
+  date_basis: tanggal_penetapan
+  text: perpres_82_2008_2008-12-30.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c6fc3601f0511e04a4b41de936e1be7dd1e7e1b64f64d6da697787c06a570e65
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9945
+tanggal_berlaku: '2008-12-30'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 42242
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70758/PERPRES%20NO%2082%20TH%202008.pdf
+    bpk_file_id: 70758
+    filename: PERPRES NO 82 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_82_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c6fc3601f0511e04a4b41de936e1be7dd1e7e1b64f64d6da697787c06a570e65
+    bytes: 31444
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

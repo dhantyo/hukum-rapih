@@ -1,0 +1,55 @@
+id: perpres_11_2009
+akn: /akn/id/act/perpres/2009/11
+type: perpres
+number: '11'
+year: 2009
+title: Peraturan Presiden Nomor 11 Tahun 2009 tentang Tunjangan Jabatan Fungsional
+  Penyuluh Sosial
+tentang: Tunjangan Jabatan Fungsional Penyuluh Sosial
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-03-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42294/perpres-no-11-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/70096/PERPRES%20No.11%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_11_2009_2009-03-18
+  kind: asli
+  source: official
+  date: '2009-03-18'
+  date_basis: tanggal_penetapan
+  text: perpres_11_2009_2009-03-18.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 19b8251a73aa6afc9c0ca67cd8ff09ef92b427be676d0d9b2edb2073dd14fb0c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9939
+tanggal_berlaku: '2009-03-18'
+lembaran_negara: 'LL SETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42294
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70096/PERPRES%20No.11%20TH%202009.pdf
+    bpk_file_id: 70096
+    filename: PERPRES No.11 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_11_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 19b8251a73aa6afc9c0ca67cd8ff09ef92b427be676d0d9b2edb2073dd14fb0c
+    bytes: 49660
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

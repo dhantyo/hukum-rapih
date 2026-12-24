@@ -1,0 +1,62 @@
+id: perpres_73_2008
+akn: /akn/id/act/perpres/2008/73
+type: perpres
+number: '73'
+year: 2008
+title: Peraturan Presiden Nomor 73 Tahun 2008 tentang Penghasilan Bagi Ketua dan Anggota
+  Dewan Pengawas Televisi Republik Indonesia
+tentang: Penghasilan Bagi Ketua dan Anggota Dewan Pengawas Televisi Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-11-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42237/perpres-no-73-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70740/PERPRES%20NO%2073%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_73_2008_2008-11-29
+  kind: asli
+  source: official
+  date: '2008-11-29'
+  date_basis: tanggal_penetapan
+  text: perpres_73_2008_2008-11-29.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 521bfd4c180e2bfec850a69c704e009ee292603aaf29bd9a2ad8dad77240df8c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+tanggal_berlaku: '2008-11-29'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42237
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70740/PERPRES%20NO%2073%20TH%202008.pdf
+    bpk_file_id: 70740
+    filename: PERPRES NO 73 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_73_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 521bfd4c180e2bfec850a69c704e009ee292603aaf29bd9a2ad8dad77240df8c
+    bytes: 32155
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_98_2007
+      citation: PERPRES No. 98 Tahun 2007
+      tentang: Penghasilan Bagi Ketua dan Anggota Dewan Pengawas Televisi Republik
+        Indonesia
+      url: https://peraturan.bpk.go.id/Details/42148/perpres-no-98-tahun-2007
+      note: null
+uji_materi: null

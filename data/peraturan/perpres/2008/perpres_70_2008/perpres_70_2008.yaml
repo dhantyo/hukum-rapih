@@ -1,0 +1,55 @@
+id: perpres_70_2008
+akn: /akn/id/act/perpres/2008/70
+type: perpres
+number: '70'
+year: 2008
+title: Peraturan Presiden Nomor 70 Tahun 2008 tentang Tunjangan Jabatan Fungsional
+  Penerjemah
+tentang: Tunjangan Jabatan Fungsional Penerjemah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-11-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42235/perpres-no-70-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70736/PERPRES%20NO%2070%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_70_2008_2008-11-06
+  kind: asli
+  source: official
+  date: '2008-11-06'
+  date_basis: tanggal_penetapan
+  text: perpres_70_2008_2008-11-06.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3f3944b8c8a9b6deef512bf3b14ca4074bb83c892b9132cb6c1920e27dfe84a3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9936
+tanggal_berlaku: '2008-11-06'
+lembaran_negara: 'LLSETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42235
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70736/PERPRES%20NO%2070%20TH%202008.pdf
+    bpk_file_id: 70736
+    filename: PERPRES NO 70 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_70_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3f3944b8c8a9b6deef512bf3b14ca4074bb83c892b9132cb6c1920e27dfe84a3
+    bytes: 31246
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,84 @@
+id: perpres_54_2008
+akn: /akn/id/act/perpres/2008/54
+type: perpres
+number: '54'
+year: 2008
+title: Peraturan Presiden Nomor 54 Tahun 2008 tentang Penataan Ruang Kawasan Jakarta,
+  Bogor, Depok, Tangerang, Bekasi, Puncak, Cianjur
+tentang: Penataan Ruang Kawasan Jakarta, Bogor, Depok, Tangerang, Bekasi, Puncak,
+  Cianjur
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-08-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42229/perpres-no-54-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70715/PERPRES%20NO%2054%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_54_2008_2008-08-12
+  kind: asli
+  source: official
+  date: '2008-08-12'
+  date_basis: tanggal_penetapan
+  text: perpres_54_2008_2008-08-12.txt
+  pasal_count: 73
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 23a37fb4f8700caab2ee524a89370232d41bc9d259a573ffd32cd4262704c467
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_berlaku: '2008-08-12'
+lembaran_negara: 'LL SETKAB : 60 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 42229
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70715/PERPRES%20NO%2054%20TH%202008.pdf
+    bpk_file_id: 70715
+    filename: PERPRES NO 54 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_54_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 23a37fb4f8700caab2ee524a89370232d41bc9d259a573ffd32cd4262704c467
+    bytes: 178593
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_60_2020
+      citation: PERPRES No. 60 Tahun 2020
+      tentang: Rencana Tata Ruang Kawasan Perkotaan Jakarta, Bogor, Depok, Tangerang,
+        Bekasi, Puncak, dan Cianjur
+      url: https://peraturan.bpk.go.id/Details/136499/perpres-no-60-tahun-2020
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 114 Tahun 1999
+      tentang: Penataan Ruang Kawasan Bogor-Puncak-Cianjur
+      url: https://peraturan.bpk.go.id/Details/58527/keppres-no-114-tahun-1999-penataan-ruang-kawasan-bogor-puncak-cianjur
+      note: null
+    - id: null
+      citation: Keppres No. 1 Tahun 1997
+      tentang: Koordinasi Pengembangan Kawasan Jonggol Sebagai Kota Mandiri
+      url: https://peraturan.bpk.go.id/Details/59531/keppres-no-1-tahun-1997-koordinasi-pengembangan-kawasan-jonggol-sebagai-kota-man
+      note: null
+    - id: null
+      citation: Keppres No. 73 Tahun 1995
+      tentang: Reklamasi Pantai Kapuknaga, Tangerang
+      url: https://peraturan.bpk.go.id/Details/60411/keppres-no-73-tahun-1995-reklamasi-pantai-kapuknaga-tangerang
+      note: null
+    Mengubah sebagian:
+    - id: null
+      citation: Keppres No. 52 Tahun 1995
+      tentang: Reklamasi Pantai Utara Jakarta
+      url: https://peraturan.bpk.go.id/Details/60331/keppres-no-52-tahun-1995-reklamasi-pantai-utara-jakarta
+      note: null
+uji_materi: null

@@ -1,0 +1,65 @@
+id: perpres_47_2008
+akn: /akn/id/act/perpres/2008/47
+type: perpres
+number: '47'
+year: 2008
+title: Peraturan Presiden Nomor 47 Tahun 2008 tentang Perubahan atas Peraturan Presiden
+  Nomor 30 Tahun 2005 tentang Rencana Induk Rehabilitasi dan Rekonstruksi Wilayah
+  dan Kehidupan Masyarakat Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi
+  Sumatera Utara
+tentang: Perubahan atas Peraturan Presiden Nomor 30 Tahun 2005 tentang Rencana Induk
+  Rehabilitasi dan Rekonstruksi Wilayah dan Kehidupan Masyarakat Provinsi Nanggroe
+  Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-07-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42224/perpres-no-47-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70708/PERPRES%20NO%2047%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_47_2008_2008-07-04
+  kind: asli
+  source: official
+  date: '2008-07-04'
+  date_basis: tanggal_penetapan
+  text: perpres_47_2008_2008-07-04.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 87c943c8812aa2c1cbbc438f52a24976eddad31ad91f99a9c9de0a2ad6aa5362
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+tanggal_berlaku: '2008-07-04'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 42224
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70708/PERPRES%20NO%2047%20TH%202008.pdf
+    bpk_file_id: 70708
+    filename: PERPRES NO 47 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_47_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 87c943c8812aa2c1cbbc438f52a24976eddad31ad91f99a9c9de0a2ad6aa5362
+    bytes: 3497284
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_30_2005
+      citation: PERPRES No. 30 Tahun 2005
+      tentang: Rencana Induk Rehabilitasi dan Rekonstruksi Wilayah dan Kehidupan Masyarakat
+        Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara
+      url: https://peraturan.bpk.go.id/Details/42564/perpres-no-30-tahun-2005
+      note: null
+uji_materi: null

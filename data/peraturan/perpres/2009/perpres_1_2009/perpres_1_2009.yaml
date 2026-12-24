@@ -1,0 +1,63 @@
+id: perpres_1_2009
+akn: /akn/id/act/perpres/2009/1
+type: perpres
+number: '1'
+year: 2009
+title: Peraturan Presiden Nomor 1 Tahun 2009 tentang Perubahan atas Keputusan Presiden
+  Nomor 87 Tahun 2004 tentang Penggabungan Sekolah Tinggi Pemerintahan Dalam Negeri
+  ke Dalam Institut Ilmu Pemerintahan
+tentang: Perubahan atas Keputusan Presiden Nomor 87 Tahun 2004 tentang Penggabungan
+  Sekolah Tinggi Pemerintahan Dalam Negeri ke Dalam Institut Ilmu Pemerintahan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-01-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42287/perpres-no-1-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/69910/PERPRES%20No.1%20TH%202009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_2009_2009-01-12
+  kind: asli
+  source: official
+  date: '2009-01-12'
+  date_basis: tanggal_penetapan
+  text: perpres_1_2009_2009-01-12.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bf936cce92ec528b243065c7d5e111f38b4e63a51024f41111bed616a0251775
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_berlaku: '2009-01-12'
+lembaran_negara: 'LL SETKAB : 6 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 42287
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69910/PERPRES%20No.1%20TH%202009.pdf
+    bpk_file_id: 69910
+    filename: PERPRES No.1 TH 2009.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2009/perpres_1_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bf936cce92ec528b243065c7d5e111f38b4e63a51024f41111bed616a0251775
+    bytes: 48366
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: null
+      citation: Keppres No. 87 Tahun 2004
+      tentang: Penggabungan Sekolah Tinggi Pemerintahan Dalam Negeri Ke Dalam Institut
+        Ilmu Pemerintahan
+      url: https://peraturan.bpk.go.id/Details/55832/keppres-no-87-tahun-2004-penggabungan-sekolah-tinggi-pemerintahan-dalam-negeri-k
+      note: null
+uji_materi: null
