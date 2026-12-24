@@ -1,0 +1,60 @@
+id: pp_70_2008
+akn: /akn/id/act/pp/2008/70
+type: pp
+number: '70'
+year: 2008
+title: Peraturan Pemerintah Nomor 70 Tahun 2008 tentang Pembubaran Perusahaan Perseroan
+  Persero PT Industri Soda Indonesia
+tentang: Pembubaran Perusahaan Perseroan Persero PT Industri Soda Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-11-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4887/pp-no-70-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/37428/PP%2070%20Tahun%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_70_2008_2008-11-04
+  kind: asli
+  source: official
+  date: '2008-11-04'
+  date_basis: tanggal_penetapan
+  text: pp_70_2008_2008-11-04.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1df8ff9c1d9c9d0a382061945f9d970ce512dac1f409f3a4b8e39ed5eab718e6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2008-11-04'
+tanggal_berlaku: '2008-11-04'
+lembaran_negara: 'LN. 2008 No. 163, LL SETNEG : 3 HLM'
+subjek: BUMN
+bpk:
+  id: 4887
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37428/PP%2070%20Tahun%202008.pdf
+    bpk_file_id: 37428
+    filename: PP 70 Tahun 2008.pdf
+    sha256: 1df8ff9c1d9c9d0a382061945f9d970ce512dac1f409f3a4b8e39ed5eab718e6
+    bytes: 29727
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_32_1978
+      citation: PP No. 32 Tahun 1978
+      tentang: Pengalihan Bentuk Perusahan Negara Soda Menjadi Perusahaan Perseroan
+        (Persero)
+      url: https://peraturan.bpk.go.id/Details/67019/pp-no-32-tahun-1978
+      note: null
+uji_materi: null

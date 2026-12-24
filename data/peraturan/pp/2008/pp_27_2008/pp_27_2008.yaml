@@ -1,0 +1,59 @@
+id: pp_27_2008
+akn: /akn/id/act/pp/2008/27
+type: pp
+number: '27'
+year: 2008
+title: Peraturan Pemerintah Nomor 27 Tahun 2008 tentang Pajak Penghasilan Atas Diskonto
+  Surat Perbendaharaan Negara
+tentang: Pajak Penghasilan Atas Diskonto Surat Perbendaharaan Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-04-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4840/pp-no-27-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/37107/PP%2027%20Tahun%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_2008_2008-04-04
+  kind: asli
+  source: official
+  date: '2008-04-04'
+  date_basis: tanggal_penetapan
+  text: pp_27_2008_2008-04-04.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c0c8eacdcab1653b27f2f46275e022c9bd5bca2173c5d3e8c8ce921e1d684ce0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2008-04-04'
+tanggal_berlaku: '2008-04-04'
+lembaran_negara: 'LN. 2008 No. 52, TLN No. , LL SETNEG : 5 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 4840
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37107/PP%2027%20Tahun%202008.pdf
+    bpk_file_id: 37107
+    filename: PP 27 Tahun 2008.pdf
+    sha256: c0c8eacdcab1653b27f2f46275e022c9bd5bca2173c5d3e8c8ce921e1d684ce0
+    bytes: 56499
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_11_2006
+      citation: PP No. 11 Tahun 2006
+      tentang: Pajak Penghasilan Atas Diskonto Surat Perbendaharaan Negara
+      url: https://peraturan.bpk.go.id/Details/49043/pp-no-11-tahun-2006
+      note: null
+uji_materi: null

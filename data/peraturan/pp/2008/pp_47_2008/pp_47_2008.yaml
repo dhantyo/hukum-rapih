@@ -1,0 +1,58 @@
+id: pp_47_2008
+akn: /akn/id/act/pp/2008/47
+type: pp
+number: '47'
+year: 2008
+title: Peraturan Pemerintah Nomor 47 Tahun 2008 tentang Wajib Belajar
+tentang: Wajib Belajar
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-07-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4861/pp-no-47-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/37221/PP%2047%20Tahun%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_2008_2008-07-04
+  kind: asli
+  source: official
+  date: '2008-07-04'
+  date_basis: tanggal_penetapan
+  text: pp_47_2008_2008-07-04.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c3a3adb6b7150831b18721c9cedc52e4d167a65d3d21e98f53140acf511ae9fa
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2008-07-04'
+tanggal_berlaku: '2008-07-04'
+lembaran_negara: 'LN. 2008 No. 90, TLL SETNEG : 9 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 4861
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37221/PP%2047%20Tahun%202008.pdf
+    bpk_file_id: 37221
+    filename: PP 47 Tahun 2008.pdf
+    sha256: c3a3adb6b7150831b18721c9cedc52e4d167a65d3d21e98f53140acf511ae9fa
+    bytes: 50200
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/37237/PJL%20PP%2047%20Tahun%202008.pdf
+    bpk_file_id: 37237
+    filename: PJL PP 47 Tahun 2008.pdf
+    sha256: 852b6a8412faf73c98f393cfe1cf08efa6c0e7268d02fc6b88d85ad9dd4c6169
+    bytes: 41057
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

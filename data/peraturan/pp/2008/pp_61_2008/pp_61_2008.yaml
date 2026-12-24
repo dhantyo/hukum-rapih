@@ -1,0 +1,68 @@
+id: pp_61_2008
+akn: /akn/id/act/pp/2008/61
+type: pp
+number: '61'
+year: 2008
+title: Peraturan Pemerintah Nomor 61 Tahun 2008 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 10 Tahun 2004 Tentang Pendirian Perusahaan Perseroan Persero Di Bidang Pengelolaan
+  Asset
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 10 Tahun 2004 Tentang Pendirian
+  Perusahaan Perseroan Persero Di Bidang Pengelolaan Asset
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-09-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4877/pp-no-61-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/37328/PP%2061%20Tahun%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_2008_2008-09-04
+  kind: asli
+  source: official
+  date: '2008-09-04'
+  date_basis: tanggal_penetapan
+  text: pp_61_2008_2008-09-04.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 919db131f78d0ffa14cac006c3e8dd684deec429f228a73b58e4bda98bdf5a2a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2008-09-04'
+tanggal_berlaku: '2008-09-04'
+lembaran_negara: 'LN. 2008 No. 130, LL SETNEG : 4 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 4877
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37328/PP%2061%20Tahun%202008.pdf
+    bpk_file_id: 37328
+    filename: PP 61 Tahun 2008.pdf
+    sha256: 919db131f78d0ffa14cac006c3e8dd684deec429f228a73b58e4bda98bdf5a2a
+    bytes: 43359
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2022
+      citation: PP No. 7 Tahun 2022
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Danareksa
+      url: https://peraturan.bpk.go.id/Details/196918/pp-no-7-tahun-2022
+      note: null
+    Mengubah:
+    - id: pp_10_2004
+      citation: PP No. 10 Tahun 2004
+      tentang: Pendirian Perusahaan Perseroan (Persero) Di Bidang Pengelolaan Aset
+      url: https://peraturan.bpk.go.id/Details/51779/pp-no-10-tahun-2004
+      note: null
+uji_materi: null

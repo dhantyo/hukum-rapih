@@ -1,0 +1,63 @@
+id: pp_69_2008
+akn: /akn/id/act/pp/2008/69
+type: pp
+number: '69'
+year: 2008
+title: Peraturan Pemerintah Nomor 69 Tahun 2008 tentang Pencabutan Peraturan Pemerintah
+  Nomor 2 Tahun 2000 Tentang Penggabungan Perusahaan Perseroan Persero PT Industri
+  Soda Indonesia Ke Dalam Perusahaan Perseroan Persero PT Garam
+tentang: Pencabutan Peraturan Pemerintah Nomor 2 Tahun 2000 Tentang Penggabungan Perusahaan
+  Perseroan Persero PT Industri Soda Indonesia Ke Dalam Perusahaan Perseroan Persero
+  PT Garam
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-11-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4886/pp-no-69-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/37424/PP%2069%20Tahun%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_69_2008_2008-11-04
+  kind: asli
+  source: official
+  date: '2008-11-04'
+  date_basis: tanggal_penetapan
+  text: pp_69_2008_2008-11-04.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 75f3b9f67999d11a81b6a744781f0c992af214bb47947ad729b1801dbac9eed9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2008-11-04'
+tanggal_berlaku: '2008-11-04'
+lembaran_negara: 'LN. 2008 No. 162, LL SETNEG : 3 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 4886
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37424/PP%2069%20Tahun%202008.pdf
+    bpk_file_id: 37424
+    filename: PP 69 Tahun 2008.pdf
+    sha256: 75f3b9f67999d11a81b6a744781f0c992af214bb47947ad729b1801dbac9eed9
+    bytes: 28389
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_2_2000
+      citation: PP No. 2 Tahun 2000
+      tentang: Penggabungan Perusahaan Perseroan (Persero) PT. Industri Soda Indonesia
+        ke dalam Perusahaan Perseroan (Persero) PT. Garam
+      url: https://peraturan.bpk.go.id/Details/53140/pp-no-2-tahun-2000
+      note: null
+uji_materi: null

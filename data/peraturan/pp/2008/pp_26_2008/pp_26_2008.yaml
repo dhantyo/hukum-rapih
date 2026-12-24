@@ -1,0 +1,69 @@
+id: pp_26_2008
+akn: /akn/id/act/pp/2008/26
+type: pp
+number: '26'
+year: 2008
+title: Peraturan Pemerintah Nomor 26 Tahun 2008 tentang Rencana Tata Ruang Wilayah
+  Nasional
+tentang: Rencana Tata Ruang Wilayah Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-03-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4839/pp-no-26-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/37104/PP%2026%20Tahun%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_2008_2008-03-10
+  kind: asli
+  source: official
+  date: '2008-03-10'
+  date_basis: tanggal_penetapan
+  text: pp_26_2008_2008-03-10.txt
+  pasal_count: 127
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a9083b1fca5d85e4819d7ba0bfab583096f50bbe4e2c69d8829aa3a64c4cdb83
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 3
+    word_coverage: 1.0
+tanggal_pengundangan: '2008-03-10'
+tanggal_berlaku: '2008-03-10'
+lembaran_negara: 'LN. 2008 No. 48, TLN No. 4833, LL SETNEG : 70 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - OTONOMI DAERAH DAN
+  PEMERINTAH DAERAH - TERITORIAL INDONESIA
+bpk:
+  id: 4839
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37104/PP%2026%20Tahun%202008.pdf
+    bpk_file_id: 37104
+    filename: PP 26 Tahun 2008.pdf
+    sha256: a9083b1fca5d85e4819d7ba0bfab583096f50bbe4e2c69d8829aa3a64c4cdb83
+    bytes: 396567
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_13_2017
+      citation: PP No. 13 Tahun 2017
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 26 Tahun 2008 Tentang Rencana
+        Tata Ruang Wilayah Nasional
+      url: https://peraturan.bpk.go.id/Details/51463/pp-no-13-tahun-2017
+      note: null
+    Mencabut:
+    - id: pp_47_1997
+      citation: PP No. 47 Tahun 1997
+      tentang: Rencana Tata Ruang Wilayah Nasional
+      url: https://peraturan.bpk.go.id/Details/56384/pp-no-47-tahun-1997
+      note: null
+uji_materi: null

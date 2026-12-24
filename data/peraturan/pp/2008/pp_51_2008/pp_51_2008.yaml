@@ -1,0 +1,72 @@
+id: pp_51_2008
+akn: /akn/id/act/pp/2008/51
+type: pp
+number: '51'
+year: 2008
+title: Peraturan Pemerintah Nomor 51 Tahun 2008 tentang Pajak Penghasilan Atas Penghasilan
+  Dari Usaha Jasa Konstruksi
+tentang: Pajak Penghasilan Atas Penghasilan Dari Usaha Jasa Konstruksi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-07-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4865/pp-no-51-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/37294/PP%2051%20Tahun%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_2008_2008-07-20
+  kind: asli
+  source: official
+  date: '2008-07-20'
+  date_basis: tanggal_penetapan
+  text: pp_51_2008_2008-07-20.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2dfed7ef1ed6764332cec7df99e11ed7d8568c5c6f07ec316180378ef806b8e6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2008-07-23'
+tanggal_berlaku: '2008-07-23'
+lembaran_negara: 'LN. 2008 No.109, TLN No. 4881, LL SETNEG : 7 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PERPAJAKAN
+bpk:
+  id: 4865
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37294/PP%2051%20Tahun%202008.pdf
+    bpk_file_id: 37294
+    filename: PP 51 Tahun 2008.pdf
+    sha256: 2dfed7ef1ed6764332cec7df99e11ed7d8568c5c6f07ec316180378ef806b8e6
+    bytes: 70074
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_9_2022
+      citation: PP No. 9 Tahun 2022
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 51 Tahun 2008 tentang
+        Pajak Penghasilan atas Penghasilan dari Usaha Jasa Konstruksi
+      url: https://peraturan.bpk.go.id/Details/199710/pp-no-9-tahun-2022
+      note: null
+    - id: pp_40_2009
+      citation: PP No. 40 Tahun 2009
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 51 Tahun 2008 Tentang Pajak
+        Penghasilan Atas Penghasilan Dari Usaha Jasa Konstruksi
+      url: https://peraturan.bpk.go.id/Details/4961/pp-no-40-tahun-2009
+      note: null
+    Mencabut:
+    - id: pp_140_2000
+      citation: PP No. 140 Tahun 2000
+      tentang: Pajak Penghasilan Atas Penghasilan Dari Usaha Jasa Konstruksi
+      url: https://peraturan.bpk.go.id/Details/54022/pp-no-140-tahun-2000
+      note: null
+uji_materi: null

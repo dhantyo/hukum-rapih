@@ -1,0 +1,65 @@
+id: pp_55_2008
+akn: /akn/id/act/pp/2008/55
+type: pp
+number: '55'
+year: 2008
+title: Peraturan Pemerintah Nomor 55 Tahun 2008 tentang Pengenaan Bea Keluar Terhadap
+  Barang Ekspor
+tentang: Pengenaan Bea Keluar Terhadap Barang Ekspor
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-08-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4871/pp-no-55-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/37307/PP%2055%20Tahun%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_2008_2008-08-11
+  kind: asli
+  source: official
+  date: '2008-08-11'
+  date_basis: tanggal_penetapan
+  text: pp_55_2008_2008-08-11.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 73d3271f934dbe8ebdef43344e12545e57e48b03a33bfd2dbf6a7614531cbfad
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2008-08-11'
+tanggal_berlaku: '2008-09-09'
+lembaran_negara: 'LN. 2008 No. 116, TLN No. 4886, LL SETNEG : 12 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 4871
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37307/PP%2055%20Tahun%202008.pdf
+    bpk_file_id: 37307
+    filename: PP 55 Tahun 2008.pdf
+    sha256: 73d3271f934dbe8ebdef43344e12545e57e48b03a33bfd2dbf6a7614531cbfad
+    bytes: 97892
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_35_2005
+      citation: PP No. 35 Tahun 2005
+      tentang: Pungutan Ekspor Atas Barang Ekspor Tertentu
+      url: https://peraturan.bpk.go.id/Details/49486/pp-no-35-tahun-2005
+      note: null
+    Mengubah sebagian:
+    - id: pp_22_1997
+      citation: PP No. 22 Tahun 1997
+      tentang: Jenis Dan Penyetoran Penerimaan Negara Bukan Pajak
+      url: https://peraturan.bpk.go.id/Details/56265/pp-no-22-tahun-1997
+      note: null
+uji_materi: null
