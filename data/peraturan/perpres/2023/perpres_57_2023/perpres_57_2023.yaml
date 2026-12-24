@@ -1,0 +1,65 @@
+id: perpres_57_2023
+akn: /akn/id/act/perpres/2023/57
+type: perpres
+number: '57'
+year: 2023
+title: Peraturan Presiden Nomor 57 Tahun 2023 tentang Wajib Lapor Lowongan Pekerjaan
+tentang: Wajib Lapor Lowongan Pekerjaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-09-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/265184/perpres-no-57-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/322353/Perpres%20Nomor%2057%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_57_2023_2023-09-25
+  kind: asli
+  source: official
+  date: '2023-09-25'
+  date_basis: tanggal_penetapan
+  text: perpres_57_2023_2023-09-25.txt
+  pasal_count: 19
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 980b86dae9cc2fb00d741328bb596cf93fdb019cb088f548ef44a1bb2d94d141
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0054
+tanggal_pengundangan: '2023-09-25'
+tanggal_berlaku: '2023-09-25'
+lembaran_negara: 'LN 2023 (120) : 12 hlm., jdih.setneg.go.id'
+subjek: KETENAGAKERJAAN
+bpk:
+  id: 265184
+  files:
+  - url: https://peraturan.bpk.go.id/Download/322353/Perpres%20Nomor%2057%20Tahun%202023.pdf
+    bpk_file_id: 322353
+    filename: Perpres Nomor 57 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_57_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 980b86dae9cc2fb00d741328bb596cf93fdb019cb088f548ef44a1bb2d94d141
+    bytes: 619523
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 4 Tahun 1980
+      tentang: Wajib Lapor Lowongan Pekerjaan
+      url: https://peraturan.bpk.go.id/Details/66580/keppres-no-4-tahun-1980-wajib-lapor-lowongan-pekerjaan
+      note: null
+uji_materi: null

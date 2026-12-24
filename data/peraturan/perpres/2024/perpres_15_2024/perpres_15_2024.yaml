@@ -1,0 +1,80 @@
+id: perpres_15_2024
+akn: /akn/id/act/perpres/2024/15
+type: perpres
+number: '15'
+year: 2024
+title: Peraturan Presiden Nomor 15 Tahun 2024 tentang Perubahan Ketiga atas Peraturan
+  Presiden Nomor 38 Tahun 2010 tentang Organisasi dan Tata Kerja Kejaksaan Republik
+  Indonesia
+tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 38 Tahun 2010 tentang Organisasi
+  dan Tata Kerja Kejaksaan Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-02-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/277489/perpres-no-15-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/336091/Perpres%20Nomor%2015%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_15_2024_2024-02-12
+  kind: asli
+  source: official
+  date: '2024-02-12'
+  date_basis: tanggal_penetapan
+  text: perpres_15_2024_2024-02-12.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7dd3dcafca833b7c8e8a9859d7918aa90b0c4602db92517ef6be1159f155d821
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0041
+tanggal_pengundangan: '2024-02-12'
+tanggal_berlaku: '2024-02-12'
+lembaran_negara: 'LN 2024 (28) : 15 hlm.; jdih.setneg.go.id'
+subjek: STRUKTUR ORGANISASI
+bpk:
+  id: 277489
+  files:
+  - url: https://peraturan.bpk.go.id/Download/336091/Perpres%20Nomor%2015%20Tahun%202024.pdf
+    bpk_file_id: 336091
+    filename: Perpres Nomor 15 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_15_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7dd3dcafca833b7c8e8a9859d7918aa90b0c4602db92517ef6be1159f155d821
+    bytes: 1635370
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_15_2021
+      citation: PERPRES No. 15 Tahun 2021
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 38 Tahun 2010 tentang
+        Organisasi dan Tata Kerja Kejaksaan Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/161829/perpres-no-15-tahun-2021
+      note: null
+    - id: perpres_29_2016
+      citation: PERPRES No. 29 Tahun 2016
+      tentang: Perubahan Atas Peraturan Presiden Nomor 38 Tahun 2010 Tentang Organisasi
+        Dan Tata Kerja Kejaksaan Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/40175/perpres-no-29-tahun-2016
+      note: null
+    - id: perpres_38_2010
+      citation: PERPRES No. 38 Tahun 2010
+      tentang: Organisasi dan Tata Kerja Kejaksaan Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/40173/perpres-no-38-tahun-2010
+      note: null
+uji_materi: null

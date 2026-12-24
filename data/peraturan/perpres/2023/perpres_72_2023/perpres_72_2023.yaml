@@ -1,0 +1,130 @@
+id: perpres_72_2023
+akn: /akn/id/act/perpres/2023/72
+type: perpres
+number: '72'
+year: 2023
+title: Peraturan Presiden Nomor 72 Tahun 2023 tentang Rencana Tata Ruang Pulau Jawa-Bali
+tentang: Rencana Tata Ruang Pulau Jawa-Bali
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-11-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/274660/perpres-no-72-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/333065/1.%20Salinan%20Perpres%20Nomor%2072%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_72_2023_2023-11-08
+  kind: asli
+  source: official
+  date: '2023-11-08'
+  date_basis: tanggal_penetapan
+  text: perpres_72_2023_2023-11-08.txt
+  pasal_count: 86
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 45437a26d953070691e5f1490c5173b7eb9c9713829ab493ac6ca64e056b8f24
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 142
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.008
+tanggal_pengundangan: '2023-11-08'
+tanggal_berlaku: '2023-11-08'
+lembaran_negara: 'LN 2023 (143) : 81 hlm., jdih.setneg.go.id'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA
+  KERJA
+bpk:
+  id: 274660
+  files:
+  - url: https://peraturan.bpk.go.id/Download/333065/1.%20Salinan%20Perpres%20Nomor%2072%20Tahun%202023.pdf
+    bpk_file_id: 333065
+    filename: 1. Salinan Perpres Nomor 72 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_72_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 45437a26d953070691e5f1490c5173b7eb9c9713829ab493ac6ca64e056b8f24
+    bytes: 8968189
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/333066/2.%20Lampiran%20I%20Salinan%20Perpres%20Nomor%2072%20Tahun%202023.pdf
+    bpk_file_id: 333066
+    filename: 2. Lampiran I Salinan Perpres Nomor 72 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_72_2023_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e2f980519876ce978b85a9439da59d536dc1799cbce70a89f69939f8414e4354
+    bytes: 9065889
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/333067/3.%20Lampiran%20II%20Salinan%20Perpres%20Nomor%2072%20Tahun%202023.pdf
+    bpk_file_id: 333067
+    filename: 3. Lampiran II Salinan Perpres Nomor 72 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_72_2023_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a4f6ff75e6ba2b06e5366bb3f7a3831619ca6facca0fac2d0b78da2407cb4ce2
+    bytes: 8835604
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/333068/4a.%20Lampiran%20III%20Salinan%20Perpres%20Nomor%2072%20Tahun%202023%20hlm%201-100.pdf
+    bpk_file_id: 333068
+    filename: 4a. Lampiran III Salinan Perpres Nomor 72 Tahun 2023 hlm 1-100.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_72_2023_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cca3cd6778dda0bb8afe84fe737ada178630aa768607deabf9c4bf5350c93239
+    bytes: 11231973
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/333069/4b.%20Lampiran%20III%20Salinan%20Perpres%20Nomor%2072%20Tahun%202023%20hlm%20101-200.pdf
+    bpk_file_id: 333069
+    filename: 4b. Lampiran III Salinan Perpres Nomor 72 Tahun 2023 hlm 101-200.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_72_2023_5.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 496dcee33c1908944e2ca845df8123cbbd8f215dd83080deb1fdfae2c0d50a79
+    bytes: 11577356
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/333070/4c.%20Lampiran%20III%20Salinan%20Perpres%20Nomor%204%20Tahun%202023%20hlm%20201-300.pdf
+    bpk_file_id: 333070
+    filename: 4c. Lampiran III Salinan Perpres Nomor 4 Tahun 2023 hlm 201-300.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_72_2023_6.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7fbae907179033fde1f25f446b414210adef6074dfd49c33f62c9f120b3527d9
+    bytes: 12067609
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/333071/4d.%20Lampiran%20III%20Salinan%20Perpres%20Nomor%204%20Tahun%202023%20hlm%20301-400.pdf
+    bpk_file_id: 333071
+    filename: 4d. Lampiran III Salinan Perpres Nomor 4 Tahun 2023 hlm 301-400.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_72_2023_7.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 85f34a14a24d345ffd0404cebec2eeaebb4030f3c8212e0bc1cb67816832686b
+    bytes: 12048761
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/333072/4e.Lampiran%20III%20Salinan%20Perpres%20Nomor%2072%20Tahun%202023%20hlm%20401-479.pdf
+    bpk_file_id: 333072
+    filename: 4e.Lampiran III Salinan Perpres Nomor 72 Tahun 2023 hlm 401-479.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_72_2023_8.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 16e839481db9a7b250ada7ad0c1cab1ff87a64f86b432d26943f7bc917a77694
+    bytes: 6123407
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/333073/4f.%20Lampiran%20III%20Salinan%20Perpres%20Nomor%2072%20Tahun%202023%20%20hlm%20480-551.pdf
+    bpk_file_id: 333073
+    filename: 4f. Lampiran III Salinan Perpres Nomor 72 Tahun 2023  hlm 480-551.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_72_2023_9.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0eb895f51e9a75cfa5265d0ec5d4db791b0e1d23f71f4bb90cc769ec94c24387
+    bytes: 5435495
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_28_2012
+      citation: PERPRES No. 28 Tahun 2012
+      tentang: Rencana Tata Ruang Pulau Jawa-Bali
+      url: https://peraturan.bpk.go.id/Details/41272/perpres-no-28-tahun-2012
+      note: null
+uji_materi: null

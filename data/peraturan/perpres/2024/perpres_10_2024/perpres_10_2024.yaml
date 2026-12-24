@@ -1,0 +1,78 @@
+id: perpres_10_2024
+akn: /akn/id/act/perpres/2024/10
+type: perpres
+number: '10'
+year: 2024
+title: Peraturan Presiden Nomor 10 Tahun 2024 tentang Penyesuaian Gaji Pokok Pegawai
+  Negeri Sipil Menurut Peraturan Pemerintah Nomor 15 Tahun 2019 tentang Perubahan
+  Kedelapan Belas atas Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji
+  Pegawai Negeri Sipil ke Dalam Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan
+  Pemerintah Nomor 5 Tahun 2024 Tentang Perubahan Kesembilan Belas atas Peraturan
+  Pemerintah Nomor 7 Tahun 1977 Tentang Peraturan Gaji Pegawai Negeri Sipil
+tentang: Penyesuaian Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan Pemerintah
+  Nomor 15 Tahun 2019 tentang Perubahan Kedelapan Belas atas Peraturan Pemerintah
+  Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil ke Dalam Gaji Pokok
+  Pegawai Negeri Sipil Menurut Peraturan Pemerintah Nomor 5 Tahun 2024 Tentang Perubahan
+  Kesembilan Belas atas Peraturan Pemerintah Nomor 7 Tahun 1977 Tentang Peraturan
+  Gaji Pegawai Negeri Sipil
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-01-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/276752/perpres-no-10-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/335283/Salinan%20Perpres%20Nomor%2010%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_10_2024_2024-01-26
+  kind: asli
+  source: official
+  date: '2024-01-26'
+  date_basis: tanggal_penetapan
+  text: perpres_10_2024_2024-01-26.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 216ca056e8897ee202091fb77d6dbf43c14918f162362c312d494c798f4948a2
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+    ocr_unknown_rate: 0.0065
+tanggal_pengundangan: '2024-01-26'
+tanggal_berlaku: '2024-01-26'
+lembaran_negara: LN 2024 (23); 8 hlm
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 276752
+  files:
+  - url: https://peraturan.bpk.go.id/Download/335283/Salinan%20Perpres%20Nomor%2010%20Tahun%202024.pdf
+    bpk_file_id: 335283
+    filename: Salinan Perpres Nomor 10 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_10_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 216ca056e8897ee202091fb77d6dbf43c14918f162362c312d494c798f4948a2
+    bytes: 2088804
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_16_2019
+      citation: PERPRES No. 16 Tahun 2019
+      tentang: Penyesuaian Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan Pemerintah
+        Nomor 30 Tahun 2015 ke Dalam Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan
+        Pemerintah Nomor 15 Tahun 2019
+      url: https://peraturan.bpk.go.id/Details/103363/perpres-no-16-tahun-2019
+      note: null
+uji_materi: null

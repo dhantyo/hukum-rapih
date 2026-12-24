@@ -1,0 +1,69 @@
+id: perpres_4_2024
+akn: /akn/id/act/perpres/2024/4
+type: perpres
+number: '4'
+year: 2024
+title: Peraturan Presiden Nomor 4 Tahun 2024 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Kependudukan dan Keluarga Berencana Nasional
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Kependudukan dan Keluarga Berencana
+  Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-01-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/276373/perpres-no-4-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/334890/Perpres%20Nomor%204%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_4_2024_2024-01-23
+  kind: asli
+  source: official
+  date: '2024-01-23'
+  date_basis: tanggal_penetapan
+  text: perpres_4_2024_2024-01-23.txt
+  pasal_count: 14
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b8a5ae2311bc88907083d01c1b4a0eb4f04db073ddeabd47f465363e8fe7e3c5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0081
+tanggal_pengundangan: '2024-01-23'
+tanggal_berlaku: '2024-01-23'
+lembaran_negara: 'LN 2024 (9) : 7 hlm., jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 276373
+  files:
+  - url: https://peraturan.bpk.go.id/Download/334890/Perpres%20Nomor%204%20Tahun%202024.pdf
+    bpk_file_id: 334890
+    filename: Perpres Nomor 4 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_4_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b8a5ae2311bc88907083d01c1b4a0eb4f04db073ddeabd47f465363e8fe7e3c5
+    bytes: 1133016
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_160_2015
+      citation: PERPRES No. 160 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Kependudukan dan Keluarga
+        Berencana Nasional
+      url: https://peraturan.bpk.go.id/Details/41919/perpres-no-160-tahun-2015
+      note: null
+uji_materi: null

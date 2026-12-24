@@ -1,0 +1,68 @@
+id: perpres_8_2024
+akn: /akn/id/act/perpres/2024/8
+type: perpres
+number: '8'
+year: 2024
+title: Peraturan Presiden Nomor 8 Tahun 2024 tentang Perubahan atas Peraturan Presiden
+  Nomor 65 Tahun 2005 tentang Komisi Nasional Anti Kekerasan Terhadap Perempuan
+tentang: Perubahan atas Peraturan Presiden Nomor 65 Tahun 2005 tentang Komisi Nasional
+  Anti Kekerasan Terhadap Perempuan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-01-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/276376/perpres-no-8-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/334893/Perpres%20Nomor%208%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_8_2024_2024-01-23
+  kind: asli
+  source: official
+  date: '2024-01-23'
+  date_basis: tanggal_penetapan
+  text: perpres_8_2024_2024-01-23.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 79f6d07ece44532ca548657b58b7d756fc7c648df0df61b9730a435f7fb9f05b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0054
+tanggal_pengundangan: '2024-01-23'
+tanggal_berlaku: '2024-01-23'
+lembaran_negara: 'LN 2024 (13) : 5 hlm., jdih.setneg.go.id'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 276376
+  files:
+  - url: https://peraturan.bpk.go.id/Download/334893/Perpres%20Nomor%208%20Tahun%202024.pdf
+    bpk_file_id: 334893
+    filename: Perpres Nomor 8 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_8_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 79f6d07ece44532ca548657b58b7d756fc7c648df0df61b9730a435f7fb9f05b
+    bytes: 431036
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_65_2005
+      citation: PERPRES No. 65 Tahun 2005
+      tentang: Komisi Nasional Anti Kekerasan Terhadap Perempuan
+      url: https://peraturan.bpk.go.id/Details/42592/perpres-no-65-tahun-2005
+      note: null
+uji_materi: null

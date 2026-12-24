@@ -1,0 +1,69 @@
+id: perpres_11_2024
+akn: /akn/id/act/perpres/2024/11
+type: perpres
+number: '11'
+year: 2024
+title: Peraturan Presiden Nomor 11 Tahun 2024 tentang Perubahan atas Peraturan Presiden
+  Nomor 98 Tahun 2020 tentang Peraturan Gaji dan Tunjangan Pegawai Pemerintah dengan
+  Perjanjian Kerja
+tentang: Perubahan atas Peraturan Presiden Nomor 98 Tahun 2020 tentang Peraturan Gaji
+  dan Tunjangan Pegawai Pemerintah dengan Perjanjian Kerja
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-01-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/276756/perpres-no-11-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/335287/Salinan%20Perpres%20Nomor%2011%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_11_2024_2024-01-26
+  kind: asli
+  source: official
+  date: '2024-01-26'
+  date_basis: tanggal_penetapan
+  text: perpres_11_2024_2024-01-26.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f2a05d254953df8fd51505ee2ec18f8597e800939786f9cb21939070e35b8595
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0052
+tanggal_pengundangan: '2024-01-26'
+tanggal_berlaku: '2024-01-26'
+lembaran_negara: LN 2024 (24); 4 hlm
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 276756
+  files:
+  - url: https://peraturan.bpk.go.id/Download/335287/Salinan%20Perpres%20Nomor%2011%20Tahun%202024.pdf
+    bpk_file_id: 335287
+    filename: Salinan Perpres Nomor 11 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_11_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f2a05d254953df8fd51505ee2ec18f8597e800939786f9cb21939070e35b8595
+    bytes: 877138
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_98_2020
+      citation: PERPRES No. 98 Tahun 2020
+      tentang: Gaji dan Tunjangan Pegawai Pemerintah dengan Perjanjian Kerja
+      url: https://peraturan.bpk.go.id/Details/147306/perpres-no-98-tahun-2020
+      note: null
+uji_materi: null

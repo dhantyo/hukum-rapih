@@ -1,0 +1,68 @@
+id: perpres_75_2023
+akn: /akn/id/act/perpres/2023/75
+type: perpres
+number: '75'
+year: 2023
+title: Peraturan Presiden Nomor 75 Tahun 2023 tentang Perubahan atas Peraturan Presiden
+  Nomor 130 Tahun 2022 tentang Rincian Anggaran Pendapatan dan Belanja Negara Tahun
+  Anggaran 2023
+tentang: Perubahan atas Peraturan Presiden Nomor 130 Tahun 2022 tentang Rincian Anggaran
+  Pendapatan dan Belanja Negara Tahun Anggaran 2023
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-11-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/270268/perpres-no-75-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/328140/Perpres%20Nomor%2075%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_75_2023_2023-11-10
+  kind: asli
+  source: official
+  date: '2023-11-10'
+  date_basis: tanggal_penetapan
+  text: perpres_75_2023_2023-11-10.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fd7f61631da51b157053dfebf497a22b0af06c5ef078e70874c9b4083d2a9eb5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 58
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+    ocr_unknown_rate: 0.0079
+tanggal_pengundangan: '2023-11-10'
+tanggal_berlaku: '2023-11-10'
+lembaran_negara: 'LN 2023 (148) : 3 hlm., jdih.setneg.go.id'
+subjek: APBN
+bpk:
+  id: 270268
+  files:
+  - url: https://peraturan.bpk.go.id/Download/328140/Perpres%20Nomor%2075%20Tahun%202023.pdf
+    bpk_file_id: 328140
+    filename: Perpres Nomor 75 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_75_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fd7f61631da51b157053dfebf497a22b0af06c5ef078e70874c9b4083d2a9eb5
+    bytes: 4403362
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_130_2022
+      citation: PERPRES No. 130 Tahun 2022
+      tentang: Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2023
+      url: https://peraturan.bpk.go.id/Details/235265/perpres-no-130-tahun-2022
+      note: null
+uji_materi: null

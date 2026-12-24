@@ -1,0 +1,60 @@
+id: perpres_17_2024
+akn: /akn/id/act/perpres/2024/17
+type: perpres
+number: '17'
+year: 2024
+title: Peraturan Presiden Nomor 17 Tahun 2024 tentang Rencana Induk Destinasi Pariwisata
+  Nasional Bangka Belitung Tahun 2023-2044
+tentang: Rencana Induk Destinasi Pariwisata Nasional Bangka Belitung Tahun 2023-2044
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-02-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/277766/perpres-no-17-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/336388/Perpres%20Nomor%2017%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_17_2024_2024-02-12
+  kind: asli
+  source: official
+  date: '2024-02-12'
+  date_basis: tanggal_penetapan
+  text: perpres_17_2024_2024-02-12.txt
+  pasal_count: 12
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 31ec85734878ba6d8ef162d1079ed41940b45182ecbec0ffa13150528e4ec35b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 1375
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.033
+tanggal_pengundangan: '2024-02-12'
+tanggal_berlaku: '2024-02-12'
+lembaran_negara: 'LN 2024 (30) : 7 hlm.; jdih.setneg.go.id'
+subjek: PARIWISATA DAN KEBUDAYAAN - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 277766
+  files:
+  - url: https://peraturan.bpk.go.id/Download/336388/Perpres%20Nomor%2017%20Tahun%202024.pdf
+    bpk_file_id: 336388
+    filename: Perpres Nomor 17 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_17_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 31ec85734878ba6d8ef162d1079ed41940b45182ecbec0ffa13150528e4ec35b
+    bytes: 24318446
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
