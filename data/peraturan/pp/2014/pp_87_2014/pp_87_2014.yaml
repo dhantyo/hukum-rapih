@@ -1,0 +1,67 @@
+id: pp_87_2014
+akn: /akn/id/act/pp/2014/87
+type: pp
+number: '87'
+year: 2014
+title: Peraturan Pemerintah Nomor 87 Tahun 2014 tentang Perkembangan Kependudukan
+  Dan Pembangunan Keluarga Keluarga Berencana Dan Sistem Informasi Keluarga
+tentang: Perkembangan Kependudukan Dan Pembangunan Keluarga Keluarga Berencana Dan
+  Sistem Informasi Keluarga
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5531/pp-no-87-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/33365/PP%20Nomor%2087%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_87_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: pp_87_2014_2014-10-17.txt
+  pasal_count: 78
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8828ebe2c0bf3c68ecd45800b8ee5ce974f7c9c426eaa8b7919ce6f85516816f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 34
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN. 2014 No. 319, TLN No. 5614, LL SETNEG : 41 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 5531
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33365/PP%20Nomor%2087%20Tahun%202014.pdf
+    bpk_file_id: 33365
+    filename: PP Nomor 87 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_87_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8828ebe2c0bf3c68ecd45800b8ee5ce974f7c9c426eaa8b7919ce6f85516816f
+    bytes: 1605784
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_21_1994
+      citation: PP No. 21 Tahun 1994
+      tentang: Penyelenggaraan Pembangunan Keluarga Sejahtera
+      url: https://peraturan.bpk.go.id/Details/57208/pp-no-21-tahun-1994
+      note: null
+uji_materi: null

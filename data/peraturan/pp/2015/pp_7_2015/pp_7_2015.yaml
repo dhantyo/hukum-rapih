@@ -1,0 +1,70 @@
+id: pp_7_2015
+akn: /akn/id/act/pp/2015/7
+type: pp
+number: '7'
+year: 2015
+title: Peraturan Pemerintah Nomor 7 Tahun 2015 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan Pusat Statistik
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Badan Pusat Statistik
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-02-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5567/pp-no-7-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/29149/PP%20Nomor%207%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_2015_2015-02-24
+  kind: asli
+  source: official
+  date: '2015-02-24'
+  date_basis: tanggal_penetapan
+  text: pp_7_2015_2015-02-24.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1dfafa65c2beda37de65cf8fac3342c5dc9c223959b18da6cf462d7b148db4b1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-02-24'
+tanggal_berlaku: '2015-03-25'
+lembaran_negara: 'LN. 2015 No. 37, TLN No. 5664, LL SETNEG : 7 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5567
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29149/PP%20Nomor%207%20Tahun%202015.pdf
+    bpk_file_id: 29149
+    filename: PP Nomor 7 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_7_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1dfafa65c2beda37de65cf8fac3342c5dc9c223959b18da6cf462d7b148db4b1
+    bytes: 263449
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_13_2024
+      citation: PP No. 13 Tahun 2024
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Badan Pusat Statistik
+      url: https://peraturan.bpk.go.id/Details/277803/pp-no-13-tahun-2024
+      note: null
+    Mencabut:
+    - id: pp_54_2009
+      citation: PP No. 54 Tahun 2009
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Badan Pusat Statistik
+      url: https://peraturan.bpk.go.id/Details/4979/pp-no-54-tahun-2009
+      note: null
+uji_materi: null

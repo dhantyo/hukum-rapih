@@ -1,0 +1,55 @@
+id: pp_70_2014
+akn: /akn/id/act/pp/2014/70
+type: pp
+number: '70'
+year: 2014
+title: Peraturan Pemerintah Nomor 70 Tahun 2014 tentang Pengembangan Sumber Daya Manusia
+  Di Bidang Meteorologi Klimatologi Dan Geofisika
+tentang: Pengembangan Sumber Daya Manusia Di Bidang Meteorologi Klimatologi Dan Geofisika
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-09-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5512/pp-no-70-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/33327/PP%20Nomor%2070%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_70_2014_2014-09-12
+  kind: asli
+  source: official
+  date: '2014-09-12'
+  date_basis: tanggal_penetapan
+  text: pp_70_2014_2014-09-12.txt
+  pasal_count: 32
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d8f02224d8a0c510ae12d0ff59e685587468fa3bff5175c87331d3c37b03490c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-09-15'
+tanggal_berlaku: '2014-09-15'
+lembaran_negara: 'LN. 2014 No. 208, TLN No. 5579, LL SETNEG : 14 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI
+bpk:
+  id: 5512
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33327/PP%20Nomor%2070%20Tahun%202014.pdf
+    bpk_file_id: 33327
+    filename: PP Nomor 70 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_70_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d8f02224d8a0c510ae12d0ff59e685587468fa3bff5175c87331d3c37b03490c
+    bytes: 280804
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,77 @@
+id: pp_11_2015
+akn: /akn/id/act/pp/2015/11
+type: pp
+number: '11'
+year: 2015
+title: Peraturan Pemerintah Nomor 11 Tahun 2015 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kementerian Perhubungan
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Kementerian Perhubungan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-02-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5572/pp-no-11-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28418/PP%20Nomor%2011%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_2015_2015-02-24
+  kind: asli
+  source: official
+  date: '2015-02-24'
+  date_basis: tanggal_penetapan
+  text: pp_11_2015_2015-02-24.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ed05f0acd7f0b394ac82dc1b7761c888ab7478b40bf3a1006df25fc1632d1d6e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-02-24'
+tanggal_berlaku: '2015-03-25'
+lembaran_negara: 'LN. 2015 No. 41, TLN No. 5668, LL SETNEG : 10 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5572
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28418/PP%20Nomor%2011%20Tahun%202015.pdf
+    bpk_file_id: 28418
+    filename: PP Nomor 11 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_11_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ed05f0acd7f0b394ac82dc1b7761c888ab7478b40bf3a1006df25fc1632d1d6e
+    bytes: 263804
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_15_2016
+      citation: PP No. 15 Tahun 2016
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Kementerian Perhubungan
+      url: https://peraturan.bpk.go.id/Details/5736/pp-no-15-tahun-2016
+      note: null
+    Mencabut:
+    - id: pp_74_2013
+      citation: PP No. 74 Tahun 2013
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 6 Tahun 2009 Tentang Jenis
+        Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Perhubungan
+      url: https://peraturan.bpk.go.id/Details/5409/pp-no-74-tahun-2013
+      note: null
+    - id: pp_6_2009
+      citation: PP No. 6 Tahun 2009
+      tentang: Jenis dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Departemen Perhubungan
+      url: https://peraturan.bpk.go.id/Details/4916/pp-no-6-tahun-2009
+      note: null
+uji_materi: null

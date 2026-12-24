@@ -1,0 +1,65 @@
+id: pp_79_2014
+akn: /akn/id/act/pp/2014/79
+type: pp
+number: '79'
+year: 2014
+title: Peraturan Pemerintah Nomor 79 Tahun 2014 tentang Kebijakan Energi Nasional
+tentang: Kebijakan Energi Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5523/pp-no-79-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/33346/PP%20Nomor%2079%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_79_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: pp_79_2014_2014-10-17.txt
+  pasal_count: 33
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7b4c4e4a6735fa711c5ca31a262908f789818311e45878f81e7c6977e31c9905
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 34
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0056
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN. 2014 No.300, TLN No. 5609, LL SETNEG : 25 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 5523
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33346/PP%20Nomor%2079%20Tahun%202014.pdf
+    bpk_file_id: 33346
+    filename: PP Nomor 79 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_79_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7b4c4e4a6735fa711c5ca31a262908f789818311e45878f81e7c6977e31c9905
+    bytes: 1035226
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_40_2025
+      citation: PP No. 40 Tahun 2025
+      tentang: Kebijakan Energi Nasional
+      url: https://peraturan.bpk.go.id/Details/328789/pp-no-40-tahun-2025
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_85_2014
+akn: /akn/id/act/pp/2014/85
+type: pp
+number: '85'
+year: 2014
+title: Peraturan Pemerintah Nomor 85 Tahun 2014 tentang Kawasan Ekonomi Khusus Maloy
+  Batuta Trans Kalimantan
+tentang: Kawasan Ekonomi Khusus Maloy Batuta Trans Kalimantan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5529/pp-no-85-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/33363/PP%20Nomor%2085%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_85_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: pp_85_2014_2014-10-17.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 589a8e6a31b6eb60151fb6026aa6eb8a941cfcab2be0c7e9cb5d3bb71d7a3584
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN. 2014 No. 306, TLN No. 5611, LL SETNEG : 4 HLM'
+subjek: PEREKONOMIAN - KAWASAN EKONOMI KHUSUS / KEK
+bpk:
+  id: 5529
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33363/PP%20Nomor%2085%20Tahun%202014.pdf
+    bpk_file_id: 33363
+    filename: PP Nomor 85 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_85_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 589a8e6a31b6eb60151fb6026aa6eb8a941cfcab2be0c7e9cb5d3bb71d7a3584
+    bytes: 471964
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,66 @@
+id: pp_74_2014
+akn: /akn/id/act/pp/2014/74
+type: pp
+number: '74'
+year: 2014
+title: Peraturan Pemerintah Nomor 74 Tahun 2014 tentang Angkutan Jalan
+tentang: Angkutan Jalan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5516/pp-no-74-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/33334/PP%20Nomor%2074%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_74_2014_2014-10-14
+  kind: asli
+  source: official
+  date: '2014-10-14'
+  date_basis: tanggal_penetapan
+  text: pp_74_2014_2014-10-14.txt
+  pasal_count: 128
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8c0cd5e5a5707a8a8092550f7d02e096fdb60716e16309484923ce77bd7a2a50
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-14'
+tanggal_berlaku: '2014-10-14'
+lembaran_negara: 'LN. 2014 No. 260, TLN No. 5594, LL SETNEG : 55 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA - LALU LINTAS, JALAN
+bpk:
+  id: 5516
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33334/PP%20Nomor%2074%20Tahun%202014.pdf
+    bpk_file_id: 33334
+    filename: PP Nomor 74 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_74_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8c0cd5e5a5707a8a8092550f7d02e096fdb60716e16309484923ce77bd7a2a50
+    bytes: 647759
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_30_2021
+      citation: PP No. 30 Tahun 2021
+      tentang: Penyelenggaraan Bidang Lalu Lintas dan Angkutan Jalan
+      url: https://peraturan.bpk.go.id/Details/161874/pp-no-30-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_41_1993
+      citation: PP No. 41 Tahun 1993
+      tentang: Angkutan Jalan
+      url: https://peraturan.bpk.go.id/Details/57546/pp-no-41-tahun-1993
+      note: null
+uji_materi: null

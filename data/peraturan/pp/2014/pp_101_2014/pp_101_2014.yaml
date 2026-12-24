@@ -1,0 +1,73 @@
+id: pp_101_2014
+akn: /akn/id/act/pp/2014/101
+type: pp
+number: '101'
+year: 2014
+title: Peraturan Pemerintah Nomor 101 Tahun 2014 tentang Pengelolaan Limbah Bahan
+  Berbahaya Dan Beracun
+tentang: Pengelolaan Limbah Bahan Berbahaya Dan Beracun
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5555/pp-no-101-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/29890/PP%20Nomor%20101%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_101_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: pp_101_2014_2014-10-17.txt
+  pasal_count: 259
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4b51a6d394c5f97da410ed6ac6abd256e3b6788c5d807af52f6d436d15e24806
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN. 2014 No. 333, TLN No. 5617, LL SETNEG : 187 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 5555
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29890/PP%20Nomor%20101%20Tahun%202014.pdf
+    bpk_file_id: 29890
+    filename: PP Nomor 101 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_101_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4b51a6d394c5f97da410ed6ac6abd256e3b6788c5d807af52f6d436d15e24806
+    bytes: 1144686
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_22_2021
+      citation: PP No. 22 Tahun 2021
+      tentang: Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup
+      url: https://peraturan.bpk.go.id/Details/161852/pp-no-22-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_85_1999
+      citation: PP No. 85 Tahun 1999
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 18 Tahun 1999 Tentang Pengelolaan
+        Limbah Bahan Berbahaya Dan Beracun
+      url: https://peraturan.bpk.go.id/Details/54590/pp-no-85-tahun-1999
+      note: null
+    - id: pp_18_1999
+      citation: PP No. 18 Tahun 1999
+      tentang: Pengelolaan Limbah Bahan Berbahaya Dan Beracun
+      url: https://peraturan.bpk.go.id/Details/54248/pp-no-18-tahun-1999
+      note: null
+uji_materi: null

@@ -1,0 +1,57 @@
+id: pp_1_2015
+akn: /akn/id/act/pp/2015/1
+type: pp
+number: '1'
+year: 2015
+title: Peraturan Pemerintah Nomor 1 Tahun 2015 tentang Penambahan Penambahan Penyertaan
+  Modal Negara Republik Indonesia Kedalam Modal Saham Perusahaan Perseroan Pt Geo
+  Dipa Energi
+tentang: Penambahan Penambahan Penyertaan Modal Negara Republik Indonesia Kedalam
+  Modal Saham Perusahaan Perseroan Pt Geo Dipa Energi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-01-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5558/pp-no-1-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28332/PP%20Nomor%201%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2015_2015-01-05
+  kind: asli
+  source: official
+  date: '2015-01-05'
+  date_basis: tanggal_penetapan
+  text: pp_1_2015_2015-01-05.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3d07022b5d57a6832623ff25900dacb1198b64825c0ab8cc4656ac8761008a6c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-01-05'
+tanggal_berlaku: '2015-01-05'
+lembaran_negara: 'LN. 2015 No. 1, LL SETNEG : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5558
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28332/PP%20Nomor%201%20Tahun%202015.pdf
+    bpk_file_id: 28332
+    filename: PP Nomor 1 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_1_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3d07022b5d57a6832623ff25900dacb1198b64825c0ab8cc4656ac8761008a6c
+    bytes: 198744
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_86_2014
+akn: /akn/id/act/pp/2014/86
+type: pp
+number: '86'
+year: 2014
+title: Peraturan Pemerintah Nomor 86 Tahun 2014 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Kedalam Modal Lembaga Pembiayaan Ekspor Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Kedalam Modal Lembaga
+  Pembiayaan Ekspor Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5530/pp-no-86-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/33364/PP%20Nomor%2086%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_86_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: pp_86_2014_2014-10-17.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: be992528eda37a580f3b6317e1a834eb51ef1bd05272e8c1ee8f1839043e6b55
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9931
+    ocr_unknown_rate: 0.0087
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN. 2014 No. 309, LL SETNEG : 3 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - FIDUSIA DAN LEMBAGA PEMBIAYAAN - PENANAMAN
+  MODAL DAN INVESTASI
+bpk:
+  id: 5530
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33364/PP%20Nomor%2086%20Tahun%202014.pdf
+    bpk_file_id: 33364
+    filename: PP Nomor 86 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_86_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: be992528eda37a580f3b6317e1a834eb51ef1bd05272e8c1ee8f1839043e6b55
+    bytes: 94514
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

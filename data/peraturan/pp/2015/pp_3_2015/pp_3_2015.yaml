@@ -1,0 +1,55 @@
+id: pp_3_2015
+akn: /akn/id/act/pp/2015/3
+type: pp
+number: '3'
+year: 2015
+title: Peraturan Pemerintah Nomor 3 Tahun 2015 tentang Kewenangan Pemerintah Yang
+  Bersifat Nasional Di Aceh
+tentang: Kewenangan Pemerintah Yang Bersifat Nasional Di Aceh
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-02-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5561/pp-no-3-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28744/PP%20Nomor%203%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_2015_2015-02-12
+  kind: asli
+  source: official
+  date: '2015-02-12'
+  date_basis: tanggal_penetapan
+  text: pp_3_2015_2015-02-12.txt
+  pasal_count: 18
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1c1d61f437ff26d30f3c33b2e528014908d9815ed3d4ad989532e2cf31720508
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-02-12'
+tanggal_berlaku: '2015-02-12'
+lembaran_negara: 'LN. 2015 No. 28, TLN No. 5659, LL SETNEG : 13 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 5561
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28744/PP%20Nomor%203%20Tahun%202015.pdf
+    bpk_file_id: 28744
+    filename: PP Nomor 3 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_3_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1c1d61f437ff26d30f3c33b2e528014908d9815ed3d4ad989532e2cf31720508
+    bytes: 936579
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

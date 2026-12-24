@@ -1,0 +1,55 @@
+id: pp_88_2014
+akn: /akn/id/act/pp/2014/88
+type: pp
+number: '88'
+year: 2014
+title: Peraturan Pemerintah Nomor 88 Tahun 2014 tentang Pembinaan Penyelenggaraan
+  Perumahan Dan Kawasan Permukiman
+tentang: Pembinaan Penyelenggaraan Perumahan Dan Kawasan Permukiman
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5532/pp-no-88-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/33369/PP%20Nomor%2088%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_88_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: pp_88_2014_2014-10-17.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: de456980d5de0e0aca18ac6eda7a53cce7e36dbef502b5db4facda0b2c02070e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN. 2014 No. 320, TLN No. 5615, LL SETNEG : 12 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 5532
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33369/PP%20Nomor%2088%20Tahun%202014.pdf
+    bpk_file_id: 33369
+    filename: PP Nomor 88 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_88_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: de456980d5de0e0aca18ac6eda7a53cce7e36dbef502b5db4facda0b2c02070e
+    bytes: 350513
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

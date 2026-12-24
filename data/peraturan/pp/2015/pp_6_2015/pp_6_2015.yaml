@@ -1,0 +1,70 @@
+id: pp_6_2015
+akn: /akn/id/act/pp/2015/6
+type: pp
+number: '6'
+year: 2015
+title: Peraturan Pemerintah Nomor 6 Tahun 2015 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan Pengkajian Dan Penerapan Teknologi
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Badan Pengkajian Dan Penerapan Teknologi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-02-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5566/pp-no-6-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/29041/PP%20Nomor%206%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_2015_2015-02-24
+  kind: asli
+  source: official
+  date: '2015-02-24'
+  date_basis: tanggal_penetapan
+  text: pp_6_2015_2015-02-24.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ca67c356e7049c19320377a5df4104782cf3cb6a01d7c8f777f4bdb5e1086951
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-02-24'
+tanggal_berlaku: '2015-02-24'
+lembaran_negara: 'LN. 2015 No. 36, TLN No. 5663, LL SETNEG : 7 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5566
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29041/PP%20Nomor%206%20Tahun%202015.pdf
+    bpk_file_id: 29041
+    filename: PP Nomor 6 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_6_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ca67c356e7049c19320377a5df4104782cf3cb6a01d7c8f777f4bdb5e1086951
+    bytes: 1519959
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_51_2018
+      citation: PP No. 51 Tahun 2018
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Badan Pengkajian dan Penerapan Teknologi
+      url: https://peraturan.bpk.go.id/Details/99184/pp-no-51-tahun-2018
+      note: null
+    Mencabut:
+    - id: pp_36_2008
+      citation: PP No. 36 Tahun 2008
+      tentang: Jenis Dan Tarif Atas Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+        Badan Pengkajian Dan Penerapan Teknologi
+      url: https://peraturan.bpk.go.id/Details/4850/pp-no-36-tahun-2008
+      note: null
+uji_materi: null

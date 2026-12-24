@@ -1,0 +1,68 @@
+id: pp_84_2014
+akn: /akn/id/act/pp/2014/84
+type: pp
+number: '84'
+year: 2014
+title: Peraturan Pemerintah Nomor 84 Tahun 2014 tentang Penjualan Barang Milik Negara
+  Daerah Berupa Kendaraan Perorangan Dinas
+tentang: Penjualan Barang Milik Negara Daerah Berupa Kendaraan Perorangan Dinas
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5528/pp-no-84-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/33361/PP%20Nomor%2084%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_84_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: pp_84_2014_2014-10-17.txt
+  pasal_count: 35
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5e071232e824bb0bbe517174f45aa7ebfcd98114d11803fb5fe9ebd565b502c7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN. 2014 No.305, TLN No. 5610, LL SETNEG : 15 HLM'
+subjek: PENGELOLAAN BARANG MILIK NEGARA / DAERAH
+bpk:
+  id: 5528
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33361/PP%20Nomor%2084%20Tahun%202014.pdf
+    bpk_file_id: 33361
+    filename: PP Nomor 84 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_84_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5e071232e824bb0bbe517174f45aa7ebfcd98114d11803fb5fe9ebd565b502c7
+    bytes: 213767
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_20_2022
+      citation: PP No. 20 Tahun 2022
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 84 Tahun 2014 tentang Penjualan
+        Barang Milik Negara/Daerah Berupa Kendaraan Perorangan Dinas
+      url: https://peraturan.bpk.go.id/Details/210576/pp-no-20-tahun-2022
+      note: null
+    Mencabut:
+    - id: pp_46_1971
+      citation: PP No. 46 Tahun 1971
+      tentang: Penjualan Kendaraan Perorangan Dinas Milik Negara
+      url: https://peraturan.bpk.go.id/Details/69501/pp-no-46-tahun-1971
+      note: null
+uji_materi: null

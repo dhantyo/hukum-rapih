@@ -1,0 +1,56 @@
+id: pp_92_2014
+akn: /akn/id/act/pp/2014/92
+type: pp
+number: '92'
+year: 2014
+title: Peraturan Pemerintah Nomor 92 Tahun 2014 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Pada Asian Development Bank
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Pada Asian Development
+  Bank
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5539/pp-no-92-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/33413/PP%20Nomor%2092%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_92_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: pp_92_2014_2014-10-17.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 07edbcc3d5e1223c13b660321d2328416495f74fcf44d40fdcdc3626bb36418c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN. 2014 No. 324, LL SETNEG : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 5539
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33413/PP%20Nomor%2092%20Tahun%202014.pdf
+    bpk_file_id: 33413
+    filename: PP Nomor 92 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_92_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 07edbcc3d5e1223c13b660321d2328416495f74fcf44d40fdcdc3626bb36418c
+    bytes: 172574
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

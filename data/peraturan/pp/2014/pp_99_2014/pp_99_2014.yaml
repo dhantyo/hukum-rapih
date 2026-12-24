@@ -1,0 +1,57 @@
+id: pp_99_2014
+akn: /akn/id/act/pp/2014/99
+type: pp
+number: '99'
+year: 2014
+title: Peraturan Pemerintah Nomor 99 Tahun 2014 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan Persero PT Sarana
+  Multi Griya Finansial
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan Persero PT Sarana Multi Griya Finansial
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5552/pp-no-99-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/33437/PP%20Nomor%2099%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_99_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: pp_99_2014_2014-10-17.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dcbca61e6fa659ea4fe9ad0a5da57bae47bd08e3c9fd81ac7f3db469220d40cc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN. 2014 No.331, LL SETNEG : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5552
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33437/PP%20Nomor%2099%20Tahun%202014.pdf
+    bpk_file_id: 33437
+    filename: PP Nomor 99 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_99_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dcbca61e6fa659ea4fe9ad0a5da57bae47bd08e3c9fd81ac7f3db469220d40cc
+    bytes: 172364
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

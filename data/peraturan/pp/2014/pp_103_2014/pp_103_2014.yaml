@@ -1,0 +1,70 @@
+id: pp_103_2014
+akn: /akn/id/act/pp/2014/103
+type: pp
+number: '103'
+year: 2014
+title: Peraturan Pemerintah Nomor 103 Tahun 2014 tentang Pelayanan Kesehatan Tradisional
+tentang: Pelayanan Kesehatan Tradisional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-12-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5557/pp-no-103-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/30001/PP%20Nomor%20103%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_103_2014_2014-12-03
+  kind: asli
+  source: official
+  date: '2014-12-03'
+  date_basis: tanggal_penetapan
+  text: pp_103_2014_2014-12-03.txt
+  pasal_count: 86
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d83ec08c9b8d582b67880118cbaefabdc398450993a7498471548e164460e75c
+  extra_pdf_sha256:
+  - a0491646888829de461ea35eb936a989ca3606696935aed6881ec6bf3d698968
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-12-03'
+tanggal_berlaku: '2014-12-03'
+lembaran_negara: 'LN. 2014 No. 369, TLN No. 5643, LL SETNEG : 31 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 5557
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30001/PP%20Nomor%20103%20Tahun%202014.pdf
+    bpk_file_id: 30001
+    filename: PP Nomor 103 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_103_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d83ec08c9b8d582b67880118cbaefabdc398450993a7498471548e164460e75c
+    bytes: 209502
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/30002/PP%20Nomor%20103%20Tahun%202014%20-%20Penjelasan.pdf
+    bpk_file_id: 30002
+    filename: PP Nomor 103 Tahun 2014 - Penjelasan.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_103_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a0491646888829de461ea35eb936a989ca3606696935aed6881ec6bf3d698968
+    bytes: 121814
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+uji_materi: null
