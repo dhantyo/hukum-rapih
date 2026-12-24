@@ -1,0 +1,55 @@
+id: pp_38_1981
+akn: /akn/id/act/pp/1981/38
+type: pp
+number: '38'
+year: 1981
+title: Peraturan Pemerintah Nomor 38 Tahun 1981 tentang Pembentukan Kota Administratif
+  Lubuk Linggau
+tentang: Pembentukan Kota Administratif Lubuk Linggau
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-10-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66414/pp-no-38-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56747/PP%20NO%2038%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_1981_1981-10-30
+  kind: asli
+  source: official
+  date: '1981-10-30'
+  date_basis: tanggal_penetapan
+  text: pp_38_1981_1981-10-30.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 74d3726395a7a1c8f775223d87bc83869f64b48bcb60c9ec2863f7d800458b05
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+tanggal_pengundangan: '1981-10-30'
+tanggal_berlaku: '1981-10-30'
+lembaran_negara: 'LN. 1981/ No. 55 , LL Setkab : 7 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66414
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56747/PP%20NO%2038%20TH%201981.pdf
+    bpk_file_id: 56747
+    filename: PP NO 38 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_38_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 74d3726395a7a1c8f775223d87bc83869f64b48bcb60c9ec2863f7d800458b05
+    bytes: 73366
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,77 @@
+id: pp_12_1981
+akn: /akn/id/act/pp/1981/12
+type: pp
+number: '12'
+year: 1981
+title: Peraturan Pemerintah Nomor 12 Tahun 1981 tentang Perawatan, Tunjangan Cacad,
+  Dan Uang Duka Pegawai Negeri Sipil
+tentang: Perawatan, Tunjangan Cacad, Dan Uang Duka Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1981-04-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65474/pp-no-12-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/55781/PP%20NO%2012%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1981_1981-04-28
+  kind: asli
+  source: official
+  date: '1981-04-28'
+  date_basis: tanggal_penetapan
+  text: pp_12_1981_1981-04-28.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 54f0a7cdb4189e9e385693e9f6c8d0f1548242ca426321c809023213fd5da094
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 6->8 15->17
+    word_coverage: 0.9989
+tanggal_pengundangan: '1981-04-28'
+tanggal_berlaku: '1981-04-28'
+lembaran_negara: 'LN. 1981/ No. 16 , TLN No. 3194, LL Setkab : 11 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 65474
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55781/PP%20NO%2012%20TH%201981.pdf
+    bpk_file_id: 55781
+    filename: PP NO 12 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_12_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 54f0a7cdb4189e9e385693e9f6c8d0f1548242ca426321c809023213fd5da094
+    bytes: 104513
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_70_2015
+      citation: PP No. 70 Tahun 2015
+      tentang: Jaminan Kecelakaan Kerja Dan Jaminan Kematian Bagi Pegawai Aparatur
+        Sipil Negara
+      url: https://peraturan.bpk.go.id/Details/5647/pp-no-70-tahun-2015
+      note: null
+    Mencabut:
+    - id: pp_52_1954
+      citation: PP No. 52 Tahun 1954
+      tentang: Pemberian Tunjangan Cacat
+      url: https://peraturan.bpk.go.id/Details/77660/pp-no-52-tahun-1954
+      note: null
+    - id: pp_24_1953
+      citation: PP No. 24 Tahun 1953
+      tentang: Pemberian Uang Duka/Penghibur Kepada Janda/Ahli Waris Pegawai yang
+        Tewas dalam Melakukan Kewajibannya
+      url: https://peraturan.bpk.go.id/Details/77766/pp-no-24-tahun-1953
+      note: null
+uji_materi: null

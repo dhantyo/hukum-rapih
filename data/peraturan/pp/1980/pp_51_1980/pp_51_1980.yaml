@@ -1,0 +1,56 @@
+id: pp_51_1980
+akn: /akn/id/act/pp/1980/51
+type: pp
+number: '51'
+year: 1980
+title: Peraturan Pemerintah Nomor 51 Tahun 1980 tentang Penetapan Kembali/Penyesuaian
+  Pensiun Pokok Bekas Pejabat Negara
+tentang: Penetapan Kembali/Penyesuaian Pensiun Pokok Bekas Pejabat Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1980-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66662/pp-no-51-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56991/PP%20NO%2051%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_1980_1980-12-27
+  kind: asli
+  source: official
+  date: '1980-12-27'
+  date_basis: tanggal_penetapan
+  text: pp_51_1980_1980-12-27.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d0843413686a24429a0df375ae534d1e2c923fcd1378f0ad01db782a8b9236bd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '1980-12-27'
+tanggal_berlaku: '1981-04-01'
+lembaran_negara: 'LN. 1980/ No. 79, LL Setkab : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN
+bpk:
+  id: 66662
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56991/PP%20NO%2051%20TH%201980.pdf
+    bpk_file_id: 56991
+    filename: PP NO 51 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_51_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d0843413686a24429a0df375ae534d1e2c923fcd1378f0ad01db782a8b9236bd
+    bytes: 53958
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

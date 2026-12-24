@@ -1,0 +1,69 @@
+id: pp_4_1981
+akn: /akn/id/act/pp/1981/4
+type: pp
+number: '4'
+year: 1981
+title: Peraturan Pemerintah Nomor 4 Tahun 1981 tentang Pembubaran Perusahaan Perikanan
+  Jawa Timur Dan Perusahaan Perikanan Negara Sulawesi Selatan/Tenggara Dan Penggabungannya
+  Ke Dalam Perusahaan Perseroan (Persero) PT Perikanan Samodra Besar
+tentang: Pembubaran Perusahaan Perikanan Jawa Timur Dan Perusahaan Perikanan Negara
+  Sulawesi Selatan/Tenggara Dan Penggabungannya Ke Dalam Perusahaan Perseroan (Persero)
+  PT Perikanan Samodra Besar
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-02-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65290/pp-no-4-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/55590/PP%20NO%204%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1981_1981-02-10
+  kind: asli
+  source: official
+  date: '1981-02-10'
+  date_basis: tanggal_penetapan
+  text: pp_4_1981_1981-02-10.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c3c14435565d829f24b607ad2fb12606322745f4c0a428b903aa6e10cd16ceb7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_pengundangan: '1981-02-10'
+tanggal_berlaku: '1981-02-10'
+lembaran_negara: 'LN. 1981/ No. 4 , LL Setkab : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 65290
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55590/PP%20NO%204%20TH%201981.pdf
+    bpk_file_id: 55590
+    filename: PP NO 4 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_4_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c3c14435565d829f24b607ad2fb12606322745f4c0a428b903aa6e10cd16ceb7
+    bytes: 70460
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_49_1961
+      citation: PP No. 49 Tahun 1961
+      tentang: Pendirian Perusahaan Perikanan Negara Sulawesi Selatan/Tenggara
+      url: https://peraturan.bpk.go.id/Details/72801/pp-no-49-tahun-1961
+      note: null
+    - id: pp_46_1961
+      citation: PP No. 46 Tahun 1961
+      tentang: Pendirian Perusahaan Perikanan Negara Jawa Timur
+      url: https://peraturan.bpk.go.id/Details/72793/pp-no-46-tahun-1961
+      note: null
+uji_materi: null

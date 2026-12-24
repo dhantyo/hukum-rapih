@@ -1,0 +1,69 @@
+id: pp_5_1981
+akn: /akn/id/act/pp/1981/5
+type: pp
+number: '5'
+year: 1981
+title: Peraturan Pemerintah Nomor 5 Tahun 1981 tentang Pembubaran Perusahaan Perikanan
+  Negara Kesatuan Jawa Tengah Dan Perusahaan Negara Hasil Laut Dan Penggabungannya
+  Ke Dalam Perusahaan Perseroan (Persero) PT Tirta Raya Mina
+tentang: Pembubaran Perusahaan Perikanan Negara Kesatuan Jawa Tengah Dan Perusahaan
+  Negara Hasil Laut Dan Penggabungannya Ke Dalam Perusahaan Perseroan (Persero) PT
+  Tirta Raya Mina
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-02-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65294/pp-no-5-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/55594/PP%20NO%205%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1981_1981-02-10
+  kind: asli
+  source: official
+  date: '1981-02-10'
+  date_basis: tanggal_penetapan
+  text: pp_5_1981_1981-02-10.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 901cf2416bfd7dd48a127945043d0b54a4202a676d6ea4139ea9c50d15ade209
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1981-02-10'
+tanggal_berlaku: '1981-02-10'
+lembaran_negara: 'LN. 1981/ No. 5 , LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 65294
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55594/PP%20NO%205%20TH%201981.pdf
+    bpk_file_id: 55594
+    filename: PP NO 5 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_5_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 901cf2416bfd7dd48a127945043d0b54a4202a676d6ea4139ea9c50d15ade209
+    bytes: 74795
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_2_1966
+      citation: PP No. 2 Tahun 1966
+      tentang: Pendirian Perusahaan Negara Hasil Laut
+      url: https://peraturan.bpk.go.id/Details/70854/pp-no-2-tahun-1966
+      note: null
+    - id: pp_47_1961
+      citation: PP No. 47 Tahun 1961
+      tentang: Pendirian Perusahaan Perikanan Negara Kesatuan Jawa Tengah
+      url: https://peraturan.bpk.go.id/Details/72795/pp-no-47-tahun-1961
+      note: null
+uji_materi: null

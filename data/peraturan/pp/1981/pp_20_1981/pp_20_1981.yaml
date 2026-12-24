@@ -1,0 +1,61 @@
+id: pp_20_1981
+akn: /akn/id/act/pp/1981/20
+type: pp
+number: '20'
+year: 1981
+title: Peraturan Pemerintah Nomor 20 Tahun 1981 tentang Pendirian Perusahaan Umum
+  (Perum) Indonesia Farma
+tentang: Pendirian Perusahaan Umum (Perum) Indonesia Farma
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1981-07-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65492/pp-no-20-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/55800/PP%20NO%2020%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1981_1981-07-11
+  kind: asli
+  source: official
+  date: '1981-07-11'
+  date_basis: tanggal_penetapan
+  text: pp_20_1981_1981-07-11.txt
+  pasal_count: 28
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8dcf03bc5c20746029c0ea6a9f7465680fca3be87b2e10ed62855626869e1827
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '1981-07-11'
+tanggal_berlaku: '1981-07-11'
+lembaran_negara: 'LN. 1981/ No. 30 , TLN No. 3198, LL Setkab : 18 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 65492
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55800/PP%20NO%2020%20TH%201981.pdf
+    bpk_file_id: 55800
+    filename: PP NO 20 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_20_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8dcf03bc5c20746029c0ea6a9f7465680fca3be87b2e10ed62855626869e1827
+    bytes: 102363
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_36_1984
+      citation: PP No. 36 Tahun 1984
+      tentang: Perusahaan Umum (Perum) Indonesia Farma
+      url: https://peraturan.bpk.go.id/Details/71400/pp-no-36-tahun-1984
+      note: null
+uji_materi: null

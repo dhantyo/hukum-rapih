@@ -1,0 +1,63 @@
+id: pp_3_1981
+akn: /akn/id/act/pp/1981/3
+type: pp
+number: '3'
+year: 1981
+title: Peraturan Pemerintah Nomor 3 Tahun 1981 tentang Pembubaran Perusahaan Perikanan
+  Negara Riau Dan Penggabungannya Ke Dalam Perusahan Perseroan (Persero) PT.Karya
+  Mina.
+tentang: Pembubaran Perusahaan Perikanan Negara Riau Dan Penggabungannya Ke Dalam
+  Perusahan Perseroan (Persero) PT.Karya Mina.
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-02-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65287/pp-no-3-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/55587/PP%20NO%203%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1981_1981-02-10
+  kind: asli
+  source: official
+  date: '1981-02-10'
+  date_basis: tanggal_penetapan
+  text: pp_3_1981_1981-02-10.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 05160b0b49843ae228f60f2f3e2c0506267c69c5cee0fbcaa57c563c7148f75c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_pengundangan: '1981-02-10'
+tanggal_berlaku: '1981-02-10'
+lembaran_negara: 'LN. 1981/ No. 3, LL Setkab : 4 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 65287
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55587/PP%20NO%203%20TH%201981.pdf
+    bpk_file_id: 55587
+    filename: PP NO 3 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_3_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 05160b0b49843ae228f60f2f3e2c0506267c69c5cee0fbcaa57c563c7148f75c
+    bytes: 71880
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_53_1961
+      citation: PP No. 53 Tahun 1961
+      tentang: Pendirian Perusahaan Perikanan Negara Riau
+      url: https://peraturan.bpk.go.id/Details/72815/pp-no-53-tahun-1961
+      note: null
+uji_materi: null

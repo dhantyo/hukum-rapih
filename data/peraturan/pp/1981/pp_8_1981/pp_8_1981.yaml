@@ -1,0 +1,60 @@
+id: pp_8_1981
+akn: /akn/id/act/pp/1981/8
+type: pp
+number: '8'
+year: 1981
+title: Peraturan Pemerintah Nomor 8 Tahun 1981 tentang Perlindungan Upah
+tentang: Perlindungan Upah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1981-03-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65307/pp-no-8-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/55607/PP%20NO%208%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_1981_1981-03-02
+  kind: asli
+  source: official
+  date: '1981-03-02'
+  date_basis: tanggal_penetapan
+  text: pp_8_1981_1981-03-02.txt
+  pasal_count: 36
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 71bbbbc1492801e1264be88ca2cb13be196b22134e8c92cc0a1bf037c1930960
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1981-03-02'
+tanggal_berlaku: '1981-03-02'
+lembaran_negara: 'LN. 1981/ No. 8 , TLN No. 3190, LL Setkab : 16 HLM'
+subjek: KETENAGAKERJAAN
+bpk:
+  id: 65307
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55607/PP%20NO%208%20TH%201981.pdf
+    bpk_file_id: 55607
+    filename: PP NO 8 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_8_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 71bbbbc1492801e1264be88ca2cb13be196b22134e8c92cc0a1bf037c1930960
+    bytes: 114498
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_78_2015
+      citation: PP No. 78 Tahun 2015
+      tentang: Pengupahan
+      url: https://peraturan.bpk.go.id/Details/5656/pp-no-78-tahun-2015
+      note: null
+uji_materi: null

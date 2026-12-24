@@ -1,0 +1,56 @@
+id: pp_2_1981
+akn: /akn/id/act/pp/1981/2
+type: pp
+number: '2'
+year: 1981
+title: Peraturan Pemerintah Nomor 2 Tahun 1981 tentang Pemberian Tambahan Kelonggaran
+  Perpajakan Dalam Rangka Penanaman Modal Dalam Negeri Dan Penanaman Modal Asing
+tentang: Pemberian Tambahan Kelonggaran Perpajakan Dalam Rangka Penanaman Modal Dalam
+  Negeri Dan Penanaman Modal Asing
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-02-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65285/pp-no-2-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/55585/PP%20NO%202%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1981_1981-02-07
+  kind: asli
+  source: official
+  date: '1981-02-07'
+  date_basis: tanggal_penetapan
+  text: pp_2_1981_1981-02-07.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3523f6c184f65943e19184959d219f47252e000517ff8aeebdde1b21b4510c61
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_pengundangan: '1981-02-07'
+tanggal_berlaku: '1981-02-07'
+lembaran_negara: 'LN. 1981/ No. 2 , TLN No. 3188, LL Setkab : 8 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERPAJAKAN
+bpk:
+  id: 65285
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55585/PP%20NO%202%20TH%201981.pdf
+    bpk_file_id: 55585
+    filename: PP NO 2 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_2_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3523f6c184f65943e19184959d219f47252e000517ff8aeebdde1b21b4510c61
+    bytes: 87154
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

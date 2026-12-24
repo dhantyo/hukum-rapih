@@ -1,0 +1,63 @@
+id: pp_26_1981
+akn: /akn/id/act/pp/1981/26
+type: pp
+number: '26'
+year: 1981
+title: Peraturan Pemerintah Nomor 26 Tahun 1981 tentang Pengalihan Bentuk Perusahaan
+  Umum Dana Tabungan Dan Asuransi Pegawai Negeri Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum Dana Tabungan Dan Asuransi Pegawai Negeri
+  Menjadi Perusahaan Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-07-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66333/pp-no-26-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/92295/PP%20NO%2026%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1981_1981-07-30
+  kind: asli
+  source: official
+  date: '1981-07-30'
+  date_basis: tanggal_penetapan
+  text: pp_26_1981_1981-07-30.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6ccfabeae841c7417efc4b1da2a12636071b7a5be941d1370962d8c941aef899
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9966
+tanggal_pengundangan: '1981-07-30'
+tanggal_berlaku: '1981-07-30'
+lembaran_negara: 'LN. 1981/ No. 38 , LL Setkab : 7 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 66333
+  files:
+  - url: https://peraturan.bpk.go.id/Download/92295/PP%20NO%2026%20TH%201981.pdf
+    bpk_file_id: 92295
+    filename: PP NO 26 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_26_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6ccfabeae841c7417efc4b1da2a12636071b7a5be941d1370962d8c941aef899
+    bytes: 70189
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_15_1963
+      citation: PP No. 15 Tahun 1963
+      tentang: Pendirian Perusahaan Negara Dana Tabungan Dan Asuransi Pegawai Negeri
+      url: https://peraturan.bpk.go.id/Details/72139/pp-no-15-tahun-1963
+      note: null
+uji_materi: null
