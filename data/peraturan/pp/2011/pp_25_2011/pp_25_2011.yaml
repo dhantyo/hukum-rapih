@@ -1,0 +1,55 @@
+id: pp_25_2011
+akn: /akn/id/act/pp/2011/25
+type: pp
+number: '25'
+year: 2011
+title: Peraturan Pemerintah Nomor 25 Tahun 2011 tentang Pelaksanaan Wajib Lapor Pecandu
+  Narkotika
+tentang: Pelaksanaan Wajib Lapor Pecandu Narkotika
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-04-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5154/pp-no-25-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35498/PP%2025%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_2011_2011-04-18
+  kind: asli
+  source: official
+  date: '2011-04-18'
+  date_basis: tanggal_penetapan
+  text: pp_25_2011_2011-04-18.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c35e30f9a73710e4f61d8e573195750ab00564dcea0eaf090872f8a6547c8cab
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-04-18'
+tanggal_berlaku: '2011-04-18'
+lembaran_negara: 'LN. 2011 No. 46, TLN No. 5211, LL SETNEG : 13 HLM'
+subjek: NARKOTIKA
+bpk:
+  id: 5154
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35498/PP%2025%20Tahun%202011.pdf
+    bpk_file_id: 35498
+    filename: PP 25 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_25_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c35e30f9a73710e4f61d8e573195750ab00564dcea0eaf090872f8a6547c8cab
+    bytes: 95906
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

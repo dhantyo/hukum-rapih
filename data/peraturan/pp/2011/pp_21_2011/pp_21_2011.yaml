@@ -1,0 +1,57 @@
+id: pp_21_2011
+akn: /akn/id/act/pp/2011/21
+type: pp
+number: '21'
+year: 2011
+title: Peraturan Pemerintah Nomor 21 Tahun 2011 tentang Pembentukan, Susunan, Dan
+  Tata Kerja Perwakilan Ombudsman Republik Indonesia Di Daerah
+tentang: Pembentukan, Susunan, Dan Tata Kerja Perwakilan Ombudsman Republik Indonesia
+  Di Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-03-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5150/pp-no-21-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35491/PP%2021%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_2011_2011-03-30
+  kind: asli
+  source: official
+  date: '2011-03-30'
+  date_basis: tanggal_penetapan
+  text: pp_21_2011_2011-03-30.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1c1f6eb4d2b76c173ff1a82e0366cf8309429436af4172d46b119725544c96a1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-03-30'
+tanggal_berlaku: '2011-03-30'
+lembaran_negara: 'LN. 2011 No. 42, LL SETNEG : 13 HLM'
+subjek: PERIZINAN, PELAYANAN PUBLIK - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 5150
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35491/PP%2021%20Tahun%202011.pdf
+    bpk_file_id: 35491
+    filename: PP 21 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_21_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1c1f6eb4d2b76c173ff1a82e0366cf8309429436af4172d46b119725544c96a1
+    bytes: 85429
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: pp_49_2011
+akn: /akn/id/act/pp/2011/49
+type: pp
+number: '49'
+year: 2011
+title: Peraturan Pemerintah Nomor 49 Tahun 2011 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 1 Tahun 2008 Tentang Investasi Pemerintah
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 1 Tahun 2008 Tentang Investasi
+  Pemerintah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-12-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5182/pp-no-49-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35689/PP%2049%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_49_2011_2011-12-02
+  kind: asli
+  source: official
+  date: '2011-12-02'
+  date_basis: tanggal_penetapan
+  text: pp_49_2011_2011-12-02.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0c1a0e91866483da4c4d910571da7bc32d1cf4f54b567a36936f5ea97925af72
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-12-02'
+tanggal_berlaku: '2011-12-02'
+lembaran_negara: 'LN. 2011 No. 124, TLN No. 5261, LL SETNEG : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5182
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35689/PP%2049%20Tahun%202011.pdf
+    bpk_file_id: 35689
+    filename: PP 49 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_49_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0c1a0e91866483da4c4d910571da7bc32d1cf4f54b567a36936f5ea97925af72
+    bytes: 114665
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_63_2019
+      citation: PP No. 63 Tahun 2019
+      tentang: Investasi Pemerintah
+      url: https://peraturan.bpk.go.id/Details/121675/pp-no-63-tahun-2019
+      note: null
+    Mengubah:
+    - id: pp_1_2008
+      citation: PP No. 1 Tahun 2008
+      tentang: Investasi Pemerintah
+      url: https://peraturan.bpk.go.id/Details/4812/pp-no-1-tahun-2008
+      note: null
+uji_materi: null

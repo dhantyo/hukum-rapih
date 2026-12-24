@@ -1,0 +1,57 @@
+id: pp_55_2011
+akn: /akn/id/act/pp/2011/55
+type: pp
+number: '55'
+year: 2011
+title: Peraturan Pemerintah Nomor 55 Tahun 2011 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan Persero PT Penjaminan
+  Infrastruktur Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan Persero PT Penjaminan Infrastruktur Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-12-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5188/pp-no-55-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35710/PP%2055%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_2011_2011-12-22
+  kind: asli
+  source: official
+  date: '2011-12-22'
+  date_basis: tanggal_penetapan
+  text: pp_55_2011_2011-12-22.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fc5c19e7225820e89b5f781d3ed7a71721b492a073f5906182b345fdaeef7c8d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-12-22'
+tanggal_berlaku: '2011-12-22'
+lembaran_negara: 'LN. 2011 No. 136, LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5188
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35710/PP%2055%20Tahun%202011.pdf
+    bpk_file_id: 35710
+    filename: PP 55 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_55_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fc5c19e7225820e89b5f781d3ed7a71721b492a073f5906182b345fdaeef7c8d
+    bytes: 73156
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

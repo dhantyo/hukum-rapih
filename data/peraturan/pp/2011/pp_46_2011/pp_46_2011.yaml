@@ -1,0 +1,67 @@
+id: pp_46_2011
+akn: /akn/id/act/pp/2011/46
+type: pp
+number: '46'
+year: 2011
+title: Peraturan Pemerintah Nomor 46 Tahun 2011 tentang Penilaian Prestasi Kerja Pegawai
+  Negeri Sipil
+tentang: Penilaian Prestasi Kerja Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5179/pp-no-46-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35682/PP%2046%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_2011_2011-11-30
+  kind: asli
+  source: official
+  date: '2011-11-30'
+  date_basis: tanggal_penetapan
+  text: pp_46_2011_2011-11-30.txt
+  pasal_count: 33
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b61b10a7ac2ff08fddcec96085b42236b9a0f2b287702083d5a45c5ace7e092c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-12-01'
+tanggal_berlaku: '2014-01-01'
+lembaran_negara: 'LN. 2011 No. 121, TLN No. 5258, LL SETNEG : 13 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 5179
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35682/PP%2046%20Tahun%202011.pdf
+    bpk_file_id: 35682
+    filename: PP 46 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_46_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b61b10a7ac2ff08fddcec96085b42236b9a0f2b287702083d5a45c5ace7e092c
+    bytes: 186152
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_30_2019
+      citation: PP No. 30 Tahun 2019
+      tentang: Penilaian Kinerja Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/107573/pp-no-30-tahun-2019
+      note: null
+    Mencabut:
+    - id: pp_10_1979
+      citation: PP No. 10 Tahun 1979
+      tentang: Penilaian Pelaksanaan Pekerjaan Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/66724/pp-no-10-tahun-1979
+      note: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: pp_32_2011
+akn: /akn/id/act/pp/2011/32
+type: pp
+number: '32'
+year: 2011
+title: Peraturan Pemerintah Nomor 32 Tahun 2011 tentang Manajemen Dan Rekayasa Analisis
+  Dampak Serta Manajemen Kebutuhan Lalu Lintas
+tentang: Manajemen Dan Rekayasa Analisis Dampak Serta Manajemen Kebutuhan Lalu Lintas
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-06-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5162/pp-no-32-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35525/PP%2032%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_2011_2011-06-21
+  kind: asli
+  source: official
+  date: '2011-06-21'
+  date_basis: tanggal_penetapan
+  text: pp_32_2011_2011-06-21.txt
+  pasal_count: 85
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ec4c599e08724f577f044673813b1921b64d5e2326030119c1203b2d959fb1fb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-06-21'
+tanggal_berlaku: '2011-06-21'
+lembaran_negara: 'LN. 2011 No. 61, TLN No. 5221, LL SETNEG : 37 HLM'
+subjek: LALU LINTAS, JALAN
+bpk:
+  id: 5162
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35525/PP%2032%20Tahun%202011.pdf
+    bpk_file_id: 35525
+    filename: PP 32 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_32_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ec4c599e08724f577f044673813b1921b64d5e2326030119c1203b2d959fb1fb
+    bytes: 214221
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_30_2021
+      citation: PP No. 30 Tahun 2021
+      tentang: Penyelenggaraan Bidang Lalu Lintas dan Angkutan Jalan
+      url: https://peraturan.bpk.go.id/Details/161874/pp-no-30-tahun-2021
+      note: null
+uji_materi: null

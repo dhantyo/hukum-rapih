@@ -1,0 +1,55 @@
+id: pp_50_2011
+akn: /akn/id/act/pp/2011/50
+type: pp
+number: '50'
+year: 2011
+title: Peraturan Pemerintah Nomor 50 Tahun 2011 tentang Rencana Induk Pembangunan
+  Kepariwisataan Nasional Tahun 2010 2025
+tentang: Rencana Induk Pembangunan Kepariwisataan Nasional Tahun 2010 2025
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-12-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5183/pp-no-50-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35692/PP%2050%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_50_2011_2011-12-02
+  kind: asli
+  source: official
+  date: '2011-12-02'
+  date_basis: tanggal_penetapan
+  text: pp_50_2011_2011-12-02.txt
+  pasal_count: 70
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5324bc29c773f5505febaa64fe29d990d3958b7c35f93e41061b15060107bf2b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-12-02'
+tanggal_berlaku: '2011-12-02'
+lembaran_negara: 'LN. 2011 No. 125, TLN No. 5262, LL SETNEG : 50 HLM'
+subjek: PARIWISATA DAN KEBUDAYAAN
+bpk:
+  id: 5183
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35692/PP%2050%20Tahun%202011.pdf
+    bpk_file_id: 35692
+    filename: PP 50 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_50_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5324bc29c773f5505febaa64fe29d990d3958b7c35f93e41061b15060107bf2b
+    bytes: 567807
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

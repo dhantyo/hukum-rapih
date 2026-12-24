@@ -1,0 +1,61 @@
+id: pp_43_2011
+akn: /akn/id/act/pp/2011/43
+type: pp
+number: '43'
+year: 2011
+title: Peraturan Pemerintah Nomor 43 Tahun 2011 tentang Tata Cara Pengajuan Dan Pemakaian
+  Nama Perseroan Terbatas
+tentang: Tata Cara Pengajuan Dan Pemakaian Nama Perseroan Terbatas
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-10-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5176/pp-no-43-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35642/PP%2043%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_2011_2011-10-04
+  kind: asli
+  source: official
+  date: '2011-10-04'
+  date_basis: tanggal_penetapan
+  text: pp_43_2011_2011-10-04.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c098a7c520c9a15edda7371e48acc0f5c3387c4e9298b11682a6510ec6d62d1a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-10-04'
+tanggal_berlaku: '2011-10-04'
+lembaran_negara: 'LN. 2011 No. 96, TLN No. 5244, LL SETNEG : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 5176
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35642/PP%2043%20Tahun%202011.pdf
+    bpk_file_id: 35642
+    filename: PP 43 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_43_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c098a7c520c9a15edda7371e48acc0f5c3387c4e9298b11682a6510ec6d62d1a
+    bytes: 158101
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_26_1998
+      citation: PP No. 26 Tahun 1998
+      tentang: Pemakaian Nama Perseroan Terbatas
+      url: https://peraturan.bpk.go.id/Details/54832/pp-no-26-tahun-1998
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_48_2011
+akn: /akn/id/act/pp/2011/48
+type: pp
+number: '48'
+year: 2011
+title: Peraturan Pemerintah Nomor 48 Tahun 2011 tentang Sumber Daya Genetik Hewan
+  Dan Perbibitan Ternak
+tentang: Sumber Daya Genetik Hewan Dan Perbibitan Ternak
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-12-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5181/pp-no-48-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35688/PP%2048%20TAHUN%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_2011_2011-12-02
+  kind: asli
+  source: official
+  date: '2011-12-02'
+  date_basis: tanggal_penetapan
+  text: pp_48_2011_2011-12-02.txt
+  pasal_count: 75
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7a528f38e9286064de509bf7fc8283946c1556f6cd87f8de2c27c8e649b86597
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-12-02'
+tanggal_berlaku: '2011-12-02'
+lembaran_negara: 'LN. 2011 No. 123, TLN No. 5260, LL SETNEG : 29 HLM'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 5181
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35688/PP%2048%20TAHUN%202011.pdf
+    bpk_file_id: 35688
+    filename: PP 48 TAHUN 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_48_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7a528f38e9286064de509bf7fc8283946c1556f6cd87f8de2c27c8e649b86597
+    bytes: 312550
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

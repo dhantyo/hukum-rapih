@@ -1,0 +1,61 @@
+id: pp_36_2011
+akn: /akn/id/act/pp/2011/36
+type: pp
+number: '36'
+year: 2011
+title: Peraturan Pemerintah Nomor 36 Tahun 2011 tentang Jabatan Yang Tidak Boleh Dirangkap
+  Oleh Hakim Agung Dan Hakim
+tentang: Jabatan Yang Tidak Boleh Dirangkap Oleh Hakim Agung Dan Hakim
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-07-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5167/pp-no-36-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35542/PP%2036%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_2011_2011-07-22
+  kind: asli
+  source: official
+  date: '2011-07-22'
+  date_basis: tanggal_penetapan
+  text: pp_36_2011_2011-07-22.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0b0200f2f950bb4602c69d00c4672ececa5cefd81995f358ddd4631b6d060a9b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-07-22'
+tanggal_berlaku: '2011-07-22'
+lembaran_negara: 'LN. 2011 No. 72, TLN No. 5228, LL SETNEG : 5 HLM'
+subjek: JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 5167
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35542/PP%2036%20Tahun%202011.pdf
+    bpk_file_id: 35542
+    filename: PP 36 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_36_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0b0200f2f950bb4602c69d00c4672ececa5cefd81995f358ddd4631b6d060a9b
+    bytes: 57518
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_13_1993
+      citation: PP No. 13 Tahun 1993
+      tentang: Larangan Perangkapan Jabatan Hakim Agung Dan Hakim
+      url: https://peraturan.bpk.go.id/Details/57463/pp-no-13-tahun-1993
+      note: null
+uji_materi: null

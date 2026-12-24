@@ -1,0 +1,79 @@
+id: pp_52_2011
+akn: /akn/id/act/pp/2011/52
+type: pp
+number: '52'
+year: 2011
+title: Peraturan Pemerintah Nomor 52 Tahun 2011 tentang Perubahan Kedua Atas Peraturan
+  Pemerintah Nomor 1 Tahun 2007 Tentang Fasilitas Pajak Penghasilan Untuk Penanaman
+  Modal Di Bidang Bidang Usaha Tertentu Dan Atau Di Daerah Daerah Tertentu
+tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 1 Tahun 2007 Tentang Fasilitas
+  Pajak Penghasilan Untuk Penanaman Modal Di Bidang Bidang Usaha Tertentu Dan Atau
+  Di Daerah Daerah Tertentu
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-12-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5185/pp-no-52-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35703/PP%2052%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_52_2011_2011-12-22
+  kind: asli
+  source: official
+  date: '2011-12-22'
+  date_basis: tanggal_penetapan
+  text: pp_52_2011_2011-12-22.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 91e028420a313352a9bfb59ce4e0f76889a07f0d86a950c452d34e7a1d973580
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-12-22'
+tanggal_berlaku: '2011-12-22'
+lembaran_negara: 'LN. 2011 No. 133, TLN No. 5264, LL SETNEG : 7 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERPAJAKAN
+bpk:
+  id: 5185
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35703/PP%2052%20Tahun%202011.pdf
+    bpk_file_id: 35703
+    filename: PP 52 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_52_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 91e028420a313352a9bfb59ce4e0f76889a07f0d86a950c452d34e7a1d973580
+    bytes: 167038
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_18_2015
+      citation: PP No. 18 Tahun 2015
+      tentang: Fasilitas Pajak Penghasilan Untuk Penanaman Modal Di Bidang-bidang
+        Usaha Tertentu Dan Atau Di Daerah-daerah Tertentu
+      url: https://peraturan.bpk.go.id/Details/5582/pp-no-18-tahun-2015
+      note: null
+    Mengubah:
+    - id: pp_62_2008
+      citation: PP No. 62 Tahun 2008
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 1 Tahun 2007 Tentang Fasilitas
+        Pajak Penghasilan Untuk Penanaman Modal Di Bidang Bidang Usaha Tertentu Dan
+        Atau Di Daerah Daerah Tertentu
+      url: https://peraturan.bpk.go.id/Details/4878/pp-no-62-tahun-2008
+      note: null
+    - id: pp_1_2007
+      citation: PP No. 1 Tahun 2007
+      tentang: Fasilitas Pajak Penghasilan Untuk Penanaman Modal Di Bidang Bidang
+        Usaha Tertentu Dan Atau Di Daerah Daerah Tertentu
+      url: https://peraturan.bpk.go.id/Details/4721/pp-no-1-tahun-2007
+      note: null
+uji_materi: null

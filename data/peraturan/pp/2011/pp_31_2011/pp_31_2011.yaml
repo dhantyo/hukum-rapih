@@ -1,0 +1,65 @@
+id: pp_31_2011
+akn: /akn/id/act/pp/2011/31
+type: pp
+number: '31'
+year: 2011
+title: Peraturan Pemerintah Nomor 31 Tahun 2011 tentang Pencabutan Peraturan Pemerintah
+  Nomor 17 Tahun 2009 Tentang Pajak Penghasilan Atas Penghasilan Dari Transaksi Derivatif
+  Berupa Kontrak Berjangka Yang Diperdagangkan Di Bursa
+tentang: Pencabutan Peraturan Pemerintah Nomor 17 Tahun 2009 Tentang Pajak Penghasilan
+  Atas Penghasilan Dari Transaksi Derivatif Berupa Kontrak Berjangka Yang Diperdagangkan
+  Di Bursa
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-06-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5161/pp-no-31-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/226379/PP%2031%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_2011_2011-06-06
+  kind: asli
+  source: official
+  date: '2011-06-06'
+  date_basis: tanggal_penetapan
+  text: pp_31_2011_2011-06-06.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ed74b3b443dbe7184747703f71657c352cba9b49a6edcf517b31f2f581e2bb65
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-06-06'
+tanggal_berlaku: '2011-06-06'
+lembaran_negara: 'LN. 2011 No. 60, TLN No. 5220, LL SETNEG : 3 HLM'
+subjek: PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI
+bpk:
+  id: 5161
+  files:
+  - url: https://peraturan.bpk.go.id/Download/226379/PP%2031%20Tahun%202011.pdf
+    bpk_file_id: 226379
+    filename: PP 31 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_31_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ed74b3b443dbe7184747703f71657c352cba9b49a6edcf517b31f2f581e2bb65
+    bytes: 61704
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_17_2009
+      citation: PP No. 17 Tahun 2009
+      tentang: Pajak Penghasilan Atas Penghasilan Dari Transaksi Derivatif Berupa
+        Kontrak Berjangka Yang Diperdagangkan Di Bursa
+      url: https://peraturan.bpk.go.id/Details/4931/pp-no-17-tahun-2009
+      note: null
+uji_materi: null
