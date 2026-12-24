@@ -122,3 +122,16 @@ def test_peraturan_go_id_banner_is_dropped():                       # old UU fro
                                   "depkumham.go.id", "www.bphn.go.id www.djpp.depkumham.go.id", "jdih.Ikpp.go.id"])
 def test_print_and_site_marks_are_dropped_anywhere_on_a_page(junk):
     assert _clean_page(["teks", junk, "isi"], first_page=False) == ["teks", "isi"]
+
+
+def test_a_page_that_starts_a_pasal_again_replaces_the_copy_before_it():   # UU 9/1990
+    from hukum_rapih.pdf.extract import clean_lines
+
+    before = ["Pasal 8", "Isi.", "Pasal 9", "(1) Usaha jasa :", "a. jasa biro;", "b. jasa  agen;"]
+    retyped = ["Pasal 9", "(1) Usaha jasa :", "a. jasa biro;", "b. jasa agen;", "c. jasa lain.", "Pasal 10", "x"]
+    assert clean_lines([before, retyped]) == ["Pasal 8", "Isi.", *retyped]
+    # a page scanned twice
+    assert clean_lines([["Pasal 39", "Cukup jelas"], ["Pasal 39", "Cukup jelas"]]) == ["Pasal 39", "Cukup jelas"]
+    # the heading alone, or other words after it, stay as printed
+    assert clean_lines([["x", "Pasal 9"], ["Pasal 9", "y"]]) == ["x", "Pasal 9", "Pasal 9", "y"]
+    assert clean_lines([["Pasal 9", "(1) satu"], ["Pasal 9", "(1) dua"]]) == ["Pasal 9", "(1) satu", "Pasal 9", "(1) dua"]

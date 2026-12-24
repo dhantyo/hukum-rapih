@@ -1,14 +1,15 @@
 import type { RouteProps } from "@solidjs/router";
+import { dynamic } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { createMemo, Show } from "solid-js";
 
 import { Breadcrumbs } from "../components/doc-layout.tsx";
-import { LawRows } from "../components/law-rows.tsx";
 import { LineageChart } from "../components/lineage-chart.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { TopicList } from "../components/topic-list.tsx";
 import { slashed } from "../lib/paths.ts";
 import { topicQuery } from "../lib/queries.ts";
+import { getTopicLawsView } from "../lib/topic-laws-view.tsx";
 import { Router } from "../router.tsx";
 import { css } from "../styles/css.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
@@ -26,6 +27,7 @@ const styles = stylex.create({
  */
 const TopicPage = (props: RouteProps<"/topik/:slug">) => {
   const topic = createMemo(async () => await topicQuery(props.params.slug));
+  const Laws = dynamic(async () => await getTopicLawsView(props.params.slug));
 
   return (
     <Show when={topic()} fallback={<NotFound />} keyed>
@@ -58,8 +60,8 @@ const TopicPage = (props: RouteProps<"/topik/:slug">) => {
             </section>
           </Show>
           <section class={css(styles.section)}>
-            <h2>{record.laws.length} peraturan</h2>
-            <LawRows laws={record.laws} />
+            <h2>{record.lawCount} peraturan</h2>
+            <Laws />
           </section>
         </main>
       )}

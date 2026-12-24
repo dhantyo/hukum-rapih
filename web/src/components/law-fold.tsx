@@ -6,6 +6,7 @@ import { createEffect, onSettled } from "solid-js";
 import { foldAtTop, keepInView } from "../lib/fold-motion.ts";
 import { SKIPPED_BOX, useSkippedSizes } from "../lib/fold-sizes.ts";
 import { holdHash, repeatedHash, whenInPage } from "../lib/hash-landing.ts";
+import { keepReadingPlace } from "../lib/reading-place-memory.ts";
 import { collapse } from "../styles/collapse.ts";
 import { css } from "../styles/css.ts";
 import { fold, foldHead } from "../styles/markers.stylex.ts";
@@ -114,7 +115,7 @@ export const setAllFolds = (open: boolean) => {
 };
 
 // WARNING: Chromium (checked 2026-12-14) opens the closed chapter around a hash itself, but not the fold of the pasal whose id sits in its visible summary.
-const revealTarget = (target: Element) => {
+const openAround = (target: Element) => {
   for (
     let node: Element | null =
       target.closest("summary")?.parentElement ?? target;
@@ -125,7 +126,10 @@ const revealTarget = (target: Element) => {
       node.open = true;
     }
   }
+};
 
+const revealTarget = (target: Element) => {
+  openAround(target);
   holdHash(target);
 };
 
@@ -167,9 +171,11 @@ export const useFolds = (
 
   onSettled(() => {
     document.addEventListener("click", landAgain, { capture: true });
+    const forget = keepReadingPlace(openAround);
 
     return () => {
       document.removeEventListener("click", landAgain, { capture: true });
+      forget();
     };
   });
 

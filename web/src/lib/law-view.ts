@@ -157,6 +157,24 @@ const noticeOf = (family: Family, strip: VersionStripView) =>
     ? stripNotice(strip, false)
     : amendingNotice(family, strip.base);
 
+const rulingName = (ruling: {
+  putusan: string;
+  url: string;
+  dateLabel: string;
+}) => ({
+  label: `Putusan MK ${ruling.putusan} (${ruling.dateLabel})`,
+  href: ruling.url,
+});
+
+const rulingNotes = (law: OutlinedLaw) => [
+  ...(law.struck === undefined
+    ? []
+    : [{ text: "dibatalkan oleh", names: [rulingName(law.struck)] }]),
+  ...(law.revived === undefined
+    ? []
+    : [{ text: "berlaku kembali menurut", names: [rulingName(law.revived)] }]),
+];
+
 /** A law's own text at its address (decision 0038). */
 export const lawView = (law: OutlinedLaw) => {
   const jenis = lawJenis(law.path);
@@ -180,7 +198,7 @@ export const lawView = (law: OutlinedLaw) => {
       state: law.status,
       label: law.statusLabel ?? law.status,
       revokedBy: law.revokedBy.map(cited),
-      notes: [],
+      notes: rulingNotes(law),
     },
     versions: strip,
     text: law.text ?? undefined,
