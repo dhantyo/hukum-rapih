@@ -1,0 +1,66 @@
+id: pp_77_1991
+akn: /akn/id/act/pp/1991/77
+type: pp
+number: '77'
+year: 1991
+title: Peraturan Pemerintah Nomor 77 Tahun 1991 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 52 Tahun 1980 Tentang Penyertaan Modal Negara Republik Indonesia Dalam Modal
+  Saham PT. Indonesian Satellite Cooperation (PT. Indosat)
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 52 Tahun 1980 Tentang Penyertaan
+  Modal Negara Republik Indonesia Dalam Modal Saham PT. Indonesian Satellite Cooperation
+  (PT. Indosat)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1991-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58435/pp-no-77-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47929/PP%20NO%2077%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_77_1991_1991-12-31
+  kind: asli
+  source: official
+  date: '1991-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_77_1991_1991-12-31.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7624781f3e474f81c21d86fd2e0fb84476cad33ba540035477094083f1ea6b4e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.995
+tanggal_pengundangan: '1991-12-31'
+tanggal_berlaku: '1991-12-31'
+lembaran_negara: 'LN. 1991, LL Setkab : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 58435
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47929/PP%20NO%2077%20TH%201991.pdf
+    bpk_file_id: 47929
+    filename: PP NO 77 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_77_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7624781f3e474f81c21d86fd2e0fb84476cad33ba540035477094083f1ea6b4e
+    bytes: 72223
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_52_1980
+      citation: PP No. 52 Tahun 1980
+      tentang: Penyertaan Modal Negara Republik Indonesia Dalam Modal Saham PT. Indonesian
+        Satellite Corporation (PT. Indosat)
+      url: https://peraturan.bpk.go.id/Details/66663/pp-no-52-tahun-1980
+      note: null
+uji_materi: null

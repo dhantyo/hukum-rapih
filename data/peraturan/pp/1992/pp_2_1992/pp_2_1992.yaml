@@ -1,0 +1,66 @@
+id: pp_2_1992
+akn: /akn/id/act/pp/1992/2
+type: pp
+number: '2'
+year: 1992
+title: Peraturan Pemerintah Nomor 2 Tahun 1992 tentang Organisasi Biro Pusat Statistik
+tentang: Organisasi Biro Pusat Statistik
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1992-01-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57653/pp-no-2-tahun-1992
+source_pdf_url: https://peraturan.bpk.go.id/Download/47117/PP%20NO%202%20TH%201992.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1992_1992-01-09
+  kind: asli
+  source: official
+  date: '1992-01-09'
+  date_basis: tanggal_penetapan
+  text: pp_2_1992_1992-01-09.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ad29d831f95c8ca66a9dded2c5884d9557aacb6200cf73528d765310a0305164
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9897
+tanggal_pengundangan: '1992-01-09'
+tanggal_berlaku: '1992-01-09'
+lembaran_negara: 'LN. 1992, LL Setkab : 3 HLM'
+subjek: STRUKTUR ORGANISASI
+bpk:
+  id: 57653
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47117/PP%20NO%202%20TH%201992.pdf
+    bpk_file_id: 47117
+    filename: PP NO 2 TH 1992.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1992/pp_2_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ad29d831f95c8ca66a9dded2c5884d9557aacb6200cf73528d765310a0305164
+    bytes: 21783
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_51_1999
+      citation: PP No. 51 Tahun 1999
+      tentang: Penyelenggaraan Statistik
+      url: https://peraturan.bpk.go.id/Details/54353/pp-no-51-tahun-1999
+      note: null
+    Mencabut:
+    - id: pp_6_1980
+      citation: PP No. 6 Tahun 1980
+      tentang: Organisasi Biro Pusat Statistik
+      url: https://peraturan.bpk.go.id/Details/66539/pp-no-6-tahun-1980
+      note: null
+uji_materi: null

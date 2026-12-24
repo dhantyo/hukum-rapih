@@ -1,0 +1,64 @@
+id: pp_13_1992
+akn: /akn/id/act/pp/1992/13
+type: pp
+number: '13'
+year: 1992
+title: Peraturan Pemerintah Nomor 13 Tahun 1992 tentang Penggabungan Perusahaan Perseroan
+  (Persero) PT. Dok Dan Galangan Kapal Nusantara Ke Dalam Perusahaan Perseroan (Persero)
+  PT. Dok Dan Perkapalan Kodja Bahari
+tentang: Penggabungan Perusahaan Perseroan (Persero) PT. Dok Dan Galangan Kapal Nusantara
+  Ke Dalam Perusahaan Perseroan (Persero) PT. Dok Dan Perkapalan Kodja Bahari
+short_name: null
+status: berlaku
+tanggal_penetapan: '1992-03-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57676/pp-no-13-tahun-1992
+source_pdf_url: https://peraturan.bpk.go.id/Download/47140/PP%20NO%2013%20TH%201992.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1992_1992-03-16
+  kind: asli
+  source: official
+  date: '1992-03-16'
+  date_basis: tanggal_penetapan
+  text: pp_13_1992_1992-03-16.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7cf597843cb99288b022448a8aa3c94c32b32ea3dc561e954076b10ec17356c1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_pengundangan: '1992-03-16'
+tanggal_berlaku: '1992-03-16'
+lembaran_negara: 'LN. 1992, LL Setkab : 5 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 57676
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47140/PP%20NO%2013%20TH%201992.pdf
+    bpk_file_id: 47140
+    filename: PP NO 13 TH 1992.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1992/pp_13_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7cf597843cb99288b022448a8aa3c94c32b32ea3dc561e954076b10ec17356c1
+    bytes: 26707
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_68_1971
+      citation: PP No. 68 Tahun 1971
+      tentang: Pengalihan Bentuk Perusahaan Negara Industri Perkapalan Dan Perusahaan
+        Angkutan Menjadi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/69560/pp-no-68-tahun-1971
+      note: null
+uji_materi: null

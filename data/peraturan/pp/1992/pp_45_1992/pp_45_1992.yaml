@@ -1,0 +1,55 @@
+id: pp_45_1992
+akn: /akn/id/act/pp/1992/45
+type: pp
+number: '45'
+year: 1992
+title: Peraturan Pemerintah Nomor 45 Tahun 1992 tentang Penyelenggaraan Otonomi Daerah
+  Dengan Titik Berat Pada Daerah
+tentang: Penyelenggaraan Otonomi Daerah Dengan Titik Berat Pada Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1992-08-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57781/pp-no-45-tahun-1992
+source_pdf_url: https://peraturan.bpk.go.id/Download/47246/PP%20NO%2045%20TH%201992.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_1992_1992-08-19
+  kind: asli
+  source: official
+  date: '1992-08-19'
+  date_basis: tanggal_penetapan
+  text: pp_45_1992_1992-08-19.txt
+  pasal_count: 29
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b3e91bbb896da8b69a38c4ce3728e5e68d18b849211ceb6c57b985b16dd8f986
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '1992-08-19'
+tanggal_berlaku: '1992-08-19'
+lembaran_negara: 'LN. 1992, LL Setkab : 16 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 57781
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47246/PP%20NO%2045%20TH%201992.pdf
+    bpk_file_id: 47246
+    filename: PP NO 45 TH 1992.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1992/pp_45_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b3e91bbb896da8b69a38c4ce3728e5e68d18b849211ceb6c57b985b16dd8f986
+    bytes: 99372
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

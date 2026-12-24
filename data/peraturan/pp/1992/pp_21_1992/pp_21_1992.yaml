@@ -1,0 +1,57 @@
+id: pp_21_1992
+akn: /akn/id/act/pp/1992/21
+type: pp
+number: '21'
+year: 1992
+title: Peraturan Pemerintah Nomor 21 Tahun 1992 tentang Penyesuaian Bentuk Hukum Bank
+  Rakyat Indonesia Menjadi Perusahaan Perseroan (Persero)
+tentang: Penyesuaian Bentuk Hukum Bank Rakyat Indonesia Menjadi Perusahaan Perseroan
+  (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1992-04-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70555/pp-no-21-tahun-1992
+source_pdf_url: https://peraturan.bpk.go.id/Download/60999/PP%20NO%2021%20TH%201992.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_1992_1992-04-29
+  kind: asli
+  source: official
+  date: '1992-04-29'
+  date_basis: tanggal_penetapan
+  text: pp_21_1992_1992-04-29.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 80a9cb0aa6d246f8c7612812a96c819f756e04aabafe789ebae19a545d15a5d3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1992-04-29'
+tanggal_berlaku: '1992-04-29'
+lembaran_negara: 'LN.1992/NO.41, LL SETNEG: 6 HLM.'
+subjek: PERBANKAN, LEMBAGA KEUANGAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 70555
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60999/PP%20NO%2021%20TH%201992.pdf
+    bpk_file_id: 60999
+    filename: PP NO 21 TH 1992.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1992/pp_21_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 80a9cb0aa6d246f8c7612812a96c819f756e04aabafe789ebae19a545d15a5d3
+    bytes: 29791
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

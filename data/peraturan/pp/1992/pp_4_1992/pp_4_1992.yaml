@@ -1,0 +1,62 @@
+id: pp_4_1992
+akn: /akn/id/act/pp/1992/4
+type: pp
+number: '4'
+year: 1992
+title: Peraturan Pemerintah Nomor 4 Tahun 1992 tentang Penyelenggaraan Telekomunikasi
+  Untuk Keperluan Pertahanan Keamanan Negara
+tentang: Penyelenggaraan Telekomunikasi Untuk Keperluan Pertahanan Keamanan Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1992-01-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57657/pp-no-4-tahun-1992
+source_pdf_url: https://peraturan.bpk.go.id/Download/47121/PP%20NO%204%20TH%201992.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1992_1992-01-20
+  kind: asli
+  source: official
+  date: '1992-01-20'
+  date_basis: tanggal_penetapan
+  text: pp_4_1992_1992-01-20.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: baaf635939edd58d7301b6c85e4c72bb006a1c720c8d346c92fe205dfd30137f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+tanggal_pengundangan: '1992-01-20'
+tanggal_berlaku: '1992-01-20'
+lembaran_negara: 'LN. 1992 , LL Setkeb : 8 HLM'
+subjek: TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET - PERTAHANAN DAN KEAMANAN,
+  MILITER
+bpk:
+  id: 57657
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47121/PP%20NO%204%20TH%201992.pdf
+    bpk_file_id: 47121
+    filename: PP NO 4 TH 1992.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1992/pp_4_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: baaf635939edd58d7301b6c85e4c72bb006a1c720c8d346c92fe205dfd30137f
+    bytes: 47428
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_52_2000
+      citation: PP No. 52 Tahun 2000
+      tentang: Penyelenggaraan Telekomunikasi
+      url: https://peraturan.bpk.go.id/Details/53323/pp-no-52-tahun-2000
+      note: null
+uji_materi: null

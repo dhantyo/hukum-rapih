@@ -1,0 +1,56 @@
+id: pp_6_1992
+akn: /akn/id/act/pp/1992/6
+type: pp
+number: '6'
+year: 1992
+title: Peraturan Pemerintah Nomor 6 Tahun 1992 tentang Pengalihan Bentuk Perusahaan
+  Umum (Perum) Husada Bhakti Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Husada Bhakti Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1992-02-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57662/pp-no-6-tahun-1992
+source_pdf_url: https://peraturan.bpk.go.id/Download/47126/PP%20NO%206%20TH%201992.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1992_1992-02-18
+  kind: asli
+  source: official
+  date: '1992-02-18'
+  date_basis: tanggal_penetapan
+  text: pp_6_1992_1992-02-18.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c0ec9af4384d9adbe6597537e25815e6a738ad6037930296f070ad830dcfe685
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '1992-02-18'
+tanggal_berlaku: '1992-02-18'
+lembaran_negara: 'LN. 1992, LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 57662
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47126/PP%20NO%206%20TH%201992.pdf
+    bpk_file_id: 47126
+    filename: PP NO 6 TH 1992.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1992/pp_6_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c0ec9af4384d9adbe6597537e25815e6a738ad6037930296f070ad830dcfe685
+    bytes: 28871
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
