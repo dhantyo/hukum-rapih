@@ -1,0 +1,68 @@
+id: pp_109_2012
+akn: /akn/id/act/pp/2012/109
+type: pp
+number: '109'
+year: 2012
+title: Peraturan Pemerintah Nomor 109 Tahun 2012 tentang Pengamanan Bahan Yang Mengandung
+  Zat Adiktif Berupa Produk Tembakau Bagi Kesehatan
+tentang: Pengamanan Bahan Yang Mengandung Zat Adiktif Berupa Produk Tembakau Bagi
+  Kesehatan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-12-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5324/pp-no-109-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/34279/PP%20Nomor%20109%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_109_2012_2012-12-24
+  kind: asli
+  source: official
+  date: '2012-12-24'
+  date_basis: tanggal_penetapan
+  text: pp_109_2012_2012-12-24.txt
+  pasal_count: 65
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f12a9d69007738c8fb04a4dfec1faa61bb33720711f05e1c15d52502f8e8a605
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-12-24'
+tanggal_berlaku: '2012-12-24'
+lembaran_negara: 'LN. 2012 No. 278, TLN No. 5380, LL SETNEG : 32 HLM'
+subjek: KESEHATAN - LINGKUNGAN HIDUP
+bpk:
+  id: 5324
+  files:
+  - url: https://peraturan.bpk.go.id/Download/34279/PP%20Nomor%20109%20Tahun%202012.pdf
+    bpk_file_id: 34279
+    filename: PP Nomor 109 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_109_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f12a9d69007738c8fb04a4dfec1faa61bb33720711f05e1c15d52502f8e8a605
+    bytes: 300364
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+    Mencabut:
+    - id: pp_19_2003
+      citation: PP No. 19 Tahun 2003
+      tentang: Pengamanan Rokok Bagi Kesehatan
+      url: https://peraturan.bpk.go.id/Details/52180/pp-no-19-tahun-2003
+      note: null
+uji_materi: null

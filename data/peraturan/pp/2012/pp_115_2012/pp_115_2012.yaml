@@ -1,0 +1,56 @@
+id: pp_115_2012
+akn: /akn/id/act/pp/2012/115
+type: pp
+number: '115'
+year: 2012
+title: Peraturan Pemerintah Nomor 115 Tahun 2012 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Perusahaan Umum Perum Damri
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Perusahaan
+  Umum Perum Damri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5330/pp-no-115-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/34356/PP%20Nomor%20115%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_115_2012_2012-12-27
+  kind: asli
+  source: official
+  date: '2012-12-27'
+  date_basis: tanggal_penetapan
+  text: pp_115_2012_2012-12-27.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 422a7e28bda0b0a54905c849bc2545da49fc200461234be0439c1d4f600d80bb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-12-27'
+tanggal_berlaku: '2012-12-27'
+lembaran_negara: 'LN. 2012 No. 288, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5330
+  files:
+  - url: https://peraturan.bpk.go.id/Download/34356/PP%20Nomor%20115%20Tahun%202012.pdf
+    bpk_file_id: 34356
+    filename: PP Nomor 115 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_115_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 422a7e28bda0b0a54905c849bc2545da49fc200461234be0439c1d4f600d80bb
+    bytes: 84185
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

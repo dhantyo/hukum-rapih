@@ -1,0 +1,63 @@
+id: pp_4_2013
+akn: /akn/id/act/pp/2013/4
+type: pp
+number: '4'
+year: 2013
+title: Peraturan Pemerintah Nomor 4 Tahun 2013 tentang Tata Cara Pelaksanaan Penempatan
+  Tenaga Kerja Indonesia Di Luar Negeri Oleh Pemerintah
+tentang: Tata Cara Pelaksanaan Penempatan Tenaga Kerja Indonesia Di Luar Negeri Oleh
+  Pemerintah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-01-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5335/pp-no-4-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33535/PP%20Nomor%204%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_2013_2013-01-02
+  kind: asli
+  source: official
+  date: '2013-01-02'
+  date_basis: tanggal_penetapan
+  text: pp_4_2013_2013-01-02.txt
+  pasal_count: 32
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 297c13b70f5cf539d35da7075b0f750d3d874140d4fe7325162a2fffaf7b96cc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-01-02'
+tanggal_berlaku: '2013-01-02'
+lembaran_negara: 'LN. 2013 No. 4, TLN No. 5389, LL SETNEG : 18 HLM'
+subjek: KETENAGAKERJAAN
+bpk:
+  id: 5335
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33535/PP%20Nomor%204%20Tahun%202013.pdf
+    bpk_file_id: 33535
+    filename: PP Nomor 4 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_4_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 297c13b70f5cf539d35da7075b0f750d3d874140d4fe7325162a2fffaf7b96cc
+    bytes: 179408
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_10_2020
+      citation: PP No. 10 Tahun 2020
+      tentang: Tata Cara Penempatan Pekerja Migran Indonesia oleh Badan Pelindungan
+        Pekerja Migran Indonesia
+      url: https://peraturan.bpk.go.id/Details/132015/pp-no-10-tahun-2020
+      note: null
+uji_materi: null

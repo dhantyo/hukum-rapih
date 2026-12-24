@@ -1,0 +1,57 @@
+id: pp_86_2012
+akn: /akn/id/act/pp/2012/86
+type: pp
+number: '86'
+year: 2012
+title: Peraturan Pemerintah Nomor 86 Tahun 2012 tentang Pengurangan Penyertaan Modal
+  Negara Republik Indonesia Pada Perusahaan Perseroan Persero PT Perusahaan Pengelola
+  Aset
+tentang: Pengurangan Penyertaan Modal Negara Republik Indonesia Pada Perusahaan Perseroan
+  Persero PT Perusahaan Pengelola Aset
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-10-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5301/pp-no-86-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/226411/pp86-2012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_86_2012_2012-10-20
+  kind: asli
+  source: official
+  date: '2012-10-20'
+  date_basis: tanggal_penetapan
+  text: pp_86_2012_2012-10-20.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ce4762365a2cc5aff37dae46234e29199eec323a70042a32a7c059ff1382259e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-10-20'
+tanggal_berlaku: '2012-10-20'
+lembaran_negara: 'peraturan.go.id : LN. 2012 No. 200, LL SETNEG : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5301
+  files:
+  - url: https://peraturan.bpk.go.id/Download/226411/pp86-2012.pdf
+    bpk_file_id: 226411
+    filename: pp86-2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_86_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ce4762365a2cc5aff37dae46234e29199eec323a70042a32a7c059ff1382259e
+    bytes: 28920
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

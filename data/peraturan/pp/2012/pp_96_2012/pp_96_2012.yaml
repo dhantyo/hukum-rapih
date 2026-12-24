@@ -1,0 +1,63 @@
+id: pp_96_2012
+akn: /akn/id/act/pp/2012/96
+type: pp
+number: '96'
+year: 2012
+title: Peraturan Pemerintah Nomor 96 Tahun 2012 tentang Pelaksanaan Undang Undang
+  Nomor 25 Tahun 2009 Tentang Pelayanan Publik
+tentang: Pelaksanaan Undang Undang Nomor 25 Tahun 2009 Tentang Pelayanan Publik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-10-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5311/pp-no-96-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/226445/pp96-2012bt.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_96_2012_2012-10-29
+  kind: asli
+  source: official
+  date: '2012-10-29'
+  date_basis: tanggal_penetapan
+  text: pp_96_2012_2012-10-29.txt
+  pasal_count: 51
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6a9214edd2ccc62cc3abfbedf3abfc0649931b9915d53fad57ddd0de4b6649f0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-10-30'
+tanggal_berlaku: '2012-10-30'
+lembaran_negara: 'LN. 2012 No. 215, TLN No. 5357, peraturan.go.id : 18 HLM'
+subjek: PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 5311
+  files:
+  - url: https://peraturan.bpk.go.id/Download/226445/pp96-2012bt.pdf
+    bpk_file_id: 226445
+    filename: pp96-2012bt.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_96_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6a9214edd2ccc62cc3abfbedf3abfc0649931b9915d53fad57ddd0de4b6649f0
+    bytes: 153822
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/281827/pp96-2012pjl.pdf
+    bpk_file_id: 281827
+    filename: pp96-2012pjl.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_96_2012_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7b56f55c6a3efe92dfbd95d0b86f77baed4ba45eed448c0245765e1a3afc3cfa
+    bytes: 121007
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

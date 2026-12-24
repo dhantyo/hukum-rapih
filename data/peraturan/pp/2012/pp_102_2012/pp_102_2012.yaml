@@ -1,0 +1,73 @@
+id: pp_102_2012
+akn: /akn/id/act/pp/2012/102
+type: pp
+number: '102'
+year: 2012
+title: Peraturan Pemerintah Nomor 102 Tahun 2012 tentang Perubahan Atas Peraturan
+  Pemerintah Nomor 37 Tahun 2007 Tentang Pelaksanaan Undang Undang Nomor 23 Tahun
+  2006 Tentang Administrasi Kependudukan
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 37 Tahun 2007 Tentang Pelaksanaan
+  Undang Undang Nomor 23 Tahun 2006 Tentang Administrasi Kependudukan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-12-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5317/pp-no-102-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/34265/PP%20Nomor%20102%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_102_2012_2012-12-03
+  kind: asli
+  source: official
+  date: '2012-12-03'
+  date_basis: tanggal_penetapan
+  text: pp_102_2012_2012-12-03.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 70cbffcad914414b374859eebb5f5980f41288d17e1ea9b8805797c6d0de0b74
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-12-03'
+tanggal_berlaku: '2012-12-03'
+lembaran_negara: 'LN. 2012 No. 265, TLN No. 5373, LL SETNEG : 5 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 5317
+  files:
+  - url: https://peraturan.bpk.go.id/Download/34265/PP%20Nomor%20102%20Tahun%202012.pdf
+    bpk_file_id: 34265
+    filename: PP Nomor 102 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_102_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 70cbffcad914414b374859eebb5f5980f41288d17e1ea9b8805797c6d0de0b74
+    bytes: 90377
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_40_2019
+      citation: PP No. 40 Tahun 2019
+      tentang: Pelaksanaan Undang-undang Nomor 23 Tahun 2006 tentang Administrasi
+        Kependudukan Sebagaimana Telah Diubah dengan Undang-undang Nomor 24 Tahun
+        2013 tentang Perubahan atas Undang-undang Nomor 23 Tahun 2006 tentang Administrasi
+        Kependudukan
+      url: https://peraturan.bpk.go.id/Details/108801/pp-no-40-tahun-2019
+      note: null
+    Mengubah:
+    - id: pp_37_2007
+      citation: PP No. 37 Tahun 2007
+      tentang: Pelaksanaan Undang Undang Nomor 23 Tahun 2006 Tentang Administrasi
+        Kependudukan
+      url: https://peraturan.bpk.go.id/Details/4759/pp-no-37-tahun-2007
+      note: null
+uji_materi: null

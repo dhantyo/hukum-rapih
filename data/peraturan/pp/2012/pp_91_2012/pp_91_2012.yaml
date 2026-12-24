@@ -1,0 +1,56 @@
+id: pp_91_2012
+akn: /akn/id/act/pp/2012/91
+type: pp
+number: '91'
+year: 2012
+title: Peraturan Pemerintah Nomor 91 Tahun 2012 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia pada International Fund for Agricultural Development
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia pada International
+  Fund for Agricultural Development
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-10-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5306/pp-no-91-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/56447/PP%20Nomor%2091%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_91_2012_2012-10-25
+  kind: asli
+  source: official
+  date: '2012-10-25'
+  date_basis: tanggal_penetapan
+  text: pp_91_2012_2012-10-25.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 782eda5d0f335aea3f559bd929f27fea7d8cc7dc40e679632320318eb5a715cc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-10-25'
+tanggal_berlaku: '2012-10-25'
+lembaran_negara: 'LN.2012/NO.206, LL SETNEG : 3 HLM.'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5306
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56447/PP%20Nomor%2091%20Tahun%202012.pdf
+    bpk_file_id: 56447
+    filename: PP Nomor 91 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_91_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 782eda5d0f335aea3f559bd929f27fea7d8cc7dc40e679632320318eb5a715cc
+    bytes: 77341
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,56 @@
+id: pp_7_2013
+akn: /akn/id/act/pp/2013/7
+type: pp
+number: '7'
+year: 2013
+title: Peraturan Pemerintah Nomor 7 Tahun 2013 tentang Perubahan Nama Ibu Kota Kabupaten
+  Paser Provinsi Kalimantan Timur Dari Tanah Grogot Menjadi Tana Paser
+tentang: Perubahan Nama Ibu Kota Kabupaten Paser Provinsi Kalimantan Timur Dari Tanah
+  Grogot Menjadi Tana Paser
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-01-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5339/pp-no-7-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33704/PP%20Nomor%207%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_2013_2013-01-02
+  kind: asli
+  source: official
+  date: '2013-01-02'
+  date_basis: tanggal_penetapan
+  text: pp_7_2013_2013-01-02.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dbc26ec24b60935d697bc56e119e41972d49a10e20d6b49814caed88e88405a5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-01-02'
+tanggal_berlaku: '2013-01-02'
+lembaran_negara: 'LN. 2013 No. 7, TLN No. 5392, LL SETNEG : 4 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 5339
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33704/PP%20Nomor%207%20Tahun%202013.pdf
+    bpk_file_id: 33704
+    filename: PP Nomor 7 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_7_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dbc26ec24b60935d697bc56e119e41972d49a10e20d6b49814caed88e88405a5
+    bytes: 97143
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

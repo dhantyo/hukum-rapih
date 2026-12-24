@@ -1,0 +1,70 @@
+id: pp_103_2012
+akn: /akn/id/act/pp/2012/103
+type: pp
+number: '103'
+year: 2012
+title: Peraturan Pemerintah Nomor 103 Tahun 2012 tentang Perubahan Atas Peraturan
+  Pemerintah Nomor 63 Tahun 2005 Tentang Sistem Manajemen Sumber Daya Manusia Komisi
+  Pemberantasan Korupsi
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 63 Tahun 2005 Tentang Sistem Manajemen
+  Sumber Daya Manusia Komisi Pemberantasan Korupsi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-12-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5318/pp-no-103-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/34268/PP%20Nomor%20103%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_103_2012_2012-12-10
+  kind: asli
+  source: official
+  date: '2012-12-10'
+  date_basis: tanggal_penetapan
+  text: pp_103_2012_2012-12-10.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 332c830b47a97a05070533a8298b9d89d7823ac7fdeb79fe692534f5bc7138a4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-12-10'
+tanggal_berlaku: '2012-12-10'
+lembaran_negara: 'LN. 2012 No. 268, TLN No. 5374, LL SETNEG : 7 HLM'
+subjek: KETENAGAKERJAAN - TINDAK PIDANA KORUPSI, PENCEGAHAN KORUPSI
+bpk:
+  id: 5318
+  files:
+  - url: https://peraturan.bpk.go.id/Download/34268/PP%20Nomor%20103%20Tahun%202012.pdf
+    bpk_file_id: 34268
+    filename: PP Nomor 103 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_103_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 332c830b47a97a05070533a8298b9d89d7823ac7fdeb79fe692534f5bc7138a4
+    bytes: 137604
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_14_2017
+      citation: PP No. 14 Tahun 2017
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 63 Tahun 2005 tentang
+        Sistem Manajemen Sumber Daya Manusia Komisi Pemberantasan Korupsi
+      url: https://peraturan.bpk.go.id/Details/5833/pp-no-14-tahun-2017
+      note: null
+    Mengubah:
+    - id: pp_63_2005
+      citation: PP No. 63 Tahun 2005
+      tentang: Sistem Manajemen Sumber Daya Manusia Komisi Pemberantasan Korupsi
+      url: https://peraturan.bpk.go.id/Details/49838/pp-no-63-tahun-2005
+      note: null
+uji_materi: null

@@ -1,0 +1,69 @@
+id: pp_83_2012
+akn: /akn/id/act/pp/2012/83
+type: pp
+number: '83'
+year: 2012
+title: Peraturan Pemerintah Nomor 83 Tahun 2012 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 5 Tahun 2009 Tentang Bantuan Keuangan Kepada Partai Politik
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 5 Tahun 2009 Tentang Bantuan Keuangan
+  Kepada Partai Politik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-10-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5297/pp-no-83-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/35331/PP%20Nomor%2083%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_83_2012_2012-10-15
+  kind: asli
+  source: official
+  date: '2012-10-15'
+  date_basis: tanggal_penetapan
+  text: pp_83_2012_2012-10-15.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 637f51e70eaa04da10c341a99f9ceaa525103d4dddbe176faf13db37ce34b207
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-10-17'
+tanggal_berlaku: '2012-10-17'
+lembaran_negara: 'LN. 2012 No. 195, TLN No. 5351, LL SETNEG : 8 HLM'
+subjek: PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 5297
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35331/PP%20Nomor%2083%20Tahun%202012.pdf
+    bpk_file_id: 35331
+    filename: PP Nomor 83 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_83_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 637f51e70eaa04da10c341a99f9ceaa525103d4dddbe176faf13db37ce34b207
+    bytes: 130129
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_1_2018
+      citation: PP No. 1 Tahun 2018
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 5 Tahun 2009 tentang
+        Bantuan Keuangan Kepada Partai Politik
+      url: https://peraturan.bpk.go.id/Details/64525/pp-no-1-tahun-2018
+      note: null
+    Mengubah:
+    - id: pp_5_2009
+      citation: PP No. 5 Tahun 2009
+      tentang: Bantuan Keuangan Kepada Partai Politik
+      url: https://peraturan.bpk.go.id/Details/4915/pp-no-5-tahun-2009
+      note: null
+uji_materi: null

@@ -1,0 +1,56 @@
+id: pp_89_2012
+akn: /akn/id/act/pp/2012/89
+type: pp
+number: '89'
+year: 2012
+title: Peraturan Pemerintah Nomor 89 Tahun 2012 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Pada Asian Development Bank
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Pada Asian Development
+  Bank
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-10-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5304/pp-no-89-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/35341/PP%20Nomor%2089%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_89_2012_2012-10-25
+  kind: asli
+  source: official
+  date: '2012-10-25'
+  date_basis: tanggal_penetapan
+  text: pp_89_2012_2012-10-25.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 24493eeec1c2a907e637e55b871618f8c0e16b5b96a5b10aa43af76e9dd43000
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-10-25'
+tanggal_berlaku: '2012-10-25'
+lembaran_negara: 'LN. 2012 No. 204, LL SETNEG : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 5304
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35341/PP%20Nomor%2089%20Tahun%202012.pdf
+    bpk_file_id: 35341
+    filename: PP Nomor 89 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_89_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 24493eeec1c2a907e637e55b871618f8c0e16b5b96a5b10aa43af76e9dd43000
+    bytes: 113210
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

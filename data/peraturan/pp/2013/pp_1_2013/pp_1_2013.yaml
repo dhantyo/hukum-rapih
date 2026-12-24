@@ -1,0 +1,71 @@
+id: pp_1_2013
+akn: /akn/id/act/pp/2013/1
+type: pp
+number: '1'
+year: 2013
+title: Peraturan Pemerintah Nomor 1 Tahun 2013 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kementerian Keuangan
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Kementerian Keuangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-01-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5332/pp-no-1-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33441/PP%20Nomor%201%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2013_2013-01-02
+  kind: asli
+  source: official
+  date: '2013-01-02'
+  date_basis: tanggal_penetapan
+  text: pp_1_2013_2013-01-02.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 86bfe08113ec799eb7889644986ff17a633fd9d749c4c81fd1143070c7f0679a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-01-02'
+tanggal_berlaku: '2013-01-31'
+lembaran_negara: 'LN. 2013 No. 1, TLN No. 5386, LL SETNEG : 5 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5332
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33441/PP%20Nomor%201%20Tahun%202013.pdf
+    bpk_file_id: 33441
+    filename: PP Nomor 1 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_1_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 86bfe08113ec799eb7889644986ff17a633fd9d749c4c81fd1143070c7f0679a
+    bytes: 116607
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/33442/PP%20Nomor%201%20Tahun%202013%20-%20Lampiran.pdf
+    bpk_file_id: 33442
+    filename: PP Nomor 1 Tahun 2013 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_1_2013_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2ef70ac10f6bdeff6e282769808c6037c01eda5a29601d49d655df575b42e01f
+    bytes: 372171
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_44_2003
+      citation: PP No. 44 Tahun 2003
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Keuangan
+      url: https://peraturan.bpk.go.id/Details/52264/pp-no-44-tahun-2003
+      note: null
+uji_materi: null

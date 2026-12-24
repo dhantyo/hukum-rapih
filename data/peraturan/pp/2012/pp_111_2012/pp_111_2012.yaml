@@ -1,0 +1,56 @@
+id: pp_111_2012
+akn: /akn/id/act/pp/2012/111
+type: pp
+number: '111'
+year: 2012
+title: Peraturan Pemerintah Nomor 111 Tahun 2012 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan Persero PT Pindad
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan Persero PT Pindad
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-12-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5326/pp-no-111-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/34352/PP%20Nomor%20111%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_111_2012_2012-12-24
+  kind: asli
+  source: official
+  date: '2012-12-24'
+  date_basis: tanggal_penetapan
+  text: pp_111_2012_2012-12-24.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a8ade8a77f55d07857dca9566280d37602164dccd671a7cdcb18cc822c4c0272
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-12-24'
+tanggal_berlaku: '2012-12-24'
+lembaran_negara: 'LN. 2012 No. 280, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5326
+  files:
+  - url: https://peraturan.bpk.go.id/Download/34352/PP%20Nomor%20111%20Tahun%202012.pdf
+    bpk_file_id: 34352
+    filename: PP Nomor 111 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_111_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a8ade8a77f55d07857dca9566280d37602164dccd671a7cdcb18cc822c4c0272
+    bytes: 72721
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_101_2012
+akn: /akn/id/act/pp/2012/101
+type: pp
+number: '101'
+year: 2012
+title: Peraturan Pemerintah Nomor 101 Tahun 2012 tentang Penerima Bantuan Iuran Jaminan
+  Kesehatan
+tentang: Penerima Bantuan Iuran Jaminan Kesehatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-12-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5316/pp-no-101-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/34257/PP%20Nomor%20101%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_101_2012_2012-12-03
+  kind: asli
+  source: official
+  date: '2012-12-03'
+  date_basis: tanggal_penetapan
+  text: pp_101_2012_2012-12-03.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7752e0f95b435ffe80d0525151c000daab8dd3fb204a1f57e89b8ceb35164960
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-12-03'
+tanggal_berlaku: '2012-12-03'
+lembaran_negara: 'LN. 2012 No. 264, TLN No. 5372, LL SETNEG : 9 HLM'
+subjek: ASURANSI - KESEHATAN
+bpk:
+  id: 5316
+  files:
+  - url: https://peraturan.bpk.go.id/Download/34257/PP%20Nomor%20101%20Tahun%202012.pdf
+    bpk_file_id: 34257
+    filename: PP Nomor 101 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_101_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7752e0f95b435ffe80d0525151c000daab8dd3fb204a1f57e89b8ceb35164960
+    bytes: 148762
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_76_2015
+      citation: PP No. 76 Tahun 2015
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 101 Tahun 2012 Tentang Penerima
+        Bantuan Iuran Jaminan Kesehatan
+      url: https://peraturan.bpk.go.id/Details/5653/pp-no-76-tahun-2015
+      note: null
+uji_materi: null
