@@ -1,0 +1,67 @@
+id: perpres_114_2024
+akn: /akn/id/act/perpres/2024/114
+type: perpres
+number: '114'
+year: 2024
+title: Peraturan Presiden Nomor 114 Tahun 2024 tentang Tunjangan Jabatan Fungsional
+  Mediator Hubungan Industrial
+tentang: Tunjangan Jabatan Fungsional Mediator Hubungan Industrial
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-10-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/303832/perpres-no-114-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/363807/Perpres%20Nomor%20114%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_114_2024_2024-10-10
+  kind: asli
+  source: official
+  date: '2024-10-10'
+  date_basis: tanggal_penetapan
+  text: perpres_114_2024_2024-10-10.txt
+  pasal_count: 8
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 75e13d0d2d353cd0a01202589abb87cf8dc173226e28f54a2b4d84420ab878b1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0092
+tanggal_pengundangan: '2024-10-10'
+tanggal_berlaku: '2024-10-10'
+lembaran_negara: 'LN 2024 (215) : 4 hlm.; jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 303832
+  files:
+  - url: https://peraturan.bpk.go.id/Download/363807/Perpres%20Nomor%20114%20Tahun%202024.pdf
+    bpk_file_id: 363807
+    filename: Perpres Nomor 114 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_114_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 75e13d0d2d353cd0a01202589abb87cf8dc173226e28f54a2b4d84420ab878b1
+    bytes: 437307
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_94_2016
+      citation: PERPRES No. 94 Tahun 2016
+      tentang: Tunjangan Jabatan Fungsional Mediator Hubungan Industrial
+      url: https://peraturan.bpk.go.id/Details/40998/perpres-no-94-tahun-2016
+      note: null
+uji_materi: null

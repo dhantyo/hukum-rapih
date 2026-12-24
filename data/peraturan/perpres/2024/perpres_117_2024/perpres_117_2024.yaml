@@ -1,0 +1,61 @@
+id: perpres_117_2024
+akn: /akn/id/act/perpres/2024/117
+type: perpres
+number: '117'
+year: 2024
+title: Peraturan Presiden Nomor 117 Tahun 2024 tentang Rencana Zonasi Kawasan Antarwilayah
+  Laut Bali
+tentang: Rencana Zonasi Kawasan Antarwilayah Laut Bali
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-10-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/308177/perpres-no-117-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/368615/Perpres%20Nomor%20117%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_117_2024_2024-10-11
+  kind: asli
+  source: official
+  date: '2024-10-11'
+  date_basis: tanggal_penetapan
+  text: perpres_117_2024_2024-10-11.txt
+  pasal_count: 91
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cb1ace3e0bc31dc2d5fa032f848a3165eebb8c3462c246ff10f29a7b04b9be03
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 382
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0194
+tanggal_pengundangan: '2024-10-11'
+tanggal_berlaku: '2024-10-11'
+lembaran_negara: 'LN 2024 (218) : 56 hlm.; jdih.setneg.go.id'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - PERIKANAN DAN KELAUTAN - TERITORIAL INDONESIA
+  - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 308177
+  files:
+  - url: https://peraturan.bpk.go.id/Download/368615/Perpres%20Nomor%20117%20Tahun%202024.pdf
+    bpk_file_id: 368615
+    filename: Perpres Nomor 117 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_117_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cb1ace3e0bc31dc2d5fa032f848a3165eebb8c3462c246ff10f29a7b04b9be03
+    bytes: 17027151
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

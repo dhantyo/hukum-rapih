@@ -1,0 +1,60 @@
+id: perpres_115_2024
+akn: /akn/id/act/perpres/2024/115
+type: perpres
+number: '115'
+year: 2024
+title: Peraturan Presiden Nomor 115 Tahun 2024 tentang Rencana Induk Pemajuan Kebudayaan
+  Tahun 2024 - 2045
+tentang: Rencana Induk Pemajuan Kebudayaan Tahun 2024 - 2045
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-10-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/303839/perpres-no-115-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/363815/Perpres%20Nomor%20115%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_115_2024_2024-10-10
+  kind: asli
+  source: official
+  date: '2024-10-10'
+  date_basis: tanggal_penetapan
+  text: perpres_115_2024_2024-10-10.txt
+  pasal_count: 10
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e98602b6efb4f514133e87f4da75cdcd5ce5b58ec95da24b62d2691df215bb80
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 32
+  ocr_unknown: 40
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0061
+tanggal_pengundangan: '2024-10-10'
+tanggal_berlaku: '2024-10-10'
+lembaran_negara: 'LN 2024 (216) : 5 hlm.; jdih.setneg.go.id'
+subjek: PARIWISATA DAN KEBUDAYAAN - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 303839
+  files:
+  - url: https://peraturan.bpk.go.id/Download/363815/Perpres%20Nomor%20115%20Tahun%202024.pdf
+    bpk_file_id: 363815
+    filename: Perpres Nomor 115 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_115_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e98602b6efb4f514133e87f4da75cdcd5ce5b58ec95da24b62d2691df215bb80
+    bytes: 6833980
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

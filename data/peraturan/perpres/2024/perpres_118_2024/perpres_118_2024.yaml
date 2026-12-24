@@ -1,0 +1,67 @@
+id: perpres_118_2024
+akn: /akn/id/act/perpres/2024/118
+type: perpres
+number: '118'
+year: 2024
+title: Peraturan Presiden Nomor 118 Tahun 2024 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Nasional Pencarian dan Pertolongan
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Nasional Pencarian dan Pertolongan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-10-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/304075/perpres-no-118-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/364080/Perpres%20Nomor%20118%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_118_2024_2024-10-11
+  kind: asli
+  source: official
+  date: '2024-10-11'
+  date_basis: tanggal_penetapan
+  text: perpres_118_2024_2024-10-11.txt
+  pasal_count: 14
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 646d67ebb839b4d24538913066e21fbc83cfb39bb02434e72495e7e91a64c38a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0108
+tanggal_pengundangan: '2024-10-11'
+tanggal_berlaku: '2024-10-11'
+lembaran_negara: 'LN 2024 (219) : 6 hlm., jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 304075
+  files:
+  - url: https://peraturan.bpk.go.id/Download/364080/Perpres%20Nomor%20118%20Tahun%202024.pdf
+    bpk_file_id: 364080
+    filename: Perpres Nomor 118 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_118_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 646d67ebb839b4d24538913066e21fbc83cfb39bb02434e72495e7e91a64c38a
+    bytes: 612257
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_165_2015
+      citation: PERPRES No. 165 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan SAR Nasional
+      url: https://peraturan.bpk.go.id/Details/41924/perpres-no-165-tahun-2015
+      note: null
+uji_materi: null

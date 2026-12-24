@@ -1,0 +1,61 @@
+id: perpres_116_2024
+akn: /akn/id/act/perpres/2024/116
+type: perpres
+number: '116'
+year: 2024
+title: Peraturan Presiden Nomor 116 Tahun 2024 tentang Rencana Zonasi Kawasan Antarwilayah
+  Laut Banda
+tentang: Rencana Zonasi Kawasan Antarwilayah Laut Banda
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-10-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/308173/perpres-no-116-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/368611/Perpres%20Nomor%20116%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_116_2024_2024-10-11
+  kind: asli
+  source: official
+  date: '2024-10-11'
+  date_basis: tanggal_penetapan
+  text: perpres_116_2024_2024-10-11.txt
+  pasal_count: 110
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 402766f58307cbcd866f705268100174f094455d7489872ad98c26741bd72c32
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 756
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0264
+tanggal_pengundangan: '2024-10-11'
+tanggal_berlaku: '2024-10-11'
+lembaran_negara: 'LN 2024 (217) : 91 hlm.; jdih.setneg.go.id'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - PERIKANAN DAN KELAUTAN - TERITORIAL INDONESIA
+  - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 308173
+  files:
+  - url: https://peraturan.bpk.go.id/Download/368611/Perpres%20Nomor%20116%20Tahun%202024.pdf
+    bpk_file_id: 368611
+    filename: Perpres Nomor 116 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_116_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 402766f58307cbcd866f705268100174f094455d7489872ad98c26741bd72c32
+    bytes: 37160618
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

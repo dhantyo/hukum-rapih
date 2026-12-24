@@ -1,0 +1,77 @@
+id: perpres_80_2024
+akn: /akn/id/act/perpres/2024/80
+type: perpres
+number: '80'
+year: 2024
+title: Peraturan Presiden Nomor 80 Tahun 2024 tentang Perubahan atas Peraturan Presiden
+  Nomor 16 Tahun 2016 tentang Tata Cara Pelantikan Gubernur dan Wakil Gubernur, Bupati
+  dan Wakil Bupati, serta Walikota dan Wakil Walikota
+tentang: Perubahan atas Peraturan Presiden Nomor 16 Tahun 2016 tentang Tata Cara Pelantikan
+  Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati, serta Walikota dan Wakil Walikota
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-08-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/295708/perpres-no-80-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/355094/Perpres%20Nomor%2080%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_80_2024_2024-08-14
+  kind: asli
+  source: official
+  date: '2024-08-14'
+  date_basis: tanggal_penetapan
+  text: perpres_80_2024_2024-08-14.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ea57ad0cabd0bc68c2b734c5aa7f9e1bb074e0ed9ffef0c6fac422b67a40cb09
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0058
+tanggal_pengundangan: '2024-08-14'
+tanggal_berlaku: '2024-08-14'
+lembaran_negara: 'LN 2024 (170) : 4 hlm.; jdih.setneg.go.id'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PROTOKOLER
+bpk:
+  id: 295708
+  files:
+  - url: https://peraturan.bpk.go.id/Download/355094/Perpres%20Nomor%2080%20Tahun%202024.pdf
+    bpk_file_id: 355094
+    filename: Perpres Nomor 80 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_80_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ea57ad0cabd0bc68c2b734c5aa7f9e1bb074e0ed9ffef0c6fac422b67a40cb09
+    bytes: 566612
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_13_2025
+      citation: Perpres No. 13 Tahun 2025
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 16 Tahun 2016 tentang
+        Tata Cara Pelantikan Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati,
+        serta Walikota dan Wakil Walikota
+      url: https://peraturan.bpk.go.id/Details/313865/perpres-no-13-tahun-2025
+      note: null
+    Mengubah:
+    - id: perpres_16_2016
+      citation: PERPRES No. 16 Tahun 2016
+      tentang: Tata Cara Pelantikan Gubernur dan Wakil Gubernur, Bupati dan Wakil
+        Bupati, serta Walikota dan Wakil Walikota
+      url: https://peraturan.bpk.go.id/Details/39763/perpres-no-16-tahun-2016
+      note: null
+uji_materi: null

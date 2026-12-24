@@ -1,0 +1,60 @@
+id: perpres_75_2024
+akn: /akn/id/act/perpres/2024/75
+type: perpres
+number: '75'
+year: 2024
+title: Peraturan Presiden Nomor 75 Tahun 2024 tentang Percepatan Pembangunan Ibu Kota
+  Nusantara
+tentang: Percepatan Pembangunan Ibu Kota Nusantara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-07-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/291821/perpres-no-75-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/351112/Perpres%20Nomor%2075%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_75_2024_2024-07-11
+  kind: asli
+  source: official
+  date: '2024-07-11'
+  date_basis: tanggal_penetapan
+  text: perpres_75_2024_2024-07-11.txt
+  pasal_count: 14
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 52af4a37713c990e66710f51f344fc0da866eba24cd92c632ce5c16f93f61bb8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0037
+tanggal_pengundangan: '2024-07-11'
+tanggal_berlaku: '2024-07-11'
+lembaran_negara: 'LN 2024 (133) : 13 hlm., jdih.setneg.go.id'
+subjek: IBU KOTA NUSANTARA, IKN
+bpk:
+  id: 291821
+  files:
+  - url: https://peraturan.bpk.go.id/Download/351112/Perpres%20Nomor%2075%20Tahun%202024.pdf
+    bpk_file_id: 351112
+    filename: Perpres Nomor 75 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_75_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 52af4a37713c990e66710f51f344fc0da866eba24cd92c632ce5c16f93f61bb8
+    bytes: 1516265
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

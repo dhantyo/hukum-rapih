@@ -1,0 +1,67 @@
+id: perpres_78_2024
+akn: /akn/id/act/perpres/2024/78
+type: perpres
+number: '78'
+year: 2024
+title: Peraturan Presiden Nomor 78 Tahun 2024 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Narkotika Nasional
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Narkotika Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-08-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/294901/perpres-no-78-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/354276/Perpres%20Nomor%2078%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_78_2024_2024-08-06
+  kind: asli
+  source: official
+  date: '2024-08-06'
+  date_basis: tanggal_penetapan
+  text: perpres_78_2024_2024-08-06.txt
+  pasal_count: 15
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f9200697f8d5b992d5ef8bde2f71bbc71a7fb5f516294df76252e0e0a20e8bb1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 15
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0134
+tanggal_pengundangan: '2024-08-06'
+tanggal_berlaku: '2024-08-06'
+lembaran_negara: 'LN 2024 (137) : 6 hlm., jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 294901
+  files:
+  - url: https://peraturan.bpk.go.id/Download/354276/Perpres%20Nomor%2078%20Tahun%202024.pdf
+    bpk_file_id: 354276
+    filename: Perpres Nomor 78 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_78_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f9200697f8d5b992d5ef8bde2f71bbc71a7fb5f516294df76252e0e0a20e8bb1
+    bytes: 899952
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_159_2015
+      citation: PERPRES No. 159 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Narkotika Nasional
+      url: https://peraturan.bpk.go.id/Details/41918/perpres-no-159-tahun-2015
+      note: null
+uji_materi: null

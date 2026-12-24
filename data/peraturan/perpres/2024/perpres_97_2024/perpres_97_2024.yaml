@@ -1,0 +1,67 @@
+id: perpres_97_2024
+akn: /akn/id/act/perpres/2024/97
+type: perpres
+number: '97'
+year: 2024
+title: Peraturan Presiden Nomor 97 Tahun 2024 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Keamanan Laut
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Keamanan Laut
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-09-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/297394/perpres-no-97-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/356928/Perpres%20Nomor%2097%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_97_2024_2024-09-02
+  kind: asli
+  source: official
+  date: '2024-09-02'
+  date_basis: tanggal_penetapan
+  text: perpres_97_2024_2024-09-02.txt
+  pasal_count: 14
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c9e28f2ed58d3d7c330814c790ec1421abc8e52403fbcab805e41c7be0c8a9d0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0096
+tanggal_pengundangan: '2024-09-02'
+tanggal_berlaku: '2024-09-02'
+lembaran_negara: 'LN 2024 (190) : 5 hlm.; jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 297394
+  files:
+  - url: https://peraturan.bpk.go.id/Download/356928/Perpres%20Nomor%2097%20Tahun%202024.pdf
+    bpk_file_id: 356928
+    filename: Perpres Nomor 97 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_97_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c9e28f2ed58d3d7c330814c790ec1421abc8e52403fbcab805e41c7be0c8a9d0
+    bytes: 551447
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_95_2013
+      citation: PERPRES No. 95 Tahun 2013
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Koordinasi Keamanan Laut
+      url: https://peraturan.bpk.go.id/Details/41465/perpres-no-95-tahun-2013
+      note: null
+uji_materi: null

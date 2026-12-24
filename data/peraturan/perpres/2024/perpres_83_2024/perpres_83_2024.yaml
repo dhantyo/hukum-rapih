@@ -1,0 +1,68 @@
+id: perpres_83_2024
+akn: /akn/id/act/perpres/2024/83
+type: perpres
+number: '83'
+year: 2024
+title: Peraturan Presiden Nomor 83 Tahun 2024 tentang Badan Gizi Nasional
+tentang: Badan Gizi Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-08-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/295857/perpres-no-83-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/355244/Perpres%20Nomor%2083%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_83_2024_2024-08-15
+  kind: asli
+  source: official
+  date: '2024-08-15'
+  date_basis: tanggal_penetapan
+  text: perpres_83_2024_2024-08-15.txt
+  pasal_count: 62
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f2d1b4f8a009c359bc24411930c8cc854f21ee6ecdc4f18a6586a244f6713cee
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0014
+tanggal_pengundangan: '2024-08-15'
+tanggal_berlaku: '2024-08-15'
+lembaran_negara: 'LN 2024 (173) : 22 hlm.; jdih.setneg.go.id'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA
+  / BADAN / ORGANISASI
+bpk:
+  id: 295857
+  files:
+  - url: https://peraturan.bpk.go.id/Download/355244/Perpres%20Nomor%2083%20Tahun%202024.pdf
+    bpk_file_id: 355244
+    filename: Perpres Nomor 83 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_83_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f2d1b4f8a009c359bc24411930c8cc854f21ee6ecdc4f18a6586a244f6713cee
+    bytes: 1829522
+    archive_url: null
+  status_peraturan:
+    Mencabut sebagian:
+    - id: perpres_66_2021
+      citation: PERPRES No. 66 Tahun 2021
+      tentang: Badan Pangan Nasional
+      url: https://peraturan.bpk.go.id/Details/175819/perpres-no-66-tahun-2021
+      note: Ketentuan yang mengatur mengenai tugas dan fungsi di bidang kerawanan
+        gizi dalam Peraturan Presiden Nomor 66 Tahun 2021, dicabut dan dinyatakan
+        tidak berlaku
+uji_materi: null
