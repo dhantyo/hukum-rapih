@@ -23,7 +23,28 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_71_2014_2014-07-10
+  kind: asli
+  source: official
+  date: '2014-07-10'
+  date_basis: tanggal_penetapan
+  text: perpres_71_2014_2014-07-10.txt
+  pasal_count: 3
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 58ac2421b9c20bf97fe716c97f0d9f07d16684238f2c2fe9b6b4cdd9dde8ef6e
+  extra_pdf_sha256:
+  - e3f4217ab4ff20af5acb5120050e59910fc4c7a6f74dee19eaabd7814ba95215
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+    ocr_unknown_rate: 0.0004
 tanggal_pengundangan: '2014-07-11'
 tanggal_berlaku: '2014-07-11'
 lembaran_negara: 'LN.2014/NO.161, LL SETKAB : 3 HLM.'
@@ -67,5 +88,4 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 39

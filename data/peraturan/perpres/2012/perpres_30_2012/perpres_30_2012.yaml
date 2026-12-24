@@ -31,7 +31,21 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_30_2012_2012-03-20
+  kind: asli
+  source: official
+  date: '2012-03-20'
+  date_basis: tanggal_penetapan
+  text: perpres_30_2012_2012-03-20.txt
+  pasal_count: 3
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c9a8270c4ac229d18e0d7b9df4270aaf076c85f05313154101d21e44ebc12b01
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
 tanggal_pengundangan: '2012-03-20'
 tanggal_berlaku: '2012-03-20'
 lembaran_negara: 'LN.2012/NO.79, LL SETKAB : 4 HLM'
@@ -106,5 +120,4 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 39

@@ -25,7 +25,26 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_69_2014_2014-07-07
+  kind: asli
+  source: official
+  date: '2014-07-07'
+  date_basis: tanggal_penetapan
+  text: perpres_69_2014_2014-07-07.txt
+  pasal_count: 3
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c515019c964527faf28e3ac4a6539be62b7e7a0b2fc1b79f8c0a9628b8da67df
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9933
+    ocr_unknown_rate: 0.0064
 tanggal_pengundangan: '2014-07-08'
 tanggal_berlaku: '2014-07-08'
 lembaran_negara: 'LN.2014/NO.155, LL SETKAB : 4 HLM.'
@@ -75,5 +94,4 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 39

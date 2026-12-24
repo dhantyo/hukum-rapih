@@ -30,16 +30,19 @@ versions:
   date: '2015-12-28'
   date_basis: tanggal_penetapan
   text: perpres_172_2015_2015-12-28.txt
-  pasal_count: 28
-  parser_version: 39
+  pasal_count: 3
+  parser_version: 40
   pdf_source: peraturan.bpk.go.id
-  pdf_sha256: f07738e6b500e95cc58f6a8bf89082c196237426597edd511cbe54b49f7ce17b
+  pdf_sha256: 3f29275d10b46bb318149ca48dba9494989a5e5417bf7d089327d8e05857389d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
   checks:
     version: 3
-    failed:
-    - name: no_closing_date
-      detail: no date of signing
-    word_coverage: 1.0
+    failed: []
+    word_coverage: 0.9917
+    ocr_unknown_rate: 0.0026
 tanggal_pengundangan: '2015-12-29'
 tanggal_berlaku: '2015-12-29'
 lembaran_negara: 'LN.2015/NO.415, LL SETKAB : 3 HLM'

@@ -23,7 +23,23 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_4_2004_2004-12-20
+  kind: asli
+  source: official
+  date: '2004-12-20'
+  date_basis: tanggal_penetapan
+  text: perpres_4_2004_2004-12-20.txt
+  pasal_count: 3
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c6cd4704ecbb2c6fb10208e71bb95f324e9f24817bb265b48cc9b3ec77cdbec9
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9988
 tanggal_pengundangan: '2004-12-20'
 tanggal_berlaku: '2004-12-20'
 lembaran_negara: 'LN.2004/NO.164, LLSETKAB : 3 HLM'
@@ -41,5 +57,4 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-parse_error: 'LeakedMarkupError: conclusions__p_194: markup in text: ''ARTICLE 1'''
 parser_version_tried: 39

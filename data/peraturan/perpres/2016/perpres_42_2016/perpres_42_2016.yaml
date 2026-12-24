@@ -23,7 +23,26 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_42_2016_2016-05-04
+  kind: asli
+  source: official
+  date: '2016-05-04'
+  date_basis: tanggal_penetapan
+  text: perpres_42_2016_2016-05-04.txt
+  pasal_count: 3
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 463f7a05517806c61e3b768bc56dba1093468c6ec0262df48bc96bebc90d6e27
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9912
+    ocr_unknown_rate: 0.0165
 tanggal_pengundangan: '2016-05-10'
 tanggal_berlaku: '2016-05-10'
 lembaran_negara: LN.2016/NO.91, LL SETNEG ; 3 HLM
@@ -75,5 +94,4 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/222090/perpres-no-107-tahun-2022
       note: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 39

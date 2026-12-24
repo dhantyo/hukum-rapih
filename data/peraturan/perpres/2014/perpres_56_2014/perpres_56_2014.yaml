@@ -21,7 +21,26 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_56_2014_2014-06-11
+  kind: asli
+  source: official
+  date: '2014-06-11'
+  date_basis: tanggal_penetapan
+  text: perpres_56_2014_2014-06-11.txt
+  pasal_count: 134
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2cc2b498718947c1e3d2d4a443985f960f5acfeb6018b4133d5b49708afaeacd
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 1697
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0469
 tanggal_pengundangan: '2014-06-20'
 tanggal_berlaku: '2014-06-20'
 lembaran_negara: 'LN.2014/NO.135, LL SETKAB : 178 HLM.'
@@ -151,5 +170,4 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 39
