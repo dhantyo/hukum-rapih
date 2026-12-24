@@ -1,0 +1,58 @@
+id: perpres_82_2015
+akn: /akn/id/act/perpres/2015/82
+type: perpres
+number: '82'
+year: 2015
+title: Peraturan Presiden Nomor 82 Tahun 2015 tentang Jaminan Pemerintah Pusat atas
+  Pembiayaan Infrastruktur Melalui Pinjaman Langsung dari Lembaga Keuangan Internasional
+  kepada Badan Usaha Milik Negara
+tentang: Jaminan Pemerintah Pusat atas Pembiayaan Infrastruktur Melalui Pinjaman Langsung
+  dari Lembaga Keuangan Internasional kepada Badan Usaha Milik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-07-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41828/perpres-no-82-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/70946/Perpres%20Nomor%2082%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_82_2015_2015-07-15
+  kind: asli
+  source: official
+  date: '2015-07-15'
+  date_basis: tanggal_penetapan
+  text: perpres_82_2015_2015-07-15.txt
+  pasal_count: 15
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 82d54d7fc14406cb5bc7dacfe3f769a395325f92a9f9123fe2b013ebc567dd68
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-07-15'
+tanggal_berlaku: '2015-07-15'
+lembaran_negara: 'LN.2015/NO.167, LL SETKAB : 15 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PROGRAM, RENCANA
+  PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41828
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70946/Perpres%20Nomor%2082%20Tahun%202015.pdf
+    bpk_file_id: 70946
+    filename: Perpres Nomor 82 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_82_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 82d54d7fc14406cb5bc7dacfe3f769a395325f92a9f9123fe2b013ebc567dd68
+    bytes: 583665
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

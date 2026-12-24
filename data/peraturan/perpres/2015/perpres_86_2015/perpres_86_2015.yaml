@@ -1,0 +1,60 @@
+id: perpres_86_2015
+akn: /akn/id/act/perpres/2015/86
+type: perpres
+number: '86'
+year: 2015
+title: Peraturan Presiden Nomor 86 Tahun 2015 tentang Pengiriman Misi Pemeliharaan
+  Perdamaian
+tentang: Pengiriman Misi Pemeliharaan Perdamaian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-07-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41832/perpres-no-86-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/258268/Perpres%20Nomor%2086%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_86_2015_2015-07-23
+  kind: asli
+  source: official
+  date: '2015-07-23'
+  date_basis: tanggal_penetapan
+  text: perpres_86_2015_2015-07-23.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 366bd7a7e16d6c7eea6b364033e8e3d86c5f0baced1491cddd6713ab26ec4f0c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9966
+    ocr_unknown_rate: 0.0021
+tanggal_pengundangan: '2015-07-24'
+tanggal_berlaku: '2015-07-24'
+lembaran_negara: 'LN.2015/NO.175, LL SETKAB : 6 HLM'
+subjek: HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 41832
+  files:
+  - url: https://peraturan.bpk.go.id/Download/258268/Perpres%20Nomor%2086%20Tahun%202015.pdf
+    bpk_file_id: 258268
+    filename: Perpres Nomor 86 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_86_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 366bd7a7e16d6c7eea6b364033e8e3d86c5f0baced1491cddd6713ab26ec4f0c
+    bytes: 1109158
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

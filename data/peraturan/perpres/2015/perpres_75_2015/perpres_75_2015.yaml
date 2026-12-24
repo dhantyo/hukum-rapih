@@ -1,0 +1,98 @@
+id: perpres_75_2015
+akn: /akn/id/act/perpres/2015/75
+type: perpres
+number: '75'
+year: 2015
+title: Peraturan Presiden Nomor 75 Tahun 2015 tentang Rencana Aksi Nasional Hak Asasi
+  Manusia Tahun 2015-2019
+tentang: Rencana Aksi Nasional Hak Asasi Manusia Tahun 2015-2019
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-06-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41819/perpres-no-75-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/70874/Perpres%20Nomor%2075%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_75_2015_2015-06-22
+  kind: asli
+  source: official
+  date: '2015-06-22'
+  date_basis: tanggal_penetapan
+  text: perpres_75_2015_2015-06-22.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 20ce2f15df3954f2d200062c9c0f5228e17d060fec371f63e2b231db2e459e9e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-06-23'
+tanggal_berlaku: '2015-06-23'
+lembaran_negara: 'LN.2015/NO.144, LL SETKAB : 7 HLM'
+subjek: HAK ASASI MANUSIA
+bpk:
+  id: 41819
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70874/Perpres%20Nomor%2075%20Tahun%202015.pdf
+    bpk_file_id: 70874
+    filename: Perpres Nomor 75 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_75_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 20ce2f15df3954f2d200062c9c0f5228e17d060fec371f63e2b231db2e459e9e
+    bytes: 168645
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/70875/Perpres%20Nomor%2075%20Tahun%202015%20-%20Lampiran%201.pdf
+    bpk_file_id: 70875
+    filename: Perpres Nomor 75 Tahun 2015 - Lampiran 1.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_75_2015_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 53ed3a8513d5475cecd282b535ff2b11392ff43d4a3207ab60146e842abfcfc3
+    bytes: 69948
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/70876/Perpres%20Nomor%2075%20Tahun%202015%20-%20Lampiran%202.pdf
+    bpk_file_id: 70876
+    filename: Perpres Nomor 75 Tahun 2015 - Lampiran 2.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_75_2015_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9c249a6a6452bdb81e590d1cab3979df589509762b2a4b2c22ba9650c7427cb7
+    bytes: 74180
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/70877/Perpres%20Nomor%2075%20Tahun%202015%20-%20Lampiran%203.pdf
+    bpk_file_id: 70877
+    filename: Perpres Nomor 75 Tahun 2015 - Lampiran 3.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_75_2015_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2dc8da96bbb090ce26dc7af0a2ce84ef1426607e1d369f5f7df8cece69206aca
+    bytes: 119871
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_53_2021
+      citation: PERPRES No. 53 Tahun 2021
+      tentang: Rencana Aksi Nasional Hak Asasi Manusia Tahun 2021 - 2025
+      url: https://peraturan.bpk.go.id/Details/169291/perpres-no-53-tahun-2021
+      note: null
+    Diubah dengan:
+    - id: perpres_33_2018
+      citation: PERPRES No. 33 Tahun 2018
+      tentang: Perubahan atas Peraturan Presiden Nomor 75 Tahun 2015 tentang Rencana
+        Aksi Nasional Hak Asasi Manusia Tahun 2015-2019
+      url: https://peraturan.bpk.go.id/Details/73951/perpres-no-33-tahun-2018
+      note: null
+    Mencabut:
+    - id: perpres_23_2011
+      citation: PERPRES No. 23 Tahun 2011
+      tentang: Rencana Aksi Nasional Hak Asasi Manusia Indonesia Tahun 20112014
+      url: https://peraturan.bpk.go.id/Details/41155/perpres-no-23-tahun-2011
+      note: null
+uji_materi: null

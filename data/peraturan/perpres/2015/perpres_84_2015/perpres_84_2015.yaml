@@ -1,0 +1,69 @@
+id: perpres_84_2015
+akn: /akn/id/act/perpres/2015/84
+type: perpres
+number: '84'
+year: 2015
+title: Peraturan Presiden Nomor 84 Tahun 2015 tentang Honorarium bagi Ketua, Wakil
+  Ketua, dan Anggota Komisi Penyiaran Indonesia Pusat
+tentang: Honorarium bagi Ketua, Wakil Ketua, dan Anggota Komisi Penyiaran Indonesia
+  Pusat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-07-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41830/perpres-no-84-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/258231/Perpres%20Nomor%2084%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_84_2015_2015-07-22
+  kind: asli
+  source: official
+  date: '2015-07-22'
+  date_basis: tanggal_penetapan
+  text: perpres_84_2015_2015-07-22.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b499b8bee6e61595a347da8c29be6bcffed8756598553d515e2e814011a6208a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9916
+    ocr_unknown_rate: 0.0026
+tanggal_pengundangan: '2015-07-23'
+tanggal_berlaku: '2015-07-23'
+lembaran_negara: 'LN.2015/NO.173, LL SETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41830
+  files:
+  - url: https://peraturan.bpk.go.id/Download/258231/Perpres%20Nomor%2084%20Tahun%202015.pdf
+    bpk_file_id: 258231
+    filename: Perpres Nomor 84 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_84_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b499b8bee6e61595a347da8c29be6bcffed8756598553d515e2e814011a6208a
+    bytes: 500497
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_26_2005
+      citation: PERPRES No. 26 Tahun 2005
+      tentang: Honorarium Bagi Ketua, Wakil Ketua, dan Anggota Komisi Penyiaran Indonesia
+        Pusat
+      url: https://peraturan.bpk.go.id/Details/42560/perpres-no-26-tahun-2005
+      note: null
+uji_materi: null

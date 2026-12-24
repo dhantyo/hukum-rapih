@@ -1,0 +1,107 @@
+id: perpres_69_2015
+akn: /akn/id/act/perpres/2015/69
+type: perpres
+number: '69'
+year: 2015
+title: Peraturan Presiden Nomor 69 Tahun 2015 tentang Bebas Visa Kunjungan
+tentang: Bebas Visa Kunjungan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-06-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41808/perpres-no-69-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/70838/Perpres%20Nomor%2069Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_69_2015_2015-06-09
+  kind: asli
+  source: official
+  date: '2015-06-09'
+  date_basis: tanggal_penetapan
+  text: perpres_69_2015_2015-06-09.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8408c3e7aaf5cbbc9ed38e016cd000945e3ce83e28f021467213fab8f6e1d854
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-06-10'
+tanggal_berlaku: '2015-06-10'
+lembaran_negara: 'LN.2015/NO.133, LL SETKAB : 7 HLM'
+subjek: KEWARGANEGARAAN DAN IMIGRASI
+bpk:
+  id: 41808
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70838/Perpres%20Nomor%2069Tahun%202015.pdf
+    bpk_file_id: 70838
+    filename: Perpres Nomor 69Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_69_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8408c3e7aaf5cbbc9ed38e016cd000945e3ce83e28f021467213fab8f6e1d854
+    bytes: 182162
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/70839/Perpres%20Nomor%2069%20Tahun%202015%20-%20Lampiran%201.pdf
+    bpk_file_id: 70839
+    filename: Perpres Nomor 69 Tahun 2015 - Lampiran 1.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_69_2015_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 73de68fd2734aca6e7a221c8889e54fd61113e19586e3910c0a0cda295de949d
+    bytes: 195886
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/70840/Perpres%20Nomor%2069%20Tahun%202015%20-%20Lampiran%202.pdf
+    bpk_file_id: 70840
+    filename: Perpres Nomor 69 Tahun 2015 - Lampiran 2.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_69_2015_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a67dc8e21158bebcc11685a930e018cd76f5435db2f70f62b93b39f02e7fb1c6
+    bytes: 104102
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_21_2016
+      citation: PERPRES No. 21 Tahun 2016
+      tentang: Bebas Visa Kunjungan
+      url: https://peraturan.bpk.go.id/Details/39891/perpres-no-21-tahun-2016
+      note: null
+    Diubah dengan:
+    - id: perpres_104_2015
+      citation: PERPRES No. 104 Tahun 2015
+      tentang: Perubahan atas Peraturan Presiden Nomor 69 Tahun 2015 tentang Bebas
+        Visa Kunjungan
+      url: https://peraturan.bpk.go.id/Details/41853/perpres-no-104-tahun-2015
+      note: null
+    Mencabut:
+    - id: perpres_43_2011
+      citation: PERPRES No. 43 Tahun 2011
+      tentang: Perubahan Ketiga atas Keputusan Presiden Nomor 18 Tahun 2003 tentang
+        Bebas Visa Kunjungan Singkat
+      url: https://peraturan.bpk.go.id/Details/41165/perpres-no-43-tahun-2011
+      note: null
+    - id: perpres_16_2008
+      citation: PERPRES No. 16 Tahun 2008
+      tentang: Perubahan Kedua atas Keputusan Presiden Nomor 18 Tahun 2003 Tentang
+        Bebas Visa Kunjungan Singkat
+      url: https://peraturan.bpk.go.id/Details/42203/perpres-no-16-tahun-2008
+      note: null
+    - id: null
+      citation: Keppres No. 18 Tahun 2003
+      tentang: Bebas Visa Kunjungan Singkat
+      url: https://peraturan.bpk.go.id/Details/56093/keppres-no-18-tahun-2003-bebas-visa-kunjungan-singkat
+      note: null
+    - id: null
+      citation: Keppres No. 103 Tahun 2003
+      tentang: Perubahan Atas Keputusan Presiden Nomor 18 Tahun 2003 Tentang Bebas
+        Visa Kunjungan Singkat
+      url: https://peraturan.bpk.go.id/Details/56450/keppres-no-103-tahun-2003-perubahan-atas-keputusan-presiden-nomor-18-tahun-2003
+      note: null
+uji_materi: null

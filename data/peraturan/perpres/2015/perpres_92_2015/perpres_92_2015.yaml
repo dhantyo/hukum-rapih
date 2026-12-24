@@ -1,0 +1,55 @@
+id: perpres_92_2015
+akn: /akn/id/act/perpres/2015/92
+type: perpres
+number: '92'
+year: 2015
+title: Peraturan Presiden Nomor 92 Tahun 2015 tentang Pengesahan Protocol To Amend
+  The Asean Comprehensive Investment Agreement (Protokol Untuk Mengubah Persetujuan
+  Penanaman Modal Menyeluruh Asean)
+tentang: Pengesahan Protocol To Amend The Asean Comprehensive Investment Agreement
+  (Protokol Untuk Mengubah Persetujuan Penanaman Modal Menyeluruh Asean)
+short_name: null
+status: berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41840/perpres-no-92-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/70993/Perpres%20Nomor%2092%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_92_2015_2015
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: perpres_92_2015_2015.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9c0408feb4228c2fdb07c96911752e56a48b7ae5f86e18b4f939a361927c7716
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-08-18'
+bpk:
+  id: 41840
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70993/Perpres%20Nomor%2092%20Tahun%202015.pdf
+    bpk_file_id: 70993
+    filename: Perpres Nomor 92 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_92_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9c0408feb4228c2fdb07c96911752e56a48b7ae5f86e18b4f939a361927c7716
+    bytes: 171785
+    archive_url: null
+  status_peraturan: null
+  tanggal_pengundangan: '2015-12-31'
+uji_materi: null

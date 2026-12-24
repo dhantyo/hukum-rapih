@@ -1,0 +1,78 @@
+id: perpres_45_2015
+akn: /akn/id/act/perpres/2015/45
+type: perpres
+number: '45'
+year: 2015
+title: Peraturan Presiden Nomor 45 Tahun 2015 tentang Kementerian Pertanian
+tentang: Kementerian Pertanian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-04-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41781/perpres-no-45-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/70550/Perpres%20Nomor%2045%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_45_2015_2015-04-22
+  kind: asli
+  source: official
+  date: '2015-04-22'
+  date_basis: tanggal_penetapan
+  text: perpres_45_2015_2015-04-22.txt
+  pasal_count: 58
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1db23fd7fa110ba842fe07ce23c6270978aa27c1211bfb1aa2e40684d159de42
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-04-22'
+tanggal_berlaku: '2015-04-22'
+lembaran_negara: 'LN.2015/NO.85, LL SETKAB : 28 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 41781
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70550/Perpres%20Nomor%2045%20Tahun%202015.pdf
+    bpk_file_id: 70550
+    filename: Perpres Nomor 45 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_45_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1db23fd7fa110ba842fe07ce23c6270978aa27c1211bfb1aa2e40684d159de42
+    bytes: 264661
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_117_2022
+      citation: PERPRES No. 117 Tahun 2022
+      tentang: Kementerian Pertanian
+      url: https://peraturan.bpk.go.id/Details/227049/perpres-no-117-tahun-2022
+      note: null
+    Diubah dengan:
+    - id: perpres_66_2021
+      citation: PERPRES No. 66 Tahun 2021
+      tentang: Badan Pangan Nasional
+      url: https://peraturan.bpk.go.id/Details/175819/perpres-no-66-tahun-2021
+      note: null
+    Mengubah sebagian:
+    - id: perpres_165_2014
+      citation: PERPRES No. 165 Tahun 2014
+      tentang: Penataan Tugas dan Fungsi Kabinet Kerja
+      url: https://peraturan.bpk.go.id/Details/41683/perpres-no-165-tahun-2014
+      note: null
+    - id: perpres_24_2010
+      citation: PERPRES No. 24 Tahun 2010
+      tentang: Kedudukan, Tugas, dan Fungsi Kementerian Negara Serta Susunan Organisasi,
+        Tugas, dan Fungsi Eselon I Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/41043/perpres-no-24-tahun-2010
+      note: null
+uji_materi: null

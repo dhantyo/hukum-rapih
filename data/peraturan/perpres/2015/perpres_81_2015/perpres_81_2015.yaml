@@ -1,0 +1,64 @@
+id: perpres_81_2015
+akn: /akn/id/act/perpres/2015/81
+type: perpres
+number: '81'
+year: 2015
+title: Peraturan Presiden Nomor 81 Tahun 2015 tentang Tata Cara Pemilihan dan Penetapan
+  Anggota Dewan Pengawas dan Anggota Direksi Serta Calon Anggota Pengganti Antarwaktu
+  Dewan Pengawas dan Direksi Badan Penyelenggara Jaminan Sosial
+tentang: Tata Cara Pemilihan dan Penetapan Anggota Dewan Pengawas dan Anggota Direksi
+  Serta Calon Anggota Pengganti Antarwaktu Dewan Pengawas dan Direksi Badan Penyelenggara
+  Jaminan Sosial
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-07-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41826/perpres-no-81-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/258228/Perpres%20Nomor%2081%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_81_2015_2015-07-09
+  kind: asli
+  source: official
+  date: '2015-07-09'
+  date_basis: tanggal_penetapan
+  text: perpres_81_2015_2015-07-09.txt
+  pasal_count: 38
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9a85e2d159e200723af0019352bec2e2a276fa4af1c2fce6d301d40c34d2c1b1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 24
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0051
+tanggal_pengundangan: '2015-07-09'
+tanggal_berlaku: '2015-07-09'
+lembaran_negara: 'LN.2015/NO.162, LL SETKAB : 33 HLM'
+subjek: KESEHATAN - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN
+  / DEWAN / STAF KHUSUS / TIM / PANITIA - STRUKTUR ORGANISASI
+bpk:
+  id: 41826
+  files:
+  - url: https://peraturan.bpk.go.id/Download/258228/Perpres%20Nomor%2081%20Tahun%202015.pdf
+    bpk_file_id: 258228
+    filename: Perpres Nomor 81 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_81_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9a85e2d159e200723af0019352bec2e2a276fa4af1c2fce6d301d40c34d2c1b1
+    bytes: 5380794
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

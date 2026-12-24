@@ -1,0 +1,62 @@
+id: perpres_78_2015
+akn: /akn/id/act/perpres/2015/78
+type: perpres
+number: '78'
+year: 2015
+title: Peraturan Presiden Nomor 78 Tahun 2015 tentang Kontingen Garuda Satuan Tugas
+  Helikopter MI-17 Tentara Nasional Indonesia pada Misi Pemeliharaan Perdamaian Perserikatan
+  Bangsa-Bangsa di Mali
+tentang: Kontingen Garuda Satuan Tugas Helikopter MI-17 Tentara Nasional Indonesia
+  pada Misi Pemeliharaan Perdamaian Perserikatan Bangsa-Bangsa di Mali
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-07-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41824/perpres-no-78-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/258223/Perpres%20Nomor%2078%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_78_2015_2015-07-03
+  kind: asli
+  source: official
+  date: '2015-07-03'
+  date_basis: tanggal_penetapan
+  text: perpres_78_2015_2015-07-03.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b62455d59b3219f9c939f57328963be2f8d9e0092737ef8af96ef4d688543b02
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 37
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9966
+    ocr_unknown_rate: 0.0405
+tanggal_pengundangan: '2015-07-06'
+tanggal_berlaku: '2015-07-06'
+lembaran_negara: 'LN.2015/NO.160, LL SETKAB : 6 HLM'
+subjek: HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 41824
+  files:
+  - url: https://peraturan.bpk.go.id/Download/258223/Perpres%20Nomor%2078%20Tahun%202015.pdf
+    bpk_file_id: 258223
+    filename: Perpres Nomor 78 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_78_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b62455d59b3219f9c939f57328963be2f8d9e0092737ef8af96ef4d688543b02
+    bytes: 1095678
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

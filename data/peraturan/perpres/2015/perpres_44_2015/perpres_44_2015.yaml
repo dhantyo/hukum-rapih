@@ -1,0 +1,73 @@
+id: perpres_44_2015
+akn: /akn/id/act/perpres/2015/44
+type: perpres
+number: '44'
+year: 2015
+title: Peraturan Presiden Nomor 44 Tahun 2015 tentang Kementerian Hukum dan Hak Asasi
+  Manusia
+tentang: Kementerian Hukum dan Hak Asasi Manusia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-04-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41780/perpres-no-44-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/70548/Perpres%20Nomor%2044%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_44_2015_2015-04-22
+  kind: asli
+  source: official
+  date: '2015-04-22'
+  date_basis: tanggal_penetapan
+  text: perpres_44_2015_2015-04-22.txt
+  pasal_count: 70
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bff351ef0e616445e897d0abb2cbea52cc87f1ef4f500c2bd3633086b45f73fd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-04-22'
+tanggal_berlaku: '2015-04-22'
+lembaran_negara: 'LN.2015/NO.84, LL SETKAB : 35 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 41780
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70548/Perpres%20Nomor%2044%20Tahun%202015.pdf
+    bpk_file_id: 70548
+    filename: Perpres Nomor 44 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_44_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bff351ef0e616445e897d0abb2cbea52cc87f1ef4f500c2bd3633086b45f73fd
+    bytes: 253823
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_18_2023
+      citation: PERPRES No. 18 Tahun 2023
+      tentang: Kementerian Hukum dan Hak Asasi Manusia
+      url: https://peraturan.bpk.go.id/Details/243747/perpres-no-18-tahun-2023
+      note: null
+    Mengubah sebagian:
+    - id: perpres_165_2014
+      citation: PERPRES No. 165 Tahun 2014
+      tentang: Penataan Tugas dan Fungsi Kabinet Kerja
+      url: https://peraturan.bpk.go.id/Details/41683/perpres-no-165-tahun-2014
+      note: null
+    - id: perpres_24_2010
+      citation: PERPRES No. 24 Tahun 2010
+      tentang: Kedudukan, Tugas, dan Fungsi Kementerian Negara Serta Susunan Organisasi,
+        Tugas, dan Fungsi Eselon I Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/41043/perpres-no-24-tahun-2010
+      note: null
+uji_materi: null

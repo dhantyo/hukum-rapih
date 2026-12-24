@@ -1,0 +1,68 @@
+id: perpres_88_2015
+akn: /akn/id/act/perpres/2015/88
+type: perpres
+number: '88'
+year: 2015
+title: Peraturan Presiden Nomor 88 Tahun 2015 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Pertahanan
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pertahanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-07-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41834/perpres-no-88-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/70962/Perpres%20Nomor%2088%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_88_2015_2015-07-31
+  kind: asli
+  source: official
+  date: '2015-07-31'
+  date_basis: tanggal_penetapan
+  text: perpres_88_2015_2015-07-31.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6438e2523683fd9439057dc34ad66202466f967e63d905bd37e8770a6c5c2b4f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-07-31'
+tanggal_berlaku: '2015-07-31'
+lembaran_negara: 'LN.2015/NO.177, LL SETKAB : 9 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41834
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70962/Perpres%20Nomor%2088%20Tahun%202015.pdf
+    bpk_file_id: 70962
+    filename: Perpres Nomor 88 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_88_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6438e2523683fd9439057dc34ad66202466f967e63d905bd37e8770a6c5c2b4f
+    bytes: 190113
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_104_2018
+      citation: PERPRES No. 104 Tahun 2018
+      tentang: Tunjangan Kinerja Pegawai Di Lingkungan Kementerian Pertahanan
+      url: https://peraturan.bpk.go.id/Details/97815/perpres-no-104-tahun-2018
+      note: null
+    Mencabut:
+    - id: perpres_74_2010
+      citation: PERPRES No. 74 Tahun 2010
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pertahanan
+      url: https://peraturan.bpk.go.id/Details/41078/perpres-no-74-tahun-2010
+      note: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: perpres_49_2015
+akn: /akn/id/act/perpres/2015/49
+type: perpres
+number: '49'
+year: 2015
+title: Peraturan Presiden Nomor 49 Tahun 2015 tentang Lembaga Penerbangan dan Antariksa
+  Nasional
+tentang: Lembaga Penerbangan dan Antariksa Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-04-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41785/perpres-no-49-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/70754/Perpres%20Nomor%2049%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_49_2015_2015-04-29
+  kind: asli
+  source: official
+  date: '2015-04-29'
+  date_basis: tanggal_penetapan
+  text: perpres_49_2015_2015-04-29.txt
+  pasal_count: 45
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0c9ac404f735c05276e1fac41500ef11e23fef8f2614c49714b01ad16ca4a5c2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-04-29'
+tanggal_berlaku: '2015-04-29'
+lembaran_negara: 'LN.2015/NO.91, LL SETKAB : 18 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 41785
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70754/Perpres%20Nomor%2049%20Tahun%202015.pdf
+    bpk_file_id: 70754
+    filename: Perpres Nomor 49 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_49_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0c9ac404f735c05276e1fac41500ef11e23fef8f2614c49714b01ad16ca4a5c2
+    bytes: 202841
+    archive_url: null
+  status_peraturan:
+    Mengubah sebagian:
+    - id: null
+      citation: Keppres No. 110 Tahun 2001
+      tentang: Unit Organisasi Dan Tugas Eselon I Lembaga Pemerintah Non Departemen
+      url: https://peraturan.bpk.go.id/Details/57352/keppres-no-110-tahun-2001-unit-organisasi-dan-tugas-eselon-i-lembaga-pemerintah
+      note: null
+    - id: null
+      citation: Keppres No. 103 Tahun 2001
+      tentang: Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata
+        Kerja Lembaga Pemerintah Non Departemen
+      url: https://peraturan.bpk.go.id/Details/57340/keppres-no-103-tahun-2001-kedudukan-tugas-fungsi-kewenangan-susunan-organisasi-d
+      note: null
+uji_materi: null
