@@ -1,0 +1,61 @@
+id: perpres_43_2024
+akn: /akn/id/act/perpres/2024/43
+type: perpres
+number: '43'
+year: 2024
+title: Peraturan Presiden Nomor 43 Tahun 2024 tentang Tunjangan Jabatan Fungsional
+  Analis Standardisasi
+tentang: Tunjangan Jabatan Fungsional Analis Standardisasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/281913/perpres-no-43-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/340846/Perpres%20Nomor%2043%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_43_2024_2024-03-27
+  kind: asli
+  source: official
+  date: '2024-03-27'
+  date_basis: tanggal_penetapan
+  text: perpres_43_2024_2024-03-27.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b1e3baf2ed26d6b6ffc6bbd94a591264c05f1e5544c98cef055224e935ad46cb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0153
+tanggal_pengundangan: '2024-03-27'
+tanggal_berlaku: '2024-03-27'
+lembaran_negara: 'LN 2024 (58) : 4 hlm.; jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 281913
+  files:
+  - url: https://peraturan.bpk.go.id/Download/340846/Perpres%20Nomor%2043%20Tahun%202024.pdf
+    bpk_file_id: 340846
+    filename: Perpres Nomor 43 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_43_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b1e3baf2ed26d6b6ffc6bbd94a591264c05f1e5544c98cef055224e935ad46cb
+    bytes: 397082
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

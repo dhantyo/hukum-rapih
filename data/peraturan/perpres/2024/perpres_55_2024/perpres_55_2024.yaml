@@ -1,0 +1,61 @@
+id: perpres_55_2024
+akn: /akn/id/act/perpres/2024/55
+type: perpres
+number: '55'
+year: 2024
+title: Peraturan Presiden Nomor 55 Tahun 2024 tentang Unit Pelaksana Teknis Daerah
+  Perlindungan Perempuan dan Anak
+tentang: Unit Pelaksana Teknis Daerah Perlindungan Perempuan dan Anak
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-04-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/283290/perpres-no-55-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/342281/Perpres%20Nomor%2055%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_55_2024_2024-04-22
+  kind: asli
+  source: official
+  date: '2024-04-22'
+  date_basis: tanggal_penetapan
+  text: perpres_55_2024_2024-04-22.txt
+  pasal_count: 34
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 58f49c6f4993ba0eb52710e408ef513a06417bf0a84d16488c368a246b14b2e1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0027
+tanggal_pengundangan: '2024-04-22'
+tanggal_berlaku: '2024-04-22'
+lembaran_negara: 'LN 2024 (73) : 17 hlm.; jdih.setneg.go.id'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA
+  / BADAN / ORGANISASI - KELUARGA, PERLINDUNGAN ANAK, PEREMPUAN / WANITA
+bpk:
+  id: 283290
+  files:
+  - url: https://peraturan.bpk.go.id/Download/342281/Perpres%20Nomor%2055%20Tahun%202024.pdf
+    bpk_file_id: 342281
+    filename: Perpres Nomor 55 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_55_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 58f49c6f4993ba0eb52710e408ef513a06417bf0a84d16488c368a246b14b2e1
+    bytes: 1632693
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

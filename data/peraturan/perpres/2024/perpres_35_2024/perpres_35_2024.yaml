@@ -1,0 +1,75 @@
+id: perpres_35_2024
+akn: /akn/id/act/perpres/2024/35
+type: perpres
+number: '35'
+year: 2024
+title: Peraturan Presiden Nomor 35 Tahun 2024 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Pekerjaan Umum dan Perumahan Rakyat
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pekerjaan Umum dan Perumahan
+  Rakyat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2024-03-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/279833/perpres-no-35-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/338572/Perpres%20Nomor%2035%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_35_2024_2024-03-13
+  kind: asli
+  source: official
+  date: '2024-03-13'
+  date_basis: tanggal_penetapan
+  text: perpres_35_2024_2024-03-13.txt
+  pasal_count: 15
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 54e48e21b88e4d32d7c5bbe915ee4bbc06dc13c3a5f24cb164a254038d16a78e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0078
+tanggal_pengundangan: '2024-03-13'
+tanggal_berlaku: '2024-03-13'
+lembaran_negara: 'LN 2024 (49) : 6 hlm.; jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 279833
+  files:
+  - url: https://peraturan.bpk.go.id/Download/338572/Perpres%20Nomor%2035%20Tahun%202024.pdf
+    bpk_file_id: 338572
+    filename: Perpres Nomor 35 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_35_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 54e48e21b88e4d32d7c5bbe915ee4bbc06dc13c3a5f24cb164a254038d16a78e
+    bytes: 708742
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_32_2025
+      citation: Perpres No. 32 Tahun 2025
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pekerjaan Umum
+      url: https://peraturan.bpk.go.id/Details/338444/perpres-no-32-tahun-2025
+      note: null
+    Mencabut:
+    - id: perpres_125_2018
+      citation: PERPRES No. 125 Tahun 2018
+      tentang: Tunjangan Kinerja Pegawai Di Lingkungan Kementerian Pekerjaan Umum
+        dan Perumahan Rakyat
+      url: https://peraturan.bpk.go.id/Details/97846/perpres-no-125-tahun-2018
+      note: null
+uji_materi: null

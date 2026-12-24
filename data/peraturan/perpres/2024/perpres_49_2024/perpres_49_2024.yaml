@@ -1,0 +1,60 @@
+id: perpres_49_2024
+akn: /akn/id/act/perpres/2024/49
+type: perpres
+number: '49'
+year: 2024
+title: Peraturan Presiden Nomor 49 Tahun 2024 tentang Strategi Nasional Perlindungan
+  Konsumen
+tentang: Strategi Nasional Perlindungan Konsumen
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-04-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/282422/perpres-no-49-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/341380/Perpres%20Nomor%2049%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_49_2024_2024-04-03
+  kind: asli
+  source: official
+  date: '2024-04-03'
+  date_basis: tanggal_penetapan
+  text: perpres_49_2024_2024-04-03.txt
+  pasal_count: 11
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b4e630407ee5c4dabe6451b041afdae5b77428b5d746e2696809b1b3dc00478d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 200
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0123
+tanggal_pengundangan: '2024-04-03'
+tanggal_berlaku: '2024-04-03'
+lembaran_negara: 'LN 2024 (66) : 7 hlm.; jdih.setneg.go.id'
+subjek: PERLINDUNGAN KONSUMEN
+bpk:
+  id: 282422
+  files:
+  - url: https://peraturan.bpk.go.id/Download/341380/Perpres%20Nomor%2049%20Tahun%202024.pdf
+    bpk_file_id: 341380
+    filename: Perpres Nomor 49 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_49_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b4e630407ee5c4dabe6451b041afdae5b77428b5d746e2696809b1b3dc00478d
+    bytes: 9907544
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,75 @@
+id: perpres_50_2024
+akn: /akn/id/act/perpres/2024/50
+type: perpres
+number: '50'
+year: 2024
+title: Peraturan Presiden Nomor 50 Tahun 2024 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Koperasi dan Usaha Kecil dan Menengah
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Koperasi dan Usaha Kecil
+  dan Menengah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/282692/perpres-no-50-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/341654/Perpres%20Nomor%2050%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_50_2024_2024-04-17
+  kind: asli
+  source: official
+  date: '2024-04-17'
+  date_basis: tanggal_penetapan
+  text: perpres_50_2024_2024-04-17.txt
+  pasal_count: 15
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8c467b8d78a8ba223e68e46b8cf094826646912697897c6e630005193a8da155
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0093
+tanggal_pengundangan: '2024-04-17'
+tanggal_berlaku: '2024-04-17'
+lembaran_negara: 'LN 2024 (68) : 7 hlm.; jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 282692
+  files:
+  - url: https://peraturan.bpk.go.id/Download/341654/Perpres%20Nomor%2050%20Tahun%202024.pdf
+    bpk_file_id: 341654
+    filename: Perpres Nomor 50 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_50_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8c467b8d78a8ba223e68e46b8cf094826646912697897c6e630005193a8da155
+    bytes: 1037466
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_92_2018
+      citation: PERPRES No. 92 Tahun 2018
+      tentang: Perubahan atas Peraturan Presiden Nomor 121 Tahun 2016 tentang Tunjangan
+        Kinerja Pegawai di Lingkungan Kementerian Koperasi dan Usaha Kecil dan Menengah
+      url: https://peraturan.bpk.go.id/Details/94747/perpres-no-92-tahun-2018
+      note: null
+    - id: perpres_121_2016
+      citation: PERPRES No. 121 Tahun 2016
+      tentang: Tunjangan Kinerja Pegawai Di Lingkungan Kementerian Koperasi Dan Usaha
+        Kecil Dan Menengah
+      url: https://peraturan.bpk.go.id/Details/41025/perpres-no-121-tahun-2016
+      note: null
+uji_materi: null

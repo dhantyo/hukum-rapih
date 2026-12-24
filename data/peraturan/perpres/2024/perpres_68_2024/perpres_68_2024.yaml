@@ -1,0 +1,61 @@
+id: perpres_68_2024
+akn: /akn/id/act/perpres/2024/68
+type: perpres
+number: '68'
+year: 2024
+title: Peraturan Presiden Nomor 68 Tahun 2024 tentang Kontribusi Pemerintah pada Organisasi
+  Internasional Nonpemerintah Bidang Kesehatan
+tentang: Kontribusi Pemerintah pada Organisasi Internasional Nonpemerintah Bidang
+  Kesehatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-07-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/290045/perpres-no-68-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/349314/Perpres%20Nomor%2068%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_68_2024_2024-07-02
+  kind: asli
+  source: official
+  date: '2024-07-02'
+  date_basis: tanggal_penetapan
+  text: perpres_68_2024_2024-07-02.txt
+  pasal_count: 11
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 95854db6c405a720b1390561b67d983aeeccb9abe11f403933a2dff84ca946ea
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.008
+tanggal_pengundangan: '2024-07-02'
+tanggal_berlaku: '2024-07-02'
+lembaran_negara: 'LN 2024 (97) : 7 hlm.; jdih.setneg.go.id'
+subjek: KESEHATAN - HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 290045
+  files:
+  - url: https://peraturan.bpk.go.id/Download/349314/Perpres%20Nomor%2068%20Tahun%202024.pdf
+    bpk_file_id: 349314
+    filename: Perpres Nomor 68 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_68_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 95854db6c405a720b1390561b67d983aeeccb9abe11f403933a2dff84ca946ea
+    bytes: 492724
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

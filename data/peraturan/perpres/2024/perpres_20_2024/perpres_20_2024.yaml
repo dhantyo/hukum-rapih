@@ -1,0 +1,89 @@
+id: perpres_20_2024
+akn: /akn/id/act/perpres/2024/20
+type: perpres
+number: '20'
+year: 2024
+title: Peraturan Presiden Nomor 20 Tahun 2024 tentang Perubahan Ketiga atas Peraturan
+  Presiden Nomor 52 Tahun 2010 tentang Susunan Organisasi dan Tata Kerja Kepolisian
+  Negara Republik Indonesia
+tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 52 Tahun 2010 tentang Susunan
+  Organisasi dan Tata Kerja Kepolisian Negara Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-02-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/277599/perpres-no-20-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/336210/Salinan%20Perpres%20Nomor%2020%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_20_2024_2024-02-12
+  kind: asli
+  source: official
+  date: '2024-02-12'
+  date_basis: tanggal_penetapan
+  text: perpres_20_2024_2024-02-12.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 855069093e34df76cff05b0dbb3808f970fd9fae00fcb63330c702e0bdb66594
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0136
+tanggal_pengundangan: '2024-02-12'
+tanggal_berlaku: '2024-02-12'
+lembaran_negara: LN 2024 (33); 4 hlm
+subjek: STRUKTUR ORGANISASI
+bpk:
+  id: 277599
+  files:
+  - url: https://peraturan.bpk.go.id/Download/336210/Salinan%20Perpres%20Nomor%2020%20Tahun%202024.pdf
+    bpk_file_id: 336210
+    filename: Salinan Perpres Nomor 20 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_20_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 855069093e34df76cff05b0dbb3808f970fd9fae00fcb63330c702e0bdb66594
+    bytes: 462162
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_90_2024
+      citation: Perpres No. 90 Tahun 2024
+      tentang: Perubahan Keempat atas Peraturan Presiden Nomor 52 Tahun 2010 tentang
+        Susunan Organisasi dan Tata Kerja Kepolisian Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/296572/perpres-no-90-tahun-2024
+      note: null
+    - id: perpres_122_2024
+      citation: Perpres No. 122 Tahun 2024
+      tentang: Perubahan Kelima atas Peraturan Presiden Nomor 52 Tahun 2010 tentang
+        Susunan Organisasi dan Tata Kerja Kepolisian Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/304499/perpres-no-122-tahun-2024
+      note: null
+    Mengubah:
+    - id: perpres_52_2010
+      citation: PERPRES No. 52 Tahun 2010
+      tentang: Susunan Organisasi dan Tata Kerja Kepolisian Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/41109/perpres-no-52-tahun-2010
+      note: 'Ketentuan ayat (5) Pasal 20 dalam Peraturan Presiden Nomor 52 Tahun 2010
+        tentang Susunan Organisasi dan Tata Kerja Kepolisian Negara Republik Indonesia
+        yang telah beberapa kali diubah dengan Peraturan Presiden: a. Nomor 5 Tahun
+        2017 tentang Perubahan atas Peraturan Presiden Nomor 52 Tahun 2010 tentang
+        Susunan Organisasi dan Tata Kerja Kepolisian Negara Republik Indonesia (Lembaran
+        Negara Republik Indonesia Tahun 2017 Nomor 15; b. Nomor 54 Tahun 2022 tentang
+        Perubahan Kedua atas Peraturan Presiden Nomor 52 Tahun 2010 tentang Susunan
+        Organisasi dan Tata Kerja Kepolisian Negara Republik Indonesia (Lembaran Negara
+        Republik Indonesia Tahun 2022 Nomor 89)'
+uji_materi: null
