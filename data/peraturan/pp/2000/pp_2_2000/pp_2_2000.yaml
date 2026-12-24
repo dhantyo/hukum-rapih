@@ -1,0 +1,72 @@
+id: pp_2_2000
+akn: /akn/id/act/pp/2000/2
+type: pp
+number: '2'
+year: 2000
+title: Peraturan Pemerintah Nomor 2 Tahun 2000 tentang Penggabungan Perusahaan Perseroan
+  (Persero) PT. Industri Soda Indonesia ke dalam Perusahaan Perseroan (Persero) PT.
+  Garam
+tentang: Penggabungan Perusahaan Perseroan (Persero) PT. Industri Soda Indonesia ke
+  dalam Perusahaan Perseroan (Persero) PT. Garam
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-01-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53140/pp-no-2-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42518/PP%20No.2%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_2000_2000-01-28
+  kind: asli
+  source: official
+  date: '2000-01-28'
+  date_basis: tanggal_penetapan
+  text: pp_2_2000_2000-01-28.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 193d3de1757ad1693e9bfeb286f3e229ce107b2552228e1c3a666237bf6a46aa
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9952
+tanggal_pengundangan: '2000-01-28'
+tanggal_berlaku: '2000-01-28'
+lembaran_negara: 'LN. 2000/No. 6, LL SETNEG : 4 HLM'
+subjek: BUMN
+bpk:
+  id: 53140
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42518/PP%20No.2%20TH%202000.pdf
+    bpk_file_id: 42518
+    filename: PP No.2 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_2_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 193d3de1757ad1693e9bfeb286f3e229ce107b2552228e1c3a666237bf6a46aa
+    bytes: 55518
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_69_2008
+      citation: PP No. 69 Tahun 2008
+      tentang: Pencabutan Peraturan Pemerintah Nomor 2 Tahun 2000 Tentang Penggabungan
+        Perusahaan Perseroan Persero PT Industri Soda Indonesia Ke Dalam Perusahaan
+        Perseroan Persero PT Garam
+      url: https://peraturan.bpk.go.id/Details/4886/pp-no-69-tahun-2008
+      note: null
+    Mencabut:
+    - id: pp_32_1978
+      citation: PP No. 32 Tahun 1978
+      tentang: Pengalihan Bentuk Perusahan Negara Soda Menjadi Perusahaan Perseroan
+        (Persero)
+      url: https://peraturan.bpk.go.id/Details/67019/pp-no-32-tahun-1978
+      note: null
+uji_materi: null

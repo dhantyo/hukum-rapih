@@ -1,0 +1,56 @@
+id: pp_83_1999
+akn: /akn/id/act/pp/1999/83
+type: pp
+number: '83'
+year: 1999
+title: Peraturan Pemerintah Nomor 83 Tahun 1999 tentang Kerjasama Antara Pemerintah
+  Dan Bank Umum Dalam Rangka Pembiayaan Kredit Usaha Tani
+tentang: Kerjasama Antara Pemerintah Dan Bank Umum Dalam Rangka Pembiayaan Kredit
+  Usaha Tani
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-10-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54585/pp-no-83-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/44007/PP%20No.%2083%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_83_1999_1999-10-07
+  kind: asli
+  source: official
+  date: '1999-10-07'
+  date_basis: tanggal_penetapan
+  text: pp_83_1999_1999-10-07.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 225fdacbd426572c27ec033136ba7e1daa5c5a571480fea668dd53b58039af3b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_pengundangan: '1999-10-07'
+tanggal_berlaku: '1999-10-07'
+lembaran_negara: 'LN. 1999 No. 188 , TLN No. 3908, LL SETNEG : 4 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN - PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 54585
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44007/PP%20No.%2083%20th%201999.pdf
+    bpk_file_id: 44007
+    filename: PP No. 83 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_83_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 225fdacbd426572c27ec033136ba7e1daa5c5a571480fea668dd53b58039af3b
+    bytes: 31266
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

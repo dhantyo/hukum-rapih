@@ -1,0 +1,70 @@
+id: pp_14_2000
+akn: /akn/id/act/pp/2000/14
+type: pp
+number: '14'
+year: 2000
+title: Peraturan Pemerintah Nomor 14 Tahun 2000 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Departemen Perhubungan
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+  Perhubungan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-02-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53169/pp-no-14-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42547/PP%20No.14%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_2000_2000-02-23
+  kind: asli
+  source: official
+  date: '2000-02-23'
+  date_basis: tanggal_penetapan
+  text: pp_14_2000_2000-02-23.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6d11c1947b21180fdc7d63a79f8fd49fb59b18a31923d37f14a37ef3381116c4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_pengundangan: '2000-02-23'
+tanggal_berlaku: '2000-02-23'
+lembaran_negara: 'LN. 2000 No. 27, TLN No. 3940, LL SETNEG : 3 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 53169
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42547/PP%20No.14%20TH%202000.pdf
+    bpk_file_id: 42547
+    filename: PP No.14 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_14_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6d11c1947b21180fdc7d63a79f8fd49fb59b18a31923d37f14a37ef3381116c4
+    bytes: 60176
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_6_2009
+      citation: PP No. 6 Tahun 2009
+      tentang: Jenis dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Departemen Perhubungan
+      url: https://peraturan.bpk.go.id/Details/4916/pp-no-6-tahun-2009
+      note: null
+    Diubah dengan:
+    - id: pp_27_2005
+      citation: PP No. 27 Tahun 2005
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 14 Tahun 2000 Tentang Tarif
+        Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Perhubungan
+      url: https://peraturan.bpk.go.id/Details/49458/pp-no-27-tahun-2005
+      note: null
+uji_materi: null

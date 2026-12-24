@@ -1,0 +1,66 @@
+id: pp_82_1999
+akn: /akn/id/act/pp/1999/82
+type: pp
+number: '82'
+year: 1999
+title: Peraturan Pemerintah Nomor 82 Tahun 1999 tentang Angkutan Di Perairan
+tentang: Angkutan Di Perairan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1999-10-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54581/pp-no-82-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/44002/PP%20No.%2082%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_82_1999_1999-10-05
+  kind: asli
+  source: official
+  date: '1999-10-05'
+  date_basis: tanggal_penetapan
+  text: pp_82_1999_1999-10-05.txt
+  pasal_count: 98
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: be01588b9c73bff41e1584eb0694304ed39bb00195c36888dab03f2100d004f4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+tanggal_pengundangan: '1999-10-05'
+tanggal_berlaku: '1999-10-05'
+lembaran_negara: 'LN. 1999 No. 187 , TLN No. 3907, LL SETNEG : 62 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 54581
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44002/PP%20No.%2082%20th%201999.pdf
+    bpk_file_id: 44002
+    filename: PP No. 82 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_82_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: be01588b9c73bff41e1584eb0694304ed39bb00195c36888dab03f2100d004f4
+    bytes: 174047
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_20_2010
+      citation: PP No. 20 Tahun 2010
+      tentang: Angkutan Di Perairan
+      url: https://peraturan.bpk.go.id/Details/5028/pp-no-20-tahun-2010
+      note: null
+    Mencabut:
+    - id: pp_17_1988
+      citation: PP No. 17 Tahun 1988
+      tentang: Penyelenggaraan Dan Pengusahaan Angkutan Laut
+      url: https://peraturan.bpk.go.id/Details/63881/pp-no-17-tahun-1988
+      note: null
+uji_materi: null

@@ -1,0 +1,87 @@
+id: pp_79_1999
+akn: /akn/id/act/pp/1999/79
+type: pp
+number: '79'
+year: 1999
+title: Peraturan Pemerintah Nomor 79 Tahun 1999 tentang Perubahan Kedua Atas Peraturan
+  Pemerintah Nomor 48 Tahun 1994 Tentang Pembayaran Pajak Penghasilan Atas Penghasilan
+  Dari Pengalihan Hak Atas Tanah Dan/Atau Bangunan
+tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 48 Tahun 1994 Tentang Pembayaran
+  Pajak Penghasilan Atas Penghasilan Dari Pengalihan Hak Atas Tanah Dan/Atau Bangunan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1999-09-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54569/pp-no-79-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43990/PP%20No.%2079%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_79_1999_1999-09-30
+  kind: asli
+  source: official
+  date: '1999-09-30'
+  date_basis: tanggal_penetapan
+  text: pp_79_1999_1999-09-30.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8ecaa6ce70d9f00e0d7f2e091ae7b3284aaf79255cf8365872a9284df60a75ec
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+tanggal_pengundangan: '1999-09-30'
+tanggal_berlaku: '1999-09-30'
+lembaran_negara: 'LN. 1999 No. 170 , TLN No. 3891, LL SETNEG : 6 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 54569
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43990/PP%20No.%2079%20th%201999.pdf
+    bpk_file_id: 43990
+    filename: PP No. 79 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_79_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8ecaa6ce70d9f00e0d7f2e091ae7b3284aaf79255cf8365872a9284df60a75ec
+    bytes: 41196
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_34_2016
+      citation: PP No. 34 Tahun 2016
+      tentang: Pajak Penghasilan Atas Penghasilan Dari Pengalihan Hak Atas Tanah dan/atau
+        Bangunan dan Perjanjian Pengikatan Jual Beli atas Tanah dan/atau Bangunan
+        Beserta Perubahannya
+      url: https://peraturan.bpk.go.id/Details/5755/pp-no-34-tahun-2016
+      note: null
+    Diubah dengan:
+    - id: pp_71_2008
+      citation: PP No. 71 Tahun 2008
+      tentang: Perubahan Ketiga Atas Peraturan Pemerintah Nomor 48 Tahun 1994 Tentang
+        Pembayaran Pajak Penghasilan Atas Penghasilan Dari Pengalihan Hak Atas Tanah
+        Dan Atau Bangunan
+      url: https://peraturan.bpk.go.id/Details/4888/pp-no-71-tahun-2008
+      note: null
+    Mengubah:
+    - id: pp_27_1996
+      citation: PP No. 27 Tahun 1996
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 48 Tahun 1994 Tentang Pembayaran
+        Pajak Penghasilan Atas Penghasilan Dari Pengalihan Hak Atas Tanah Dan/Atau
+        Bangunan
+      url: https://peraturan.bpk.go.id/Details/56573/pp-no-27-tahun-1996
+      note: null
+    - id: pp_48_1994
+      citation: PP No. 48 Tahun 1994
+      tentang: Pembayaran Pajak Penghasilan Atas Penghasilan Dari Pengalihan Hak Atas
+        Tanah Dan/Atau Bangunan
+      url: https://peraturan.bpk.go.id/Details/57288/pp-no-48-tahun-1994
+      note: null
+uji_materi: null

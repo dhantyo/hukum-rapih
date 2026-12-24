@@ -1,0 +1,55 @@
+id: pp_65_1999
+akn: /akn/id/act/pp/1999/65
+type: pp
+number: '65'
+year: 1999
+title: Peraturan Pemerintah Nomor 65 Tahun 1999 tentang Tata Cara Pemeriksaan Kekayaan
+  Penyelenggara Negara
+tentang: Tata Cara Pemeriksaan Kekayaan Penyelenggara Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-07-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54394/pp-no-65-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43814/PP%20No.%2065%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_65_1999_1999-07-14
+  kind: asli
+  source: official
+  date: '1999-07-14'
+  date_basis: tanggal_penetapan
+  text: pp_65_1999_1999-07-14.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 67cf3fb4d2d04e88e0775c8caa338e9289dec9ba7084b40de382ee1a9c6c3bfc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+tanggal_pengundangan: '1999-07-14'
+tanggal_berlaku: '1999-07-14'
+lembaran_negara: 'LN. 1999 No. 126 , TLN No. 3836, LL SETNEG : 10 HLM'
+subjek: TINDAK PIDANA KORUPSI, PENCEGAHAN KORUPSI
+bpk:
+  id: 54394
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43814/PP%20No.%2065%20th%201999.pdf
+    bpk_file_id: 43814
+    filename: PP No. 65 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_65_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 67cf3fb4d2d04e88e0775c8caa338e9289dec9ba7084b40de382ee1a9c6c3bfc
+    bytes: 46212
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

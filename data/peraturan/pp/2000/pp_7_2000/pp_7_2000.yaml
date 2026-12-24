@@ -1,0 +1,54 @@
+id: pp_7_2000
+akn: /akn/id/act/pp/2000/7
+type: pp
+number: '7'
+year: 2000
+title: Peraturan Pemerintah Nomor 7 Tahun 2000 tentang Kepelautan
+tentang: Kepelautan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-02-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53151/pp-no-7-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42529/PP%20No.7%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_2000_2000-02-21
+  kind: asli
+  source: official
+  date: '2000-02-21'
+  date_basis: tanggal_penetapan
+  text: pp_7_2000_2000-02-21.txt
+  pasal_count: 48
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ee51785c29746022eb8afcef3581ab9f66f1db9f79dff3814a6b3750329342f9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '2000-02-21'
+tanggal_berlaku: '2000-02-21'
+lembaran_negara: 'LN. 2000 No. 13, TLN No. 3929, LL SETNEG : 19 HLM'
+subjek: JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 53151
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42529/PP%20No.7%20TH%202000.pdf
+    bpk_file_id: 42529
+    filename: PP No.7 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_7_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ee51785c29746022eb8afcef3581ab9f66f1db9f79dff3814a6b3750329342f9
+    bytes: 111130
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

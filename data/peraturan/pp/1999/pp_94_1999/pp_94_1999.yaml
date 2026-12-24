@@ -1,0 +1,61 @@
+id: pp_94_1999
+akn: /akn/id/act/pp/1999/94
+type: pp
+number: '94'
+year: 1999
+title: Peraturan Pemerintah Nomor 94 Tahun 1999 tentang Perusahaan Umum (Perum) Jasa
+  Tirta II
+tentang: Perusahaan Umum (Perum) Jasa Tirta II
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1999-10-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54611/pp-no-94-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/44036/PP%20No.%2094%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_94_1999_1999-10-13
+  kind: asli
+  source: official
+  date: '1999-10-13'
+  date_basis: tanggal_penetapan
+  text: pp_94_1999_1999-10-13.txt
+  pasal_count: 72
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6b54e67a4e0a9611934b17b63545f8030fc55a4e0d55c687ad3e8fc19a185de3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1999-10-13'
+tanggal_berlaku: '1999-10-13'
+lembaran_negara: 'LN. 1999 No. 203 , LL SETNEG : 36 HLM'
+subjek: BUMN
+bpk:
+  id: 54611
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44036/PP%20No.%2094%20th%201999.pdf
+    bpk_file_id: 44036
+    filename: PP No. 94 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_94_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6b54e67a4e0a9611934b17b63545f8030fc55a4e0d55c687ad3e8fc19a185de3
+    bytes: 87308
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2010
+      citation: PP No. 7 Tahun 2010
+      tentang: Perusahaan Umum (Perum) Jasa Tirta II
+      url: https://peraturan.bpk.go.id/Details/5014/pp-no-7-tahun-2010
+      note: null
+uji_materi: null

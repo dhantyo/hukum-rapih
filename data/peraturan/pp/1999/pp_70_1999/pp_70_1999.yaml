@@ -1,0 +1,57 @@
+id: pp_70_1999
+akn: /akn/id/act/pp/1999/70
+type: pp
+number: '70'
+year: 1999
+title: Peraturan Pemerintah Nomor 70 Tahun 1999 tentang Pemindahan Ibukota Daerah
+  Kebupaten Simalungun Dari Wilayah Daerah Kota Pematang Siantar Ke Kecamatan Raya
+  Di Wilayah Daerah Kabupaten Simalungun
+tentang: Pemindahan Ibukota Daerah Kebupaten Simalungun Dari Wilayah Daerah Kota Pematang
+  Siantar Ke Kecamatan Raya Di Wilayah Daerah Kabupaten Simalungun
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-07-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54408/pp-no-70-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43829/PP%20No.%2070%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_70_1999_1999-07-28
+  kind: asli
+  source: official
+  date: '1999-07-28'
+  date_basis: tanggal_penetapan
+  text: pp_70_1999_1999-07-28.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 87d7dca12a027866a0a221051edb125186548a2d7459572dd4c0fdc648af0a68
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1999-07-28'
+tanggal_berlaku: '1999-07-28'
+lembaran_negara: 'LN. 1999 No. 132 , TLN No. 3868, LL SETNEG : 5 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 54408
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43829/PP%20No.%2070%20th%201999.pdf
+    bpk_file_id: 43829
+    filename: PP No. 70 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_70_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 87d7dca12a027866a0a221051edb125186548a2d7459572dd4c0fdc648af0a68
+    bytes: 33591
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

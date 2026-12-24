@@ -1,0 +1,63 @@
+id: pp_93_1999
+akn: /akn/id/act/pp/1999/93
+type: pp
+number: '93'
+year: 1999
+title: Peraturan Pemerintah Nomor 93 Tahun 1999 tentang Perusahaan Umum (Perum) Jasa
+  Tirta I
+tentang: Perusahaan Umum (Perum) Jasa Tirta I
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1999-10-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54610/pp-no-93-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/44035/PP%20No.%2093%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_93_1999_1999-10-13
+  kind: asli
+  source: official
+  date: '1999-10-13'
+  date_basis: tanggal_penetapan
+  text: pp_93_1999_1999-10-13.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9dc72c2ed20c43f76539f229e518352777219b9f130cba6db7075a906836de22
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 9
+    word_coverage: 0.9994
+tanggal_pengundangan: '1999-10-13'
+tanggal_berlaku: '1999-10-13'
+lembaran_negara: 'LN. 1999 No. 202 , LL SETNEG : 35 HLM'
+subjek: BUMN
+bpk:
+  id: 54610
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44035/PP%20No.%2093%20th%201999.pdf
+    bpk_file_id: 44035
+    filename: PP No. 93 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_93_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9dc72c2ed20c43f76539f229e518352777219b9f130cba6db7075a906836de22
+    bytes: 84422
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_46_2010
+      citation: PP No. 46 Tahun 2010
+      tentang: Perusahaan Umum Perum Jasa Tirta I
+      url: https://peraturan.bpk.go.id/Details/5062/pp-no-46-tahun-2010
+      note: null
+uji_materi: null

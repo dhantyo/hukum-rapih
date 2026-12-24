@@ -1,0 +1,55 @@
+id: pp_69_1999
+akn: /akn/id/act/pp/1999/69
+type: pp
+number: '69'
+year: 1999
+title: Peraturan Pemerintah Nomor 69 Tahun 1999 tentang Label Dan Iklan Pangan
+tentang: Label Dan Iklan Pangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-07-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54404/pp-no-69-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43825/PP%20No.%2069%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_69_1999_1999-07-21
+  kind: asli
+  source: official
+  date: '1999-07-21'
+  date_basis: tanggal_penetapan
+  text: pp_69_1999_1999-07-21.txt
+  pasal_count: 64
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fbab85924171abeebe8787a755a529ccf64297af6a04baeea79e66750d77155b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1999-07-21'
+tanggal_berlaku: '1999-07-21'
+lembaran_negara: 'LN. 1999 No. 131 , TLN No. 3867, LL SETNEG : 15 HLM'
+subjek: PERS, POS, DAN PERIKLANAN - KESEHATAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN
+bpk:
+  id: 54404
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43825/PP%20No.%2069%20th%201999.pdf
+    bpk_file_id: 43825
+    filename: PP No. 69 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_69_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fbab85924171abeebe8787a755a529ccf64297af6a04baeea79e66750d77155b
+    bytes: 88637
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

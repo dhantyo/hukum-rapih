@@ -1,0 +1,65 @@
+id: pp_89_1999
+akn: /akn/id/act/pp/1999/89
+type: pp
+number: '89'
+year: 1999
+title: Peraturan Pemerintah Nomor 89 Tahun 1999 tentang Penggabungan Perusahaan Perseroan
+  (Persero) PT Perusahaan Hotel Dan Tourist Nasional (Natour Ltd) Ke Dalam Perusahaan
+  Perseroan (Persero) PT Hotel Indonesia Internasional
+tentang: Penggabungan Perusahaan Perseroan (Persero) PT Perusahaan Hotel Dan Tourist
+  Nasional (Natour Ltd) Ke Dalam Perusahaan Perseroan (Persero) PT Hotel Indonesia
+  Internasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-10-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54600/pp-no-89-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/44025/PP%20No.%2089%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_89_1999_1999-10-13
+  kind: asli
+  source: official
+  date: '1999-10-13'
+  date_basis: tanggal_penetapan
+  text: pp_89_1999_1999-10-13.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 310e5f2f2c9edb8d44d4cc1325abf0ef47bd1a1f1f8c8d935a93248637c706cb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_pengundangan: '1999-10-13'
+tanggal_berlaku: '1999-10-13'
+lembaran_negara: 'LN. 1999 , LL SETNEG : 5 HLM'
+subjek: BUMN
+bpk:
+  id: 54600
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44025/PP%20No.%2089%20th%201999.pdf
+    bpk_file_id: 44025
+    filename: PP No. 89 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_89_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 310e5f2f2c9edb8d44d4cc1325abf0ef47bd1a1f1f8c8d935a93248637c706cb
+    bytes: 30420
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_4_1973
+      citation: PP No. 4 Tahun 1973
+      tentang: Penyertaan Modal Negara Republik Indonesia Dalam Perusahaan Perseroan
+        Terbatas "Perusahaan Hotel Dan Tourist Nasional" ("Natour Ltd")
+      url: https://peraturan.bpk.go.id/Details/68069/pp-no-4-tahun-1973
+      note: null
+uji_materi: null

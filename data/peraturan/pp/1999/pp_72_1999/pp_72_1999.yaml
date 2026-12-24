@@ -1,0 +1,57 @@
+id: pp_72_1999
+akn: /akn/id/act/pp/1999/72
+type: pp
+number: '72'
+year: 1999
+title: Peraturan Pemerintah Nomor 72 Tahun 1999 tentang Penangguhan Mulai Berlakunya
+  Peraturan Pemerintah Nomor 26 Tahun 1999 Tentang Tarif Atas Jenis Penerimaan Negara
+  Bukan Pajak Yang Berlaku Pada Departemen Kehakiman
+tentang: Penangguhan Mulai Berlakunya Peraturan Pemerintah Nomor 26 Tahun 1999 Tentang
+  Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Kehakiman
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-07-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54414/pp-no-72-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43835/PP%20No.%2072%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_72_1999_1999-07-30
+  kind: asli
+  source: official
+  date: '1999-07-30'
+  date_basis: tanggal_penetapan
+  text: pp_72_1999_1999-07-30.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e82d344d7d960196e5dc011f62434d5270f20f0a292e9a8d7c4113c9e485b8a8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9953
+tanggal_pengundangan: '1999-07-30'
+tanggal_berlaku: '1999-07-30'
+lembaran_negara: 'LN. 1999 No. 134 , TLN No. 3870, LL SETNEG : 3 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 54414
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43835/PP%20No.%2072%20th%201999.pdf
+    bpk_file_id: 43835
+    filename: PP No. 72 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_72_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e82d344d7d960196e5dc011f62434d5270f20f0a292e9a8d7c4113c9e485b8a8
+    bytes: 30839
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

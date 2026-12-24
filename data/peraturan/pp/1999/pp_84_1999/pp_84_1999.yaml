@@ -1,0 +1,55 @@
+id: pp_84_1999
+akn: /akn/id/act/pp/1999/84
+type: pp
+number: '84'
+year: 1999
+title: Peraturan Pemerintah Nomor 84 Tahun 1999 tentang Perubahan Batas Wilayah Kota
+  Bukittinggi Dan Kabupaten Agam
+tentang: Perubahan Batas Wilayah Kota Bukittinggi Dan Kabupaten Agam
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-10-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54588/pp-no-84-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/44010/PP%20No.%2084%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_84_1999_1999-10-07
+  kind: asli
+  source: official
+  date: '1999-10-07'
+  date_basis: tanggal_penetapan
+  text: pp_84_1999_1999-10-07.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7598ec2df971b5fcf4fc7c0d2b79d761a1cedd8fd9f2f9a2355bfd89d28b27fd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '1999-10-07'
+tanggal_berlaku: '1999-10-07'
+lembaran_negara: 'LN. 1999 No. 189 , TLN No. 3909, LL SETNEG : 15 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 54588
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44010/PP%20No.%2084%20th%201999.pdf
+    bpk_file_id: 44010
+    filename: PP No. 84 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_84_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7598ec2df971b5fcf4fc7c0d2b79d761a1cedd8fd9f2f9a2355bfd89d28b27fd
+    bytes: 56878
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

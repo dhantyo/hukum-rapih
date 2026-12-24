@@ -1,0 +1,57 @@
+id: pp_4_2000
+akn: /akn/id/act/pp/2000/4
+type: pp
+number: '4'
+year: 2000
+title: Peraturan Pemerintah Nomor 4 Tahun 2000 tentang Pengurangan Penyertaan Modal
+  Negara Republik Indonesia Pada Perusahaan Perseroan (Persero) PT Tambang Batubara
+  Bukit Asam
+tentang: Pengurangan Penyertaan Modal Negara Republik Indonesia Pada Perusahaan Perseroan
+  (Persero) PT Tambang Batubara Bukit Asam
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-02-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53145/pp-no-4-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42523/PP%20No.4%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_2000_2000-02-21
+  kind: asli
+  source: official
+  date: '2000-02-21'
+  date_basis: tanggal_penetapan
+  text: pp_4_2000_2000-02-21.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0d5664d50754b9f2166026af5439f2d9e61d35784d5201cdf4a10ee0598e4802
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9953
+tanggal_pengundangan: '2000-02-21'
+tanggal_berlaku: '2000-02-21'
+lembaran_negara: 'LN. 2000 No. 10, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 53145
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42523/PP%20No.4%20TH%202000.pdf
+    bpk_file_id: 42523
+    filename: PP No.4 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_4_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0d5664d50754b9f2166026af5439f2d9e61d35784d5201cdf4a10ee0598e4802
+    bytes: 55897
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

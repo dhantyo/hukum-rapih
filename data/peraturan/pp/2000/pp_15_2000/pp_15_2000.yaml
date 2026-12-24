@@ -1,0 +1,56 @@
+id: pp_15_2000
+akn: /akn/id/act/pp/2000/15
+type: pp
+number: '15'
+year: 2000
+title: Peraturan Pemerintah Nomor 15 Tahun 2000 tentang Pemindahan Ibukota Kabupaten
+  Jayapura Dari Kota Jayapura Ke Wilayah Sentani Di Kabupaten Jayapura
+tentang: Pemindahan Ibukota Kabupaten Jayapura Dari Kota Jayapura Ke Wilayah Sentani
+  Di Kabupaten Jayapura
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-03-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53171/pp-no-15-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42549/PP%20No.15%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_2000_2000-03-10
+  kind: asli
+  source: official
+  date: '2000-03-10'
+  date_basis: tanggal_penetapan
+  text: pp_15_2000_2000-03-10.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6729050af4b42a93419f3af9e86b74a2dd9ab7cb0ef19163cf50d720d1c50a1a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9953
+tanggal_pengundangan: '2000-03-10'
+tanggal_berlaku: '2000-03-10'
+lembaran_negara: 'LN. 2000 No. 31, LL SETNEG : 4 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 53171
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42549/PP%20No.15%20TH%202000.pdf
+    bpk_file_id: 42549
+    filename: PP No.15 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_15_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6729050af4b42a93419f3af9e86b74a2dd9ab7cb0ef19163cf50d720d1c50a1a
+    bytes: 55728
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

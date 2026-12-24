@@ -1,0 +1,65 @@
+id: pp_11_2000
+akn: /akn/id/act/pp/2000/11
+type: pp
+number: '11'
+year: 2000
+title: Peraturan Pemerintah Nomor 11 Tahun 2000 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Kertas Leces
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Kertas Leces
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-02-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53160/pp-no-11-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42538/PP%20No.11%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_2000_2000-02-21
+  kind: asli
+  source: official
+  date: '2000-02-21'
+  date_basis: tanggal_penetapan
+  text: pp_11_2000_2000-02-21.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 64a5a7b42d1f5e04ff2a3a1841ea9d6f0250cde98b62c25acbe3456f8e51f34d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9951
+tanggal_pengundangan: '2000-02-21'
+tanggal_berlaku: '2000-02-21'
+lembaran_negara: 'LN. 2000 No. 21, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 53160
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42538/PP%20No.11%20TH%202000.pdf
+    bpk_file_id: 42538
+    filename: PP No.11 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_11_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 64a5a7b42d1f5e04ff2a3a1841ea9d6f0250cde98b62c25acbe3456f8e51f34d
+    bytes: 55819
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_34_2013
+      citation: PP No. 34 Tahun 2013
+      tentang: Pencabutan Peraturan Pemerintah Nomor 11 Tahun 2000 Tentang Penambahan
+        Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan
+        Perseroan Persero PT Kertas Leces
+      url: https://peraturan.bpk.go.id/Details/5366/pp-no-34-tahun-2013
+      note: null
+uji_materi: null

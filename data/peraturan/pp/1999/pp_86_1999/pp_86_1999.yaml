@@ -1,0 +1,65 @@
+id: pp_86_1999
+akn: /akn/id/act/pp/1999/86
+type: pp
+number: '86'
+year: 1999
+title: Peraturan Pemerintah Nomor 86 Tahun 1999 tentang Perubahan Nama Kota Ujung
+  Pandang Menjadi Kota Makassar Dalam Wilayah Propinsi Sulawesi Selatan
+tentang: Perubahan Nama Kota Ujung Pandang Menjadi Kota Makassar Dalam Wilayah Propinsi
+  Sulawesi Selatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-10-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54593/pp-no-86-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/44018/PP%20No.%2086%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_86_1999_1999-10-13
+  kind: asli
+  source: official
+  date: '1999-10-13'
+  date_basis: tanggal_penetapan
+  text: pp_86_1999_1999-10-13.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3446d66fd54fb1053b0a024d051479a99c02442ddf59673216e7a5a15632b7a2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9953
+tanggal_pengundangan: '1999-10-13'
+tanggal_berlaku: '1999-10-13'
+lembaran_negara: 'LN. 1999 No. 193 , LL SETNEG : 5 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 54593
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44018/PP%20No.%2086%20th%201999.pdf
+    bpk_file_id: 44018
+    filename: PP No. 86 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_86_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3446d66fd54fb1053b0a024d051479a99c02442ddf59673216e7a5a15632b7a2
+    bytes: 30825
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Dengan berlakunya PP No. 86 Tahun 1999, Pasal 3 Peraturan Pemerintah
+        Nomor 51 Tahun 1971 tentang Perubahan Batas-batas Daerah Kotamadya Makassar
+        dan Kabupaten-kabupaten Gowa, Maros, dan Pangkajene, dan Kepulauan dalam Lingkungan
+        dinyatakan tidak berlaku. Daerah Propnsi Sulawesi Selatan
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

@@ -1,0 +1,56 @@
+id: pp_88_1999
+akn: /akn/id/act/pp/1999/88
+type: pp
+number: '88'
+year: 1999
+title: Peraturan Pemerintah Nomor 88 Tahun 1999 tentang Tata Cara Pengalihan Dokumen
+  Perusahaan Ke Dalam Mikrofilm Atau Media Lainnya Dan Legalisasi
+tentang: Tata Cara Pengalihan Dokumen Perusahaan Ke Dalam Mikrofilm Atau Media Lainnya
+  Dan Legalisasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-10-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54598/pp-no-88-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/44023/PP%20No.%2088%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_88_1999_1999-10-13
+  kind: asli
+  source: official
+  date: '1999-10-13'
+  date_basis: tanggal_penetapan
+  text: pp_88_1999_1999-10-13.txt
+  pasal_count: 18
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f98514cf3756967a46df7455df9c68592346c39eb8ddacadba28601949558412
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9984
+tanggal_pengundangan: '1999-10-13'
+tanggal_berlaku: '1999-10-13'
+lembaran_negara: 'LN. 1999 No. 195 , TLN No. 3913, LL SETNEG : 9 HLM'
+subjek: ARSIP - ILMU PENGETAHUAN DAN TEKNOLOGI
+bpk:
+  id: 54598
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44023/PP%20No.%2088%20th%201999.pdf
+    bpk_file_id: 44023
+    filename: PP No. 88 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_88_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f98514cf3756967a46df7455df9c68592346c39eb8ddacadba28601949558412
+    bytes: 46301
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

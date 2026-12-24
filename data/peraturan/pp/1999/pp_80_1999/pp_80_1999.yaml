@@ -1,0 +1,61 @@
+id: pp_80_1999
+akn: /akn/id/act/pp/1999/80
+type: pp
+number: '80'
+year: 1999
+title: Peraturan Pemerintah Nomor 80 Tahun 1999 tentang Kawasan Siap Bangun Dan Lingkungan
+  Siap Bangun Yang Berdiri Sendiri
+tentang: Kawasan Siap Bangun Dan Lingkungan Siap Bangun Yang Berdiri Sendiri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1999-09-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54574/pp-no-80-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43995/PP%20No.%2080%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_80_1999_1999-09-30
+  kind: asli
+  source: official
+  date: '1999-09-30'
+  date_basis: tanggal_penetapan
+  text: pp_80_1999_1999-09-30.txt
+  pasal_count: 60
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 10d35be739b6766bb576ef4efbb6ef8cd41ce921927ae5b7b775ac5f98fe1772
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1999-09-30'
+tanggal_berlaku: '1999-09-30'
+lembaran_negara: 'LN. 1999 No. 171 , TLN No. 3892, LL SETNEG : 20 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 54574
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43995/PP%20No.%2080%20th%201999.pdf
+    bpk_file_id: 43995
+    filename: PP No. 80 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_80_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 10d35be739b6766bb576ef4efbb6ef8cd41ce921927ae5b7b775ac5f98fe1772
+    bytes: 106076
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_14_2016
+      citation: PP No. 14 Tahun 2016
+      tentang: Penyelenggaraan Perumahan dan Kawasan Permukiman
+      url: https://peraturan.bpk.go.id/Details/5735/pp-no-14-tahun-2016
+      note: null
+uji_materi: null

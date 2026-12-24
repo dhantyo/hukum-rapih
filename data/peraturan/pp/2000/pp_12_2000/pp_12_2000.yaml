@@ -1,0 +1,68 @@
+id: pp_12_2000
+akn: /akn/id/act/pp/2000/12
+type: pp
+number: '12'
+year: 2000
+title: Peraturan Pemerintah Nomor 12 Tahun 2000 tentang Pencarian Dan Pertolongan
+tentang: Pencarian Dan Pertolongan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-02-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53163/pp-no-12-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42541/PP%20No.12%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_2000_2000-02-23
+  kind: asli
+  source: official
+  date: '2000-02-23'
+  date_basis: tanggal_penetapan
+  text: pp_12_2000_2000-02-23.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5cea7836219547a9c7115cd82abc9b1f50128e9999ba9f35acc77e3a6bea272a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '2000-02-23'
+tanggal_berlaku: '2000-02-23'
+lembaran_negara: 'LN. 2000 No. 25, TLN No. 3938, LL SETNEG : 7 HLM'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA - TRANSPORTASI
+  DARAT / LAUT / UDARA
+bpk:
+  id: 53163
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42541/PP%20No.12%20TH%202000.pdf
+    bpk_file_id: 42541
+    filename: PP No.12 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_12_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5cea7836219547a9c7115cd82abc9b1f50128e9999ba9f35acc77e3a6bea272a
+    bytes: 73650
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_36_2006
+      citation: PP No. 36 Tahun 2006
+      tentang: Pencarian Dan Pertolongan
+      url: https://peraturan.bpk.go.id/Details/49140/pp-no-36-tahun-2006
+      note: null
+    Mencabut:
+    - id: pp_12_1972
+      citation: PP No. 12 Tahun 1972
+      tentang: Pencabutan Peraturan Pemerintah Nomor 54 Tahun 1951 Tentang Dinas Pencari
+        Pemberi Pertolongan Untuk Kapalkapal Laut Dan Udara Yang Mendapat Kecelakaan
+      url: https://peraturan.bpk.go.id/Details/68571/pp-no-12-tahun-1972
+      note: null
+uji_materi: null

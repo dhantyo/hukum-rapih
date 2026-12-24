@@ -1,0 +1,67 @@
+id: pp_81_1999
+akn: /akn/id/act/pp/1999/81
+type: pp
+number: '81'
+year: 1999
+title: Peraturan Pemerintah Nomor 81 Tahun 1999 tentang Pengamanan Rokok Bagi Kesehatan
+tentang: Pengamanan Rokok Bagi Kesehatan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1999-10-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54579/pp-no-81-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/44000/PP%20No.%2081%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_81_1999_1999-10-05
+  kind: asli
+  source: official
+  date: '1999-10-05'
+  date_basis: tanggal_penetapan
+  text: pp_81_1999_1999-10-05.txt
+  pasal_count: 42
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ad30433e9accc6e86138846325cf85d94e822fdfc8fea9d17048424255538d9a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1999-10-05'
+tanggal_berlaku: '1999-10-05'
+lembaran_negara: 'LN. 1999 No. 186 , TLN No. 3906, LL SETNEG : 19 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 54579
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44000/PP%20No.%2081%20th%201999.pdf
+    bpk_file_id: 44000
+    filename: PP No. 81 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_81_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ad30433e9accc6e86138846325cf85d94e822fdfc8fea9d17048424255538d9a
+    bytes: 73898
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_19_2003
+      citation: PP No. 19 Tahun 2003
+      tentang: Pengamanan Rokok Bagi Kesehatan
+      url: https://peraturan.bpk.go.id/Details/52180/pp-no-19-tahun-2003
+      note: null
+    Diubah dengan:
+    - id: pp_38_2000
+      citation: PP No. 38 Tahun 2000
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 81 Tahun 1999 Tentang Pengamanan
+        Rokok Bagi Kesehatan
+      url: https://peraturan.bpk.go.id/Details/53246/pp-no-38-tahun-2000
+      note: null
+uji_materi: null

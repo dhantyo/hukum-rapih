@@ -1,0 +1,64 @@
+id: pp_90_1999
+akn: /akn/id/act/pp/1999/90
+type: pp
+number: '90'
+year: 1999
+title: Peraturan Pemerintah Nomor 90 Tahun 1999 tentang Pengabungan Perusahaan Perseroan
+  (Persero) PT Industri Sandang I Ke Dalam Perusahaan Perseroan (Persero) PT Industri
+  Sandang II
+tentang: Pengabungan Perusahaan Perseroan (Persero) PT Industri Sandang I Ke Dalam
+  Perusahaan Perseroan (Persero) PT Industri Sandang II
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-10-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54602/pp-no-90-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/44027/PP%20No.%2090%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_90_1999_1999-10-13
+  kind: asli
+  source: official
+  date: '1999-10-13'
+  date_basis: tanggal_penetapan
+  text: pp_90_1999_1999-10-13.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 57c6b0492ec827e74455093cd3dae7eef360d693fc5fec83deac1e470d2ea33e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9953
+tanggal_pengundangan: '1999-10-13'
+tanggal_berlaku: '1999-10-13'
+lembaran_negara: 'LN. 1999 No. 199, LL SETNEG : 5 HLM'
+subjek: BUMN
+bpk:
+  id: 54602
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44027/PP%20No.%2090%20th%201999.pdf
+    bpk_file_id: 44027
+    filename: PP No. 90 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_90_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 57c6b0492ec827e74455093cd3dae7eef360d693fc5fec83deac1e470d2ea33e
+    bytes: 30275
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_2_1977
+      citation: PP No. 2 Tahun 1977
+      tentang: Pengalihan Bentuk Perusahaan Negara Industri Sandang Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/67065/pp-no-2-tahun-1977
+      note: null
+uji_materi: null

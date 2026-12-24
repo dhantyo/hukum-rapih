@@ -1,0 +1,57 @@
+id: pp_75_1999
+akn: /akn/id/act/pp/1999/75
+type: pp
+number: '75'
+year: 1999
+title: Peraturan Pemerintah Nomor 75 Tahun 1999 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Industri Sandang II
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Industri Sandang II
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-09-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54422/pp-no-75-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43844/PP%20No.%2075%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_75_1999_1999-09-03
+  kind: asli
+  source: official
+  date: '1999-09-03'
+  date_basis: tanggal_penetapan
+  text: pp_75_1999_1999-09-03.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ccb43576a35f31cdb0e93c85efb5ebbd73f5bdbbcf8ad1d79241031cac4cf526
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.995
+tanggal_pengundangan: '1999-09-03'
+tanggal_berlaku: '1999-09-03'
+lembaran_negara: 'LN. 1999 No. 151 , LL SETNEG : 5 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 54422
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43844/PP%20No.%2075%20th%201999.pdf
+    bpk_file_id: 43844
+    filename: PP No. 75 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_75_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ccb43576a35f31cdb0e93c85efb5ebbd73f5bdbbcf8ad1d79241031cac4cf526
+    bytes: 30021
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
