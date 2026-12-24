@@ -1,0 +1,67 @@
+id: pp_51_1998
+akn: /akn/id/act/pp/1998/51
+type: pp
+number: '51'
+year: 1998
+title: Peraturan Pemerintah Nomor 51 Tahun 1998 tentang Provisi Sumber Daya Hutan
+tentang: Provisi Sumber Daya Hutan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-04-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55116/pp-no-51-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44562/PP%20No.%2051%20tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_1998_1998-04-20
+  kind: asli
+  source: official
+  date: '1998-04-20'
+  date_basis: tanggal_penetapan
+  text: pp_51_1998_1998-04-20.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 72df1a6d9427efe3002bb5c015e9eb7a072375c2bab67f36657c3f1f9f9a83dc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_pengundangan: '1998-04-20'
+tanggal_berlaku: '1998-04-20'
+lembaran_negara: 'LN. 1998 No.84, TLN No. 3759, LL Setkab : 6 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 55116
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44562/PP%20No.%2051%20tahun%201998.pdf
+    bpk_file_id: 44562
+    filename: PP No. 51 tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_51_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 72df1a6d9427efe3002bb5c015e9eb7a072375c2bab67f36657c3f1f9f9a83dc
+    bytes: 36915
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_2021
+      citation: PP No. 23 Tahun 2021
+      tentang: Penyelenggaraan Kehutanan
+      url: https://peraturan.bpk.go.id/Details/161853/pp-no-23-tahun-2021
+      note: null
+    Diubah sebagian dengan:
+    - id: pp_59_1998
+      citation: PP No. 59 Tahun 1998
+      tentang: Tarif Jasa Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Kehutanan Dan Perkebunan
+      url: https://peraturan.bpk.go.id/Details/55304/pp-no-59-tahun-1998
+      note: null
+uji_materi: null

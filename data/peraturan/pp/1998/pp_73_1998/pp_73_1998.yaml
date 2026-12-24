@@ -1,0 +1,93 @@
+id: pp_73_1998
+akn: /akn/id/act/pp/1998/73
+type: pp
+number: '73'
+year: 1998
+title: Peraturan Pemerintah Nomor 73 Tahun 1998 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 70 Tahun 1992 Tentang Bank Umum Sebagaimana Telah Beberapa Kali Diubah Terakhir
+  Dengan Peraturan Pemerintah Nomor 54 Tahun 1998
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 70 Tahun 1992 Tentang Bank Umum
+  Sebagaimana Telah Beberapa Kali Diubah Terakhir Dengan Peraturan Pemerintah Nomor
+  54 Tahun 1998
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-09-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55375/pp-no-73-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44819/PP%20No.%2073%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_73_1998_1998-09-25
+  kind: asli
+  source: official
+  date: '1998-09-25'
+  date_basis: tanggal_penetapan
+  text: pp_73_1998_1998-09-25.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 79b0e4f8b6bb4414466afab5402c2ca71f23e96ce2e2af4705bf13e15515f6fd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1998-09-25'
+tanggal_berlaku: '1998-09-25'
+lembaran_negara: 'LN. 1998 No. 163, TLN No. 3782, LL Setkab : 6 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 55375
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44819/PP%20No.%2073%20Tahun%201998.pdf
+    bpk_file_id: 44819
+    filename: PP No. 73 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_73_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 79b0e4f8b6bb4414466afab5402c2ca71f23e96ce2e2af4705bf13e15515f6fd
+    bytes: 33604
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_30_1999
+      citation: PP No. 30 Tahun 1999
+      tentang: Pencabutan Peraturan Pemerintah Nomor 70 Tahun 1992 Tentang Bank Umum
+        Sebagaimana Telah Beberapa Kali Diubah Terakhir Dengan Peraturan Pemerintah
+        Nomor 73 Tahun 1998, Peraturan Pemerintah Nomor 71 Tahun 1992 Tentang Bank
+        Perkreditan Rakyat, Dan Peraturan Pemerintah Nomor 72 Tahun 1992 Tentang Bank
+        Berdasarkan Prinsip Bagi Hasil.
+      url: https://peraturan.bpk.go.id/Details/54290/pp-no-30-tahun-1999
+      note: null
+    Mengubah:
+    - id: pp_54_1998
+      citation: PP No. 54 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 70 Tahun 1992 Tentang Bank
+        Umum Sebagaimana Telah Beberapa Kali Diubah Terakhir Dengan Peraturan Pemerintah
+        Nomor 38 Tahun 1998
+      url: https://peraturan.bpk.go.id/Details/55170/pp-no-54-tahun-1998
+      note: null
+    - id: pp_38_1998
+      citation: PP No. 38 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 70 Tahun 1992 Tentang Bank
+        Umum Sebagaimana Telah Diubah Dengan Peraturan Pemerintah Nomor 60 Tahun 1996
+      url: https://peraturan.bpk.go.id/Details/55061/pp-no-38-tahun-1998
+      note: null
+    - id: pp_60_1996
+      citation: PP No. 60 Tahun 1996
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 70 Tahun 1992 Tentang Bank
+        Umum
+      url: https://peraturan.bpk.go.id/Details/56763/pp-no-60-tahun-1996
+      note: null
+    - id: pp_70_1992
+      citation: PP No. 70 Tahun 1992
+      tentang: Bank Umum
+      url: https://peraturan.bpk.go.id/Details/57922/pp-no-70-tahun-1992
+      note: null
+uji_materi: null

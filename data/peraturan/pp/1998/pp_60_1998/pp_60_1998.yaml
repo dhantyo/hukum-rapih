@@ -1,0 +1,57 @@
+id: pp_60_1998
+akn: /akn/id/act/pp/1998/60
+type: pp
+number: '60'
+year: 1998
+title: Peraturan Pemerintah Nomor 60 Tahun 1998 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Bank Ekspor Impor Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Bank Ekspor Impor Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-05-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55306/pp-no-60-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44748/PP%20No.%2060%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_60_1998_1998-05-07
+  kind: asli
+  source: official
+  date: '1998-05-07'
+  date_basis: tanggal_penetapan
+  text: pp_60_1998_1998-05-07.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 258436e08ee71eecfd668601c0139c0e81148ab8b60e8ba833462e11bd528022
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9941
+tanggal_pengundangan: '1998-05-07'
+tanggal_berlaku: '1998-05-07'
+lembaran_negara: 'LN. 1998 No. 95, LL Setkab : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 55306
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44748/PP%20No.%2060%20Tahun%201998.pdf
+    bpk_file_id: 44748
+    filename: PP No. 60 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_60_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 258436e08ee71eecfd668601c0139c0e81148ab8b60e8ba833462e11bd528022
+    bytes: 29354
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

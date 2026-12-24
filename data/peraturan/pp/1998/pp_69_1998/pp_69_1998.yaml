@@ -1,0 +1,63 @@
+id: pp_69_1998
+akn: /akn/id/act/pp/1998/69
+type: pp
+number: '69'
+year: 1998
+title: Peraturan Pemerintah Nomor 69 Tahun 1998 tentang Prasarana Dan Sarana Kereta
+  Api
+tentang: Prasarana Dan Sarana Kereta Api
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-08-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55364/pp-no-69-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44808/PP%20No.%2069%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_69_1998_1998-08-20
+  kind: asli
+  source: official
+  date: '1998-08-20'
+  date_basis: tanggal_penetapan
+  text: pp_69_1998_1998-08-20.txt
+  pasal_count: 79
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 881ab8d74b2d9a440c4336ceafd5e64d8396d617ac8c23f3c9b39c4f5d1a0f97
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 35->26 26->37
+    word_coverage: 0.9995
+tanggal_pengundangan: '1998-08-20'
+tanggal_berlaku: '1998-08-20'
+lembaran_negara: 'LN. 1998 No. 113, TLN No. 3777, LL Setkab : 36 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 55364
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44808/PP%20No.%2069%20Tahun%201998.pdf
+    bpk_file_id: 44808
+    filename: PP No. 69 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_69_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 881ab8d74b2d9a440c4336ceafd5e64d8396d617ac8c23f3c9b39c4f5d1a0f97
+    bytes: 106831
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_56_2009
+      citation: PP No. 56 Tahun 2009
+      tentang: Penyelenggaraan Perkeretaapian
+      url: https://peraturan.bpk.go.id/Details/4982/pp-no-56-tahun-2009
+      note: null
+uji_materi: null

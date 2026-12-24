@@ -1,0 +1,76 @@
+id: pp_49_1998
+akn: /akn/id/act/pp/1998/49
+type: pp
+number: '49'
+year: 1998
+title: Peraturan Pemerintah Nomor 49 Tahun 1998 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 15 Tahun 1994 Tentang Pengangkatan Pegawai Negeri Sipil Dalam Jabatan Struktural
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 15 Tahun 1994 Tentang Pengangkatan
+  Pegawai Negeri Sipil Dalam Jabatan Struktural
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-04-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55102/pp-no-49-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44548/PP%20No.%2049%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_49_1998_1998-04-13
+  kind: asli
+  source: official
+  date: '1998-04-13'
+  date_basis: tanggal_penetapan
+  text: pp_49_1998_1998-04-13.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4d6c3b246f48734ba4a7b301e7964df12571f66e5a18d7a229e2d3ff1996ab56
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9947
+tanggal_pengundangan: '1998-04-13'
+tanggal_berlaku: '1998-04-13'
+lembaran_negara: 'LN. 1998 No. 81, TLN No. 3757, LL Setkab : 4 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 55102
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44548/PP%20No.%2049%20Tahun%201998.pdf
+    bpk_file_id: 44548
+    filename: PP No. 49 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_49_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4d6c3b246f48734ba4a7b301e7964df12571f66e5a18d7a229e2d3ff1996ab56
+    bytes: 31030
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_100_2000
+      citation: PP No. 100 Tahun 2000
+      tentang: Pengangkatan Pegawai Negeri Sipil Dalam Jabatan Struktural
+      url: https://peraturan.bpk.go.id/Details/53669/pp-no-100-tahun-2000
+      note: null
+    Diubah dengan:
+    - id: pp_67_1998
+      citation: PP No. 67 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 15 Tahun 1994 Tentang Pengangkatan
+        Pegawai Negeri Sipil Dalam Jabatan Struktural Sebagaimana Telah Diubah Dengan
+        Peraturan Pemerintah Nomor 49 Tahun 1998
+      url: https://peraturan.bpk.go.id/Details/55360/pp-no-67-tahun-1998
+      note: null
+    Mengubah:
+    - id: pp_15_1994
+      citation: PP No. 15 Tahun 1994
+      tentang: Pengangkatan Pegawai Negeri Sipil Dalam Jabatan Struktural
+      url: https://peraturan.bpk.go.id/Details/57194/pp-no-15-tahun-1994
+      note: null
+uji_materi: null

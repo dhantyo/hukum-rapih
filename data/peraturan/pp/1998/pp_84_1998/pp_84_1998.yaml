@@ -1,0 +1,55 @@
+id: pp_84_1998
+akn: /akn/id/act/pp/1998/84
+type: pp
+number: '84'
+year: 1998
+title: Peraturan Pemerintah Nomor 84 Tahun 1998 tentang Program Rekapitalasi Bank
+  Umum
+tentang: Program Rekapitalasi Bank Umum
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56045/pp-no-84-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/45524/PP%20No.%2084%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_84_1998_1998-12-31
+  kind: asli
+  source: official
+  date: '1998-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_84_1998_1998-12-31.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8c5f026487352e3a36723ec58ef65d5f626b56ffaf271ed96f5028d9cbc59df4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+tanggal_pengundangan: '1998-12-31'
+tanggal_berlaku: '1998-12-31'
+lembaran_negara: 'LN. 1998 No. 197, TLN No. 3799, LL Setkab : 5 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 56045
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45524/PP%20No.%2084%20Tahun%201998.pdf
+    bpk_file_id: 45524
+    filename: PP No. 84 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_84_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8c5f026487352e3a36723ec58ef65d5f626b56ffaf271ed96f5028d9cbc59df4
+    bytes: 34536
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

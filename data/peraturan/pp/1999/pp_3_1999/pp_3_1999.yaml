@@ -1,0 +1,57 @@
+id: pp_3_1999
+akn: /akn/id/act/pp/1999/3
+type: pp
+number: '3'
+year: 1999
+title: Peraturan Pemerintah Nomor 3 Tahun 1999 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Pengerukan Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Pengerukan Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-01-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54130/pp-no-3-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43540/PP%20No.%203%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1999_1999-01-08
+  kind: asli
+  source: official
+  date: '1999-01-08'
+  date_basis: tanggal_penetapan
+  text: pp_3_1999_1999-01-08.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 48d4cec8781e1d70e75bae1de0ba331dd7b287e8914fa10b6605c9c0b9d556a8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9945
+tanggal_pengundangan: '1999-01-08'
+tanggal_berlaku: '1999-01-08'
+lembaran_negara: 'LN. 1999 No. 7 , LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 54130
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43540/PP%20No.%203%20th%201999.pdf
+    bpk_file_id: 43540
+    filename: PP No. 3 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_3_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 48d4cec8781e1d70e75bae1de0ba331dd7b287e8914fa10b6605c9c0b9d556a8
+    bytes: 29423
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

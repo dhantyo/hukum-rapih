@@ -1,0 +1,69 @@
+id: pp_4_1999
+akn: /akn/id/act/pp/1999/4
+type: pp
+number: '4'
+year: 1999
+title: Peraturan Pemerintah Nomor 4 Tahun 1999 tentang Penyertaan Modal Negara Republik
+  Indonesia Ke Dalam Modal Bank Pembangunan Daerah Daerah Istimewa Aceh, Bank Pembangunan
+  Daerah Sumatera Utara, Bank Pembangunan Daerah Bengkulu, Bank Pembangunan Daerah
+  Lampung, Bank Pembangunan Daerah Kalimantan Barat, Bank Pembangunan Daerah Kalimantan
+  Timur, Bank Pembangunan Daerah Sulawesi Utara, Bank Pembangunan Daerah Sulawesi
+  Tengah, Bank Pembangunan Daerah Nusa Tenggara Barat, Bank Pembangunan Daerah Nusa
+  Tenggara Timur, PT Bank Lippo Tbk, Dan PT Bank Sembada Artanugroho Dalam Rangka
+  Program Rekapitalisasi Bank Umum
+tentang: Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Bank Pembangunan
+  Daerah Daerah Istimewa Aceh, Bank Pembangunan Daerah Sumatera Utara, Bank Pembangunan
+  Daerah Bengkulu, Bank Pembangunan Daerah Lampung, Bank Pembangunan Daerah Kalimantan
+  Barat, Bank Pembangunan Daerah Kalimantan Timur, Bank Pembangunan Daerah Sulawesi
+  Utara, Bank Pembangunan Daerah Sulawesi Tengah, Bank Pembangunan Daerah Nusa Tenggara
+  Barat, Bank Pembangunan Daerah Nusa Tenggara Timur, PT Bank Lippo Tbk, Dan PT Bank
+  Sembada Artanugroho Dalam Rangka Program Rekapitalisasi Bank Umum
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-01-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54132/pp-no-4-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43542/PP%20No.%204%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1999_1999-01-18
+  kind: asli
+  source: official
+  date: '1999-01-18'
+  date_basis: tanggal_penetapan
+  text: pp_4_1999_1999-01-18.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6c01c7d1c9b1139e81edc7f0746e9e8a259f733587a82b8b9f6591fdb5e3a4a9
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9968
+tanggal_pengundangan: '1999-01-18'
+tanggal_berlaku: '1999-01-18'
+lembaran_negara: 'LN. 1999 No. 9 , LL SETNEG : 5 HLM'
+subjek: BUMD / BADAN USAHA MILIK DAERAH - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 54132
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43542/PP%20No.%204%20th%201999.pdf
+    bpk_file_id: 43542
+    filename: PP No. 4 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_4_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6c01c7d1c9b1139e81edc7f0746e9e8a259f733587a82b8b9f6591fdb5e3a4a9
+    bytes: 46602
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

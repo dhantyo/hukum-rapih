@@ -1,0 +1,75 @@
+id: pp_5_1999
+akn: /akn/id/act/pp/1999/5
+type: pp
+number: '5'
+year: 1999
+title: Peraturan Pemerintah Nomor 5 Tahun 1999 tentang Pegawai Negeri Sipil Yang Menjadi
+  Anggota Partai Politik
+tentang: Pegawai Negeri Sipil Yang Menjadi Anggota Partai Politik
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1999-01-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54133/pp-no-5-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43543/PP%20No.%205%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1999_1999-01-26
+  kind: asli
+  source: official
+  date: '1999-01-26'
+  date_basis: tanggal_penetapan
+  text: pp_5_1999_1999-01-26.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: deca1cc5a1b92c0c9a350995d6d5f7133efd55fa4f0f4eb6b9e5e4bafe46b13f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_pengundangan: '1999-01-26'
+tanggal_berlaku: '1999-01-26'
+lembaran_negara: 'LN. 1999 No. 11 , TLN No. 3801, LL SETNEG : 5 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 54133
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43543/PP%20No.%205%20th%201999.pdf
+    bpk_file_id: 43543
+    filename: PP No. 5 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_5_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: deca1cc5a1b92c0c9a350995d6d5f7133efd55fa4f0f4eb6b9e5e4bafe46b13f
+    bytes: 58277
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_37_2004
+      citation: PP No. 37 Tahun 2004
+      tentang: Larangan Pegawai Negeri Sipil Menjadi Anggota Partai Politik
+      url: https://peraturan.bpk.go.id/Details/65701/pp-no-37-tahun-2004
+      note: null
+    Diubah dengan:
+    - id: pp_12_1999
+      citation: PP No. 12 Tahun 1999
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 5 Tahun 1999 Tentang Pegawai
+        Negeri Sipil Yang Menjadi Anggota Partai Politik
+      url: https://peraturan.bpk.go.id/Details/54225/pp-no-12-tahun-1999
+      note: null
+    Mencabut:
+    - id: pp_6_1970
+      citation: PP No. 6 Tahun 1970
+      tentang: Pengaturan Kehidupan Politik Pejabat-Pejabat Negeri Dalam Rangka Pembinaan
+        Sistim Kepegawaian Negeri Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/69611/pp-no-6-tahun-1970
+      note: null
+uji_materi: null

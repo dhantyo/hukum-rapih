@@ -1,0 +1,53 @@
+id: pp_77_1998
+akn: /akn/id/act/pp/1998/77
+type: pp
+number: '77'
+year: 1998
+title: Peraturan Pemerintah Nomor 77 Tahun 1998 tentang Pembentukan Kota Administratif
+  Bima
+tentang: Pembentukan Kota Administratif Bima
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-10-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55386/pp-no-77-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44830/PP%20No.%2077%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_77_1998_1998-10-22
+  kind: asli
+  source: official
+  date: '1998-10-22'
+  date_basis: tanggal_penetapan
+  text: pp_77_1998_1998-10-22.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 30eff7de1dc3f21b5b1764a896282e0b3339f5c1caa910ea33dc27d907b93617
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+lembaran_negara: 'LN. 1998 , LL Setkab : 10 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 55386
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44830/PP%20No.%2077%20Tahun%201998.pdf
+    bpk_file_id: 44830
+    filename: PP No. 77 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_77_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 30eff7de1dc3f21b5b1764a896282e0b3339f5c1caa910ea33dc27d907b93617
+    bytes: 38263
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

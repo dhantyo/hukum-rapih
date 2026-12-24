@@ -1,0 +1,70 @@
+id: pp_74_1998
+akn: /akn/id/act/pp/1998/74
+type: pp
+number: '74'
+year: 1998
+title: Peraturan Pemerintah Nomor 74 Tahun 1998 tentang Penetapan Besarnya Nilai Jual
+  Kena Pajak Untuk Penghitungan Pajak Bumi Dan Bangunan
+tentang: Penetapan Besarnya Nilai Jual Kena Pajak Untuk Penghitungan Pajak Bumi Dan
+  Bangunan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-09-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55377/pp-no-74-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44821/PP%20No.%2074%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_74_1998_1998-09-30
+  kind: asli
+  source: official
+  date: '1998-09-30'
+  date_basis: tanggal_penetapan
+  text: pp_74_1998_1998-09-30.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6b4a498187ec490b3529dbb5c03b93bdb850818b0660abdc2d81e1bc42dbe89e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_pengundangan: '1998-09-30'
+tanggal_berlaku: '1998-09-30'
+lembaran_negara: 'LN. 1998 No. 170, TLN No. 3785, LL Setkab : 4 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 55377
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44821/PP%20No.%2074%20Tahun%201998.pdf
+    bpk_file_id: 44821
+    filename: PP No. 74 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_74_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6b4a498187ec490b3529dbb5c03b93bdb850818b0660abdc2d81e1bc42dbe89e
+    bytes: 36184
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_46_2000
+      citation: PP No. 46 Tahun 2000
+      tentang: Penetapan Besarnya Nilai Jual Kena Pajak Untuk Perhitungan Pajak Bumi
+        Dan Bangunan
+      url: https://peraturan.bpk.go.id/Details/53310/pp-no-46-tahun-2000
+      note: null
+    Mencabut:
+    - id: pp_48_1997
+      citation: PP No. 48 Tahun 1997
+      tentang: Penetapan Besarnya Nilai Jual Kena Pajak Untuk Penghitungan Pajak Bumi
+        Dan Bangunan
+      url: https://peraturan.bpk.go.id/Details/56387/pp-no-48-tahun-1997
+      note: null
+uji_materi: null

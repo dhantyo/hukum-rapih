@@ -1,0 +1,67 @@
+id: pp_62_1998
+akn: /akn/id/act/pp/1998/62
+type: pp
+number: '62'
+year: 1998
+title: Peraturan Pemerintah Nomor 62 Tahun 1998 tentang Penyerahan Sebagian Urusan
+  Pemerintahan Di Bidang Kehutanan Kepada Daerah
+tentang: Penyerahan Sebagian Urusan Pemerintahan Di Bidang Kehutanan Kepada Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-06-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55348/pp-no-62-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44792/PP%20No.%2062%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_62_1998_1998-06-23
+  kind: asli
+  source: official
+  date: '1998-06-23'
+  date_basis: tanggal_penetapan
+  text: pp_62_1998_1998-06-23.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 03cf4517372897f30453c05f22648773c35be4737c856808fa21c674765ddaca
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1998-06-23'
+tanggal_berlaku: '1998-06-23'
+lembaran_negara: 'LN. 1998 No. 106 TLN No. 3769, LL Setkab : 15 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 55348
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44792/PP%20No.%2062%20Tahun%201998.pdf
+    bpk_file_id: 44792
+    filename: PP No. 62 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_62_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 03cf4517372897f30453c05f22648773c35be4737c856808fa21c674765ddaca
+    bytes: 67880
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_28_1985
+      citation: PP No. 28 Tahun 1985
+      tentang: Perlindungan Hutan
+      url: https://peraturan.bpk.go.id/Details/64604/pp-no-28-tahun-1985
+      note: null
+    - id: pp_64_1957
+      citation: PP No. 64 Tahun 1957
+      tentang: Penyerahan Sebagian dari Urusan Pemerintah Pusat dilapangan Perikanan
+        Laut, Kehutanan dan Karet Rakyat kepada Daerah-Daerah Swatantra Tingkat I
+      url: https://peraturan.bpk.go.id/Details/76912/pp-no-64-tahun-1957
+      note: null
+uji_materi: null

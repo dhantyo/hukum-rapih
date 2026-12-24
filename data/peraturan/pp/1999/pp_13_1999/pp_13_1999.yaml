@@ -1,0 +1,55 @@
+id: pp_13_1999
+akn: /akn/id/act/pp/1999/13
+type: pp
+number: '13'
+year: 1999
+title: Peraturan Pemerintah Nomor 13 Tahun 1999 tentang Penjualan Saham Negara Republik
+  Indonesia Pada PT Indofood Tbk.
+tentang: Penjualan Saham Negara Republik Indonesia Pada PT Indofood Tbk.
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-02-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54229/pp-no-13-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43626/PP%20No.%2013%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1999_1999-02-08
+  kind: asli
+  source: official
+  date: '1999-02-08'
+  date_basis: tanggal_penetapan
+  text: pp_13_1999_1999-02-08.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 46fb7a007cb276a336134adc61703d3afa9a6dabaec5257585c5dba83d49096d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9941
+tanggal_pengundangan: '1999-02-08'
+tanggal_berlaku: '1999-02-08'
+lembaran_negara: 'LN. 1999 No. 25 , LL SETNEG : 3 HLM'
+subjek: PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI
+bpk:
+  id: 54229
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43626/PP%20No.%2013%20th%201999.pdf
+    bpk_file_id: 43626
+    filename: PP No. 13 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_13_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 46fb7a007cb276a336134adc61703d3afa9a6dabaec5257585c5dba83d49096d
+    bytes: 37160
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

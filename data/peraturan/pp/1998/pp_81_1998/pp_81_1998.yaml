@@ -1,0 +1,61 @@
+id: pp_81_1998
+akn: /akn/id/act/pp/1998/81
+type: pp
+number: '81'
+year: 1998
+title: Peraturan Pemerintah Nomor 81 Tahun 1998 tentang Lalu Lintas Dan Angkutan Kereta
+  Api
+tentang: Lalu Lintas Dan Angkutan Kereta Api
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56042/pp-no-81-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/45521/PP%20No.%2081%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_81_1998_1998-11-30
+  kind: asli
+  source: official
+  date: '1998-11-30'
+  date_basis: tanggal_penetapan
+  text: pp_81_1998_1998-11-30.txt
+  pasal_count: 41
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dbe4436a0e69beed3f8d2adce41f4701460c3724c9bdab7af143140d9001fe9a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1998-11-30'
+tanggal_berlaku: '1998-11-30'
+lembaran_negara: 'LN. 1998 No. 196, TLN No. 3795, LL Setkab : 20 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA - LALU LINTAS, JALAN
+bpk:
+  id: 56042
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45521/PP%20No.%2081%20Tahun%201998.pdf
+    bpk_file_id: 45521
+    filename: PP No. 81 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_81_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dbe4436a0e69beed3f8d2adce41f4701460c3724c9bdab7af143140d9001fe9a
+    bytes: 69592
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_72_2009
+      citation: PP No. 72 Tahun 2009
+      tentang: Lalu Lintas Dan Angkutan Kereta Api
+      url: https://peraturan.bpk.go.id/Details/4998/pp-no-72-tahun-2009
+      note: null
+uji_materi: null

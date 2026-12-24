@@ -1,0 +1,61 @@
+id: pp_80_1998
+akn: /akn/id/act/pp/1998/80
+type: pp
+number: '80'
+year: 1998
+title: Peraturan Pemerintah Nomor 80 Tahun 1998 tentang Perhitungan Jumlah Hak Suara
+  Kreditur
+tentang: Perhitungan Jumlah Hak Suara Kreditur
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-11-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55394/pp-no-80-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44839/PP%20No.%2080%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_80_1998_1998-11-13
+  kind: asli
+  source: official
+  date: '1998-11-13'
+  date_basis: tanggal_penetapan
+  text: pp_80_1998_1998-11-13.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7f908d411fd1546d0bc1e6bbc13ef1625e1e37f63f837b5f0a707e117478a98f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_pengundangan: '1998-11-13'
+tanggal_berlaku: '1998-11-13'
+lembaran_negara: 'LN. 1998 No. 187, TLN No. 3793, LL Setkab : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 55394
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44839/PP%20No.%2080%20Tahun%201998.pdf
+    bpk_file_id: 44839
+    filename: PP No. 80 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_80_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7f908d411fd1546d0bc1e6bbc13ef1625e1e37f63f837b5f0a707e117478a98f
+    bytes: 32192
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_10_2005
+      citation: PP No. 10 Tahun 2005
+      tentang: Penghitungan Jumlah Hak Suara Kreditor
+      url: https://peraturan.bpk.go.id/Details/49335/pp-no-10-tahun-2005
+      note: null
+uji_materi: null

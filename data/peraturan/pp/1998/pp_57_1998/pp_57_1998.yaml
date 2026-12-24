@@ -1,0 +1,66 @@
+id: pp_57_1998
+akn: /akn/id/act/pp/1998/57
+type: pp
+number: '57'
+year: 1998
+title: Peraturan Pemerintah Nomor 57 Tahun 1998 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 30 Tahun 1990 Tentang Pendidikan Tinggi
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 30 Tahun 1990 Tentang Pendidikan
+  Tinggi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-05-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55251/pp-no-57-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44692/PP%20No.%2057%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_1998_1998-05-02
+  kind: asli
+  source: official
+  date: '1998-05-02'
+  date_basis: tanggal_penetapan
+  text: pp_57_1998_1998-05-02.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a65a934820c2f5fe5108cb84df79b1a2a26f7307ee1141f00fa508504d8f8799
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+lembaran_negara: 'LN. 1998 No. , TLN No. 3765, LL Setkab : 16 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 55251
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44692/PP%20No.%2057%20Tahun%201998.pdf
+    bpk_file_id: 44692
+    filename: PP No. 57 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_57_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a65a934820c2f5fe5108cb84df79b1a2a26f7307ee1141f00fa508504d8f8799
+    bytes: 55153
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_60_1999
+      citation: PP No. 60 Tahun 1999
+      tentang: Pendidikan Tinggi
+      url: https://peraturan.bpk.go.id/Details/54383/pp-no-60-tahun-1999
+      note: null
+    Mengubah:
+    - id: pp_30_1990
+      citation: PP No. 30 Tahun 1990
+      tentang: Pendidikan Tinggi
+      url: https://peraturan.bpk.go.id/Details/60869/pp-no-30-tahun-1990
+      note: null
+uji_materi: null

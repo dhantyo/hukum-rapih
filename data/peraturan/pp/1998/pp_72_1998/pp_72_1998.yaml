@@ -1,0 +1,63 @@
+id: pp_72_1998
+akn: /akn/id/act/pp/1998/72
+type: pp
+number: '72'
+year: 1998
+title: Peraturan Pemerintah Nomor 72 Tahun 1998 tentang Pengamanan Sediaan Farmasi
+  Dan Alat Kesehatan
+tentang: Pengamanan Sediaan Farmasi Dan Alat Kesehatan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-09-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55373/pp-no-72-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44817/PP%20No.%2072%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_72_1998_1998-09-16
+  kind: asli
+  source: official
+  date: '1998-09-16'
+  date_basis: tanggal_penetapan
+  text: pp_72_1998_1998-09-16.txt
+  pasal_count: 82
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2c4e90b1d0c63d4a779d5ab207c21dcaeedefafa155c7f46347adbdb9ea84d7b
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 11->13 49->59 59->51
+    word_coverage: 0.9996
+tanggal_pengundangan: '1998-09-16'
+tanggal_berlaku: '1998-09-16'
+lembaran_negara: 'LN. 1998 No. 138, TLN No. 3781, LL Setkab : 37HLM'
+subjek: KESEHATAN
+bpk:
+  id: 55373
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44817/PP%20No.%2072%20Tahun%201998.pdf
+    bpk_file_id: 44817
+    filename: PP No. 72 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_72_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2c4e90b1d0c63d4a779d5ab207c21dcaeedefafa155c7f46347adbdb9ea84d7b
+    bytes: 120708
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+uji_materi: null

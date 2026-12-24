@@ -1,0 +1,57 @@
+id: pp_11_1999
+akn: /akn/id/act/pp/1999/11
+type: pp
+number: '11'
+year: 1999
+title: Peraturan Pemerintah Nomor 11 Tahun 1999 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Perusahaan Umum (Perum) Pengembangan Keuangan
+  Koperasi
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Perusahaan
+  Umum (Perum) Pengembangan Keuangan Koperasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-01-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54222/pp-no-11-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43619/PP%20No.%2011%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1999_1999-01-27
+  kind: asli
+  source: official
+  date: '1999-01-27'
+  date_basis: tanggal_penetapan
+  text: pp_11_1999_1999-01-27.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4b4947df4f3f3a710ee8f07773aa1195b80014e091d96903986067e364ca7784
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9939
+tanggal_pengundangan: '1999-01-27'
+tanggal_berlaku: '1999-01-27'
+lembaran_negara: 'LN. 1999 No. 18 , LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 54222
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43619/PP%20No.%2011%20th%201999.pdf
+    bpk_file_id: 43619
+    filename: PP No. 11 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_11_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4b4947df4f3f3a710ee8f07773aa1195b80014e091d96903986067e364ca7784
+    bytes: 37502
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

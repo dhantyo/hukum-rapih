@@ -1,0 +1,57 @@
+id: pp_1_1999
+akn: /akn/id/act/pp/1999/1
+type: pp
+number: '1'
+year: 1999
+title: Peraturan Pemerintah Nomor 1 Tahun 1999 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Pos Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Pos Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-01-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54117/pp-no-1-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43524/PP%20No.%201%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1999_1999-01-05
+  kind: asli
+  source: official
+  date: '1999-01-05'
+  date_basis: tanggal_penetapan
+  text: pp_1_1999_1999-01-05.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1f378acd1cbe578e26ca1fe41433b8d3c31456727c754e3163fa675a0d5a4531
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9901
+tanggal_pengundangan: '1999-01-05'
+tanggal_berlaku: '1999-01-05'
+lembaran_negara: 'LN. 1999 No. 1 , LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 54117
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43524/PP%20No.%201%20th%201999.pdf
+    bpk_file_id: 43524
+    filename: PP No. 1 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_1_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1f378acd1cbe578e26ca1fe41433b8d3c31456727c754e3163fa675a0d5a4531
+    bytes: 44358
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

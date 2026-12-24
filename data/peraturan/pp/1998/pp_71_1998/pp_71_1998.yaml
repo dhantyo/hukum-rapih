@@ -1,0 +1,55 @@
+id: pp_71_1998
+akn: /akn/id/act/pp/1998/71
+type: pp
+number: '71'
+year: 1998
+title: Peraturan Pemerintah Nomor 71 Tahun 1998 tentang Penanggulangan Pemberlakuan
+  Kewajiban Melengkapi Dan Menggunakan Sabuk Keselamatan
+tentang: Penanggulangan Pemberlakuan Kewajiban Melengkapi Dan Menggunakan Sabuk Keselamatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1998-09-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55370/pp-no-71-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44814/PP%20No.%2071%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_71_1998_1998-09-16
+  kind: asli
+  source: official
+  date: '1998-09-16'
+  date_basis: tanggal_penetapan
+  text: pp_71_1998_1998-09-16.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 26cedc04830a42dbc80c114fe75de53e5fcc002b9df01d485bc9a2fcc335ddc0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_pengundangan: '1998-09-16'
+tanggal_berlaku: '1998-09-17'
+lembaran_negara: 'LN. 1998 No. 137, TLN No. 3780, LL Setkab : 3 HLM'
+subjek: LALU LINTAS, JALAN
+bpk:
+  id: 55370
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44814/PP%20No.%2071%20Tahun%201998.pdf
+    bpk_file_id: 44814
+    filename: PP No. 71 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_71_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 26cedc04830a42dbc80c114fe75de53e5fcc002b9df01d485bc9a2fcc335ddc0
+    bytes: 31242
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

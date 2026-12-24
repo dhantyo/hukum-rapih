@@ -1,0 +1,72 @@
+id: pp_58_1998
+akn: /akn/id/act/pp/1998/58
+type: pp
+number: '58'
+year: 1998
+title: Peraturan Pemerintah Nomor 58 Tahun 1998 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Departemen Pertambangan Dan Energi Di Bidang
+  Pertambangan Umum
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+  Pertambangan Dan Energi Di Bidang Pertambangan Umum
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-05-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55302/pp-no-58-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44744/PP%20No.%2058%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_58_1998_1998-05-05
+  kind: asli
+  source: official
+  date: '1998-05-05'
+  date_basis: tanggal_penetapan
+  text: pp_58_1998_1998-05-05.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5f61e2695def90e3e0cbcc2016074a5ef2ada25e1e094fd56f3b38b801e5cc1c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+tanggal_pengundangan: '1998-05-05'
+tanggal_berlaku: '1998-05-05'
+lembaran_negara: 'LN. 1998 No. 93, TLN No. 3766, LL Setkab : 5 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 55302
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44744/PP%20No.%2058%20Tahun%201998.pdf
+    bpk_file_id: 44744
+    filename: PP No. 58 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_58_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5f61e2695def90e3e0cbcc2016074a5ef2ada25e1e094fd56f3b38b801e5cc1c
+    bytes: 32339
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_45_2003
+      citation: PP No. 45 Tahun 2003
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Energi Dan Sumber Daya Mineral
+      url: https://peraturan.bpk.go.id/Details/52266/pp-no-45-tahun-2003
+      note: null
+    Diubah dengan:
+    - id: pp_13_2000
+      citation: PP No. 13 Tahun 2000
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 58 Tahun 1998 Tentang Tarif
+        Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Pertambangan
+        Dan Energi Di Bidang Pertambangan Umum
+      url: https://peraturan.bpk.go.id/Details/53166/pp-no-13-tahun-2000
+      note: null
+uji_materi: null

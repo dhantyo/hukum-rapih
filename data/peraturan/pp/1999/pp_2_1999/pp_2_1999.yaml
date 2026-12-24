@@ -1,0 +1,71 @@
+id: pp_2_1999
+akn: /akn/id/act/pp/1999/2
+type: pp
+number: '2'
+year: 1999
+title: Peraturan Pemerintah Nomor 2 Tahun 1999 tentang Penyelenggaraan Transmigrasi
+tentang: Penyelenggaraan Transmigrasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1999-01-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54127/pp-no-2-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43537/PP%20No.%202%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1999_1999-01-08
+  kind: asli
+  source: official
+  date: '1999-01-08'
+  date_basis: tanggal_penetapan
+  text: pp_2_1999_1999-01-08.txt
+  pasal_count: 75
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 839a341f790bb60b48ba47d501616b1a69c3a584bc57e77d8443c702f1196d1a
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 35->37
+    word_coverage: 0.9997
+tanggal_pengundangan: '1999-01-08'
+tanggal_berlaku: '1999-01-08'
+lembaran_negara: 'LN. 1999 No. 4 , TLN No. 3800, LL SETNEG : 28 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+  - PEREKONOMIAN
+bpk:
+  id: 54127
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43537/PP%20No.%202%20th%201999.pdf
+    bpk_file_id: 43537
+    filename: PP No. 2 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_2_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 839a341f790bb60b48ba47d501616b1a69c3a584bc57e77d8443c702f1196d1a
+    bytes: 251982
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_3_2014
+      citation: PP No. 3 Tahun 2014
+      tentang: Pelaksanaan Undang-undang Nomor 15 Tahun 1997 tentang Ketransmigrasian
+        Sebagaimana Telah Diubah dengan Undang-undang Nomor 29 Tahun 2009 tentang
+        Perubahan atas Undang-undang Nomor 15 Tahun 1997 tentang Ketransmigrasian
+      url: https://peraturan.bpk.go.id/Details/65475/pp-no-3-tahun-2014
+      note: null
+    Mencabut:
+    - id: pp_42_1973
+      citation: PP No. 42 Tahun 1973
+      tentang: Penyelenggaraan Transmigrasi
+      url: https://peraturan.bpk.go.id/Details/68520/pp-no-42-tahun-1973
+      note: null
+uji_materi: null

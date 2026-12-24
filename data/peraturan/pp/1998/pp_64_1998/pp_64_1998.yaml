@@ -1,0 +1,67 @@
+id: pp_64_1998
+akn: /akn/id/act/pp/1998/64
+type: pp
+number: '64'
+year: 1998
+title: Peraturan Pemerintah Nomor 64 Tahun 1998 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 19 Tahun 1997 Tentang Pajak Daerah
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 19 Tahun 1997 Tentang Pajak Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-07-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55353/pp-no-64-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44797/PP%20No.%2064%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_64_1998_1998-07-13
+  kind: asli
+  source: official
+  date: '1998-07-13'
+  date_basis: tanggal_penetapan
+  text: pp_64_1998_1998-07-13.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f102324cf60dcdcb8f5f1cb6f957aa34c33274ea924438c8200957c5b1b1f3c4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+tanggal_pengundangan: '1998-07-13'
+tanggal_berlaku: '1998-07-13'
+lembaran_negara: 'LN. 1998 No. 111, TLN No. 3771, LL Setkab : 3 HLM'
+subjek: PAJAK DAN RETRIBUSI DAERAH
+bpk:
+  id: 55353
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44797/PP%20No.%2064%20Tahun%201998.pdf
+    bpk_file_id: 44797
+    filename: PP No. 64 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_64_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f102324cf60dcdcb8f5f1cb6f957aa34c33274ea924438c8200957c5b1b1f3c4
+    bytes: 31614
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_65_2001
+      citation: PP No. 65 Tahun 2001
+      tentang: Pajak Daerah
+      url: https://peraturan.bpk.go.id/Details/53062/pp-no-65-tahun-2001
+      note: null
+    Mengubah:
+    - id: pp_19_1997
+      citation: PP No. 19 Tahun 1997
+      tentang: Pajak Daerah
+      url: https://peraturan.bpk.go.id/Details/56255/pp-no-19-tahun-1997
+      note: null
+uji_materi: null

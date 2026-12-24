@@ -1,0 +1,68 @@
+id: pp_56_1998
+akn: /akn/id/act/pp/1998/56
+type: pp
+number: '56'
+year: 1998
+title: Peraturan Pemerintah Nomor 56 Tahun 1998 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 29 Tahun 1990 Tentang Pendidikan Menengah
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 29 Tahun 1990 Tentang Pendidikan
+  Menengah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1998-05-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/55179/pp-no-56-tahun-1998
+source_pdf_url: https://peraturan.bpk.go.id/Download/44620/PP%20No.%2056%20Tahun%201998.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_56_1998_1998-05-02
+  kind: asli
+  source: official
+  date: '1998-05-02'
+  date_basis: tanggal_penetapan
+  text: pp_56_1998_1998-05-02.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 723df4b96c0dee14a6bc610f2d7df957efc742150d12ea77d118df3989872e5e
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 7
+    word_coverage: 0.9972
+lembaran_negara: 'LN. 1998 No. , TLN No. 3764, LL Setkab : 3 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 55179
+  files:
+  - url: https://peraturan.bpk.go.id/Download/44620/PP%20No.%2056%20Tahun%201998.pdf
+    bpk_file_id: 44620
+    filename: PP No. 56 Tahun 1998.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1998/pp_56_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 723df4b96c0dee14a6bc610f2d7df957efc742150d12ea77d118df3989872e5e
+    bytes: 38170
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_17_2010
+      citation: PP No. 17 Tahun 2010
+      tentang: Pengelolaan Dan Penyelenggaraan Pendidikan
+      url: https://peraturan.bpk.go.id/Details/5025/pp-no-17-tahun-2010
+      note: null
+    Mengubah:
+    - id: pp_29_1990
+      citation: PP No. 29 Tahun 1990
+      tentang: Pendidikan Menengah
+      url: https://peraturan.bpk.go.id/Details/60867/pp-no-29-tahun-1990
+      note: null
+uji_materi: null

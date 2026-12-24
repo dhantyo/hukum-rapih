@@ -1,0 +1,55 @@
+id: pp_8_1999
+akn: /akn/id/act/pp/1999/8
+type: pp
+number: '8'
+year: 1999
+title: Peraturan Pemerintah Nomor 8 Tahun 1999 tentang Pemanfaatan Jenis Tumbuhan
+  Dan Satwa Liar
+tentang: Pemanfaatan Jenis Tumbuhan Dan Satwa Liar
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-01-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54213/pp-no-8-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43610/PP%20No.%208%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_1999_1999-01-27
+  kind: asli
+  source: official
+  date: '1999-01-27'
+  date_basis: tanggal_penetapan
+  text: pp_8_1999_1999-01-27.txt
+  pasal_count: 69
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 94efaca8ffbde7361bc6a5d18858cf319575cc632dca921edcefee37501b1f5a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '1999-01-27'
+tanggal_berlaku: '1999-01-27'
+lembaran_negara: 'LN. 1999 No. 15 , TLN No. 3804, LL SETNEG : 22 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - LINGKUNGAN HIDUP
+bpk:
+  id: 54213
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43610/PP%20No.%208%20th%201999.pdf
+    bpk_file_id: 43610
+    filename: PP No. 8 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_8_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 94efaca8ffbde7361bc6a5d18858cf319575cc632dca921edcefee37501b1f5a
+    bytes: 165982
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

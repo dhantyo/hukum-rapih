@@ -1,0 +1,55 @@
+id: pp_7_1999
+akn: /akn/id/act/pp/1999/7
+type: pp
+number: '7'
+year: 1999
+title: Peraturan Pemerintah Nomor 7 Tahun 1999 tentang Pengawetan Jenis Tumbuhan Dan
+  Satwa
+tentang: Pengawetan Jenis Tumbuhan Dan Satwa
+short_name: null
+status: berlaku
+tanggal_penetapan: '1999-01-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/54143/pp-no-7-tahun-1999
+source_pdf_url: https://peraturan.bpk.go.id/Download/43552/PP%20No.%207%20th%201999.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1999_1999-01-27
+  kind: asli
+  source: official
+  date: '1999-01-27'
+  date_basis: tanggal_penetapan
+  text: pp_7_1999_1999-01-27.txt
+  pasal_count: 29
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3896825ea9dd1c97932dc5c01e9b4ddbfbe0d88ad6fec95a5057d4ea10eb3fbd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1999-01-27'
+tanggal_berlaku: '1999-01-27'
+lembaran_negara: 'LN. 1999 No. 14 , LL SETNEG : 14 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - LINGKUNGAN HIDUP
+bpk:
+  id: 54143
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43552/PP%20No.%207%20th%201999.pdf
+    bpk_file_id: 43552
+    filename: PP No. 7 th 1999.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1999/pp_7_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3896825ea9dd1c97932dc5c01e9b4ddbfbe0d88ad6fec95a5057d4ea10eb3fbd
+    bytes: 147888
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
