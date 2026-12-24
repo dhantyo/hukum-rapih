@@ -1,0 +1,67 @@
+id: pp_23_2000
+akn: /akn/id/act/pp/2000/23
+type: pp
+number: '23'
+year: 2000
+title: Peraturan Pemerintah Nomor 23 Tahun 2000 tentang Perusahaan Umum (Perum) Prasarana
+  Perikanan Samudera
+tentang: Perusahaan Umum (Perum) Prasarana Perikanan Samudera
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-04-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53199/pp-no-23-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42577/PP%20No.23%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_2000_2000-04-07
+  kind: asli
+  source: official
+  date: '2000-04-07'
+  date_basis: tanggal_penetapan
+  text: pp_23_2000_2000-04-07.txt
+  pasal_count: 73
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 69c5da02e6ac0425a94964ee14da6c5fe0df4b51405c2dbbd0cdcfde8d6ed503
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '2000-04-07'
+tanggal_berlaku: '2000-04-07'
+lembaran_negara: 'LN. 2000 No. 48, LL SETNEG : 23 HLM'
+subjek: BUMN
+bpk:
+  id: 53199
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42577/PP%20No.23%20TH%202000.pdf
+    bpk_file_id: 42577
+    filename: PP No.23 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_23_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 69c5da02e6ac0425a94964ee14da6c5fe0df4b51405c2dbbd0cdcfde8d6ed503
+    bytes: 96167
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_9_2013
+      citation: PP No. 9 Tahun 2013
+      tentang: Perusahaan Umum Perum Perikanan Indonesia
+      url: https://peraturan.bpk.go.id/Details/5341/pp-no-9-tahun-2013
+      note: null
+    Mencabut:
+    - id: pp_2_1990
+      citation: PP No. 2 Tahun 1990
+      tentang: Perusahaan Umum (Perum) Prasarana Perikanan Samudera
+      url: https://peraturan.bpk.go.id/Details/58530/pp-no-2-tahun-1990
+      note: null
+uji_materi: null

@@ -1,0 +1,58 @@
+id: pp_32_2000
+akn: /akn/id/act/pp/2000/32
+type: pp
+number: '32'
+year: 2000
+title: Peraturan Pemerintah Nomor 32 Tahun 2000 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Bank Negara Indonesia Tbk. Dalam Rangka Program Rekapitalisasi Bank Umum
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Bank Negara Indonesia Tbk. Dalam Rangka Program
+  Rekapitalisasi Bank Umum
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-05-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53222/pp-no-32-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42600/PP%20No.32%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_2000_2000-05-30
+  kind: asli
+  source: official
+  date: '2000-05-30'
+  date_basis: tanggal_penetapan
+  text: pp_32_2000_2000-05-30.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d023aa54776cb3b2a409706f906cd11744719b426c73f8bdb11b55b5140ce431
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '2000-05-30'
+tanggal_berlaku: '2000-05-30'
+lembaran_negara: 'LN. 2000 No. 67, LL SETNEG : 5 HLM'
+subjek: BUMN - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 53222
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42600/PP%20No.32%20TH%202000.pdf
+    bpk_file_id: 42600
+    filename: PP No.32 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_32_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d023aa54776cb3b2a409706f906cd11744719b426c73f8bdb11b55b5140ce431
+    bytes: 57592
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

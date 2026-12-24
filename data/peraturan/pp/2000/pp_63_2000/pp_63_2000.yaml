@@ -1,0 +1,67 @@
+id: pp_63_2000
+akn: /akn/id/act/pp/2000/63
+type: pp
+number: '63'
+year: 2000
+title: Peraturan Pemerintah Nomor 63 Tahun 2000 tentang Keselamatan Dan Kesehatan
+  Terhadap Pemanfaatan Radiasi Pengion
+tentang: Keselamatan Dan Kesehatan Terhadap Pemanfaatan Radiasi Pengion
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-08-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53347/pp-no-63-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42729/PP%20No.63%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_63_2000_2000-08-21
+  kind: asli
+  source: official
+  date: '2000-08-21'
+  date_basis: tanggal_penetapan
+  text: pp_63_2000_2000-08-21.txt
+  pasal_count: 41
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bd15ff71af014a09bcc7604d0c543f54518a61b48ed06881df2bb0579915ef81
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '2000-08-21'
+tanggal_berlaku: '2000-08-21'
+lembaran_negara: 'LN. 2000 No. 136, LL SETNEG : 13 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 53347
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42729/PP%20No.63%20TH%202000.pdf
+    bpk_file_id: 42729
+    filename: PP No.63 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_63_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bd15ff71af014a09bcc7604d0c543f54518a61b48ed06881df2bb0579915ef81
+    bytes: 74653
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_33_2007
+      citation: PP No. 33 Tahun 2007
+      tentang: Keselamatan Radiasi Pengion Dan Keamanan Sumber Radioaktif
+      url: https://peraturan.bpk.go.id/Details/4755/pp-no-33-tahun-2007
+      note: null
+    Mencabut:
+    - id: pp_11_1975
+      citation: PP No. 11 Tahun 1975
+      tentang: Keselamatan Kerja Terhadap Radiasi
+      url: https://peraturan.bpk.go.id/Details/67681/pp-no-11-tahun-1975
+      note: null
+uji_materi: null

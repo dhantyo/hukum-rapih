@@ -1,0 +1,63 @@
+id: pp_46_2000
+akn: /akn/id/act/pp/2000/46
+type: pp
+number: '46'
+year: 2000
+title: Peraturan Pemerintah Nomor 46 Tahun 2000 tentang Penetapan Besarnya Nilai Jual
+  Kena Pajak Untuk Perhitungan Pajak Bumi Dan Bangunan
+tentang: Penetapan Besarnya Nilai Jual Kena Pajak Untuk Perhitungan Pajak Bumi Dan
+  Bangunan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-06-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53310/pp-no-46-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42693/PP%20No.46%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_2000_2000-06-26
+  kind: asli
+  source: official
+  date: '2000-06-26'
+  date_basis: tanggal_penetapan
+  text: pp_46_2000_2000-06-26.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0aae040460ce5555b2895e02830b022a8f3855d8161cb07b60b80ad8184163b6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9951
+tanggal_pengundangan: '2000-06-26'
+tanggal_berlaku: '2000-06-26'
+lembaran_negara: 'LN. 2000 No. 99, TLN No. 3977, LL SETNEG : 2 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 53310
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42693/PP%20No.46%20TH%202000.pdf
+    bpk_file_id: 42693
+    filename: PP No.46 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_46_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0aae040460ce5555b2895e02830b022a8f3855d8161cb07b60b80ad8184163b6
+    bytes: 56583
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_74_1998
+      citation: PP No. 74 Tahun 1998
+      tentang: Penetapan Besarnya Nilai Jual Kena Pajak Untuk Penghitungan Pajak Bumi
+        Dan Bangunan
+      url: https://peraturan.bpk.go.id/Details/55377/pp-no-74-tahun-1998
+      note: null
+uji_materi: null

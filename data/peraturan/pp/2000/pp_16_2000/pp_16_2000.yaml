@@ -1,0 +1,63 @@
+id: pp_16_2000
+akn: /akn/id/act/pp/2000/16
+type: pp
+number: '16'
+year: 2000
+title: Peraturan Pemerintah Nomor 16 Tahun 2000 tentang Pembagian Hasil Penerimaan
+  Pajak Bumi Dan Bangunan Antara Pemerintah Pusat Dan Daerah
+tentang: Pembagian Hasil Penerimaan Pajak Bumi Dan Bangunan Antara Pemerintah Pusat
+  Dan Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-03-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53192/pp-no-16-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42570/PP%20No.16%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_2000_2000-03-10
+  kind: asli
+  source: official
+  date: '2000-03-10'
+  date_basis: tanggal_penetapan
+  text: pp_16_2000_2000-03-10.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 460e32753c65e077e7ed26d1e58c4b7ea41206a5131ba759f526ed5991ec72e5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_pengundangan: '2000-03-10'
+tanggal_berlaku: '2000-03-10'
+lembaran_negara: 'LN. 2000 No. 36, LL SETNEG : 4 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 53192
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42570/PP%20No.16%20TH%202000.pdf
+    bpk_file_id: 42570
+    filename: PP No.16 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_16_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 460e32753c65e077e7ed26d1e58c4b7ea41206a5131ba759f526ed5991ec72e5
+    bytes: 55696
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_47_1985
+      citation: PP No. 47 Tahun 1985
+      tentang: Pembagian Hasil Penerimaan Pajak Bumi Dan Bangunan Antara Pemerintah
+        Pusat Dan Pemerintah Daerah
+      url: https://peraturan.bpk.go.id/Details/64687/pp-no-47-tahun-1985
+      note: null
+uji_materi: null

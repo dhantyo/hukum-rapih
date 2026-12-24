@@ -1,0 +1,55 @@
+id: pp_62_2000
+akn: /akn/id/act/pp/2000/62
+type: pp
+number: '62'
+year: 2000
+title: Peraturan Pemerintah Nomor 62 Tahun 2000 tentang Pemindahan Ibukota Kabupaten
+  Lombok Barat
+tentang: Pemindahan Ibukota Kabupaten Lombok Barat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-08-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53346/pp-no-62-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42728/PP%20No.62%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_62_2000_2000-08-07
+  kind: asli
+  source: official
+  date: '2000-08-07'
+  date_basis: tanggal_penetapan
+  text: pp_62_2000_2000-08-07.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 12f4f5acd7ac3ebd275b977fde1500f9c61a9d3b8935eec4b906af98012736d6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.994
+tanggal_pengundangan: '2000-08-07'
+tanggal_berlaku: '2000-08-07'
+lembaran_negara: 'LN. 2000 No. 134, LL SETNEG : 3 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 53346
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42728/PP%20No.62%20TH%202000.pdf
+    bpk_file_id: 42728
+    filename: PP No.62 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_62_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 12f4f5acd7ac3ebd275b977fde1500f9c61a9d3b8935eec4b906af98012736d6
+    bytes: 54007
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

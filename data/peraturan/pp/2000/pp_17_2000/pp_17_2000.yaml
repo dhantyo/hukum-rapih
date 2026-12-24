@@ -1,0 +1,55 @@
+id: pp_17_2000
+akn: /akn/id/act/pp/2000/17
+type: pp
+number: '17'
+year: 2000
+title: Peraturan Pemerintah Nomor 17 Tahun 2000 tentang Permohonan Pernyataan Pailit
+  Untuk Kepentingan Umum
+tentang: Permohonan Pernyataan Pailit Untuk Kepentingan Umum
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-03-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53193/pp-no-17-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42571/PP%20No.17%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_2000_2000-03-20
+  kind: asli
+  source: official
+  date: '2000-03-20'
+  date_basis: tanggal_penetapan
+  text: pp_17_2000_2000-03-20.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1bff898072aa1c24bedb595df17e120dcf4be9d7a774d4b7c449e802fd409c13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.995
+tanggal_pengundangan: '2000-03-20'
+tanggal_berlaku: '2000-03-20'
+lembaran_negara: 'LN. 2000 No. 37, TLN No. 3945, LL SETNEG : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 53193
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42571/PP%20No.17%20TH%202000.pdf
+    bpk_file_id: 42571
+    filename: PP No.17 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_17_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1bff898072aa1c24bedb595df17e120dcf4be9d7a774d4b7c449e802fd409c13
+    bytes: 56805
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

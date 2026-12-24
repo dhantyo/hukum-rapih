@@ -1,0 +1,62 @@
+id: pp_38_2000
+akn: /akn/id/act/pp/2000/38
+type: pp
+number: '38'
+year: 2000
+title: Peraturan Pemerintah Nomor 38 Tahun 2000 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 81 Tahun 1999 Tentang Pengamanan Rokok Bagi Kesehatan
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 81 Tahun 1999 Tentang Pengamanan
+  Rokok Bagi Kesehatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-06-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53246/pp-no-38-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42624/PP%20No.38%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_2000_2000-06-07
+  kind: asli
+  source: official
+  date: '2000-06-07'
+  date_basis: tanggal_penetapan
+  text: pp_38_2000_2000-06-07.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 09b3f6d4bac4e19a9a438023a4083b3513002ec0b9e02474efc2c118eb1c39ec
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '2000-06-07'
+tanggal_berlaku: '2000-06-07'
+lembaran_negara: 'LN. 2000 No. 87, TLN No. 3971, LL SETNEG : 3 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 53246
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42624/PP%20No.38%20TH%202000.pdf
+    bpk_file_id: 42624
+    filename: PP No.38 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_38_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 09b3f6d4bac4e19a9a438023a4083b3513002ec0b9e02474efc2c118eb1c39ec
+    bytes: 60777
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_81_1999
+      citation: PP No. 81 Tahun 1999
+      tentang: Pengamanan Rokok Bagi Kesehatan
+      url: https://peraturan.bpk.go.id/Details/54579/pp-no-81-tahun-1999
+      note: null
+uji_materi: null

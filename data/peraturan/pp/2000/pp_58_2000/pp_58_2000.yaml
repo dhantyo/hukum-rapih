@@ -1,0 +1,57 @@
+id: pp_58_2000
+akn: /akn/id/act/pp/2000/58
+type: pp
+number: '58'
+year: 2000
+title: Peraturan Pemerintah Nomor 58 Tahun 2000 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Indonesia Farma
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Indonesia Farma
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-07-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53338/pp-no-58-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42720/PP%20No.58%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_58_2000_2000-07-25
+  kind: asli
+  source: official
+  date: '2000-07-25'
+  date_basis: tanggal_penetapan
+  text: pp_58_2000_2000-07-25.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f445aff0377094e650d3253e2f7636be58b2b7369917a603ba2dbfd25bd417a5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9953
+tanggal_pengundangan: '2000-07-25'
+tanggal_berlaku: '2000-07-25'
+lembaran_negara: 'LN. 2000 No. 120, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 53338
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42720/PP%20No.58%20TH%202000.pdf
+    bpk_file_id: 42720
+    filename: PP No.58 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_58_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f445aff0377094e650d3253e2f7636be58b2b7369917a603ba2dbfd25bd417a5
+    bytes: 55715
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

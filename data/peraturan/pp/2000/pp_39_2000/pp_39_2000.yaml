@@ -1,0 +1,68 @@
+id: pp_39_2000
+akn: /akn/id/act/pp/2000/39
+type: pp
+number: '39'
+year: 2000
+title: Peraturan Pemerintah Nomor 39 Tahun 2000 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 38 Tahun 1992 Tentang Tenaga Kependidikan
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 38 Tahun 1992 Tentang Tenaga Kependidikan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-06-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53249/pp-no-39-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42627/PP%20No.39%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_2000_2000-06-23
+  kind: asli
+  source: official
+  date: '2000-06-23'
+  date_basis: tanggal_penetapan
+  text: pp_39_2000_2000-06-23.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9329ad8d91a550869de3ec8752478b7ccdd3d320222a892ca511d80c91966ca7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.994
+tanggal_pengundangan: '1992-06-23'
+tanggal_berlaku: '2000-06-23'
+lembaran_negara: 'LN. 2000 No. 91, TLN No. 3974, LL SETNEG : 2 HLM'
+subjek: KETENAGAKERJAAN - PENDIDIKAN
+bpk:
+  id: 53249
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42627/PP%20No.39%20TH%202000.pdf
+    bpk_file_id: 42627
+    filename: PP No.39 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_39_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9329ad8d91a550869de3ec8752478b7ccdd3d320222a892ca511d80c91966ca7
+    bytes: 54818
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_17_2010
+      citation: PP No. 17 Tahun 2010
+      tentang: Pengelolaan Dan Penyelenggaraan Pendidikan
+      url: https://peraturan.bpk.go.id/Details/5025/pp-no-17-tahun-2010
+      note: null
+    Mengubah:
+    - id: pp_38_1992
+      citation: PP No. 38 Tahun 1992
+      tentang: Tenaga Pendidikan
+      url: https://peraturan.bpk.go.id/Details/57755/pp-no-38-tahun-1992
+      note: null
+  tanggal_pengundangan: '2000-06-23'
+uji_materi: null

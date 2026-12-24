@@ -1,0 +1,67 @@
+id: pp_34_2000
+akn: /akn/id/act/pp/2000/34
+type: pp
+number: '34'
+year: 2000
+title: Peraturan Pemerintah Nomor 34 Tahun 2000 tentang Perusahaan Umum Percetakan
+  Uang Republik Indonesia (Perum Peruri)
+tentang: Perusahaan Umum Percetakan Uang Republik Indonesia (Perum Peruri)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-06-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53236/pp-no-34-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42614/PP%20No.34%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_2000_2000-06-07
+  kind: asli
+  source: official
+  date: '2000-06-07'
+  date_basis: tanggal_penetapan
+  text: pp_34_2000_2000-06-07.txt
+  pasal_count: 70
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3a84a252c8dc9a3073aaf81c1793ed148cf14d6dca631a83d2abe3deac451abb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2000-06-07'
+tanggal_berlaku: '2000-06-07'
+lembaran_negara: 'LN. 2000 No. 83, LL SETNEG : 22 HLM'
+subjek: BUMN
+bpk:
+  id: 53236
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42614/PP%20No.34%20TH%202000.pdf
+    bpk_file_id: 42614
+    filename: PP No.34 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_34_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3a84a252c8dc9a3073aaf81c1793ed148cf14d6dca631a83d2abe3deac451abb
+    bytes: 93828
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_32_2006
+      citation: PP No. 32 Tahun 2006
+      tentang: Perusahaan Umum Percetakan Uang Republik Indonesia (Perum Peruri)
+      url: https://peraturan.bpk.go.id/Details/49126/pp-no-32-tahun-2006
+      note: null
+    Mencabut:
+    - id: pp_30_1985
+      citation: PP No. 30 Tahun 1985
+      tentang: Perusahaan Umum (Perum) Percetakan Uang Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/64612/pp-no-30-tahun-1985
+      note: null
+uji_materi: null

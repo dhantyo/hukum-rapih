@@ -1,0 +1,61 @@
+id: pp_53_2000
+akn: /akn/id/act/pp/2000/53
+type: pp
+number: '53'
+year: 2000
+title: Peraturan Pemerintah Nomor 53 Tahun 2000 tentang Penggunaan Spektrum Frekuensi
+  Radio Dan Orbit Satelit
+tentang: Penggunaan Spektrum Frekuensi Radio Dan Orbit Satelit
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-07-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53326/pp-no-53-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42709/PP%20No.53%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_2000_2000-07-11
+  kind: asli
+  source: official
+  date: '2000-07-11'
+  date_basis: tanggal_penetapan
+  text: pp_53_2000_2000-07-11.txt
+  pasal_count: 39
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b2fb54709778544e05cdd8aef90abdcd729a4933e03aa27c89092cc8d46c93cd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2000-07-11'
+tanggal_berlaku: '2000-07-11'
+lembaran_negara: 'LN. 2000 No. 108, TLN No. 3981, LL SETNEG : 13 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET
+bpk:
+  id: 53326
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42709/PP%20No.53%20TH%202000.pdf
+    bpk_file_id: 42709
+    filename: PP No.53 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_53_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b2fb54709778544e05cdd8aef90abdcd729a4933e03aa27c89092cc8d46c93cd
+    bytes: 88932
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_46_2021
+      citation: PP No. 46 Tahun 2021
+      tentang: Pos, Telekomunikasi, dan Penyiaran
+      url: https://peraturan.bpk.go.id/Details/161970/pp-no-46-tahun-2021
+      note: null
+uji_materi: null

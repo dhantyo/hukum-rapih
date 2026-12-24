@@ -1,0 +1,57 @@
+id: pp_44_2000
+akn: /akn/id/act/pp/2000/44
+type: pp
+number: '44'
+year: 2000
+title: Peraturan Pemerintah Nomor 44 Tahun 2000 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Pelayaran Nasional Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Pelayaran Nasional Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-06-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53261/pp-no-44-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42640/PP%20No.44%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_2000_2000-06-23
+  kind: asli
+  source: official
+  date: '2000-06-23'
+  date_basis: tanggal_penetapan
+  text: pp_44_2000_2000-06-23.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b9e4eac5f7bcf7b6bd033a8137d49a9b403421a53f6bb73a232f23089b7cd06b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_pengundangan: '2000-06-23'
+tanggal_berlaku: '2000-06-23'
+lembaran_negara: 'LN. 2000 No. 96, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 53261
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42640/PP%20No.44%20TH%202000.pdf
+    bpk_file_id: 42640
+    filename: PP No.44 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_44_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b9e4eac5f7bcf7b6bd033a8137d49a9b403421a53f6bb73a232f23089b7cd06b
+    bytes: 56694
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

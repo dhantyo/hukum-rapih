@@ -1,0 +1,56 @@
+id: pp_54_2000
+akn: /akn/id/act/pp/2000/54
+type: pp
+number: '54'
+year: 2000
+title: Peraturan Pemerintah Nomor 54 Tahun 2000 tentang Lembaga Penyedia Jasa Pelayanan
+  Penyelesaian Sengketa Lingkungan Hidup Di Luar Pengadilan
+tentang: Lembaga Penyedia Jasa Pelayanan Penyelesaian Sengketa Lingkungan Hidup Di
+  Luar Pengadilan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-07-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53333/pp-no-54-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42715/PP%20No.54%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_2000_2000-07-17
+  kind: asli
+  source: official
+  date: '2000-07-17'
+  date_basis: tanggal_penetapan
+  text: pp_54_2000_2000-07-17.txt
+  pasal_count: 28
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a06abedabd273189b60ea086531debf6ef661442134e6032ac8ab39ec96e7189
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '2000-07-17'
+tanggal_berlaku: '2000-07-17'
+lembaran_negara: 'LN. 2000 No. 113, TLN No. 3982, LL SETNEG : 11 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 53333
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42715/PP%20No.54%20TH%202000.pdf
+    bpk_file_id: 42715
+    filename: PP No.54 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_54_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a06abedabd273189b60ea086531debf6ef661442134e6032ac8ab39ec96e7189
+    bytes: 80046
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

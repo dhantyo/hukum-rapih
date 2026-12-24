@@ -1,0 +1,93 @@
+id: pp_52_2000
+akn: /akn/id/act/pp/2000/52
+type: pp
+number: '52'
+year: 2000
+title: Peraturan Pemerintah Nomor 52 Tahun 2000 tentang Penyelenggaraan Telekomunikasi
+tentang: Penyelenggaraan Telekomunikasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-07-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53323/pp-no-52-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42706/PP%20No.52%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_52_2000_2000-07-11
+  kind: asli
+  source: official
+  date: '2000-07-11'
+  date_basis: tanggal_penetapan
+  text: pp_52_2000_2000-07-11.txt
+  pasal_count: 98
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: deebc5d25dde386399817175c065360da5b50c0262f2845c3299f0fb0c914c2c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '2000-07-11'
+tanggal_berlaku: '2000-07-11'
+lembaran_negara: 'LN. 2000 No. 107, TLN No. 3980, LL SETNEG : 27 HLM'
+subjek: TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET
+bpk:
+  id: 53323
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42706/PP%20No.52%20TH%202000.pdf
+    bpk_file_id: 42706
+    filename: PP No.52 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_52_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: deebc5d25dde386399817175c065360da5b50c0262f2845c3299f0fb0c914c2c
+    bytes: 117336
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_46_2021
+      citation: PP No. 46 Tahun 2021
+      tentang: Pos, Telekomunikasi, dan Penyiaran
+      url: https://peraturan.bpk.go.id/Details/161970/pp-no-46-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_8_1993
+      citation: PP No. 8 Tahun 1993
+      tentang: Penyelenggaraan Telekomunikasi
+      url: https://peraturan.bpk.go.id/Details/57453/pp-no-8-tahun-1993
+      note: null
+    - id: pp_4_1992
+      citation: PP No. 4 Tahun 1992
+      tentang: Penyelenggaraan Telekomunikasi Untuk Keperluan Pertahanan Keamanan
+        Negara
+      url: https://peraturan.bpk.go.id/Details/57657/pp-no-4-tahun-1992
+      note: null
+    - id: pp_37_1991
+      citation: PP No. 37 Tahun 1991
+      tentang: Perlindungan Dan Pengamanan Penyelenggaraan Telekomunikasi
+      url: https://peraturan.bpk.go.id/Details/58179/pp-no-37-tahun-1991
+      note: null
+    - id: pp_20_1980
+      citation: PP No. 20 Tahun 1980
+      tentang: Perubahan Dan Tambahan Atas Peraturan Pemerintah Nomor 21 Tahun 1967
+        Tentang Radio Amaratisme Di Indonesia
+      url: https://peraturan.bpk.go.id/Details/66584/pp-no-20-tahun-1980
+      note: null
+    - id: pp_55_1970
+      citation: PP No. 55 Tahun 1970
+      tentang: Radio Siaran Non Pemerintah
+      url: https://peraturan.bpk.go.id/Details/70184/pp-no-55-tahun-1970
+      note: null
+    - id: pp_21_1967
+      citation: PP No. 21 Tahun 1967
+      tentang: Radio Amatirisme Di Indonesia
+      url: https://peraturan.bpk.go.id/Details/70801/pp-no-21-tahun-1967
+      note: null
+uji_materi: null

@@ -1,0 +1,64 @@
+id: pp_30_2000
+akn: /akn/id/act/pp/2000/30
+type: pp
+number: '30'
+year: 2000
+title: Peraturan Pemerintah Nomor 30 Tahun 2000 tentang Penyelenggaraan Pembinaan
+  Jasa Konstruksi
+tentang: Penyelenggaraan Pembinaan Jasa Konstruksi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-05-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53216/pp-no-30-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42594/PP%20No.30%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_2000_2000-05-30
+  kind: asli
+  source: official
+  date: '2000-05-30'
+  date_basis: tanggal_penetapan
+  text: pp_30_2000_2000-05-30.txt
+  pasal_count: 15
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 15783f9967d328cc871feeafe8a440df2b6347db42bfc2cb0702b84fecd52823
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9986
+tanggal_pengundangan: '2000-05-30'
+tanggal_berlaku: '2000-05-30'
+lembaran_negara: 'LN. 2000 No. 65, TLN No. 3957, LL SETNEG : 8HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR
+bpk:
+  id: 53216
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42594/PP%20No.30%20TH%202000.pdf
+    bpk_file_id: 42594
+    filename: PP No.30 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_30_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 15783f9967d328cc871feeafe8a440df2b6347db42bfc2cb0702b84fecd52823
+    bytes: 71287
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_22_2020
+      citation: PP No. 22 Tahun 2020
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 2 Tahun 2017 tentang Jasa
+        Konstruksi
+      url: https://peraturan.bpk.go.id/Details/137561/pp-no-22-tahun-2020
+      note: null
+uji_materi: null

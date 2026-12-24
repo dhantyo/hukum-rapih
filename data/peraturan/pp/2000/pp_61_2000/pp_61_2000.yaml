@@ -1,0 +1,74 @@
+id: pp_61_2000
+akn: /akn/id/act/pp/2000/61
+type: pp
+number: '61'
+year: 2000
+title: Peraturan Pemerintah Nomor 61 Tahun 2000 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 5 Tahun 1996 Tentang Hak Keuangan/Administratif Duta Besar Luar Biasa Dan
+  Berkuasa Penuh Dan Mantan Duta Besar Luar Biasa Dan Berkuasa Penuh Serta Janda/Dudanya
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 5 Tahun 1996 Tentang Hak Keuangan/Administratif
+  Duta Besar Luar Biasa Dan Berkuasa Penuh Dan Mantan Duta Besar Luar Biasa Dan Berkuasa
+  Penuh Serta Janda/Dudanya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-07-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53344/pp-no-61-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42726/PP%20No.61%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_2000_2000-07-26
+  kind: asli
+  source: official
+  date: '2000-07-26'
+  date_basis: tanggal_penetapan
+  text: pp_61_2000_2000-07-26.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fdb9e4ed81814f98391f2ceb40b248363357b305b4c8ba1896da7ff6448b345c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9916
+tanggal_pengundangan: '2000-07-26'
+tanggal_berlaku: '2000-07-26'
+lembaran_negara: 'LN. 2000 No. 123, LL SETNEG : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN
+bpk:
+  id: 53344
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42726/PP%20No.61%20TH%202000.pdf
+    bpk_file_id: 42726
+    filename: PP No.61 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_61_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fdb9e4ed81814f98391f2ceb40b248363357b305b4c8ba1896da7ff6448b345c
+    bytes: 53541
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_5_2026
+      citation: PP No. 5 Tahun 2026
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 51 Tahun 1996 tentang
+        Hak Keuangan/Administratif Duta Besar Luar Biasa dan Berkuasa Penuh dan Mantan
+        Duta Besar Luar Biasa dan Berkuasa Penuh serta Janda/Dudanya
+      url: https://peraturan.bpk.go.id/Details/347924/pp-no-5-tahun-2026
+      note: null
+    Mengubah:
+    - id: pp_5_1996
+      citation: PP No. 5 Tahun 1996
+      tentang: Hak Keuangan/Administratif Duta Besar Luar Biasa Dan Berkuasa Penuh
+        Dan Mantan Duta Besar Luar Biasa Dan Berkuasa Penuh Serta Janda/Dudanya
+      url: https://peraturan.bpk.go.id/Details/56433/pp-no-5-tahun-1996
+      note: null
+uji_materi: null

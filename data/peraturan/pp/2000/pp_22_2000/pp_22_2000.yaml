@@ -1,0 +1,63 @@
+id: pp_22_2000
+akn: /akn/id/act/pp/2000/22
+type: pp
+number: '22'
+year: 2000
+title: Peraturan Pemerintah Nomor 22 Tahun 2000 tentang Penetapan Bentuk PT Perusahaan
+  Pilot Proyek Berdikari Menjadi Perusahaan Perseroan (Persero)
+tentang: Penetapan Bentuk PT Perusahaan Pilot Proyek Berdikari Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-04-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53198/pp-no-22-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42576/PP%20No.22%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_2000_2000-04-07
+  kind: asli
+  source: official
+  date: '2000-04-07'
+  date_basis: tanggal_penetapan
+  text: pp_22_2000_2000-04-07.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 08e089313c78b4818693512affe636d2b48d9a7d911004b91bc1d6e1f4b2c185
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+tanggal_pengundangan: '2000-04-07'
+tanggal_berlaku: '2000-04-07'
+lembaran_negara: 'LN. 2000 No. 47, LL SETNEG : 4 HLM'
+subjek: BUMN
+bpk:
+  id: 53198
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42576/PP%20No.22%20TH%202000.pdf
+    bpk_file_id: 42576
+    filename: PP No.22 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_22_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 08e089313c78b4818693512affe636d2b48d9a7d911004b91bc1d6e1f4b2c185
+    bytes: 57927
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_118_2021
+      citation: PP No. 118 Tahun 2021
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Rajawali Nusantara Indonesia
+      url: https://peraturan.bpk.go.id/Details/196146/pp-no-118-tahun-2021
+      note: null
+uji_materi: null

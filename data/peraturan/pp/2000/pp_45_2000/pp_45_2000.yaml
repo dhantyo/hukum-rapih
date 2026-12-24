@@ -1,0 +1,59 @@
+id: pp_45_2000
+akn: /akn/id/act/pp/2000/45
+type: pp
+number: '45'
+year: 2000
+title: Peraturan Pemerintah Nomor 45 Tahun 2000 tentang Penundaan Berlakunya Peraturan
+  Pemerintah Nomor 39 Tahun 1998 Tentang Perlakuan Pajak Pertambahan Nilai Dan Pajak
+  Penjualan Atas Barang Mewah Di Kawasan Berikat (Bonded Zone) Daerah Industri Pulau
+  Batam
+tentang: Penundaan Berlakunya Peraturan Pemerintah Nomor 39 Tahun 1998 Tentang Perlakuan
+  Pajak Pertambahan Nilai Dan Pajak Penjualan Atas Barang Mewah Di Kawasan Berikat
+  (Bonded Zone) Daerah Industri Pulau Batam
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-06-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53265/pp-no-45-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42645/PP%20No.45%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_2000_2000-06-26
+  kind: asli
+  source: official
+  date: '2000-06-26'
+  date_basis: tanggal_penetapan
+  text: pp_45_2000_2000-06-26.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5b8503e23c6d044a5836026655cd0c00df338f309fbe78b81c420ecaa9811f11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9952
+tanggal_pengundangan: '2000-06-26'
+tanggal_berlaku: '2000-06-26'
+lembaran_negara: 'LN. 2000 No. 98, TLN No. 3950, LL SETNEG : 3 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 53265
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42645/PP%20No.45%20TH%202000.pdf
+    bpk_file_id: 42645
+    filename: PP No.45 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_45_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5b8503e23c6d044a5836026655cd0c00df338f309fbe78b81c420ecaa9811f11
+    bytes: 56549
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

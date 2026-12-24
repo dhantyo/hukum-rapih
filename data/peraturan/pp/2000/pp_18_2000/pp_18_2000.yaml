@@ -1,0 +1,83 @@
+id: pp_18_2000
+akn: /akn/id/act/pp/2000/18
+type: pp
+number: '18'
+year: 2000
+title: Peraturan Pemerintah Nomor 18 Tahun 2000 tentang Perubahan Ketiga Atas Peraturan
+  Pemerintah Nomor 17 Tahun 1999 Tentang Badan Penyehatan Perbankan Nasional
+tentang: Perubahan Ketiga Atas Peraturan Pemerintah Nomor 17 Tahun 1999 Tentang Badan
+  Penyehatan Perbankan Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-03-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53194/pp-no-18-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42572/PP%20No.18%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_2000_2000-03-31
+  kind: asli
+  source: official
+  date: '2000-03-31'
+  date_basis: tanggal_penetapan
+  text: pp_18_2000_2000-03-31.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4b814d9a105b2806847a6ab7e89dc1c91e70fa238f53ec86d9535970190bfdbf
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.997
+tanggal_pengundangan: '2000-03-31'
+tanggal_berlaku: '2000-03-31'
+lembaran_negara: 'LN. 2000 No. 40, TLN No. 3946, LL SETNEG : 4 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 53194
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42572/PP%20No.18%20TH%202000.pdf
+    bpk_file_id: 42572
+    filename: PP No.18 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_18_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4b814d9a105b2806847a6ab7e89dc1c91e70fa238f53ec86d9535970190bfdbf
+    bytes: 61047
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_47_2001
+      citation: PP No. 47 Tahun 2001
+      tentang: Perubahan Keempat Atas Peraturan Pemerintah Nomor 17 Tahun 1999 Tentang
+        Badan Penyehatan Perbankan Nasional
+      url: https://peraturan.bpk.go.id/Details/52855/pp-no-47-tahun-2001
+      note: null
+    Mengubah:
+    - id: pp_99_1999
+      citation: PP No. 99 Tahun 1999
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 17 Tahun 1999 Tentang
+        Badan Penyehatan Perbankan Nasional
+      url: https://peraturan.bpk.go.id/Details/54621/pp-no-99-tahun-1999
+      note: null
+    - id: pp_95_1999
+      citation: PP No. 95 Tahun 1999
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 17 Tahun 1999 Tentang Badan
+        Penyehatan Perbankan Nasional
+      url: https://peraturan.bpk.go.id/Details/54613/pp-no-95-tahun-1999
+      note: null
+    - id: pp_17_1999
+      citation: PP No. 17 Tahun 1999
+      tentang: Badan Penyehatan Perbankan Nasional
+      url: https://peraturan.bpk.go.id/Details/54242/pp-no-17-tahun-1999
+      note: null
+uji_materi: null
