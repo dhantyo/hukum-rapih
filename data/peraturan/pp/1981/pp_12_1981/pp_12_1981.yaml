@@ -28,16 +28,16 @@ versions:
   date: '1981-04-28'
   date_basis: tanggal_penetapan
   text: pp_12_1981_1981-04-28.txt
-  pasal_count: 16
-  parser_version: 36
+  pasal_count: 17
+  parser_version: 40
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 54f0a7cdb4189e9e385693e9f6c8d0f1548242ca426321c809023213fd5da094
   checks:
     version: 3
     failed:
     - name: pasal_gap
-      detail: 6->8 15->17
-    word_coverage: 0.9989
+      detail: 15->17
+    word_coverage: 0.9985
 tanggal_pengundangan: '1981-04-28'
 tanggal_berlaku: '1981-04-28'
 lembaran_negara: 'LN. 1981/ No. 16 , TLN No. 3194, LL Setkab : 11 HLM'
@@ -75,4 +75,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/77766/pp-no-24-tahun-1953
       note: null
 uji_materi: null
-recheck: misread Pasal headings (rule L31, parser v40)

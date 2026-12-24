@@ -20,7 +20,25 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: pp_37_1950_1950-08-14
+  kind: asli
+  source: official
+  date: '1950-08-14'
+  date_basis: tanggal_penetapan
+  text: pp_37_1950_1950-08-14.txt
+  pasal_count: 49
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 52cd2d1e44f266016186aa3b6a53160ac7f2453b61bd56a7e724e22ec902f483
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 38->40
+    - name: page_furniture
+      detail: page-turn 1
+    word_coverage: 0.9994
 tanggal_pengundangan: '1950-08-14'
 tanggal_berlaku: '1950-08-14'
 lembaran_negara: 'LN. 1950/ BPHN : 23 HLM'
@@ -45,5 +63,4 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/77676/pp-no-58-tahun-1954
       note: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 37

@@ -29,18 +29,16 @@ versions:
   date: '1992-08-28'
   date_basis: tanggal_penetapan
   text: uu_19_1992_1992-08-28.txt
-  pasal_count: 89
-  parser_version: 21
+  pasal_count: 90
+  parser_version: 40
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4b1d98a3491900ba7338be85e9f3c681ba5dda275f8b9f2e28ac66cb29469882
   checks:
-    version: 2
+    version: 3
     failed:
-    - name: pasal_gap
-      detail: 71->73
     - name: no_closing_date
       detail: no date of signing
-    word_coverage: 0.9997
+    word_coverage: 0.9996
 pdf_sha256: 4b1d98a3491900ba7338be85e9f3c681ba5dda275f8b9f2e28ac66cb29469882
 tanggal_pengundangan: '1992-08-28'
 tanggal_berlaku: '1993-04-01'
@@ -259,4 +257,3 @@ history:
     instruction: 22
     point: uu_19_1992_1997-05-07
     wording: read
-recheck: misread Pasal headings (rule L31, parser v40)

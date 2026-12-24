@@ -28,18 +28,16 @@ versions:
   date: '1950-08-14'
   date_basis: tanggal_penetapan
   text: pp_36_1950_1950-08-14.txt
-  pasal_count: 1
-  parser_version: 37
+  pasal_count: 63
+  parser_version: 40
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 700ace4c7d584d362995115b9a61cfd71eacd6b0b7989d4224227e54bad86449
   checks:
     version: 3
     failed:
-    - name: missed_heading
-      detail: body 49
     - name: no_closing_date
       detail: no date of signing
-    word_coverage: 1.0
+    word_coverage: 0.9995
 tanggal_pengundangan: '1950-08-14'
 tanggal_berlaku: '1950-08-14'
 lembaran_negara: 'LN. 1950/ BPHN : 33 HLM'
@@ -57,4 +55,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: misread Pasal headings (rule L31, parser v40)

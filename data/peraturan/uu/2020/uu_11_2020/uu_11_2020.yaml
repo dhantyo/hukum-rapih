@@ -29,8 +29,8 @@ versions:
   date: '2020-11-02'
   date_basis: tanggal_penetapan
   text: uu_11_2020_2020-11-02.txt
-  pasal_count: 187
-  parser_version: 36
+  pasal_count: 188
+  parser_version: 40
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 70b88855a92b1d0c648902872924739b029d6e8e925429e39581269148e9501d
   ocr: true
@@ -1539,4 +1539,3 @@ relations:
   evidence:
   - body
   confidence: clean
-recheck: misread Pasal headings (rule L31, parser v40)

@@ -22,7 +22,26 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: pp_22_2013_2013-04-11
+  kind: asli
+  source: official
+  date: '2013-04-11'
+  date_basis: tanggal_penetapan
+  text: pp_22_2013_2013-04-11.txt
+  pasal_count: 2
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3249e1364e849d507db18b1b1b7dc8da398bc74c7beaf8ba67eeb1c7e2c9be7d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+    ocr_unknown_rate: 0.0058
 tanggal_pengundangan: '2013-04-11'
 tanggal_berlaku: '2013-04-11'
 lembaran_negara: 'LN. 2013 No. 57, LL SETNEG : 4 HLM'
@@ -157,5 +176,4 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/67316/pp-no-7-tahun-1977
       note: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 37

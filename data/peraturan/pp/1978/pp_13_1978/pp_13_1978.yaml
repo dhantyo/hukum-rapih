@@ -29,16 +29,14 @@ versions:
   date: '1978-03-22'
   date_basis: tanggal_penetapan
   text: pp_13_1978_1978-03-22.txt
-  pasal_count: 8
-  parser_version: 36
+  pasal_count: 9
+  parser_version: 40
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8979b02db8c064a6600c4d9438df440f7ecab1ab7190a8e230de672134a2e7f2
   checks:
     version: 3
-    failed:
-    - name: pasal_gap
-      detail: 4->6
-    word_coverage: 0.9971
+    failed: []
+    word_coverage: 0.9961
 tanggal_pengundangan: '1978-03-22'
 tanggal_berlaku: '1978-03-22'
 lembaran_negara: 'LN. 1978/ No. 11, TLN No. 3118, LL Setkab : 5 HLM'
@@ -62,4 +60,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/76313/pp-no-32-tahun-1958
       note: null
 uji_materi: null
-recheck: misread Pasal headings (rule L31, parser v40)
