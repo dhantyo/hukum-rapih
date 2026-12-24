@@ -1,0 +1,68 @@
+id: perpres_91_2025
+akn: /akn/id/act/perpres/2025/91
+type: perpres
+number: '91'
+year: 2025
+title: Peraturan Presiden Nomor 91 Tahun 2025 tentang Perubahan atas Peraturan Presiden
+  Nomor 144 Tahun 2024 tentang Kementerian Koordinator Bidang Pembangunan Manusia
+  dan Kebudayaan
+tentang: Perubahan atas Peraturan Presiden Nomor 144 Tahun 2024 tentang Kementerian
+  Koordinator Bidang Pembangunan Manusia dan Kebudayaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-09-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/331567/perpres-no-91-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/393601/Perpres%20Nomor%2091%20tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_91_2025_2025-09-08
+  kind: asli
+  source: official
+  date: '2025-09-08'
+  date_basis: tanggal_penetapan
+  text: perpres_91_2025_2025-09-08.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0af84568eb07eba2c73144ebc435c4790570ad21e2e0b0b58a87dc2ca06f091c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0102
+tanggal_pengundangan: '2025-09-08'
+tanggal_berlaku: '2025-09-08'
+lembaran_negara: 'LN 2025 (142) : 4 hlm.; jdih.setneg.go.id'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 331567
+  files:
+  - url: https://peraturan.bpk.go.id/Download/393601/Perpres%20Nomor%2091%20tahun%202025.pdf
+    bpk_file_id: 393601
+    filename: Perpres Nomor 91 tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_91_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0af84568eb07eba2c73144ebc435c4790570ad21e2e0b0b58a87dc2ca06f091c
+    bytes: 500698
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_144_2024
+      citation: Perpres No. 144 Tahun 2024
+      tentang: Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan
+      url: https://peraturan.bpk.go.id/Details/306486/perpres-no-144-tahun-2024
+      note: null
+uji_materi: null

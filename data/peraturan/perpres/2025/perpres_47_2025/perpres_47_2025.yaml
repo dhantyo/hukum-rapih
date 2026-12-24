@@ -1,0 +1,67 @@
+id: perpres_47_2025
+akn: /akn/id/act/perpres/2025/47
+type: perpres
+number: '47'
+year: 2025
+title: Peraturan Presiden Nomor 47 Tahun 2025 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Pemuda dan Olahraga
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pemuda dan Olahraga
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-05-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/338422/perpres-no-47-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/401488/Perpres%20Nomor%2047%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_47_2025_2025-05-06
+  kind: asli
+  source: official
+  date: '2025-05-06'
+  date_basis: tanggal_penetapan
+  text: perpres_47_2025_2025-05-06.txt
+  pasal_count: 15
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f019d7f8be24f2bac22665f33024c14ffc927a317449398bd3c55f06acb50699
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 17
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0142
+tanggal_pengundangan: '2025-05-06'
+tanggal_berlaku: '2025-05-06'
+lembaran_negara: 'LN 2025 (73) : 6 hlm.; https://jdih.kemenpora.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 338422
+  files:
+  - url: https://peraturan.bpk.go.id/Download/401488/Perpres%20Nomor%2047%20Tahun%202025.pdf
+    bpk_file_id: 401488
+    filename: Perpres Nomor 47 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_47_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f019d7f8be24f2bac22665f33024c14ffc927a317449398bd3c55f06acb50699
+    bytes: 7108519
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_14_2019
+      citation: PERPRES No. 14 Tahun 2019
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pemuda dan Olahraga
+      url: https://peraturan.bpk.go.id/Details/106013/perpres-no-14-tahun-2019
+      note: null
+uji_materi: null

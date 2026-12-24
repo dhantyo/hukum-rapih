@@ -1,0 +1,67 @@
+id: perpres_86_2025
+akn: /akn/id/act/perpres/2025/86
+type: perpres
+number: '86'
+year: 2025
+title: Peraturan Presiden Nomor 86 Tahun 2025 tentang Perubahan atas Peraturan Presiden
+  Nomor 159 Tahun 2024 tentang Badan Pengendalian Pembangunan dan Investigasi Khusus
+tentang: Perubahan atas Peraturan Presiden Nomor 159 Tahun 2024 tentang Badan Pengendalian
+  Pembangunan dan Investigasi Khusus
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-08-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/329016/perpres-no-86-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/390919/Perpres%20Nomor%2086%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_86_2025_2025-08-05
+  kind: asli
+  source: official
+  date: '2025-08-05'
+  date_basis: tanggal_penetapan
+  text: perpres_86_2025_2025-08-05.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 49cea303c8078359fe76cfd3ffa5d2260225c4421001bca22d64211b2b5e99e6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0071
+tanggal_pengundangan: '2025-08-05'
+tanggal_berlaku: '2025-08-05'
+lembaran_negara: 'LN 2025 (122) : 5 hlm.; jdih.setneg.go.id'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 329016
+  files:
+  - url: https://peraturan.bpk.go.id/Download/390919/Perpres%20Nomor%2086%20Tahun%202025.pdf
+    bpk_file_id: 390919
+    filename: Perpres Nomor 86 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_86_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 49cea303c8078359fe76cfd3ffa5d2260225c4421001bca22d64211b2b5e99e6
+    bytes: 469857
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_159_2024
+      citation: Perpres No. 159 Tahun 2024
+      tentang: Badan Pengendalian Pembangunan dan Investigasi Khusus
+      url: https://peraturan.bpk.go.id/Details/306695/perpres-no-159-tahun-2024
+      note: null
+uji_materi: null

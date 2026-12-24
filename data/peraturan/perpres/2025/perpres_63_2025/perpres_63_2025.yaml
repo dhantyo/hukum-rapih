@@ -1,0 +1,68 @@
+id: perpres_63_2025
+akn: /akn/id/act/perpres/2025/63
+type: perpres
+number: '63'
+year: 2025
+title: Peraturan Presiden Nomor 63 Tahun 2025 tentang Pengesahan Protokol Perubahan
+  Persetujuan Kemitraan Ekonomi Komprehensif antara Pemerintah Republik Indonesia
+  dan Pemerintah Republik Chile untuk Penggabungan Ketentuan-Ketentuan Perdagangan
+  Jasa (Protocol to Amend the Comprehensive Economic Partnership Agremeent between
+  the Goverment of the Republic of Indonesia and Government of the Republic of the
+  Chile for the Incorporation of Provisions on Trade in Services)
+tentang: Pengesahan Protokol Perubahan Persetujuan Kemitraan Ekonomi Komprehensif
+  antara Pemerintah Republik Indonesia dan Pemerintah Republik Chile untuk Penggabungan
+  Ketentuan-Ketentuan Perdagangan Jasa (Protocol to Amend the Comprehensive Economic
+  Partnership Agremeent between the Goverment of the Republic of Indonesia and Government
+  of the Republic of the Chile for the Incorporation of Provisions on Trade in Services)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-05-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/320363/perpres-no-63-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/382006/Perpres%20Nomor%2063%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_63_2025_2025-05-08
+  kind: asli
+  source: official
+  date: '2025-05-08'
+  date_basis: tanggal_penetapan
+  text: perpres_63_2025_2025-05-08.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9045385bd36de7294272f892e5a804629f9b8c112ddc6c5070f512d7f1dacec1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0097
+tanggal_pengundangan: '2025-05-08'
+tanggal_berlaku: '2025-05-08'
+lembaran_negara: 'LN 2025 (89) : 5 hlm.; jdih.setneg.go.id'
+subjek: HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL - PROTOKOLER
+bpk:
+  id: 320363
+  files:
+  - url: https://peraturan.bpk.go.id/Download/382006/Perpres%20Nomor%2063%20Tahun%202025.pdf
+    bpk_file_id: 382006
+    filename: Perpres Nomor 63 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_63_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9045385bd36de7294272f892e5a804629f9b8c112ddc6c5070f512d7f1dacec1
+    bytes: 285920
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

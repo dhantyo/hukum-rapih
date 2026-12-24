@@ -1,0 +1,78 @@
+id: perpres_100_2025
+akn: /akn/id/act/perpres/2025/100
+type: perpres
+number: '100'
+year: 2025
+title: Peraturan Presiden Nomor 100 Tahun 2025 tentang Pengesahan ASEAN Mutual Recognition
+  Arrangement on Flight Crew Licensing (Pengaturan Saling Pengakuan ASEAN mengenai
+  Penerbitan Lisensi Penerbang)
+tentang: Pengesahan ASEAN Mutual Recognition Arrangement on Flight Crew Licensing
+  (Pengaturan Saling Pengakuan ASEAN mengenai Penerbitan Lisensi Penerbang)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-10-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/330898/perpres-no-100-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/392913/Perpres%20Nomor%20100%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_100_2025_2025-10-06
+  kind: asli
+  source: official
+  date: '2025-10-06'
+  date_basis: tanggal_penetapan
+  text: perpres_100_2025_2025-10-06.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4a3c3a265cffe9ef36b12978cfa3d84cde0bbd221c262049edf0cc11134ab57f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0179
+tanggal_pengundangan: '2025-10-06'
+tanggal_berlaku: '2025-10-06'
+lembaran_negara: 'LN 2025 (160): 3 hlm.; jdih.setneg.go.id'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 330898
+  files:
+  - url: https://peraturan.bpk.go.id/Download/392913/Perpres%20Nomor%20100%20Tahun%202025.pdf
+    bpk_file_id: 392913
+    filename: Perpres Nomor 100 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_100_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4a3c3a265cffe9ef36b12978cfa3d84cde0bbd221c262049edf0cc11134ab57f
+    bytes: 161642
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/392914/Perpres%20Nomor%20100%20Tahun%202025%20-%20naskah%20resmi.pdf
+    bpk_file_id: 392914
+    filename: Perpres Nomor 100 Tahun 2025 - naskah resmi.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_100_2025_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 97cc616a1dd431d22455e4dc7cce1a51515f59e03e32de25680e2d8763b41534
+    bytes: 7500092
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/392915/Perpres%20Nomor%20100%20Tahun%202025%20-%20naskah%20terjemahan.pdf
+    bpk_file_id: 392915
+    filename: Perpres Nomor 100 Tahun 2025 - naskah terjemahan.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_100_2025_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 713834a884b71f37d8fe239858df8f5833ca3e72de832ce9da5485c9d22754aa
+    bytes: 646551
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

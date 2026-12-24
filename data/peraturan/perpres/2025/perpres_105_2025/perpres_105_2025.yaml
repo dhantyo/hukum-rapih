@@ -1,0 +1,66 @@
+id: perpres_105_2025
+akn: /akn/id/act/perpres/2025/105
+type: perpres
+number: '105'
+year: 2025
+title: Peraturan Presiden Nomor 105 Tahun 2025 tentang Badan Pengaturan Badan Usaha
+  Milik Negara
+tentang: Badan Pengaturan Badan Usaha Milik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-10-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/334645/perpres-no-105-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/397210/Perpres%20Nomor%20105%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_105_2025_2025-10-07
+  kind: asli
+  source: official
+  date: '2025-10-07'
+  date_basis: tanggal_penetapan
+  text: perpres_105_2025_2025-10-07.txt
+  pasal_count: 68
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c8b87651699471bec4158c0d45dfb765d91256b6bd05120be604f494dd4192c6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.002
+tanggal_pengundangan: '2025-10-07'
+tanggal_berlaku: '2025-10-07'
+lembaran_negara: 'LN 2025 (167) : 24 hlm.; jdih.setneg.go.id'
+subjek: BUMN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 334645
+  files:
+  - url: https://peraturan.bpk.go.id/Download/397210/Perpres%20Nomor%20105%20Tahun%202025.pdf
+    bpk_file_id: 397210
+    filename: Perpres Nomor 105 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_105_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c8b87651699471bec4158c0d45dfb765d91256b6bd05120be604f494dd4192c6
+    bytes: 1662149
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_179_2024
+      citation: Perpres No. 179 Tahun 2024
+      tentang: Kementerian Badan Usaha Milik Negara
+      url: https://peraturan.bpk.go.id/Details/306863/perpres-no-179-tahun-2024
+      note: null
+uji_materi: null

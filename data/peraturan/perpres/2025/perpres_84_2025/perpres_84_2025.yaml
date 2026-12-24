@@ -1,0 +1,67 @@
+id: perpres_84_2025
+akn: /akn/id/act/perpres/2025/84
+type: perpres
+number: '84'
+year: 2025
+title: Peraturan Presiden Nomor 84 Tahun 2025 tentang Perubahan atas Peraturan Presiden
+  Nomor 66 Tahun 2019 tentang Susunan Organisasi Tentara Nasional Indonesia
+tentang: Perubahan atas Peraturan Presiden Nomor 66 Tahun 2019 tentang Susunan Organisasi
+  Tentara Nasional Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-08-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/329006/perpres-no-84-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/390909/Perpres%20Nomor%2084%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_84_2025_2025-08-05
+  kind: asli
+  source: official
+  date: '2025-08-05'
+  date_basis: tanggal_penetapan
+  text: perpres_84_2025_2025-08-05.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b95d1f84b831043aecd0c99d0edebb0d58f9f5aba357dc0bebd9ed2c5c1ec355
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 51
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0032
+tanggal_pengundangan: '2025-08-05'
+tanggal_berlaku: '2025-08-05'
+lembaran_negara: 'LN 2025 (120) : 52 hlm.; jdih.setneg.go.id'
+subjek: STRUKTUR ORGANISASI
+bpk:
+  id: 329006
+  files:
+  - url: https://peraturan.bpk.go.id/Download/390909/Perpres%20Nomor%2084%20Tahun%202025.pdf
+    bpk_file_id: 390909
+    filename: Perpres Nomor 84 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_84_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b95d1f84b831043aecd0c99d0edebb0d58f9f5aba357dc0bebd9ed2c5c1ec355
+    bytes: 6391020
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_66_2019
+      citation: PERPRES No. 66 Tahun 2019
+      tentang: Susunan Organisasi Tentara Nasional Indonesia
+      url: https://peraturan.bpk.go.id/Details/123703/perpres-no-66-tahun-2019
+      note: null
+uji_materi: null

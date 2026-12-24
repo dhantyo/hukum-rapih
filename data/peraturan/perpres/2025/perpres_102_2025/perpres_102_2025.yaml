@@ -1,0 +1,69 @@
+id: perpres_102_2025
+akn: /akn/id/act/perpres/2025/102
+type: perpres
+number: '102'
+year: 2025
+title: Peraturan Presiden Nomor 102 Tahun 2025 tentang Perubahan atas Peraturan Presiden
+  Nomor 121 Tahun 2022 tentang Badan Pengarah Percepatan Pembangunan Otonomi Khusus
+  Papua
+tentang: Perubahan atas Peraturan Presiden Nomor 121 Tahun 2022 tentang Badan Pengarah
+  Percepatan Pembangunan Otonomi Khusus Papua
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-10-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/330902/perpres-no-102-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/392919/Perpres%20Nomor%20102%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_102_2025_2025-10-07
+  kind: asli
+  source: official
+  date: '2025-10-07'
+  date_basis: tanggal_penetapan
+  text: perpres_102_2025_2025-10-07.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cbb52c5dc154eaf3996d43ebfa7ea1c3550ab45774b2fab850ca44f005408147
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0039
+tanggal_pengundangan: '2025-10-07'
+tanggal_berlaku: '2025-10-07'
+lembaran_negara: 'LN 2025 (164): 11 hlm.; jdih.setneg.go.id'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN
+  KOMISI / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA
+bpk:
+  id: 330902
+  files:
+  - url: https://peraturan.bpk.go.id/Download/392919/Perpres%20Nomor%20102%20Tahun%202025.pdf
+    bpk_file_id: 392919
+    filename: Perpres Nomor 102 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_102_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cbb52c5dc154eaf3996d43ebfa7ea1c3550ab45774b2fab850ca44f005408147
+    bytes: 644086
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_121_2022
+      citation: PERPRES No. 121 Tahun 2022
+      tentang: Badan Pengarah Percepatan Pembangunan Otonomi Khusus Papua
+      url: https://peraturan.bpk.go.id/Details/230044/perpres-no-121-tahun-2022
+      note: null
+uji_materi: null

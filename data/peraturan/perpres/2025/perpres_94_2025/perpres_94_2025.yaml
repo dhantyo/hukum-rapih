@@ -1,0 +1,61 @@
+id: perpres_94_2025
+akn: /akn/id/act/perpres/2025/94
+type: perpres
+number: '94'
+year: 2025
+title: Peraturan Presiden Nomor 94 Tahun 2025 tentang Layanan Digital Terpadu pada
+  Komoditas Mineral dan Batubara
+tentang: Layanan Digital Terpadu pada Komoditas Mineral dan Batubara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-09-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/331626/perpres-no-94-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/393661/Perpres%20Nomor%2094%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_94_2025_2025-09-11
+  kind: asli
+  source: official
+  date: '2025-09-11'
+  date_basis: tanggal_penetapan
+  text: perpres_94_2025_2025-09-11.txt
+  pasal_count: 18
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cd8273bb5534931f864588f2326856d69ebc82298c1e64ddcea2bdd668127039
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 47
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0208
+tanggal_pengundangan: '2025-09-11'
+tanggal_berlaku: '2025-09-11'
+lembaran_negara: 'LN 2025 (147): 14 hlm.; jdih.setneg.go.id'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - TELEKOMUNIKASI, INFORMATIKA, SIBER,
+  DAN INTERNET - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 331626
+  files:
+  - url: https://peraturan.bpk.go.id/Download/393661/Perpres%20Nomor%2094%20Tahun%202025.pdf
+    bpk_file_id: 393661
+    filename: Perpres Nomor 94 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_94_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cd8273bb5534931f864588f2326856d69ebc82298c1e64ddcea2bdd668127039
+    bytes: 921654
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

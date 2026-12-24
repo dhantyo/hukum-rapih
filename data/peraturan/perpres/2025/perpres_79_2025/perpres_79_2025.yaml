@@ -1,0 +1,68 @@
+id: perpres_79_2025
+akn: /akn/id/act/perpres/2025/79
+type: perpres
+number: '79'
+year: 2025
+title: Peraturan Presiden Nomor 79 Tahun 2025 tentang Pemutakhiran Rencana Kerja Pemerintah
+  Tahun 2025
+tentang: Pemutakhiran Rencana Kerja Pemerintah Tahun 2025
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/324648/perpres-no-79-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/386423/2025perpres079.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_79_2025_2025-06-30
+  kind: asli
+  source: official
+  date: '2025-06-30'
+  date_basis: tanggal_penetapan
+  text: perpres_79_2025_2025-06-30.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3d7a5ea79a4b1bfc893b8144b6167060ae8411f1f449fcf9e72fb88809fa5880
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0118
+tanggal_pengundangan: '2025-06-30'
+tanggal_berlaku: '2025-06-30'
+lembaran_negara: 'LN 2025 (113) : 4 hlm.; https://jdih.bappenas.go.id/'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 324648
+  files:
+  - url: https://peraturan.bpk.go.id/Download/386423/2025perpres079.pdf
+    bpk_file_id: 386423
+    filename: 2025perpres079.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_79_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3d7a5ea79a4b1bfc893b8144b6167060ae8411f1f449fcf9e72fb88809fa5880
+    bytes: 1180557
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/386440/Lampiran_Perpres79_2025_c.pdf
+    bpk_file_id: 386440
+    filename: Lampiran_Perpres79_2025_c.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_79_2025_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d797a6842bdf1144d9536a6f9d6f4050284f1508aed8ebde5cc759afee42dbb9
+    bytes: 108511527
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
