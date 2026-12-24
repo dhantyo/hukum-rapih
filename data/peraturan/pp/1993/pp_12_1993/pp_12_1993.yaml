@@ -1,0 +1,61 @@
+id: pp_12_1993
+akn: /akn/id/act/pp/1993/12
+type: pp
+number: '12'
+year: 1993
+title: Peraturan Pemerintah Nomor 12 Tahun 1993 tentang Pembentukan Kota Administratif
+  Batu
+tentang: Pembentukan Kota Administratif Batu
+short_name: null
+status: berlaku
+tanggal_penetapan: '1993-02-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57461/pp-no-12-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/46916/PP%20No.%2012%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1993_1993-02-27
+  kind: asli
+  source: official
+  date: '1993-02-27'
+  date_basis: tanggal_penetapan
+  text: pp_12_1993_1993-02-27.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b0dc8818094afcc12571df1b10582bfbc1fcca2ab08d03a82838a42671b35660
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_pengundangan: '1993-02-27'
+tanggal_berlaku: '1993-02-27'
+lembaran_negara: 'LN. 1993 No. 17 , LL Setkab : 10 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 57461
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46916/PP%20No.%2012%20Th%201993.pdf
+    bpk_file_id: 46916
+    filename: PP No. 12 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_12_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b0dc8818094afcc12571df1b10582bfbc1fcca2ab08d03a82838a42671b35660
+    bytes: 39402
+    archive_url: null
+  status_peraturan:
+    Mengubah sebagian:
+    - id: uu_12_1950
+      citation: UU No. 12 Tahun 1950
+      tentang: Pemerintahan Daerah Kabupaten di Djawa Timur
+      url: https://peraturan.bpk.go.id/Details/64024/uu-no-12-tahun-1950
+      note: null
+uji_materi: null

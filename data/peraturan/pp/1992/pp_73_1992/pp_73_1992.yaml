@@ -1,0 +1,79 @@
+id: pp_73_1992
+akn: /akn/id/act/pp/1992/73
+type: pp
+number: '73'
+year: 1992
+title: Peraturan Pemerintah Nomor 73 Tahun 1992 tentang Penyelenggaraan Usaha Perasuransian
+tentang: Penyelenggaraan Usaha Perasuransian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1992-10-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57930/pp-no-73-tahun-1992
+source_pdf_url: https://peraturan.bpk.go.id/Download/47399/PP%20NO%2073%20TH%201992.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_73_1992_1992-10-30
+  kind: asli
+  source: official
+  date: '1992-10-30'
+  date_basis: tanggal_penetapan
+  text: pp_73_1992_1992-10-30.txt
+  pasal_count: 47
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b6290816ccf4ac320acec9ff7334fa20380c5673de43298296e2cecee391e74f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '1992-10-30'
+tanggal_berlaku: '1992-10-30'
+lembaran_negara: 'LN. 1992 , LL Setkeb : 20 HLM'
+subjek: ASURANSI
+bpk:
+  id: 57930
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47399/PP%20NO%2073%20TH%201992.pdf
+    bpk_file_id: 47399
+    filename: PP NO 73 TH 1992.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1992/pp_73_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b6290816ccf4ac320acec9ff7334fa20380c5673de43298296e2cecee391e74f
+    bytes: 110564
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_14_2018
+      citation: PP No. 14 Tahun 2018
+      tentang: Kepemilikan Asing pada Perusahaan Perasuransian
+      url: https://peraturan.bpk.go.id/Details/74947/pp-no-14-tahun-2018
+      note: null
+    Diubah dengan:
+    - id: pp_81_2008
+      citation: PP No. 81 Tahun 2008
+      tentang: Perubahan Ketiga Atas Peraturan Pemerintah Nomor 73 Tahun 1992 Tentang
+        Penyelenggaraan Usaha Perasuransian
+      url: https://peraturan.bpk.go.id/Details/4900/pp-no-81-tahun-2008
+      note: null
+    - id: pp_39_2008
+      citation: PP No. 39 Tahun 2008
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 73 Tahun 1992 Tentang Penyelenggaraan
+        Usaha Perasuransian
+      url: https://peraturan.bpk.go.id/Details/4853/pp-no-39-tahun-2008
+      note: null
+    - id: pp_63_1999
+      citation: PP No. 63 Tahun 1999
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 73 Tahun 1992 Tentang Penyelenggaraan
+        Usaha Perasuransian
+      url: https://peraturan.bpk.go.id/Details/54389/pp-no-63-tahun-1999
+      note: null
+uji_materi: null

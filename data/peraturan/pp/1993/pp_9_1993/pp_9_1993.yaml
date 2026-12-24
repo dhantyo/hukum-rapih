@@ -1,0 +1,65 @@
+id: pp_9_1993
+akn: /akn/id/act/pp/1993/9
+type: pp
+number: '9'
+year: 1993
+title: Peraturan Pemerintah Nomor 9 Tahun 1993 tentang Perubahan Peraturan Pemerintah
+  Nomor 24 Tahun 1986 Tentang Jangka Waktu Izin Perusahaan Penanaman Modal Asing.
+tentang: Perubahan Peraturan Pemerintah Nomor 24 Tahun 1986 Tentang Jangka Waktu Izin
+  Perusahaan Penanaman Modal Asing.
+short_name: null
+status: berlaku
+tanggal_penetapan: '1993-02-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57454/pp-no-9-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/46909/PP%20No.%209%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_1993_1993-02-17
+  kind: asli
+  source: official
+  date: '1993-02-17'
+  date_basis: tanggal_penetapan
+  text: pp_9_1993_1993-02-17.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7999bb96c0a23308ac8ecc09539b99e587bc9c56883ffda7d439567da850a39e
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9953
+tanggal_pengundangan: '1993-02-17'
+tanggal_berlaku: '1993-02-17'
+lembaran_negara: 'LN. 1993 No. 13 , TLN No. 3515, LL Setkeb : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 57454
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46909/PP%20No.%209%20Th%201993.pdf
+    bpk_file_id: 46909
+    filename: PP No. 9 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_9_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7999bb96c0a23308ac8ecc09539b99e587bc9c56883ffda7d439567da850a39e
+    bytes: 31685
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_24_1986
+      citation: PP No. 24 Tahun 1986
+      tentang: Jangka Waktu Izin Perusahaan Penanaman Modal Asing
+      url: https://peraturan.bpk.go.id/Details/71111/pp-no-24-tahun-1986
+      note: null
+uji_materi: null

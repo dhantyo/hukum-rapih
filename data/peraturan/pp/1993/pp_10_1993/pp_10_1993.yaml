@@ -1,0 +1,61 @@
+id: pp_10_1993
+akn: /akn/id/act/pp/1993/10
+type: pp
+number: '10'
+year: 1993
+title: Peraturan Pemerintah Nomor 10 Tahun 1993 tentang Pelaksanaan Undang-Undang
+  Nomor 5 Tahun 1992 Tentang Benda Cagar Budaya
+tentang: Pelaksanaan Undang-Undang Nomor 5 Tahun 1992 Tentang Benda Cagar Budaya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1993-02-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57458/pp-no-10-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/46913/PP%20No.%2010%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1993_1993-02-19
+  kind: asli
+  source: official
+  date: '1993-02-19'
+  date_basis: tanggal_penetapan
+  text: pp_10_1993_1993-02-19.txt
+  pasal_count: 47
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 66bd4b765a8f09dc2ecefb6f70c31aeefb99bd52e233ec107dba646e9bc14f1d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9945
+tanggal_pengundangan: '1993-02-19'
+tanggal_berlaku: '1993-02-19'
+lembaran_negara: 'LN. 1993 No. 14 , TLN No. 3516, LL Setkeb : 27 HLM'
+subjek: PARIWISATA DAN KEBUDAYAAN
+bpk:
+  id: 57458
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46913/PP%20No.%2010%20Th%201993.pdf
+    bpk_file_id: 46913
+    filename: PP No. 10 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_10_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 66bd4b765a8f09dc2ecefb6f70c31aeefb99bd52e233ec107dba646e9bc14f1d
+    bytes: 105715
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_1_2022
+      citation: PP No. 1 Tahun 2022
+      tentang: Register Nasional dan Pelestarian Cagar Budaya
+      url: https://peraturan.bpk.go.id/Details/195523/pp-no-1-tahun-2022
+      note: null
+uji_materi: null

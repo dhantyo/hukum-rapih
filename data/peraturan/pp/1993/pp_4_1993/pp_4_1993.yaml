@@ -1,0 +1,55 @@
+id: pp_4_1993
+akn: /akn/id/act/pp/1993/4
+type: pp
+number: '4'
+year: 1993
+title: Peraturan Pemerintah Nomor 4 Tahun 1993 tentang Obligasi Perusahaan Umum (Perum)
+  Pegadaian
+tentang: Obligasi Perusahaan Umum (Perum) Pegadaian
+short_name: null
+status: berlaku
+tanggal_penetapan: '1993-01-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57447/pp-no-4-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/46903/PP%20No.%204%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1993_1993-01-18
+  kind: asli
+  source: official
+  date: '1993-01-18'
+  date_basis: tanggal_penetapan
+  text: pp_4_1993_1993-01-18.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bd99a9d00934489e5a7773dcdef18edcafad8f2166939b52e70dad33f893ddd6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9876
+tanggal_pengundangan: '1993-01-18'
+tanggal_berlaku: '1993-01-18'
+lembaran_negara: 'LN. 1993 No. 6 , TLN No. 3511, LL SETKEB : 4 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 57447
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46903/PP%20No.%204%20Th%201993.pdf
+    bpk_file_id: 46903
+    filename: PP No. 4 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_4_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bd99a9d00934489e5a7773dcdef18edcafad8f2166939b52e70dad33f893ddd6
+    bytes: 32926
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

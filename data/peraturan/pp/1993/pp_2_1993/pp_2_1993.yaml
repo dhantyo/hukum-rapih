@@ -1,0 +1,64 @@
+id: pp_2_1993
+akn: /akn/id/act/pp/1993/2
+type: pp
+number: '2'
+year: 1993
+title: Peraturan Pemerintah Nomor 2 Tahun 1993 tentang Penyertaan Modal Negara Republik
+  Indonesia Ke Dalam Modal Saham PT. Konservasi Energi Abadi (PT. Koneba)
+tentang: Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham PT. Konservasi
+  Energi Abadi (PT. Koneba)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1993-01-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57445/pp-no-2-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/46901/PP%20No.%202%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1993_1993-01-08
+  kind: asli
+  source: official
+  date: '1993-01-08'
+  date_basis: tanggal_penetapan
+  text: pp_2_1993_1993-01-08.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b91323d322ab19b9cb9bf26790d17b3973e88e0ca4273890a6b6d756b59459fc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_pengundangan: '1993-01-08'
+tanggal_berlaku: '1993-01-08'
+lembaran_negara: 'LN. 1993 No. 2 , LL Setkab : 6 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 57445
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46901/PP%20No.%202%20Th%201993.pdf
+    bpk_file_id: 46901
+    filename: PP No. 2 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_2_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b91323d322ab19b9cb9bf26790d17b3973e88e0ca4273890a6b6d756b59459fc
+    bytes: 33544
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_65_2021
+      citation: PP No. 65 Tahun 2021
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Perusahaan Listrik Negara
+      url: https://peraturan.bpk.go.id/Details/166866/pp-no-65-tahun-2021
+      note: null
+uji_materi: null

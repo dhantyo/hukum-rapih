@@ -1,0 +1,56 @@
+id: pp_69_1992
+akn: /akn/id/act/pp/1992/69
+type: pp
+number: '69'
+year: 1992
+title: Peraturan Pemerintah Nomor 69 Tahun 1992 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Salatiga Dan Kabupaten Daerah Tingkat II Semarang
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Salatiga Dan Kabupaten
+  Daerah Tingkat II Semarang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1992-10-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57921/pp-no-69-tahun-1992
+source_pdf_url: https://peraturan.bpk.go.id/Download/47390/PP%20NO%2069%20TH%201992.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_69_1992_1992-10-12
+  kind: asli
+  source: official
+  date: '1992-10-12'
+  date_basis: tanggal_penetapan
+  text: pp_69_1992_1992-10-12.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 28c14ad7d0fd337aa72b4a956537e5de21a84e705db28f179cba7b400ab3a34c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '1992-10-12'
+tanggal_berlaku: '1992-10-12'
+lembaran_negara: 'LN. 1992, LL Setkab : 9 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 57921
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47390/PP%20NO%2069%20TH%201992.pdf
+    bpk_file_id: 47390
+    filename: PP NO 69 TH 1992.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1992/pp_69_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 28c14ad7d0fd337aa72b4a956537e5de21a84e705db28f179cba7b400ab3a34c
+    bytes: 49897
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

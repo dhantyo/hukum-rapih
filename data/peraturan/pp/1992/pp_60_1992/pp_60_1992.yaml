@@ -1,0 +1,55 @@
+id: pp_60_1992
+akn: /akn/id/act/pp/1992/60
+type: pp
+number: '60'
+year: 1992
+title: Peraturan Pemerintah Nomor 60 Tahun 1992 tentang Obligasi Perusahaan Umum (Perum)
+  Listrik Negara
+tentang: Obligasi Perusahaan Umum (Perum) Listrik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1992-09-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57894/pp-no-60-tahun-1992
+source_pdf_url: https://peraturan.bpk.go.id/Download/47363/PP%20NO%2060%20TH%201992.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_60_1992_1992-09-19
+  kind: asli
+  source: official
+  date: '1992-09-19'
+  date_basis: tanggal_penetapan
+  text: pp_60_1992_1992-09-19.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3e3b80ab26d42db2ee3f59a3d75799d577988d2f19edfeb9d1cbe587233ecd73
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '1992-09-19'
+tanggal_berlaku: '1992-09-19'
+lembaran_negara: 'LN. 1992, LL Setkab : 4 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 57894
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47363/PP%20NO%2060%20TH%201992.pdf
+    bpk_file_id: 47363
+    filename: PP NO 60 TH 1992.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1992/pp_60_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3e3b80ab26d42db2ee3f59a3d75799d577988d2f19edfeb9d1cbe587233ecd73
+    bytes: 31743
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,54 @@
+id: pp_76_1992
+akn: /akn/id/act/pp/1992/76
+type: pp
+number: '76'
+year: 1992
+title: Peraturan Pemerintah Nomor 76 Tahun 1992 tentang Dana Pensiun Pemberi Kerja
+tentang: Dana Pensiun Pemberi Kerja
+short_name: null
+status: berlaku
+tanggal_penetapan: '1992-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57938/pp-no-76-tahun-1992
+source_pdf_url: https://peraturan.bpk.go.id/Download/47407/PP%20NO%2076%20TH%201992.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_76_1992_1992-11-30
+  kind: asli
+  source: official
+  date: '1992-11-30'
+  date_basis: tanggal_penetapan
+  text: pp_76_1992_1992-11-30.txt
+  pasal_count: 60
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fc5f31319c7ff5c983eff269421d2bb0ea7c7dc57c4699c5a17d186bf8815f53
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '1992-11-30'
+tanggal_berlaku: '1992-11-30'
+lembaran_negara: 'LN. 1992, LL Setkab : 23 HLM'
+subjek: KETENAGAKERJAAN
+bpk:
+  id: 57938
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47407/PP%20NO%2076%20TH%201992.pdf
+    bpk_file_id: 47407
+    filename: PP NO 76 TH 1992.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1992/pp_76_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fc5f31319c7ff5c983eff269421d2bb0ea7c7dc57c4699c5a17d186bf8815f53
+    bytes: 142939
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

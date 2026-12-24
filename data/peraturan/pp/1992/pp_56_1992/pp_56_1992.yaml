@@ -1,0 +1,81 @@
+id: pp_56_1992
+akn: /akn/id/act/pp/1992/56
+type: pp
+number: '56'
+year: 1992
+title: Peraturan Pemerintah Nomor 56 Tahun 1992 tentang Perubahan Peraturan Pemerintah
+  Nomor 11 Tahun 1985 Tentang Hak Keuangan/Administratif Jaksa Agung, Panglima Angkatan
+  Bersenjata, Dan Gubernur Bank Indonesia
+tentang: Perubahan Peraturan Pemerintah Nomor 11 Tahun 1985 Tentang Hak Keuangan/Administratif
+  Jaksa Agung, Panglima Angkatan Bersenjata, Dan Gubernur Bank Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1992-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57885/pp-no-56-tahun-1992
+source_pdf_url: https://peraturan.bpk.go.id/Download/47353/PP%20NO%2056%20TH%201992.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_56_1992_1992-09-17
+  kind: asli
+  source: official
+  date: '1992-09-17'
+  date_basis: tanggal_penetapan
+  text: pp_56_1992_1992-09-17.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 30a7e5a4f1f70a5a025877a977d28604fdebf200918d636d8f2a8af5e7caff1a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9905
+tanggal_pengundangan: '1992-09-17'
+tanggal_berlaku: '1992-04-01'
+lembaran_negara: 'LN. 1992, LL Setkab : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 57885
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47353/PP%20NO%2056%20TH%201992.pdf
+    bpk_file_id: 47353
+    filename: PP NO 56 TH 1992.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1992/pp_56_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 30a7e5a4f1f70a5a025877a977d28604fdebf200918d636d8f2a8af5e7caff1a
+    bytes: 22072
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_76_2000
+      citation: PP No. 76 Tahun 2000
+      tentang: Hak Keuangan/Administratif Jaksa Agung, Panglima Tentara Nasional Indonesia
+        Dan Pejabat Lain Yang Kedudukannya Atau Pengangkatannya Setingkat Atau Disetarakan
+        Dengan Menteri Negara
+      url: https://peraturan.bpk.go.id/Details/53426/pp-no-76-tahun-2000
+      note: null
+    Diubah dengan:
+    - id: pp_20_1993
+      citation: PP No. 20 Tahun 1993
+      tentang: Perubahan Peraturan Pemerintah Nomor 11 Tahun 1985 Tentang Hak Keuangan/Administratif
+        Jaksa Agung, Panglima Angkatan Bersenjata, Dan Gubernur Bank Indonesia Sebagaimana
+        Telah Diubah Dengan Peraturan Pemerintah Nomor 56 Tahun 1992
+      url: https://peraturan.bpk.go.id/Details/57479/pp-no-20-tahun-1993
+      note: null
+    Mengubah:
+    - id: pp_11_1985
+      citation: PP No. 11 Tahun 1985
+      tentang: Hak Keuangan/Administratif Jaksa Agung, Panglima Angkatan Bersenjata,
+        Dan Gubernur Bank Indonesia
+      url: https://peraturan.bpk.go.id/Details/64473/pp-no-11-tahun-1985
+      note: null
+uji_materi: null

@@ -1,0 +1,64 @@
+id: pp_1_1993
+akn: /akn/id/act/pp/1993/1
+type: pp
+number: '1'
+year: 1993
+title: Peraturan Pemerintah Nomor 1 Tahun 1993 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Rajawali Nusantara Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Rajawali Nusantara Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1993-01-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57444/pp-no-1-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/46900/PP%20No.%201%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1993_1993-01-08
+  kind: asli
+  source: official
+  date: '1993-01-08'
+  date_basis: tanggal_penetapan
+  text: pp_1_1993_1993-01-08.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f1255d78d298f3c66bc450e363b0c971914c70c5b1083bd03c4c963e349d0207
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+tanggal_pengundangan: '1993-01-08'
+tanggal_berlaku: '1993-01-08'
+lembaran_negara: 'LN. 1993 No. 1 , LL Setkab : 6 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 57444
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46900/PP%20No.%201%20Th%201993.pdf
+    bpk_file_id: 46900
+    filename: PP No. 1 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_1_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f1255d78d298f3c66bc450e363b0c971914c70c5b1083bd03c4c963e349d0207
+    bytes: 33107
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_10_1981
+      citation: PP No. 10 Tahun 1981
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan (Persero) Di Bidang Produksi Gula
+      url: https://peraturan.bpk.go.id/Details/65368/pp-no-10-tahun-1981
+      note: null
+uji_materi: null

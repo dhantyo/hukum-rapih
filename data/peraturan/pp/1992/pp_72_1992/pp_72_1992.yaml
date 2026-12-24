@@ -1,0 +1,65 @@
+id: pp_72_1992
+akn: /akn/id/act/pp/1992/72
+type: pp
+number: '72'
+year: 1992
+title: Peraturan Pemerintah Nomor 72 Tahun 1992 tentang Bank Berdasarkan Prinsip Bagi
+  Hasil
+tentang: Bank Berdasarkan Prinsip Bagi Hasil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1992-10-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57927/pp-no-72-tahun-1992
+source_pdf_url: https://peraturan.bpk.go.id/Download/47396/PP%20NO%2072%20TH%201992.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_72_1992_1992-10-30
+  kind: asli
+  source: official
+  date: '1992-10-30'
+  date_basis: tanggal_penetapan
+  text: pp_72_1992_1992-10-30.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6eb87a41336fd3da8bacc754a47a28111dbae8214dd3914075c7e0bd547a5a02
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_pengundangan: '1992-10-30'
+tanggal_berlaku: '1992-10-30'
+lembaran_negara: 'LN. 1992, LL Setkab : 5 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 57927
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47396/PP%20NO%2072%20TH%201992.pdf
+    bpk_file_id: 47396
+    filename: PP NO 72 TH 1992.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1992/pp_72_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6eb87a41336fd3da8bacc754a47a28111dbae8214dd3914075c7e0bd547a5a02
+    bytes: 35963
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_30_1999
+      citation: PP No. 30 Tahun 1999
+      tentang: Pencabutan Peraturan Pemerintah Nomor 70 Tahun 1992 Tentang Bank Umum
+        Sebagaimana Telah Beberapa Kali Diubah Terakhir Dengan Peraturan Pemerintah
+        Nomor 73 Tahun 1998, Peraturan Pemerintah Nomor 71 Tahun 1992 Tentang Bank
+        Perkreditan Rakyat, Dan Peraturan Pemerintah Nomor 72 Tahun 1992 Tentang Bank
+        Berdasarkan Prinsip Bagi Hasil.
+      url: https://peraturan.bpk.go.id/Details/54290/pp-no-30-tahun-1999
+      note: null
+uji_materi: null

@@ -1,0 +1,66 @@
+id: pp_8_1993
+akn: /akn/id/act/pp/1993/8
+type: pp
+number: '8'
+year: 1993
+title: Peraturan Pemerintah Nomor 8 Tahun 1993 tentang Penyelenggaraan Telekomunikasi
+tentang: Penyelenggaraan Telekomunikasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1993-02-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57453/pp-no-8-tahun-1993
+source_pdf_url: https://peraturan.bpk.go.id/Download/46908/PP%20No.%208%20Th%201993.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_1993_1993-02-16
+  kind: asli
+  source: official
+  date: '1993-02-16'
+  date_basis: tanggal_penetapan
+  text: pp_8_1993_1993-02-16.txt
+  pasal_count: 38
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3f2b05223d84af46160e3838709e631402a1342cb95f1c41b45631eb08f9b439
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1993-02-16'
+tanggal_berlaku: '1993-02-16'
+lembaran_negara: 'LN. 1993 No. 12 , TLN No. 3514, LL Setkeb : 19 HLM'
+subjek: TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET
+bpk:
+  id: 57453
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46908/PP%20No.%208%20Th%201993.pdf
+    bpk_file_id: 46908
+    filename: PP No. 8 Th 1993.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1993/pp_8_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3f2b05223d84af46160e3838709e631402a1342cb95f1c41b45631eb08f9b439
+    bytes: 77156
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_52_2000
+      citation: PP No. 52 Tahun 2000
+      tentang: Penyelenggaraan Telekomunikasi
+      url: https://peraturan.bpk.go.id/Details/53323/pp-no-52-tahun-2000
+      note: null
+    Mencabut:
+    - id: pp_24_1991
+      citation: PP No. 24 Tahun 1991
+      tentang: Penyelenggaraan Telekomunikasi
+      url: https://peraturan.bpk.go.id/Details/58154/pp-no-24-tahun-1991
+      note: null
+uji_materi: null
