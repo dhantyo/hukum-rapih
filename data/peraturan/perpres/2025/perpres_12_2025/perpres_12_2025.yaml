@@ -1,0 +1,108 @@
+id: perpres_12_2025
+akn: /akn/id/act/perpres/2025/12
+type: perpres
+number: '12'
+year: 2025
+title: Peraturan Presiden Nomor 12 Tahun 2025 tentang Rencana Pembangunan Jangka Menengah
+  Nasional Tahun 2025 - 2029
+tentang: Rencana Pembangunan Jangka Menengah Nasional Tahun 2025 - 2029
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-02-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/314638/perpres-no-12-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/375623/Perpres%20Nomor%2012%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_12_2025_2025-02-10
+  kind: asli
+  source: official
+  date: '2025-02-10'
+  date_basis: tanggal_penetapan
+  text: perpres_12_2025_2025-02-10.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1cb7ef77ed212195a864413e9deb0dbb9a0f59ddcc1b0bd2540ccdeb9f1cc896
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0029
+tanggal_pengundangan: '2025-02-10'
+tanggal_berlaku: '2025-02-10'
+lembaran_negara: 'LN 2025 (19) : 7 hlm.; jdih.setneg.go.id'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 314638
+  files:
+  - url: https://peraturan.bpk.go.id/Download/375623/Perpres%20Nomor%2012%20Tahun%202025.pdf
+    bpk_file_id: 375623
+    filename: Perpres Nomor 12 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_12_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1cb7ef77ed212195a864413e9deb0dbb9a0f59ddcc1b0bd2540ccdeb9f1cc896
+    bytes: 503578
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/375624/Perpres%20Nomor%2012%20Tahun%202025%20-%20Lampiran%20I.pdf
+    bpk_file_id: 375624
+    filename: Perpres Nomor 12 Tahun 2025 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_12_2025_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: abf7c07dbf7e28c650aaf289279f5bea1205f3449ca8cf1cdea267946577b2b8
+    bytes: 61056552
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/375625/Perpres%20Nomor%2012%20Tahun%202025%20-%20Lampiran%20II.pdf
+    bpk_file_id: 375625
+    filename: Perpres Nomor 12 Tahun 2025 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_12_2025_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 12a3c6cb3f4640e3d804b2e7082fdfaed416993328eb1ef1dbc918891cc0b665
+    bytes: 18824486
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/375626/Perpres%20Nomor%2012%20Tahun%202025%20-%20Lampiran%20III.pdf
+    bpk_file_id: 375626
+    filename: Perpres Nomor 12 Tahun 2025 - Lampiran III.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_12_2025_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3f35f1150cad95eb7bd3b6fee93e37fad8841fc1dfda5f5d94c8b2e2aa34c61f
+    bytes: 25521908
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/375627/Perpres%20Nomor%2012%20Tahun%202025%20-%20Lampiran%20III..pdf
+    bpk_file_id: 375627
+    filename: Perpres Nomor 12 Tahun 2025 - Lampiran III..pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_12_2025_5.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 13df6932d2eae0a61cc9409d6613720f7163a3078c6bfc256a57cc6969b22bfc
+    bytes: 37301948
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/375628/Perpres%20Nomor%2012%20Tahun%202025%20-%20Lampiran%20IV.pdf
+    bpk_file_id: 375628
+    filename: Perpres Nomor 12 Tahun 2025 - Lampiran IV.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_12_2025_6.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 771bd02cb0a52a3cfd522e7fa2e925532e7fa8f2ca85c96b15f0112ee2413595
+    bytes: 25840437
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/375629/Perpres%20Nomor%2012%20Tahun%202025%20-%20Lampiran%20IV..pdf
+    bpk_file_id: 375629
+    filename: Perpres Nomor 12 Tahun 2025 - Lampiran IV..pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_12_2025_7.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 25e9a9fef121d8eb94c5b00c5a931021fe08d2305397d43c8f776693460e1bba
+    bytes: 25522969
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

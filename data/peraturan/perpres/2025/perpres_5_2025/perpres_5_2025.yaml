@@ -1,0 +1,59 @@
+id: perpres_5_2025
+akn: /akn/id/act/perpres/2025/5
+type: perpres
+number: '5'
+year: 2025
+title: Peraturan Presiden Nomor 5 Tahun 2025 tentang Penertiban Kawasan Hutan
+tentang: Penertiban Kawasan Hutan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-01-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/338527/perpres-no-5-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/401594/Perpres%20Nomor%205%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_5_2025_2025-01-21
+  kind: asli
+  source: official
+  date: '2025-01-21'
+  date_basis: tanggal_penetapan
+  text: perpres_5_2025_2025-01-21.txt
+  pasal_count: 18
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b92e69c4882d2d47ac44e06e29e550cfcd3903c36f16d48ff2d5a6f2776ee3f1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+    ocr_unknown_rate: 0.0043
+tanggal_pengundangan: '2025-01-21'
+tanggal_berlaku: '2025-01-21'
+lembaran_negara: 'LN 2025 (8) : 11 hlm.; https://jdih.bondowosokab.go.id'
+subjek: KEHUTANAN DAN PERKEBUNAN
+bpk:
+  id: 338527
+  files:
+  - url: https://peraturan.bpk.go.id/Download/401594/Perpres%20Nomor%205%20Tahun%202025.pdf
+    bpk_file_id: 401594
+    filename: Perpres Nomor 5 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_5_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b92e69c4882d2d47ac44e06e29e550cfcd3903c36f16d48ff2d5a6f2776ee3f1
+    bytes: 667685
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

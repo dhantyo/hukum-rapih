@@ -1,0 +1,67 @@
+id: perpres_196_2024
+akn: /akn/id/act/perpres/2024/196
+type: perpres
+number: '196'
+year: 2024
+title: Peraturan Presiden Nomor 196 Tahun 2024 tentang Kementerian Usaha Mikro, Kecil,
+  dan Menengah
+tentang: Kementerian Usaha Mikro, Kecil, dan Menengah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306943/perpres-no-196-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/367265/Perpres%20Nomor%20196%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_196_2024_2024-11-08
+  kind: asli
+  source: official
+  date: '2024-11-08'
+  date_basis: tanggal_penetapan
+  text: perpres_196_2024_2024-11-08.txt
+  pasal_count: 49
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 77ea4bbc985887e0f0bd8d4eb9f362b7e1100cf28a0c5e4cddc36b957e048101
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0036
+tanggal_pengundangan: '2024-11-08'
+tanggal_berlaku: '2024-11-08'
+lembaran_negara: 'LN 2024 (393) : 15 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306943
+  files:
+  - url: https://peraturan.bpk.go.id/Download/367265/Perpres%20Nomor%20196%20Tahun%202024.pdf
+    bpk_file_id: 367265
+    filename: Perpres Nomor 196 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_196_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 77ea4bbc985887e0f0bd8d4eb9f362b7e1100cf28a0c5e4cddc36b957e048101
+    bytes: 1593448
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_96_2020
+      citation: PERPRES No. 96 Tahun 2020
+      tentang: Kementerian Koperasi dan Usaha Kecil dan Menengah
+      url: https://peraturan.bpk.go.id/Details/147521/perpres-no-96-tahun-2020
+      note: null
+uji_materi: null

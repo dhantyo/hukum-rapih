@@ -1,0 +1,72 @@
+id: perpres_104_2025
+akn: /akn/id/act/perpres/2025/104
+type: perpres
+number: '104'
+year: 2025
+title: Peraturan Presiden Nomor 104 Tahun 2025 tentang Perubahan atas Peraturan Presiden
+  Nomor 143 Tahun 2024 tentang Kementerian Koordinator Bidang Perekonomian
+tentang: Perubahan atas Peraturan Presiden Nomor 143 Tahun 2024 tentang Kementerian
+  Koordinator Bidang Perekonomian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2025-10-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/361919/perpres-no-104-tahun-2025-perubahan-atas-peraturan-presiden-nomor-143-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/427837/Perpres%20Nomor%20104%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_104_2025_2025-10-07
+  kind: asli
+  source: official
+  date: '2025-10-07'
+  date_basis: tanggal_penetapan
+  text: perpres_104_2025_2025-10-07.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1fa48b4ce2af1b1fee982ac9001c4bc9ad540c6311e897bf886208d93a8f614c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0119
+tanggal_pengundangan: '2025-10-07'
+tanggal_berlaku: '2025-10-07'
+lembaran_negara: 'LN 2025 (166): 4 hlm.; jdih.setneg.go.id'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 361919
+  files:
+  - url: https://peraturan.bpk.go.id/Download/427837/Perpres%20Nomor%20104%20Tahun%202025.pdf
+    bpk_file_id: 427837
+    filename: Perpres Nomor 104 Tahun 2025.pdf
+    sha256: 1fa48b4ce2af1b1fee982ac9001c4bc9ad540c6311e897bf886208d93a8f614c
+    bytes: 187770
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_98_2026
+      citation: Perpres No. 98 Tahun 2026
+      tentang: Kementerian Koordinator Bidang Perekonomian
+      url: https://peraturan.bpk.go.id/Details/361921/perpres-no-98-tahun-2026-kementerian-koordinator-bidang-perekonomian
+      note: null
+    Mengubah:
+    - id: perpres_143_2024
+      citation: Perpres No. 143 Tahun 2024
+      tentang: Kementerian Koordinator Bidang Perekonomian
+      url: https://peraturan.bpk.go.id/Details/306481/perpres-no-143-tahun-2024
+      note: null
+uji_materi: null

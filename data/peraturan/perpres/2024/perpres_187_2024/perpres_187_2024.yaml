@@ -1,0 +1,66 @@
+id: perpres_187_2024
+akn: /akn/id/act/perpres/2024/187
+type: perpres
+number: '187'
+year: 2024
+title: Peraturan Presiden Nomor 187 Tahun 2024 tentang Kementerian Pemuda dan Olahraga
+tentang: Kementerian Pemuda dan Olahraga
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306707/perpres-no-187-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/366994/Perpres%20Nomor%20187%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_187_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_187_2024_2024-11-05.txt
+  pasal_count: 44
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0fd2356c545109148c633fe7eecbb04926322ea958b7ea8fc904115095eb34fe
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0026
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (383) : 14 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306707
+  files:
+  - url: https://peraturan.bpk.go.id/Download/366994/Perpres%20Nomor%20187%20Tahun%202024.pdf
+    bpk_file_id: 366994
+    filename: Perpres Nomor 187 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_187_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0fd2356c545109148c633fe7eecbb04926322ea958b7ea8fc904115095eb34fe
+    bytes: 866976
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_106_2020
+      citation: PERPRES No. 106 Tahun 2020
+      tentang: Kementerian Pemuda dan Olahraga
+      url: https://peraturan.bpk.go.id/Details/151604/perpres-no-106-tahun-2020
+      note: null
+uji_materi: null

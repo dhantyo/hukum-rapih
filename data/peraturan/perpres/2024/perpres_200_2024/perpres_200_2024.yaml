@@ -1,0 +1,73 @@
+id: perpres_200_2024
+akn: /akn/id/act/perpres/2024/200
+type: perpres
+number: '200'
+year: 2024
+title: Peraturan Presiden Nomor 200 Tahun 2024 tentang Badan Ekonomi Kreatif
+tentang: Badan Ekonomi Kreatif
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306954/perpres-no-200-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/367275/Perpres%20Nomor%20200%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_200_2024_2024-11-08
+  kind: asli
+  source: official
+  date: '2024-11-08'
+  date_basis: tanggal_penetapan
+  text: perpres_200_2024_2024-11-08.txt
+  pasal_count: 54
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 78889b5d4cb411229cc30c75955fc9280233ee0ef4b077880ef2553f8d466841
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 46
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0145
+tanggal_pengundangan: '2024-11-08'
+tanggal_berlaku: '2024-11-08'
+lembaran_negara: 'LN 2024 (397) : 19 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI - PEREKONOMIAN
+bpk:
+  id: 306954
+  files:
+  - url: https://peraturan.bpk.go.id/Download/367275/Perpres%20Nomor%20200%20Tahun%202024.pdf
+    bpk_file_id: 367275
+    filename: Perpres Nomor 200 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_200_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 78889b5d4cb411229cc30c75955fc9280233ee0ef4b077880ef2553f8d466841
+    bytes: 915747
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_97_2019
+      citation: PERPRES No. 97 Tahun 2019
+      tentang: Badan Pariwisata dan Ekonomi Kreatif
+      url: https://peraturan.bpk.go.id/Details/129220/perpres-no-97-tahun-2019
+      note: sepanjang berkaitan dengan tugas pemerintahan di bidang ekonomi kreatif
+        dicabut dan dinyatakan tidak berlaku
+    - id: perpres_96_2019
+      citation: PERPRES No. 96 Tahun 2019
+      tentang: Kementerian Pariwisata dan Ekonomi Kreatif
+      url: https://peraturan.bpk.go.id/Details/129217/perpres-no-96-tahun-2019
+      note: sepanjang berkaitan dengan tugas pemerintahan di bidang ekonomi kreatif
+        dicabut dan dinyatakan tidak berlaku
+uji_materi: null

@@ -1,0 +1,66 @@
+id: perpres_184_2024
+akn: /akn/id/act/perpres/2024/184
+type: perpres
+number: '184'
+year: 2024
+title: Peraturan Presiden Nomor 184 Tahun 2024 tentang Kementerian Investasi dan Hilirasi
+tentang: Kementerian Investasi dan Hilirasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306781/perpres-no-184-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/367112/Perpres%20Nomor%20184%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_184_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_184_2024_2024-11-05.txt
+  pasal_count: 30
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 37c49a2afb242eea1bc9f47a0febefa851f085127aee154e31e8949ffbd411c1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0056
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (380) : 10 hlm.;jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306781
+  files:
+  - url: https://peraturan.bpk.go.id/Download/367112/Perpres%20Nomor%20184%20Tahun%202024.pdf
+    bpk_file_id: 367112
+    filename: Perpres Nomor 184 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_184_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 37c49a2afb242eea1bc9f47a0febefa851f085127aee154e31e8949ffbd411c1
+    bytes: 1306400
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_63_2021
+      citation: PERPRES No. 63 Tahun 2021
+      tentang: Kementerian Investasi
+      url: https://peraturan.bpk.go.id/Details/174377/perpres-no-63-tahun-2021
+      note: null
+uji_materi: null

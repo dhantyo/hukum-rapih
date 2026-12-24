@@ -1,0 +1,67 @@
+id: perpres_176_2024
+akn: /akn/id/act/perpres/2024/176
+type: perpres
+number: '176'
+year: 2024
+title: Peraturan Presiden Nomor 176 Tahun 2024 tentang Kementerian Agraria dan Tata
+  Ruang
+tentang: Kementerian Agraria dan Tata Ruang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306891/perpres-no-176-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/367196/Perpres%20Nomor%20176%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_176_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_176_2024_2024-11-05.txt
+  pasal_count: 59
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9313df3df7ba808969d992ad373386f3d412e2ce95a0535a7533e344c22fb39d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0024
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (372) : 21 hlm.; jdih.setneg.go.id'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN
+  KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 306891
+  files:
+  - url: https://peraturan.bpk.go.id/Download/367196/Perpres%20Nomor%20176%20Tahun%202024.pdf
+    bpk_file_id: 367196
+    filename: Perpres Nomor 176 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_176_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9313df3df7ba808969d992ad373386f3d412e2ce95a0535a7533e344c22fb39d
+    bytes: 1407909
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_47_2020
+      citation: PERPRES No. 47 Tahun 2020
+      tentang: Kementerian Agraria dan Tata Ruang
+      url: https://peraturan.bpk.go.id/Details/135445/perpres-no-47-tahun-2020
+      note: null
+uji_materi: null
