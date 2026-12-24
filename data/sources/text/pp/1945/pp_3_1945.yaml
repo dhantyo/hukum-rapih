@@ -6,8 +6,14 @@ bpk_url: https://peraturan.bpk.go.id/Download/69154/PP%20No.%203%20Tahun%201945.
 sha256: 3a7bd60be93dd08f233a163ec5d92b67031b4e63e7f97bfa7af8e23e199d13e1
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-19'
-pages: 0
-verdict: failed
-problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmp0m426n91/pp_3_1945.pdf''
-    as type pdf.']
+read_on: '2026-12-24'
+pages: 2
+quality:
+  words: 294
+  known: 0.986
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

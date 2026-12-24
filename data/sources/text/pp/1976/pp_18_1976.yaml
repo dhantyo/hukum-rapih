@@ -6,8 +6,14 @@ bpk_url: https://peraturan.bpk.go.id/Download/57905/PP%20NO%2018%20TH%201976.doc
 sha256: 8f2be441d57accc707b0b126609f04617cfc638160096b6f7baee085ce00189b
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-16'
-pages: 0
-verdict: failed
-problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmp058pfvzd/pp_18_1976.pdf''
-    as type pdf.']
+read_on: '2026-12-24'
+pages: 3
+quality:
+  words: 465
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,13 +1,10 @@
 # PP: stored texts
 
-5,156 of 5,156 files read: ✅ 5,074 · 🟡 77 · 🔴 2 · 🗺️ 0 · ⛔ 3.
+5,156 of 5,156 files read: ✅ 5,077 · 🟡 77 · 🔴 2 · 🗺️ 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (82)
+## To read again (79)
 
-- ⛔ [pp_18_1976](1976/pp_18_1976.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmp058pfvzd/pp_18_1976.pdf' as type pdf.
-- ⛔ [pp_34_1971](1971/pp_34_1971.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpjfvkrxp7/pp_34_1971.pdf' as type pdf.
-- ⛔ [pp_3_1945](1945/pp_3_1945.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmp0m426n91/pp_3_1945.pdf' as type pdf.
 - 🔴 [pp_41_1961](1961/pp_41_1961.txt) · 7 pages · 55.6%: 56% of the words are known; page 1: under 70% of its words known; page 2: under 70% of its words known; page 3: under 70% of its words known; page 4: under 70% 
 - 🔴 [pp_7_1984_2](1984/pp_7_1984_2.txt) · 2 pages · 67.4%: 67% of the words are known; page 1: under 70% of its words known; page 2: a picture and no text
 - 🟡 [pp_17_1950](1950/pp_17_1950.txt) · 14 pages · 78.9%: 79% of the words are known
@@ -3818,7 +3815,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_15_1976](1976/pp_15_1976.txt) · 4 pages · 99.6%
 - ✅ [pp_16_1976](1976/pp_16_1976.txt) · 11 pages · 94.1%
 - ✅ [pp_17_1976](1976/pp_17_1976.txt) · 5 pages · 99.8%
-- ⛔ [pp_18_1976](1976/pp_18_1976.yaml) · not read
+- ✅ [pp_18_1976](1976/pp_18_1976.txt) · 3 pages · 99.1%
 - 🟡 [pp_19_1976](1976/pp_19_1976.txt) · 14 pages · 95.3%
 - ✅ [pp_20_1976](1976/pp_20_1976.txt) · 14 pages · 99.9%
 - ✅ [pp_21_1976](1976/pp_21_1976.txt) · 17 pages · 99.8%
@@ -4035,7 +4032,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_31_1971](1971/pp_31_1971.txt) · 6 pages · 99.2%
 - ✅ [pp_32_1971](1971/pp_32_1971.txt) · 2 pages · 99.7%
 - ✅ [pp_33_1971](1971/pp_33_1971.txt) · 3 pages · 99.7%
-- ⛔ [pp_34_1971](1971/pp_34_1971.yaml) · not read
+- ✅ [pp_34_1971](1971/pp_34_1971.txt) · 4 pages · 100.0%
 - ✅ [pp_35_1971](1971/pp_35_1971.txt) · 3 pages · 98.3%
 - ✅ [pp_36_1971](1971/pp_36_1971.txt) · 3 pages · 98.7%
 - ✅ [pp_37_1971](1971/pp_37_1971.txt) · 3 pages · 99.0%
@@ -5488,4 +5485,4 @@ Written by `text-store.yml` (decision 0033).
 
 - ✅ [pp_1_1945](1945/pp_1_1945.txt) · 1 pages · 97.1%
 - ✅ [pp_2_1945](1945/pp_2_1945.txt) · 2 pages · 100.0%
-- ⛔ [pp_3_1945](1945/pp_3_1945.yaml) · not read
+- ✅ [pp_3_1945](1945/pp_3_1945.txt) · 2 pages · 98.6%
