@@ -1,0 +1,54 @@
+id: pp_110_2015
+akn: /akn/id/act/pp/2015/110
+type: pp
+number: '110'
+year: 2015
+title: Peraturan Pemerintah Nomor 110 Tahun 2015 tentang Usaha Wisata Agro Hortikultura
+tentang: Usaha Wisata Agro Hortikultura
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-12-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5689/pp-no-110-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28426/PP%20Nomor%20110%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_110_2015_2015-12-23
+  kind: asli
+  source: official
+  date: '2015-12-23'
+  date_basis: tanggal_penetapan
+  text: pp_110_2015_2015-12-23.txt
+  pasal_count: 28
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8073e099ac68258a12bb7255799d1b81aa5975cbf53d6b1efb3e6f189a8fd7bd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN. 2015 No. 332, TLN No. 5800, LL SETNEG : 14 HLM'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 5689
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28426/PP%20Nomor%20110%20Tahun%202015.pdf
+    bpk_file_id: 28426
+    filename: PP Nomor 110 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_110_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8073e099ac68258a12bb7255799d1b81aa5975cbf53d6b1efb3e6f189a8fd7bd
+    bytes: 300186
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

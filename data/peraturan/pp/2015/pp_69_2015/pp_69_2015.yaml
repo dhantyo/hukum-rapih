@@ -1,0 +1,65 @@
+id: pp_69_2015
+akn: /akn/id/act/pp/2015/69
+type: pp
+number: '69'
+year: 2015
+title: Peraturan Pemerintah Nomor 69 Tahun 2015 tentang Impor Dan Penyerahan Alat
+  Angkut Tertentu Dan Penyerahan Jasa Kena Pajak Terkait Alat Angkut Tertentu Yang
+  Tidak Dipungut Pajak Pertambahan Nilai
+tentang: Impor Dan Penyerahan Alat Angkut Tertentu Dan Penyerahan Jasa Kena Pajak
+  Terkait Alat Angkut Tertentu Yang Tidak Dipungut Pajak Pertambahan Nilai
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-09-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5646/pp-no-69-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/29145/PP%20Nomor%2069%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_69_2015_2015-09-16
+  kind: asli
+  source: official
+  date: '2015-09-16'
+  date_basis: tanggal_penetapan
+  text: pp_69_2015_2015-09-16.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 54ac38f0048d12222fa3c91f348c951f2778b7460de71e43643f4d8a6fda6dad
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-09-17'
+tanggal_berlaku: '2015-10-16'
+lembaran_negara: 'LN. 2015 No. 211, TLN No. 5739, LL SETNEG : 9 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PERPAJAKAN
+bpk:
+  id: 5646
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29145/PP%20Nomor%2069%20Tahun%202015.pdf
+    bpk_file_id: 29145
+    filename: PP Nomor 69 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_69_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 54ac38f0048d12222fa3c91f348c951f2778b7460de71e43643f4d8a6fda6dad
+    bytes: 208008
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_50_2019
+      citation: PP No. 50 Tahun 2019
+      tentang: Impor dan Penyerahan Alat Angkutan Tertentu Serta Penyerahan dan Pemanfaatan
+        Jasa Kena Pajak Terkait Alat Angkutan Tertentu yang Tidak Dipungut Pajak Pertambahan
+        Nilai
+      url: https://peraturan.bpk.go.id/Details/111901/pp-no-50-tahun-2019
+      note: null
+uji_materi: null

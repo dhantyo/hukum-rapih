@@ -1,0 +1,57 @@
+id: pp_112_2015
+akn: /akn/id/act/pp/2015/112
+type: pp
+number: '112'
+year: 2015
+title: Peraturan Pemerintah Nomor 112 Tahun 2015 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan Persero PT Asdp
+  Indonesia Ferry
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan Persero PT Asdp Indonesia Ferry
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-12-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5691/pp-no-112-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28431/PP%20Nomor%20112%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_112_2015_2015-12-23
+  kind: asli
+  source: official
+  date: '2015-12-23'
+  date_basis: tanggal_penetapan
+  text: pp_112_2015_2015-12-23.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c9c5b2fc65fb5b2c83cc87b3df3a9367f920a45bdf1c14950372aaf6f3bad31e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN. 2015 No. 334, LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5691
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28431/PP%20Nomor%20112%20Tahun%202015.pdf
+    bpk_file_id: 28431
+    filename: PP Nomor 112 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_112_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c9c5b2fc65fb5b2c83cc87b3df3a9367f920a45bdf1c14950372aaf6f3bad31e
+    bytes: 132337
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

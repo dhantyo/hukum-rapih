@@ -1,0 +1,58 @@
+id: pp_74_2015
+akn: /akn/id/act/pp/2015/74
+type: pp
+number: '74'
+year: 2015
+title: Peraturan Pemerintah Nomor 74 Tahun 2015 tentang Perlakuan Pajak Pertambahan
+  Nilai Atas Penyerahan Jasa Kepelabuhanan Tertentu Kepada Perusahaan Angkutan Laut
+  Yang Melakukan Kegiatan Angkutan Laut Luar Negeri
+tentang: Perlakuan Pajak Pertambahan Nilai Atas Penyerahan Jasa Kepelabuhanan Tertentu
+  Kepada Perusahaan Angkutan Laut Yang Melakukan Kegiatan Angkutan Laut Luar Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-10-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5651/pp-no-74-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/29609/PP%20Nomor%2074%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_74_2015_2015-10-01
+  kind: asli
+  source: official
+  date: '2015-10-01'
+  date_basis: tanggal_penetapan
+  text: pp_74_2015_2015-10-01.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 486a628d43f41143452a137965ccbb8eff009c1a37b8dc1c62c2fdfa9d5fd7a9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-10-01'
+tanggal_berlaku: '2015-10-30'
+lembaran_negara: 'LN. 2015 No. 220, TLN No. 5742, LL SETNEG : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - TRANSPORTASI DARAT
+  / LAUT / UDARA - PERPAJAKAN
+bpk:
+  id: 5651
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29609/PP%20Nomor%2074%20Tahun%202015.pdf
+    bpk_file_id: 29609
+    filename: PP Nomor 74 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_74_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 486a628d43f41143452a137965ccbb8eff009c1a37b8dc1c62c2fdfa9d5fd7a9
+    bytes: 250582
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

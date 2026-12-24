@@ -21,6 +21,7 @@ relationships:
   amends: []
   amended_by:
   - uu_2_1967
+  - pp_98_2015
   revokes:
   - uu_1_1966
   revoked_by: []
@@ -100,6 +101,25 @@ history:
     unreadable: []
     not_applied: []
     complete: true
+  - id: uu_9_1966_2015-12-28
+    kind: gabungan
+    date: '2015-12-28'
+    date_basis: tanggal_berlaku
+    after:
+    - pp_98_2015
+    order: 2
+    counts:
+      diubah: 0
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: pp_98_2015
+      instruction: null
+      header: teks perubahan belum dapat dibaca
+      affects_wording: true
+    complete: false
   changes:
   - pasal: '2'
     type: diubah

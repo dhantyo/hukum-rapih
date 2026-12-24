@@ -1,0 +1,72 @@
+id: pp_102_2015
+akn: /akn/id/act/pp/2015/102
+type: pp
+number: '102'
+year: 2015
+title: Peraturan Pemerintah Nomor 102 Tahun 2015 tentang Asuransi Sosial Prajurit
+  TNI Anggota POLRI Dan Pegawai Aparatur Sipil Negara Di Lingkungan Kementerian Pertahanan
+  Dan Kepolisian Republik Indonesia
+tentang: Asuransi Sosial Prajurit TNI Anggota POLRI Dan Pegawai Aparatur Sipil Negara
+  Di Lingkungan Kementerian Pertahanan Dan Kepolisian Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-12-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5681/pp-no-102-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28377/PP%20Nomor%20102%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_102_2015_2015-12-23
+  kind: asli
+  source: official
+  date: '2015-12-23'
+  date_basis: tanggal_penetapan
+  text: pp_102_2015_2015-12-23.txt
+  pasal_count: 62
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8564f529a8dd28c6a7ce37cbd316e46cb4508474c7696359b4d1f8d3e0bee6b8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-07-01'
+lembaran_negara: 'LN. 2015 No. 324, TLN No. 5792, LL SETNEG : 33 HLM'
+subjek: ASURANSI
+bpk:
+  id: 5681
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28377/PP%20Nomor%20102%20Tahun%202015.pdf
+    bpk_file_id: 28377
+    filename: PP Nomor 102 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_102_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8564f529a8dd28c6a7ce37cbd316e46cb4508474c7696359b4d1f8d3e0bee6b8
+    bytes: 1239206
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_54_2020
+      citation: PP No. 54 Tahun 2020
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 102 Tahun 2015 Tentang Asuransi
+        Sosial Prajurit Tentara Nasional Indonesia, Anggota Kepolisian Negara Republik
+        Indonesia, dan Pegawai Aparatur Sipil Negara di Lingkungan Kementerian Pertahanan
+        dan Kepolisian Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/148475/pp-no-54-tahun-2020
+      note: null
+    Mencabut:
+    - id: pp_67_1991
+      citation: PP No. 67 Tahun 1991
+      tentang: Asuransi Sosial Angkatan Bersenjata Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/58402/pp-no-67-tahun-1991
+      note: null
+uji_materi: null

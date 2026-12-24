@@ -1,0 +1,60 @@
+id: pp_93_2015
+akn: /akn/id/act/pp/2015/93
+type: pp
+number: '93'
+year: 2015
+title: Peraturan Pemerintah Nomor 93 Tahun 2015 tentang Rumah Sakit Pendidikan
+tentang: Rumah Sakit Pendidikan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-12-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5672/pp-no-93-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/29711/PP%20Nomor%2093%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_93_2015_2015-12-14
+  kind: asli
+  source: official
+  date: '2015-12-14'
+  date_basis: tanggal_penetapan
+  text: pp_93_2015_2015-12-14.txt
+  pasal_count: 40
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3ea06bb5a01f3c6ecd21f1d8b3bef88bdd5f6b3719e11f9e3fb0a8908bb15ffd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-16'
+tanggal_berlaku: '2015-12-16'
+lembaran_negara: 'LN. 2015 No. 295, TLN No. 5777, LL SETNEG : 40 HLM'
+subjek: KESEHATAN - PENDIDIKAN
+bpk:
+  id: 5672
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29711/PP%20Nomor%2093%20Tahun%202015.pdf
+    bpk_file_id: 29711
+    filename: PP Nomor 93 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_93_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3ea06bb5a01f3c6ecd21f1d8b3bef88bdd5f6b3719e11f9e3fb0a8908bb15ffd
+    bytes: 359563
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+uji_materi: null

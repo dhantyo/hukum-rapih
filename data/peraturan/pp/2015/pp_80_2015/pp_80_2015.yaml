@@ -1,0 +1,82 @@
+id: pp_80_2015
+akn: /akn/id/act/pp/2015/80
+type: pp
+number: '80'
+year: 2015
+title: Peraturan Pemerintah Nomor 80 Tahun 2015 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kementerian Komunikasi Dan Informatika
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Kementerian Komunikasi Dan Informatika
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-11-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5658/pp-no-80-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/244278/PP%20Nomor%2080%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_80_2015_2015-11-02
+  kind: asli
+  source: official
+  date: '2015-11-02'
+  date_basis: tanggal_penetapan
+  text: pp_80_2015_2015-11-02.txt
+  pasal_count: 26
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 814f1b5b8f8481be1fe2bf47a313524aeb90bee017553607df161cef54bc53f8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 195
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0117
+tanggal_pengundangan: '2015-11-09'
+tanggal_berlaku: '2016-01-07'
+lembaran_negara: 'LN. 2015 No. 246, TLN No. 5749, LL SETNEG : 14 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5658
+  files:
+  - url: https://peraturan.bpk.go.id/Download/244278/PP%20Nomor%2080%20Tahun%202015.pdf
+    bpk_file_id: 244278
+    filename: PP Nomor 80 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_80_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 814f1b5b8f8481be1fe2bf47a313524aeb90bee017553607df161cef54bc53f8
+    bytes: 14718050
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_43_2023
+      citation: PP No. 43 Tahun 2023
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Kementerian Komunikasi dan Informatika
+      url: https://peraturan.bpk.go.id/Details/264789/pp-no-43-tahun-2023
+      note: null
+    Mencabut:
+    - id: pp_76_2010
+      citation: PP No. 76 Tahun 2010
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 7 Tahun 2009 Tentang Jenis
+        Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Komunikasi Dan Informatika
+      url: https://peraturan.bpk.go.id/Details/5100/pp-no-76-tahun-2010
+      note: null
+    - id: pp_7_2009
+      citation: PP No. 7 Tahun 2009
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Departemen Komunikasi dan Informatika
+      url: https://peraturan.bpk.go.id/Details/4919/pp-no-7-tahun-2009
+      note: null
+uji_materi: null

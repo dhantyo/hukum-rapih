@@ -1,0 +1,60 @@
+id: pp_107_2015
+akn: /akn/id/act/pp/2015/107
+type: pp
+number: '107'
+year: 2015
+title: Peraturan Pemerintah Nomor 107 Tahun 2015 tentang Izin Usaha Industri
+tentang: Izin Usaha Industri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-12-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5686/pp-no-107-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28391/PP%20Nomor%20107%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_107_2015_2015-12-22
+  kind: asli
+  source: official
+  date: '2015-12-22'
+  date_basis: tanggal_penetapan
+  text: pp_107_2015_2015-12-22.txt
+  pasal_count: 42
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 44428e08838c40291850f313a9675bc93a17a825d4aa30e5790b2539e90f900c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN. 2015 No. 329, TLN No. 5797, LL SETNEG : 21 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 5686
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28391/PP%20Nomor%20107%20Tahun%202015.pdf
+    bpk_file_id: 28391
+    filename: PP Nomor 107 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_107_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 44428e08838c40291850f313a9675bc93a17a825d4aa30e5790b2539e90f900c
+    bytes: 357648
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_13_1995
+      citation: PP No. 13 Tahun 1995
+      tentang: Izin Usaha Industri
+      url: https://peraturan.bpk.go.id/Details/57041/pp-no-13-tahun-1995
+      note: null
+uji_materi: null

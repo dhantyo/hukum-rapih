@@ -1,0 +1,57 @@
+id: pp_73_2015
+akn: /akn/id/act/pp/2015/73
+type: pp
+number: '73'
+year: 2015
+title: Peraturan Pemerintah Nomor 73 Tahun 2015 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan Persero PT Aneka
+  Tambang Tbk
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan Persero PT Aneka Tambang Tbk
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-09-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5650/pp-no-73-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/29607/PP%20Nomor%2073%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_73_2015_2015-09-21
+  kind: asli
+  source: official
+  date: '2015-09-21'
+  date_basis: tanggal_penetapan
+  text: pp_73_2015_2015-09-21.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8c665348366736f64a60ae65af706a5765f0f2a21dcbe5073238653d606821b1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-09-21'
+tanggal_berlaku: '2015-09-21'
+lembaran_negara: 'LN. 2015 No.215, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5650
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29607/PP%20Nomor%2073%20Tahun%202015.pdf
+    bpk_file_id: 29607
+    filename: PP Nomor 73 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_73_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8c665348366736f64a60ae65af706a5765f0f2a21dcbe5073238653d606821b1
+    bytes: 136550
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

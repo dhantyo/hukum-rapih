@@ -1,0 +1,70 @@
+id: pp_103_2015
+akn: /akn/id/act/pp/2015/103
+type: pp
+number: '103'
+year: 2015
+title: Peraturan Pemerintah Nomor 103 Tahun 2015 tentang Pemilikan Rumah Tempat Tinggal
+  Atau Hunian Oleh Orang Asing Yang Berkedudukan Di Indonesia
+tentang: Pemilikan Rumah Tempat Tinggal Atau Hunian Oleh Orang Asing Yang Berkedudukan
+  Di Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-12-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5682/pp-no-103-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28383/PP%20Nomor%20103%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_103_2015_2015-12-22
+  kind: asli
+  source: official
+  date: '2015-12-22'
+  date_basis: tanggal_penetapan
+  text: pp_103_2015_2015-12-22.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 182fe5c8d49af8bb276d8c69dba1476c77d8e41408fb1f67b5f2fb17dedcf4f8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN. 2015 No. 325, TLN No. 5793, LL SETNEG : 6 HLM'
+subjek: KEWARGANEGARAAN DAN IMIGRASI
+bpk:
+  id: 5682
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28383/PP%20Nomor%20103%20Tahun%202015.pdf
+    bpk_file_id: 28383
+    filename: PP Nomor 103 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_103_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 182fe5c8d49af8bb276d8c69dba1476c77d8e41408fb1f67b5f2fb17dedcf4f8
+    bytes: 209731
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_18_2021
+      citation: PP No. 18 Tahun 2021
+      tentang: Hak Pengelolaan, Hak Atas Tanah, Satuan Rumah Susun, dan Pendaftaran
+        Tanah
+      url: https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_41_1996
+      citation: PP No. 41 Tahun 1996
+      tentang: Pemilikan Rumah Tempat Tinggal Atau Hunian Oleh Orang Asing Yang Berkedudukan
+        Di Indonesia
+      url: https://peraturan.bpk.go.id/Details/56718/pp-no-41-tahun-1996
+      note: null
+uji_materi: null

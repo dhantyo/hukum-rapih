@@ -1,0 +1,57 @@
+id: pp_88_2015
+akn: /akn/id/act/pp/2015/88
+type: pp
+number: '88'
+year: 2015
+title: Peraturan Pemerintah Nomor 88 Tahun 2015 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan Persero PT Perikanan
+  Nusantara
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan Persero PT Perikanan Nusantara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-11-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5667/pp-no-88-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/29691/PP%20Nomor%2088%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_88_2015_2015-11-25
+  kind: asli
+  source: official
+  date: '2015-11-25'
+  date_basis: tanggal_penetapan
+  text: pp_88_2015_2015-11-25.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d8dfec2a5a4c2080f6ad30d8f87aa8d4302e2c374738313facc96b73ff1ceccb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-11-25'
+tanggal_berlaku: '2015-11-25'
+lembaran_negara: 'LN. 2015 No. 282, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5667
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29691/PP%20Nomor%2088%20Tahun%202015.pdf
+    bpk_file_id: 29691
+    filename: PP Nomor 88 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_88_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d8dfec2a5a4c2080f6ad30d8f87aa8d4302e2c374738313facc96b73ff1ceccb
+    bytes: 119229
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

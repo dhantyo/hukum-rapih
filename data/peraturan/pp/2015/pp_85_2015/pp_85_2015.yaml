@@ -1,0 +1,63 @@
+id: pp_85_2015
+akn: /akn/id/act/pp/2015/85
+type: pp
+number: '85'
+year: 2015
+title: Peraturan Pemerintah Nomor 85 Tahun 2015 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 32 Tahun 2009 Tentang Tempat Penimbunan Berikat
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 32 Tahun 2009 Tentang Tempat Penimbunan
+  Berikat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-11-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5664/pp-no-85-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/29683/PP%20Nomor%2085%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_85_2015_2015-11-25
+  kind: asli
+  source: official
+  date: '2015-11-25'
+  date_basis: tanggal_penetapan
+  text: pp_85_2015_2015-11-25.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e442ca353a565b9d19aaf09bfaa8c3ee4b7bfd5db4386e140d01224662defeda
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-11-25'
+tanggal_berlaku: '2015-11-25'
+lembaran_negara: 'LN. 2015 No. 279, TLN No. 5768, LL SETNEG : 24 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN,
+  DAN INFRASTRUKTUR
+bpk:
+  id: 5664
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29683/PP%20Nomor%2085%20Tahun%202015.pdf
+    bpk_file_id: 29683
+    filename: PP Nomor 85 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_85_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e442ca353a565b9d19aaf09bfaa8c3ee4b7bfd5db4386e140d01224662defeda
+    bytes: 344290
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_32_2009
+      citation: PP No. 32 Tahun 2009
+      tentang: Tempat Penimbunan Berikat
+      url: https://peraturan.bpk.go.id/Details/4950/pp-no-32-tahun-2009
+      note: null
+uji_materi: null

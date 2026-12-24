@@ -1,0 +1,69 @@
+id: pp_92_2015
+akn: /akn/id/act/pp/2015/92
+type: pp
+number: '92'
+year: 2015
+title: Peraturan Pemerintah Nomor 92 Tahun 2015 tentang Perubahan Kedua Atas Peraturan
+  Pemerintah Nomor 27 Tahun 1983 Tentang Pelaksanaan Kitab Undang Undang Hukum Acara
+  Pidana
+tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 27 Tahun 1983 Tentang Pelaksanaan
+  Kitab Undang Undang Hukum Acara Pidana
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-12-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5671/pp-no-92-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/29708/PP%20Nomor%2092%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_92_2015_2015-12-08
+  kind: asli
+  source: official
+  date: '2015-12-08'
+  date_basis: tanggal_penetapan
+  text: pp_92_2015_2015-12-08.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a8bfba5cb69b7b8a89cbfa8f382368d8eba3003512703f038dde1b91a1635f73
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-08'
+tanggal_berlaku: '2015-12-08'
+lembaran_negara: 'LN. 2015 No. 290, TLN No. 5772, LL SETNEG : 6 HLM'
+subjek: HUKUM ACARA DAN PERADILAN - HUKUM PIDANA, PERDATA, DAN DAGANG
+bpk:
+  id: 5671
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29708/PP%20Nomor%2092%20Tahun%202015.pdf
+    bpk_file_id: 29708
+    filename: PP Nomor 92 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_92_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a8bfba5cb69b7b8a89cbfa8f382368d8eba3003512703f038dde1b91a1635f73
+    bytes: 159015
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_58_2010
+      citation: PP No. 58 Tahun 2010
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 27 Tahun 1983 Tentang Pelaksanaan
+        Kitab Undang-Undang Hukum Acara Pidana
+      url: https://peraturan.bpk.go.id/Details/5081/pp-no-58-tahun-2010
+      note: null
+    - id: pp_27_1983
+      citation: PP No. 27 Tahun 1983
+      tentang: Pelaksanaan Kitab Undang-Undang Hukum Acara Pidana
+      url: https://peraturan.bpk.go.id/Details/71885/pp-no-27-tahun-1983
+      note: null
+uji_materi: null

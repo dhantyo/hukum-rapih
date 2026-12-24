@@ -1,0 +1,63 @@
+id: pp_106_2015
+akn: /akn/id/act/pp/2015/106
+type: pp
+number: '106'
+year: 2015
+title: Peraturan Pemerintah Nomor 106 Tahun 2015 tentang Penyerahan Barang Kena Pajak
+  Tertentu Yang Bersifat Strategis Yang Tidak Dipungut Pajak Pertambahan Nilai
+tentang: Penyerahan Barang Kena Pajak Tertentu Yang Bersifat Strategis Yang Tidak
+  Dipungut Pajak Pertambahan Nilai
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-12-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5685/pp-no-106-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28535/PP%20Nomor%20106%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_106_2015_2015-12-22
+  kind: asli
+  source: official
+  date: '2015-12-22'
+  date_basis: tanggal_penetapan
+  text: pp_106_2015_2015-12-22.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: be3a83f9b4492d608f4c3ac765c03bfcc78916dfc47aecd6bd88ec0dd04feb2e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2016-01-26'
+lembaran_negara: 'LN. 2015 No. 328, TLN No. 5796, LL SETNEG : 4 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 5685
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28535/PP%20Nomor%20106%20Tahun%202015.pdf
+    bpk_file_id: 28535
+    filename: PP Nomor 106 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_106_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: be3a83f9b4492d608f4c3ac765c03bfcc78916dfc47aecd6bd88ec0dd04feb2e
+    bytes: 156519
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_70_2021
+      citation: PP No. 70 Tahun 2021
+      tentang: Penyerahan Barang Kena Pajak Tertentu yang Bersifat Strategis yang
+        Tidak Dipungut Pajak Pertambahan Nilai
+      url: https://peraturan.bpk.go.id/Details/172035/pp-no-70-tahun-2021
+      note: null
+uji_materi: null

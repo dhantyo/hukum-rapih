@@ -1,0 +1,86 @@
+id: pp_98_2015
+akn: /akn/id/act/pp/2015/98
+type: pp
+number: '98'
+year: 2015
+title: Peraturan Pemerintah Nomor 98 Tahun 2015 tentang Peraturan Pelaksana Undang
+  Undang Nomor 9 Tahun 1966 Tentang Keanggotaan Kembali Republik Indonesia Dalam Dana
+  Moneter Internasional International Monetary Fund Dan Bank Internasional Untuk Rekontruksi
+  dan Pembangunan International Bank For Reconstruction And Development Sebagian Telah
+  Diubah Dengan Undang Undang Nomor 2 Tahun 1967 Tentang Perubahan Undang Undang Nomor
+  9 Tahun 1966 Tentang Keanggotaan Kembali Republik Indonesia Dalam International
+  Monetary Fund And International Bank For Reconstruction And Development
+tentang: Peraturan Pelaksana Undang Undang Nomor 9 Tahun 1966 Tentang Keanggotaan
+  Kembali Republik Indonesia Dalam Dana Moneter Internasional International Monetary
+  Fund Dan Bank Internasional Untuk Rekontruksi dan Pembangunan International Bank
+  For Reconstruction And Development Sebagian Telah Diubah Dengan Undang Undang Nomor
+  2 Tahun 1967 Tentang Perubahan Undang Undang Nomor 9 Tahun 1966 Tentang Keanggotaan
+  Kembali Republik Indonesia Dalam International Monetary Fund And International Bank
+  For Reconstruction And Development
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-12-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5677/pp-no-98-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/29736/PP%20Nomor%2098%20Tahun%202015.pdf
+relationships:
+  amends:
+  - id: uu_9_1966
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_98_2015_2015-12-21
+  kind: asli
+  source: official
+  date: '2015-12-21'
+  date_basis: tanggal_penetapan
+  text: pp_98_2015_2015-12-21.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 041da9fe7083eddf29c0862bbaa715f6716b44953a91d33cee9a95f731c9710d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN. 2015 No. 311, TLN No. 5784, LL SETNEG : 98 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+  - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 5677
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29736/PP%20Nomor%2098%20Tahun%202015.pdf
+    bpk_file_id: 29736
+    filename: PP Nomor 98 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_98_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 041da9fe7083eddf29c0862bbaa715f6716b44953a91d33cee9a95f731c9710d
+    bytes: 289860
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_19_1974
+      citation: PP No. 19 Tahun 1974
+      tentang: Perubahan Dan Tambahan Atas Peraturan Pemerintah Nomor 1 Tahun 1967
+        Tentang Pelaksanaan Undang-Undang Nomor 9 Tahun 1966 (Lembaran-Negara Tahun
+        1966 Nomor 36) Tentang Keanggotaan Kembali Republik Indonesia Dalam Dana Moneter
+        Internasional (International Monetary Fund) Dan Bank Internasional Untuk Rekonstruksi
+        Dan Pembangunan (International Bank For Reconstruction And Development)
+      url: https://peraturan.bpk.go.id/Details/67919/pp-no-19-tahun-1974
+      note: null
+    - id: pp_1_1967
+      citation: PP No. 1 Tahun 1967
+      tentang: Pelaksanaan Undang-Undang Nomor 9 Tahun 1966. (L.N. Tahun 1966 Nomor
+        36) Tentang Keanggotaan Kembali Republik Indonesia Dalam Dana Moneter Internasional
+        (International Monetary Fund) Dan Bank Internasional Untuk Rekonstruksi Dan
+        Pembangunan (International Bank For Reconstruction And Development)
+      url: https://peraturan.bpk.go.id/Details/70742/pp-no-1-tahun-1967
+      note: null
+uji_materi: null
