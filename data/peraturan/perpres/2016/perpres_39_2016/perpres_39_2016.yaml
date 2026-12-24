@@ -1,0 +1,56 @@
+id: perpres_39_2016
+akn: /akn/id/act/perpres/2016/39
+type: perpres
+number: '39'
+year: 2016
+title: Peraturan Presiden Nomor 39 Tahun 2016 tentang Tunjangan Kinerja Pegawai Di
+  Lingkungan Komisi Aparatur Sipil Negara
+tentang: Tunjangan Kinerja Pegawai Di Lingkungan Komisi Aparatur Sipil Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-05-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40275/perpres-no-39-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/29915/Perpres%20Nomor%2039%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_39_2016_2016-05-03
+  kind: asli
+  source: official
+  date: '2016-05-03'
+  date_basis: tanggal_penetapan
+  text: perpres_39_2016_2016-05-03.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 39b024597d228e721ce2339fd8070470f921bf7f80f3d55d606660a3e3fbe6ba
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-05-10'
+tanggal_berlaku: '2016-05-10'
+lembaran_negara: 'LN.2016/No.86, LL SETNEG : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 40275
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29915/Perpres%20Nomor%2039%20Tahun%202016.pdf
+    bpk_file_id: 29915
+    filename: Perpres Nomor 39 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_39_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 39b024597d228e721ce2339fd8070470f921bf7f80f3d55d606660a3e3fbe6ba
+    bytes: 161145
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

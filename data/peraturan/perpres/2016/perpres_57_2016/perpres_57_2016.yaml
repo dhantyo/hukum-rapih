@@ -1,0 +1,55 @@
+id: perpres_57_2016
+akn: /akn/id/act/perpres/2016/57
+type: perpres
+number: '57'
+year: 2016
+title: Peraturan Presiden Nomor 57 Tahun 2016 tentang Pendirian Universitas Islam
+  Internasional Indonesia
+tentang: Pendirian Universitas Islam Internasional Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-06-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40961/perpres-no-57-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33145/Perpres%20Nomor%2057%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_57_2016_2016-06-29
+  kind: asli
+  source: official
+  date: '2016-06-29'
+  date_basis: tanggal_penetapan
+  text: perpres_57_2016_2016-06-29.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c7e4292ea865a119b5cc04932be9f86f8c81db1b398d5d6122fbe85ccb814cd9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-06-29'
+tanggal_berlaku: '2016-06-29'
+lembaran_negara: 'LN No. 126/2016, LL Setneg : 5 Hlm'
+subjek: PENDIDIKAN
+bpk:
+  id: 40961
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33145/Perpres%20Nomor%2057%20Tahun%202016.pdf
+    bpk_file_id: 33145
+    filename: Perpres Nomor 57 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_57_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c7e4292ea865a119b5cc04932be9f86f8c81db1b398d5d6122fbe85ccb814cd9
+    bytes: 163346
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

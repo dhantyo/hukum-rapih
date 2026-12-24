@@ -1,0 +1,66 @@
+id: perpres_71_2016
+akn: /akn/id/act/perpres/2016/71
+type: perpres
+number: '71'
+year: 2016
+title: Peraturan Presiden Nomor 71 Tahun 2016 tentang Institut Agama Islam Negeri
+  Metro
+tentang: Institut Agama Islam Negeri Metro
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-08-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40975/perpres-no-71-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33179/Perpres%20Nomor%2071%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_71_2016_2016-08-01
+  kind: asli
+  source: official
+  date: '2016-08-01'
+  date_basis: tanggal_penetapan
+  text: perpres_71_2016_2016-08-01.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d28ca1a89c27e1e3d8ceb6313f1b01ab0143f7c5c9d5860054ecc052f16a5af0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9928
+    ocr_unknown_rate: 0.0159
+tanggal_pengundangan: '2016-08-03'
+tanggal_berlaku: '2016-08-03'
+lembaran_negara: 'LN 2016/No. 159, LL Setneg : 4 Hlm'
+subjek: PENDIDIKAN
+bpk:
+  id: 40975
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33179/Perpres%20Nomor%2071%20Tahun%202016.pdf
+    bpk_file_id: 33179
+    filename: Perpres Nomor 71 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_71_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d28ca1a89c27e1e3d8ceb6313f1b01ab0143f7c5c9d5860054ecc052f16a5af0
+    bytes: 239582
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_57_2025
+      citation: Perpres No. 57 Tahun 2025
+      tentang: Universitas Islam Negeri Jurai Siwo Lampung
+      url: https://peraturan.bpk.go.id/Details/320254/perpres-no-57-tahun-2025
+      note: null
+uji_materi: null

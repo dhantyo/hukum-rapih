@@ -1,0 +1,72 @@
+id: perpres_65_2016
+akn: /akn/id/act/perpres/2016/65
+type: perpres
+number: '65'
+year: 2016
+title: Peraturan Presiden Nomor 65 Tahun 2016 tentang Perubahan Atas Peraturan Presiden
+  Nomor 98 Tahun 2015 Tentang Percepatan Penyelenggaraan Kereta Api Ringan light Rail
+  Transit Terintegrasi Di Wilayah Jakarta Bogor Depok Dan Bekasi
+tentang: Perubahan Atas Peraturan Presiden Nomor 98 Tahun 2015 Tentang Percepatan
+  Penyelenggaraan Kereta Api Ringan light Rail Transit Terintegrasi Di Wilayah Jakarta
+  Bogor Depok Dan Bekasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-07-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40970/perpres-no-65-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33185/Perpres%20Nomor%2065%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_65_2016_2016-07-29
+  kind: asli
+  source: official
+  date: '2016-07-29'
+  date_basis: tanggal_penetapan
+  text: perpres_65_2016_2016-07-29.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9fe7c48f7f3ba47a062dd4eae157d4d1eaf33127d0705612178f98dadf375de5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+lembaran_negara: 'LN 2016 No. 154/LL Setneg : 10 Hlm'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - TRANSPORTASI DARAT / LAUT
+  / UDARA
+bpk:
+  id: 40970
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33185/Perpres%20Nomor%2065%20Tahun%202016.pdf
+    bpk_file_id: 33185
+    filename: Perpres Nomor 65 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_65_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9fe7c48f7f3ba47a062dd4eae157d4d1eaf33127d0705612178f98dadf375de5
+    bytes: 499392
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_49_2017
+      citation: PERPRES No. 49 Tahun 2017
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 98 Tahun 2015 tentang
+        Percepatan Penyelenggaraan Kereta Api Ringan/Light Rail Transit Terintegrasi
+        di Wilayah Jakarta, Bogor, Depok, dan Bekasi
+      url: https://peraturan.bpk.go.id/Details/72909/perpres-no-49-tahun-2017
+      note: null
+    Mengubah:
+    - id: perpres_98_2015
+      citation: PERPRES No. 98 Tahun 2015
+      tentang: Percepatan Penyelenggaraan Kereta Api Ringan/Light Rail Transit Terintegrasi
+        di Wilayah Jakarta, Bogor, Depok, dan Bekasi
+      url: https://peraturan.bpk.go.id/Details/41845/perpres-no-98-tahun-2015
+      note: null
+uji_materi: null

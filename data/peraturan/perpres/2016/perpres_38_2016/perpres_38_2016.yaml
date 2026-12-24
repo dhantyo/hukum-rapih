@@ -1,0 +1,62 @@
+id: perpres_38_2016
+akn: /akn/id/act/perpres/2016/38
+type: perpres
+number: '38'
+year: 2016
+title: Peraturan Presiden Nomor 38 Tahun 2016 tentang Tunjangan Kinerja Pegawai Di
+  Lingkungan Badan Ekonomi Kreatif
+tentang: Tunjangan Kinerja Pegawai Di Lingkungan Badan Ekonomi Kreatif
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-05-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40274/perpres-no-38-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/29914/Perpres%20Nomor%2038%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_38_2016_2016-05-03
+  kind: asli
+  source: official
+  date: '2016-05-03'
+  date_basis: tanggal_penetapan
+  text: perpres_38_2016_2016-05-03.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7e770b928a361311611672e918714c8ca38ebf187f2006a36b46ffbf0e2c0389
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-05-10'
+tanggal_berlaku: '2016-05-10'
+lembaran_negara: 'LN.2016/No.85, LL SETNEG : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 40274
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29914/Perpres%20Nomor%2038%20Tahun%202016.pdf
+    bpk_file_id: 29914
+    filename: Perpres Nomor 38 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_38_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7e770b928a361311611672e918714c8ca38ebf187f2006a36b46ffbf0e2c0389
+    bytes: 146729
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_24_2019
+      citation: PERPRES No. 24 Tahun 2019
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Ekonomi Kreatif
+      url: https://peraturan.bpk.go.id/Details/106020/perpres-no-24-tahun-2019
+      note: null
+uji_materi: null

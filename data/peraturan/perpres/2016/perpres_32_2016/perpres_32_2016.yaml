@@ -1,0 +1,71 @@
+id: perpres_32_2016
+akn: /akn/id/act/perpres/2016/32
+type: perpres
+number: '32'
+year: 2016
+title: Peraturan Presiden Nomor 32 Tahun 2016 tentang Tunjangan Kinerja Pegawai Di
+  Lingkungan Kementerian Riset, Teknologi, Dan Pendidikan Tinggi
+tentang: Tunjangan Kinerja Pegawai Di Lingkungan Kementerian Riset, Teknologi, Dan
+  Pendidikan Tinggi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-05-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40203/perpres-no-32-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/29838/Perpres%20Nomor%2032%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_32_2016_2016-05-03
+  kind: asli
+  source: official
+  date: '2016-05-03'
+  date_basis: tanggal_penetapan
+  text: perpres_32_2016_2016-05-03.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 04d23127221a69dcadd85122d35d568e98e9e91108970a1041cb4f4278307aa6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-05-10'
+tanggal_berlaku: '2016-05-10'
+lembaran_negara: 'LN.2016/No.79, LL SETNEG : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 40203
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29838/Perpres%20Nomor%2032%20Tahun%202016.pdf
+    bpk_file_id: 29838
+    filename: Perpres Nomor 32 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_32_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 04d23127221a69dcadd85122d35d568e98e9e91108970a1041cb4f4278307aa6
+    bytes: 175781
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_131_2018
+      citation: PERPRES No. 131 Tahun 2018
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Riset, Teknologi,
+        dan Pendidikan Tinggi
+      url: https://peraturan.bpk.go.id/Details/99161/perpres-no-131-tahun-2018
+      note: null
+    Mencabut:
+    - id: perpres_138_2015
+      citation: PERPRES No. 138 Tahun 2015
+      tentang: Tunjangan Kinerja di Lingkungan Kementerian Riset Teknologi dan Pendidikan
+        Tinggi
+      url: https://peraturan.bpk.go.id/Details/41892/perpres-no-138-tahun-2015
+      note: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: perpres_34_2016
+akn: /akn/id/act/perpres/2016/34
+type: perpres
+number: '34'
+year: 2016
+title: Peraturan Presiden Nomor 34 Tahun 2016 tentang Tunjangan Kinerja Pegawai Di
+  Lingkungan Badan Pengawas Tenaga Nuklir
+tentang: Tunjangan Kinerja Pegawai Di Lingkungan Badan Pengawas Tenaga Nuklir
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-05-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40248/perpres-no-34-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/29886/Perpres%20Nomor%2034%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_34_2016_2016-05-03
+  kind: asli
+  source: official
+  date: '2016-05-03'
+  date_basis: tanggal_penetapan
+  text: perpres_34_2016_2016-05-03.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a9147b7a3525914ad79fd118bd7478962c150bb294c91dc50f771d2f48cd5915
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-05-10'
+tanggal_berlaku: '2016-05-10'
+lembaran_negara: 'LN.2016/No.81, LL SETNEG : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 40248
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29886/Perpres%20Nomor%2034%20Tahun%202016.pdf
+    bpk_file_id: 29886
+    filename: Perpres Nomor 34 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_34_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a9147b7a3525914ad79fd118bd7478962c150bb294c91dc50f771d2f48cd5915
+    bytes: 146927
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_30_2024
+      citation: PERPRES No. 30 Tahun 2024
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Pengawas Tenaga Nuklir
+      url: https://peraturan.bpk.go.id/Details/277790/perpres-no-30-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_98_2013
+      citation: PERPRES No. 98 Tahun 2013
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Pengawas Tenaga Nuklir
+      url: https://peraturan.bpk.go.id/Details/41468/perpres-no-98-tahun-2013
+      note: null
+uji_materi: null

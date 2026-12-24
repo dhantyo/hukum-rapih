@@ -1,0 +1,60 @@
+id: perpres_61_2016
+akn: /akn/id/act/perpres/2016/61
+type: perpres
+number: '61'
+year: 2016
+title: Peraturan Presiden Nomor 61 Tahun 2016 tentang Komisi Perlindungan Anak Indonesia
+tentang: Komisi Perlindungan Anak Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-07-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40965/perpres-no-61-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33188/Perpres%20Nomor%2061%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_61_2016_2016-07-14
+  kind: asli
+  source: official
+  date: '2016-07-14'
+  date_basis: tanggal_penetapan
+  text: perpres_61_2016_2016-07-14.txt
+  pasal_count: 39
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ca046324d19a5eea10bb9a698253bb1b85971eb8d0ecddf957e199505aa67f68
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 98
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+    ocr_unknown_rate: 0.0445
+tanggal_pengundangan: '2016-07-14'
+tanggal_berlaku: '2016-07-14'
+lembaran_negara: 'LN. 2016/ No. 135, LL Setneg : 14 Hlm'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 40965
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33188/Perpres%20Nomor%2061%20Tahun%202016.pdf
+    bpk_file_id: 33188
+    filename: Perpres Nomor 61 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_61_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ca046324d19a5eea10bb9a698253bb1b85971eb8d0ecddf957e199505aa67f68
+    bytes: 830908
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

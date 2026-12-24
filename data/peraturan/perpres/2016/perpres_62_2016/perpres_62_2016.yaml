@@ -1,0 +1,80 @@
+id: perpres_62_2016
+akn: /akn/id/act/perpres/2016/62
+type: perpres
+number: '62'
+year: 2016
+title: Peraturan Presiden Nomor 62 Tahun 2016 tentang Perubahan Atas Peraturan Presiden
+  Nomor 10 Tahun 2010 Tentang Susunan Organisasi Tentara Nasional Indonesia
+tentang: Perubahan Atas Peraturan Presiden Nomor 10 Tahun 2010 Tentang Susunan Organisasi
+  Tentara Nasional Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-07-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40966/perpres-no-62-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33189/Perpres%20Nomor%2062%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_62_2016_2016-07-14
+  kind: asli
+  source: official
+  date: '2016-07-14'
+  date_basis: tanggal_penetapan
+  text: perpres_62_2016_2016-07-14.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f96ce087e32693c585375a38a88418b8116fd4e3c917b799538f2645cac14bc3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 34
+  ocr_unknown: 248
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+    ocr_unknown_rate: 0.0494
+tanggal_pengundangan: '2016-07-14'
+tanggal_berlaku: '2016-07-14'
+lembaran_negara: 'LN 2016/ No. 138, LL Setneg : 24 Hlm'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 40966
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33189/Perpres%20Nomor%2062%20Tahun%202016.pdf
+    bpk_file_id: 33189
+    filename: Perpres Nomor 62 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_62_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f96ce087e32693c585375a38a88418b8116fd4e3c917b799538f2645cac14bc3
+    bytes: 325458
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_66_2019
+      citation: PERPRES No. 66 Tahun 2019
+      tentang: Susunan Organisasi Tentara Nasional Indonesia
+      url: https://peraturan.bpk.go.id/Details/123703/perpres-no-66-tahun-2019
+      note: null
+    Diubah dengan:
+    - id: perpres_42_2019
+      citation: PERPRES No. 42 Tahun 2019
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 10 Tahun 2010 tentang
+        Susunan Organisasi Tentara Nasional Indonesia
+      url: https://peraturan.bpk.go.id/Details/111887/perpres-no-42-tahun-2019
+      note: null
+    Mengubah:
+    - id: perpres_10_2010
+      citation: PERPRES No. 10 Tahun 2010
+      tentang: Susunan Organisasi Tentara Nasional Indonesia
+      url: https://peraturan.bpk.go.id/Details/41108/perpres-no-10-tahun-2010
+      note: null
+uji_materi: null

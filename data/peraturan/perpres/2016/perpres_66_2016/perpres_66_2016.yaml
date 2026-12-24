@@ -1,0 +1,60 @@
+id: perpres_66_2016
+akn: /akn/id/act/perpres/2016/66
+type: perpres
+number: '66'
+year: 2016
+title: Peraturan Presiden Nomor 66 Tahun 2016 tentang Rincian Anggaran Pendapatan
+  Dan Belanja Negara Tahun Anggaran 2016
+tentang: Rincian Anggaran Pendapatan Dan Belanja Negara Tahun Anggaran 2016
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-07-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40969/perpres-no-66-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33184/Perpres%20Nomor%2066%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_66_2016_2016-07-29
+  kind: asli
+  source: official
+  date: '2016-07-29'
+  date_basis: tanggal_penetapan
+  text: perpres_66_2016_2016-07-29.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9a426830fc3303ed830a12b76d8f90262de48d5f3d3f517f989b026ed065ba1b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 107
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0115
+tanggal_pengundangan: '2016-07-29'
+tanggal_berlaku: '2016-07-29'
+lembaran_negara: 'LN 2016, No. 153/LL Setneg :'
+subjek: APBN
+bpk:
+  id: 40969
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33184/Perpres%20Nomor%2066%20Tahun%202016.pdf
+    bpk_file_id: 33184
+    filename: Perpres Nomor 66 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_66_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9a426830fc3303ed830a12b76d8f90262de48d5f3d3f517f989b026ed065ba1b
+    bytes: 1927979
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

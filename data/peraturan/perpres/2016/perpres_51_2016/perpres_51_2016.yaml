@@ -1,0 +1,59 @@
+id: perpres_51_2016
+akn: /akn/id/act/perpres/2016/51
+type: perpres
+number: '51'
+year: 2016
+title: Peraturan Presiden Nomor 51 Tahun 2016 tentang Batas Sempadan Pantai
+tentang: Batas Sempadan Pantai
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-06-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40463/perpres-no-51-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/247155/Perpres%20Nomor%2051%20Tahun%202016-.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_51_2016_2016-06-14
+  kind: asli
+  source: official
+  date: '2016-06-14'
+  date_basis: tanggal_penetapan
+  text: perpres_51_2016_2016-06-14.txt
+  pasal_count: 27
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 51c40e9a710e5b29ae5a764a01fe44bc8790005a54cad41d1bc98e6d359bb61d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 17
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+    ocr_unknown_rate: 0.006
+tanggal_pengundangan: '2016-06-19'
+tanggal_berlaku: '2016-06-19'
+lembaran_negara: 'LN.2016/NO.113, LL Setneg : 21 HLM'
+subjek: TERITORIAL INDONESIA
+bpk:
+  id: 40463
+  files:
+  - url: https://peraturan.bpk.go.id/Download/247155/Perpres%20Nomor%2051%20Tahun%202016-.pdf
+    bpk_file_id: 247155
+    filename: Perpres Nomor 51 Tahun 2016-.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_51_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 51c40e9a710e5b29ae5a764a01fe44bc8790005a54cad41d1bc98e6d359bb61d
+    bytes: 4905961
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: perpres_59_2016
+akn: /akn/id/act/perpres/2016/59
+type: perpres
+number: '59'
+year: 2016
+title: Peraturan Presiden Nomor 59 Tahun 2016 tentang Syarat Dan Tata Cara Pengangkatan
+  Dan Pemberhentian Dewan Penasihat Lembaga Perlindungan Saksi Dan Korban
+tentang: Syarat Dan Tata Cara Pengangkatan Dan Pemberhentian Dewan Penasihat Lembaga
+  Perlindungan Saksi Dan Korban
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-07-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40963/perpres-no-59-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33147/Perpres%20Nomor%2059%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_59_2016_2016-07-12
+  kind: asli
+  source: official
+  date: '2016-07-12'
+  date_basis: tanggal_penetapan
+  text: perpres_59_2016_2016-07-12.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 25432e53fa570642084159dd30625387ea6f843f1f261f64761d5cfd8615fdba
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+    ocr_unknown_rate: 0.0
+tanggal_pengundangan: '2016-07-13'
+tanggal_berlaku: '2016-07-13'
+lembaran_negara: 'LN No. 133/2016 : LL Setneg : 7 Hlm'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 40963
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33147/Perpres%20Nomor%2059%20Tahun%202016.pdf
+    bpk_file_id: 33147
+    filename: Perpres Nomor 59 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_59_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 25432e53fa570642084159dd30625387ea6f843f1f261f64761d5cfd8615fdba
+    bytes: 369169
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

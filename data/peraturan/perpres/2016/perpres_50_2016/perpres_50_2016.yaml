@@ -1,0 +1,59 @@
+id: perpres_50_2016
+akn: /akn/id/act/perpres/2016/50
+type: perpres
+number: '50'
+year: 2016
+title: Peraturan Presiden Nomor 50 Tahun 2016 tentang Pemberian Penghargaan Kepariwisataan
+tentang: Pemberian Penghargaan Kepariwisataan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-06-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40455/perpres-no-50-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/30134/Perpres%20Nomor%2050%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_50_2016_2016-06-07
+  kind: asli
+  source: official
+  date: '2016-06-07'
+  date_basis: tanggal_penetapan
+  text: perpres_50_2016_2016-06-07.txt
+  pasal_count: 15
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f871a234d03c441ace9cce14196de86bd3ebed27d47d6685a2d268d467623205
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+    ocr_unknown_rate: 0.0023
+tanggal_pengundangan: '2016-06-10'
+tanggal_berlaku: '2016-06-10'
+lembaran_negara: 'LN.2016/NO.107, LL SETNEG : 10 HLM'
+subjek: PARIWISATA DAN KEBUDAYAAN
+bpk:
+  id: 40455
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30134/Perpres%20Nomor%2050%20Tahun%202016.pdf
+    bpk_file_id: 30134
+    filename: Perpres Nomor 50 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_50_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f871a234d03c441ace9cce14196de86bd3ebed27d47d6685a2d268d467623205
+    bytes: 535179
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

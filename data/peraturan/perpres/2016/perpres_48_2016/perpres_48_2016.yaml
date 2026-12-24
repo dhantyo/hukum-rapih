@@ -1,0 +1,76 @@
+id: perpres_48_2016
+akn: /akn/id/act/perpres/2016/48
+type: perpres
+number: '48'
+year: 2016
+title: Peraturan Presiden Nomor 48 Tahun 2016 tentang Penugasan Kepada Perusahaan
+  Umum Perum Bulog Dalam Rangka Ketahanan Pangan Nasional
+tentang: Penugasan Kepada Perusahaan Umum Perum Bulog Dalam Rangka Ketahanan Pangan
+  Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-05-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40954/perpres-no-48-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/247167/Perpres%20Nomor%2048%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_48_2016_2016-05-25
+  kind: asli
+  source: official
+  date: '2016-05-25'
+  date_basis: tanggal_penetapan
+  text: perpres_48_2016_2016-05-25.txt
+  pasal_count: 19
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e9477c680b58803a99140a7815133520e5dde64e818740ec1b64c1d8a1d55f3b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-05-31'
+tanggal_berlaku: '2016-05-31'
+lembaran_negara: 'LN. 2016/No.105, LL Setneg : 15 HLm'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 40954
+  files:
+  - url: https://peraturan.bpk.go.id/Download/247167/Perpres%20Nomor%2048%20Tahun%202016.pdf
+    bpk_file_id: 247167
+    filename: Perpres Nomor 48 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_48_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e9477c680b58803a99140a7815133520e5dde64e818740ec1b64c1d8a1d55f3b
+    bytes: 95663
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_125_2022
+      citation: PERPRES No. 125 Tahun 2022
+      tentang: Penyelenggaraan Cadangan Pangan Pemerintah
+      url: https://peraturan.bpk.go.id/Details/230367/perpres-no-125-tahun-2022
+      note: null
+    Diubah dengan:
+    - id: perpres_20_2017
+      citation: PERPRES No. 20 Tahun 2017
+      tentang: Perubahan atas Peraturan Presiden No. 48 Tahun 2016 tentang Penugasan
+        Kepada Perusahaan Umum (Perum) Bulog Dalam Rangka Ketahanan Pangan Nasional
+      url: https://peraturan.bpk.go.id/Details/62177/perpres-no-20-tahun-2017
+      note: null
+    Mencabut:
+    - id: perpres_32_2013
+      citation: PERPRES No. 32 Tahun 2013
+      tentang: Penugasan Kepada Perusahaan Umum Bulog Untuk Pengamanan Harga Dan Penyaluran
+        Kedelai
+      url: https://peraturan.bpk.go.id/Details/40437/perpres-no-32-tahun-2013
+      note: null
+uji_materi: null

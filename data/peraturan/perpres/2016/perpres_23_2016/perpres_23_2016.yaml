@@ -1,0 +1,83 @@
+id: perpres_23_2016
+akn: /akn/id/act/perpres/2016/23
+type: perpres
+number: '23'
+year: 2016
+title: Peraturan Presiden Nomor 23 Tahun 2016 tentang Pengesahan Agreement On Maritime
+  Transport Between The Governments Of The Member Countries Of The Association Of
+  Southeast Asian Nations And The Government Of The People's Republic Of China (Persetujuan
+  Transportasi Laut Antara Pemerintah Negara-Negara Anggota Asosiasi Bangsa-Bangsa
+  Asia Tenggara Dan Pemerintah Republik Rakyat Tiongkok)
+tentang: Pengesahan Agreement On Maritime Transport Between The Governments Of The
+  Member Countries Of The Association Of Southeast Asian Nations And The Government
+  Of The People's Republic Of China (Persetujuan Transportasi Laut Antara Pemerintah
+  Negara-Negara Anggota Asosiasi Bangsa-Bangsa Asia Tenggara Dan Pemerintah Republik
+  Rakyat Tiongkok)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-03-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/39913/perpres-no-23-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/29507/Perpres%20Nomor%2023%20Tahun%202016%20-%20Naskah%20Terjemahan.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_23_2016_2016-03-14
+  kind: asli
+  source: official
+  date: '2016-03-14'
+  date_basis: tanggal_penetapan
+  text: perpres_23_2016_2016-03-14.txt
+  pasal_count: 16
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6ef69d9a30da27b32b56c717fcb449e0083402e33a38f375156276b5a273eeaa
+  checks:
+    version: 3
+    failed:
+    - name: front_matter
+      detail: title followed by BODY
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-03-16'
+tanggal_berlaku: '2016-03-16'
+lembaran_negara: 'LN.2016/NO.49, LL SETNEG : 4 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+  - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 39913
+  files:
+  - url: https://peraturan.bpk.go.id/Download/29507/Perpres%20Nomor%2023%20Tahun%202016%20-%20Naskah%20Terjemahan.pdf
+    bpk_file_id: 29507
+    filename: Perpres Nomor 23 Tahun 2016 - Naskah Terjemahan.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_23_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6ef69d9a30da27b32b56c717fcb449e0083402e33a38f375156276b5a273eeaa
+    bytes: 336688
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/225928/Perpres%20Nomor%2023%20Tahun%202016-.pdf
+    bpk_file_id: 225928
+    filename: Perpres Nomor 23 Tahun 2016-.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_23_2016_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fb9ca108a5ca4fadc7c20f95cc2040a53b891afb09a466b042f5518dbe1ea501
+    bytes: 1932041
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/225931/Perpres%20Nomor%2023%20Tahun%202016%20-%20Naskah%20asli-.pdf
+    bpk_file_id: 225931
+    filename: Perpres Nomor 23 Tahun 2016 - Naskah asli-.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_23_2016_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 498f8839d4e9cd198bd47f81677187538ce8367c6ff40689042e80518cd0ec2c
+    bytes: 5607590
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
