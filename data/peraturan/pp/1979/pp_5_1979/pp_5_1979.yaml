@@ -1,0 +1,64 @@
+id: pp_5_1979
+akn: /akn/id/act/pp/1979/5
+type: pp
+number: '5'
+year: 1979
+title: Peraturan Pemerintah Nomor 5 Tahun 1979 tentang Pengangakatan Pegawai Yang
+  Bekerja Pada Pemerintah Propinsi Daerah Tingkat I Timor Timur Menjadi Pegawai Negeri
+  Sipil
+tentang: Pengangakatan Pegawai Yang Bekerja Pada Pemerintah Propinsi Daerah Tingkat
+  I Timor Timur Menjadi Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1979-03-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66712/pp-no-5-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57043/PP%20NO%205%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1979_1979-03-26
+  kind: asli
+  source: official
+  date: '1979-03-26'
+  date_basis: tanggal_penetapan
+  text: pp_5_1979_1979-03-26.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ef1c1b7ea94c0544e24375d3f36eef2473bb81f413196901da886861289f39e6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9981
+tanggal_pengundangan: '1979-03-26'
+tanggal_berlaku: '1979-04-01'
+lembaran_negara: 'LN. 1979/ No. 9, LL Setkab : 5 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 66712
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57043/PP%20NO%205%20TH%201979.pdf
+    bpk_file_id: 57043
+    filename: PP NO 5 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_5_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ef1c1b7ea94c0544e24375d3f36eef2473bb81f413196901da886861289f39e6
+    bytes: 37649
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: null
+      citation: Tidak berlaku karena Timor Timur sudah menajdi negara merdeka terpisah
+        dari Indonesia
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

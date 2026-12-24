@@ -1,0 +1,60 @@
+id: pp_21_1979
+akn: /akn/id/act/pp/1979/21
+type: pp
+number: '21'
+year: 1979
+title: Peraturan Pemerintah Nomor 21 Tahun 1979 tentang Pelaksanaan Sensus Penduduk
+tentang: Pelaksanaan Sensus Penduduk
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1979-07-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66803/pp-no-21-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57134/PP%20NO%2021%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_1979_1979-07-02
+  kind: asli
+  source: official
+  date: '1979-07-02'
+  date_basis: tanggal_penetapan
+  text: pp_21_1979_1979-07-02.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 30681737580c7c6c119783d73a22487654c4cea932d714401c7d854f663013ed
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+tanggal_pengundangan: '1979-07-02'
+tanggal_berlaku: '1979-07-02'
+lembaran_negara: 'LN. 1979/ No. 29 , TLN No. 3142, LL Setkab : 5 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 66803
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57134/PP%20NO%2021%20TH%201979.pdf
+    bpk_file_id: 57134
+    filename: PP NO 21 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_21_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 30681737580c7c6c119783d73a22487654c4cea932d714401c7d854f663013ed
+    bytes: 39198
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_51_1999
+      citation: PP No. 51 Tahun 1999
+      tentang: Penyelenggaraan Statistik
+      url: https://peraturan.bpk.go.id/Details/54353/pp-no-51-tahun-1999
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_3_1979
+akn: /akn/id/act/pp/1979/3
+type: pp
+number: '3'
+year: 1979
+title: Peraturan Pemerintah Nomor 3 Tahun 1979 tentang Penyesuaian Pensiun Pokok Bekas
+  Pejabat Negara Tertentu Dan Janda/Dudanya
+tentang: Penyesuaian Pensiun Pokok Bekas Pejabat Negara Tertentu Dan Janda/Dudanya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1979-02-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66706/pp-no-3-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57037/PP%20NO%203%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1979_1979-02-22
+  kind: asli
+  source: official
+  date: '1979-02-22'
+  date_basis: tanggal_penetapan
+  text: pp_3_1979_1979-02-22.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4359300afaf8fea2c8ee0802263cb42de617e3a8f0feafbd3afafd2aee0269a8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+tanggal_pengundangan: '1979-02-22'
+tanggal_berlaku: '1979-04-01'
+lembaran_negara: 'LN. 1979/ No. 5, LL Setkab : 4 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 66706
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57037/PP%20NO%203%20TH%201979.pdf
+    bpk_file_id: 57037
+    filename: PP NO 3 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_3_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4359300afaf8fea2c8ee0802263cb42de617e3a8f0feafbd3afafd2aee0269a8
+    bytes: 29389
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

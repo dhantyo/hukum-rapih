@@ -1,0 +1,66 @@
+id: pp_30_1978
+akn: /akn/id/act/pp/1978/30
+type: pp
+number: '30'
+year: 1978
+title: Peraturan Pemerintah Nomor 30 Tahun 1978 tentang Pengalihan Penguasaan Modal
+  Negara Republik Indonesia Dalam Perusahaan Perseroan (Persero) P.T. Merpati Nusantara
+  Airlines Kepada Perusahaan Perseroan (Persero) P.T. Garuda Indonesia Airways
+tentang: Pengalihan Penguasaan Modal Negara Republik Indonesia Dalam Perusahaan Perseroan
+  (Persero) P.T. Merpati Nusantara Airlines Kepada Perusahaan Perseroan (Persero)
+  P.T. Garuda Indonesia Airways
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1978-10-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67015/pp-no-30-tahun-1978
+source_pdf_url: https://peraturan.bpk.go.id/Download/57346/PP%20NO%2030%20TH%201978.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_1978_1978-10-26
+  kind: asli
+  source: official
+  date: '1978-10-26'
+  date_basis: tanggal_penetapan
+  text: pp_30_1978_1978-10-26.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 074e24a5117d6dfdd96ef31c79a93efaa32130e576210f14bdcb0244b4c5c6b0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9961
+tanggal_pengundangan: '1978-10-26'
+tanggal_berlaku: '1978-10-26'
+lembaran_negara: 'LN. 1978/ No. 45, LL Setkab : 6 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN
+bpk:
+  id: 67015
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57346/PP%20NO%2030%20TH%201978.pdf
+    bpk_file_id: 57346
+    filename: PP NO 30 TH 1978.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1978/pp_30_1978.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 074e24a5117d6dfdd96ef31c79a93efaa32130e576210f14bdcb0244b4c5c6b0
+    bytes: 33595
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_10_1997
+      citation: PP No. 10 Tahun 1997
+      tentang: Penyertaan Modal Negara Republik Indonesia Dalam Rangka Pengalihan
+        Bentuk PT. Merpati Nusantara Airlines Menjadi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/56074/pp-no-10-tahun-1997
+      note: null
+uji_materi: null

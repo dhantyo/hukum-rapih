@@ -1,0 +1,61 @@
+id: pp_10_1979
+akn: /akn/id/act/pp/1979/10
+type: pp
+number: '10'
+year: 1979
+title: Peraturan Pemerintah Nomor 10 Tahun 1979 tentang Penilaian Pelaksanaan Pekerjaan
+  Pegawai Negeri Sipil
+tentang: Penilaian Pelaksanaan Pekerjaan Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1979-05-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66724/pp-no-10-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57055/PP%20NO%2010%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1979_1979-05-15
+  kind: asli
+  source: official
+  date: '1979-05-15'
+  date_basis: tanggal_penetapan
+  text: pp_10_1979_1979-05-15.txt
+  pasal_count: 20
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9c84fd48fec48d71a1fd3f6f18bc5efab08822ce5f0574b876eeebea7ec8fd27
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '1979-05-15'
+tanggal_berlaku: '1979-05-15'
+lembaran_negara: 'LN. 1979/ No. 17 , TLN No. 3134, LL Setkab : 6 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 66724
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57055/PP%20NO%2010%20TH%201979.pdf
+    bpk_file_id: 57055
+    filename: PP NO 10 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_10_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9c84fd48fec48d71a1fd3f6f18bc5efab08822ce5f0574b876eeebea7ec8fd27
+    bytes: 49142
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_46_2011
+      citation: PP No. 46 Tahun 2011
+      tentang: Penilaian Prestasi Kerja Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5179/pp-no-46-tahun-2011
+      note: null
+uji_materi: null

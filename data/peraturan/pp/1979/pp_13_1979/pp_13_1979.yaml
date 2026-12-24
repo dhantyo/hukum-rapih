@@ -1,0 +1,55 @@
+id: pp_13_1979
+akn: /akn/id/act/pp/1979/13
+type: pp
+number: '13'
+year: 1979
+title: Peraturan Pemerintah Nomor 13 Tahun 1979 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Ambon
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Ambon
+short_name: null
+status: berlaku
+tanggal_penetapan: '1979-06-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66787/pp-no-13-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57118/PP%20NO%2013%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1979_1979-06-12
+  kind: asli
+  source: official
+  date: '1979-06-12'
+  date_basis: tanggal_penetapan
+  text: pp_13_1979_1979-06-12.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1289f08034cfa09d8978abdcc5d41f217e27bc678db9293f8265df9c6af09318
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+tanggal_pengundangan: '1979-06-12'
+tanggal_berlaku: '1979-06-12'
+lembaran_negara: 'LN. 1979/ No. 20 , TLN No. 3137, LL Setkab : 6 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66787
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57118/PP%20NO%2013%20TH%201979.pdf
+    bpk_file_id: 57118
+    filename: PP NO 13 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_13_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1289f08034cfa09d8978abdcc5d41f217e27bc678db9293f8265df9c6af09318
+    bytes: 38871
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

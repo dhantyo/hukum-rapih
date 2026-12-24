@@ -1,0 +1,55 @@
+id: pp_11_1979
+akn: /akn/id/act/pp/1979/11
+type: pp
+number: '11'
+year: 1979
+title: Peraturan Pemerintah Nomor 11 Tahun 1979 tentang Keselamatan Kerja Pada Pemurnian
+  Dan Pengolahan Minyak Dan Gas Bumi
+tentang: Keselamatan Kerja Pada Pemurnian Dan Pengolahan Minyak Dan Gas Bumi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1979-05-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66726/pp-no-11-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57057/PP%20NO%2011%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1979_1979-05-25
+  kind: asli
+  source: official
+  date: '1979-05-25'
+  date_basis: tanggal_penetapan
+  text: pp_11_1979_1979-05-25.txt
+  pasal_count: 58
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 832668d1805bf18c6312f506e08fb309401413439d147a22b0638c633f7aec07
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '1979-05-25'
+tanggal_berlaku: '1979-05-25'
+lembaran_negara: 'LN. 1979/ No. 18 , TLN No. 3135, LL Setkab : 28 HLM'
+subjek: KETENAGAKERJAAN - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 66726
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57057/PP%20NO%2011%20TH%201979.pdf
+    bpk_file_id: 57057
+    filename: PP NO 11 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_11_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 832668d1805bf18c6312f506e08fb309401413439d147a22b0638c633f7aec07
+    bytes: 115338
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

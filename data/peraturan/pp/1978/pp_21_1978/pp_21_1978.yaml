@@ -1,0 +1,61 @@
+id: pp_21_1978
+akn: /akn/id/act/pp/1978/21
+type: pp
+number: '21'
+year: 1978
+title: Peraturan Pemerintah Nomor 21 Tahun 1978 tentang Pembentukan Kota Administratif
+  Mataram
+tentang: Pembentukan Kota Administratif Mataram
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1978-07-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66939/pp-no-21-tahun-1978
+source_pdf_url: https://peraturan.bpk.go.id/Download/57270/PP%20NO%2021%20TH%201978.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_1978_1978-07-01
+  kind: asli
+  source: official
+  date: '1978-07-01'
+  date_basis: tanggal_penetapan
+  text: pp_21_1978_1978-07-01.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3cddb1e660f3d0a42b876c41a1df308a170ffebd702be6d5c54d08afc43059c1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9977
+tanggal_pengundangan: '1978-07-01'
+tanggal_berlaku: '1978-07-01'
+lembaran_negara: 'LN. 1978/ No. 26, LL Setkab : 11 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66939
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57270/PP%20NO%2021%20TH%201978.pdf
+    bpk_file_id: 57270
+    filename: PP NO 21 TH 1978.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1978/pp_21_1978.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3cddb1e660f3d0a42b876c41a1df308a170ffebd702be6d5c54d08afc43059c1
+    bytes: 40554
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_4_1993
+      citation: UU No. 4 Tahun 1993
+      tentang: Pembentukan Kotamadya Daerah Tingkat II Mataram
+      url: https://peraturan.bpk.go.id/Details/46496/uu-no-4-tahun-1993
+      note: null
+uji_materi: null

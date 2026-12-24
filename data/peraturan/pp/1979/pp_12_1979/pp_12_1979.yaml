@@ -1,0 +1,56 @@
+id: pp_12_1979
+akn: /akn/id/act/pp/1979/12
+type: pp
+number: '12'
+year: 1979
+title: Peraturan Pemerintah Nomor 12 Tahun 1979 tentang Pemindahan Ibukota Kabupaten
+  Daerah Tingkat II Batang Hari Dari Kenali Asem Ke Muara Bulian
+tentang: Pemindahan Ibukota Kabupaten Daerah Tingkat II Batang Hari Dari Kenali Asem
+  Ke Muara Bulian
+short_name: null
+status: berlaku
+tanggal_penetapan: '1979-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66733/pp-no-12-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57064/PP%20NO%2012%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1979_1979-05-26
+  kind: asli
+  source: official
+  date: '1979-05-26'
+  date_basis: tanggal_penetapan
+  text: pp_12_1979_1979-05-26.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 10e9fb8c1d6aa126b609af29189c8a11b61ce94e37ef608dcefcd7761a04cb14
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '1979-05-26'
+tanggal_berlaku: '1979-05-26'
+lembaran_negara: 'LN. 1979/ No. 19 , TLN No. 3136, LL Setkab : 3 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66733
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57064/PP%20NO%2012%20TH%201979.pdf
+    bpk_file_id: 57064
+    filename: PP NO 12 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_12_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 10e9fb8c1d6aa126b609af29189c8a11b61ce94e37ef608dcefcd7761a04cb14
+    bytes: 31640
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

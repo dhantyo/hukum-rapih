@@ -1,0 +1,61 @@
+id: pp_19_1978
+akn: /akn/id/act/pp/1978/19
+type: pp
+number: '19'
+year: 1978
+title: Peraturan Pemerintah Nomor 19 Tahun 1978 tentang Pembentukan Kota Administratif
+  Kendari
+tentang: Pembentukan Kota Administratif Kendari
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1978-07-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66936/pp-no-19-tahun-1978
+source_pdf_url: https://peraturan.bpk.go.id/Download/57267/PP%20NO%2019%20TH%201978.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1978_1978-07-01
+  kind: asli
+  source: official
+  date: '1978-07-01'
+  date_basis: tanggal_penetapan
+  text: pp_19_1978_1978-07-01.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f2b515bf8160f9283b1e3e608a413601c71cefd4ed646320ed9b459b8cb9d020
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_pengundangan: '1978-07-01'
+tanggal_berlaku: '1978-07-01'
+lembaran_negara: 'LN. 1978/ No. 24 LL Setkab : 11 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66936
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57267/PP%20NO%2019%20TH%201978.pdf
+    bpk_file_id: 57267
+    filename: PP NO 19 TH 1978.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1978/pp_19_1978.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f2b515bf8160f9283b1e3e608a413601c71cefd4ed646320ed9b459b8cb9d020
+    bytes: 40337
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_6_1995
+      citation: UU No. 6 Tahun 1995
+      tentang: Pembentukan Kotamadya Daerah Tingkat II Kendari.
+      url: https://peraturan.bpk.go.id/Details/46184/uu-no-6-tahun-1995
+      note: null
+uji_materi: null

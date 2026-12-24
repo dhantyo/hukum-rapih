@@ -1,0 +1,61 @@
+id: pp_33_1978
+akn: /akn/id/act/pp/1978/33
+type: pp
+number: '33'
+year: 1978
+title: Peraturan Pemerintah Nomor 33 Tahun 1978 tentang Pengalihan Bentuk Perusahan
+  Negara Iglas Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahan Negara Iglas Menjadi Perusahaan Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1978-11-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67020/pp-no-33-tahun-1978
+source_pdf_url: https://peraturan.bpk.go.id/Download/57351/PP%20NO%2033%20TH%201978.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1978_1978-11-09
+  kind: asli
+  source: official
+  date: '1978-11-09'
+  date_basis: tanggal_penetapan
+  text: pp_33_1978_1978-11-09.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a195fc85ab3db8d606df7b248444b762aefb7ec0646662dc550044d562a0ebda
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1978-11-09'
+tanggal_berlaku: '1978-11-09'
+lembaran_negara: 'LN. 1978/ No. 48 LL Setkab : 7 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 67020
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57351/PP%20NO%2033%20TH%201978.pdf
+    bpk_file_id: 57351
+    filename: PP NO 33 TH 1978.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1978/pp_33_1978.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a195fc85ab3db8d606df7b248444b762aefb7ec0646662dc550044d562a0ebda
+    bytes: 35538
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_130_1961
+      citation: PP No. 130 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Iglas
+      url: https://peraturan.bpk.go.id/Details/74544/pp-no-130-tahun-1961
+      note: null
+uji_materi: null

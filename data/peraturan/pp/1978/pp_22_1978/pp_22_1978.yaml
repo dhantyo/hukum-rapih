@@ -1,0 +1,61 @@
+id: pp_22_1978
+akn: /akn/id/act/pp/1978/22
+type: pp
+number: '22'
+year: 1978
+title: Peraturan Pemerintah Nomor 22 Tahun 1978 tentang Pembentukan Kota Administratif
+  Kupang
+tentang: Pembentukan Kota Administratif Kupang
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1978-07-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66940/pp-no-22-tahun-1978
+source_pdf_url: https://peraturan.bpk.go.id/Download/57271/PP%20NO%2022%20TH%201978.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1978_1978-07-01
+  kind: asli
+  source: official
+  date: '1978-07-01'
+  date_basis: tanggal_penetapan
+  text: pp_22_1978_1978-07-01.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 347be0e8f8e383237305e18061040c570c7c9b9b9c8bbaf270ba2e23ad4dd7e5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_pengundangan: '1978-07-01'
+tanggal_berlaku: '1978-07-01'
+lembaran_negara: 'LN. 1978/ No. 27, LL Setkab : 9 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66940
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57271/PP%20NO%2022%20TH%201978.pdf
+    bpk_file_id: 57271
+    filename: PP NO 22 TH 1978.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1978/pp_22_1978.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 347be0e8f8e383237305e18061040c570c7c9b9b9c8bbaf270ba2e23ad4dd7e5
+    bytes: 37584
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_5_1996
+      citation: UU No. 5 Tahun 1996
+      tentang: Pembentukan Kotamadya Daerah Tingkat II Kupang
+      url: https://peraturan.bpk.go.id/Details/46094/uu-no-5-tahun-1996
+      note: null
+uji_materi: null
