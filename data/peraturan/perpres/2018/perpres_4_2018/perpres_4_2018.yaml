@@ -1,0 +1,60 @@
+id: perpres_4_2018
+akn: /akn/id/act/perpres/2018/4
+type: perpres
+number: '4'
+year: 2018
+title: Peraturan Presiden Nomor 4 Tahun 2018 tentang Badan Standardisasi Nasional
+tentang: Badan Standardisasi Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73552/perpres-no-4-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64039/Perpres%20Nomor%204%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_4_2018_2018-02-02
+  kind: asli
+  source: official
+  date: '2018-02-02'
+  date_basis: tanggal_penetapan
+  text: perpres_4_2018_2018-02-02.txt
+  pasal_count: 54
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8f5b4a61e9b67668424256cd6a9ce3bd4827dfea61478003e895e5bb95964695
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2018-02-06'
+tanggal_berlaku: '2018-02-06'
+lembaran_negara: 'LN.2018/NO.10, LL SETKAB : 21 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 73552
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64039/Perpres%20Nomor%204%20Tahun%202018.pdf
+    bpk_file_id: 64039
+    filename: Perpres Nomor 4 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_4_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8f5b4a61e9b67668424256cd6a9ce3bd4827dfea61478003e895e5bb95964695
+    bytes: 1316126
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: perpres_101_2017
+akn: /akn/id/act/perpres/2017/101
+type: perpres
+number: '101'
+year: 2017
+title: Peraturan Presiden Nomor 101 Tahun 2017 tentang Penghasilan Bagi Ketua dan
+  Anggota Dewan Pengawas Lembaga Penyiaran Publik Radio Republik Indonesia
+tentang: Penghasilan Bagi Ketua dan Anggota Dewan Pengawas Lembaga Penyiaran Publik
+  Radio Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-11-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73391/perpres-no-101-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63880/Perpres%20Nomor%20101%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_101_2017_2017-11-20
+  kind: asli
+  source: official
+  date: '2017-11-20'
+  date_basis: tanggal_penetapan
+  text: perpres_101_2017_2017-11-20.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f0a8c820ada438ef079756770915ef46a07cd832f928cdcd37f68c452362dab3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+    ocr_unknown_rate: 0.0053
+tanggal_pengundangan: '2017-11-22'
+tanggal_berlaku: '2017-11-22'
+lembaran_negara: 'LN.2017/NO.234, LL SETKAB : 5 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 73391
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63880/Perpres%20Nomor%20101%20Tahun%202017.pdf
+    bpk_file_id: 63880
+    filename: Perpres Nomor 101 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_101_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f0a8c820ada438ef079756770915ef46a07cd832f928cdcd37f68c452362dab3
+    bytes: 367593
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_39_2011
+      citation: PERPRES No. 39 Tahun 2011
+      tentang: Penghasilan bagi Ketua dan Anggota Dewan Pengawas Radio Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/41162/perpres-no-39-tahun-2011
+      note: null
+uji_materi: null

@@ -1,0 +1,76 @@
+id: perpres_122_2017
+akn: /akn/id/act/perpres/2017/122
+type: perpres
+number: '122'
+year: 2017
+title: Peraturan Presiden Nomor 122 Tahun 2017 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Sekretariat Jenderal Badan Pengawas Pemilihan Umum
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Badan Pengawas
+  Pemilihan Umum
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-12-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73476/perpres-no-122-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63966/Perpres%20Nomor%20122%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_122_2017_2017-12-15
+  kind: asli
+  source: official
+  date: '2017-12-15'
+  date_basis: tanggal_penetapan
+  text: perpres_122_2017_2017-12-15.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 64e7eb1db8299bd94aa63dfa02c68ae7a52c5b2f60bfed81df5ccd58537a6af8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+    ocr_unknown_rate: 0.0016
+tanggal_pengundangan: '2017-12-15'
+tanggal_berlaku: '2017-12-15'
+lembaran_negara: 'LN.2017/NO.266, LL SETKAB : 8 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 73476
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63966/Perpres%20Nomor%20122%20Tahun%202017.pdf
+    bpk_file_id: 63966
+    filename: Perpres Nomor 122 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_122_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 64e7eb1db8299bd94aa63dfa02c68ae7a52c5b2f60bfed81df5ccd58537a6af8
+    bytes: 729752
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_18_2024
+      citation: PERPRES No. 18 Tahun 2024
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Badan
+        Pengawas Pemilihan Umum
+      url: https://peraturan.bpk.go.id/Details/277495/perpres-no-18-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_156_2015
+      citation: PERPRES No. 156 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Badan
+        Pengawas Pemilihan Umum
+      url: https://peraturan.bpk.go.id/Details/41915/perpres-no-156-tahun-2015
+      note: null
+uji_materi: null

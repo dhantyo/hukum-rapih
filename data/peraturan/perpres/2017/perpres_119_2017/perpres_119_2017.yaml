@@ -1,0 +1,68 @@
+id: perpres_119_2017
+akn: /akn/id/act/perpres/2017/119
+type: perpres
+number: '119'
+year: 2017
+title: Peraturan Presiden Nomor 119 Tahun 2017 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Badan Usaha Milik Negara
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Badan Usaha Milik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-12-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73470/perpres-no-119-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63960/Perpres%20Nomor%20119%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_119_2017_2017-12-15
+  kind: asli
+  source: official
+  date: '2017-12-15'
+  date_basis: tanggal_penetapan
+  text: perpres_119_2017_2017-12-15.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cf35d9394393f7d63936b39a8902b9a21e0cb8a3e632ffb650ad7c0e3aebb763
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9976
+    ocr_unknown_rate: 0.0023
+tanggal_pengundangan: '2017-12-15'
+tanggal_berlaku: '2017-12-15'
+lembaran_negara: 'LN.2017/NO.263, LL SETKAB : 8 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 73470
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63960/Perpres%20Nomor%20119%20Tahun%202017.pdf
+    bpk_file_id: 63960
+    filename: Perpres Nomor 119 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_119_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cf35d9394393f7d63936b39a8902b9a21e0cb8a3e632ffb650ad7c0e3aebb763
+    bytes: 727351
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_114_2015
+      citation: PERPRES No. 114 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Badan Usaha Milik
+        Negara
+      url: https://peraturan.bpk.go.id/Details/41865/perpres-no-114-tahun-2015
+      note: null
+uji_materi: null

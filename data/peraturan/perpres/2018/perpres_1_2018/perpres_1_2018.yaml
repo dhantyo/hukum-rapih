@@ -1,0 +1,68 @@
+id: perpres_1_2018
+akn: /akn/id/act/perpres/2018/1
+type: perpres
+number: '1'
+year: 2018
+title: Peraturan Presiden Nomor 1 Tahun 2018 tentang Honorarium Ketua, Wakil Ketua,
+  dan Anggota Komisi Pengawas Persaingan Usaha
+tentang: Honorarium Ketua, Wakil Ketua, dan Anggota Komisi Pengawas Persaingan Usaha
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-01-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73549/perpres-no-1-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64036/Perpres%20Nomor%201%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_2018_2018-01-12
+  kind: asli
+  source: official
+  date: '2018-01-12'
+  date_basis: tanggal_penetapan
+  text: perpres_1_2018_2018-01-12.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 35126402096c965d0b2129488966e580baf957270c20644aea8dbcee199efd43
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9935
+    ocr_unknown_rate: 0.002
+tanggal_pengundangan: '2018-01-12'
+tanggal_berlaku: '2018-01-12'
+lembaran_negara: 'LN.2018/NO.5, LL SETKAB : 4 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 73549
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64036/Perpres%20Nomor%201%20Tahun%202018.pdf
+    bpk_file_id: 64036
+    filename: Perpres Nomor 1 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_1_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 35126402096c965d0b2129488966e580baf957270c20644aea8dbcee199efd43
+    bytes: 275901
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_35_2013
+      citation: PERPRES No. 35 Tahun 2013
+      tentang: Honorarium Ketua, Wakil Ketua, dan Anggota Komisi Pengawas Persaingan
+        Usaha
+      url: https://peraturan.bpk.go.id/Details/41405/perpres-no-35-tahun-2013
+      note: null
+uji_materi: null

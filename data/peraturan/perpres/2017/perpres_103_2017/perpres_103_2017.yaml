@@ -1,0 +1,67 @@
+id: perpres_103_2017
+akn: /akn/id/act/perpres/2017/103
+type: perpres
+number: '103'
+year: 2017
+title: Peraturan Presiden Nomor 103 Tahun 2017 tentang Tunjangan Jabatan Fungsional
+  Penguji Mutu Barang
+tentang: Tunjangan Jabatan Fungsional Penguji Mutu Barang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-11-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73398/perpres-no-103-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63886/Perpres%20Nomor%20103%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_103_2017_2017-11-20
+  kind: asli
+  source: official
+  date: '2017-11-20'
+  date_basis: tanggal_penetapan
+  text: perpres_103_2017_2017-11-20.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b2fefae7b1c1517bc906aeea3d6edd1c6717787eef9407e8dc41cb4db09fa878
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+    ocr_unknown_rate: 0.0054
+tanggal_pengundangan: '2017-11-22'
+tanggal_berlaku: '2017-11-22'
+lembaran_negara: 'LN.2017/NO.236, LL SETKAB : 5 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 73398
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63886/Perpres%20Nomor%20103%20Tahun%202017.pdf
+    bpk_file_id: 63886
+    filename: Perpres Nomor 103 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_103_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b2fefae7b1c1517bc906aeea3d6edd1c6717787eef9407e8dc41cb4db09fa878
+    bytes: 509030
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_70_2007
+      citation: PERPRES No. 70 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Penguji Mutu Barang dan Penera
+      url: https://peraturan.bpk.go.id/Details/42126/perpres-no-70-tahun-2007
+      note: null
+uji_materi: null

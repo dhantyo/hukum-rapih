@@ -1,0 +1,73 @@
+id: perpres_134_2017
+akn: /akn/id/act/perpres/2017/134
+type: perpres
+number: '134'
+year: 2017
+title: Peraturan Presiden Nomor 134 Tahun 2017 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Sosial
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Sosial
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-12-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73524/perpres-no-134-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/64009/Perpres%20Nomor%20134%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_134_2017_2017-12-18
+  kind: asli
+  source: official
+  date: '2017-12-18'
+  date_basis: tanggal_penetapan
+  text: perpres_134_2017_2017-12-18.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cc819f17e93fa34d9e93d9dfd1f6b95fe27e2fb7181d28cc0cc8be7e087a0c21
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9976
+    ocr_unknown_rate: 0.0046
+tanggal_pengundangan: '2017-12-18'
+tanggal_berlaku: '2017-12-18'
+lembaran_negara: 'LN.2017/NO.279, LL SETKAB : 8 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 73524
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64009/Perpres%20Nomor%20134%20Tahun%202017.pdf
+    bpk_file_id: 64009
+    filename: Perpres Nomor 134 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_134_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cc819f17e93fa34d9e93d9dfd1f6b95fe27e2fb7181d28cc0cc8be7e087a0c21
+    bytes: 594179
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_71_2023
+      citation: PERPRES No. 71 Tahun 2023
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Sosial
+      url: https://peraturan.bpk.go.id/Details/267386/perpres-no-71-tahun-2023
+      note: null
+    Mencabut:
+    - id: perpres_91_2013
+      citation: PERPRES No. 91 Tahun 2013
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Sosial
+      url: https://peraturan.bpk.go.id/Details/41461/perpres-no-91-tahun-2013
+      note: null
+uji_materi: null

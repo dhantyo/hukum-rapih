@@ -1,0 +1,86 @@
+id: perpres_5_2018
+akn: /akn/id/act/perpres/2018/5
+type: perpres
+number: '5'
+year: 2018
+title: Peraturan Presiden Nomor 5 Tahun 2018 tentang Perubahan atas Peraturan Presiden
+  Nomor 123 Tahun 2016 tentang Petunjuk Teknis Dana Alokasi Khusus Fisik
+tentang: Perubahan atas Peraturan Presiden Nomor 123 Tahun 2016 tentang Petunjuk Teknis
+  Dana Alokasi Khusus Fisik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-02-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73567/perpres-no-5-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64054/Perpres%20Nomor%205%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_5_2018_2018-02-13
+  kind: asli
+  source: official
+  date: '2018-02-13'
+  date_basis: tanggal_penetapan
+  text: perpres_5_2018_2018-02-13.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f98f35881e28787215dffe0c396c9a30642cc370989c85ffba0408b4f2f57a33
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9984
+    ocr_unknown_rate: 0.0015
+tanggal_pengundangan: '2018-02-19'
+tanggal_berlaku: '2018-02-19'
+lembaran_negara: 'LN.2018/NO.11, LL SETKAB : 10 HLM.'
+subjek: APBN - KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PENGELOLAAN
+  KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 73567
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64054/Perpres%20Nomor%205%20Tahun%202018.pdf
+    bpk_file_id: 64054
+    filename: Perpres Nomor 5 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_5_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f98f35881e28787215dffe0c396c9a30642cc370989c85ffba0408b4f2f57a33
+    bytes: 958901
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/64055/Perpres%20Nomor%205%20Tahun%202018%20-%20Lampiran%20I.pdf
+    bpk_file_id: 64055
+    filename: Perpres Nomor 5 Tahun 2018 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_5_2018_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fd5633c742c44eae57569439fed9bf95713a678d7e8ea95fc6a13145c2182833
+    bytes: 18440923
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/64056/Perpres%20Nomor%205%20Tahun%202018%20-%20Lampiran%20II.pdf
+    bpk_file_id: 64056
+    filename: Perpres Nomor 5 Tahun 2018 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_5_2018_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b8e482f55f6e88059c32b1973c760bda9e8a93eb8ac007cd655995874cba2ec9
+    bytes: 249989
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/64057/Perpres%20Nomor%205%20Tahun%202018%20-%20Lampiran%20III.pdf
+    bpk_file_id: 64057
+    filename: Perpres Nomor 5 Tahun 2018 - Lampiran III.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_5_2018_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d5bf612999e09f8ee12e932cb46614ab81efc4f96d708e7184f96cb76c298722
+    bytes: 339278
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,59 @@
+id: perpres_106_2017
+akn: /akn/id/act/perpres/2017/106
+type: perpres
+number: '106'
+year: 2017
+title: Peraturan Presiden Nomor 106 Tahun 2017 tentang Kawasan Sains Dan Teknologi
+tentang: Kawasan Sains Dan Teknologi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-11-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73406/perpres-no-106-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63894/Perpres%20Nomor%20106%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_106_2017_2017-11-22
+  kind: asli
+  source: official
+  date: '2017-11-22'
+  date_basis: tanggal_penetapan
+  text: perpres_106_2017_2017-11-22.txt
+  pasal_count: 38
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cabbdec75147250267a1c8bc414a3d3f538e9f255f8b5e7e478c7067fa5fe6ca
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+    ocr_unknown_rate: 0.0036
+tanggal_pengundangan: '2017-11-22'
+tanggal_berlaku: '2017-11-22'
+lembaran_negara: 'LN.2017/NO.243, LL SETKAB : 25 HLM.'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI
+bpk:
+  id: 73406
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63894/Perpres%20Nomor%20106%20Tahun%202017.pdf
+    bpk_file_id: 63894
+    filename: Perpres Nomor 106 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_106_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cabbdec75147250267a1c8bc414a3d3f538e9f255f8b5e7e478c7067fa5fe6ca
+    bytes: 1543362
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

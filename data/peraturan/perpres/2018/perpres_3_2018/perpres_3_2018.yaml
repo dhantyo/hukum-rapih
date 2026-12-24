@@ -1,0 +1,59 @@
+id: perpres_3_2018
+akn: /akn/id/act/perpres/2018/3
+type: perpres
+number: '3'
+year: 2018
+title: Peraturan Presiden Nomor 3 Tahun 2018 tentang Penjabat Sekretaris Daerah
+tentang: Penjabat Sekretaris Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73551/perpres-no-3-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64038/Perpres%20Nomor%203%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_3_2018_2018-02-02
+  kind: asli
+  source: official
+  date: '2018-02-02'
+  date_basis: tanggal_penetapan
+  text: perpres_3_2018_2018-02-02.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4df3c9432e0e77b464ee2f8108913b25e8c8d7a97327589d3857fba99d6d33d6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+    ocr_unknown_rate: 0.0032
+tanggal_pengundangan: '2018-02-06'
+tanggal_berlaku: '2018-02-06'
+lembaran_negara: 'LN.2018/NO.9, LL SETKAB : 10 HLM.'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 73551
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64038/Perpres%20Nomor%203%20Tahun%202018.pdf
+    bpk_file_id: 64038
+    filename: Perpres Nomor 3 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_3_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4df3c9432e0e77b464ee2f8108913b25e8c8d7a97327589d3857fba99d6d33d6
+    bytes: 726210
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

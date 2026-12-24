@@ -1,0 +1,70 @@
+id: perpres_100_2017
+akn: /akn/id/act/perpres/2017/100
+type: perpres
+number: '100'
+year: 2017
+title: Peraturan Presiden Nomor 100 Tahun 2017 tentang Pengesahan Agreement On The
+  Establishment Of The Asean Centre For Biodiversity (Persetujuan Mengenai Pendirian
+  Pusat ASEAN Untuk Keanekaragaman Hayati)
+tentang: Pengesahan Agreement On The Establishment Of The Asean Centre For Biodiversity
+  (Persetujuan Mengenai Pendirian Pusat ASEAN Untuk Keanekaragaman Hayati)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-11-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73233/perpres-no-100-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63719/Perpres%20Nomor%20100%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_100_2017_2017-11-06
+  kind: asli
+  source: official
+  date: '2017-11-06'
+  date_basis: tanggal_penetapan
+  text: perpres_100_2017_2017-11-06.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fbd2998fa573ed8a7b4456bf2ac40e98d3aed3f6894267fdf70ba7ee14214f4e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9925
+    ocr_unknown_rate: 0.0047
+tanggal_pengundangan: '2017-11-08'
+tanggal_berlaku: '2017-11-08'
+lembaran_negara: 'LN.2017/NO.227, LL SETKAB : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 73233
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63719/Perpres%20Nomor%20100%20Tahun%202017.pdf
+    bpk_file_id: 63719
+    filename: Perpres Nomor 100 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_100_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fbd2998fa573ed8a7b4456bf2ac40e98d3aed3f6894267fdf70ba7ee14214f4e
+    bytes: 208497
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/63720/Perpres%20Nomor%20100%20Tahun%202017%20Salinan%20Naskah%20Resmi.pdf
+    bpk_file_id: 63720
+    filename: Perpres Nomor 100 Tahun 2017 Salinan Naskah Resmi.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_100_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 10443c43de9b0740859df7601bdc777b9e41c8b28623724176af60629273b511
+    bytes: 1361048
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

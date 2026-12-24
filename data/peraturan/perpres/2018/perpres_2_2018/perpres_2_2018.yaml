@@ -1,0 +1,66 @@
+id: perpres_2_2018
+akn: /akn/id/act/perpres/2018/2
+type: perpres
+number: '2'
+year: 2018
+title: Peraturan Presiden Nomor 2 Tahun 2018 tentang Kebijakan Industri Nasional Tahun
+  2015-2019
+tentang: Kebijakan Industri Nasional Tahun 2015-2019
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73550/perpres-no-2-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64037/Perpres%20Nomor%202%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_2_2018_2018-02-02
+  kind: asli
+  source: official
+  date: '2018-02-02'
+  date_basis: tanggal_penetapan
+  text: perpres_2_2018_2018-02-02.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 961632b0aa0a9a11212731e613177f90790605ad644abc739155cf5479b18c17
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 434
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0122
+tanggal_pengundangan: '2018-02-06'
+tanggal_berlaku: '2018-02-06'
+lembaran_negara: 'LN.2018/NO.8, LL SETKAB : 5 HLM.'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 73550
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64037/Perpres%20Nomor%202%20Tahun%202018.pdf
+    bpk_file_id: 64037
+    filename: Perpres Nomor 2 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_2_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 961632b0aa0a9a11212731e613177f90790605ad644abc739155cf5479b18c17
+    bytes: 20913150
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_28_2008
+      citation: PERPRES No. 28 Tahun 2008
+      tentang: Kebijakan Industri Nasional
+      url: https://peraturan.bpk.go.id/Details/42213/perpres-no-28-tahun-2008
+      note: null
+uji_materi: null

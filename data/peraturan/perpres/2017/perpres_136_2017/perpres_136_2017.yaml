@@ -1,0 +1,61 @@
+id: perpres_136_2017
+akn: /akn/id/act/perpres/2017/136
+type: perpres
+number: '136'
+year: 2017
+title: Peraturan Presiden Nomor 136 Tahun 2017 tentang Tunjangan Jabatan Fungsional
+  Pelelang
+tentang: Tunjangan Jabatan Fungsional Pelelang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73526/perpres-no-136-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/64011/Perpres%20Nomor%20136%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_136_2017_2017-12-29
+  kind: asli
+  source: official
+  date: '2017-12-29'
+  date_basis: tanggal_penetapan
+  text: perpres_136_2017_2017-12-29.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3ed321aaaa7f908254e7bd7703ccdb860ddb83a0b1c56cba5cfdd2b0ef4a35cf
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 22
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9943
+    ocr_unknown_rate: 0.0399
+tanggal_pengundangan: '2017-12-29'
+tanggal_berlaku: '2017-12-29'
+lembaran_negara: 'LN.2017/NO.318, LL SETKAB : 5 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 73526
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64011/Perpres%20Nomor%20136%20Tahun%202017.pdf
+    bpk_file_id: 64011
+    filename: Perpres Nomor 136 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_136_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3ed321aaaa7f908254e7bd7703ccdb860ddb83a0b1c56cba5cfdd2b0ef4a35cf
+    bytes: 323081
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,66 @@
+id: perpres_7_2018
+akn: /akn/id/act/perpres/2018/7
+type: perpres
+number: '7'
+year: 2018
+title: Peraturan Presiden Nomor 7 Tahun 2018 tentang Badan Pembinaan Ideologi Pancasila
+tentang: Badan Pembinaan Ideologi Pancasila
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-02-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73570/perpres-no-7-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64060/Perpres%20Nomor%207%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_7_2018_2018-02-28
+  kind: asli
+  source: official
+  date: '2018-02-28'
+  date_basis: tanggal_penetapan
+  text: perpres_7_2018_2018-02-28.txt
+  pasal_count: 65
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7e2a76c05f6f0bb94a7d02e6e0087b15fa201dbc2819ea9f87610d4c3a5de3c0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 47
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.0127
+tanggal_pengundangan: '2018-02-28'
+tanggal_berlaku: '2018-02-28'
+lembaran_negara: 'LN.2018/NO.17, LL SETKAB : 25 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 73570
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64060/Perpres%20Nomor%207%20Tahun%202018.pdf
+    bpk_file_id: 64060
+    filename: Perpres Nomor 7 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_7_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7e2a76c05f6f0bb94a7d02e6e0087b15fa201dbc2819ea9f87610d4c3a5de3c0
+    bytes: 1980234
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_54_2017
+      citation: PERPRES No. 54 Tahun 2017
+      tentang: Unit Kerja Presiden Pembinaan Ideologi Pancasila
+      url: https://peraturan.bpk.go.id/Details/72921/perpres-no-54-tahun-2017
+      note: null
+uji_materi: null

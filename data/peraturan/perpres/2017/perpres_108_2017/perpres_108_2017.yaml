@@ -1,0 +1,68 @@
+id: perpres_108_2017
+akn: /akn/id/act/perpres/2017/108
+type: perpres
+number: '108'
+year: 2017
+title: Peraturan Presiden Nomor 108 Tahun 2017 tentang Perubahan atas Peraturan Presiden
+  Nomor 20 Tahun 2009 Tentang Sekretariat Jenderal Ombudsman Republik Indonesia
+tentang: Perubahan atas Peraturan Presiden Nomor 20 Tahun 2009 Tentang Sekretariat
+  Jenderal Ombudsman Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-12-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73408/perpres-no-108-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63896/Perpres%20Nomor%20108%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_108_2017_2017-12-04
+  kind: asli
+  source: official
+  date: '2017-12-04'
+  date_basis: tanggal_penetapan
+  text: perpres_108_2017_2017-12-04.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5c6182ba19ae9d8874d5c19c32fc390bbc733bce0d543ed22f231f7dd0d97871
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9945
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2017-12-06'
+tanggal_berlaku: '2017-12-06'
+lembaran_negara: 'LN.2017/NO.247, LL SETKAB : 6 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 73408
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63896/Perpres%20Nomor%20108%20Tahun%202017.pdf
+    bpk_file_id: 63896
+    filename: Perpres Nomor 108 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_108_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5c6182ba19ae9d8874d5c19c32fc390bbc733bce0d543ed22f231f7dd0d97871
+    bytes: 323622
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_20_2009
+      citation: PERPRES No. 20 Tahun 2009
+      tentang: Sekretariat Jenderal Ombudsman Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/42301/perpres-no-20-tahun-2009
+      note: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: perpres_9_2018
+akn: /akn/id/act/perpres/2018/9
+type: perpres
+number: '9'
+year: 2018
+title: Peraturan Presiden Nomor 9 Tahun 2018 tentang Tata Cara Pemilihan, Syarat,
+  Larangan, Fungsi, Tugas, Wewenang, dan Pemberhentian Komisioner dan/atau Deputi
+  Komisioner Badan Pengelola Tabungan Perumahan Rakyat
+tentang: Tata Cara Pemilihan, Syarat, Larangan, Fungsi, Tugas, Wewenang, dan Pemberhentian
+  Komisioner dan/atau Deputi Komisioner Badan Pengelola Tabungan Perumahan Rakyat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-03-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73575/perpres-no-9-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64065/Perpres%20Nomor%209%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_9_2018_2018-03-01
+  kind: asli
+  source: official
+  date: '2018-03-01'
+  date_basis: tanggal_penetapan
+  text: perpres_9_2018_2018-03-01.txt
+  pasal_count: 47
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9d2f5b2cb722d6c951f37aa9c7e98e418ce48afd2c6bde500ce322fa66e714a1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 110
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0293
+tanggal_pengundangan: '2018-03-05'
+tanggal_berlaku: '2018-03-05'
+lembaran_negara: 'LN.2018/NO.19, LL SETKAB : 23 HLM.'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - STRUKTUR ORGANISASI
+bpk:
+  id: 73575
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64065/Perpres%20Nomor%209%20Tahun%202018.pdf
+    bpk_file_id: 64065
+    filename: Perpres Nomor 9 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_9_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9d2f5b2cb722d6c951f37aa9c7e98e418ce48afd2c6bde500ce322fa66e714a1
+    bytes: 1471252
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

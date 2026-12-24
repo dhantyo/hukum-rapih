@@ -1,0 +1,56 @@
+id: perpres_22_2018
+akn: /akn/id/act/perpres/2018/22
+type: perpres
+number: '22'
+year: 2018
+title: Peraturan Presiden Nomor 22 Tahun 2018 tentang Pedoman Penyusunan, Pelaksanaan,
+  dan Pengawasan Rencana Aksi Nasional Percepatan Pembangunan Daerah Tertinggal
+tentang: Pedoman Penyusunan, Pelaksanaan, dan Pengawasan Rencana Aksi Nasional Percepatan
+  Pembangunan Daerah Tertinggal
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73927/perpres-no-22-tahun-2018-pedoman-penyusunan-pelaksanaan-dan-pengawasan-rencana-a
+source_pdf_url: https://peraturan.bpk.go.id/Download/421361/Perpres%20Nomor%2022%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_22_2018_2018-03-27
+  kind: asli
+  source: official
+  date: '2018-03-27'
+  date_basis: tanggal_penetapan
+  text: perpres_22_2018_2018-03-27.txt
+  pasal_count: 16
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0d7f43ed5539de041db3c01817be61b525194e7d117c174ee8b0cb520d12e0f8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2018-04-02'
+tanggal_berlaku: '2018-04-02'
+lembaran_negara: 'LN 2018 (42): 11 hlm.; peraturan.go.id'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 73927
+  files:
+  - url: https://peraturan.bpk.go.id/Download/421361/Perpres%20Nomor%2022%20Tahun%202018.pdf
+    bpk_file_id: 421361
+    filename: Perpres Nomor 22 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_22_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0d7f43ed5539de041db3c01817be61b525194e7d117c174ee8b0cb520d12e0f8
+    bytes: 206944
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,74 @@
+id: perpres_133_2017
+akn: /akn/id/act/perpres/2017/133
+type: perpres
+number: '133'
+year: 2017
+title: Peraturan Presiden Nomor 133 Tahun 2017 tentang Perubahan atas Peraturan Presiden
+  Nomor 53 Tahun 2017 tentang Badan Siber dan Sandi Negara
+tentang: Perubahan atas Peraturan Presiden Nomor 53 Tahun 2017 tentang Badan Siber
+  dan Sandi Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-12-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73522/perpres-no-133-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/64007/Perpres%20Nomor%20133%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_133_2017_2017-12-16
+  kind: asli
+  source: official
+  date: '2017-12-16'
+  date_basis: tanggal_penetapan
+  text: perpres_133_2017_2017-12-16.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f67c5ca9f7c05144a67eaad11263943928d2fa9914ceaf00a5e3f45c201b7a70
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+    ocr_unknown_rate: 0.0078
+tanggal_pengundangan: '2017-12-16'
+tanggal_berlaku: '2017-12-16'
+lembaran_negara: 'LN.2017/NO.277, LL SETKAB : 5 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 73522
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64007/Perpres%20Nomor%20133%20Tahun%202017.pdf
+    bpk_file_id: 64007
+    filename: Perpres Nomor 133 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_133_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f67c5ca9f7c05144a67eaad11263943928d2fa9914ceaf00a5e3f45c201b7a70
+    bytes: 321774
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_28_2021
+      citation: PERPRES No. 28 Tahun 2021
+      tentang: Badan Siber dan Sandi Negara
+      url: https://peraturan.bpk.go.id/Details/165493/perpres-no-28-tahun-2021
+      note: null
+    Mengubah:
+    - id: perpres_53_2017
+      citation: PERPRES No. 53 Tahun 2017
+      tentang: Badan Siber dan Sandi Negara
+      url: https://peraturan.bpk.go.id/Details/72920/perpres-no-53-tahun-2017
+      note: null
+uji_materi: null

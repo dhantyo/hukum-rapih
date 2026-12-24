@@ -1,0 +1,73 @@
+id: perpres_123_2017
+akn: /akn/id/act/perpres/2017/123
+type: perpres
+number: '123'
+year: 2017
+title: Peraturan Presiden Nomor 123 Tahun 2017 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Kepegawaian Negara
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Kepegawaian Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-12-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73512/perpres-no-123-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63997/Perpres%20Nomor%20123%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_123_2017_2017-12-15
+  kind: asli
+  source: official
+  date: '2017-12-15'
+  date_basis: tanggal_penetapan
+  text: perpres_123_2017_2017-12-15.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e026ffcbff781a9b81b3201ad6484f9b3fc7fa7be22e8d96ac7ee87ee36d3e16
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2017-12-15'
+tanggal_berlaku: '2017-12-15'
+lembaran_negara: 'LN.2017/NO.267, LL SETKAB : 8 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 73512
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63997/Perpres%20Nomor%20123%20Tahun%202017.pdf
+    bpk_file_id: 63997
+    filename: Perpres Nomor 123 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_123_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e026ffcbff781a9b81b3201ad6484f9b3fc7fa7be22e8d96ac7ee87ee36d3e16
+    bytes: 675615
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_103_2022
+      citation: PERPRES No. 103 Tahun 2022
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Kepegawaian Negara
+      url: https://peraturan.bpk.go.id/Details/217111/perpres-no-103-tahun-2022
+      note: null
+    Mencabut:
+    - id: perpres_120_2015
+      citation: PERPRES No. 120 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Kepegawaian Negara
+      url: https://peraturan.bpk.go.id/Details/41872/perpres-no-120-tahun-2015
+      note: null
+uji_materi: null

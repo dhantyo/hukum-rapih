@@ -1,0 +1,76 @@
+id: perpres_127_2017
+akn: /akn/id/act/perpres/2017/127
+type: perpres
+number: '127'
+year: 2017
+title: Peraturan Presiden Nomor 127 Tahun 2017 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Desa, Pembangunan Daerah
+  Tertinggal, dan Transmigrasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-12-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73516/perpres-no-127-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/64001/Perpres%20Nomor%20127%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_127_2017_2017-12-15
+  kind: asli
+  source: official
+  date: '2017-12-15'
+  date_basis: tanggal_penetapan
+  text: perpres_127_2017_2017-12-15.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 45f5b86b20c86ce7677f2d5bb9cc5cd1245a5014c7c09ebe3582d3ef8bd40cc3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2017-12-15'
+tanggal_berlaku: '2017-12-15'
+lembaran_negara: 'LN.2017/NO.271, LL SETKAB : 8 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 73516
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64001/Perpres%20Nomor%20127%20Tahun%202017.pdf
+    bpk_file_id: 64001
+    filename: Perpres Nomor 127 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_127_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 45f5b86b20c86ce7677f2d5bb9cc5cd1245a5014c7c09ebe3582d3ef8bd40cc3
+    bytes: 829915
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_5_2020
+      citation: PERPRES No. 5 Tahun 2020
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Desa, Pembangunan
+        Daerah Tertinggal, dan Transmigrasi
+      url: https://peraturan.bpk.go.id/Details/131359/perpres-no-5-tahun-2020
+      note: null
+    Mencabut:
+    - id: perpres_141_2015
+      citation: PERPRES No. 141 Tahun 2015
+      tentang: Tunjangan Kinerja di Lingkungan Kementerian Desa, Pembangunan Daerah
+        Tertinggal, dan Transmigrasi
+      url: https://peraturan.bpk.go.id/Details/41898/perpres-no-141-tahun-2015
+      note: null
+uji_materi: null

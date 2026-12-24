@@ -1,0 +1,60 @@
+id: perpres_107_2017
+akn: /akn/id/act/perpres/2017/107
+type: perpres
+number: '107'
+year: 2017
+title: Peraturan Presiden Nomor 107 Tahun 2017 tentang Rincian Anggaran Pendapatan
+  dan Belanja Negara Tahun Anggaran 2018
+tentang: Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2018
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73407/perpres-no-107-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63895/Perpres%20Nomor%20107%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_107_2017_2017-11-30
+  kind: asli
+  source: official
+  date: '2017-11-30'
+  date_basis: tanggal_penetapan
+  text: perpres_107_2017_2017-11-30.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4f62335cece0711be8af0c4300eba38624bdfd3325d31bc530520d7f688a16fe
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+    ocr_unknown_rate: 0.0011
+tanggal_pengundangan: '2017-11-30'
+tanggal_berlaku: '2017-11-30'
+lembaran_negara: 'LN.2017/NO.244, LL SETKAB : 9 HLM.'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 73407
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63895/Perpres%20Nomor%20107%20Tahun%202017.pdf
+    bpk_file_id: 63895
+    filename: Perpres Nomor 107 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_107_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4f62335cece0711be8af0c4300eba38624bdfd3325d31bc530520d7f688a16fe
+    bytes: 641441
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
