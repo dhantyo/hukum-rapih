@@ -14,7 +14,8 @@ import { Badge } from "./badge.tsx";
 
 export const searchStyles = stylex.create({
   results: { maxInlineSize: "52rem" },
-  group: { marginBlockStart: space.s6 },
+  group: { transition: "opacity 0.15s ease", marginBlockStart: space.s6 },
+  stale: { opacity: 0.6 },
   heading: {
     margin: `0 0 ${space.s2}`,
     borderBlockEndColor: color.line,
@@ -95,8 +96,14 @@ export const searchStyles = stylex.create({
   },
 });
 
-export const SearchGroup = (props: ParentProps<{ title: string }>) => (
-  <section class={css(searchStyles.group)}>
+/** A titled group of search results; `busy` while it still shows the results of the search before. */
+export const SearchGroup = (
+  props: ParentProps<{ title: string; busy?: boolean }>
+) => (
+  <section
+    class={css(searchStyles.group, props.busy === true && searchStyles.stale)}
+    aria-busy={props.busy === true ? "true" : undefined}
+  >
     <h2 class={css(searchStyles.heading)}>{props.title}</h2>
     {props.children}
   </section>

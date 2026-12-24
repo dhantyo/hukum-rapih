@@ -10,8 +10,17 @@ export const listTopics = prerendered(async () => {
   return await readTopicIndex();
 });
 
+/** A topic's record with the number of its laws, not the laws: they ship as markup (`getTopicLawsView`). */
 export const getTopic = prerendered(async (topicSlug: string) => {
   "use server";
 
-  return v.is(slug, topicSlug) ? await readTopic(topicSlug) : null;
+  const record = v.is(slug, topicSlug) ? await readTopic(topicSlug) : null;
+
+  if (record === null) {
+    return null;
+  }
+
+  const { laws, ...rest } = record;
+
+  return { ...rest, lawCount: laws.length };
 });

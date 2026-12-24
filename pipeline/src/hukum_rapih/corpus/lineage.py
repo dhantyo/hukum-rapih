@@ -20,7 +20,7 @@ from __future__ import annotations
 from collections import defaultdict
 from typing import Any
 
-from .regulations import Regulation, Regulations, Ruling
+from .regulations import Regulation, Regulations
 from .titles import tanggal
 
 IN_FORCE = "berlaku"
@@ -175,7 +175,7 @@ class _Timeline:
             "replaces": [f"/{self._regulations.get(p).path}" for p in self._before[law.id]],
             "enactedAs": None if enacted is None else _point(enacted),
             "end": None if replaced or in_force or law.struck else self._end(law),
-            "struck": None if law.struck is None else _ruling(law.struck),
+            "struck": None if law.struck is None else law.struck.record(),
             "revived": None if revived_from is None else self._revival(revived_from),
             "revisions": sorted(revisions, key=lambda r: r["date"]),
         }
@@ -183,7 +183,7 @@ class _Timeline:
     def _revival(self, struck_id: str) -> dict[str, Any]:
         """The law that replaced this one until a ruling struck it down and revived this one."""
         struck = self._regulations.get(struck_id)
-        return {"by": _point(struck), "ruling": _ruling(struck.struck)}
+        return {"by": _point(struck), "ruling": struck.struck.record()}
 
     def _end(self, law: Regulation) -> dict[str, Any] | None:
         """The law that revoked all of ``law``, when its text says so and it has a date."""
@@ -218,11 +218,6 @@ def _dated(regulations: Regulations, ids: list[str]) -> Regulation | None:
         if law is not None and law.tanggal_penetapan:
             return law
     return None
-
-
-def _ruling(ruling: Ruling) -> dict[str, Any]:
-    return {"putusan": ruling.putusan, "url": ruling.url, "date": ruling.date,
-            "dateLabel": tanggal(ruling.date)}
 
 
 def _point(law: Regulation) -> dict[str, Any]:
