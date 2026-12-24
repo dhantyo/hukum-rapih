@@ -204,7 +204,7 @@ const SearchResult = (props: { page: SearchPage }) => (
  * The full-text hits for `query`, narrowed by the jenis, tahun and status the page has selected
  * ("" is no filter). `othersEmpty` says that nothing else on the page matched, so a search with no
  * hits shows the one "no results" message. The hits of the last search stay, dimmed, until the
- * first of the new ones are read.
+ * first of the new ones are read (a batch whose hits are all unrelated replaces nothing).
  */
 export const FullTextSearch = (props: {
   release: string;
@@ -282,7 +282,7 @@ export const FullTextSearch = (props: {
           };
 
           await loadHits(result, [], 0, PAGE_LIMIT, (loaded, next) => {
-            if (!cancelled) {
+            if (!cancelled && (replaced || loaded.length > 0)) {
               show(loaded, next);
             }
 
