@@ -1,0 +1,56 @@
+id: pp_16_2001
+akn: /akn/id/act/pp/2001/16
+type: pp
+number: '16'
+year: 2001
+title: Peraturan Pemerintah Nomor 16 Tahun 2001 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Badan Tenaga Nuklir Nasional
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan Tenaga
+  Nuklir Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-04-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52753/pp-no-16-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42126/PP%20NO%2016%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_2001_2001-04-03
+  kind: asli
+  source: official
+  date: '2001-04-03'
+  date_basis: tanggal_penetapan
+  text: pp_16_2001_2001-04-03.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a034415a66a286130f01e9583138b31904c92713c9ba239f43a03cbad02d38ec
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9942
+tanggal_pengundangan: '2001-04-03'
+tanggal_berlaku: '2001-04-03'
+lembaran_negara: 'LN. 2001 No. 33, TLN No. 4086, LL SETNEG : 3 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 52753
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42126/PP%20NO%2016%20TH%202001.pdf
+    bpk_file_id: 42126
+    filename: PP NO 16 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_16_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a034415a66a286130f01e9583138b31904c92713c9ba239f43a03cbad02d38ec
+    bytes: 71317
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

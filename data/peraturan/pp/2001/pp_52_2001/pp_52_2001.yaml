@@ -1,0 +1,60 @@
+id: pp_52_2001
+akn: /akn/id/act/pp/2001/52
+type: pp
+number: '52'
+year: 2001
+title: Peraturan Pemerintah Nomor 52 Tahun 2001 tentang Penyelenggaraan Tugas Pembantuan
+tentang: Penyelenggaraan Tugas Pembantuan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2001-06-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52868/pp-no-52-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42243/PP%20NO%2052%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_52_2001_2001-06-18
+  kind: asli
+  source: official
+  date: '2001-06-18'
+  date_basis: tanggal_penetapan
+  text: pp_52_2001_2001-06-18.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 25c6d532c4046267a9a528e25eeef7627e85eea446ea0c18e1bc0d314e5cc4fc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '2001-06-18'
+tanggal_berlaku: '2001-06-18'
+lembaran_negara: 'LN. 2001 No. 77, TLN No. 4106, LL SETNEG : 9 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - DESA
+bpk:
+  id: 52868
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42243/PP%20NO%2052%20TH%202001.pdf
+    bpk_file_id: 42243
+    filename: PP NO 52 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_52_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 25c6d532c4046267a9a528e25eeef7627e85eea446ea0c18e1bc0d314e5cc4fc
+    bytes: 97570
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2008
+      citation: PP No. 7 Tahun 2008
+      tentang: Dekonsentrasi Dan Tugas Pembantuan
+      url: https://peraturan.bpk.go.id/Details/4819/pp-no-7-tahun-2008
+      note: null
+uji_materi: null

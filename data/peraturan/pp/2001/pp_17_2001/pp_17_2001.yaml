@@ -1,0 +1,82 @@
+id: pp_17_2001
+akn: /akn/id/act/pp/2001/17
+type: pp
+number: '17'
+year: 2001
+title: Peraturan Pemerintah Nomor 17 Tahun 2001 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Badan Pengawas Obat Dan Makanan
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan Pengawas
+  Obat Dan Makanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2001-04-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52756/pp-no-17-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42129/PP%20NO%2017%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_2001_2001-04-16
+  kind: asli
+  source: official
+  date: '2001-04-16'
+  date_basis: tanggal_penetapan
+  text: pp_17_2001_2001-04-16.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9ba5b1a27e7f148e69e56da4b148b9261a2c1b55d6f5086f81f6521c59c65019
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9953
+tanggal_pengundangan: '2001-04-16'
+tanggal_berlaku: '2001-04-16'
+lembaran_negara: 'LN. 2001 No. 35, TLN No. 4087, LL SETNEG : 3 HLM'
+subjek: KESEHATAN - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 52756
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42129/PP%20NO%2017%20TH%202001.pdf
+    bpk_file_id: 42129
+    filename: PP NO 17 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_17_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9ba5b1a27e7f148e69e56da4b148b9261a2c1b55d6f5086f81f6521c59c65019
+    bytes: 73356
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_48_2010
+      citation: PP No. 48 Tahun 2010
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Badan Pengawas Obat Dan Makanan
+      url: https://peraturan.bpk.go.id/Details/5066/pp-no-48-tahun-2010
+      note: null
+    Diubah sebagian dengan:
+    - id: pp_13_2009
+      citation: PP No. 13 Tahun 2009
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Departemen Kesehatan
+      url: https://peraturan.bpk.go.id/Details/4926/pp-no-13-tahun-2009
+      note: null
+    Mengubah sebagian:
+    - id: pp_52_1998
+      citation: PP No. 52 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 22 Tahun 1997 Tentang Jenis
+        Dan Penyetoran Penerimaan Negara Bukan Pajak
+      url: https://peraturan.bpk.go.id/Details/55157/pp-no-52-tahun-1998
+      note: null
+    - id: pp_22_1997
+      citation: PP No. 22 Tahun 1997
+      tentang: Jenis Dan Penyetoran Penerimaan Negara Bukan Pajak
+      url: https://peraturan.bpk.go.id/Details/56265/pp-no-22-tahun-1997
+      note: null
+uji_materi: null

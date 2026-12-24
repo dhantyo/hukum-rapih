@@ -1,0 +1,57 @@
+id: pp_23_2001
+akn: /akn/id/act/pp/2001/23
+type: pp
+number: '23'
+year: 2001
+title: Peraturan Pemerintah Nomor 23 Tahun 2001 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Bank Tabungan Negara
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Bank Tabungan Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-05-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52772/pp-no-23-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42145/PP%20NO%2023%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_2001_2001-05-18
+  kind: asli
+  source: official
+  date: '2001-05-18'
+  date_basis: tanggal_penetapan
+  text: pp_23_2001_2001-05-18.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5bc11284d2011d5f3669d30fd7158d010fcc690d6ea315b249df49386bed55dc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_pengundangan: '2001-05-18'
+tanggal_berlaku: '2001-05-18'
+lembaran_negara: 'LN. 2001 No. 46, LL SETNEG : 5 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 52772
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42145/PP%20NO%2023%20TH%202001.pdf
+    bpk_file_id: 42145
+    filename: PP NO 23 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_23_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5bc11284d2011d5f3669d30fd7158d010fcc690d6ea315b249df49386bed55dc
+    bytes: 74377
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

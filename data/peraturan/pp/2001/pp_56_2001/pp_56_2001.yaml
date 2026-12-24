@@ -1,0 +1,63 @@
+id: pp_56_2001
+akn: /akn/id/act/pp/2001/56
+type: pp
+number: '56'
+year: 2001
+title: Peraturan Pemerintah Nomor 56 Tahun 2001 tentang Pelaporan Penyelenggaraan
+  Pemerintahan Daerah
+tentang: Pelaporan Penyelenggaraan Pemerintahan Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2001-07-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52954/pp-no-56-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42332/PP%20NO%2056%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_56_2001_2001-07-13
+  kind: asli
+  source: official
+  date: '2001-07-13'
+  date_basis: tanggal_penetapan
+  text: pp_56_2001_2001-07-13.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 71f990c6688cf455dec6a0cb514a5ade478e83733c39265e6584326e83999f0f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '2001-07-13'
+tanggal_berlaku: '2001-07-13'
+lembaran_negara: 'LN. 2001 No. 100, TLN No. 4124, LL SETNEG : 8 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 52954
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42332/PP%20NO%2056%20TH%202001.pdf
+    bpk_file_id: 42332
+    filename: PP NO 56 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_56_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 71f990c6688cf455dec6a0cb514a5ade478e83733c39265e6584326e83999f0f
+    bytes: 97978
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_3_2007
+      citation: PP No. 3 Tahun 2007
+      tentang: Laporan Penyelenggaraan Pemerintah Daerah Kepada Pemerintah Laporan
+        Keterangan Pertanggungjawaban Kepala Daerah Kepada Dewan Perwakilan Rakyat
+        Daerah Dan Informasi Laporan Penyelenggaraan Pemerintahan Daerah Kepada Masyarakat
+      url: https://peraturan.bpk.go.id/Details/4723/pp-no-3-tahun-2007
+      note: null
+uji_materi: null

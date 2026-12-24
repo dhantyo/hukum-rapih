@@ -1,0 +1,63 @@
+id: pp_43_2001
+akn: /akn/id/act/pp/2001/43
+type: pp
+number: '43'
+year: 2001
+title: Peraturan Pemerintah Nomor 43 Tahun 2001 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Departemen Kesehatan Dan Kesejahteraan Sosial
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+  Kesehatan Dan Kesejahteraan Sosial
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2001-06-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52847/pp-no-43-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42221/PP%20NO%2043%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_2001_2001-06-05
+  kind: asli
+  source: official
+  date: '2001-06-05'
+  date_basis: tanggal_penetapan
+  text: pp_43_2001_2001-06-05.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6368b8b1459c08fc4666ed2765d0551e72f1f577c66903360f974fadce6153b5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9947
+tanggal_pengundangan: '2001-06-05'
+tanggal_berlaku: '2001-06-05'
+lembaran_negara: 'LN. 2001 No. 66, TLN No. 4099, LL SETNEG : 3 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 52847
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42221/PP%20NO%2043%20TH%202001.pdf
+    bpk_file_id: 42221
+    filename: PP NO 43 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_43_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6368b8b1459c08fc4666ed2765d0551e72f1f577c66903360f974fadce6153b5
+    bytes: 71436
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2006
+      citation: PP No. 7 Tahun 2006
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Departemen Kesehatan
+      url: https://peraturan.bpk.go.id/Details/49028/pp-no-7-tahun-2006
+      note: null
+uji_materi: null

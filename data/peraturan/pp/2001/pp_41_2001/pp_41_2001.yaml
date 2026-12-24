@@ -1,0 +1,71 @@
+id: pp_41_2001
+akn: /akn/id/act/pp/2001/41
+type: pp
+number: '41'
+year: 2001
+title: Peraturan Pemerintah Nomor 41 Tahun 2001 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 42 Tahun 2000 Tentang Pembayaran Pajak Penghasilan Orang Pribadi Yang Akan
+  Bertolak Ke Luar Negeri
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 42 Tahun 2000 Tentang Pembayaran
+  Pajak Penghasilan Orang Pribadi Yang Akan Bertolak Ke Luar Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2001-05-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52843/pp-no-41-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42217/PP%20NO%2041%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_2001_2001-05-28
+  kind: asli
+  source: official
+  date: '2001-05-28'
+  date_basis: tanggal_penetapan
+  text: pp_41_2001_2001-05-28.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f33f80cb872f3c9e8266b64f1f42426eebb3cbdcff7d3e9478e4ebcabb460f15
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9981
+tanggal_pengundangan: '2001-05-28'
+tanggal_berlaku: '2001-05-28'
+lembaran_negara: 'LN. 2001 No. 64, TLN No. 4097, LL SETNEG : 5 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 52843
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42217/PP%20NO%2041%20TH%202001.pdf
+    bpk_file_id: 42217
+    filename: PP NO 41 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_41_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f33f80cb872f3c9e8266b64f1f42426eebb3cbdcff7d3e9478e4ebcabb460f15
+    bytes: 79947
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_80_2008
+      citation: PP No. 80 Tahun 2008
+      tentang: Pajak Penghasilan Bagi Wajib Pajak Orang Pribadi Dalam Negeri Yang
+        Bertolak Ke Luar Negeri
+      url: https://peraturan.bpk.go.id/Details/4899/pp-no-80-tahun-2008
+      note: null
+    Mengubah:
+    - id: pp_42_2000
+      citation: PP No. 42 Tahun 2000
+      tentang: Pembayaran Pajak Penghasilan Orang Pribadi Yang Akan Bertolak Ke Luar
+        Negeri
+      url: https://peraturan.bpk.go.id/Details/53256/pp-no-42-tahun-2000
+      note: null
+uji_materi: null

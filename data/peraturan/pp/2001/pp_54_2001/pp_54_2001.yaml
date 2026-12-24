@@ -1,0 +1,63 @@
+id: pp_54_2001
+akn: /akn/id/act/pp/2001/54
+type: pp
+number: '54'
+year: 2001
+title: Peraturan Pemerintah Nomor 54 Tahun 2001 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Badan Standardisasi Nasional
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan Standardisasi
+  Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2001-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52946/pp-no-54-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42323/PP%20NO%2054%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_2001_2001-06-30
+  kind: asli
+  source: official
+  date: '2001-06-30'
+  date_basis: tanggal_penetapan
+  text: pp_54_2001_2001-06-30.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 932e6953df0b720505e0bff0360db4814a1372dfd4c09bba2e16bfb52e18421d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_pengundangan: '2001-06-30'
+tanggal_berlaku: '2001-06-30'
+lembaran_negara: 'LN. 2001 No. 96, TLN No. 4121, LL SETNEG : 4 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 52946
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42323/PP%20NO%2054%20TH%202001.pdf
+    bpk_file_id: 42323
+    filename: PP NO 54 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_54_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 932e6953df0b720505e0bff0360db4814a1372dfd4c09bba2e16bfb52e18421d
+    bytes: 77175
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_62_2007
+      citation: PP No. 62 Tahun 2007
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Badan Standardisasi Nasional
+      url: https://peraturan.bpk.go.id/Details/4787/pp-no-62-tahun-2007
+      note: null
+uji_materi: null

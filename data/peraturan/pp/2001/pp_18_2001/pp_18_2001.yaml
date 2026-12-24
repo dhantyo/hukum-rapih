@@ -1,0 +1,63 @@
+id: pp_18_2001
+akn: /akn/id/act/pp/2001/18
+type: pp
+number: '18'
+year: 2001
+title: Peraturan Pemerintah Nomor 18 Tahun 2001 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Badan Urusan Logistik
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan Urusan
+  Logistik
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2001-04-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52758/pp-no-18-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42131/PP%20NO%2018%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_2001_2001-04-16
+  kind: asli
+  source: official
+  date: '2001-04-16'
+  date_basis: tanggal_penetapan
+  text: pp_18_2001_2001-04-16.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 958e334bd0ecb0be59d114e66832b18b1ba3ea8b653979ef782058b2f36317a0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_pengundangan: '2001-04-16'
+tanggal_berlaku: '2001-04-16'
+lembaran_negara: 'LN. 2001 No. 36, TLN No. 4088, LL SETNEG : 4 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 52758
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42131/PP%20NO%2018%20TH%202001.pdf
+    bpk_file_id: 42131
+    filename: PP NO 18 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_18_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 958e334bd0ecb0be59d114e66832b18b1ba3ea8b653979ef782058b2f36317a0
+    bytes: 77816
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_46_2004
+      citation: PP No. 46 Tahun 2004
+      tentang: Pencabutan Atas Peraturan Pemerintah Nomor 18 Tahun 2001 Tentang Tarif
+        Atas Jenis Penerimaan Negara Bukan Pajak
+      url: https://peraturan.bpk.go.id/Details/66261/pp-no-46-tahun-2004
+      note: null
+uji_materi: null

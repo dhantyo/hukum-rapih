@@ -1,0 +1,55 @@
+id: pp_51_2001
+akn: /akn/id/act/pp/2001/51
+type: pp
+number: '51'
+year: 2001
+title: Peraturan Pemerintah Nomor 51 Tahun 2001 tentang Bantuan Keuangan Kepada Partai
+  Politik
+tentang: Bantuan Keuangan Kepada Partai Politik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-06-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52866/pp-no-51-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42241/PP%20NO%2051%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_2001_2001-06-14
+  kind: asli
+  source: official
+  date: '2001-06-14'
+  date_basis: tanggal_penetapan
+  text: pp_51_2001_2001-06-14.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 107b28673c6978b46374175b95d1c39b74d62ed965f0e35b099a83d88f7da823
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_pengundangan: '2001-06-14'
+tanggal_berlaku: '2001-06-14'
+lembaran_negara: 'LN. 2001 No. 75, TLN No. 4105, LL SETNEG : 5 HLM'
+subjek: PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 52866
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42241/PP%20NO%2051%20TH%202001.pdf
+    bpk_file_id: 42241
+    filename: PP NO 51 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_51_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 107b28673c6978b46374175b95d1c39b74d62ed965f0e35b099a83d88f7da823
+    bytes: 77549
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

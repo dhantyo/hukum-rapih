@@ -1,0 +1,60 @@
+id: pp_39_2001
+akn: /akn/id/act/pp/2001/39
+type: pp
+number: '39'
+year: 2001
+title: Peraturan Pemerintah Nomor 39 Tahun 2001 tentang Penyelenggaraan Dekonsentrasi
+tentang: Penyelenggaraan Dekonsentrasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2001-05-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52839/pp-no-39-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42213/PP%20NO%2039%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_2001_2001-05-21
+  kind: asli
+  source: official
+  date: '2001-05-21'
+  date_basis: tanggal_penetapan
+  text: pp_39_2001_2001-05-21.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 26c23ceff327c8f649f8c1eeaf74b841cc2ac672bc79ea1decd0154218a7a324
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '2001-05-21'
+tanggal_berlaku: '2001-05-21'
+lembaran_negara: 'LN. 2001 No. 62, TLN No. 4095, LL SETNEG : 11 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 52839
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42213/PP%20NO%2039%20TH%202001.pdf
+    bpk_file_id: 42213
+    filename: PP NO 39 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_39_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 26c23ceff327c8f649f8c1eeaf74b841cc2ac672bc79ea1decd0154218a7a324
+    bytes: 108291
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2008
+      citation: PP No. 7 Tahun 2008
+      tentang: Dekonsentrasi Dan Tugas Pembantuan
+      url: https://peraturan.bpk.go.id/Details/4819/pp-no-7-tahun-2008
+      note: null
+uji_materi: null

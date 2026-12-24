@@ -1,0 +1,56 @@
+id: pp_14_2001
+akn: /akn/id/act/pp/2001/14
+type: pp
+number: '14'
+year: 2001
+title: Peraturan Pemerintah Nomor 14 Tahun 2001 tentang Pengalihan Bentuk Perusahaan
+  Umum Kehutanan Negara (Perum Perhutani) Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum Kehutanan Negara (Perum Perhutani) Menjadi
+  Perusahaan Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-03-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52747/pp-no-14-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42120/PP%20NO%2014%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_2001_2001-03-23
+  kind: asli
+  source: official
+  date: '2001-03-23'
+  date_basis: tanggal_penetapan
+  text: pp_14_2001_2001-03-23.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b429011018f65b6daf4a40ef68201966de917978abcbab82c76eb02c1b3492f0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_pengundangan: '2001-03-23'
+tanggal_berlaku: '2001-03-23'
+lembaran_negara: 'LN. 2001 No. 27, LL SETNEG : 5 HLM'
+subjek: BUMN
+bpk:
+  id: 52747
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42120/PP%20NO%2014%20TH%202001.pdf
+    bpk_file_id: 42120
+    filename: PP NO 14 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_14_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b429011018f65b6daf4a40ef68201966de917978abcbab82c76eb02c1b3492f0
+    bytes: 73782
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

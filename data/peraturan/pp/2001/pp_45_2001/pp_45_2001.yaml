@@ -1,0 +1,62 @@
+id: pp_45_2001
+akn: /akn/id/act/pp/2001/45
+type: pp
+number: '45'
+year: 2001
+title: Peraturan Pemerintah Nomor 45 Tahun 2001 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 12 Tahun 1998 Tentang Perusahaan Perseroan (Persero)
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 12 Tahun 1998 Tentang Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-06-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52851/pp-no-45-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42225/PP%20NO%2045%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_2001_2001-06-05
+  kind: asli
+  source: official
+  date: '2001-06-05'
+  date_basis: tanggal_penetapan
+  text: pp_45_2001_2001-06-05.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6b7300efed78bd39bd9a8eb097d10bc1fe886bf78d5a4d6bd4e652fc566ca8b8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_pengundangan: '2001-06-05'
+tanggal_berlaku: '2001-06-05'
+lembaran_negara: 'LN. 2001 No. 68, TLN No. 4101, LL SETNEG : 4 HLM'
+subjek: BUMN
+bpk:
+  id: 52851
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42225/PP%20NO%2045%20TH%202001.pdf
+    bpk_file_id: 42225
+    filename: PP NO 45 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_45_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6b7300efed78bd39bd9a8eb097d10bc1fe886bf78d5a4d6bd4e652fc566ca8b8
+    bytes: 78737
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_12_1998
+      citation: PP No. 12 Tahun 1998
+      tentang: Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/54766/pp-no-12-tahun-1998
+      note: null
+uji_materi: null
