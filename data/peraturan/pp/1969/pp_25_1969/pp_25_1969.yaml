@@ -1,0 +1,62 @@
+id: pp_25_1969
+akn: /akn/id/act/pp/1969/25
+type: pp
+number: '25'
+year: 1969
+title: Peraturan Pemerintah Nomor 25 Tahun 1969 tentang Satya lencana Pepera
+tentang: Satya lencana Pepera
+short_name: null
+status: berlaku
+tanggal_penetapan: '1969-09-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70234/pp-no-25-tahun-1969
+source_pdf_url: https://peraturan.bpk.go.id/Download/60663/pp%20no%20025%20tahun%201969.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_1969_1969-09-15
+  kind: asli
+  source: official
+  date: '1969-09-15'
+  date_basis: tanggal_penetapan
+  text: pp_25_1969_1969-09-15.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c49c8f1b1c92a0eb9ab7703243e5428a59810326e0dbd7511f532f2d24fe7cef
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1969-09-16'
+tanggal_berlaku: '1969-09-15'
+lembaran_negara: 'LN. 1969/ No 48 , TLN No 2908, LL Bphn : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 70234
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60663/pp%20no%20025%20tahun%201969.pdf
+    bpk_file_id: 60663
+    filename: pp no 025 tahun 1969.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1969/pp_25_1969.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c49c8f1b1c92a0eb9ab7703243e5428a59810326e0dbd7511f532f2d24fe7cef
+    bytes: 12850
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_16_1975
+      citation: PP No. 16 Tahun 1975
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 25 Tahun 1969 Tentang Satyalancana
+        Pepera
+      url: https://peraturan.bpk.go.id/Details/67697/pp-no-16-tahun-1975
+      note: null
+uji_materi: null

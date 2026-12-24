@@ -1,0 +1,64 @@
+id: pp_24_1969
+akn: /akn/id/act/pp/1969/24
+type: pp
+number: '24'
+year: 1969
+title: Peraturan Pemerintah Nomor 24 Tahun 1969 tentang Perubahan Peraturan Pemerintah
+  Nomor 23 Tahun 1967 Tentang Ketentuan-Ketentuan Pokok Penggajian Pegawai Perusahaan
+  Negara
+tentang: Perubahan Peraturan Pemerintah Nomor 23 Tahun 1967 Tentang Ketentuan-Ketentuan
+  Pokok Penggajian Pegawai Perusahaan Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1969-09-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70233/pp-no-24-tahun-1969
+source_pdf_url: https://peraturan.bpk.go.id/Download/60662/pp%20no%20024%20tahun%201969.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1969_1969-09-03
+  kind: asli
+  source: official
+  date: '1969-09-03'
+  date_basis: tanggal_penetapan
+  text: pp_24_1969_1969-09-03.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 04ad1cc1dd878366191fab54de5e62b0cb9b666dff60c7b1319920178327fe19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1969-09-03'
+tanggal_berlaku: '1969-09-03'
+lembaran_negara: 'LN. 1969/ No 44, LL Bphn : 2 HLM'
+subjek: BUMN - HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN,
+  HAK LAINNYA
+bpk:
+  id: 70233
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60662/pp%20no%20024%20tahun%201969.pdf
+    bpk_file_id: 60662
+    filename: pp no 024 tahun 1969.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1969/pp_24_1969.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 04ad1cc1dd878366191fab54de5e62b0cb9b666dff60c7b1319920178327fe19
+    bytes: 8697
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_23_1967
+      citation: PP No. 23 Tahun 1967
+      tentang: Ketentuan-Ketentuan Pokok Penggajian Pegawai Perusahaan Negara
+      url: https://peraturan.bpk.go.id/Details/70803/pp-no-23-tahun-1967
+      note: null
+uji_materi: null

@@ -1,0 +1,96 @@
+id: pp_32_1969
+akn: /akn/id/act/pp/1969/32
+type: pp
+number: '32'
+year: 1969
+title: Peraturan Pemerintah Nomor 32 Tahun 1969 tentang Tentang Pelaksanaan Undang-Undang
+  No. 11 Tahun 1969 Tentang Ketentuan-Ketentuan Pokok Pertambangan (Lembaran Negara
+  Tahun 1967 No 22, Tambahan Lembaran Negara No. 2831)
+tentang: Tentang Pelaksanaan Undang-Undang No. 11 Tahun 1969 Tentang Ketentuan-Ketentuan
+  Pokok Pertambangan (Lembaran Negara Tahun 1967 No 22, Tambahan Lembaran Negara No.
+  2831)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1969-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70243/pp-no-32-tahun-1969
+source_pdf_url: https://peraturan.bpk.go.id/Download/60672/pp%20no%20032%20tahun%201969.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1969_1969-12-31
+  kind: asli
+  source: official
+  date: '1969-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_32_1969_1969-12-31.txt
+  pasal_count: 67
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cf09458c5a21cddf92901c358936f83cad4f9515d0ad3527ac19c1b8376ca18c
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 61->64 67->69 69->69
+    - name: missed_heading
+      detail: body 2
+    word_coverage: 0.9999
+tanggal_pengundangan: '1969-12-31'
+tanggal_berlaku: '1969-12-31'
+lembaran_negara: 'LN. 1969/ No 60 , TLN No 2916, LL Bphn : 19HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 70243
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60672/pp%20no%20032%20tahun%201969.pdf
+    bpk_file_id: 60672
+    filename: pp no 032 tahun 1969.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1969/pp_32_1969.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cf09458c5a21cddf92901c358936f83cad4f9515d0ad3527ac19c1b8376ca18c
+    bytes: 64561
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_2010
+      citation: PP No. 23 Tahun 2010
+      tentang: Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batu Bara
+      url: https://peraturan.bpk.go.id/Details/5031/pp-no-23-tahun-2010
+      note: null
+    Diubah dengan:
+    - id: pp_75_2001
+      citation: PP No. 75 Tahun 2001
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 32 Tahun 1969 Tentang
+        Pelaksanaan Undang-Undang Nomor 11 Tahun 1967 Tentang Ketentuan-Ketentuan
+        Pokok Pertambangan
+      url: https://peraturan.bpk.go.id/Details/53083/pp-no-75-tahun-2001
+      note: null
+    - id: pp_79_1992
+      citation: PP No. 79 Tahun 1992
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 32 Tahun 1969 Tentang Pelaksanaan
+        Undang-Undang Nomor 11 Tahun 1967 Tentang Ketentuan-Ketentuan Pokok Pertambangan
+      url: https://peraturan.bpk.go.id/Details/57949/pp-no-79-tahun-1992
+      note: null
+    Mencabut:
+    - id: null
+      citation: Mencabut 1. Ordonnantie tanggal 6 Juni 1922, Staatsblad 1922 Nomor
+        480; 2. Ordonnantie tanggal 25 Nopember 1923, Staatsblad 1923 Nomor 565; 3.
+        Ordonnantie tanggal 4 Juni 1926, Staatsblad 1926 Nomor 219; 4. Mijnordonnantie,
+        Staatsblad 1930 Nomor 38, sepanjang tidak berkenaan dengan pertambangan minyak
+        dan gas bumi; 5. Ordonnantie tanggal 12 April 1948, Staatsblad 1948 Nomor
+        87; 6. Besluit Gouverneur-Generaal Nomor 2 X tanggal 6 April 1926 Staatsblad
+        1926 Nomor 137; 7. Besluit Gouverneur-Generaal Nomor 17 tanggal 16 September
+        1930, Staatsblad 1930 Nomor 348; 8. Besluit Gouverneur-Generaal Nomor 21 tanggal
+        26 Januari 1935, Staatsblad 1935 Nomor 42
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

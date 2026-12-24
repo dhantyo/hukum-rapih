@@ -1,0 +1,61 @@
+id: pp_18_1970
+akn: /akn/id/act/pp/1970/18
+type: pp
+number: '18'
+year: 1970
+title: Peraturan Pemerintah Nomor 18 Tahun 1970 tentang Perubahan Dan Penambahan Peraturan
+  Pemerintah No. 14 Tahun 1968
+tentang: Perubahan Dan Penambahan Peraturan Pemerintah No. 14 Tahun 1968
+short_name: null
+status: berlaku
+tanggal_penetapan: '1970-05-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69628/pp-no-18-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60083/pp%20no%20018%20tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1970_1970-05-21
+  kind: asli
+  source: official
+  date: '1970-05-21'
+  date_basis: tanggal_penetapan
+  text: pp_18_1970_1970-05-21.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 119f7818c08af878d4ab3d91d6d9b73333fa87951de88e469c6b58bf9022fbf2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_pengundangan: '1970-05-21'
+tanggal_berlaku: '1970-05-21'
+lembaran_negara: 'LN. 1970/ No 28, TLN No 2933, LL Bphn : 4 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 69628
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60083/pp%20no%20018%20tahun%201970.pdf
+    bpk_file_id: 60083
+    filename: pp no 018 tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_18_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 119f7818c08af878d4ab3d91d6d9b73333fa87951de88e469c6b58bf9022fbf2
+    bytes: 86558
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_14_1968
+      citation: PP No. 14 Tahun 1968
+      tentang: Pendirian Perusahaan Negara Perkebunan (Aneka Tanaman Negara)
+      url: https://peraturan.bpk.go.id/Details/70301/pp-no-14-tahun-1968
+      note: null
+uji_materi: null

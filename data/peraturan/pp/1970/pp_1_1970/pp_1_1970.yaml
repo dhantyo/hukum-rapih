@@ -1,0 +1,69 @@
+id: pp_1_1970
+akn: /akn/id/act/pp/1970/1
+type: pp
+number: '1'
+year: 1970
+title: Peraturan Pemerintah Nomor 1 Tahun 1970 tentang Pelaksanaan Undang-Undang Nomor
+  15 Tahun 1969 Tentang Pemilihan Umum Anggota-Anggota Badan Permusyawaratan/Perwakilan
+  Rakyat
+tentang: Pelaksanaan Undang-Undang Nomor 15 Tahun 1969 Tentang Pemilihan Umum Anggota-Anggota
+  Badan Permusyawaratan/Perwakilan Rakyat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1970-01-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69605/pp-no-1-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60059/pp%20no%20001%20tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1970_1970-01-13
+  kind: asli
+  source: official
+  date: '1970-01-13'
+  date_basis: tanggal_penetapan
+  text: pp_1_1970_1970-01-13.txt
+  pasal_count: 116
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6cfdbad77bfd3e537f4e6d0a3a96bd57d628510eae869f7c7892669001620ce9
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 49->30 30->51
+    - name: copy_notes
+      detail: 1 note(s)
+    word_coverage: 1.0
+tanggal_pengundangan: '1970-01-13'
+tanggal_berlaku: '1970-01-13'
+lembaran_negara: 'LN. 1970/ No 2 , TLN No 2919, LL Bphn : 39 HLM'
+subjek: PARTAI POLITIK DAN PEMILU - KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 69605
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60059/pp%20no%20001%20tahun%201970.pdf
+    bpk_file_id: 60059
+    filename: pp no 001 tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_1_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6cfdbad77bfd3e537f4e6d0a3a96bd57d628510eae869f7c7892669001620ce9
+    bytes: 225538
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_1_1976
+      citation: PP No. 1 Tahun 1976
+      tentang: Pelaksanaan Undang-Undang Nomor 15 Tahun 1969 Tentang Pemilihan Umum
+        Anggota-Anggota Badan Permusyawaratan/Perwakilan Rakyat Sebagaimana Diubah
+        Dengan Undang-Undang Nomor 4 Tahun 1975
+      url: https://peraturan.bpk.go.id/Details/67399/pp-no-1-tahun-1976
+      note: null
+uji_materi: null

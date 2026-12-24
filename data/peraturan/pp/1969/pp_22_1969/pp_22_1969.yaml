@@ -1,0 +1,81 @@
+id: pp_22_1969
+akn: /akn/id/act/pp/1969/22
+type: pp
+number: '22'
+year: 1969
+title: Peraturan Pemerintah Nomor 22 Tahun 1969 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 17 Tahun 1967 Yo. Peraturan Pemerintah Nomor 9 Tahun 1968 Mengenai Kedudukan
+  Keuangan Menteri Negara Republik Indonesia
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 17 Tahun 1967 Yo. Peraturan Pemerintah
+  Nomor 9 Tahun 1968 Mengenai Kedudukan Keuangan Menteri Negara Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1969-06-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70229/pp-no-22-tahun-1969
+source_pdf_url: https://peraturan.bpk.go.id/Download/60657/pp%20no%20022%20tahun%201969.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1969_1969-06-25
+  kind: asli
+  source: official
+  date: '1969-06-25'
+  date_basis: tanggal_penetapan
+  text: pp_22_1969_1969-06-25.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 96e7bc9e3e79303799602b39d283ef565fae3811bcadb03033532d41965f69f6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1969-06-25'
+tanggal_berlaku: '1969-01-01'
+lembaran_negara: 'LN. 1969/ No 34, LL Bphn : 2 HLM'
+subjek: PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN
+bpk:
+  id: 70229
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60657/pp%20no%20022%20tahun%201969.pdf
+    bpk_file_id: 60657
+    filename: pp no 022 tahun 1969.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1969/pp_22_1969.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 96e7bc9e3e79303799602b39d283ef565fae3811bcadb03033532d41965f69f6
+    bytes: 8291
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_41_1974
+      citation: PP No. 41 Tahun 1974
+      tentang: Tunjangan Kerja Bagi Pegawai Negeri Dan Pejabat Negara
+      url: https://peraturan.bpk.go.id/Details/67966/pp-no-41-tahun-1974
+      note: null
+    - id: pp_41_1974
+      citation: PP No. 41 Tahun 1974
+      tentang: Tunjangan Kerja Bagi Pegawai Negeri Dan Pejabat Negara
+      url: https://peraturan.bpk.go.id/Details/67966/pp-no-41-tahun-1974
+      note: null
+    Mengubah:
+    - id: pp_9_1968
+      citation: PP No. 9 Tahun 1968
+      tentang: Perobahan Dan Penambahan Atas Peraturan Pemerintah No. 17 Tahun 1967
+        (Lembaran Negara Tahun 1967 No 29, Tambahan Lembaran Negara No. 2837) Tentang
+        Kedudukan Keuangan Menteri Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/70295/pp-no-9-tahun-1968
+      note: null
+    - id: pp_17_1967
+      citation: PP No. 17 Tahun 1967
+      tentang: Kedudukan Keuangan Menteri Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/70799/pp-no-17-tahun-1967
+      note: null
+uji_materi: null

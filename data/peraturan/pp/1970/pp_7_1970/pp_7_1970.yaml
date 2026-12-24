@@ -1,0 +1,75 @@
+id: pp_7_1970
+akn: /akn/id/act/pp/1970/7
+type: pp
+number: '7'
+year: 1970
+title: Peraturan Pemerintah Nomor 7 Tahun 1970 tentang Pembubaran Badan-Badan Dan
+  Pimpinan Umum Dalam Lingkungan Departemen Perindustrian.
+tentang: Pembubaran Badan-Badan Dan Pimpinan Umum Dalam Lingkungan Departemen Perindustrian.
+short_name: null
+status: berlaku
+tanggal_penetapan: '1970-02-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69612/pp-no-7-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60066/pp%20no%20007%20tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1970_1970-02-12
+  kind: asli
+  source: official
+  date: '1970-02-12'
+  date_basis: tanggal_penetapan
+  text: pp_7_1970_1970-02-12.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b700ac9945bf0a9d309c6a117dd284ca823187715dc450fe09ae3d5536fe7efc
+  checks:
+    version: 3
+    failed:
+    - name: copy_notes
+      detail: 1 note(s)
+    word_coverage: 1.0
+tanggal_pengundangan: '1968-03-08'
+tanggal_berlaku: '1970-02-12'
+lembaran_negara: 'LN. 1970/ No 10 , LL Bphn : 2 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI
+  / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA
+bpk:
+  id: 69612
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60066/pp%20no%20007%20tahun%201970.pdf
+    bpk_file_id: 60066
+    filename: pp no 007 tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_7_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b700ac9945bf0a9d309c6a117dd284ca823187715dc450fe09ae3d5536fe7efc
+    bytes: 72616
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_99_1961
+      citation: PP No. 99 Tahun 1961
+      tentang: Pendirian Badan Pimpinan Umum Industri Mesin Dan Alat Listrik
+      url: https://peraturan.bpk.go.id/Details/73017/pp-no-99-tahun-1961
+      note: null
+    - id: pp_98_1961
+      citation: PP No. 98 Tahun 1961
+      tentang: Pendirian Badan Pimpinan Umum Industri Alat Pengangkutan
+      url: https://peraturan.bpk.go.id/Details/73014/pp-no-98-tahun-1961
+      note: null
+    - id: pp_100_1961
+      citation: PP No. 100 Tahun 1961
+      tentang: Pendirian Badan Pimpinan Umum Industri Kimia
+      url: https://peraturan.bpk.go.id/Details/73020/pp-no-100-tahun-1961
+      note: null
+  tanggal_pengundangan: '1970-02-12'
+uji_materi: null

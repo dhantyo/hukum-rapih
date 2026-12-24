@@ -1,0 +1,69 @@
+id: pp_12_1969
+akn: /akn/id/act/pp/1969/12
+type: pp
+number: '12'
+year: 1969
+title: Peraturan Pemerintah Nomor 12 Tahun 1969 tentang Perusahaan Perseroan (Persero)
+tentang: Perusahaan Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1969-05-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70210/pp-no-12-tahun-1969
+source_pdf_url: https://peraturan.bpk.go.id/Download/60638/pp%20no%20012%20tahun%201969.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1969_1969-05-09
+  kind: asli
+  source: official
+  date: '1969-05-09'
+  date_basis: tanggal_penetapan
+  text: pp_12_1969_1969-05-09.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9921387bb28b9fc0eb093d3033380d36cbe891764f56036f204a887ef6e380f3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1969-05-09'
+tanggal_berlaku: '1969-05-09'
+lembaran_negara: 'LN. 1969/ No 21 , TLN No 2894, LL Bphn : 4 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70210
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60638/pp%20no%20012%20tahun%201969.pdf
+    bpk_file_id: 60638
+    filename: pp no 012 tahun 1969.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1969/pp_12_1969.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9921387bb28b9fc0eb093d3033380d36cbe891764f56036f204a887ef6e380f3
+    bytes: 21575
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_12_1998
+      citation: PP No. 12 Tahun 1998
+      tentang: Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/54766/pp-no-12-tahun-1998
+      note: null
+    Diubah dengan:
+    - id: pp_24_1972
+      citation: PP No. 24 Tahun 1972
+      tentang: Perubahan Atas Ketentuan Pasal 7 Peraturan Pemerintah Republik Indonesia
+        Nomor 12 Tahun 1969 Tentang Perusahaan Perseroan (Lembaran Negara Republik
+        Indonesia Tahun 1969 Nomor 21; Tambahan Lembaran Negara Republik Indonesia
+        Nomor 2894
+      url: https://peraturan.bpk.go.id/Details/68595/pp-no-24-tahun-1972
+      note: null
+uji_materi: null

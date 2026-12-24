@@ -1,0 +1,90 @@
+id: pp_16_1970
+akn: /akn/id/act/pp/1970/16
+type: pp
+number: '16'
+year: 1970
+title: Peraturan Pemerintah Nomor 16 Tahun 1970 tentang Penyempurnaan Pelaksanaan
+  Ekspor, Impor Dan Lalu Lintas Devisa
+tentang: Penyempurnaan Pelaksanaan Ekspor, Impor Dan Lalu Lintas Devisa
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1970-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69626/pp-no-16-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60081/pp%20no%20016%20tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_1970_1970-04-17
+  kind: asli
+  source: official
+  date: '1970-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_16_1970_1970-04-17.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c91afdf78156b9b4a9dd87605ffd6b18997717284a266dd3e5ae1ab48ad487f1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1970-04-17'
+tanggal_berlaku: '1970-04-17'
+lembaran_negara: 'LN. 1970/ No 25 , TLN No 2931, LL Bphn : 3 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 69626
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60081/pp%20no%20016%20tahun%201970.pdf
+    bpk_file_id: 60081
+    filename: pp no 016 tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_16_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c91afdf78156b9b4a9dd87605ffd6b18997717284a266dd3e5ae1ab48ad487f1
+    bytes: 89720
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_1_1982
+      citation: PP No. 1 Tahun 1982
+      tentang: Pelaksanaan Ekspor, Impor, Dan Lalu Lintas Devisa
+      url: https://peraturan.bpk.go.id/Details/64964/pp-no-1-tahun-1982
+      note: null
+    - id: pp_31_1979
+      citation: PP No. 31 Tahun 1979
+      tentang: Perubahan Besarnya Pajak Ekspor Sebagaimana Dimaksud Dalam Peraturan
+        Pemerintah Nomor 16 Tahun 1970 Yang Diubah Dengan Peraturan Pemerintah Nomor
+        11 Tahun 1976, Peraturan Pemerintah No. 1 Tahun 1978 Dan Peraturan Pemerintah
+        Nomor 29 Tahun 1978
+      url: https://peraturan.bpk.go.id/Details/66830/pp-no-31-tahun-1979
+      note: null
+    Diubah dengan:
+    - id: pp_29_1978
+      citation: PP No. 29 Tahun 1978
+      tentang: Perubahan Besarnya Pajak Ekspor Sebagaimana Dimaksud Dalam Peraturan
+        Pemerintah Nomor 16 Tahun 1970 Yang Diubah Dengan Peraturan Pemerintah Nomor
+        11 Tahun 1976 Dan Peraturan Pemerintah Nomor 1 Tahun 1978
+      url: https://peraturan.bpk.go.id/Details/67012/pp-no-29-tahun-1978
+      note: null
+    - id: pp_1_1978
+      citation: PP No. 1 Tahun 1978
+      tentang: Perubahan Besarnya Pajak Ekspor Sebagaimana Dimaksud Dalam Peraturan
+        Pemerintah Nomor 16 Tahun 1970 Yang Diubah Dengan Peraturan Pemerintah Nomor
+        11 Tahun 1976
+      url: https://peraturan.bpk.go.id/Details/66893/pp-no-1-tahun-1978
+      note: null
+    - id: pp_11_1976
+      citation: PP No. 11 Tahun 1976
+      tentang: Perubahan Peraturan Pemerintah Nomor 16 Tahun 1970 Tentang Penyempurnaan
+        Pelaksanaan Ekspor, Impor Dan Lalu Lintas Devisa
+      url: https://peraturan.bpk.go.id/Details/67431/pp-no-11-tahun-1976
+      note: null
+uji_materi: null

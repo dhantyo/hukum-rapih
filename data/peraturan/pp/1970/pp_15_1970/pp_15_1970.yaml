@@ -1,0 +1,72 @@
+id: pp_15_1970
+akn: /akn/id/act/pp/1970/15
+type: pp
+number: '15'
+year: 1970
+title: Peraturan Pemerintah Nomor 15 Tahun 1970 tentang Pemberian Tunjangan Kerja
+  Kepada Pejabat Lembaga-Lembaga Negara Tertinggi Termaksud Ayat (1) S/D (3) Pasal
+  1 Peraturan Pemerintah Nomor 23 Tahun 1969
+tentang: Pemberian Tunjangan Kerja Kepada Pejabat Lembaga-Lembaga Negara Tertinggi
+  Termaksud Ayat (1) S/D (3) Pasal 1 Peraturan Pemerintah Nomor 23 Tahun 1969
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1970-03-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69625/pp-no-15-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60080/pp%20no%20015tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1970_1970-03-31
+  kind: asli
+  source: official
+  date: '1970-03-31'
+  date_basis: tanggal_penetapan
+  text: pp_15_1970_1970-03-31.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f6e28efc1f9c1a2f870eab05ee240c429ab02f1815ec828b819e09f9de909dab
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1970-03-31'
+tanggal_berlaku: '1970-04-01'
+lembaran_negara: 'LN. 1970/ No 24 , LL Bphn : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 69625
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60080/pp%20no%20015tahun%201970.pdf
+    bpk_file_id: 60080
+    filename: pp no 015tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_15_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f6e28efc1f9c1a2f870eab05ee240c429ab02f1815ec828b819e09f9de909dab
+    bytes: 14460
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_41_1974
+      citation: PP No. 41 Tahun 1974
+      tentang: Tunjangan Kerja Bagi Pegawai Negeri Dan Pejabat Negara
+      url: https://peraturan.bpk.go.id/Details/67966/pp-no-41-tahun-1974
+      note: null
+    Diubah dengan:
+    - id: pp_17_1971
+      citation: PP No. 17 Tahun 1971
+      tentang: Perbaikan Tunjangan Kerja Bagi Pegawai Negeri Dan Pejabat Negara Sebagaimana
+        Ditetapkan Dalam Peraturan-Peraturan Pemerintah No. 10, 11, 14 Dan 15 Tahun
+        1970
+      url: https://peraturan.bpk.go.id/Details/69209/pp-no-17-tahun-1971
+      note: null
+uji_materi: null

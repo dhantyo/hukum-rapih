@@ -1,0 +1,56 @@
+id: pp_33_1969
+akn: /akn/id/act/pp/1969/33
+type: pp
+number: '33'
+year: 1969
+title: Peraturan Pemerintah Nomor 33 Tahun 1969 tentang Pembentukan Dan Susunan Dewan
+  Pertambangan
+tentang: Pembentukan Dan Susunan Dewan Pertambangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1969-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70244/pp-no-33-tahun-1969
+source_pdf_url: https://peraturan.bpk.go.id/Download/60673/pp%20no%20033%20tahun%201969.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1969_1969-12-31
+  kind: asli
+  source: official
+  date: '1969-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_33_1969_1969-12-31.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0c6921f894004aa6b1d1169b336fa3bcacf0ef32de8fb9718281933d670da286
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+tanggal_pengundangan: '1969-12-31'
+tanggal_berlaku: '1969-12-31'
+lembaran_negara: 'LN. 1969/ No 61 , TLN No 2917, LL Bphn : 2 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 70244
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60673/pp%20no%20033%20tahun%201969.pdf
+    bpk_file_id: 60673
+    filename: pp no 033 tahun 1969.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1969/pp_33_1969.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0c6921f894004aa6b1d1169b336fa3bcacf0ef32de8fb9718281933d670da286
+    bytes: 12585
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

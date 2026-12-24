@@ -1,0 +1,62 @@
+id: pp_20_1969
+akn: /akn/id/act/pp/1969/20
+type: pp
+number: '20'
+year: 1969
+title: Peraturan Pemerintah Nomor 20 Tahun 1969 tentang Pengalihan Bentuk Perusahaan
+  Negara (P.N.) Pupuk Sriwijaya Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara (P.N.) Pupuk Sriwijaya Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1969-06-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70224/pp-no-20-tahun-1969
+source_pdf_url: https://peraturan.bpk.go.id/Download/60652/pp%20no%20020%20tahun%201969.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1969_1969-06-11
+  kind: asli
+  source: official
+  date: '1969-06-11'
+  date_basis: tanggal_penetapan
+  text: pp_20_1969_1969-06-11.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a2e1e5992b9ba3dc74f1a9a5dfa53abb03fa2de6d8bd888339819803467c2f91
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1969-06-11'
+tanggal_berlaku: '1969-06-11'
+lembaran_negara: 'LN. 1969/ No 31, LL Bphn : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70224
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60652/pp%20no%20020%20tahun%201969.pdf
+    bpk_file_id: 60652
+    filename: pp no 020 tahun 1969.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1969/pp_20_1969.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a2e1e5992b9ba3dc74f1a9a5dfa53abb03fa2de6d8bd888339819803467c2f91
+    bytes: 12914
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_20_1964
+      citation: PP No. 20 Tahun 1964
+      tentang: Pendirian Perusahaan Negara Pupuk Sriwijaya
+      url: https://peraturan.bpk.go.id/Details/71543/pp-no-20-tahun-1964
+      note: null
+uji_materi: null

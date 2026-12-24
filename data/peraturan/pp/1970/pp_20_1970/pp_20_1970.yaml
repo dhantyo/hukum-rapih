@@ -1,0 +1,76 @@
+id: pp_20_1970
+akn: /akn/id/act/pp/1970/20
+type: pp
+number: '20'
+year: 1970
+title: Peraturan Pemerintah Nomor 20 Tahun 1970 tentang Pembentukan Perusahaan Umum
+  "Otorita Jatiluhur"
+tentang: Pembentukan Perusahaan Umum "Otorita Jatiluhur"
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1970-05-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69630/pp-no-20-tahun-1970
+source_pdf_url: https://peraturan.bpk.go.id/Download/60085/pp%20no%20020%20tahun%201970.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1970_1970-05-23
+  kind: asli
+  source: official
+  date: '1970-05-23'
+  date_basis: tanggal_penetapan
+  text: pp_20_1970_1970-05-23.txt
+  pasal_count: 24
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 39d14768bd93308eb65af49db63e108873d69cfca2d8fe769fb3b8ea0e1a55a3
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 4->6
+    word_coverage: 0.9994
+tanggal_pengundangan: '1970-05-23'
+tanggal_berlaku: '1970-05-23'
+lembaran_negara: 'LN. 1970/ No 30, TLN No 2934, LL Bphn : 9 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 69630
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60085/pp%20no%20020%20tahun%201970.pdf
+    bpk_file_id: 60085
+    filename: pp no 020 tahun 1970.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1970/pp_20_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 39d14768bd93308eb65af49db63e108873d69cfca2d8fe769fb3b8ea0e1a55a3
+    bytes: 110155
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_42_1990
+      citation: PP No. 42 Tahun 1990
+      tentang: Perusahaan Umum (Perum) "Otorita Jatiluhur"
+      url: https://peraturan.bpk.go.id/Details/60954/pp-no-42-tahun-1990
+      note: null
+    Diubah dengan:
+    - id: pp_35_1980
+      citation: PP No. 35 Tahun 1980
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 20 Tahun 1970 Tentang Pembentukan
+        Perusahaan Umum "Otorita Jatiluhur"
+      url: https://peraturan.bpk.go.id/Details/66637/pp-no-35-tahun-1980
+      note: null
+    Mencabut:
+    - id: pp_8_1967
+      citation: PP No. 8 Tahun 1967
+      tentang: Pembentukan Perusahaan Negara Jatiluhur
+      url: https://peraturan.bpk.go.id/Details/70757/pp-no-8-tahun-1967
+      note: null
+uji_materi: null

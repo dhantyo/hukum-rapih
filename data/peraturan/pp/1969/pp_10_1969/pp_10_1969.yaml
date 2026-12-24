@@ -1,0 +1,57 @@
+id: pp_10_1969
+akn: /akn/id/act/pp/1969/10
+type: pp
+number: '10'
+year: 1969
+title: Peraturan Pemerintah Nomor 10 Tahun 1969 tentang Pelaksanaan Persetujuan Keanggotaan
+  Republik Indonesia Pada Bank Pembangunan Asia (Asian Development Bank)
+tentang: Pelaksanaan Persetujuan Keanggotaan Republik Indonesia Pada Bank Pembangunan
+  Asia (Asian Development Bank)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1969-04-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70202/pp-no-10-tahun-1969
+source_pdf_url: https://peraturan.bpk.go.id/Download/60630/pp%20no%20010%20tahun%201969.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1969_1969-04-28
+  kind: asli
+  source: official
+  date: '1969-04-28'
+  date_basis: tanggal_penetapan
+  text: pp_10_1969_1969-04-28.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 985d84df46613be847bd2b82f6055c28afafb376622c6ddbbfab89e04ad981f7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1969-04-28'
+tanggal_berlaku: '1969-04-28'
+lembaran_negara: 'LN. 1969/ No 19 , TLN No 2893, LL Bphn : 2 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+  - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 70202
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60630/pp%20no%20010%20tahun%201969.pdf
+    bpk_file_id: 60630
+    filename: pp no 010 tahun 1969.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1969/pp_10_1969.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 985d84df46613be847bd2b82f6055c28afafb376622c6ddbbfab89e04ad981f7
+    bytes: 12539
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
