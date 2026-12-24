@@ -1,0 +1,65 @@
+id: pp_57_1957
+akn: /akn/id/act/pp/1957/57
+type: pp
+number: '57'
+year: 1957
+title: Peraturan Pemerintah Nomor 57 Tahun 1957 tentang Pengubahan "Schepenverordening
+  1935" (Staatsblad 1935 No. 344) Seperti Telah diubah dan ditambah,Terakhir dengan
+  Regeringsverordening dalam Staatsblad 1941 No. 55
+tentang: Pengubahan "Schepenverordening 1935" (Staatsblad 1935 No. 344) Seperti Telah
+  diubah dan ditambah,Terakhir dengan Regeringsverordening dalam Staatsblad 1941 No.
+  55
+short_name: null
+status: berlaku
+tanggal_penetapan: '1957-11-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76898/pp-no-57-tahun-1957
+source_pdf_url: https://peraturan.bpk.go.id/Download/67889/PP%20No.%2057%20Tahun%201957.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_1957_1957-11-16
+  kind: asli
+  source: official
+  date: '1957-11-16'
+  date_basis: tanggal_penetapan
+  text: pp_57_1957_1957-11-16.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d529af425623eba71fb2ce837bef76cb1e5ffd44b869e73209c638da4ab9e6d4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1957-11-21'
+tanggal_berlaku: '1957-11-16'
+lembaran_negara: 'LN. 1957/No. 155, TLN. No. 1471, LLBPHN : 2 HLM'
+subjek: PERS, POS, DAN PERIKLANAN
+bpk:
+  id: 76898
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67889/PP%20No.%2057%20Tahun%201957.pdf
+    bpk_file_id: 67889
+    filename: PP No. 57 Tahun 1957.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1957/pp_57_1957.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d529af425623eba71fb2ce837bef76cb1e5ffd44b869e73209c638da4ab9e6d4
+    bytes: 9406
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: null
+      citation: '"SCHEPENVERORDENING 1935" (STBL. 1935 NO. 344) SEPERTI TELAH DIUBAH
+        DAN DITAMBAH, TERAKHIR DENGAN REGERINGSVERORDENING DALAM STBL. 1941 NO. 55'
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

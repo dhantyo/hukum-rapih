@@ -1,0 +1,70 @@
+id: pp_27_1957
+akn: /akn/id/act/pp/1957/27
+type: pp
+number: '27'
+year: 1957
+title: Peraturan Pemerintah Nomor 27 Tahun 1957 tentang Perubahan Peraturan Pemerintah
+  No. 2 Tahun 1957 (Lembaran-Negara Tahun 1957 No. 8) Tentang Organisasi Penyelenggaraan
+  Pembangunan Masyarakat Desa
+tentang: Perubahan Peraturan Pemerintah No. 2 Tahun 1957 (Lembaran-Negara Tahun 1957
+  No. 8) Tentang Organisasi Penyelenggaraan Pembangunan Masyarakat Desa
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1957-07-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76719/pp-no-27-tahun-1957
+source_pdf_url: https://peraturan.bpk.go.id/Download/67657/PP%20No.%20027%20Tahun%201957.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_1957_1957-07-01
+  kind: asli
+  source: official
+  date: '1957-07-01'
+  date_basis: tanggal_penetapan
+  text: pp_27_1957_1957-07-01.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0ec5bcc0c56a12e8bd3d968c4d271671c175cec7b5213439b3cbfe880d3960ae
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9899
+tanggal_pengundangan: '1957-08-07'
+tanggal_berlaku: '1957-08-07'
+lembaran_negara: 'LN. 1957/No. 69, LLBPHN : 2 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - DESA
+bpk:
+  id: 76719
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67657/PP%20No.%20027%20Tahun%201957.pdf
+    bpk_file_id: 67657
+    filename: PP No. 027 Tahun 1957.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1957/pp_27_1957.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0ec5bcc0c56a12e8bd3d968c4d271671c175cec7b5213439b3cbfe880d3960ae
+    bytes: 27201
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_15_1960
+      citation: PERPRES No. 15 Tahun 1960
+      tentang: Organisasi Penyelenggaraan Pembangunan Masyarakat Desa
+      url: https://peraturan.bpk.go.id/Details/69358/perpres-no-15-tahun-1960
+      note: null
+    Mengubah:
+    - id: pp_2_1957
+      citation: PP No. 2 Tahun 1957
+      tentang: Bantuan Pemerintah kepada Masyarakat Desa dalam Rencana Pembangunan
+        5 Tahun
+      url: https://peraturan.bpk.go.id/Details/76655/pp-no-2-tahun-1957
+      note: null
+uji_materi: null

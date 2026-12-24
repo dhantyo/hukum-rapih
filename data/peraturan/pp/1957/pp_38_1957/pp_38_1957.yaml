@@ -1,0 +1,68 @@
+id: pp_38_1957
+akn: /akn/id/act/pp/1957/38
+type: pp
+number: '38'
+year: 1957
+title: Peraturan Pemerintah Nomor 38 Tahun 1957 tentang Menambah Peraturan Pemerintah
+  No. 15 Tahun 1953 Tentang Pemberian Istirahat dalam Negeri
+tentang: Menambah Peraturan Pemerintah No. 15 Tahun 1953 Tentang Pemberian Istirahat
+  dalam Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1957-09-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76737/pp-no-38-tahun-1957
+source_pdf_url: https://peraturan.bpk.go.id/Download/67682/PP%20No.%2038%20Tahun%201957.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_1957_1957-09-11
+  kind: asli
+  source: official
+  date: '1957-09-11'
+  date_basis: tanggal_penetapan
+  text: pp_38_1957_1957-09-11.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d8f82a5f8c81d5e8b241786419f20c0af711d24e2cde504663cc0918d385f3e8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1957-09-21'
+tanggal_berlaku: '1956-11-23'
+lembaran_negara: 'LN. 1957/No. 92, LLBPHN : 2 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 76737
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67682/PP%20No.%2038%20Tahun%201957.pdf
+    bpk_file_id: 67682
+    filename: PP No. 38 Tahun 1957.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1957/pp_38_1957.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d8f82a5f8c81d5e8b241786419f20c0af711d24e2cde504663cc0918d385f3e8
+    bytes: 21590
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_24_1976
+      citation: PP No. 24 Tahun 1976
+      tentang: Cuti Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/67563/pp-no-24-tahun-1976
+      note: null
+    Mengubah:
+    - id: pp_15_1953
+      citation: PP No. 15 Tahun 1953
+      tentang: Pemberian Istirahat Dalam Negeri
+      url: https://peraturan.bpk.go.id/Details/77743/pp-no-15-tahun-1953
+      note: null
+uji_materi: null

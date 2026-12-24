@@ -1,0 +1,63 @@
+id: pp_32_1957
+akn: /akn/id/act/pp/1957/32
+type: pp
+number: '32'
+year: 1957
+title: Peraturan Pemerintah Nomor 32 Tahun 1957 tentang Dasar-Dasar Pemilihan dan
+  Penggantian Anggota-Anggota Dewan Pemerintah Daerah
+tentang: Dasar-Dasar Pemilihan dan Penggantian Anggota-Anggota Dewan Pemerintah Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1957-08-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76725/pp-no-32-tahun-1957
+source_pdf_url: https://peraturan.bpk.go.id/Download/67668/PP%20No.%20032%20Tahun%201957.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1957_1957-08-23
+  kind: asli
+  source: official
+  date: '1957-08-23'
+  date_basis: tanggal_penetapan
+  text: pp_32_1957_1957-08-23.txt
+  pasal_count: 18
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b3875e27fe966940b56be2d5c01ba2f954aee9da440eda35059db479a90b36c9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '1957-08-26'
+tanggal_berlaku: '1957-08-26'
+lembaran_negara: 'LN. 1957/No. 85, TLN. No. 1403, LLBPHN : 6 HLM'
+subjek: PEMILIHAN UMUM DAERAH, DPRD, PEMILIHAN KEPALA DAERAH
+bpk:
+  id: 76725
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67668/PP%20No.%20032%20Tahun%201957.pdf
+    bpk_file_id: 67668
+    filename: PP No. 032 Tahun 1957.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1957/pp_32_1957.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b3875e27fe966940b56be2d5c01ba2f954aee9da440eda35059db479a90b36c9
+    bytes: 25634
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_36_1957
+      citation: PP No. 36 Tahun 1957
+      tentang: Pengubahan Peraturan Pemerintah No. 32 Tahun 1957 (Lembaran Negara
+        No. 85 Tahun 1957) Tentang Dasar-Dasar Pemilihan dan Penggantian Anggota-Anggota
+        Dewan Pemerintah Daerah
+      url: https://peraturan.bpk.go.id/Details/76734/pp-no-36-tahun-1957
+      note: null
+uji_materi: null

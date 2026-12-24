@@ -1,0 +1,61 @@
+id: pp_29_1957
+akn: /akn/id/act/pp/1957/29
+type: pp
+number: '29'
+year: 1957
+title: Peraturan Pemerintah Nomor 29 Tahun 1957 tentang Menetapkan Peraturan Tentang
+  Pengadilan Agama di Propinsi Aceh
+tentang: Menetapkan Peraturan Tentang Pengadilan Agama di Propinsi Aceh
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1957-08-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76721/pp-no-29-tahun-1957
+source_pdf_url: https://peraturan.bpk.go.id/Download/67661/PP%20No.%20029%20Tahun%201957.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_29_1957_1957-08-06
+  kind: asli
+  source: official
+  date: '1957-08-06'
+  date_basis: tanggal_penetapan
+  text: pp_29_1957_1957-08-06.txt
+  pasal_count: 12
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 755b2c6912d0a0a8988443922c5068ffc8ea11740d2e9e04d33960d53a24c5ba
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '1957-08-10'
+tanggal_berlaku: '1957-08-10'
+lembaran_negara: 'LN. 1957/No. 73, TLN. No. 1358, LLBPHN : 4 HLM'
+subjek: HUKUM ACARA DAN PERADILAN
+bpk:
+  id: 76721
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67661/PP%20No.%20029%20Tahun%201957.pdf
+    bpk_file_id: 67661
+    filename: PP No. 029 Tahun 1957.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1957/pp_29_1957.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 755b2c6912d0a0a8988443922c5068ffc8ea11740d2e9e04d33960d53a24c5ba
+    bytes: 13734
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_45_1957
+      citation: PP No. 45 Tahun 1957
+      tentang: Menetapkan Peraturan Tentang Pengadilan Agama di Luar Jawa-Madura
+      url: https://peraturan.bpk.go.id/Details/76867/pp-no-45-tahun-1957
+      note: null
+uji_materi: null
