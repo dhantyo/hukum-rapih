@@ -1,0 +1,62 @@
+id: pp_25_1954
+akn: /akn/id/act/pp/1954/25
+type: pp
+number: '25'
+year: 1954
+title: Peraturan Pemerintah Nomor 25 Tahun 1954 tentang Pembentukan Komisariat Urusan
+  Daerah-Daerah Otonom
+tentang: Pembentukan Komisariat Urusan Daerah-Daerah Otonom
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1954-03-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77480/pp-no-25-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68536/PP%20No.%20025%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_1954_1954-03-19
+  kind: asli
+  source: official
+  date: '1954-03-19'
+  date_basis: tanggal_penetapan
+  text: pp_25_1954_1954-03-19.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e333eb95e93da914c20d3a05bdb1dfc924eaaf91b7b91d67e9c9e663269688e4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-03-23'
+tanggal_berlaku: '1954-03-26'
+lembaran_negara: 'LN. 1954/No. 44, TLN. No. 555, LLBPHN : 2 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 77480
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68536/PP%20No.%20025%20Tahun%201954.pdf
+    bpk_file_id: 68536
+    filename: PP No. 025 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_25_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e333eb95e93da914c20d3a05bdb1dfc924eaaf91b7b91d67e9c9e663269688e4
+    bytes: 27070
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_2_1956
+      citation: PP No. 2 Tahun 1956
+      tentang: Pembubaran Komisariat Urusan Daerah-Daerah Otonom
+      url: https://peraturan.bpk.go.id/Details/76925/pp-no-2-tahun-1956
+      note: null
+  tanggal_pengundangan: '1954-03-26'
+uji_materi: null

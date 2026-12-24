@@ -1,0 +1,68 @@
+id: pp_17_1954
+akn: /akn/id/act/pp/1954/17
+type: pp
+number: '17'
+year: 1954
+title: Peraturan Pemerintah Nomor 17 Tahun 1954 tentang Dewan Keamanan Nasional
+tentang: Dewan Keamanan Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1954-02-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77400/pp-no-17-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68422/PP%20No.%20017%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1954_1954-02-27
+  kind: asli
+  source: official
+  date: '1954-02-27'
+  date_basis: tanggal_penetapan
+  text: pp_17_1954_1954-02-27.txt
+  pasal_count: 8
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 44e50227548cabbe627c815f7b34c36f5bb2395650173c0a08eb4276846a4dc1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-03-13'
+tanggal_berlaku: '1954-01-01'
+lembaran_negara: 'LN. 1954/No. 30, TLN. No. 560, LLBPHN : 3 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 77400
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68422/PP%20No.%20017%20Tahun%201954.pdf
+    bpk_file_id: 68422
+    filename: PP No. 017 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_17_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 44e50227548cabbe627c815f7b34c36f5bb2395650173c0a08eb4276846a4dc1
+    bytes: 30557
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_14_1955
+      citation: PP No. 14 Tahun 1955
+      tentang: Dewan Keamanan
+      url: https://peraturan.bpk.go.id/Details/77112/pp-no-14-tahun-1955
+      note: null
+    Diubah dengan:
+    - id: pp_10_1955
+      citation: PP No. 10 Tahun 1955
+      tentang: Pengubahan Peraturan Pemerintah No. 17 Tahun 1954 (Lembaran-Negara
+        No. 30 Tahun 1954) Tentang Dewan Keamanan Nasional
+      url: https://peraturan.bpk.go.id/Details/77099/pp-no-10-tahun-1955
+      note: null
+uji_materi: null

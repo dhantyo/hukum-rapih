@@ -1,0 +1,64 @@
+id: pp_40_1954
+akn: /akn/id/act/pp/1954/40
+type: pp
+number: '40'
+year: 1954
+title: Peraturan Pemerintah Nomor 40 Tahun 1954 tentang Mengubah Peraturan Pemerintah
+  No. 50 Tahun 1951 (Lembaran-Negara Tahun 1951 No. 70), Tentang Penetapan Gaji Tentara
+  Angkatan Darat
+tentang: Mengubah Peraturan Pemerintah No. 50 Tahun 1951 (Lembaran-Negara Tahun 1951
+  No. 70), Tentang Penetapan Gaji Tentara Angkatan Darat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1954-07-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77593/pp-no-40-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68727/PP%20No.%20040%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1954_1954-07-15
+  kind: asli
+  source: official
+  date: '1954-07-15'
+  date_basis: tanggal_penetapan
+  text: pp_40_1954_1954-07-15.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f6d0871663038d3b37ab44564e9b6749122c18db7782025a605682d2c141caea
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-06-16'
+tanggal_berlaku: '1954-07-01'
+lembaran_negara: 'LN. 1954/No. 71, TLN. No. 601, LLBPHN : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 77593
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68727/PP%20No.%20040%20Tahun%201954.pdf
+    bpk_file_id: 68727
+    filename: PP No. 040 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_40_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f6d0871663038d3b37ab44564e9b6749122c18db7782025a605682d2c141caea
+    bytes: 24694
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_50_1951
+      citation: PP No. 50 Tahun 1951
+      tentang: Peraturan Sementara Tentang Penetapan Gaji Tentara Angkatan Darat
+      url: https://peraturan.bpk.go.id/Details/77654/pp-no-50-tahun-1951
+      note: null
+uji_materi: null

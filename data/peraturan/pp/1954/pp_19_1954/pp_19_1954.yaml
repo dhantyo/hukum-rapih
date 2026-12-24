@@ -1,0 +1,55 @@
+id: pp_19_1954
+akn: /akn/id/act/pp/1954/19
+type: pp
+number: '19'
+year: 1954
+title: Peraturan Pemerintah Nomor 19 Tahun 1954 tentang Pimpinan, Susunan dan Cara
+  Bekerja Lembaga Alat-Alat Pembayaran Luar Negeri
+tentang: Pimpinan, Susunan dan Cara Bekerja Lembaga Alat-Alat Pembayaran Luar Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1954-02-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77404/pp-no-19-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68428/PP%20No.%20019%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1954_1954-02-27
+  kind: asli
+  source: official
+  date: '1954-02-27'
+  date_basis: tanggal_penetapan
+  text: pp_19_1954_1954-02-27.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b2b8dea675ba70f9e9ed3ed38ec993f6071d7367754e86ee2a001255874c8db0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-03-13'
+tanggal_berlaku: '1954-03-13'
+lembaran_negara: 'LN. 1954/No. 35, TLN. No. 540, LLBPHN : 2 HLM'
+subjek: PEREKONOMIAN
+bpk:
+  id: 77404
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68428/PP%20No.%20019%20Tahun%201954.pdf
+    bpk_file_id: 68428
+    filename: PP No. 019 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_19_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b2b8dea675ba70f9e9ed3ed38ec993f6071d7367754e86ee2a001255874c8db0
+    bytes: 25862
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

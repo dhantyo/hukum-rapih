@@ -1,0 +1,61 @@
+id: pp_52_1954
+akn: /akn/id/act/pp/1954/52
+type: pp
+number: '52'
+year: 1954
+title: Peraturan Pemerintah Nomor 52 Tahun 1954 tentang Pemberian Tunjangan Cacat
+tentang: Pemberian Tunjangan Cacat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1954-09-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77660/pp-no-52-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68886/PP%20No.%20052%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_52_1954_1954-09-07
+  kind: asli
+  source: official
+  date: '1954-09-07'
+  date_basis: tanggal_penetapan
+  text: pp_52_1954_1954-09-07.txt
+  pasal_count: 9
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 789c8c323d025dfab5b58803b2260d2be7cdbb0d8317d61361d577376b7a93f1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-10-05'
+tanggal_berlaku: '1954-10-05'
+lembaran_negara: 'LN. 1954/No. 83, TLN. No. 669, LLBPHN : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 77660
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68886/PP%20No.%20052%20Tahun%201954.pdf
+    bpk_file_id: 68886
+    filename: PP No. 052 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_52_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 789c8c323d025dfab5b58803b2260d2be7cdbb0d8317d61361d577376b7a93f1
+    bytes: 29018
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_12_1981
+      citation: PP No. 12 Tahun 1981
+      tentang: Perawatan, Tunjangan Cacad, Dan Uang Duka Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/65474/pp-no-12-tahun-1981
+      note: null
+uji_materi: null

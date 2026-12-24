@@ -1,0 +1,63 @@
+id: pp_13_1954
+akn: /akn/id/act/pp/1954/13
+type: pp
+number: '13'
+year: 1954
+title: Peraturan Pemerintah Nomor 13 Tahun 1954 tentang Penyerahan Sebagian dari Urusan
+  Pemerintah Pusat dalam Lapangan Perindustrian kepada Kotapraja Jakarta-Raya
+tentang: Penyerahan Sebagian dari Urusan Pemerintah Pusat dalam Lapangan Perindustrian
+  kepada Kotapraja Jakarta-Raya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1954-03-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77374/pp-no-13-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68379/PP%20No.%20013%20tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1954_1954-03-03
+  kind: asli
+  source: official
+  date: '1954-03-03'
+  date_basis: tanggal_penetapan
+  text: pp_13_1954_1954-03-03.txt
+  pasal_count: 16
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c49dd68b4abbf7af0c3bad49f744360a0aa5cb91508cafe7627ef61e7cc8ee50
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-03-09'
+tanggal_berlaku: '1954-03-09'
+lembaran_negara: 'LN. 1954/No. 25, TLN. No. 528, LLBPHN : 5 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 77374
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68379/PP%20No.%20013%20tahun%201954.pdf
+    bpk_file_id: 68379
+    filename: PP No. 013 tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_13_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c49dd68b4abbf7af0c3bad49f744360a0aa5cb91508cafe7627ef61e7cc8ee50
+    bytes: 36763
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_1962
+      citation: PP No. 23 Tahun 1962
+      tentang: Penyerahan Tugas dan Wewenang Serta Penyerahan Perusahaan Tertentu
+        Departemen Perindustrian Rakyat Kepada Daerah Tingkat I
+      url: https://peraturan.bpk.go.id/Details/72476/pp-no-23-tahun-1962
+      note: null
+uji_materi: null

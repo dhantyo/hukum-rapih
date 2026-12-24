@@ -1,0 +1,69 @@
+id: pp_22_1954
+akn: /akn/id/act/pp/1954/22
+type: pp
+number: '22'
+year: 1954
+title: Peraturan Pemerintah Nomor 22 Tahun 1954 tentang Pengubahan Peraturan Pemerintah
+  No. 15 Tahun 1953 Tentang Pemberian Istirahat Dalam Negeri (Lembaran-Negara 1953
+  No. 26)
+tentang: Pengubahan Peraturan Pemerintah No. 15 Tahun 1953 Tentang Pemberian Istirahat
+  Dalam Negeri (Lembaran-Negara 1953 No. 26)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1954-02-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77449/pp-no-22-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68488/PP%20No.%20022%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1954_1954-02-27
+  kind: asli
+  source: official
+  date: '1954-02-27'
+  date_basis: tanggal_penetapan
+  text: pp_22_1954_1954-02-27.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6c179c5b04f1e4549cd9f36ab3681f8dd12503c8f588ed51401d3ce5d96e818c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9901
+tanggal_pengundangan: '1954-03-17'
+tanggal_berlaku: '1954-03-17'
+lembaran_negara: 'LN. 1954/No. 39, LLBPHN : 2 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77449
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68488/PP%20No.%20022%20Tahun%201954.pdf
+    bpk_file_id: 68488
+    filename: PP No. 022 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_22_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6c179c5b04f1e4549cd9f36ab3681f8dd12503c8f588ed51401d3ce5d96e818c
+    bytes: 27245
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_24_1976
+      citation: PP No. 24 Tahun 1976
+      tentang: Cuti Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/67563/pp-no-24-tahun-1976
+      note: null
+    Mengubah:
+    - id: pp_15_1953
+      citation: PP No. 15 Tahun 1953
+      tentang: Pemberian Istirahat Dalam Negeri
+      url: https://peraturan.bpk.go.id/Details/77743/pp-no-15-tahun-1953
+      note: null
+uji_materi: null

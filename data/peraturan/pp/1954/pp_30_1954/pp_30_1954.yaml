@@ -1,0 +1,64 @@
+id: pp_30_1954
+akn: /akn/id/act/pp/1954/30
+type: pp
+number: '30'
+year: 1954
+title: Peraturan Pemerintah Nomor 30 Tahun 1954 tentang Penunjukkan Terhadap Beberapa
+  Hasil yang dibikin dari Alkohol-Etil, yang dalam Keadaan-Keadaan Tertentu Tidak
+  Akan dibebani Sebagai Barang Alkohol Sulingan
+tentang: Penunjukkan Terhadap Beberapa Hasil yang dibikin dari Alkohol-Etil, yang
+  dalam Keadaan-Keadaan Tertentu Tidak Akan dibebani Sebagai Barang Alkohol Sulingan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1954-04-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77498/pp-no-30-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68572/PP%20No.%20030%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_1954_1954-04-07
+  kind: asli
+  source: official
+  date: '1954-04-07'
+  date_basis: tanggal_penetapan
+  text: pp_30_1954_1954-04-07.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b6e4350455fc44d0230f92109f98c141ff47cb97955cb5e8c669c16ec9946aee
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-04-15'
+tanggal_berlaku: '1954-01-01'
+lembaran_negara: 'LN. 1954/No. 49, TLN. No. 565, LLBPHN : 2 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 77498
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68572/PP%20No.%20030%20Tahun%201954.pdf
+    bpk_file_id: 68572
+    filename: PP No. 030 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_30_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b6e4350455fc44d0230f92109f98c141ff47cb97955cb5e8c669c16ec9946aee
+    bytes: 27045
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_61_1959
+      citation: PP No. 61 Tahun 1959
+      tentang: Penunjukan Hasil yang dibikin dengan Alkohol-Etil yang dalam Keadaan-Keadaan
+        yang Tertentu Tidak Akan dibebani Bea-Masuk sebagai Barang Alkohol Sulingan
+      url: https://peraturan.bpk.go.id/Details/76180/pp-no-61-tahun-1959
+      note: null
+uji_materi: null

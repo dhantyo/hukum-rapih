@@ -1,0 +1,54 @@
+id: pp_49_1954
+akn: /akn/id/act/pp/1954/49
+type: pp
+number: '49'
+year: 1954
+title: Peraturan Pemerintah Nomor 49 Tahun 1954 tentang Cara Membuat dan Mengatur
+  Perjanjian Perburuhan
+tentang: Cara Membuat dan Mengatur Perjanjian Perburuhan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1954-09-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77616/pp-no-49-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68779/PP%20No.%20049%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_49_1954_1954-09-07
+  kind: asli
+  source: official
+  date: '1954-09-07'
+  date_basis: tanggal_penetapan
+  text: pp_49_1954_1954-09-07.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: de56a159e223a37b6a5035fcaa539eaff17c0a70c67cdc403f1c0874d28a92ef
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-10-04'
+lembaran_negara: 'LN. 1954/No. 90, TLN. No. 666, LLBPHN : 2 HLM'
+subjek: KETENAGAKERJAAN
+bpk:
+  id: 77616
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68779/PP%20No.%20049%20Tahun%201954.pdf
+    bpk_file_id: 68779
+    filename: PP No. 049 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_49_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: de56a159e223a37b6a5035fcaa539eaff17c0a70c67cdc403f1c0874d28a92ef
+    bytes: 25503
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

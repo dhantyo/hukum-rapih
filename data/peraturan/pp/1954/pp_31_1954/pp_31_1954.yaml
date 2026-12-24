@@ -1,0 +1,54 @@
+id: pp_31_1954
+akn: /akn/id/act/pp/1954/31
+type: pp
+number: '31'
+year: 1954
+title: Peraturan Pemerintah Nomor 31 Tahun 1954 tentang Pekerja Pemerintah
+tentang: Pekerja Pemerintah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1954-04-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77543/pp-no-31-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68616/PP%20No.%20031%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1954_1954-04-06
+  kind: asli
+  source: official
+  date: '1954-04-06'
+  date_basis: tanggal_penetapan
+  text: pp_31_1954_1954-04-06.txt
+  pasal_count: 12
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7d3fa27dc35eb931d485dd7a7b4a8334d2e11ed80f7d9d1233fce47738b07e48
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-04-15'
+tanggal_berlaku: '1954-04-15'
+lembaran_negara: 'LN. 1954/No. 51, TLN. No. 567, LLBPHN : 7 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77543
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68616/PP%20No.%20031%20Tahun%201954.pdf
+    bpk_file_id: 68616
+    filename: PP No. 031 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_31_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7d3fa27dc35eb931d485dd7a7b4a8334d2e11ed80f7d9d1233fce47738b07e48
+    bytes: 57413
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

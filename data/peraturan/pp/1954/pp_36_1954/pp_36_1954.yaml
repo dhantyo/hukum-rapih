@@ -1,0 +1,66 @@
+id: pp_36_1954
+akn: /akn/id/act/pp/1954/36
+type: pp
+number: '36'
+year: 1954
+title: Peraturan Pemerintah Nomor 36 Tahun 1954 tentang Pengubahan Peraturan Pemerintah
+  No. 47 Tahun 1952 yang Mengenai Batas Tertinggi Jumlah Pokok Pensiun dan Tunjangan
+  Kemahalan Daerah Serta Tunjangan Keluarga (Lembaran-Negara Tahun 1952 No. 77)
+tentang: Pengubahan Peraturan Pemerintah No. 47 Tahun 1952 yang Mengenai Batas Tertinggi
+  Jumlah Pokok Pensiun dan Tunjangan Kemahalan Daerah Serta Tunjangan Keluarga (Lembaran-Negara
+  Tahun 1952 No. 77)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1954-04-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77554/pp-no-36-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68638/PP%20No.%20036%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1954_1954-04-08
+  kind: asli
+  source: official
+  date: '1954-04-08'
+  date_basis: tanggal_penetapan
+  text: pp_36_1954_1954-04-08.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 49808867cc1057c77fb7fff0d43c233957c336a74397343d2e419f9f574250a3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-05-07'
+tanggal_berlaku: '1954-04-01'
+lembaran_negara: 'LN. 1954/No. 57, LLBPHN : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 77554
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68638/PP%20No.%20036%20Tahun%201954.pdf
+    bpk_file_id: 68638
+    filename: PP No. 036 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_36_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 49808867cc1057c77fb7fff0d43c233957c336a74397343d2e419f9f574250a3
+    bytes: 23113
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_47_1952
+      citation: PP No. 47 Tahun 1952
+      tentang: Pemberian Tunjangan-Kemahalan-Daerah Dan Tunjangan-Keluarga Kepada
+        Penerima Pensiun Dan/Atau Tunjangan Yang Bersifat Pensiun
+      url: https://peraturan.bpk.go.id/Details/78133/pp-no-47-tahun-1952
+      note: null
+uji_materi: null

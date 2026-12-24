@@ -1,0 +1,65 @@
+id: pp_24_1954
+akn: /akn/id/act/pp/1954/24
+type: pp
+number: '24'
+year: 1954
+title: Peraturan Pemerintah Nomor 24 Tahun 1954 tentang Pembentukan Wilayah Gabungan
+  Bolaang Mangondow Sebagai Daerah yang Berhak Mengatur dan Mengurus Rumah-Tangganya
+  Sendiri
+tentang: Pembentukan Wilayah Gabungan Bolaang Mangondow Sebagai Daerah yang Berhak
+  Mengatur dan Mengurus Rumah-Tangganya Sendiri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1954-03-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77473/pp-no-24-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68523/PP%20No.%20024%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1954_1954-03-19
+  kind: asli
+  source: official
+  date: '1954-03-19'
+  date_basis: tanggal_penetapan
+  text: pp_24_1954_1954-03-19.txt
+  pasal_count: 15
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: db3bb20da7790303801c9f04967194728175f0f56865fa7559b0fd8d50be93ce
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-03-23'
+tanggal_berlaku: '1954-03-23'
+lembaran_negara: 'LN. 1954/No. 43, TLN. No. 554, LLBPHN : 7 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 77473
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68523/PP%20No.%20024%20Tahun%201954.pdf
+    bpk_file_id: 68523
+    filename: PP No. 024 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_24_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: db3bb20da7790303801c9f04967194728175f0f56865fa7559b0fd8d50be93ce
+    bytes: 61333
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_11_1953
+      citation: PP No. 11 Tahun 1953
+      tentang: Pembubaran Daerah Sulawesi Utara dan Pembentukan Daerah Tersebut Sebagai
+        Daerah yang Bersifat Satuan Kenegaraan yang Berhak Mengatur dan Mengurus Rumah-Tangganya
+        Sendiri
+      url: https://peraturan.bpk.go.id/Details/77722/pp-no-11-tahun-1953
+      note: null
+uji_materi: null

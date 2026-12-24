@@ -1,0 +1,56 @@
+id: pp_51_1954
+akn: /akn/id/act/pp/1954/51
+type: pp
+number: '51'
+year: 1954
+title: Peraturan Pemerintah Nomor 51 Tahun 1954 tentang Pemberian Tunjangan Istimewa
+  kepada Keluarga Pegawai yang Tewas
+tentang: Pemberian Tunjangan Istimewa kepada Keluarga Pegawai yang Tewas
+short_name: null
+status: berlaku
+tanggal_penetapan: '1954-09-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77657/pp-no-51-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68879/PP%20No.%20051%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_1954_1954-09-07
+  kind: asli
+  source: official
+  date: '1954-09-07'
+  date_basis: tanggal_penetapan
+  text: pp_51_1954_1954-09-07.txt
+  pasal_count: 14
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c87ed365f27cd26f89d30ddd353b142b1d721d60a372d4461540816ad1a1b040
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-10-05'
+tanggal_berlaku: '1954-10-05'
+lembaran_negara: 'LN. 1954/No. 92, TLN. No. 668, LLBPHN : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 77657
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68879/PP%20No.%20051%20Tahun%201954.pdf
+    bpk_file_id: 68879
+    filename: PP No. 051 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_51_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c87ed365f27cd26f89d30ddd353b142b1d721d60a372d4461540816ad1a1b040
+    bytes: 35853
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

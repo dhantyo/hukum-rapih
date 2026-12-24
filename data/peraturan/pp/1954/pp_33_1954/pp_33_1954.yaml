@@ -1,0 +1,72 @@
+id: pp_33_1954
+akn: /akn/id/act/pp/1954/33
+type: pp
+number: '33'
+year: 1954
+title: Peraturan Pemerintah Nomor 33 Tahun 1954 tentang Penempatan dalam Jabatan dan
+  Pemberhentian, Pemberhentian Sementara Serta Pernyataan Non Aktif dari Jabatan dalam
+  Dinas Ketentaraan
+tentang: Penempatan dalam Jabatan dan Pemberhentian, Pemberhentian Sementara Serta
+  Pernyataan Non Aktif dari Jabatan dalam Dinas Ketentaraan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1954-04-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77548/pp-no-33-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68625/PP%20No.%20033%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1954_1954-04-23
+  kind: asli
+  source: official
+  date: '1954-04-23'
+  date_basis: tanggal_penetapan
+  text: pp_33_1954_1954-04-23.txt
+  pasal_count: 27
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0b2f9266fac70c032b96da6c486f013eb1e3b98ec3d68d4f90e5bcd80198b7f8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-04-30'
+tanggal_berlaku: '1954-04-30'
+lembaran_negara: 'LN. 1954/No. 53, TLN. No. 572, LLBPHN : 8 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77548
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68625/PP%20No.%20033%20Tahun%201954.pdf
+    bpk_file_id: 68625
+    filename: PP No. 033 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_33_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0b2f9266fac70c032b96da6c486f013eb1e3b98ec3d68d4f90e5bcd80198b7f8
+    bytes: 48649
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_37_1959
+      citation: PP No. 37 Tahun 1959
+      tentang: Pengangkatan dalam Jabatan, Pemberhentian-Pemberhentian Sementara Serta
+        Pernyataan Non Aktif dari Jabatan Dinas Tentara Bagi Militer Sukarela
+      url: https://peraturan.bpk.go.id/Details/75795/pp-no-37-tahun-1959
+      note: null
+    Diubah dengan:
+    - id: pp_29_1955
+      citation: PP No. 29 Tahun 1955
+      tentang: Pengubahan/Penambahan Peraturan Pemerintah No. 33 Tahun 1954 (Lembaran-Negara
+        No. 53 Tahun 1954) Sepanjang Mengenai Bab IV Tentang Pemberhentian Sementara
+        dari Jabatan dan Bab V Tentang Pernyataan Non Aktif dari Jabatan
+      url: https://peraturan.bpk.go.id/Details/77151/pp-no-29-tahun-1955
+      note: null
+uji_materi: null

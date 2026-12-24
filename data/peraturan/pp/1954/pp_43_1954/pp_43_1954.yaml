@@ -1,0 +1,73 @@
+id: pp_43_1954
+akn: /akn/id/act/pp/1954/43
+type: pp
+number: '43'
+year: 1954
+title: Peraturan Pemerintah Nomor 43 Tahun 1954 tentang Pengubahan Peraturan Pemerintah
+  No. 32 Tahun 1953 Jo. No. 14 Tahun 1954 (Lembaran-Negara No. 61 Tahun 1953 Jo. No.
+  26 Tahun 1954), Mengenai Pembaharuan Dewan Perwakilan Rakyat Daerah Minahasa dan
+  Tentang Pemilihan Anggota-Anggota Dewan Perwakilan Rakyat Daearah Minahasa
+tentang: Pengubahan Peraturan Pemerintah No. 32 Tahun 1953 Jo. No. 14 Tahun 1954 (Lembaran-Negara
+  No. 61 Tahun 1953 Jo. No. 26 Tahun 1954), Mengenai Pembaharuan Dewan Perwakilan
+  Rakyat Daerah Minahasa dan Tentang Pemilihan Anggota-Anggota Dewan Perwakilan Rakyat
+  Daearah Minahasa
+short_name: null
+status: berlaku
+tanggal_penetapan: '1954-07-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77598/pp-no-43-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68738/PP%20No.%20043%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1954_1954-07-14
+  kind: asli
+  source: official
+  date: '1954-07-14'
+  date_basis: tanggal_penetapan
+  text: pp_43_1954_1954-07-14.txt
+  pasal_count: 9
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9a7766a0ffe5fb72ccbc41e5348685daacbc32de312898670d5f6b2b1c56a840
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-07-14'
+tanggal_berlaku: '1954-03-31'
+lembaran_negara: 'LN. 1954/No. 74, TLN. No. 614, LLBPHN : 4 HLM'
+subjek: PEMILIHAN UMUM DAERAH, DPRD, PEMILIHAN KEPALA DAERAH
+bpk:
+  id: 77598
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68738/PP%20No.%20043%20Tahun%201954.pdf
+    bpk_file_id: 68738
+    filename: PP No. 043 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_43_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9a7766a0ffe5fb72ccbc41e5348685daacbc32de312898670d5f6b2b1c56a840
+    bytes: 30363
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_14_1954
+      citation: PP No. 14 Tahun 1954
+      tentang: Mengubah Peraturan Pemerintah No. 32 Tahun 1953 (Lembaran-Negara No.
+        61 Tahun 1953)
+      url: https://peraturan.bpk.go.id/Details/77387/pp-no-14-tahun-1954
+      note: null
+    - id: pp_32_1953
+      citation: PP No. 32 Tahun 1953
+      tentang: Pembaharuan Dewan Perwakilan Rakyat Daerah Minahasa dan Tentang Pemilihan
+        Anggota-Anggota Baru Dewan Perwakilan Rakyat Daerah Minahasa
+      url: https://peraturan.bpk.go.id/Details/77785/pp-no-32-tahun-1953
+      note: null
+uji_materi: null
