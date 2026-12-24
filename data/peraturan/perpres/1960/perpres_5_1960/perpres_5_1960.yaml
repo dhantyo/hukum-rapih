@@ -1,0 +1,57 @@
+id: perpres_5_1960
+akn: /akn/id/act/perpres/1960/5
+type: perpres
+number: '5'
+year: 1960
+title: Peraturan Presiden Nomor 5 Tahun 1960 tentang Pembentukan Propinsi Adminstratif
+  Sulawesi Utara dan Propinsi Administratif Sulawesi Selatan
+tentang: Pembentukan Propinsi Adminstratif Sulawesi Utara dan Propinsi Administratif
+  Sulawesi Selatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-03-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69337/perpres-no-5-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/59773/Perpres%20No.5%20Tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_5_1960_1960-03-31
+  kind: asli
+  source: official
+  date: '1960-03-31'
+  date_basis: tanggal_penetapan
+  text: perpres_5_1960_1960-03-31.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 30a6bba20be356cf75369fc10703d263f868b0993c86be59f2cd08e9bc46d2f6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-03-31'
+tanggal_berlaku: '1960-03-31'
+lembaran_negara: 'LN.1960/NO.38, TLN NO.1963, LL : 4 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - TERITORIAL INDONESIA - KETATANEGARAAN,
+  KENEGARAAN
+bpk:
+  id: 69337
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59773/Perpres%20No.5%20Tahun%201960.pdf
+    bpk_file_id: 59773
+    filename: Perpres No.5 Tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1960/perpres_5_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 30a6bba20be356cf75369fc10703d263f868b0993c86be59f2cd08e9bc46d2f6
+    bytes: 8632
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

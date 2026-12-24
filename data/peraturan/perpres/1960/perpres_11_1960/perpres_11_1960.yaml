@@ -1,0 +1,55 @@
+id: perpres_11_1960
+akn: /akn/id/act/perpres/1960/11
+type: perpres
+number: '11'
+year: 1960
+title: Peraturan Presiden Nomor 11 Tahun 1960 tentang Pembentukan Institut Agama Islam
+  Negeri
+tentang: Pembentukan Institut Agama Islam Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-05-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69348/perpres-no-11-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/59784/Perpres%20No.11%20Tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_11_1960_1960-05-09
+  kind: asli
+  source: official
+  date: '1960-05-09'
+  date_basis: tanggal_penetapan
+  text: perpres_11_1960_1960-05-09.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c16166da6cf3181226cd45e2251424ac9bf85b77487a2638cba92d5da89cdc8f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-05-09'
+tanggal_berlaku: '1960-05-09'
+lembaran_negara: 'LN 1946/NO. 61, TLN NO.1993, bphn.go.id : 2 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 69348
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59784/Perpres%20No.11%20Tahun%201960.pdf
+    bpk_file_id: 59784
+    filename: Perpres No.11 Tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1960/perpres_11_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c16166da6cf3181226cd45e2251424ac9bf85b77487a2638cba92d5da89cdc8f
+    bytes: 7060
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

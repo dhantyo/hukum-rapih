@@ -1,0 +1,81 @@
+id: perpres_15_1960
+akn: /akn/id/act/perpres/1960/15
+type: perpres
+number: '15'
+year: 1960
+title: Peraturan Presiden Nomor 15 Tahun 1960 tentang Organisasi Penyelenggaraan Pembangunan
+  Masyarakat Desa
+tentang: Organisasi Penyelenggaraan Pembangunan Masyarakat Desa
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-07-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69358/perpres-no-15-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/59794/Perpres%20No.15%20Tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_15_1960_1960-07-28
+  kind: asli
+  source: official
+  date: '1960-07-28'
+  date_basis: tanggal_penetapan
+  text: perpres_15_1960_1960-07-28.txt
+  pasal_count: 16
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 78bd8c5254fda113e7feae8621513f613b14d5f86f36cd181e295e427ae2bba5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-07-28'
+tanggal_berlaku: '1960-07-28'
+lembaran_negara: 'LN.1960/NO.82, bphn.go.id : 10 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 69358
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59794/Perpres%20No.15%20Tahun%201960.pdf
+    bpk_file_id: 59794
+    filename: Perpres No.15 Tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1960/perpres_15_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 78bd8c5254fda113e7feae8621513f613b14d5f86f36cd181e295e427ae2bba5
+    bytes: 23693
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_11_1961
+      citation: PERPRES No. 11 Tahun 1961
+      tentang: Perubahan Dan Penambahan Peraturan Presiden Nomor 15 Tahun 1960 Tentang
+        Organisasi Penyelenggaraan Pembangunan Masyarakat Desa
+      url: https://peraturan.bpk.go.id/Details/69414/perpres-no-11-tahun-1961
+      note: null
+    Mencabut:
+    - id: pp_66_1957
+      citation: PP No. 66 Tahun 1957
+      tentang: Perubahan Peraturan Pemerintah No. 2 Tahun 1957 (Lembaran-Negara Tahun
+        1957 Nomor 8) Tentang Organisasi Penyelenggaraan Pembangunan Masyarakat Desa
+      url: https://peraturan.bpk.go.id/Details/76918/pp-no-66-tahun-1957
+      note: null
+    - id: pp_27_1957
+      citation: PP No. 27 Tahun 1957
+      tentang: Perubahan Peraturan Pemerintah No. 2 Tahun 1957 (Lembaran-Negara Tahun
+        1957 No. 8) Tentang Organisasi Penyelenggaraan Pembangunan Masyarakat Desa
+      url: https://peraturan.bpk.go.id/Details/76719/pp-no-27-tahun-1957
+      note: null
+    - id: pp_2_1957
+      citation: PP No. 2 Tahun 1957
+      tentang: Bantuan Pemerintah kepada Masyarakat Desa dalam Rencana Pembangunan
+        5 Tahun
+      url: https://peraturan.bpk.go.id/Details/76655/pp-no-2-tahun-1957
+      note: null
+uji_materi: null
