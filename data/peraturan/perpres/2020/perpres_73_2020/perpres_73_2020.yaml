@@ -1,0 +1,74 @@
+id: perpres_73_2020
+akn: /akn/id/act/perpres/2020/73
+type: perpres
+number: '73'
+year: 2020
+title: Peraturan Presiden Nomor 73 Tahun 2020 tentang Kementerian Koordinator Bidang
+  Politik, Hukum, dan Keamanan
+tentang: Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-07-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/141043/perpres-no-73-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/132429/Perpres%20Nomor%2073%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_73_2020_2020-07-02
+  kind: asli
+  source: official
+  date: '2020-07-02'
+  date_basis: tanggal_penetapan
+  text: perpres_73_2020_2020-07-02.txt
+  pasal_count: 52
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e88a8439e26705c7f5eec22626273a1ada359f9d2badc2c0c84d98621d528cc9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0016
+tanggal_pengundangan: '2020-07-03'
+tanggal_berlaku: '2020-07-03'
+lembaran_negara: 'LN.2020/NO.159, JDIH.SETKAB.GO.ID : 23 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+  - STRUKTUR ORGANISASI
+bpk:
+  id: 141043
+  files:
+  - url: https://peraturan.bpk.go.id/Download/132429/Perpres%20Nomor%2073%20Tahun%202020.pdf
+    bpk_file_id: 132429
+    filename: Perpres Nomor 73 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_73_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e88a8439e26705c7f5eec22626273a1ada359f9d2badc2c0c84d98621d528cc9
+    bytes: 1057198
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_141_2024
+      citation: Perpres No. 141 Tahun 2024
+      tentang: Kementerian Koordinator Bidang Politik dan Keamanan
+      url: https://peraturan.bpk.go.id/Details/306461/perpres-no-141-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_43_2015
+      citation: PERPRES No. 43 Tahun 2015
+      tentang: Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan
+      url: https://peraturan.bpk.go.id/Details/41778/perpres-no-43-tahun-2015
+      note: null
+uji_materi: null

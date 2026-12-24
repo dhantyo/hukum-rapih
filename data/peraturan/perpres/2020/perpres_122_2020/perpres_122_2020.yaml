@@ -1,0 +1,84 @@
+id: perpres_122_2020
+akn: /akn/id/act/perpres/2020/122
+type: perpres
+number: '122'
+year: 2020
+title: Peraturan Presiden Nomor 122 Tahun 2020 tentang Pemutakhiran Rencana Kerja
+  Pemerintah Tahun 2021
+tentang: Pemutakhiran Rencana Kerja Pemerintah Tahun 2021
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/157695/perpres-no-122-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/150160/Perpres%20Nomor%20122%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_122_2020_2020-12-29
+  kind: asli
+  source: official
+  date: '2020-12-29'
+  date_basis: tanggal_penetapan
+  text: perpres_122_2020_2020-12-29.txt
+  pasal_count: 4
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8bb552584519f505f3e43326a51b7a56efb840d1203479fdc5866f322f4dfc74
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0076
+tanggal_pengundangan: '2020-12-29'
+tanggal_berlaku: '2020-12-29'
+lembaran_negara: 'LN.2020/No.304, jdih.setkab.go.id : 5 hlm.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 157695
+  files:
+  - url: https://peraturan.bpk.go.id/Download/150160/Perpres%20Nomor%20122%20Tahun%202020.pdf
+    bpk_file_id: 150160
+    filename: Perpres Nomor 122 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_122_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8bb552584519f505f3e43326a51b7a56efb840d1203479fdc5866f322f4dfc74
+    bytes: 238940
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/150161/Perpres%20Nomor%20122%20Tahun%202020%20-%20Lampiran%20II.pdf
+    bpk_file_id: 150161
+    filename: Perpres Nomor 122 Tahun 2020 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_122_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 95b4843625f31a946f81f522d980aa97d28c383bc2153b3f0ac9d24bd994afa0
+    bytes: 15380539
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/150162/Perpres%20Nomor%20122%20Tahun%202020%20-%20Lampiran%20III.pdf
+    bpk_file_id: 150162
+    filename: Perpres Nomor 122 Tahun 2020 - Lampiran III.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_122_2020_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d0c265c908843be9fbf2d73cdc55e837c4fb5149663b22f4f33999d6a9290f78
+    bytes: 1838862
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/150163/Perpres%20Nomor%20122%20Tahun%202020%20-%20Lampiran%20I.7z
+    bpk_file_id: 150163
+    filename: Perpres Nomor 122 Tahun 2020 - Lampiran I.7z
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_122_2020_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5805fc54b2a93c4c6b16446b1910708309c1992ee86c57463887360015059de9
+    bytes: 32023078
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: perpres_81_2020
+akn: /akn/id/act/perpres/2020/81
+type: perpres
+number: '81'
+year: 2020
+title: Peraturan Presiden Nomor 81 Tahun 2020 tentang Hak Keuangan dan Fasilitas Bagi
+  Direktur Eksekutif dan Direktur pada Manajemen Pelaksana Kartu Prakerja
+tentang: Hak Keuangan dan Fasilitas Bagi Direktur Eksekutif dan Direktur pada Manajemen
+  Pelaksana Kartu Prakerja
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-07-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/141895/perpres-no-81-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/133302/Perpres%20Nomor%2081%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_81_2020_2020-07-20
+  kind: asli
+  source: official
+  date: '2020-07-20'
+  date_basis: tanggal_penetapan
+  text: perpres_81_2020_2020-07-20.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: afd270e8d751bc2707874b69887a69d70610b1cbd3a5ef21e5f9da2c6d2a6916
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 17
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0267
+tanggal_pengundangan: '2020-07-20'
+tanggal_berlaku: '2020-07-20'
+lembaran_negara: 'LN.2020/NO.177, jdih.setkab.go.id : 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KARTU PRAKERJA
+bpk:
+  id: 141895
+  files:
+  - url: https://peraturan.bpk.go.id/Download/133302/Perpres%20Nomor%2081%20Tahun%202020.pdf
+    bpk_file_id: 133302
+    filename: Perpres Nomor 81 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_81_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: afd270e8d751bc2707874b69887a69d70610b1cbd3a5ef21e5f9da2c6d2a6916
+    bytes: 249010
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

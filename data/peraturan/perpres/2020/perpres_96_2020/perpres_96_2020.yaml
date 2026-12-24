@@ -1,0 +1,72 @@
+id: perpres_96_2020
+akn: /akn/id/act/perpres/2020/96
+type: perpres
+number: '96'
+year: 2020
+title: Peraturan Presiden Nomor 96 Tahun 2020 tentang Kementerian Koperasi dan Usaha
+  Kecil dan Menengah
+tentang: Kementerian Koperasi dan Usaha Kecil dan Menengah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-09-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/147521/perpres-no-96-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/139411/Perpres%20Nomor%2096%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_96_2020_2020-09-23
+  kind: asli
+  source: official
+  date: '2020-09-23'
+  date_basis: tanggal_penetapan
+  text: perpres_96_2020_2020-09-23.txt
+  pasal_count: 42
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8ae648ff419943b2db54e3866ea3cf6bc550d58aa30bde50b6e60280a6b7f833
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.002
+tanggal_pengundangan: '2020-09-25'
+tanggal_berlaku: '2020-09-25'
+lembaran_negara: 'LN.2020/No.214, jdih.setneg.go.id : 18 hlm.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 147521
+  files:
+  - url: https://peraturan.bpk.go.id/Download/139411/Perpres%20Nomor%2096%20Tahun%202020.pdf
+    bpk_file_id: 139411
+    filename: Perpres Nomor 96 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_96_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8ae648ff419943b2db54e3866ea3cf6bc550d58aa30bde50b6e60280a6b7f833
+    bytes: 823346
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_196_2024
+      citation: Perpres No. 196 Tahun 2024
+      tentang: Kementerian Usaha Mikro, Kecil, dan Menengah
+      url: https://peraturan.bpk.go.id/Details/306943/perpres-no-196-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_62_2015
+      citation: PERPRES No. 62 Tahun 2015
+      tentang: Kementerian Koperasi dan Usaha Kecil dan Menengah
+      url: https://peraturan.bpk.go.id/Details/41801/perpres-no-62-tahun-2015
+      note: null
+uji_materi: null

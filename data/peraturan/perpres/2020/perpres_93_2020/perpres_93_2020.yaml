@@ -1,0 +1,61 @@
+id: perpres_93_2020
+akn: /akn/id/act/perpres/2020/93
+type: perpres
+number: '93'
+year: 2020
+title: Peraturan Presiden Nomor 93 Tahun 2020 tentang Tunjangan Jabatan Fungsional
+  Asesor Manajemen Mutu Industri
+tentang: Tunjangan Jabatan Fungsional Asesor Manajemen Mutu Industri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-09-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/146524/perpres-no-93-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/138351/Perpres%20Nomor%2093%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_93_2020_2020-09-14
+  kind: asli
+  source: official
+  date: '2020-09-14'
+  date_basis: tanggal_penetapan
+  text: perpres_93_2020_2020-09-14.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ec1cb3dbb3e03342d280afe5198ffd9fc0b2e261bbbff5700ac21305f67fbed5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0042
+tanggal_pengundangan: '2020-09-17'
+tanggal_berlaku: '2020-09-17'
+lembaran_negara: 'LN.2020/No.210, jdih.setneg.go.id : 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 146524
+  files:
+  - url: https://peraturan.bpk.go.id/Download/138351/Perpres%20Nomor%2093%20Tahun%202020.pdf
+    bpk_file_id: 138351
+    filename: Perpres Nomor 93 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_93_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ec1cb3dbb3e03342d280afe5198ffd9fc0b2e261bbbff5700ac21305f67fbed5
+    bytes: 242228
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,76 @@
+id: perpres_108_2020
+akn: /akn/id/act/perpres/2020/108
+type: perpres
+number: '108'
+year: 2020
+title: Peraturan Presiden Nomor 108 Tahun 2020 tentang Perubahan atas Peraturan Presiden
+  Nomor 82 Tahun 2020 tentang Komite Penanganan Corona Virus Disease 2019 (Covid-19)
+  dan Pemulihan Ekonomi Nasional
+tentang: Perubahan atas Peraturan Presiden Nomor 82 Tahun 2020 tentang Komite Penanganan
+  Corona Virus Disease 2019 (Covid-19) dan Pemulihan Ekonomi Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-11-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/151066/perpres-no-108-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/143286/Perpres%20Nomor%20108%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_108_2020_2020-11-10
+  kind: asli
+  source: official
+  date: '2020-11-10'
+  date_basis: tanggal_penetapan
+  text: perpres_108_2020_2020-11-10.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7c5789f595062c573540edc7328c42146b3dc4b98ed1e54c65f22a4d53533c37
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0025
+tanggal_pengundangan: '2020-11-10'
+tanggal_berlaku: '2020-11-10'
+lembaran_negara: 'LN.2020/No.256, jdih.setneg.go.id : 11 hlm.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - COVID-19 / CORONA
+bpk:
+  id: 151066
+  files:
+  - url: https://peraturan.bpk.go.id/Download/143286/Perpres%20Nomor%20108%20Tahun%202020.pdf
+    bpk_file_id: 143286
+    filename: Perpres Nomor 108 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_108_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7c5789f595062c573540edc7328c42146b3dc4b98ed1e54c65f22a4d53533c37
+    bytes: 631300
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_48_2023
+      citation: PERPRES No. 48 Tahun 2023
+      tentang: Pengakhiran Penanganan Pandemi Corona Virus Disease 2019 (Covid-19)
+      url: https://peraturan.bpk.go.id/Details/257684/perpres-no-48-tahun-2023
+      note: null
+    Mengubah:
+    - id: perpres_82_2020
+      citation: PERPRES No. 82 Tahun 2020
+      tentang: Komite Penanganan Corona Virus Disease 2019 (COVID-19) dan Pemulihan
+        Ekonomi Nasional
+      url: https://peraturan.bpk.go.id/Details/141403/perpres-no-82-tahun-2020
+      note: null
+uji_materi: null

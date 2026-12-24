@@ -1,0 +1,61 @@
+id: perpres_87_2020
+akn: /akn/id/act/perpres/2020/87
+type: perpres
+number: '87'
+year: 2020
+title: Peraturan Presiden Nomor 87 Tahun 2020 tentang Rencana Induk Penanggulangan
+  Bencana Tahun 2020-2044
+tentang: Rencana Induk Penanggulangan Bencana Tahun 2020-2044
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-09-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/146481/perpres-no-87-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/138308/Perpres%20Nomor%2087%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_87_2020_2020-09-10
+  kind: asli
+  source: official
+  date: '2020-09-10'
+  date_basis: tanggal_penetapan
+  text: perpres_87_2020_2020-09-10.txt
+  pasal_count: 8
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1ced989b0e69a9642addebc097bb1ddbac01ad2c20cda2d8a967b0eaab2e30a8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 59
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0151
+tanggal_pengundangan: '2020-09-11'
+tanggal_berlaku: '2020-09-11'
+lembaran_negara: 'LN.2020/No.204, jdih.setneg.go.id : 6 hlm.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - BANTUAN, SUMBANGAN, BENCANA
+  / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 146481
+  files:
+  - url: https://peraturan.bpk.go.id/Download/138308/Perpres%20Nomor%2087%20Tahun%202020.pdf
+    bpk_file_id: 138308
+    filename: Perpres Nomor 87 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_87_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1ced989b0e69a9642addebc097bb1ddbac01ad2c20cda2d8a967b0eaab2e30a8
+    bytes: 1374841
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

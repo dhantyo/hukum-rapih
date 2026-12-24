@@ -1,0 +1,71 @@
+id: perpres_116_2020
+akn: /akn/id/act/perpres/2020/116
+type: perpres
+number: '116'
+year: 2020
+title: Peraturan Presiden Nomor 116 Tahun 2020 tentang Kementerian Luar Negeri
+tentang: Kementerian Luar Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-12-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/154668/perpres-no-116-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/146984/Perpres%20Nomor%20116%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_116_2020_2020-12-07
+  kind: asli
+  source: official
+  date: '2020-12-07'
+  date_basis: tanggal_penetapan
+  text: perpres_116_2020_2020-12-07.txt
+  pasal_count: 78
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 88cb57f8e4c73be93832068e9be9fa91fd7015e1ad793892bb43e57094cfdd33
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 5
+  ocr_unknown: 16
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0028
+tanggal_pengundangan: '2020-12-07'
+tanggal_berlaku: '2020-12-07'
+lembaran_negara: 'LN.2020/No.272, jdih.setkab.go.id : 35 hlm'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 154668
+  files:
+  - url: https://peraturan.bpk.go.id/Download/146984/Perpres%20Nomor%20116%20Tahun%202020.pdf
+    bpk_file_id: 146984
+    filename: Perpres Nomor 116 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_116_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 88cb57f8e4c73be93832068e9be9fa91fd7015e1ad793892bb43e57094cfdd33
+    bytes: 1661975
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_150_2024
+      citation: Perpres No. 150 Tahun 2024
+      tentang: Kementerian Luar Negeri
+      url: https://peraturan.bpk.go.id/Details/306631/perpres-no-150-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_56_2015
+      citation: PERPRES No. 56 Tahun 2015
+      tentang: Kementerian Luar Negeri
+      url: https://peraturan.bpk.go.id/Details/41796/perpres-no-56-tahun-2015
+      note: null
+uji_materi: null

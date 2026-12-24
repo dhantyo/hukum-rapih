@@ -1,0 +1,77 @@
+id: perpres_107_2020
+akn: /akn/id/act/perpres/2020/107
+type: perpres
+number: '107'
+year: 2020
+title: Peraturan Presiden Nomor 107 Tahun 2020 tentang Kementerian Perindustrian
+tentang: Kementerian Perindustrian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-11-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/151605/perpres-no-107-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/143850/Perpres%20Nomor%20107%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_107_2020_2020-11-06
+  kind: asli
+  source: official
+  date: '2020-11-06'
+  date_basis: tanggal_penetapan
+  text: perpres_107_2020_2020-11-06.txt
+  pasal_count: 53
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 62aabfa3ae1af19ea90368ae5fa579af81ac41c75ac9fa5dbe9269470f3484a5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0021
+tanggal_pengundangan: '2020-11-10'
+tanggal_berlaku: '2020-11-10'
+lembaran_negara: 'LN.2020/No.254, jdih.setkab.go.id : 29 hlm'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 151605
+  files:
+  - url: https://peraturan.bpk.go.id/Download/143850/Perpres%20Nomor%20107%20Tahun%202020.pdf
+    bpk_file_id: 143850
+    filename: Perpres Nomor 107 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_107_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 62aabfa3ae1af19ea90368ae5fa579af81ac41c75ac9fa5dbe9269470f3484a5
+    bytes: 1519148
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_167_2024
+      citation: Perpres No. 167 Tahun 2024
+      tentang: Kementerian Perindustrian
+      url: https://peraturan.bpk.go.id/Details/306747/perpres-no-167-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_69_2018
+      citation: PERPRES No. 69 Tahun 2018
+      tentang: Perubahan atas Peraturan Presiden Nomor 29 Tahun 2015 Tentang Kementerian
+        Perindustrian
+      url: https://peraturan.bpk.go.id/Details/89960/perpres-no-69-tahun-2018
+      note: null
+    - id: perpres_29_2015
+      citation: PERPRES No. 29 Tahun 2015
+      tentang: Kementerian Perindustrian
+      url: https://peraturan.bpk.go.id/Details/41758/perpres-no-29-tahun-2015
+      note: null
+uji_materi: null

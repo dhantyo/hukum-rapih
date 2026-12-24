@@ -1,0 +1,60 @@
+id: perpres_77_2020
+akn: /akn/id/act/perpres/2020/77
+type: perpres
+number: '77'
+year: 2020
+title: Peraturan Presiden Nomor 77 Tahun 2020 tentang Tata Cara Pelaksanaan Paten
+  oleh Pemerintah
+tentang: Tata Cara Pelaksanaan Paten oleh Pemerintah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-07-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/141045/perpres-no-77-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/132431/Perpres%20Nomor%2077%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_77_2020_2020-07-07
+  kind: asli
+  source: official
+  date: '2020-07-07'
+  date_basis: tanggal_penetapan
+  text: perpres_77_2020_2020-07-07.txt
+  pasal_count: 33
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 32ac7a5f1d77df71fb6dfd127064fb6dd2788f3391fdcdc1d3c8f649c54986fe
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0019
+tanggal_pengundangan: '2020-07-08'
+tanggal_berlaku: '2020-07-08'
+lembaran_negara: 'LN.2020/NO.171, JDIH.SETKAB.GO.ID : 16 HLM.'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 141045
+  files:
+  - url: https://peraturan.bpk.go.id/Download/132431/Perpres%20Nomor%2077%20Tahun%202020.pdf
+    bpk_file_id: 132431
+    filename: Perpres Nomor 77 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_77_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 32ac7a5f1d77df71fb6dfd127064fb6dd2788f3391fdcdc1d3c8f649c54986fe
+    bytes: 660983
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

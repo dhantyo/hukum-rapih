@@ -1,0 +1,72 @@
+id: perpres_92_2020
+akn: /akn/id/act/perpres/2020/92
+type: perpres
+number: '92'
+year: 2020
+title: Peraturan Presiden Nomor 92 Tahun 2020 tentang Kementerian Lingkungan Hidup
+  dan Kehutanan
+tentang: Kementerian Lingkungan Hidup dan Kehutanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-09-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/146510/perpres-no-92-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/138337/Perpres%20Nomor%2092%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_92_2020_2020-09-14
+  kind: asli
+  source: official
+  date: '2020-09-14'
+  date_basis: tanggal_penetapan
+  text: perpres_92_2020_2020-09-14.txt
+  pasal_count: 65
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 36ff7eb37d408714e78bd6ce4d151fd745338c4b041fcbd68ca7dfa6ec583c11
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0017
+tanggal_pengundangan: '2020-09-17'
+tanggal_berlaku: '2020-09-17'
+lembaran_negara: 'LN.2020/No.209, jdih.setneg.go.id : 34 hlm.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 146510
+  files:
+  - url: https://peraturan.bpk.go.id/Download/138337/Perpres%20Nomor%2092%20Tahun%202020.pdf
+    bpk_file_id: 138337
+    filename: Perpres Nomor 92 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_92_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 36ff7eb37d408714e78bd6ce4d151fd745338c4b041fcbd68ca7dfa6ec583c11
+    bytes: 1577529
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_175_2024
+      citation: Perpres No. 175 Tahun 2024
+      tentang: Kementerian Kehutanan
+      url: https://peraturan.bpk.go.id/Details/306886/perpres-no-175-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_16_2015
+      citation: PERPRES No. 16 Tahun 2015
+      tentang: Kementerian Lingkungan Hidup Dan Kehutanan
+      url: https://peraturan.bpk.go.id/Details/41738/perpres-no-16-tahun-2015
+      note: null
+uji_materi: null

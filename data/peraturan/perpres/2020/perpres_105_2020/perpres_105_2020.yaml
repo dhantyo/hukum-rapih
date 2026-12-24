@@ -1,0 +1,69 @@
+id: perpres_105_2020
+akn: /akn/id/act/perpres/2020/105
+type: perpres
+number: '105'
+year: 2020
+title: Peraturan Presiden Nomor 105 Tahun 2020 tentang Pengesahan Protocol 2 Designation
+  of Frontier Posts (Protokol 2 Penunjukan Pos-Pos Perbatasan)
+tentang: Pengesahan Protocol 2 Designation of Frontier Posts (Protokol 2 Penunjukan
+  Pos-Pos Perbatasan)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-11-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/152427/perpres-no-105-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/144681/Perpres%20Nomor%20105%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_105_2020_2020-11-06
+  kind: asli
+  source: official
+  date: '2020-11-06'
+  date_basis: tanggal_penetapan
+  text: perpres_105_2020_2020-11-06.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3e18a7a9de0a2306dd37ee5525f4c65b676cc8b4dd773a3978c6961e556ebd94
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0086
+tanggal_pengundangan: '2020-11-10'
+tanggal_berlaku: '2020-11-10'
+lembaran_negara: 'LN.2020/No.252, jdih.setkab.go.id : 4 hlm'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 152427
+  files:
+  - url: https://peraturan.bpk.go.id/Download/144681/Perpres%20Nomor%20105%20Tahun%202020.pdf
+    bpk_file_id: 144681
+    filename: Perpres Nomor 105 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_105_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3e18a7a9de0a2306dd37ee5525f4c65b676cc8b4dd773a3978c6961e556ebd94
+    bytes: 165898
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/144682/Perpres%20Nomor%20105%20Tahun%202020%20-%20Lampiran.pdf
+    bpk_file_id: 144682
+    filename: Perpres Nomor 105 Tahun 2020 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_105_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9f9ffb4277ce0a0d3dfcd254f629bee504c757d7803147ebbd80e3ec0fde65b3
+    bytes: 117820
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

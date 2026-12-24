@@ -1,0 +1,84 @@
+id: perpres_86_2020
+akn: /akn/id/act/perpres/2020/86
+type: perpres
+number: '86'
+year: 2020
+title: Peraturan Presiden Nomor 86 Tahun 2020 tentang Rencana Kerja Pemerintah Tahun
+  2021
+tentang: Rencana Kerja Pemerintah Tahun 2021
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-09-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/147612/perpres-no-86-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/139505/Perpres%20Nomor%2086%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_86_2020_2020-09-08
+  kind: asli
+  source: official
+  date: '2020-09-08'
+  date_basis: tanggal_penetapan
+  text: perpres_86_2020_2020-09-08.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eef95a1ce5668a5e5f46491e1fdc175dddbe14a6aabf5497c522a5d7bc48c586
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.005
+tanggal_pengundangan: '2020-09-09'
+tanggal_berlaku: '2020-09-09'
+lembaran_negara: 'LN.2020/No.201, jdih.setkab.go.id : 7 hlm.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 147612
+  files:
+  - url: https://peraturan.bpk.go.id/Download/139505/Perpres%20Nomor%2086%20Tahun%202020.pdf
+    bpk_file_id: 139505
+    filename: Perpres Nomor 86 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_86_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eef95a1ce5668a5e5f46491e1fdc175dddbe14a6aabf5497c522a5d7bc48c586
+    bytes: 432400
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/139506/Perpres%20Nomor%2086%20Tahun%202020%20-%20Lampiran%20II.pdf
+    bpk_file_id: 139506
+    filename: Perpres Nomor 86 Tahun 2020 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_86_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3dcb52310d44c620b3b6c7bbf472e89947f8e053ed400b6393d27dc49c4eb878
+    bytes: 13815682
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/139507/Perpres%20Nomor%2086%20Tahun%202020%20-%20Lampiran%20III.pdf
+    bpk_file_id: 139507
+    filename: Perpres Nomor 86 Tahun 2020 - Lampiran III.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_86_2020_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8d84a599bd76c98399041d1aff4c2f973818189a3fe8aeb8971783124e24199d
+    bytes: 242813
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/139508/Perpres%20Nomor%2086%20Tahun%202020%20-%20Lampiran%20I.7z
+    bpk_file_id: 139508
+    filename: Perpres Nomor 86 Tahun 2020 - Lampiran I.7z
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_86_2020_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a5132ece4d31e6aa09bf4b517f325e9ab5841100727593b6704410364fb3259e
+    bytes: 35510914
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,81 @@
+id: perpres_90_2020
+akn: /akn/id/act/perpres/2020/90
+type: perpres
+number: '90'
+year: 2020
+title: Peraturan Presiden Nomor 90 Tahun 2020 tentang Pengesahan Air Services Agreement
+  Between the Government of the Republic of Indonesia and the Government of the Republic
+  of India (Persetujuan Angkutan Udara Antara Pemerintah Republik Indonesia dan Pemerintah
+  Republik India)
+tentang: Pengesahan Air Services Agreement Between the Government of the Republic
+  of Indonesia and the Government of the Republic of India (Persetujuan Angkutan Udara
+  Antara Pemerintah Republik Indonesia dan Pemerintah Republik India)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-09-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/148461/perpres-no-90-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/140451/Perpres%20Nomor%2090%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_90_2020_2020-09-10
+  kind: asli
+  source: official
+  date: '2020-09-10'
+  date_basis: tanggal_penetapan
+  text: perpres_90_2020_2020-09-10.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 723c4ad6ec5c86f74d1dc53d970b1cfa64fb3c5f25e00d2cb4271d212bf92d4d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.009
+tanggal_pengundangan: '2020-09-11'
+tanggal_berlaku: '2020-09-11'
+lembaran_negara: 'LN.2020/No.207, jdih.setkab.go.id : 3 hlm'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+  - HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 148461
+  files:
+  - url: https://peraturan.bpk.go.id/Download/140451/Perpres%20Nomor%2090%20Tahun%202020.pdf
+    bpk_file_id: 140451
+    filename: Perpres Nomor 90 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_90_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 723c4ad6ec5c86f74d1dc53d970b1cfa64fb3c5f25e00d2cb4271d212bf92d4d
+    bytes: 167943
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/254384/Perpres%20Nomor%2090%20Tahun%202020%20-%20Salinan%20Inggris.pdf
+    bpk_file_id: 254384
+    filename: Perpres Nomor 90 Tahun 2020 - Salinan Inggris.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_90_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4abfd3edc4c9b7c6ce3ea58e9c7f6c6a2aa6d944b40088a9d2f681b377619636
+    bytes: 15261374
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: KEPPRES No. 18 Tahun 1970
+      tentang: Pengesahan "Agreement Between The Government Of The Republic Of Indonesia
+        And The Government Of The Kingdom Of India For Air Services Between And Beyond
+        Their Respective Teritories
+      url: https://peraturan.bpk.go.id/Details/77362/keppres-no-18-tahun-1970
+      note: null
+uji_materi: null

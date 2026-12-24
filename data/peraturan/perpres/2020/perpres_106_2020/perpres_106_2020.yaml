@@ -1,0 +1,71 @@
+id: perpres_106_2020
+akn: /akn/id/act/perpres/2020/106
+type: perpres
+number: '106'
+year: 2020
+title: Peraturan Presiden Nomor 106 Tahun 2020 tentang Kementerian Pemuda dan Olahraga
+tentang: Kementerian Pemuda dan Olahraga
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-11-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/151604/perpres-no-106-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/143849/Perpres%20Nomor%20106%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_106_2020_2020-11-06
+  kind: asli
+  source: official
+  date: '2020-11-06'
+  date_basis: tanggal_penetapan
+  text: perpres_106_2020_2020-11-06.txt
+  pasal_count: 39
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1ad2e1120e52d8f1e7ff1ff15b1e0f023d66e3e6ccb90af666d1bf5906e5dd09
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.001
+tanggal_pengundangan: '2020-11-10'
+tanggal_berlaku: '2020-11-10'
+lembaran_negara: 'LN.2020/No.253, jdih.setkab.go.id : 15 hlm'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 151604
+  files:
+  - url: https://peraturan.bpk.go.id/Download/143849/Perpres%20Nomor%20106%20Tahun%202020.pdf
+    bpk_file_id: 143849
+    filename: Perpres Nomor 106 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_106_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1ad2e1120e52d8f1e7ff1ff15b1e0f023d66e3e6ccb90af666d1bf5906e5dd09
+    bytes: 654675
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_187_2024
+      citation: Perpres No. 187 Tahun 2024
+      tentang: Kementerian Pemuda dan Olahraga
+      url: https://peraturan.bpk.go.id/Details/306707/perpres-no-187-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_57_2015
+      citation: PERPRES No. 57 Tahun 2015
+      tentang: Kementerian Pemuda dan Olahraga
+      url: https://peraturan.bpk.go.id/Details/41797/perpres-no-57-tahun-2015
+      note: null
+uji_materi: null
