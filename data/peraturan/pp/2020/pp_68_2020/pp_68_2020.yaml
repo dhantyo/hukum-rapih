@@ -1,0 +1,69 @@
+id: pp_68_2020
+akn: /akn/id/act/pp/2020/68
+type: pp
+number: '68'
+year: 2020
+title: Peraturan Pemerintah Nomor 68 Tahun 2020 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Lembaga Penyiaran Publik Radio Republik
+  Indonesia
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Lembaga Penyiaran Publik Radio Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-11-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/154008/pp-no-68-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/146316/PP%20Nomor%2068%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_68_2020_2020-11-17
+  kind: asli
+  source: official
+  date: '2020-11-17'
+  date_basis: tanggal_penetapan
+  text: pp_68_2020_2020-11-17.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d490f7f40a4459a90a42f40116431e801bb6340583ad5c3a07a1db852a724b9a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0039
+tanggal_pengundangan: '2020-11-20'
+tanggal_berlaku: '2020-12-20'
+lembaran_negara: 'LN.2020/No.258, TLN No.6578, jdih.setneg.go.id : 6 hlm.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 154008
+  files:
+  - url: https://peraturan.bpk.go.id/Download/146316/PP%20Nomor%2068%20Tahun%202020.pdf
+    bpk_file_id: 146316
+    filename: PP Nomor 68 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_68_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d490f7f40a4459a90a42f40116431e801bb6340583ad5c3a07a1db852a724b9a
+    bytes: 701139
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_5_2015
+      citation: PP No. 5 Tahun 2015
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Lembaga Penyiaran Publik Radio Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/5564/pp-no-5-tahun-2015
+      note: null
+uji_materi: null

@@ -1,0 +1,79 @@
+id: pp_24_2021
+akn: /akn/id/act/pp/2021/24
+type: pp
+number: '24'
+year: 2021
+title: Peraturan Pemerintah Nomor 24 Tahun 2021 tentang Tata Cara Pengenaan Sanksi
+  Administratif dan Tata Cara Penerimaan Negara Bukan Pajak yang Berasal dari Denda
+  Administratif di Bidang Kehutanan
+tentang: Tata Cara Pengenaan Sanksi Administratif dan Tata Cara Penerimaan Negara
+  Bukan Pajak yang Berasal dari Denda Administratif di Bidang Kehutanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161854/pp-no-24-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154529/PP%20Nomor%2024%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_24_2021_2021-02-02.txt
+  pasal_count: 61
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: feb8dc37160309c0766d3bc8a5d1fef5eab5192299dacdceeb476cbf934ade9e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 8
+  ocr_unknown: 33
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0032
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.34, TLN No.6636, jdih.setkab.go.id : 45 hlm.'
+subjek: KEHUTANAN DAN PERKEBUNAN - PENANAMAN MODAL DAN INVESTASI - PNBP / PENERIMAAN
+  NEGARA BUKAN PAJAK - PERIZINAN, PELAYANAN PUBLIK - STANDAR / PEDOMAN
+bpk:
+  id: 161854
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154529/PP%20Nomor%2024%20Tahun%202021.pdf
+    bpk_file_id: 154529
+    filename: PP Nomor 24 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_24_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: feb8dc37160309c0766d3bc8a5d1fef5eab5192299dacdceeb476cbf934ade9e
+    bytes: 2733654
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/154530/PP%20Nomor%2024%20Tahun%202021%20-%20Lampiran.pdf
+    bpk_file_id: 154530
+    filename: PP Nomor 24 Tahun 2021 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_24_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: acc8f1e2a3005cfc697929b61d43e255ed3d49a59cfe5c6cc5592285a37b1e42
+    bytes: 109309
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_45_2025
+      citation: PP No. 45 Tahun 2025
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 24 Tahun 2021 tentang Tata
+        Cara Pengenaan Sanksi Administratif dan Tata Cara Penerimaan Negara Bukan
+        Pajak yang Berasal dari Denda Administratif di Bidang Kehutanan
+      url: https://peraturan.bpk.go.id/Details/334445/pp-no-45-tahun-2025
+      note: null
+uji_materi: null

@@ -1,0 +1,72 @@
+id: pp_20_2021
+akn: /akn/id/act/pp/2021/20
+type: pp
+number: '20'
+year: 2021
+title: Peraturan Pemerintah Nomor 20 Tahun 2021 tentang Penertiban Kawasan dan Tanah
+  Terlantar
+tentang: Penertiban Kawasan dan Tanah Terlantar
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161850/pp-no-20-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154524/PP%20Nomor%2020%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_20_2021_2021-02-02.txt
+  pasal_count: 40
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 773d1af9b74575644e79e96266c8b1f771f649a1c06d8d6ee0790245d8a296d9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 44
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0064
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.30, TLN No.6632, jdih.setkab.go.id : 26 hlm.'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - PENANAMAN MODAL DAN INVESTASI - CIPTA KERJA
+bpk:
+  id: 161850
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154524/PP%20Nomor%2020%20Tahun%202021.pdf
+    bpk_file_id: 154524
+    filename: PP Nomor 20 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_20_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 773d1af9b74575644e79e96266c8b1f771f649a1c06d8d6ee0790245d8a296d9
+    bytes: 1913680
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_48_2025
+      citation: PP No. 48 Tahun 2025
+      tentang: Penertiban Kawasan dan Tanah Telantar
+      url: https://peraturan.bpk.go.id/Details/343426/pp-no-48-tahun-2025
+      note: null
+    Mencabut:
+    - id: pp_11_2010
+      citation: PP No. 11 Tahun 2010
+      tentang: Penertiban Dan Pendayagunaan Tanah Terlantar
+      url: https://peraturan.bpk.go.id/Details/5018/pp-no-11-tahun-2010
+      note: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_80_2020
+akn: /akn/id/act/pp/2020/80
+type: pp
+number: '80'
+year: 2020
+title: Peraturan Pemerintah Nomor 80 Tahun 2020 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Bio Farma
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Bio Farma
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/156781/pp-no-80-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/149211/PP%20Nomor%2080%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_80_2020_2020-12-30
+  kind: asli
+  source: official
+  date: '2020-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_80_2020_2020-12-30.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e17071c6e1515ab9c54f563a12427362fbeeaeef3535f138df740f7788cd0d71
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0122
+tanggal_pengundangan: '2020-12-30'
+tanggal_berlaku: '2020-12-30'
+lembaran_negara: 'LN.2020/No.307, jdih.setkab.go.id : 4 hlm'
+subjek: BUMN - KESEHATAN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 156781
+  files:
+  - url: https://peraturan.bpk.go.id/Download/149211/PP%20Nomor%2080%20Tahun%202020.pdf
+    bpk_file_id: 149211
+    filename: PP Nomor 80 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_80_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e17071c6e1515ab9c54f563a12427362fbeeaeef3535f138df740f7788cd0d71
+    bytes: 249669
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

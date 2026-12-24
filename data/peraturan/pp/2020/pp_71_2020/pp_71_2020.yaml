@@ -1,0 +1,62 @@
+id: pp_71_2020
+akn: /akn/id/act/pp/2020/71
+type: pp
+number: '71'
+year: 2020
+title: Peraturan Pemerintah Nomor 71 Tahun 2020 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Hutama Karya
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Hutama Karya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-12-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/155542/pp-no-71-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/147913/PP%20Nomor%2071%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_71_2020_2020-12-10
+  kind: asli
+  source: official
+  date: '2020-12-10'
+  date_basis: tanggal_penetapan
+  text: pp_71_2020_2020-12-10.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 24d465a637a3e62ebe8cc67944653ae07d2d0dbf754cce1bb9493124f38991d1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0049
+tanggal_pengundangan: '2020-12-11'
+tanggal_berlaku: '2020-12-11'
+lembaran_negara: 'LN.2020/No.282, jdih.setkab.go.id : 5 hlm'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 155542
+  files:
+  - url: https://peraturan.bpk.go.id/Download/147913/PP%20Nomor%2071%20Tahun%202020.pdf
+    bpk_file_id: 147913
+    filename: PP Nomor 71 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_71_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 24d465a637a3e62ebe8cc67944653ae07d2d0dbf754cce1bb9493124f38991d1
+    bytes: 234766
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

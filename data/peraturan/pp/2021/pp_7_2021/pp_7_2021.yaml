@@ -1,0 +1,81 @@
+id: pp_7_2021
+akn: /akn/id/act/pp/2021/7
+type: pp
+number: '7'
+year: 2021
+title: Peraturan Pemerintah Nomor 7 Tahun 2021 tentang Kemudahan, Pelindungan, dan
+  Pemberdayaan Koperasi dan Usaha Mikro, Kecil, dan Menengah
+tentang: Kemudahan, Pelindungan, dan Pemberdayaan Koperasi dan Usaha Mikro, Kecil,
+  dan Menengah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161837/pp-no-7-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154506/PP%20Nomor%207%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_7_2021_2021-02-02.txt
+  pasal_count: 139
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c220393498cb03f4bb4d29846e07071312344a3310a03e3ac60ca3ba23f51e9c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 56
+  ocr_unknown: 92
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 19->22 53->56
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0051
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.17, TLN No.6619, jdih.setkab.go.id : 92 hlm.'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - KOPERASI, UMKM
+  - CIPTA KERJA
+bpk:
+  id: 161837
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154506/PP%20Nomor%207%20Tahun%202021.pdf
+    bpk_file_id: 154506
+    filename: PP Nomor 7 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_7_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c220393498cb03f4bb4d29846e07071312344a3310a03e3ac60ca3ba23f51e9c
+    bytes: 4605040
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_98_2014
+      citation: PERPRES No. 98 Tahun 2014
+      tentang: Perizinan untuk Usaha Mikro dan Kecil
+      url: https://peraturan.bpk.go.id/Details/41592/perpres-no-98-tahun-2014
+      note: null
+    - id: perpres_27_2013
+      citation: PERPRES No. 27 Tahun 2013
+      tentang: Pengembangan Inkubator Wirausaha
+      url: https://peraturan.bpk.go.id/Details/41397/perpres-no-27-tahun-2013
+      note: null
+    - id: pp_17_2013
+      citation: PP No. 17 Tahun 2013
+      tentang: Pelaksanaan Undang-undang Nomor 20 Tahun 2008 tentang Usaha Mikro Kecil
+        dan Menengah
+      url: https://peraturan.bpk.go.id/Details/5349/pp-no-17-tahun-2013
+      note: null
+uji_materi: null

@@ -1,0 +1,59 @@
+id: pp_2_2021
+akn: /akn/id/act/pp/2021/2
+type: pp
+number: '2'
+year: 2021
+title: Peraturan Pemerintah Nomor 2 Tahun 2021 tentang Penyelenggaraan Nama Rupabumi
+tentang: Penyelenggaraan Nama Rupabumi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-01-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/157954/pp-no-2-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/150431/PP%20Nomor%202%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_2021_2021-01-06
+  kind: asli
+  source: official
+  date: '2021-01-06'
+  date_basis: tanggal_penetapan
+  text: pp_2_2021_2021-01-06.txt
+  pasal_count: 36
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ed4d5b63534fe38cb845bcb95a4b1e69a17c0f877404cada1c924629e294ba59
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 14
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0032
+tanggal_pengundangan: '2021-01-07'
+tanggal_berlaku: '2021-01-07'
+lembaran_negara: 'LN.2021/No.4, TLN No.6614, jdih.setkab.go.id : 23 hlm.'
+subjek: TERITORIAL INDONESIA
+bpk:
+  id: 157954
+  files:
+  - url: https://peraturan.bpk.go.id/Download/150431/PP%20Nomor%202%20Tahun%202021.pdf
+    bpk_file_id: 150431
+    filename: PP Nomor 2 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_2_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ed4d5b63534fe38cb845bcb95a4b1e69a17c0f877404cada1c924629e294ba59
+    bytes: 1278486
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

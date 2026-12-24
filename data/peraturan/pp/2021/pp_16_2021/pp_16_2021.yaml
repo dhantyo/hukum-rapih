@@ -1,0 +1,65 @@
+id: pp_16_2021
+akn: /akn/id/act/pp/2021/16
+type: pp
+number: '16'
+year: 2021
+title: Peraturan Pemerintah Nomor 16 Tahun 2021 tentang Peraturan Pelaksanaan Undang-Undang
+  Nomor 28 Tahun 2002 tentang Bangunan Gedung
+tentang: Peraturan Pelaksanaan Undang-Undang Nomor 28 Tahun 2002 tentang Bangunan
+  Gedung
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161846/pp-no-16-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/244292/PP%20Nomor%2016%20Tahun%202021-dikompresi.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_16_2021_2021-02-02.txt
+  pasal_count: 248
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0f6a032f5793bc9c623e9917d48250eb85433c46c96e0e1dff2c1121667d615e
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 69
+    word_coverage: 1.0
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.26, TLN No.6628, peraturan.go.id : 299 hlm.'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - CIPTA KERJA
+bpk:
+  id: 161846
+  files:
+  - url: https://peraturan.bpk.go.id/Download/244292/PP%20Nomor%2016%20Tahun%202021-dikompresi.pdf
+    bpk_file_id: 244292
+    filename: PP Nomor 16 Tahun 2021-dikompresi.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_16_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0f6a032f5793bc9c623e9917d48250eb85433c46c96e0e1dff2c1121667d615e
+    bytes: 29118738
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_36_2005
+      citation: PP No. 36 Tahun 2005
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 28 Tahun 2002 Tentang Bangunan
+        Gedung
+      url: https://peraturan.bpk.go.id/Details/49491/pp-no-36-tahun-2005
+      note: null
+uji_materi: null

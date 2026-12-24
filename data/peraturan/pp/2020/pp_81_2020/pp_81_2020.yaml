@@ -1,0 +1,59 @@
+id: pp_81_2020
+akn: /akn/id/act/pp/2020/81
+type: pp
+number: '81'
+year: 2020
+title: Peraturan Pemerintah Nomor 81 Tahun 2020 tentang Pembiayaan Usaha Tani
+tentang: Pembiayaan Usaha Tani
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/157282/pp-no-81-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/149729/PP%20Nomor%2081%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_81_2020_2020-12-30
+  kind: asli
+  source: official
+  date: '2020-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_81_2020_2020-12-30.txt
+  pasal_count: 33
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e09784dbc7c3f6a49325bb8598f585e3886d516d98b09b4559a4c4f8df892cb2
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0019
+tanggal_pengundangan: '2020-12-30'
+tanggal_berlaku: '2020-12-30'
+lembaran_negara: 'LN.2020/No.308, TLN No.6608, jdih.setkab.go.id : 13 hlm.'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 157282
+  files:
+  - url: https://peraturan.bpk.go.id/Download/149729/PP%20Nomor%2081%20Tahun%202020.pdf
+    bpk_file_id: 149729
+    filename: PP Nomor 81 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_81_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e09784dbc7c3f6a49325bb8598f585e3886d516d98b09b4559a4c4f8df892cb2
+    bytes: 1153783
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

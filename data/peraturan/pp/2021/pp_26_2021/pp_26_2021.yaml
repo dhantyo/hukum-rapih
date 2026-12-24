@@ -1,0 +1,73 @@
+id: pp_26_2021
+akn: /akn/id/act/pp/2021/26
+type: pp
+number: '26'
+year: 2021
+title: Peraturan Pemerintah Nomor 26 Tahun 2021 tentang Penyelenggaraan Bidang Pertanian
+tentang: Penyelenggaraan Bidang Pertanian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161856/pp-no-26-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154532/PP%20Nomor%2026%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_26_2021_2021-02-02.txt
+  pasal_count: 237
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 62a3e3a9abe459051edaf28de2916e8beec339f329137db6453be47886566496
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 54
+  ocr_unknown: 107
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0048
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.36, TLN No.6638, jdih.setkab.go.id : 96 hlm.'
+subjek: KEHUTANAN DAN PERKEBUNAN - PENANAMAN MODAL DAN INVESTASI - PANGAN, PERTANIAN
+  DAN PETERNAKAN - PERIZINAN, PELAYANAN PUBLIK - CIPTA KERJA
+bpk:
+  id: 161856
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154532/PP%20Nomor%2026%20Tahun%202021.pdf
+    bpk_file_id: 154532
+    filename: PP Nomor 26 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_26_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 62a3e3a9abe459051edaf28de2916e8beec339f329137db6453be47886566496
+    bytes: 5176590
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_52_2023
+      citation: PP No. 52 Tahun 2023
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 26 Tahun 2021 tentang Penyelenggaraan
+        Bidang Pertanian
+      url: https://peraturan.bpk.go.id/Details/270273/pp-no-52-tahun-2023
+      note: null
+    Mencabut:
+    - id: pp_78_1992
+      citation: PP No. 78 Tahun 1992
+      tentang: Obat Hewan
+      url: https://peraturan.bpk.go.id/Details/57944/pp-no-78-tahun-1992
+      note: null
+uji_materi: null

@@ -1,0 +1,60 @@
+id: pp_74_2020
+akn: /akn/id/act/pp/2020/74
+type: pp
+number: '74'
+year: 2020
+title: Peraturan Pemerintah Nomor 74 Tahun 2020 tentang Lembaga Pengelola Investasi
+tentang: Lembaga Pengelola Investasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-12-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/155218/pp-no-74-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/147590/PP%20Nomor%2074%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_74_2020_2020-12-14
+  kind: asli
+  source: official
+  date: '2020-12-14'
+  date_basis: tanggal_penetapan
+  text: pp_74_2020_2020-12-14.txt
+  pasal_count: 75
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d04e49786d708a0187dc7d1519e64accd01ab4e3afddb819b64d0bbbbcb624b8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 44
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0041
+tanggal_pengundangan: '2020-12-15'
+tanggal_berlaku: '2020-12-15'
+lembaran_negara: 'LN.2020/No.286, TLN No.6595, jdih.setneg.go.id : 41 hlm.'
+subjek: PENANAMAN MODAL DAN INVESTASI - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA /
+  BADAN / ORGANISASI
+bpk:
+  id: 155218
+  files:
+  - url: https://peraturan.bpk.go.id/Download/147590/PP%20Nomor%2074%20Tahun%202020.pdf
+    bpk_file_id: 147590
+    filename: PP Nomor 74 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_74_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d04e49786d708a0187dc7d1519e64accd01ab4e3afddb819b64d0bbbbcb624b8
+    bytes: 2999376
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

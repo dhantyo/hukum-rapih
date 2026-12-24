@@ -1,0 +1,77 @@
+id: pp_14_2021
+akn: /akn/id/act/pp/2021/14
+type: pp
+number: '14'
+year: 2021
+title: Peraturan Pemerintah Nomor 14 Tahun 2021 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 22 Tahun 2020 tentang Peraturan Pelaksanaan Undang-Undang Nomor 2 Tahun 2017
+  Tentang Jasa Konstruksi
+tentang: Perubahan atas Peraturan Pemerintah Nomor 22 Tahun 2020 tentang Peraturan
+  Pelaksanaan Undang-Undang Nomor 2 Tahun 2017 Tentang Jasa Konstruksi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161844/pp-no-14-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154514/PP%20Nomor%2014%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_14_2021_2021-02-02.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f7be3eb27067863d6b9609cf8561e357f85c9bfee0414aeda8d88176b8722bcd
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 340
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.0118
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.24, TLN No.6626, jdih.setkab.go.id : 162 hlm.'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - CIPTA KERJA
+bpk:
+  id: 161844
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154514/PP%20Nomor%2014%20Tahun%202021.pdf
+    bpk_file_id: 154514
+    filename: PP Nomor 14 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_14_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f7be3eb27067863d6b9609cf8561e357f85c9bfee0414aeda8d88176b8722bcd
+    bytes: 6873194
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/273465/PP%20Nomor%2014%20Tahun%202021%20-%20Lampiran.pdf
+    bpk_file_id: 273465
+    filename: PP Nomor 14 Tahun 2021 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_14_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4df289844fd06b18240ac1fe88fc3cb766cf1d1606fd4eaf00b28c070bc5d138
+    bytes: 19692467
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_22_2020
+      citation: PP No. 22 Tahun 2020
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 2 Tahun 2017 tentang Jasa
+        Konstruksi
+      url: https://peraturan.bpk.go.id/Details/137561/pp-no-22-tahun-2020
+      note: null
+uji_materi: null

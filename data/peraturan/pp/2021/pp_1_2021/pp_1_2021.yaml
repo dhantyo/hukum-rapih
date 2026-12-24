@@ -1,0 +1,70 @@
+id: pp_1_2021
+akn: /akn/id/act/pp/2021/1
+type: pp
+number: '1'
+year: 2021
+title: Peraturan Pemerintah Nomor 1 Tahun 2021 tentang Tata Cara Pemeriksaan Penerimaan
+  Negara Bukan Pajak
+tentang: Tata Cara Pemeriksaan Penerimaan Negara Bukan Pajak
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-01-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/157704/pp-no-1-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/150176/PP%20Nomor%201%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2021_2021-01-04
+  kind: asli
+  source: official
+  date: '2021-01-04'
+  date_basis: tanggal_penetapan
+  text: pp_1_2021_2021-01-04.txt
+  pasal_count: 38
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b6d3598486114d7f41d60c49d5bc0df4153b903bc3beee3b388f82fba59b0d34
+  extra_pdf_sha256:
+  - c5da9359c70559d64ddcf6ccf6934dddc4a7daa4af56fecdd88b5e9d6dc55222
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0011
+tanggal_pengundangan: '2021-01-05'
+tanggal_berlaku: '2021-02-04'
+lembaran_negara: 'LN.2021/No.1, TLN No.6613, jdih.setkab.go.id : 28 hlm.'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 157704
+  files:
+  - url: https://peraturan.bpk.go.id/Download/150176/PP%20Nomor%201%20Tahun%202021.pdf
+    bpk_file_id: 150176
+    filename: PP Nomor 1 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_1_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b6d3598486114d7f41d60c49d5bc0df4153b903bc3beee3b388f82fba59b0d34
+    bytes: 1377017
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/150177/PP%20Nomor%201%20Tahun%202021%20-%20Penjelasan.pdf
+    bpk_file_id: 150177
+    filename: PP Nomor 1 Tahun 2021 - Penjelasan.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_1_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c5da9359c70559d64ddcf6ccf6934dddc4a7daa4af56fecdd88b5e9d6dc55222
+    bytes: 341142
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

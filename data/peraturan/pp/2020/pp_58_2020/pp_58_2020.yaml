@@ -1,0 +1,86 @@
+id: pp_58_2020
+akn: /akn/id/act/pp/2020/58
+type: pp
+number: '58'
+year: 2020
+title: Peraturan Pemerintah Nomor 58 Tahun 2020 tentang Pengelolaan Penerimaan Negara
+  Bukan Pajak
+tentang: Pengelolaan Penerimaan Negara Bukan Pajak
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-10-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/149347/pp-no-58-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/141386/PP%20Nomor%2058%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_58_2020_2020-10-08
+  kind: asli
+  source: official
+  date: '2020-10-08'
+  date_basis: tanggal_penetapan
+  text: pp_58_2020_2020-10-08.txt
+  pasal_count: 92
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5aae7f1aba13461a697c0c9e15f760d8c8489991ee16c915b9ef6d5557b51625
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0013
+tanggal_pengundangan: '2020-10-12'
+tanggal_berlaku: '2020-10-12'
+lembaran_negara: 'LN.2020/No.230, TLN No.6563, jdih.setneg.go.id: 41 hlm.'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 149347
+  files:
+  - url: https://peraturan.bpk.go.id/Download/141386/PP%20Nomor%2058%20Tahun%202020.pdf
+    bpk_file_id: 141386
+    filename: PP Nomor 58 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_58_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5aae7f1aba13461a697c0c9e15f760d8c8489991ee16c915b9ef6d5557b51625
+    bytes: 2915487
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_44_2025
+      citation: PP No. 44 Tahun 2025
+      tentang: Tata Cara Penetapan Tarif, Pengelolaan, dan Penyelesaian Keberatan,
+        Keringanan, dan Pengembalian Penerimaan Negara Bukan Pajak
+      url: https://peraturan.bpk.go.id/Details/331115/pp-no-44-tahun-2025
+      note: null
+    Mencabut:
+    - id: pp_29_2009
+      citation: PP No. 29 Tahun 2009
+      tentang: Tata Cara Penentuan Jumlah Pembayaran Dan Penyetoran Penerimaan Negara
+        Bukan Pajak Yang Terutang
+      url: https://peraturan.bpk.go.id/Details/4947/pp-no-29-tahun-2009
+      note: null
+    - id: pp_1_2004
+      citation: PP No. 1 Tahun 2004
+      tentang: Tata Cara Penyampaian Rencana Dan Laporan Realisasi Penerimaan Negara
+        Bukan Pajak
+      url: https://peraturan.bpk.go.id/Details/51742/pp-no-1-tahun-2004
+      note: null
+    - id: pp_73_1999
+      citation: PP No. 73 Tahun 1999
+      tentang: Tatacara Penggunaan Penerimaan Negara Bukan Pajak Yang Bersumber Dari
+        Kegiatan Tertentu
+      url: https://peraturan.bpk.go.id/Details/54416/pp-no-73-tahun-1999
+      note: null
+uji_materi: null

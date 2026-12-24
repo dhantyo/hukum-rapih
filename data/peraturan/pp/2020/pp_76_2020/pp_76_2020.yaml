@@ -1,0 +1,68 @@
+id: pp_76_2020
+akn: /akn/id/act/pp/2020/76
+type: pp
+number: '76'
+year: 2020
+title: Peraturan Pemerintah Nomor 76 Tahun 2020 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Kepolisian Negara Republik Indonesia
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Kepolisian Negara Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-12-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/156770/pp-no-76-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/149200/PP%20Nomor%2076%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_76_2020_2020-12-21
+  kind: asli
+  source: official
+  date: '2020-12-21'
+  date_basis: tanggal_penetapan
+  text: pp_76_2020_2020-12-21.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0ddc0c6ed48723b141be70136cfca64054529f8cf1d99dd92f43fd02914225e3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+    ocr_unknown_rate: 0.0025
+tanggal_pengundangan: '2020-12-22'
+tanggal_berlaku: '2021-01-21'
+lembaran_negara: 'LN.2020/No.294, TLN No.6603, jdih.setkab.go.id : 6 hlm.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 156770
+  files:
+  - url: https://peraturan.bpk.go.id/Download/149200/PP%20Nomor%2076%20Tahun%202020.pdf
+    bpk_file_id: 149200
+    filename: PP Nomor 76 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_76_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0ddc0c6ed48723b141be70136cfca64054529f8cf1d99dd92f43fd02914225e3
+    bytes: 472712
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_60_2016
+      citation: PP No. 60 Tahun 2016
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Kepolisian Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/5781/pp-no-60-tahun-2016
+      note: null
+uji_materi: null

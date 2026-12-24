@@ -1,0 +1,65 @@
+id: pp_13_2021
+akn: /akn/id/act/pp/2021/13
+type: pp
+number: '13'
+year: 2021
+title: Peraturan Pemerintah Nomor 13 Tahun 2021 tentang Penyelenggaraan Rumah Susun
+tentang: Penyelenggaraan Rumah Susun
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161843/pp-no-13-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154513/PP%20Nomor%2013%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_13_2021_2021-02-02.txt
+  pasal_count: 149
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dee4c4f6b7c71fc8c172b05b80fc0e6a8851a50fc91dd36ca1ec5c4999226594
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 24
+  ocr_unknown: 394
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0225
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.23, TLN No.6625, jdih.setkab.go.id : 87 hlm.'
+subjek: PERIZINAN, PELAYANAN PUBLIK - PERUMAHAN, PERMUKIMAN - CIPTA KERJA
+bpk:
+  id: 161843
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154513/PP%20Nomor%2013%20Tahun%202021.pdf
+    bpk_file_id: 154513
+    filename: PP Nomor 13 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_13_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dee4c4f6b7c71fc8c172b05b80fc0e6a8851a50fc91dd36ca1ec5c4999226594
+    bytes: 4379521
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_4_1988
+      citation: PP No. 4 Tahun 1988
+      tentang: Rumah Susun
+      url: https://peraturan.bpk.go.id/Details/63845/pp-no-4-tahun-1988
+      note: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: pp_15_2021
+akn: /akn/id/act/pp/2021/15
+type: pp
+number: '15'
+year: 2021
+title: Peraturan Pemerintah Nomor 15 Tahun 2021 tentang Peraturan Pelaksanaan Undang-Undang
+  Nomor 6 Tahun 2017 tentang Arsitek
+tentang: Peraturan Pelaksanaan Undang-Undang Nomor 6 Tahun 2017 tentang Arsitek
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161845/pp-no-15-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154516/PP%20Nomor%2015%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_15_2021_2021-02-02.txt
+  pasal_count: 76
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 22b93338f48747ae7636010876e9bb4b2814ffe0cfd5b899e94e7cc3a0db20f6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 87
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+    ocr_unknown_rate: 0.0072
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.25, TLN No.6627, jdih.setkab.go.id : 68 hlm.'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - JABATAN / PROFESI
+  / KEAHLIAN / SERTIFIKASI - CIPTA KERJA
+bpk:
+  id: 161845
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154516/PP%20Nomor%2015%20Tahun%202021.pdf
+    bpk_file_id: 154516
+    filename: PP Nomor 15 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_15_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 22b93338f48747ae7636010876e9bb4b2814ffe0cfd5b899e94e7cc3a0db20f6
+    bytes: 8865218
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

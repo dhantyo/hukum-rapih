@@ -1,0 +1,67 @@
+id: pp_69_2020
+akn: /akn/id/act/pp/2020/69
+type: pp
+number: '69'
+year: 2020
+title: Peraturan Pemerintah Nomor 69 Tahun 2020 tentang Tata Cara Penetapan Tarif
+  atas Jenis Penerimaan Negara Bukan Pajak
+tentang: Tata Cara Penetapan Tarif atas Jenis Penerimaan Negara Bukan Pajak
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-12-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/155019/pp-no-69-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/147382/PP%20Nomor%2069%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_69_2020_2020-12-07
+  kind: asli
+  source: official
+  date: '2020-12-07'
+  date_basis: tanggal_penetapan
+  text: pp_69_2020_2020-12-07.txt
+  pasal_count: 29
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3b01157805440d91172edf7108f6665ceb22c407c93123498a76e9fa7530c086
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 14
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.002
+tanggal_pengundangan: '2020-12-07'
+tanggal_berlaku: '2020-12-07'
+lembaran_negara: 'LN.2020/No.268, TLN No.6584, jdih.setkab.go.id : 18 hlm.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK - STANDAR / PEDOMAN
+bpk:
+  id: 155019
+  files:
+  - url: https://peraturan.bpk.go.id/Download/147382/PP%20Nomor%2069%20Tahun%202020.pdf
+    bpk_file_id: 147382
+    filename: PP Nomor 69 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_69_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3b01157805440d91172edf7108f6665ceb22c407c93123498a76e9fa7530c086
+    bytes: 1596912
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_44_2025
+      citation: PP No. 44 Tahun 2025
+      tentang: Tata Cara Penetapan Tarif, Pengelolaan, dan Penyelesaian Keberatan,
+        Keringanan, dan Pengembalian Penerimaan Negara Bukan Pajak
+      url: https://peraturan.bpk.go.id/Details/331115/pp-no-44-tahun-2025
+      note: null
+uji_materi: null

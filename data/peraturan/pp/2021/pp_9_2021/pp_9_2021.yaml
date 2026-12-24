@@ -1,0 +1,101 @@
+id: pp_9_2021
+akn: /akn/id/act/pp/2021/9
+type: pp
+number: '9'
+year: 2021
+title: Peraturan Pemerintah Nomor 9 Tahun 2021 tentang Perlakuan Perpajakan Untuk
+  Mendukung Kemudahan Berusaha
+tentang: Perlakuan Perpajakan Untuk Mendukung Kemudahan Berusaha
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161839/pp-no-9-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/244291/PP%20Nomor%209%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_9_2021_2021-02-02.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ce41b8d231e51c300970965a1272edab9f73b9300876bb86128001b3177999b4
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 22, penjelasan 2
+    word_coverage: 1.0
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.19, TLN No.6621, peraturan.go.id : 47 hlm.'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERPAJAKAN - CIPTA KERJA
+bpk:
+  id: 161839
+  files:
+  - url: https://peraturan.bpk.go.id/Download/244291/PP%20Nomor%209%20Tahun%202021.pdf
+    bpk_file_id: 244291
+    filename: PP Nomor 9 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_9_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ce41b8d231e51c300970965a1272edab9f73b9300876bb86128001b3177999b4
+    bytes: 817640
+    archive_url: null
+  status_peraturan:
+    Dicabut sebagian dengan:
+    - id: pp_55_2022
+      citation: PP No. 55 Tahun 2022
+      tentang: Penyesuaian Pengaturan di Bidang Pajak Penghasilan
+      url: https://peraturan.bpk.go.id/Details/233488/pp-no-55-tahun-2022
+      note: Mencabut ketentuan Pasal 2A PP Nomor 94 Tahun 2010
+    - id: pp_50_2022
+      citation: PP No. 50 Tahun 2022
+      tentang: Tata Cara Pelaksanaan Hak dan Pemenuhan Kewajiban Perpajakan
+      url: https://peraturan.bpk.go.id/Details/232952/pp-no-50-tahun-2022
+      note: Pasal 6 dan Pasal 9 PP Nomor 9 Tahun 2021 dicabut dengan PP ini
+    - id: pp_44_2022
+      citation: PP No. 44 Tahun 2022
+      tentang: Penerapan terhadap Pajak Pertambahan Nilai Barang dan Jasa dan Pajak
+        Penjualan atas Barang Mewah
+      url: https://peraturan.bpk.go.id/Details/232656/pp-no-44-tahun-2022
+      note: Pasal 5 PP Nomor 9 Tahun 2021
+    Mengubah:
+    - id: pp_45_2019
+      citation: PP No. 45 Tahun 2019
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 94 Tahun 2010 tentang Penghitungan
+        Penghasilan Kena Pajak dan Pelunasan Pajak Penghasilan dalam Tahun Berjalan
+      url: https://peraturan.bpk.go.id/Details/110284/pp-no-45-tahun-2019
+      note: null
+    - id: pp_1_2012
+      citation: PP No. 1 Tahun 2012
+      tentang: Pelaksanaan Undang-undang Nomor 8 Tahun 1983 tentang Pajak Pertambahan
+        Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah Sebagaimana Telah
+        Beberapa Kali Diubah Terakhir dengan Undang-undang Nomor 42 Tahun 2009 tentang
+        Perubahan Ketiga atas Undang-undang Nomor 8 Tahun 1983 tentang Pajak Pertambahan
+        Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah
+      url: https://peraturan.bpk.go.id/Details/5213/pp-no-1-tahun-2012
+      note: null
+    - id: pp_74_2011
+      citation: PP No. 74 Tahun 2011
+      tentang: Tata Cara Pelaksanaan Hak Dan Pemenuhan Kewajiban Perpajakan
+      url: https://peraturan.bpk.go.id/Details/5207/pp-no-74-tahun-2011
+      note: null
+    - id: pp_94_2010
+      citation: PP No. 94 Tahun 2010
+      tentang: Penghitungan Penghasilan Kena Pajak Dan Pelunasan Pajak Penghasilan
+        Dalam Tahun Berjalan
+      url: https://peraturan.bpk.go.id/Details/5119/pp-no-94-tahun-2010
+      note: null
+uji_materi: null

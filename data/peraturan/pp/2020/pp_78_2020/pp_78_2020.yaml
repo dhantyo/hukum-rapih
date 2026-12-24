@@ -1,0 +1,61 @@
+id: pp_78_2020
+akn: /akn/id/act/pp/2020/78
+type: pp
+number: '78'
+year: 2020
+title: Peraturan Pemerintah Nomor 78 Tahun 2020 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke dalam Modal Lembaga Pembiayaan Ekspor Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke dalam Modal Lembaga
+  Pembiayaan Ekspor Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/156775/pp-no-78-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/149205/PP%20Nomor%2078%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_78_2020_2020-12-30
+  kind: asli
+  source: official
+  date: '2020-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_78_2020_2020-12-30.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 38d65d15c3059d67c0b3aedcb4a6d4e8af1c9ccb93c630f270146eeac368170e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0032
+tanggal_pengundangan: '2020-12-30'
+tanggal_berlaku: '2020-12-30'
+lembaran_negara: 'LN.2020/No.305, jdih.setkab.go.id : 4 hlm'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 156775
+  files:
+  - url: https://peraturan.bpk.go.id/Download/149205/PP%20Nomor%2078%20Tahun%202020.pdf
+    bpk_file_id: 149205
+    filename: PP Nomor 78 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_78_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 38d65d15c3059d67c0b3aedcb4a6d4e8af1c9ccb93c630f270146eeac368170e
+    bytes: 195814
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
