@@ -1,0 +1,67 @@
+id: perpres_123_2018
+akn: /akn/id/act/perpres/2018/123
+type: perpres
+number: '123'
+year: 2018
+title: Peraturan Presiden Nomor 123 Tahun 2018 tentang Tunjangan Kinerja Pegawai Di
+  Lingkungan Kementerian Dalam Negeri
+tentang: Tunjangan Kinerja Pegawai Di Lingkungan Kementerian Dalam Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-11-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/97848/perpres-no-123-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/88509/Perpres%20Nomor%20123%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_123_2018_2018-11-14
+  kind: asli
+  source: official
+  date: '2018-11-14'
+  date_basis: tanggal_penetapan
+  text: perpres_123_2018_2018-11-14.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bf0d5daf796bbb4ae873e510e7332f344a0bb9fffe13da0e12c5bf0b4a686ea1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+    ocr_unknown_rate: 0.0014
+tanggal_pengundangan: '2018-11-16'
+tanggal_berlaku: '2018-11-16'
+lembaran_negara: 'LN. 2018 /No. 217, LL Setkab : 8 Hlm'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 97848
+  files:
+  - url: https://peraturan.bpk.go.id/Download/88509/Perpres%20Nomor%20123%20Tahun%202018.pdf
+    bpk_file_id: 88509
+    filename: Perpres Nomor 123 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_123_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bf0d5daf796bbb4ae873e510e7332f344a0bb9fffe13da0e12c5bf0b4a686ea1
+    bytes: 386891
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_150_2015
+      citation: PERPRES No. 150 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Dalam Negeri
+      url: https://peraturan.bpk.go.id/Details/41909/perpres-no-150-tahun-2015
+      note: null
+uji_materi: null

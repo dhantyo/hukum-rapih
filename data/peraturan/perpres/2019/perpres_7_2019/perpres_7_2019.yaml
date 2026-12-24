@@ -1,0 +1,65 @@
+id: perpres_7_2019
+akn: /akn/id/act/perpres/2019/7
+type: perpres
+number: '7'
+year: 2019
+title: Peraturan Presiden Nomor 7 Tahun 2019 tentang Penyakit Akibat Kerja
+tentang: Penyakit Akibat Kerja
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-01-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/101622/perpres-no-7-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/92252/Perpres%20Nomor%207%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_7_2019_2019-01-25
+  kind: asli
+  source: official
+  date: '2019-01-25'
+  date_basis: tanggal_penetapan
+  text: perpres_7_2019_2019-01-25.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dbe0f8998968bddc2a0ecd82b046b898c1dee031a8395c96e951c801b37ed337
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 50
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.027
+tanggal_pengundangan: '2019-01-29'
+tanggal_berlaku: '2019-01-29'
+lembaran_negara: 'LN.2019/NO.18, LL SETKAB : 5 HLM.'
+subjek: ASURANSI - KESEHATAN - KETENAGAKERJAAN
+bpk:
+  id: 101622
+  files:
+  - url: https://peraturan.bpk.go.id/Download/92252/Perpres%20Nomor%207%20Tahun%202019.pdf
+    bpk_file_id: 92252
+    filename: Perpres Nomor 7 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_7_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dbe0f8998968bddc2a0ecd82b046b898c1dee031a8395c96e951c801b37ed337
+    bytes: 538513
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 22 Tahun 1993
+      tentang: Penyakit Yang Timbul Karena Hubungan Kerja
+      url: https://peraturan.bpk.go.id/Details/62052/keppres-no-22-tahun-1993-penyakit-yang-timbul-karena-hubungan-kerja
+      note: null
+uji_materi: null

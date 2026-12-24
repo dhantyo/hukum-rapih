@@ -1,0 +1,65 @@
+id: perpres_39_2019
+akn: /akn/id/act/perpres/2019/39
+type: perpres
+number: '39'
+year: 2019
+title: Peraturan Presiden Nomor 39 Tahun 2019 tentang Satu Data Indonesia
+tentang: Satu Data Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-06-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/108813/perpres-no-39-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/99827/Perpres%20Nomor%2039%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_39_2019_2019-06-12
+  kind: asli
+  source: official
+  date: '2019-06-12'
+  date_basis: tanggal_penetapan
+  text: perpres_39_2019_2019-06-12.txt
+  pasal_count: 44
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7accff98ead0d24ebf31e903b2ea16437855ec58a05c08da8a5132f542c7a130
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 6
+  ocr_unknown: 63
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.012
+tanggal_pengundangan: '2019-06-17'
+tanggal_berlaku: '2019-06-17'
+lembaran_negara: 'LN.2019/NO.112, LL SETNEG : 35 HLM.'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 108813
+  files:
+  - url: https://peraturan.bpk.go.id/Download/99827/Perpres%20Nomor%2039%20Tahun%202019.pdf
+    bpk_file_id: 99827
+    filename: Perpres Nomor 39 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_39_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7accff98ead0d24ebf31e903b2ea16437855ec58a05c08da8a5132f542c7a130
+    bytes: 1633891
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_28_2026
+      citation: UU No. 28 Tahun 2026
+      tentang: Satu Data Indonesia
+      url: https://peraturan.bpk.go.id/Details/361191/uu-no-28-tahun-2026-satu-data-indonesia
+      note: null
+uji_materi: null

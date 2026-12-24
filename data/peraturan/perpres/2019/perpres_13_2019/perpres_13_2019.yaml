@@ -1,0 +1,62 @@
+id: perpres_13_2019
+akn: /akn/id/act/perpres/2019/13
+type: perpres
+number: '13'
+year: 2019
+title: Peraturan Presiden Nomor 13 Tahun 2019 tentang Honorarium Bagi Ketua dan Anggota
+  Badan Peningkatan Penyelenggaraan Sistem Penyediaan Air Minum
+tentang: Honorarium Bagi Ketua dan Anggota Badan Peningkatan Penyelenggaraan Sistem
+  Penyediaan Air Minum
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-02-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/103047/perpres-no-13-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/93719/Perpres%20Nomor%2013%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_13_2019_2019-02-22
+  kind: asli
+  source: official
+  date: '2019-02-22'
+  date_basis: tanggal_penetapan
+  text: perpres_13_2019_2019-02-22.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 46adb58200ed016af30688f4c6053041f80bea36f637668606e79c5c1ef0ff25
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9935
+    ocr_unknown_rate: 0.004
+tanggal_pengundangan: '2019-02-26'
+tanggal_berlaku: '2019-02-26'
+lembaran_negara: 'LN.2019/NO.39, LL SETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 103047
+  files:
+  - url: https://peraturan.bpk.go.id/Download/93719/Perpres%20Nomor%2013%20Tahun%202019.pdf
+    bpk_file_id: 93719
+    filename: Perpres Nomor 13 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_13_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 46adb58200ed016af30688f4c6053041f80bea36f637668606e79c5c1ef0ff25
+    bytes: 145055
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

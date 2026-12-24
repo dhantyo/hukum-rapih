@@ -1,0 +1,81 @@
+id: perpres_11_2019
+akn: /akn/id/act/perpres/2019/11
+type: perpres
+number: '11'
+year: 2019
+title: Peraturan Presiden Nomor 11 Tahun 2019 tentang Pengesahan Persetujuan Kemitraan
+  Ekonomi Komprehensif antara Pemerintah Republik Indonesia dan Pemerintah Republik
+  Chile (Comprehensive Economic Partnership Agreement Between the Government of the
+  Republic of Indonesia and the Government of the Republic of Chile)
+tentang: Pengesahan Persetujuan Kemitraan Ekonomi Komprehensif antara Pemerintah Republik
+  Indonesia dan Pemerintah Republik Chile (Comprehensive Economic Partnership Agreement
+  Between the Government of the Republic of Indonesia and the Government of the Republic
+  of Chile)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-02-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/103046/perpres-no-11-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/93716/Perpres%20Nomor%2011%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_11_2019_2019-02-15
+  kind: asli
+  source: official
+  date: '2019-02-15'
+  date_basis: tanggal_penetapan
+  text: perpres_11_2019_2019-02-15.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c72b9d65915617021df6217902b914706bad5d6e4696cc1314e3decc8eb48dfa
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9938
+    ocr_unknown_rate: 0.0059
+tanggal_pengundangan: '2019-02-19'
+tanggal_berlaku: '2019-02-19'
+lembaran_negara: 'LN.2019/NO.30, LL SETKAB : 3 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 103046
+  files:
+  - url: https://peraturan.bpk.go.id/Download/93716/Perpres%20Nomor%2011%20Tahun%202019.pdf
+    bpk_file_id: 93716
+    filename: Perpres Nomor 11 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_11_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c72b9d65915617021df6217902b914706bad5d6e4696cc1314e3decc8eb48dfa
+    bytes: 209368
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/254414/Perpres%20Nomor%2011%20Tahun%202019%20-%20Lamp.%20Bhs%20Indonesia.pdf
+    bpk_file_id: 254414
+    filename: Perpres Nomor 11 Tahun 2019 - Lamp. Bhs Indonesia.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_11_2019_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b7c2635a0577fbbbe3637a50d6557fb7d243000bd0494c76b17242c154f67f3c
+    bytes: 29159796
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/254416/Perpres%20Nomor%2011%20Tahun%202019%20-%20Lamp.%20Bhs%20Inggris.pdf
+    bpk_file_id: 254416
+    filename: Perpres Nomor 11 Tahun 2019 - Lamp. Bhs Inggris.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_11_2019_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 14d7b1ea3057f2b0fe5a198b0c38f99575da5a3d7d0ea3bb45d11b1ebbc3b8d1
+    bytes: 29737702
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

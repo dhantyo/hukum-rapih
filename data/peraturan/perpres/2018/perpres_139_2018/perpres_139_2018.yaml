@@ -1,0 +1,73 @@
+id: perpres_139_2018
+akn: /akn/id/act/perpres/2018/139
+type: perpres
+number: '139'
+year: 2018
+title: Peraturan Presiden Nomor 139 Tahun 2018 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Tenaga Nuklir Nasional
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Tenaga Nuklir Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2018-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/99849/perpres-no-139-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/90559/Perpres%20Nomor%20139%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_139_2018_2018-12-28
+  kind: asli
+  source: official
+  date: '2018-12-28'
+  date_basis: tanggal_penetapan
+  text: perpres_139_2018_2018-12-28.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cae06f0b5c0eb68a10e4441b433d530569cf8a72f31478bffe16c67c57ca8d78
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+    ocr_unknown_rate: 0.0056
+tanggal_pengundangan: '2018-12-28'
+tanggal_berlaku: '2018-12-28'
+lembaran_negara: 'LN.2018/NO.257, LL SETNEG : 7 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 99849
+  files:
+  - url: https://peraturan.bpk.go.id/Download/90559/Perpres%20Nomor%20139%20Tahun%202018.pdf
+    bpk_file_id: 90559
+    filename: Perpres Nomor 139 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_139_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cae06f0b5c0eb68a10e4441b433d530569cf8a72f31478bffe16c67c57ca8d78
+    bytes: 831642
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_104_2022
+      citation: PERPRES No. 104 Tahun 2022
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Riset dan Inovasi Nasional
+      url: https://peraturan.bpk.go.id/Details/221241/perpres-no-104-tahun-2022
+      note: null
+    Mencabut:
+    - id: perpres_130_2015
+      citation: PERPRES No. 130 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Tenaga Nuklir Nasional
+      url: https://peraturan.bpk.go.id/Details/41879/perpres-no-130-tahun-2015
+      note: null
+uji_materi: null

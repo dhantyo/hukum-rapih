@@ -1,0 +1,67 @@
+id: perpres_138_2018
+akn: /akn/id/act/perpres/2018/138
+type: perpres
+number: '138'
+year: 2018
+title: Peraturan Presiden Nomor 138 Tahun 2018 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Pengawas Obat dan Makanan
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Pengawas Obat dan Makanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/99847/perpres-no-138-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/90557/Perpres%20Nomor%20138%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_138_2018_2018-12-28
+  kind: asli
+  source: official
+  date: '2018-12-28'
+  date_basis: tanggal_penetapan
+  text: perpres_138_2018_2018-12-28.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7a37a0e7444771559bb451579fe5a2a453b78d0a3063189227e922806b3acbda
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+    ocr_unknown_rate: 0.0043
+tanggal_pengundangan: '2018-12-28'
+tanggal_berlaku: '2018-12-28'
+lembaran_negara: 'LN.2018/NO.256, LL SETNEG : 7 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 99847
+  files:
+  - url: https://peraturan.bpk.go.id/Download/90557/Perpres%20Nomor%20138%20Tahun%202018.pdf
+    bpk_file_id: 90557
+    filename: Perpres Nomor 138 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_138_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7a37a0e7444771559bb451579fe5a2a453b78d0a3063189227e922806b3acbda
+    bytes: 813025
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_167_2015
+      citation: PERPRES No. 167 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Pengawas Obat dan Makanan
+      url: https://peraturan.bpk.go.id/Details/41926/perpres-no-167-tahun-2015
+      note: null
+uji_materi: null

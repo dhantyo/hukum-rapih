@@ -1,0 +1,77 @@
+id: perpres_17_2019
+akn: /akn/id/act/perpres/2019/17
+type: perpres
+number: '17'
+year: 2019
+title: Peraturan Presiden Nomor 17 Tahun 2019 tentang Pengadaan Barang/Jasa Pemerintah
+  untuk Percepatan Pembangunan Kesejahteraan di Provinsi Papua dan Provinsi Papua
+  Barat
+tentang: Pengadaan Barang/Jasa Pemerintah untuk Percepatan Pembangunan Kesejahteraan
+  di Provinsi Papua dan Provinsi Papua Barat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-03-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/106016/perpres-no-17-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/96973/Perpres%20Nomor%2017%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_17_2019_2019-03-22
+  kind: asli
+  source: official
+  date: '2019-03-22'
+  date_basis: tanggal_penetapan
+  text: perpres_17_2019_2019-03-22.txt
+  pasal_count: 29
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bfbe660e7754bc7dd02e1401e2741e3de9ab55c9d81ff8f0c81160e74de89a2b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 22
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0058
+tanggal_pengundangan: '2019-03-28'
+tanggal_berlaku: '2019-03-28'
+lembaran_negara: 'LN.2019/NO.60, LL SETKAB : 25 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PROGRAM, RENCANA
+  PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 106016
+  files:
+  - url: https://peraturan.bpk.go.id/Download/96973/Perpres%20Nomor%2017%20Tahun%202019.pdf
+    bpk_file_id: 96973
+    filename: Perpres Nomor 17 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_17_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bfbe660e7754bc7dd02e1401e2741e3de9ab55c9d81ff8f0c81160e74de89a2b
+    bytes: 2478043
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_108_2025
+      citation: Perpres No. 108 Tahun 2025
+      tentang: Pengadaan Barang/Jasa Pemerintah dalam Rangka Percepatan Pembangunan
+        di Papua
+      url: https://peraturan.bpk.go.id/Details/338403/perpres-no-108-tahun-2025
+      note: null
+    Mencabut:
+    - id: perpres_84_2012
+      citation: PERPRES No. 84 Tahun 2012
+      tentang: Pengadaan Barang/jasa Pemerintah dalam Rangka Percepatan Pembangunan
+        Provinsi Papua dan Provinsi Papua Barat
+      url: https://peraturan.bpk.go.id/Details/41329/perpres-no-84-tahun-2012
+      note: null
+uji_materi: null

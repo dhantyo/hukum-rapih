@@ -1,0 +1,74 @@
+id: perpres_1_2019
+akn: /akn/id/act/perpres/2019/1
+type: perpres
+number: '1'
+year: 2019
+title: Peraturan Presiden Nomor 1 Tahun 2019 tentang Badan Nasional Penanggulangan
+  Bencana
+tentang: Badan Nasional Penanggulangan Bencana
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-01-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/100440/perpres-no-1-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/91061/Perpres%20Nomor%201%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_2019_2019-01-01
+  kind: asli
+  source: official
+  date: '2019-01-01'
+  date_basis: tanggal_penetapan
+  text: perpres_1_2019_2019-01-01.txt
+  pasal_count: 80
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 62bccf9352daf38524a4183a2ebdb9cc949b388de7bf551af4108b5acb58326d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 48
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.0137
+tanggal_pengundangan: '2019-01-08'
+tanggal_berlaku: '2019-01-08'
+lembaran_negara: 'LN.2019/NO.1, LL SETKAB : 25 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 100440
+  files:
+  - url: https://peraturan.bpk.go.id/Download/91061/Perpres%20Nomor%201%20Tahun%202019.pdf
+    bpk_file_id: 91061
+    filename: Perpres Nomor 1 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_1_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 62bccf9352daf38524a4183a2ebdb9cc949b388de7bf551af4108b5acb58326d
+    bytes: 1098633
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_29_2021
+      citation: PERPRES No. 29 Tahun 2021
+      tentang: Perubahan atas Peraturan Presiden Nomor 1 Tahun 2019 tentang Badan
+        Nasional Penanggulangan Bencana
+      url: https://peraturan.bpk.go.id/Details/166181/perpres-no-29-tahun-2021
+      note: null
+    Mencabut:
+    - id: perpres_8_2008
+      citation: PERPRES No. 8 Tahun 2008
+      tentang: Badan Nasional Penanggulangan Bencana
+      url: https://peraturan.bpk.go.id/Details/42195/perpres-no-8-tahun-2008
+      note: null
+uji_materi: null

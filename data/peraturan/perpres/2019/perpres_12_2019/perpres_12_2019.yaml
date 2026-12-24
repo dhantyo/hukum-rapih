@@ -1,0 +1,65 @@
+id: perpres_12_2019
+akn: /akn/id/act/perpres/2019/12
+type: perpres
+number: '12'
+year: 2019
+title: Peraturan Presiden Nomor 12 Tahun 2019 tentang Dana Abadi Pendidikan
+tentang: Dana Abadi Pendidikan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-02-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/106029/perpres-no-12-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/96990/Perpres%20Nomor%2012%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_12_2019_2019-02-18
+  kind: asli
+  source: official
+  date: '2019-02-18'
+  date_basis: tanggal_penetapan
+  text: perpres_12_2019_2019-02-18.txt
+  pasal_count: 15
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e4a31cb1a49720225be893de322493084089689f98fc4b0d45323e2b0e5c6989
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 14
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+    ocr_unknown_rate: 0.0087
+tanggal_pengundangan: '2019-02-20'
+tanggal_berlaku: '2019-02-20'
+lembaran_negara: 'LN.2019/NO.32, LL SETKAB : 12 HLM.'
+subjek: APBN - PENDIDIKAN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 106029
+  files:
+  - url: https://peraturan.bpk.go.id/Download/96990/Perpres%20Nomor%2012%20Tahun%202019.pdf
+    bpk_file_id: 96990
+    filename: Perpres Nomor 12 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_12_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e4a31cb1a49720225be893de322493084089689f98fc4b0d45323e2b0e5c6989
+    bytes: 2801014
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_111_2021
+      citation: PERPRES No. 111 Tahun 2021
+      tentang: Dana Abadi di Bidang Pendidikan
+      url: https://peraturan.bpk.go.id/Details/189813/perpres-no-111-tahun-2021
+      note: null
+uji_materi: null

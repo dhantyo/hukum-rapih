@@ -1,0 +1,73 @@
+id: perpres_135_2018
+akn: /akn/id/act/perpres/2018/135
+type: perpres
+number: '135'
+year: 2018
+title: Peraturan Presiden Nomor 135 Tahun 2018 tentang Perubahan atas Peraturan Presiden
+  Nomor 15 Tahun 2015 tentang Kementerian Pekerjaan Umum dan Perumahan Rakyat
+tentang: Perubahan atas Peraturan Presiden Nomor 15 Tahun 2015 tentang Kementerian
+  Pekerjaan Umum dan Perumahan Rakyat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2018-12-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/99843/perpres-no-135-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/90553/Perpres%20Nomor%20135%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_135_2018_2018-12-20
+  kind: asli
+  source: official
+  date: '2018-12-20'
+  date_basis: tanggal_penetapan
+  text: perpres_135_2018_2018-12-20.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0698a5daf4a9fc76d90c169fa3f0f8e81021c0bde151a5c19ec9eebdeaef50d5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9966
+    ocr_unknown_rate: 0.0
+tanggal_pengundangan: '2018-12-21'
+tanggal_berlaku: '2018-12-21'
+lembaran_negara: 'LN.2018/NO.249, LL SETNEG : 7 HLM.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 99843
+  files:
+  - url: https://peraturan.bpk.go.id/Download/90553/Perpres%20Nomor%20135%20Tahun%202018.pdf
+    bpk_file_id: 90553
+    filename: Perpres Nomor 135 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_135_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0698a5daf4a9fc76d90c169fa3f0f8e81021c0bde151a5c19ec9eebdeaef50d5
+    bytes: 505288
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_27_2020
+      citation: PERPRES No. 27 Tahun 2020
+      tentang: Kementerian Pekerjaan Umum dan Perumahan Rakyat
+      url: https://peraturan.bpk.go.id/Details/132020/perpres-no-27-tahun-2020
+      note: null
+    Mengubah:
+    - id: perpres_15_2015
+      citation: PERPRES No. 15 Tahun 2015
+      tentang: Kementerian Pekerjaan Umum Dan Perumahan Rakyat
+      url: https://peraturan.bpk.go.id/Details/41737/perpres-no-15-tahun-2015
+      note: null
+uji_materi: null

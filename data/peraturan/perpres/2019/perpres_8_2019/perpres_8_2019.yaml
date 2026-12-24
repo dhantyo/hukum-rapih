@@ -1,0 +1,61 @@
+id: perpres_8_2019
+akn: /akn/id/act/perpres/2019/8
+type: perpres
+number: '8'
+year: 2019
+title: Peraturan Presiden Nomor 8 Tahun 2019 tentang Rencana Induk Pencarian dan Pertolongan
+  Nasional Tahun 2019-2038
+tentang: Rencana Induk Pencarian dan Pertolongan Nasional Tahun 2019-2038
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-01-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/101624/perpres-no-8-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/92255/Perpres%20Nomor%208%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_8_2019_2019-01-25
+  kind: asli
+  source: official
+  date: '2019-01-25'
+  date_basis: tanggal_penetapan
+  text: perpres_8_2019_2019-01-25.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c0d5f44ffaf05581f462f5281cae5589d49979e30e643962ba2abab909654ec6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 40
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+    ocr_unknown_rate: 0.005
+tanggal_pengundangan: '2019-01-29'
+tanggal_berlaku: '2019-01-29'
+lembaran_negara: 'LN.2019/NO.19, LL SETKAB : 5 HLM.'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA - KEBIJAKAN
+  PEMERINTAH
+bpk:
+  id: 101624
+  files:
+  - url: https://peraturan.bpk.go.id/Download/92255/Perpres%20Nomor%208%20Tahun%202019.pdf
+    bpk_file_id: 92255
+    filename: Perpres Nomor 8 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_8_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c0d5f44ffaf05581f462f5281cae5589d49979e30e643962ba2abab909654ec6
+    bytes: 2787007
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,60 @@
+id: perpres_141_2018
+akn: /akn/id/act/perpres/2018/141
+type: perpres
+number: '141'
+year: 2018
+title: Peraturan Presiden Nomor 141 Tahun 2018 tentang Petunjuk Teknis Dana Alokasi
+  Khusus Fisik Tahun Anggaran 2019
+tentang: Petunjuk Teknis Dana Alokasi Khusus Fisik Tahun Anggaran 2019
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/99900/perpres-no-141-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/90608/Perpres%20Nomor%20141%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_141_2018_2018-12-31
+  kind: asli
+  source: official
+  date: '2018-12-31'
+  date_basis: tanggal_penetapan
+  text: perpres_141_2018_2018-12-31.txt
+  pasal_count: 15
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f6d8592ad503f2d08cbf665881816cf36cbc75e0fd76bc1fefd9f84a113070d5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 628
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.014
+tanggal_pengundangan: '2018-12-31'
+tanggal_berlaku: '2018-12-31'
+lembaran_negara: 'LN.2018/NO.271, LL SETKAB : 15 HLM.'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 99900
+  files:
+  - url: https://peraturan.bpk.go.id/Download/90608/Perpres%20Nomor%20141%20Tahun%202018.pdf
+    bpk_file_id: 90608
+    filename: Perpres Nomor 141 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_141_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f6d8592ad503f2d08cbf665881816cf36cbc75e0fd76bc1fefd9f84a113070d5
+    bytes: 13280344
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

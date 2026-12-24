@@ -1,0 +1,61 @@
+id: perpres_10_2019
+akn: /akn/id/act/perpres/2019/10
+type: perpres
+number: '10'
+year: 2019
+title: Peraturan Presiden Nomor 10 Tahun 2019 tentang Honorarium Pegawai di Lingkungan
+  Badan Pelaksana Otorita Borobudur
+tentang: Honorarium Pegawai di Lingkungan Badan Pelaksana Otorita Borobudur
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-02-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/101851/perpres-no-10-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/92518/Perpres%20Nomor%2010%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_10_2019_2019-02-01
+  kind: asli
+  source: official
+  date: '2019-02-01'
+  date_basis: tanggal_penetapan
+  text: perpres_10_2019_2019-02-01.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2dcf31110c763aae15deea4f2f4949bb84f39be47f49831de0b045d2505bc11a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9938
+    ocr_unknown_rate: 0.0058
+tanggal_pengundangan: '2019-02-11'
+tanggal_berlaku: '2019-02-11'
+lembaran_negara: 'LN.2019/NO.23, LL SETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 101851
+  files:
+  - url: https://peraturan.bpk.go.id/Download/92518/Perpres%20Nomor%2010%20Tahun%202019.pdf
+    bpk_file_id: 92518
+    filename: Perpres Nomor 10 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_10_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2dcf31110c763aae15deea4f2f4949bb84f39be47f49831de0b045d2505bc11a
+    bytes: 137503
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

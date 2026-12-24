@@ -1,0 +1,81 @@
+id: perpres_4_2019
+akn: /akn/id/act/perpres/2019/4
+type: perpres
+number: '4'
+year: 2019
+title: Peraturan Presiden Nomor 4 Tahun 2019 tentang Kedudukan Keuangan Ketua dan
+  Anggota Badan Pengawas Pemilihan Umum, Badan Pengawas Pemilihan Umum Provinsi, Badan
+  Pengawas Pemilihan Umum Kabupaten/Kota, dan Dewan Kehormatan Penyelenggara Pemilihan
+  Umum
+tentang: Kedudukan Keuangan Ketua dan Anggota Badan Pengawas Pemilihan Umum, Badan
+  Pengawas Pemilihan Umum Provinsi, Badan Pengawas Pemilihan Umum Kabupaten/Kota,
+  dan Dewan Kehormatan Penyelenggara Pemilihan Umum
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-01-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/100978/perpres-no-4-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/91590/Perpres%20Nomor%204%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_4_2019_2019-01-23
+  kind: asli
+  source: official
+  date: '2019-01-23'
+  date_basis: tanggal_penetapan
+  text: perpres_4_2019_2019-01-23.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5cbf4585aa58544a70db9484debab9732cbb3004c5cddd8094b202ddf937d657
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0032
+tanggal_pengundangan: '2019-01-28'
+tanggal_berlaku: '2019-01-28'
+lembaran_negara: 'LN.2019/NO.15, LL SETKAB : 5 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 100978
+  files:
+  - url: https://peraturan.bpk.go.id/Download/91590/Perpres%20Nomor%204%20Tahun%202019.pdf
+    bpk_file_id: 91590
+    filename: Perpres Nomor 4 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_4_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5cbf4585aa58544a70db9484debab9732cbb3004c5cddd8094b202ddf937d657
+    bytes: 356398
+    archive_url: null
+  status_peraturan:
+    Dicabut sebagian dengan:
+    - id: perpres_3_2024
+      citation: PERPRES No. 3 Tahun 2024
+      tentang: Kedudukan Keuangan Ketua dan Anggota Dewan Kehormatan Penyelenggara
+        Pemilihan Umum
+      url: https://peraturan.bpk.go.id/Details/274529/perpres-no-3-tahun-2024
+      note: Ketentuan mengenai kedudukan keuangan bagi Ketua dan Anggota DKPP dalam
+        Peraturan Presiden Nomor 4 Tahun 2019, dicabut dan dinyatakan tidak berlaku.
+    Mencabut:
+    - id: perpres_62_2017
+      citation: PERPRES No. 62 Tahun 2017
+      tentang: Kedudukan Keuangan Ketua dan Anggota Badan Pengawas Pemilihan Umum,
+        Ketua dan Anggota Badan Pengawas Pemilihan Umum Provinsi, dan Ketua dan Anggota
+        Dewan Kehormatan Penyelenggara Pemilihan Umum
+      url: https://peraturan.bpk.go.id/Details/73004/perpres-no-62-tahun-2017
+      note: null
+uji_materi: null

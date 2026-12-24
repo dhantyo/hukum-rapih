@@ -1,0 +1,75 @@
+id: perpres_137_2018
+akn: /akn/id/act/perpres/2018/137
+type: perpres
+number: '137'
+year: 2018
+title: Peraturan Presiden Nomor 137 Tahun 2018 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Lembaga Penerbangan dan Antariksa Nasional
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Lembaga Penerbangan dan Antariksa
+  Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2018-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/99845/perpres-no-137-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/90555/Perpres%20Nomor%20137%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_137_2018_2018-12-28
+  kind: asli
+  source: official
+  date: '2018-12-28'
+  date_basis: tanggal_penetapan
+  text: perpres_137_2018_2018-12-28.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b2fd61bc82cb6ecd6d91226b2e571484dc1de723534ae3e547956f5877cdd110
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0057
+tanggal_pengundangan: '2018-12-28'
+tanggal_berlaku: '2018-12-28'
+lembaran_negara: 'LN.2018/NO.255, LL SETNEG : 7 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 99845
+  files:
+  - url: https://peraturan.bpk.go.id/Download/90555/Perpres%20Nomor%20137%20Tahun%202018.pdf
+    bpk_file_id: 90555
+    filename: Perpres Nomor 137 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_137_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b2fd61bc82cb6ecd6d91226b2e571484dc1de723534ae3e547956f5877cdd110
+    bytes: 838602
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_104_2022
+      citation: PERPRES No. 104 Tahun 2022
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Riset dan Inovasi Nasional
+      url: https://peraturan.bpk.go.id/Details/221241/perpres-no-104-tahun-2022
+      note: null
+    Mencabut:
+    - id: perpres_161_2015
+      citation: PERPRES No. 161 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Lembaga Penerbangan dan Antariksa
+        Nasional
+      url: https://peraturan.bpk.go.id/Details/41920/perpres-no-161-tahun-2015
+      note: null
+uji_materi: null

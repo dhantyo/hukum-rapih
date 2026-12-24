@@ -1,0 +1,75 @@
+id: perpres_136_2018
+akn: /akn/id/act/perpres/2018/136
+type: perpres
+number: '136'
+year: 2018
+title: Peraturan Presiden Nomor 136 Tahun 2018 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Pendidikan dan Kebudayaan
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pendidikan dan Kebudayaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2018-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/99844/perpres-no-136-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/90554/Perpres%20Nomor%20136%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_136_2018_2018-12-28
+  kind: asli
+  source: official
+  date: '2018-12-28'
+  date_basis: tanggal_penetapan
+  text: perpres_136_2018_2018-12-28.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a8df7541f3d3a7f199304877fec361c8d878155027a2b483f4282ab9c176eacd
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+    ocr_unknown_rate: 0.0042
+tanggal_pengundangan: '2018-12-28'
+tanggal_berlaku: '2018-12-28'
+lembaran_negara: 'LN.2018/NO.254, LL SETNEG : 7 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 99844
+  files:
+  - url: https://peraturan.bpk.go.id/Download/90554/Perpres%20Nomor%20136%20Tahun%202018.pdf
+    bpk_file_id: 90554
+    filename: Perpres Nomor 136 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_136_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a8df7541f3d3a7f199304877fec361c8d878155027a2b483f4282ab9c176eacd
+    bytes: 851027
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_18_2025
+      citation: Perpres No. 18 Tahun 2025
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pendidikan Dasar
+        dan Menengah
+      url: https://peraturan.bpk.go.id/Details/316718/perpres-no-18-tahun-2025
+      note: null
+    Mencabut:
+    - id: perpres_151_2015
+      citation: PERPRES No. 151 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pendidikan dan
+        Kebudayaan
+      url: https://peraturan.bpk.go.id/Details/41910/perpres-no-151-tahun-2015
+      note: null
+uji_materi: null

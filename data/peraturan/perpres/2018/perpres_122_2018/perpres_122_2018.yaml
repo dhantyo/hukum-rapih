@@ -1,0 +1,67 @@
+id: perpres_122_2018
+akn: /akn/id/act/perpres/2018/122
+type: perpres
+number: '122'
+year: 2018
+title: Peraturan Presiden Nomor 122 Tahun 2018 tentang Tunjangan Kinerja Pegawai Di
+  Lingkungan Kementerian Perdagangan
+tentang: Tunjangan Kinerja Pegawai Di Lingkungan Kementerian Perdagangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-11-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/97849/perpres-no-122-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/88510/Perpres%20Nomor%20122%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_122_2018_2018-11-14
+  kind: asli
+  source: official
+  date: '2018-11-14'
+  date_basis: tanggal_penetapan
+  text: perpres_122_2018_2018-11-14.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6b6ead97f337a32a55b72e7fd6e05dcb2f2f26cfb41cfb14dd8a48a2ac719807
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+    ocr_unknown_rate: 0.0021
+tanggal_pengundangan: '2018-11-16'
+tanggal_berlaku: '2018-11-16'
+lembaran_negara: 'LN. 2018 /No. 216, LL Setkab : 8 Hlm'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 97849
+  files:
+  - url: https://peraturan.bpk.go.id/Download/88510/Perpres%20Nomor%20122%20Tahun%202018.pdf
+    bpk_file_id: 88510
+    filename: Perpres Nomor 122 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_122_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6b6ead97f337a32a55b72e7fd6e05dcb2f2f26cfb41cfb14dd8a48a2ac719807
+    bytes: 389285
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_135_2015
+      citation: PERPRES No. 135 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Perdagangan
+      url: https://peraturan.bpk.go.id/Details/41888/perpres-no-135-tahun-2015
+      note: null
+uji_materi: null

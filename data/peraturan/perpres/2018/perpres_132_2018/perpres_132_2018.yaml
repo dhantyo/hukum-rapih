@@ -1,0 +1,84 @@
+id: perpres_132_2018
+akn: /akn/id/act/perpres/2018/132
+type: perpres
+number: '132'
+year: 2018
+title: Peraturan Presiden Nomor 132 Tahun 2018 tentang Pengesahan Protocol 7 Customs
+  Transit System (Protokol 7 Sistem Transit Kepabeanan)
+tentang: Pengesahan Protocol 7 Customs Transit System (Protokol 7 Sistem Transit Kepabeanan)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-12-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/99163/perpres-no-132-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/89855/Perpres%20Nomor%20132%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_132_2018_2018-12-07
+  kind: asli
+  source: official
+  date: '2018-12-07'
+  date_basis: tanggal_penetapan
+  text: perpres_132_2018_2018-12-07.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fedd0480f0e506ea0e528fb535895edca84d27c7593429f745febd48b7d54c8a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9929
+    ocr_unknown_rate: 0.0067
+tanggal_pengundangan: '2018-12-10'
+tanggal_berlaku: '2018-12-10'
+lembaran_negara: 'LN.2018/NO.237, LL SETKAB : 3 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 99163
+  files:
+  - url: https://peraturan.bpk.go.id/Download/89855/Perpres%20Nomor%20132%20Tahun%202018.pdf
+    bpk_file_id: 89855
+    filename: Perpres Nomor 132 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_132_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fedd0480f0e506ea0e528fb535895edca84d27c7593429f745febd48b7d54c8a
+    bytes: 274433
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/89856/Perpres%20Nomor%20132%20Tahun%202018%20-%20Body%20Text%20.pdf
+    bpk_file_id: 89856
+    filename: Perpres Nomor 132 Tahun 2018 - Body Text .pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_132_2018_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2f883958a29b5a54f01bfd0acedfead800fe6b10da24b026495ea69fb5842eab
+    bytes: 92677
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/89858/Perpres%20Nomor%20132%20Tahun%202018%20-%20Lampiran%20Teknis.pdf
+    bpk_file_id: 89858
+    filename: Perpres Nomor 132 Tahun 2018 - Lampiran Teknis.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_132_2018_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1f3e13a8f42c7a8fc18a8412ee77d24dece87ee98d8904022636c64d24c58eef
+    bytes: 294803
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/262340/Perpres%20Nomor%20132%20Tahun%202018%20-%20CTC%20of%20Protocol%207.pdf
+    bpk_file_id: 262340
+    filename: Perpres Nomor 132 Tahun 2018 - CTC of Protocol 7.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_132_2018_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bc60a5af41e1d0c60be01c54fc21c6498a38a2baaedd187c2a7c6a19e3dc82dc
+    bytes: 7023858
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

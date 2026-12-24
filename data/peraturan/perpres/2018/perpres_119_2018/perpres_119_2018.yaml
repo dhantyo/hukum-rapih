@@ -1,0 +1,67 @@
+id: perpres_119_2018
+akn: /akn/id/act/perpres/2018/119
+type: perpres
+number: '119'
+year: 2018
+title: Peraturan Presiden Nomor 119 Tahun 2018 tentang Tunjangan Kinerja Pegawai Di
+  Lingkungan Kementerian Perhubungan
+tentang: Tunjangan Kinerja Pegawai Di Lingkungan Kementerian Perhubungan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-11-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/97852/perpres-no-119-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/88513/Perpres%20Nomor%20119%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_119_2018_2018-11-14
+  kind: asli
+  source: official
+  date: '2018-11-14'
+  date_basis: tanggal_penetapan
+  text: perpres_119_2018_2018-11-14.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 349011058b308a5a0d337facc25d43c2af14cae6d0c826f21edc308c8833a2fb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+    ocr_unknown_rate: 0.0021
+tanggal_pengundangan: '2018-11-16'
+tanggal_berlaku: '2018-11-16'
+lembaran_negara: 'LN. 2018 /No. 213, LL Setkab : 8 Hlm'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 97852
+  files:
+  - url: https://peraturan.bpk.go.id/Download/88513/Perpres%20Nomor%20119%20Tahun%202018.pdf
+    bpk_file_id: 88513
+    filename: Perpres Nomor 119 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_119_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 349011058b308a5a0d337facc25d43c2af14cae6d0c826f21edc308c8833a2fb
+    bytes: 389481
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_133_2015
+      citation: PERPRES No. 133 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Perhubungan
+      url: https://peraturan.bpk.go.id/Details/41886/perpres-no-133-tahun-2015
+      note: null
+uji_materi: null

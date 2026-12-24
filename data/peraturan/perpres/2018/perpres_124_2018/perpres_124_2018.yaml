@@ -1,0 +1,67 @@
+id: perpres_124_2018
+akn: /akn/id/act/perpres/2018/124
+type: perpres
+number: '124'
+year: 2018
+title: Peraturan Presiden Nomor 124 Tahun 2018 tentang Tunjangan Kinerja Pegawai Di
+  Lingkungan Kementerian Luar Negeri
+tentang: Tunjangan Kinerja Pegawai Di Lingkungan Kementerian Luar Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-11-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/97847/perpres-no-124-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/88508/Perpres%20Nomor%20124%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_124_2018_2018-11-14
+  kind: asli
+  source: official
+  date: '2018-11-14'
+  date_basis: tanggal_penetapan
+  text: perpres_124_2018_2018-11-14.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6cf91a8a3014b18b4dbb763be495aa6b748e5e7a1471e828ecc65ad2d2c0db00
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+    ocr_unknown_rate: 0.0041
+tanggal_pengundangan: '2018-11-16'
+tanggal_berlaku: '2018-11-16'
+lembaran_negara: 'LN. 2018 /No. 218, LL Setkab : 8 Hlm'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 97847
+  files:
+  - url: https://peraturan.bpk.go.id/Download/88508/Perpres%20Nomor%20124%20Tahun%202018.pdf
+    bpk_file_id: 88508
+    filename: Perpres Nomor 124 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_124_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6cf91a8a3014b18b4dbb763be495aa6b748e5e7a1471e828ecc65ad2d2c0db00
+    bytes: 383304
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_149_2015
+      citation: PERPRES No. 149 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Luar Negeri
+      url: https://peraturan.bpk.go.id/Details/41908/perpres-no-149-tahun-2015
+      note: null
+uji_materi: null
