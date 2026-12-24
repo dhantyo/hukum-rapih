@@ -1,0 +1,62 @@
+id: pp_136_1961
+akn: /akn/id/act/pp/1961/136
+type: pp
+number: '136'
+year: 1961
+title: Peraturan Pemerintah Nomor 136 Tahun 1961 tentang Pendirian Perusahaan Negara
+  Padalarang
+tentang: Pendirian Perusahaan Negara Padalarang
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74551/pp-no-136-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/65049/pp%20no%20136%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_136_1961_1961-04-17
+  kind: asli
+  source: official
+  date: '1961-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_136_1961_1961-04-17.txt
+  pasal_count: 26
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a907b95c6db69fad27ac131825ee0b16c21e283dec7415e3125e617aa0b6ca57
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-04-17'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/ 160, LL BPHN : 8 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 74551
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65049/pp%20no%20136%20tahun%201961.pdf
+    bpk_file_id: 65049
+    filename: pp no 136 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_136_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a907b95c6db69fad27ac131825ee0b16c21e283dec7415e3125e617aa0b6ca57
+    bytes: 31824
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_29_1991
+      citation: PP No. 29 Tahun 1991
+      tentang: Pengalihan Bentuk Perusahaan Negara Padalarang Menjadi Perusahaan Perseroan
+        (Persero)
+      url: https://peraturan.bpk.go.id/Details/58169/pp-no-29-tahun-1991
+      note: null
+uji_materi: null

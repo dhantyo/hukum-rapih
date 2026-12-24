@@ -1,0 +1,61 @@
+id: pp_151_1961
+akn: /akn/id/act/pp/1961/151
+type: pp
+number: '151'
+year: 1961
+title: Peraturan Pemerintah Nomor 151 Tahun 1961 tentang Pendirian Perusahaan Perkebunan
+  Negara Kesatuan Sumatera Utara IX
+tentang: Pendirian Perusahaan Perkebunan Negara Kesatuan Sumatera Utara IX
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-04-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74640/pp-no-151-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/65138/pp%20no%20151%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_151_1961_1961-04-26
+  kind: asli
+  source: official
+  date: '1961-04-26'
+  date_basis: tanggal_penetapan
+  text: pp_151_1961_1961-04-26.txt
+  pasal_count: 24
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 13ebc3f41d09fba6142696a8fa0dbf8b1fa2b824dccdbbd32664a94549e5a86d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-04-26'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/ 176, TLN No 2239, LL BPHN : 7 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 74640
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65138/pp%20no%20151%20tahun%201961.pdf
+    bpk_file_id: 65138
+    filename: pp no 151 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_151_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 13ebc3f41d09fba6142696a8fa0dbf8b1fa2b824dccdbbd32664a94549e5a86d
+    bytes: 35091
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_25_1963
+      citation: PP No. 25 Tahun 1963
+      tentang: Pendirian Perusahaan-Perusahaan Perkebunan Karet Negara
+      url: https://peraturan.bpk.go.id/Details/72157/pp-no-25-tahun-1963
+      note: null
+uji_materi: null

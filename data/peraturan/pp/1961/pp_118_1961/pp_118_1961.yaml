@@ -1,0 +1,63 @@
+id: pp_118_1961
+akn: /akn/id/act/pp/1961/118
+type: pp
+number: '118'
+year: 1961
+title: Peraturan Pemerintah Nomor 118 Tahun 1961 tentang Pendirian Perusahaan Negara
+  "Pelabuhan Daerah IV"
+tentang: Pendirian Perusahaan Negara "Pelabuhan Daerah IV"
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73115/pp-no-118-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63607/pp%20no%20118%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_118_1961_1961-04-17
+  kind: asli
+  source: official
+  date: '1961-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_118_1961_1961-04-17.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ee2d23b95362dfe99c91a97150e914bc52dc23e3bde64f369db4f4435b2c9a89
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-04-17'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/ 142, LL BPHN : 8 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - TRANSPORTASI DARAT
+  / LAUT / UDARA
+bpk:
+  id: 73115
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63607/pp%20no%20118%20tahun%201961.pdf
+    bpk_file_id: 63607
+    filename: pp no 118 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_118_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ee2d23b95362dfe99c91a97150e914bc52dc23e3bde64f369db4f4435b2c9a89
+    bytes: 33808
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_18_1969
+      citation: PP No. 18 Tahun 1969
+      tentang: Pembubaran Perusahaan-Perusahaan Negara Pelabuhan Dan Pengalihan Pembinaannya
+        Ke Dalam Organisasi Pembinaan Pelabuhan
+      url: https://peraturan.bpk.go.id/Details/70222/pp-no-18-tahun-1969
+      note: null
+uji_materi: null

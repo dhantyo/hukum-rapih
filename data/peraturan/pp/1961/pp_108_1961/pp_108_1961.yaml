@@ -1,0 +1,62 @@
+id: pp_108_1961
+akn: /akn/id/act/pp/1961/108
+type: pp
+number: '108'
+year: 1961
+title: Peraturan Pemerintah Nomor 108 Tahun 1961 tentang Pendirian Perusahaan Negara
+  "Jakarta Lloyd"
+tentang: Pendirian Perusahaan Negara "Jakarta Lloyd"
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73062/pp-no-108-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63558/pp%20no%20108%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_108_1961_1961-04-17
+  kind: asli
+  source: official
+  date: '1961-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_108_1961_1961-04-17.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1af46d36171a69392e2eb6bff44d132287a71a191efb9b1c118d88511c411dd4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-04-17'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/ 132, LL BPHN : 8 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 73062
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63558/pp%20no%20108%20tahun%201961.pdf
+    bpk_file_id: 63558
+    filename: pp no 108 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_108_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1af46d36171a69392e2eb6bff44d132287a71a191efb9b1c118d88511c411dd4
+    bytes: 23383
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_20_1974
+      citation: PP No. 20 Tahun 1974
+      tentang: Pengalihan Bentuk Perusahaan Negara "Djakarta Lloyd" Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/67921/pp-no-20-tahun-1974
+      note: null
+uji_materi: null

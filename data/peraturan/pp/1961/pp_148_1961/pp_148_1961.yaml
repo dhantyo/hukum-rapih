@@ -1,0 +1,61 @@
+id: pp_148_1961
+akn: /akn/id/act/pp/1961/148
+type: pp
+number: '148'
+year: 1961
+title: Peraturan Pemerintah Nomor 148 Tahun 1961 tentang Pendirian Perusahaan Perkebunan
+  Negara Kesatuan Sumatera Utara VI
+tentang: Pendirian Perusahaan Perkebunan Negara Kesatuan Sumatera Utara VI
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-04-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74588/pp-no-148-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/77525/pp%20No.148%20Tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_148_1961_1961-04-26
+  kind: asli
+  source: official
+  date: '1961-04-26'
+  date_basis: tanggal_penetapan
+  text: pp_148_1961_1961-04-26.txt
+  pasal_count: 24
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f52537344de01b8f7e0e76919f8072491d4e3af177ae41210799a19693b235e7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+tanggal_pengundangan: '1961-04-26'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/ 173, TLN No 2236, LL BPHN : 5 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 74588
+  files:
+  - url: https://peraturan.bpk.go.id/Download/77525/pp%20No.148%20Tahun%201961.pdf
+    bpk_file_id: 77525
+    filename: pp No.148 Tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_148_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f52537344de01b8f7e0e76919f8072491d4e3af177ae41210799a19693b235e7
+    bytes: 46903
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_27_1963
+      citation: PP No. 27 Tahun 1963
+      tentang: Pendirian Perusahaan-Perusahaan Perkebunan Negara Aneka Tanaman
+      url: https://peraturan.bpk.go.id/Details/72163/pp-no-27-tahun-1963
+      note: null
+uji_materi: null

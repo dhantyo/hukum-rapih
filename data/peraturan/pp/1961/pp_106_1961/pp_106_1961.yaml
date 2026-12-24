@@ -1,0 +1,65 @@
+id: pp_106_1961
+akn: /akn/id/act/pp/1961/106
+type: pp
+number: '106'
+year: 1961
+title: Peraturan Pemerintah Nomor 106 Tahun 1961 tentang Pendirian Perusahaan Negara
+  Bisma
+tentang: Pendirian Perusahaan Negara Bisma
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74542/pp-no-106-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/76711/PP%20Nomor%20106%20Tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_106_1961_1961-04-17
+  kind: asli
+  source: official
+  date: '1961-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_106_1961_1961-04-17.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2117fbf0d8a995e99ced794709e4e0da0ba04dbd23759f193e5f79bffad35472
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-04-17'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/ 130 LL BPHN : 8 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 74542
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76711/PP%20Nomor%20106%20Tahun%201961.pdf
+    bpk_file_id: 76711
+    filename: PP Nomor 106 Tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_106_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2117fbf0d8a995e99ced794709e4e0da0ba04dbd23759f193e5f79bffad35472
+    bytes: 23550
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_53_1963
+      citation: PP No. 53 Tahun 1963
+      tentang: Pembubaran Badan Pimpinan Umum Pelabuhan, Badan Pimpinan Umum Maritim
+        dan Badan Pimpinan Umum Pelayaran Niaga, Termaksud dalam Peraturan Pemerintah
+        No. 104, No. 105, dan No. 106 Tahun 1961
+      url: https://peraturan.bpk.go.id/Details/72328/pp-no-53-tahun-1963
+      note: null
+uji_materi: null
