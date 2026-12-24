@@ -1,0 +1,72 @@
+id: pp_61_1958
+akn: /akn/id/act/pp/1958/61
+type: pp
+number: '61'
+year: 1958
+title: Peraturan Pemerintah Nomor 61 Tahun 1958 tentang Mengubah Peraturan Pemerintah
+  No. 35 Tahun 1957 (Lembaran Negara 1957 No. 89) Tentang Pemberian Tunjangan Kemahalan
+  Umum
+tentang: Mengubah Peraturan Pemerintah No. 35 Tahun 1957 (Lembaran Negara 1957 No.
+  89) Tentang Pemberian Tunjangan Kemahalan Umum
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-12-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76632/pp-no-61-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67528/PP%20No.%20061%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_1958_1958-12-05
+  kind: asli
+  source: official
+  date: '1958-12-05'
+  date_basis: tanggal_penetapan
+  text: pp_61_1958_1958-12-05.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ab09355bd199ac4e4ae9987a93ca5752c0b32ff0303ab5079895271778f3feb7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-12-09'
+tanggal_berlaku: '1958-10-01'
+lembaran_negara: 'LN. 1958/No. 147, TLN. No. 1676, LLBPHN : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 76632
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67528/PP%20No.%20061%20Tahun%201958.pdf
+    bpk_file_id: 67528
+    filename: PP No. 061 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_61_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ab09355bd199ac4e4ae9987a93ca5752c0b32ff0303ab5079895271778f3feb7
+    bytes: 28517
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_7_1959
+      citation: PP No. 7 Tahun 1959
+      tentang: Kenaikan Gaji Pokok Menurut "P.G.P.N. 1955" Serta Perubahan dan Penghapusan
+        Beberapa Jenis Tunjangan Bagi Pegawai Negeri dan Pemberian Tambahan Penghasilan
+        kepada Bekas Pegawai Negeri, Janda dan/atau Tunjangan yang Bersifat Pensiun
+      url: https://peraturan.bpk.go.id/Details/75712/pp-no-7-tahun-1959
+      note: null
+    Mengubah:
+    - id: pp_35_1957
+      citation: PP No. 35 Tahun 1957
+      tentang: Pemberian Tunjangan Kemahalan Umum
+      url: https://peraturan.bpk.go.id/Details/76731/pp-no-35-tahun-1957
+      note: null
+uji_materi: null

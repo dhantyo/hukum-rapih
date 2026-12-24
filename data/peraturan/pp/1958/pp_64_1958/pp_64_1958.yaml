@@ -1,0 +1,61 @@
+id: pp_64_1958
+akn: /akn/id/act/pp/1958/64
+type: pp
+number: '64'
+year: 1958
+title: Peraturan Pemerintah Nomor 64 Tahun 1958 tentang Badan Koordinasi Inteligence
+tentang: Badan Koordinasi Inteligence
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1958-12-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76637/pp-no-64-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67533/PP%20No.%20064%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_64_1958_1958-12-05
+  kind: asli
+  source: official
+  date: '1958-12-05'
+  date_basis: tanggal_penetapan
+  text: pp_64_1958_1958-12-05.txt
+  pasal_count: 10
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c38159990dbc9414a6668dd3f95da89bc4e1ec185a911b36e2378e55072f7f69
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-12-16'
+tanggal_berlaku: '1958-12-16'
+lembaran_negara: 'LN. 1958/No. 150, LLBPHN : 3 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 76637
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67533/PP%20No.%20064%20Tahun%201958.pdf
+    bpk_file_id: 67533
+    filename: PP No. 064 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_64_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c38159990dbc9414a6668dd3f95da89bc4e1ec185a911b36e2378e55072f7f69
+    bytes: 30356
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_8_1959
+      citation: PERPRES No. 8 Tahun 1959
+      tentang: Badan Pusat Intelligence
+      url: https://peraturan.bpk.go.id/Details/69316/perpres-no-8-tahun-1959
+      note: null
+uji_materi: null

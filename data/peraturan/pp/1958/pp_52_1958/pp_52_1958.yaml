@@ -1,0 +1,68 @@
+id: pp_52_1958
+akn: /akn/id/act/pp/1958/52
+type: pp
+number: '52'
+year: 1958
+title: Peraturan Pemerintah Nomor 52 Tahun 1958 tentang Ikatan Dinas dan Kedudukan
+  Hukum Militer Sukarela
+tentang: Ikatan Dinas dan Kedudukan Hukum Militer Sukarela
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1958-09-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76604/pp-no-52-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67499/PP%20No.%20052%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_52_1958_1958-09-15
+  kind: asli
+  source: official
+  date: '1958-09-15'
+  date_basis: tanggal_penetapan
+  text: pp_52_1958_1958-09-15.txt
+  pasal_count: 35
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 117203b78568fb878cb1b9b3bedc8083ed2421e1d15b0df1a5903031be05f5ec
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 1
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-09-29'
+tanggal_berlaku: '1958-09-29'
+lembaran_negara: 'LN. 1958/No. 130, TLN. No. 1662, LLBPHN : 15 HLM'
+bpk:
+  id: 76604
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67499/PP%20No.%20052%20Tahun%201958.pdf
+    bpk_file_id: 67499
+    filename: PP No. 052 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_52_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 117203b78568fb878cb1b9b3bedc8083ed2421e1d15b0df1a5903031be05f5ec
+    bytes: 123840
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_6_1990
+      citation: PP No. 6 Tahun 1990
+      tentang: Administrasi Prajurit Angkatan Bersenjata Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/58537/pp-no-6-tahun-1990
+      note: null
+    Mencabut:
+    - id: pp_3_1958
+      citation: PP No. 3 Tahun 1958
+      tentang: Pemberhentian Militer Sukarela dari Dinas Tentara
+      url: https://peraturan.bpk.go.id/Details/76184/pp-no-3-tahun-1958
+      note: null
+uji_materi: null

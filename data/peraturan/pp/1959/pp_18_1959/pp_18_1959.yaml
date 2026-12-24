@@ -1,0 +1,56 @@
+id: pp_18_1959
+akn: /akn/id/act/pp/1959/18
+type: pp
+number: '18'
+year: 1959
+title: Peraturan Pemerintah Nomor 18 Tahun 1959 tentang Penentuan Perusahaan Listrik
+  dan/atau Gas Milik Belanda yang dikenakan Nasionalisasi
+tentang: Penentuan Perusahaan Listrik dan/atau Gas Milik Belanda yang dikenakan Nasionalisasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-05-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75739/pp-no-18-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66480/PP%20No%20018%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1959_1959-05-02
+  kind: asli
+  source: official
+  date: '1959-05-02'
+  date_basis: tanggal_penetapan
+  text: pp_18_1959_1959-05-02.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 547c903de580f46df745b02717b4c7355d195d7976236563a0acd58ca19826d7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1959-05-20'
+tanggal_berlaku: '1957-12-03'
+lembaran_negara: 'LN. 1959/No. 30, TLN. No. 1763, LLBPHN : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERTAMBANGAN MIGAS,
+  MINERAL DAN ENERGI
+bpk:
+  id: 75739
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66480/PP%20No%20018%20Tahun%201959.pdf
+    bpk_file_id: 66480
+    filename: PP No 018 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_18_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 547c903de580f46df745b02717b4c7355d195d7976236563a0acd58ca19826d7
+    bytes: 43358
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

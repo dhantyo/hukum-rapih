@@ -1,0 +1,55 @@
+id: pp_25_1959
+akn: /akn/id/act/pp/1959/25
+type: pp
+number: '25'
+year: 1959
+title: Peraturan Pemerintah Nomor 25 Tahun 1959 tentang Pelaksanaan Undang-Undang
+  No. 10 Tahun 1959 Tentang Pembatalan Hak-Hak Pertambangan
+tentang: Pelaksanaan Undang-Undang No. 10 Tahun 1959 Tentang Pembatalan Hak-Hak Pertambangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-06-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75777/pp-no-25-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66525/PP%20No%20025%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_1959_1959-06-26
+  kind: asli
+  source: official
+  date: '1959-06-26'
+  date_basis: tanggal_penetapan
+  text: pp_25_1959_1959-06-26.txt
+  pasal_count: 8
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5edc7038edd09c7bd2d64675745856b07ccbeae63cd1cadeeb76d0a7c3a60d83
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-07-01'
+tanggal_berlaku: '1959-07-01'
+lembaran_negara: 'LN. 1959/No. 40, TLN. No. 1772, LLBPHN : 5 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 75777
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66525/PP%20No%20025%20Tahun%201959.pdf
+    bpk_file_id: 66525
+    filename: PP No 025 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_25_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5edc7038edd09c7bd2d64675745856b07ccbeae63cd1cadeeb76d0a7c3a60d83
+    bytes: 43152
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

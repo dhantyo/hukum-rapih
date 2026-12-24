@@ -1,0 +1,55 @@
+id: pp_17_1959
+akn: /akn/id/act/pp/1959/17
+type: pp
+number: '17'
+year: 1959
+title: Peraturan Pemerintah Nomor 17 Tahun 1959 tentang Pengeluaran Kertas Perbendaharaan
+  untuk Tahun 1959
+tentang: Pengeluaran Kertas Perbendaharaan untuk Tahun 1959
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75737/pp-no-17-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66478/PP%20No%20017%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1959_1959-04-17
+  kind: asli
+  source: official
+  date: '1959-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_17_1959_1959-04-17.txt
+  pasal_count: 11
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ac2e3ef2be875cce8681944d92ab8e2dd10341a041e0f431e681f2a8c8e12983
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-04-30'
+tanggal_berlaku: '1959-01-01'
+lembaran_negara: 'LN. 1959/N0. 29, TLN. No. 1762, LLBPHN : 4 HLM'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 75737
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66478/PP%20No%20017%20Tahun%201959.pdf
+    bpk_file_id: 66478
+    filename: PP No 017 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_17_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ac2e3ef2be875cce8681944d92ab8e2dd10341a041e0f431e681f2a8c8e12983
+    bytes: 35965
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

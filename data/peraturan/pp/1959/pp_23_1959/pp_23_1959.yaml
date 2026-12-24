@@ -1,0 +1,56 @@
+id: pp_23_1959
+akn: /akn/id/act/pp/1959/23
+type: pp
+number: '23'
+year: 1959
+title: Peraturan Pemerintah Nomor 23 Tahun 1959 tentang Peraturan Ujian Negara Untuk
+  Memperoleh Gelar Universiter Bagi Mahasiswa Perguruan Tinggi Swasta
+tentang: Peraturan Ujian Negara Untuk Memperoleh Gelar Universiter Bagi Mahasiswa
+  Perguruan Tinggi Swasta
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75774/pp-no-23-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/75932/PP%20No%20023%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1959_1959-05-26
+  kind: asli
+  source: official
+  date: '1959-05-26'
+  date_basis: tanggal_penetapan
+  text: pp_23_1959_1959-05-26.txt
+  pasal_count: 15
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a5d356a30fd3a2611fd2b1a639991ccf23d6436c5f36cfeb82c019b5f095af97
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-06-09'
+tanggal_berlaku: '1959-05-26'
+lembaran_negara: 'LN. 1959/No. 37, TLN. No. 1770, LLBPHN : 5 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 75774
+  files:
+  - url: https://peraturan.bpk.go.id/Download/75932/PP%20No%20023%20Tahun%201959.pdf
+    bpk_file_id: 75932
+    filename: PP No 023 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_23_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a5d356a30fd3a2611fd2b1a639991ccf23d6436c5f36cfeb82c019b5f095af97
+    bytes: 46135
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

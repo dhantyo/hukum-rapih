@@ -1,0 +1,71 @@
+id: pp_47_1958
+akn: /akn/id/act/pp/1958/47
+type: pp
+number: '47'
+year: 1958
+title: Peraturan Pemerintah Nomor 47 Tahun 1958 tentang Pengubahan Peraturan Pemerintah
+  No. 7 Tahun 1958 (Lembaran Negara Tahun 1958 No. 11) Tentang Dewan Bahan Makanan
+tentang: Pengubahan Peraturan Pemerintah No. 7 Tahun 1958 (Lembaran Negara Tahun 1958
+  No. 11) Tentang Dewan Bahan Makanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1958-07-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76503/pp-no-47-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67391/PP%20No.%20047%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_1958_1958-07-25
+  kind: asli
+  source: official
+  date: '1958-07-25'
+  date_basis: tanggal_penetapan
+  text: pp_47_1958_1958-07-25.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2f3efc99c7f5c867f06ea96b13d6e2e22a64dee72eb17f155a8544f70829900e
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-07-31'
+tanggal_berlaku: '1958-07-01'
+lembaran_negara: 'LN. 1958/No. 110, LLBPHN : 2 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 76503
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67391/PP%20No.%20047%20Tahun%201958.pdf
+    bpk_file_id: 67391
+    filename: PP No. 047 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_47_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2f3efc99c7f5c867f06ea96b13d6e2e22a64dee72eb17f155a8544f70829900e
+    bytes: 22596
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_8_1960
+      citation: PERPRES No. 8 Tahun 1960
+      tentang: Dewan Bahan Makanan
+      url: https://peraturan.bpk.go.id/Details/69342/perpres-no-8-tahun-1960
+      note: null
+    Mengubah:
+    - id: pp_7_1958
+      citation: PP No. 7 Tahun 1958
+      tentang: Dewan Bahan Makanan
+      url: https://peraturan.bpk.go.id/Details/76243/pp-no-7-tahun-1958
+      note: null
+uji_materi: null

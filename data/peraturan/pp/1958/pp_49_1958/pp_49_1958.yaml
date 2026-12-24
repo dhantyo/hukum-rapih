@@ -1,0 +1,55 @@
+id: pp_49_1958
+akn: /akn/id/act/pp/1958/49
+type: pp
+number: '49'
+year: 1958
+title: Peraturan Pemerintah Nomor 49 Tahun 1958 tentang Mengadakan Jabatan Sekretaris
+  Kementerian Urusan Veteran Republik Indonesia
+tentang: Mengadakan Jabatan Sekretaris Kementerian Urusan Veteran Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-08-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76510/pp-no-49-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67398/PP%20No.%20049%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_49_1958_1958-08-27
+  kind: asli
+  source: official
+  date: '1958-08-27'
+  date_basis: tanggal_penetapan
+  text: pp_49_1958_1958-08-27.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 709bd2ea9b1ef7cf23ce43b3351500a01eb0d223259fac81e8295f255e3d01b2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-09-02'
+tanggal_berlaku: '1958-08-01'
+lembaran_negara: 'LN. 1958/No. 121, LLBPHN : 2 HLM'
+subjek: PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN
+bpk:
+  id: 76510
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67398/PP%20No.%20049%20Tahun%201958.pdf
+    bpk_file_id: 67398
+    filename: PP No. 049 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_49_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 709bd2ea9b1ef7cf23ce43b3351500a01eb0d223259fac81e8295f255e3d01b2
+    bytes: 25678
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

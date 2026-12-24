@@ -1,0 +1,54 @@
+id: pp_6_1959
+akn: /akn/id/act/pp/1959/6
+type: pp
+number: '6'
+year: 1959
+title: Peraturan Pemerintah Nomor 6 Tahun 1959 tentang Pendirian Institut Teknologi
+tentang: Pendirian Institut Teknologi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-02-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75711/pp-no-6-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66431/PP%20No%20006%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1959_1959-02-28
+  kind: asli
+  source: official
+  date: '1959-02-28'
+  date_basis: tanggal_penetapan
+  text: pp_6_1959_1959-02-28.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4fffe55d20578851b7ada008ec5231d6396baedbc02036db041d2e79e6b50f93
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-02-28'
+tanggal_berlaku: '1959-02-28'
+lembaran_negara: 'LN. 1959/No. 9, TLN. No. 1733, LLBPHN : 2 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - PENDIDIKAN
+bpk:
+  id: 75711
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66431/PP%20No%20006%20Tahun%201959.pdf
+    bpk_file_id: 66431
+    filename: PP No 006 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_6_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4fffe55d20578851b7ada008ec5231d6396baedbc02036db041d2e79e6b50f93
+    bytes: 30851
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

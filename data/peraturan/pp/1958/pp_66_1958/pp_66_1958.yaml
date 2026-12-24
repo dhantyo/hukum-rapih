@@ -1,0 +1,63 @@
+id: pp_66_1958
+akn: /akn/id/act/pp/1958/66
+type: pp
+number: '66'
+year: 1958
+title: Peraturan Pemerintah Nomor 66 Tahun 1958 tentang Pengawasan dan Penyaluran
+  Pengusahaan Minyak Bumi
+tentang: Pengawasan dan Penyaluran Pengusahaan Minyak Bumi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1958-12-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76641/pp-no-66-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67537/PP%20No.%20066%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_66_1958_1958-12-24
+  kind: asli
+  source: official
+  date: '1958-12-24'
+  date_basis: tanggal_penetapan
+  text: pp_66_1958_1958-12-24.txt
+  pasal_count: 8
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 47ea71b465373a54b8bbda63484960f00e38a06a6f8fcc72c47d0449267518bc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-12-27'
+tanggal_berlaku: '1959-01-01'
+lembaran_negara: 'LN. 1958/ No. 155, TLN. No. 1683, LLBPHN : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERTAMBANGAN MIGAS,
+  MINERAL DAN ENERGI
+bpk:
+  id: 76641
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67537/PP%20No.%20066%20Tahun%201958.pdf
+    bpk_file_id: 67537
+    filename: PP No. 066 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_66_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 47ea71b465373a54b8bbda63484960f00e38a06a6f8fcc72c47d0449267518bc
+    bytes: 32615
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_2_1962
+      citation: PP No. 2 Tahun 1962
+      tentang: Pencabutan Peraturan Pemerintah No. 66 Tahun 1958 tentang Pengawasan
+        dan Penyaluran Pengusahaan Minyak Bumi
+      url: https://peraturan.bpk.go.id/Details/72334/pp-no-2-tahun-1962
+      note: null
+uji_materi: null

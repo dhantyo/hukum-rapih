@@ -1,0 +1,77 @@
+id: pp_53_1958
+akn: /akn/id/act/pp/1958/53
+type: pp
+number: '53'
+year: 1958
+title: Peraturan Pemerintah Nomor 53 Tahun 1958 tentang Mengubah/Menambah Peraturan
+  Pemerintah No. 41 Tahun 1954 (Lembaran-Negara Tahun 1954 No. 72) Pensiun Onderstand.
+  Penambahan dan Pengubahan.
+tentang: Mengubah/Menambah Peraturan Pemerintah No. 41 Tahun 1954 (Lembaran-Negara
+  Tahun 1954 No. 72) Pensiun Onderstand. Penambahan dan Pengubahan.
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1958-09-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76607/pp-no-53-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67502/PP%20No.%20053%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_1958_1958-09-20
+  kind: asli
+  source: official
+  date: '1958-09-20'
+  date_basis: tanggal_penetapan
+  text: pp_53_1958_1958-09-20.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 338da0860bfc32301abf677f5a1505ae173d41d968d764902d3e71e54671b2c4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-10-02'
+tanggal_berlaku: '1952-10-01'
+lembaran_negara: 'LN. 1958/No. 132, TLN. No. 1664, LLBPHN : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 76607
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67502/PP%20No.%20053%20Tahun%201958.pdf
+    bpk_file_id: 67502
+    filename: PP No. 053 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_53_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 338da0860bfc32301abf677f5a1505ae173d41d968d764902d3e71e54671b2c4
+    bytes: 34008
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_53_1960
+      citation: PP No. 53 Tahun 1960
+      tentang: Penetapan Berlakunya Peraturan Pemerintah No. 2 Tahun 1951 (Lembaran
+        Negara Tahun 1951 No. 5) Tentang Pemberian Pensiun Kepada Janda dan Onderstan
+        kepada Anak-Anak Yatim/Piatu dari Para Anggota Angkatan Perang Republik Indonesia
+        yang Berulang Kali Telah diubah dan ditambah, Terakhir dengan Peraturan Pemerintah
+        No. 40 Tahun 1956 (Lembaran Negara Tahun 1956 No. 84) Bagi Para Janda Anggota
+        Tentara Nasional Indonesia (Darat/Laut/Udara) Yang Meninggal Dunia Sebelum
+        Tahun 1950
+      url: https://peraturan.bpk.go.id/Details/75298/pp-no-53-tahun-1960
+      note: null
+    Mengubah:
+    - id: pp_41_1954
+      citation: PP No. 41 Tahun 1954
+      tentang: Kenaikan Pensiun dan Onderstand yang diberikan Kepada Para Bekas Anggota
+        Tentara Angkatan Perang dan Sebagainya
+      url: https://peraturan.bpk.go.id/Details/77595/pp-no-41-tahun-1954
+      note: null
+uji_materi: null

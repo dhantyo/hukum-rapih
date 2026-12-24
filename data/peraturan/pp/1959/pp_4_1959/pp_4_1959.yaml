@@ -1,0 +1,55 @@
+id: pp_4_1959
+akn: /akn/id/act/pp/1959/4
+type: pp
+number: '4'
+year: 1959
+title: Peraturan Pemerintah Nomor 4 Tahun 1959 tentang Penentuan Perusahaan Pertanian/Perkebunan
+  Tembakau Milik Belanda
+tentang: Penentuan Perusahaan Pertanian/Perkebunan Tembakau Milik Belanda
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-02-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75705/pp-no-4-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66424/PP%20No%20004%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1959_1959-02-23
+  kind: asli
+  source: official
+  date: '1959-02-23'
+  date_basis: tanggal_penetapan
+  text: pp_4_1959_1959-02-23.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eaa1f9a0b88a60de281496c80c5b3a2ec213a43ddb322207f00f8ddf9ae81613
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-02-23'
+tanggal_berlaku: '1957-12-03'
+lembaran_negara: 'LN. 1959/No. 7, TLN. No. 1732, LLBPHN : 4 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 75705
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66424/PP%20No%20004%20Tahun%201959.pdf
+    bpk_file_id: 66424
+    filename: PP No 004 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_4_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eaa1f9a0b88a60de281496c80c5b3a2ec213a43ddb322207f00f8ddf9ae81613
+    bytes: 34523
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

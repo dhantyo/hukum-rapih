@@ -1,0 +1,62 @@
+id: pp_13_1959
+akn: /akn/id/act/pp/1959/13
+type: pp
+number: '13'
+year: 1959
+title: Peraturan Pemerintah Nomor 13 Tahun 1959 tentang Pengubahan Peraturan Pemerintah
+  No. 56 Tahun 1958 Tentang Pokok-Pokok Penyelenggaraan Transmigrasi
+tentang: Pengubahan Peraturan Pemerintah No. 56 Tahun 1958 Tentang Pokok-Pokok Penyelenggaraan
+  Transmigrasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75730/pp-no-13-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66450/PP%20No%20013%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1959_1959-04-17
+  kind: asli
+  source: official
+  date: '1959-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_13_1959_1959-04-17.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7e672d583e33c7d632feed7a56f3737718f555679be15221bf900be4f85540b2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-04-25'
+tanggal_berlaku: '1958-10-22'
+lembaran_negara: 'LN. 1959/No. 25, LLBPHN : 2 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 75730
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66450/PP%20No%20013%20Tahun%201959.pdf
+    bpk_file_id: 66450
+    filename: PP No 013 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_13_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7e672d583e33c7d632feed7a56f3737718f555679be15221bf900be4f85540b2
+    bytes: 25626
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_56_1958
+      citation: PP No. 56 Tahun 1958
+      tentang: Pokok-Pokok Penyelenggaraan Transmigrasi
+      url: https://peraturan.bpk.go.id/Details/76619/pp-no-56-tahun-1958
+      note: null
+uji_materi: null
