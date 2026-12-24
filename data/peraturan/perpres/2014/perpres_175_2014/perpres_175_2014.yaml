@@ -1,0 +1,61 @@
+id: perpres_175_2014
+akn: /akn/id/act/perpres/2014/175
+type: perpres
+number: '175'
+year: 2014
+title: Peraturan Presiden Nomor 175 Tahun 2014 tentang Pendidikan dan Pelatihan Terpadu
+  Bagi Penegak Hukum dan Pihak Terkait Mengenai Sistem Peradilan Pidana Anak
+tentang: Pendidikan dan Pelatihan Terpadu Bagi Penegak Hukum dan Pihak Terkait Mengenai
+  Sistem Peradilan Pidana Anak
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-12-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41694/perpres-no-175-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/257215/Perpres%20Nomor%20175%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_175_2014_2014-12-01
+  kind: asli
+  source: official
+  date: '2014-12-01'
+  date_basis: tanggal_penetapan
+  text: perpres_175_2014_2014-12-01.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2124aa5511b114e64aebe74d2e4d0fbfc42af8e31d66cf9509c9312362a3fc61
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0061
+tanggal_pengundangan: '2014-12-03'
+tanggal_berlaku: '2014-12-03'
+lembaran_negara: 'LN.2014/NO.372, LL SETKAB : 6 HLM.'
+subjek: HAK ASASI MANUSIA - HUKUM ACARA DAN PERADILAN - PENDIDIKAN
+bpk:
+  id: 41694
+  files:
+  - url: https://peraturan.bpk.go.id/Download/257215/Perpres%20Nomor%20175%20Tahun%202014.pdf
+    bpk_file_id: 257215
+    filename: Perpres Nomor 175 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_175_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2124aa5511b114e64aebe74d2e4d0fbfc42af8e31d66cf9509c9312362a3fc61
+    bytes: 809052
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

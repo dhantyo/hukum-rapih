@@ -1,0 +1,62 @@
+id: perpres_144_2014
+akn: /akn/id/act/perpres/2014/144
+type: perpres
+number: '144'
+year: 2014
+title: Peraturan Presiden Nomor 144 Tahun 2014 tentang Perubahan Sekolah Tinggi Agama
+  Islam Negeri Palangkaraya Menjadi Institut Agama Islam Negeri Palangkaraya
+tentang: Perubahan Sekolah Tinggi Agama Islam Negeri Palangkaraya Menjadi Institut
+  Agama Islam Negeri Palangkaraya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41657/perpres-no-144-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/67031/Perpres%20Nomor%20144%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_144_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_144_2014_2014-10-17.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5aac93b589cdee8523a1e7fa321dd1721517567145a904373bce7c1ff54e5442
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN.2014/NO.285, LL SETKAB : 5 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 41657
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67031/Perpres%20Nomor%20144%20Tahun%202014.pdf
+    bpk_file_id: 67031
+    filename: Perpres Nomor 144 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_144_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5aac93b589cdee8523a1e7fa321dd1721517567145a904373bce7c1ff54e5442
+    bytes: 68290
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_58_2025
+      citation: Perpres No. 58 Tahun 2025
+      tentang: Universitas Islam Negeri Palangka Raya
+      url: https://peraturan.bpk.go.id/Details/320315/perpres-no-58-tahun-2025
+      note: null
+uji_materi: null

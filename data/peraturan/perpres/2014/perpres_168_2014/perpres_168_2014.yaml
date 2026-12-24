@@ -1,0 +1,75 @@
+id: perpres_168_2014
+akn: /akn/id/act/perpres/2014/168
+type: perpres
+number: '168'
+year: 2014
+title: Peraturan Presiden Nomor 168 Tahun 2014 tentang Tunjangan Jabatan Fungsional
+  Pengawas Radiasi
+tentang: Tunjangan Jabatan Fungsional Pengawas Radiasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-11-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41686/perpres-no-168-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/257026/Perpres%20Nomor%20168%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_168_2014_2014-11-19
+  kind: asli
+  source: official
+  date: '2014-11-19'
+  date_basis: tanggal_penetapan
+  text: perpres_168_2014_2014-11-19.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 225163ad39357bed08570fa58eaa37169ba01f3b7e68b33d7cc32ab5644ea7c8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9951
+    ocr_unknown_rate: 0.0015
+tanggal_pengundangan: '2014-11-19'
+tanggal_berlaku: '2014-11-19'
+lembaran_negara: 'LN.2014/NO.354, LL SETKAB : 6 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41686
+  files:
+  - url: https://peraturan.bpk.go.id/Download/257026/Perpres%20Nomor%20168%20Tahun%202014.pdf
+    bpk_file_id: 257026
+    filename: Perpres Nomor 168 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_168_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 225163ad39357bed08570fa58eaa37169ba01f3b7e68b33d7cc32ab5644ea7c8
+    bytes: 632181
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/257027/Perpres%20Nomor%20168%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 257027
+    filename: Perpres Nomor 168 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_168_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e11c3dbf2ade9ac8c9dc71a051c5bda11ee63893b9eec9fc9a13d35ce029e29f
+    bytes: 115465
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_57_2007
+      citation: PERPRES No. 57 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Pengawas Radiasi
+      url: https://peraturan.bpk.go.id/Details/42113/perpres-no-57-tahun-2007
+      note: null
+uji_materi: null

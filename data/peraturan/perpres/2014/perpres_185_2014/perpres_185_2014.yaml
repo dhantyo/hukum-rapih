@@ -1,0 +1,61 @@
+id: perpres_185_2014
+akn: /akn/id/act/perpres/2014/185
+type: perpres
+number: '185'
+year: 2014
+title: Peraturan Presiden Nomor 185 Tahun 2014 tentang Percepatan Penyediaan Air Minum
+  dan Sanitasi
+tentang: Percepatan Penyediaan Air Minum dan Sanitasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-12-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41704/perpres-no-185-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/257300/Perpres%20Nomor%20185%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_185_2014_2014-12-22
+  kind: asli
+  source: official
+  date: '2014-12-22'
+  date_basis: tanggal_penetapan
+  text: perpres_185_2014_2014-12-22.txt
+  pasal_count: 43
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 69c90dfde15af75a1149b5cd9f4ab100a0eea00bd29e72a6ea87b8d093adc565
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 41
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0097
+tanggal_pengundangan: '2014-12-22'
+tanggal_berlaku: '2014-12-22'
+lembaran_negara: 'LN.2014/NO.389, LL SETKAB : 29 HLM.'
+subjek: KESEHATAN - LINGKUNGAN HIDUP - OTONOMI DAERAH DAN PEMERINTAH DAERAH - PERTAMBANGAN
+  MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 41704
+  files:
+  - url: https://peraturan.bpk.go.id/Download/257300/Perpres%20Nomor%20185%20Tahun%202014.pdf
+    bpk_file_id: 257300
+    filename: Perpres Nomor 185 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_185_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 69c90dfde15af75a1149b5cd9f4ab100a0eea00bd29e72a6ea87b8d093adc565
+    bytes: 4002415
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

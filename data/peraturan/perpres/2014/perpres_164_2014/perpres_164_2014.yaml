@@ -1,0 +1,67 @@
+id: perpres_164_2014
+akn: /akn/id/act/perpres/2014/164
+type: perpres
+number: '164'
+year: 2014
+title: Peraturan Presiden Nomor 164 Tahun 2014 tentang Pembubaran Komite Inovasi Nasional
+tentang: Pembubaran Komite Inovasi Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41682/perpres-no-164-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/67246/Perpres%20Nomor%20164%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_164_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_164_2014_2014-10-17.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 28eda88db9c16876b1ad1ab82c6008b1b40f6df1b7a0339094443f0396ee77dc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN.2014/NO.336, LL SETKAB : 4 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 41682
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67246/Perpres%20Nomor%20164%20Tahun%202014.pdf
+    bpk_file_id: 67246
+    filename: Perpres Nomor 164 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_164_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 28eda88db9c16876b1ad1ab82c6008b1b40f6df1b7a0339094443f0396ee77dc
+    bytes: 175303
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_42_2014
+      citation: PERPRES No. 42 Tahun 2014
+      tentang: Perubahan atas Peraturan Presiden Nomor 32 Tahun 2010 tentang Komite
+        Inovasi Nasional
+      url: https://peraturan.bpk.go.id/Details/41529/perpres-no-42-tahun-2014
+      note: null
+    - id: perpres_32_2010
+      citation: PERPRES No. 32 Tahun 2010
+      tentang: Komite Inovasi Nasional
+      url: https://peraturan.bpk.go.id/Details/41050/perpres-no-32-tahun-2010
+      note: null
+uji_materi: null

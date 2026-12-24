@@ -1,0 +1,61 @@
+id: perpres_151_2014
+akn: /akn/id/act/perpres/2014/151
+type: perpres
+number: '151'
+year: 2014
+title: Peraturan Presiden Nomor 151 Tahun 2014 tentang Bantuan Pendanaan Kegiatan
+  Majelis Ulama Indonesia
+tentang: Bantuan Pendanaan Kegiatan Majelis Ulama Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41666/perpres-no-151-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/262296/Perpres%20Nomor%20151%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_151_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_151_2014_2014-10-17.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2e37b12157ee1428424bd1e0f10fbdea31fc9e748fff3c1eec3f9300a7dd0c6d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9945
+    ocr_unknown_rate: 0.007
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN.2014/NO.290, LL SETKAB : 5 HLM.'
+subjek: KEAGAMAAN, IBADAH, DAN PENYELENGGARAAN HAJI - PIUTANG, UTANG, DAN HIBAH NEGARA
+  / DAERAH
+bpk:
+  id: 41666
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262296/Perpres%20Nomor%20151%20Tahun%202014.pdf
+    bpk_file_id: 262296
+    filename: Perpres Nomor 151 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_151_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2e37b12157ee1428424bd1e0f10fbdea31fc9e748fff3c1eec3f9300a7dd0c6d
+    bytes: 611740
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

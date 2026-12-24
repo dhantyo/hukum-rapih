@@ -1,0 +1,55 @@
+id: perpres_155_2014
+akn: /akn/id/act/perpres/2014/155
+type: perpres
+number: '155'
+year: 2014
+title: Peraturan Presiden Nomor 155 Tahun 2014 tentang Perubahan Universitas Negeri
+  Papua Menjadi Universitas Papua
+tentang: Perubahan Universitas Negeri Papua Menjadi Universitas Papua
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41670/perpres-no-155-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/67182/Perpres%20Nomor%20155%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_155_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_155_2014_2014-10-17.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 49b11edc510ceb3fe3c8c6649127af78ae1dc099b6437fb1f4365c015567c7d3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN.2014/NO.312, LL SETKAB : 5 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 41670
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67182/Perpres%20Nomor%20155%20Tahun%202014.pdf
+    bpk_file_id: 67182
+    filename: Perpres Nomor 155 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_155_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 49b11edc510ceb3fe3c8c6649127af78ae1dc099b6437fb1f4365c015567c7d3
+    bytes: 62330
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

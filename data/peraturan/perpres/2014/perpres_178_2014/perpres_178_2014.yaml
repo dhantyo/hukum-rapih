@@ -1,0 +1,66 @@
+id: perpres_178_2014
+akn: /akn/id/act/perpres/2014/178
+type: perpres
+number: '178'
+year: 2014
+title: Peraturan Presiden Nomor 178 Tahun 2014 tentang Badan Keamanan Laut
+tentang: Badan Keamanan Laut
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-12-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41696/perpres-no-178-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/257229/Perpres%20Nomor%20178%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_178_2014_2014-12-08
+  kind: asli
+  source: official
+  date: '2014-12-08'
+  date_basis: tanggal_penetapan
+  text: perpres_178_2014_2014-12-08.txt
+  pasal_count: 46
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5c2cf684e064eda1913681a88ca8b5067784d085dd5d8200202fe9aa82926e36
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+    ocr_unknown_rate: 0.002
+tanggal_pengundangan: '2014-12-09'
+tanggal_berlaku: '2014-12-09'
+lembaran_negara: 'LN.2014/NO.380, LL SETKAB : 17 HLM.'
+subjek: TERITORIAL INDONESIA - PERTAHANAN DAN KEAMANAN, MILITER - DASAR PEMBENTUKAN
+  KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41696
+  files:
+  - url: https://peraturan.bpk.go.id/Download/257229/Perpres%20Nomor%20178%20Tahun%202014.pdf
+    bpk_file_id: 257229
+    filename: Perpres Nomor 178 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_178_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5c2cf684e064eda1913681a88ca8b5067784d085dd5d8200202fe9aa82926e36
+    bytes: 2438826
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_81_2005
+      citation: PERPRES No. 81 Tahun 2005
+      tentang: Badan Koordinasi Keamanan Laut
+      url: https://peraturan.bpk.go.id/Details/42607/perpres-no-81-tahun-2005
+      note: null
+uji_materi: null

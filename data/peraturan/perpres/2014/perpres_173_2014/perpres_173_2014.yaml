@@ -1,0 +1,77 @@
+id: perpres_173_2014
+akn: /akn/id/act/perpres/2014/173
+type: perpres
+number: '173'
+year: 2014
+title: Peraturan Presiden Nomor 173 Tahun 2014 tentang Pengesahan Memorandum Saling
+  Pengertian Antara Pemerintah Republik Indonesia dan Pemerintah Republik Rakyat Tiongkok
+  Tentang Kerja Sama Ilmiah dan Teknologi (Memorandum Of Understanding Between The
+  Government Of The Republic Of Indonesia And The Government Of The People’S Republic
+  Of China On Scientific And Technological Cooperation)
+tentang: Pengesahan Memorandum Saling Pengertian Antara Pemerintah Republik Indonesia
+  dan Pemerintah Republik Rakyat Tiongkok Tentang Kerja Sama Ilmiah dan Teknologi
+  (Memorandum Of Understanding Between The Government Of The Republic Of Indonesia
+  And The Government Of The People’S Republic Of China On Scientific And Technological
+  Cooperation)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-12-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41691/perpres-no-173-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/67377/Perpres%20Nomor%20173%20Tahun%202014%20-%20Lampiran.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_173_2014_2014-12-01
+  kind: asli
+  source: official
+  date: '2014-12-01'
+  date_basis: tanggal_penetapan
+  text: perpres_173_2014_2014-12-01.txt
+  pasal_count: 15
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 29cd1365f356370e822587abc935a67b72ca1d6f27c7947fa67f6fc6a88bce44
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 20
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0065
+tanggal_pengundangan: '2014-12-03'
+tanggal_berlaku: '2014-12-03'
+lembaran_negara: 'LN.2014/NO.370, LL SETKAB : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41691
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67377/Perpres%20Nomor%20173%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 67377
+    filename: Perpres Nomor 173 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_173_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 29cd1365f356370e822587abc935a67b72ca1d6f27c7947fa67f6fc6a88bce44
+    bytes: 2383957
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/257201/Perpres%20Nomor%20173%20Tahun%202014.pdf
+    bpk_file_id: 257201
+    filename: Perpres Nomor 173 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_173_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 06f2c3500c3f456d8c8720f189a6d7ff3168c5fdb77b3c4e6b746aa40c807cc3
+    bytes: 478843
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

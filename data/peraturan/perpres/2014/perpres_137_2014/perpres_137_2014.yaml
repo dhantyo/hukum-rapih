@@ -1,0 +1,78 @@
+id: perpres_137_2014
+akn: /akn/id/act/perpres/2014/137
+type: perpres
+number: '137'
+year: 2014
+title: Peraturan Presiden Nomor 137 Tahun 2014 tentang Pengesahan Asean Agreement
+  On Customs (Persetujuan Asean Tentang Kepabeanan)
+tentang: Pengesahan Asean Agreement On Customs (Persetujuan Asean Tentang Kepabeanan)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41639/perpres-no-137-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/67010/Perpres%20Nomor%20137%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_137_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_137_2014_2014-10-17.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b3bd948d658270f39c77d1328188a427a5f7683cf209d8f1e69b276452f7d2f5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN.2014/NO.275, LL SETKAB : 3 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41639
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67010/Perpres%20Nomor%20137%20Tahun%202014.pdf
+    bpk_file_id: 67010
+    filename: Perpres Nomor 137 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_137_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b3bd948d658270f39c77d1328188a427a5f7683cf209d8f1e69b276452f7d2f5
+    bytes: 188631
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/67012/Perpres%20Nomor%20137%20Tahun%202014%20-%20Bahasa%20Indonesia.pdf
+    bpk_file_id: 67012
+    filename: Perpres Nomor 137 Tahun 2014 - Bahasa Indonesia.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_137_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a2680d16106354edcc70b5a2694f5ada7139e0297230cdb8b185a77300a92e59
+    bytes: 234401
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/256824/Perpres%20Nomor%20137%20Tahun%202014%20-%20Naskah%20asli.pdf
+    bpk_file_id: 256824
+    filename: Perpres Nomor 137 Tahun 2014 - Naskah asli.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_137_2014_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1cb080ca595004ebfb99efc60ff40fadb8d431fb35b250bf9e16d37a3a9698ae
+    bytes: 13177761
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: KEPPRES No. 130 Tahun 1998
+      tentang: Pengesahan ASEAN Agreement On Customs (Persetujuan ASEAN Di Bidang
+        Kepabeanan)
+      url: https://peraturan.bpk.go.id/Details/59384/keppres-no-130-tahun-1998
+      note: null
+uji_materi: null

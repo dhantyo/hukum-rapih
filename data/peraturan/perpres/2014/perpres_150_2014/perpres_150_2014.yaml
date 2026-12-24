@@ -1,0 +1,77 @@
+id: perpres_150_2014
+akn: /akn/id/act/perpres/2014/150
+type: perpres
+number: '150'
+year: 2014
+title: Peraturan Presiden Nomor 150 Tahun 2014 tentang Perubahan Kedua atas Peraturan
+  Presiden Nomor 33 Tahun 2010 tentang Dewan Nasional dan Dewan Kawasan Kawasan Ekonomi
+  Khusus
+tentang: Perubahan Kedua atas Peraturan Presiden Nomor 33 Tahun 2010 tentang Dewan
+  Nasional dan Dewan Kawasan Kawasan Ekonomi Khusus
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41642/perpres-no-150-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/67104/Perpres%20Nomor%20150%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_150_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_150_2014_2014-10-17.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c7dff95714ea80f1127b6b44f44b9e23b02dd4de7aff691d5451947eed4040ef
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN.2014/NO.277, LL SETKAB : 4 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - KAWASAN EKONOMI KHUSUS / KEK
+bpk:
+  id: 41642
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67104/Perpres%20Nomor%20150%20Tahun%202014.pdf
+    bpk_file_id: 67104
+    filename: Perpres Nomor 150 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_150_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c7dff95714ea80f1127b6b44f44b9e23b02dd4de7aff691d5451947eed4040ef
+    bytes: 181583
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_8_2022
+      citation: PERPRES No. 8 Tahun 2022
+      tentang: Dewan Nasional, Sekretariat Jenderal Dewan Nasional, Dewan Kawasan,
+        dan Administrator Kawasan Ekonomi Khusus
+      url: https://peraturan.bpk.go.id/Details/196128/perpres-no-8-tahun-2022
+      note: null
+    Mengubah:
+    - id: perpres_124_2012
+      citation: PERPRES No. 124 Tahun 2012
+      tentang: Perubahan atas Peraturan Presiden Nomor 33 Tahun 2010 tentang Dewan
+        Nasional dan Dewan Kawasan Kawasan Ekonomi Khusus
+      url: https://peraturan.bpk.go.id/Details/41369/perpres-no-124-tahun-2012
+      note: null
+    - id: perpres_33_2010
+      citation: PERPRES No. 33 Tahun 2010
+      tentang: Dewan Nasional dan Dewan Kawasan Kawasan Ekonomi Khusus
+      url: https://peraturan.bpk.go.id/Details/41051/perpres-no-33-tahun-2010
+      note: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: perpres_139_2014
+akn: /akn/id/act/perpres/2014/139
+type: perpres
+number: '139'
+year: 2014
+title: Peraturan Presiden Nomor 139 Tahun 2014 tentang Perubahan Sekolah Tinggi Agama
+  Islam Negeri Purwokerto Menjadi Institut Agama Islam Negeri Purwokerto
+tentang: Perubahan Sekolah Tinggi Agama Islam Negeri Purwokerto Menjadi Institut Agama
+  Islam Negeri Purwokerto
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41647/perpres-no-139-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/67016/Perpres%20Nomor%20139%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_139_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_139_2014_2014-10-17.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 48ccef47f012e592c9e13460bc4d09b6de1a2472ed4ac4aae9ab71e75f31a8a3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN.2014/NO.280, LL SETKAB : 5 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 41647
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67016/Perpres%20Nomor%20139%20Tahun%202014.pdf
+    bpk_file_id: 67016
+    filename: Perpres Nomor 139 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_139_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 48ccef47f012e592c9e13460bc4d09b6de1a2472ed4ac4aae9ab71e75f31a8a3
+    bytes: 68522
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_41_2021
+      citation: PERPRES No. 41 Tahun 2021
+      tentang: Universitas Islam Negeri Profesor Kiai Haji Saifuddin Zuhri Purwokerto
+      url: https://peraturan.bpk.go.id/Details/167771/perpres-no-41-tahun-2021
+      note: null
+uji_materi: null

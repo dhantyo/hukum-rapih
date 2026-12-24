@@ -1,0 +1,64 @@
+id: perpres_177_2014
+akn: /akn/id/act/perpres/2014/177
+type: perpres
+number: '177'
+year: 2014
+title: Peraturan Presiden Nomor 177 Tahun 2014 tentang Tim Penilai Akhir Pengangkatan,
+  Pemindahan, dan Pemberhentian Dalam dan Dari Jabatan Pimpinan Tinggi Utama dan Pimpinan
+  Tinggi Madya
+tentang: Tim Penilai Akhir Pengangkatan, Pemindahan, dan Pemberhentian Dalam dan Dari
+  Jabatan Pimpinan Tinggi Utama dan Pimpinan Tinggi Madya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-09-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41697/perpres-no-177-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/67493/Perpres%20Nomor%20177%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_177_2014_2014-09-04
+  kind: asli
+  source: official
+  date: '2014-09-04'
+  date_basis: tanggal_penetapan
+  text: perpres_177_2014_2014-09-04.txt
+  pasal_count: 19
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 32397b3437ae224b484f98e424f9a0ed4ebac98db7f8ae8c6a53dd8718c15204
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9984
+tanggal_pengundangan: '2014-12-09'
+tanggal_berlaku: '2014-12-09'
+lembaran_negara: 'LN.2014/NO.381, LL KEMENKUMHAM: 6 HLM.'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 41697
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67493/Perpres%20Nomor%20177%20Tahun%202014.pdf
+    bpk_file_id: 67493
+    filename: Perpres Nomor 177 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_177_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 32397b3437ae224b484f98e424f9a0ed4ebac98db7f8ae8c6a53dd8718c15204
+    bytes: 94151
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_5_2004
+      citation: PERPRES No. 5 Tahun 2004
+      tentang: Pembentukan Tim Penilai Akhir Pengangkatan, Pemindahan, dan Pemberhentian
+        Dalam dan dari Jabatan Struktural Eselon I
+      url: https://peraturan.bpk.go.id/Details/41939/perpres-no-5-tahun-2004
+      note: null
+uji_materi: null

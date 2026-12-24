@@ -1,0 +1,62 @@
+id: perpres_181_2014
+akn: /akn/id/act/perpres/2014/181
+type: perpres
+number: '181'
+year: 2014
+title: Peraturan Presiden Nomor 181 Tahun 2014 tentang Perubahan Sekolah Tinggi Agama
+  Islam Negeri Bukittinggi Menjadi Institut Agama Islam Negeri Bukittinggi
+tentang: Perubahan Sekolah Tinggi Agama Islam Negeri Bukittinggi Menjadi Institut
+  Agama Islam Negeri Bukittinggi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-12-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41700/perpres-no-181-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/67562/Perpres%20Nomor%20181%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_181_2014_2014-12-18
+  kind: asli
+  source: official
+  date: '2014-12-18'
+  date_basis: tanggal_penetapan
+  text: perpres_181_2014_2014-12-18.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: afe71f04cf11d31b429a54928fe4fe6b44bae697d3fc7e25e26aadb5acbc1ae2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-12-18'
+tanggal_berlaku: '2014-12-18'
+lembaran_negara: 'LN.2014/NO.385, LL SETKAB : 5 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 41700
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67562/Perpres%20Nomor%20181%20Tahun%202014.pdf
+    bpk_file_id: 67562
+    filename: Perpres Nomor 181 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_181_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: afe71f04cf11d31b429a54928fe4fe6b44bae697d3fc7e25e26aadb5acbc1ae2
+    bytes: 68625
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_85_2022
+      citation: PERPRES No. 85 Tahun 2022
+      tentang: Universitas Islam Negeri Sjech M. Djamil Djambek Bukittinggi
+      url: https://peraturan.bpk.go.id/Details/211892/perpres-no-85-tahun-2022
+      note: null
+uji_materi: null

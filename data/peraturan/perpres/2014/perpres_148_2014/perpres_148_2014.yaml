@@ -1,0 +1,57 @@
+id: perpres_148_2014
+akn: /akn/id/act/perpres/2014/148
+type: perpres
+number: '148'
+year: 2014
+title: Peraturan Presiden Nomor 148 Tahun 2014 tentang Pengembangan, Pelindungan,
+  Penelitian, Pemanfaatan, dan Pengelolaan Situs Gunung Padang
+tentang: Pengembangan, Pelindungan, Penelitian, Pemanfaatan, dan Pengelolaan Situs
+  Gunung Padang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41665/perpres-no-148-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/67091/Perpres%20Nomor%20148%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_148_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_148_2014_2014-10-17.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c9e599366c47a573822ecf7e1d21425a87d9bf60bce0413322d59fa37493f6f8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN.2014/NO.289, LL SETKAB : 6 HLM.'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - LINGKUNGAN HIDUP - PARIWISATA DAN KEBUDAYAAN
+  - PENDIDIKAN
+bpk:
+  id: 41665
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67091/Perpres%20Nomor%20148%20Tahun%202014.pdf
+    bpk_file_id: 67091
+    filename: Perpres Nomor 148 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_148_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c9e599366c47a573822ecf7e1d21425a87d9bf60bce0413322d59fa37493f6f8
+    bytes: 106083
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

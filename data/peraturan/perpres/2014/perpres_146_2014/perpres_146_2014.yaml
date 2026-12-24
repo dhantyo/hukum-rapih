@@ -1,0 +1,62 @@
+id: perpres_146_2014
+akn: /akn/id/act/perpres/2014/146
+type: perpres
+number: '146'
+year: 2014
+title: Peraturan Presiden Nomor 146 Tahun 2014 tentang Perubahan Sekolah Tinggi Agama
+  Islam Negeri Zawiyah Cot Kala Langsa Menjadi Institut Agama Islam Negeri Langsa
+tentang: Perubahan Sekolah Tinggi Agama Islam Negeri Zawiyah Cot Kala Langsa Menjadi
+  Institut Agama Islam Negeri Langsa
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41661/perpres-no-146-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/67083/Perpres%20Nomor%20146%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_146_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_146_2014_2014-10-17.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ecf30dfd90239a9e0532d239f43c091ffed835a074cc9bbf0a54f67893ccfe1e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN.2014/NO.287, LL SETKAB : 5 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 41661
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67083/Perpres%20Nomor%20146%20Tahun%202014.pdf
+    bpk_file_id: 67083
+    filename: Perpres Nomor 146 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_146_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ecf30dfd90239a9e0532d239f43c091ffed835a074cc9bbf0a54f67893ccfe1e
+    bytes: 69087
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_106_2006
+      citation: PERPRES No. 106 Tahun 2006
+      tentang: Pendirian Sekolah Tinggi Agama Islam Negeri Zawiyah Cot Kala Langsa
+      url: https://peraturan.bpk.go.id/Details/42035/perpres-no-106-tahun-2006
+      note: null
+uji_materi: null

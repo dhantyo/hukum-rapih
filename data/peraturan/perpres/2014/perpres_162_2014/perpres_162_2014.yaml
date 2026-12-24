@@ -1,0 +1,77 @@
+id: perpres_162_2014
+akn: /akn/id/act/perpres/2014/162
+type: perpres
+number: '162'
+year: 2014
+title: Peraturan Presiden Nomor 162 Tahun 2014 tentang Rincian Anggaran Pendapatan
+  dan Belanja Negara Tahun Anggaran 2015
+tentang: Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2015
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41680/perpres-no-162-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/67218/Perpres%20Nomor%20162%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_162_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_162_2014_2014-10-17.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 27f9b2143427d9a884f27ae6795e5548f01a97eb2ef744bf641f54aa9ee50222
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN.2014/NO.334, LL SETKAB : 11 HLM.'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 41680
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67218/Perpres%20Nomor%20162%20Tahun%202014.pdf
+    bpk_file_id: 67218
+    filename: Perpres Nomor 162 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_162_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 27f9b2143427d9a884f27ae6795e5548f01a97eb2ef744bf641f54aa9ee50222
+    bytes: 211033
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/67219/Perpres%20Nomor%20162%20Tahun%202014%20-%20Lampiran%20I.pdf
+    bpk_file_id: 67219
+    filename: Perpres Nomor 162 Tahun 2014 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_162_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5dee8d4709dc687e38cdb6ff7bc5ba36c47da385176147763f953dda608f2418
+    bytes: 165871
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/67220/Perpres%20Nomor%20162%20Tahun%202014%20-%20Lampiran%20II.pdf
+    bpk_file_id: 67220
+    filename: Perpres Nomor 162 Tahun 2014 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_162_2014_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 39181049a0fa188caaf9323b71153e191b33563407b81490d4e5abacb60b3781
+    bytes: 330733
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_36_2015
+      citation: PERPRES No. 36 Tahun 2015
+      tentang: Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2015
+      url: https://peraturan.bpk.go.id/Details/41761/perpres-no-36-tahun-2015
+      note: null
+uji_materi: null

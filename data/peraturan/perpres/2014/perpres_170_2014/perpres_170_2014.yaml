@@ -1,0 +1,75 @@
+id: perpres_170_2014
+akn: /akn/id/act/perpres/2014/170
+type: perpres
+number: '170'
+year: 2014
+title: Peraturan Presiden Nomor 170 Tahun 2014 tentang Tunjangan Jabatan Fungsional
+  Pengendali Ekosistem Hutan
+tentang: Tunjangan Jabatan Fungsional Pengendali Ekosistem Hutan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-11-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41688/perpres-no-170-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/257049/Perpres%20Nomor%20170%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_170_2014_2014-11-19
+  kind: asli
+  source: official
+  date: '2014-11-19'
+  date_basis: tanggal_penetapan
+  text: perpres_170_2014_2014-11-19.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fe3a4310ed6d2a946f993ace0942ca9a13a924f99aa78f7187acd011b2c412ee
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0045
+tanggal_pengundangan: '2014-11-19'
+tanggal_berlaku: '2014-11-19'
+lembaran_negara: 'LN.2014/NO.356, LL SETKAB : 6 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41688
+  files:
+  - url: https://peraturan.bpk.go.id/Download/257049/Perpres%20Nomor%20170%20Tahun%202014.pdf
+    bpk_file_id: 257049
+    filename: Perpres Nomor 170 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_170_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fe3a4310ed6d2a946f993ace0942ca9a13a924f99aa78f7187acd011b2c412ee
+    bytes: 638626
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/257050/Perpres%20Nomor%20170%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 257050
+    filename: Perpres Nomor 170 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_170_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4287d6ba1db69a0752d9a5fb4aa78d175b3c57f01128af5c5010c34c18d710f6
+    bytes: 116914
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_34_2007
+      citation: PERPRES No. 34 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Pengendali Ekosistem Hutan
+      url: https://peraturan.bpk.go.id/Details/68865/perpres-no-34-tahun-2007
+      note: null
+uji_materi: null

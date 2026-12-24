@@ -1,0 +1,63 @@
+id: perpres_138_2014
+akn: /akn/id/act/perpres/2014/138
+type: perpres
+number: '138'
+year: 2014
+title: Peraturan Presiden Nomor 138 Tahun 2014 tentang Tunjangan Bahaya Radiasi bagi
+  Pegawai Negeri yang Bekerja Sebagai Pekerja Radiasi di Bidang Kesehatan
+tentang: Tunjangan Bahaya Radiasi bagi Pegawai Negeri yang Bekerja Sebagai Pekerja
+  Radiasi di Bidang Kesehatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41645/perpres-no-138-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/67014/Perpres%20Nomor%20138%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_138_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_138_2014_2014-10-17.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3e68f279eefbd8751bfdfa8f488d028d92b0c43761ab471bdfd86619886a72f9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN.2014/NO.279, LL KEMENKUMHAM: 5 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41645
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67014/Perpres%20Nomor%20138%20Tahun%202014.pdf
+    bpk_file_id: 67014
+    filename: Perpres Nomor 138 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_138_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3e68f279eefbd8751bfdfa8f488d028d92b0c43761ab471bdfd86619886a72f9
+    bytes: 32788
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 48 Tahun 1995
+      tentang: Tunjangan Bahaya Radiasi Bagi Pekerja Radiasi
+      url: https://peraturan.bpk.go.id/Details/60323/keppres-no-48-tahun-1995-tunjangan-bahaya-radiasi-bagi-pekerja-radiasi
+      note: null
+uji_materi: null

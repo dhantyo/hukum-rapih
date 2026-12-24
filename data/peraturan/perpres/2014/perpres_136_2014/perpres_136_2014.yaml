@@ -1,0 +1,60 @@
+id: perpres_136_2014
+akn: /akn/id/act/perpres/2014/136
+type: perpres
+number: '136'
+year: 2014
+title: Peraturan Presiden Nomor 136 Tahun 2014 tentang Program Pengembangan Pesawat
+  Tempur IF-X
+tentang: Program Pengembangan Pesawat Tempur IF-X
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41637/perpres-no-136-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/256819/Perpres%20Nomor%20136%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_136_2014_2014-10-17
+  kind: asli
+  source: official
+  date: '2014-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_136_2014_2014-10-17.txt
+  pasal_count: 24
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 59fccf1fd9436bcdc14a8b46e47b860e7f041ec26e0301a6ce404e7304c517e7
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9981
+    ocr_unknown_rate: 0.0029
+tanggal_pengundangan: '2014-10-17'
+tanggal_berlaku: '2014-10-17'
+lembaran_negara: 'LN.2014/NO.274, LL SETKAB : 11 HLM.'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 41637
+  files:
+  - url: https://peraturan.bpk.go.id/Download/256819/Perpres%20Nomor%20136%20Tahun%202014.pdf
+    bpk_file_id: 256819
+    filename: Perpres Nomor 136 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_136_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 59fccf1fd9436bcdc14a8b46e47b860e7f041ec26e0301a6ce404e7304c517e7
+    bytes: 1620749
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
