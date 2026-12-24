@@ -1,0 +1,70 @@
+id: pp_89_2021
+akn: /akn/id/act/pp/2021/89
+type: pp
+number: '89'
+year: 2021
+title: Peraturan Pemerintah Nomor 89 Tahun 2021 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 69 Tahun 2012 tentang Perubahan Struktur Kepemilikan Saham Negara melalui
+  Penerbitan Saham Baru pada Perusahaan Perseroan (Persero) PT Nindya Karya
+tentang: Perubahan atas Peraturan Pemerintah Nomor 69 Tahun 2012 tentang Perubahan
+  Struktur Kepemilikan Saham Negara melalui Penerbitan Saham Baru pada Perusahaan
+  Perseroan (Persero) PT Nindya Karya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-08-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/176172/pp-no-89-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/169498/PP%20Nomor%2089%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_89_2021_2021-08-30
+  kind: asli
+  source: official
+  date: '2021-08-30'
+  date_basis: tanggal_penetapan
+  text: pp_89_2021_2021-08-30.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0a770d82aa94fa05d56bf619f974ac244d2150f1abc65d6543b76750c1154cc1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0185
+tanggal_pengundangan: '2021-08-30'
+tanggal_berlaku: '2021-08-30'
+lembaran_negara: 'LN.2021/No.195, jdih.setneg.go.id : 4 hlm.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 176172
+  files:
+  - url: https://peraturan.bpk.go.id/Download/169498/PP%20Nomor%2089%20Tahun%202021.pdf
+    bpk_file_id: 169498
+    filename: PP Nomor 89 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_89_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0a770d82aa94fa05d56bf619f974ac244d2150f1abc65d6543b76750c1154cc1
+    bytes: 163120
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_69_2012
+      citation: PP No. 69 Tahun 2012
+      tentang: Perubahan Struktur Kepemilikan Saham Negara Melalui Penerbitan Saham
+        Baru Pada Perusahaan Perseroan Persero PT Nindya Karya
+      url: https://peraturan.bpk.go.id/Details/5282/pp-no-69-tahun-2012
+      note: null
+uji_materi: null

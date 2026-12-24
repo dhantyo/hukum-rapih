@@ -1,0 +1,60 @@
+id: pp_3_2022
+akn: /akn/id/act/pp/2022/3
+type: pp
+number: '3'
+year: 2022
+title: Peraturan Pemerintah Nomor 3 Tahun 2022 tentang Pemberian Fasilitas Pembebasan
+  dari Pengenaan Bea Meterai
+tentang: Pemberian Fasilitas Pembebasan dari Pengenaan Bea Meterai
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-01-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/196160/pp-no-3-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/190019/PP%20Nomor%203%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_2022_2022-01-12
+  kind: asli
+  source: official
+  date: '2022-01-12'
+  date_basis: tanggal_penetapan
+  text: pp_3_2022_2022-01-12.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 593f9eefaed26978cfd3b380ed68f8e25cddb79a2b2243efa68da2eada50ed1c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0048
+tanggal_pengundangan: '2022-01-12'
+tanggal_berlaku: '2022-01-12'
+lembaran_negara: 'LN.2022/No.13, TLN No.6761, jdih.setneg.go.id : 7 hlm.'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 196160
+  files:
+  - url: https://peraturan.bpk.go.id/Download/190019/PP%20Nomor%203%20Tahun%202022.pdf
+    bpk_file_id: 190019
+    filename: PP Nomor 3 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_3_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 593f9eefaed26978cfd3b380ed68f8e25cddb79a2b2243efa68da2eada50ed1c
+    bytes: 854291
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

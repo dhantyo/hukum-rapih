@@ -1,0 +1,61 @@
+id: pp_111_2021
+akn: /akn/id/act/pp/2021/111
+type: pp
+number: '111'
+year: 2021
+title: Peraturan Pemerintah Nomor 111 Tahun 2021 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Lembaga Pengelola Investasi
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Lembaga
+  Pengelola Investasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-10-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/185158/pp-no-111-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/178614/PP%20Nomor%20111%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_111_2021_2021-10-29
+  kind: asli
+  source: official
+  date: '2021-10-29'
+  date_basis: tanggal_penetapan
+  text: pp_111_2021_2021-10-29.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 69a45e5a78cfd5ab894a3e001b7c650a6afd2f87359061cef4429bab5b78005b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0048
+tanggal_pengundangan: '2021-10-29'
+tanggal_berlaku: '2021-10-29'
+lembaran_negara: 'LN.2021/No.248, jdih.setneg.go.id : 4 hlm.'
+subjek: PENANAMAN MODAL DAN INVESTASI - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 185158
+  files:
+  - url: https://peraturan.bpk.go.id/Download/178614/PP%20Nomor%20111%20Tahun%202021.pdf
+    bpk_file_id: 178614
+    filename: PP Nomor 111 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_111_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 69a45e5a78cfd5ab894a3e001b7c650a6afd2f87359061cef4429bab5b78005b
+    bytes: 288533
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

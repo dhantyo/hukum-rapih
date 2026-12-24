@@ -1,0 +1,60 @@
+id: pp_105_2021
+akn: /akn/id/act/pp/2021/105
+type: pp
+number: '105'
+year: 2021
+title: Peraturan Pemerintah Nomor 105 Tahun 2021 tentang Lelang Benda Sitaan Komisi
+  Pemberantasan Tindak Pidana Korupsi
+tentang: Lelang Benda Sitaan Komisi Pemberantasan Tindak Pidana Korupsi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-10-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/184670/pp-no-105-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/178106/PP%20Nomor%20105%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_105_2021_2021-10-12
+  kind: asli
+  source: official
+  date: '2021-10-12'
+  date_basis: tanggal_penetapan
+  text: pp_105_2021_2021-10-12.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3ab092ffb9aa81ecabc6656dddcdcf0093af72fe040afc5bd13fb2abedb287a5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 5
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0024
+tanggal_pengundangan: '2021-10-12'
+tanggal_berlaku: '2021-10-12'
+lembaran_negara: 'LN.2021/No.236, TLN No.6729, jdih.setneg.go.id : 11 hlm.'
+subjek: HUKUM ACARA DAN PERADILAN - TINDAK PIDANA KORUPSI, PENCEGAHAN KORUPSI
+bpk:
+  id: 184670
+  files:
+  - url: https://peraturan.bpk.go.id/Download/178106/PP%20Nomor%20105%20Tahun%202021.pdf
+    bpk_file_id: 178106
+    filename: PP Nomor 105 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_105_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3ab092ffb9aa81ecabc6656dddcdcf0093af72fe040afc5bd13fb2abedb287a5
+    bytes: 795667
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

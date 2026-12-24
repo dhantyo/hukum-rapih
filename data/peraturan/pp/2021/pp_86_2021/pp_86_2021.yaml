@@ -1,0 +1,66 @@
+id: pp_86_2021
+akn: /akn/id/act/pp/2021/86
+type: pp
+number: '86'
+year: 2021
+title: Peraturan Pemerintah Nomor 86 Tahun 2021 tentang Pengadaan, Pengelolaan, dan
+  Penjualan Meterai
+tentang: Pengadaan, Pengelolaan, dan Penjualan Meterai
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-08-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/175651/pp-no-86-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/168953/PP%20Nomor%2086%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_86_2021_2021-08-19
+  kind: asli
+  source: official
+  date: '2021-08-19'
+  date_basis: tanggal_penetapan
+  text: pp_86_2021_2021-08-19.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b721329b2d176d8108a8cd8d1fe127f7df9c7286e5bc556308d636eb41864fda
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 6
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2021-08-19'
+tanggal_berlaku: '2021-08-19'
+lembaran_negara: 'LN.2021/No.189, TLN No.6711, jdih.setneg.go.id : 9 hlm.'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 175651
+  files:
+  - url: https://peraturan.bpk.go.id/Download/168953/PP%20Nomor%2086%20Tahun%202021.pdf
+    bpk_file_id: 168953
+    filename: PP Nomor 86 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_86_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b721329b2d176d8108a8cd8d1fe127f7df9c7286e5bc556308d636eb41864fda
+    bytes: 559177
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_28_1986
+      citation: PP No. 28 Tahun 1986
+      tentang: Pengadaan Pengelolaan dan Penjualan Benda Materai
+      url: https://peraturan.bpk.go.id/Details/71120/pp-no-28-tahun-1986
+      note: null
+uji_materi: null

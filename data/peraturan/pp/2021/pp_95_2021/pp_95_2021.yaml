@@ -1,0 +1,73 @@
+id: pp_95_2021
+akn: /akn/id/act/pp/2021/95
+type: pp
+number: '95'
+year: 2021
+title: Peraturan Pemerintah Nomor 95 Tahun 2021 tentang Perguruan Tinggi Negeri Badan
+  Hukum Universitas Andalas
+tentang: Perguruan Tinggi Negeri Badan Hukum Universitas Andalas
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-08-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/176232/pp-no-95-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/169557/PP%20Nomor%2095%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_95_2021_2021-08-31
+  kind: asli
+  source: official
+  date: '2021-08-31'
+  date_basis: tanggal_penetapan
+  text: pp_95_2021_2021-08-31.txt
+  pasal_count: 106
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0a4e43957ca221703ae3368d6337ebd2a8725af195287bdbe75ca0c147ed5721
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 98
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.008
+tanggal_pengundangan: '2021-08-31'
+tanggal_berlaku: '2021-08-31'
+lembaran_negara: 'LN.2021/No.203, TLN No.6719, jdih.setneg.go.id : 58 hlm.'
+subjek: PENDIDIKAN
+bpk:
+  id: 176232
+  files:
+  - url: https://peraturan.bpk.go.id/Download/169557/PP%20Nomor%2095%20Tahun%202021.pdf
+    bpk_file_id: 169557
+    filename: PP Nomor 95 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_95_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0a4e43957ca221703ae3368d6337ebd2a8725af195287bdbe75ca0c147ed5721
+    bytes: 2853723
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Peraturan Menteri Pendidikan dan Kebudayaan Nomor 25 Tahun 2012 tentang
+        Organisasi dan Tata Kerja Universitas Andalas
+      tentang: null
+      url: null
+      note: null
+    - id: null
+      citation: Peraturan Menteri Pendidikan dan Kebudayaan Nomor 47 Tahun 2013 tentang
+        Statuta Universitas Andalas
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

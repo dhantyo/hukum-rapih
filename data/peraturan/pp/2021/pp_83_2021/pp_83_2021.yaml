@@ -1,0 +1,62 @@
+id: pp_83_2021
+akn: /akn/id/act/pp/2021/83
+type: pp
+number: '83'
+year: 2021
+title: Peraturan Pemerintah Nomor 83 Tahun 2021 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Perusahaan Listrik Negara
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Perusahaan Listrik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-08-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/175034/pp-no-83-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/168300/Salinan%20PP%20Nomor%2083%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_83_2021_2021-08-10
+  kind: asli
+  source: official
+  date: '2021-08-10'
+  date_basis: tanggal_penetapan
+  text: pp_83_2021_2021-08-10.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c4d9eb21f6a52d134f5ae5f67873cec1933ec2506788357118ade6a8dc71e5aa
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0052
+tanggal_pengundangan: '2021-08-10'
+tanggal_berlaku: '2021-08-10'
+lembaran_negara: 'LN.2021/No.179, jdih.setneg.go.id : 4 hlm.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 175034
+  files:
+  - url: https://peraturan.bpk.go.id/Download/168300/Salinan%20PP%20Nomor%2083%20Tahun%202021.pdf
+    bpk_file_id: 168300
+    filename: Salinan PP Nomor 83 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_83_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c4d9eb21f6a52d134f5ae5f67873cec1933ec2506788357118ade6a8dc71e5aa
+    bytes: 174590
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

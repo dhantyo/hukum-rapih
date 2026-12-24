@@ -1,0 +1,69 @@
+id: pp_99_2021
+akn: /akn/id/act/pp/2021/99
+type: pp
+number: '99'
+year: 2021
+title: Peraturan Pemerintah Nomor 99 Tahun 2021 tentang Penggabungan Perusahaan Perseroan
+  (Persero) PT Perikanan Nusantara ke Dalam Perusahaan Perseroan (Persero) PT Perikanan
+  Indonesia
+tentang: Penggabungan Perusahaan Perseroan (Persero) PT Perikanan Nusantara ke Dalam
+  Perusahaan Perseroan (Persero) PT Perikanan Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-09-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/177447/pp-no-99-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/170812/PP%20Nomor%2099%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_99_2021_2021-09-15
+  kind: asli
+  source: official
+  date: '2021-09-15'
+  date_basis: tanggal_penetapan
+  text: pp_99_2021_2021-09-15.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 15dfe086b7da8c02f1aa0e5f054d5f2b7f65fee7c43c6a3d3d3298fef666ef30
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.007
+tanggal_pengundangan: '2021-09-15'
+tanggal_berlaku: '2021-09-15'
+lembaran_negara: 'LN.2021/No.220, jdih.setneg.go.id : 4 hlm.'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 177447
+  files:
+  - url: https://peraturan.bpk.go.id/Download/170812/PP%20Nomor%2099%20Tahun%202021.pdf
+    bpk_file_id: 170812
+    filename: PP Nomor 99 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_99_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 15dfe086b7da8c02f1aa0e5f054d5f2b7f65fee7c43c6a3d3d3298fef666ef30
+    bytes: 329994
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_37_1973
+      citation: PP No. 37 Tahun 1973
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan Dibidang Perikanan Laut Di Sorong (Irian Jaya)
+      url: https://peraturan.bpk.go.id/Details/68142/pp-no-37-tahun-1973
+      note: null
+uji_materi: null

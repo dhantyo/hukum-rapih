@@ -1,0 +1,70 @@
+id: pp_94_2021
+akn: /akn/id/act/pp/2021/94
+type: pp
+number: '94'
+year: 2021
+title: Peraturan Pemerintah Nomor 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil
+tentang: Disiplin Pegawai Negeri Sipil
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-08-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/177031/pp-no-94-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/170383/PP%20Nomor%2094%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_94_2021_2021-08-31
+  kind: asli
+  source: official
+  date: '2021-08-31'
+  date_basis: tanggal_penetapan
+  text: pp_94_2021_2021-08-31.txt
+  pasal_count: 46
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0ad3bf0e512dc84096e49f0f1cafd8b293a73c2f646ae433d7422756bd074150
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+    ocr_unknown_rate: 0.001
+tanggal_pengundangan: '2021-08-31'
+tanggal_berlaku: '2021-08-31'
+lembaran_negara: 'LN.2021/No.202, TLN No.6718, jdih.setneg.go.id : 34 hlm.'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 177031
+  files:
+  - url: https://peraturan.bpk.go.id/Download/170383/PP%20Nomor%2094%20Tahun%202021.pdf
+    bpk_file_id: 170383
+    filename: PP Nomor 94 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_94_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0ad3bf0e512dc84096e49f0f1cafd8b293a73c2f646ae433d7422756bd074150
+    bytes: 2416108
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_53_2010
+      citation: PP No. 53 Tahun 2010
+      tentang: Disiplin Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5074/pp-no-53-tahun-2010
+      note: null
+    - id: pp_6_1974
+      citation: PP No. 6 Tahun 1974
+      tentang: Pembatasan Kegiatan Pegawai Negeri Dalam Usaha Swasta
+      url: https://peraturan.bpk.go.id/Details/67776/pp-no-6-tahun-1974
+      note: null
+uji_materi: null

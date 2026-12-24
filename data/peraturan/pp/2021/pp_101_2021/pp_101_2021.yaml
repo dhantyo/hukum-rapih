@@ -1,0 +1,84 @@
+id: pp_101_2021
+akn: /akn/id/act/pp/2021/101
+type: pp
+number: '101'
+year: 2021
+title: Peraturan Pemerintah Nomor 101 Tahun 2021 tentang Penggabungan Perusahaan Perseroan
+  (Persero) PT Pelabuhan Indonesia I, Perusahaan Perseroan (Persero) PT Pelabuhan
+  Indonesia III, dan Perusahaan Perseroan (Persero) PT Pelabuhan Indonesia IV ke dalam
+  Perusahaan Perseroan (Persero) PT Pelabuhan Indonesia II
+tentang: Penggabungan Perusahaan Perseroan (Persero) PT Pelabuhan Indonesia I, Perusahaan
+  Perseroan (Persero) PT Pelabuhan Indonesia III, dan Perusahaan Perseroan (Persero)
+  PT Pelabuhan Indonesia IV ke dalam Perusahaan Perseroan (Persero) PT Pelabuhan Indonesia
+  II
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-10-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/179715/pp-no-101-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/173106/PP%20Nomor%20101%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_101_2021_2021-10-01
+  kind: asli
+  source: official
+  date: '2021-10-01'
+  date_basis: tanggal_penetapan
+  text: pp_101_2021_2021-10-01.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6473bb8e10fe0c19cc210a485355e374808b96c9e22a22da5fa8424553be7b76
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0029
+tanggal_pengundangan: '2021-10-01'
+tanggal_berlaku: '2021-10-01'
+lembaran_negara: 'LN.2021/No.225, jdih.setneg.go.id : 7 hlm.'
+subjek: BUMN
+bpk:
+  id: 179715
+  files:
+  - url: https://peraturan.bpk.go.id/Download/173106/PP%20Nomor%20101%20Tahun%202021.pdf
+    bpk_file_id: 173106
+    filename: PP Nomor 101 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_101_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6473bb8e10fe0c19cc210a485355e374808b96c9e22a22da5fa8424553be7b76
+    bytes: 377139
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_59_1991
+      citation: PP No. 59 Tahun 1991
+      tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Pelabuhan IV Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/58390/pp-no-59-tahun-1991
+      note: null
+    - id: pp_58_1991
+      citation: PP No. 58 Tahun 1991
+      tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Pelabuhan III Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/58387/pp-no-58-tahun-1991
+      note: null
+    - id: pp_56_1991
+      citation: PP No. 56 Tahun 1991
+      tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Pelabuhan I Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/58381/pp-no-56-tahun-1991
+      note: null
+uji_materi: null

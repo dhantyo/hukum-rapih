@@ -1,0 +1,62 @@
+id: pp_102_2021
+akn: /akn/id/act/pp/2021/102
+type: pp
+number: '102'
+year: 2021
+title: Peraturan Pemerintah Nomor 102 Tahun 2021 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Bahana Pembinaan Usaha Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Bahana Pembinaan Usaha Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-10-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/180083/pp-no-102-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/173477/PP%20Nomor%20102%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_102_2021_2021-10-06
+  kind: asli
+  source: official
+  date: '2021-10-06'
+  date_basis: tanggal_penetapan
+  text: pp_102_2021_2021-10-06.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3016f8e5165b4ea972c2085ad685a23d0a29209b6c81af4f7ad4cdb0d0f251a2
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0072
+tanggal_pengundangan: '2021-10-06'
+tanggal_berlaku: '2021-10-06'
+lembaran_negara: 'LN.2021/No.226, jdih.setneg.go.id : 4 hlm.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 180083
+  files:
+  - url: https://peraturan.bpk.go.id/Download/173477/PP%20Nomor%20102%20Tahun%202021.pdf
+    bpk_file_id: 173477
+    filename: PP Nomor 102 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_102_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3016f8e5165b4ea972c2085ad685a23d0a29209b6c81af4f7ad4cdb0d0f251a2
+    bytes: 211351
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

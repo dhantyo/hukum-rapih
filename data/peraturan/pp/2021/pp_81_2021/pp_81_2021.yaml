@@ -1,0 +1,75 @@
+id: pp_81_2021
+akn: /akn/id/act/pp/2021/81
+type: pp
+number: '81'
+year: 2021
+title: Peraturan Pemerintah Nomor 81 Tahun 2021 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Pemeriksa Keuangan
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Badan Pemeriksa Keuangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2021-08-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/175033/pp-no-81-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/168299/Salinan%20PP%20Nomor%2081%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_81_2021_2021-08-10
+  kind: asli
+  source: official
+  date: '2021-08-10'
+  date_basis: tanggal_penetapan
+  text: pp_81_2021_2021-08-10.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c579879d36e3858e6380ab4d222a035bcb37f7d3af699ec7041768d86048a2d8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0044
+tanggal_pengundangan: '2021-08-10'
+tanggal_berlaku: '2021-09-09'
+lembaran_negara: 'LN.2021/No.177, TLN No.6707, jdih.setneg.go.id : 6 hlm.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 175033
+  files:
+  - url: https://peraturan.bpk.go.id/Download/168299/Salinan%20PP%20Nomor%2081%20Tahun%202021.pdf
+    bpk_file_id: 168299
+    filename: Salinan PP Nomor 81 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_81_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c579879d36e3858e6380ab4d222a035bcb37f7d3af699ec7041768d86048a2d8
+    bytes: 562337
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_17_2026
+      citation: PP No. 17 Tahun 2026
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Badan Pemeriksa Keuangan
+      url: https://peraturan.bpk.go.id/Details/349410/pp-no-17-tahun-2026
+      note: null
+    Mencabut:
+    - id: pp_76_2013
+      citation: PP No. 76 Tahun 2013
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Badan Pemeriksa Keuangan
+      url: https://peraturan.bpk.go.id/Details/5411/pp-no-76-tahun-2013
+      note: null
+uji_materi: null

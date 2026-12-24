@@ -1,0 +1,69 @@
+id: pp_97_2021
+akn: /akn/id/act/pp/2021/97
+type: pp
+number: '97'
+year: 2021
+title: Peraturan Pemerintah Nomor 97 Tahun 2021 tentang Penggabungan Perusahaan Perseroan
+  (Persero) PT Bhanda Ghara Reksa ke Dalam Perusahaan Perseroan (Persero) PT Perusahaan
+  Perdagangan Indonesia
+tentang: Penggabungan Perusahaan Perseroan (Persero) PT Bhanda Ghara Reksa ke Dalam
+  Perusahaan Perseroan (Persero) PT Perusahaan Perdagangan Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-09-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/177418/pp-no-97-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/170782/PP%20Nomor%2097%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_97_2021_2021-09-15
+  kind: asli
+  source: official
+  date: '2021-09-15'
+  date_basis: tanggal_penetapan
+  text: pp_97_2021_2021-09-15.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5b709fe839bae2b4756b9bd7f4b6d39bd04bdd52a232db4719f89bf42df34eda
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.033
+tanggal_pengundangan: '2021-09-15'
+tanggal_berlaku: '2021-09-15'
+lembaran_negara: 'LN.2021/No.218, jdih.setneg.go.id : 4 hlm.'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 177418
+  files:
+  - url: https://peraturan.bpk.go.id/Download/170782/PP%20Nomor%2097%20Tahun%202021.pdf
+    bpk_file_id: 170782
+    filename: PP Nomor 97 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_97_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5b709fe839bae2b4756b9bd7f4b6d39bd04bdd52a232db4719f89bf42df34eda
+    bytes: 264543
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_26_1976
+      citation: PP No. 26 Tahun 1976
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan (Persero) Di Bidang Pergudangan
+      url: https://peraturan.bpk.go.id/Details/67565/pp-no-26-tahun-1976
+      note: null
+uji_materi: null

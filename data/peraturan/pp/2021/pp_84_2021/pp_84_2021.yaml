@@ -1,0 +1,62 @@
+id: pp_84_2021
+akn: /akn/id/act/pp/2021/84
+type: pp
+number: '84'
+year: 2021
+title: Peraturan Pemerintah Nomor 84 Tahun 2021 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  PAL Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT PAL Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-08-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/175387/pp-no-84-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/168664/PP%20Nomor%2084%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_84_2021_2021-08-18
+  kind: asli
+  source: official
+  date: '2021-08-18'
+  date_basis: tanggal_penetapan
+  text: pp_84_2021_2021-08-18.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 804a363094e9b991657e3f60899bf9402421be359da07aeb861059e1ce74a8d5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0146
+tanggal_pengundangan: '2021-08-18'
+tanggal_berlaku: '2021-08-18'
+lembaran_negara: 'LN.2021/No.184, jdih.setneg.go.id : 4 hlm.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 175387
+  files:
+  - url: https://peraturan.bpk.go.id/Download/168664/PP%20Nomor%2084%20Tahun%202020.pdf
+    bpk_file_id: 168664
+    filename: PP Nomor 84 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_84_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 804a363094e9b991657e3f60899bf9402421be359da07aeb861059e1ce74a8d5
+    bytes: 171889
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

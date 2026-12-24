@@ -1,0 +1,70 @@
+id: pp_100_2021
+akn: /akn/id/act/pp/2021/100
+type: pp
+number: '100'
+year: 2021
+title: Peraturan Pemerintah Nomor 100 Tahun 2021 tentang Konsultan Kekayaan Intelektual
+tentang: Konsultan Kekayaan Intelektual
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-09-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/179714/pp-no-100-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/173105/PP%20Nomor%20100%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_100_2021_2021-09-27
+  kind: asli
+  source: official
+  date: '2021-09-27'
+  date_basis: tanggal_penetapan
+  text: pp_100_2021_2021-09-27.txt
+  pasal_count: 34
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 797615eaa74811e9d6788d6213f681669c6e935d86e5669e3d79f8fbf5a2c1b4
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0015
+tanggal_pengundangan: '2021-09-27'
+tanggal_berlaku: '2021-09-27'
+lembaran_negara: 'LN.2021/No.224, TLN No.6726, jdih.setneg.go.id : 19 hlm.'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 179714
+  files:
+  - url: https://peraturan.bpk.go.id/Download/173105/PP%20Nomor%20100%20Tahun%202021.pdf
+    bpk_file_id: 173105
+    filename: PP Nomor 100 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_100_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 797615eaa74811e9d6788d6213f681669c6e935d86e5669e3d79f8fbf5a2c1b4
+    bytes: 1177715
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_84_2006
+      citation: PERPRES No. 84 Tahun 2006
+      tentang: Tata Cara Pengangkatan Konsultan Hak Kekayaan Intelektual
+      url: https://peraturan.bpk.go.id/Details/42018/perpres-no-84-tahun-2006
+      note: null
+    - id: pp_2_2005
+      citation: PP No. 2 Tahun 2005
+      tentang: Konsultan Hak Kekayaan Intelektual
+      url: https://peraturan.bpk.go.id/Details/49259/pp-no-2-tahun-2005
+      note: null
+uji_materi: null

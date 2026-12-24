@@ -1,0 +1,71 @@
+id: pp_114_2021
+akn: /akn/id/act/pp/2021/114
+type: pp
+number: '114'
+year: 2021
+title: Peraturan Pemerintah Nomor 114 Tahun 2021 tentang Perguruan Tinggi Negeri Badan
+  Hukum Universitas Negeri Padang
+tentang: Perguruan Tinggi Negeri Badan Hukum Universitas Negeri Padang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-11-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/187140/pp-no-114-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/180717/PP%20Nomor%20114%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_114_2021_2021-11-25
+  kind: asli
+  source: official
+  date: '2021-11-25'
+  date_basis: tanggal_penetapan
+  text: pp_114_2021_2021-11-25.txt
+  pasal_count: 105
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dbcb5a3440528cd4c112480a13895c5aea87ff7aec4e27c6821c564eb80d772f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 100
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0082
+tanggal_pengundangan: '2021-11-25'
+tanggal_berlaku: '2021-11-25'
+lembaran_negara: 'LN.2021/No.255, TLN No.6737, jdih.setneg.go.id : 57 hlm.'
+subjek: PENDIDIKAN
+bpk:
+  id: 187140
+  files:
+  - url: https://peraturan.bpk.go.id/Download/180717/PP%20Nomor%20114%20Tahun%202021.pdf
+    bpk_file_id: 180717
+    filename: PP Nomor 114 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_114_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dbcb5a3440528cd4c112480a13895c5aea87ff7aec4e27c6821c564eb80d772f
+    bytes: 4618039
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Permendikbudriset No. 26 Tahun 2021
+      tentang: Organisasi dan Tata Kerja Universitas Negeri Padang
+      url: https://peraturan.bpk.go.id/Details/187143/permendikbudriset-no-26-tahun-2021
+      note: null
+    - id: null
+      citation: Permen Ristekdikti No. 67 Tahun 2016
+      tentang: Statuta Universitas Negeri Padang
+      url: https://peraturan.bpk.go.id/Details/141831/permen-ristekdikti-no-67-tahun-2016
+      note: null
+uji_materi: null

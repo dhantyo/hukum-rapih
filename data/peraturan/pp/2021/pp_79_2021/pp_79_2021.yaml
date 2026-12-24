@@ -1,0 +1,67 @@
+id: pp_79_2021
+akn: /akn/id/act/pp/2021/79
+type: pp
+number: '79'
+year: 2021
+title: Peraturan Pemerintah Nomor 79 Tahun 2021 tentang Upaya Administratif dan Badan
+  Pertimbangan Aparatur Sipil Negara
+tentang: Upaya Administratif dan Badan Pertimbangan Aparatur Sipil Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-08-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/175828/pp-no-79-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/169140/PP%20Nomor%2079%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_79_2021_2021-08-10
+  kind: asli
+  source: official
+  date: '2021-08-10'
+  date_basis: tanggal_penetapan
+  text: pp_79_2021_2021-08-10.txt
+  pasal_count: 34
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 57af6d9ae446d8b87b2345fca4b4acd0cf96538e0951fccdfa5bf82afbe7f02b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 80
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0222
+tanggal_pengundangan: '2021-08-10'
+tanggal_berlaku: '2021-08-10'
+lembaran_negara: 'LN.2021/No.175, TLN No.6705, jdih.setneg.go.id : 19 hlm.'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 175828
+  files:
+  - url: https://peraturan.bpk.go.id/Download/169140/PP%20Nomor%2079%20Tahun%202021.pdf
+    bpk_file_id: 169140
+    filename: PP Nomor 79 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_79_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 57af6d9ae446d8b87b2345fca4b4acd0cf96538e0951fccdfa5bf82afbe7f02b
+    bytes: 1037400
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_24_2011
+      citation: PP No. 24 Tahun 2011
+      tentang: Badan Pertimbangan Kepegawaian
+      url: https://peraturan.bpk.go.id/Details/5153/pp-no-24-tahun-2011
+      note: null
+uji_materi: null

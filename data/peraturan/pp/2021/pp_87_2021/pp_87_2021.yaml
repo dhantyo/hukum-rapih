@@ -1,0 +1,60 @@
+id: pp_87_2021
+akn: /akn/id/act/pp/2021/87
+type: pp
+number: '87'
+year: 2021
+title: Peraturan Pemerintah Nomor 87 Tahun 2021 tentang Peraturan Pelaksanaan Undang-Undang
+  Nomor 5 Tahun 2017 tentang Pemajuan Kebudayaan
+tentang: Peraturan Pelaksanaan Undang-Undang Nomor 5 Tahun 2017 tentang Pemajuan Kebudayaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-08-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/177044/pp-no-87-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/170396/PP%20Nomor%2087%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_87_2021_2021-08-24
+  kind: asli
+  source: official
+  date: '2021-08-24'
+  date_basis: tanggal_penetapan
+  text: pp_87_2021_2021-08-24.txt
+  pasal_count: 101
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e86f4084c0769e97cb9dffb48e72bc1099bcb3768a96800467d47a09b99b8e98
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 21
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0025
+tanggal_pengundangan: '2021-08-24'
+tanggal_berlaku: '2021-08-24'
+lembaran_negara: 'LN.2021/No.191, TLN No.6713, jdih.setneg.go.id : 41 hlm.'
+subjek: PARIWISATA DAN KEBUDAYAAN
+bpk:
+  id: 177044
+  files:
+  - url: https://peraturan.bpk.go.id/Download/170396/PP%20Nomor%2087%20Tahun%202021.pdf
+    bpk_file_id: 170396
+    filename: PP Nomor 87 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_87_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e86f4084c0769e97cb9dffb48e72bc1099bcb3768a96800467d47a09b99b8e98
+    bytes: 2471586
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

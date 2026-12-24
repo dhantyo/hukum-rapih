@@ -1,0 +1,61 @@
+id: pp_117_2021
+akn: /akn/id/act/pp/2021/117
+type: pp
+number: '117'
+year: 2021
+title: Peraturan Pemerintah Nomor 117 Tahun 2021 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Lembaga Pembiayaan Ekspor Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Lembaga
+  Pembiayaan Ekspor Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-12-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/190912/pp-no-117-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/184630/PP%20Nomor%20117%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_117_2021_2021-12-15
+  kind: asli
+  source: official
+  date: '2021-12-15'
+  date_basis: tanggal_penetapan
+  text: pp_117_2021_2021-12-15.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d9f50a1c61ae9f16829e2f5b8619fdb64e0b9b167aaa82368071a1ff26d75b88
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0069
+tanggal_pengundangan: '2021-12-15'
+tanggal_berlaku: '2021-12-15'
+lembaran_negara: 'LN.2021/No.273, jdih.setneg.go.id : 3 hlm.'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 190912
+  files:
+  - url: https://peraturan.bpk.go.id/Download/184630/PP%20Nomor%20117%20Tahun%202021.pdf
+    bpk_file_id: 184630
+    filename: PP Nomor 117 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_117_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d9f50a1c61ae9f16829e2f5b8619fdb64e0b9b167aaa82368071a1ff26d75b88
+    bytes: 232627
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
