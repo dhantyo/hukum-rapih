@@ -33,9 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_68_2013_2013-11-11.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fe7b4589354c82395c01cda59366f2cf68cb883bd0f6d0e398ddbe6d501e7ac0
+  extra_pdf_sha256:
+  - ba5958ab7153132c9c4c54057e93580f143d872681163eee6ad2933493052488
   ocr: true
   ocr_engine: indra
   ocr_fixed: 1
@@ -43,8 +45,8 @@ versions:
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9917
-    ocr_unknown_rate: 0.0052
+    word_coverage: 0.9989
+    ocr_unknown_rate: 0.0007
 tanggal_pengundangan: '2013-11-12'
 tanggal_berlaku: '2013-11-12'
 lembaran_negara: 'LN.2013/NO.175, LL SETKAB : 3 HLM'
@@ -76,4 +78,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

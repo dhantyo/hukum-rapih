@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_109_2014_2014-09-17.txt
   pasal_count: 11
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8daecc64c2bcdb1c48aa04612f117c7c522972ba11ee47b14ffc2dd4b87fcba6
   checks:
@@ -77,4 +77,3 @@ bpk:
       reason: repeats the law's own file
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

@@ -30,9 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_41_2014_2014-05-09.txt
   pasal_count: 13
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 80c25aa2a09c8cc16e71823cbd70d43890f173ce02feda6de194f32ee50ae9a2
+  extra_pdf_sha256:
+  - fe3d02571be78facd90aa53fb2122e460f8fffbce77936be0073396fdd929acf
   ocr: true
   ocr_engine: indra
   ocr_fixed: 1
@@ -40,8 +42,8 @@ versions:
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9974
-    ocr_unknown_rate: 0.0076
+    word_coverage: 0.9977
+    ocr_unknown_rate: 0.0066
 tanggal_pengundangan: '2014-05-09'
 tanggal_berlaku: '2014-05-09'
 lembaran_negara: 'LN.2014/NO.95, LL SETKAB : 9 HLM.'
@@ -81,4 +83,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

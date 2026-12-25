@@ -29,9 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_169_2014_2014-11-19.txt
   pasal_count: 8
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6d48c1fd12885f48b7e3192309c874d9d7e925ace5ad83f6d1fc90847f26ad80
+  extra_pdf_sha256:
+  - 056dd49f51e8dfba6b228a2b6580a4c38bded3daba2d0039e6ab9cfc9e5a2637
   ocr: true
   ocr_engine: indra
   ocr_fixed: 3
@@ -39,8 +41,8 @@ versions:
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9952
-    ocr_unknown_rate: 0.0092
+    word_coverage: 0.9958
+    ocr_unknown_rate: 0.008
 tanggal_pengundangan: '2014-11-19'
 tanggal_berlaku: '2014-11-19'
 lembaran_negara: 'LN.2014/NO.355, LL SETKAB : 6 HLM.'
@@ -79,4 +81,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

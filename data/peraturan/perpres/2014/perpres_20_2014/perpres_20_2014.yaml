@@ -35,18 +35,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_20_2014_2014-03-11.txt
   pasal_count: 3
-  parser_version: 40
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1cca71c1eed40ed1b8516eb8a7c5f85a10f1e1303f036152dd160ed051e1d06c
+  extra_pdf_sha256:
+  - e7fb7ed42434452a5738ae7f83b47a71e7861aa372ff765e8cc7042602f82ed9
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 1
+  ocr_fixed: 14
   ocr_unknown: 5
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9927
-    ocr_unknown_rate: 0.0115
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0013
 tanggal_pengundangan: '2014-03-13'
 tanggal_berlaku: '2014-03-13'
 lembaran_negara: 'LN.2014/NO.50, LL SETKAB : 4 HLM.'
@@ -78,4 +80,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

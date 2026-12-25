@@ -35,13 +35,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_187_2014_2014-12-23.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ae3e63c097cca051e52cf57418e5c81c9ea89cb3ced2584bc1f2db2299e9f5af
+  extra_pdf_sha256:
+  - e907a1d61518a3f88a3863627b009d277334bb27aa441a61c77b70ebaa263feb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2014-12-24'
 tanggal_berlaku: '2014-12-24'
 lembaran_negara: 'LN.2014/NO.391, LL SETKAB : 3 HLM.'
@@ -73,4 +80,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

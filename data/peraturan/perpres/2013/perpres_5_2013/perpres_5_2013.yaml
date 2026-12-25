@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_5_2013_2013-01-10.txt
   pasal_count: 12
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ea1b8922266955ace10b017ef3a5fd0c1d7e1798c700b56564549a6b631ec3d4
+  extra_pdf_sha256:
+  - 987d2764fc3c1a5d4ccd4673dce7d971ff70fa76f23d85b311f1e1ba663cdcf0
+  - e9424c8ab909bdcbc624b1409eba1ac333c2f56e2ef08f8aba1503367c40f84d
+  - b35ab572f0c2565bbe5633387e3d6fd19404c263bc0ecb72d2ff35591c624b3a
   checks:
     version: 3
     failed: []
@@ -136,4 +140,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

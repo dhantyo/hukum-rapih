@@ -29,13 +29,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_137_2014_2014-10-17.txt
   pasal_count: 4
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b3bd948d658270f39c77d1328188a427a5f7683cf209d8f1e69b276452f7d2f5
+  extra_pdf_sha256:
+  - a2680d16106354edcc70b5a2694f5ada7139e0297230cdb8b185a77300a92e59
+  - 1cb080ca595004ebfb99efc60ff40fadb8d431fb35b250bf9e16d37a3a9698ae
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2014-10-17'
 tanggal_berlaku: '2014-10-17'
 lembaran_negara: 'LN.2014/NO.275, LL SETKAB : 3 HLM.'
@@ -83,4 +91,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

@@ -29,9 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_170_2014_2014-11-19.txt
   pasal_count: 8
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fe3a4310ed6d2a946f993ace0942ca9a13a924f99aa78f7187acd011b2c412ee
+  extra_pdf_sha256:
+  - 4287d6ba1db69a0752d9a5fb4aa78d175b3c57f01128af5c5010c34c18d710f6
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -40,7 +42,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0045
+    ocr_unknown_rate: 0.0039
 tanggal_pengundangan: '2014-11-19'
 tanggal_berlaku: '2014-11-19'
 lembaran_negara: 'LN.2014/NO.356, LL SETKAB : 6 HLM.'
@@ -79,4 +81,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

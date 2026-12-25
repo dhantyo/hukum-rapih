@@ -29,9 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_171_2014_2014-11-19.txt
   pasal_count: 8
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f289090097fcdde1efa72c294eaeeb0096a36fb4fbb6d05461d94d95968c1718
+  extra_pdf_sha256:
+  - 344566969e20dcecabbfa8a79bd61f3418c1027924ed01b15b47de8e0ee72ec0
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -39,8 +41,8 @@ versions:
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9951
-    ocr_unknown_rate: 0.0015
+    word_coverage: 0.9958
+    ocr_unknown_rate: 0.0013
 tanggal_pengundangan: '2014-11-19'
 tanggal_berlaku: '2014-11-19'
 lembaran_negara: 'LN.2014/NO.357, LL SETKAB : 6 HLM.'
@@ -79,4 +81,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)
