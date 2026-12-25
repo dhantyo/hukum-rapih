@@ -1,0 +1,1626 @@
+id: pp_14_2021_2
+sha256: 4df289844fd06b18240ac1fe88fc3cb766cf1d1606fd4eaf00b28c070bc5d138
+tables:
+- page: 6
+  first: 20
+  last: 37
+  header: 0
+  rows:
+  - - 'No'
+    - Kategori
+    - Kode
+    - Subkategori
+    - Kode
+    - KAPASITAS
+  - - '1'
+    - Earth Works
+    - EW
+    - Excavator
+    - EXC
+    - Net Power (HP); Bucket Capacity (m3)
+  - - ''
+    - Earth Works
+    - EW
+    - Bulldozer
+    - BDZ
+    - Net Power (HP); Bucket Capacity (m3)
+  - - ''
+    - Earth Works
+    - EW
+    - Motor Grader
+    - MGD
+    - Net Power (HP); Blade Width (m)
+  - - ''
+    - Earth Works
+    - EW
+    - Track Loader
+    - TLD
+    - Net Power (HP); Bucket Capacity (m3)
+  - - ''
+    - Earth Works
+    - EW
+    - Padfoot Rollers
+    - PFR
+    - Net Power (HP); Drum Width (m)
+  - - ''
+    - Earth Works
+    - EW
+    - Soil Stabilizer
+    - SST
+    - Net Power (HP); Mixer Depth (mm)
+  - - ''
+    - Earth Works
+    - EW
+    - Wheel Dozer
+    - WLD
+    - Net Power (HP); Blade Capacity (m3)
+  - - ''
+    - Earth Works
+    - EW
+    - Wheel Loader
+    - WLL
+    - Net Power (HP); Bucket Capacity (m3)
+  spans:
+  - row: 1
+    col: 0
+    rows: 8
+    cols: 1
+- page: 7
+  first: 3
+  last: 45
+  header: 0
+  rows:
+  - - 'No'
+    - Kategori
+    - Kode
+    - Subkategori
+    - Kode
+    - KAPASITAS
+  - - ''
+    - Earth Works
+    - EW
+    - Wheel Loader
+    - WLL
+    - Net Power (HP); Bucket Capacity (m3)
+  - - ''
+    - Earth Works
+    - EW
+    - Backhoe Loader
+    - BLD
+    - Net Power (HP); Bucket Capacity (m3)
+  - - ''
+    - Earth Works
+    - EW
+    - Wheel Excavator
+    - WEX
+    - Net Power (HP); Bucket Capacity (m3)
+  - - ''
+    - Earth Works
+    - EW
+    - Skid Steer Loader
+    - SSL
+    - Net Power (HP); Bucket Capacity (m3)
+  - - ''
+    - Earth Works
+    - EW
+    - Tractor
+    - TRC
+    - Net Power (HP); Pulling Power (ton)
+  - - ''
+    - Earth Works
+    - EW
+    - Surface Drill
+    - SFD
+    - Net Power (HP); Max Depth (m)
+  - - ''
+    - Earth Works
+    - EW
+    - Landfill Compactor
+    - LFC
+    - Net Power (HP); Blade Capacity (m3)
+  - - ''
+    - Earth Works (Others)
+    - EW
+    - Others
+    - OEW
+    - (silahkan diisi oleh pemilik)
+  - - '2'
+    - Material Production
+    - MP
+    - Crushing and Screening Plants (portable)
+    - CPP
+    - Capacity (ton/h); Power (kVA)
+  - - ''
+    - Material Production
+    - MP
+    - Crushing and Screening Plants (stationary)
+    - CPS
+    - Capacity (ton/h); Power (kVA)
+  - - ''
+    - Material Production
+    - MP
+    - Asphalt Mixing Plants
+    - AMP
+    - Capacity (ton/h); Power (kVA)
+  - - ''
+    - Material Production
+    - MP
+    - Concrete Mixer
+    - CCM
+    - Net Power (Hp); Kapasitas Drum (liter)
+  - - ''
+    - Material Production
+    - MP
+    - Batching and Mixing Plants Concrete
+    - CBP
+    - Net Power (kw); Kapasitas Produksi (m3/jam)
+  - - ''
+    - Material Production (Others)
+    - MP
+    - Others
+    - OMP
+    - (silahkan diisi oleh pemilik)
+  - - '3'
+    - Lifting Equipment
+    - LTE
+    - Truck Crane
+    - TKC
+    - Net Power (Hp); Lifting Capacity (Ton)
+  spans:
+  - row: 1
+    col: 0
+    rows: 8
+    cols: 1
+  - row: 9
+    col: 0
+    rows: 6
+    cols: 1
+- page: 8
+  first: 4
+  last: 39
+  header: 0
+  rows:
+  - - ''
+    - Lifting Equipment
+    - LTE
+    - Truck Mounted Crane
+    - TMC
+    - Net Power (Hp); Lifting Capacity (Kg)
+  - - ''
+    - Lifting Equipment
+    - LTE
+    - Tower Crane
+    - TWC
+    - Jib Max (Ton); Panjang Jib (m)
+  - - ''
+    - Lifting Equipment
+    - LTE
+    - Telescopic Handler
+    - TCH
+    - Net Power (Hp); Lifting Capacity (Kg)
+  - - ''
+    - Lifting Equipment
+    - LTE
+    - All-Terrain Crane
+    - ATC
+    - Net Power (Hp); Lifting Capacity (Ton)
+  - - ''
+    - Lifting Equipment
+    - LTE
+    - Lattice Boom Crawler Crane
+    - LBC
+    - Net Power (Hp); Lifting Capacity (Ton)
+  - - ''
+    - Lifting Equipment (Others)
+    - LTE
+    - Others
+    - OLT
+    - (silahkan diisi oleh pemilik)
+  - - '4'
+    - Paving Equipment
+    - PE
+    - Asphalt Finisher (tracked)
+    - AFT
+    - Net Power (kw); Paving Width (m)
+  - - ''
+    - Paving Equipment
+    - PE
+    - Asphalt Finisher (wheeled)
+    - AFW
+    - Net Power (kw); Paving Width (m)
+  - - ''
+    - Paving Equipment
+    - PE
+    - Concrete Paver
+    - CCP
+    - Net Power (Hp); Paving Width (m)
+  - - ''
+    - Paving Equipment
+    - PE
+    - Bridge Finisher
+    - BGF
+    - Net Power (Hp); Machine Length (m)
+  - - ''
+    - Paving Equipment
+    - PE
+    - Compactors
+    - COM
+    - Net Power (Hp); Berat (Ton)
+  - - ''
+    - Paving Equipment
+    - PE
+    - Pneumatic Tire Roller
+    - PTR
+    - Net Power (Hp); Berat (Ton)
+  - - ''
+    - Paving Equipment
+    - PE
+    - Double Drum Compactor
+    - DDC
+    - Net Power (Hp); Berat (Ton)
+  - - ''
+    - Paving Equipment
+    - PE
+    - Road Milling Machine
+    - RMM
+    - Net Power (Hp); Berat (Ton)
+  - - ''
+    - Paving Equipment (Others)
+    - PE
+    - Others
+    - OPE
+    - (silahkan diisi oleh pemilik)
+  spans:
+  - row: 0
+    col: 0
+    rows: 6
+    cols: 1
+  - row: 6
+    col: 0
+    rows: 9
+    cols: 1
+- page: 13
+  first: 5
+  last: 31
+  header: 0
+  rows:
+  - - KLASIFIKASI
+    - SUB KLASIFIKASI
+  - - ARSITEKTUR
+    - ''
+  - - ''
+    - ARSITEKTURAL
+  - - SIPIL
+    - ''
+  - - ''
+    - GEDUNG
+  - - ''
+    - MATERIAL
+  - - ''
+    - JALAN
+  - - ''
+    - JEMBATAN
+  - - ''
+    - LANDASAN UDARA
+  - - ''
+    - TEROWONGAN
+  - - ''
+    - BENDUNG DAN BENDUNGAN
+  - - ''
+    - IRIGASI DAN RAWA
+  - - ''
+    - SUNGAI DAN PANTAI
+  - - ''
+    - AIR TANAH DAN AIR BAKU
+  - - ''
+    - BANGUNAN AIR MINUM
+  - - ''
+    - BANGUNAN AIR LIMBAH
+  - - ''
+    - BANGUNAN PERSAMPAHAN
+  - - ''
+    - DRAINASE PERKOTAAN
+  - - ''
+    - GEOTEKNIK DAN PONDASI
+  - - ''
+    - GEODESI
+  - - ''
+    - JALAN REL
+  - - ''
+    - BANGUNAN MENARA
+  - - ''
+    - BANGUNAN PELABUHAN
+  - - ''
+    - TESTING DAN ANALISIS TEKNIK
+  - - ''
+    - BANGUNAN LEPAS PANTAI
+  - - ''
+    - PEMBONGKARAN BANGUNAN
+  - - ''
+    - GROUTING
+  spans:
+  - row: 4
+    col: 0
+    rows: 23
+    cols: 1
+- page: 14
+  first: 3
+  last: 35
+  header: 0
+  rows:
+  - - KLASIFIKASI
+    - SUB KLASIFIKASI
+  - - MEKANIKAL
+    - ''
+  - - ''
+    - TEKNIK TATA UDARA DAN REFRIGASI
+  - - ''
+    - PLUMBING DAN POMPA MEKANIK
+  - - ''
+    - PROTEKSI KEBAKARAN
+  - - ''
+    - TRANSPORTASI DALAM GEDUNG
+  - - ''
+    - TEKNIK MEKANIKAL
+  - - ''
+    - ALAT BERAT
+  - - ''
+    - TEKNIK LIFTING
+  - - TATA LINGKUNGAN
+    - ''
+  - - ''
+    - TEKNIK AIR MINUM
+  - - ''
+    - TEKNIK LINGKUNGAN
+  - - ''
+    - TEKNIK AIR LIMBAH
+  - - ''
+    - TEKNIK PERPIPAAN
+  - - ''
+    - TEKNIK PERSAMPAHAN
+  - - MANAJEMEN PELAKSANAAN
+    - ''
+  - - ''
+    - KESELAMATAN KONSTRUKSI
+  - - ''
+    - MANAJEMEN KONSTRUKSI/MANAJEMEN PROYEK
+  - - ''
+    - HUKUM KONTRAK KONSTRUKSI
+  - - ''
+    - PENGENDALIAN MUTU PEKERJAAN KONSTRUKSI
+  - - ''
+    - ESTIMASI BIAYA KONSTRUKSI
+  - - ''
+    - MANAJEMEN ASET HASIL PEKERJAAN KONSTRUKSI
+  - - ARSITEKTUR LANSKAP, ILUMINASI DAN DESAIN INTERIOR
+    - ''
+  - - ''
+    - ARSITEKTUR LANSKAP
+  - - ''
+    - TEKNIK ILUMINASI
+  - - ''
+    - DESAIN INTERIOR
+  spans:
+  - row: 2
+    col: 0
+    rows: 7
+    cols: 1
+  - row: 10
+    col: 0
+    rows: 5
+    cols: 1
+  - row: 16
+    col: 0
+    rows: 6
+    cols: 1
+  - row: 23
+    col: 0
+    rows: 3
+    cols: 1
+- page: 15
+  first: 3
+  last: 14
+  header: 0
+  rows:
+  - - PERENCANAAN WILAYAH DAN KOTA
+    - ''
+  - - ''
+    - PERENCANAAN WILAYAH
+  - - ''
+    - PERENCANAAN KOTA (URBAN PLANNING
+  - - ''
+    - PERANCANGAN KOTA (URBAN DESIGN)
+  - - SAINS DAN REKAYASA TEKNIK
+    - ''
+  - - ''
+    - INVESTASI INFRASTRUKTUR
+  - - ''
+    - KOMPUTASI KONSTRUKSI
+  - - ''
+    - PELEDAKAN
+  spans:
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 5
+    col: 0
+    rows: 3
+    cols: 1
+- page: 17
+  first: 6
+  last: 20
+  header: 0
+  rows:
+  - - No.
+    - Dokumen
+    - Ada
+    - Tidak Ada
+  - - '1.'
+    - Sertifikat Kompetensi Kerja kualifikasi ahli;
+    - ''
+    - ''
+  - - '2.'
+    - salinan Kartu Tanda Penduduk (KTP) Pemohon yang masih berlaku;
+    - ''
+    - ''
+  - - '3.'
+    - salinan Kartu Nomor Pokok Wajib Pajak (NPWP) perorangan
+    - ''
+    - ''
+  - - '4.'
+    - surat pernyataan dari pemohon yang menyatakan bahwa seluruh data dalam dokumen yang disampaikan
+      adalah benar
+    - ''
+    - ''
+  spans: []
+- page: 20
+  first: 6
+  last: 22
+  header: 0
+  rows:
+  - - No.
+    - Dokumen
+    - Ada
+    - Tidak Ada
+  - - '1.'
+    - Sertifikat Kompetensi Kerja kualifikasi Teknisi/ analis dan operator;
+    - ''
+    - ''
+  - - '2.'
+    - salinan Kartu Tanda Penduduk (KTP) Pemohon yang masih berlaku;
+    - ''
+    - ''
+  - - '3.'
+    - salinan Kartu Nomor Pokok Wajib Pajak (NPWP) perorangan (Khusus Teknisi/ Analis)
+    - ''
+    - ''
+  - - '4.'
+    - surat pernyataan dari pemohon yang menyatakan bahwa seluruh data dalam dokumen yang disampaikan
+      adalah benar
+    - ''
+    - ''
+  spans: []
+- page: 23
+  first: 6
+  last: 20
+  header: 0
+  rows:
+  - - No.
+    - Dokumen
+    - Ada
+    - Tidak Ada
+  - - '1.'
+    - Sertifikat Kompetensi Kerja kualifikasi Ahli;
+    - ''
+    - ''
+  - - '2.'
+    - salinan Kartu Tanda Penduduk (KTP) Pemohon yang masih berlaku;
+    - ''
+    - ''
+  - - '3.'
+    - salinan Kartu Nomor Pokok Wajib Pajak (NPWP) perorangan
+    - ''
+    - ''
+  - - '4.'
+    - surat pernyataan dari pemohon yang menyatakan bahwa seluruh data dalam dokumen yang disampaikan
+      adalah benar
+    - ''
+    - ''
+  spans: []
+- page: 26
+  first: 6
+  last: 20
+  header: 0
+  rows:
+  - - No.
+    - Dokumen
+    - Ada
+    - Tidak Ada
+  - - '1.'
+    - Sertifikat Kompetensi Kerja kualifikasi Ahli;
+    - ''
+    - ''
+  - - '2.'
+    - salinan Kartu Tanda Penduduk (KTP) Pemohon yang masih berlaku;
+    - ''
+    - ''
+  - - '3.'
+    - salinan Kartu Nomor Pokok Wajib Pajak (NPWP) perorangan
+    - ''
+    - ''
+  - - '4.'
+    - surat pernyataan dari pemohon yang menyatakan bahwa seluruh data dalam dokumen yang disampaikan
+      adalah benar
+    - ''
+    - ''
+  spans: []
+- page: 28
+  first: 11
+  last: 23
+  header: 0
+  rows:
+  - - No.
+    - Nama Pekerjaan
+    - Nilai Pekerjaan
+    - Lokasi Pekerjaan
+    - Nama Penyedia Jasa
+    - Jabatan pada Pekerjaan
+    - Periode (waktu mulai s.d. waktu selesai)
+  - - '1'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '2'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '3'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '4'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '5'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - dst.
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans: []
+- page: 46
+  first: 6
+  last: 27
+  header: 0
+  rows:
+  - - '2'
+    - Pendidikan Singkat (Courses)
+    - '16 – 24 JP : 5 25 – 40 JP : 10 41 – 56 JP : 15 >56 JP : 20 (1 JP = 45 menit)'
+    - 'a. Bukti kelulusan/ sertifikat / Surat Tanda Lulus yang dikeluarkan oleh lembaga penyelenggara
+      Pendidikan;
+
+      b. Jadwal pendidikan/ silabus/ringkasan materi; dan
+
+      c. Informasi lembaga penyelenggara Pendidikan.'
+    - '1. Terverifikasi/Tidak Terverifikasi
+
+      2. Umum/Khusus
+
+      3. Luring/Daring
+
+      4. Nasional/ Internasional'
+  - - '3'
+    - Pelatihan Kerja Formal
+    - '2 – 3 hari : 5 4 – 5 hari : 10 6 – 9 hari : 15 10 hari : 16'
+    - a. Bukti kelulusan/ sertifikat / Surat Tanda Lulus yang dikeluarkan oleh lembaga;penyelengg ara
+      Pendidikan;
+    - '1. Terverifikasi/Tidak Terverifikasi
+
+      2. Umum/Khusus
+
+      3. Luring/Daring
+
+      4. Nasional/ Internasional'
+  spans: []
+- page: 50
+  first: 6
+  last: 24
+  header: 0
+  rows:
+  - - ''
+    - ''
+    - ''
+    - ''
+    - 4. Nasional/ Internasional.
+  - - '4'
+    - Paten atau Hak atas Kekayaan Intelektual
+    - Perorangan :75 Bersama :Masing– masing 50 Per Produk
+    - Sertifikat paten
+    - 1. Umum/Khusus
+  - - '5'
+    - Penulisan Makalah untuk Pertemuan Profesi
+    - Seminar Nasional/ Lokal (makalah tidak direview) :10 Seminar Nasional/ Lokal (makalah direview)
+      :15 Seminar Internasional (makalah tidak direview) :15
+    - 'a. Cover
+
+      b. Daftar Isi Prosiding atau Fotokopi Makalah
+
+      c. Bukti keikutsertaan pertemuan profesi'
+    - '1. Terverifikasi/Tidak Terverifikasi;
+
+      2. Umum/Khusus; dan
+
+      3. Luring/Daring.'
+  spans: []
+- page: 51
+  first: 6
+  last: 27
+  header: 0
+  rows:
+  - - ''
+    - ''
+    - 'Seminar Internasional (makalah direview) : 20 Per Produk'
+    - ''
+    - ''
+  - - '6'
+    - Penulisan untuk Majalah dan Jurnal
+    - 'Jurnal Nasional Tidak Terakreditasi :10 Jurnal Nasional Terakreditasi : 20 Jurnal Internasional
+      Tidak Terakreditasi : 15 Jurnal Internasional Terakreditasi : 25 Majalah Umum dan Koran : 10 Per
+      Produk'
+    - 'a. Cover
+
+      b. Daftar Isi Jurnal/Majalah maupun Fotokopi Makalah'
+    - '1. Tidak Terverifikasi (Dapat diverifikasi dan validasi penyelenggaranya atau tidak dapat diverifikasi
+      dan validasi penyelenggaranya); dan
+
+      2. Umum/Khusus.'
+  - - ''
+    - ''
+    - Artikel Daring :5 Per Produk
+    - Printout artikel
+    - 1. Tidak Terverifikasi (Dapat diverifikasi dan validasi penyelenggaranya atau tidak dapat
+  spans:
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+- page: 57
+  first: 21
+  last: 45
+  header: 0
+  rows:
+  - - ''
+    - Penugasan Kerja
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - c.
+    - Partisipasi Dalam Pertemuan Profesi
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '1'
+    - Peserta Pertemuan Profesi
+    - 1,0
+    - 0,8
+    - 0,25
+    - '-'
+    - 0,8
+    - 1,0
+    - 1,0
+    - 0,8
+    - 1,0
+    - 2,0
+    - 3,0
+  - - '2'
+    - Partisipasi dalam Kepanitiaan
+    - 1,0
+    - 0,8
+    - 0,25
+    - '-'
+    - 0,8
+    - 1,0
+    - 1,0
+    - 0,8
+    - 1,0
+    - 2,0
+    - 3,0
+  - - D.
+    - Sayembara/ Kompetisi, Paparan, Paten, Hak atas Kekayaan Intelektual dan Karya Tulis
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '1'
+    - Sayembara/ Kompetisi
+    - 1,0
+    - 0,8
+    - 0,25
+    - '-'
+    - 0,8
+    - 1,0
+    - '-'
+    - '-'
+    - 1,0
+    - 2,0
+    - 3,0
+  spans: []
+- page: 58
+  first: 21
+  last: 50
+  header: 0
+  rows:
+  - - '2'
+    - Paparan dan Laporan Tek nis Internal
+    - 1,0
+    - 0,8
+    - 0,25
+    - '-'
+    - 0,8
+    - 1,0
+    - 1,0
+    - 0,8
+    - 1,0
+    - 2,0
+    - 3,0
+  - - '3'
+    - Paparan dalam Pertemuan Teknis
+    - 1,0
+    - 0,8
+    - 0,25
+    - '-'
+    - 0,8
+    - 1,0
+    - 1,0
+    - 0,8
+    - 1,0 1
+    - 2,5
+    - 4,0
+  - - '4'
+    - Paten atau Hak atas Kekayaan Intelektual
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - 0,8
+    - 1,0
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '5'
+    - Penulisan Makalah untuk Pertemuan Profesi
+    - 1,0
+    - 0,8
+    - 0,25
+    - '-'
+    - 0,8
+    - 1,0
+    - 1,0
+    - 0,8
+    - '-'
+    - '-'
+    - '-'
+  - - '6'
+    - Penulisan untuk Majalah dan Jurnal
+    - '-'
+    - 1,0
+    - 0,8
+    - '-'
+    - 0,8
+    - 1,0
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '7'
+    - Penulisan Buku/ Bahan Ajar/ Modul
+    - '-'
+    - 1,0
+    - 0,8
+    - '-'
+    - 0,8
+    - 1,0
+    - '-'
+    - '-'
+    - 1,0
+    - 2,0
+    - 3,0
+  - - '8'
+    - Pengajaran sebagai
+    - 1,0
+    - 0,8
+    - 0,25
+    - '-'
+    - 0,8
+    - 1,0
+    - 1,0
+    - 0,8
+    - 1,0
+    - 2,0
+    - 3,0
+  spans: []
+- page: 74
+  first: 5
+  last: 29
+  header: 1
+  rows:
+  - - ''
+    - PENCAPAIAN TAHUN
+    - ''
+    - ''
+    - ''
+  - - 'NO'
+    - JENIS KEGIATAN
+    - NAMA KEGIATAN
+    - TARGET PESERTA
+    - JUMLAH PESERTA
+  - - '1'
+    - FOCUS GROUP DISCUSSION
+    - 1. 2. 3.
+    - (sertakan hasil risalah Focus Group Discussion)
+    - ''
+  - - '2'
+    - WORKSHOP
+    - 1. 2. 3.
+    - (sertakan dokumen workshop)
+    - ''
+  - - '3'
+    - SEMINAR/ KONFERENSI
+    - 1. 2. 3.
+    - (sertakan dokumen prosiding)
+    - ''
+  - - '4'
+    - PERTEMUAN ILMIAH
+    - 1. 2. 3.
+    - (sertakan dokumen prosiding)
+    - ''
+  - - '5'
+    - PELATIHAN
+    - 1. 2.
+    - (sertakan dokumen kegiatan pelatihan)
+    - ''
+  spans:
+  - row: 0
+    col: 1
+    rows: 1
+    cols: 4
+- page: 75
+  first: 3
+  last: 27
+  header: 1
+  rows:
+  - - ''
+    - PENCAPAIAN TAHUN
+    - ''
+    - ''
+    - ''
+  - - 'NO'
+    - JENIS KEGIATAN
+    - NAMA KEGIATAN
+    - TARGET PESERTA
+    - JUMLAH PESERTA
+  - - '6'
+    - PENDIDIKAN
+    - 1. 2.
+    - (sertakan dokumen kegiatan pendidikan)
+    - ''
+  - - '7'
+    - PENDAMPINGAN HUKUM
+    - 1. 2.
+    - (sertakan laporan pendampingan hukum)
+    - ''
+  - - '8'
+    - PROGRAM PENGEMBANGAN USAHA BERKELANJUTAN /PENGEMBANGAN KEPROFESIAN BERKELANJUTAN/ PEMBINAAN 5 TAHUN
+      KEDEPAN
+    - 1. 2.
+    - (sertakan rencana program)
+    - ''
+  - - '9'
+    - PEMBELAJARAN TEKSTUAL DAN/ATAU INTERAKTIF BERBASIS TEKNOLOGI INFORMASI JARAK JAUH*
+    - 1. 2.
+    - (dokumen laporan Pengembangan Usaha Berkelanjutan)
+    - ''
+  - - '10'
+    - BIMBINGAN TEKNIS DAN/ATAU PENDAMPINGAN INSENTIF*
+    - 1. 2.
+    - (dokumen laporan Pengembangan Usaha Berkelanjutan)
+    - ''
+  spans:
+  - row: 0
+    col: 1
+    rows: 1
+    cols: 4
+- page: 76
+  first: 3
+  last: 7
+  header: 1
+  rows:
+  - - ''
+    - PENCAPAIAN TAHUN
+    - ''
+    - ''
+    - ''
+  - - 'NO'
+    - JENIS KEGIATAN
+    - NAMA KEGIATAN
+    - TARGET PESERTA
+    - JUMLAH PESERTA
+  - - '11'
+    - KEGIATAN LAINNYA
+    - 1. 2.
+    - (dokumen laporan kegiatan)
+    - ''
+  spans:
+  - row: 0
+    col: 1
+    rows: 1
+    cols: 4
+- page: 91
+  first: 2
+  last: 19
+  header: 2
+  rows:
+  - - ''
+    - Teknologi
+    - ''
+    - ''
+    - '10'
+    - ''
+    - ''
+    - ''
+  - - ''
+    - Sumber Daya Manusia
+    - ''
+    - ''
+    - '10'
+    - ''
+    - ''
+    - ''
+  - - '3'
+    - Pemberdayaan kepada anggota
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '1'
+    - 'Laporan pelaksanaan pengembangan usaha atau pengembangan profesi berkelanjutan dalam 2 (dua) tahun
+      terakhir dengan jumlah kegiatan paling sedikit sebagai berikut:'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Kategori
+    - ''
+    - ''
+    - Jumlah PKB/PUB per Tahun (min.)
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Asosiasi Badan Usaha
+    - ''
+    - ''
+    - '10'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Asosiasi Profesi
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - 1)
+    - Asosiasi Profesi Umum
+    - ''
+    - '12'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - 2)
+    - Asosiasi Profesi Khusus
+    - ''
+    - '6'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Asosiasi terkait Rantai Pasok Terkait
+    - ''
+    - ''
+    - '1'
+    - ''
+    - ''
+  - - ''
+    - '2'
+    - F Program o of (lima) tal (1 (1 ( 1 i n ) ) t
+    - pengembangan usaha atau p hun kedepan h
+    - ngembangan a
+    - 1 profesi berkelanjutan untuk 5
+    - ''
+    - ''
+  - - '4'
+    - Pemilihan pengurus secara demokratis
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 1
+    cols: 3
+  - row: 1
+    col: 4
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 0
+    rows: 9
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 1
+    cols: 7
+  - row: 3
+    col: 1
+    rows: 7
+    cols: 1
+  - row: 3
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 3
+    col: 6
+    rows: 7
+    cols: 1
+  - row: 4
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 4
+    col: 7
+    rows: 6
+    cols: 1
+  - row: 5
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 6
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 7
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 8
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 9
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 11
+    col: 1
+    rows: 1
+    cols: 7
+- page: 92
+  first: 2
+  last: 24
+  header: 0
+  rows:
+  - - ''
+    - '1'
+    - musyawarah nasional atau kongres, dan/atau, musyawarah daerah atau sesuai dengan Anggaran Dasar/Anggaran
+      Rumah Tangga
+    - ''
+    - ''
+  - - ''
+    - '2'
+    - susunan pengurus asosiasi pusat dan/atau daerah, paling sedikit memuat ketua, sekretaris/sekjen,
+      bendahara, dan dewan etik
+    - ''
+    - ''
+  - - '5'
+    - Sarana dan prasarana di tingkat pusat dan daerah yang memiliki cabang
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '1'
+    - Gedung Kantor (dilengkapi foto)
+    - ''
+    - ''
+  - - ''
+    - '2'
+    - Sumber Daya Manusia (Karyawan/Pegawai) (dilengkapi dengan Surat Keputusan)
+    - ''
+    - ''
+  - - ''
+    - '3'
+    - Perlengkapan kantor
+    - ''
+    - ''
+  - - '6'
+    - Pelaksanaan kewajiban sesuai dengan ketentuan peraturan perundang-undangan
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '1'
+    - Akta notaris atas pendirian asosiasi
+    - ''
+    - ''
+  - - ''
+    - '2'
+    - Pengesahan Badan Hukum Perkumpulan dari Kementerian Hukum dan Hak Asasi Manusia
+    - ''
+    - ''
+  - - ''
+    - '3'
+    - Anggaran dasar dan anggaran rumah tangga
+    - ''
+    - ''
+  - - ''
+    - '4'
+    - Surat keterangan domisili atau keterangan lain yang menunjukkan tempat kantor asosiasi berada
+    - ''
+    - ''
+  - - ''
+    - '5'
+    - Nomor pokok wajib pajak atas nama asosiasi
+    - ''
+    - ''
+  - - ''
+    - '6'
+    - Seluruh karyawan asosiasi telah terdaftar sebagai anggota aktif Badan Penyelenggara Jaminan Sosial
+      Ketenagakerjaan dan Badan Penyelenggara Jaminan Sosial Kesehatan
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 1
+    cols: 4
+  - row: 2
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 6
+    col: 1
+    rows: 1
+    cols: 4
+  - row: 6
+    col: 0
+    rows: 7
+    cols: 1
+- page: 93
+  first: 3
+  last: 22
+  header: 0
+  rows:
+  - - ''
+    - '7'
+    - Surat pernyataan tidak dalam sengketa kepengurusan asosiasi, yang ditandatangani oleh ketua umum/ketua
+      atau sebutan lain
+    - ''
+    - ''
+  - - ''
+    - '8'
+    - Dokumen kode etik, dokumen kode tata laku profesi, dan keberadaan dewan etik atau sebutan lain
+    - ''
+    - ''
+  - - ''
+    - '9'
+    - Dokumen program kerja asosiasi
+    - ''
+    - ''
+  - - ''
+    - '10'
+    - Laporan keuangan tahun terakhir asosiasi sebelum pengajuan permohonan akreditasi yang telah diaudit
+      kantor akuntan publik yang memiliki izin sesuai dengan ketentuan peraturan perundang-undangan
+    - ''
+    - ''
+  - - ''
+    - '11.'
+    - Pedoman praktik profesi bagi Asosiasi Profesi
+    - ''
+    - ''
+  - - ''
+    - '12'
+    - Pengurus Asosiasi Badan Usaha tidak merangkap sebagai pengurus pada Asosiasi Badan Usaha yang lain
+      yang dibuktikan dengan surat pernyataan
+    - ''
+    - ''
+  - - ''
+    - '13'
+    - Pengurus Asosiasi Profesi tidak merangkap sebagai pengurus pada Asosiasi Profesi yang lain yang
+      dibuktikan dengan surat pernyataan
+    - ''
+    - ''
+  - - ''
+    - '14'
+    - Pengurus Asosiasi terkait Rantai Pasok Konstruksi tidak merangkap sebagai pengurus pada Asosiasi
+      terkait Rantai Pasok Konstruksi yang lain yang dibuktikan dengan surat pernyataan
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 8
+    cols: 1
+- page: 94
+  first: 2
+  last: 6
+  header: 0
+  rows:
+  - - '7'
+    - Laporan tahunan asosiasi atau membuat surat kesanggupan untuk pertama kali
+    - ''
+    - ''
+  - - '8'
+    - Pakta integritas, yang ditandatangani oleh ketua umum/ketua atau sebutan lain
+    - ''
+    - ''
+  - - '9'
+    - Surat pernyataan yang menyatakan kebenaran isi dokumen di atas materai, yang ditandatangani oleh
+      ketua umum/ketua atau sebutan lain
+    - ''
+    - ''
+  spans: []
+- page: 95
+  first: 3
+  last: 20
+  header: 2
+  rows:
+  - - 'No'
+    - Bukti Dokumen tambahan lain
+    - Pelaksanaan
+    - ''
+    - Sah, Benar
+    - ''
+  - - ''
+    - ''
+    - Ada
+    - Tidak
+    - Ya
+    - Tidak
+  - - '1'
+    - Salinan sistem manajemen mutu atau dokumen mutu
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '2'
+    - Salinan copy perjanjian kerja sama/nota kesepahaman bersama dengan organisasi internasional
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '3'
+    - Salinan copy perjanjian kerja sama/ nota kesepahaman bersama dengan Kementerian/Lembaga/Pemerintah
+      Daerah/Institusi lainnya
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '4'
+    - Salinan laporan pengabdian masyarakat atau tanggung jawab sosial
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '5'
+    - Salinan dokumen partisipasi perumusan kebijakan
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '6'
+    - Salinan publikasi ilmiah bagi Asosiasi Profesi
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '7'
+    - Surat pernyataan yang menyatakan ketersediaan sarana dan prasarana pusat dan daerah lainnya yang
+      meliputi situs web dan/atau pangkalan data sistem informasi
+    - ''
+    - ''
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+- page: 115
+  first: 9
+  last: 10
+  header: 0
+  rows:
+  - - a.
+    - Tingkat keselamatan kerja ringan
+    - '6'
+  - - b.
+    - Tingkat keselamatan kerja berat
+    - '10'
+  spans: []
+- page: 116
+  first: 18
+  last: 21
+  header: 0
+  rows:
+  - - 3.%
+    - Kesesuaian Kualitas Hasil Pekeriaan Fisik Terpasang
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - Kesesuaian kualitas hasil pekerjaan fisik terpasang dengan standar mutu dalam dokumen kontrak
+    - ''
+    - 20%
+    - • • •
+    - • • •.
+  spans:
+  - row: 1
+    col: 1
+    rows: 1
+    cols: 2
+- page: 118
+  first: 19
+  last: 26
+  header: 0
+  rows:
+  - - '1.'
+    - 80 % - 100 %
+    - 90 % - 100 %
+    - 85 % - 100%
+    - Sangat Baik
+    - AAA
+  - - '2.'
+    - 70 % - 79 %
+    - 80 % - 89 %
+    - 75% - 84%
+    - Baik
+    - AA
+  - - '3.'
+    - 60 ¾ - 69 %
+    - 70 % - 79 %
+    - 65% - 74%
+    - Cukup Baik
+    - A
+  - - '4.'
+    - .50 % - 59 %
+    - 60 ¾ - 69 %
+    - 55% - 64%
+    - Sedang
+    - B
+  - - '5.'
+    - 40 % - 49 %
+    - 50 % - 59 %
+    - 45% - 54%
+    - Rendah
+    - C
+  - - '6.'
+    - < 39 %
+    - < 49 %
+    - < 44%
+    - Sangat Rendah
+    - D
+  spans: []
+- page: 119
+  first: 12
+  last: 27
+  header: 0
+  rows:
+  - - a.
+    - Kesesuaian jumlah tenaga ahli (KTA)
+    - '-'
+    - 'KTA Keterangan: TAb= Jumlah tenaga ahli yang dibutuhkan sesuai kontrak TAt = Jumlah tenaga ahli
+      yang tersedia di proyek'
+  - - b
+    - b. Kesesuaian disiplin ilmu tenaga ahli (KDI)
+    - '-'
+    - 'K Keterangan: DIb = Jumlah disiplin ilmu tenaga ahli yang dibutuhkan sesuai kontrak DIt = Jumlah
+      disiplin ilmu tenaga ahli yang tersedia di proyek'
+  spans: []
+- page: 128
+  first: 14
+  last: 32
+  header: 0
+  rows:
+  - - a.
+    - Kesesuaian jumlah tenaga ahli (KTA)
+    - '-'
+    - 'KTA = Keterangan: TAb = Jumlah tenaga ahli yang dibutuhkan sesuai kontrak TAt = Jumlah tenaga ahli
+      yang tersedia di proyek'
+  - - b.
+    - Kesesuaian disiplin ilmu tenaga ahli (KDI)
+    - '-'
+    - 'D DIb Keterangan: DIb = Jumlah disiplin ilmu tenaga ahli yang dibutuhkan sesuai kontrak DIt = Jumlah
+      disiplin ilmu tenaga ahli yang tersedia di proyek'
+  spans: []
+- page: 134
+  first: 11
+  last: 26
+  header: 0
+  rows:
+  - - a.
+    - Kesesuaian jumlah tenaga ahli (KTA)
+    - '-'
+    - 'KTA Keterangan: TAb = Jumlah tenaga ahli yang dibutuhkan sesuai kontrak TAt = Jumlah tenaga ahli
+      yang tersedia di proyek'
+  - - b.
+    - Kesesuaian disiplin ilmu tenaga ahli (KDI)
+    - ''
+    - 'K Keterangan: DIb = Jumlah disiplin ilmu tenaga ahli yang dibutuhkan sesuai 1 kontrak DIt = Jumlah
+      disiplin ilmu tenaga ahli yang tersedia di proyek'
+  spans:
+  - row: 1
+    col: 1
+    rows: 1
+    cols: 2
+- page: 139
+  first: 12
+  last: 27
+  header: 0
+  rows:
+  - - a.
+    - Kesesuaian jumlah tenaga ahli (KTA)
+    - '-'
+    - 'KT TAb Keterangan: TAb = Jumlah tenaga ahli yang dibutuhkan sesuai kontrak TAt = Jumlah tenaga
+      ahli yang tersedia di proyek'
+  - - b.
+    - Kesesuaian disiplin ilmu tenaga ahli (KDI)
+    - '-'
+    - 'D Dib Keterangan: DIb = Jumlah disiplin ilmu tenaga ahli yang dibutuhkan sesuai kontrak DIt = Jumlah
+      disiplin ilmu tenaga ahli yang tersedia di proyek'
+  spans: []
+- page: 150
+  first: 14
+  last: 30
+  header: 0
+  rows:
+  - - a.
+    - Kesesuaian jumlah tenaga ahli (KTA)
+    - '-'
+    - 'KT TAb Keterangan: TAb = Jumlah tenaga ahli yang dibutuhkan sesuai kontrak TAt = Jumlah tenaga
+      ahli yang tersedia di proyek'
+  - - b.
+    - Kesesuaian disiplin ilmu tenaga ahli (KDI)
+    - ''
+    - 'KD DIb Keterangan: Dib = Jumlah disiplin ilmu tenaga ahli yang dibutuhkan sesuai kontrak DIt =
+      Jumlah disiplin ilmu tenaga ahli yang tersedia di proyek'
+  spans:
+  - row: 1
+    col: 1
+    rows: 1
+    cols: 2
+- page: 157
+  first: 12
+  last: 40
+  header: 0
+  rows:
+  - - a.
+    - Kesesuaian jumlah tenaga ahli (KTA)
+    - '-'
+    - 'KTA TAb Keterangan: TAb = Jumlah tenaga ahli yang dibutuhkan sesuai kontrak TAt = Jumlah tenaga
+      ahli vang tersedia di proyek'
+  - - b. Kesesuaian disiplin ilmu tenaga ahli (KDI)
+    - ''
+    - '-'
+    - 'D DIb Keterangan: DIb = Jumlah disiplin ilmu tenaga ahli yang dibutuhkan sesuai kontrak DIt = Jumlah
+      disiplin ilmu tenaga ahli yang tersedia di proyek'
+  - - C.
+    - 'Kesesuaian pengalaman kerja tenaga ahli (KPT) Catatan : Jumiah jenis dan Pengalaman kerja'
+    - '-'
+    - KPT ) Keterangan N= Jumlah ienis tenaga ahli 1 Jenis tenaga ahli
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 2

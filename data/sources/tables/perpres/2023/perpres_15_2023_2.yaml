@@ -1,0 +1,9069 @@
+id: perpres_15_2023_2
+sha256: 04ee73c8647c2471194a70794f21b27ae099e7d73bd22c82071d1fdf0a409fb6
+tables:
+- page: 45
+  first: 21
+  last: 41
+  header: 0
+  rows:
+  - - Subbidang
+    - Menu
+    - Indikator Capaian
+    - Target*
+    - Satuan
+    - Bobot* (%)
+    - Cara Perhitungan
+  - - PAUD
+    - Revitalisasi PAUD
+    - Persentase satuan pendidikan PAUD yang memenuhi SNP sarana dan prasarana
+    - 0,82%
+    - Persentase
+    - 'Kelengkapan Prasarana : 40% Kondisi Prasarana : 35% Kelengkapan Peralatan : 25%'
+    - '% SNP = A/B x 100% % SNP: persentase satuan'
+  - - SD
+    - Revitalisasi SD
+    - Persentase satuan pendidikan SD yang memenuhi SNP sarana dan prasarana
+    - 2.86%
+    - Persentase
+    - 'Kelengkapan Prasarana : 40% Kondisi Prasarana : 35% Kelengkapan Peralatan : 25%'
+    - ''
+  spans:
+  - row: 1
+    col: 6
+    rows: 2
+    cols: 1
+- page: 46
+  first: 3
+  last: 55
+  header: 0
+  rows:
+  - - Subbidang
+    - Menu
+    - Indikator Capaian
+    - Target*
+    - Satuan
+    - Bobot* (%)
+    - Cara Perhitungan
+  - - SMP
+    - Revitalisasi SMP
+    - Persentase satuan pendidikan SMP memenuhi SNP sarana dan prasarana
+    - 18,25%
+    - Persentase
+    - 'Kelengkapan Prasarana : 40% Kondisi Prasarana : 35% Kelengkapan Peralatan : 25%'
+    - 'pendidikan yang memenuhi SNP sarana dan prasarana A*: jumlah Satuan Pendidikan yang memenuhi SNP
+      sarana dan prasarana B: total Satuan Pendidikan'
+  - - SKB
+    - Revitalisasi SKB
+    - Persentase satuan pendidikan SKB yang memenuhi SNP sarana dan prasarana
+    - 0,26%
+    - Persentase
+    - 'Kelengkapan Prasarana : 40% Kondisi Prasarana : 35% Kelengkapan Peralatan : 25%'
+    - ''
+  - - SMA
+    - Revitalisasi SMA
+    - Persentase satuan pendidikan SMA yang memenuhi SNP sarana dan prasarana
+    - 18,6%
+    - Persentase
+    - 'Kelengkapan Prasarana : 40% Kondisi Prasarana : 35% Kelengkapan Peralatan : 25%'
+    - ''
+  - - SLB
+    - Revitalisasi SLB
+    - Persentase satuan pendidikan SLB yang memenuhi SNP sarana dan prasarana
+    - 5,06%
+    - Persentase
+    - 'Kelengkapan Prasarana : 40% Kondisi Prasarana : 35% Kelengkapan Peralatan : 25%'
+    - ''
+  - - SMK
+    - Revitalisasi SMK
+    - Persentase satuan pendidikan SMK yang memenuhi SNP sarana dan prasarana
+    - 1,08% 1
+    - Persentase
+    - 'Kelengkapan Prasarana : 40% Kondisi Prasarana : 35% Kelengkapan Peralatan : 25%'
+    - ''
+  spans:
+  - row: 1
+    col: 6
+    rows: 5
+    cols: 1
+- page: 47
+  first: 3
+  last: 23
+  header: 0
+  rows:
+  - - Subbidang
+    - Menu
+    - Indikator Capaian
+    - Target*
+    - Satuan
+    - Bobot* (%)
+    - Cara Perhitungan
+  - - SMA
+    - Pembangunan baru SMA
+    - Persentase satuan pendidikan SMA yang memenuhi SNP sarana dan prasarana
+    - 18,6%
+    - Persentase
+    - ''
+    - '% SNP = A/B x 100% % SNP: persentase satuan pendidikan yang memenuhi SNP sarana dan prasarana A*:
+      jumlah Satuan Pendidikan yang memenuhi SNP sarana dan prasarana B: total Satuan Pendidikan'
+  - - SLB
+    - Pembangunan baru SLB
+    - Persentase satuan pendidikan SLB yang memenuhi SNP sarana dan prasarana
+    - 5,06%
+    - Persentase
+    - ''
+    - ''
+  - - SMK
+    - Pembangunan baru SMK
+    - Persentase satuan pendidikan SMK yang memenuhi SNP sarana dan prasarana
+    - 1,08%
+    - Persentase
+    - ''
+    - ''
+  spans:
+  - row: 1
+    col: 6
+    rows: 3
+    cols: 1
+- page: 47
+  first: 32
+  last: 40
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis Prasarana/ Jenjang
+    - Jenis
+    - PAUD
+    - SD
+    - SMP
+    - SMA
+    - SMK
+    - SLB
+    - SKB
+    - PKBM
+  - - '1'
+    - Bina Ketunaan
+    - Utama
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - V
+    - ''
+    - ''
+  - - '2'
+    - Lab Bahasa
+    - Utama
+    - ''
+    - ''
+    - ''
+    - V
+    - V
+    - ''
+    - ''
+    - ''
+  - - '3'
+    - Lab Biologi
+    - Utama
+    - ''
+    - ''
+    - ''
+    - V
+    - V
+    - ''
+    - ''
+    - ''
+  - - '4'
+    - Lab Fisika
+    - Utama
+    - ''
+    - ''
+    - ''
+    - V
+    - V
+    - ''
+    - ''
+    - ''
+  - - '5'
+    - Lab IPA
+    - Utama
+    - ''
+    - ''
+    - V
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '6'
+    - Lab Kimia
+    - Utama
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans: []
+- page: 48
+  first: 3
+  last: 25
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis Prasarana/ Jenjang
+    - Jenis
+    - PAUD
+    - SD
+    - SMP
+    - SMA
+    - SMK
+    - SLB
+    - SKB
+    - PKBM
+  - - '7'
+    - Lab Komputer
+    - Utama
+    - ''
+    - ''
+    - V
+    - V
+    - V
+    - ''
+    - ''
+    - ''
+  - - '8'
+    - Lab Multi
+    - Utama
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '9'
+    - Perpus
+    - Utama
+    - ''
+    - V
+    - V
+    - V
+    - V
+    - V
+    - ''
+    - ''
+  - - '10'
+    - Ruang Guru
+    - Utama
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+  - - '11'
+    - Ruang Kelas
+    - Utama
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+  - - '12'
+    - Ruang Kepsek
+    - Utama
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+  - - '13'
+    - Ruang Keterampilan
+    - Utama
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - V
+    - V
+  - - '14'
+    - Ruang praktik
+    - Utama
+    - ''
+    - ''
+    - ''
+    - ''
+    - V
+    - ''
+    - V
+    - V
+  - - 15‘
+    - Tempat bermain
+    - Utama
+    - V
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 16 ‘
+    - Toilet (Wc)
+    - Utama
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+  - - '17'
+    - Ruang TU
+    - Penunjang
+    - ''
+    - ''
+    - V
+    - V
+    - V
+    - ''
+    - V
+    - ''
+  - - '18'
+    - Ruang UKS
+    - Penunjang
+    - ''
+    - V
+    - V
+    - V
+    - V
+    - V
+    - ''
+    - ''
+  - - '19'
+    - Rudin
+    - Penunjang
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '20'
+    - Ruang OSIS
+    - Penunjang
+    - ''
+    - ''
+    - ''
+    - V
+    - V
+    - ''
+    - ''
+    - ''
+  - - '21'
+    - Ruang Ibadah
+    - Penunjang
+    - ''
+    - ''
+    - ''
+    - V
+    - V
+    - V
+    - ''
+    - ''
+  - - '22'
+    - Ruang BK
+    - Penunjang
+    - ''
+    - ''
+    - V
+    - V
+    - V
+    - V
+    - ''
+    - ''
+  - - '23'
+    - Kantin
+    - Penunjang
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '24'
+    - Asrama
+    - Penunjang
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans: []
+- page: 49
+  first: 7
+  last: 21
+  header: 2
+  rows:
+  - - Komponen
+    - Jenjang
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - PAUD
+    - SD
+    - SMP
+    - SMA
+    - SMK
+    - SKB
+    - PKBM
+    - SLB
+  - - APE
+    - V
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - Alat Peraga
+    - ''
+    - V
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - Peralatan TIK
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+  - - Peralatan IPA
+    - ''
+    - ''
+    - V
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - Peralatan Lab Fisika
+    - ''
+    - ''
+    - ''
+    - V
+    - ''
+    - ''
+    - ''
+    - ''
+  - - Peralatan Lab Kimia
+    - ''
+    - ''
+    - ''
+    - V
+    - ''
+    - ''
+    - ''
+    - ''
+  - - Peralatan Lab Biologi
+    - ''
+    - ''
+    - ''
+    - V
+    - ''
+    - ''
+    - ''
+    - ''
+  - - Peralatan Praktik
+    - ''
+    - ''
+    - ''
+    - ''
+    - V
+    - ''
+    - ''
+    - ''
+  - - Peralatan PJOK
+    - ''
+    - V
+    - V
+    - V
+    - V
+    - ''
+    - ''
+    - V
+  - - Peralatan Kesenian
+    - ''
+    - V
+    - V
+    - V
+    - V
+    - ''
+    - ''
+    - V
+  - - Buku Perpustakaan
+    - ''
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+    - V
+  - - Peralatan keterampilan
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - V
+    - V
+    - V
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 1
+    cols: 8
+- page: 51
+  first: 24
+  last: 31
+  header: 2
+  rows:
+  - - Provinsi
+    - Kabupaten/Kota
+    - Target SNP Sarana Prasarana 2023
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - PAUD
+    - SD
+    - SMP
+    - SKB
+  - - Aceh
+    - Kab. Aceh Barat
+    - 0,00%
+    - 0,65%
+    - 11,86%
+    - 0,00%
+  - - Aceh
+    - Kab. Aceh Barat Daya
+    - 0,00%
+    - 0,91%
+    - 6,67%
+    - 0,00%
+  - - Aceh
+    - Kab. Aceh Besar
+    - 0,47%
+    - 0,47%
+    - 15,38%
+    - 0,00%
+  - - Aceh
+    - Kab. Aceh Jaya
+    - 1,14%
+    - 2,04%
+    - 8,57%
+    - 0,00%
+  - - Aceh
+    - Kab. Aceh Selatan
+    - 3,03%
+    - 0,49%
+    - 3,45%
+    - 0,00%
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+- page: 57
+  first: 3
+  last: 29
+  header: 2
+  rows:
+  - - Provinsi
+    - Kabupaten/Kota
+    - Target SNP Sarana Prasarana 2023
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - PAUD
+    - SD
+    - SMP
+    - SKB
+  - - Jawa Tengah
+    - Kab. Purworejo
+    - 0,00%
+    - 1,54%
+    - 28,89%
+    - 0,00%
+  - - Jawa Tengah
+    - Kab. Rembang
+    - 0,00%
+    - 1,07%
+    - 20,00%
+    - 0,00%
+  - - Jawa Tengah
+    - Kab. Semarang
+    - 0,00%
+    - 2,40%
+    - 28,71%
+    - 0,00%
+  - - Jawa Tengah
+    - Kab. Sragen
+    - 0,00%
+    - 0,71%
+    - 26,67%
+    - 0,00%
+  - - Jawa Tengah
+    - Kab. Sukoharjo
+    - 0,83%
+    - 1,78%
+    - 32,05%
+    - 0,00%
+  - - Jawa Tengah
+    - Kab. Tegal
+    - 0,30%
+    - 0,43%
+    - 29,20%
+    - 0,00%
+  - - Jawa Tengah
+    - Kab. Temanggung
+    - 0,31%
+    - 3,22%
+    - 33,33%
+    - 0,00%
+  - - Jawa Tengah
+    - Kab. Wonogiri
+    - 0,00%
+    - 1,30%
+    - 33,04%
+    - 0,00%
+  - - Jawa Tengah
+    - Kab. Wonosobo
+    - 0,00%
+    - 1,09%
+    - 19,42%
+    - 0,00%
+  - - Jawa Tengah
+    - Kota Magelang
+    - 0,00%
+    - 44,74%
+    - 55,00%
+    - 0,00%
+  - - Jawa Tengah
+    - Kota Pekalongan
+    - 1,18%
+    - 8,74%
+    - 50,00%
+    - 0,00%
+  - - Jawa Tengah
+    - Kota Salatiga
+    - 0,00%
+    - 12,36%
+    - 59,26%
+    - 0,00%
+  - - Jawa Tengah
+    - Kota Semarang
+    - 0,00%
+    - 23,62%
+    - 47,40%
+    - 000%
+  - - Jawa Tengah
+    - Kota Surakarta
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Jawa Tengah
+    - Kota Tegal
+    - 0,00%
+    - 4,41%
+    - 47,06%
+    - 0,00%
+  - - Jawa Timur
+    - Kab. Bangkalan
+    - 0,00%
+    - 0,14%
+    - 3,73%
+    - 0,00%
+  - - Jawa Timur
+    - Kab. Banyuwangi
+    - 0,00%
+    - 1,10%
+    - 29,80%
+    - 0,00%
+  - - Jawa Timur
+    - Kab. Blitar
+    - 0,00%
+    - 2,41%
+    - 22,86%
+    - 0,00%
+  - - Jawa Timur
+    - Kab. Bojonegoro
+    - 0,00%
+    - 1,11%
+    - 16,82%
+    - 0,00%
+  - - Jawa Timur
+    - Kab. Bondowoso
+    - 0,52%
+    - 2,17%
+    - 15,60%
+    - 0,00%
+  - - Jawa Timur
+    - Kab. Gresik
+    - 0,00%
+    - 7,25%
+    - 38,39%
+    - 0,00%
+  - - Jawa Timur
+    - Kab. Jember
+    - 0,43%
+    - 3,87%
+    - 12,54%
+    - 0,00%
+  - - Jawa Timur
+    - Kab. Jombang
+    - 0,41%
+    - 5,62%
+    - 30,23%
+    - 0,00%
+  - - Jawa Timur
+    - Kab. Kediri
+    - 0,00%
+    - 2,92%
+    - 33,98%
+    - 0,00%
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+- page: 65
+  first: 3
+  last: 29
+  header: 2
+  rows:
+  - - Provinsi
+    - Kabupaten /Kota
+    - Target SNP Sarana Prasarana 2023
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - PAUD
+    - SD
+    - SMP
+    - SKB
+  - - Papua Selatan
+    - Kab. Boven Digoel
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua Selatan
+    - Kab. Mappi
+    - 0,00%
+    - 0,00%
+    - 7,69%
+    - 0,00%
+  - - Papua Selatan
+    - Kab. Merauke
+    - 0,00%
+    - 0,00%
+    - 10,71%
+    - 0,00%
+  - - Papua
+    - Kab. Biak Numfor
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua
+    - Kab. Jayapura
+    - 0,00%
+    - 0,75%
+    - 11,36%
+    - 0,00%
+  - - Papua
+    - Kab. Keerom
+    - 0,00%
+    - 0,00%
+    - 6,25%
+    - 0,00%
+  - - Papua
+    - Kab. Kepulauan Yapen
+    - 0,00%
+    - 0,00%
+    - 2,94%
+    - 0,00%
+  - - Papua
+    - Kab. Memberamo Raya
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua
+    - Kab. Sarmi
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua
+    - Kab. Supiori
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua
+    - Kab. Waropen
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua
+    - Kota Jayapura
+    - 1,72%
+    - 6,38%
+    - 36,84%
+    - 0,00%
+  - - Papua Tengah
+    - Kab. Deiyai
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua Tengah
+    - Kab. Dogiyai
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua Tengah
+    - Kab. Intan Jaya
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua Tengah
+    - Kab. Mimika
+    - 106%
+    - 3,08%
+    - 10,34%
+    - 0,00%
+  - - Papua Tengah
+    - Kab. Nabire
+    - 0,00%
+    - 0,84%
+    - 8,33%
+    - 0,00%
+  - - Papua Tengah
+    - Kab. Paniai
+    - 0,00%
+    - 0,00%
+    - 5,88%
+    - 0,00%
+  - - Papua Tengah
+    - Kab. Puncak
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua Tengah
+    - Kab. Puncak Jaya
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua Pegunungan
+    - Kab. Jaya Wijaya
+    - 4,55%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua Pegunungan
+    - Kab. Lanny Jaya
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua Pegunungan
+    - Kab. Membramo Tengah
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua Pegunungan
+    - Kab. Nduga
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+- page: 67
+  first: 3
+  last: 29
+  header: 2
+  rows:
+  - - Provinsi
+    - Kabupaten/Kota
+    - Target SNP Sarana Prasarana 2023
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - PAUD
+    - SD
+    - SMP
+    - SKB
+  - - Riau
+    - Kab. Rokan Hilir
+    - 0,46%
+    - 2,88%
+    - 7,75%
+    - 0,00%
+  - - Riau
+    - Kab. Rokan Hulu
+    - 0,47%
+    - 0,27%
+    - 4,65%
+    - 0,00%
+  - - Riau
+    - Kab. Siak
+    - 0,00%
+    - 2,14%
+    - 5,45%
+    - 0,00%
+  - - Riau
+    - Kota Dumai
+    - 3,06%
+    - 6,54%
+    - 21,05%
+    - 0,00%
+  - - Riau
+    - Kota Pekanbaru
+    - 0,00%
+    - 10,96%
+    - 25,71%
+    - 0,00%
+  - - Sulawesi Barat
+    - Kab. Majene
+    - 2,40%
+    - 3,53%
+    - 13,51%
+    - 0,00%
+  - - Sulawesi Barat
+    - Kab. Mamasa
+    - 0,00%
+    - 0,77%
+    - 4,00%
+    - 0,00%
+  - - Sulawesi Barat
+    - Kab. Mamuju
+    - 0,00%
+    - 0,32%
+    - 4,62%
+    - 0,00%
+  - - Sulawesi Barat
+    - Kab. Mamuju Tengah
+    - 1,47%
+    - 0,00%
+    - 2,70%
+    - 0,00%
+  - - Sulawesi Barat
+    - Kab. Pasangkayu
+    - 4,76%
+    - 2,22%
+    - 10,20%
+    - 0,00%
+  - - Sulawesi Barat
+    - Kab. Polewali Mandar
+    - 1,72%
+    - 0,00%
+    - 10,47%
+    - 0,00%
+  - - Sulawesi Selatan
+    - Kab. Bantaeng
+    - 3,37%
+    - 0,00%
+    - 4,76%
+    - 0,00%
+  - - Sulawesi Selatan
+    - Kab. Barru
+    - 0,00%
+    - 1,51%
+    - 7,89%
+    - 0,00%
+  - - Sulawesi Selatan
+    - Kab. Bone
+    - 0,00%
+    - 0,45%
+    - 8,13%
+    - 0,00%
+  - - Sulawesi Selatan
+    - Kab. Bulukumba
+    - 0,28%
+    - 1,14%
+    - 14,71%
+    - 0,00%
+  - - Sulawesi Selatan
+    - Kab. Enrekang
+    - 0,00%
+    - 0,00%
+    - 8,70%
+    - 0,00%
+  - - Sulawesi Selatan
+    - Kab. Gowa
+    - 0,75%
+    - 0,72%
+    - 6,09%
+    - 0,00%
+  - - Sulawesi Selatan
+    - Kab. Jeneponto
+    - 2,23%
+    - 0,35%
+    - 8,00%
+    - 0,00%
+  - - Sulawesi Selatan
+    - Kab. Kepulauan Selayar
+    - 3,57%
+    - 0,00%
+    - 9,62%
+    - 0,00%
+  - - Sulawesi Selatan
+    - Kab. Luwu
+    - 0,00%
+    - 0,00%
+    - 4,81%
+    - 0,00%
+  - - Sulawesi Selatan
+    - Kab. Luwu Timur
+    - 1,16%
+    - 1,22%
+    - 15,91%
+    - 0,00%
+  - - Sulawesi Selatan
+    - Kab. Luwu Utara
+    - 1,67%
+    - 0,41%
+    - 6,67%
+    - 0,00%
+  - - Sulawesi Selatan
+    - Kab. Maros
+    - 0,00%
+    - 1,68%
+    - 6,76%
+    - 0,00%
+  - - Sulawesi Selatan
+    - Kab. Pangkajene Kepulauan
+    - 0,00%
+    - 0,00%
+    - 8,70%
+    - 0,00%
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+- page: 69
+  first: 3
+  last: 29
+  header: 2
+  rows:
+  - - Provinsi
+    - Kabupaten/Kota
+    - Target SNP Sarana Prasarana 2023
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - PAUD
+    - SD
+    - SMP
+    - SKB
+  - - Sulawesi Tenggara
+    - Kab. Bombana
+    - 0,68%
+    - 0,59%
+    - 5,08%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kab. Buton
+    - 4,76%
+    - 0,00%
+    - 2,04%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kab. Buton Selatan
+    - 1,45%
+    - 0,00%
+    - 9,68%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kab. Buton Tengah
+    - 4,55%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kab. Buton Utara
+    - 5,26%
+    - 0,00%
+    - 2,86%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kab. Kolaka
+    - 1,32%
+    - 0,00%
+    - 3,77%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kab. Kolaka Timur
+    - 0,99%
+    - 0,71%
+    - 12,20%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kab. Kolaka Utara
+    - 0,84%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kab. Konawe
+    - 1,12%
+    - 0,00%
+    - 4,48%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kab. Konawe Kepulauan
+    - 0,00%
+    - 4,00%
+    - 16,67%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kab. Konawe Selatan
+    - 3,40%
+    - 0,00%
+    - 2,47%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kab. Konawe Utara
+    - 0,00%
+    - 0,00%
+    - 5,56%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kab. Muna
+    - 1,08%
+    - 0,00%
+    - 6,33%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kab. Muna Barat
+    - 0,00%
+    - 0,00%
+    - 5,26%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kab. Wakatobi
+    - 1,08%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kota Baubau
+    - 0,00%
+    - 2,99%
+    - 25,00%
+    - 0,00%
+  - - Sulawesi Tenggara
+    - Kota Kendari
+    - 0,91%
+    - 2,40%
+    - 26,83%
+    - 0,00%
+  - - Sulawesi Utara
+    - Kab. Bolaang Mongondow
+    - 0,00%
+    - 0,00%
+    - 1,47%
+    - 0,00%
+  - - Sulawesi Utara
+    - Kab. Bolaang Mongondow Selatan
+    - 0,00%
+    - 5,80%
+    - 23,81%
+    - 0,00%
+  - - Sulawesi Utara
+    - Kab. Bolaang Mongondow Timur
+    - 0,00%
+    - 0,00%
+    - 17,39%
+    - 0,00%
+  - - Sulawesi Utara
+    - Kab. Bolaang Mongondow Utara
+    - 1,09%
+    - 2,17%
+    - 10,00%
+    - 0,00%
+  - - Sulawesi Utara
+    - Kab. Kep. Sangihe
+    - 0,00%
+    - 0,97%
+    - 9,68%
+    - 0,00%
+  - - Sulawesi Utara
+    - Kab. Kepulauan Siau Tagulandang Biaro
+    - 0,00%
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+- page: 73
+  first: 3
+  last: 11
+  header: 2
+  rows:
+  - - Provinsi
+    - Kabupaten/Kota
+    - Target SNP Sarana Prasarana 2023
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - PAUD
+    - SD
+    - SMP
+    - SKB
+  - - Sumatera Utara
+    - Kota Medan
+    - 0,24%
+    - 15,44%
+    - 43,01%
+    - 0,00%
+  - - Sumatera Utara
+    - Kota Padang Sidimpuan
+    - 2,44%
+    - 2,08%
+    - 19,23%
+    - 0,00%
+  - - Sumatera Utara
+    - Kota Pematangsiantar
+    - 0,00%
+    - 5,56%
+    - 58,54%
+    - 0,00%
+  - - Sumatera Utara
+    - Kota Sibolga
+    - 0,00%
+    - 5,88%
+    - 0,00%
+    - 0,00%
+  - - Sumatera Utara
+    - Kota Tanjung Balai
+    - 13,04%
+    - 6,58%
+    - 19,05%
+    - 0,00%
+  - - Sumatera Utara
+    - Kota Tebing Tinggi
+    - 2,78%
+    - 5,00%
+    - 23,08%
+    - 0,00%
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+- page: 73
+  first: 16
+  last: 31
+  header: 0
+  rows:
+  - - Provinsi
+    - Kabupaten/Kota
+    - 'Target SNP Sar: n 7 a 20.'
+    - ana Prasarana 23
+  - - ''
+    - ''
+    - SMA
+    - SMK
+  - - Papua
+    - Kab. Biak Numfor
+    - 8,13%
+    - 0,00%
+  - - Papua
+    - Kab. Jayapura
+    - 8,13%
+    - 0,00%
+  - - Papua
+    - Kab. Keerom
+    - 8,13%
+    - 0,00%
+  - - Papua
+    - Kab. Kepulauan Yapen
+    - 8,13%
+    - 0,00%
+  - - Papua
+    - Kab. Memberamo Raya
+    - 8,13%
+    - 0,00%
+  - - Papua
+    - Kab. Sarmi
+    - 8,13%
+    - 0,00%
+  - - Papua
+    - Kab. Supiori
+    - 8,13%
+    - 0,00%
+  - - Papua
+    - Kab. Waropen
+    - 8,13%
+    - 0,00%
+  - - Papua
+    - Kota Jayapura
+    - 8,13%
+    - 0,00%
+  - - Papua Tengah
+    - Kab. Mimika
+    - 8,13%
+    - 0,00%
+  - - Papua Tengah
+    - Kab. Nabire
+    - 8,13%
+    - 0,00%
+  - - Papua Tengah
+    - Kab. Deiyai
+    - 8,13%
+    - 0,00%
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+- page: 74
+  first: 3
+  last: 28
+  header: 0
+  rows:
+  - - Provinsi
+    - Kabupaten/Kota
+    - Target SNP Sar 20.
+    - ana Prasarana 23
+  - - ''
+    - ''
+    - SMA
+    - SMK
+  - - Papua Tengah
+    - Kab. Dogiyai
+    - 8,13%
+    - 0,00%
+  - - Papua Tengah
+    - Kab. Intan Jaya
+    - 0,00%
+    - 0,00%
+  - - Papua Tengah
+    - Kab. Paniai
+    - 8,13%
+    - 0,00%
+  - - Papua Tengah
+    - Kab. Puncak
+    - 8,13%
+    - 0,00%
+  - - Papua Tengah
+    - Kab. Puncak Jaya
+    - 8,13%
+    - 0,00%
+  - - Papua Pegunungan
+    - Kab. Jaya Wijaya
+    - 8,13%
+    - 0,00%
+  - - Papua Pegunungan
+    - Kab. Lanny Jaya
+    - 8,13%
+    - 0,00%
+  - - Papua Pegunungan
+    - Kab. Membramo Tengah
+    - 0,00%
+    - 0,00%
+  - - Papua Pegunungan
+    - Kab. Nduga
+    - 8,13%
+    - 0,00%
+  - - Papua Pegunungan
+    - Kab. Pegunungan Bintang
+    - 8,13%
+    - 0,00%
+  - - Papua Pegunungan
+    - Kab. Tolikara
+    - 000%
+    - 0,00%
+  - - Papua Pegunungan
+    - Kab. Yahukimo
+    - 8,13%
+    - 0,00%
+  - - Papua Pegunungan
+    - Kab. Yalimo
+    - 8,13%
+    - 0,00%
+  - - Papua Selatan
+    - Kab. Asmat
+    - 0,00%
+    - 0,00%
+  - - Papua Selatan
+    - Kab. Boven Digoel
+    - 0,00%
+    - 0,00%
+  - - Papua Selatan
+    - Kab. Mappi
+    - 8,13%
+    - 0,00%
+  - - Papua Selatan
+    - Kab. Merauke
+    - 8,13%
+    - 0,00%
+  - - Papua Barat
+    - Kab. Fak-Fak
+    - 0,00%
+    - 0,00%
+  - - Papua Barat
+    - Kab. Kaimana
+    - 0,00%
+    - 0,00%
+  - - Papua Barat
+    - Kab. Manokwari
+    - 4,80%
+    - 9,09%
+  - - Papua Barat
+    - Kab. Manokwari Selatan
+    - 4,80%
+    - 9,09%
+  - - Papua Barat
+    - Kab. Maybrat
+    - 4,80%
+    - 0,00%
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+- page: 75
+  first: 3
+  last: 14
+  header: 2
+  rows:
+  - - Provinsi
+    - Kabupaten/Kota
+    - Target SNP Sarana Prasarana 2023
+    - ''
+  - - ''
+    - ''
+    - SMA
+    - SMK
+  - - Papua Barat
+    - Kab. Pegunungan Arfak
+    - 0,00%
+    - 9,09%
+  - - Papua Barat
+    - Kab. Raja Ampat
+    - 0,00%
+    - 0,00%
+  - - Papua Barat
+    - Kab. Sorong
+    - 4,80%
+    - 9,09%
+  - - Papua Barat
+    - Kab. Sorong Selatan
+    - 4,80%
+    - 9,09%
+  - - Papua Barat
+    - Kab. Tambrauw
+    - 4,80%
+    - 0,00%
+  - - Papua Barat
+    - Kab. Teluk Bintuni
+    - 4,80%
+    - 0,00%
+  - - Papua Barat
+    - Kab. Teluk Wondama
+    - 4,80%
+    - 0,00%
+  - - Papua Barat
+    - Kota Sorong
+    - 4,80%
+    - 9,09%
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+- page: 75
+  first: 18
+  last: 29
+  header: 2
+  rows:
+  - - Pemerintah Daerah Provinsi
+    - Target %SNP Sarana Prasarana 2023
+    - ''
+    - ''
+  - - ''
+    - SMA
+    - SLB
+    - SMK
+  - - Aceh
+    - 7,75%
+    - 2,78%
+    - 0,47%
+  - - Bali
+    - 33,54%
+    - 14,29%
+    - 0,61%
+  - - Banten
+    - 17,66%
+    - 3,85%
+    - 0,82%
+  - - Bengkulu
+    - 10,56%
+    - 0,00%
+    - 0,00%
+  - - D.I. Yogyakarta
+    - 39,39%
+    - 8.86%
+    - 2,30%
+  - - D.K.I. Jakarta
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Gorontalo
+    - 14,71%
+    - 0,00%
+    - 1,79%
+  - - Jambi
+    - 12,50%
+    - 5,56%
+    - 0,00%
+  - - Jawa Barat
+    - 20,32%
+    - 2,89%
+    - 0,59%
+  - - Jawa Tengah
+    - 36,33%
+    - 5,88%
+    - 1,69%
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 1
+    cols: 3
+- page: 76
+  first: 3
+  last: 27
+  header: 2
+  rows:
+  - - Pemerintah Daerah Provinsi
+    - Target %SNP Sarana Prasarana 2023
+    - ''
+    - ''
+  - - ''
+    - SMA
+    - SLB
+    - SMK
+  - - Jawa Timur
+    - 20,21%
+    - 6,73%
+    - 0,81%
+  - - Kalimantan Barat
+    - 11,66%
+    - 17,39%
+    - 1,83%
+  - - Kalimantan Selatan
+    - 13,33%
+    - 25,93%
+    - 0,00%
+  - - Kalimantan Tengah
+    - 9,58%
+    - 4,17%
+    - 2,96%
+  - - Kalimantan Timur
+    - 13,84%
+    - 5,71%
+    - 1,88%
+  - - Kalimantan Utara
+    - 9,09%
+    - 0,00%
+    - 0,00%
+  - - Kepulauan Bangka Belitung
+    - 34,78%
+    - 0,00%
+    - 1,69%
+  - - Kepulauan Riau
+    - 14,58%
+    - 5,88%
+    - 0,00%
+  - - Lampung
+    - 17,65%
+    - 10,71%
+    - 0,62%
+  - - Maluku
+    - 4,29%
+    - 7,69%
+    - 1,77%
+  - - Maluku Utara
+    - 2,34%
+    - 0,00%
+    - 0,00%
+  - - Nusa Tenggara Barat
+    - 7,06%
+    - 4,00%
+    - 0,00%
+  - - Nusa Tenggara Timur
+    - 6,49%
+    - 0,00%
+    - 0,35%
+  - - Papua
+    - 0,00%
+    - 12,50%
+    - 0,00%
+  - - Papua Tengah
+    - 0,00%
+    - 12,50%
+    - 000%
+  - - Papua Pegunungan
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua Selatan
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Papua Barat
+    - 0,00%
+    - 0,00%
+    - 0,00%
+  - - Riau
+    - 15,77%
+    - 6,67%
+    - 1,01%
+  - - Sulawesi Barat
+    - 11,36%
+    - 0,00%
+    - 2,31%
+  - - Sulawesi Selatan
+    - 14,90%
+    - 3,57%
+    - 0,73%
+  - - Sulawesi Tengah
+    - 7,05%
+    - 0,00%
+    - 1,12%
+  - - Sulawesi Tenggara
+    - 3,70%
+    - 0,00%
+    - 1,85%
+  spans:
+  - row: 0
+    col: 1
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+- page: 77
+  first: 3
+  last: 8
+  header: 0
+  rows:
+  - - Pemerintah Daerah Provinsi
+    - Target %SN
+    - IP Sarana Prasa a
+    - rana 2023
+  - - ''
+    - SMA
+    - SLB
+    - SMK
+  - - Sulawesi Utara
+    - 9,33%
+    - 0,00%
+    - 0,00%
+  - - Sumatera Barat
+    - 15,81%
+    - 0,66%
+    - 0,48%
+  - - Sumatera Selatan
+    - 13,58%
+    - 2,94%
+    - 2,03%
+  - - Sumatera Utara
+    - 12,76%
+    - 3,45%
+    - 0,83%
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+- page: 77
+  first: 22
+  last: 32
+  header: 0
+  rows:
+  - - Aspek Kinerja
+    - Indikator Kinerja
+  - - 1. Akuntabilitas penanggung jawab dan kegiatan
+    - a. Ketepatan pelaksanaan penyampaian dokumen pencairan anggaran sesuai dengan ketentuan
+  - - ''
+    - b. Ketepatan penggunaan dana
+  - - ''
+    - c. Ketepatan laporan realisasi fisik dan keuangan dapat dipertanggungjawabkan
+  - - 2. Kesesuaian hasil pelaksanaan dengan petunjuk teknis
+    - a. Kesesuaian dokumen kontrak perencanaan dengan petunjuk teknis
+  - - ''
+    - b. Kesesuaian hasil pekerjaan sesuai dengan kontrak
+  spans:
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 0
+    rows: 2
+    cols: 1
+- page: 78
+  first: 3
+  last: 18
+  header: 0
+  rows:
+  - - Aspek Kinerja
+    - Indikator Kinerja
+  - - 3. Pencapaian target capaian keluaran
+    - a. Pencapaian target capaian keluaran rehabilitasi dan pembangunan prasarana belajar sesuai dengan
+      rencana kegiatan
+  - - ''
+    - b. Pencapaian target capaian keluaran pengadaan sarana belajar sesuai dengan rencana regiatan
+  - - 4. Dampak dan manfaat
+    - a. Menurunnya persentase jumlah prasarana di satuan pendidikan yang rusak
+  - - ''
+    - b. Meningkatnya persentase pemenuhan dan ketuntasan sarana dan prasarana belajar di satuan pendidikan
+  - - 5. Kepatuhan dan ketertiban pelaporan
+    - a. Kepatuhan dan ketertiban provinsi/kabupaten/kota dalam penyampaian laporan sesuai jadwal yang
+      ditetapkan
+  - - ''
+    - b. Kesesuaian laporan provinsi/ kabupaten/ kota dengan rencana kegiatan
+  spans:
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 5
+    col: 0
+    rows: 2
+    cols: 1
+- page: 83
+  first: 5
+  last: 32
+  header: 0
+  rows:
+  - - No.
+    - Nama Rincian Komponen
+    - Jumlah (unit)
+  - - '1'
+    - 'Perangkat komputer berupa laptop dengan spesifikasi minimal:
+
+      a. tipe prosesor core: 2, frekuensi: > 1,1 GHz, Cache 1 M;
+
+      b. memori standar terpasang : 4 GB DDR4;
+
+      c. hard drive: 32 GB;
+
+      d. USB port: dilengkapi dengan USB 3.0;
+
+      e. networking: WLAN adapter (IEEE 802.11ac/b/g/n);
+
+      f. tipe grafis: High Definition (HD) integrated;
+
+      g. audio: integrated;
+
+      h. monitor: 11 inch LED;
+
+      i. daya/power: maksimum 50 watt;
+
+      j. operating system chrome OS;
+
+      k. device management: ready to activated chrome education upgrade (harus diaktivasi setelah penyedia
+      ditetapkan menjadi pemenang);
+
+      1. masa garansi: 1 tahun.'
+    - '15'
+  - - '2'
+    - 'Perangkat wireless router dengan spesifikasi minimal:
+
+      a. data rates: up to 300 Mbps;
+
+      b. frequency: dual-band;
+
+      c. standards protocol: IEEE 802.11ac/b/g/n;
+
+      d. modem: 3G/4G;
+
+      e. masa garansi: 1 tahun.'
+    - '1'
+  - - '3'
+    - 'Perangkat proyektor dengan spesifikasi minimal:
+
+      a. brightness: 3000 lumens;'
+    - '1'
+  spans: []
+- page: 84
+  first: 3
+  last: 11
+  header: 0
+  rows:
+  - - No.
+    - Nama Rincian Komponen
+    - Jumlah (unit)
+  - - ''
+    - 'b. input: minimum memiliki 2 jenis input konektor (HDMI dan VGA);
+
+      c. masa garansi: 1 tahun.'
+    - ''
+  - - '4'
+    - 'Perangkat Konektor type C ke HDMI dan VGA dengan spesifikasi minimal:
+
+      a. output interface: HDMI dan VGA;
+
+      b. input interface: type-C;
+
+      c. masa garansi: 1 tahun.'
+    - '1'
+  spans: []
+- page: 84
+  first: 13
+  last: 31
+  header: 0
+  rows:
+  - - 'No'
+    - Nama Rincian Komponen
+    - Jumlah (unit)
+  - - '1.'
+    - 'Laptop dengan spesifikasi minimal:
+
+      a. tipe prosesor: dual core;
+
+      b. frekuensi: > 1,1 GHz, Cache 1 M;
+
+      b. memori standar terpasang: 4 GB DDR4;
+
+      c. hard drive: 32 GB;
+
+      d. USB port: dilengkapi dengan USB 3.0;
+
+      e. networking: WLAN adapter (IEEE 802.11ac/b/g/n);
+
+      f. tipe grafis: High Definition (HD) integrated;
+
+      g. audio: integrated;
+
+      h. monitor: 11,6 inchi;
+
+      i. daya/power: maksimum 50 watt;
+
+      j. operating system chrome OS versi terbaru;
+
+      k. device management: ready to activated chrome EDUcation upgrade.
+
+      1. masa garansi: 1 tahun.'
+    - '9'
+  - - '2'
+    - 'Proyektor dengan spesifikasi minimal:
+
+      a. resolusi XGA (1024 x 768);'
+    - '1'
+  spans: []
+- page: 85
+  first: 3
+  last: 31
+  header: 0
+  rows:
+  - - 'No'
+    - Nama Rincian Komponen
+    - Jumlah (unit)
+  - - ''
+    - 'b. brightness: 3000 lumens;
+
+      c. input: minimum memiliki 2 jenis input konektor (HDMI dan VGA);
+
+      c. masa garansi: 1 tahun.'
+    - ''
+  - - '3'
+    - 'Modem WIFI/Wireless Routers dengan spesifikasi minimal:
+
+      a. data rates: up to 300 Mbps;
+
+      b. frekuensi: dual-band;
+
+      c. standards protocol: IEEE 802.11ac/b/g/n;
+
+      d. modem: 3G/4G;
+
+      e. masa garansi: 1 tahun.'
+    - '1'
+  - - '4'
+    - 'Konektor Perangkat Konektor type C ke HDMI dan VGA dengan spesifikasi minimal:
+
+      a. output interface: HDMI dan VGA;
+
+      b. input interface: type-C;
+
+      c. masa garansi: 1 tahun.'
+    - '1'
+  - - '5'
+    - 'Speaker dengan spesifikasi minimal:
+
+      a. Speaker System 2.1;
+
+      b. Total Watt (RMS): 140 W;
+
+      c. Mendukung koneksi Bluetooth;
+
+      d. Koneksi RCA dan 3,5 mm jack;
+
+      e. Terintegrasi SD/MMC;
+
+      f. Mendukung format file audio: MP3 CODEC;
+
+      g. Tersedia Port USB;
+
+      h. Terintegrasi Radio FM;
+
+      i. Memiliki Remote control;
+
+      j. Garansi 1 Tahun.'
+    - '1'
+  spans: []
+- page: 93
+  first: 26
+  last: 52
+  header: 2
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jenjang
+    - ''
+    - Jumlal.
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - Umum
+    - Khusus
+  - - '1.'
+    - Kursi peserta didik
+    - 1 buah/ peserta didik
+    - SD
+    - Kel as I-III
+    - '5'
+    - 40-44
+    - 38-40
+    - 36-39
+    - Kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik. Ukuran sesuai dengan kelompok usia
+      peserta didik dan mendukung pembentukan postur tubuh yang baik. Desain dudukan dan sandaran
+    - Sudut tidak lancip
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Kela s IV – VI
+    - ''
+    - ''
+    - ''
+    - 40-43
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 9
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 9
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 10
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 5
+    rows: 2
+    cols: 1
+- page: 95
+  first: 3
+  last: 50
+  header: 2
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jenjang
+    - Jumlah
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - Umum
+    - Khusus
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - dengan nyaman.
+    - ''
+  - - '5.'
+    - Lemari
+    - 1 buah/ ruang
+    - SD/SMP/ SMA
+    - '1'
+    - '120'
+    - '60'
+    - '180'
+    - Kuat, stabil, dan aman. Ukuran memadai untuk menyimpan perleng-kapan yang diperlukan kelas tersebut.
+      Dapat dikunci.
+    - Sudut tidak lancip. Tidak ada unsur kaca
+  - - '6.'
+    - Papan tulis
+    - 1 buah/ ruang
+    - SD/SMP/ SMA
+    - '1'
+    - '200'
+    - '5'
+    - '120'
+    - Kuat, stabil, dan aman.
+    - Sudut tidak lancip. Ditem-patkan pada posisi yang me-mungkin kan seluruh peserta didik melihat-nya
+      dengan jelas.
+  - - '7.'
+    - Papan pajang
+    - 1 buah/ ruang
+    - SD/SMP/ SMA
+    - '1'
+    - '120'
+    - '3'
+    - '90'
+    - Kuat, stabil, dan aman.
+    - Ditem-patkan pada posisi yang mudah diraih peserta didik. Dapat berupa papan flanel.
+  spans:
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 8
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+- page: 112
+  first: 26
+  last: 37
+  header: 1
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi
+    - ''
+  - - '1.'
+    - Ayunan (4-6 tahun)
+    - Jarak tiang ke tali dudukan
+    - ± 75 cm
+  - - ''
+    - ''
+    - Jarak antar tempat dudukan
+    - ± 60 cm
+  - - ''
+    - ''
+    - Lebar tempat duduk yang dibolehkan
+    - ± 30 cm
+  - - ''
+    - ''
+    - Jarak lebar antar gantungan
+    - ± 50 cm
+  - - ''
+    - ''
+    - Tinggi/panjang tali
+    - ± 180 cm
+  - - ''
+    - ''
+    - Jarak aman ke kanan dan kiri
+    - ± 180 cm
+  - - '2.'
+    - Seluncuran/ Perosotan (4-6
+    - Tinggi tiang vertikal
+    - 120 - 150 cm
+  - - ''
+    - ''
+    - Diameter dasar pijakan
+    - ± 58 cm
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 1
+    col: 1
+    rows: 6
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 6
+    cols: 1
+  - row: 7
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 7
+    col: 1
+    rows: 2
+    cols: 1
+- page: 113
+  first: 3
+  last: 36
+  header: 1
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi
+    - ''
+  - - ''
+    - tahun)
+    - Kemiringan tangga
+    - ± 600
+  - - ''
+    - ''
+    - Pijakan anak untuk duduk
+    - ± 50 cm
+  - - ''
+    - ''
+    - Lebar seluncuran
+    - ± 47.5 cm
+  - - ''
+    - ''
+    - Kemiringan seluncuran
+    - ± 300
+  - - ''
+    - ''
+    - Tinggi pinggir seluncuran
+    - ± 10 cm
+  - - ''
+    - ''
+    - Panjang area berhenti
+    - ± 17.5 cm
+  - - ''
+    - ''
+    - Tinggi area berhenti
+    - ± 16 cm
+  - - ''
+    - ''
+    - Anak tangga dan pegangan kuat dan kokoh
+    - ''
+  - - '3'
+    - 3. Terowongan
+    - '• Terbuat dari bahan plastik/ba logam; • Ukuran: diameter minimal 40 minimal 140 cm; • Panjang
+      terowongan maksimal • Kuat, stabil, dan aman untuk . • Tidak terdapat tepi tajam, su yang membahayakan
+      anak.'
+    - n mobil/plat cm, panjang 4 m; digunakan; li dut runcing
+  - - '4'
+    - 4. Jungkat jungkit
+    - '• Bahan logam/plastik/ kayu; • Ukuran: panjang minimal 200 cm; • Tinggi papan jungkitan maksimal
+      50 cm dari permukaan lantai; • Di bagian tempat duduk terdapat pegangan; • Kuat, stabil, dan aman
+      untuk digunakan; • Tidak terdapat tepi tajam, sudut runcing yang membahayakan anak; • Diberi sandaran
+      dan per bawah di kedua ujung papan; • Kemiringan jungkat jungkit maksimal 25 derajat.'
+    - ''
+  - - '5.'
+    - Tangga majemuk
+    - • Ketinggian alat setinggi 70 cm;
+    - ''
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 1
+    col: 0
+    rows: 8
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 8
+    cols: 1
+  - row: 8
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 10
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 11
+    col: 2
+    rows: 1
+    cols: 2
+- page: 114
+  first: 3
+  last: 38
+  header: 1
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi
+    - ''
+  - - ''
+    - ''
+    - • Anak tangga umumnya berbent dengan diameter 2.4 cm – 4 cm; • Semua anak tangga harus kokı berputar,
+      tidak licin, tidak goyah; • Jarak antar anak tangga untuk a 4-6 tahun ± 30 cm; • Kaki panjatan ditanam
+      dengan c yang rata (tidak menonjol) permukaan tanah; • Permukaan tanah di bawah dilapisi pasir lembut
+      atau rumpu dengan ketebalan minimal 2 cm; • Kemiringan lereng (slope) ± 50°; • Area aman/bebas dari
+      sebelı sesudah tiang panjatan serta k tiang panjatan sejauh ± 1.8 m.
+    - uk bulat oh, tidak nak usia or beton dengan panjatan it lembut um dan anan-kiri
+  - - '6.'
+    - Alat Gelantungan (Monkey Bar)
+    - Bahan terbuat dari logam atau besi
+    - ''
+  - - ''
+    - ''
+    - Tinggi pijakan
+    - ± 45 cm
+  - - ''
+    - ''
+    - Tinggi panjatan
+    - ± 120 cm
+  - - ''
+    - ''
+    - Panjang panjatan
+    - ± 150 cm
+  - - ''
+    - ''
+    - Lebar panjatan
+    - ± 60 cm
+  - - ''
+    - ''
+    - Jarak pegangan pertama dan akhir
+    - ± 25 cm
+  - - ''
+    - ''
+    - jarak antar pegangan
+    - ± 25 cm
+  - - ''
+    - ''
+    - diameter pegangan
+    - ± 3,12 cm
+  - - '7.'
+    - Jaring Laba-Laba
+    - '• Bahan kombinasi logam/plastik dan tali; • Ukuran: tinggi 150-200 cm, lebar minimal sama dengan
+      tinggi; • Ukuran: lebar anak tangga ±20 cm, jarak tinggi antar anak tangga ± 15 cm; • Diameter tali
+      ± 1 cm, bahan tali kuat dan aman, tali diikat dengan simpul yang kuat; • Kuat, stabil, dan aman
+      untuk digunakan; • Tidak terdapat tepi tajam, sudut runcing,'
+    - ''
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 0
+    rows: 8
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 8
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 10
+    col: 2
+    rows: 1
+    cols: 2
+- page: 117
+  first: 3
+  last: 13
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi
+  - - '16.'
+    - Set Mainan Air (bak air, mainan air, ember, gayung)
+    - '• bahan bak: plastik; • ukuran bak: minimal p: 110 cm x l: 85 cm x t: 30 cm; dilengkapi dengan
+      ember, gayung, dan mainan air; • mainan air memiliki bentuk variatif dan menarik, minimal 5 karakter
+      per set; • lolos uji SNI 8124:2010.'
+  spans: []
+- page: 118
+  first: 11
+  last: 41
+  header: 0
+  rows:
+  - - 'No'
+    - Produk
+    - Deskripsi Produk
+  - - '1.'
+    - Meja Pasir PAUD
+    - '• bahan kayu/ plastik; • kokoh, stabil, dan aman digunakan; • Untuk bahan kayu: tidak berjamur,
+      tidak berlubang jarum atau titik-titik hitam, dan tidak bermata; • Ukuran bak ± panjang 110 cm x
+      lebar 85 cm x tinggi 30 cm (sudah termasuk kaki), tinggi bak bagian dalam ± 20 cm. Tebal alas dan
+      tebal dinding ± 2 cm; • Finishing halus.'
+  - - '2.'
+    - Balok Susun PAUD
+    - '• bahan plastik/kayu; • Untuk balok berwarna menggunakan cat non-toxic; • Ukuran salah satu sisi
+      unit terkecil minimal 4 cm; • Seri 60-89: per set terdiri dari 60-89 balok, jumlah balok per set
+      minimal berisi 10 bentuk; • Seri 90-110: per set terdiri dari 90-110 balok, jumlah balok per set
+      minimal berisi 15 bentuk; • Seri 120-140: per set terdiri dari 120-140 balok, jumlah balok per set
+      minimal berisi 20 bentuk.'
+  - - '3.'
+    - Balok Unit PAUD
+    - '• bahan kayu solid: mahoni, pinus, karet, jati belanda/sungka, mapel; • Bahan kayu keras, tidak
+      mudah berjamur, tidak berlubang jarum atau ada titik titik hitam, tidak bermata, tidak pelos; •
+      Warna balok natural;'
+  spans: []
+- page: 119
+  first: 3
+  last: 41
+  header: 0
+  rows:
+  - - 'No'
+    - Produk
+    - Deskripsi Produk
+  - - ''
+    - ''
+    - '• Ukuran balok unit ± panjang 3 cm x lebar 6 cm x tinggi 12 cm atau kelipatan; • Permukaan balok
+      halus, finishing halus dan menunjukkan presisi yg baik; • Kekeringan kayu solid (kadar air): MC
+      0,6-1,00; • Terdiri dari berbagai bentuk geometri, dengan ukuran salah satu sisi unit terkecil minimal
+      3 cm; • Kemasan: kotak kayu/kotak plastik; • Seri 500: berisi 500 balok; • Seri 300: berisi 300
+      balok; • Seri 100: berisi 100 balok.'
+  - - '4.'
+    - Balok Rongga PAUD kayu seri 90-110
+    - '• bahan kayu solid: mahoni, pinus, karet, jati belanda/ sungkai, mapel; • Bahan kayu keras, tidak
+      mudah berjamur, tidak berlubang jarum atau ada titik titik hitam, tidak bermata, tidak pelos; •
+      Warna balok natural; • Ukuran balok unit berongga ± panjang 6 cm x lebar 12 cm x tinggi 24 cm atau
+      kelipatan; • Permukaan balok halus, finishing halus dan menunjukkan presisi yg baik; • Kekeringan
+      kayu solid (kadar air): MC 0,6-1,00; • Terdiri dari berbagai bentuk geometri dengan tebal kayu minimal
+      1 cm.'
+  - - '5.'
+    - Puzzle PAUD
+    - • bahan kayu/plastik; • Ukuran minimal kepingan ± panjang 5 cm x lebar 5 cm, tebal minimal 0.5 cm;
+      • Ukuran bingkai puzzle ± panjang 25cm x lebar 20cm; • Gambar puzzle sesuai dengan salah satu tema
+      pada pembelajaran/ agama/ budi pekerti; • Warna menyesuaikan gambar/ sesuai konteks dengan bentuk
+      dan ukuran gambar proporsional sesuai dengan kehidupan nyata;
+  spans: []
+- page: 120
+  first: 3
+  last: 42
+  header: 0
+  rows:
+  - - 'No'
+    - Produk
+    - Deskripsi Produk
+  - - ''
+    - ''
+    - '• Dicetak mendekati gambar asli (digital printing/sablon); • Puzzle terdiri dari: 6 keping, 9 keping,
+      dan 12 keping.'
+  - - '6.'
+    - Set Alat Musik PAUD
+    - '• bahan plastik/ kayu/ logam; • Jumlah 1 set memuat 4 buah; • Memiliki warna yang menarik perhatian
+      anak; • jenis alat musik misalkan: xylophone, kolintang, rebana, gendang, marakas, kencreng, gitar,
+      ukulele; • Jika bahan kayu maka kayu tidak berjamur, tidak berlubang atau titik-titik hitam, tidak
+      bermata.'
+  - - '7.'
+    - Bola PAUD Berbagai Ukuran
+    - • bahan plastik/ karet; • Bola dilengkapi lubang pentil; • Minimal memuat salah satu warna primer,
+      polos, dan bola dapat memantul; • Jumlah 1 set memuat bola kecil (d = 8-11 cm), bola sedang (d =
+      15-18 cm), dan bola besar (d = 20-23 cm).
+  - - '8.'
+    - Kartu Huruf & Angka PAUD
+    - • Bahan kayu/plastik; • Kayu tidak berjamur, tidak berlubang atau titik-titik hitam, tidak bermata;
+      • Ukuran minimal 8 cm x 8 cm, tebal mdf minimal 2 mm; • 1 set memuat huruf kecil a-z dan angka 0-9;
+      • Komposisi warna menarik namun tidak membuat mata sakit, mudah dibaca; • Pada kartu angka komposisi
+      gambar meliputi simbol angka dan jumlah gambar benda yang merepresentasikan angka; • Pada kartu
+      huruf komposisi gambar meliputi simbol huruf, gambar representatif simbol huruf, dan awal kata representatif
+      dari simbol huruf.
+  spans: []
+- page: 121
+  first: 3
+  last: 44
+  header: 0
+  rows:
+  - - 'No'
+    - Produk
+    - Deskripsi Produk
+  - - '9.'
+    - Replika Huruf dan Angka PAUD
+    - • Bahan kayu/plastik; • Dimensi rerata ± 3cm – 5cm; • Minimal memuat huruf kecil a-z dan angka 0-9;
+      • Berwarna dan menarik perhatian anak.
+  - - '10.'
+    - Kostum Profesi PAUD
+    - '• Bahan terbuat dari kain katun dengan permukaan halus; • Ukuran: lebar baju ± 35 cm, panjang baju
+      ± 50 cm, lingkar celana ± 50 cm, panjang celana ± 60 cm; • 1 set memuat 10 buah kostum yang berbeda,
+      contoh 1 set kostum profesi terdiri dari: pertukangan/perbengkelan, dokter/perawat, pemadam kebakaran,
+      polisi, hakim, astronot, tentara, pilot, pelaut, dan/ atau koki; • Warna disesuaikan konteks kostum.'
+  - - '11.'
+    - Alat Mainan Memasak PAUD
+    - '• Bahan plastik, warna-warni, dan menarik perhatian anak; • 1 set minimal memuat 20 main alat main;
+      • Proporsi ukuran replika mengacu ukuran benda asli (sesuai konteks) seperti panjang 7-20 cm, lebar
+      3- 20 cm; • Alat memasak misalkan: kompor, panci, penggorengan, sendok, piring, garpu, pisau, gelas,
+      sutil, dsb.'
+  - - '12.'
+    - Alat Mainan Pertukangan PAUD
+    - '• Bahan kayu/plastik atau kombinasi bahan kayu dan plastik, berwarna-warni, dan menarik perhatian
+      anak; • 1 set minimal memuat 15 jenis replika alat main, dengan proporsi mengacu ukuran benda asli
+      (sesuai konteksnya), panjang 7-20 cm, lebar 3-20 cm; • Alat pertukangan misalkan: serut, penggaris,
+      siku, palu, paku, kunci pas, kunci ring, obeng +, obeng -, tang, gergaji, cetok, kunci inggris,
+      tatah dan buah mur baut; • Jika berbahan kayu maka disyaratkan kayu tidak berjamur, tidak berlubang
+      jarum atau'
+  spans: []
+- page: 122
+  first: 3
+  last: 43
+  header: 0
+  rows:
+  - - 'No'
+    - Produk
+    - Deskripsi Produk
+  - - ''
+    - ''
+    - titik-titik hitam, tidak bermata.
+  - - '13.'
+    - Alat Mainan Kedokteran PAUD
+    - '• Bahan terbuat dari plastik, berwarna-warni, tidak harus sesuai warna asli agar menarik perhatian
+      anak (bersifat fleksibel); • 1 set minimal memuat 10 jenis replika alat main, dengan proporsi mengacu
+      ukuran benda asli (sesuai konteksnya). Panjang alat main 7-20 cm (kecuali stetoskop), Lebar alat
+      main 3-20 cm; • Alat Mainan Kedokteran misalkan: stetoskop, gunting, pisau bedah, kaca mata, botol,
+      senter, alat suntik, dan sejenisnya.'
+  - - '14.'
+    - Alat Mainan Rumah Tangga PAUD
+    - '• Bahan kayu/plastik, berwarna-warni, tidak harus sesuai warna asli agar menarik perhatian anak
+      (bersifat fleksibel); • 1 set minimal memuat 10 jenis replika alat main, dengan proporsi mengacu
+      ukuran benda asli (sesuai konteksnya); • Panjang alat main 5-25 cm, Lebar alat main 5-25 cm; • Alat
+      Mainan Rumah Tangga misalkan: seperti tv, almari, bufet, kursi tamu panjang, kursi tamu pendek,
+      meja tamu, tempat tidur, meja rias; • Jika alat berbahan kayu maka disyaratkan kayu tidak berjamur,
+      tidak berlubang jarum atau titik-titik hitam, dan tidak bermata.'
+  - - '15.'
+    - APE Keagamaan PAUD
+    - '• 1 set minimal memuat: balok keagamaan, poster akhlak mulia dan keagamaan, kartu keagamaan, papan
+      pembelajaran, buku bacaan keagamaan, dan tiruan simbol berciri keagamaan; • Balok keagamaan: panjang
+      min 4 cm, jumlah minimal 30 buah. Pilihan bahan: kayu atau plastik. Syarat bahan kayu: tidak berjamur,
+      tidak berlubang jarum atau titik-titik hitam dan kayu tidak bermata; • Poster keagamaan: ukuran
+      minimal 29 cm x 42 cm minimal 15 buah, printing warna full colour menyesuaikan gambar (sesuai konteks),'
+  spans: []
+- page: 123
+  first: 3
+  last: 43
+  header: 0
+  rows:
+  - - 'No'
+    - Produk
+    - Deskripsi Produk
+  - - ''
+    - ''
+    - 'berbahan kertas Ivory 350 gram, laminasi; • Kartu keagamaan: ukuran minimal 10 cm x 14 cm, printing
+      warna full colour menyesuaikan gambar (sesuai konteks); • Papan pembelajaran : ukuran minimal 80
+      cm x 55 cm, dilengkapi dengan penyangga dan magnet (minimal 10 buah). Papan dapat ditempel magnet;
+      • Buku bacaan keagamaan: ukuran minimal 21 cm x 29 cm, (buku cerita keagamaan/ akhlak mulia); •
+      Tiruan simbol berciri khas keagamaan (misalnya replika hijaiah bermagnet), ukuran dan jumlah proporsional.
+      Pilihan bahan: kayu atau plastik.'
+  - - '16.'
+    - Set Mainan Menjahit
+    - '• Papan jahit berbahan kayu atau plastik tebal ± 5 mm; • Syarat bahan kayu: tidak berjamur, tidak
+      berlubang jarum atau titik-titik hitam dan kayu tidak bermata; • 1 set terdiri dari 5 objek jahit
+      yang berbeda dan benar bisa dijahit (misalkan: sepatu, baju, kaos kaki, tas, celana, sapu tangan,
+      syal) dengan ukuran minimal 10 cm x 10 cm, maksimal 25 cm x 25 cm. dan diameter lubang 0,75 cm -
+      0,8 cm; • Tali minimal berukuran panjang 22 cm dengan ujung lancip namun tidak berbahaya (seperti
+      tali sepatu).'
+  - - '17.'
+    - Set Bermain Peran/ Panggung Boneka PAUD
+    - • Panggung boneka bahan kayu atau plastik, ukuran minimal tinggi 40 cm, panjang 50 cm, lebar 10
+      cm, menggunakan cat non toxic; • Boneka tangan isi minimal 5 pcs, bahan kain dan dacron, ukuran
+      panjang ± 20 cm, lebar ± 10 cm, bertema seri keluarga. Warna sesuai konteks; • Boneka jari isi minimal
+      5 pcs, bahan kain, ukuran panjang ± 6 cm, lebar + 5 cm, bertema seri hewan/profesi. Warna sesuai
+      konteks.
+  spans: []
+- page: 124
+  first: 3
+  last: 44
+  header: 0
+  rows:
+  - - 'No'
+    - Produk
+    - Deskripsi Produk
+  - - '18.'
+    - Mainan Pukul Palu PAUD
+    - • Bahan kayu solid; • Ukuran minimal panjang 20 cm, lebar 15 cm, tinggi 10 cm; • Warna papan natural,
+      pasak warna warni; • Terdiri dari minimal 5 pasak dengan empat warna berbeda dan satu palu. Lubang
+      pasak tidak longgar dan tidak sempit. Ukuran pasak disesuaikan dengan ukuran papan secara proporsional;
+      • Kayu tidak berjamur, tidak berlubang jarum/ titik-titik hitam, tidak bermata.
+  - - '19.'
+    - Alat Main Meronce PAUD
+    - '• Bahan kayu/plastik; • Syarat bahan kayu: tidak berjamur, tidak berlubang jarum atau titik-titik
+      hitam dan Kayu tidak bermata; • Terdiri dari 5 bentuk manik geometri (setiap bentuk 10 buah), diameter
+      manik-manik 1,5-3 cm, diameter lubang 0,75-0,8 cm; • Minimal terdiri dari 3 warna primer; • Dikemas
+      dalam boks bertutup (antar bentuk tidak bercampur dan sesuai dengan isi); • Dilengkapi dengan 5
+      buah tali warna warni, ukuran ± panjang 40 cm, ± diameter 0,3 cm. Ujung tali diberi penguat agar
+      tidak terurai.'
+  - - '20.'
+    - Replika Rambu Lalu Lintas PAUD
+    - '• Bahan kayu/plastik; • Memuat minimal 5 rambu lalu lintas yang berbeda Warna natural/ berwarna
+      (warna menyesuaikan konteks); • Ukuran minimal tinggi 20 cm x lebar 10 cm; • Syarat bahan kayu:
+      tidak berjamur, tidak berlubang jarum atau titik-titik hitam dan kayu tidak bermata.'
+  - - '21.'
+    - APE Bermuatan Pendidikan Karakter/ Budi Pekerti
+    - '• Satu set terdiri dari: DVD video bermuatan pendidikan karakter/budi pekerti, papan dudukan, poster
+      cerita, kartu permainan peristiwa, kartu permainan mencocokkan, stik dan manik;'
+  spans: []
+- page: 125
+  first: 3
+  last: 44
+  header: 0
+  rows:
+  - - 'No'
+    - Produk
+    - Deskripsi Produk
+  - - ''
+    - ''
+    - '• DVD video bermuatan pendidikan karakter/budi pekerti. Memuat minimal 15 video animasi bermuatan
+      nilai karakter/budi pekerti; • Kartu permainan mencocokkan: Ukuran minimal 41 x 6,5 cm. Warna menyesuaikan
+      gambar (sesuai konteks). Terdiri dari 15 kartu, memuat bentuk, warna, atau objek- objek tertentu
+      yang terdapat dalam poster, diberi penanda berupa simbol tertentu yang berpasangan dengan poster.
+      Pilihan bahan: plywood/plastik/kertas; • Stik dan manik: terdiri dari 7 buah stik dan 70 buah manik.
+      Pilihan bahan: kayu/plastik; • Syarat bahan kayu/plywood: tidak berjamur, tidak berlubang jarum
+      atau titik-titik hitam dan tidak bermata, tebal 1 mm terlaminasi. Syarat bahan kertas: Ivory 350
+      gram, laminasi.'
+  - - '22.'
+    - Wire Game PAUD
+    - '• Bahan kayu dan kawat; • Ukuran papan minimal P:20 cm x L: 25 cm x T:30 cm; • Terdapat minimal
+      tiga alur kawat beda warna; • Warna papan natural, buah warna warni; • Untuk kayu menggunakan cat
+      non toxic.'
+  - - '23.'
+    - Sorting Box PAUD
+    - • Bahan kayu/plastik; • Ukuran box minimal 5 cm x 25 cm x 15 cm, Ukuran unit terkecil minimal sisi
+      3 cm; • Terdapat lubang dengan bentuk geometri pada sisi atas permukaan; • Setiap set minimal memuat
+      5 macam bentuk geometri \vec@ 4 buah.
+  - - '24.'
+    - Timbangan PAUD
+    - • Bahan kayu; • Dimensi umum timbangan ukuran minimal p x1xt = 23 cm x 11 cm x 15 cm; • Masing-masing
+      anak timbangan berisi beban berbentuk geometri; • Beban dan ukuran pada setiap sisi
+  spans: []
+- page: 126
+  first: 3
+  last: 45
+  header: 0
+  rows:
+  - - 'No'
+    - Produk
+    - Deskripsi Produk
+  - - ''
+    - ''
+    - menunjukkan presisi keseimbangan.
+  - - '25.'
+    - APE Berbasis Tema PAUD
+    - '• 1 set terdiri dari: CD lagu anak, bidak huruf, bidak angka geometri, kartu bermain tematik, papan
+      bermain, kartu potongan puzzle tematik, kartu konsep dan urutan tematik, kartu huruf dan kartu geometri,
+      replika gigi, papan menjahit tematik, dan DVD video pembelajaran tematik; • CD lagu anak, memuat
+      minimal 11 lagu anak; • Bidak huruf: ukuran sisi minimal 1,5 cm. Memuat huruf kapital dan huruf
+      kecil pada kedua sisinya minimal 52 buah (masing-masing huruf berjumlah 2 buah). Pilihan bahan:
+      kayu/plastik; • Bidak angka geometri: pada salah satu sisinya tercetak angka 1-10 (minimal terdiri
+      dari 40 buah). Pilihan bahan: kayu/plastik; • Kartu bermain tematik: ukuran ± 12 cm x 4 cm. Memuat
+      gambar dari berbagai tema pembelajaran, terdiri dari minimal 100 buah kartu, tercetak full color.
+      Pilihan bahan: plywood/plastik/kertas; • Papan bermain: ukuran minimal 69 cm x 39 cm. Terdiri dari
+      dua sisi yang masing- masing memiliki fungsi berbeda (alur untuk bermain bidak dsan banjar kolom
+      untuk bermain kartu). Pilihan bahan: kayu/plastik; • Kartu potongan puzzle tematik: ukuran minimal
+      5 cm x 5 cm. Terdiri dari 38 potong (puzzle 4 potongan sebanyak 2 set, puzzle 6 potongan sebanyak
+      2 set, puzzle 9 potongan sebanyak 2 set). Pilihan bahan: plywood/plastik; • Kartu konsep dan urutan
+      tematik: ukuran minimal 8 cm x 8 cm. Terdiri atas 110 buah kartu, memuat konsep angka, konsep bilangan,
+      konsep urutan (memuat konsep urutan besar- kecil, panjang-pendek, dan tinggi-rendah). Pilihan bahan:
+      plywood/plastik; • Kartu huruf dan kartu geometri: ukuran minimal 4 cm x 4 cm. Terdiri dari 52 buah'
+  spans: []
+- page: 131
+  first: 3
+  last: 23
+  header: 0
+  rows:
+  - - 'No'
+    - Produk
+    - Deskripsi Produk
+  - - ''
+    - ''
+    - jarak ke dalam minimal 40 cm; • gawang diberi rajutan tali di sisi kanan, sisi kiri, dan belakang;
+      • pipa gawang yang terbuat dari logam dibungkus busa.
+  - - '40.'
+    - Set Mainan Air
+    - '• bahan bak: plastik; • ukuran bak: minimal p: 110 cm x 1: 85 cm x t: 30 cm; dilengkapi dengan
+      ember, gayung, dan mainan air; • mainan air memiliki bentuk variatif dan menarik, minimal 5 karakter
+      per set'
+  - - '41.'
+    - Playground
+    - • bahan plastik/fiber; • Kokoh, stabil, dan aman digunakan; • ukuran minimal 250 cm x 80 cm x 100
+      cm, maksimal 350 cm x 190 cm x 175 cm; • terdapat tangga, titian, terowongan, dan seluncuran; •
+      Tidak terdapat tepi tajam, sudut runcing, atau bagian-bagian retak yang membahayakan anak.
+  spans: []
+- page: 134
+  first: 4
+  last: 30
+  header: 0
+  rows:
+  - - No.
+    - Jenis Perabot
+    - Jumlah (buah)
+    - P (cm)
+    - L (cm)
+    - T (cm)
+    - Ket.*)
+  - - '1'
+    - Lemari/rak buku
+    - '1'
+    - '120'
+    - '60'
+    - '180'
+    - Lemari tertutup dan dapat dikunci
+  - - '2'
+    - Meja siswa tunggal
+    - '28'
+    - '60'
+    - '55'
+    - 65-71
+    - Sudut tidak lancip
+  - - '3'
+    - Meja siswa ganda
+    - '14'
+    - '120'
+    - '55'
+    - 65-71
+    - Sudut tidak lancip
+  - - '4'
+    - Meja guru
+    - '1'
+    - '75'
+    - '60'
+    - 71-74
+    - Sudut tidak lancip
+  - - '5'
+    - Kursi siswa
+    - '28'
+    - 40-44
+    - 38-40
+    - 36-39 40-43
+    - Kelas I – III Kelas IV – VI
+  - - '6'
+    - Kursi guru
+    - '1'
+    - '45'
+    - '40'
+    - '45'
+    - ''
+  - - '7'
+    - Papan tulis
+    - '1'
+    - '240'
+    - '120'
+    - ''
+    - ''
+  - - '8'
+    - Rak hasil karya Peserta Didik
+    - '1'
+    - '120'
+    - '60'
+    - '180'
+    - Dapat berupa rak terbuka atau lemari
+  - - '9'
+    - Papan pajang
+    - '1'
+    - '120'
+    - 0,3-0,9
+    - '60'
+    - ''
+  spans: []
+- page: 142
+  first: 28
+  last: 39
+  header: 0
+  rows:
+  - - No.
+    - Jenis Perabot
+    - Jumlah (buah)
+    - P (cm)
+    - L (cm)
+    - T (cm)
+    - Ket.*)
+  - - '1'
+    - Rak buku
+    - '12'
+    - '120'
+    - a = 35 b = 45
+    - '180'
+    - ''
+  - - '2'
+    - Meja baca siswa
+    - '12'
+    - '53'
+    - '35'
+    - '26'
+    - ''
+  - - '3'
+    - Meja ½ biro
+    - '1'
+    - '120'
+    - '70'
+    - 71-74
+    - ''
+  - - '4'
+    - Kursi kerja
+    - '1'
+    - '45'
+    - '40'
+    - '45'
+    - ''
+  - - '5'
+    - Karpet
+    - '2'
+    - '350'
+    - '200'
+    - ''
+    - Tepi diobras
+  spans: []
+- page: 145
+  first: 16
+  last: 36
+  header: 0
+  rows:
+  - - No.
+    - Jenis Perabot
+    - Jumlah (buah/set)
+    - P (cm)
+    - L (cm)
+    - T (cm)
+    - Ket.*)
+  - - '1'
+    - Lemari
+    - '6'
+    - '120'
+    - '60'
+    - '180'
+    - ''
+  - - '2'
+    - Meja guru
+    - '6'
+    - '100'
+    - '60'
+    - 71-74
+    - Sudut tidak lancip
+  - - '3'
+    - Kursi guru
+    - '6'
+    - '45'
+    - '40'
+    - '45'
+    - ''
+  - - '4'
+    - Papan statistik
+    - '1'
+    - '120'
+    - '3'
+    - 90-120
+    - Warna putih
+  - - '5'
+    - Papan pengumuman
+    - '1'
+    - '120'
+    - '3'
+    - 90-120
+    - Warna putih
+  - - '6'
+    - Kursi tamu/sofa set
+    - '1'
+    - ''
+    - ''
+    - ''
+    - 3 dan 2 dudukan standar
+  - - '7'
+    - Meja tamu
+    - '1'
+    - '90'
+    - '50'
+    - '45'
+    - Tidak ada unsur kaca
+  spans: []
+- page: 149
+  first: 14
+  last: 31
+  header: 0
+  rows:
+  - - No.
+    - Jenis Perabot
+    - Jumlah (buah/set)
+    - P (cm)
+    - L (cm)
+    - T (cm)
+    - Ket.*)
+  - - '1'
+    - Lemari Pakaian
+    - '2'
+    - '100'
+    - '60'
+    - '180'
+    - ''
+  - - '2'
+    - Divan dan Kasur Spring Bed
+    - '2'
+    - '200'
+    - '100'
+    - '60'
+    - ''
+  - - '3'
+    - Kursi Makan
+    - '4'
+    - '43'
+    - 43-46
+    - '45'
+    - ''
+  - - '4'
+    - Meja Makan
+    - '1'
+    - '100'
+    - '100'
+    - '74'
+    - ''
+  - - '5'
+    - Kursi tamu/sofa set
+    - '1'
+    - ''
+    - ''
+    - ''
+    - 3 dan 1 dudukan standar
+  - - '6'
+    - Meja tamu
+    - '1'
+    - '80'
+    - '50'
+    - '57'
+    - ''
+  spans: []
+- page: 166
+  first: 8
+  last: 21
+  header: 0
+  rows:
+  - - 'No'
+    - Menu DAK
+    - Satuan
+    - Proses Pengadaan
+  - - '1'
+    - Peralatan laboratorium Ilmu Pengetahuan Alam (IPA) yang terdiri dari paket peralatan Fisika dan
+      Biologi
+    - Paket
+    - melalui penyedia sesuai dengan ketentuan peraturan perundang undangan.
+  - - '2'
+    - Peralatan teknologi informasi dan komunikasi (TIK)
+    - Paket
+    - ''
+  - - '3'
+    - Buku koleksi perpustakaan
+    - Paket
+    - ''
+  spans:
+  - row: 1
+    col: 3
+    rows: 3
+    cols: 1
+- page: 167
+  first: 10
+  last: 34
+  header: 0
+  rows:
+  - - No.
+    - Nama Alat
+    - Jumlah satuan
+  - - Alat-alat laboratorium IPA-Fisika disusun dalam 4 boks Kit, yakni Kit Mekanika, Kit Hidrostatika
+      & Panas, Kit Optika dan Kit Listrik & Magnet dan Alat Umum Fisika. Di dalam Kit berisi banyak komponen
+      yang cocok satu sama lain atau dapat digunakan bersama untuk bermacam-macam percobaan. Komponen-komponen
+      pada setiap kit ditempatkan pada suatu dudukan yang terbuat dari vacum plastik warna putih/abu-abu
+      muda, tebal minimum 1,6 mm dan ditempatkan dalam kotak boks kit yang kokoh yang warnanya sesuai
+      jenis kit-nya. Jumlah dan bentuk dudukan sesuai dengan komponen-komponen yang menempati. Boks kit
+      mudah dibersihkan, dilengkapi pengunci yang kokoh.
+    - ''
+    - ''
+  - - A.
+    - KIT MEKANIKA
+    - ''
+  - - '1.'
+    - Dasar Statif, pak isi 2 buah
+    - 2 pak
+  - - '2.'
+    - Kaki Statif, pak isi 2 buah
+    - 2 pak
+  - - '3.'
+    - Balok Pendukung, pak isi 2 buah
+    - 2 pak
+  - - '4.'
+    - Batang Statif Pendek, pak isi 2 buah
+    - 2 pak
+  - - '5.'
+    - Batang Statif Panjang, pak isi 2 buah
+    - 2 pak
+  - - '6.'
+    - Penyambung Batang statif
+    - 2 buah
+  - - '7.'
+    - Penggaris Logam
+    - 2 buah
+  - - '8.'
+    - Neraca Pegas 1.5 N
+    - 2 buah
+  - - '9.'
+    - Penunjuk Pasang, sepasang
+    - 2 pasang
+  - - '10.'
+    - Tali pada Roda
+    - 2 buah
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 1
+    rows: 1
+    cols: 2
+- page: 168
+  first: 3
+  last: 28
+  header: 0
+  rows:
+  - - No.
+    - Nama Alat
+    - Jumlah satuan
+  - - '11.'
+    - Beban Pemberat 50 gram ± 0,5 gram, pak isi 6 buah
+    - 2 pak
+  - - '12.'
+    - Beban Pemberat 25 gram ± 0,2 gram, pak isi 6 buah
+    - 2 pak
+  - - '13.'
+    - Neraca Pegas 3.0 N, pak isi 2 buah
+    - 2 pak
+  - - '14.'
+    - Jangka Sorong Manual
+    - 2 buah
+  - - '15.'
+    - Balok Aluminium
+    - 2 buah
+  - - '16.'
+    - Steker Penahan, pak isi 3 buah
+    - 2 pak
+  - - '17.'
+    - Roda Katrol diameter 50 mm, pak isi 2 buah
+    - 2 pak
+  - - '18.'
+    - Roda Katrol diameter 100 mm, pak isi 2 buah
+    - 2 pak
+  - - '19.'
+    - Steker Poros
+    - 2 buah
+  - - '20.'
+    - Batang Pengait, pak isi 2 buah
+    - 2 pak
+  - - '21.'
+    - Tuas
+    - 2 buah
+  - - '22.'
+    - Steker Perangkai, pak isi 2
+    - 2 pak
+  - - '23.'
+    - Batang Perangkai, pak isi 2
+    - 2 pak
+  - - '24.'
+    - Bidang Miring
+    - 2 buah
+  - - '25.'
+    - Pegas Spiral, 0.1N / cm
+    - 2 buah
+  - - '26.'
+    - Balok Gesekan
+    - 2 buah
+  - - '27.'
+    - Kubus Materi
+    - 2 set
+  - - '28.'
+    - Stopwatch/Jam Henti Analog satu tombol
+    - 2 buah
+  - - '29.'
+    - Kereta Dinamika
+    - 2 buah
+  - - '30.'
+    - Kereta Dinamika dengan Motor
+    - 2 buah
+  spans: []
+- page: 175
+  first: 10
+  last: 30
+  header: 0
+  rows:
+  - - No.
+    - Nama Alat
+    - Jumlah Satuan
+  - - '1'
+    - Alat Bedah
+    - 4 set
+  - - '2'
+    - Papan Bedah
+    - 4 buah
+  - - '3'
+    - Kancing Genetika
+    - 4 set
+  - - '4'
+    - Lup
+    - 4 buah
+  - - '5'
+    - Termometer Badan
+    - 4 buah
+  - - '6'
+    - Termometer
+    - 4 buah
+  - - '7'
+    - Rak Tabung Reaksi
+    - 4 buah
+  - - '8'
+    - Kertas Saring, pak isi 100
+    - 2 pak
+  - - '9'
+    - Lakmus
+    - 2 pak
+  - - '10'
+    - Auksanometer
+    - 1 set
+  - - '11'
+    - Osmometer
+    - 8 set
+  - - '12'
+    - Insect Net
+    - 3 buah
+  - - '13'
+    - Keranjang Serangga
+    - 2 buah
+  - - '14'
+    - Cawan Petri
+    - 4 buah
+  - - '15'
+    - Pipet Tetes, pak isi 10
+    - 4 pak
+  - - '16'
+    - Gelas Kimia 1000 mL
+    - 3 buah
+  - - '17'
+    - Gelas Kimia 250 mL
+    - 4 buah
+  - - '18'
+    - Gelas Kimia 100mL
+    - 8 buah
+  spans: []
+- page: 176
+  first: 3
+  last: 28
+  header: 0
+  rows:
+  - - No.
+    - Nama Alat
+    - Jumlah Satuan
+  - - '19'
+    - Erlemeyer 250 mL
+    - 6 buah
+  - - '20'
+    - Gelas Ukur 250 mL
+    - 4 buah
+  - - '21'
+    - Gelas Ukur 25 mL
+    - 4 buah
+  - - '22'
+    - Corong Kaca
+    - 3 buah
+  - - '23'
+    - Sumbat Karet Satu Lubang, Pak Isi 6 Buah
+    - 1 pak
+  - - '24'
+    - Kaca Arloji
+    - 3 buah
+  - - '25'
+    - Aquarium
+    - 1 buah
+  - - '26'
+    - Tabung Reaksi, pak isi 50
+    - 1 pak
+  - - '27'
+    - Kuadrat
+    - 2 buah
+  - - '28'
+    - Statif
+    - 2 buah
+  - - '29'
+    - Klem Universal
+    - 2 buah
+  - - '30'
+    - Boss Head
+    - 2 buah
+  - - '31'
+    - Sirink
+    - 4 buah
+  - - '32'
+    - Stopwatch
+    - 4 buah
+  - - '33'
+    - Tensi Meter Analog/aneroid
+    - 2 buah
+  - - '34'
+    - Stetoskop
+    - 2 buah
+  - - '35'
+    - Mikroskop Siswa
+    - 4 set
+  - - '36'
+    - Kit Pemeliharaan Mikroskop
+    - 1 set
+  - - PREPARAT KERING Objek terfiksasi pada kaca benda ukuran sekitar 75 X 25 mm, dengan tebal 1 mm. Ketebalan
+      gelas penutup 0,16 mm. Diberi pewarnaan.
+    - ''
+    - ''
+  - - '37'
+    - Preparat, Tulang Rawan
+    - 2 buah
+  spans:
+  - row: 19
+    col: 0
+    rows: 1
+    cols: 3
+- page: 177
+  first: 3
+  last: 29
+  header: 0
+  rows:
+  - - No.
+    - Nama Alat
+    - Jumlah Satuan
+  - - '38'
+    - Preparat, Tulang Keras
+    - 2 buah
+  - - '39'
+    - Preparat, Batang Dikotil
+    - 2 buah
+  - - '40'
+    - Preparat, Batang Monokotil
+    - 2 buah
+  - - '41'
+    - Preparat, Akar Dikotil
+    - 2 buah
+  - - '42'
+    - Preparat, Akar Monokotil
+    - 2 buah
+  - - '43'
+    - Preparat, Daun Dikotil
+    - 2 buah
+  - - '44'
+    - Preparat, Daun Monokotil
+    - 2 buah
+  - - '45'
+    - Preparat, Otot Lurik
+    - 2 buah
+  - - '46'
+    - Preparat, Otot Polos
+    - 2 buah
+  - - '47'
+    - Preparat, Otot Jantung
+    - 2 buah
+  - - '48'
+    - Preparat, Sel Darah Merah
+    - 2 buah
+  - - '49'
+    - Preparat,Sel Darah Putih
+    - 2 buah
+  - - '50'
+    - Preparat, Paramaecium
+    - 2 buah
+  - - '51'
+    - Preparat, Hydra
+    - 2 buah
+  - - '52'
+    - Preparat, Spirogyra
+    - 2 buah
+  - - '53'
+    - Preparat, Jamur Aspergillus
+    - 2 buah
+  - - '54'
+    - Kotak Preparat
+    - 1 buah
+  - - '55'
+    - Kaca Benda
+    - 2 pak
+  - - '56'
+    - Kaca Penutup
+    - 3 pak
+  - - MODEL Terbuat dari plastik PVC durabel kualitas baik. Stuktur mirip aslinya, pewarnaan menggunakan
+      bahan cat anti toxin yang aman dan diberi nomor permanen dan dilengkapi dengan keterangan dalam
+      bahasa Indonesia.
+    - ''
+    - ''
+  spans:
+  - row: 20
+    col: 0
+    rows: 1
+    cols: 3
+- page: 178
+  first: 3
+  last: 32
+  header: 0
+  rows:
+  - - No.
+    - Nama Alat
+    - Jumlah Satuan
+  - - '57'
+    - Model Mata
+    - 1 buah
+  - - '58'
+    - Model Telinga
+    - 1 buah
+  - - '59'
+    - Model Jantung
+    - 1 buah
+  - - 'CARTA Bahan Carta: kertas minimal 190 gr/mm dengan laminasi/dilapisi vernis UV. Ukuran Carta: ±
+      70 x 100 cm, dicetak berwarna, berupa hasil foto atau desain grafis bukan lukisan tangan, menggambarkan
+      struktur dengan bagian-bagian dan informasinya akurat. Keterangan bagian-bagian dan kedalamannya
+      mengacu atau sesuai dengan kurikulum SMP yang berlaku saat ini. Mencantumkan referensi yang digunakan
+      dan nama perusahaan serta logo perusahaan. Bagian atas dan bawah diberi lis/bingkai terbuat dari
+      pipa PVC dengan penggantung. Skala harus proposional dengan aslinya.'
+    - ''
+    - ''
+  - - '60'
+    - Carta, Hukum Mendel
+    - 1 buah
+  - - '61'
+    - Carta, Sel
+    - 1 buah
+  - - '62'
+    - Carta, Sistem Reproduksi Manusia
+    - 1 buah
+  - - '63'
+    - Carta, Metamorfosis
+    - 1 buah
+  - - '64'
+    - Carta, Pertumbuhan dan Perkembangan Manusia
+    - 1 buah
+  - - '65'
+    - Carta, Reproduksi Tumbuhan Generatif
+    - 1 buah
+  - - '66'
+    - Carta, Reproduksi Tumbuhan Vegetatif
+    - 1 buah
+  - - '67'
+    - Carta, Reproduksi Hewan Tinggi (Generatif)
+    - 1 buah
+  - - '68'
+    - Carta, Hidup Tumbuhan Paku dan Lumut
+    - 1 buah
+  - - '69'
+    - Carta, Macam-Macam Penyerbukan
+    - 1 buah
+  - - '70'
+    - Carta, Macam-Macam Bunga
+    - 1 buah
+  - - '71'
+    - Carta, Sistem Peredaran Darah Manusia
+    - 1 buah
+  spans:
+  - row: 4
+    col: 0
+    rows: 1
+    cols: 3
+- page: 179
+  first: 3
+  last: 29
+  header: 0
+  rows:
+  - - No.
+    - Nama Alat
+    - Jumlah Satuan
+  - - '72'
+    - Carta, Sistem Pencernaan Manusia
+    - 1 buah
+  - - '73'
+    - Carta, Sistem Ekskresi Manusia
+    - 1 buah
+  - - '74'
+    - Carta, Interaksi Makhluk Hidup
+    - 1 buah
+  - - '75'
+    - Carta, Sistem Pernapasan Manusia
+    - 1 buah
+  - - '76'
+    - Carta, Jaringan Pada Tumbuhan
+    - 1 buah
+  - - '77'
+    - Carta, Otot Tubuh Manusia
+    - 1 buah
+  - - '78'
+    - Carta, Struktur Tulang dan Sendi
+    - 1 buah
+  - - '79'
+    - Carta, Penyakit dan Kelainan Tulang
+    - 1 buah
+  - - '80'
+    - Carta, Sistem Saraf Manusia
+    - 1 buah
+  - - '81'
+    - Carta, Alat Indra Manusia
+    - 1 buah
+  - - '82'
+    - Carta, Organisasi kehidupan
+    - 1 buah
+  - - '83'
+    - Carta, Zat Psikotropika
+    - 1 buah
+  - - '84'
+    - Carta, Perubahan dan Aliran Energi
+    - 1 buah
+  - - '85'
+    - Carta, Sistem Periodik
+    - 1 buah
+  - - KIT BIOLOGI
+    - ''
+    - ''
+  - - '86'
+    - 'Kit Respirasi/Pernafasan Peralatan di bawah dikemas dalam sebuah kotak plastik, kecuali KOH, Vaselin
+      dan Kapur Tohor dikemas terpisah.
+
+      a. Respirometer
+
+      b. Labu Erlenmeyer
+
+      c. Sumbat Karet Dua Lubang
+
+      d. Pipa L
+
+      e. Pipa Y'
+    - 8 set 4 buah 4 buah 6 buah 3 buah
+  spans:
+  - row: 15
+    col: 0
+    rows: 1
+    cols: 3
+- page: 180
+  first: 3
+  last: 36
+  header: 0
+  rows:
+  - - No.
+    - Nama Alat
+    - Jumlah Satuan
+  - - ''
+    - 'f. KOH, 250 gr
+
+      g. Vaslin, 500 gr
+
+      h. Kapur Tohor
+
+      i. Boks dan Tray (dudukan)'
+    - 1 botol 1 botol 2 Kg 1 set
+  - - '87'
+    - 'Kit Pencernaan Peralatan di bawah dikemas dalam sebuah kotak plastik kecuali Benedict, Lugol dan
+      Biuret dikemas terpisah.
+
+      a. Kaki Tiga
+
+      b. Kawat Kasa
+
+      c. Pembakar Spiritus
+
+      d. Tabung Reaksi
+
+      e. Penjepit Tabung Reaksi
+
+      f. Pipet Tetes
+
+      g. Lumpang Alu
+
+      h. Plat Tetes
+
+      i. Sikat Pembersih Tabung Reaksi
+
+      j. Benedict, 500 mL
+
+      k. Lugol, 250 mL
+
+      1. Biuret, 500 mL
+
+      m. Boks dan Tray (dudukan)'
+    - 4 buah 4 buah 4 buah 8 buah 8 buah 4 buah 8 set 8 buah 8 buah 1 botol 1 botol 1 botol 1 set
+  - - '88'
+    - Higrometer
+    - 1 buah
+  - - Awetan Spesimen Merupakan awetan spesimen asli di blok dalam polyester resin jernih sehingga tampak
+      jelas. Awetan dalam resin berbentuk balok persegi berukuran minimal 8 cm x 12 cm dengan tebal minimal
+      1 cm atau disesuaikan dengan ukuran spesimen. Spesimen awetan harus mewakili karakteristik kelompoknya
+      dan dari aspek perkembangan evolusinya. Fungsi media awetan untuk menjelaskan klasifikasi dan keanekaragaman
+      hewan dan tumbuhan. Di dalam blok, terdapat skala, dan deskripsi singkat
+    - ''
+    - ''
+  spans:
+  - row: 4
+    col: 0
+    rows: 1
+    cols: 3
+- page: 181
+  first: 3
+  last: 16
+  header: 0
+  rows:
+  - - No.
+    - Nama Alat
+    - Jumlah Satuan
+  - - mengenai mengenai habitat atau karakteristik jenis, tanpa label nama spesies, diberi kode nomor,
+      setiap set disertai dengan kunci determinasi atau deskripsi. Deskripsi menjelaskan ciri-ciri, siklus
+      hidup dan takson, serta kunci determinasi dalam bentuk cetak atau video.
+    - ''
+    - ''
+  - - '89'
+    - Bryophyta, set isi 3 blok
+    - 1 set
+  - - '90'
+    - Pterydophyta, set isi 3 blok
+    - 1 set
+  - - '91'
+    - Gymnospermae, set isi 3 blok
+    - 1 set
+  - - '92'
+    - Kartu Tumbuhan, set isi 50 lembar
+    - 2 set
+  - - '93'
+    - Kartu Hewan, set isi 50 lembar
+    - 2 set
+  - - '94'
+    - Buku Kegiatan Laboratorium
+    - 1 buah
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 3
+- page: 196
+  first: 5
+  last: 39
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '1'
+    - Kursi peserta didik
+    - 1 unit/ peserta didik
+    - 'Ukuran memadai untuk duduk dengan nyaman, minimun panjang x lebar x tinggi: 40 cm x 40 cm x 82
+      cm. Kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik. Desain dudukan dan sandaran membuat
+      peserta didik nyaman belajar. Kursi dilengkapi dengan papan meja untuk menulis dan rak penyimpan
+      tas dan buku di bawah tempat duduk.'
+  - - '2'
+    - Kursi pendidik
+    - 1 unit/ ruang
+    - 'Ukuran memadai untuk duduk dengan nyaman, minimal panjang x lebar x tinggi: 45 cm x 45 cm x 90
+      cm. Kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik.'
+  - - '3'
+    - Meja pendidik
+    - 1 unit/ ruang
+    - 'Ukuran memadai untuk bekerja dengan nyaman, minimum ukuran panjang x lebar x tinggi: 120 cm x 60
+      cm x 75 cm, dilengkapi dengan laci penyimpan. Kuat, stabil, aman, dan mudah dipindahkan oleh peserta
+      didik.'
+  - - '4'
+    - Lemari Pendek (credenza)
+    - 1 unit/ ruang
+    - 'Ukuran memadai untuk menyimpan perlengkapan yang diperlukan kelas tersebut, minimal panjang x lebar
+      x tinggi: 120 cm x 40 cm x 75 cm, tertutup dan dapat dikunci. Kuat, stabil, aman, dan mudah dipindahkan
+      oleh peserta didik.'
+  spans: []
+- page: 197
+  first: 3
+  last: 22
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '5'
+    - Papan Informasi/pajang
+    - 1 unit/ ruang
+    - 'Ukuran minimum panjang x lebar: 120 cm x 60 cm, terpasang kuat, stabil, dan aman. Bahan papan pajang
+      harus sedemikian rupa sehingga mudah ditempel pengumuman, peraturan kelas, display yang bisa di
+      tempel dan lain-lain.'
+  - - '6'
+    - Papan Tulis White board
+    - 1 unit/ ruang
+    - 'Ukuran minimum panjang x lebar: 120 cm x 240 cm, terpasang kuat, stabil, dan aman.'
+  - - '7'
+    - Gambar Lambang Negara
+    - 1 set/ ruang
+    - '1. Garuda Pancasila
+
+      2. Foto Presiden dan wakil Presiden'
+  spans: []
+- page: 198
+  first: 6
+  last: 39
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '1'
+    - Kursi peserta didik
+    - 1 buah/ peserta didik
+    - 'Ukuran memadai untuk duduk dengan nyaman, minimun panjang x lebar x tinggi: 40 cm x 40 cm x 82
+      cm (kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik). Desain dudukan dan sandaran membuat
+      peserta didik nyaman belajar.'
+  - - '2'
+    - Kursi instruktur
+    - 1 unit/ ruang
+    - 'Ukuran memadai untuk duduk dengan nyaman, minimal panjang x lebar x tinggi: 45 cm x 45 cm x 90
+      cm. Kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik.'
+  - - '3'
+    - Kursi hadap
+    - 2 unit/ ruang
+    - 'Ukuran memadai untuk duduk dengan nyaman, minimun panjang x lebar x tinggi: 40 cm x 40 cm x 82
+      cm (kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik). Desain dudukan dan sandaran membuat
+      peserta didik nyaman belajar.'
+  - - '4'
+    - Meja peserta didik (single booth)
+    - 1 buah/ peserta didik
+    - Ukuran 90 cm x 60 cm x 75 cm, kuat, stabil, dan aman. Ukuran memadai untuk menampung panel student
+      booth termasuk video monitor (kaki peserta didik dapat masuk ke bawah meja dengan nyaman).
+  - - '5'
+    - Meja panel pengendali
+    - 1 unit/ ruang
+    - 'Ukuran memadai untuk bekerja dengan nyaman, minimum ukuran panjang x lebar x tinggi: 180 cm x 60
+      cm x 75 cm, top table disesuaikan dengan kebutuhan penempatan panel pengendali, dilengkapi dengan'
+  spans: []
+- page: 199
+  first: 3
+  last: 14
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - ''
+    - ''
+    - ''
+    - laci penyimpan (kuat, stabil, dan mudah dipindahkan).
+  - - '6'
+    - Lemari peralatan
+    - 3 unit/ ruang
+    - 'Ukuran minimal panjang x lebar x tinggi: 120 cm x 40 cm x 180 cm, dilengkapi dengan rak alat bersusun
+      (terpasang kuat, stabil, dan aman).'
+  - - '7'
+    - Lemari pendek (credenza)
+    - 1 unit/ ruang
+    - 'Ukuran memadai untuk menyimpan perlengkapan yang diperlukan kelas tersebut, minimal panjang x lebar
+      x tinggi: 120 cm x 40 cm x 75 cm, tertutup dan dapat dikunci.'
+  spans: []
+- page: 200
+  first: 3
+  last: 21
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '4'
+    - Meja saji
+    - 4 unit
+    - 'Minimum berukuran panjang x lebar x tinggi: 160 cm x 50 cm x 75 cm, kaki rangka besi hollow medium
+      class, dengan top table multiplek T 2,2mm, finis HPL (kuat, stabil dan mudah dipindahkan).'
+  - - '5'
+    - Rak alat
+    - 2 unit
+    - 'Ukuran minimal panjang x lebar x tinggi: 60 cm x 40 cm x 180 cm, dilengkapi dengan rak alat bersusun
+      (kuat, stabil, dan aman).'
+  - - '6'
+    - Lemari peralatan
+    - 1 unit
+    - 'Ukuran minimal panjang x lebar x tinggi: 120 cm x 40 cm x 180 cm, dilengkapi dengan rak alat bersusun
+      (terpasang kuat, stabil, dan aman).'
+  - - '7'
+    - Lemari bahan
+    - 1 unit
+    - 'Ukuran minimal panjang x lebar x tinggi: 100 cm x 40 cm x 180 cm, dilengkai dengan rak bersusun
+      (terpasang kuat, stabil, dan aman).'
+  spans: []
+- page: 201
+  first: 3
+  last: 39
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '2'
+    - Meja potong
+    - 1 unit/ peserta didik
+    - 'Berfungsi untuk meletakkan pola di atas bahan untuk di potong, dilengkapi dengan pemberat bahan
+      terbuat dari besi/atau semen. Ukuran panjang x lebar x tinggi meja: 110 cm x 60 cm x 75 cm dengan
+      top table dari papan solid atau multiplek tebal 2,2 cm dilapis HPL, rangka meja dari besi hollow
+      stainless-steel yang kuat dan stabil.'
+  - - '3'
+    - Meja setrika
+    - 1 unit/ 5 peserta didik
+    - Berfungsi sebagai tempat setrika dengan sikap badan berdiri, dilengkapi dengan alat tindih untuk
+      memampatkan kampuh pada bagian busana.
+  - - '4'
+    - Kursi jahit
+    - 1 unit peserta didik
+    - 'Ukuran memadai untuk duduk dengan nyaman, minimal panjang x lebar x tinggi: 40 cm x 40 cm x 80
+      cm. Kuat, stabil, aman, dan dilengkapi dengan roda, sehingga mudah bergeser dan berpindah. Laci
+      bisa dikunci kuat dan aman.'
+  - - '5'
+    - Drawer
+    - 1 unit/ peserta didik
+    - 'Perabot untuk menyimpan pernak-pernik peralatan dan bahan jahit, berupa rak-laci bersusun paling
+      tidak 2 lapis. Free standing, ukuran lebar x panjang x tinggi: 40 cm x 60 cm x 60 cm dilengkapi
+      roda sehingga bisa di pindah-geserkan.'
+  spans: []
+- page: 202
+  first: 3
+  last: 35
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '6'
+    - Kursi instruktur
+    - 1 unit/ ruang
+    - 'Ukuran memadai untuk duduk dengan nyaman, minimal panjang x lebar x tinggi: 45 cm x 45 cm x 90
+      cm. Kuat, stabil, aman, dilengkapi dengan roda.'
+  - - '7'
+    - Kursi hadap
+    - 2 unit/ ruang
+    - 'Ukuran memadai untuk duduk dengan nyaman, minimal panjang x lebar x tinggi: 40 cm x 40 cm x 80
+      cm. Kuat, stabil, aman, dan mudah dipindahkan.'
+  - - '8'
+    - Meja instruktur
+    - 1 unit/ ruang
+    - 'Ukuran memadai untuk bekerja dengan nyaman, minimum ukuran panjang x lebar x tinggi: 120 cm x 60
+      cm x 75 cm, dilengkapi dengan laci penyimpan, top table multipleks T 2,2 mm, finis HPL, kuat, dan
+      stabil.'
+  - - '9'
+    - Lemari pajang
+    - 3 unit/ ruang
+    - 'Lemari pajang ukuran pajang x lebar x tinggi: 60 cm x 60 cm x 180 cm, dilengkapi dengan pintu kaca
+      yang bisa di buka tutup dan di kunci.'
+  - - '10'
+    - Lemari peralatan
+    - 1 unit/ ruang
+    - 'Ukuran minimal panjang x lebar x tinggi: 120 cm x 40 cm x 180 cm, dilengkapi dengan rak alat bersusun,
+      terpasang kuat, stabil, dan aman. Lemari dilengkapi dengan pengunci.'
+  spans: []
+- page: 203
+  first: 6
+  last: 41
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '1'
+    - Meja instruktur
+    - 1 unit/ ruang
+    - 'Ukuran memadai untuk bekerja dengan nyaman, minimum ukuran panjang x lebar x tinggi: 120 cm x 60
+      cm x 75 cm, dilengkapi dengan laci penyimpan, top table multiplek T 2,2 mm, finis HPL, kuat, stabil,
+      dan mudah dipindahkan.'
+  - - '2'
+    - Kursi instruktur
+    - 1 unit/ ruang
+    - 'Ukuran memadai untuk duduk dengan nyaman, minimal panjang x lebar x tinggi: 45 cm x 45 cm x 90
+      cm (kuat, stabil, aman, dilengkapi dengan roda, sehingga mudah dipindahkan).'
+  - - '3'
+    - Kursi hadap
+    - 2 unit/ ruang
+    - 'Ukuran memadai untuk duduk dengan nyaman, minimal panjang x lebar x tinggi: 40 cm x 40 cm x 80
+      cm (kuat, stabil, aman, dan mudah dipindahkan).'
+  - - '4'
+    - Meja briefing
+    - 1 unit/ ruang
+    - 'Ukuran memadai untuk penjelasan tentang seluk beluk sarana yang akan dipakai, minimum ukuran panjang
+      x lebar x tinggi: 220 cm x 900 cm x 75 cm, top table multiplek T 2,2 mm, finis HPL (kuat, stabil,
+      dan mudah dipindahkan).'
+  spans: []
+- page: 204
+  first: 3
+  last: 26
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '5'
+    - Kursi briefing
+    - 1 unit/ peserta didik
+    - 'Ukuran memadai untuk duduk dengan nyaman, minimal panjang x lebar x tinggi: 40 cm x 40 cm x 80
+      cm (kuat, stabil, aman, dan dilengkapi dengan roda, sehingga mudah bergeser dan berpindah).'
+  - - '6'
+    - Lemari pajang
+    - 3 unit/ ruang
+    - 'Lemari pajang ukuran pajang x lebar x tinggi: 60 cm x 40 cm x 180 cm, dilengkapi dengan pintu kaca
+      yang bisa di buka tutup dan di kunci.'
+  - - '7'
+    - Lemari peralatan
+    - 2 unit/ ruang
+    - 'Ukuran minimal panjang x lebar x tinggi: 120 cm x 40 cm x 180 cm, dilengkapi dengan rak alat bersusun
+      (terpasang kuat, stabil, dan aman). Lemari dilengkapi dengan pengunci.'
+  spans: []
+- page: 205
+  first: 7
+  last: 42
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '1.1'
+    - Meja Instruktur
+    - 1 unit/ruang
+    - 'Ukuran memadai untuk bekerja dengan nyaman, minimum ukuran panjang x lebar x tinggi: 120 cm x 60
+      cm x 75 cm, dilengkapi dengan laci penyimpan, top teble multipleks T 2,2 mm, finish HPL, kuat, stabil
+      dan mudah dipindahkan.'
+  - - '1.2'
+    - Kursi Instruktur
+    - 1 unit/ruang
+    - 'Ukuran memadai untuk duduk dengan nyaman, minimal panjang x lebar x tinggi: 45 cm x 45 cm x 90
+      cm. Kuat, stabil, aman, dilengkapi dengan roda, sehingga mudah dipindahkan.'
+  - - '1.3'
+    - Kursi Hadap
+    - 2 unit/ruang
+    - 'Ukuran memadai untuk duduk dengan nyaman, minimal panjang x lebar x tinggi: 40 cm x 40 cm x 80
+      cm. Kuat, stabil, aman, dan mudah dipindahkan.'
+  - - '1.4'
+    - Lemari Peralatan
+    - 2 unit/ ruang ditempatkan di Gudang
+    - 'Ukuran minimal panjang x lebar x tinggi: 120 cm x 60 cm x 160 cm, dilengkapi dengan rak alat bersusun,
+      terpasang kuat, stabil, dan aman. Lemari dilengkapi dengan pengunci.'
+  - - '2'
+    - Perabot Penunjang
+    - ''
+    - ''
+  spans:
+  - row: 5
+    col: 1
+    rows: 1
+    cols: 2
+- page: 206
+  first: 3
+  last: 28
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '2.1'
+    - Papan tulis
+    - 1 buah/ ruang
+    - Ukuran minimum90 cm x 160 cm. Ditempatkan pada posisi yang memungkinkan seluruh peserta didik melihatnya
+      dengan jelas. Terpasang kuat, stabil, dan aman.
+  - - '2.2'
+    - Tempat sampah Kecil
+    - 6 buah /ruang
+    - Ukuran diameter 35 cm, tinggi 40 cm, bahan plastik
+  - - '2.3'
+    - Tempat sampah besar
+    - 1 buah /ruang
+    - Ukuran diameter 45 cm, tinggi 75 cm, bahan plastik
+  - - '2.4'
+    - Jam Dinding
+    - 1 buah /ruang
+    - ''
+  - - '2.5'
+    - Alat Pemadam Api Ringan (APAR)
+    - 1 buah /ruang
+    - Kapasitas 3,5 kg, Jenis Dry Chemical Powder
+  - - '2.6'
+    - Kalender Dinding
+    - 1 buah /ruang
+    - Kalender standar, angka-angka harus cukup besar sehingga lebih mudah di lihat oleh peserta didik
+  spans: []
+- page: 207
+  first: 6
+  last: 34
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '1.'
+    - Papan Tulis
+    - 1 buah/ ruang
+    - Ukuran 90 cm X 120 cm
+  - - '2.'
+    - Kursi peserta didik
+    - 1 buah / peserta didik
+    - Ukuran 40 cm x 40 cm x 82 cm, kokoh dan dapat menopang dengan baik, kriteria disesuaikan dengan
+      kebutuhan
+  - - '3.'
+    - Kursi pendidik
+    - 1 buah/ ruang
+    - 'Ukuran memadai untuk duduk dengan nyaman, minimal panjang x lebar x tinggi: 45 cm x 45 cm x 90
+      cm. Kuat, stabil, aman, dilengkapi dengan roda, sehingga mudah dipindahkan.'
+  - - '4.'
+    - Meja Pendidik
+    - 1 buah/ ruang
+    - Kokoh dan dapat menopang dengan baik, kriteria disesuaikan dengan kebutuhan
+  - - '5.'
+    - Meja Praktik peserta didik
+    - 1 buah / peserta didik
+    - 'Ukuran Panjang x Lebar x Tinggi: 120 cm x 60 cm x 100 cm'
+  - - '6.'
+    - Lemari penyim panan peralatan
+    - 2 buah/ ruang
+    - 'Ukuran lebar x panjang x tinggi: 60 cm x 120 cm x 180 cm, tertutup, dapat dikunci dan dibuka secara
+      baik'
+  spans: []
+- page: 208
+  first: 5
+  last: 42
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '1.1'
+    - Rak Buku Satu Muka
+    - 5 unit/ruang
+    - Ukuran 40 cm x 120 cm x 180 cm, kuat, stabil, dan aman. Dapat menampung seluruh koleksi majalah,
+      koran, jurnal, serta publikasi dengan baik. Memungkinkan pengunjung menjangkau koleksi dengan mudah.
+  - - '1.2'
+    - Rak Buku Dua Muka
+    - 6 unit/ruang
+    - Ukuran 60 cm x 120 cm x 180 cm, kuat, stabil, dan aman. Dapat menampung seluruh koleksi buku, Memungkinkan
+      pengunjung menjangkau koleksi majalah dengan mudah.
+  - - '1.3'
+    - Rak Alat, ditempatkan di ruang perawatan buku
+    - 1 buah/ruang
+    - Ukuran 60 cmx 60 cm x 180, kuat, stabil, dan aman. Dapat menampung seluruh koleksi suratkabar. Memungkinkan
+      pngunjung menjangkau koleksi surat kabar dengan mudah.
+  spans: []
+- page: 209
+  first: 3
+  last: 41
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '1.4'
+    - Lemari Buku,
+    - ditempatkan di ruang simpan 2 buah/ruang
+    - Ukuran 160 cm x 60 cm x 180 cm, kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik.
+  - - '1.5'
+    - Lemari Pendek (credenza)
+    - 3 buah/ruang
+    - Ukuran 40 cm x 90 cm x 80 cm, kuat, stabil, aman, dan mudah dipindahkan.
+  - - '1.6'
+    - Lemari katalog
+    - 1 buah/ruang
+    - Kuat, stabil, dan aman. Cukup untuk menyimpan kartu-kartu katalog. Lemari katalog dapat diganti
+      dengan meja untuk menempatkan katalog.
+  - - '1.7'
+    - Meja Kerja Pustakawan
+    - 1 unit /ruang
+    - Ukuran 60 cm x 120 cm x 75 cm, kuat, stabil, dan aman. Ukuran yang memadai untuk bekerja dengan
+      nyaman. 1 unit
+  - - '1.8'
+    - Meja Sirkulasi
+    - 1 unit /ruang
+    - Ukuran 60 cm x 200 cm x 90 cm, kuat, stabil, dan aman. 1 unit
+  - - '1.9'
+    - Meja Komputer Multimedia
+    - 3 unit/ruang
+    - Ukuran 70 cm x 110 cm x 75 cm, kuat, stabil, dan aman. Ukuran yang memadai untuk bekerja dengan
+      nyaman.
+  spans: []
+- page: 210
+  first: 3
+  last: 39
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '1.10'
+    - Meja baca kelompok
+    - 6 unit/ruang
+    - Ukuran 120 cm x 60 cm x 75 cm kuat, stabil, dan aman.
+  - - '1.11'
+    - Coffee Table
+    - 1 unit/ruang
+    - Ukuran 70 cm x 70 cm x 45 cm, Kuat, stabil, aman
+  - - '1.12'
+    - Kursi Baca peserta didik/pengunjung
+    - 15unit/ruang
+    - Ukuran 40 cm x 40 cm x 75 cm, Kuat, stabil, dan aman. Ukuran memadai untuk menampung kegiatan keperpustakaan.
+  - - '1.13'
+    - Kursi Sofa Baca
+    - 4 unit/ruang
+    - Ukuran 65 cm x 64 cm x 70 cm, kuat, stabil, dan aman
+  - - '1.14'
+    - Kursi Kerja
+    - 4 unit/ruang
+    - Ukuran 35 cm x 35 cm x 40 cm, kuat, stabil, dan aman
+  - - '1.15'
+    - Kursi Pustakawan
+    - 1 unit/ruang
+    - 'Ukuran memadai untuk duduk dengan nyaman, minimal panjang x lebar x tinggi: 45 cm x 45 cm x 90
+      cm. Kuat, stabil, aman, dilengkapi dengan roda, sehingga mudah dipindahkan.'
+  - - '1.16'
+    - Papan Informasi
+    - 1 buah/ruang Ukuran minimum 1 m2.
+    - Kuat, stabil, dan aman.
+  spans: []
+- page: 213
+  first: 4
+  last: 34
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - A.
+    - 'Peralatan Laboratorium Bahasa
+
+      1. panel pengendali (instructure console) termasuk headphone;
+
+      2. panel siswa (student booth) termasuk headphone;
+
+      3. alat peraga/realia;
+
+      4. gambar/poster.'
+    - disesuaikan dengan kebutuhan
+  - - B.
+    - Peralatan Laboratorium Tata Busana
+    - ''
+  - - ''
+    - 1. mesin jahit lengkap dengan meja;
+    - mesin jahit rumah tangga dengan 24 pola jahitan
+  - - ''
+    - 2. mesin obras lengkap dengan meja;
+    - mesin obras dengan 3 benang
+  - - ''
+    - '3. mesin neci lengkap dengan meja;
+
+      4. mesin lubang kancing;
+
+      5. mesin press kancing bungkus;
+
+      6. mesin jahit high speed, lengkap dengan meja;
+
+      7. setrika (alat press manual);
+
+      8. gunting bahan;
+
+      9. pita ukur/meteran;
+
+      10. pendedel;
+
+      11. penggaris pola;
+
+      12. jarum pentul;
+
+      13. jarum tangan;
+
+      14. rader;
+
+      15. bidal;
+
+      16. sepatu mesin;'
+    - disesuaikan dengan kebutuhan
+  spans:
+  - row: 2
+    col: 0
+    rows: 4
+    cols: 1
+- page: 214
+  first: 3
+  last: 34
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - '17. celemek;
+
+      18. maneken atau dummy;'
+    - ''
+  - - C.
+    - 'Peralatan Laboratorium Tata Boga
+
+      1. kompor dua tungku;
+
+      2. oven;
+
+      3. kulkas;
+
+      4. meja praktik;
+
+      5. freezer box;
+
+      6. blender;
+
+      7. mixer,
+
+      8. wajan;
+
+      9. baki;
+
+      10. panci;
+
+      11. kukusan;
+
+      12. pan dadar;
+
+      13. ampia (noodle maker);
+
+      14. panci saus bertangkai;
+
+      15. perlengkapan hidang seperti:
+
+      a. chaving dish,
+
+      b. piring makan,
+
+      c. sendok dan garpu,
+
+      d. gelas minum,
+
+      e. gelas teh dan kopi,
+
+      f. coffee warmer,
+
+      g. taplak meja,
+
+      h. rok meja/ skirting cloth,
+
+      i. fitrase,
+
+      j. dispenser,
+
+      k. pisau tata hidang,
+
+      1. keranjang roti,'
+    - disesuaikan dengan kebutuhan
+  spans: []
+- page: 215
+  first: 3
+  last: 34
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - 'm. show case,
+
+      n. Tatakan gelas dan tutup gelas.'
+    - ''
+  - - D
+    - 'Laboratorium Kecantikan Rambut, Kulit, dan Spa
+
+      1. meja dan kaca rias;
+
+      2. kursi Praktik rias;
+
+      3. kursi pencuci rambut (washbak);
+
+      4. pengering rambut (droogkap);
+
+      5. steamer,
+
+      6. climazone;
+
+      7. pengering genggam (hairdryer);
+
+      8. catok;
+
+      9. cemara panjang;
+
+      10. hair piece;
+
+      11. ornamen sanggul modern;
+
+      12. ornamen sanggul daerah;
+
+      13. lungsen;
+
+      14. jala rambut;
+
+      15. jepit rambut;
+
+      16. gunting;
+
+      17. penggulung;
+
+      18. jala set;
+
+      19. topi pembungkus rambut;
+
+      20. perlengkapan cat rambut;
+
+      21. cermin bertangkai;
+
+      22. sisir bergigi jarang;
+
+      23. sisir gunting;
+
+      24. sisir sirsak;'
+    - disesuaikan dengan kebutuhan
+  spans: []
+- page: 216
+  first: 3
+  last: 30
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - '25. sisir ekor;
+
+      26. sisir ekor besi;
+
+      27. sikat penghalus sasak;
+
+      28. sisir blow bulat;
+
+      29. sisir blow setengah lingkar;
+
+      30. sisir blow berfentilasi;
+
+      31. sisir garpu;
+
+      32. rotto berbagai ukuran;
+
+      33. sumpit (stick);
+
+      34. penggulung (rollen;
+
+      35. tusuk set;
+
+      36. topi plastik;
+
+      37. topi frosting dan haakpen;
+
+      38. penadah kosmetik;
+
+      39. tutup telinga;
+
+      40. jala set;
+
+      41. mangkok cat;
+
+      42. kuas cat;
+
+      43. kertas timah (voile aluminium);
+
+      44. handuk wajah;
+
+      45. cermin bertangkai.'
+    - ''
+  - - E
+    - 'Keterampilan Teknik Kendaraan Ringan Otomotif Alat Peraga Utama
+
+      1. Unit engine sepeda motor 4 langkah'
+    - 1. Displacement 100-250cc dengan jenis sport, bebek, dan matic
+  spans: []
+- page: 217
+  first: 3
+  last: 38
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - '2. Cutting engine sepeda motor 4 langkah
+
+      3. Trainer sistem kelistrikan standar (lampu- lampu, klakson)
+
+      4. Cutting unit sepeda motor 4 langkah
+
+      5. Trainer kelistrikan sepeda motor (starter, pengisian, dan pengapian)
+
+      6. Simulator sistem rem CBS
+
+      7. Trainer system , bahan bakar injeksi'
+    - '2. Displacement 100-250 cc dengan jenis bebek/matic, dilengkapi motor penggerak (electric atau
+      manual)
+
+      3. Trainer lengkap dengan simulasi cara merangkai sistem penerangan (lampu kepala jauh, dekat, rem,
+      belakang, sein, dan klakson)
+
+      4. Displacement 100-250 cc dengan jenis bebek/matic dilengkapi motor penggerak(electric atau manual)
+
+      5. Trainer lengkap dengan simulasi cara merangkai sistem starter, pengisian, dan pengapian
+
+      6. Trainer lengkap dengan simulasi cara kerja system rem CBS
+
+      7. Trainer lengkap dengan cara kerja sistem bahan bakar injeksi (pompa bahan bakar, ECM, dan injektor)'
+  spans: []
+- page: 218
+  first: 3
+  last: 33
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - 'Alat Peraga Pendukung
+
+      1. Komponen mesin bagian kanan
+
+      2. Komponen mesin bagian atas
+
+      3. Komponen mesin bagian kiri
+
+      4. Komponen mesin bagian tengah
+
+      5. Roda depan cakram
+
+      6. Roda belakang tromol
+
+      7. Batere
+
+      8. Karburator konvension all
+
+      9. Karburator constant velocity'
+    - '1. Unit kopling (primer, sekunder, CVT )
+
+      2. Katup dan kelengkapan (katup, pegas, noken as, cylinder head), baik tipe 4 langkah/2 langkah
+
+      3. Alternator (rotor dan stator), rantai mesin, pompa oli, 4 langkah/2 langkah
+
+      4. Poros engkol dan transmisi
+
+      5. Lengkap dengan ban luar, ban dalam, velg, dan pentil
+
+      6. Lengkap dengan ban luar, ban dalam, velg,dan pentil
+
+      7. Kapasitas 12 Volt 3,5 AH
+
+      8. Untuk tipe bebek/ matic/sport
+
+      9. Untuk tipe bebek/matic/sport'
+  spans: []
+- page: 219
+  first: 3
+  last: 29
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - '10. Unit komponen kelistrikan
+
+      11. Motor starter & bendix starter
+
+      12. Suspensi depan
+
+      13. Unit rangka (kemudi) Peralatan Pendukung (Equipment Tools)
+
+      1. Meja kerja + bangku
+
+      2. Kompresor
+
+      3. Air gun/air duster
+
+      4. Selang spiral/ coil hose
+
+      5. Penemat ic impact wrench
+
+      6. Bike lift'
+    - '10. IgnitionCoil (2), rectifierregulator (2), fuel meter (2), spull pengapian (2)
+
+      11. Untuk tipe bebek/matic/sport
+
+      12. Untuk tipe bebek/matic/sport
+
+      13. Untuk tipe bebek/matic/sport
+
+      1. Digunakan untuk praktik bongkar pasang mesin sesuai kebutuhan
+
+      2. 1-2 PK (listrik/bensin)
+
+      3. Digunakan di bengkel resmi sepeda motor
+
+      4. Selang spiral panjang 6 meter
+
+      5. W/ Electro Motor 1-2 HP
+
+      6. Bisa mengangkat beban sd. 150 kg'
+  spans: []
+- page: 220
+  first: 3
+  last: 29
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - '7. Belalai knalpot
+
+      8. Piping system
+
+      9. Battery charger
+
+      10. Ragum Alat-Alat Ukur (Measurement Tools)
+
+      1. AVO meter analog
+
+      2. AVO meter digital
+
+      3. Thickness gauge/ feeler gauge
+
+      4. Hydrometer
+
+      5. RPM meter/ tacho meter
+
+      6. Tyre gauge
+
+      7. Kunci momen'
+    - '7. Digunakan sebagai salura pembuangan gas knalpot
+
+      8. Pipa ukuran 1/2 inch
+
+      9. Battery Charger (Manual/Digita) Spesifikasi 10 A
+
+      10. General
+
+      1. AC/DC 10-250 Volt
+
+      2. AC/DC 10- 250 Volt
+
+      3. 0,01-1 mm (set)
+
+      4. Ukuran kecil untuk batere sepeda motor
+
+      5. Umum digunakan untuk memeriksa putaran mesin sepeda motor
+
+      6. Umum digunakan satuan: psi, kg/cm2
+
+      7. 0 – 150 Nm (Jarum dan Klik)'
+  spans: []
+- page: 221
+  first: 3
+  last: 29
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - '8. Vernier caliper analog/
+
+      9. Vernier caliper analog/
+
+      10. Mistar baja
+
+      11. Outside micrometer analog/digital
+
+      12. Outside micrometer analog| digital
+
+      13. Outside micrometer analog/ digital
+
+      14. Inside micrometer analog/ digital
+
+      15. Inside micrometer analog/ digital
+
+      16. Inside micrometer analog/ digital
+
+      17. Cylinder bore gauge (lengkap/set)
+
+      18. Dial indicator (lengkap/set)'
+    - '8. Digital Tingkat ketelitian: 0,05 mm
+
+      9. Digital Tingkat ketelitian: 0,02 mm
+
+      10. Ukuran 0-30 cm
+
+      11. Ukuran 0-25 mm
+
+      12. Ukuran 25-50 mm
+
+      13. Ukuran 50-75 mm
+
+      14. Ukuran 0-25 mm
+
+      15. Ukuran 25- 50 mm
+
+      16. Ukuran 50- 75 mm
+
+      17. 18-35mm /0,01mm, dilengkapi dengan: rod/anvil,wa sher, tangkai, dan dial indicator
+
+      18. 35 - 50mm /0,01mm, dilengkapi dengan:'
+  spans: []
+- page: 222
+  first: 3
+  last: 29
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - '19. Timing light
+
+      20. Kompresi tester
+
+      21. Gelas ukur
+
+      22. Peak voltage adaptor
+
+      23. Injection diagnostic tools
+
+      24. Fuel pressure gauge
+
+      25. Injector cleaner tester'
+    - 'dial indicator, magnetic stand, & V-Blok
+
+      19. Umum digunakan untuk sepeda motor
+
+      20. Skala 0 – 15 kg/cm², bisa digunakan untuk tipe bebek & sport
+
+      21. Umum digunakan untuk mengukur kapasitas oli shock breaker (0 – 200 ml)
+
+      22. Digunakan untuk memeriksa tegangan puncak system pengapian
+
+      23. Untuk mendiagnosa kerusakan pada system injeksi
+
+      24. Untuk memeriksa tekanan pompa bahan bakar injeksi
+
+      25. Untuk memeriksa dan membersihkan injektor'
+  spans: []
+- page: 223
+  first: 3
+  last: 31
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - 'Alat-Alat Tangan (Hand Tools)
+
+      1. Kunci kombinasi
+
+      2. Kunci pas
+
+      3. Kunci ring
+
+      4. Kunci sock
+
+      5. Kunci T ‘sok’
+
+      6. Kunci T flexible’
+
+      7. Obeng T’
+
+      8. Kunci busi
+
+      9. Obeng ketok
+
+      10. Obeng +'
+    - '1. 1 Set (11 Pcs): 8 - 24 mm
+
+      2. 1 Set 6 Pcs:6-7, 8-9,10-12, 12-14, 14-17, 17-19 mm
+
+      3. 1 Set (10 Pcs): 6 - 24 mm
+
+      4. 1 set (15 pcs): 8 - 32 mm
+
+      5. 1 Set (6 Pcs) : 7 - 17 mm
+
+      6. 1 Set 3 Pcs: 10, 12, 14 mm
+
+      7. 1 Set 2 Pcs : Minus dan Plus
+
+      8. 1 Set 2 Pcs: Bebek 16 mm dan Sport 18 mm
+
+      9. Umum digunakan untuk membuka mur,baut yang susah/macet
+
+      10. 1 Set 3 Pcs : Kecil pendek, Sedang,besar'
+  spans: []
+- page: 224
+  first: 3
+  last: 35
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - '11. Obeng -
+
+      12. Palu besi
+
+      13. Palu plastik/ karet
+
+      14. Palu tembaga
+
+      15. Tang kombinasi
+
+      16. Tang potong
+
+      17. Tang vice grip
+
+      18. Tang circlip internal'
+    - '11. 1 Set 4 Pcs : Kecil pendek, Sedang, Besar, kecil Panjang
+
+      12. Terbuat dari besi dengan spesifikasi 1 kg
+
+      13. Terbuat dari plastik/karet dengan tujuan tidak merusak komponen sepesifikasi 0,5 kg
+
+      14. Terbuat dari tembaga dengan tujuan tidak merusak komponen sepesifikasi 1 kg
+
+      15. Umum digunakan untuk menjepit dengan beban rendah
+
+      16. Umum digunakan untuk menjepit dan memotong
+
+      17. Umum digunakan untuk menjepit dengan beban berat dan bisa dikunci
+
+      18. Umum digunakan untuk membuka dan menutup snap ring'
+  spans: []
+- page: 225
+  first: 3
+  last: 31
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - '19. Tang circlip external
+
+      20. Kunci L hexagonal
+
+      21. Kunci L bintang
+
+      22. Sendok ban/jugil ban
+
+      23. Solder
+
+      24. Gergaji besi
+
+      25. Bor tangan'
+    - 'dengan arah ke dalam
+
+      19. Umum digunakan untuk membuka dan menutup snap ring dengan arah keluar
+
+      20. Umum digunakan untuk membuka kepala baut berbentuk hexagonal
+
+      21. Umum digunakan untuk membuka kepala baut berbentuk bintang
+
+      22. Umum digunakan pada ganti ban sepeda motor
+
+      23. Umum digunakan untuk menyambung komponen kelistrikan
+
+      24. Umum digunakan untuk memotong bahan yang terbuat dari logam/besi
+
+      25. Umum digunakan untuk membuka baut yang patah'
+  spans: []
+- page: 226
+  first: 3
+  last: 33
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - 'Alat-Alat Khusus (Special Service Tool)
+
+      1. Pembuka pentil ban
+
+      2. Tappet
+
+      3. Dop klep
+
+      4. Fly wheel puller
+
+      5. Fly wheel holder
+
+      6. Lock nut wrench
+
+      7. Universal holder
+
+      8. Gear holder'
+    - '1. Umum digunakan untuk membuka pentil ban
+
+      2. Umum digunakan untuk menyetel klep
+
+      3. Umum digunakan untuk membuka tutup klep
+
+      4. Umum digunakan untuk membuka magnet/ rotor (bebek, sport, matic).
+
+      5. Umum digunakan untuk menahan driven pulley tipematic dan magnet/Rotor
+
+      6. Umum digunakan untuk membuka dan memasang mur pengunci kopling
+
+      7. Umum digunakan untuk menahan driven pulley tipe matic dan kopling
+
+      8. Umum digunakan untuk menahan kopling, pada saat'
+  spans: []
+- page: 227
+  first: 3
+  last: 30
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - '9. Clutch center holder
+
+      10. Valve spring compressor
+
+      11. Clutch spring compressor
+
+      12. Assembly set
+
+      13. Crankcase separator/ crankcase puller
+
+      14. Spoke wrench
+
+      15. Wheel truing
+
+      16. Bearing remover'
+    - 'membuka mur pengunci
+
+      9. Umum digunakan untuk membuka drive pulley tipe matic
+
+      10. Umum digunakan untuk membuka cotter katup
+
+      11. Umum digunakan untuk membuka kopling sentripugal tipe matic
+
+      12. Umum digunakan untuk memasang poros engkol pada crank case
+
+      13. Untuk melepas crankcase
+
+      14. Umum digunakan untuk mengencang kannipple jari-jari
+
+      15. Umum digunakan untuk menyetel jari jari
+
+      16. Lengkap dengan poros penarik dan attament'
+  spans: []
+- page: 228
+  first: 3
+  last: 31
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - '17. Bearing driver
+
+      18. Kunci pembuka mur kopling matic
+
+      19. Kunci komsteer/ pin spanner
+
+      20. Universal bearing puller
+
+      21. Statescope
+
+      22. DLC short connector
+
+      23. Jumper line'
+    - '17. Lengkap dengan attament dan pilot
+
+      18. Ukuran 39- 41mm.
+
+      19. Umum digunakan untuk menyetel komsteer
+
+      20. Untuk melepas bearing dari poros engkol
+
+      21. Umum digunakan untuk memeriksa suara mesin yang abnormal
+
+      22. Untuk melakukan reset, seting mode, dan kalibrasi system injeksi
+
+      23. Untuk melakukan kalibrasi system injeksi'
+  - - F
+    - 'Keterampilan Musik (Seni Musik Populer)
+
+      1. Electric Guitar
+
+      2. Bass guitar
+
+      3. Drum Set'
+    - disesuaikan dengan kebutuhan
+  spans: []
+- page: 229
+  first: 3
+  last: 35
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - '4. Cymbal
+
+      5. Microphone
+
+      6. Keyboard Music
+
+      7. Amplifier'
+    - ''
+  - - G
+    - 'Keterampilan Teknisi Komputer & jaringan
+
+      1. Main Board
+
+      2. Processor
+
+      3. Power Supply
+
+      4. VGA
+
+      5. RAM
+
+      6. Cassing
+
+      7. Keyboard & mouse
+
+      8. Peralatan jaringan
+
+      a. Switch
+
+      b. Wireles acces point
+
+      c. Router
+
+      9. Peralatan pendukung
+
+      a. Obeng plus'
+    - Socket LGA 1200/Socket AM4 Minimal dual core Minimal 450W 1 GB 8 GB Casing Atx Tower USB Keyboard
+      & mouse 16 port gigabit switch 300 Mbps wireles acces point Mikrotik router Processor 650Mhz 4 port
+      Fast Ethernet Build-in Wireless 2.4Ghz (802.11b/g/n) Antenna internal Dual-Chain 2 x 1.5dbi Operating
+      System Mikrotik RouterOS RouterOS License Level4
+  spans: []
+- page: 230
+  first: 3
+  last: 19
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi dan Spesifikasi
+  - - ''
+    - 'b. Obeng min
+
+      c. Tespen
+
+      d. Tang pemotong
+
+      e. Tang kombinasi
+
+      f. Tang crimping RJ45
+
+      g. Solder
+
+      h. Desoldering pump
+
+      i. Timah/tinol
+
+      j. Pinset
+
+      k. Cutter
+
+      1. Gunting kecil
+
+      m. Senter kecil
+
+      n. Kuas halus
+
+      o. Mini air compressor
+
+      p. Multimeter
+
+      q. LAN Tester'
+    - ''
+  spans: []
+- page: 231
+  first: 6
+  last: 40
+  header: 0
+  rows:
+  - - No.
+    - Jenis Keterampilan
+    - Deskripsi
+  - - '1'
+    - Keterampilan bahasa
+    - Laboratorium dan mendukung kegiatan praktik keterampilan bahasa.
+  - - '2'
+    - Keterampilan tata busana
+    - Laboratorium dan mendukung kegiatan praktik keterampilan tata busana.
+  - - '3'
+    - Keterampilan tata boga
+    - Laboratorium dan mendukung kegiatan praktik keterampilan tata boga.
+  - - '4'
+    - Keterampilan tata kecantikan rambut
+    - Laboratorium dan mendukung kegiatan praktik keterampilan tata kecantikan rambut.
+  - - '5'
+    - Keterampilan Teknik Kendaraan Ringan Otomotif
+    - 'Peralatan keterampilan teknik kendaraan ringan otomotif yang mendukung tempat pelaksanaan kegiatan
+      pembelajaran: sistem hidrolik dan kompresor udara; prosedur pengelasan, pematrian, pemotongan dan
+      panas dan pemanasan; overhaul sistem pendingan, sistem bahan bakar bensin, sistem injeksi bahan
+      bakar diesel; servis mesin, unit kopling dan sistem pengoperasian, transmisi, unit final drive/gardan,
+      roda dan ban, sistem rem, sistem kemudi, sistem suspensi, baterai, sistem kelistrikan, dan sistem
+      AC (Air Conditioner).'
+  - - '6'
+    - Keterampilan Seni Musik Populer
+    - 'Peralatan seni musik pupoler yang berfungsi sebagai pendukung tempat pelaksanaan kegiatan pembelajaran:
+      memainkan alat musik secara individu, memainkan alat musik'
+  spans: []
+- page: 232
+  first: 3
+  last: 26
+  header: 0
+  rows:
+  - - No.
+    - Jenis Keterampilan
+    - Deskripsi
+  - - ''
+    - ''
+    - secara bersama dalam bentuk ansambel atau orkestra, pengaturan tata suara (soundsystem) dan perekaman.
+  - - '7'
+    - Keterampilan Teknisi Komputer
+    - 'Peralatan keterampilan Teknisi Komputer yang berfungsi sebagai pendukung tempat pelaksanaan kegiatan
+      pembelajaran: • Dapat memeriksa komputer, laptop, dan printer untuk mendiagnosis masalahnya agar
+      dapat diperbaiki atau diganti perangkatnya; • Dapat melakukan set awal dan pemeliharaan jaringan
+      komputer yang mencakup hardware dan software pendukung instalasi jaringan; • Dapat memutuskan apa
+      jenis peralatan komputer dan atau server yang dibutuhkan, instalasi, konfigurasi,dan mengimplementasi
+      layanan yang terdapat pada server.'
+  spans: []
+- page: 234
+  first: 4
+  last: 39
+  header: 0
+  rows:
+  - - No.
+    - Komponen Bangunan*
+    - Pekerjaan
+    - Opsi Spesifikasi**
+  - - '1'
+    - Pondasi
+    - Pondasi
+    - Batu kali/batu belah/batu karang dan lain-lain (kearifan lokal)
+  - - '2'
+    - Struktur
+    - '- Kolom - Balok - Pelat'
+    - Beton besi bertulang, campuran semen, pasir dan kerikil dan lain-lain (kearifan lokal)
+  - - '3'
+    - Dinding
+    - '- Dinding - Jendela - Kusen'
+    - Pasangan bata ringan atau hebel/bata merah/batako/partisi gipsum-grc (dinding partisi dalam), plester
+      acian, plester halus, pengecatan
+  - - '4'
+    - Lantai
+    - Penutup Lantai
+    - Keramik/plester acian dan lain-lain (kearifan lokal)
+  - - '5'
+    - Plafond
+    - ''
+    - Kayu dan kayu lapis atau GRC/gipsum dan besi hollow atau kearifan lokal
+  - - '6'
+    - Atap
+    - ''
+    - Genteng metal dengan rangka baja ringan atau Genteng dengan rangka kayu atau kearifan lokal
+  - - '7'
+    - Utilitas
+    - Kelistrikan
+    - Jaringan, titik lampu, titik saklar dan titik stop kontak
+  - - '8'
+    - Finishing
+    - Finishing dinding, plafon, kusen
+    - Cat tembok, cat kayu atau kearifan lokal
+  spans: []
+- page: 235
+  first: 3
+  last: 8
+  header: 0
+  rows:
+  - - No.
+    - Komponen Bangunan*
+    - Pekerjaan
+    - Opsi Spesifikasi**
+  - - ''
+    - ''
+    - Kusen dan daun pintu/jendela + kaca
+    - Kusen kayu atau alumunium atau kearifan lokal
+  spans: []
+- page: 236
+  first: 29
+  last: 35
+  header: 0
+  rows:
+  - - No.
+    - Komponen Bangunan*
+    - Pekerjaan
+    - Opsi Spesifikasi**
+  - - '1'
+    - Pondasi
+    - Pondasi
+    - Batu kali/batu belah/batu karang dan lain-lain (kearifan lokal)
+  - - '2'
+    - Struktur
+    - '- Kolom'
+    - Beton besi bertulang, campuran semen, pasir
+  spans: []
+- page: 237
+  first: 3
+  last: 37
+  header: 0
+  rows:
+  - - No.
+    - Komponen Bangunan*
+    - Pekerjaan
+    - Opsi Spesifikasi**
+  - - ''
+    - ''
+    - '- Balok - Pelat'
+    - dan kerikil dan lain-lain (kearifan lokal)
+  - - '3'
+    - Dinding
+    - '- Dinding - Jendela - Kusen'
+    - Pasangan bata ringan atau hebel/bata merah/batako/partisi gipsum-grc (dinding partisi dalam), plester
+      acian, plester halus, pengecatan
+  - - '4'
+    - Lantai
+    - Penutup Lantai
+    - Keramik/plester acian dan lain-lain (kearifan lokal)
+  - - '5'
+    - Plafond
+    - ''
+    - Kayu dan kayu lapis atau GRC/Gipsum dan besi hollow atau kearifan lokal
+  - - '6'
+    - Atap
+    - ''
+    - Genteng metal dengan rangka baja ringan atau Genteng dengan rangka kayu atau kearifan lokal
+  - - '7'
+    - Utilitas
+    - Kelistrikan
+    - Jaringan, titik lampu, titik saklar dan titik stop kontak
+  - - '8'
+    - Finishing
+    - Finishing dinding, plafon, kusen
+    - Cat tembok, cat kayu atau kearifan lokal
+  - - ''
+    - ''
+    - Kusen dan daun pintu/jendela + kaca
+    - Kusen kayu atau alumunium atau kearifan lokal
+  spans:
+  - row: 7
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 7
+    col: 1
+    rows: 2
+    cols: 1
+- page: 242
+  first: 23
+  last: 28
+  header: 2
+  rows:
+  - - Desain dan Kelengkapan Ruang
+    - ''
+    - Dimensi
+    - ''
+  - - ''
+    - ''
+    - P (m)
+    - L (m)
+  - - '1'
+    - Ruang Kelas
+    - '9'
+    - '8'
+  - - '2'
+    - Selasar
+    - '9'
+    - '2'
+  - - 1 I
+    - as Yang Diperhitungkan = (9 x 8) + ½ x
+    - (9 x 2) x 81 8 8 8 1 4
+    - m n 1 2 2
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+- page: 281
+  first: 5
+  last: 9
+  header: 2
+  rows:
+  - - Desain dan Kelengkapan Ruang
+    - ''
+    - Dimensi
+    - ''
+  - - ''
+    - ''
+    - P(m)
+    - L(m)
+  - - '1'
+    - Ruang Laboratorium Komputer
+    - '9'
+    - '8'
+  - - '2'
+    - Selasar
+    - '9'
+    - '2'
+  - - ''
+    - Luas Yang diperhitungkan =(9x8)+ ½ x(9x2
+    - M 1 I
+    - '2'
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+- page: 289
+  first: 14
+  last: 22
+  header: 2
+  rows:
+  - - Desain dan Kelengkapan Ruang
+    - ''
+    - Dimensi
+    - ''
+    - Unit
+    - Luas (m2)
+  - - ''
+    - ''
+    - P (m)
+    - L(m)
+    - ''
+    - ''
+  - - '1'
+    - Ruang Guru
+    - '15'
+    - '8'
+    - '1'
+    - '120'
+  - - '2'
+    - Ruang Tamu
+    - 3,2
+    - '3'
+    - '1'
+    - 9,6
+  - - '3'
+    - Dapur
+    - '3'
+    - '2'
+    - '1'
+    - '6'
+  - - '4'
+    - Toilet 1
+    - '3'
+    - 1,4
+    - '2'
+    - 8,4
+  - - '5'
+    - Selasar
+    - '18'
+    - '2'
+    - 0,5
+    - '18'
+  - - Luas Yang diperhitungkan
+    - ''
+    - ''
+    - ''
+    - ''
+    - '162'
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 7
+    col: 0
+    rows: 1
+    cols: 5
+- page: 293
+  first: 5
+  last: 13
+  header: 2
+  rows:
+  - - Desain dan Kelengkapan Ruang
+    - ''
+    - Dimensi
+    - ''
+  - - ''
+    - ''
+    - P (m)
+    - L (m)
+  - - '1'
+    - Ruang Jamban
+    - 5,75
+    - '3'
+  - - '2'
+    - Selasar
+    - '3'
+    - '2'
+  - - 'Luas Perlokal Bangunan: = (5,75 x 3) + 0,5 x (3 x 2) = 20,25 m2 per bangunan'
+    - ''
+    - ''
+    - ''
+  - - Lua I a a a a
+    - 'Yang Diperhitungkan: : 20,25 = 40,5 m2 per bangunan'
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 2
+  - row: 4
+    col: 0
+    rows: 1
+    cols: 4
+- page: 309
+  first: 10
+  last: 21
+  header: 2
+  rows:
+  - - Desain Dan Kelengkapan Bangunan
+    - ''
+    - Dimensi
+    - ''
+    - Unit
+    - Luas (m )
+  - - ''
+    - ''
+    - P (m)
+    - L (m)
+    - ''
+    - ''
+  - - '1'
+    - Ruang Tamu
+    - '5'
+    - '3'
+    - '1'
+    - '15'
+  - - '2'
+    - Ruang Belajar
+    - 11,25
+    - '3'
+    - '1'
+    - 33,75
+  - - '3'
+    - Ruang Tidur
+    - 11,25
+    - '5'
+    - '1'
+    - 56,25
+  - - '4'
+    - Kamar Kepala Asrama
+    - '3'
+    - '3'
+    - '1'
+    - '9'
+  - - '5'
+    - Dapur & Tempat cuci
+    - 4,5
+    - 3,75
+    - '1'
+    - 16,875
+  - - '6'
+    - Toilet
+    - 187,5
+    - 1,75
+    - '4'
+    - 13,125
+  - - '7'
+    - Teras Depan
+    - '2'
+    - 1,5
+    - '1'
+    - '3'
+  - - '8'
+    - Teras Belakang
+    - '2'
+    - '1'
+    - '1'
+    - '2'
+  - - ''
+    - Total Luas
+    - ''
+    - ''
+    - ''
+    - '149'
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 10
+    col: 1
+    rows: 1
+    cols: 3
+- page: 313
+  first: 22
+  last: 33
+  header: 2
+  rows:
+  - - Kelengkapan dan Luas Ruang
+    - ''
+    - Dimensi
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - P (m)
+    - L (m)
+    - Unit
+    - Luas M2
+  - - '1'
+    - Ruang K.TU & Bendahara
+    - '3'
+    - '4'
+    - '1'
+    - '12'
+  - - '2'
+    - Area Staf TU
+    - '3'
+    - '8'
+    - '1'
+    - '24'
+  - - '3'
+    - Ruang Arsip
+    - '3'
+    - 2,5
+    - '1'
+    - 7,5
+  - - '4'
+    - Ruang Tamu
+    - '3'
+    - '4'
+    - '1'
+    - '12'
+  - - '5'
+    - Toilet
+    - 1,5
+    - 2,5
+    - '1'
+    - 3,75
+  - - '6'
+    - Pantry
+    - 1,5
+    - 2,5
+    - '1'
+    - 3,75
+  - - '7'
+    - Lorong Ruangan
+    - '6'
+    - 1,5
+    - '1'
+    - '9'
+  - - '8'
+    - Selasar
+    - '3'
+    - '2'
+    - 0,5
+    - '3'
+  - - Luas Yang Diperhitungkan
+    - ''
+    - ''
+    - ''
+    - ''
+    - '75'
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 10
+    col: 0
+    rows: 1
+    cols: 4
+- page: 318
+  first: 6
+  last: 17
+  header: 2
+  rows:
+  - - Kelengkapan dan Luas Ruang
+    - ''
+    - Dimensi
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - P (m)
+    - L (m)
+    - Unit
+    - Luas M2
+  - - 1 -
+    - Ruang Kepsek
+    - 4,5
+    - '4'
+    - '1'
+    - '18'
+  - - '2'
+    - Ruang Wakasek
+    - '3'
+    - '4'
+    - '2'
+    - '24'
+  - - '3'
+    - Toilet
+    - 1,5
+    - 2,5
+    - '2'
+    - 7,5
+  - - '4'
+    - Ruang Tamu
+    - '3'
+    - '4'
+    - '1'
+    - '12'
+  - - '5'
+    - Pantry
+    - 1,5
+    - 2,5
+    - '1'
+    - 3,75
+  - - '6'
+    - Lorong Ruangan
+    - 4,5
+    - 1,5
+    - '1'
+    - 6,75
+  - - '7'
+    - Selasar
+    - '3'
+    - '2'
+    - 0,5
+    - '3'
+  - - Luas Yang Diperhitungkan
+    - ''
+    - ''
+    - ''
+    - ''
+    - '75'
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 9
+    col: 0
+    rows: 1
+    cols: 4
+- page: 323
+  first: 5
+  last: 18
+  header: 2
+  rows:
+  - - Kelengkapan dan Luas Ruang
+    - ''
+    - Dimensi
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - P (m)
+    - L (m)
+    - Unit
+    - Luas M2
+  - - '1'
+    - Ruang rawat putra
+    - '3'
+    - '4'
+    - '1'
+    - '12'
+  - - '2'
+    - Ruang rawat putri
+    - '3'
+    - '4'
+    - '1'
+    - '12'
+  - - '3'
+    - Ruang periksa dokter gigi & umum
+    - '4'
+    - '3'
+    - '1'
+    - '12'
+  - - '4'
+    - Ruang tunggu
+    - '4'
+    - '3'
+    - '1'
+    - '12'
+  - - '5'
+    - Ruang dokter jaga & perawat
+    - 2,5
+    - '3'
+    - '1'
+    - 7,5
+  - - '6'
+    - Pantry
+    - 1,5
+    - 2,5
+    - '1'
+    - 3,75
+  - - '7'
+    - Lorong ruangan
+    - 1,5
+    - '6'
+    - '1'
+    - '9'
+  - - '8'
+    - Toilet
+    - 2,5
+    - 1,5
+    - '1'
+    - 3,75
+  - - '9'
+    - Selasar
+    - '3'
+    - '2'
+    - 0,5
+    - '3'
+  - - Luas Yang Diperhitungkan
+    - ''
+    - ''
+    - ''
+    - ''
+    - '75'
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 11
+    col: 0
+    rows: 1
+    cols: 4
+- page: 327
+  first: 20
+  last: 30
+  header: 2
+  rows:
+  - - Desain Dan Kelengkapan Bangunan
+    - ''
+    - Dimensi
+    - ''
+    - Unit
+    - Luas (m)
+  - - ''
+    - ''
+    - P (m)
+    - L (m)
+    - ''
+    - ''
+  - - '1'
+    - Ruang Tamu
+    - '3'
+    - '3'
+    - '1.'
+    - '9'
+  - - '2'
+    - Ruang Makan/Keluarga
+    - '3'
+    - '2'
+    - '1'
+    - '6'
+  - - '3'
+    - Ruang Tidur
+    - '3'
+    - 2,5
+    - '2'
+    - '15'
+  - - '4'
+    - Kamar mandi
+    - '2'
+    - 1,5
+    - '1'
+    - '3'
+  - - '5'
+    - Teras Depan dan Belakang
+    - '3'
+    - '1'
+    - '2'
+    - '3'
+  - - ''
+    - Luas Per Lokal Bangunan
+    - ''
+    - ''
+    - '1'
+    - '36'
+  - - ''
+    - Luas Bangunan Yang Diperhitungkan
+    - ''
+    - ''
+    - '2'
+    - '72'
+  spans:
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 7
+    col: 1
+    rows: 1
+    cols: 3
+  - row: 8
+    col: 1
+    rows: 1
+    cols: 3
+- page: 331
+  first: 28
+  last: 38
+  header: 2
+  rows:
+  - - Desain Dan Kelengkapan Ruang
+    - ''
+    - Dimensi
+    - ''
+    - Unit
+    - Luas(m*)
+  - - ''
+    - ''
+    - P (m)
+    - L (m)
+    - ''
+    - ''
+  - - '1'
+    - Ruang Konseling Besar
+    - '6'
+    - '4'
+    - '1'
+    - '24'
+  - - '2'
+    - Ruang Konseling Kecil
+    - '3'
+    - '2'
+    - '3'
+    - '18'
+  - - '3'
+    - Ruang perpus (bliblioterapi)
+    - '4'
+    - '3'
+    - '1'
+    - '12'
+  - - '4'
+    - Ruang Tamu/Tunggu
+    - '4'
+    - '3'
+    - '1'
+    - '14'
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+- page: 332
+  first: 3
+  last: 10
+  header: 2
+  rows:
+  - - Desain Dan Kelengkapan Ruang
+    - ''
+    - Dimensi
+    - ''
+    - Unit
+    - Luas(m*)
+  - - ''
+    - ''
+    - P (m)
+    - L (m)
+    - ''
+    - ''
+  - - '5'
+    - Ruang data
+    - '2'
+    - '2'
+    - '1'
+    - '4'
+  - - '6'
+    - Selasar
+    - '9'
+    - '2'
+    - '0.5'
+    - '9'
+  - - ''
+    - 'Luas Yang Diperhitungkan:'
+    - ''
+    - ''
+    - ''
+    - 81 m2
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 1
+    cols: 4
+- page: 336
+  first: 24
+  last: 31
+  header: 2
+  rows:
+  - - Kelengkapan dan Luas Ruang
+    - ''
+    - Dimensi
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - P (m)
+    - L (m)
+    - Unit
+    - Luas M2
+  - - '1'
+    - Ruang OSIS
+    - '8'
+    - '3'
+    - '1'
+    - '24'
+  - - '2'
+    - Ruang Pramuka
+    - '8'
+    - '3'
+    - '1'
+    - '24'
+  - - '3'
+    - Ruang PMR
+    - '8'
+    - '3'
+    - '1'
+    - '24'
+  - - '9'
+    - Selasar
+    - '9'
+    - '2'
+    - 0,5
+    - '9'
+  - - Luas Yang Diperhitungkan
+    - ''
+    - ''
+    - ''
+    - ''
+    - '81'
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 6
+    col: 0
+    rows: 1
+    cols: 4
+- page: 352
+  first: 15
+  last: 29
+  header: 1
+  rows:
+  - - Data Karakteristik Umum
+    - ''
+    - ''
+    - ''
+    - ''
+  - - Jumlah Rombongan Belajar
+    - ''
+    - ''
+    - '9'
+    - Rombel
+  - - Jumlah Siswa
+    - ''
+    - ''
+    - 288 - 324
+    - Siswa
+  - - Dukungan Fasilitas Dasar
+    - ''
+    - ''
+    - ''
+    - ''
+  - - Jenis
+    - Jumlah Ruang
+    - Luas
+    - Jumlah Luas (m2)
+    - Fungsi
+  - - R. Kelas
+    - '9'
+    - '81'
+    - '729'
+    - Belajar
+  - - Ruang Kepala
+    - '1'
+    - '81'
+    - '81'
+    - Penunjang
+  - - R. TU
+    - '1'
+    - '81'
+    - '81'
+    - Penunjang
+  - - Lobi
+    - '1'
+    - '54'
+    - '64'
+    - Penunjang
+  - - R. Guru
+    - '1'
+    - '162'
+    - '162'
+    - Penunjang
+  - - R. Lab IPA
+    - '3'
+    - '135'
+    - '405'
+    - Belajar
+  - - R. Perpus
+    - '1'
+    - '108'
+    - '108'
+    - Belajar
+  - - R. Lab Kom.
+    - '1'
+    - '81'
+    - '81'
+    - Belajar
+  spans:
+  - row: 0
+    col: 0
+    rows: 1
+    cols: 5
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 0
+    rows: 1
+    cols: 3
+  - row: 3
+    col: 0
+    rows: 1
+    cols: 5
+- page: 353
+  first: 3
+  last: 20
+  header: 0
+  rows:
+  - - R. Lab Bahasa
+    - '1'
+    - '81'
+    - '81'
+    - Belajar
+  - - Asrama Siswa
+    - '2'
+    - '149'
+    - '298'
+    - Penunjang
+  - - Rumah Dinas
+    - '2'
+    - '72'
+    - '144'
+    - Penunjang
+  - - R. BP/BK
+    - '1'
+    - '81'
+    - '81'
+    - Penunjang
+  - - R. UKS/PMR
+    - '1'
+    - '81'
+    - '81'
+    - Penunjang
+  - - R.Osis/Pram uka
+    - '1'
+    - '81'
+    - '81'
+    - Penunjang
+  - - R. Koperasi
+    - '1'
+    - '24'
+    - '24'
+    - Penunjang
+  - - R. Kantin
+    - '1'
+    - '48'
+    - '48'
+    - Penunjang
+  - - R. Ibadah
+    - '1'
+    - '12'
+    - '12'
+    - Penunjang
+  - - Toilet Siswa
+    - '2'
+    - '40.5'
+    - '81'
+    - Penunjang
+  - - R. Penjaga
+    - '1'
+    - '36'
+    - '36'
+    - Pengamana n
+  - - Gudang
+    - '1'
+    - '12'
+    - '12'
+    - Penunjang
+  - - Total Luas Bangunan USB
+    - ''
+    - ''
+    - 2.690 m²
+    - ''
+  spans:
+  - row: 12
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 12
+    col: 0
+    rows: 1
+    cols: 3
+- page: 354
+  first: 4
+  last: 15
+  header: 0
+  rows:
+  - - Jenis
+    - Jumlah Ruang
+    - Luas
+    - Jumlah Luas (m2)
+    - Fungsi
+  - - R. Kelas
+    - '6'
+    - '81'
+    - '486'
+    - Belajar
+  - - Ruang Kepala
+    - '1'
+    - '81'
+    - '81'
+    - Penunjang
+  - - Lobi
+    - '1'
+    - '54'
+    - '64'
+    - Penunjang
+  - - R. Guru
+    - '1'
+    - '162'
+    - '162'
+    - Penunjang
+  - - R. Lab Biologi
+    - '1'
+    - '135'
+    - '135'
+    - Belajar
+  - - R. Perpus
+    - '1'
+    - '108'
+    - '108'
+    - Belajar
+  - - R. Lab Kom.
+    - '1'
+    - '81'
+    - '81'
+    - Belajar
+  - - Toilet Siswa
+    - '2'
+    - '40.5'
+    - '81'
+    - Penunjang
+  spans: []
+- page: 355
+  first: 3
+  last: 17
+  header: 0
+  rows:
+  - - Jenis
+    - Jumlah Ruang
+    - Luas
+    - Jumlah Luas (m2)
+    - Fungsi
+  - - Asrama Siswa
+    - '2'
+    - '149'
+    - '298'
+    - Penunjang
+  - - Rumah Dinas
+    - '2'
+    - '72'
+    - '144'
+    - Penunjang
+  - - R. BP/BK
+    - '1'
+    - '81'
+    - '81'
+    - Penunjang
+  - - R. UKS/PMR
+    - '1'
+    - '81'
+    - '81'
+    - Penunjang
+  - - R.Osis/Pram uka
+    - '1'
+    - '81'
+    - '81'
+    - Penunjang
+  - - R. Koperasi
+    - '1'
+    - '24'
+    - '24'
+    - Penunjang
+  - - R. Kantin
+    - '1'
+    - '48'
+    - '48'
+    - Penunjang
+  - - R. Ibadah
+    - '1'
+    - '12'
+    - '12'
+    - Penunjang
+  - - R. Penjaga
+    - '1'
+    - '36'
+    - '36'
+    - Pengamanan
+  - - Gudang
+    - '1'
+    - '12'
+    - '12'
+    - Penunjang
+  spans: []
+- page: 355
+  first: 20
+  last: 37
+  header: 0
+  rows:
+  - - Jenis
+    - Keterangan
+    - Fungsi
+  - - Lapangan O.R / Upacara
+    - +/- 1000 m²
+    - Prasarana
+  - - Lapangan Parkir Roda 2 / 4
+    - Tersedia
+    - Prasarana
+  - - Akses Jalan Masuk
+    - Tersedia
+    - Prasarana
+  - - Ruang Sirkulasi
+    - Tersedia
+    - Prasarana
+  - - Tempat Cuci Tangan
+    - Tersedia
+    - Prasarana
+  - - Ruang Terbuka Hijau
+    - Tersedia
+    - Belajar
+  - - Jaringan Listrik
+    - Tersedia
+    - Utilitas
+  - - Sumber/Jaringan Air Bersih
+    - Tersedia
+    - Utilitas
+  spans: []
+- page: 379
+  first: 6
+  last: 34
+  header: 2
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jenjang
+    - ''
+    - Jum lah
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - Umum
+    - Khusus
+  - - '1.'
+    - Kursi peserta didik
+    - 1 buah/ pesert a didik
+    - S D LB
+    - Kelas I – III
+    - '5'
+    - 40-44
+    - 38-40
+    - 36 39
+    - Kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik. Ukuran sesuai dengan kelompok usia
+      peserta didik dan mendukung pembentuk-an postur tubuh yang baik. Desain dudukan dan sandaran membuat
+    - Sudut tidak lancip
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Kelas IV –VI
+    - ''
+    - ''
+    - ''
+    - 40 43
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - SMPLB
+    - ''
+    - '8'
+    - '45'
+    - '40'
+    - '45'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - SMALB
+    - ''
+    - '8'
+    - '45'
+    - '40'
+    - '45'
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 9
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 9
+    rows: 4
+    cols: 1
+  - row: 2
+    col: 10
+    rows: 4
+    cols: 1
+  - row: 4
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 5
+    col: 3
+    rows: 1
+    cols: 2
+- page: 380
+  first: 3
+  last: 47
+  header: 3
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jenjang
+    - Jum lah
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - Umum
+    - Khusus
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - peserta didik nyaman belajar.
+    - ''
+  - - '*untuk meja peserta didik berkursi roda, lebar bersih (bagian dalam) minimal adalah 90 cm'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '2.'
+    - Meja peserta didik
+    - 1 buah/ pesert a didik
+    - SDLB
+    - '5'
+    - '60'
+    - '55'
+    - 65 71
+    - Kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik. Ukuran sesuai dengan kelompok usia
+      peserta didik dan mendukung pembentuk-an postur tubuh yang baik. Desain memungkin kan kaki peserta
+      didik masuk dengan leluasa ke bawah meja.
+    - Sudut tidak lancip
+  - - ''
+    - ''
+    - ''
+    - SMPLB
+    - '8'
+    - '75'
+    - '60'
+    - 71 74
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - SMALB
+    - '8'
+    - '75'
+    - '60'
+    - 71 74
+    - ''
+    - ''
+  - - '3.'
+    - Kursi guru
+    - 1 buah/ guru
+    - SDLB/ SMPLB/ SMALB
+    - '1'
+    - '45'
+    - '40'
+    - '45'
+    - Kuat, stabil, aman, dan mudah dipindahkan Ukuran memadai untuk duduk dengan nyaman.
+    - Sudut tidak lancip
+  spans:
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 8
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 0
+    rows: 1
+    cols: 10
+  - row: 4
+    col: 8
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 9
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 2
+    rows: 3
+    cols: 1
+- page: 381
+  first: 3
+  last: 49
+  header: 2
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jenjang
+    - Jum lah
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - Umum
+    - Khusus
+  - - '4.'
+    - Meja guru
+    - 1 buah/ guru
+    - SDLB/ SMPLB/ SMALB
+    - '1'
+    - '75'
+    - '60'
+    - 71 74
+    - Kuat, stabil, aman, dan mudah dipindahkan Ukuran memadai untuk bekerja dengan nyaman.
+    - Sudut tidak lancip
+  - - '5.'
+    - Lemari
+    - 1 buah/ ruang
+    - SDLB/ SMPLB/ SMALB
+    - '1'
+    - '120'
+    - '60'
+    - 18 0
+    - Kuat, stabil, dan aman. Ukuran memadai untuk menyimpan perleng-kapan yang diperlukan kelas tersebut.
+      Dapat dikunci.
+    - Sudut tidak lancip. Tidak ada unsur kaca
+  - - '6.'
+    - Papan tulis
+    - 1 buah/ ruang
+    - SDLB/ SMPLB/ SMALB
+    - '1'
+    - '200'
+    - '5'
+    - 12 0
+    - Kuat, stabil, dan aman.
+    - Sudut tidak lancip. Ditempat kan pada posisi yang me-mungkin kan seluruh peserta didik melihatn
+      ya dengan jelas.
+  spans:
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 8
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+- page: 382
+  first: 3
+  last: 20
+  header: 2
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jenjang
+    - Jum lah
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - Umum
+    - Khusus
+  - - '7.'
+    - Papan pajang
+    - 1 buah/ ruang
+    - SDLB/ SMPLB/ SMALB
+    - '1'
+    - '120'
+    - '3'
+    - '90'
+    - Kuat, stabil, dan aman.
+    - Ditempat kan pada posisi yang mudah diraih peserta didik. Dapat berupa papan flanel.
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 8
+    rows: 1
+    cols: 2
+- page: 390
+  first: 4
+  last: 61
+  header: 2
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jenjang
+    - Jum lah
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - Umum
+    - Khusus
+  - - '1.'
+    - Rak buku
+    - 1 set/ sekolah
+    - SDLB/ SMPLB/ SMALB
+    - '1'
+    - '120'
+    - '50'
+    - '180'
+    - Kuat, stabil, dan aman. Dapat menampung seluruh koleksi dengan baik. Memungkink an peserta didik
+      menjangkau koleksi buku dengan mudah.
+    - Sudut tidak lancip. Tidak ada unsur kaca.
+  - - '2.'
+    - Rak majalah
+    - 1 buah/ sekolah
+    - SDLB/ SMPLB/ SMALB
+    - '1'
+    - '120'
+    - '50'
+    - '180'
+    - Kuat, stabil, dan aman. Dapat menampung seluruh koleksi majalah. Memungkink an peserta didik menjangkau
+      koleksi majalah dengan mudah.
+    - Sudut tidak lancip. Tidak ada unsur kaca.
+  - - '3.'
+    - Rak surat kabar
+    - 1 buah/ sekolah
+    - SDLB/ SMPLB/ SMALB
+    - '1'
+    - '120'
+    - '50'
+    - '150'
+    - Kuat, stabil, dan aman. Dapat menampung seluruh koleksi surat kabar. Memungkink an peserta didik
+    - Sudut tidak lancip. Tidak ada unsur kaca.
+  spans:
+  - row: 0
+    col: 8
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+- page: 391
+  first: 3
+  last: 59
+  header: 2
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jenjang
+    - ''
+    - Jum lah
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - Umum
+    - Khusus
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - menjangkau koleksi surat kabar dengan mudah.
+    - ''
+  - - '4.'
+    - Meja baca (peserta didik)
+    - 10 buah/ sekolah
+    - SDLB
+    - ''
+    - '10'
+    - '60'
+    - '55'
+    - 65-71
+    - Kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik. Desain memungkink an kaki peserta
+      didik masuk dengan leluasa ke bawah meja.
+    - Sudut tidak lancip. Tidak ada unsur kaca.
+  - - ''
+    - ''
+    - ''
+    - SMPLB
+    - ''
+    - ''
+    - '75'
+    - '60'
+    - 71-74
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - SMALB
+    - ''
+    - ''
+    - '75'
+    - '60'
+    - 71-74
+    - ''
+    - ''
+  - - '* untuk meja peserta didik berkursi roda, lebar bersih (bagian dalam) minimal adalah 90 cm'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '5.'
+    - Kursi baca (peserta didik)
+    - 10 buah/ sekolah
+    - S D L B
+    - Kela S I – III
+    - '10'
+    - 40-44
+    - 38-40
+    - 36-39
+    - Kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik. Desain dudukan dan sandaran membuat
+      peserta didik nyaman belajar.
+    - Sudut tidak lancip. Tidak ada unsur kaca.
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Kelas IV – VI
+    - ''
+    - ''
+    - ''
+    - 40-43
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - SMPLB
+    - ''
+    - ''
+    - '45'
+    - '40'
+    - '45'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - SMALB
+    - ''
+    - ''
+    - '45'
+    - '40'
+    - '45'
+    - ''
+    - ''
+  - - '6.'
+    - Kursi kerja
+    - 1 buah/ petugas
+    - SDLB/ SMPLB/ SMALB/ SLB
+    - ''
+    - '1'
+    - '45'
+    - '40'
+    - '45'
+    - Kuat, stabil, dan aman. Ukuran memadai untuk bekerja
+    - Sudut tidak lancip. Tidak ada unsur kaca
+  spans:
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 9
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 3
+    col: 9
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 10
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 3
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 5
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 6
+    col: 0
+    rows: 1
+    cols: 11
+  - row: 7
+    col: 9
+    rows: 4
+    cols: 1
+  - row: 7
+    col: 10
+    rows: 4
+    cols: 1
+  - row: 7
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 7
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 7
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 7
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 7
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 7
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 7
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 9
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 10
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 11
+    col: 3
+    rows: 1
+    cols: 2
+- page: 392
+  first: 3
+  last: 64
+  header: 2
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jenjang
+    - Jum lah
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - Umum
+    - Khusus
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - dengan nyaman.
+    - ''
+  - - '7.'
+    - Meja kerja/ sirkulas i
+    - 1 buah/ petugas
+    - SDLB/ SMPLB/ SMALB/ SLB
+    - '1'
+    - '180'
+    - '60'
+    - 71-74
+    - Kuat, stabil, dan aman. Ukuran memadai untuk bekerja dengan nyaman.
+    - Sudut tidak lancip. Tidak ada unsur kaca.
+  - - '8.'
+    - Lemari katalog
+    - 1 buah/ sekolah
+    - SDLB/ SMPLB/ SMALB/ SLB
+    - '1'
+    - '90'
+    - '45'
+    - '150'
+    - Kuat, stabil, dan aman. Cukup untuk menyimpan kartu-kartu katalog. Lemari katalog dapat diganti
+      dengan meja untuk menempat kan katalog.
+    - Sudut tidak lancip. Tidak ada unsur kaca.
+  - - '9.'
+    - Lemari
+    - 1 buah/ sekolah
+    - SDLB/ SMPLB/ SMALB/ SLB
+    - '1'
+    - '120'
+    - '50'
+    - '180'
+    - 'Kuat, stabil, dan aman. Ukuran memadai untuk menampung seluruh peralatan untuk pengelolaan perpustakaa
+
+      n. Dapat dikunci.'
+    - Sudut tidak lancip. Tidak ada unsur kaca.
+  - - '10.'
+    - Papan’ pengum uman
+    - 1 buah/ sekolah
+    - SDLB/ SMPLB/ SMALB/
+    - '1'
+    - '120'
+    - '3'
+    - 90-120
+    - Kuat, stabil, dan aman.
+    - Warna putih
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 8
+    rows: 1
+    cols: 2
+- page: 406
+  first: 12
+  last: 22
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Deskripsi
+  - - '1'
+    - Kursi peserta didik
+    - 1 buah/peserta didik
+    - Kuat, stabil, dan aman.
+  - - '2'
+    - Meja peserta didik
+    - 1 buah/peserta didik
+    - Kuat, stabil, dan aman.
+  - - '3'
+    - Kursi guru
+    - 1 buah/guru
+    - Kuat, stabil, dan aman.
+  spans: []
+- page: 407
+  first: 3
+  last: 9
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Deskripsi
+  - - '4'
+    - Meja guru
+    - 1 buah/guru
+    - Kuat, stabil, dan aman.
+  - - '5'
+    - Lemari
+    - 1 buah/ruang
+    - Ukuran memadai untuk menyimpan seluruh peralatan Bina Wicara. Dapat dikunci.
+  spans: []
+- page: 413
+  first: 4
+  last: 13
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Deskripsi
+  - - '1'
+    - Kursi peserta didik
+    - 1 buah/ruang
+    - Kuat, stabil, dan aman.
+  - - '2'
+    - Meja peserta didik
+    - 1 buah/ruang
+    - Kuat, stabil, dan aman.
+  - - '3'
+    - Kursi guru
+    - 1 buah/ruang
+    - Kuat, stabil, dan aman.
+  - - '4'
+    - Meja guru
+    - 1 buah/ruang
+    - Kuat, stabil, dan aman.
+  - - '5'
+    - Lemari
+    - 1 buah/ruang
+    - Ukuran memadai untuk menyimpan seluruh peralatan Bina Persepsi Bunyi dan Irama Dapat dikunci.
+  spans: []
+- page: 420
+  first: 6
+  last: 29
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Deskripsi
+  - - '1'
+    - Lemari pakaian
+    - 1 buah/ruang
+    - Kuat, stabil, dan aman, Memiliki rak dan gantungan baju.
+  - - '2'
+    - Meja dan kursi rias
+    - 1 set/ruang
+    - Kuat, stabil, dan aman. Dilengkapi dengan cermin.
+  - - '3'
+    - Meja dan kursi makan
+    - 1 set/ruang
+    - Kuat, stabil, dan aman. Minimum untuk 6 orang.
+  - - '4'
+    - Meja setrika
+    - 1 set/ruang
+    - Kuat, stabil, dan aman.
+  - - '5'
+    - Tempat tidur
+    - 1 buah/ruang
+    - Kuat, stabil, dan aman.
+  - - '6'
+    - Meja dapur
+    - 1 buah/ruang
+    - Kuat, stabil, dan aman.
+  - - '7'
+    - Meja dan kursi guru
+    - 1 set/ruang
+    - Kuat, stabil, dan aman.
+  spans: []
+- page: 424
+  first: 32
+  last: 36
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Deskripsi
+  - - '1'
+    - Meja dan kursi guru
+    - 1 set/ruang
+    - Kuat, stabil, dan aman
+  - - '2'
+    - Meja dan kursi peserta didik
+    - 1 set/ruang
+    - Kuat, stabil, dan aman
+  spans: []
+- page: 430
+  first: 4
+  last: 14
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Deskripsi
+  - - '1'
+    - Meja kerja
+    - 1 buah/ruang
+    - Model setengah biro
+  - - '2'
+    - Kursi kerja
+    - 2 buah/ruang
+    - Kuat, stabil, dan aman
+  - - '3'
+    - Kursi tamu
+    - 1 set /ruang
+    - Kuat, stabil, dan aman. Untuk 5 orang.
+  - - '4'
+    - Lemari
+    - 1 buah/ruang
+    - Ukuran memadai untuk menyimpan peralatan Ruang Bina Pribadi dan Sosial.
+  spans: []
+- page: 437
+  first: 4
+  last: 34
+  header: 0
+  rows:
+  - - 'No'
+    - Bilik Ruangan
+    - Jenis Perabot
+    - Rasio
+    - Deskripsi
+  - - '1'
+    - Multisensori Integrasi
+    - Rak penyimpanan (1)
+    - 1 buah/ruang
+    - Rak terbuka untuk penyimpanan alas kaki
+  - - '2'
+    - Individu/Intervensi
+    - Meja belajar khusus autis
+    - 3 buah/ruang
+    - Model sesuai ketentuan
+  - - ''
+    - ''
+    - Kursi belajar khusus autis
+    - 3 buah/ruang
+    - Kuat, stabil, dan aman
+  - - ''
+    - ''
+    - Kursi guru
+    - 1 buah /ruang
+    - Kuat, stabil, dan aman
+  - - ''
+    - ''
+    - Rak penyimpanan (2)
+    - 1 buah/ruang
+    - Rak terbuka untuk menyimpan peralatan harian
+  - - ''
+    - ''
+    - Lemari
+    - 1 buah/ruang
+    - Lemari dapat dikunci. Ukuran memadai untuk menyimpan peralatan Bina Komunikasi Interaksi Sosial
+      dan Perilaku
+  - - '3'
+    - Tenang
+    - '-'
+    - '-'
+    - Tidak dilengkapi perabot
+  spans:
+  - row: 2
+    col: 0
+    rows: 5
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 5
+    cols: 1
+- page: 450
+  first: 4
+  last: 34
+  header: 2
+  rows:
+  - - No.
+    - Nama Keterampilan
+    - Sifat Ruangan
+    - ''
+    - Perabot
+  - - ''
+    - ''
+    - Basah
+    - Kering
+    - ''
+  - - '1.'
+    - Tata Boga
+    - V
+    - ''
+    - '1. Meja kursi Guru keterampilan
+
+      2. Meja kerja
+
+      3. Kursi kerja
+
+      4. Lemari bahan
+
+      5. Lemari alat
+
+      6. Papan Tulis
+
+      7. Lambang Negara'
+  - - '2.'
+    - Tata Busana
+    - ''
+    - V
+    - '1. Meja kursi Guru keterampilan
+
+      2. Meja kerja
+
+      3. Kursi kerja
+
+      4. Lemari bahan
+
+      5. Lemari alat
+
+      6. Papan Tulis
+
+      7. Lambang Negara'
+  - - '3.'
+    - Tata Kecantikan
+    - V
+    - ''
+    - '1. Meja kursi Guru keterampilan
+
+      2. Meja kerja
+
+      3. Kursi kerja
+
+      4. Lemari bahan
+
+      5. Lemari alat
+
+      6. Papan Tulis
+
+      7. Lambang Negara'
+  - - '4'
+    - Perbengkelan Motor
+    - V
+    - ''
+    - '1. Meja kursi Guru keterampilan
+
+      2. Meja kerja
+
+      3. Kursi kerja'
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+- page: 451
+  first: 3
+  last: 33
+  header: 2
+  rows:
+  - - No.
+    - Nama Keterampilan
+    - Sifat Ruangan
+    - ''
+    - Perabot
+  - - ''
+    - ''
+    - Basah
+    - Kering
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - '4. Lemari bahan
+
+      5. Lemari alat
+
+      6. Papan Tulis
+
+      7. Lambang Negara'
+  - - '5'
+    - Cetak Saring Sablon
+    - V
+    - ''
+    - '1. Meja kursi Guru keterampilan
+
+      2. Meja kerja
+
+      3. Kursi kerja
+
+      4. Lemari bahan
+
+      5. Lemari alat
+
+      6. Papan Tulis
+
+      7. Lambang Negara'
+  - - '6'
+    - Design Grafis
+    - ''
+    - V
+    - '1. Meja kursi Guru keterampilan
+
+      2. Meja kerja
+
+      3. Kursi kerja
+
+      4. Lemari bahan
+
+      5. Lemari alat
+
+      6. Papan Tulis
+
+      7. Lambang Negara'
+  - - '7'
+    - Musik
+    - ''
+    - V
+    - '1. Lemari alat
+
+      2. Papan Tulis
+
+      3. Lambang Negara'
+  - - '8'
+    - Tari
+    - ''
+    - V
+    - '1. Cermin besar
+
+      2. Lemari bahan
+
+      3. Lemari alat
+
+      4. Papan Tulis
+
+      5. Lambang Negara'
+  spans:
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+- page: 452
+  first: 3
+  last: 21
+  header: 2
+  rows:
+  - - No.
+    - Nama Keterampilan
+    - Sifat Ruangan
+    - ''
+    - Perabot
+  - - ''
+    - ''
+    - Basah
+    - Kering
+    - ''
+  - - '9'
+    - Membatik
+    - V
+    - ''
+    - '1. Meja kursi Guru keterampilan
+
+      2. Meja kerja
+
+      3. Kursi kerja
+
+      4. Lemari bahan
+
+      5. Lemari alat
+
+      6. Papan Tulis
+
+      7. Lambang Negara'
+  - - '10'
+    - Lukis
+    - V
+    - ''
+    - '1. Meja kursi Guru keterampilan
+
+      2. Meja kerja
+
+      3. Kursi kerja
+
+      4. Lemari bahan
+
+      5. Lemari alat
+
+      6. Papan Tulis
+
+      7. Lambang Negara'
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+- page: 458
+  first: 4
+  last: 31
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Deskripsi
+  - - '1'
+    - Kursi pimpinan
+    - 1 buah/ruang
+    - Kuat, stabil, dan aman.; Ukuran memadai untuk duduk dengan nyaman.
+  - - '2'
+    - Meja pimpinan
+    - 1 buah/ruang
+    - Kuat, stabil, dan aman.; Ukuran memadai untuk bekerja dengan nyaman.
+  - - '3'
+    - Kursi dan meja tamu
+    - 1 set/ruang
+    - Kuat, stabil, dan aman.; Ukuran memadai untuk 5 orang duduk dengan nyaman.
+  - - '4'
+    - Lemari
+    - 1 buah/ruang
+    - Kuat, stabil, dan aman.; Ukuran memadai untuk menyimpan perlengkapan pimpinan sekolah. Dapat dikunci.
+  - - '5'
+    - Papan statistik
+    - 1 buah/ruang
+    - Kuat, stabil, dan aman.; Berupa papan tulis berukuran minimum 1 m2.
+  spans: []
+- page: 463
+  first: 5
+  last: 29
+  header: 2
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jumlah
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - Umum
+    - Khusus
+  - - '1.'
+    - Kursi kerja
+    - '- 1 buah/ guru'
+    - '14'
+    - '45'
+    - '40'
+    - '45'
+    - Kuat, stabil, dan aman. Ukuran memadai untuk duduk dengan nyaman.
+    - Sudut tidak lancip
+  - - '2.'
+    - Meja kerja
+    - 1 buah/ guru
+    - '14'
+    - '75'
+    - '60'
+    - 71-74
+    - Kuat, stabil, dan aman. Model meja setengah biro. Ukuran memadai untuk menulis, membaca,
+    - Sudut tidak lancip
+  spans:
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+- page: 464
+  first: 3
+  last: 40
+  header: 2
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jumlah
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - Umum
+    - Khusus
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - memeriksa pekerjaan, dan memberikan konsultasi.
+    - ''
+  - - '3.'
+    - Lemari
+    - 1 buah/ guru atau 1 buah yang diguna kan ber-sama oleh semua guru
+    - '2'
+    - '120'
+    - '50'
+    - '180'
+    - Kuat, stabil, dan aman. Ukuran memadai untuk menyimpan perlengkap-an guru untuk persiapan dan pelaksanaan
+      pembelajar-an. Dapat dikunci.
+    - Sudut tidak lancip
+  - - '4.'
+    - Papan statisti k
+    - 1 buah/ sekolah
+    - '1'
+    - '240'
+    - '3'
+    - 90-120
+    - Kuat, stabil, dan aman.
+    - Warna putih
+  - - '5.'
+    - Papan pengu muman
+    - 1 buah/ sekolah
+    - '1'
+    - '120'
+    - '3'
+    - 90-120
+    - Kuat, stabil, dan aman.
+    - Warna putih
+  spans:
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+- page: 469
+  first: 4
+  last: 28
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Deskripsi
+  - - '1'
+    - Kursi kerja
+    - 1 buah/petugas
+    - Kuat, stabil, dan aman.; Ukuran memadai untuk duduk dengan nyaman.
+  - - '2'
+    - Meja kerja
+    - 1 buah/petugas
+    - Kuat, stabil, dan aman.; Model meja setengah biro.; Ukuran memadai untuk melakukan pekerjaan administrasi.
+  - - '3'
+    - Lemari
+    - 1 buah/ruang
+    - Kuat, stabil, dan aman.; Ukuran memadai untuk menyimpan arsip dan perlengkapan pengelolaan administrasi
+      sekolah. Dapat dikunci.
+  - - '4'
+    - Papan statistik
+    - 1 buah/ruang
+    - Kuat, stabil, dan aman.; Berupa papan tulis berukuran minimum 1 m2.
+  spans: []
+- page: 478
+  first: 4
+  last: 22
+  header: 2
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jumlah
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - ''
+  - - '1.'
+    - Tempat tidur
+    - 1 set/ ruang
+    - '1'
+    - '200'
+    - '90'
+    - 71-74
+    - Kuat, stabil, dan aman.
+  - - '2.'
+    - Lemari
+    - 1 buah/ ruang
+    - '1'
+    - '120'
+    - '50'
+    - '180'
+    - Kuat, stabil, dan aman. Dapat dikunci.
+  - - '3.'
+    - Meja
+    - 1 buah/ ruang
+    - '1'
+    - '75'
+    - '60'
+    - 71-74
+    - Kuat, stabil, dan aman.
+  - - '4.'
+    - Kursi
+    - 2 buah/ ruang
+    - '1'
+    - '45'
+    - '40'
+    - '45'
+    - Kuat, stabil, dan aman.
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+- page: 522
+  first: 23
+  last: 35
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi Umum
+  - - A. Peralatan Pendidikan Pembelajaran Umum
+    - ''
+    - ''
+    - ''
+  - - '*’'
+    - Papan Braille
+    - 6 buah/sekolah
+    - Khusus untuk tunanetra
+  - - '2.'
+    - Braille kit
+    - 2 buah/sekolah
+    - Khusus untuk tunanetra
+  - - '3.'
+    - Reglet dan pena
+    - 10 set/sekolah
+    - Terbuat dari aluminium/besi stainles atau plastik dengan sel 4-6 baris dan 27-30 kolom. - Ukuran
+      papan reglette minimal (L x P) ± 4,5 X 21 cm. - Stylus dilengkapi dengan kepala pena dan paku tumpul.
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 4
+- page: 529
+  first: 3
+  last: 37
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi Umum
+  - - ''
+    - ''
+    - ''
+    - Digunakan untuk latihan keseimbangan pada posisi berdiri dan berjalan.
+  - - '49.'
+    - Sand bag
+    - 3 unit/sekolah
+    - Kantong berisi pasir sebagai pemberat dan penyetabil keseimbangan.
+  - - '50.'
+    - Stand-in table
+    - 1 set/sekolah
+    - Dapat digunakan oleh dua peserta didik. Digunakan untuk memperbaiki postur tubuh dan melatih otot
+      kaki.
+  - - '51.'
+    - Vestibular board
+    - 1 set/sekolah
+    - Berupa papan keseimbangan setengah lingkaran yang digunakan untuk latihan keseimbangan dalam posisi
+      duduk dan tengkurap.
+  - - '52.'
+    - Balance beam set
+    - 1 set/sekolah
+    - Digunakan untuk mengembangkan kemampuan persepsi jarak dalam melangkah.
+  - - '53.'
+    - Physio ball mirror
+    - 1 set/sekolah
+    - Terdiri dari beberapa ukuran. Digunakan sebagai tumpuan untuk melatih otot perut dan punggung.
+  - - '54.'
+    - Wheelchair
+    - 2 buah/sekolah
+    - Kursi roda sebagai alat bantu bergerak.
+  - - '55.'
+    - Walker
+    - 2 buah/sekolah
+    - Digunakan sebagai alat bantu berjalan.
+  - - '56.'
+    - Crawler
+    - 1 buah/sekolah
+    - Digunakan sebagai alat bantu bergerak bagi siswa dengan anggota tubuh yang tidak berfungsi.
+  - - '57'
+    - Stick i I
+    - 2 pasang/ sekolah
+    - Alat bantu jalan tongkat kaki 1 sesuai untuk pengguna yang membutuhkan kestabilan maksimal dalam
+      mendukung mobilitasnya. Tongkat 1 kaki berat minimal +/- 1.5 kg. Dilengkapi dengan penyangga siku
+      tangan.
+  spans: []
+- page: 532
+  first: 3
+  last: 40
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - C. Alat Keterampilan
+    - ''
+    - ''
+    - ''
+  - - C1
+    - Alat Keterampilan Tata Boga
+    - ''
+    - ''
+  - - '1'
+    - Kompor Gas
+    - 2 buah/sekolah
+    - Alat pemanas manual yang digunakan untuk memanaskan masakan. Memiliki dua tungku. Dilengkapi dengan
+      regulator, selang gas dan tabung gas.
+  - - '2'
+    - Oven Listrik
+    - 1 buah/sekolah
+    - Oven yang menggunakan sumber panas dari tenaga listrik.
+  - - ''
+    - ''
+    - ''
+    - Digunakan untuk berbagai keperluan seperti membuat kue, memanaskan makanan, dan memanggang daging.
+  - - ''
+    - ''
+    - ''
+    - Kapasitas minimal 18 Liter
+  - - ''
+    - ''
+    - ''
+    - 'Daya : 220 Volt/50 Hz/minimal 250 Watt Temperatur : 100°-250°C dilengkapi dengan pengatur waktu'
+  - - ''
+    - ''
+    - ''
+    - 'Terdapat Wire Rack dan Baking Tray Bahan Material : Stainless Steel'
+  - - '3'
+    - Mixer kue
+    - 2 buah/sekolah
+    - Adalah alat pengaduk/penyampur adonan kue menggunakan sumber tenaga listrik
+  - - ''
+    - ''
+    - ''
+    - Dilengkapi 2 pasang pengaduk -2 Beater & 2 Dough Hook
+  - - '4'
+    - Oven Kompor
+    - buah/sekolah
+    - oven yang menggunakan sumber panas dari kompor
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 3
+  - row: 4
+    col: 0
+    rows: 5
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 5
+    cols: 1
+  - row: 4
+    col: 2
+    rows: 5
+    cols: 1
+  - row: 9
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 9
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 9
+    col: 2
+    rows: 2
+    cols: 1
+- page: 533
+  first: 3
+  last: 40
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - ''
+    - ''
+    - ''
+    - Bahan plat aluminium tahan karat (tipis), rak 3 susun dan terdapat putaran hawa di atas
+  - - '5'
+    - Lemari Es
+    - 1 buah/sekolah
+    - Alat elektronik untuk mendinginkan makanan atau bahan makanan dan membantu proses pengawetan agar
+      tetap segar.
+  - - ''
+    - ''
+    - ''
+    - Alat ini dilengkapi dengan pengatur suhu udara, rak-rak untuk menyimpan bahan makanan
+  - - ''
+    - ''
+    - ''
+    - Kulkas terdiri dari lemari pendingin dan pembeku. Memiliki minimal 2 pintu
+  - - ''
+    - ''
+    - ''
+    - Kapasitas minimal 300 liter
+  - - '6'
+    - Penanak Nasi Elektronik
+    - 1 buah/sekolah
+    - Alat elektronik untuk memasak dan juga menghangatkan makanan
+  - - ''
+    - ''
+    - ''
+    - Dilengkapi dengan lampu indikator serta tombol off/on
+  - - ''
+    - ''
+    - ''
+    - Kapasitas maksimal 2 liter
+  - - '7'
+    - Loyang Kue
+    - 1 set/sekolah
+    - Alat untuk menempatkan bahan makanan yang akan dipanggang dalam oven/ baking pan
+  - - ''
+    - ''
+    - ''
+    - Terdiri dari bermacam bentuk dan ukuran
+  - - ''
+    - ''
+    - ''
+    - Bahan dari aluminium
+  - - '8'
+    - Wajan /Penggorengan
+    - 2 buah/sekolah
+    - Alat untuk menggoreng/memasak bahan masakan
+  spans:
+  - row: 2
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 6
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 6
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 6
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 9
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 9
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 9
+    col: 2
+    rows: 3
+    cols: 1
+- page: 534
+  first: 3
+  last: 37
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - ''
+    - ''
+    - ''
+    - Bahan dari aluminium
+  - - ''
+    - ''
+    - ''
+    - Diameter sesuai kebutuhan
+  - - ''
+    - ''
+    - ''
+    - Dilengkapi dengan spatula untuk memasak
+  - - '9'
+    - Wajan Teflon/ anti lengket
+    - 2 buah/sekolah
+    - Alat untuk menggoreng/memasak bahan masakan
+  - - ''
+    - ''
+    - ''
+    - Diameter sesuai kebutuhan
+  - - ''
+    - ''
+    - ''
+    - Dilengkapi dengan spatula untuk memasak bahan dari kayu
+  - - '10'
+    - Panci
+    - 1 set/sekolah
+    - Alat yang digunakan untuk memasak terbuat dari aluminium atau metal lainnya
+  - - '11'
+    - Panci Pemanggang Kue / Baking pan
+    - 1 buah/sekolah
+    - Menggunakan Kompor sebagai sumber panas
+  - - ''
+    - ''
+    - ''
+    - Diameter minimal 24 Cm
+  - - ''
+    - ''
+    - ''
+    - Berbahan Aluminium
+  - - '12'
+    - Panci kukus
+    - 1 buah/sekolah
+    - Panci serba guna yang digunakan untuk memasak makanan dan sekaligus bisa dipakai untuk mengukus
+      makanan.
+  - - ''
+    - ''
+    - ''
+    - Terbuat dari bahan stainless steel
+  - - ''
+    - ''
+    - ''
+    - Dimensi sesuai kebutuhan
+  - - C2
+    - Alat keterampilan Tata Busana
+    - ''
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 8
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 8
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 8
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 11
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 11
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 11
+    col: 0
+    rows: 3
+    cols: 1
+- page: 535
+  first: 3
+  last: 35
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - '1.'
+    - Mesin Jahit
+    - 4 buah/sekolah
+    - Mesin jahit pakaian dan linen rumah tangga dengan kecepatan tinggi
+  - - ''
+    - ''
+    - ''
+    - Kepala mesin dan kaki mesin terbuat dari bahan metal, meja terbuat dari kayu atau bahan yang relevan.
+  - - ''
+    - ''
+    - ''
+    - Merupakan mesin jahit bertenaga listrik (kecuali untuk daerah yang belum memiliki listrik)
+  - - ''
+    - ''
+    - ''
+    - Dapat digunakan untuk menjahit lurus maupun zig zag (beberapa 12 pola/jenis jahitan).
+  - - ''
+    - ''
+    - ''
+    - Dapat digunakan untuk membuat lubang kancing
+  - - ''
+    - ''
+    - ''
+    - Ada pengatur panjang jahitan
+  - - ''
+    - ''
+    - ''
+    - Pemakaian listrik sesuai kebutuhan dan ketersediaan
+  - - '2.'
+    - Mesin Obras
+    - 1 buah/sekolah
+    - Alat untuk merapikan tiras kain
+  - - ''
+    - ''
+    - ''
+    - Terbuat dari bahan metal
+  - - ''
+    - ''
+    - ''
+    - Dapat mengobras berbagai jenis bahan
+  - - ''
+    - ''
+    - ''
+    - Dapat difungsikan obras benang 3, obras benang 4 dan obras necci
+  - - ''
+    - ''
+    - ''
+    - Stitch length mampu mencapai minimal 5 mm
+  - - ''
+    - ''
+    - ''
+    - Pemakaian listrik sesuai kebutuhan dan ketersediaan
+  spans:
+  - row: 1
+    col: 0
+    rows: 7
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 7
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 7
+    cols: 1
+  - row: 8
+    col: 2
+    rows: 6
+    cols: 1
+  - row: 8
+    col: 0
+    rows: 6
+    cols: 1
+  - row: 8
+    col: 1
+    rows: 6
+    cols: 1
+- page: 536
+  first: 3
+  last: 42
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - '3.'
+    - Mesin neci
+    - 1 buah/sekolah
+    - Mesin jahit yang dapat digunakan untuk menghias tepi kain/membuat neci
+  - - ''
+    - ''
+    - ''
+    - Menggunakan tenaga listrik (kecuali untuk daerah yang belum memiliki listrik)
+  - - ''
+    - ''
+    - ''
+    - Pemakaian listrik sesuai kebutuhan dan ketersediaan
+  - - '4.'
+    - Mesin Bordir
+    - 1 buah/sekolah
+    - Mesin untuk membuat hiasan pada busana (menyulam dengan mesin)
+  - - ''
+    - ''
+    - ''
+    - Kepala mesin terbuat dari bahan metal
+  - - ''
+    - ''
+    - ''
+    - Menggunakan tenaga listrik (kecuali untuk daerah yang belum memiliki listrik)
+  - - ''
+    - ''
+    - ''
+    - Pemakaian listrik sesuai kebutuhan dan ketersediaan
+  - - '5'
+    - 'Pembuat kancing
+
+      5. bungkus'
+    - 2 buah/sekolah
+    - Alat Bantu pada mesin jahit yang berfungsi untuk mencetak kancing baju yang terdiri dari berbagai
+      ukuran
+  - - '6.'
+    - Jenis-jenis Gunting
+    - 4 buah/sekolah
+    - Alat untuk menggunting pakaian yang terbuat dari bahan metal dengan berbagai ukuran. untuk bahan
+      tebal, untuk bahan sedang, untuk bahan tipis, untuk bahan jeans
+  - - '7.'
+    - Meja pola
+    - 2 buah/sekolah
+    - Meja bahan kayu atau yang relevan digunakan untuk membuat pola dan memotong kain.
+  spans:
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 4
+    col: 2
+    rows: 4
+    cols: 1
+- page: 538
+  first: 3
+  last: 38
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - '1.'
+    - Macam macam Gunting rambut
+    - 4 set/sekolah
+    - Macam-macam gunting rambut yang digunakan potong rambut sesuai dengan kegunaan masing2 jenis potongan
+      rambut
+  - - ''
+    - ''
+    - ''
+    - Bahan terbuat dari metal atau jenis bahan lain yang relevan
+  - - ''
+    - ''
+    - ''
+    - Ukuran dan jenis bervariasi sesuai dengan kebutuhan
+  - - '2.'
+    - Aneka sisir
+    - 4 set/sekolah
+    - Aneka sisir rambut digunakan sebagai alat untuk menyisir rambut dengan berbagai model potongan rambut
+      sesuai kebutuhan
+  - - 3. 3 3.
+    - 3. Clipper listrik/ mesin pemotong rambut
+    - 2 set/sekolah
+    - Mesin potong rambut digunakan sebagai alat pemotong rambut.
+  - - ''
+    - ''
+    - ''
+    - Digerakkan oleh sumber listrik (kecuali untuk daerah yang belum memiliki listrik)
+  - - ''
+    - ''
+    - ''
+    - Jenis dan ukuran sesuai kebutuhan
+  - - ''
+    - ''
+    - ''
+    - Pemakaian listrik sesuai kebutuhan dan ketersediaan
+  - - '4.'
+    - Cabut alis
+    - 4 buah/sekolah
+    - Cabut alis sebagai alat yang digunakan untuk keperluan mencabut dan merapikan alis
+  - - ''
+    - ''
+    - ''
+    - Berbahan stainless steel atau bahan lain yang relevan
+  - - ''
+    - ''
+    - ''
+    - Jenis dan ukuran sesuai dengan kebutuhan
+  spans:
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 5
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 5
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 5
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 9
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 9
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 9
+    col: 2
+    rows: 3
+    cols: 1
+- page: 539
+  first: 3
+  last: 40
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - '5'
+    - 5. Penutup Rambut | Haircap
+    - 4 buah/sekolah
+    - Penutup Rambut / Haircap sebagai alat yang digunakan untuk menutupi rambut pada proses perawatan
+      rambut
+  - - ''
+    - ''
+    - ''
+    - Bahan, Jenis dan Ukuran sesuai kebutuhan
+  - - '6'
+    - 6. Washlap
+    - 4 set/sekolah
+    - Washlap sebagai alat yang digunakan untuk membersihkan kotoran yang ada pada proses perawatan
+  - - ''
+    - ''
+    - ''
+    - Bahan, Jenis dan ukuran sesuai kebutuhan
+  - - '7.'
+    - Kursi Tempat Cuci Rambut
+    - 4 buah/sekolah
+    - Kursi tempat cuci mencuci rambut/ creambath/keramas sehabis potong rambut
+  - - ''
+    - ''
+    - ''
+    - Desain elegan dan nyaman
+  - - ''
+    - ''
+    - ''
+    - Dilengkapi kursi yang nyaman dan penyangga tangan dan atau penyangga kaki
+  - - ''
+    - ''
+    - ''
+    - Dilengkapi dengan wadah yang lebar yang dapat menunjang segala jenis rambut (panjang tebal maupun
+      rambut pendek) dan dilengkapi penyangga kepala
+  - - ''
+    - ''
+    - ''
+    - Dilengkapi keran dan atau selang air untuk mencuci rambut
+  - - ''
+    - ''
+    - ''
+    - Ukuran sesuai kebutuhan
+  - - '8.'
+    - Baskom
+    - 4 buah/sekolah
+    - Baskom sebagai alat yang digunakan untuk menempatkan air/cairan yang digunakan untuk perawatan rambut/wajah
+  spans:
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 5
+    col: 0
+    rows: 6
+    cols: 1
+  - row: 5
+    col: 1
+    rows: 6
+    cols: 1
+  - row: 5
+    col: 2
+    rows: 6
+    cols: 1
+- page: 543
+  first: 3
+  last: 37
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - ''
+    - ''
+    - ''
+    - Jenis dan ukuran sesuai kebutuhan
+  - - ''
+    - ''
+    - ''
+    - Pemakaian listrik sesuai kebutuhan dan ketersediaan
+  - - '21.'
+    - Cabut alis
+    - 4 buah/sekolah
+    - Cabut alis sebagai alat yang digunakan untuk keperluan mencabut dan merapikan alis
+  - - ''
+    - ''
+    - ''
+    - Berbahan stainless steel atau bahan lain yang relevan
+  - - ''
+    - ''
+    - ''
+    - Ukuran sesuai dengan kebutuhan
+  - - C4
+    - Alat keterampilan Desain Grafis
+    - ''
+    - ''
+  - - '1.'
+    - Laptop
+    - 4 unit/sekolah
+    - 'Spesifikasi Minimal: - Processor: 4Core - Memory: 8GB - Hard Drive: 1TB - Networking: Integrated
+      Wi-Fi, Bluetooth, Gigabit Ethernet minimal 10/100/1000 Mbps - Webcam: Integrated Camera - Audio
+      port: Built-in-Mic/ Headset/ Speaker Jack - I/O Ports: USB 3.0, USB 2.0, Card Reader,RJ45 - Video
+      port: HDMI dan VGA - Optical Drive: DVDRW internal/external - Ukuran Layar: LCD 14 inci - Sistem
+      Operasi 64 Bit'
+  spans:
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 0
+    rows: 3
+    cols: 1
+- page: 544
+  first: 3
+  last: 41
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - ''
+    - ''
+    - ''
+    - '- Garansi: Minimal 3 (tiga) tahun terhitung dari tanggal barang diterima (BAST) dan dapat dibuktikan
+      di situs web resmi pabrikan atau prinsipal. Garansi termasuk sparepart dan servis (part & labor)
+      disertai dengan kartu garansi dan Surat Pernyataan Asli & Garansi dari Prinsipal. - (termasuk tas)
+      - Perangkat Lunak (Software) yang terinstal pada Laptop o Aplikasi Office/pengolah data perkantoran
+      o Software desain grafis sebagai piranti lunak untuk mendukung desain grafis'
+  - - '2.'
+    - Proyektor
+    - 1 unit/sekolah
+    - 'Spesifikasi minimal: - Resolusi: XGA (1024x768) - Kecerahan : 3800 Lumens Konektor: HDMI 1.4 x1
+      ; VGA-in x1 ; Composite video ; S-video Rasio Kontras: 26.000:1 - Umur Lampu:15.000 Jam - Garansi
+      Produk: 2 Tahun Perangkat; lampu:12 Bulan - (termasuk tas)'
+  - - '3.'
+    - Printer Multifungsi
+    - 1 unit/sekolah
+    - 'Spesifikasi minimal: - Fitur: Print, Scan, Copy, Fax - Ukuran media: A4, Letter, Executive, A5,
+      A6, Amplop'
+  spans: []
+- page: 545
+  first: 3
+  last: 41
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - ''
+    - ''
+    - ''
+    - '- Kapasitas tampung kertas: 150 lembar (80 gsm) - Koneksi: USB - Garansi minimal 1 tahun dari Prinsipal/Distributor
+      Resmi berlaku di Indonesia. - Melampirkan surat Purna Jual 1 tahun dari Prinsipal/Distributor Resmi
+      berlaku di Indonesia.'
+  - - '4.'
+    - Modem Router Wireless 4G
+    - 1 unit/sekolah
+    - 'Spesifikasi minimal: - Jejaring: 3G/4G/Wi-Fi (b/g/n) - Kecepatan Data: 4G LTE mendukung hingga
+      150Mbps - Kecepatan unduh dan 50Mbps kecepatan unggah - Slot:SIM Card - Port: rj-11 dan rj-45 -
+      Garansi minimal 1 tahun dari Prinsipal/Disributor Resmi berlaku di Indonesia. - Melampirkan surat
+      Purna Jual 1 tahun dari Prinsipal/Distributor Resmi berlaku di Indonesia.'
+  - - '5.'
+    - Speaker
+    - 1 unit/sekolah
+    - 'Spesifikasi minimal: - Sistem Speaker: 2.0 - RMS Power: 1.2 W - Koneksi: Audio Jack (3.5mm) - Garansi
+      minimal 1 tahun dari Prinsipal/Distributor resmi berlaku di Indonesia. - Melampirkan surat purna
+      jual 1 tahun dari'
+  spans: []
+- page: 546
+  first: 3
+  last: 33
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - ''
+    - ''
+    - ''
+    - Prinsipal/Distributor resmi berlaku di Indonesia. - Memenuhi SNI yang berlaku
+  - - '6.'
+    - Alat pembuat sketsa digital
+    - 4 unit/sekolah
+    - '- Peralatan yang dibutuhkan untuk membuat Sketsa digital - Stylus pen - Drawing Pad'
+  - - C5
+    - Alat keterampilan Perbengkelan Motor
+    - ''
+    - ''
+  - - '1.'
+    - Kotak alat
+    - 2 buah /sekolah
+    - '- Kotak yang digunakan untuk menyimpan alat bengkel seperti tang, obeng, kunci, palu, dan lain-lain
+      - Terbuat dari plastik dan atau bahan lain yang relevan - Ukuran sesuai kebutuhan'
+  - - '2.'
+    - Meja Kerja
+    - 1 buah/sekolah
+    - '- Meja yang digunakan untuk kegiatan perbengkelan bahan dari kayu atau bahan lain yang relevan
+      Ukuran (panjang x lebar x tinggi) sesuai kebutuhan Diutamakan memiliki kabinet/laci dan penggantung
+      peralatan'
+  spans: []
+- page: 547
+  first: 3
+  last: 29
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - '3.'
+    - Kompresor
+    - 1 buah/sekolah
+    - '- Alat berupa tabung untuk menampung udara yang bertekanan tinggi - Memiliki tabung tekanan - Motor
+      power maksimal 0,5 HP Tenaga penggerak dapat berasal dari motor listrik, atau mesin bensin atau
+      mesin diesel - Diutamakan menggunakan teknologi terkini'
+  - - '4.'
+    - Alat peraga mesin motor
+    - 1 buah/sekolah
+    - '- Alat peraga mesin motor adalah mesin motor yang dapat dibongkar pasang untuk bahan praktik -
+      Diutamakan alat peraga yang dapat menyimulasikan kinerja mesin dengan baik sesuai aslinya Diutamakan
+      sudah menggunakan teknologi terkini'
+  spans: []
+- page: 548
+  first: 3
+  last: 23
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - '5.'
+    - Kunci
+    - 2 set/sekolah
+    - '- Kunci adalah alat yang digunakan untuk membuka dan mengencangkan jenis baut dari semua ukuran
+      secara berseri. - Bahan stainless atau bahan lain yang relevan - Jenis kunci minimal terdiri dari
+      : - Kunci ring berbagai ukuran - Kunci pas - Kunci bintang dengan berbagai ukuran - 1 Kunci shock
+      dan tangkai shock dengan berbagai ukuran - Kunci L dengan berbagai ukuran - Kunci Inggris berbagai
+      ukuran'
+  spans: []
+- page: 549
+  first: 3
+  last: 23
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - '6.'
+    - Tang
+    - 2 set/sekolah
+    - '- Tang alat yang berfungsi pemegang atau penjepit dan ada jenis yang digunakan untuk memotong -
+      Bahan baja atau stainless atau bahan lain yang relevan - Terdiri dari berbagai jenis dan ukuran
+      - Minimal Jenis-jenis tang terdiri dari : - Tang pengelupas kabel - Tang pemotong - Tang cucut -
+      Tang kombinasi - Tang kaka tua - Tang buaya - Tang sudut - Tang snap rip (lurus dan bengkok) - Tang
+      slip join'
+  spans: []
+- page: 550
+  first: 3
+  last: 24
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - '7.'
+    - Obeng
+    - 2 set/sekolah
+    - '- Obeng dari semua jenis - Bahan baja atau stainless atau bahan lain yang relevan - Terdiri dari
+      berbagai jenis dan ukuran - Jenis-jenis obeng minimum terdiri dari - Obeng (-) dan Obeng (+) dengan
+      berbagai ukuran - Obeng ketok dengan berbagai ukuran - Diutamakan dapat menyesuaikan teknologi terkini
+      namun tetap relevan dengan pembelajaran yang dikembangkan di sekolah'
+  - - '8.'
+    - Alat pres ban
+    - 1 set/sekolah
+    - '- Alat yang digunakan untuk mengepres ban yang sedang ditambal agar tambalannya melekat kuat.'
+  spans: []
+- page: 551
+  first: 3
+  last: 30
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - '9.'
+    - Mesin Gerinda
+    - 1 set/sekolah
+    - '- Alat untuk menghaluskan/ meratakan permukaan plat - Mesin gerinda dapat terdiri dari Gerinda
+      tangan dan atau gerinda berdiri dan atau gerinda duduk dan atau gerinda Horizontal (sesuai kebutuhan)
+      - Menggunakan tenaga listrik (kecuali untuk daerah yang belum memiliki listrik) - Daya listrik maksimal
+      600 watt - Memiliki pelindung percikan api - Bahan batu gerinda, tingkat kekerasan dapat terdiri
+      dari berbagai ukuran sesuai kebutuhan Diameter dan ketebalan batu gerinda dapat bervariasi sesuai
+      kebutuhan - Diutamakan dapat mempertimbangkan teknologi terkini namun tetap relevan dengan pembelajaran
+      yang dikembangkan di sekolah'
+  spans: []
+- page: 552
+  first: 3
+  last: 20
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - '10.'
+    - Mesin Bor tangan listrik
+    - 1 set/sekolah
+    - '- Alat elektronik yang digunakan untuk membuat lubang pada media tembok atau besi atau media lain
+      yang relevan - Dapat digunakan untuk bor besi (keperluan bengkel) - Bertenaga listrik (kecuali untuk
+      daerah yang belum memiliki listrik) Ukuran mata bor berkisar 1 s.d 11 mm - Diutamakan dapat mempertimbangkan
+      teknologi terkini namun tetap relevan dengan pembelajaran yang dikembangkan di sekolah'
+  spans: []
+- page: 558
+  first: 3
+  last: 16
+  header: 1
+  rows:
+  - - Ruang Pembelajaran Umum
+    - ''
+    - ''
+    - ''
+  - - Nama Ruang
+    - Pengguna (User)
+    - Banyak (Satuan)
+    - Luas bangunan (m2)
+  - - Ruang Kelas
+    - TKLB
+    - 3 ruang
+    - '108'
+  - - ''
+    - SDLB
+    - 6 ruang
+    - '256'
+  - - ''
+    - SMPLB
+    - 3 ruang
+    - '126'
+  - - ''
+    - SMALB
+    - 3 ruang
+    - '126'
+  - - Ruang Perpustakaan
+    - SLB (TKLB,SDLB,SMPLB,SMALB)
+    - 1 ruang
+    - '48'
+  - - sub total
+    - ''
+    - ''
+    - '660'
+  spans:
+  - row: 0
+    col: 0
+    rows: 1
+    cols: 4
+  - row: 7
+    col: 0
+    rows: 1
+    cols: 3
+- page: 558
+  first: 17
+  last: 39
+  header: 1
+  rows:
+  - - Ruang Pembelajaran Khusus
+    - ''
+    - ''
+    - ''
+  - - Nama Ruang
+    - Pengguna (User)
+    - Banyak (Satuan)
+    - Luas bangunan (m2)
+  - - Ruang OMSK (A)
+    - TKLB, SDLB
+    - 1 ruang
+    - '21'
+  - - Ruang Bina Wicara (B)
+    - TKLB, SDLB
+    - 1 ruang
+    - '15'
+  - - Ruang Bina Persepsi Bunyi dan Irama (B)
+    - TKLB, SDLB
+    - 1 ruang
+    - '42'
+  - - Ruang Bina Diri (C)
+    - TKLB, SDLB
+    - 1 ruang
+    - '42'
+  - - Ruang Bina Diri dan Bina Gerak (D)
+    - TKLB, SDLB
+    - 1 ruang
+    - '42'
+  - - Ruang Bina Pribadi dan Sosial (E)
+    - TKLB, SDLB
+    - 1 ruang
+    - '15'
+  - - Ruang Bina Komunikasi Interaksi Sosial dan Perilaku (Autis)
+    - TKLB, SDLB
+    - 1 ruang
+    - '64'
+  spans:
+  - row: 0
+    col: 0
+    rows: 1
+    cols: 4
+- page: 571
+  first: 9
+  last: 17
+  header: 0
+  rows:
+  - - Jenis
+    - Keterangan
+    - Fungsi
+  - - Lapangan O.R / Upacara
+    - Tersedia
+    - Prasarana
+  - - Lapangan Parkir Roda 2 / 4
+    - Tersedia
+    - Prasarana
+  - - Akses Jalan Masuk
+    - Tersedia
+    - Prasarana
+  - - Ruang Sirkulasi
+    - Tersedia
+    - Prasarana
+  - - Tempat Cuci Tangan
+    - Tersedia
+    - Prasarana
+  - - Ruang Terbuka Hijau
+    - Tersedia
+    - Belajar
+  - - Jaringan Listrik
+    - Tersedia
+    - Utilitas
+  - - Sumber/Jaringan Air Bersih
+    - Tersedia
+    - Utilitas
+  spans: []
