@@ -32,14 +32,14 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_80_2019_2019-11-20.txt
   pasal_count: 12
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8cb761cb298f0bad426c9da38127d3443e9e7605beb7cd93a9572cb5bb7466ca
   extra_pdf_sha256:
   - d57b1590d5fbc8091eb1128155de0f67b13e1186a1e164a948ad2b0e956b8b82
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 26
+  ocr_fixed: 25
   ocr_unknown: 34
   checks:
     version: 3

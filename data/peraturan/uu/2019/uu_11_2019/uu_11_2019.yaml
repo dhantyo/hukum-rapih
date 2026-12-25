@@ -16,7 +16,10 @@ source_url: https://peraturan.bpk.go.id/Details/117023/uu-no-11-tahun-2019
 source_pdf_url: https://peraturan.bpk.go.id/Download/107926/UU%20Nomor%2011%20Tahun%202019.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   revokes:
   - uu_18_2002
   revoked_by: []
@@ -100,3 +103,56 @@ relations:
   - body
   - menimbang
   confidence: clean
+history:
+  points:
+  - id: uu_11_2019_2019-08-13
+    kind: asli
+    date: '2019-08-13'
+    date_basis: tanggal_berlaku
+    text: uu_11_2019_2019-08-13.txt
+  - id: uu_11_2019_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 1
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_11_2019_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 1
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+    undoes:
+    - uu_11_2020
+  changes:
+  - pasal: '48'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_11_2019_2020-11-02
+    wording: read
+  - pasal: '48'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_11_2019_2022-12-30
+    wording: read

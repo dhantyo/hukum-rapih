@@ -1413,89 +1413,97 @@ ATTACHMENT Lampiran
 
     Tabel 2. 1 Fungsi Wilayah Pengembangan Provinsi Jawa Timur
 
-    No Wilayah
+    TABLE
+      TR
+        TC
+          No
 
-    Fungsi Wilayah
+        TC
+          Wilayah Pengembangan
 
-    Pengembangan
+        TC
+          Fungsi Wilayah
 
-    Pertanian tanaman pangan, perkebunan,
+      TR
+        TC
+          1
 
-    Gerbangkertosusila hortikultura, kehutanan, perikanan, peternakan,
+        TC
+          Gerbangkertosusila Plus
 
-    1
+        TC
+          Pertanian tanaman pangan, perkebunan, hortikultura, kehutanan, perikanan, peternakan, pertambangan, perdagangan, jasa, pendidikan, kesehatan, pariwisata, transportasi, dan industri
 
-    Plus pertambangan, perdagangan, jasa, pendidikan,
+      TR
+        TC
+          2
 
-    kesehatan, pariwisata, transportasi, dan industri
+        TC
+          Malang Raya
 
-    Pertanian tanaman pangan, perkebunan,
+        TC
+          Pertanian tanaman pangan, perkebunan, hortikultura, kehutanan, perikanan, peternakan, pertambangan, perdagangan, jasa, pendidikan, kesehatan, pariwisata, dan industri
 
-    hortikultura, kehutanan, perikanan, peternakan,
+      TR
+        TC
+          3
 
-    2 Malang Raya
+        TC
+          Madiun dan Sekitarnya
 
-    pertambangan, perdagangan, jasa, pendidikan,
+        TC
+          Pertanian tanaman pangan, perkebunan, hortikultura, kehutanan, peternakan, pertambangan, pariwisata, pendidikan, kesehatan, dan industri
 
-    kesehatan, pariwisata, dan industri
+      TR
+        TC
+          4
 
-    Pertanian tanaman pangan, perkebunan,
+        TC
+          Kediri dan Sekitarnya
 
-    Madiun dan hortikultura, kehutanan, peternakan,
+        TC
+          Pertanian tanaman pangan, hortikultura, perkebunan, kehutanan, peternakan, pertambangan, pendidikan, kesehatan, pariwisata, perikanan, dan industri;
 
-    3
+      TR
+        TC
+          5
 
-    Sekitarnya pertambangan, pariwisata, pendidikan, kesehatan,
+        TC
+          Probolinggo-Lumajang
 
-    dan industri
+        TC
+          Pertanian tanaman pangan, hortikultura, perkebunan, kehutanan, peternakan, perikanan, pertambangan, pariwisata, pendidikan, dan kesehatan
 
-    Pertanian tanaman pangan, hortikultura,
+      TR
+        TC
+          6
 
-    Kediri dan perkebunan, kehutanan, peternakan, pertambangan,
+        TC
+          Blitar
 
-    4
+        TC
+          Pertanian tanaman pangan, hortikultura, perkebunan, peternakan, kehutanan, perikanan, pertambangan, pendidikan, kesehatan dan pariwisata
 
-    Sekitarnya pendidikan, kesehatan, pariwisata, perikanan, dan
+      TR
+        TC
+          7
 
-    industri;
+        TC
+          Jember
 
-    Pertanian tanaman pangan, hortikultura,
+        TC
+          Pertanian tanaman pangan, hortikultura, perkebunan, peternakan, kehutanan, perikanan, pertambangan, pendidikan, kesehatan, dan pariwisata
 
-    5 Probolinggo-perkebunan, kehutanan, peternakan, perikanan,
+      TR
+        TC
+          8
 
-    Lumajang pertambangan, pariwisata, pendidikan, dan
+        TC
+          Banyuwangi
 
-    kesehatan
+        TC
+          Pertanian tanaman pangan, hortikultura, perkebunan, peternakan, kehutanan, perikanan, pertambangan, industri, pendidikan, kesehatan, dan pariwisata
 
-    Pertanian tanaman pangan, hortikultura,
-
-    perkebunan, peternakan, kehutanan, perikanan,
-
-    6 Blitar
-
-    pertambangan, pendidikan, kesehatan dan
-
-    pariwisata
-
-    Pertanian tanaman pangan, hortikultura,
-
-    perkebunan, peternakan, kehutanan, perikanan,
-
-    7 Jember
-
-    pertambangan, pendidikan, kesehatan, dan
-
-    pariwisata
-
-    Pertanian tanaman pangan, hortikultura,
-
-    perkebunan, peternakan, kehutanan, perikanan,
-
-    8 Banyuwangi
-
-    pertambangan, industri, pendidikan, kesehatan, dan
-
-    pariwisata
 
     Sumber: RPJM Provinsi Jawa Timur, 2019-2024
 
@@ -2797,15 +2805,87 @@ ATTACHMENT Lampiran
 
     Tabel 3. 1 Produksi Sektor Pertanian di Provinsi Jawa Timur (Ton)
 
-    Komoditi Tahun
+    TABLE
+      TR
+        TH{rowspan 2}
+          Komoditi
 
-    2014 2015 2016 2017 2018*)
+        TH{colspan 5}
+          Tahun
 
-    Padi 12.397.049 13.154.967 13.633.701 13.060.464 13.000.476
+      TR
+        TH
+          2014
 
-    Jagung 5.737.382 6.131.163 6.278.264 6.335.252 6.543.358
+        TH
+          2015
 
-    Kedelai 355.464 344.998 274.317 200.916 244.442
+        TH
+          2016
+
+        TH
+          2017
+
+        TH
+          2018*)
+
+      TR
+        TC
+          Padi
+
+        TC
+          12.397.049
+
+        TC
+          13.154.967
+
+        TC
+          13.633.701
+
+        TC
+          13.060.464
+
+        TC
+          13.000.476
+
+      TR
+        TC
+          Jagung
+
+        TC
+          5.737.382
+
+        TC
+          6.131.163
+
+        TC
+          6.278.264
+
+        TC
+          6.335.252
+
+        TC
+          6.543.358
+
+      TR
+        TC
+          Kedelai
+
+        TC
+          355.464
+
+        TC
+          344.998
+
+        TC
+          274.317
+
+        TC
+          200.916
+
+        TC
+          244.442
+
 
     Sumber: Dinas Pertanian dan Ketahanan Pangan Provinsi Jawa Timur, diolah
 
@@ -2835,33 +2915,269 @@ ATTACHMENT Lampiran
 
     Tabel 3. 2 Potensi Produktivitas Komoditi Perkebunan (Ton)
 
-    No Komoditi Realisasi Produktivitas
+    TABLE
+      TR
+        TH{rowspan 2}
+          No
 
-    2014 2015 2016 2017 2018
+        TH{rowspan 2}
+          Komoditi
 
-    1. Tebu 6.350 6.499 5.963 6.186
+        TH{colspan 5}
+          Realisasi Produktivitas
 
-    - Gula Kristal 5.753 5.976 5.186 5.624 5.265
+      TR
+        TH
+          2014
 
-    - Gula Merah 6.947 7.022 6.739 6.747 6.412
+        TH
+          2015
 
-    2. Tembakau 912 927 886 997 835
+        TH
+          2016
 
-    3. Kopi 739 787 802 795 795
+        TH
+          2017
 
-    - Kopi Arabica 718 810 824 807 806
+        TH
+          2018
 
-    Kopi 761 763 779 782 783
+      TR
+        TC
+          1.
 
-    Robusta
+        TC
+          Tebu
 
-    4. Kakao 1.078 909 899 892 2.661
+        TC
+          6.350
 
-    5. Kelapa 1.377 1.328 1.360 1.356 3.971
+        TC
+          6.499
 
-    6. Jambu Mete 706 665 671 675 685
+        TC
+          5.963
 
-    7. Cengkeh 406 392 411 412 410
+        TC
+          6.186
+
+        TC
+          -
+
+      TR
+        TC
+        TC
+          - Gula Kristal
+
+        TC
+          5.753
+
+        TC
+          5.976
+
+        TC
+          5.186
+
+        TC
+          5.624
+
+        TC
+          5.265
+
+      TR
+        TC
+        TC
+          - Gula Merah
+
+        TC
+          6.947
+
+        TC
+          7.022
+
+        TC
+          6.739
+
+        TC
+          6.747
+
+        TC
+          6.412
+
+      TR
+        TC
+          2.
+
+        TC
+          Tembakau
+
+        TC
+          912
+
+        TC
+          927
+
+        TC
+          886
+
+        TC
+          997
+
+        TC
+          835
+
+      TR
+        TC
+          3.
+
+        TC
+          Kopi
+
+        TC
+          739
+
+        TC
+          787
+
+        TC
+          802
+
+        TC
+          795
+
+        TC
+          795
+
+      TR
+        TC
+        TC
+          - Kopi Arabica
+
+        TC
+          718
+
+        TC
+          810
+
+        TC
+          824
+
+        TC
+          807
+
+        TC
+          806
+
+      TR
+        TC
+          1
+
+        TC
+          Kopi Robusta
+
+        TC
+          761
+
+        TC
+          763
+
+        TC
+          779
+
+        TC
+          782
+
+        TC
+          783
+
+      TR
+        TC
+          4.
+
+        TC
+          Kakao
+
+        TC
+          1.078
+
+        TC
+          909
+
+        TC
+          899
+
+        TC
+          892
+
+        TC
+          2.661
+
+      TR
+        TC
+          5.
+
+        TC
+          Kelapa
+
+        TC
+          1.377
+
+        TC
+          1.328
+
+        TC
+          1.360
+
+        TC
+          1.356
+
+        TC
+          3.971
+
+      TR
+        TC
+          6.
+
+        TC
+          Jambu Mete
+
+        TC
+          706
+
+        TC
+          665
+
+        TC
+          671
+
+        TC
+          675
+
+        TC
+          685
+
+      TR
+        TC
+          7.
+
+        TC
+          Cengkeh
+
+        TC
+          406
+
+        TC
+          392
+
+        TC
+          411
+
+        TC
+          412
+
+        TC
+          410
+
 
     Sumber: Dinas Perkebunan Provinsi Jawa Timur, diolah Kedeputian Bidang
 
@@ -2975,13 +3291,71 @@ ATTACHMENT Lampiran
 
     Tabel 3. 3 Produksi Perikanan Laut Provinsi Jawa Timur (Ton)
 
-    Wilayah 2015 2016 2017 s/d TW IV 2018
+    TABLE
+      TR
+        TC
+          Wilayah
 
-    Utara 129.860,50 89.981,50 108.682,90 110.155,20
+        TC
+          2015
 
-    Selatan 273.396,40 300.287,80 305.961,60 306.536,50
+        TC
+          2016
 
-    Jumlah 403.256,90 390.269,30 414.644,50 416.691,60
+        TC
+          2017
+
+        TC
+          s/d TW IV 2018
+
+      TR
+        TC
+          Utara
+
+        TC
+          129.860,50
+
+        TC
+          89.981,50
+
+        TC
+          108.682,90
+
+        TC
+          110.155,20
+
+      TR
+        TC
+          Selatan
+
+        TC
+          273.396,40
+
+        TC
+          300.287,80
+
+        TC
+          305.961,60
+
+        TC
+          306.536,50
+
+      TR
+        TC
+          Jumlah
+
+        TC
+          403.256,90
+
+        TC
+          390.269,30
+
+        TC
+          414.644,50
+
+        TC
+          416.691,60
+
 
     Sumber: Dinas Perikanan dan Kelautan Provinsi Jawa Timur, diolah Kedeputian
 
@@ -4039,33 +4413,174 @@ ATTACHMENT Lampiran
 
     Gerbangkertosusila
 
-    No Kota/Kabupaten Ibukota Kabupaten/Kota Luas (km2)
+    TABLE
+      TR
+        TC
+          No
 
-    1 Kabupaten Sidoarjo Sidoarjo 634,38
+        TC
+          Kota/Kabupaten
 
-    2 Kabupaten Mojokerto Mojosari 717,83
+        TC
+          Ibukota Kabupaten/Kota
 
-    3 Kabupaten Jombang Jombang 1.115,09
+        TC
+          Luas (km2)
 
-    4 Kabupaten Bojonegoro Bojonegcro 2.198,79
+      TR
+        TC
+          1
 
-    5 Kabupaten Tuban Tuban 1.834,15
+        TC
+          Kabupaten Sidoarjo
 
-    6 Kabupaten Lamongan Lamongan 1.782,05
+        TC
+          Sidoarjo
 
-    7 Kabupaten Gresik Gresik 1.191,25
+        TC
+          634,38
+
+      TR
+        TC
+          2
+
+        TC
+          Kabupaten Mojokerto
+
+        TC
+          Mojosari
+
+        TC
+          717,83
+
+      TR
+        TC
+          3
+
+        TC
+          Kabupaten Jombang
+
+        TC
+          Jombang
+
+        TC
+          1.115,09
+
+      TR
+        TC
+          4
+
+        TC
+          Kabupaten Bojonegoro
+
+        TC
+          Bojonegcro
+
+        TC
+          2.198,79
+
+      TR
+        TC
+          5
+
+        TC
+          Kabupaten Tuban
+
+        TC
+          Tuban
+
+        TC
+          1.834,15
+
+      TR
+        TC
+          6
+
+        TC
+          Kabupaten Lamongan
+
+        TC
+          Lamongan
+
+        TC
+          1.782,05
+
+      TR
+        TC
+          7
+
+        TC
+          Kabupaten Gresik
+
+        TC
+          Gresik
+
+        TC
+          1.191,25
+
 
     IV.3
 
-    No Kota/Kabupaten Ibukota Kabupaten/Kota Luas (km2)
+    TABLE
+      TR
+        TC
+          No
 
-    8 Kabupaten Bangkalan Bangkalan 1.001,44
+        TC
+          Kota/Kabupaten
 
-    9 Kota Mojokerto Mojokerto 16,47
+        TC
+          Ibukota Kabupaten/Kota
 
-    10 Kota Surabaya Surabaya 350,54
+        TC
+          Luas (km²)
 
-    Gerbangkertosusila 1.0841,99
+      TR
+        TC
+          8
+
+        TC
+          Kabupaten Bangkalan
+
+        TC
+          Bangkalan
+
+        TC
+          1.001,44
+
+      TR
+        TC
+          9
+
+        TC
+          Kota Mojokerto
+
+        TC
+          Mojokerto
+
+        TC
+          16,47
+
+      TR
+        TC
+          10
+
+        TC
+          Kota Surabaya
+
+        TC
+          Surabaya
+
+        TC
+          350,54
+
+      TR
+        TC{colspan 3}
+          Gerbangkertosusila
+
+        TC
+          1.0841,99
+
 
     Sumber: Badan Pusat Statistik, 2019
 
@@ -4777,17 +5292,66 @@ ATTACHMENT Lampiran
 
     Kepulauan
 
-    No Kabupaten/Kota Ibukota Kabupaten/Kota Luas Wilayah
+    TABLE
+      TR
+        TC
+          No
 
-    (km2)
+        TC
+          Kabupaten/Kota
 
-    1 Sampang Sampang 1.233,08
+        TC
+          Ibukota Kabupaten/Kota
 
-    2 Pamekasan Pamekasan 792,24
+        TC
+          Luas Wilayah (km2)
 
-    3 Sumenep Sumenep 1.998,54
+      TR
+        TC
+          1
 
-    TOTAL 4.023,86
+        TC
+          Sampang
+
+        TC
+          Sampang
+
+        TC
+          1.233,08
+
+      TR
+        TC
+          2
+
+        TC
+          Pamekasan
+
+        TC
+          Pamekasan
+
+        TC
+          792,24
+
+      TR
+        TC
+          3
+
+        TC
+          Sumenep
+
+        TC
+          Sumenep
+
+        TC
+          1.998,54
+
+      TR
+        TC{colspan 3}
+          TOTAL
+
+        TC
+          4.023,86
+
 
     Sumber: BPS Provinsi Jawa Timur, 2019
 
@@ -4903,35 +5467,35 @@ ATTACHMENT Lampiran
 
     Kepulauan
 
-    Kabupaten Komoditas Unggulan
+    TABLE
+      TR
+        TC
+          Kabupaten
 
-    Kabupaten Sampang Jambu mente (1.309,16 ton)
+        TC
+          Komoditas Unggulan
 
-    Cabai jamu (589,6 ton)
+      TR
+        TC
+          Kabupaten Sampang
 
-    Semangka (349,5 ton
+        TC
+          Jambu mente (1.309,16 ton) Cabai jamu (589,6 ton) Semangka (349,5 ton
 
-    Kabupaten Pamekasan Pisang (3.271 ton)
+      TR
+        TC
+          Kabupaten Pamekasan
 
-    Bawang merah (15.228,6 ton)
+        TC
+          Pisang (3.271 ton) Bawang merah (15.228,6 ton) Sapi potong (59.415 ekor) Jagung (5.498,6 ton) Tembakau (4.136 ton)
 
-    Sapi potong (59.415 ekor)
+      TR
+        TC
+          Kabupaten Sumenep
 
-    Jagung (5.498,6 ton)
+        TC
+          Rumput laut (624.026,32 ton) Garam (232.000 ton) Jagung (17.481,43 ton) Cabai rawit (6.529,7 ton) Bawang merah (4.300,9 ton) Jambu mente (1.092,93 ton)
 
-    Tembakau (4.136 ton)
-
-    Kabupaten Sumenep Rumput laut (624.026,32 ton)
-
-    Garam (232.000 ton)
-
-    Jagung (17.481,43 ton)
-
-    Cabai rawit (6.529,7 ton)
-
-    Bawang merah (4.300,9 ton)
-
-    Jambu mente (1.092,93 ton)
 
     Sumber: BPS Provinsi Jawa Timur, 2017
 
@@ -6063,23 +6627,94 @@ ATTACHMENT Lampiran
 
     Tabel 4. 6 Luas Wilayah Menurut Kabupaten/Kota di Kawasan BTS
 
-    No Kabupaten/Kota Luas Wilayah Menurut Kabupaten/Kota (km2)
+    TABLE
+      TR
+        TC
+          No
 
-    1 Kabupaten Malang 3.530,65
+        TC
+          Kabupaten/Kota
 
-    2 Kabupaten Lumajang 1.790,90
+        TC
+          Luas Wilayah Menurut Kabupaten/Kota (km2)
 
-    3 Kabupaten Probolinggo 1.696,21
+      TR
+        TC
+          1
 
-    4 Kabupaten Pasuruan 1.474,02
+        TC
+          Kabupaten Malang
 
-    5 Kota Malang 145,28
+        TC
+          3.530,65
 
-    6 Kota Pasuruan 35,29
+      TR
+        TC
+          2
 
-    7 Kota Batu 136,74
+        TC
+          Kabupaten Lumajang
 
-    Luas Kawasan BTS 8.809,09
+        TC
+          1.790,90
+
+      TR
+        TC
+          3
+
+        TC
+          Kabupaten Probolinggo
+
+        TC
+          1.696,21
+
+      TR
+        TC
+          4
+
+        TC
+          Kabupaten Pasuruan
+
+        TC
+          1.474,02
+
+      TR
+        TC
+          5
+
+        TC
+          Kota Malang
+
+        TC
+          145,28
+
+      TR
+        TC
+          6
+
+        TC
+          Kota Pasuruan
+
+        TC
+          35,29
+
+      TR
+        TC
+          7
+
+        TC
+          Kota Batu.
+
+        TC
+          136,74
+
+      TR
+        TC{colspan 2}
+          Luas Kawasan BTS
+
+        TC
+          8.809,09
+
 
     Sumber: BPS Provinsi Jawa Timur, 2019
 
@@ -6107,55 +6742,242 @@ ATTACHMENT Lampiran
 
     Prioritas Bromo-Tengger-Semeru
 
-    Laju Pertumbuhan
+    TABLE
+      TR
+        TH{rowspan 2}
+          No
 
-    Penduduk (ribu)
+        TH{rowspan 2}
+          Kota / Kabupaten
 
-    Penduduk Per Tahun
+        TH{colspan 3}
+          Penduduk (ribu)
 
-    No Kota / Kabupaten
+        TH{colspan 2}
+          Laju Pertumbuhan Penduduk Per Tahun
 
-    2010 – 2014 –
+      TR
+        TH
+          2010
 
-    2010 2014 2015
+        TH
+          2014
 
-    2015 2015
+        TH
+          2015
 
-    1 Kabupaten Malang 2.451 2.527 2.544 0,74 0,68
+        TH
+          2010 – 2015
 
-    2 Kabupaten 1.008 1.026 1.030 0,43 0,37
+        TH
+          2014 – 2015
 
-    Lumajang
+      TR
+        TC
+          1
 
-    3 Kabupaten 1.099 1.132 1.140 0,74 0,69
+        TC
+          Kabupaten Malang
 
-    Probolinggo
+        TC
+          2.451
+
+        TC
+          2.527
+
+        TC
+          2.544
+
+        TC
+          0,74
+
+        TC
+          0,68
+
+      TR
+        TC
+          2
+
+        TC
+          Kabupaten Lumajang
+
+        TC
+          1.008
+
+        TC
+          1.026
+
+        TC
+          1.030
+
+        TC
+          0,43
+
+        TC
+          0,37
+
+      TR
+        TC
+          3
+
+        TC
+          Kabupaten Probolinggo
+
+        TC
+          1.099
+
+        TC
+          1.132
+
+        TC
+          1.140
+
+        TC
+          0,74
+
+        TC
+          0,69
+
 
     IV.33
 
-    Laju Pertumbuhan
+    TABLE
+      TR
+        TH{rowspan 2}
+          No
 
-    Penduduk (ribu)
+        TH{rowspan 2}
+          Kota / Kabupaten
 
-    Penduduk Per Tahun
+        TH{colspan 3}
+          Penduduk (ribu)
 
-    No Kota / Kabupaten
+        TH{colspan 2}
+          Laju Pertumbuhan Penduduk Per Tahun
 
-    2010 – 2014 –
+      TR
+        TH
+          2010
 
-    2010 2014 2015
+        TH
+          2014
 
-    2015 2015
+        TH
+          2015
 
-    4 Kabupaten Pasuruan 1.516 1.569 1.581 0,85 0,78
+        TH
+          2010 -2015
 
-    5 Kota Malang 822 845 851 0,70 0,63
+        TH
+          2014 – 2015
 
-    6 Kota Pasuruan 186 193 194 0,84 0,77
+      TR
+        TC
+          4
 
-    7 Kota Batu 190 198 200 0,99 0,95
+        TC
+          Kabupaten Pasuruan
 
-    Kawasan BTS 7.725 7.493 7.543 0,76 0,70
+        TC
+          1.516
+
+        TC
+          1.569
+
+        TC
+          1.581
+
+        TC
+          0,85
+
+        TC
+          0,78
+
+      TR
+        TC
+          5
+
+        TC
+          Kota Malang
+
+        TC
+          822
+
+        TC
+          845
+
+        TC
+          851
+
+        TC
+          0,70
+
+        TC
+          0,63
+
+      TR
+        TC
+          6
+
+        TC
+          Kota Pasuruan
+
+        TC
+          186
+
+        TC
+          193
+
+        TC
+          194
+
+        TC
+          0,84
+
+        TC
+          0,77
+
+      TR
+        TC
+          7
+
+        TC
+          Kota Batu
+
+        TC
+          190
+
+        TC
+          198
+
+        TC
+          200
+
+        TC
+          0,99
+
+        TC
+          0,95
+
+      TR
+        TC{colspan 2}
+          Kawasan BTS
+
+        TC
+          7.725
+
+        TC
+          7.493
+
+        TC
+          7.543
+
+        TC
+          0,76
+
+        TC
+          0,70
+
 
     Sumber: BPS Provinsi Jawa Timur,2019
 
@@ -7703,45 +8525,315 @@ ATTACHMENT Lampiran
 
     Lintas Selatan
 
-    Jumlah Laju
+    TABLE
+      TR
+        TC
+          No
 
-    Penduduk Pertumbuhan Kelas
+        TC
+          Wilayah
 
-    Tren
+        TC
+          Jumlah Penduduk Tahun 2017 (ribu)
 
-    No Wilayah Tahun Penduduk per Penduduk IPM
+        TC
+          Laju Pertumbuhan Penduduk per Tahun (2016-2017)
 
-    Pertumbuhan
+        TC
+          Tren Pertumbuhan
 
-    2017 Tahun Miskin
+        TC
+          Kelas Penduduk Miskin
 
-    (ribu) (2016-2017)
+        TC
+          IPM
 
-    1 Tulungagung 1.030 0,46 Turun Tinggi Tinggi
+      TR
+        TC
+          1
 
-    2 Trenggalek 693 0,26 Turun Rendah Sedang
+        TC
+          Tulungagung
 
-    3 Ponorogo 869 0,12 Turun Rendah Sedang
+        TC
+          1.030
 
-    4 Madiun 679 0,28 Turun Rendah Tinggi
+        TC
+          0,46
 
-    5 Nganjuk 1.048 0,33 Turun Rendah Tinggi
+        TC
+          Turun
 
-    6 Kediri 1.561 0,45 Turun Sedang Tinggi
+        TC
+          Tinggi
 
-    7 Magetan 628 0,10 Turun Sedang Tinggi
+        TC
+          Tinggi
 
-    8 Ngawi 829 0,05 Turun Rendah Sedang
+      TR
+        TC
+          2
 
-    9 Blitar 1.153 0,36 Turun Tinggi Sedang
+        TC
+          Trenggalek
 
-    10 Pacitan 553 0,20 Turun Rendah Sedang
+        TC
+          693
 
-    11 Kota Madiun 176 0,28 Turun Tinggi Tinggi
+        TC
+          0,26
 
-    12 Kota Blitar 139 0,63 Turun Tinggi Tinggi
+        TC
+          Turun
 
-    13 Kota Kediri 284 0,72 Turun Tinggi Tinggi
+        TC
+          Rendah
+
+        TC
+          Sedang
+
+      TR
+        TC
+          3
+
+        TC
+          Ponorogo
+
+        TC
+          869
+
+        TC
+          0,12
+
+        TC
+          Turun
+
+        TC
+          Rendah
+
+        TC
+          Sedang
+
+      TR
+        TC
+          4
+
+        TC
+          Madiun
+
+        TC
+          679
+
+        TC
+          0,28
+
+        TC
+          Turun
+
+        TC
+          Rendah
+
+        TC
+          Tinggi
+
+      TR
+        TC
+          5
+
+        TC
+          Nganjuk
+
+        TC
+          1.048
+
+        TC
+          0,33
+
+        TC
+          Turun
+
+        TC
+          Rendah
+
+        TC
+          Tinggi
+
+      TR
+        TC
+          6
+
+        TC
+          Kediri
+
+        TC
+          1.561
+
+        TC
+          0,45
+
+        TC
+          Turun
+
+        TC
+          Sedang
+
+        TC
+          Tinggi
+
+      TR
+        TC
+          7
+
+        TC
+          Magetan
+
+        TC
+          628
+
+        TC
+          0,10
+
+        TC
+          Turun
+
+        TC
+          Sedang
+
+        TC
+          Tinggi
+
+      TR
+        TC
+          8
+
+        TC
+          Ngawi
+
+        TC
+          829
+
+        TC
+          0,05
+
+        TC
+          Turun
+
+        TC
+          Rendah
+
+        TC
+          Sedang
+
+      TR
+        TC
+          9
+
+        TC
+          Blitar
+
+        TC
+          1.153
+
+        TC
+          0,36
+
+        TC
+          Turun
+
+        TC
+          Tinggi
+
+        TC
+          Sedang
+
+      TR
+        TC
+          10
+
+        TC
+          Pacitan
+
+        TC
+          553
+
+        TC
+          0,20
+
+        TC
+          Turun
+
+        TC
+          Rendah
+
+        TC
+          Sedang
+
+      TR
+        TC
+          11
+
+        TC
+          Kota Madiun
+
+        TC
+          176
+
+        TC
+          0,28
+
+        TC
+          Turun
+
+        TC
+          Tinggi
+
+        TC
+          Tinggi
+
+      TR
+        TC
+          12
+
+        TC
+          Kota Blitar
+
+        TC
+          139
+
+        TC
+          0,63
+
+        TC
+          Turun
+
+        TC
+          Tinggi
+
+        TC
+          Tinggi
+
+      TR
+        TC
+          13
+
+        TC
+          Kota Kediri
+
+        TC
+          284
+
+        TC
+          0,72
+
+        TC
+          Turun
+
+        TC
+          Tinggi
+
+        TC
+          Tinggi
+
 
     Sumber: BPS Provinsi Jawa Timur, 2019
 
@@ -7801,7 +8893,7 @@ ATTACHMENT Lampiran
 
     v.... 9.. 88.... A... -
 
-    P. O. - - 2 •
+    \P. O. - - 2 •
 
     a D. G. G. D. S 3
 
@@ -8387,27 +9479,137 @@ ATTACHMENT Lampiran
 
     Tabel 5.1. Rekapitulasi Sumber Pembiayaan Seluruh Program/Proyek
 
-    Nilai Investasi
+    TABLE
+      TR
+        TH{rowspan 2}
+          No.
 
-    Sumber Jumlah
+        TH{rowspan 2}
+          Sumber Pembiayaan
 
-    No.
+        TH{rowspan 2}
+          Jumlah Program /Proyek
 
-    Pembiayaan Program /Proyek (Rp Miliar) (Persentase)
+        TH{colspan 2}
+          Nilai Investasi
 
-    1. APBD 1 40 0,01 %
+      TR
+        TH
+          (Rp Miliar)
 
-    2. APBN 108 41.845,45 14,31 %
+        TH
+          (Persentase)
 
-    3. APBN/APBD 1 45,80 0,02 %
+      TR
+        TC
+          1.
 
-    4. BUMN/BUMD 19 67.640,89 23,13 %
+        TC
+          APBD
 
-    5. KPBU 72 136.112,93 46,54 %
+        TC
+          1
 
-    6. SWASTA/BUMN 17 46.768 15,99 %
+        TC
+          40
 
-    Total 218 292.453,07 100,00 %
+        TC
+          0,01 %
+
+      TR
+        TC
+          2.
+
+        TC
+          APBN
+
+        TC
+          108
+
+        TC
+          41.845,45
+
+        TC
+          14,31 %
+
+      TR
+        TC
+          3.
+
+        TC
+          APBN/APBD
+
+        TC
+          1
+
+        TC
+          45,80
+
+        TC
+          0,02 %
+
+      TR
+        TC
+          4.
+
+        TC
+          BUMN/BUMD
+
+        TC
+          19
+
+        TC
+          67.640,89
+
+        TC
+          23,13 %
+
+      TR
+        TC
+          5.
+
+        TC
+          KPBU
+
+        TC
+          72
+
+        TC
+          136.112,93
+
+        TC
+          46,54 %
+
+      TR
+        TC
+          6.
+
+        TC
+          SWASTA/BUMN
+
+        TC
+          17
+
+        TC
+          46.768
+
+        TC
+          15,99 %
+
+      TR
+        TC
+        TC
+          Total
+
+        TC
+          218
+
+        TC
+          292.453,07
+
+        TC
+          100,00 %
+
 
     Sumber: Analisis Kedeputian Koordinasi Percepatan Infrastruktur dan
 
@@ -8981,253 +10183,591 @@ ATTACHMENT Lampiran
 
     VI.1 Kawasan Prioritas Gerbangkertosusila
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai
+        TC
+          Kabupaten /Kota
 
-    No Kabupaten /Kota Program/Proyek Sumber Dana
+        TC
+          Program /Proyek
 
-    Investasi
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    1 Kab. Lamongan, Transportasi Publik di 8.304,00 KPBU
+      TR
+        TC
+          1
 
-    Kab. Gresik, Kota Gerbangkertosusila
+        TC
+          Kab. Lamongan, Kab. Gresik, Kota Surabaya, Kab. Sidoarjo, Kab. Mojokerto, Kota Mojokerto
 
-    Surabaya, Kab. (Surabaya Regional
+        TC
+          Transportasi Publik di Gerbangkertosusila (Surabaya Regional Railways Line)
 
-    Sidoarjo, Kab. Railways Line)
+        TC
+          8.304,00
 
-    Mojokerto, Kota
+        TC
+          KPBU
 
-    Mojokerto
+      TR
+        TC
+          2
 
-    2 Kota Surabaya, Kab. Pendalaman Alur Pelayaran 4.500,00 BUMN
+        TC
+          Kota Surabaya, Kab. Gresik
 
-    Gresik Barat Surabaya
+        TC
+          Pendalaman Alur Pelayaran Barat Surabaya
 
-    3 Kab. Ngawi, Kab. Pembangunan Jalan 23.797,00 KPBU
+        TC
+          4.500,00
 
-    Bojonegoro, Kab. Tol Ngawi - Bojonegoro
+        TC
+          BUMN
 
-    Tuban, Kab. - Tuban - Lamongan -
+      TR
+        TC
+          3
 
-    Lamongan, Kab. Manyar - Bunder
+        TC
+          Kab. Ngawi, Kab. Bojonegoro, Kab. Tuban, Kab. Lamongan, Kab. Gresik
 
-    Gresik
+        TC
+          Pembangunan Jalan Tol Ngawi - Bojonegoro - Tuban - Lamongan -Manyar - Bunder
 
-    4 Kab. Mojokerto, Pembangunan Jalan 4.851,00 KPBU
+        TC
+          23.797,00
 
-    Kab. Pasuruan Tol Gempol
+        TC
+          KPBU
 
-    Mojokerto
+      TR
+        TC
+          4
 
-    5 Kab. Gresik, Kab. Peningkatan Jalan 101,00 APBN
+        TC
+          Kab. Mojokerto, Kab. Pasuruan
 
-    Lamongan Raya Gresik
+        TC
+          Pembangunan Jalan Tol - Gempol Mojokerto
 
-    6 Kab. Paciran, Kab. Jalan radial menuju 814,00 APBN
+        TC
+          4.851,00
 
-    Mojokerto Pelabuhan Paciran
+        TC
+          KPBU
 
-    7 Kab. Sidoarjo, Kota Pengembangan Jalan 6.491,00 KPBU
+      TR
+        TC
+          5
 
-    Surabaya Tol Waru(Aloha)
+        TC
+          Kab. Gresik, Kab. Lamongan
 
-    Wonokromo - Tanjung
+        TC
+          Peningkatan Jalan Raya Gresik
 
-    Perak
+        TC
+          101,00
 
-    8 Kab. Sidoarjo, Kota Pengembangan Jalan 6.740,00 KPBU
+        TC
+          APBN
 
-    Surabaya Tol Bandara Juanda -
+      TR
+        TC
+          6
 
-    Tanjung Perak (SERR)
+        TC
+          Kab. Paciran, Kab. Mojokerto
 
-    9 Kota Surabaya, Rencana Akses Kereta 1.000,00 KPBU
+        TC
+          Jalan radial menuju Pelabuhan Paciran
 
-    Kab. Sidoarjo Api Menuju Bandara
+        TC
+          814,00
 
-    Juanda
+        TC
+          APBN
 
-    10 Kab. Lamongan, Reaktivasi Jalur 1.000,00 BUMN
+      TR
+        TC
+          7
 
-    Kab. Tuban Kereta Api Tuban
+        TC
+          Kab. Sidoarjo, Kota Surabaya
 
-    (dengan jalur Babat,
+        TC
+          Pengembangan Jalan Tol Waru(Aloha) Wonokromo - Tanjung Perak
 
-    Tuban, Merakurak,
+        TC
+          6.491,00
 
-    Jenu),
+        TC
+          KPBU
+
+      TR
+        TC
+          8
+
+        TC
+          Kab. Sidoarjo, Kota Surabaya
+
+        TC
+          Pengembangan Jalan Tol Bandara Juanda -Tanjung Perak (SERR)
+
+        TC
+          6.740,00
+
+        TC
+          KPBU
+
+      TR
+        TC
+          9
+
+        TC
+          Kota Surabaya, Kab. Sidoarjo
+
+        TC
+          Rencana Akses Kereta Api Menuju Bandara Juanda
+
+        TC
+          1.000,00
+
+        TC
+          KPBU
+
+      TR
+        TC
+          10
+
+        TC
+          Kab. Lamongan, Kab. Tuban
+
+        TC
+          Reaktivasi Jalur Kereta Api Tuban (dengan jalur Babat, Tuban, Merakurak, Jenu),
+
+        TC
+          1.000,00
+
+        TC
+          BUMN
+
 
     VI.3
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai
+        TC
+          Kabupaten/Kota
 
-    No Kabupaten/Kota Program/Proyek Sumber Dana
+        TC
+          Program /Proyek
 
-    Investasi
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    dengan jalur double
+      TR
+        TC
+        TC
+        TC
+          dengan jalur double track
 
-    track
+        TC
+        TC
+      TR
+        TC
+          11
 
-    11 Kota Surabaya Double track Pasar 330,00 KPBU
+        TC
+          Kota Surabaya
 
-    Turi Surabaya Kota -
+        TC
+          Double track Pasar Turi Surabaya Kota -Wonokromo
 
-    Wonokromo
+        TC
+          330,00
 
-    12 Kota Surabaya, Pembangunan sistem 40,00 APBD
+        TC
+          KPBU
 
-    Kab. Sidoarjo, Kab. distribusi SPAM
+      TR
+        TC
+          12
 
-    Gresik Regional Umbulan
+        TC
+          Kota Surabaya, Kab. Sidoarjo, Kab. Gresik
 
-    13 Kab. Tuban, Kab. Pengembangan SPAM 875,00 KPBU
+        TC
+          Pembangunan sistem distribusi SPAM Regional Umbulan
 
-    Bojonegoro, Kab. Regional Pantura Kab.
+        TC
+          40,00
 
-    Lamongan Tuban, Kab.
+        TC
+          APBD
 
-    Bojonegoro, Kab.
+      TR
+        TC
+          13
 
-    Lamongan (Sumber air
+        TC
+          Kab. Tuban, Kab. Bojonegoro, Kab. Lamongan
 
-    baku dari Sungai
+        TC
+          Pengembangan SPAM Regional Pantura Kab. Tuban, Kab. Bojonegoro, Kab. Lamongan (Sumber air baku dari Sungai Bengawan Solo)
 
-    Bengawan Solo)
+        TC
+          875,00
 
-    14 Kab. Lamongan, Pengendalian Banjir 1.040,00 APBN
+        TC
+          KPBU
 
-    Kab. Gresik, Kota Kali Lamong
+      TR
+        TC
+          14
 
-    Surabaya
+        TC
+          Kab. Lamongan, Kab. Gresik, Kota Surabaya
 
-    15 Kab. Lamongan, Percepatan 200,00 APBN
+        TC
+          Pengendalian Banjir Kali Lamong
 
-    Kab. Tuban Penyelesaian
+        TC
+          1.040,00
 
-    Pembangunan Jabung
+        TC
+          APBN
 
-    Ring Dike
+      TR
+        TC
+          15
 
-    16 Pengembangan KI SWASTA
+        TC
+          Kab. Lamongan, Kab. Tuban
 
-    Kab. Lamongan 6.550,00
+        TC
+          Percepatan Penyelesaian Pembangunan Jabung Ring Dike
 
-    Brondong - Paciran
+        TC
+          200,00
 
-    17 Pengembangan KI SWASTA
+        TC
+          APBN
 
-    Sidoarjo Timur
+      TR
+        TC
+          16
 
-    Kab. Sidoarjo 4.000,00
+        TC
+          Kab. Lamongan
 
-    (SIERIE dan safe and
+        TC
+          Pengembangan KI Brondong - Paciran
 
-    lock)
+        TC
+          6.550,00
 
-    18 Kab. Jombang Pengembangan RKI SWASTA
+        TC
+          SWASTA
 
-    4.000,00
+      TR
+        TC
+          17
 
-    Jombang
+        TC
+          Kab. Sidoarjo
 
-    19 Pengembangan KI SWASTA
+        TC
+          Pengembangan KI Sidoarjo Timur (SIERIE dan safe and lock)
 
-    Kab. Tuban Tuban (pengembangan 4.000,00
+        TC
+          4.000,00
 
-    KIG)
+        TC
+          SWASTA
 
-    20 Kab. Mojokerto, Pengembangan sarana 55,00 APBN
+      TR
+        TC
+          18
 
-    Kota Mojokerto prasarana situs
+        TC
+          Kab. Jombang
 
-    sejarah Trowulan dan
+        TC
+          Pengembangan RKI Jombang
+
+        TC
+          4.000,00
+
+        TC
+          SWASTA
+
+      TR
+        TC
+          19
+
+        TC
+          Kab. Tuban
+
+        TC
+          Pengembangan KI Tuban (pengembangan KIG)
+
+        TC
+          4.000,00
+
+        TC
+          SWASTA
+
+      TR
+        TC
+          20
+
+        TC
+          Kab. Mojokerto, Kota Mojokerto
+
+        TC
+          Pengembangan sarana prasarana situs sejarah Trowulan dan
+
+        TC
+          55,00
+
+        TC
+          APBN
+
 
     VI.4
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai
+        TC
+          Kabupaten /Kota
 
-    No Kabupaten /Kota Program /Proyek Sumber Dana
+        TC
+          Program/Proyek
 
-    Investasi
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    pengembangan wisata
+      TR
+        TC
+        TC
+        TC
+          pengembangan wisata Perahu Majapahit
 
-    Perahu Majapahit
+        TC
+        TC
+      TR
+        TC
+          21
 
-    21 Kab. Sidoarjo Pengembangan 9.140,00 BUMN
+        TC
+          Kab. Sidoarjo
 
-    Bandara Internasional
+        TC
+          Pengembangan Bandara Internasional Juanda (Terminal 3)
 
-    Juanda (Terminal 3)
+        TC
+          9.140,00
 
-    22 Kab. Sidoarjo Pembangunan Fly 438,00 APBN
+        TC
+          BUMN
 
-    Over Aloha
+      TR
+        TC
+          22
 
-    23 Kab. Sidoarjo Pembangunan 278,00 APBN
+        TC
+          Kab. Sidoarjo
 
-    Frontage Road (FR)
+        TC
+          Pembangunan Fly Over Aloha
 
-    Waru - Gedangan
+        TC
+          438,00
 
-    24 Kab. Sidoarjo Peningkatan Lingkar 108,00 APBN
+        TC
+          APBN
 
-    Timur Sidoarjo
+      TR
+        TC
+          23
 
-    25 Kab. Sidoarjo Pembangunan 83,00 APBN
+        TC
+          Kab. Sidoarjo
 
-    Frontage JL. Akses
+        TC
+          Pembangunan Frontage Road (FR) Waru - Gedangan
 
-    Bandara Juanda
+        TC
+          278,00
 
-    (Sidoarjo)
+        TC
+          APBN
 
-    26 Kab. Sidoarjo Pembangunan PLTSa 1.300,00 KPBU
+      TR
+        TC
+          24
 
-    di Kab. Sidoarjo
+        TC
+          Kab. Sidoarjo
 
-    27 Kab. Sidoarjo Pembangunan Dam 170,00 APBN
+        TC
+          Peningkatan Lingkar Timur Sidoarjo
 
-    (muara laut) Sungai
+        TC
+          108,00
 
-    Sidokare & Pucang
+        TC
+          APBN
 
-    28 Kab. Sidoarjo Pembangunan Dam 140,00 APBN
+      TR
+        TC
+          25
 
-    (muara laut) Sungai
+        TC
+          Kab. Sidoarjo
 
-    Buntung
+        TC
+          Pembangunan Frontage JL. Akses Bandara Juanda (Sidoarjo)
 
-    29 Kab. Sidoarjo Fly Over Gedangan 480,00 APBN
+        TC
+          83,00
 
-    30 Kab. Sidoarjo Pembukaan Akses Tol 200,00 KPBU
+        TC
+          APBN
 
-    ke Pasar Induk Puspa
+      TR
+        TC
+          26
 
-    Agro
+        TC
+          Kab. Sidoarjo
 
-    31 Kab. Mojokerto Pembangunan TPA 15,00 KPBU
+        TC
+          Pembangunan PLTSa di Kab. Sidoarjo
 
-    Regional dan PLTSa di
+        TC
+          1.300,00
 
-    Kab. Mojokerto
+        TC
+          KPBU
 
-    32 Kab. Mojokerto Pembangunan Limbah 250,00 KPBU
+      TR
+        TC
+          27
 
-    B3 di Kab. Mojokerto
+        TC
+          Kab. Sidoarjo
+
+        TC
+          Pembangunan Dam (muara laut) Sungai Sidokare & Pucang
+
+        TC
+          170,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          28
+
+        TC
+          Kab. Sidoarjo
+
+        TC
+          Pembangunan Dam (muara laut) Sungai Buntung
+
+        TC
+          140,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          29
+
+        TC
+          Kab. Sidoarjo
+
+        TC
+          Fly Over Gedangan
+
+        TC
+          480,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          30
+
+        TC
+          Kab. Sidoarjo
+
+        TC
+          Pembukaan Akses Tol ke Pasar Induk Puspa Agro
+
+        TC
+          200,00
+
+        TC
+          KPBU
+
+      TR
+        TC
+          31
+
+        TC
+          Kab. Mojokerto
+
+        TC
+          Pembangunan TPA Regional dan PLTSa di Kab. Mojokerto
+
+        TC
+          15,00
+
+        TC
+          KPBU
+
+      TR
+        TC
+          32
+
+        TC
+          Kab. Mojokerto
+
+        TC
+          Pembangunan Limbah B3 di Kab. Mojokerto
+
+        TC
+          250,00
+
+        TC
+          KPBU
+
 
     VI.5
 
@@ -9321,311 +10861,691 @@ ATTACHMENT Lampiran
 
     VI.6
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai
+        TC
+          Kabupaten/Kota
 
-    No Kabupaten /Kota Program /Proyek Sumber Dana
+        TC
+          Program /Proyek
 
-    Investasi
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    Maduran, Kec.
+      TR
+        TC
+        TC
+        TC
+          Maduran, Kec. Karanggeneng, Kec. Kalitengah, Kec. Turi, Kec. Karangbinangun, Kec. Glagah)
 
-    Karanggeneng, Kec.
+        TC
+        TC
+      TR
+        TC
+          41
 
-    Kalitengah, Kec. Turi,
+        TC
+          Kab. Lamongan
 
-    Kec. Karangbinangun,
+        TC
+          Peningkatan SPAM Brondong
 
-    Kec. Glagah)
+        TC
+          90,00
 
-    41 Kab. Lamongan Peningkatan SPAM 90,00 APBN
+        TC
+          APBN
 
-    Brondong
+      TR
+        TC
+          42
 
-    42 Kab. Lamongan Pembangunan Waduk 847,00 APBN
+        TC
+          Kab. Lamongan
 
-    Pedes Kec. Sambeng
+        TC
+          Pembangunan Waduk Pedes Kec. Sambeng dalam rangka ketahanan pangan dan pengendalian banjir Kali Lamong
 
-    dalam rangka
+        TC
+          847,00
 
-    ketahanan pangan dan
+        TC
+          APBN
 
-    pengendalian banjir
+      TR
+        TC
+          43
 
-    Kali Lamong
+        TC
+          Kab. Gresik, Kab. Lamongan, Kab. Tuban
 
-    43 Kab. Gresik, Kab. Peningkatan Jalan 511,50 KPBU
+        TC
+          Peningkatan Jalan Nasional Kolektor Primer / Daendels (Lohgung (KM 93,175) - BTS. Kota Gresik
 
-    Lamongan, Kab. Nasional Kolektor
+        TC
+          511,50
 
-    Tuban Primer I Daendels
+        TC
+          KPBU
 
-    (Lohgung (KM 93,175)
+      TR
+        TC
+          44
 
-    - BTS. Kota Gresik
+        TC
+          Kab. Lamongan
 
-    44 Kab. Lamongan Peningkatan kapasitas 250,00 APBN
+        TC
+          Peningkatan kapasitas tampungan floodway di Lamongan
 
-    tampungan floodway
+        TC
+          250,00
 
-    di Lamongan
+        TC
+          APBN
 
-    45 Kab. Lamongan Pengembangan 244,00 APBN
+      TR
+        TC
+          45
 
-    Minapolitan Lamongan
+        TC
+          Kab. Lamongan
 
-    (Pemberdayaan
+        TC
+          Pengembangan Minapolitan Lamongan (Pemberdayaan Kelompok Nelayan)
 
-    Kelompok Nelayan)
+        TC
+          244,00
 
-    46 Kab. Bangkalan, Pembangunan ART 3.592,89 BUMN
+        TC
+          APBN
 
-    Kota Surabaya (Autonomous Railrapid
+      TR
+        TC
+          46
 
-    Transit) rute
+        TC
+          Kab. Bangkalan, Kota Surabaya
 
-    Pelabuhan Kamal - Sta
+        TC
+          Pembangunan ART (Autonomous Railrapid Transit) rute Pelabuhan Kamal - Sta Bangkalan Sta Surabaya Pasarturi
 
-    Bangkalan Sta
+        TC
+          3.592,89
 
-    Surabaya Pasarturi
+        TC
+          BUMN
 
-    47 Kab. Bangkalan, Reaktivasi Jalur KA 3.375,00 BUMN
+      TR
+        TC
+          47
 
-    Kab. Sampang, Kab. Kamal Sumenep
+        TC
+          Kab. Bangkalan, Kab. Sampang, Kab. Pamekasan, Kab. Sumenep
 
-    Pamekasan, Kab.
+        TC
+          Reaktivasi Jalur KA Kamal Sumenep
 
-    Sumenep
+        TC
+          3.375,00
 
-    48 Kab. Gresik Pembangunan Jalur 700,00 BUMN
+        TC
+          BUMN
 
-    Kereta Api STA Duduk
+      TR
+        TC
+          48
+
+        TC
+          Kab. Gresik
+
+        TC
+          Pembangunan Jalur Kereta Api STA Duduk
+
+        TC
+          700,00
+
+        TC
+          BUMN
+
 
     VI.7
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai
+        TC
+          Kabupaten /Kota
 
-    No Kabupaten /Kota Program /Proyek Sumber Dana
+        TC
+          Program /Proyek
 
-    Investasi
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    Pelabuhan JIPE
+      TR
+        TC
+        TC
+        TC
+          Pelabuhan JIPE Manyar Gresik
 
-    Manyar Gresik
+        TC
+        TC
+      TR
+        TC
+          49
 
-    49 Kab. Bangkalan Pembangunan 20.899,00 KPBU
+        TC
+          Kab. Bangkalan
 
-    Pelabuhan Tj.
+        TC
+          Pembangunan Pelabuhan Tj. Bulupandan
 
-    Bulupandan
+        TC
+          20.899,00
 
-    50 Kab. Bangkalan Pembangunan Jalan 2.600,00 KPBU
+        TC
+          KPBU
 
-    Tol Menuju Pelabuhan
+      TR
+        TC
+          50
 
-    Tj. Bulupandan
+        TC
+          Kab. Bangkalan
 
-    51 Kab. Bangkalan Pembangunan Jalan 300,00 APBN
+        TC
+          Pembangunan Jalan Tol Menuju Pelabuhan Tj. Bulupandan
 
-    Modung - Sreseh
+        TC
+          2.600,00
 
-    52 Kab. Bangkalan Pembangunan 3.000,00 KPBU
+        TC
+          KPBU
 
-    Indonesia Islamic
+      TR
+        TC
+          51
 
-    Science Park (IISP)
+        TC
+          Kab. Bangkalan
 
-    53 Kab. Bangkalan Madura Industrial 3.000,00 SWASTA
+        TC
+          Pembangunan Jalan Modung - Sreseh
 
-    Seaport City
+        TC
+          300,00
 
-    54 Kab. Bangkalan Pembangunan Industri 1.500,00 SWASTA
+        TC
+          APBN
 
-    Terpadu dengan
+      TR
+        TC
+          52
 
-    Pelabuhan Tj.
+        TC
+          Kab. Bangkalan
 
-    Bulupandan
+        TC
+          Pembangunan Indonesia Islamic Science Park (IISP)
 
-    55 Kota Surabaya Pembangunan Jalur 400,00 BUMN
+        TC
+          3.000,00
 
-    Kereta Api menuju
+        TC
+          KPBU
 
-    Tanjung Perak
+      TR
+        TC
+          53
 
-    56 Kota Surabaya Rencana 3.625,00 BUMN
+        TC
+          Kab. Bangkalan
 
-    Pembangunan Akses
+        TC
+          Madura Industrial Seaport City
 
-    Kereta Api Menuju
+        TC
+          3.000,00
 
-    Pelabuhan Teluk
+        TC
+          SWASTA
 
-    Lamong
+      TR
+        TC
+          54
 
-    57 Kota Surabaya LRT Surabaya 15.366,00 KPBU
+        TC
+          Kab. Bangkalan
 
-    58 Kota Surabaya Pembangunan Fly 1.300,00 APBN
+        TC
+          Pembangunan Industri Terpadu dengan Pelabuhan Tj. Bulupandan
 
-    Over Terminal Teluk
+        TC
+          1.500,00
 
-    Lamong yang
+        TC
+          SWASTA
 
-    terhubung dengan
+      TR
+        TC
+          55
 
-    Jalur Lingkar Luar
+        TC
+          - Kota Surabaya
 
-    Barat (JLLB) Surabaya
+        TC
+          Pembangunan Jalur Kereta Api menuju Tanjung Perak
+
+        TC
+          400,00
+
+        TC
+          BUMN
+
+      TR
+        TC
+          56
+
+        TC
+          Kota Surabaya
+
+        TC
+          Rencana Pembangunan Akses Kereta Api Menuju Pelabuhan Teluk Lamong
+
+        TC
+          3.625,00
+
+        TC
+          BUMN
+
+      TR
+        TC
+          57
+
+        TC
+          Kota Surabaya
+
+        TC
+          LRT Surabaya
+
+        TC
+          15.366,00
+
+        TC
+          KPBU
+
+      TR
+        TC
+          58
+
+        TC
+          Kota Surabaya
+
+        TC
+          Pembangunan Fly Over Terminal Teluk Lamong yang terhubung dengan Jalur Lingkar Luar Barat (JLLB) Surabaya
+
+        TC
+          1.300,00
+
+        TC
+          APBN
+
 
     VI.8
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai
+        TC
+          Kabupaten/Kota
 
-    No Kabupaten /Kota Program/Proyek Sumber Dana
+        TC
+          Program/Proyek
 
-    Investasi
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    59 Kota Surabaya Peningkatan Kualitas 213,00 APBN
+      TR
+        TC
+          59
 
-    Rumah Swadaya MBR
+        TC
+          Kota Surabaya
 
-    di Kota Surabaya
+        TC
+          Peningkatan Kualitas Rumah Swadaya MBR di Kota Surabaya
 
-    60 Kota Surabaya Revitalisasi Peralatan 100,90 APBN
+        TC
+          213,00
 
-    BLK Surabaya
+        TC
+          APBN
 
-    61 Kab. Tuban Pembangunan Jalan 566,28 APBN
+      TR
+        TC
+          60
 
-    Lingkar Tuban
+        TC
+          Kota Surabaya
 
-    62 Kab. Tuban Pembangunan 150,00 KPBU
+        TC
+          Revitalisasi Peralatan BLK Surabaya
 
-    Pelabuhan Tuban
+        TC
+          100,90
 
-    63 Kab. Tuban Pengendalian banjir 845,00 APBN
+        TC
+          APBN
 
-    sungai Bengawan Solo
+      TR
+        TC
+          61
 
-    hilir (Kab. Tuban)
+        TC
+          Kab. Tuban
 
-    64 Kab. Tuban Pembangunan tembok 1.100,00 APBN
+        TC
+          Pembangunan Jalan Lingkar Tuban
 
-    penahan gelombang
+        TC
+          566,28
 
-    laut di wilayah Tuban
+        TC
+          APBN
 
-    - Jenu
+      TR
+        TC
+          62
 
-    65 Kab. Tuban Pembangunan waduk 230,00 APBN
+        TC
+          Kab. Tuban
 
-    Jadi untuk antisipasi
+        TC
+          Pembangunan Pelabuhan Tuban
 
-    banjir kawasan Jenu
+        TC
+          150,00
 
-    dan Tuban kota
+        TC
+          KPBU
 
-    66 Kab. Tuban Revitalisasi Peralatan 100,90 APBN
+      TR
+        TC
+          63
 
-    BLK Tuban
+        TC
+          Kab. Tuban
 
-    67 Kab. Tuban Peningkatan Jumlah 120,00 APBN
+        TC
+          Pengendalian banjir sungai Bengawan Solo hilir (Kab. Tuban)
 
-    kelas di jurusan migas
+        TC
+          845,00
 
-    di SMK 1 Tuban dan
+        TC
+          APBN
 
-    jurusan pendukung
+      TR
+        TC
+          64
 
-    lainnya serta
+        TC
+          Kab. Tuban
 
-    pengadaan alat latih
+        TC
+          Pembangunan tembok penahan gelombang laut di wilayah Tuban - Jenu
 
-    dan infrastruktur
+        TC
+          1.100,00
 
-    68 Kab. Bojonegoro Pembangunan 2.550,00 APBN
+        TC
+          APBN
 
-    Bendung Gerak
+      TR
+        TC
+          65
 
-    Karangnongko
+        TC
+          Kab. Tuban
 
-    69 Kab. Bojonegoro Pengendalian Banjir 60,00 APBN
+        TC
+          Pembangunan waduk Jadi untuk antisipasi banjir kawasan Jenu dan Tuban kota
 
-    Sungai Bengawan Solo
+        TC
+          230,00
 
-    di Kanor
+        TC
+          APBN
+
+      TR
+        TC
+          66
+
+        TC
+          Kab. Tuban
+
+        TC
+          Revitalisasi Peralatan BLK Tuban
+
+        TC
+          100,90
+
+        TC
+          APBN
+
+      TR
+        TC
+          67
+
+        TC
+          Kab. Tuban
+
+        TC
+          Peningkatan Jumlah kelas di jurusan migas di SMK 1 Tuban dan jurusan pendukung lainnya serta pengadaan alat latih dan infrastruktur
+
+        TC
+          120,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          68
+
+        TC
+          Kab. Bojonegoro
+
+        TC
+          Pembangunan Bendung Gerak Karangnongko
+
+        TC
+          2.550,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          69
+
+        TC
+          Kab. Bojonegoro
+
+        TC
+          Pengendalian Banjir Sungai Bengawan Solo di Kanor
+
+        TC
+          60,00
+
+        TC
+          APBN
+
 
     VI.9
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai
+        TC
+          Kabupaten /Kota
 
-    No Kabupaten/Kota Program/Proyek Sumber Dana
+        TC
+          Program/Proyek
 
-    Investasi
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    70 Kab. Bojonegoro Pengembangan SMK 65,50 APBN
+      TR
+        TC
+          70
 
-    Negeri 5 (Migas)
+        TC
+          Kab. Bojonegoro
 
-    Bojonegoro
+        TC
+          Pengembangan SMK Negeri 5 (Migas) Bojonegoro
 
-    71 Kab. Jombang Pembangunan 215,00 APBN
+        TC
+          65,50
 
-    Jembatan Ploso
+        TC
+          APBN
 
-    72 Kota Surabaya Pembangunan Jalan 192,60 APBN
+      TR
+        TC
+          71
 
-    Lingkar Luar Barat
+        TC
+          Kab. Jombang
 
-    Surabaya (OWRR)
+        TC
+          Pembangunan Jembatan Ploso
 
-    73 Se-Kawasan Program Dewi Cemara 100,00 APBN, APBD
+        TC
+          215,00
 
-    Prioritas dan KPBU
+        TC
+          APBN
 
-    Gerbangkertosusila
+      TR
+        TC
+          72
 
-    74 Se-Kawasan Program Agropolitan 66,50 APBN, APBD
+        TC
+          Kota Surabaya
 
-    Prioritas Gerbangkertosusila dan KPBU
+        TC
+          Pembangunan Jalan Lingkar Luar Barat Surabaya (OWRR)
 
-    Gerbangkertosusila
+        TC
+          192,60
 
-    75 Se-Kawasan Program 218,50 APBN, APBD
+        TC
+          APBN
 
-    Prioritas Pengembangan dan KPBU
+      TR
+        TC
+          73
 
-    Gerbangkertosusila Minapolitan
+        TC
+          Se-Kawasan Prioritas Gerbangkertosusila
 
-    Gerbangkertosusila
+        TC
+          Program Dewi Cemara
 
-    76 Kab. Gresik Pengembangan KI 5.000,00 SWASTA
+        TC
+          100,00
 
-    JIIPE Gresik
+        TC
+          APBN, APBD dan KPBU
 
-    77 Kab. Mojokerto Pembangunan 5.000,00 KPBU
+      TR
+        TC
+          74
 
-    Kawasan Ekonomi
+        TC
+          Se-Kawasan Prioritas Gerbangkertosusila
 
-    untuk Pendidikan dan
+        TC
+          Program Agropolitan Gerbangkertosusila
 
-    Kesehatan
+        TC
+          66,50
+
+        TC
+          APBN, APBD dan KPBU
+
+      TR
+        TC
+          75
+
+        TC
+          Se-Kawasan Prioritas Gerbangkertosusila
+
+        TC
+          Program Pengembangan Minapolitan Gerbangkertosusila
+
+        TC
+          218,50
+
+        TC
+          APBN, APBD dan KPBU
+
+      TR
+        TC
+          76
+
+        TC
+          - Kab. Gresik
+
+        TC
+          Pengembangan KI JIIPE Gresik
+
+        TC
+          5.000,00
+
+        TC
+          SWASTA
+
+      TR
+        TC
+          77
+
+        TC
+          Kab. Mojokerto
+
+        TC
+          Pembangunan Kawasan Ekonomi untuk Pendidikan dan Kesehatan
+
+        TC
+          5.000,00
+
+        TC
+          KPBU
+
 
     VI.2 Kawasan Madura dan Kepulauan Sebagai Pendukung Kawasan
 
@@ -9651,181 +11571,444 @@ ATTACHMENT Lampiran
 
     VI.10
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai Sumber
+        TC
+          Kabupaten /Kota
 
-    No Kabupaten/Kota Program/Proyek
+        TC
+          Program/Proyek
 
-    Investasi Dana
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    3 Kab. Sampang, Kab. Pengembangan Kawasan 550,00 SWASTA/
+      TR
+        TC
+          3
 
-    Pamekasan Ekonomi Garam BUMN
+        TC
+          Kab. Sampang, Kab. Pamekasan
 
-    4 Kab. Pamekasan Pembangunan Pabrik Gula 210,00 KPBU
+        TC
+          Pengembangan Kawasan Ekonomi Garam
 
-    beserta Pengembangan
+        TC
+          550,00
 
-    Budidaya Tebu
+        TC
+          SWASTA/ BUMN
 
-    5 Kab. Sampang Pembangunan Jalan 305,00 APBN
+      TR
+        TC
+          4
 
-    Lintas Selatan Madura
+        TC
+          Kab. Pamekasan
 
-    (Ruas Sreseh
+        TC
+          Pembangunan Pabrik Gula beserta Pengembangan Budidaya Tebu
 
-    Pangarengan)
+        TC
+          210,00
 
-    6 Kab. Sampang Pengembangan Pelabuhan 30,00 APBN
+        TC
+          KPBU
 
-    Trunojoyo Sampang
+      TR
+        TC
+          5
 
-    7 Kab. Sampang Normalisasi Waduk 35,00 APBN
+        TC
+          Kab. Sampang
 
-    Klampis
+        TC
+          Pembangunan Jalan Lintas Selatan Madura (Ruas Sreseh Pangarengan)
 
-    8 Kab. Sampang Pembangunan floodway 1.300,00 APBN
+        TC
+          305,00
 
-    Kali Kemuning
+        TC
+          APBN
 
-    9 Kab. Sampang Pengembangan Kawasan 40,00 APBN,
+      TR
+        TC
+          6
 
-    Pariwisata Kepulauan Gili APBD
+        TC
+          Kab. Sampang
 
-    Mandangin dan
+        TC
+          Pengembangan Pelabuhan Trunojoyo Sampang
 
-    KPBU
+        TC
+          30,00
 
-    10 Kab. Sampang Peningkatan Kualitas 10,00 APBN
+        TC
+          APBN
 
-    Pendidikan SDM melalui
+      TR
+        TC
+          7
 
-    Pengembangan SMK dan
+        TC
+          Kab. Sampang
 
-    BLK
+        TC
+          Normalisasi Waduk Klampis
 
-    11 Kab. Sampang Pengembangan RSUD 35,50 KPBU
+        TC
+          35,00
 
-    Ketapang Tahap III
+        TC
+          APBN
 
-    12 Kab. Pamekasan Pengembangan RSUD 295,00 KPBU
+      TR
+        TC
+          8
 
-    Moch. Noer
+        TC
+          Kab. Sampang
 
-    13 Kab. Pamekasan Pengembangan Pelabuhan 150,00 APBN
+        TC
+          Pembangunan floodway Kali Kemuning
 
-    Pasean
+        TC
+          1.300,00
 
-    14 Kab. Pamekasan Pengembangan Pelabuhan 80,00 APBN
+        TC
+          APBN
 
-    Branta
+      TR
+        TC
+          9
 
-    15 Kab. Sumenep Pembangunan Bandara 241,66 APBN
+        TC
+          Kab. Sampang
 
-    Kangean
+        TC
+          Pengembangan Kawasan Pariwisata Kepulauan Gili Mandangin
+
+        TC
+          40,00
+
+        TC
+          APBN, APBD dan KPBU
+
+      TR
+        TC
+          10
+
+        TC
+          Kab. Sampang
+
+        TC
+          Peningkatan Kualitas Pendidikan SDM melalui Pengembangan SMK dan BLK
+
+        TC
+          10,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          11
+
+        TC
+          Kab. Sampang
+
+        TC
+          Pengembangan RSUD Ketapang Tahap III
+
+        TC
+          35,50
+
+        TC
+          KPBU
+
+      TR
+        TC
+          12
+
+        TC
+          Kab. Pamekasan
+
+        TC
+          Pengembangan RSUD Moch. Noer
+
+        TC
+          295,00
+
+        TC
+          KPBU
+
+      TR
+        TC
+          13
+
+        TC
+          Kab. Pamekasan
+
+        TC
+          Pengembangan Pelabuhan Pasean
+
+        TC
+          150,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          14
+
+        TC
+          Kab. Pamekasan
+
+        TC
+          Pengembangan Pelabuhan Branta
+
+        TC
+          80,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          15
+
+        TC
+          Kab. Sumenep
+
+        TC
+          Pembangunan Bandara Kangean
+
+        TC
+          241,66
+
+        TC
+          APBN
+
 
     VI.11
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai Sumber
+        TC
+          Kabupaten/Kota
 
-    No Kabupaten /Kota Program /Proyek
+        TC
+          Program /Proyek
 
-    Investasi Dana
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    16 Kab. Sumenep Pengadaan Kapal Cepat 50,00 APBN
+      TR
+        TC
+          16
 
-    antar Pulau
+        TC
+          Kab. Sumenep
 
-    17 Kab. Sumenep Pengembangan Pelabuhan 210,00 APBN
+        TC
+          Pengadaan Kapal Cepat antar Pulau
 
-    Kangean
+        TC
+          50,00
 
-    18 Kab. Sumenep Pengembangan Pelabuhan 170,00 APBN
+        TC
+          APBN
 
-    Pagerungan
+      TR
+        TC
+          17
 
-    19 Kab. Sumenep Pengembangan Pelabuhan 170,00 APBN
+        TC
+          Kab. Sumenep
 
-    Masalembu
+        TC
+          Pengembangan Pelabuhan Kangean
 
-    20 Kab. Sumenep Pengembangan Pelabuhan 170,00 APBN
+        TC
+          210,00
 
-    Raas
+        TC
+          APBN
 
-    21 Kab. Sumenep Peningkatan Kapasitas 150,00 KPBU
+      TR
+        TC
+          18
 
-    Pelabuhan Kalianget
+        TC
+          Kab. Sumenep
 
-    22 Kab. Sumenep, Kab. Pembangunan SPAM 750,00 KPBU
+        TC
+          Pengembangan Pelabuhan Pagerungan
 
-    Pamekasan, Kab. Regional Lintas Madura
+        TC
+          170,00
 
-    Bangkalan, Kab. Bangkalan, Sampang,
+        TC
+          APBN
 
-    Sampang Pamekasan, Sumenep
+      TR
+        TC
+          19
 
-    (Sumber air baku dari:
+        TC
+          Kab. Sumenep
 
-    Mata Air Klebetan, Sungai
+        TC
+          Pengembangan Pelabuhan Masalembu
 
-    Budur, Waduk Nipah,
+        TC
+          170,00
 
-    Waduk Klampis, Waduk
+        TC
+          APBN
 
-    Blega, Sungai Pasean,
+      TR
+        TC
+          20
 
-    Sungai Pasongsongan,
+        TC
+          Kab. Sumenep
 
-    Sungai Semajid dan
+        TC{rowspan 2}
+          Pengembangan Pelabuhan Raas Peningkatan Kapasitas Pelabuhan Kalianget
 
-    Sungai Pragaan)
+        TC
+          170,00
 
-    23 Kab. Sumenep Pengembangan Industri 173,00 SWASTA/
+        TC
+          APBN
 
-    Garam Sumenep BUMN
+      TR
+        TC
+          21
 
-    24 Se-Kawasan Program Dewi Cemara 200,00 APBN,
+        TC
+          Kab. Sumenep
 
-    Pendukung Madura APBD
+        TC
+          150,00
 
-    dan Kepulauan dan
+        TC
+          KPBU
 
-    KPBU
+      TR
+        TC
+          22
 
-    25 Se-Kawasan Program Agropolitan 140,00 APBN,
+        TC
+          Kab. Sumenep, Kab. Pamekasan, Kab. Bangkalan, Kab. Sampang
 
-    Pendukung Madura Madura dan Kepulauan APBD
+        TC
+          Pembangunan SPAM Regional Lintas Madura Bangkalan, Sampang, Pamekasan, Sumenep (Sumber air baku dari: Mata Air Klebetan, Sungai Budur, Waduk Nipah, Waduk Klampis, Waduk Blega, Sungai Pasean, Sungai Pasongsongan, Sungai Semajid dan Sungai Pragaan)
 
-    dan Kepulauan dan
+        TC
+          750,00
 
-    KPBU
+        TC
+          KPBU
+
+      TR
+        TC
+          23
+
+        TC
+          Kab. Sumenep
+
+        TC
+          Pengembangan Industri Garam Sumenep
+
+        TC
+          173,00
+
+        TC
+          SWASTA/ BUMN
+
+      TR
+        TC
+          24
+
+        TC
+          Se-Kawasan Pendukung Madura dan Kepulauan
+
+        TC
+          Program Dewi Cemara
+
+        TC
+          200,00
+
+        TC
+          APBN, APBD dan KPBU
+
+      TR
+        TC
+          25
+
+        TC
+          Se-Kawasan Pendukung Madura dan Kepulauan
+
+        TC
+          Program Agropolitan Madura dan Kepulauan
+
+        TC
+          140,00
+
+        TC
+          APBN, APBD dan KPBU
+
 
     VI.12
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai Sumber
+        TC
+          Kabupaten /Kota
 
-    No Kabupaten/Kota Program/Proyek
+        TC
+          Program /Proyek
 
-    Investasi Dana
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    26 Se-Kawasan Program Pengembangan 728,00 APBN,
+      TR
+        TC
+          26
 
-    Pendukung Madura Minapolitan Madura dan APBD
+        TC
+          Se-Kawasan Pendukung Madura dan Kepulauan
 
-    dan Kepulauan Kepulauan dan
+        TC
+          Program Pengembangan Minapolitan Madura dan Kepulauan
 
-    KPBU
+        TC
+          728,00
+
+        TC
+          APBN, APBD dan KPBU
+
 
     VI.3 Kawasan Prioritas Bromo-Tengger-Semeru
 
@@ -9889,319 +12072,699 @@ ATTACHMENT Lampiran
 
     VI.13
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai Sumber
+        TC
+          Kabupaten /Kota
 
-    No Kabupaten /Kota Program /Proyek
+        TC
+          Program /Proyek
 
-    Investasi Dana
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    10 Malang, Penguatan wisata di 570,00 APBN
+      TR
+        TC
+          10
 
-    Probolinggo, Taman Nasional Bromo
+        TC
+          Malang, Probolinggo, Pasuruan, Lumajang
 
-    Pasuruan, Lumajang Tengger Semeru (proyek
+        TC
+          Penguatan wisata di Taman Nasional Bromo Tengger Semeru (proyek KSPN Peningkatan fasilitas BTS)
 
-    KSPN Peningkatan
+        TC
+          570,00
 
-    fasilitas BTS)
+        TC
+          APBN
 
-    11 Kab. Malang Pembangunan Jalan Tol 5.760,00 KPBU
+      TR
+        TC
+          11
 
-    Malang - Kepanjen
+        TC
+          Kab. Malang
 
-    12 Kab. Malang Pelebaran jalan pada exit 56,25 KPBU
+        TC
+          Pembangunan Jalan Tol Malang - Kepanjen
 
-    tol seksi 5 Pandaan
+        TC
+          5.760,00
 
-    Malang
+        TC
+          KPBU
 
-    13 Kab. Malang Pembangunan Fly 190,00 BUMN
+      TR
+        TC
+          12
 
-    Over/Underpass
+        TC
+          Kab. Malang
 
-    Perlintasan Sebidang
+        TC
+          Pelebaran jalan pada exit tol seksi 5 Pandaan Malang
 
-    Karanglo
+        TC
+          56,25
 
-    14 Kab. Malang Peningkatan Jalan Akses 300,00 APBN
+        TC
+          KPBU
 
-    TNBTS "Taman Nasional
+      TR
+        TC
+          13
 
-    Bromo Tengger Semeru"
+        TC
+          Kab. Malang
 
-    ke Malang Bagian Selatan
+        TC
+          Pembangunan Fly Over/Underpass Perlintasan Sebidang Karanglo
 
-    (Kepanjen - JLS)
+        TC
+          190,00
 
-    15 Kab. Malang Pelebaran Ruas Turen - 814,69 APBN
+        TC
+          BUMN
 
-    Batas Kab. Lumajang
+      TR
+        TC
+          14
 
-    Kota Lumajang
+        TC
+          Kab. Malang
 
-    16 Kab. Malang Jalan Akses Langsung 132,24 APBN
+        TC
+          Peningkatan Jalan Akses TNBTS "Taman Nasional Bromo Tengger Semeru" ke Malang Bagian Selatan (Kepanjen - JLS)
 
-    TNBTS "Taman Nasional
+        TC
+          300,00
 
-    Bromo Tengger Semeru")
+        TC
+          APBN
 
-    Pakis - Tumpang (Akses
+      TR
+        TC
+          15
 
-    Bandara ABD Saleh)
+        TC
+          Kab. Malang
 
-    (Tahap 1/2)
+        TC
+          Pelebaran Ruas Turen Batas Kab. Lumajang Kota Lumajang
 
-    17 Kab. Malang Jalan Akses Langsung 110,59 APBN
+        TC
+          814,69
 
-    TNBTS "Taman Nasional
+        TC
+          APBN
 
-    Bromo Tengger Semeru")
+      TR
+        TC
+          16
 
-    Jalan Lingkar Jeru - Candi
+        TC
+          Kab. Malang
 
-    Jago (Tumpang)
+        TC
+          Jalan Akses Langsung TNBTS "Taman Nasional Bromo Tengger Semeru") Pakis - Tumpang (Akses Bandara ABD Saleh) (Tahap 1/2)
 
-    (Pembangunan Struktur
+        TC
+          132,24
 
-    Jalan Baru) (Tahap 1/2)
+        TC
+          APBN
 
-    18 Kab. Malang Jalan Akses Langsung 104,30 APBN
+      TR
+        TC
+          17
 
-    TNBTS "Taman Nasional
+        TC
+          Kab. Malang
 
-    Bromo Tengger Semeru")
+        TC
+          Jalan Akses Langsung TNBTS "Taman Nasional Bromo Tengger Semeru") Jalan Lingkar Jeru - Candi Jago (Tumpang) (Pembangunan Struktur Jalan Baru) (Tahap 1/2)
+
+        TC
+          110,59
+
+        TC
+          APBN
+
+      TR
+        TC
+          18
+
+        TC
+          Kab. Malang
+
+        TC
+          Jalan Akses Langsung TNBTS "Taman Nasional Bromo Tengger Semeru")
+
+        TC
+          104,30
+
+        TC
+          APBN
+
 
     VI.14
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai Sumber
+        TC
+          Kabupaten /Kota
 
-    No Kabupaten /Kota Program/Proyek
+        TC
+          Program /Proyek
 
-    Investasi Dana
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    Wringinanom - Jemplang
+      TR
+        TC
+        TC
+        TC
+          Wringinanom - Jemplang (Tahap 1/2)
 
-    (Tahap 1/2)
+        TC
+        TC
+      TR
+        TC
+          19
 
-    19 Kab. Malang Internasionalisasi Bandara 200,00 APBN
+        TC
+          Kab. Malang
 
-    Abdulrachman Saleh
+        TC
+          Internasionalisasi Bandara Abdulrachman Saleh
 
-    20 Kab. Malang SPAM Regional Malang 650,00 KPBU
+        TC
+          200,00
 
-    Raya kapasitas Kab.
+        TC
+          APBN
 
-    Malang, Kota Malang, Kota
+      TR
+        TC
+          20
 
-    Batu (Sumber air baku
+        TC
+          Kab. Malang
 
-    dari: Mata air Ngepoh,
+        TC
+          SPAM Regional Malang Raya kapasitas Kab. Malang, Kota Malang, Kota Batu (Sumber air baku dari: Mata air Ngepoh, mata air Wendit, mata air Banyuning, mata air Ngesong, mata air Gemulo dan waduk Karangkates)
 
-    mata air Wendit, mata air
+        TC
+          650,00
 
-    Banyuning, mata air
+        TC
+          KPBU
 
-    Ngesong, mata air Gemulo
+      TR
+        TC
+          21
 
-    dan waduk Karangkates)
+        TC
+          Kab. Malang
 
-    21 Kab. Malang Pengembangan Bromo 450,00 KPBU
+        TC
+          Pengembangan Bromo Vulcania Park
 
-    Vulcania Park
+        TC
+          450,00
 
-    22 Kab. Malang Penataan Prasarana 80,00 APBN
+        TC
+          KPBU
 
-    Terrace Tematik
+      TR
+        TC
+          22
 
-    23 Kab. Malang Pembangunan SMK 50,00 APBN
+        TC
+          Kab. Malang
 
-    Teknologi (Science Techno
+        TC
+          Penataan Prasarana Terrace Tematik
 
-    Park)
+        TC
+          80,00
 
-    24 Kab. Malang Revitalisasi Peralatan BLK 100,90 APBN
+        TC
+          APBN
 
-    Singosari
+      TR
+        TC
+          23
 
-    25 Kab. Malang Penetapan KEK Pariwisata 4.000,00 SWASTA
+        TC
+          - Kab. Malang
 
-    Singhasari
+        TC
+          Pembangunan SMK Teknologi (Science Techno Park)
 
-    26 Kab. Lumajang Pembangunan Tanggul di 175,00 APBN
+        TC
+          50,00
 
-    Sungai Jatiroto
+        TC
+          APBN
 
-    27 Kab. Lumajang Pengembangan 23,00 APBN,
+      TR
+        TC
+          24
 
-    Agropolitan Senduro APBD
+        TC
+          Kab. Malang
 
-    Candipuro - Pasrujambe - dan
+        TC
+          Revitalisasi Peralatan BLK Singosari
 
-    Gucialit KPBU
+        TC
+          100,90
 
-    28 Kab. Lumajang Pengembangan Kawasan 71,00 APBN,
+        TC
+          APBN
 
-    Pariwisata Senduro APBD
+      TR
+        TC
+          25
 
-    Candipuro dan
+        TC
+          Kab. Malang
 
-    KPBU
+        TC
+          Penetapan KEK Pariwisata Singhasari
+
+        TC
+          4.000,00
+
+        TC
+          SWASTA
+
+      TR
+        TC
+          26
+
+        TC
+          Kab. Lumajang
+
+        TC
+          Pembangunan Tanggul di Sungai Jatiroto
+
+        TC
+          175,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          27
+
+        TC
+          Kab. Lumajang
+
+        TC
+          Pengembangan Agropolitan Senduro Candipuro - Pasrujambe -Gucialit
+
+        TC
+          23,00
+
+        TC
+          APBN, APBD dan KPBU
+
+      TR
+        TC
+          28
+
+        TC
+          Kab. Lumajang
+
+        TC
+          Pengembangan Kawasan Pariwisata Senduro Candipuro
+
+        TC
+          71,00
+
+        TC
+          APBN, APBD dan KPBU
+
 
     VI.15
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai Sumber
+        TC
+          Kabupaten /Kota
 
-    No Kabupaten/Kota Program /Proyek
+        TC
+          Program/Proyek
 
-    Investasi Dana
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    29 Kab. Probolinggo Pelebaran jalan Lawean - 139,39 APBN
+      TR
+        TC
+          29
 
-    Sukapura (18,91 KM)
+        TC
+          Kab. Probolinggo
 
-    30 Kab. Kota Pembangunan SPAM 240,00 KPBU
+        TC
+          Pelebaran jalan Lawean -Sukapura (18,91 KM)
 
-    Probolinggo Kab. Regional Probolinggo
+        TC
+          139,39
 
-    Lumajang Lumajang
+        TC
+          APBN
 
-    31 Kab. Probolinggo Pembangunan TPA 200,00 KPBU
+      TR
+        TC
+          30
 
-    Regional Kab/Kota
+        TC
+          Kab. Kota Probolinggo Kab. Lumajang
 
-    Probolinggo
+        TC
+          Pembangunan SPAM Regional Probolinggo Lumajang
 
-    32 Kab. Probolinggo Pengembangan Kawasan 10,00 APBN,
+        TC
+          240,00
 
-    Pariwisata Air Terjun APBD
+        TC
+          KPBU
 
-    Madakaripura dan
+      TR
+        TC
+          31
 
-    KPBU
+        TC
+          Kab. Probolinggo
 
-    33 Kab. Probolinggo Pengembangan Kereta 350,00 SWASTA
+        TC
+          Pembangunan TPA Regional Kab/Kota Probolinggo
 
-    Gantung Puncak
+        TC
+          200,00
 
-    Pananjakan Kawah
+        TC
+          KPBU
 
-    Bromo
+      TR
+        TC
+          32
 
-    34 Kab. Probolinggo Pembangunan Gedung 50,00 APBN
+        TC
+          Kab. Probolinggo
 
-    dan Kantor BLK, Peralatan
+        TC
+          Pengembangan Kawasan Pariwisata Air Terjun Madakaripura
 
-    Praktik dan Vokasi BLK
+        TC
+          10,00
 
-    35 Kab. Pasuruan Pembuatan Sudetan dan 211,90 APBN
+        TC
+          APBN, APBD dan KPBU
 
-    Normalisasi Kali Welang
+      TR
+        TC
+          33
 
-    36 Kab. Pasuruan Longe strorage berjenjang 135,00 APBN
+        TC
+          Kab. Probolinggo
 
-    di hulu sungai Welang
+        TC
+          Pengembangan Kereta Gantung Puncak Pananjakan Kawah Bromo
 
-    37 Kab. Pasuruan Penataan dan 75,00 APBN,
+        TC
+          350,00
 
-    Pengembangan Kawasan APBD
+        TC
+          SWASTA
 
-    Minapolitan dan
+      TR
+        TC
+          34
 
-    KPBU
+        TC
+          Kab. Probolinggo
 
-    38 Kab. Pasuruan Penataan dan 140,00 APBN
+        TC
+          Pembangunan Gedung dan Kantor BLK, Peralatan Praktik dan Vokasi BLK
 
-    pengembangan wisata
+        TC
+          50,00
 
-    edukasi peternakan
+        TC
+          APBN
 
-    Purwosari dan Penataan
+      TR
+        TC
+          35
 
-    Kawasan Pusat Pelayanan
+        TC
+          Kab. Pasuruan
 
-    Peternakan (UPA)
+        TC
+          Pembuatan Sudetan dan Normalisasi Kali Welang
 
-    39 Kab. Pasuruan Pengembangan Taman 200,00 APBN
+        TC
+          211,90
 
-    Candra Wilwatikta
+        TC
+          APBN
+
+      TR
+        TC
+          36
+
+        TC
+          Kab. Pasuruan
+
+        TC
+          Longe strorage berjenjang di hulu sungai Welang
+
+        TC
+          135,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          37
+
+        TC
+          Kab. Pasuruan
+
+        TC
+          Penataan dan Pengembangan Kawasan Minapolitan
+
+        TC
+          75,00
+
+        TC
+          APBN, APBD dan KPBU
+
+      TR
+        TC
+          38
+
+        TC
+          Kab. Pasuruan
+
+        TC
+          Penataan dan pengembangan wisata edukasi peternakan Purwosari dan Penataan Kawasan Pusat Pelayanan Peternakan (UPA)
+
+        TC
+          140,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          39
+
+        TC
+          Kab. Pasuruan
+
+        TC
+          Pengembangan Taman Candra Wilwatikta
+
+        TC
+          200,00
+
+        TC
+          APBN
+
 
     VI.16
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai Sumber
+        TC
+          Kabupaten/Kota
 
-    No Kabupaten/Kota Program /Proyek
+        TC
+          Program /Proyek
 
-    Investasi Dana
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    40 Kota Probolinggo Pengembangan Pelabuhan 1.250,00 KPBU
+      TR
+        TC
+          40
 
-    Probolinggo
+        TC
+          Kota Probolinggo
 
-    (pembangunan dermaga III
+        TC
+          Pengembangan Pelabuhan Probolinggo (pembangunan dermaga III dan IV, pengembangan kompleks pergudangan serta pariwisata)
 
-    dan IV, pengembangan
+        TC
+          1.250,00
 
-    kompleks pergudangan
+        TC
+          KPBU
 
-    serta pariwisata)
+      TR
+        TC
+          41
 
-    41 Kota Probolinggo Pembangunan /reaktivasi 600,00 BUMN
+        TC
+          Kota Probolinggo
 
-    jalur kereta api menuju
+        TC
+          Pembangunan /reaktivasi jalur kereta api menuju Pelabuhan Probolinggo
 
-    Pelabuhan Probolinggo
+        TC
+          600,00
 
-    42 Kota Probolinggo Pengembangan RSUD 195,00 KPBU
+        TC
+          BUMN
 
-    Probolinggo
+      TR
+        TC
+          42
 
-    43 Kota Batu Pembangunan Kereta SWASTA
+        TC
+          Kota Probolinggo
 
-    Gantung 300,00
+        TC
+          Pengembangan RSUD Probolinggo
 
-    44 Se-Kawasan Program Dewi Cemara 100,00 APBN,
+        TC
+          195,00
 
-    Prioritas Bromo-APBD
+        TC
+          KPBU
 
-    Tengger-Semeru dan
+      TR
+        TC
+          43
 
-    KPBU
+        TC
+          Kota Batu
 
-    45 Se-Kawasan Program Agropolitan 535,00 APBN,
+        TC
+          Pembangunan Kereta Gantung
 
-    Prioritas Bromo-Bromo-Tengger-Semeru APBD
+        TC
+          300,00
 
-    Tengger-Semeru dan
+        TC
+          SWASTA
 
-    KPBU
+      TR
+        TC
+          44
 
-    46 Se-Kawasan Program Pengembangan 105,00 APBN,
+        TC
+          Se-Kawasan Prioritas Bromo-Tengger-Semeru
 
-    Prioritas Bromo-Minapolitan Bromo-APBD
+        TC
+          Program Dewi Cemara
 
-    Tengger-Semeru Tengger-Semeru dan
+        TC
+          100,00
 
-    KPBU
+        TC
+          APBN, APBD dan KPBU
 
-    47 Kota Batu Pembangunan Pasar 200,00 APBN
+      TR
+        TC
+          45
 
-    Induk Kota Batu
+        TC
+          Se-Kawasan Prioritas Bromo-Tengger-Semeru
+
+        TC
+          Program Agropolitan Bromo-Tengger-Semeru
+
+        TC
+          535,00
+
+        TC
+          APBN, APBD dan KPBU
+
+      TR
+        TC
+          46 -
+
+        TC
+          Se-Kawasan Prioritas Bromo-Tengger-Semeru
+
+        TC
+          Program Pengembangan Minapolitan Bromo-Tengger-Semeru
+
+        TC
+          105,00
+
+        TC
+          APBN, APBD dan KPBU
+
+      TR
+        TC
+          47
+
+        TC
+          Kota Batu
+
+        TC
+          Pembangunan Pasar Induk Kota Batu
+
+        TC
+          200,00
+
+        TC
+          APBN
+
 
     VI.17
 
@@ -10209,179 +12772,444 @@ ATTACHMENT Lampiran
 
     Semeru
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai Sumber
+        TC
+          Kabupaten/Kota
 
-    No Kabupaten/Kota Program /Proyek
+        TC
+          Program/Proyek
 
-    Investasi Dana
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    1 Kab. Bondowoso, Peningkatan fasilitas 350,00 KPBU
+      TR
+        TC
+          1
 
-    Kab. Banyuwangi wisata Kawah Blue Fire
+        TC
+          Kab. Bondowoso, Kab. Banyuwangi
 
-    (cable car)
+        TC
+          Peningkatan fasilitas wisata Kawah Blue Fire (cable car)
 
-    2 Kab. Bondowoso, Pengembangan Kopi 77,00 SWASTA
+        TC
+          350,00
 
-    Kab. Situbondo, Arabika dan Sarana
+        TC
+          KPBU
 
-    Kab. Jember Pengolahan kopi
+      TR
+        TC
+          2
 
-    3 Kab. Bondowoso, Pembangkit Listrik 12.000,00 BUMN
+        TC
+          Kab. Bondowoso, Kab. Situbondo, Kab. Jember
 
-    Kab. Banyuwangi Geothermal Ijen
+        TC
+          Pengembangan Kopi Arabika dan Sarana Pengolahan kopi
 
-    4 Kab. Banyuwangi, Pelebaran dan 550,00 APBN
+        TC
+          77,00
 
-    Kab. Jember pembangunan jalan
+        TC
+          SWASTA
 
-    nasional dari Rogojampi
+      TR
+        TC
+          3
 
-    sampai Jember
+        TC
+          Kab. Bondowoso, Kab. Banyuwangi
 
-    5 Kab. Banyuwangi, Pelebaran Jalan Nasional 583,52 APBN
+        TC
+          Pembangkit Listrik Geothermal Ijen
 
-    Kab. Situbondo BTS. Kota Situbondo -
+        TC
+          12.000,00
 
-    Ketapang
+        TC
+          BUMN
 
-    6 Kab. Jember Pembangunan Tanggul 250,00 APBN
+      TR
+        TC
+          4
 
-    Sungai Tanggul
+        TC
+          Kab. Banyuwangi, Kab. Jember
 
-    7 Kab. Jember Agrowisata Gunung 10,00 APBN,
+        TC
+          Pelebaran dan pembangunan jalan nasional dari Rogojampi sampai Jember
 
-    Gambir Sumberbaru APBD
+        TC
+          550,00
 
-    dan
+        TC
+          APBN
 
-    KPBU
+      TR
+        TC
+          5
 
-    8 Kab. Banyuwangi Pembangunan jalan dari 300,00 APBN
+        TC
+          Kab. Banyuwangi, Kab. Situbondo
 
-    exit Tol Probowangi ke
+        TC
+          Pelebaran Jalan Nasional BTS. Kota Situbondo -Ketapang
 
-    Bandara Banyuwangi
+        TC
+          583,52
 
-    9 Kab. Banyuwangi Pengembangan Pelabuhan 100,00 BUMN
+        TC
+          APBN
 
-    Ketapang Banyuwangi
+      TR
+        TC
+          6
 
-    10 Kab. Banyuwangi Peningkatan Fasilitas 10,00 APBN
+        TC
+          Kab. Jember
 
-    Wisata Pantai Sukamade
+        TC
+          Pembangunan Tanggul Sungai Tanggul
 
-    11 Kab. Banyuwangi Pengembangan Eduwisata 10,00 APBN
+        TC
+          250,00
 
-    Alas Purwo, Meru Betiri
+        TC
+          APBN
 
-    12 Kab. Banyuwangi Rencana Pengembangan 700,00 KPBU
+      TR
+        TC
+          7
 
-    Pariwisata dan Marina
+        TC
+          Kab. Jember
+
+        TC
+          Agrowisata Gunung Gambir Sumberbaru
+
+        TC
+          10,00
+
+        TC
+          APBN, APBD dan KPBU
+
+      TR
+        TC
+          8
+
+        TC
+          Kab. Banyuwangi
+
+        TC
+          Pembangunan jalan dari exit Tol Probowangi ke Bandara Banyuwangi
+
+        TC
+          300,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          9
+
+        TC
+          Kab. Banyuwangi
+
+        TC
+          Pengembangan Pelabuhan Ketapang Banyuwangi
+
+        TC
+          100,00
+
+        TC
+          BUMN
+
+      TR
+        TC
+          10
+
+        TC
+          Kab. Banyuwangi
+
+        TC
+          Peningkatan Fasilitas Wisata Pantai Sukamade
+
+        TC
+          10,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          11
+
+        TC
+          Kab. Banyuwangi
+
+        TC
+          Pengembangan Eduwisata Alas Purwo, Meru Betiri
+
+        TC
+          10,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          12
+
+        TC
+          Kab. Banyuwangi
+
+        TC
+          Rencana Pengembangan Pariwisata dan Marina
+
+        TC
+          700,00
+
+        TC
+          KPBU
+
 
     VI.18
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai Sumber
+        TC
+          Kabupaten /Kota
 
-    No Kabupaten /Kota Program/Proyek
+        TC
+          Program/Proyek
 
-    Investasi Dana
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    13 Kab. Banyuwangi Fasilitasi Pengembangan 4.068,00 SWASTA
+      TR
+        TC
+          13
 
-    Kawasan Industri
+        TC
+          Kab. Banyuwangi
 
-    Banyuwangi (Wongsorejo)
+        TC
+          Fasilitasi Pengembangan Kawasan Industri Banyuwangi (Wongsorejo)
 
-    14 Kab. Banyuwangi Pembangunan Workshop 14.500,00 BUMN
+        TC
+          4.068,00
 
-    PT INKA di Banyuwangi
+        TC
+          SWASTA
 
-    (Usulan INKA)
+      TR
+        TC
+          14
 
-    15 Kab. Bondowoso Pembangunan Sistem 50,00 KPBU
+        TC
+          Kab. Banyuwangi
 
-    Penyediaan Air Minum
+        TC{rowspan 2}
+          Pembangunan Workshop PT INKA di Banyuwangi (Usulan INKA) Pembangunan Sistem Penyediaan Air Minum Regional Jember Bondowoso
 
-    Regional Jember
+        TC
+          14.500,00
 
-    Bondowoso
+        TC
+          BUMN
 
-    16 Kab. Bondowoso Pembangunan Pariwisata 348,00 KPBU
+      TR
+        TC
+          15
 
-    Geopark Ijen Bondowoso
+        TC
+          Kab. Bondowoso
 
-    17 Kab. Bondowoso Pengembangan Industri 950,00 KPBU
+        TC
+          50,00
 
-    Gula Bondowoso
+        TC
+          KPBU
 
-    18 Kab. Situbondo Jalan Akses exit Tol 40,00 APBN
+      TR
+        TC
+          16
 
-    Probowangi Ke Pintu
+        TC
+          Kab. Bondowoso
 
-    Gerbang Pelabuhan
+        TC
+          Pembangunan Pariwisata Geopark Ijen Bondowoso
 
-    Jangkar
+        TC
+          348,00
 
-    19 Kab. Situbondo Pembangunan jalur KA 500,00 BUMN
+        TC
+          KPBU
 
-    menuju Pelabuhan
+      TR
+        TC
+          17
 
-    Panarukan
+        TC
+          Kab. Bondowoso
 
-    20 Kab. Situbondo Pelayanan Long Distance 400,00 BUMN
+        TC
+          Pengembangan Industri Gula Bondowoso
 
-    Ferry Jangkar - Lembar -
+        TC
+          950,00
 
-    NTT
+        TC
+          KPBU
 
-    21 Kab. Situbondo Pengembangan pariwisata 50,00 APBN
+      TR
+        TC
+          18
 
-    kampung kerapu
+        TC
+          Kab. Situbondo
 
-    22 Se-Kawasan Program Dewi Cemara 200,00 APBN,
+        TC
+          Jalan Akses exit Tol Probowangi Ke Pintu Gerbang Pelabuhan Jangkar
 
-    Pendukung APBD
+        TC
+          40,00
 
-    Selingkar Ijen dan
+        TC
+          APBN
 
-    KPBU
+      TR
+        TC
+          19
 
-    23 Se-Kawasan Program Agropolitan 245,00 APBN,
+        TC
+          Kab. Situbondo
 
-    Pendukung Selingkar Ijen APBD
+        TC
+          Pembangunan jalur KA menuju Pelabuhan Panarukan
 
-    Selingkar Ijen dan
+        TC
+          500,00
 
-    KPBU
+        TC
+          BUMN
+
+      TR
+        TC
+          20
+
+        TC
+          Kab. Situbondo
+
+        TC
+          Pelayanan Long Distance Ferry Jangkar - Lembar -NTT
+
+        TC
+          400,00
+
+        TC
+          BUMN
+
+      TR
+        TC
+          21
+
+        TC
+          Kab. Situbondo
+
+        TC
+          Pengembangan pariwisata kampung kerapu
+
+        TC
+          50,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          22
+
+        TC
+          Se-Kawasan Pendukung Selingkar Ijen
+
+        TC
+          Program Dewi Cemara
+
+        TC
+          200,00
+
+        TC
+          APBN, APBD dan KPBU
+
+      TR
+        TC
+          23
+
+        TC
+          Se-Kawasan Pendukung Selingkar Ijen
+
+        TC
+          Program Agropolitan Selingkar Ijen
+
+        TC
+          245,00
+
+        TC
+          APBN, APBD dan KPBU
+
 
     VI.19
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai Sumber
+        TC
+          Kabupaten /Kota
 
-    No Kabupaten /Kota Program/Proyek
+        TC
+          Program /Proyek
 
-    Investasi Dana
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    24 Se-Kawasan Program Pengembangan 145,00 APBN,
+      TR
+        TC
+          24
 
-    Pendukung Minapolitan Selingkar Ijen APBD
+        TC
+          Se-Kawasan Pendukung Selingkar Ijen
 
-    Selingkar Ijen dan
+        TC
+          Program Pengembangan Minapolitan Selingkar Ijen
 
-    KPBU
+        TC
+          145,00
+
+        TC
+          APBN, APBD dan KPBU
+
 
     VI.5 Kawasan Prioritas Selingkar Wilis dan Lintas Selatan
 
@@ -10455,293 +13283,704 @@ ATTACHMENT Lampiran
 
     VI.20
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai Sumber
+        TC
+          Kabupaten/Kota
 
-    No Kabupaten/Kota Program /Proyek
+        TC
+          Program /Proyek
 
-    Investasi Dana
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    Ponorogo, Kab.
+      TR
+        TC
+        TC
+          Ponorogo, Kab. Madiun
 
-    Madiun
+        TC
+        TC
+        TC
+      TR
+        TC
+          7
 
-    7 Kab. Ponorogo, Pengembangan Kakao, 88,70 KPBU
+        TC
+          Kab. Ponorogo, Kab. Madiun, Kab. Pacitan, Kab. Tulungagung, Kab. Trenggalek
 
-    Kab. Madiun, Kab. Sarana Pengolahan Kakao
+        TC
+          Pengembangan Kakao, Sarana Pengolahan Kakao dan Kopi Arabika serta Sarana Pengolahan Kopi
 
-    Pacitan, Kab. dan Kopi Arabika serta
+        TC
+          88,70
 
-    Tulungagung, Kab. Sarana Pengolahan Kopi
+        TC
+          KPBU
 
-    Trenggalek
+      TR
+        TC
+          8
 
-    8 Kab. Tulungagung Pengembangan Gugus 10,00 APBN
+        TC
+          Kab. Tulungagung
 
-    Wisata Sendang
+        TC
+          Pengembangan Gugus Wisata Sendang
 
-    9 Kab. Tulungagung Pembangunan Kawasan 14,00 APBN
+        TC
+          10,00
 
-    Wisata Pesanggrahan
+        TC
+          APBN
 
-    Argowilis dan Air Terjun
+      TR
+        TC
+          9
 
-    Jurang Senggani/ Tiga
+        TC
+          Kab. Tulungagung
 
-    Bidadari/ Jambuwok, Air
+        TC
+          Pembangunan Kawasan Wisata Pesanggrahan Argowilis dan Air Terjun Jurang Senggani/ Tiga Bidadari/ Jambuwok, Air Terjun Lawean
 
-    Terjun Lawean
+        TC
+          14,00
 
-    10 Kab. Nganjuk Pembangunan 1.500,00 APBN
+        TC
+          APBN
 
-    Bendungan Margopatut
+      TR
+        TC
+          10
 
-    Kecamatan Sawahan
+        TC
+          Kab. Nganjuk
 
-    11 Kab. Kediri Pembangunan akses jalan 400,00 APBN
+        TC
+          Pembangunan Bendungan Margopatut Kecamatan Sawahan
 
-    dari Tol Kertosono - Kediri
+        TC
+          1.500,00
 
-    menuju Bandara Kediri
+        TC
+          APBN
 
-    12 Kab. Kediri Pembangunan TPA 600,00 KPBU
+      TR
+        TC
+          11
 
-    Regional Kediri
+        TC
+          Kab. Kediri
 
-    13 Kab. Kediri Pembangunan Jalan 231,00 APBN
+        TC
+          Pembangunan akses jalan dari Tol Kertosono - Kediri menuju Bandara Kediri
 
-    Lingkar Kediri
+        TC
+          400,00
 
-    14 Kab. Kediri SPAM Regional Lintas 750,00 KPBU
+        TC
+          APBN
 
-    Tengah kapasitas Kab.
+      TR
+        TC
+          12
 
-    Kediri, Kab. Nganjuk,
+        TC
+          Kab. Kediri
 
-    Kab. Jombang (Sumber
+        TC
+          Pembangunan TPA Regional Kediri
 
-    air baku dari Sungai
+        TC
+          600,00
 
-    Brantas).
+        TC
+          KPBU
 
-    15 Kota Kediri Pengembangan Wisata 65,00 KPBU
+      TR
+        TC
+          13
 
-    Kampung Tenun
+        TC
+          Kab. Kediri
 
-    16 Kab. Trenggalek Pelebaran Menuju 365,40 APBN
+        TC
+          Pembangunan Jalan Lingkar Kediri
 
-    Standar Jalan Nasional
+        TC
+          231,00
 
-    Durenan - Prigi
+        TC
+          APBN
 
-    17 Kab. Trenggalek Pengembangan Taman 117,00 APBN
+      TR
+        TC
+          14
 
-    Teknologi Pertanian (TTP)
+        TC
+          Kab. Kediri
+
+        TC
+          SPAM Regional Lintas Tengah kapasitas Kab. Kediri, Kab. Nganjuk, Kab. Jombang (Sumber air baku dari Sungai Brantas).
+
+        TC
+          750,00
+
+        TC
+          KPBU
+
+      TR
+        TC
+          15
+
+        TC
+          Kota Kediri
+
+        TC
+          Pengembangan Wisata Kampung Tenun
+
+        TC
+          65,00
+
+        TC
+          KPBU
+
+      TR
+        TC
+          16
+
+        TC
+          Kab. Trenggalek
+
+        TC
+          Pelebaran Menuju Standar Jalan Nasional Durenan - Prigi
+
+        TC
+          365,40
+
+        TC
+          APBN
+
+      TR
+        TC
+          17
+
+        TC
+          Kab. Trenggalek
+
+        TC
+          Pengembangan Taman Teknologi Pertanian (TTP)
+
+        TC
+          117,00
+
+        TC
+          APBN
+
 
     VI.21
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai Sumber
+        TC
+          Kabupaten /Kota
 
-    No Kabupaten /Kota Program /Proyek
+        TC
+          Program /Proyek
 
-    Investasi Dana
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    dan Science Techno Park
+      TR
+        TC
+        TC
+        TC
+          dan Science Techno Park Atsiri
 
-    Atsiri
+        TC
+        TC
+      TR
+        TC
+          18
 
-    18 Kab. Trenggalek Pengembangan 115,00 APBN
+        TC
+          Kab. Trenggalek
 
-    Minapolitan Panggul
+        TC
+          Pengembangan Minapolitan Panggul -Ngadipuro - Prigi
 
-    Ngadipuro - Prigi
+        TC
+          115,00
 
-    19 Kab. Trenggalek Pembangunan SMK 50,00 APBN
+        TC
+          APBN
 
-    Panggul
+      TR
+        TC
+          19
 
-    20 Kab. Trenggalek Pembangunan RSUD 100,00 KPBU
+        TC
+          Kab. Trenggalek
 
-    Watulimo
+        TC
+          Pembangunan SMK Panggul
 
-    21 Kab. Madiun Pembangunan Tanggul 175,00 APBN
+        TC
+          50,00
 
-    dan Normalisasi Sungai
+        TC
+          APBN
 
-    Jeroan
+      TR
+        TC
+          20
 
-    22 Kab. Madiun Pembangunan Tanggul 280,10 APBN
+        TC
+          Kab. Trenggalek
 
-    dan Normalisasi Sungai
+        TC
+          Pembangunan RSUD Watulimo
 
-    Madiun
+        TC
+          100,00
 
-    23 Kab. Madiun RKI Madiun 2.500,00 SWASTA
+        TC
+          KPBU
 
-    24 Kota Madiun Pembangunan Jalan 600,00 APBN
+      TR
+        TC
+          21
 
-    Lingkar (ring road) Timur
+        TC
+          Kab. Madiun
 
-    Kota Madiun
+        TC
+          Pembangunan Tanggul dan Normalisasi Sungai Jeroan
 
-    25 Kab. Blitar Pelurusan (perbaikan 257,00 APBN
+        TC
+          175,00
 
-    geometri) Jalan Nasional
+        TC
+          APBN
 
-    Brongkos Karangkates
+      TR
+        TC
+          22
 
-    (Blitar - Malang)
+        TC
+          Kab. Madiun
 
-    26 Kab. Blitar Pembangunan TPA 600,00 KPBU
+        TC
+          Pembangunan Tanggul dan Normalisasi Sungai Madiun
 
-    Regional Blitar
+        TC
+          280,10
 
-    27 Kab. Blitar Penataan Kawasan 11,50 APBN
+        TC
+          APBN
 
-    Geosite Pantai Klayar,
+      TR
+        TC
+          23
 
-    Pantai Srau, Pantai
+        TC
+          Kab. Madiun
 
-    Pancer Dorr
+        TC
+          RKI Madiun
 
-    28 Kota Blitar Pengembangan wisata 66,70 APBN
+        TC
+          2.500,00
 
-    komplek Makam Bung
+        TC
+          SWASTA
 
-    Karno, Perjuangan PETA
+      TR
+        TC
+          24
 
-    dan Kampung Wisata
+        TC
+          Kota Madiun
 
-    Kreatif
+        TC
+          Pembangunan Jalan Lingkar (ring road) Timur Kota Madiun
 
-    29 Kab. Ngawi Pembangunan exit Tol 200,00 KPBU
+        TC
+          600,00
 
-    Walikukun
+        TC
+          APBN
+
+      TR
+        TC
+          25
+
+        TC
+          Kab. Blitar
+
+        TC
+          Pelurusan (perbaikan geometri) Jalan Nasional Brongkos Karangkates (Blitar - Malang)
+
+        TC
+          257,00
+
+        TC
+          APBN
+
+      TR
+        TC
+          26
+
+        TC
+          Kab. Blitar
+
+        TC
+          Pembangunan TPA Regional Blitar
+
+        TC
+          600,00
+
+        TC
+          KPBU
+
+      TR
+        TC
+          27
+
+        TC
+          Kab. Blitar
+
+        TC
+          Penataan Kawasan Geosite Pantai - Klayar, Pantai Srau, Pantai Pancer Dorr
+
+        TC
+          11,50
+
+        TC
+          APBN
+
+      TR
+        TC
+          28
+
+        TC
+          Kota Blitar
+
+        TC
+          Pengembangan wisata komplek Makam Bung Karno, Perjuangan PETA dan Kampung Wisata Kreatif
+
+        TC
+          66,70
+
+        TC
+          APBN
+
+      TR
+        TC
+          29
+
+        TC
+          Kab. Ngawi
+
+        TC
+          Pembangunan exit Tol Walikukun
+
+        TC
+          200,00
+
+        TC
+          KPBU
+
 
     VI.22
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai Sumber
+        TC
+          Kabupaten/Kota
 
-    No Kabupaten/Kota Program /Proyek
+        TC
+          Program /Proyek
 
-    Investasi Dana
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    30 Kab. Magetan Pembukaan interchange 50,00 KPBU
+      TR
+        TC
+          30
 
-    Tol ruas Ngawi - Madiun
+        TC
+          Kab. Magetan
 
-    di Kecamatan Kartoharjo
+        TC
+          Pembukaan interchange Tol ruas Ngawi - Madiun di Kecamatan Kartoharjo
 
-    31 Kab. Magetan Revitalisasi Kawasan 100,00 APBN,
+        TC
+          50,00
 
-    Pariwisata Telaga APBD dan
+        TC
+          KPBU
 
-    Sarangan KPBU
+      TR
+        TC
+          31
 
-    32 Kab. Magetan Pembangunan Kawasan 3.000,00 APBN,
+        TC
+          Kab. Magetan
 
-    Aneka Industri Kulit dan APBD dan
+        TC{rowspan 2}
+          Revitalisasi Kawasan Pariwisata Telaga Sarangan Pembangunan Kawasan Aneka Industri Kulit dan Pengolahan Limbahnya
 
-    Pengolahan Limbahnya KPBU
+        TC
+          100,00
 
-    33 Kab. Pacitan Pembangunan Jalan 80,00 APBN
+        TC
+          APBN, APBD dan KPBU
 
-    Akses dari JLS menuju
+      TR
+        TC
+          32
 
-    Pelabuhan Gelon
+        TC
+          Kab. Magetan
 
-    34 Kab. Pacitan Pembangunan Dermaga 50,00 APBN
+        TC
+          3.000,00
 
-    dan Fasilitas Pelabuhan
+        TC
+          APBN, APBD dan KPBU
 
-    Gelon/Pacitan
+      TR
+        TC
+          33
 
-    35 Kab. Pacitan Pembangunan 195,39 APBN
+        TC
+          Kab. Pacitan
 
-    Aksesibilitas antar
+        TC
+          Pembangunan Jalan Akses dari JLS menuju Pelabuhan Gelon
 
-    Kawasan di Geopark
+        TC
+          80,00
 
-    Gunungsewu dan KSPN
+        TC
+          APBN
 
-    36 Kab. Pacitan Pembangunan Parapet 14,21 APBN
+      TR
+        TC
+          34
 
-    dan Rehabilitasi
+        TC
+          Kab. Pacitan
 
-    Pengaman Tebing Sungai
+        TC
+          Pembangunan Dermaga dan Fasilitas Pelabuhan Gelon/Pacitan
 
-    Asemgandok
+        TC
+          50,00
 
-    37 Kab. Pacitan Pengembangan Geopark 8,60 APBN
+        TC
+          APBN
 
-    Gunung Sewu
+      TR
+        TC
+          35
 
-    38 Se-Kawasan Program Dewi Cemara 200,00 APBN,
+        TC
+          Kab. Pacitan
 
-    Prioritas Selingkar APBD dan
+        TC
+          Pembangunan Aksesibilitas antar Kawasan di Geopark Gunungsewu dan KSPN
 
-    Wilis dan Lintas KPBU
+        TC
+          195,39
 
-    Selatan
+        TC
+          APBN
 
-    39 Se-Kawasan Program Agropolitan 392,50 APBN,
+      TR
+        TC
+          36
 
-    Prioritas Selingkar Selingkar Wilis APBD dan
+        TC
+          Kab. Pacitan
 
-    Wilis dan Lintas KPBU
+        TC
+          Pembangunan Parapet dạn Rehabilitasi Pengaman Tebing Sungai Asemgandok
 
-    Selatan
+        TC
+          14,21
 
-    40 Se-Kawasan Program Pengembangan 130,00 APBN,
+        TC
+          APBN
 
-    Prioritas Selingkar Minapolitan Selingkar APBD dan
+      TR
+        TC
+          37
 
-    Wilis dan Lintas Wilis KPBU
+        TC
+          Kab. Pacitan
 
-    Selatan
+        TC
+          Pengembangan Geopark Gunung Sewu
+
+        TC
+          8,60
+
+        TC
+          APBN
+
+      TR
+        TC
+          38
+
+        TC
+          Se-Kawasan Prioritas Selingkar Wilis dan Lintas Selatan
+
+        TC
+          Program Dewi Cemara
+
+        TC
+          200,00
+
+        TC
+          APBN, APBD dan KPBU
+
+      TR
+        TC
+          39
+
+        TC
+          Se-Kawasan Prioritas Selingkar Wilis dan Lintas Selatan
+
+        TC
+          Program Agropolitan Selingkar Wilis
+
+        TC
+          392,50
+
+        TC
+          APBN, APBD dan KPBU
+
+      TR
+        TC
+          40
+
+        TC
+          Se-Kawasan Prioritas Selingkar Wilis dan Lintas Selatan
+
+        TC
+          Program Pengembangan Minapolitan Selingkar Wilis
+
+        TC
+          130,00
+
+        TC
+          APBN, APBD dan KPBU
+
 
     VI.23
 
-    Estimasi
+    TABLE
+      TR
+        TC
+          No
 
-    Nilai Sumber
+        TC
+          Kabupaten/Kota
 
-    No Kabupaten /Kota Program/Proyek
+        TC
+          Program/Proyek
 
-    Investasi Dana
+        TC
+          Estimasi Nilai Investasi (Rp Miliar)
 
-    (Rp Miliar)
+        TC
+          Sumber Dana
 
-    41 Kab. Nganjuk Pembangunan Rencana 4.000,00 SWASTA
+      TR
+        TC
+          41
 
-    Kawasan Industri
+        TC
+          Kab. Nganjuk
 
-    Nganjuk (KING)
+        TC
+          Pembangunan Rencana Kawasan Industri Nganjuk (KING)
 
-    42 Kab. Trenggalek Pengembangan Pelabuhan 45,80 APBN,
+        TC
+          4.000,00
 
-    Prigi APBD
+        TC
+          SWASTA
 
-    43 Kab. Ngawi Pembangunan Rencana 3.000,00 SWASTA
+      TR
+        TC
+          42
 
-    Kawasan Industri Ngawi
+        TC
+          Kab. Trenggalek
 
-    44 Kab. Ngawi Pembangunan & 102,06 APBN
+        TC
+          Pengembangan Pelabuhan Prigi
 
-    Revitalisasi Pasar Besar,
+        TC
+          45,80
 
-    dan Pasar Beran
+        TC
+          APBN, APBD
+
+      TR
+        TC
+          43
+
+        TC
+          Kab. Ngawi
+
+        TC
+          Pembangunan Rencana Kawasan Industri Ngawi
+
+        TC
+          3.000,00
+
+        TC
+          SWASTA
+
+      TR
+        TC
+          44
+
+        TC
+          Kab. Ngawi
+
+        TC
+          Pembangunan & Revitalisasi Pasar Besar, dan Pasar Beran
+
+        TC
+          102,06
+
+        TC
+          APBN
+
 
     PRESIDEN REPUBLIK INDONESIA,
 

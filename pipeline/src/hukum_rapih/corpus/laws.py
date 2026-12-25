@@ -120,7 +120,7 @@ class Laws:
         if source.id not in self._omnibus_text:
             self._omnibus_text[source.id] = (source.folder / source.text_version["text"]).read_text() \
                 if source.has_text else ""
-        opens = omnibus.opens(self._omnibus_text[source.id], pasal, f"Nomor {law.number} Tahun {law.year}")
+        opens = omnibus.opens(self._omnibus_text[source.id], pasal, f"{law.number} Tahun {law.year}")
         return f"{href}#pasal-{pasal_key(pasal)}" if href and opens else href
 
     def has_amendment_steps(self, law: Regulation) -> bool:

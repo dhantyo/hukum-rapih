@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_49_2021_2021-05-24.txt
   pasal_count: 2
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ea8eb182a88a1276d988fc81dee3a2a91f5c3be63253b53ff082b47ee6edaab4
   extra_pdf_sha256:
@@ -45,7 +45,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0009
+    ocr_unknown_rate: 0.0007
 tanggal_pengundangan: '2021-05-25'
 tanggal_berlaku: '2021-05-25'
 lembaran_negara: 'LN.2021/No.128, jdih.setkab.go.id : 6 hlm.'

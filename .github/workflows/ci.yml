@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: astral-sh/setup-uv@v7
-      - run: uv sync
+      - run: uv sync --extra ocr   # OpenCV, for the tables of scans
       - run: uv run ruff check .
       - run: uv run pytest
 
