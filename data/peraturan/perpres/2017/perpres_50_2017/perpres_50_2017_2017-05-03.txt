@@ -825,45 +825,135 @@ ATTACHMENT Lampiran
 
     atas adalah sebagai berikut:
 
-    High Quality Procedure Low Not
+    TABLE
+      TR
+        TC
+        TC
+          High Concern
 
-    Concern Concern Concern Concern Concern
+        TC
+          Quality Concern
 
-    Usia 25-35 th 25-55 th 25-55 th Berimbang 45-55 th
+        TC
+          Procedure Concern
 
-    Kelas SEC A SEC D
+        TC
+          Low Concern
 
-    \SEC B dan C SEC A dan B Berimbang
+        TC
+          Not Concern
 
-    Ekonomi dan A+ dan E
+      TR
+        TC
+          Usia
 
-    Sampai
+        TC
+          25-35 th
 
-    Diploma-
+        TC
+          25-55 th
 
-    Pendidikan SMP-SMU Sarjana Berimbang dengan
+        TC
+          25-55 th
 
-    Sarjana
+        TC
+          Berimbang
 
-    SD
+        TC
+          45-55 th
 
-    Buruh -
+      TR
+        TC
+          Kelas Ekonomi
 
-    Pekerja Wiraswasta-Pelajar/Mhs - Informal –
+        TC
+          \SEC A dan A+
 
-    Pekerjaan Tidak
+        TC
+          \SEC B dan C
 
-    Formal IRT - IRT IRT
+        TC
+          \SEC A dan B
 
-    Bekerja
+        TC
+          Berimbang
 
-    \P (46%) P (51%) P (45%) P (56%) P (56%)
+        TC
+          \SEC D dan E
 
-    Jenis
+      TR
+        TC
+          Pendidikan
 
-    Kelamin
+        TC
+          Diploma-Sarjana
 
-    W (54%) W (49%) W (55%) W (44%) W (44%)
+        TC
+          SMP-SMU
+
+        TC
+          Sarjana
+
+        TC
+          Berimbang
+
+        TC
+          Sampai dengan SD
+
+      TR
+        TC
+          Pekerjaan
+
+        TC
+          Pekerja Formal
+
+        TC
+          Wiraswasta-IRT
+
+        TC
+          Pelajar/Mhs - IRT
+
+        TC
+          Informal – IRT
+
+        TC
+          Buruh -Tidak Bekerja
+
+      TR
+        TC{rowspan 2}
+          Jenis Kelamin
+
+        TC
+          \P (46%)
+
+        TC
+          \P (51%)
+
+        TC
+          \P (45%)
+
+        TC
+          \P (56%)
+
+        TC
+          \P (56%)
+
+      TR
+        TC
+          W (54%)
+
+        TC
+          W (49%)
+
+        TC
+          W (55%)
+
+        TC
+          W (44%)
+
+        TC
+          W (44%)
+
 
     Konsumen yang berdaya akan memiliki kepercayaan diri dalam
 
@@ -1221,67 +1311,48 @@ ATTACHMENT Lampiran
 
     perlindungan konsumen.
 
-    Lembaga
+    TABLE
+      TR
+        TC
+          Lembaga Perlindungan Konsumen
 
-    Perlindungan Tugas
+        TC
+          Tugas
 
-    Konsumen
+      TR
+        TC
+          BPKN
 
-    Pasal 34 ayat (1) UU No 8/ 1999
+        TC
+          Pasal 34 ayat (1) UU No 8/ 1999
 
-    BPKN
+          a. Memberikan saran dan pertimbangan kepada pemerintah dalam rangka penyusunan kebijaksanaan di bidang perlindungan konsumen;
 
-    a. Memberikan saran dan pertimbangan kepada
+          b. Melakukan penelitian dan pengkajian terhadap peraturan perundang-undangan yang berlaku di bidang perlindungan konsumen;
 
-    pemerintah dalam rangka penyusunan
+          c. Melakukan penelitian terhadap barang dan jasa yang menyangkut keselamatan konsumen;
 
-    kebijaksanaan di bidang perlindungan konsumen;
+          d. Mendorong berkembangnya LPKSM;
 
-    b. Melakukan penelitian dan pengkajian terhadap
+          e. Menyebarluaskan informasi melalui media mengenai perlindungan konsumen dan memasyrakatkan sikap keberpihakan pada konsumen.
 
-    peraturan perundang-undangan yang berlaku di
+          f. Menerima pengaduan dari masyarakat, lembaga swadaya masyarakat, dan pelaku usaha mengenai hal yang berkaitan perlindungan konsumen; dan
 
-    bidang perlindungan konsumen;
+          g. Melakukan survei yang menyangkut kebutuhan konsumen.
 
-    c. Melakukan penelitian terhadap barang dan jasa
+      TR
+        TC
+          BPSK
 
-    yang menyangkut keselamatan konsumen;
+        TC
+          Pasal 52 UU No 8/ 1999
 
-    d. Mendorong berkembangnya LPKSM;
+          a. Melaksanakan penanganan dan penyelesaian sengketa konsumen, dengan cara melalui mediasi atau arbitrase atau konsiliasi;
 
-    e. Menyebarluaskan informasi melalui media
+          b. Memberikan konsultasi perlindungan konsumen;
 
-    mengenai perlindungan konsumen dan
+          c. Melakukan pengawasan terhadap pencantuman klausula baku;
 
-    memasyrakatkan sikap keberpihakan pada
-
-    konsumen.
-
-    f. Menerima pengaduan dari masyarakat, lembaga
-
-    swadaya masyarakat, dan pelaku usaha mengenai
-
-    hal yang berkaitan perlindungan konsumen; dan
-
-    g. Melakukan survei yang menyangkut kebutuhan
-
-    konsumen.
-
-    Pasal 52 UU No 8/ 1999
-
-    BPSK
-
-    a. Melaksanakan penanganan dan penyelesaian
-
-    sengketa konsumen, dengan cara melalui mediasi
-
-    atau arbitrase atau konsiliasi;
-
-    b. Memberikan konsultasi perlindungan konsumen;
-
-    c. Melakukan pengawasan terhadap pencantuman
-
-    klausula baku;
 
     Lembaga
 
@@ -1867,25 +1938,97 @@ ATTACHMENT Lampiran
 
     Jasa keuangan
 
-    Pernah Mengalami
+    TABLE
+      TR
+        TH{rowspan 2}
+          Kelompok Barang atau Jasa
 
-    Masalah atau Tidak Rambu-
+        TH{colspan 3}
+          Pernah Mengalami Masalah atau Tidak dalam Penggunaan
 
-    Kelompok Barang atau Jasa
+        TH{rowspan 2}
+          Rambu-Rambu
 
-    dalam Penggunaan Rambu
+      TR
+        TH
+          N
 
-    N Ya Tidak
+        TH
+          Ya
 
-    Jasa penginapan/hotel 1.357 2% 98%
+        TH
+          Tidak
 
-    Jasa pendidikan dan pelatihan 3.465 1% 99%)
+      TR
+        TC
+          Jasa penginapan/hotel
 
-    Jasa profesional 3.265 1% 99%
+        TC
+          1.357
 
-    Jasa hiburan 2.194 1% 99%
+        TC
+          2%
 
-    Properti 1.091 1% 99%
+        TC
+          98%
+
+        TC
+      TR
+        TC
+          Jasa pendidikan dan pelatihan
+
+        TC
+          3.465
+
+        TC
+          1%
+
+        TC
+          99%
+
+        TC
+      TR
+        TC
+          Jasa profesional
+
+        TC
+          3.265
+
+        TC
+          1%
+
+        TC
+          99%
+
+        TC
+      TR
+        TC
+          Jasa hiburan
+
+        TC
+          2.194
+
+        TC
+          1%
+
+        TC
+          99%
+
+        TC
+      TR
+        TC
+          Properti
+
+        TC
+          1.091
+
+        TC
+          1%
+
+        TC
+          99%
+
+        TC
 
     Keterangan:
 
@@ -1925,41 +2068,181 @@ ATTACHMENT Lampiran
 
     Jasa public utilities 49 0% 100%
 
-    Pernah Mengalami
+    TABLE
+      TR
+        TH{rowspan 2}
+          Kelompok Barang atau Jasa
 
-    Masalah atau Tidak Rambu-
+        TH{colspan 3}
+          Pernah Mengalami Masalah atau Tidak dalam Penggunaan
 
-    Kelompok Barang atau Jasa
+        TH{rowspan 2}
+          Rambu-Rambu
 
-    dalam Penggunaan Rambu
+      TR
+        TH
+          N
 
-    N Ya Tidak
+        TH
+          Ya
 
-    Bahan makanan dan
+        TH
+          Tidak
 
-    17 0% 100%
+      TR
+        TC
+          Bahan makanan dan minuman
 
-    minuman
+        TC
+          17
 
-    Jasa personal 10 0% 100%)
+        TC
+          0%
 
-    Layanan kesehatan 3 0% 100%
+        TC
+          100%
 
-    Jasa rumah makan/restoran 8 0% 100%
+        TC
+      TR
+        TC
+          Jasa personal
 
-    Jasa keuangan 25 0% 100% (9)
+        TC
+          10
 
-    Jasa penginapan/hotel 30 0% 100% ()
+        TC
+          0%
 
-    Jasa pendidikan dan pelatihan 3 0% 100%
+        TC
+          100%
 
-    Jasa hiburan 9 0% 100%
+        TC
+      TR
+        TC
+          Layanan kesehatan
 
-    Jasa pengiriman barang
+        TC
+          3
 
-    Jasa professional
+        TC
+          0%
 
-    Properti
+        TC
+          100%
+
+        TC
+      TR
+        TC
+          Jasa rumah makan/restoran
+
+        TC
+          8
+
+        TC
+          0%
+
+        TC
+          100%
+
+        TC
+      TR
+        TC
+          Jasa keuangan
+
+        TC
+          25
+
+        TC
+          0%
+
+        TC
+          100%
+
+        TC
+      TR
+        TC
+          Jasa penginapan/hotel
+
+        TC
+          30
+
+        TC
+          0%
+
+        TC
+          100%
+
+        TC
+      TR
+        TC
+          Jasa pendidikan dan pelatihan
+
+        TC
+          3
+
+        TC
+          0%
+
+        TC
+          100%
+
+        TC
+      TR
+        TC
+          Jasa hiburan
+
+        TC
+          9
+
+        TC
+          0%
+
+        TC
+          100%
+
+        TC
+      TR
+        TC
+          Jasa pengiriman barang
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+      TR
+        TC
+          Jasa professional
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+      TR
+        TC
+          Properti
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
 
     Keterangan:
 
@@ -2033,53 +2316,303 @@ ATTACHMENT Lampiran
 
     diskriminatif.
 
-    Jumlah Pengaduan
+    TABLE
+      TR
+        TH{rowspan 3}
+          Kelompok Barang/Jasa
 
-    (Tempat dan Tahun Pengaduan)
+        TH{colspan 4}
+          Jumlah Pengaduan (Tempat dan Tahun Pengaduan)
 
-    Kelompok Barang/Jasa
+      TR
+        TH{rowspan 2}
+          YLKI 2015
 
-    YLKI BPKN
+        TH{colspan 3}
+          BPKN
 
-    2015 2015 2014 2013
+      TR
+        TH
+          2015
 
-    Jasa Keuangan 286 292 288 273
+        TH
+          2014
 
-    Perumahan 160 4 9 8
+        TH
+          2013
 
-    Telekomunikasi (termasuk TV
+      TR
+        TC
+          Jasa Keuangan
 
-    102 4 4
+        TC
+          286
 
-    Kabel)
+        TC
+          292
 
-    Pelayanan Publik 90 4 4
+        TC
+          288
 
-    Belanja Online 77
+        TC
+          273
 
-    Transportasi 51 4 6
+      TR
+        TC
+          Perumahan
 
-    Elektronik 47 5
+        TC
+          160
 
-    Layanan Kesehatan 46 3
+        TC
+          4
 
-    Otomotif 36 8
+        TC
+          9
 
-    Pendidikan 21
+        TC
+          8
 
-    Iklan dan Undian 21
+      TR
+        TC
+          Telekomunikasi (termasuk TV Kabel)
 
-    Pos/Pengiriman Barang 18
+        TC
+          102
 
-    Wisata 15
+        TC
+          -
 
-    Makanan 12
+        TC
+          4
 
-    Supermarket 12
+        TC
+          4
 
-    Obat/Kosmetik 6
+      TR
+        TC
+          Pelayanan Publik
 
-    Lainnya 29
+        TC
+          90
+
+        TC
+          -
+
+        TC
+          4
+
+        TC
+          4
+
+      TR
+        TC
+          Belanja Online
+
+        TC
+          77
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+      TR
+        TC
+          Transportasi
+
+        TC
+          51
+
+        TC
+          -
+
+        TC
+          4
+
+        TC
+          6
+
+      TR
+        TC
+          Elektronik
+
+        TC
+          47
+
+        TC
+          5
+
+        TC
+          -
+
+        TC
+          -
+
+      TR
+        TC
+          Layanan Kesehatan
+
+        TC
+          46
+
+        TC
+          3
+
+        TC
+          -
+
+        TC
+          -
+
+      TR
+        TC
+          Otomotif
+
+        TC
+          36
+
+        TC
+          8
+
+        TC
+          -
+
+        TC
+          -
+
+      TR
+        TC
+          Pendidikan
+
+        TC
+          21
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+      TR
+        TC
+          Iklan dan Undian
+
+        TC
+          21
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+      TR
+        TC
+          Pos/Pengiriman Barang
+
+        TC
+          18
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+      TR
+        TC
+          Wisata
+
+        TC
+          15
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+      TR
+        TC
+          Makanan
+
+        TC
+          12
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+      TR
+        TC
+          Supermarket
+
+        TC
+          12
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+      TR
+        TC
+          Obat/ Kosmetik
+
+        TC
+          6
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+      TR
+        TC
+          Lainnya
+
+        TC
+          29
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
 
     Tabel 3.3. Jumlah Pengaduan Konsumen berdasarkan Kelompok
 
@@ -2227,23 +2760,182 @@ ATTACHMENT Lampiran
 
     perbaikan yang berarti.
 
-    Makanan & Bahan Obat-
+    TABLE
+      TR
+        TC
+          Tahun
 
-    Tahun Elektonik Properti Sandang Lainnya
+        TC
+          Makanan & Minuman
 
-    Minuman Bakar Obatan
+        TC
+          Elektonik
 
-    2014 23 30 135 2 3 2 55
+        TC
+          Properti
 
-    2013 4 23 97 1 43
+        TC
+          Bahan Bakar
 
-    2012 5 8 58 O 2 36
+        TC
+          Obat-Obatan
 
-    2011 3 11 19 0 O 1 14
+        TC
+          Sandang
 
-    2010 11 11 44 4 O 1 41
+        TC
+          Lainnya
 
-    Total 46 83 353 7 3 6 189
+      TR
+        TC
+          2014
+
+        TC
+          23
+
+        TC
+          30
+
+        TC
+          135
+
+        TC
+          2
+
+        TC
+          3
+
+        TC
+          2
+
+        TC
+          55
+
+      TR
+        TC
+          2013
+
+        TC
+          4
+
+        TC
+          23
+
+        TC
+          97
+
+        TC
+          1
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          43
+
+      TR
+        TC
+          2012
+
+        TC
+          5
+
+        TC
+          8
+
+        TC
+          58
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          2
+
+        TC
+          36
+
+      TR
+        TC
+          2011
+
+        TC
+          3
+
+        TC
+          11
+
+        TC
+          19
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          1
+
+        TC
+          14
+
+      TR
+        TC
+          2010
+
+        TC
+          11
+
+        TC
+          11
+
+        TC
+          44
+
+        TC
+          4
+
+        TC
+          0
+
+        TC
+          1
+
+        TC
+          41
+
+      TR
+        TC
+          Total
+
+        TC
+          46
+
+        TC
+          83
+
+        TC
+          353
+
+        TC
+          7
+
+        TC
+          3
+
+        TC
+          6
+
+        TC
+          189
+
 
     Tabel 3.4 Jenis Sengketa Barang yang ditangani oleh BPSK Tahun 2010-
 
@@ -2271,27 +2963,224 @@ ATTACHMENT Lampiran
 
     terhadap transaksi keuangan yang dilakukan melalui elektronik.
 
-    Teleko Trans Jasa Layanan
+    TABLE
+      TR
+        TC
+          Tahun
 
-    Keuanga Perpar
+        TC
+          Listrik
 
-    Tahun Listrik Air muni porta Pengi Kesehata Lainnya
+        TC
+          Air
 
-    n kiran
+        TC
+          Keuanga n
 
-    kasi si riman n
+        TC
+          Teleko muni kasi
 
-    2014 31 10 1644 11 14 9 8 10 57
+        TC
+          Trans porta si
 
-    2013 10 7 1260 12 18 15 4 8 69
+        TC
+          Jasa Pengi riman
 
-    2012 6 9 481 8 10 1 2 6 33
+        TC
+          Layanan Kesehata n
 
-    2011 34 3 436 18 7 2 1 4 26
+        TC
+          Perpar kiran
 
-    2010 12 8 260 6 7 2 2 5 25
+        TC
+          Lainnya
 
-    Total 93 37 4081 55 56 29 17 33 210
+      TR
+        TC
+          2014
+
+        TC
+          31
+
+        TC
+          10
+
+        TC
+          1644
+
+        TC
+          11
+
+        TC
+          14
+
+        TC
+          9
+
+        TC
+          8
+
+        TC
+          10
+
+        TC
+          57
+
+      TR
+        TC
+          2013
+
+        TC
+          10
+
+        TC
+          7
+
+        TC
+          1260
+
+        TC
+          12
+
+        TC
+          18
+
+        TC
+          15
+
+        TC
+          4
+
+        TC
+          8
+
+        TC
+          69
+
+      TR
+        TC
+          2012
+
+        TC
+          6
+
+        TC
+          9
+
+        TC
+          481
+
+        TC
+          8
+
+        TC
+          10
+
+        TC
+          1
+
+        TC
+          2
+
+        TC
+          6
+
+        TC
+          33
+
+      TR
+        TC
+          2011
+
+        TC
+          34
+
+        TC
+          3
+
+        TC
+          436
+
+        TC
+          18
+
+        TC
+          7
+
+        TC
+          2
+
+        TC
+          1
+
+        TC
+          4
+
+        TC
+          26
+
+      TR
+        TC
+          2010
+
+        TC
+          12
+
+        TC
+          8
+
+        TC
+          260
+
+        TC
+          6
+
+        TC
+          7
+
+        TC
+          2
+
+        TC
+          2
+
+        TC
+          5
+
+        TC
+          25
+
+      TR
+        TC
+          Total
+
+        TC
+          93
+
+        TC
+          37
+
+        TC
+          4081
+
+        TC
+          55
+
+        TC
+          56
+
+        TC
+          29
+
+        TC
+          17
+
+        TC
+          33
+
+        TC
+          210
+
 
     Tabel 3.5. Jenis Sengketa Jasa yang Ditangani oleh BPSK Tahun 2010-
 
@@ -3723,129 +4612,74 @@ ATTACHMENT Lampiran
 
     kendaraan sebesar 2.20
 
-    Sektor Target Tahun 2019 Penanggung Jawab
+    TABLE
+      TR
+        TH
+        TH
+          Sektor
 
-    2) Menurunnya jumlah Asosiasi Pelaku
+        TH
+          Target Tahun 2019
 
-    gangguan keamanan: Usaha, Kementerian
+        TH
+          Penanggung Jawab
 
-    a) Transportasi Perhubungan
+      TR
+        TC
+        TC
+        TC
+          2) Menurunnya jumlah gangguan keamanan:
 
-    perkeretaapian (pelemparan
+          a) Transportasi perkeretaapian (pelemparan batu): 211 kejadian per tahun
 
-    batu): 211 kejadian per
+          b) Transportasi laut: 5 kejadian per tahun
 
-    tahun
+          c) Transportasi udara: 5 kejadian per tahun
 
-    b) Transportasi laut: 5
+          3) Jadwal perjalanan tepat waktu:
 
-    kejadian per tahun
+          a) Transportasi perkeretaapian: 90%
 
-    c) Transportasi udara: 5
+          b) Transportasi laut: 90%
 
-    kejadian per tahun
+          c) Transportasi udara (angkutan udara niaga berjadwal dalam negeri): 88%
 
-    3) Jadwal perjalanan tepat
+          4) 100% penyediaan kompensasi sesuai kategori jenis keterlambatan, sesuai peraturan perundangan yang berlaku (transportasi udara dan perkeretaapian)
 
-    waktu:
+          5) 100% pelaku usaha memiliki layanan pengaduan 24 jam/7 hari dan melakukan penyelesaian /penanganan pengaduan konsumen
 
-    a) Transportasi
+        TC
+          Asosiasi Pelaku Usaha, Kementerian Perhubungan
 
-    perkeretaapian: 90%
+      TR
+        TC{rowspan 2}
+          g
 
-    b) Transportasi laut: 90%
+        TC{rowspan 2}
+          Listrik dan Gas Rumah Tangga
 
-    c) Transportasi udara
+        TC{rowspan 2}
+          Listrik
 
-    (angkutan udara niaga
+          1) 80% pemenuhan tingkat mutu pelayanan (TMP) terhadap 5 indikator (lama ganggungan, jumlah gangguan, kesalahan baca KwH meter, waktu koreksi kesalahan rekening listrik, dan kecepatan perubahan daya tegangan rendah) sesuai Peraturan Menteri ESDM
 
-    berjadwal dalam negeri):
+          2) 100% pelaku usaha memiliki layanan pengaduan konsumen 24 jam/7 hari
 
-    88%
+          3) 100% penyelesaian penanganan pengaduan konsumen oleh pelaku usaha ketenagalistrikan sesuai SLA Layanan Pengaduan Gas Rumah Tangga
 
-    4) 100% penyediaan kompensasi
+          1) 85 % tingkat kepuasan pelanggan
 
-    sesuai kategori jenis
+          2) 100% pelaku usaha memiliki layanan pengaduan konsumen 24 jam/7 hari
 
-    keterlambatan, sesuai
+          3) 100% penyelesaian penanganan pengaduan konsumen oleh pelaku usaha hilir gas sesuai SLA Layanan Pengaduan
 
-    peraturan perundangan yang
+        TC
+          Kementerian ESDM, PT. PLN
 
-    berlaku (transportasi udara
+      TR
+        TC
+          Kementerian ESDM, PT. PGN, PT. Pertamina
 
-    dan perkeretaapian)
-
-    5) 100% pelaku usaha memiliki
-
-    layanan pengaduan 24 jam/7
-
-    hari dan melakukan
-
-    penyelesaian/penanganan
-
-    pengaduan konsumen
-
-    Sektor Target Tahun 2019 Penanggung Jawab
-
-    Listrik Kementerian ESDM,
-
-    1) 80% pemenuhan tingkat PT. PLN
-
-    mutu pelayanan (TMP)
-
-    terhadap 5 indikator (lama
-
-    ganggungan, jumlah
-
-    gangguan, kesalahan baca
-
-    KwH meter, waktu koreksi
-
-    kesalahan rekening listrik,
-
-    dan kecepatan perubahan
-
-    daya tegangan rendah) sesuai
-
-    Peraturan Menteri ESDM
-
-    2) 100% pelaku usaha memiliki
-
-    layanan pengaduan
-
-    konsumen 24 jam/7 hari
-
-    Listrik dan 3) 100% penyelesaian
-
-    v • Gas Rumah penanganan pengaduan
-
-    Tangga konsumen oleh pelaku usaha
-
-    ketenagalistrikan sesuai SLA
-
-    Layanan Pengaduan
-
-    Gas Rumah Tangga Kementerian ESDM,
-
-    1) 85 % tingkat kepuasan PT. PGN, PT.
-
-    pelanggan Pertamina
-
-    2) 100% pelaku usaha memiliki
-
-    layanan pengaduan
-
-    konsumen 24 jam/7 hari
-
-    3) 100% penyelesaian
-
-    penanganan pengaduan
-
-    konsumen oleh pelaku usaha
-
-    hilir gas sesuai SLA Layanan
-
-    Pengaduan
 
     Sektor Target Tahun 2019 Penanggung Jawab
 
@@ -4051,31 +4885,33 @@ ATTACHMENT Lampiran
 
     Perindustrian, BSN
 
-    Sektor Target Tahun 2019 Penanggung Jawab
+    TABLE
+      TR
+        TC
+        TC
+          Sektor
 
-    3) 75% barang terdaftar yang Kementerian
+        TC
+          Target Tahun 2019
 
-    beredar di pasar dalam negeri Perdagangan
+        TC
+          Penanggung Jawab
 
-    memenuhi penyertaan garansi (elektronik dan
+      TR
+        TC{rowspan 2}
+        TC{rowspan 2}
+        TC{rowspan 2}
+          3) 75% barang terdaftar yang beredar di pasar dalam negeri memenuhi penyertaan garansi dan manual
 
-    dan manual telematika),
+          4) 100% produsen/perwakilan resmi produk impor memiliki layanan pengaduan konsumen sesuai peraturan perundangan yang berlaku
 
-    Kementerian
+        TC
+          Kementerian Perdagangan (elektronik dan telematika), Kementerian perindustrian (kendaraan bermotor)
 
-    perindustrian
+      TR
+        TC
+          Kementerian Perdagangan
 
-    (kendaraan bermotor)
-
-    4) 100% produsen/perwakilan
-
-    resmi produk impor memiliki Kementerian
-
-    layanan pengaduan Perdagangan
-
-    konsumen sesuai peraturan
-
-    perundangan yang berlaku
 
     PRESIDEN REPUBLIK INDONESIA,
 

@@ -5226,7 +5226,7 @@ ATTACHMENT Lampiran
 
     I - 156 - 4 - 23
 
-    P. We ja r
+    \P. We ja r
 
     KAB, MALUKU BARAT DAYAR:r
 
@@ -5376,7 +5376,7 @@ ATTACHMENT Lampiran
 
     Gugus Sepulauan Terse latan
 
-    P. I e 1 a RAB. MALUKU BARAT DAYA
+    \P. I e 1 a RAB. MALUKU BARAT DAYA
 
     Koe. Wetar
 
@@ -6278,7 +6278,12 @@ ATTACHMENT Lampiran
 
     I - 183 - 2 - 14
 
-    LAUT BANDA
+    TABLE
+      TR
+        TH{colspan 3}
+          LAUT BANDA
+
+        TH
 
     4 0 111920 11950
 
@@ -6296,7 +6301,13 @@ ATTACHMENT Lampiran
 
     I-183 -2-25
 
-    LAUT BANDA
+    TABLE
+      TR
+        TH
+        TH{colspan 8}
+          LAUT BANDA
+
+        TH
 
     111340 120 1260
 
@@ -6650,7 +6661,14 @@ ATTACHMENT Lampiran
 
     16
 
-    LAUT BANDA
+    TABLE
+      TR
+        TH{colspan 2}
+        TH{colspan 3}
+          LAUT BANDA
+
+        TH
+        TH
 
     450 40
 
@@ -6860,7 +6878,7 @@ ATTACHMENT Lampiran
 
     I-185 - 4-23
 
-    P. amdena
+    \P. amdena
 
     • Kas. Maluku
 
@@ -7164,7 +7182,19 @@ ATTACHMENT Lampiran
 
     I-195 - 4 -01
 
-    LA U T B A N D A
+    TABLE
+      TR
+        TH{rowspan 2|colspan 2}
+        TH{rowspan 2|colspan 3}
+          LAU BAND
+
+        TH
+        TH
+      TR
+        TH
+          A
+
+        TH
 
     1420 4
 
@@ -8494,7 +8524,7 @@ ATTACHMENT Lampiran II
 
     8 % 388 - 1 - 02
 
-    P. Sabr
+    \P. Sabr
 
     •
 
@@ -8524,7 +8554,7 @@ ATTACHMENT Lampiran II
 
     A NA TE LE T
 
-    P. Tamdena
+    \P. Tamdena
 
     I MAURU TENGGANA EMILIT
 
@@ -8536,7 +8566,7 @@ ATTACHMENT Lampiran II
 
     I BALDRU TENGOMAR BARAT
 
-    P.
+    \P.
 
     •
 
@@ -8568,7 +8598,7 @@ ATTACHMENT Lampiran II
 
     Eini Tamian hara
 
-    P. Ta mdg na
+    \P. Ta mdg na
 
     I A O T R A N D A
 
@@ -10526,7 +10556,19 @@ ATTACHMENT Lampiran II
 
     Selat Wetar
 
-    A2
+    TABLE
+      TR
+        TH{rowspan 2|colspan 2}
+          leiat Wetar A2
+
+        TH{colspan 3}
+        TH{rowspan 2|colspan 2}
+          A2
+
+      TR
+        TH{colspan 3}
+          mum ue STE
+
 
     NEGARATIMOR LESTE
 
@@ -10600,7 +10642,13 @@ ATTACHMENT Lampiran II
 
     I-185-24
 
-    LAUT ARAFURA
+    TABLE
+      TR
+        TC
+        TC
+          A2 LAUT ARAFURA
+
+        TC
 
     A2
 
@@ -10790,7 +10838,13 @@ ATTACHMENT Lampiran II
 
     I-198-43
 
-    12
+    TABLE
+      TR
+        TC
+        TC
+          L A U T A R A F U R A 12
+
+        TC
 
     LAUT ARA FURA
 

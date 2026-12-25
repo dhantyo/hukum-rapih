@@ -36,7 +36,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_134_2018_2018-12-07.txt
   pasal_count: 2
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e8ed7d5066208ad4b4ffa0e4175731f55e750d0920f6522d71c2bf75f67edca6
   extra_pdf_sha256:
@@ -81,4 +81,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

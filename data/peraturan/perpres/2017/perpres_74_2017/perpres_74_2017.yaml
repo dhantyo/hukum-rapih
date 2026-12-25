@@ -30,20 +30,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_74_2017_2017-07-21.txt
   pasal_count: 11
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a914a31903f8b7dd1df614622270a1bdbfe7dbc1f4647719afc19360bf0041fb
   extra_pdf_sha256:
   - a7d845607dea533cc40985ba81a8b2699488299f9444cb2e44ce0eb5b081f19b
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 1
   ocr_unknown: 19
   checks:
     version: 3
     failed: []
     word_coverage: 0.9993
-    ocr_unknown_rate: 0.0042
+    ocr_unknown_rate: 0.0039
 tanggal_pengundangan: '2017-08-03'
 tanggal_berlaku: '2017-08-03'
 lembaran_negara: 'LN.2017/NO.176, LL SETKAB : 8 HLM.'
@@ -84,4 +84,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

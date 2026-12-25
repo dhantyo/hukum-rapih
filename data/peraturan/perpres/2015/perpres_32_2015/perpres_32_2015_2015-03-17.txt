@@ -7460,7 +7460,14 @@ ATTACHMENT Lampiran I
 
     1. 215-3-15
 
-    DIST. PANTALTMUR
+    TABLE
+      TR
+        TH
+        TH
+        TH
+        TH{colspan 2}
+          DIST. PANTALTMUR KAB SARMI
+
 
     WS MAMBERAMOTAMI AENCYAR
 
@@ -7468,7 +7475,14 @@ ATTACHMENT Lampiran I
 
     1-215-3-20
 
-    DIST TOR ATAS
+    TABLE
+      TR
+        TC
+        TC
+        TC
+        TC
+          DIST TOR ATAS DIST. PANTALTIMOR KAB; SARMI
+
 
     WS MASIBERAMOSTAMI APALVAR
 
@@ -7954,9 +7968,14 @@ ATTACHMENT Lampiran I
 
     1-217 - 4 - 15
 
-    WS EINLANDEN-DIGUL-BIKUMA
+    TABLE
+      TR
+        TC
+        TC
+        TC
+        TC
+          VS EINLANDEN-DIGUL-BIKUMA KAB; BOVEN DIGOEL DIST, AMBAT KUM
 
-    KAB. BOVEN DIGOEL
 
     DIST, ANSATKUM
 
@@ -9666,17 +9685,42 @@ ATTACHMENT Lampiran II
 
     II - 217 - 1 - 07
 
-    A2
+    TABLE
+      TR
+        TH
+          A
+
+        TH{colspan 2}
+        TH
+          A
+
+        TH
 
     A1
 
     I-217 - 1 - 11
 
-    A2
+    TABLE
+      TR
+        TC
+        TC
+        TC
+          A
+
+        TC
 
     I-217 - 1-12
 
-    A1
+    TABLE
+      TR
+        TH
+          A
+
+        TH{colspan 2}
+        TH
+          A
+
+        TH
 
     A2
 
@@ -9692,9 +9736,21 @@ ATTACHMENT Lampiran II
 
     II - 217 - 1 - 21
 
-    A1
+    TABLE
+      TR
+        TC
+        TC
+        TC
+          A1
 
-    A2
+        TC
+      TR
+        TC
+        TC
+          A
+
+        TC
+        TC
 
     II-217 - 1 -22
 
@@ -9726,7 +9782,13 @@ ATTACHMENT Lampiran II
 
     II - 217 - 4 - 09
 
-    B5
+    TABLE
+      TR
+        TH
+        TH
+        TH{colspan 2}
+          4 KAB, BOVE B
+
 
     KAB. BOVEN DIGQEL
 
@@ -9768,7 +9830,16 @@ ATTACHMENT Lampiran II
 
     II - 218 - 3 - 06
 
-    A2
+    TABLE
+      TR
+        TH
+        TH{colspan 2}
+          A
+
+        TH
+          A
+
+        TH
 
     A1
 
@@ -9786,9 +9857,16 @@ ATTACHMENT Lampiran II
 
     I-218 -3-11
 
-    A2
+    TABLE
+      TR
+        TH
+        TH
+          A2
 
-    A1
+        TH{colspan 2}
+          A1
+
+        TH
 
     I-218 -3-12
 
@@ -9812,7 +9890,16 @@ ATTACHMENT Lampiran II
 
     I - 218 -3 - 16
 
-    A2
+    TABLE
+      TR
+        TH
+        TH
+          A
+
+        TH{colspan 2}
+        TH
+          A
+
 
     A1
 
@@ -10000,7 +10087,27 @@ ATTACHMENT Lampiran II
 
     I - 219 - 3 - 01
 
-    A1
+    TABLE
+      TR
+        TC
+        TC
+        TC
+          A
+
+        TC
+      TR
+        TC
+        TC{colspan 2}
+          ALT
+
+        TC
+      TR
+        TC
+        TC
+        TC
+        TC
+          A2
+
 
     BLT
 
@@ -10010,27 +10117,79 @@ ATTACHMENT Lampiran II
 
     II - 219 - 3 - 03
 
-    A1
+    TABLE
+      TR
+        TC
+        TC
+          A
 
-    9. \__
+        TC
+        TC
+      TR
+        TC
+        TC
+          E T
 
-    A2
+        TC
+        TC
+      TR
+        TC
+        TC
+          A2
+
+        TC
+        TC
 
     II - 219 - 3 - 04
 
-    A1
+    TABLE
+      TR
+        TC
+        TC
+          A1
 
-    L6
+        TC
+      TR
+        TC{rowspan 2}
+        TC
+          BLT
 
-    A2
+        TC
+      TR
+        TC
+          A
+
+        TC
+          L6
+
 
     I - 219 - 3 - 05
 
-    A1
+    TABLE
+      TR
+        TH{colspan 2}
+          A
+
+        TH
+        TH
 
     II - 219 - 3 - 06
 
-    A1
+    TABLE
+      TR
+        TC
+        TC
+        TC
+          -
+
+        TC
+      TR
+        TC
+        TC
+        TC
+          1
+
+        TC
 
     II - 219 - 3 - 09
 
@@ -10055,6 +10214,21 @@ ATTACHMENT Lampiran II
     LAUT ARU
 
     L6
+
+    TABLE
+      TR
+        TC
+        TC
+        TC{rowspan 2}
+          D D
+
+      TR
+        TC
+        TC
+          5 1
+
+
+    ৩
 
     b
 
@@ -10088,13 +10262,25 @@ ATTACHMENT Lampiran II
 
     D
 
-    m
+    TABLE
+      TR
+        TC
+        TC
+        TC
+        TC
+          m 2
 
-    0
+        TC
+      TR
+        TC
+        TC
+        TC
+        TC
+          >
 
-    D
+        TC
+          5
 
-    ()
 
     n
 
@@ -10148,11 +10334,22 @@ ATTACHMENT Lampiran II
 
     II - 231 - 3 - 21
 
-    A1
+    TABLE
+      TR
+        TC
+        TC
+        TC
+        TC
+          A1
 
-    A2
+      TR
+        TC
+        TC
+          L6
 
-    L6
+        TC{colspan 2}
+          A
+
 
     II-231 -3-22
 
@@ -10890,7 +11087,15 @@ ATTACHMENT Lampiran II
 
     DIST. MIMIKA BARAT
 
-    B5 B6
+    TABLE
+      TR
+        TH
+        TH{colspan 3}
+          p a.
+
+        TH{colspan 4}
+          ARAT B6
+
 
     KAB: MIMIKA
 
@@ -11046,9 +11251,20 @@ ATTACHMENT Lampiran II
 
     II - 209 - 4 - 25
 
-    A2
+    TABLE
+      TR
+        TH{rowspan 2}
+        TH{rowspan 2}
+          A
 
-    Al
+        TH
+        TH{rowspan 2|colspan 2}
+          DIST. WA ERA
+
+      TR
+        TH
+          Al
+
 
     DIST. WAAN
 
@@ -11090,7 +11306,18 @@ ATTACHMENT Lampiran II
 
     DIST. SARMI TIMUR
 
-    B6
+    TABLE
+      TR
+        TC
+        TC
+        TC
+        TC
+          E
+
+        TC
+        TC
+        TC
+        TC
 
     DIST. SARMI SELATAN
 
@@ -11464,13 +11691,24 @@ ATTACHMENT Lampiran II
 
     II - 215 - 3 - 20
 
-    DIST.TOR ATAS
+    TABLE
+      TR
+        TC
+        TC
+        TC
+        TC
+          DIST
 
-    B6
+        TC
+          DIST.TOR ATAS B6 KAB. SARMI PANTAI TIMUR
 
-    DIST. PANTAI TIMUR
+      TR
+        TC
+        TC
+        TC
+        TC{colspan 2}
+          BT
 
-    KAB. SARMI
 
     L3SM Mamberamo Foja
 
@@ -11560,7 +11798,19 @@ ATTACHMENT Lampiran II
 
     II - 217 - 2 - 03
 
-    DIST. JAIR
+    TABLE
+      TR
+        TH{colspan 3}
+        TH
+        TH
+          KAB. BOVEN DII
+
+        TH
+          DIST I DEL
+
+        TH
+          JAIR
+
 
     KAB. BOVEN DIGOELE3
 
@@ -11582,9 +11832,15 @@ ATTACHMENT Lampiran II
 
     KAB. BOVEN DIGOEL
 
-    B5 B4
+    TABLE
+      TR
+        TC
+          B5 I I T. JAIR
 
-    B3
+        TC
+          KAB. BOVEN DIGO L 4
+
+        TC
 
     DIST. JAIR
 
@@ -11592,9 +11848,17 @@ ATTACHMENT Lampiran II
 
     B6
 
-    DIST. JAIR B5 B3
+    TABLE
+      TR
+        TC
+          DIST. JAIR
 
-    B4
+        TC
+          (All. BOV -
+
+        TC
+          B4
+
 
     KAB. BOVEN DIGOEL
 
@@ -11944,7 +12208,16 @@ ATTACHMENT Lampiran II
 
     KAB. MERAUKE TN Wasur L3 Papua New Guinea
 
-    DIST. SOTA
+    TABLE
+      TR
+        TH{colspan 3}
+          KAB. MERAUKE TN Wasur DIST. SOTA
+
+        TH
+        TH
+          ov
+
+        TH
 
     III
 
@@ -12138,7 +12411,13 @@ ATTACHMENT Lampiran II
 
     II. 203 - 1 - 08
 
-    As
+    TABLE
+      TR
+        TC
+        TC
+          (1
+
+        TC
 
     SAMUDERA PASIFIK
 
