@@ -17,6 +17,9 @@ relationships:
   amends: []
   amended_by:
   - uu_41_2014
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   revokes:
   - uu_6_1967
   revoked_by: []
@@ -163,6 +166,39 @@ history:
       header: 'Judul Bagian Kesatu pada Bab IV diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
     complete: true
+  - id: uu_18_2009_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 2
+    counts:
+      diubah: 19
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_18_2009_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 3
+    counts:
+      diubah: 19
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+    undoes:
+    - uu_11_2020
   changes:
   - pasal: '1'
     type: diubah
@@ -361,6 +397,234 @@ history:
     by: uu_41_2014
     instruction: 25
     point: uu_18_2009_2014-10-17
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '22'
+    type: diubah
+    by: uu_11_2020
+    instruction: 5
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_11_2020
+    instruction: 6
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '30'
+    type: diubah
+    by: uu_11_2020
+    instruction: 7
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: 36B
+    type: diubah
+    by: uu_11_2020
+    instruction: 8
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: 36C
+    type: diubah
+    by: uu_11_2020
+    instruction: 9
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '37'
+    type: diubah
+    by: uu_11_2020
+    instruction: 10
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '52'
+    type: diubah
+    by: uu_11_2020
+    instruction: 11
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '54'
+    type: diubah
+    by: uu_11_2020
+    instruction: 12
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '59'
+    type: diubah
+    by: uu_11_2020
+    instruction: 13
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '60'
+    type: diubah
+    by: uu_11_2020
+    instruction: 14
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '62'
+    type: diubah
+    by: uu_11_2020
+    instruction: 15
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '69'
+    type: diubah
+    by: uu_11_2020
+    instruction: 16
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '72'
+    type: diubah
+    by: uu_11_2020
+    instruction: 17
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '85'
+    type: diubah
+    by: uu_11_2020
+    instruction: 18
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '88'
+    type: diubah
+    by: uu_11_2020
+    instruction: 19
+    point: uu_18_2009_2020-11-02
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '22'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 6
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '30'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 7
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: 36B
+    type: diubah
+    by: perppu_2_2022
+    instruction: 8
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: 36C
+    type: diubah
+    by: perppu_2_2022
+    instruction: 9
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '37'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 10
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '52'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 11
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '54'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 12
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '59'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 13
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '60'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 14
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '62'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 15
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '69'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 16
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '72'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 17
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '85'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 18
+    point: uu_18_2009_2022-12-30
+    wording: read
+  - pasal: '88'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 19
+    point: uu_18_2009_2022-12-30
     wording: read
 relations:
 - mod: textualMod

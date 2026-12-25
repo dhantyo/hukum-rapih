@@ -15,7 +15,10 @@ source_url: https://peraturan.bpk.go.id/Details/37637/uu-no-2-tahun-2017
 source_pdf_url: https://peraturan.bpk.go.id/Download/26731/UU%20No%202%20Tahun%202017.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   revokes:
   - uu_18_1999
   revoked_by: []
@@ -103,3 +106,440 @@ relations:
   - body
   - menimbang
   confidence: clean
+history:
+  points:
+  - id: uu_2_2017_2017-01-12
+    kind: asli
+    date: '2017-01-12'
+    date_basis: tanggal_berlaku
+    text: uu_2_2017_2017-01-12.txt
+  - id: uu_2_2017_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 25
+      disisipkan: 0
+      dihapus: 8
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_2_2017_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 25
+      disisipkan: 0
+      dihapus: 8
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+    undoes:
+    - uu_11_2020
+  changes:
+  - pasal: '5'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_11_2020
+    instruction: 5
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_11_2020
+    instruction: 6
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: uu_11_2020
+    instruction: 7
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_11_2020
+    instruction: 8
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: uu_11_2020
+    instruction: 9
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: uu_11_2020
+    instruction: 10
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_11_2020
+    instruction: 11
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '30'
+    type: diubah
+    by: uu_11_2020
+    instruction: 12
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '31'
+    type: dihapus
+    by: uu_11_2020
+    instruction: 13
+    point: uu_2_2017_2020-11-02
+    wording: none
+  - pasal: '33'
+    type: diubah
+    by: uu_11_2020
+    instruction: 14
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: uu_11_2020
+    instruction: 15
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '35'
+    type: diubah
+    by: uu_11_2020
+    instruction: 16
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '36'
+    type: dihapus
+    by: uu_11_2020
+    instruction: 17
+    point: uu_2_2017_2020-11-02
+    wording: none
+  - pasal: '38'
+    type: diubah
+    by: uu_11_2020
+    instruction: 18
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '42'
+    type: dihapus
+    by: uu_11_2020
+    instruction: 19
+    point: uu_2_2017_2020-11-02
+    wording: none
+  - pasal: '44'
+    type: diubah
+    by: uu_11_2020
+    instruction: 20
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '57'
+    type: dihapus
+    by: uu_11_2020
+    instruction: 21
+    point: uu_2_2017_2020-11-02
+    wording: none
+  - pasal: '58'
+    type: dihapus
+    by: uu_11_2020
+    instruction: 22
+    point: uu_2_2017_2020-11-02
+    wording: none
+  - pasal: '59'
+    type: diubah
+    by: uu_11_2020
+    instruction: 23
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '69'
+    type: diubah
+    by: uu_11_2020
+    instruction: 24
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '72'
+    type: diubah
+    by: uu_11_2020
+    instruction: 25
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '74'
+    type: dihapus
+    by: uu_11_2020
+    instruction: 26
+    point: uu_2_2017_2020-11-02
+    wording: none
+  - pasal: '84'
+    type: diubah
+    by: uu_11_2020
+    instruction: 27
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '89'
+    type: diubah
+    by: uu_11_2020
+    instruction: 28
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '92'
+    type: dihapus
+    by: uu_11_2020
+    instruction: 29
+    point: uu_2_2017_2020-11-02
+    wording: none
+  - pasal: '96'
+    type: diubah
+    by: uu_11_2020
+    instruction: 30
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '99'
+    type: diubah
+    by: uu_11_2020
+    instruction: 31
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '101'
+    type: dihapus
+    by: uu_11_2020
+    instruction: 32
+    point: uu_2_2017_2020-11-02
+    wording: none
+  - pasal: '102'
+    type: diubah
+    by: uu_11_2020
+    instruction: 33
+    point: uu_2_2017_2020-11-02
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 6
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 7
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 8
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 9
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 10
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 11
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '30'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 12
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '31'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 13
+    point: uu_2_2017_2022-12-30
+    wording: none
+  - pasal: '33'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 14
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 15
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '35'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 16
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '36'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 17
+    point: uu_2_2017_2022-12-30
+    wording: none
+  - pasal: '38'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 18
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '42'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 19
+    point: uu_2_2017_2022-12-30
+    wording: none
+  - pasal: '44'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 20
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '57'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 21
+    point: uu_2_2017_2022-12-30
+    wording: none
+  - pasal: '58'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 22
+    point: uu_2_2017_2022-12-30
+    wording: none
+  - pasal: '59'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 23
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '69'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 24
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '72'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 25
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '74'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 26
+    point: uu_2_2017_2022-12-30
+    wording: none
+  - pasal: '84'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 27
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '89'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 28
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '92'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 29
+    point: uu_2_2017_2022-12-30
+    wording: none
+  - pasal: '96'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 30
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '99'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 31
+    point: uu_2_2017_2022-12-30
+    wording: read
+  - pasal: '101'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 32
+    point: uu_2_2017_2022-12-30
+    wording: none
+  - pasal: '102'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 33
+    point: uu_2_2017_2022-12-30
+    wording: read

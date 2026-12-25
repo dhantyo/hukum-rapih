@@ -16,7 +16,10 @@ source_url: https://peraturan.bpk.go.id/Details/39012/uu-no-2-tahun-2012
 source_pdf_url: https://peraturan.bpk.go.id/Download/28381/UU%20Nomor%202%20Tahun%202012.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   revokes: []
   revoked_by: []
   enacts: []
@@ -74,3 +77,208 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/149750/uu-no-11-tahun-2020
       note: null
 uji_materi: null
+history:
+  points:
+  - id: uu_2_2012_2012-01-14
+    kind: asli
+    date: '2012-01-14'
+    date_basis: tanggal_berlaku
+    text: uu_2_2012_2012-01-14.txt
+  - id: uu_2_2012_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 10
+      disisipkan: 3
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_11_2020
+      instruction: 10
+      header: Penjelasan Pasal 40 diubah sebagaimana tercantum dalam Penjelasan.
+      affects_wording: false
+    complete: true
+  - id: uu_2_2012_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 10
+      disisipkan: 3
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: perppu_2_2022
+      instruction: 10
+      header: Penjelasan Pasal 40 diubah sebagaimana tercantum dalam Penjelasan.
+      affects_wording: false
+    complete: true
+    undoes:
+    - uu_11_2020
+  changes:
+  - pasal: '8'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_2_2012_2020-11-02
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_2_2012_2020-11-02
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_2_2012_2020-11-02
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_2_2012_2020-11-02
+    wording: read
+  - pasal: 19A
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 5
+    point: uu_2_2012_2020-11-02
+    wording: read
+  - pasal: 19B
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 5
+    point: uu_2_2012_2020-11-02
+    wording: read
+  - pasal: 19C
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 5
+    point: uu_2_2012_2020-11-02
+    wording: read
+  - pasal: '24'
+    type: diubah
+    by: uu_11_2020
+    instruction: 6
+    point: uu_2_2012_2020-11-02
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: uu_11_2020
+    instruction: 7
+    point: uu_2_2012_2020-11-02
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: uu_11_2020
+    instruction: 8
+    point: uu_2_2012_2020-11-02
+    wording: read
+  - pasal: '36'
+    type: diubah
+    by: uu_11_2020
+    instruction: 9
+    point: uu_2_2012_2020-11-02
+    wording: read
+  - pasal: '42'
+    type: diubah
+    by: uu_11_2020
+    instruction: 11
+    point: uu_2_2012_2020-11-02
+    wording: read
+  - pasal: '46'
+    type: diubah
+    by: uu_11_2020
+    instruction: 12
+    point: uu_2_2012_2020-11-02
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_2_2012_2022-12-30
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_2_2012_2022-12-30
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_2_2012_2022-12-30
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_2_2012_2022-12-30
+    wording: read
+  - pasal: 19A
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_2_2012_2022-12-30
+    wording: read
+  - pasal: 19B
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_2_2012_2022-12-30
+    wording: read
+  - pasal: 19C
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_2_2012_2022-12-30
+    wording: read
+  - pasal: '24'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 6
+    point: uu_2_2012_2022-12-30
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 7
+    point: uu_2_2012_2022-12-30
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 8
+    point: uu_2_2012_2022-12-30
+    wording: read
+  - pasal: '36'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 9
+    point: uu_2_2012_2022-12-30
+    wording: read
+  - pasal: '42'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 11
+    point: uu_2_2012_2022-12-30
+    wording: read
+  - pasal: '46'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 12
+    point: uu_2_2012_2022-12-30
+    wording: read

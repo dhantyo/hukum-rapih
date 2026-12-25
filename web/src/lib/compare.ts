@@ -133,13 +133,14 @@ export const pairOf = (ids: string[], { columns }: ColumnSelection) => {
 
 const number = (num: string) => NUMBER.exec(num)?.groups;
 
-/** Pasal numbers in reading order: 5, 5A, 5B, 6, 17. */
+/** Pasal numbers in reading order: 5, 5A, 5Z, 5AA, 6, 17. */
 export const byNumber = (x: string, y: string) => {
   const a = number(x);
   const b = number(y);
 
   return (
     Number(a?.digits) - Number(b?.digits) ||
+    (a?.suffix.length ?? 0) - (b?.suffix.length ?? 0) ||
     (a?.suffix ?? "").localeCompare(b?.suffix ?? "") ||
     x.localeCompare(y)
   );

@@ -1,6 +1,6 @@
 import pytest
 
-from hukum_rapih.amendments import Line, changes, instructions, lines, merged_lines
+from hukum_rapih.amendments import Line, changes, instructions, lines, merged_lines, pasal_order
 
 AMENDING = """PREFACE
   UNDANG-UNDANG NOMOR 3 TAHUN 2020
@@ -326,6 +326,12 @@ def test_an_ayat_named_in_a_sentence_starts_no_ayat():               # Perppu 2/
     ("terdiri atas: a instansi pemerintah; dan b lembaga swasta.", ["a.", "b."]),
     ("yaitu: a. satu; b. dua; c. tiga; d. empat; e. lima; f. enam; 8 masa kerja; h. delapan.", list("abcdefgh")),
     ("yaitu: " + " ".join(f"{c}. isi;" for c in "abcdefghijk") + " 1. ditahan; m. sakit.", list("abcdefghijklm")),
+    # UU 30/2009 Pasal 5, UU 31/2004 Pasal 7, UU 2/2012 Pasal 10, UU 32/2009 Pasal 63
+    ("yaitu: " + " ".join(f"{c}. isi;" for c in "abcdefghi") + " 3. harga; k. sewa.", list("abcdefghijk")),
+    ("yaitu: " + " ".join(f"{c}. isi;" for c in "abcdefghijklmn") + " dan 0. cemar.", list("abcdefghijklmno")),
+    ("yaitu: " + " ".join(f"{c}. isi;" for c in "abcdefghijklmnopqrstu") + " V. wisata.", list("abcdefghijklmnopqrstuv")),
+    ("yaitu: " + " ".join(f"{c}. isi;" for c in "abcdefghijklmnopqrstuvwxyz") + " dan aa. hukum.",
+     [*"abcdefghijklmnopqrstuvwxyz", "aa"]),
 ])
 def test_a_point_without_its_dot_or_read_as_a_digit_keeps_its_place(printed, labels):
     text = law("Ketentuan Pasal 37 diubah sehingga berbunyi sebagai berikut: Pasal 37 Pelaksana " + printed)
@@ -337,6 +343,46 @@ def test_a_misprinted_inserted_pasal_takes_the_number_of_its_heading():     # UU
     text = law("Di antara Pasal 153 dan Pasal 154 disisipkan 2 (dua) pasal, yakni Pasal 153A dan Pasal 152B "
                "sehingga berbunyi sebagai berikut: Pasal 153A Satu. Pasal 153B Dua.")
     assert read(text) == [("153A", "disisipkan", "Satu."), ("153B", "disisipkan", "Dua.")]
+
+
+@pytest.mark.parametrize(("header", "expected"), [
+    # UU 11/2020: UU 30/2014, UU 41/2009; Perppu 2/2022: UU 40/2004
+    (("Di antara Pasal 1 angka 19 dan Pasal 1 angka 20 disisipkan 1 (satu) angka baru, yakni angka 19a schingga "
+     "berbunyi: Pasal 1 Izin."), [("1", "diubah", "Izin.")]),
+    ("Ketentuan Pasal 73 diubah sehingga berbunyi sebagai berkut: Pasal 73 Setiap.", [("73", "diubah", "Setiap.")]),
+    (("Di antara Pasal 46 dan Pasal 47 disisipkan 1 (satu) Bagian yakni Bagian Ketujuh Jaminan sehingga berbunyi "
+     "sebagai berikut: Bagian Ketujuh Jaminan Pasal 46A Satu. Pasal 46B Dua."),
+     [("46A", "disisipkan", "Satu."), ("46B", "disisipkan", "Dua.")]),
+    # Perppu 2/2022, UU 17/2019: the heading is printed twice
+    ("Ketentuan Pasal 73 diubah sehingga berbunyi sebagai berikut: Pasal 73 Pasal 73 Setiap Orang.",
+     [("73", "diubah", "Setiap Orang.")]),
+])
+def test_wordings_of_cipta_kerja(header, expected):
+    assert read(law(header)) == expected
+
+
+def test_a_heading_changed_by_its_small_letters_is_an_instruction_of_its_own():     # UU 30/2014, twice
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Pasal 38 dihapus. 2. Judul bagian kelima dalam BAB VII "
+               "diubah sehingga berbunyi sebagai berikut: Bagian Kelima Izin 3. Pasal 39 dihapus.")
+    assert [(i.n, [p.num for p in i.pasal], i.affects_wording) for i in instructions(text)] == [
+        (1, ["38"], True), (2, [], False), (3, ["39"], True)]
+
+
+def test_a_letter_read_as_a_digit_is_told_by_the_order_of_the_list():             # UU 11/2020, UU 27/2007
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Pasal 22 dihapus. 2. Ketentuan Pasal 228 diubah "
+               "sehingga berbunyi sebagai berikut: Pasal 228 Laut. 3. Pasal 23 dihapus.")
+    assert [num for num, _, _ in read(text)] == ["22", "22B", "23"]
+
+
+def test_pasal_named_after_the_bab_they_come_with_are_inserted():                 # Perppu 2/2022, UU 33/2014
+    text = law("Di antara BAB VII dan BAB VIII disisipkan 2 (dua) bab dan 2 (dua) pasal, yakni BAB VIIA dan BAB VIIB "
+               "serta Pasal 52A dan Pasal 52B sehingga berbunyi sebagai berikut: BAB VIIA LAYANAN Pasal 52A Satu. "
+               "BAB VIIB DANA Pasal 52B Dua.")
+    assert read(text) == [("52A", "disisipkan", "Satu."), ("52B", "disisipkan", "Dua.")]
+
+
+def test_pasal_go_from_z_to_aa():                                        # UU 1/2025, UU 19/2003
+    assert sorted(["4", "3B", "3AA", "3", "3Z", "3A"], key=pasal_order) == ["3", "3A", "3B", "3Z", "3AA", "4"]
 
 
 def test_the_mpr_names_what_it_changes_then_prints_only_that():     # UUD 1945, Perubahan Ketiga

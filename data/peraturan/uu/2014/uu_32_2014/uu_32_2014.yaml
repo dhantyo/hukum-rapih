@@ -15,7 +15,10 @@ source_url: https://peraturan.bpk.go.id/Details/38710/uu-no-32-tahun-2014
 source_pdf_url: https://peraturan.bpk.go.id/Download/28039/UU%20Nomor%2032%20Tahun%202014.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   revokes: []
   revoked_by: []
   enacts: []
@@ -119,3 +122,176 @@ relations:
   evidence:
   - body
   confidence: clean
+history:
+  points:
+  - id: uu_32_2014_2014-10-17
+    kind: asli
+    date: '2014-10-17'
+    date_basis: tanggal_berlaku
+    text: uu_32_2014_2014-10-17.txt
+  - id: uu_32_2014_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 7
+      disisipkan: 4
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_32_2014_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 7
+      disisipkan: 4
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+    undoes:
+    - uu_11_2020
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_32_2014_2020-11-02
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_32_2014_2020-11-02
+    wording: read
+  - pasal: '42'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_32_2014_2020-11-02
+    wording: read
+  - pasal: '43'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_32_2014_2020-11-02
+    wording: read
+  - pasal: 43A
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 5
+    point: uu_32_2014_2020-11-02
+    wording: read
+  - pasal: '47'
+    type: diubah
+    by: uu_11_2020
+    instruction: 6
+    point: uu_32_2014_2020-11-02
+    wording: read
+  - pasal: 47A
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 7
+    point: uu_32_2014_2020-11-02
+    wording: read
+  - pasal: '48'
+    type: diubah
+    by: uu_11_2020
+    instruction: 8
+    point: uu_32_2014_2020-11-02
+    wording: read
+  - pasal: '49'
+    type: diubah
+    by: uu_11_2020
+    instruction: 9
+    point: uu_32_2014_2020-11-02
+    wording: read
+  - pasal: 49A
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 10
+    point: uu_32_2014_2020-11-02
+    wording: read
+  - pasal: 49B
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 10
+    point: uu_32_2014_2020-11-02
+    wording: read
+  - pasal: '1'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_32_2014_2022-12-30
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_32_2014_2022-12-30
+    wording: read
+  - pasal: '42'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_32_2014_2022-12-30
+    wording: read
+  - pasal: '43'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_32_2014_2022-12-30
+    wording: read
+  - pasal: 43A
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_32_2014_2022-12-30
+    wording: read
+  - pasal: '47'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 6
+    point: uu_32_2014_2022-12-30
+    wording: read
+  - pasal: 47A
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 7
+    point: uu_32_2014_2022-12-30
+    wording: read
+  - pasal: '48'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 8
+    point: uu_32_2014_2022-12-30
+    wording: read
+  - pasal: '49'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 9
+    point: uu_32_2014_2022-12-30
+    wording: read
+  - pasal: 49A
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 10
+    point: uu_32_2014_2022-12-30
+    wording: read
+  - pasal: 49B
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 10
+    point: uu_32_2014_2022-12-30
+    wording: read

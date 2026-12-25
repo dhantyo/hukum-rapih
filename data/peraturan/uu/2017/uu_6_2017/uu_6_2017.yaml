@@ -15,7 +15,10 @@ source_url: https://peraturan.bpk.go.id/Details/37643/uu-no-6-tahun-2017
 source_pdf_url: https://peraturan.bpk.go.id/Download/26737/UU%20Nomor%206%20Tahun%202017.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   revokes: []
   revoked_by: []
   enacts: []
@@ -86,3 +89,236 @@ typed_pdf:
   files:
   - https://peraturan.go.id/files/uu6-2017bt.pdf
   - https://peraturan.go.id/files/uu6-2017pjl.pdf
+history:
+  points:
+  - id: uu_6_2017_2017-08-08
+    kind: asli
+    date: '2017-08-08'
+    date_basis: tanggal_berlaku
+    text: uu_6_2017_2017-08-08.txt
+  - id: uu_6_2017_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 10
+      disisipkan: 1
+      dihapus: 5
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_6_2017_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 10
+      disisipkan: 1
+      dihapus: 5
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+    undoes:
+    - uu_11_2020
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_6_2017_2020-11-02
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_6_2017_2020-11-02
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_6_2017_2020-11-02
+    wording: read
+  - pasal: 6A
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 4
+    point: uu_6_2017_2020-11-02
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_11_2020
+    instruction: 5
+    point: uu_6_2017_2020-11-02
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_11_2020
+    instruction: 6
+    point: uu_6_2017_2020-11-02
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_11_2020
+    instruction: 7
+    point: uu_6_2017_2020-11-02
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: uu_11_2020
+    instruction: 8
+    point: uu_6_2017_2020-11-02
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: uu_11_2020
+    instruction: 9
+    point: uu_6_2017_2020-11-02
+    wording: read
+  - pasal: '35'
+    type: diubah
+    by: uu_11_2020
+    instruction: 10
+    point: uu_6_2017_2020-11-02
+    wording: read
+  - pasal: '36'
+    type: dihapus
+    by: uu_11_2020
+    instruction: 11
+    point: uu_6_2017_2020-11-02
+    wording: none
+  - pasal: '37'
+    type: dihapus
+    by: uu_11_2020
+    instruction: 12
+    point: uu_6_2017_2020-11-02
+    wording: none
+  - pasal: '38'
+    type: diubah
+    by: uu_11_2020
+    instruction: 13
+    point: uu_6_2017_2020-11-02
+    wording: read
+  - pasal: '39'
+    type: dihapus
+    by: uu_11_2020
+    instruction: 14
+    point: uu_6_2017_2020-11-02
+    wording: none
+  - pasal: '40'
+    type: dihapus
+    by: uu_11_2020
+    instruction: 15
+    point: uu_6_2017_2020-11-02
+    wording: none
+  - pasal: '41'
+    type: dihapus
+    by: uu_11_2020
+    instruction: 16
+    point: uu_6_2017_2020-11-02
+    wording: none
+  - pasal: '1'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_6_2017_2022-12-30
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_6_2017_2022-12-30
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_6_2017_2022-12-30
+    wording: read
+  - pasal: 6A
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_6_2017_2022-12-30
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_6_2017_2022-12-30
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 6
+    point: uu_6_2017_2022-12-30
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 7
+    point: uu_6_2017_2022-12-30
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 8
+    point: uu_6_2017_2022-12-30
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 9
+    point: uu_6_2017_2022-12-30
+    wording: read
+  - pasal: '35'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 10
+    point: uu_6_2017_2022-12-30
+    wording: read
+  - pasal: '36'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 11
+    point: uu_6_2017_2022-12-30
+    wording: none
+  - pasal: '37'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 12
+    point: uu_6_2017_2022-12-30
+    wording: none
+  - pasal: '38'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 13
+    point: uu_6_2017_2022-12-30
+    wording: read
+  - pasal: '39'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 14
+    point: uu_6_2017_2022-12-30
+    wording: none
+  - pasal: '40'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 15
+    point: uu_6_2017_2022-12-30
+    wording: none
+  - pasal: '41'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 16
+    point: uu_6_2017_2022-12-30
+    wording: none

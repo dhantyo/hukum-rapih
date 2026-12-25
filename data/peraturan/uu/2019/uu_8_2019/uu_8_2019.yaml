@@ -16,6 +16,9 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/97310/UU%20Nomor%208%20Tahu
 relationships:
   amends: []
   amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   - uu_14_2025
   revokes:
   - uu_13_2008
@@ -101,6 +104,39 @@ history:
     date: '2019-04-29'
     date_basis: tanggal_berlaku
     text: uu_8_2019_2019-04-26.txt
+  - id: uu_8_2019_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 23
+      disisipkan: 2
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_8_2019_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 23
+      disisipkan: 2
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+    undoes:
+    - uu_11_2020
   - id: uu_8_2019_2025-09-04
     kind: gabungan
     date: '2025-09-04'
@@ -112,7 +148,7 @@ history:
       diubah: 73
       disisipkan: 35
       dihapus: 10
-    missing_before: 2
+    missing_before: 0
     unreadable: []
     not_applied:
     - by: uu_14_2025
@@ -152,6 +188,306 @@ history:
       affects_wording: false
     complete: false
   changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '58'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '59'
+    type: diubah
+    by: uu_11_2020
+    instruction: 5
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '61'
+    type: diubah
+    by: uu_11_2020
+    instruction: 6
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '63'
+    type: diubah
+    by: uu_11_2020
+    instruction: 7
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '83'
+    type: diubah
+    by: uu_11_2020
+    instruction: 8
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '84'
+    type: diubah
+    by: uu_11_2020
+    instruction: 9
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '85'
+    type: diubah
+    by: uu_11_2020
+    instruction: 10
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '89'
+    type: diubah
+    by: uu_11_2020
+    instruction: 11
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '90'
+    type: diubah
+    by: uu_11_2020
+    instruction: 12
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '91'
+    type: diubah
+    by: uu_11_2020
+    instruction: 13
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '92'
+    type: diubah
+    by: uu_11_2020
+    instruction: 14
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '94'
+    type: diubah
+    by: uu_11_2020
+    instruction: 15
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '95'
+    type: diubah
+    by: uu_11_2020
+    instruction: 16
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '99'
+    type: diubah
+    by: uu_11_2020
+    instruction: 17
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '101'
+    type: diubah
+    by: uu_11_2020
+    instruction: 18
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '103'
+    type: diubah
+    by: uu_11_2020
+    instruction: 19
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '104'
+    type: diubah
+    by: uu_11_2020
+    instruction: 20
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '106'
+    type: diubah
+    by: uu_11_2020
+    instruction: 21
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: 118A
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 22
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: 119A
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 23
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '125'
+    type: diubah
+    by: uu_11_2020
+    instruction: 24
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '126'
+    type: diubah
+    by: uu_11_2020
+    instruction: 25
+    point: uu_8_2019_2020-11-02
+    wording: read
+  - pasal: '1'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '58'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '59'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '61'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 6
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '63'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 7
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '83'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 8
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '84'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 9
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '85'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 10
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '89'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 11
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '90'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 12
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '91'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 13
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '92'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 14
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '94'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 15
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '95'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 16
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '99'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 17
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '101'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 18
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '103'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 19
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '104'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 20
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '106'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 21
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: 118A
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 22
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: 119A
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 23
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '125'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 24
+    point: uu_8_2019_2022-12-30
+    wording: read
+  - pasal: '126'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 25
+    point: uu_8_2019_2022-12-30
+    wording: read
   - pasal: '1'
     type: diubah
     by: uu_14_2025
