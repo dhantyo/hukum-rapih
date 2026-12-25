@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_65_2025_2025-05-08.txt
   pasal_count: 119
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fb84dc774168875cb6904f6a22989c21c85d7f214ce1eb14c17756af94d39092
   extra_pdf_sha256:
@@ -44,7 +44,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0074
+    ocr_unknown_rate: 0.0072
 tanggal_pengundangan: '2025-05-08'
 tanggal_berlaku: '2025-05-08'
 lembaran_negara: 'LN 2025 (92) : 81 hlm.; jdih.setneg.go.id'
@@ -124,4 +124,3 @@ bpk:
       reason: map sheets
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

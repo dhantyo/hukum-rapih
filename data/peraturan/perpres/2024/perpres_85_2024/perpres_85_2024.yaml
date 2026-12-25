@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_85_2024_2024-08-16.txt
   pasal_count: 140
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6316c422f902e338cb57ae07552145a88bf9b83756375e04c8354b85815c14fe
   extra_pdf_sha256:
@@ -43,13 +43,13 @@ versions:
   - ccac2f20097c804d612d09103574d2a0bf9bf8b2e488674c3f247a5ec81703a2
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 1
+  ocr_fixed: 6
   ocr_unknown: 774
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0111
+    ocr_unknown_rate: 0.0101
 tanggal_pengundangan: '2024-08-16'
 tanggal_berlaku: '2024-08-16'
 lembaran_negara: 'LN 2024 (175) : 190 hlm.; jdih.setneg.go.id'
@@ -126,4 +126,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

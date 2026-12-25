@@ -4384,17 +4384,103 @@ ATTACHMENT Lampiran
 
     a. Format 1. Matriks Kinerja dan Pendanaan Kementerian/Lembaga
 
-    Program/ Sasaran Program Lokasi Target Alokasi (dalam juta rupiah) Unit
+    TABLE
+      TR
+        TH{rowspan 2}
+          Program/ Kegiatan
 
-    Kegiatan (outcome)/Sasaran Organisasi
+        TH{rowspan 2}
+          Sasaran Program (outcome)/Sasaran Kegiatan (output)/Indikator
 
-    Kegiatan Pelaksana
+        TH{rowspan 2}
+          Lokasi
 
-    (output)/Indikator 2025 2026 2027 2028 2029 2025 2026 2027 2028 2029
+        TH{colspan 5}
+          Target
 
-    KEMENTERIAN/LEMBAGA XXX XXX XXX XXX XXX
+        TH{colspan 5}
+          Alokasi (dalam juta rupiah)
 
-    Sasaran Strategis 1 XXX
+        TH
+          Unit Organisasi Pelaksana
+
+      TR
+        TH
+          2025
+
+        TH
+          2026
+
+        TH
+          2027
+
+        TH
+          2028
+
+        TH
+          2029
+
+        TH
+          2025
+
+        TH
+          2026
+
+        TH
+          2027
+
+        TH
+          2028
+
+        TH
+          2029
+
+        TH
+      TR
+        TC{colspan 2}
+          KEMENTERIAN/LEMBAGA
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+      TR
+        TC
+        TC
+          Sasaran Strategis 1
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          XXX
+
 
     Indikator Kinerja Sasaran XXX XXX XXX XXX XXX
 
@@ -4428,67 +4514,473 @@ ATTACHMENT Lampiran
 
     Kegiatan 1: XXX XXX XXX XXX XXX XXX
 
-    Sasaran Kegiatan
+    TABLE
+      TR
+        TH
+        TH
+          Sasaran Kegiatan
 
-    - Indikator Kinerja Kegiatan XXX XXX XXX XXX XXX
+        TH
+        TH{colspan 2}
+        TH
+        TH
+        TH
+        TH
+        TH
+        TH
+        TH
+        TH
+        TH
+        TH
+      TR
+        TC
+        TC
+          - Indikator Kinerja Kegiatan
 
-    - Indikator Kinerja Kegiatan XXX XXX XXX XXX XXX
+        TC
+        TC{colspan 2}
+          XXX
 
-    output XXX XXX XXX XXX XXX
+        TC
+          XXX
 
-    Sasaran Kegiatan
+        TC
+          XXX
 
-    - Indikator Kinerja Kegiatan XXX XXX XXX XXX XXX
+        TC
+          XXX
 
-    output XXX XXX XXX XXX XXX
+        TC
+          XXX
 
-    Kegiatan 2: XXX XXX XXX XXX XXX XXX
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          - Indikator Kinerja Kegiatan
 
-    Sasaran Kegiatan
+        TC
+        TC{colspan 2}
+          XXX
 
-    - Indikator Kinerja XXX XXX XXX XXX XXX
+        TC
+          XXX
 
-    Kegiatan
+        TC
+          XXX
 
-    - Indikator Kinerja XXX XXX XXX XXX XXX
+        TC
+          XXX
 
-    Kegiatan
+        TC
+          XXX
 
-    output XXX XXX XXX XXX XXX
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          output
 
-    Dst
+        TC
+        TC{colspan 2}
+          XXX
+
+        TC
+          |XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          Sasaran Kegiatan
+
+        TC
+        TC{colspan 2}
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          - Indikator Kinerja Kegiatan
+
+        TC
+        TC{colspan 2}
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          output
+
+        TC
+        TC{colspan 2}
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC{colspan 2}
+          Kegiatan 2:
+
+        TC{colspan 2}
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+      TR
+        TC
+        TC
+          Sasaran Kegiatan
+
+        TC{colspan 2}
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          - Indikator Kinerja Kegiatan
+
+        TC{colspan 2}
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          - Indikator Kinerja Kegiatan
+
+        TC{colspan 2}
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          (XXX
+
+        TC
+          XXX
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          output
+
+        TC{colspan 2}
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+          XXX
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          Dst
+
+        TC
+        TC{colspan 2}
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
 
     b. Format 2. Matriks Pendanaan Anggaran Pendapatan dan Belanja Negara dan Sumber Pendanaan Lainnya yang Sah
 
     terhadap Kegiatan Prioritas/Proyek Prioritas Kementerian/Lembaga
 
-    Kegiatan Penugasan Alokasi APBN Alokasi Non-APBN Total
+    TABLE
+      TR
+        TH{rowspan 2}
+          Kegiatan Prioritas/ Proyek Prioritas
 
-    Prioritas/ Indikator Target (dalam juta rupiah) (dalam juta rupiah) (dalam juta rupiah)
+        TH{rowspan 2}
+          Penugasan Indikator
 
-    Proyek Prioritas
+        TH{colspan 5}
+          Target
 
-    2025 2026 2027 2028 2029 2025 2026 2027 2028 2029 2025 2026 2027 2028 2029 2025 2026 2027 2028 2029
+        TH{colspan 5}
+          Alokasi APBN (dalam juta rupiah)
+
+        TH{colspan 5}
+          Alokasi Non-APBN (dalam juta rupiah)
+
+        TH{colspan 5}
+          Total (dalam juta rupiah)
+
+      TR
+        TH
+          2025
+
+        TH
+          2026
+
+        TH
+          2027
+
+        TH
+          2028
+
+        TH
+          2029
+
+        TH
+          2025
+
+        TH
+          2026
+
+        TH
+          2027
+
+        TH
+          2028.
+
+        TH
+          2029
+
+        TH
+          2025
+
+        TH
+          2026
+
+        TH
+          2027
+
+        TH
+          2028
+
+        TH
+          2029
+
+        TH
+          2025
+
+        TH
+          2026
+
+        TH
+          2027
+
+        TH
+          2028
+
+        TH
+          2029
+
 
     c. Format 3. Matriks Kerangka Regulasi
 
-    Arah Kerangka Urgensi Pembentukan
+    TABLE
+      TR
+        TC
+          No.
 
-    No. Regulasi dan/atau Berdasarkan Evaluasi Unit Unit Terkait/ Target
+        TC
+          Arah Kerangka Regulasi dan/atau Kebutuhan Regulasi
 
-    Kebutuhan Regulasi Eksisting, Kajian Penanggungjawab Institusi Penyelesaian
+        TC
+          Urgensi Pembentukan Berdasarkan Evaluasi Regulasi Eksisting, Kajian Dan Penelitian
 
-    Regulasi Dan Penelitian
+        TC
+          Unit Penanggungjawab
 
-    1.
+        TC
+          Unit Terkait/ Institusi
 
-    2.
+        TC
+          Target Penyelesaian
 
-    3.
+      TR
+        TC
+          1.
 
-    4.
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          2.
 
-    5.
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          3.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          4.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          5.
+
+        TC
+        TC
+        TC
+        TC
+        TC
 
     VI. PENUTUP
 
@@ -5590,15 +6082,27 @@ ATTACHMENT Lampiran II
 
     Lampiran Berita Acara Hasil Pertemuan Dua Pihak Penelaahan Rancangan Renstra-KL
 
-    CATATAN
+    TABLE
+      TR
+        TH{rowspan 2}
+          NO
 
-    TINDAK LANJUT
+        TH{rowspan 2}
+          POKOK BAHASAN
 
-    NO POKOK BAHASAN KEMENTERIAN
+        TH{colspan 2}
+          CATATAN
 
-    KEMENTERIAN/LEMBAGA YANG DISEPAKATI
+        TH{rowspan 2}
+          TINDAK LANJUT YANG DISEPAKATI
 
-    PERENCANAAN
+      TR
+        TH
+          KEMENTERIAN PERENCANAAN
+
+        TH
+          KEMENTERIAN/LEMBAGA
+
 
     Catatan Lainnya:
 
@@ -5698,15 +6202,27 @@ ATTACHMENT Lampiran II
 
     Lampiran Berita Acara Hasil Forum Penyesuaian Renstra-KL
 
-    CATATAN
+    TABLE
+      TR
+        TH{rowspan 2}
+          NO
 
-    NO POKOK BAHASAN TINDAK LANJUT
+        TH{rowspan 2}
+          POKOK BAHASAN
 
-    KEMENTERIAN
+        TH{colspan 2}
+          CATATAN
 
-    KEMENTERIAN/LEMBAGA YANG DISEPAKATI
+        TH{rowspan 2}
+          TINDAK LANJUT YANG DISEPAKATI
 
-    PERENCANAAN
+      TR
+        TH
+          KEMENTERIAN PERENCANAAN
+
+        TH
+          KEMENTERIAN/LEMBAGA
+
 
     Catatan Lainnya:
 
@@ -5760,51 +6276,146 @@ ATTACHMENT Lampiran II
 
     Tabel Semula-Menjadi Renstra Kementerian/Lembaga
 
-    SEMULA MENJADI
+    TABLE
+      TR
+        TH{colspan 4}
+          SEMULA
 
-    Muatan yang Diubah Muatan yang Diubah
+        TH{colspan 5}
+          MENJADI
 
-    (Program /Kegiatan/ Fungsi/Sub (Program /Kegiatan/ Fungsi/Sub
+      TR
+        TC
+          UKE I/UKE II
 
-    Sasaran Fungsi Sasaran Strategis/ Fungsi
+        TC
+          Kode
 
-    UKE UKE I/
+        TC
+          Muatan yang Diubah (Program /Kegiatan/ Sasaran Strategis/Sasaran Program /Sasaran Kegiatan /Indikator Kinerja lainnya)
 
-    Kode Strategis/Sasaran (Untuk Kode Sasaran (Untuk
+        TC
+          Fungsi/Sub Fungsi (Untuk Perubahan Kegiatan)
 
-    I/UKE II UKE II Ket.
+        TC
+          UKE I/ UKE II
 
-    Program/Sasaran Perubahan Program /Sasaran Perubahan
+        TC
+          Kode
 
-    Kegiatan /Indikator Kegiatan) Kegiatan /Indikator Kegiatan)
+        TC
+          Muatan yang Diubah (Program /Kegiatan/ Sasaran Strategis/ Sasaran Program /Sasaran Kegiatan /Indikator Kinerja lainnya)
 
-    Kinerja lainnya) Kinerja lainnya)
+        TC
+          Fungsi/Sub Fungsi Untuk Perubahan Kegiatan)
 
-    Dirjen 101. Dirjen 101.
+        TC
+          Ket.
 
-    Program. Program.. (Tetap/Perubahan/
+      TR
+        TC
+          Dirjen
 
-    WA WA
+        TC
+          101. WA
 
-    Penambahan /Penghapusan)
+        TC
+          Program
 
-    01. Pelayanan Peningkatan 01. Pelayanan...
+        TC
+        TC
+          Dirjen
 
-    Biro... 1234 Pelayanan... Biro.. 1234
+        TC
+          101. WA
 
-    Perubahan Nomenklatur
+        TC
+          Program..
 
-    02. Lembaga
+        TC
+        TC
+          (Tetap/Perubahan/ Penambahan /Penghapusan)
 
-    XXXX Peningkatan 01.
+      TR
+        TC
+          Biro...
 
-    Biro... Penambahan Kegiatan
+        TC
+          1234
 
-    Pelayanan...
+        TC
+          Pelayanan.
 
-    01. Pelayanan
+        TC
+          01. Pelayanan
 
-    02. Lembaga Penghapusan Kegiatan
+          02. Lembaga
+
+        TC
+          Biro...
+
+        TC
+          1234
+
+        TC
+          Peningkatan Pelayanan.
+
+        TC
+          01. Pelayanan...
+
+          02. Lembaga...
+
+        TC
+          Perubahan Nomenklatur
+
+      TR
+        TC{rowspan 2}
+        TC{rowspan 2}
+        TC{rowspan 2}
+        TC{rowspan 2}
+        TC{rowspan 2}
+          Biro...
+
+        TC{rowspan 2}
+          XXXX
+
+        TC{rowspan 2}
+          Peningkatan Pelayanan..
+
+        TC
+          01. Pelayanan...
+
+        TC{rowspan 2}
+          Penambahan Kegiatan
+
+      TR
+        TC
+          02. Lembaga...
+
+      TR
+        TC{rowspan 2}
+          Biro..
+
+        TC{rowspan 2}
+          1234
+
+        TC{rowspan 2}
+          Pelayanan...
+
+        TC
+          01. Pelayanan
+
+        TC{rowspan 2}
+        TC{rowspan 2}
+        TC{rowspan 2}
+        TC{rowspan 2}
+        TC{rowspan 2}
+          Penghapusan Kegiatan
+
+      TR
+        TC
+          02. Lembaga
+
 
     IV. PENUTUP
 

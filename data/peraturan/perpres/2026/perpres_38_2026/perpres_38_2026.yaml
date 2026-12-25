@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_38_2026_2026-07-02.txt
   pasal_count: 30
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 20a3a60ea90356988167435bee2a77fb96925dc042a21d30a338e46d97f7077c
   extra_pdf_sha256:
@@ -42,7 +42,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0006
+    ocr_unknown_rate: 0.0005
 tanggal_pengundangan: '2026-07-02'
 tanggal_berlaku: '2026-07-02'
 lembaran_negara: 'LN 2026 (74) : 20 hlm.; jdih.setneg.go.id'
@@ -83,4 +83,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

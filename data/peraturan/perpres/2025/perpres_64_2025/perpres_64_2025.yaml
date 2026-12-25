@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_64_2025_2025-05-08.txt
   pasal_count: 87
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 55aab659edc5e95fdad90d2ae71506133d7bd39f0f6aa28ce574792c0c637339
   extra_pdf_sha256:
@@ -124,4 +124,3 @@ bpk:
       reason: map sheets
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

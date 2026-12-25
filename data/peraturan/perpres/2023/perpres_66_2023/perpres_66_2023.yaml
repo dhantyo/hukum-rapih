@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_66_2023_2023-10-11.txt
   pasal_count: 196
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d9c5fac296c38d89427cefc8017a66e4dab1ecbf9c95c344a1cfe86333a3598f
   extra_pdf_sha256:
@@ -43,13 +43,13 @@ versions:
   - 7b98ee33ffca40bb64f835e710dc1e51a792e2b431cddcfcc13eb3fc5f23b78a
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 3
+  ocr_fixed: 4
   ocr_unknown: 399
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.005
+    ocr_unknown_rate: 0.0048
 tanggal_pengundangan: '2023-10-11'
 tanggal_berlaku: '2023-10-11'
 lembaran_negara: 'LN 2023 (132) : 15 hlm.; jdih.setneg.go.id'
@@ -486,4 +486,3 @@ bpk:
       reason: map sheets
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

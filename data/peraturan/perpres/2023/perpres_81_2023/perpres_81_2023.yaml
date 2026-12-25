@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_81_2023_2023-12-12.txt
   pasal_count: 134
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9a508a6d61ce949c1d970641f5cc62b682cd2e12bb213fa81746ec9b72651954
   extra_pdf_sha256:
@@ -48,7 +48,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0078
+    ocr_unknown_rate: 0.007
 tanggal_pengundangan: '2023-12-12'
 tanggal_berlaku: '2023-12-12'
 lembaran_negara: 'LN 2023 (157) : 138 hlm.; jdih.setneg.go.id'
@@ -125,4 +125,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

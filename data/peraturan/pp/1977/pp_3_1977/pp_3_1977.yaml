@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_3_1977_1977-02-02.txt
   pasal_count: 4
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a1a4b868714125020d755c14f12cb6600a0aae5ebbdc5e2cc3204959475fbf65
   extra_pdf_sha256:
@@ -84,4 +84,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)
