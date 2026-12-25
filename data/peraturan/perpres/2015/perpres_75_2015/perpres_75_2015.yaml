@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_75_2015_2015-06-22.txt
   pasal_count: 13
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 20ce2f15df3954f2d200062c9c0f5228e17d060fec371f63e2b231db2e459e9e
+  extra_pdf_sha256:
+  - 53ed3a8513d5475cecd282b535ff2b11392ff43d4a3207ab60146e842abfcfc3
+  - 9c249a6a6452bdb81e590d1cab3979df589509762b2a4b2c22ba9650c7427cb7
+  - 2dc8da96bbb090ce26dc7af0a2ce84ef1426607e1d369f5f7df8cece69206aca
   checks:
     version: 3
     failed: []
@@ -104,4 +108,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_66_2016_2016-07-29.txt
   pasal_count: 13
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9a426830fc3303ed830a12b76d8f90262de48d5f3d3f517f989b026ed065ba1b
   ocr: true
@@ -40,7 +40,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 0.9997
-    ocr_unknown_rate: 0.0115
+    ocr_unknown_rate: 0.0116
 tanggal_pengundangan: '2016-07-29'
 tanggal_berlaku: '2016-07-29'
 lembaran_negara: 'LN 2016, No. 153/LL Setneg :'
@@ -58,4 +58,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: Lampiran headings (rules S51, S52, parser v41)

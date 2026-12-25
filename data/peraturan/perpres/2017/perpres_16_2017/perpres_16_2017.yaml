@@ -28,18 +28,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_16_2017_2017-02-20.txt
   pasal_count: 9
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3b37b297c72bf1d0812bc0d9209897f72af33f41ebf0b4e5de6a54e8e7aec34a
+  extra_pdf_sha256:
+  - 376e0e2263bb9634535dc41cc26369bcec89f25cec9a793625da7ef37e74bfc2
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 2
   ocr_unknown: 1
   checks:
     version: 3
     failed: []
-    word_coverage: 0.996
-    ocr_unknown_rate: 0.0012
+    word_coverage: 0.9996
+    ocr_unknown_rate: 0.0001
 tanggal_pengundangan: '2017-02-23'
 tanggal_berlaku: '2017-02-23'
 lembaran_negara: 'LN. 2017/ No. 32 , LL : 7 HLM'
@@ -71,4 +73,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

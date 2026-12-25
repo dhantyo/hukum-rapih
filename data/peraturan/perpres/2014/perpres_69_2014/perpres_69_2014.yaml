@@ -33,9 +33,14 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_69_2014_2014-07-07.txt
   pasal_count: 3
-  parser_version: 40
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c515019c964527faf28e3ac4a6539be62b7e7a0b2fc1b79f8c0a9628b8da67df
+  extra_pdf_sha256:
+  - 807b9914037bb9b2a7d5f6bc48af1538db26352d5be1c0bc1c7e35939aa33768
+  - cf7b3aa74a9d615f107951d4e33909a9fc0db0f1e4e345a0f4436d93a59c648b
+  - 22b4700d64a9f8df68e5e2c95ad761dd25458e547fa6265eb6707159f3f92393
+  - e002a6200c2fc80aa42fc67b853980b06b4ca082587ed15ab56e61588aa9e290
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -43,8 +48,8 @@ versions:
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9933
-    ocr_unknown_rate: 0.0064
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0002
 tanggal_pengundangan: '2014-07-08'
 tanggal_berlaku: '2014-07-08'
 lembaran_negara: 'LN.2014/NO.155, LL SETKAB : 4 HLM.'
@@ -103,4 +108,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

@@ -29,9 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_131_2015_2015-11-04.txt
   pasal_count: 6
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2b8f8dd942a15e02cc149617a43b4206ce1b7348279f2f445362d97a3c368266
+  extra_pdf_sha256:
+  - 3f41166cefbc1736416379ff07f5ca5ec417877f3bb0dbb076e59f98caf2533c
   checks:
     version: 3
     failed:
@@ -69,4 +71,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

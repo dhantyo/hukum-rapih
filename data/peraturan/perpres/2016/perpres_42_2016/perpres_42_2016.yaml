@@ -31,9 +31,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_42_2016_2016-05-04.txt
   pasal_count: 3
-  parser_version: 40
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 463f7a05517806c61e3b768bc56dba1093468c6ec0262df48bc96bebc90d6e27
+  extra_pdf_sha256:
+  - 5f4902be3241bb63f85bd2f57a8cb95e92633c7e4c5ac4cc85b983ac7bd7c817
+  - 84c91c0a0ec7dffc6a80ac563022325d9a6dbbfc0555a0086efd63da8f74f39e
+  - 4bc15d2ff357adc74e9c2168e149aced858778c6f1a7e03fe4d31cbd2ca4f825
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -41,8 +45,8 @@ versions:
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9912
-    ocr_unknown_rate: 0.0165
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0009
 tanggal_pengundangan: '2016-05-10'
 tanggal_berlaku: '2016-05-10'
 lembaran_negara: LN.2016/NO.91, LL SETNEG ; 3 HLM
@@ -102,4 +106,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

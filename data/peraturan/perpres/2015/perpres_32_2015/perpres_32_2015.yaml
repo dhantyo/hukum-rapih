@@ -29,13 +29,25 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_32_2015_2015-03-17.txt
   pasal_count: 134
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9adc30d3f5023e0898ca2364b559d12b0d8fb201c51905d20a84886f66d38d4f
+  extra_pdf_sha256:
+  - 8c577e695befcdddc9fa73346359d56e261a3ff8ecdee14fede733489fec125e
+  - d1f49868eabfbed6f613c1cb09b5cc08a91d25c3a0f7a4e463bf6fd6d51e1818
+  - a388449a26775a59ca53dd64009faab1f7af2d561a4d15d1949556c9d94fda87
+  - 86c7f4816f83bde0c6c6cb563d0d3a96b60bb93db8ad8a096c63fee0f8a728b0
+  - c6c322f44bbd3f8168f6fa4511270838d2547989efff7cef43b97a42ec912aaa
+  - 904e80b3b74e1527bcf276876fdad69a7beac82725010c4bfd1ca0cefcf6c223
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 11
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2015-03-24'
 tanggal_berlaku: '2015-03-24'
 lembaran_negara: 'LN.2015/NO.65, LL SETKAB : 161 HLM'
@@ -122,4 +134,3 @@ bpk:
       reason: read with too many unknown words
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

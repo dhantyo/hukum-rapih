@@ -32,9 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_66_2014_2014-07-03.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: afbad713dba780e05b4dffa596195d76ff5c27b4390cd3aafb3e7404a9dd9244
+  extra_pdf_sha256:
+  - a17f368de81a42be9fadcda1fd14fb46fdc1c9ce47a768dbf974dce418e2a8f5
   ocr: true
   ocr_engine: indra
   ocr_fixed: 1
@@ -42,8 +44,8 @@ versions:
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9936
-    ocr_unknown_rate: 0.0102
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0005
 tanggal_pengundangan: '2014-07-04'
 tanggal_berlaku: '2014-07-04'
 lembaran_negara: 'LN.2014/NO.149, LL SETKAB : 4 HLM.'
@@ -75,4 +77,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

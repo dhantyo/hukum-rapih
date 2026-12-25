@@ -28,18 +28,33 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_57_2014_2014-06-11.txt
   pasal_count: 138
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8a303790334d5487569184b374d747e3872276bdfdc7a2712a3d7cfce07e6d0e
+  extra_pdf_sha256:
+  - 31b2c25c7d1bfbcfc3ae84b1ac2aeebb7f3196203fcf21ac25e9e614a7ff623a
+  - 6efbf9bfcf734857660cdff14707a3568dcb7f81075307b620e81f44e54ae493
+  - 4d375bda7021e937037a786d6c20ed608a3691cf057201e5fb492a5cd35f3ddd
+  - 77cf3826057ca854f876c440e91e4fd62d6715a6c1a1129a4fe10cb91ba68795
+  - f165d790951dfc7f8025eb3a868f915b66bcd8fcfc0198d2b16ea1b3cb5b5517
+  - adc87a67713ed39d3f4642f26c5e5f46ef02417741ef1f7184a57cd2bee15f0a
+  - c46402212e9ed4f7a5c3674dc305ec463df5c25651899205977db133dc20756f
+  - c54aa1f1eeaca421b5bf41b4a24575c0a58ddc2c8c93ba6bfae865a1b075e5e1
+  - 5c2202b5335be764a985c6c4eee41ef9c0b99adf9dad6f200073e2a251827708
+  - e927bbe2fec0b91ed79d0f105e10d980c85fd0a90020993338653f2b350747c7
+  - 27a71edbc0625ebe94b9ce50ca1fc4d25413f9f1f6a30c8af06b5e34e5d203ff
+  - d91b8ab5b498a4c6d20734782376772dbc23c9529cef982b097532724c217641
+  - 52ea021b8ecbccd201cf2566b1520f2083974d2612598c383df777fcd66f1b01
+  - 8f2463b29042dbcb0745f66ae31c82e2b4f51bc7f8b9e656ec1b35796a0d68e6
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 6
+  ocr_fixed: 19
   ocr_unknown: 996
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9999
-    ocr_unknown_rate: 0.0309
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0126
 tanggal_pengundangan: '2014-06-20'
 tanggal_berlaku: '2014-06-20'
 lembaran_negara: 'LN.2014/NO.136, LL SETKAB : 162 HLM.'
@@ -188,4 +203,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

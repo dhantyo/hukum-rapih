@@ -33,9 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_65_2014_2014-07-03.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 51317ace65f899b3423fa3e666b2d4c9fa2f3b538cae67b2415411ce1111541f
+  extra_pdf_sha256:
+  - 2d6b3ff630c902bb52801cdf5e0aee9e21cb830aa0292a0495d88a04076583c3
   ocr: true
   ocr_engine: indra
   ocr_fixed: 1
@@ -44,7 +46,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0061
+    ocr_unknown_rate: 0.0006
 tanggal_pengundangan: '2014-07-04'
 tanggal_berlaku: '2014-07-04'
 lembaran_negara: 'LN.2014/NO.148, LL SETKAB : 148 HLM.'
@@ -76,4 +78,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

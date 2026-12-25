@@ -29,9 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_6_2014_2014-02-06.txt
   pasal_count: 7
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6f2df0a817b327a8489c52caf98bef1d05c62132ba68dae794c701ddfe5f799c
+  extra_pdf_sha256:
+  - f0983b6438ea250b446d67ba3935abf1c2f6d1bc67686c1bd85918bbdbca5e05
   checks:
     version: 3
     failed: []
@@ -68,4 +70,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

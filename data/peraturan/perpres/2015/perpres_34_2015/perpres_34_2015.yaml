@@ -30,13 +30,23 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_34_2015_2015-03-17.txt
   pasal_count: 129
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 521540eb655920588da6ced16b2ab319c416d29ab5bbbea12a9e3541a5b7a762
+  extra_pdf_sha256:
+  - db5ef8cbce80a4fbfd64d6d2f1a7244e2c7aedd02890573a40dcfda4769c96f8
+  - dfcf8baf2f191703879dd872cfcb382cebf2ae9f9a34beecfa282c8c213cd3fb
+  - d5939c39bc3b2e94901568185368f667d5e7f85bf6a583906be4eef23971ef3a
+  - 8ec31b7214859badc21a3d9e5c9838998b23b5ef7ab3e60d55f00ef3efd3248a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 7
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2015-03-24'
 tanggal_berlaku: '2015-03-24'
 lembaran_negara: 'LN.2015/NO.67, LL SETKAB : 140 HLM'
@@ -105,4 +115,3 @@ bpk:
       reason: read with too many unknown words
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)
