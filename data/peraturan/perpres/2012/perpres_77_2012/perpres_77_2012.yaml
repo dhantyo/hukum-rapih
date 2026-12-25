@@ -37,13 +37,23 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_77_2012_2012-09-21.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dfd0f696c111053884a3f7b63c72e4284ddde57c25a078d0058b55253f0f2620
+  extra_pdf_sha256:
+  - ff59d467d5e1e298321ac3add9f1cbcfe7f53fc28746ddce90e7a5f41494e2e8
+  - 21be3f019aeb94391b6c792c6b1baf0df31e27e757a3adf96dedd8964790240b
+  - c63a1ebf737b782c3876e414d7be7f67ec58f3575224520ebef329fbfb89deb3
+  - 6964220be742d33337f0b08fba02c78e8117a13f9a405ed1273c65bb70fc8678
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9948
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2012-09-21'
 tanggal_berlaku: '2012-09-21'
 lembaran_negara: 'LN.2012/NO.177, LL SETKAB : 5 HLM'
@@ -102,4 +112,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

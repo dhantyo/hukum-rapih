@@ -35,13 +35,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_89_2011_2011-12-05.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bec2acc084d88cafaffa4df899c14485318183973a8bcf7db4bdca187e2b72c8
+  extra_pdf_sha256:
+  - 03e35c6608b217be4084ba53a598398e47eaaf8f366303236634975804b8f25c
+  - cb66ce7991a1a1c4ff9e7a4e70f2c85fd7f2ed908852b440c806c4027bd9ee7e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2011-12-05'
 tanggal_berlaku: '2011-12-05'
 lembaran_negara: 'LN.2011/NO.129, LL SETKAB : 3 HLM'
@@ -82,4 +90,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

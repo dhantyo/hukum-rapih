@@ -38,13 +38,22 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_31_2012_2012-03-20.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 92b5ab17f427a9c67eb47c7b302bcde5a7a45cfaba87aa4a87c25b043154f20b
+  extra_pdf_sha256:
+  - 3a431f4a2806ec75a1c40fddd09d7152efff159eb681972222058f780164c3af
+  - 9c9051e9584953bec74df4985c2ba7bd09f81fc6537c7556a450504c409669a1
+  - de62eac4ead709ae9abdb6ff04851ac368ee2848d70a5d5db208553d2057ec44
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 19
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2012-03-20'
 tanggal_berlaku: '2012-03-20'
 lembaran_negara: 'LN.2012/NO.80, LL SETKAB : 4 HLM'
@@ -94,4 +103,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

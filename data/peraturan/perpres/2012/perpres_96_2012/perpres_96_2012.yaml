@@ -33,13 +33,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_96_2012_2012-11-14.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b28d6caa2ccdc7345cad339bbe78ac4f8870aad922cabdea495a638958a9a93c
+  extra_pdf_sha256:
+  - 688c59fd685d7270a31e215cd3738b3c382d88deabb0ac555b202124745a7b5c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2012-11-19'
 tanggal_berlaku: '2012-11-19'
 lembaran_negara: 'LN.2012/NO.234, LL SETKAB : 4 HLM'
@@ -71,4 +78,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

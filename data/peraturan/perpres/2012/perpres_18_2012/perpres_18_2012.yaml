@@ -39,13 +39,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_18_2012_2012-02-23.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3b916370cb08818e57931795b3ac0554a0bf401fce6e15329238bc493f5146c6
+  extra_pdf_sha256:
+  - 0893fe4612f393528e09a4530b0cc4c960aa8b69762b02f50e9cfa674af09dc3
+  - b3437574e5ae1e2322b99e62096bd0929c1d32775161231c4ff3f4f09a9058d1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 64
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9947
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2012-02-23'
 tanggal_berlaku: '2012-02-23'
 lembaran_negara: 'LN.2012/NO.49, LL SETKAB : 4 HLM'
@@ -86,4 +94,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

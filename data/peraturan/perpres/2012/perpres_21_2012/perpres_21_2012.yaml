@@ -37,13 +37,18 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_21_2012_2012-02-24.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8021a9902ac520f5276c64453edd77c43936c2d0cb3af54d1bd15ba551db1062
+  extra_pdf_sha256:
+  - d22610f4495e594a5519ba389bb59ce22841faa36f17a542f2b68b0ae6aeb5aa
+  - 6bcd48b2eba8b2292c29cf80107e88346d4c707034910327ac027d62ebbf9d4e
+  - 69164f1cb5b0958eb70764ae8052b2cf7c821587b63abb9ae8791b4b0fd88d1f
+  - 831d4d2cd1326c59c493033688a5cf6750bc0f900cb67487146814791840fff7
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9945
+    word_coverage: 0.9997
 tanggal_pengundangan: '2012-02-24'
 tanggal_berlaku: '2012-02-24'
 lembaran_negara: 'LN.2012/NO.52, LL SETKAB : 4 HLM'
@@ -102,4 +107,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

@@ -30,13 +30,15 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_8_2011_2011-02-07.txt
   pasal_count: 8
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 173e8e5935d80a4cbd47aff05de9f3bb4e5cc3c4b038a00061d4da1ba3e669c5
+  extra_pdf_sha256:
+  - 4b296443126ad511e2d197c430074ad781553bbc0560b7e81491c385bc830b76
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9975
+    word_coverage: 0.9991
 tanggal_berlaku: '2010-07-01'
 lembaran_negara: 'LL : 7 HLM.'
 subjek: BUMN - PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN
@@ -74,4 +76,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

@@ -36,9 +36,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_65_2012_2012-07-13.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 19410899054d0c3790cbb01a705f29aed21d40dd480ddeafa47ec6b0ca4298b6
+  extra_pdf_sha256:
+  - 57bbbf151cd63fc24f52d6114068472fd9505398d9d24212217a4cedc85b15e4
+  - dc76e1527883b437e76c0bdccc874c5824948951c75896e01327bb542b06da70
+  - 995f296c1080f47f3c40ff7525381caabaa9dcada360a3a662a504e73c13fe41
   ocr: true
   ocr_engine: indra
   ocr_fixed: 1
@@ -47,7 +51,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0101
+    ocr_unknown_rate: 0.0015
 tanggal_pengundangan: '2012-07-13'
 tanggal_berlaku: '2012-07-13'
 lembaran_negara: 'LN.2012/NO.142, LL SETKAB : 4 HLM'
@@ -97,4 +101,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

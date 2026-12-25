@@ -28,13 +28,33 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_13_2012_2012-02-06.txt
   pasal_count: 148
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 973d1a9419db9963930b165d8a90f4594784ea880ed9bf0c2c245c1de9ab656e
+  extra_pdf_sha256:
+  - ee47525e9bc0b0b768850a0d31151c327a507139922ecb7d54d1e5a3a48bf138
+  - 0a1afad013a73bffb4abaeca88555502198026d1a5f54cab69bbeb0ceecabfc2
+  - e18fa2e5be0318b9b5817ee735cb69e38809b14f17ba35a44140ae2e799e55dd
+  - 932007f2420eb1ad34fed1ecb8c70d51464fb03da948a12f6b8179d15c2dc02f
+  - a6fcf8055f8d0ff2413271fb6099b3250614427bf4fbfc5b1d543d3fa08892ab
+  - 4457c060297b84bf84e12eb8440238e75a7a8623c29a491859fe35192320c482
+  - 381422d97ee4ca672d567af40bd2d49920f53b02e360a39e2f32b1da4f3c1a6b
+  - 0106059a7740023dfca06cfd5528336d0ecb6b9d68d78c245a05ac66f1bf9089
+  - 9ba77ef7ed6b00a8015d4a6d902341e80096c329d9837815c64327b285fc579b
+  - 859c536511fa690aab4befc9844bb498754143b8195f333a12a1e7af0caf63a4
+  - 9d8e76e73d7bb7334d7c50f656f4e0ee2f8491e1eb43097202e233818492bc15
+  - 91dbcf0443cd611f1890e1e33a3cee54b9a06807dce1babd2ccfb716ceba9a61
+  - 1e0a5135e09aa31f15196517a7d527b7b2984ab8c9d86ad441a7ebd23b18a4e5
+  - 2fa1d716dfd0b8a03aad4682eb90a3dcd4617530276acc094c919a3e85f362ec
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 125
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9999
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2012-02-06'
 tanggal_berlaku: '2012-02-06'
 lembaran_negara: 'LN.2012/NO.31, LL SETKAB : 234 HLM'
@@ -193,4 +213,3 @@ bpk:
       reason: read with too many unknown words
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

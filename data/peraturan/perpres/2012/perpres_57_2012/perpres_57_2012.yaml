@@ -35,13 +35,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_57_2012_2012-05-24.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2d635b7568226b26e41db04af78e4b10767aee4b0ba708cd1bf6cc08aa97f92d
+  extra_pdf_sha256:
+  - e7e6058ff9d518dd99c44679175b4e884de4e22800ce16af617c61426b4a5463
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2012-05-24'
 tanggal_berlaku: '2012-05-24'
 lembaran_negara: 'LN.2012/NO.124, LL SETKAB : 4 HLM'
@@ -73,4 +80,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

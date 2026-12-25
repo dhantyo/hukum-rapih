@@ -40,13 +40,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_24_2012_2012-03-02.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2ebfe448dc5b77cea8a9c30b081ded9ecc2282d073291e5afe26698ac4d4cc2b
+  extra_pdf_sha256:
+  - eab73e5a4a180fb4a64fbe1a9126ff13eea73baf544c6db45301ccda6a0a9c46
+  - ef041f01673a90e31454e0531270ce0df26bacf8b939d43aca0bca6cffd72b90
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 8
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2012-03-02'
 tanggal_berlaku: '2012-03-02'
 lembaran_negara: 'LN.2012/NO.65, LL SETKAB : 4 HLM'
@@ -87,4 +95,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

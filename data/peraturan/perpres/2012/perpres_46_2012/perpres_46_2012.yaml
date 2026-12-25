@@ -34,13 +34,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_46_2012_2012-04-24.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1e794b2a7335e85b4836b4609d0f58d82e81b380ae80824612348a97c3fe25c9
+  extra_pdf_sha256:
+  - e7277a3402781addeb0c96d3d07dc8e1fe0fb0998960775a342dca6a0846651d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2012-04-24'
 tanggal_berlaku: '2012-04-24'
 lembaran_negara: 'LN.2012, LL SETKAB : 4 HLM'
@@ -72,4 +79,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)
