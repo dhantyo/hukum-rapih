@@ -30,9 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_62_2021_2021-04-19.txt
   pasal_count: 10
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 15500022b92298c5a3bff17922cffc9c641a0337ae50ffcd4f4de4e10e66003b
+  extra_pdf_sha256:
+  - 47115f427148430678e163dda3a1058d916633cf492cf93fc63af2840317b5d7
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -41,7 +43,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0073
+    ocr_unknown_rate: 0.0036
 tanggal_pengundangan: '2021-04-20'
 tanggal_berlaku: '2021-05-20'
 lembaran_negara: 'LN.2021/No.102, TLN No.6681, jdih.setkab.go.id : 6 hlm.'
@@ -87,4 +89,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

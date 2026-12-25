@@ -29,9 +29,18 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_33_2015_2015-06-04.txt
   pasal_count: 8
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
-  pdf_sha256: f431e286deecf0dcf6dd42db24bb397e19822601c3269486a43fb79492b0f20e
+  pdf_sha256: 0c87634d1442bdfce57b6f4f1baeb495e3ad754a7c4e2c409a674a6827c4016c
+  extra_pdf_sha256:
+  - 8c8065a25da563fafe850413af67eb8bfd84593eb93c4c77bc9c606eaac2070f
+  - fe36b3c5a7907fd0aa6e7e6829c15246e36a6474428d01b15aefe391f057ff6f
+  - 719b01dd6ded35cd7ecbc9b663adb6aaf6e7030f4079c92cc671ca749d4ecdb9
+  - f977536de9d365b976221058054da3db757ed51a6a85bc48aa326c93d5d5b3ed
+  - fb25ab4848365f5af6ef5e7b9744869822cca6301be6e2056b45b55d1a5a4003
+  - cfc4657765bf86fc118624a293e0afaaea5570ea4ccaab4ab119f2f911937adb
+  - 285452e007da000ee789184bcebe824d9c1f7f0554ccf8736c709460fc5bf173
+  - 032d0ff228dc2be29c22b54fb610c9018e020b2bd22bae0a890ba1aec74e3275
   checks:
     version: 3
     failed: []
@@ -142,4 +151,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

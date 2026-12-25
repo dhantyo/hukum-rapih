@@ -29,9 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_41_2021_2021-02-02.txt
   pasal_count: 81
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5a824b38c9c6333068ed6efa3a28ee48f7fb0763b69cce1cc4fab70d1446c011
+  extra_pdf_sha256:
+  - bc495c812b8404e0543bdd8416e9cb6989ca9528ea47180fcd55259bcae43d6f
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -40,7 +42,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0182
+    ocr_unknown_rate: 0.0174
 tanggal_pengundangan: '2021-02-02'
 tanggal_berlaku: '2021-02-02'
 lembaran_negara: 'LN.2021/No.51, TLN No.6653, jdih.setkab.go.id : 64 hlm.'
@@ -94,4 +96,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

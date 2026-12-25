@@ -28,9 +28,9 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_103_2014_2014-12-03.txt
   pasal_count: 86
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
-  pdf_sha256: d83ec08c9b8d582b67880118cbaefabdc398450993a7498471548e164460e75c
+  pdf_sha256: f6b97ab1d7b1c2e3377d97318fec54eb8cefd90d832cdced2d418f886aeddd74
   extra_pdf_sha256:
   - a0491646888829de461ea35eb936a989ca3606696935aed6881ec6bf3d698968
   checks:
@@ -74,4 +74,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

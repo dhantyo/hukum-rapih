@@ -30,18 +30,20 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_64_2019_2019-09-12.txt
   pasal_count: 12
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 57665d7e769aef571b0a535e38e9298a86504b9a8fe552bf3081c2d28e1b9b79
+  extra_pdf_sha256:
+  - d0d925dc3f627cc0964cadb3633aec96eaaa0fcea2d4c8ffb5eb4009ed0241fb
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 34
   ocr_unknown: 8
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0043
+    ocr_unknown_rate: 0.0002
 tanggal_pengundangan: '2019-09-17'
 tanggal_berlaku: '2019-10-17'
 lembaran_negara: 'LN.2019/NO.167, TLN NO.6386, JDIH.SETNEG.GO.ID : 8 HLM.'
@@ -80,4 +82,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

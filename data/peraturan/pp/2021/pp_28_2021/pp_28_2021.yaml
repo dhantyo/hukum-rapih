@@ -28,18 +28,20 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_28_2021_2021-02-02.txt
   pasal_count: 175
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 38d0caa83252c7ec1b71f3d455a84279a09e11cb64017c08693b929ebf2223f9
+  extra_pdf_sha256:
+  - b33578c68a2f2ebebd989f1f1bae6b67b721dca9938d9aa1f141391282de64cc
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 5
   ocr_unknown: 23
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0012
+    ocr_unknown_rate: 0.0003
 tanggal_pengundangan: '2021-02-02'
 tanggal_berlaku: '2021-02-02'
 lembaran_negara: 'LN.2021/No.38, TLN No.6640, jdih.setkab.go.id : 95 hlm.'
@@ -90,4 +92,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

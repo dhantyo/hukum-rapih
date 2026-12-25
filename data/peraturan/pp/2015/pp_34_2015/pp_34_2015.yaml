@@ -31,9 +31,20 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_34_2015_2015-06-04.txt
   pasal_count: 10
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
-  pdf_sha256: 58cdf304b6eaeb5f5b6b535314dbb1e1388361a0c2ed7576b26a5ab3946448c0
+  pdf_sha256: 79b9ed9857f2bf36ac59fd2579231d75ec8942af2409592a47ff20cdb84d0dd6
+  extra_pdf_sha256:
+  - 1e46b90a6046cee27e120a26acec95dda61d5e8dda60af716e3053c4674cc8a1
+  - fdc37b342a6376dfd12978a080655571696870fe4299a78e1903ff6c98c9a79f
+  - 3783222c0561fa266d33aba2129ad043fd677f2896ab9ee0936ad8bdfab31a8b
+  - a29e52379290fecfa4d15e157c73f5a029af4eee0c535b559bbb5f381767c802
+  - e3b47b1719294f3bfbc1aa74086ffc3ffbdb193f61fa8a667119ff7532dfe030
+  - ae422a698adc07dd98f6fed3d39bcce2f7235ae614f8f278577d31d9a2f0a621
+  - c49cfc1d73e3b80a689da21b7da34fd758b13ec3422d0cb5748e8db2550a4549
+  - 2ec698c8dc3398fe3bbec57d0f43299490cf0076b40f1bb6c62b122bfe1e49ad
+  - 7f0883904578b050762409e0522650ba24372da95f062aa0d4b90baf589afccf
+  - 2ff6aaed7796dbdd2a7732eda464c952e1600b5f95f32f3818ec1f8618c6f6f2
   checks:
     version: 3
     failed: []
@@ -167,4 +178,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

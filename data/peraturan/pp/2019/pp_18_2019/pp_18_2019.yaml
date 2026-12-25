@@ -29,18 +29,27 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_18_2019_2019-03-13.txt
   pasal_count: 8
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 57f9ddc889363932b0133021b505bf08e2b34534ab921c5607dd20044a314a13
+  extra_pdf_sha256:
+  - 872debc42e336cdcd39e1d806f5ba61a08555b3bc920883a149b385c6c7c5c4f
+  - 547a77bb142e31736282f24136d1e70f0a3a66b70f7c8170b860150991740e0d
+  - c87dc901823cd073321e33c13f9fe692e91fc78e20725b0d8415abd0c9ee2fd6
+  - 614dcde4bcc84e67de23f7980b962f5394c2be885a00029d2998f15bb1f565cf
+  - 600b8513fedaeb3726aef8ade1ec617089277afbb1d78f19e4bb1c97f2dee8ee
+  - 58bdf2fd3a7222524ae983b4b0a7f080badc4e475e0648b3c6ff5d983a4b4f56
+  - b0b4e6ec4f1ccf572e13b88ab849b19bbfda475f196aefc7bc71bd570600401e
+  - c72f25008002f3618488d5e72115d2581a99bf2b1e97b1c243cde988e8e4679b
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 2
+  ocr_fixed: 3
   ocr_unknown: 3
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0024
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2019-03-13'
 tanggal_berlaku: '2019-03-13'
 lembaran_negara: 'LN.2019/NO.46, LL SETKAB : 7 HLM'
@@ -148,4 +157,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

@@ -30,18 +30,20 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_29_2020_2020-06-10.txt
   pasal_count: 12
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1d5bf916e3fb4dbc70d16b2b3ff047401a01a013937dcc2258265cfacb2c1439
+  extra_pdf_sha256:
+  - 5bae525a33e56e773eb2656207ee8c17d8b814eb207538b7e7a744d150f37831
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 8
   ocr_unknown: 48
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0073
+    ocr_unknown_rate: 0.0057
 tanggal_pengundangan: '2020-06-10'
 tanggal_berlaku: '2020-06-10'
 lembaran_negara: 'LN.2020/NO.148, TLN NO.6526, JDIH.SETKAB.GO.ID : 18 HLM.'
@@ -80,4 +82,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

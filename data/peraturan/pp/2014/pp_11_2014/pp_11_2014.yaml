@@ -29,9 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_11_2014_2014-02-12.txt
   pasal_count: 25
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f98d2041ce477029d63d275c29b3351e0d3ab89735a0565124253ef6615197ce
+  extra_pdf_sha256:
+  - 23e83501a060ad02060e14c05ce79ec260a7dfe403aede7ef2e0b12136eecb97
   ocr: true
   ocr_engine: indra
   ocr_fixed: 1
@@ -39,8 +41,8 @@ versions:
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9992
-    ocr_unknown_rate: 0.0025
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0021
 tanggal_pengundangan: '2014-02-12'
 tanggal_berlaku: '2014-02-12'
 lembaran_negara: 'LN. 2014 No. 33, TLN No. 5504, LL SETNEG : 13 HLM'
@@ -83,4 +85,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

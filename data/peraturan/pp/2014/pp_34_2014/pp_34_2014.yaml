@@ -30,9 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_34_2014_2014-05-21.txt
   pasal_count: 2
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
-  pdf_sha256: 2d05bc9d2ff9c2dc12ba91d52242d4cbd52e6de0eeea9ad3344e33d786045a4f
+  pdf_sha256: dab6f02f2439712f148b0698594e44a57ae5c42b5cbd767850e2217fd1cba766
+  extra_pdf_sha256:
+  - 898ab10a7a12e9d68da3625783391ec8049ca27958fbe2315e6f6532755cdad6
   checks:
     version: 3
     failed: []
@@ -177,4 +179,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

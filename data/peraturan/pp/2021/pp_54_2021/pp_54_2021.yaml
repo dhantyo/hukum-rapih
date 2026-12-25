@@ -30,18 +30,20 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_54_2021_2021-03-08.txt
   pasal_count: 12
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fc86ac88db98c0f45ff5213692268c489bd128cd05fa15d6d1e91e6808ff3f45
+  extra_pdf_sha256:
+  - ef92cc1815d52187a8bf1c38767514b254b8b940c6af17ae4aeddd38fb25623f
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 5
   ocr_unknown: 3
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.002
+    ocr_unknown_rate: 0.0001
 tanggal_pengundangan: '2021-03-09'
 tanggal_berlaku: '2021-03-24'
 lembaran_negara: 'LN.2021/No.76, TLN No.6666, jdih.setkab.go.id : 8 hlm.'
@@ -80,4 +82,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

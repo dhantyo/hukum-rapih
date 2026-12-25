@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_2_2017_2017-01-11.txt
   pasal_count: 86
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7c8a2c7524349ef3811b2df30b8e8ca062c9494ca1bb36929b2686f8b035d51c
   extra_pdf_sha256:
@@ -37,12 +37,12 @@ versions:
   ocr: true
   ocr_engine: indra
   ocr_fixed: 1
-  ocr_unknown: 40
+  ocr_unknown: 30
   checks:
     version: 3
     failed: []
     word_coverage: 0.9997
-    ocr_unknown_rate: 0.0033
+    ocr_unknown_rate: 0.0025
 tanggal_pengundangan: '2017-01-12'
 tanggal_berlaku: '2017-01-11'
 lembaran_negara: 'LN. 2017 No.9, TLN NO.6016, LL SETNEG : 44 HLM'
@@ -81,4 +81,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

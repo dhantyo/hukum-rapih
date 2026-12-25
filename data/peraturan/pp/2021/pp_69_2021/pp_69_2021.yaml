@@ -28,9 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_69_2021_2021-06-16.txt
   pasal_count: 7
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 45d525048c6da5e5636438dd51c0f106fb8131120da8623861c08290e8853949
+  extra_pdf_sha256:
+  - a8b17dce6e563867047323793564ed105147f349a53d2b5b1f3b305a6e580e24
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -39,7 +41,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0142
+    ocr_unknown_rate: 0.0127
 tanggal_pengundangan: '2021-06-16'
 tanggal_berlaku: '2021-06-16'
 lembaran_negara: 'LN.2021/No.138, TLN No.6687, jdih.setkab.go.id : 5 hlm.'
@@ -72,4 +74,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

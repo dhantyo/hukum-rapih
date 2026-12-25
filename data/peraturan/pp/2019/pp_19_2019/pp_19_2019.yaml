@@ -31,18 +31,24 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_19_2019_2019-03-13.txt
   pasal_count: 9
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e6c317d346176277d3805497856b607fdf8923a027846535eaa2e878f1ffae6f
+  extra_pdf_sha256:
+  - dca2cc650f90b3b3b81394ed70c8a548244baf9da0b049ef22f635139c5e3500
+  - 7bd33622b3db02d827055705ef0f54bfac62ef3d013c2d984f542e9edfdd080b
+  - c5dc7007917066fbd123268a0903efa5735cbce1b4497c999f5a72c6c143e7a1
+  - 100d85543617e14e5a110f6813c3ec07ffd2ded14cb2236518bc4d6237d154c3
+  - 75517d76cf8f9ebd29cf22f7994a6e1321c80764535047d2b28726caf8591000
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 2
   ocr_unknown: 3
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0027
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2019-03-13'
 tanggal_berlaku: '2019-03-13'
 lembaran_negara: 'LN.2019/NO.47, LL SETKAB : 7 HLM.'
@@ -127,4 +133,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

@@ -31,9 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_4_2012_2012-01-03.txt
   pasal_count: 7
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 62bb3d4418623e8d54519c093908a356bcbebe05248a56a174c90773ad25fa61
+  extra_pdf_sha256:
+  - 418b255e8a638d545c5628a67219d952a84e1bc952d5e72b097ee08278fdcbc1
   checks:
     version: 3
     failed: []
@@ -91,4 +93,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

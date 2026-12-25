@@ -31,18 +31,21 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_82_2019_2019-11-29.txt
   pasal_count: 2
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4f7253b82ef64334c7b7db9bcb1c1db9ee507b5015eef40ba24a74b1551b6935
+  extra_pdf_sha256:
+  - a61e91755ff3522f1c25862c5ec1e7ddf74630157f4fe950225e99aa2aa79e10
+  - 4ebe465cb5d18b3fdfcddf8319c65c9d9a60b846f9f8318dde9b680038e68f65
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 1
+  ocr_fixed: 2
   ocr_unknown: 7
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0037
+    ocr_unknown_rate: 0.0015
 tanggal_pengundangan: '2019-12-02'
 tanggal_berlaku: '2019-12-02'
 lembaran_negara: 'LN.2019/NO.231, TLN NO.6427, JDIH.SETKAB.GO.ID : 6 HLM.'
@@ -96,4 +99,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

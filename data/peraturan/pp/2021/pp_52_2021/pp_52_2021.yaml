@@ -31,9 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_52_2021_2021-03-03.txt
   pasal_count: 3
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6856d9533b1f838e9c52d655e0ec43cd91ce869663f9c22df26fde35592befef
+  extra_pdf_sha256:
+  - 68d37e4850038c46c216f4206b156a5509f49060b156489f230ff5865afa41e0
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -42,7 +44,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.014
+    ocr_unknown_rate: 0.0091
 tanggal_pengundangan: '2021-03-04'
 tanggal_berlaku: '2021-03-04'
 lembaran_negara: 'LN.2021/No.73, jdih.setkab.go.id : 4 hlm.'
@@ -74,4 +76,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

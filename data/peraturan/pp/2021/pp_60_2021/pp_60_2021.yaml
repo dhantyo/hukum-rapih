@@ -30,18 +30,20 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_60_2021_2021-04-12.txt
   pasal_count: 7
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 56a30d844e15a3525223904d57346446464e9d7dee6d2208e26485ad81309943
+  extra_pdf_sha256:
+  - 658bf73f085eb5e4227ab5552c91a4d253288f74b8c29d2a0172d70a46cd24fb
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 1
+  ocr_fixed: 2
   ocr_unknown: 3
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0019
+    ocr_unknown_rate: 0.0007
 tanggal_pengundangan: '2021-04-13'
 tanggal_berlaku: '2021-05-13'
 lembaran_negara: 'LN.2021/No.98, TLN No.6679, jdih.setneg.go.id : 7 hlm.'
@@ -87,4 +89,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)
