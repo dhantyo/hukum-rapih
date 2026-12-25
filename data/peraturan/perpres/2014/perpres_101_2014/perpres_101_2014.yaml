@@ -84,4 +84,12 @@ bpk:
         Kabinet
       url: https://peraturan.bpk.go.id/Details/42295/perpres-no-12-tahun-2009
       note: null
+  file_order:
+    order:
+    - 66651
+    skip:
+    - bpk_file_id: 256763
+      reason: repeats the law's own file
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

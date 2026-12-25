@@ -93,5 +93,13 @@ bpk:
         Dewan Negara-Negara Produsen Minyak Sawit)
       url: https://peraturan.bpk.go.id/Details/222090/perpres-no-107-tahun-2022
       note: null
+  file_order:
+    order:
+    - 226251
+    - 226261
+    - 30012
+    - 30013
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-parser_version_tried: 39
+recheck: file order set (decision 0023)

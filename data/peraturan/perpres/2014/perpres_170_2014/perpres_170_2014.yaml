@@ -72,4 +72,11 @@ bpk:
       tentang: Tunjangan Jabatan Fungsional Pengendali Ekosistem Hutan
       url: https://peraturan.bpk.go.id/Details/68865/perpres-no-34-tahun-2007
       note: null
+  file_order:
+    order:
+    - 257049
+    - 257050
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

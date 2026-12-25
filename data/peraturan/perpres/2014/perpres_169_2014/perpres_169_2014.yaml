@@ -72,4 +72,11 @@ bpk:
       tentang: Tunjangan Jabatan Fungsional Penyuluh Perikanan
       url: https://peraturan.bpk.go.id/Details/41066/perpres-no-61-tahun-2010
       note: null
+  file_order:
+    order:
+    - 257032
+    - 257033
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

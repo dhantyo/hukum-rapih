@@ -141,4 +141,31 @@ bpk:
     archive_url: null
   status_peraturan: null
   tanggal_pengundangan: '2015-03-24'
+  file_order:
+    order:
+    - 70428
+    - 70440
+    skip:
+    - bpk_file_id: 257653
+      reason: map sheets
+    - bpk_file_id: 257661
+      reason: map sheets
+    - bpk_file_id: 257664
+      reason: map sheets
+    - bpk_file_id: 257667
+      reason: map sheets
+    - bpk_file_id: 257668
+      reason: map sheets
+    - bpk_file_id: 257671
+      reason: map sheets
+    - bpk_file_id: 257720
+      reason: read with too many unknown words
+    - bpk_file_id: 257722
+      reason: read with too many unknown words
+    - bpk_file_id: 257723
+      reason: read with too many unknown words
+    - bpk_file_id: 257736
+      reason: read with too many unknown words
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

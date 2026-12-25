@@ -91,6 +91,13 @@ bpk:
       tentang: Standar Harga Satuan Regional
       url: https://peraturan.bpk.go.id/Details/132592/perpres-no-33-tahun-2020
       note: null
+  file_order:
+    order:
+    - 320758
+    - 320759
+    - 320760
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi:
 - putusan: 12 P/HUM/2024
   url: https://peraturan.bpk.go.id/DownloadUjiMateri/166/putusan_12_p_hum_2024.pdf
@@ -102,3 +109,4 @@ uji_materi:
     kepada Termohon untuk mencabut Peraturan Presiden Nomor 53 Tahun 2023 tentang
     Perubahan Atas Peraturan Presiden Nomor 33 tahun 2020 tentang Standar Harga Satuan
     Regional.'
+recheck: file order set (decision 0023)

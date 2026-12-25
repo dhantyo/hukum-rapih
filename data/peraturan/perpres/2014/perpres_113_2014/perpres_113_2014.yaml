@@ -69,4 +69,12 @@ bpk:
         Ruang/Badan Pertanahan Nasional
       url: https://peraturan.bpk.go.id/Details/41897/perpres-no-140-tahun-2015
       note: null
+  file_order:
+    order:
+    - 66708
+    skip:
+    - bpk_file_id: 256801
+      reason: repeats the law's own file
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

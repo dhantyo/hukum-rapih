@@ -87,4 +87,11 @@ bpk:
         Dan Staf Administrasi Kesekretariatan Komisi Ombudsman Nasional
       url: https://peraturan.bpk.go.id/Details/56731/keppres-no-66-tahun-2002-honorarium-bagi-ketua-wakil-ketua-anggota-tenaga-tim-as
       note: null
+  file_order:
+    order:
+    - 252290
+    - 252291
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

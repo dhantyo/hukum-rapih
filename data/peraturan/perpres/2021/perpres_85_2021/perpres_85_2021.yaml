@@ -87,4 +87,13 @@ bpk:
       tentang: Pemuthakiran Rencana Kerja Pemerintah Tahun 2022
       url: https://peraturan.bpk.go.id/Details/195873/perpres-no-115-tahun-2021
       note: null
+  file_order:
+    order:
+    - 171141
+    - 171143
+    - 171145
+    - 171146
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

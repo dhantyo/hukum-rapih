@@ -85,4 +85,12 @@ bpk:
         of Southeast Asian Nation)
       url: https://peraturan.bpk.go.id/Details/135461/perpres-no-53-tahun-2020
       note: null
+  file_order:
+    order:
+    - 68880
+    - 249787
+    - 249788
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

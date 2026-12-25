@@ -68,4 +68,11 @@ bpk:
         Daerah
       url: https://peraturan.bpk.go.id/Details/197565/perpres-no-22-tahun-2022
       note: null
+  file_order:
+    order:
+    - 68800
+    - 68801
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

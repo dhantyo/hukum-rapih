@@ -76,4 +76,11 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/4785/pp-no-61-tahun-2007
       note: null
   tanggal_pengundangan: '2012-01-03'
+  file_order:
+    order:
+    - 34967
+    - 34968
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

@@ -76,4 +76,11 @@ bpk:
         Tahun 2014 tentang Pungutan oleh Otoritas Jasa Keuangan (Lembaran Negara Republik
         Indonesia Tahun 2014 Nomor 33, Tambahan Lembaran Negara Republik Indonesia
         Nomor 5504), dicabut dan dinyatakan tidak berlaku.
+  file_order:
+    order:
+    - 244275
+    - 244276
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

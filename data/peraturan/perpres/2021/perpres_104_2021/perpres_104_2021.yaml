@@ -144,4 +144,20 @@ bpk:
         Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2022
       url: https://peraturan.bpk.go.id/Details/215187/perpres-no-98-tahun-2022
       note: null
+  file_order:
+    order:
+    - 181973
+    - 181974
+    - 181975
+    - 181976
+    - 181977
+    - 181978
+    - 181980
+    - 181983
+    - 181985
+    - 181986
+    - 181987
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

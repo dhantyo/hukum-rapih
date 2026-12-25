@@ -65,4 +65,11 @@ bpk:
       tentang: Pengelolaan Kesehatan
       url: https://peraturan.bpk.go.id/Details/348120/perpres-no-13-tahun-2026
       note: null
+  file_order:
+    order:
+    - 69210
+    - 69211
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

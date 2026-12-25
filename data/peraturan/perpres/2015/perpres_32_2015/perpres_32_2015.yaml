@@ -108,4 +108,18 @@ bpk:
     bytes: 12169961
     archive_url: null
   status_peraturan: null
+  file_order:
+    order:
+    - 70443
+    - 257760
+    - 273958
+    - 257767
+    - 257770
+    - 273964
+    - 70451
+    skip:
+    - bpk_file_id: 257763
+      reason: read with too many unknown words
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

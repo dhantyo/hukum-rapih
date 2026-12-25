@@ -75,4 +75,12 @@ bpk:
         Pembangunan Nasional
       url: https://peraturan.bpk.go.id/Details/187122/perpres-no-98-tahun-2021
       note: null
+  file_order:
+    order:
+    - 69554
+    - 69555
+    - 69556
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

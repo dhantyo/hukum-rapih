@@ -81,4 +81,15 @@ bpk:
       tentang: Rencana Tata Ruang Pulau Jawa-Bali
       url: https://peraturan.bpk.go.id/Details/274660/perpres-no-72-tahun-2023
       note: null
+  file_order:
+    order:
+    - 68907
+    - 249831
+    skip:
+    - bpk_file_id: 249832
+      reason: read with too many unknown words
+    - bpk_file_id: 249834
+      reason: map sheets
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

@@ -87,4 +87,12 @@ bpk:
       tentang: Rencana Aksi Nasional Hak Asasi Manusia Tahun 2015-2019
       url: https://peraturan.bpk.go.id/Details/41819/perpres-no-75-tahun-2015
       note: null
+  file_order:
+    order:
+    - 162388
+    - 162389
+    - 162390
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

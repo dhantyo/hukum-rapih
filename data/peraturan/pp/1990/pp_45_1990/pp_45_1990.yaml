@@ -67,4 +67,11 @@ bpk:
       tentang: Izin Perkawinan Dan Perceraian Bagi Pegawai Negeri Sipil
       url: https://peraturan.bpk.go.id/Details/64898/pp-no-10-tahun-1983
       note: null
+  file_order:
+    order:
+    - 50958
+    - 375134
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

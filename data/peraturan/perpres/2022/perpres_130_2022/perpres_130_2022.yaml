@@ -104,4 +104,15 @@ bpk:
         Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2023
       url: https://peraturan.bpk.go.id/Details/270268/perpres-no-75-tahun-2023
       note: null
+  file_order:
+    order:
+    - 288242
+    - 288243
+    - 288244
+    - 288245
+    - 288246
+    - 288247
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)
