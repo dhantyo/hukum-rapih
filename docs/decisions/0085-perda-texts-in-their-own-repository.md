@@ -13,6 +13,10 @@ Date: 2026-12-25 · Decided by: the operator; change by Claude
 - Pages read poorly go to a model with their picture, as in decision
   [0034](0034-a-model-reads-the-pages-ocr-could-not.md); `text-queue --pages N` sets how many wait
   at a time.
+- The model copies a Perda page from its picture alone, without seeing OCR's rows. A word or number
+  it cannot read is `⟦?⟧` in its row, never a guess, so one bad word does not lose the page. Of 24
+  pages read twice by separate agents (2026-12-25), the two readings shared 99.1% of their words
+  and 99.7% of their numbers; OCR shared 79.8% and 90.5% with the first.
 - Only the text is kept. No record, no parsing and no page on the site: whether the parser can
   read a Perda is looked at once the texts are there.
 
