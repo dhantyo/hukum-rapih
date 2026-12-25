@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_16_1961_1961-03-24.txt
   pasal_count: 25
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9f8460d5288ac6a5ee9bbcaa6be555864c16a5227be9944173db2bfb7d56d467
   checks:
@@ -59,4 +59,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/71294/pp-no-10-tahun-1965
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

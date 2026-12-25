@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_72_1961_1961-04-17.txt
   pasal_count: 25
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0261bd769100d69f5ea145d880d58931de7235ec0119c00c1dbc378ac3e6c360
   checks:
@@ -61,4 +61,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/71999/pp-no-30-tahun-1964
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

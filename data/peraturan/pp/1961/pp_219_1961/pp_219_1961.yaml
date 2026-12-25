@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_219_1961_1961-08-11.txt
   pasal_count: 25
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6f7876e612861cdbc556bf65bca3c040e8f6fd8fe4ca9136f8014a496d51d7e3
   checks:
@@ -61,4 +61,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/68568/pp-no-9-tahun-1972
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

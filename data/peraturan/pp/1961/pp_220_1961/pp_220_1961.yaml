@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_220_1961_1961-08-28.txt
   pasal_count: 25
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 94c114e317cf89ac2595af1d099c6aa2dcda783e002f8d5a2ce66681ad0760e5
   checks:
@@ -61,4 +61,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/66826/pp-no-28-tahun-1979
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

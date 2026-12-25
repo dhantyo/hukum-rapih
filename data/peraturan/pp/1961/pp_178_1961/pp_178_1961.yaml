@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_178_1961_1961-05-03.txt
   pasal_count: 25
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6d618c87844a5e7ec4b4af52ced221154d6e1f32ebccac6468b88ee55efda304
   checks:
@@ -59,4 +59,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/70197/pp-no-7-tahun-1969
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

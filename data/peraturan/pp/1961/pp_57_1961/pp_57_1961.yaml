@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_57_1961_1961-03-29.txt
   pasal_count: 26
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ec0f62f46ea1249aff2bd0667b21381b2f7b86d10f68087e25b05671053ac3a6
   checks:
@@ -60,4 +60,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/70118/pp-no-42-tahun-1970
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

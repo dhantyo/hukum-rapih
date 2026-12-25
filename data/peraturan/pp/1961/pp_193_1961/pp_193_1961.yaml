@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_193_1961_1961-05-12.txt
   pasal_count: 23
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 81357fe61dd0426040589bfca00770e29da67c0870857c3349b532852e8f7e51
   checks:
@@ -60,4 +60,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/69496/pp-no-43-tahun-1971
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

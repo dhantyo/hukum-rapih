@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_61_1961_1961-03-29.txt
   pasal_count: 26
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a6a02c4669ee0576db5f25f7069d4d038bf1227766e0bd7f8d3fe102a4f33b12
   checks:
@@ -53,4 +53,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

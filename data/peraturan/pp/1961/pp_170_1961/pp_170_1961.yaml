@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_170_1961_1961-04-26.txt
   pasal_count: 24
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 551b8719eabb98e2d156f1ab286417b3e4915425b4f83e69842d84f2581fc5fa
   checks:
@@ -59,4 +59,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/72163/pp-no-27-tahun-1963
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

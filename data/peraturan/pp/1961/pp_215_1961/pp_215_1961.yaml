@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_215_1961_1961-08-28.txt
   pasal_count: 23
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ae8dd4505c8ef37618dc56a558db9899805d3ce87895f87fd36e2ad75f2c7d97
   checks:
@@ -67,4 +67,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/57493/pp-no-25-tahun-1993
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

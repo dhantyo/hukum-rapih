@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_59_1961_1961-03-29.txt
   pasal_count: 26
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7d9a6dfa650abc03752239cb935a21298cd09ac7b26142e24ee65d7bb4b4f6c7
   checks:
@@ -60,4 +60,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/68570/pp-no-11-tahun-1972
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

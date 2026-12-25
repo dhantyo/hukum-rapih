@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_136_1961_1961-04-17.txt
   pasal_count: 26
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a907b95c6db69fad27ac131825ee0b16c21e283dec7415e3125e617aa0b6ca57
   checks:
@@ -60,4 +60,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/58169/pp-no-29-tahun-1991
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

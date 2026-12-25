@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_138_1961_1961-04-17.txt
   pasal_count: 26
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4f0b61cba7778e4cc7c389ee410fa9316d1c16cc0f528ed174f74f2656378af9
   checks:
@@ -59,4 +59,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/66433/pp-no-46-tahun-1981
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)
