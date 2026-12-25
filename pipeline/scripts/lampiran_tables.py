@@ -16,7 +16,6 @@ import tempfile
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-import httpx
 import pymupdf
 
 from hukum_rapih.pdf.extract import Page
@@ -70,8 +69,8 @@ def main(file_ids: list[str]) -> None:
     for file_id in file_ids:
         try:
             read_file(file_id)
-        except (ValueError, httpx.HTTPError) as e:      # not to be had now: the others go on
-            print(f"{file_id}: skipped, {e}")
+        except Exception as e:  # noqa: BLE001 - reported per file; the others go on
+            print(f"{file_id}: skipped, {type(e).__name__}: {str(e)[:200]}", flush=True)
 
 
 def read_file(file_id: str) -> None:
@@ -87,7 +86,7 @@ def read_file(file_id: str) -> None:
     if tables.tables or tables_path(root, kind, year, file_id).exists():
         write_tables(root, kind, year, tables)
     read = {t.page for t in tables.tables}
-    print(f"{file_id}: {len(tables.tables)} table(s) on {len(read)} of {stored.pages} page(s)")
+    print(f"{file_id}: {len(tables.tables)} table(s) on {len(read)} of {stored.pages} page(s)", flush=True)
 
 
 if __name__ == "__main__":

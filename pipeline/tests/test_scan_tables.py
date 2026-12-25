@@ -136,6 +136,19 @@ def test_two_columns_joined_by_a_gap_in_their_ruling_are_two_columns():         
     assert table.rows[3] == ["3", "Pengawasan", "692.736.585"] and table.spans == []
 
 
+@pytest.mark.parametrize(("read", "stored", "text"), [
+    ("2.200.401 s.d. 2 213.700", "", "2.200.401 s.d. 2.213.700"),
+    ("2.926.701 s.d. 2.940:000", "", "2.926.701 s.d. 2.940.000"),
+    ("2.211.501 s.d. 2.224 .800", "", "2.211.501 s.d. 2.224.800"),
+    ("611 600", "201 611.600 642.020", "611.600"),              # the other reading has it in full
+    ("611 600", "201 611 600 642.020", "611 600"),              # nothing says it is one amount
+    ("1.574.300", "1.574.301", "1.574.300"),
+    ("Pasal 5 200 orang", "5.200", "Pasal 5 200 orang"),
+])
+def test_an_amounts_separators_are_those_printed(read, stored, text):               # 2026-12-25: PP 18/2019
+    assert scan_tables.separators(read, stored) == text
+
+
 def _piled(*columns: list[str]) -> list[scan_tables.Cell]:
     """The cells of one ruled row, each column's lines printed one under the other."""
     return [scan_tables.Cell((300 * c, 0, 300 * c + 280, 100 * max(map(len, columns))), scan_tables.Slot(0, c, 1, 1),

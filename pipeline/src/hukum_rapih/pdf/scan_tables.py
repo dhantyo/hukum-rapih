@@ -44,6 +44,7 @@ SPECK = 15               # joined dark pixels; fewer are a speck of the scan
 SIDE_RULED = 0.8         # share of a cell's side that a ruling must cover
 DASH_WIDE = 45           # pixels; a wider stroke is what is left of a ruling
 GLYPHS = 5               # copies of a lone character read as a word
+LOOSE_AMOUNT = re.compile(r"(?<!\d)\d{1,3}(?:[.,:;\s]{1,3}\d{3})+(?!\d)")
 AMOUNT = re.compile(r"\d{1,3}(?:[.,]\d{3})+|\d{4,}")
 ZEROS = str.maketrans("OoQD", "0000")
 BULLETS = ("•", "·", "■", "●", "○")
@@ -278,6 +279,24 @@ def settle(cells: list[Cell], stored: str, again: Callable[[Cell], list[tuple[Bo
 
 # ---- the table -----------------------------------------------------------------------------
 
+def separators(text: str, stored: str) -> str:
+    """``text``, a cell without words, with the thousands of its amounts set apart as printed: the
+    scan's "2 213.700" or "2.940:000" is the amount the stored reading has in full, or takes its own
+    other separator (a clear machine misread; 2026-12-25: PP 18/2019)."""
+    if re.search(r"[A-Za-z]", text.replace("s.d", "")):
+        return text
+    full = {re.sub(r"\D", "", n): n for n in AMOUNT.findall(stored) if not n.isdigit()}
+
+    def amount(found: re.Match) -> str:
+        groups = re.split(r"\D+", found[0])
+        printed = [mark for mark in re.findall(r"\D+", found[0]) if mark in (".", ",")]
+        if len(printed) == len(groups) - 1:
+            return found[0]
+        return full.get("".join(groups)) or (printed[0].join(groups) if printed else found[0])
+
+    return LOOSE_AMOUNT.sub(amount, text)
+
+
 def zeros(cells: list[Cell]) -> None:
     """"O" alone in a cell of a table with numbers is a misread 0 (a clear machine misread)."""
     for cell in cells:
@@ -436,6 +455,9 @@ def read_table(gray: np.ndarray, mask: np.ndarray, cells: list[Cell], stored: li
     if found is None or unread:
         return None
     zeros(cells)
+    second = " ".join(stored[found[0]:found[1] + 1])
+    for cell in cells:
+        cell.lines = [(box, separators(text, second)) for box, text in cell.lines]
     rows = split_rows(unmerge(cells), lambda c: look(Cell(_within(c.box), c.slot)))
     return (found, rows) if rows else None
 
