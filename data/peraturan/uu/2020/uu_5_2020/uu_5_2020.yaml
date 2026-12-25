@@ -33,18 +33,20 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_2020_2020-08-05.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7823129f3ef311289f01538579c1fefdedf66f9280155d6da34058513d94b21d
+  extra_pdf_sha256:
+  - f9ddc420e5d1001d644f769b8eb7df3656211a17129329d5de94bdeb91a4dcac
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 2
   ocr_unknown: 6
   checks:
-    version: 1
+    version: 3
     failed: []
-    word_coverage: 0.9789
-    ocr_unknown_rate: 0.007
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0003
 pdf_sha256: 9eabf1b096c980f3e29706004f3b34bb42240b08fd16a958b220675ed2dcb3a2
 tanggal_pengundangan: '2020-08-06'
 tanggal_berlaku: '2020-08-06'
@@ -81,5 +83,3 @@ bpk:
     skip: []
     reason: law first, then the attached treaty text
 uji_materi: null
-recheck: file order set (decision 0023)
-reparse_error: 'v37: check ocr_unknown worse'
