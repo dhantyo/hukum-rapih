@@ -12,8 +12,8 @@ Three sources, all already in data/ (no download needed):
    ("Undang-Undang Nomor 5 Tahun 1962 … dicabut dan dinyatakan tidak berlaku"); read by
    ``revocations.py`` into the record's ``relations`` (decision 0031), each marked ``clean`` or
    ``reported``. A clean revocation of a whole law is also a ``revokes`` below.
-4. An omnibus law's lead-ins, which name each law it amends (``omnibus.py``, decision 0083), into
-   ``relations`` only: their changes are not read yet, so they are no ``amends``.
+4. An omnibus law's lead-ins, which name each law it amends (``omnibus.py``), into ``relations``
+   (decision 0083), and into ``amends`` for the laws its changes are merged into (decision 0084).
 
 Written into each record's ``relationships``: the amending law gets ``amends`` (with the pasal it
 changes), ``revokes`` and ``enacts``; the target gets ``amended_by`` / ``revoked_by`` /
@@ -238,7 +238,10 @@ def build(data_dir: Path) -> dict[str, int]:
         if rec["type"] in ("uu", "perppu") and text:
             stated[k] = revocations.relations(rec, text, recs, pasal_of)
             if not (found["amends"] or found["enacts"]):
-                stated[k] += omnibus.relations(rec, text, recs)
+                stated[k] += (changed := omnibus.relations(rec, text, recs))
+                for entry in omnibus.amends(changed, text):
+                    rel[k]["amends"].append(entry)
+                    rel[entry["id"]]["amended_by"].append(k)
             for r in stated[k]:                 # a clean revocation of the whole law
                 if r["type"] != "repeal":
                     continue
@@ -277,6 +280,13 @@ def build(data_dir: Path) -> dict[str, int]:
             rel[k]["enacts"].append(target)
             if target in rel:
                 rel[target]["enacted_by"].append(k)
+
+    for k, rec in recs.items():                 # the law that enacts an omnibus Perppu shares its place
+        for perppu in rel[k]["enacts"]:         # among the amendments, as that of any amending Perppu
+            for entry in rel[perppu]["amends"] if perppu in rel else ():
+                if entry.get("at"):
+                    rel[k]["amends"].append({"id": entry["id"]})
+                    rel[entry["id"]]["amended_by"].append(k)
 
     def date_key(i: str) -> tuple[str, str]:      # id breaks ties: same output every run
         r = recs.get(i, {})

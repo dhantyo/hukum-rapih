@@ -75,8 +75,8 @@ SENTENCE_END = re.compile(r"\.\s+(?=[A-Z0-9])")
 # Where a new pasal goes, which names no changed pasal: "Di antara Pasal 15 dan Bab VI",
 # "Diantara pasal 5 dan pasal 6", "Setelah Bab IC", "Sesudah pasal 1".
 POSITION = re.compile(r"(?:[Dd]i\s*antara|Antara)\s+(?:ketentuan\s+)?" + _UNIT + r"\s+\S+(?:\s+" + _UNIT
-                      + r"\s+\S+)?\s+dan\s+"
-                      + _UNIT + r"\s+\S+|(?:[Ss]etelah|[Ss]esudah)\s+" + _UNIT + r"\s+\S+")
+                      + r"\s+\S+)?\s+dan\s+(?:"
+                      + _UNIT + r"\s+)?\S+|(?:[Ss]etelah|[Ss]esudah)\s+" + _UNIT + r"\s+\S+")
 # a list of pasal numbers; not a count ("Pasal 17A dan 6 (enam) bab": UU 18/2025)
 _ITEM = r"(?:" + PASAL + r"\s+)?" + NUM + r"(?!\s*\()"
 _LISTED = _ITEM + r"(?:(?:\s*,\s*(?:dan\s+)?|\s+dan\s+)" + _ITEM + r")*"
@@ -217,15 +217,15 @@ def _listed(body: str) -> list[Instruction]:
     part = part.strip()
     intro = FOLLOWS.search(part)                # "... diubah sebagai berikut:" then the list
     if intro and _is_change(part[: intro.start()]) and not LISTED_HEAD.match(part, intro.end()):
-        return [_instruction(1, part)]          # one change, not numbered
+        return [instruction(1, part)]          # one change, not numbered
     if not roman:
         return []                               # an old law's list: wording we do not read yet
     if intro:
         part = part[intro.end():]
-    return _numbered_list(part)
+    return numbered_list(part)
 
 
-def _numbered_list(part: str) -> list[Instruction]:
+def numbered_list(part: str) -> list[Instruction]:
     """The numbered instructions of a list. A number skipped is an instruction not recognised
     ("1. Pada Pasal 1 ayat (3) huruf b, perkataan ... dihapus": UU 5/1975 changes words): it
     is kept, with no pasal, so the merged text is not taken as complete, and the text of the
@@ -243,7 +243,7 @@ def _numbered_list(part: str) -> list[Instruction]:
         stop = cuts[k + 1][0] if k + 1 < len(cuts) else len(part)
         if n and after and after > n + 1 and (lost := _number_at(part, n + 1, at, stop)) is not None:
             stop = lost
-        out.append(_instruction(len(out) + 1, part[at:stop].strip()))
+        out.append(instruction(len(out) + 1, part[at:stop].strip()))
         # a number printed twice ("4. ... 4. ... 6.", UU 2/2018) or a list inside one that starts
         # again at 1 (UU 4/2026) is not a gap
         expected, done = max(n or 0, expected) + 1, stop
@@ -290,7 +290,7 @@ def _is_change(text: str) -> bool:
                 and not re.search(r"(?<=\s)" + LISTED_HEAD.pattern, text))
 
 
-def _instruction(n: int, chunk: str) -> Instruction:
+def instruction(n: int, chunk: str) -> Instruction:
     m = FOLLOWS.search(chunk) or re.search(r"sebagai\b.{0,80}?(?=Pas[ai]l\s+\S+\s+\()", chunk)
     header, content = (chunk[: m.end()], chunk[m.end():]) if m else (chunk, "")
     ins = Instruction(n, header.strip())
@@ -301,6 +301,7 @@ def _instruction(n: int, chunk: str) -> Instruction:
     head = POSITION.sub(" ", head)
     inserted = [_inserted(x) for mm in INSERTED.finditer(head) for x in
                 re.findall(NUM + r"(?=[\s,.;:]|$)", re.sub(PASAL, " ", next(g for g in mm.groups() if g)))]
+    inserted = [_placed(num, header, content) for num in inserted]
     head = INSERTED.sub(" ", head)
     deleted = [_num(mm[1]) for mm in DELETED.finditer(head)
                if not SUBUNIT_BEFORE.search(head, 0, mm.start())]
@@ -353,6 +354,22 @@ def _inserted(raw: str) -> str:
     return num
 
 
+def _placed(num: str, header: str, content: str) -> str:
+    """An inserted pasal's number as the wording's heading prints it, where the instruction misprints
+    it: UU 11/2020 Pasal 109 inserts "Pasal 153A, Pasal 152B, Pasal 153C" between Pasal 153 and Pasal
+    154, and prints "Pasal 153B" (2026-12-24)."""
+    between = re.search(r"[Dd]i\s*antara\s+" + PASAL + r"\s+(\d+)\s+dan\s", header)
+    m = re.fullmatch(r"\d+([A-Z]+)", num)
+    if not between or not m or num[: m.start(1)] == between[1]:
+        return num
+    placed = between[1] + m[1]
+    return placed if not _heads(num, content) and _heads(placed, content) else num
+
+
+def _heads(num: str, content: str) -> bool:
+    return bool(re.search(rf"Pas[ai]l\s+{_ocr(num)}(?=\s)" + NOT_HEADING, content))
+
+
 def _headings(content: str) -> list[str]:
     """The pasal headings in a quoted BAB, Bagian or Paragraf, in order: "Pasal N" at the start,
     after a sentence or after a heading's title ("PARTISIPASI MASYARAKAT Pasal 62"), never
@@ -398,8 +415,12 @@ def _unquote(text: str) -> str:
 
 def changes(bluebell: str) -> dict[str, list[str]]:
     """Pasal changed / inserted / deleted, per the instructions (empty if none were found)."""
+    return changes_of(instructions(bluebell))
+
+
+def changes_of(found: list[Instruction]) -> dict[str, list[str]]:
     out: dict[str, set[str]] = {"diubah": set(), "disisipkan": set(), "dihapus": set()}
-    for ins in instructions(bluebell):
+    for ins in found:
         for p in ins.pasal:
             out[p.kind].add(p.num)
     out["diubah"] -= out["disisipkan"] | out["dihapus"]
@@ -546,16 +567,16 @@ def _ayat_key(label: str) -> tuple[int, str]:
 
 
 def _items(text: str, indent: int) -> list[Line]:
-    letters = _numbered(text, lambda k: f"{chr(96 + k)}.", range(1, 27))
+    letters = _numbered(text, lambda k: f"{chr(96 + k)}.", range(1, 27), _letter_pattern)
     first_digit = re.search(r"(?:^|\s)1\.\s", text)
     if len(letters) > 2 and first_digit and first_digit.start() < text.find(letters[1][1]) - 3:
         letters = []                            # "1. ... a. ... b. ... 2. ...": numbers first
     if len(letters) <= 2:                       # a. alone is not a list
-        digits = _numbered(text, lambda k: f"{k}.", range(1, 200))
+        digits = _numbered(text, lambda k: f"{k}.", range(1, 200), _digit_pattern)
         if len(digits) > 2:                     # definitions: "1. ... 2. ...", maybe with a. b.
             out = [Line(None, digits[0][1], max(indent - 1, 0))] if digits[0][1] else []
             for lab, body in digits[1:]:
-                sub = _numbered(body, lambda k: f"{chr(96 + k)}.", range(1, 27))
+                sub = _numbered(body, lambda k: f"{chr(96 + k)}.", range(1, 27), _letter_pattern)
                 if len(sub) > 2:
                     out.append(Line(lab, sub[0][1], indent))
                     out += [Line(sl, sb, indent + 1) for sl, sb in sub[1:]]
@@ -565,7 +586,7 @@ def _items(text: str, indent: int) -> list[Line]:
         return [Line(None, text, max(indent - 1, 0))] if text else []
     out = [Line(None, letters[0][1], max(indent - 1, 0))] if letters[0][1] else []
     for label, body in letters[1:]:
-        digits = _numbered(body, lambda k: f"{k}.", range(1, 60))
+        digits = _numbered(body, lambda k: f"{k}.", range(1, 60), _digit_pattern)
         if len(digits) > 2:
             out.append(Line(label, digits[0][1], indent))
             out += [Line(lab, b, indent + 1) for lab, b in digits[1:]]
@@ -575,9 +596,29 @@ def _items(text: str, indent: int) -> list[Line]:
 
 
 def _ayat_pattern(k: int) -> str:
-    """"(2)" as an OCR layer may have read it: "(21", "(2l", "(l)" for "(1)"."""
+    """"(2)" as an OCR layer may have read it: "(21", "(2l", "(l)" for "(1)". Not a reference:
+    "sebagaimana dimaksud pada ayat (1) dan ayat (2) dihitung" (Perppu 2/2022, 2026-12-24)."""
     digits = "".join({"1": "[1lI]", "0": "[0O]"}.get(c, c) for c in str(k))
-    return r"\(" + digits + r"[)1lI\]]"
+    return r"(?<![Aa]yat\s)(?<!\)\sdan\s)\(" + digits + r"[)1lI\]]"
+
+
+# Before a label printed without its dot: "terdiri atas: a instansi ...; dan b lembaga ..." (Perppu
+# 2/2022, Pasal 81 angka 3; 2026-12-24).
+_UNDOTTED = r"(?:(?<=[:;]\s)|(?<=;\sdan\s)|(?<=;\satau\s)|(?<=;\sdan/atau\s))"
+# Letters read as a digit after the point before: "f. ...; 8 masa kerja 6 (enam) tahun ...; h. ..."
+# (Perppu 2/2022, Pasal 81 angka 47), "k. ...; 1. Pekerja/Buruh ditahan ...; m. ..." (angka 45).
+_READ_AS_DIGIT = {"g": "8", "i": "1", "l": "1"}
+
+
+def _letter_pattern(k: int) -> str:
+    letter = chr(96 + k)
+    digit = _READ_AS_DIGIT.get(letter)
+    misread = rf"|(?<=;\s){digit}\.?" if digit else ""
+    return rf"(?:{letter}\.|{_UNDOTTED}{letter}{misread})"
+
+
+def _digit_pattern(k: int) -> str:
+    return rf"(?:{k}\.|{_UNDOTTED}{k})"
 
 
 def _numbered(text: str, label, numbers, pattern=None) -> list[tuple[str | None, str]]:

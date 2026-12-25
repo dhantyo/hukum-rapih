@@ -249,13 +249,20 @@ some ayat in `test_corpus_collections.py`, the two `history.py` rules in `test_h
 
 - A `Pasal n dihapus` inside a header (`Ketentuan huruf d Pasal 66 dihapus sehingga Pasal 66
   berbunyi …`, UU 3/2020) neither starts an instruction nor deletes the pasal: an ayat, huruf,
-  angka or butir is deleted and the pasal gets new wording (`SUBUNIT_BEFORE`, `_numbered_list`).
+  angka or butir is deleted and the pasal gets new wording (`SUBUNIT_BEFORE`, `numbered_list`).
   A change of a huruf, angka or butir printed without its pasal is not read (Perppu 3/2000).
 - `sehingga Pasal n berbunyi` names the reworded pasal when the header names only ayat
   (UU 10/2016). Positions (`Di antara Pasal 15 dan Bab VI`, `Diantara pasal 5 dan pasal 6`,
   `Setelah Bab IC`) name no changed pasal (`POSITION`).
 - An inserted pasal always carries a letter: a last `0`, `1`, `5`, `8` printed in its number is
   `O`, `I`, `S`, `B` (UU 1/2025 `Pasal 30` after `3N`, UU 35/2014 `Pasal 761`; `_inserted`).
+- An inserted pasal misprinted in the header takes the number of its heading, when that fits the
+  place the header names (UU 11/2020 `Pasal 152B` between Pasal 153 and 154; `_placed`).
+- An ayat number after the word `ayat` starts no ayat (`Pasal 87 ayat (1) dan ayat (2) dihitung`,
+  Perppu 2/2022; `_ayat_pattern`). A point may lack its dot after `:` or `;` (`terdiri atas: a
+  instansi`), and `g`, `i` and `l` may be read as `8` and `1` after `;` (`_letter_pattern`).
+- An omnibus law's instructions stand in its own pasal, one block per law it changes (`omnibus.py`,
+  decision 0084).
 - One change with no number, in Pasal I or in an old law's Pasal 1 followed by its
   commencement Pasal 2, when the introduction names a pasal (Perppu 4/2009, UU 2/1967). An old
   law's list is not read: its other instructions (`harus dibaca` for a word throughout, a huruf
@@ -263,7 +270,7 @@ some ayat in `test_corpus_collections.py`, the two `history.py` rules in `test_h
   (UU 21/1948, UU 17/1961, UU 4/1967).
 - A number skipped in a numbered list is an instruction not recognised (`Pada Pasal 1 ayat (3)
   huruf b, perkataan … dihapus`, UU 5/1975): it is kept with no pasal, so the merged text is
-  not complete, and the instruction before it ends where it starts (`_numbered_list`). A number
+  not complete, and the instruction before it ends where it starts (`numbered_list`). A number
   printed twice, or a list inside an instruction that starts again at 1, is not a gap. The
   instruction starts these gaps showed (`Pasal 79 diubah`, `di hapus`, `Menambah dua ketentuan
   baru … yang dijadikan`, `disempurnakan`, `Mengubah judul`, `Frasa Bagian …`) are listed with

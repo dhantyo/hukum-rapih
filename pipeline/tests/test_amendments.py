@@ -1,3 +1,5 @@
+import pytest
+
 from hukum_rapih.amendments import Line, changes, instructions, lines, merged_lines
 
 AMENDING = """PREFACE
@@ -108,6 +110,12 @@ def test_where_a_pasal_goes_names_no_changed_pasal():                # UU 5/2010
                "pasal yakni Pasal 15A yang berbunyi sebagai berikut: Pasal 15A (1) Permohonan berdasarkan Pasal 15 "
                "Undang-Undang Nomor 22 Tahun 2002 diselesaikan. (2) Terhadap terpidana mati.")
     assert [(n, k, t[:14]) for n, k, t in read(text)] == [("15A", "disisipkan", "(1) Permohonan")]
+
+
+def test_the_second_pasal_of_a_place_may_lack_its_word():             # UU 11/2020, UU 4/2009
+    text = law("Di antara Pasal 128 dan 129 disisipkan 1 (satu) pasal, yakni Pasal 128A sehingga berbunyi "
+               "sebagai berikut: Pasal 128A Perlakuan tertentu.")
+    assert read(text) == [("128A", "disisipkan", "Perlakuan tertentu.")]
 
 
 def test_an_inserted_pasal_ends_in_a_letter_even_when_printed_as_a_digit():  # UU 1/2025, UU 35/2014
@@ -302,6 +310,33 @@ bagian tak terpisahkan.
 CONCLUSIONS
   Ditetapkan di Jakarta
 """
+
+
+def test_an_ayat_named_in_a_sentence_starts_no_ayat():               # Perppu 2/2022, UU 13/2003 Pasal 88D
+    text = law("Ketentuan Pasal 88 diubah sehingga berbunyi sebagai berikut: Pasal 88 (1) Upah sebagaimana "
+               "dimaksud dalam Pasal 87 ayat (1) dan ayat (2) dihitung dengan formula. (2) Formula memuat inflasi.")
+    lines = instructions(text)[0].pasal[0].lines
+    assert [(line.num, line.text) for line in lines] == [
+        ("(1)", "Upah sebagaimana dimaksud dalam Pasal 87 ayat (1) dan ayat (2) dihitung dengan formula."),
+        ("(2)", "Formula memuat inflasi.")]
+
+
+@pytest.mark.parametrize(("printed", "labels"), [
+    # Perppu 2/2022, UU 13/2003: Pasal 37, Pasal 156, Pasal 154A
+    ("terdiri atas: a instansi pemerintah; dan b lembaga swasta.", ["a.", "b."]),
+    ("yaitu: a. satu; b. dua; c. tiga; d. empat; e. lima; f. enam; 8 masa kerja; h. delapan.", list("abcdefgh")),
+    ("yaitu: " + " ".join(f"{c}. isi;" for c in "abcdefghijk") + " 1. ditahan; m. sakit.", list("abcdefghijklm")),
+])
+def test_a_point_without_its_dot_or_read_as_a_digit_keeps_its_place(printed, labels):
+    text = law("Ketentuan Pasal 37 diubah sehingga berbunyi sebagai berikut: Pasal 37 Pelaksana " + printed)
+    assert [line.num.rstrip(".") for line in instructions(text)[0].pasal[0].lines if line.num] == \
+        [label.rstrip(".") for label in labels]
+
+
+def test_a_misprinted_inserted_pasal_takes_the_number_of_its_heading():     # UU 11/2020, UU 40/2007
+    text = law("Di antara Pasal 153 dan Pasal 154 disisipkan 2 (dua) pasal, yakni Pasal 153A dan Pasal 152B "
+               "sehingga berbunyi sebagai berikut: Pasal 153A Satu. Pasal 153B Dua.")
+    assert read(text) == [("153A", "disisipkan", "Satu."), ("153B", "disisipkan", "Dua.")]
 
 
 def test_the_mpr_names_what_it_changes_then_prints_only_that():     # UUD 1945, Perubahan Ketiga

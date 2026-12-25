@@ -26,7 +26,7 @@ def _law_entry(laws: Laws, law: Regulation) -> dict[str, Any]:
     return {
         "id": law.id, "s": laws.short_name(law), "c": law.short_cite, "t": law.subject or law.title,
         "n": law.number or "", "y": law.year, "st": law.status,
-        "m": [a["id"] for a in law.relationships["amends"]],
+        "m": [a["id"] for a in laws.regulations.listed_amends(law)],
         "k": laws.regulations.amendment_count(law), "u": f"/{law.path}",
     }
 
@@ -72,7 +72,7 @@ def law_row(laws: Laws, law: Regulation) -> dict[str, Any]:
             "key": law.status, "label": STATUS_LABEL.get(law.status, law.status)},
         "date": None if law.tanggal_penetapan is None else tanggal(law.tanggal_penetapan),
         "changed": laws.regulations.amendment_count(law) if relations["amended_by"] else 0,
-        "amends": [cite_id(a["id"]) for a in relations["amends"]],
+        "amends": [cite_id(a["id"]) for a in laws.regulations.listed_amends(law)],
         "hasText": _has_text(law),
     }
 

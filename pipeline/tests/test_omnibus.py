@@ -1,6 +1,15 @@
 """The laws an omnibus law names as changed (hukum_rapih.omnibus, decision 0083)."""
 
-from hukum_rapih.omnibus import opens, relations, targets
+import json
+
+import yaml
+from recfactory import make_record, make_version
+
+from hukum_rapih import history
+from hukum_rapih import relations as relationships
+from hukum_rapih.corpus.collection_export import export_collections
+from hukum_rapih.corpus.laws import Laws
+from hukum_rapih.omnibus import instructions, opens, relations, targets
 
 LN = "(Lembaran Negara Republik Indonesia Tahun 2007 Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 4725)"
 TEXT = f"""BODY
@@ -50,3 +59,92 @@ def test_one_lead_in_is_no_omnibus_law():
 def test_only_a_heading_that_opens_the_change_can_be_linked():
     assert opens(TEXT, "17", "Nomor 26 Tahun 2007")
     assert not opens(TEXT, "18", "Nomor 27 Tahun 2007")      # run into the point before it
+
+
+CIPTA_KERJA = f"""BODY
+  ART 39 -
+    Beberapa ketentuan dalam Undang-Undang Nomor 4 Tahun 2009 tentang Pertambangan {LN} diubah sebagai berikut:
+
+    POINT 1.
+      Ketentuan Pasal 2 diubah sehingga berbunyi sebagai berikut: Pasal 2 Izin diberikan Pemerintah Pusat. 2. Ketentuan Pasal 40 diubah sehingga berbunyi sebagai berikut: Pasal 40 Denda.
+
+  PART Kelima - Perseroan Terbatas
+
+    ART 40 -
+      Beberapa ketentuan dalam Undang-Undang Nomor 40 Tahun 2007 tentang Perseroan Terbatas {LN} diubah sebagai berikut:
+
+      POINT 1.
+        Pasal 2 dihapus. 2. Pasal 41 dihapus. 3. Di antara Pasal 1 dan Pasal 2 disisipkan 1 (satu) pasal, yakni Pasal 1A sehingga berbunyi sebagai berikut: Pasal 1A Perseroan perorangan.
+
+  PART Keenam - Undang-Undang Gangguan
+
+    ART 41 -
+      Staatsblad Tahun 1926 Nomor 226 dicabut dan dinyatakan tidak berlaku.
+"""
+
+
+def _read(target: str) -> list[tuple[str, str, str]]:
+    return [(p.num, p.kind, p.text) for i in instructions(CIPTA_KERJA, target) for p in i.pasal]
+
+
+def test_each_target_gets_only_the_changes_made_to_it():
+    # both blocks name a pasal numbered as the omnibus law's own next one: 40, then 41
+    assert _read("uu_4_2009") == [("2", "diubah", "Izin diberikan Pemerintah Pusat."), ("40", "diubah", "Denda.")]
+    assert _read("uu_40_2007") == [("2", "dihapus", ""), ("41", "dihapus", ""),
+                                   ("1A", "disisipkan", "Perseroan perorangan.")]
+    assert _read("uu_1_1999") == []
+
+
+def test_a_lead_in_that_is_the_change_itself_is_one_instruction():      # Perppu 2/2022, Pasal 103
+    text = TEXT.replace("yakni Pasal 53A sehingga berbunyi sebagai berikut:",
+                        "yakni Pasal 53A sehingga berbunyi sebagai berikut: Pasal 53A Jalan khusus.")
+    assert [(p.num, p.kind, p.text) for i in instructions(text, "uu_38_2004") for p in i.pasal] == [
+        ("53A", "disisipkan", "Jalan khusus.")]
+
+
+def _save(root, law_id: str, text: str, day: str, **over) -> None:
+    folder = root / "peraturan" / law_id.split("_")[0] / law_id.split("_")[2] / law_id
+    folder.mkdir(parents=True)
+    (folder / f"{law_id}_{day}.txt").write_text(text, encoding="utf-8")
+    record = make_record(law_id, versions=[make_version(law_id, day)], tanggal_penetapan=day, **over)
+    (folder / f"{law_id}.yaml").write_text(yaml.safe_dump(record, allow_unicode=True))
+
+
+def _base(name: str) -> str:
+    return f"BODY\n  ART 1 -\n    {name}.\n\n  ART 2 -\n    Izin diberikan menteri.\n\n  ART 40 -\n    Pidana.\n"
+
+
+def test_each_changed_law_gets_a_version_and_a_link_to_the_pasal_that_changed_it(tmp_path):
+    data = tmp_path / "data"
+    _save(data, "uu_4_2009", _base("Tambang"), "2009-01-12", tentang="PERTAMBANGAN", status="berlaku")
+    _save(data, "uu_40_2007", _base("Perseroan"), "2007-08-16", tentang="PERSEROAN TERBATAS", status="berlaku")
+    _save(data, "perppu_2_2022", CIPTA_KERJA, "2022-12-30", tentang="CIPTA KERJA", status="berlaku")
+    _save(data, "uu_6_2023", "BODY\n  ART 1 -\n    Ditetapkan.\n", "2023-03-31", status="berlaku",
+          tentang="PENETAPAN PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 2 TAHUN 2022 TENTANG CIPTA KERJA "
+                  "MENJADI UNDANG-UNDANG")
+    relationships.build(data)
+    history.build(data)
+    laws = Laws(data)
+    export_collections(laws, tmp_path / "out")
+
+    found = json.loads((tmp_path / "out/collections/perseroan-terbatas/latest.json").read_text())
+    assert found["amendments"] == [{"label": "Perppu 2/2022", "href": "/perppu/2/2022/#pasal-40"},
+                                   {"label": "UU 6/2023", "href": "/uu/6/2023/"}]
+    assert (found["amended"], found["incomplete"], "unread" in found) == (1, False, False)
+    assert {num: [note["kind"] for note in notes] for num, notes in found["notes"].items()} == {
+        "1A": ["disisipkan"], "2": ["dihapus"], "41": ["dihapus"]}
+    # neither the omnibus law nor the law enacting it is a member of one of the laws it changes, or
+    # lists these two as if they were all
+    assert [laws.collections.of(i) for i in ("perppu_2_2022", "uu_6_2023")] == [None, None]
+    assert _listed(laws) == [2, 2]
+    _save(data, "uu_1_1999", _base("Contoh"), "1999-01-01", status="berlaku")
+    text = CIPTA_KERJA.replace("Staatsblad Tahun 1926 Nomor 226 dicabut dan dinyatakan tidak berlaku.",
+                               f"Beberapa ketentuan dalam Undang-Undang Nomor 1 Tahun 1999 tentang Contoh {LN} "
+                               "diubah sebagai berikut: 1. Pasal 2 dihapus.")
+    (data / "peraturan/perppu/2022/perppu_2_2022/perppu_2_2022_2022-12-30.txt").write_text(text)
+    relationships.build(data)
+    assert _listed(Laws(data)) == [0, 0]
+
+
+def _listed(laws: Laws) -> list[int]:
+    return [len(laws.regulations.listed_amends(laws.regulations.get(i))) for i in ("perppu_2_2022", "uu_6_2023")]

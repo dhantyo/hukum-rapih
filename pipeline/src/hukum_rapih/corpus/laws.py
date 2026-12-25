@@ -13,7 +13,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from .. import amendments, omnibus
+from .. import omnibus
 from ..akn.build import to_akn_tree
 from ..pictures import read_manifests
 from .koleksi import Collections, Koleksi, ordinal
@@ -25,6 +25,7 @@ from .regulations import (
     Regulation,
     Regulations,
     Ruling,
+    amends_entry,
     cite_id,
     source_name,
 )
@@ -71,7 +72,7 @@ class Laws:
         self.collections = Collections(data_dir, self.regulations)
         self.topics = Topics(data_dir, self.regulations, self.collections)
         self._pictures_root = data_dir / "sources" / "pictures"
-        self._amending: dict[str, dict | None] = {}
+        self._amending: dict[tuple[str, str], dict | None] = {}
         self._rows: dict[str, list] = {}
         self._omnibus = [law for law in self.regulations.all if law.unread_changes]
         self._omnibus_text: dict[str, str] = {}
@@ -97,19 +98,34 @@ class Laws:
 
     # -- amendments ------------------------------------------------------------------------
 
-    def amending_law(self, law_id: str) -> dict | None:
-        """The instructions of an amending law, split by ``amendments.split``."""
-        if law_id not in self._amending:
+    def amending_law(self, law_id: str, target: str) -> dict | None:
+        """The instructions an amending law gives for ``target``, split by ``omnibus.split_for``."""
+        if (law_id, target) not in self._amending:
             law = self.regulations.get(law_id)
-            self._amending[law_id] = law and amendments.split(
+            self._amending[law_id, target] = law and omnibus.split_for(
                 {"id": law.id, "relationships": law.relationships, "versions": law.versions},
-                law.folder)
-        return self._amending[law_id]
+                law.folder, target)
+        return self._amending[law_id, target]
+
+    def change_href(self, by: str, target: str) -> str | None:
+        """Where ``by`` changes ``target``: its page, at the pasal of an omnibus law that does."""
+        law, href = self.regulations.get(by), self.href(by)
+        at = (amends_entry(law, target) or {}).get("at")
+        return href if at is None else self._pasal_href(law, at.removeprefix("Pasal "), target)
+
+    def _pasal_href(self, source: Regulation, pasal: str, target: str) -> str | None:
+        """The pasal of an omnibus law that changes ``target``, or the law where the heading of that
+        pasal is not one we can link."""
+        href, law = self.href(source.id), self.regulations.get(target)
+        if source.id not in self._omnibus_text:
+            self._omnibus_text[source.id] = (source.folder / source.text_version["text"]).read_text() \
+                if source.has_text else ""
+        opens = omnibus.opens(self._omnibus_text[source.id], pasal, f"Nomor {law.number} Tahun {law.year}")
+        return f"{href}#pasal-{pasal_key(pasal)}" if href and opens else href
 
     def has_amendment_steps(self, law: Regulation) -> bool:
         """Whether a law has amendments we can show pasal by pasal."""
-        return any((self.amending_law(i) or {}).get("amends") == law.id
-                   for i in law.relationships["amended_by"])
+        return any(self.amending_law(i, law.id) for i in law.relationships["amended_by"])
 
     def readable_amendments(self, law: Regulation) -> list[Amendment]:
         """Every amendment of ``law`` whose instructions we could read, oldest first
@@ -122,8 +138,7 @@ class Laws:
             order = seen + 1 if event.order is None else event.order
             gap = max(0, order - seen - 1)
             seen = max(seen + 1, order)
-            data = self.amending_law(event.by)
-            if data and data["amends"] == law.id:
+            if data := self.amending_law(event.by, law.id):
                 found.append(Amendment(event.by, event.date, order, gap, data))
         return found
 
@@ -177,15 +192,11 @@ class Laws:
 
     def _unread_change(self, source: Regulation, law: Regulation) -> dict[str, Any]:
         pasal = source.unread_changes[law.id]
-        if source.id not in self._omnibus_text:
-            self._omnibus_text[source.id] = (source.folder / source.text_version["text"]).read_text() \
-                if source.has_text else ""
-        opens = omnibus.opens(self._omnibus_text[source.id], pasal, f"Nomor {law.number} Tahun {law.year}")
-        href = self.href(source.id)
+        href = self._pasal_href(source, pasal, law.id)
         enacted = next(iter(source.relationships["enacted_by"]), None)
         return {"label": cite_id(source.id), "subject": source.subject, "pasal": pasal,
                 "enactedBy": UNDEFINED if enacted is None else cite_id(enacted),
-                "href": UNDEFINED if href is None else f"{href}#pasal-{pasal_key(pasal)}" if opens else href}
+                "href": _undefined_if_none(href)}
 
     def _revokers(self, law: Regulation) -> list[dict]:
         regs = self.regulations
@@ -213,7 +224,7 @@ class Laws:
 
     def _relations(self, law: Regulation) -> list[dict]:
         related = law.relationships
-        rows = [("mengubah", a["id"], _change_count(a.get("changes")), True) for a in related["amends"]]
+        rows = [("mengubah", a["id"], _change_count(a.get("changes")), True) for a in self.regulations.listed_amends(law)]
         rows += [("mencabut", i, 0, False) for i in related["revokes"]]
         rows += [("menetapkan menjadi undang-undang", i, 0, False) for i in related["enacts"]]
         rows += [("ditetapkan menjadi undang-undang dengan", i, 0, False)
@@ -223,7 +234,7 @@ class Laws:
 
     def _notes(self, law: Regulation, comparable: bool, anchors: set[str]) -> dict[str, list]:
         return js_object(
-            (number, [{"label": cite_id(i), "href": _undefined_if_none(self.href(i)),
+            (number, [{"label": cite_id(i), "href": _undefined_if_none(self.change_href(i, law.id)),
                        "by": i if comparable and f"{i}-pasal-{number}" in anchors else UNDEFINED}
                       for i in ids])
             for number, ids in self.regulations.pasal_notes(law).items())

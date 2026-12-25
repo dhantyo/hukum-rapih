@@ -128,6 +128,7 @@ class Changes(_Model):
 class Amends(_Model):
     id: str
     order: int | None = None   # "Perubahan Kedua" -> 2
+    at: str | None = None      # the pasal of an omnibus law that changes it: "Pasal 109" (decision 0084)
     changes: Changes | None = None
 
 

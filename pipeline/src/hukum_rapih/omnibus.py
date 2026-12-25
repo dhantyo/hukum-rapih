@@ -3,17 +3,31 @@ tentang Penataan Ruang (…) diubah sebagai berikut:", one such lead-in per targ
 the omnibus law's own (decision 0025; UU 11/2020 and Perppu 2/2022, Cipta Kerja).
 
 Each target becomes a ``Relation`` (records.py) of kind textualMod ``substitution`` on the omnibus
-law. It is not an ``amends`` in ``relationships``: the changes themselves are not read yet, so no
-version of the target can be built from them, and the site says so on the target's page (decision
-0083). A law whose title names what it amends is an ordinary amendment, not read here, nor is a
-law that enacts a Perppu: the Perppu states the changes.
+law. For the targets in ``MERGED`` the changes are read too (decision 0084): they become an ``amends``
+in ``relationships`` with the pasal ``at`` which the omnibus law makes them, and the target gets
+versions. For the others the site says the text lacks them (decision 0083). A law whose title names
+what it amends is an ordinary amendment, not read here, nor is a law that enacts a Perppu: the Perppu
+states the changes.
 """
 
 from __future__ import annotations
 
 import re
+from dataclasses import asdict, dataclass
+from functools import lru_cache
+from pathlib import Path
+from typing import NamedTuple
 
-from .amendments import flatten
+from .amendments import (
+    NOT_HEADING,
+    Instruction,
+    changes_of,
+    flatten,
+    instruction,
+    numbered_list,
+    split,
+)
+from .amendments import instructions as ordinary_instructions
 from .revocations import CHAIN, CITE, target_id
 
 # "Beberapa ketentuan dalam UU …", "Ketentuan Pasal 15 UU …", "Di antara Pasal 53 dan Pasal 54 dalam
@@ -24,28 +38,122 @@ LEAD_IN = re.compile(r"\b(?:beberapa\s+(?:ketentuan|pasal)\s+" + _IN + r"|pengat
                      r"[^.;:]{0,120}?\s(?:" + _IN + r")?)(?=" + CITE.pattern + ")", re.IGNORECASE)
 # What the lead-in says is done, after the citation, its title, publication data and chain.
 CHANGED = re.compile(r"\b(?:diubah|dihapus|disisipkan)\b[^:]{0,120}:", re.IGNORECASE)
+# The laws whose changes are merged, each after its changed pasal were compared in two PDFs: Perppu
+# 2/2022 and the Lampiran of UU 6/2023, which prints it again (decision 0084).
+MERGED = frozenset({"uu_4_2009", "uu_13_2003", "uu_40_2007"})
 HEADING_LINES = 7    # a pasal's heading, its ayat label and the lead-in
 REACH = 6000         # a chain of eight amending laws, each with title and publication data
 # The omnibus law's own pasal the lead-in opens, with the purpose some state first: "Pasal 27
 # Untuk memberikan kemudahan bagi masyarakat …, beberapa ketentuan dalam …".
 OWN_PASAL = re.compile(r"\bPasal\s+(\d+[A-Z]?|[IVXL]+)\s+(?:\(1\)\s+)?(?:(?:Untuk|Dalam\s+rangka)\s[^.;:]{0,900}?,?\s*)?$")
+# The heading of the omnibus law's own BAB, Bagian or Paragraf at the end of its pasal, after the full
+# stop of the last change; it may be missing: "... utang Perseroan. Bagian Keenam Undang-Undang Gangguan".
+OWN_TITLE = re.compile(r"(?<=[.;:])(?:\s+(?:BAB|Bagian|Paragraf)\s+[^.;:]{1,300})?\s*\Z")
+
+
+@dataclass(frozen=True)
+class Block:
+    """What an omnibus law changes in one other law."""
+    target: str       # "uu_40_2007"
+    citation: str     # "Undang-Undang Nomor 40 Tahun 2007"
+    pasal: str        # the omnibus law's own pasal that makes the changes: "109"
+    header: str       # the lead-in without the citation: "Beberapa ketentuan dalam diubah sebagai berikut:"
+    content: str      # what follows it, up to the omnibus law's next pasal
+
+
+class _LeadIn(NamedTuple):
+    cited: re.Match
+    header: str
+    pasal: str        # the omnibus law's own pasal it opens
+    start: int        # where that pasal's heading starts in the body
+    end: int          # where the changes start
+
+
+def _lead_ins(body: str) -> list[_LeadIn]:
+    """The lead-ins that open a pasal of this law's own and say what they change."""
+    found = []
+    matches = list(LEAD_IN.finditer(body))
+    for lead, following in zip(matches, [*matches[1:], None]):
+        end = min(lead.end() + REACH, following.start() if following else len(body))
+        cited = CITE.match(body, lead.end())
+        changed = CHANGED.search(body, cited.end(), end)
+        since = max(0, lead.start() - 1000)
+        own = OWN_PASAL.search(body[since:lead.start()])
+        if changed and own and not CHAIN.search(lead[0]):
+            found.append(_LeadIn(cited, f"{lead[0]} {changed[0]}", own[1], since + own.start(), changed.end()))
+    return found
+
+
+@lru_cache(maxsize=8)                            # read again for each law it changes
+def blocks(bluebell: str) -> tuple[Block, ...]:
+    """Each law the BODY's lead-ins name, in order, with the changes to it; of two lead-ins for the
+    same law the first counts."""
+    body = flatten(bluebell, ("BODY",))
+    lead_ins = _lead_ins(body)
+    out: dict[str, Block] = {}
+    for lead, following in zip(lead_ins, [*lead_ins[1:], None]):
+        content = body[lead.end:following.start if following else len(body)]
+        if not (following and lead.pasal.isdigit() and following.pasal == str(int(lead.pasal) + 1)):
+            content = _own_part(content, lead.pasal)     # a pasal with no lead-in comes between
+        target = target_id(lead.cited)
+        out.setdefault(target, Block(target, re.sub(r"\s+", " ", lead.cited[0]), lead.pasal, lead.header,
+                                     OWN_TITLE.sub("", content).strip()))
+    return tuple(out.values())
+
+
+def _own_part(content: str, pasal: str) -> str:
+    """``content`` up to the heading of the omnibus law's pasal after ``pasal`` ("Bagian Keenam
+    Undang-Undang Gangguan Pasal 110 Staatsblad ..." after Perppu 2/2022's Pasal 109). The last such
+    heading: the changed law may have a pasal of that number too, quoted after "berbunyi sebagai
+    berikut:" or named by an instruction ("22. Pasal 25 dihapus.")."""
+    if not pasal.isdigit():
+        return content
+    after = re.compile(rf"(?<!berikut: )(?<!\d\. )\bPasal\s+{int(pasal) + 1}(?=\s)" + NOT_HEADING)
+    headings = [m for m in after.finditer(content) if OWN_TITLE.search(content, 0, m.start())]
+    return content[:headings[-1].start()] if headings else content
 
 
 def targets(bluebell: str) -> list[tuple[str, str, str]]:
-    """Each law the BODY's lead-ins name, in order: its id, the words that cite it, and the pasal of
-    this law that changes it. A lead-in that opens no pasal of this law is not one."""
-    body = flatten(bluebell, ("BODY",))
-    found: dict[str, tuple[str, str, str]] = {}
-    lead_ins = list(LEAD_IN.finditer(body))
-    for lead, following in zip(lead_ins, [*lead_ins[1:], None]):
-        end = min(lead.end() + REACH, following.start() if following else len(body))
-        cited = CITE.match(body, lead.end())
-        if not CHANGED.search(body, cited.end(), end) or CHAIN.search(lead[0]):
-            continue
-        own = OWN_PASAL.search(body[max(0, lead.start() - 1000):lead.start()])
-        if own:
-            found.setdefault(target_id(cited), (target_id(cited), re.sub(r"\s+", " ", cited[0]), own[1]))
-    return list(found.values())
+    """Each law ``blocks`` finds: its id, the words that cite it, and the pasal that changes it."""
+    return [(block.target, block.citation, block.pasal) for block in blocks(bluebell)]
+
+
+def instructions(bluebell: str, target: str) -> list[Instruction]:
+    """The instructions an omnibus law gives for ``target``: a numbered list, or the one change its
+    lead-in states ("Di antara Pasal 53 dan Pasal 54 dalam ... disisipkan 1 (satu) pasal, ...")."""
+    block = next((b for b in blocks(bluebell) if b.target == target), None)
+    if block is None:
+        return []
+    return numbered_list(block.content) or [instruction(1, f"{block.header} {block.content}")]
+
+
+def instructions_for(bluebell: str, entry: dict | None) -> list[Instruction]:
+    """The instructions of an amending law for the law its ``amends`` entry names, from its text:
+    those of its own Pasal I, or the block of an omnibus law."""
+    if entry and entry.get("at"):
+        return instructions(bluebell, entry["id"])
+    return ordinary_instructions(bluebell)
+
+
+def split_for(rec: dict, folder: Path, target: str) -> dict | None:
+    """What ``rec`` says about ``target``, pasal by pasal, as ``amendments.split`` gives it; None when
+    it does not amend that law or no instruction was found."""
+    entry = next((a for a in rec["relationships"]["amends"] if a["id"] == target), None)
+    if entry is None:
+        return None
+    if not entry.get("at"):
+        return split(rec, folder)
+    texts = [v["text"] for v in rec.get("versions") or [] if v.get("text")]
+    found = instructions((folder / texts[-1]).read_text(), target) if texts else []
+    return {"id": rec["id"], "amends": target, "instructions": [asdict(i) for i in found]} if found else None
+
+
+def amends(stated: list[dict], bluebell: str) -> list[dict]:
+    """The ``amends`` entries of an omnibus law for the targets whose changes are merged, from its
+    ``relations``, each with the pasal it changes."""
+    return [{"id": r["target"], "at": r["at"], "changes": changes_of(instructions(bluebell, r["target"]))}
+            for r in stated if r["type"] == "substitution" and r["confidence"] == "clean"
+            and r["target"] in MERGED]
 
 
 def opens(bluebell: str, pasal: str, cite: str) -> bool:

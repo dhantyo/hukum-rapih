@@ -14,7 +14,112 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/149750/uu-no-11-tahun-2020
 source_pdf_url: https://peraturan.bpk.go.id/Download/153567/UU_Nomor_11_Tahun_2020-compressed.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_4_2009
+    at: Pasal 39
+    changes:
+      diubah:
+      - '162'
+      disisipkan:
+      - 128A
+  - id: uu_13_2003
+    at: Pasal 81
+    changes:
+      diubah:
+      - '13'
+      - '14'
+      - '37'
+      - '42'
+      - '45'
+      - '47'
+      - '49'
+      - '56'
+      - '57'
+      - '58'
+      - '59'
+      - '61'
+      - '66'
+      - '77'
+      - '78'
+      - '79'
+      - '88'
+      - '92'
+      - '94'
+      - '95'
+      - '98'
+      - '151'
+      - '153'
+      - '156'
+      - '157'
+      - '160'
+      - '185'
+      - '186'
+      - '187'
+      - '188'
+      - '190'
+      disisipkan:
+      - 61A
+      - 88A
+      - 88B
+      - 88C
+      - 88D
+      - 88E
+      - 90A
+      - 90B
+      - 92A
+      - 151A
+      - 154A
+      - 157A
+      - 191A
+      dihapus:
+      - '43'
+      - '44'
+      - '46'
+      - '48'
+      - '64'
+      - '65'
+      - '89'
+      - '90'
+      - '91'
+      - '96'
+      - '97'
+      - '152'
+      - '154'
+      - '155'
+      - '158'
+      - '159'
+      - '161'
+      - '162'
+      - '163'
+      - '164'
+      - '165'
+      - '166'
+      - '167'
+      - '168'
+      - '169'
+      - '170'
+      - '171'
+      - '172'
+      - '184'
+  - id: uu_40_2007
+    at: Pasal 109
+    changes:
+      diubah:
+      - '1'
+      - '7'
+      - '32'
+      - '153'
+      disisipkan:
+      - 153A
+      - 153B
+      - 153C
+      - 153D
+      - 153E
+      - 153F
+      - 153G
+      - 153H
+      - 153I
+      - 153J
   amended_by: []
   revokes:
   - uu_3_1982

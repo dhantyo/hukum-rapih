@@ -2,6 +2,7 @@ import * as v from "valibot";
 
 import { parseRecord } from "../../lib/parse-record.ts";
 import {
+  amendingLawLink,
   internalLink,
   lawPath,
   mkRuling,
@@ -16,7 +17,11 @@ const maybeText = v.optional(v.string());
 const href = v.optional(internalLink);
 const link = v.object({ label: v.string(), href });
 
-const note = v.object({ label: v.string(), href, by: maybeText });
+const note = v.object({
+  label: v.string(),
+  href: v.optional(amendingLawLink),
+  by: maybeText,
+});
 
 const version = v.object({
   kind: v.picklist(["point", "missing"]),
