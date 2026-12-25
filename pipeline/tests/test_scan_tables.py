@@ -13,6 +13,7 @@ from hukum_rapih.pdf.scan_tables import DPI, read_scan
 
 XS, YS = [200, 500, 1200, 1900], [400, 520, 640, 760, 880]
 WIDTH, HEIGHT = 8 * DPI, 11 * DPI
+BLUR = 120      # pixels of a shade that an enlarged mark's edge can show by chance; a mark has 240
 
 
 def _page(texts: dict[tuple[int, int], str], over: tuple = ()) -> tuple[np.ndarray, dict]:
@@ -28,11 +29,12 @@ def _page(texts: dict[tuple[int, int], str], over: tuple = ()) -> tuple[np.ndarr
                 gray[YS[r]:YS[r + 1] + 4, x:x + 4] = 0
     shades = {}
     for n, ((r, c), text) in enumerate(texts.items()):
-        shades[n + 1] = text
+        shade = 10 * (n + 1)
+        shades[shade] = text
         top, left = YS[r] + 40, XS[c] + 30
         if text != "-":
             for k in range(len(text)):                                     # the marks' shade names the text
-                gray[top:top + 30, left + 12 * k:left + 12 * k + 8] = n + 1
+                gray[top:top + 30, left + 12 * k:left + 12 * k + 8] = shade
         else:
             gray[top + 12:top + 17, left:left + 18] = 0
     return gray, shades
@@ -44,8 +46,9 @@ def _reader(shades: dict[int, str]):
     def read(picture):
         for shade, text in shades.items():
             ys, xs = np.nonzero(picture == shade)
-            if len(xs) and text != "-":
-                yield (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())), text[:round((np.ptp(xs) + 5) / 12)]
+            if len(xs) > BLUR and text != "-":              # fewer: a blur's edge in an enlarged cell
+                scale = (np.ptp(ys) + 1) / 30
+                yield (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())), text[:round((np.ptp(xs) + 5 * scale) / 12 / scale)]
     return read
 
 
@@ -103,6 +106,36 @@ def test_a_dotted_line_is_a_ruling_between_rows():                              
     assert [row[0] for row in table.rows] == ["KODE", "1", "2", "3"]
 
 
+def test_a_status_circle_is_not_a_zero():                                       # 2026-12-25: Perpres 115/2021
+    gray, shades = _page({**CELLS, (2, 2): "O"})
+    left, top = XS[2] + 30, YS[2] + 40
+    gray[top:top + 30, left:left + 40] = 255
+    cv2.circle(gray, (left + 20, top + 18), 16, shades_of(shades, "O"), -1)
+    assert read_scan(gray, STORED, 1, _reader(shades)) == []
+
+
+def shades_of(shades: dict[int, str], text: str) -> int:
+    return next(shade for shade, shown in shades.items() if shown == text)
+
+
+def test_a_dash_read_as_a_bullet_is_a_dash():
+    gray, shades = _page(CELLS)
+
+    def read(picture):                       # the OCR finds the dash of this page and calls it a bullet
+        yield from _reader(shades)(picture)
+        ys, xs = np.nonzero(picture == 0)
+        yield (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())), "•"
+
+    [table] = read_scan(gray, STORED, 1, read)
+    assert table.rows[2] == ["2", "Pembinaan", "-"]
+
+
+def test_two_columns_joined_by_a_gap_in_their_ruling_are_two_columns():             # 2026-12-25: PP 18/2019
+    gray, shades = _page(CELLS, over=((3, 0),))
+    [table] = read_scan(gray, STORED, 1, _reader(shades))
+    assert table.rows[3] == ["3", "Pengawasan", "692.736.585"] and table.spans == []
+
+
 def _piled(*columns: list[str]) -> list[scan_tables.Cell]:
     """The cells of one ruled row, each column's lines printed one under the other."""
     return [scan_tables.Cell((300 * c, 0, 300 * c + 280, 100 * max(map(len, columns))), scan_tables.Slot(0, c, 1, 1),
@@ -143,8 +176,7 @@ def test_a_lone_digit_that_cannot_be_read_again_leaves_the_table_as_lines():
 
 
 def test_rows_that_stay_run_together_leave_the_table_as_lines():
-    cells = _piled(["Belanja pegawai", "Belanja barang", "Belanja modal"], ["1.560.800", "1.574.300", "1.587.700"],
-                   ["2.560.800", "2.574.300", "2.587.700"])
+    cells = _piled(["b. Provinsi Papua Barat", "B. Dana Keistimewaan"], ["1.440.553.463", "1.200.000.000"])   # Perpres 129/2018
     assert scan_tables.split_rows(cells, lambda cell: []) is None
 
 

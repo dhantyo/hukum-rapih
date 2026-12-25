@@ -20,6 +20,7 @@ import re
 from itertools import groupby
 
 from ..pdf.structure import LAMPIRAN_NUMBER_RE, Block, Document
+from ..pdf.tables import places_covered
 from .pembukaan import mark
 
 # Words that start a Bluebell block when they open a line; text that happens to start with one
@@ -134,9 +135,7 @@ def _table(w: Writer, b: Block) -> None:
     """A Lampiran table (S44): its header rows as TH cells, the rest TC, a cell's lines each a
     paragraph; an empty cell stays empty, a cell over several rows or columns says so."""
     table = json.loads(b.text)
-    spans = {(s["row"], s["col"]): s for s in table.get("spans", [])}
-    covered = {(s["row"] + r, s["col"] + c) for s in spans.values() for r in range(s["rows"])
-               for c in range(s["cols"])} - spans.keys()
+    spans, covered = places_covered(table)
     w.line(2, "TABLE")
     for k, row in enumerate(table["rows"]):
         w.line(3, "TR")
