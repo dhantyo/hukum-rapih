@@ -28,7 +28,8 @@ LegalResourceImpact) and Laws.Africa's points in time:
         date: '2014-02-13'            # again as before it (decision 0082); the day it was read out
         date_basis: putusan
         putusan: [1/PUU-XII/2014]
-        undoes: [perppu_1_2013, uu_4_2014]   # their changes count no more from here on
+        undoes: [perppu_1_2013, uu_4_2014]   # their changes count no more from here on; also on
+                                             # the point of an omnibus law that replaced another
         missing_before: 0             # and the fields above, as they stand without them
       changes:                        # every change to a pasal, oldest first
       - pasal: '4'
@@ -96,8 +97,9 @@ def _undoings(rec: dict, recs: dict[str, dict]) -> list[dict]:
 
 
 def undone_by(points: list[dict]) -> set[str]:
-    """The amending laws whose changes the rulings among ``points`` undid."""
-    return {by for point in points if point["kind"] == "putusan" for by in point["undoes"]}
+    """The amending laws whose changes ended at one of ``points``: struck down by an MK ruling, or
+    replaced by a new omnibus law."""
+    return {by for point in points for by in point.get("undoes") or ()}
 
 
 def _still_unreadable(changes: list[dict], before: list[str]) -> list[str]:
@@ -138,15 +140,19 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
     has = set(enacted_pasal)
     blind: set[str] = set()                      # the amending laws whose changes we cannot read
 
-    def undo(ruling: dict) -> None:
+    def drop_undone() -> None:
+        """The state without the changes that ended at one of the points so far."""
         nonlocal has, unreadable, blind
-        points.append(point := {"id": f"{rec['id']}_{ruling['date']}", "kind": "putusan",
-                                "date": ruling["date"], "date_basis": "putusan",
-                                "putusan": ruling["putusan"], "undoes": ruling["undoes"]})
         undone = undone_by(points)
         kept = [change for change in changes if change["by"] not in undone]
         has = enacted_pasal | {change["pasal"] for change in kept}
         unreadable, blind = _still_unreadable(kept, unreadable), blind - undone
+
+    def undo(ruling: dict) -> None:
+        points.append(point := {"id": f"{rec['id']}_{ruling['date']}", "kind": "putusan",
+                                "date": ruling["date"], "date_basis": "putusan",
+                                "putusan": ruling["putusan"], "undoes": ruling["undoes"]})
+        drop_undone()
         point.update(missing_before=missing, unreadable=sorted(unreadable, key=amendments.pasal_order),
                      complete=missing == 0 and not unreadable and original is not None and not blind)
 
@@ -184,6 +190,9 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
                      "counts": {"diubah": 0, "disisipkan": 0, "dihapus": 0},
                      "missing_before": missing, "unreadable": [], "not_applied": [], "complete": True}
             points.append(point)
+        if replaced := omnibus.replaced_by(amending, by_ids, rec["id"], recs):
+            point["undoes"] = replaced
+            drop_undone()
         blind_here = False                       # this amendment changes pasal we could not apply
         if found:
             for ins in found:

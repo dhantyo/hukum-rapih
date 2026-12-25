@@ -58,29 +58,37 @@ def compare_data(laws: Laws, base: Regulation, original: Document) -> dict[str, 
     changed_in: dict[str, list[int]] = {}
 
     def add(version: dict[str, Any], state: dict[str, Slot], touched: list[dict]) -> None:
-        for p in touched:
-            changed_in.setdefault(p["num"], []).append(len(versions))
+        for num in dict.fromkeys(p["num"] for p in touched):
+            changed_in.setdefault(num, []).append(len(versions))
         versions.append(version)
         states.append(state)
 
     applied: list[Amendment] = []
 
-    def undo(point: dict) -> None:
+    def without(undoes: list[str]) -> tuple[dict[str, Slot], list[dict]]:
+        """The text without the changes of ``undoes``, and the pasal those touched."""
         nonlocal applied
-        undone = [a for a in applied if a.by in point["undoes"]]
-        applied = [a for a in applied if a.by not in point["undoes"]]
+        undone = [a for a in applied if a.by in undoes]
+        applied = [a for a in applied if a.by not in undoes]
+        return reduce(_amended, applied, states[0]), [p for a in undone for p in _touched(a)]
+
+    def undo(point: dict) -> None:
         name = ruling_names(point)
         add({"id": point["id"], "label": name, "cite": name, "date": point["date"], "gap": 0},
-            reduce(_amended, applied, states[0]), [p for a in undone for p in _touched(a)])
+            *without(point["undoes"]))
 
-    rulings = [p for p in (base.history or {}).get("points", []) if p["kind"] == "putusan"]
+    points = (base.history or {}).get("points", [])
+    rulings = [p for p in points if p["kind"] == "putusan"]
+    replaces = {by: p["undoes"] for p in points if p["kind"] == "gabungan" and p.get("undoes")
+                for by in p["after"]}
     for amendment in laws.readable_amendments(base):
         while rulings and amendment.date and rulings[0]["date"] < amendment.date:
             undo(rulings.pop(0))
+        state, restored = without(replaces[amendment.by]) if amendment.by in replaces else (states[-1], [])
         applied.append(amendment)
         add({"id": amendment.by, "label": cite_id(amendment.by), "cite": cite_id(amendment.by),
              "date": amendment.date, "gap": amendment.gap},
-            _amended(states[-1], amendment), _touched(amendment))
+            _amended(state, amendment), [*_touched(amendment), *restored])
     for point in rulings:
         undo(point)
     return {

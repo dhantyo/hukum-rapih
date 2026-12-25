@@ -165,6 +165,8 @@ history:
       header: 'Ketentuan judul BAB V diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
     complete: true
+    undoes:
+    - uu_11_2020
   - id: uu_19_2003_2025-02-24
     kind: gabungan
     date: '2025-02-24'
@@ -1983,7 +1985,7 @@ history:
     instruction: 32
     point: uu_19_2003_2025-10-06
     wording: read
-  - pasal: '151'
+  - pasal: 15I
     type: diubah
     by: uu_16_2025
     instruction: 33
@@ -2073,7 +2075,7 @@ history:
     instruction: 49
     point: uu_19_2003_2025-10-06
     wording: read
-  - pasal: '431'
+  - pasal: 43I
     type: diubah
     by: uu_16_2025
     instruction: 50
@@ -2169,7 +2171,7 @@ history:
     instruction: 66
     point: uu_19_2003_2025-10-06
     wording: read
-  - pasal: '621'
+  - pasal: 62I
     type: diubah
     by: uu_16_2025
     instruction: 67
@@ -2181,7 +2183,7 @@ history:
     instruction: 68
     point: uu_19_2003_2025-10-06
     wording: read
-  - pasal: '620'
+  - pasal: 62O
     type: diubah
     by: uu_16_2025
     instruction: 69

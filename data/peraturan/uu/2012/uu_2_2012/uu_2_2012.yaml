@@ -123,6 +123,8 @@ history:
       header: Penjelasan Pasal 40 diubah sebagaimana tercantum dalam Penjelasan.
       affects_wording: false
     complete: true
+    undoes:
+    - uu_11_2020
   changes:
   - pasal: '8'
     type: diubah

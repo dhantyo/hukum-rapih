@@ -94,7 +94,10 @@ INSERTED = re.compile(
     r"\([\w\s]+\)\s+" + PASAL + r"(?:\s+baru)?,?\s+(?:yakni|yaitu)\s+(" + _LISTED + r")"
     r"|(?:disisip|ditambah|menambah|diadakan)\w*\s+\S+\s+" + PASAL + r"(?:\s+lagi|\s+baru)?,?"
     r"(?:\s+(?:yakni|yaitu))?\s+(" + _LISTED + r")"
-    r"|dijadikan\s+(" + _LISTED + r")")
+    r"|dijadikan\s+(" + _LISTED + r")"
+    # "disisipkan 2 (dua) bab dan 2 (dua) pasal, yakni BAB VIIA dan BAB VIIB serta Pasal 52A dan
+    # Pasal 52B" (Perppu 2/2022, UU 33/2014)
+    r"|disisipkan\s[^:]{0,60}?\sbab\s[^:]{0,60}?\s" + PASAL + r",\s+yakni\s+BAB\s[^:]{0,60}?\sserta\s+(" + _LISTED + r")")
 DELETED = re.compile(PASAL + r"\s+(" + NUM + r")\s+di\s?hapus")
 # A deletion of an ayat, huruf or angka is not one of the pasal ("Ketentuan huruf d Pasal 66
 # dihapus sehingga Pasal 66 berbunyi ...": UU 3/2020).
@@ -257,7 +260,21 @@ def numbered_list(part: str) -> list[Instruction]:
         # a number printed twice ("4. ... 4. ... 6.", UU 2/2018) or a list inside one that starts
         # again at 1 (UU 4/2026) is not a gap
         expected, done = max(n or 0, expected) + 1, stop
-    return out
+    return _with_letters_in_order(out)
+
+
+def _with_letters_in_order(found: list[Instruction]) -> list[Instruction]:
+    """The instructions of a list go through the law in order, so a pasal far past the next one had
+    its letter read as a digit: "228" before 22C is 22B (UU 11/2020, UU 27/2007; 2026-12-25)."""
+    for before, ins, after in zip(found, found[1:], found[2:]):
+        if not (before.pasal and after.pasal and len(ins.pasal) == 1):
+            continue
+        num, low, high = ins.pasal[0].num, before.pasal[-1].num, after.pasal[0].num
+        letter = LETTER_DIGIT.get(num[-1])
+        if num.isdigit() and len(num) > 2 and letter \
+                and pasal_order(low) <= pasal_order(num[:-1] + letter) <= pasal_order(high) < pasal_order(num):
+            ins.pasal[0].num = num[:-1] + letter
+    return found
 
 
 def _cuts(part: str) -> list[tuple[int, int]]:

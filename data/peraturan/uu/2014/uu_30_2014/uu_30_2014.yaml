@@ -156,6 +156,8 @@ history:
         berikut:'
       affects_wording: false
     complete: true
+    undoes:
+    - uu_11_2020
   changes:
   - pasal: '1'
     type: diubah

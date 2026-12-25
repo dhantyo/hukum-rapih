@@ -10,7 +10,6 @@ One line per law: its changed pasal, the words that differ, and what stands in t
 - ``lines``: split into other ayat or points in the two copies
 - ``unread``: an instruction or a wording that was not read, in the Perppu or in UU 11/2020
 - ``not in the law``: a changed pasal the stored text of the law does not have
-- ``not restated``: changed by UU 11/2020 and not by the Perppu that replaced it
 - ``also by``: another omnibus law changes it too, and has no second copy to compare
 
 --words lists the words that differ.
@@ -98,7 +97,6 @@ def compare(target: str, texts: dict[str, str]) -> tuple[int, list[tuple[str, st
                   != [(line.num, line.indent) for line in other[num].lines]],
         "unread": unread(perppu) + unread(replaced),
         "not in the law": sorted(one.keys() - known_pasal(target) - new),
-        "not restated": sorted(before.keys() - one.keys()),
         "also by": [law for law in OTHERS if target in {t[0] for t in omnibus.targets(texts[law])}],
     }
     return len(one), words, {name: found for name, found in obstacles.items() if found}

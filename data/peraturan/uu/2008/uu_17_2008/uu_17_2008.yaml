@@ -135,6 +135,8 @@ history:
       header: Penjelasan Pasal 154 diubah sebagaimana tercantum dalam Penjelasan.
       affects_wording: false
     complete: true
+    undoes:
+    - uu_11_2020
   - id: uu_17_2008_2024-10-28
     kind: gabungan
     date: '2024-10-28'

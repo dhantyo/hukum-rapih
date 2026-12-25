@@ -687,6 +687,8 @@ history:
       header: 'Judul Paragraf 1 pada BAB X diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
     complete: true
+    undoes:
+    - uu_11_2020
   changes:
   - pasal: '13'
     type: diubah

@@ -41,7 +41,18 @@ CHANGED = re.compile(r"\b(?:diubah|dihapus|disisipkan)\b(?:(?!\s1\.\s)[^:]){0,12
                      re.IGNORECASE)
 # The laws whose changes are merged, by year: ``scripts/compare_omnibus.py`` found the same changes in
 # two PDFs, Perppu 2/2022 and the Lampiran of UU 6/2023, which prints it again (decision 0084).
-MERGED = frozenset(["uu_2_1981", "uu_5_1997", "uu_10_1997", "uu_36_1999", "uu_41_1999", "uu_29_2000", "uu_22_2001", "uu_2_2002", "uu_28_2002", "uu_32_2002", "uu_13_2003", "uu_19_2003", "uu_31_2004", "uu_38_2004", "uu_23_2007", "uu_25_2007", "uu_26_2007", "uu_40_2007", "uu_17_2008", "uu_20_2008", "uu_1_2009", "uu_4_2009", "uu_10_2009", "uu_18_2009", "uu_22_2009", "uu_30_2009", "uu_32_2009", "uu_33_2009", "uu_35_2009", "uu_36_2009", "uu_38_2009", "uu_39_2009", "uu_41_2009", "uu_44_2009", "uu_13_2010", "uu_1_2011", "uu_4_2011", "uu_6_2011", "uu_20_2011", "uu_24_2011", "uu_2_2012", "uu_16_2012", "uu_18_2013", "uu_19_2013", "uu_3_2014", "uu_6_2014", "uu_7_2014", "uu_21_2014", "uu_30_2014", "uu_32_2014", "uu_39_2014", "uu_7_2016", "uu_13_2016", "uu_20_2016", "uu_2_2017", "uu_6_2017", "uu_18_2017", "uu_8_2019", "uu_11_2019", "uu_17_2019", "uu_22_2019"])
+MERGED = frozenset({
+    "uu_2_1981", "uu_5_1997", "uu_10_1997", "uu_36_1999", "uu_41_1999", "uu_29_2000", "uu_22_2001",
+    "uu_2_2002", "uu_28_2002", "uu_32_2002", "uu_13_2003", "uu_19_2003", "uu_31_2004", "uu_38_2004",
+    "uu_23_2007", "uu_25_2007", "uu_26_2007", "uu_27_2007", "uu_40_2007", "uu_17_2008", "uu_20_2008",
+    "uu_1_2009", "uu_4_2009", "uu_10_2009", "uu_18_2009", "uu_22_2009", "uu_30_2009", "uu_32_2009",
+    "uu_33_2009", "uu_35_2009", "uu_36_2009", "uu_38_2009", "uu_39_2009", "uu_41_2009", "uu_44_2009",
+    "uu_13_2010", "uu_1_2011", "uu_4_2011", "uu_6_2011", "uu_20_2011", "uu_24_2011", "uu_2_2012",
+    "uu_16_2012", "uu_18_2012", "uu_18_2013", "uu_19_2013", "uu_3_2014", "uu_6_2014", "uu_7_2014",
+    "uu_21_2014", "uu_30_2014", "uu_32_2014", "uu_33_2014", "uu_39_2014", "uu_7_2016", "uu_13_2016",
+    "uu_20_2016", "uu_2_2017", "uu_6_2017", "uu_18_2017", "uu_8_2019", "uu_11_2019", "uu_17_2019",
+    "uu_22_2019",
+})
 HEADING_LINES = 7    # a pasal's heading, its ayat label and the lead-in
 REACH = 6000         # a chain of eight amending laws, each with title and publication data
 # The omnibus law's own pasal the lead-in opens, with the purpose some state first: "Pasal 27
@@ -137,11 +148,26 @@ def instructions_for(bluebell: str, entry: dict | None) -> list[Instruction]:
     return ordinary_instructions(bluebell)
 
 
+def _entry(amending: dict | None, target: str) -> dict:
+    """What ``amending`` records of its changes to ``target``; empty when it makes none."""
+    entries = (amending or {}).get("relationships", {}).get("amends") or []
+    return next((a for a in entries if a["id"] == target), {})
+
+
+def replaced_by(amending: dict | None, amended_by: list[str], target: str, records: dict[str, dict]) -> list[str]:
+    """The omnibus laws among ``amended_by`` that a later one repealed and replaced: it states its
+    changes to ``target`` anew, so theirs end (decision 0085; Perppu 2/2022 repealed UU 11/2020)."""
+    if not _entry(amending, target).get("at"):
+        return []
+    repealed = amending["relationships"].get("revokes") or []
+    return [law for law in amended_by if law in repealed and _entry(records.get(law), target).get("at")]
+
+
 def split_for(rec: dict, folder: Path, target: str) -> dict | None:
     """What ``rec`` says about ``target``, pasal by pasal, as ``amendments.split`` gives it; None when
     it does not amend that law or no instruction was found."""
-    entry = next((a for a in rec["relationships"]["amends"] if a["id"] == target), None)
-    if entry is None:
+    entry = _entry(rec, target)
+    if not entry:
         return None
     if not entry.get("at"):
         return split(rec, folder)

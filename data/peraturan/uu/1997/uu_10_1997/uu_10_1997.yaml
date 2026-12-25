@@ -139,6 +139,8 @@ history:
       header: Penjelasan Pasal 14 diubah sebagaimana tercantum dalam penjelasan.
       affects_wording: false
     complete: true
+    undoes:
+    - uu_11_2020
   changes:
   - pasal: 2A
     type: disisipkan

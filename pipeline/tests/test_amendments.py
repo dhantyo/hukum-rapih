@@ -368,6 +368,19 @@ def test_a_heading_changed_by_its_small_letters_is_an_instruction_of_its_own(): 
         (1, ["38"], True), (2, [], False), (3, ["39"], True)]
 
 
+def test_a_letter_read_as_a_digit_is_told_by_the_order_of_the_list():             # UU 11/2020, UU 27/2007
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Pasal 22 dihapus. 2. Ketentuan Pasal 228 diubah "
+               "sehingga berbunyi sebagai berikut: Pasal 228 Laut. 3. Pasal 23 dihapus.")
+    assert [num for num, _, _ in read(text)] == ["22", "22B", "23"]
+
+
+def test_pasal_named_after_the_bab_they_come_with_are_inserted():                 # Perppu 2/2022, UU 33/2014
+    text = law("Di antara BAB VII dan BAB VIII disisipkan 2 (dua) bab dan 2 (dua) pasal, yakni BAB VIIA dan BAB VIIB "
+               "serta Pasal 52A dan Pasal 52B sehingga berbunyi sebagai berikut: BAB VIIA LAYANAN Pasal 52A Satu. "
+               "BAB VIIB DANA Pasal 52B Dua.")
+    assert read(text) == [("52A", "disisipkan", "Satu."), ("52B", "disisipkan", "Dua.")]
+
+
 def test_pasal_go_from_z_to_aa():                                        # UU 1/2025, UU 19/2003
     assert sorted(["4", "3B", "3AA", "3", "3Z", "3A"], key=pasal_order) == ["3", "3A", "3B", "3Z", "3AA", "4"]
 
