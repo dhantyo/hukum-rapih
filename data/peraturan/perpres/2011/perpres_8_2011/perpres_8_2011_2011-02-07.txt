@@ -175,51 +175,167 @@ ATTACHMENT Lampiran I
 
     TARIF DASAR LISTRIK UNTUK KEPERLUAN PELAYANAN SOSIAL
 
-    REGULER
+    TABLE
+      TR
+        TC
+          NO.
 
-    GOL. PRA BAYAR
+        TC
+          GOL. TARIF
 
-    NO. BATAS DAYA BIAYA BEBAN BIAYA PEMAKAIAN (Rp/kWh) DAN BIAYA
+        TC
+          BATAS DAYA
 
-    TARIF (Rp/kWh)
+        TC
+          BIAYA BEBAN (Rp/kVA/bulan)
 
-    (Rp/kVA/bulan) kVArh (Rp/kVArh)
+        TC
+          REGULER BIAYA PEMAKAIAN (Rp/kWh) DAN BIAYA kVArh (Rp/kVArh)
 
-    1. S-1/TR 220 VA - Abonemen per bulan (Rp):14.800 -
+        TC
+          PRA BAYAR (Rp/kWh)
 
-    2. S-2/TR 450 VA 10.000 Blok I: 0 s.d. 30 kWh: 123 325
+      TR
+        TC
+          1.
 
-    Blok II: di atas 30 kWh
+        TC
+          S-1/TR
 
-    s.d. 60 kWh: 265
+        TC
+          220 VA
 
-    Blok III: di atas 60 kWh: 360
+        TC
+          -
 
-    3. S-2/TR 900 VA 15.000 Blok I: 0 s.d. 20 kWh: 200 455
+        TC
+          Abonemen per bulan (Rp):14.800
 
-    Blok II: di atas 20 kWh
+        TC
+          -
 
-    s.d. 60 kWh: 295
+      TR
+        TC
+          2.
 
-    Blok III: di atas 60 kWh: 360
+        TC
+          S-2/TR
 
-    4. S-2/TR 1.300 VA *) 605 605
+        TC
+          450 VA
 
-    5. S-2/TR 2.200 VA *) 650 650
+        TC
+          10.000
 
-    6. S-2/TR 3.500 VA *) 755 755
+        TC
+          Blok I: 0 s.d. 30 kWh: 123 Blok II: di atas 30 kWh s.d. 60 kWh: 265 Blok III: di atas 60 kWh: 360
 
-    s.d.
+        TC
+          325
 
-    200 kVA
+      TR
+        TC
+          3.
 
-    7. S-3/TM di atas 200 \**) Blok WBP = K x P x 605
+        TC
+          S-2/TR
 
-    kVA Blok LWBP = P x 605 -
+        TC
+          900 VA
 
-    kVArh = 650 \***)
+        TC
+          15.000
 
-    Catatan:
+        TC
+          Blok I: 0 s.d. 20 kWh: 200 Blok II: di atas 20 kWh s.d. 60 kWh: 295 Blok III: di atas 60 kWh: 360
+
+        TC
+          455
+
+      TR
+        TC
+          4.
+
+        TC
+          S-2/TR
+
+        TC
+          1.300 VA
+
+        TC
+          \*)
+
+        TC
+          605
+
+        TC
+          605
+
+      TR
+        TC
+          5.
+
+        TC
+          S-2/TR
+
+        TC
+          2.200 VA
+
+        TC
+          \*)
+
+        TC
+          650
+
+        TC
+          650
+
+      TR
+        TC
+          6.
+
+        TC
+          S-2/TR
+
+        TC
+          3.500 VA s.d. 200 kVA
+
+        TC
+          \*)
+
+        TC
+          755
+
+        TC
+          755
+
+      TR
+        TC
+          7.
+
+        TC
+          S-3/TM
+
+        TC
+          di atas 200 kVA
+
+        TC
+          \**)
+
+        TC
+          Blok WBP = K x P x 605 Blok LWBP = P x 605 kVArh = 650 \***)
+
+        TC
+          -
+
+      TR
+        TC{colspan 2}
+          Catatan:
+
+        TC
+        TC
+        TC
+        TC
 
     \*) Diterapkan Rekening Minimum (RM):
 
@@ -269,43 +385,205 @@ ATTACHMENT Lampiran II
 
     TARIF DASAR LISTRIK UNTUK KEPERLUAN RUMAH TANGGA
 
-    REGULER
+    TABLE
+      TR
+        TH
+        TH
+        TH
+        TH
+        TH{colspan 2}
+          REGULER
 
-    PRA
+        TH
+        TH
+          PRA
 
-    NO. GOL. TARIF BATAS DAYA BAYAR
+      TR
+        TC
+          NO.
 
-    BIAYA BEBAN BIAYA PEMAKAIAN (Rp/kWh)
+        TC
+          GOL. TARIF
 
-    (Rp/kVA/bulan) (Rp/kWh)
+        TC
+          BATAS DAYA
 
-    1. R-1/TR 450 VA 11.000 Blok I: 0 s.d. 30 kWh: 169 415
+        TC
+          BIAYA BEBAN (Rp/kVA/bulan)
 
-    Blok II: di atas 30 kWh
+        TC
+        TC{colspan 2}
+          BIAYA PEMAKAIAN (Rp/kWh)
 
-    s.d. 60 kWh: 360
+        TC
+          BAYAR (Rp/kWh)
 
-    Blok III: di atas 60 kWh: 495
+      TR
+        TC
+          1.
 
-    2. R-1/TR 900 VA 20.000 Blok I: 0 s.d. 20 kWh: 275 605
+        TC
+          R-1/TR
 
-    Blok II: di atas 20 kWh
+        TC
+          450 VA
 
-    s.d. 60 kWh: 445
+        TC
+          11.000
 
-    Blok III: di atas 60 kWh: 495
+        TC
+          Blok I Blok II
 
-    3. R-1/TR 1.300 VA *) 790 790
+        TC
+          : 0 s.d. 30 kWh: di atas 30 kWh
 
-    4. R-1/TR 2.200 VA *) 795 795
+        TC
+          : 169
 
-    5. R-2/TR 3.500 s.d *) 890 890
+        TC
+          415
 
-    5.500 VA
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+          Blok III
 
-    6. R-3/TR 6.600 VA \**) Blok I: H1 x 890 1.330
+        TC
+          s.d. 60 kWh: di atas 60 kWh
 
-    ke atas Blok II: H2 x 1.380
+        TC
+          : 360: 495
+
+        TC
+      TR
+        TC
+          2.
+
+        TC
+          R-1/TR
+
+        TC
+          900 VA
+
+        TC
+          20.000
+
+        TC
+          Blok I Blok II
+
+        TC
+          : 0 s.d. 20 kWh: di atas 20 kWh
+
+        TC
+          : 275
+
+        TC
+          605
+
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+          Blok III
+
+        TC
+          s.d. 60 kWh: di atas 60 kWh
+
+        TC
+          : 445: 495
+
+        TC
+      TR
+        TC
+          3.
+
+        TC
+          R-1/TR
+
+        TC
+          1.300 VA
+
+        TC
+          \*)
+
+        TC
+        TC
+          790
+
+        TC
+        TC
+          790
+
+      TR
+        TC
+          4.
+
+        TC
+          R-1/TR
+
+        TC
+          2.200 VA
+
+        TC
+          \*)
+
+        TC
+        TC
+          795
+
+        TC
+        TC
+          795
+
+      TR
+        TC
+          5.
+
+        TC
+          R-2/TR
+
+        TC
+          3.500 s.d 5.500 VA
+
+        TC
+          \*)
+
+        TC
+        TC
+          890
+
+        TC
+        TC
+          890
+
+      TR
+        TC
+          6.
+
+        TC
+          R-3/TR
+
+        TC
+          6.600 VA ke atas
+
+        TC
+          \**)
+
+        TC
+          Blok I Blok II
+
+        TC
+          : H1 x 890: H2 x 1.380
+
+        TC
+        TC
+          1.330
+
 
     Catatan:
 
@@ -343,39 +621,140 @@ ATTACHMENT Lampiran III
 
     TARIF DASAR LISTRIK UNTUK KEPERLUAN BISNIS
 
-    REGULER PRA
+    TABLE
+      TR
+        TC
+          NO.
 
-    GOL.
+        TC
+          GOL. TARIF
 
-    NO. BATAS DAYA BIAYA BEBAN BIAYA PEMAKAIAN (Rp/kWh) DAN BAYAR
+        TC
+          BATAS DAYA
 
-    TARIF
+        TC
+          BIAYA BEBAN (Rp/kVA/bulan)
 
-    (Rp/kVA/bulan) BIAYA kVArh (Rp/kVArh) (Rp/kWh)
+        TC
+          REGULER BIAYA PEMAKAIAN (Rp/kWh) DAN BIAYA kVArh (Rp/kVArh)
 
-    1. B-1/TR 450 VA 23.500 Blok I: 0 s.d. 30 kWh: 254 535
+        TC
+          PRA BAYAR (Rp/kWh)
 
-    Blok II: di atas 30 kWh: 420
+      TR
+        TC
+          1.
 
-    2. B-1/TR 900 VA 26.500 Blok I: 0 s.d. 108 kWh: 420 630
+        TC
+          B-1/TR
 
-    Blok II: di atas 108 kWh: 465
+        TC
+          450 VA
 
-    3. B-1/TR 1.300 VA *) 795 795
+        TC
+          23.500
 
-    4. B-1/TR 2.200 VA s.d. *) 905 905
+        TC
+          Blok I: 0 s.d. 30 kWh: 254 Blok II: di atas 30 kWh: 420
 
-    5.500 VA
+        TC
+          535
 
-    5. B-2/TR 6.600 VA s.d. \**) Blok I: H1 x 900 1.100
+      TR
+        TC
+          2.
 
-    200 kVA Blok II: H2 x 1.380
+        TC
+          B-1/TR
 
-    6. B-3/TM di atas 200 kVA \***) Blok WBP = K x 800 -
+        TC
+          900 VA
 
-    Blok LWBP = 800
+        TC
+          26.500
 
-    kVArh = 905 \**\**)
+        TC
+          Blok I: 0 s.d. 108 kWh: 420 Blok II: di atas 108 kWh: 465
+
+        TC
+          630
+
+      TR
+        TC
+          3.
+
+        TC
+          B-1/TR
+
+        TC
+          1.300 VA
+
+        TC
+          \*)
+
+        TC
+          795
+
+        TC
+          795
+
+      TR
+        TC
+          4.
+
+        TC
+          B-1/TR
+
+        TC
+          2.200 VA s.d. 5.500 VA
+
+        TC
+          \*)
+
+        TC
+          905
+
+        TC
+          905
+
+      TR
+        TC
+          5.
+
+        TC
+          B-2/TR
+
+        TC
+          6.600 VA s.d. 200 kVA
+
+        TC
+          \**)
+
+        TC
+          Blok I: H1 x 900 Blok II: H2 x 1.380
+
+        TC
+          1.100
+
+      TR
+        TC
+          6.
+
+        TC
+          B-3/TM
+
+        TC
+          di atas 200 kVA
+
+        TC
+          \***)
+
+        TC
+          Blok WBP = K x 800 Blok LWBP = 800 kVArh = 905 \**\**)
+
+        TC
+          -
+
 
     Catatan:
 
@@ -431,49 +810,190 @@ ATTACHMENT Lampiran IV
 
     TARIF DASAR LISTRIK UNTUK KEPERLUAN INDUSTRI
 
-    REGULER
+    TABLE
+      TR
+        TH
+          NO.
 
-    GOL. PRA BAYAR
+        TH
+          GOL. TARIF
 
-    NO. BATAS DAYA
+        TH
+          BATAS DAYA
 
-    TARIF (Rp/kWh)
+        TH
+          BIAYA BEBAN (Rp/kVA/bulan)
 
-    BIAYA BEBAN BIAYA PEMAKAIAN (Rp/kWh) DAN
+        TH{colspan 2}
+          REGULER BIAYA PEMAKAIAN (Rp/kWh) DAN BIAYA kVArh (Rp/kVArh)
 
-    (Rp/kVA/bulan) BIAYA kVArh (Rp/kVArh)
+        TH
+          PRA BAYAR (Rp/kWh)
 
-    1. I-1/TR 450 VA 26.000 Blok I: 0 s.d. 30 kWh: 160 485
+      TR
+        TC
+          1.
 
-    Blok II: di atas 30 kWh: 395
+        TC
+          I-1/TR
 
-    2. I-1/TR 900 VA 31.500 Blok I: 0 s.d. 72 kWh: 315 600
+        TC
+          450 VA
 
-    Blok II: di atas 72 kWh: 405
+        TC
+          26.000
 
-    3. I-1/TR 1.300 VA *) 765 765
+        TC
+          Blok I: 0 s.d. 30 kWh: Blok II: di atas 30 kWh:
 
-    4. I-1/TR 2.200 VA *) 790 790
+        TC
+          160 395
 
-    5. I-1/TR 3.500 VA s.d. *) 915 915
+        TC
+          485
 
-    14 kVA
+      TR
+        TC
+          2.
 
-    6. I-2/TR di atas 14 kVA \**) Blok WBP = K x 800 -
+        TC
+          I-1/TR
 
-    s.d. 200 kVA Blok LWBP = 800
+        TC
+          900 VA
 
-    kVArh = 875 \**\**)
+        TC
+          31.500
 
-    7. I-3/TM di atas 200 \**) Blok WBP = K x 680 -
+        TC
+          Blok I: 0 s.d. 72 kWh: Blok II: di atas 72 kWh:
 
-    kVA Blok LWBP = 680
+        TC
+          315 405
 
-    kVArh = 735 \**\**)
+        TC
+          600
 
-    8. I-4/TT 30.000 kVA \***) Blok WBP dan LWBP = 605 -
+      TR
+        TC
+          3.
 
-    ke atas kVArh = 605 \**\**)
+        TC
+          I-1/TR
+
+        TC
+          1.300 VA
+
+        TC
+          \*)
+
+        TC
+          765
+
+        TC
+        TC
+          765
+
+      TR
+        TC
+          4.
+
+        TC
+          I-1/TR
+
+        TC
+          2.200 VA
+
+        TC
+          \*)
+
+        TC
+          790
+
+        TC
+        TC
+          790
+
+      TR
+        TC
+          5.
+
+        TC
+          I-1/TR
+
+        TC
+          3.500 VA s.d. 14 kVA
+
+        TC
+          \*)
+
+        TC
+          915
+
+        TC
+        TC
+          915
+
+      TR
+        TC
+          6.
+
+        TC
+          I-2/TR
+
+        TC
+          di atas 14 kVA s.d. 200 kVA
+
+        TC
+          \**)
+
+        TC
+          Blok WBP = K x 800 Blok LWBP = 800 kVArh = 875 \**\**)
+
+        TC
+        TC
+          -
+
+      TR
+        TC
+          7.
+
+        TC
+          I-3/TM
+
+        TC
+          di atas 200 kVA
+
+        TC
+          \**)
+
+        TC
+          Blok WBP = K x 680 Blok LWBP = 680 kVArh = 735 \**\**)
+
+        TC
+        TC
+          -
+
+      TR
+        TC
+          8.
+
+        TC
+          I-4/TT
+
+        TC
+          30.000 kVA ke atas
+
+        TC
+          \***)
+
+        TC
+          Blok WBP dan LWBP = 605 kVArh = 605 \**\**)
+
+        TC
+        TC
+          -
+
 
     Catatan:
 
@@ -523,37 +1043,168 @@ ATTACHMENT Lampiran V
 
     DAN PENERANGAN JALAN UMUM
 
-    REGULER
+    TABLE
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+          REGULER
 
-    GOL. BIAYA PEMAKAIAN PRA BAYAR
+        TC
+      TR
+        TC
+          NO.
 
-    NO. BATAS DAYA BIAYA BEBAN
+        TC
+          GOL. TARIF
 
-    TARIF (Rp/kWh) DAN BIAYA kVArh (Rp/kWh)
+        TC
+          BATAS DAYA
 
-    (Rp/kVA/bulan) (Rp/kVArh)
+        TC
+          BIAYA BEBAN (Rp/kVA/bulan)
 
-    1. P-1/TR 450 VA 20.000 575 685
+        TC
+          BIAYA PEMAKAIAN (Rp/kWh) DAN BIAYA kVArh (Rp/kVArh)
 
-    2. P-1/TR 900 VA 24.600 600 760
+        TC
+          PRA BAYAR (Rp/kWh)
 
-    3. P-1/TR 1.300 VA *) 880 880
+      TR
+        TC
+          1.
 
-    4. P-1/TR 2.200 VA s.d. *) 885 885
+        TC
+          P-1/TR
 
-    5.500 VA
+        TC
+          450 VA
 
-    5. P-1/TR 6.600 VA s.d. \**) Blok I: H1 x 885 1.200
+        TC
+          20.000
 
-    200 kVA Blok II: H2 x 1.380
+        TC
+          575
 
-    6. P-2/TM di atas 200 kVA \***) Blok WBP = K x 750 -
+        TC
+          685
 
-    Blok LWBP = 750
+      TR
+        TC
+          2.
 
-    kVArh = 825 \**\**)
+        TC
+          P-1/TR
 
-    7. P-3/TR - \**) 820 820
+        TC
+          900 VA
+
+        TC
+          24.600
+
+        TC
+          600
+
+        TC
+          760
+
+      TR
+        TC
+          3.
+
+        TC
+          P-1/TR
+
+        TC
+          1.300 VA
+
+        TC
+          \*)
+
+        TC
+          880
+
+        TC
+          880
+
+      TR
+        TC
+          4.
+
+        TC
+          P-1/TR
+
+        TC
+          2.200 VA s.d. 5.500 VA
+
+        TC
+          \*)
+
+        TC
+          885
+
+        TC
+          885
+
+      TR
+        TC
+          5.
+
+        TC
+          P-1/TR
+
+        TC
+          6.600 VA s.d. 200 kVA
+
+        TC
+          \**)
+
+        TC
+          Blok I: H1 x 885 Blok II: H2 x 1.380
+
+        TC
+          1.200
+
+      TR
+        TC
+          6.
+
+        TC
+          P-2/TM
+
+        TC
+          di atas 200 kVA
+
+        TC
+          \***)
+
+        TC
+          Blok WBP = K x 750 Blok LWBP = 750 kVArh = 825 \**\**)
+
+        TC
+          -
+
+      TR
+        TC
+          7.
+
+        TC
+          P-3/TR
+
+        TC
+          -
+
+        TC
+          \**)
+
+        TC
+          820
+
+        TC
+          820
+
 
     Catatan:
 
@@ -609,17 +1260,39 @@ ATTACHMENT Lampiran VI
 
     TARIF DASAR LISTRIK UNTUK KEPERLUAN TRAKSI
 
-    GOL. BIAYA BEBAN BIAYA PEMAKAIAN (Rp/kWh) DAN
+    TABLE
+      TR
+        TC
+          NO.
 
-    NO. BATAS DAYA
+        TC
+          GOL. TARIF
 
-    TARIF (Rp/kVA/bulan) BIAYA kVArh (Rp/kVArh)
+        TC
+          BATAS DAYA
 
-    1. T/TM di atas 200 kVA 25.000 *) Blok WBP = K x 390
+        TC
+          BIAYA BEBAN (Rp/kVA/bulan)
 
-    Blok LWBP = 390
+        TC
+          BIAYA PEMAKAIAN (Rp/kWh) DAN BIAYA kVArh (Rp/kVArh)
 
-    kVArh = 665\**)
+      TR
+        TC
+          1.
+
+        TC
+          T/TM
+
+        TC
+          di atas 200 kVA
+
+        TC
+          25.000 *)
+
+        TC
+          Blok WBP = K x 390 Blok LWBP = 390 kVArh = 665\**)
+
 
     Catatan:
 
@@ -661,17 +1334,39 @@ ATTACHMENT Lampiran VII
 
     TARIF DASAR LISTRIK UNTUK KEPERLUAN PENJUALAN CURAH (BULK)
 
-    GOL. BIAYA BEBAN BIAYA PEMAKAIAN (Rp/kWh) DAN
+    TABLE
+      TR
+        TC
+          NO.
 
-    NO. BATAS DAYA
+        TC
+          GOL. TARIF
 
-    TARIF (Rp./kVA/bulan) BIAYA kVArh (Rp/kVArh)
+        TC
+          BATAS DAYA
 
-    1. C/TM di atas 200 kVA 30.000 Blok WBP = K x 445
+        TC
+          BIAYA BEBAN (Rp./kVA/bulan)
 
-    Blok LWBP = 445
+        TC
+          BIAYA PEMAKAIAN (Rp/kWh) DAN BIAYA kVArh (Rp/kVArh)
 
-    kVArh = 595 *)
+      TR
+        TC
+          1.
+
+        TC
+          C/TM
+
+        TC
+          di atas 200 kVA
+
+        TC
+          30.000
+
+        TC
+          Blok WBP = K x 445 Blok LWBP = 445 kVArh = 595 *)
+
 
     Catatan:
 
@@ -707,13 +1402,39 @@ ATTACHMENT Lampiran VIII
 
     TARIF DASAR LISTRIK UNTUK KEPERLUAN LAYANAN KHUSUS
 
-    BIAYA BEBAN BIAYA PEMAKAIAN
+    TABLE
+      TR
+        TC
+          NO.
 
-    NO. GOL. TARIF BATAS DAYA
+        TC
+          GOL. TARIF
 
-    (Rp/kVA/bulan) (Rp/kWh)
+        TC
+          BATAS DAYA
 
-    1. L/TR, TM, TT - - 1.450 *)
+        TC
+          BIAYA BEBAN (Rp/kVA/bulan)
+
+        TC
+          BIAYA PEMAKAIAN (Rp/kWh)
+
+      TR
+        TC
+          1.
+
+        TC
+          L/TR, TM, TT
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          1.450 *)
+
 
     Catatan:
 

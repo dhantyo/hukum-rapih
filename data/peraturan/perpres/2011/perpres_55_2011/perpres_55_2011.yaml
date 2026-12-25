@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_55_2011_2011-09-09.txt
   pasal_count: 153
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c9fe80ed41e769ebb05285647cb9f0f1299f39a6a9263a8c263f3f16074ef4cd
   extra_pdf_sha256:
@@ -94,4 +94,3 @@ bpk:
       reason: read with too many unknown words
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

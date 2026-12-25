@@ -31,13 +31,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2014_2014-10-02.txt
   pasal_count: 206
-  parser_version: 21
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e0357d2e6c3d01494846d78f4da20227e565190d70c1b11ed1448c870eff1f12
   extra_pdf_sha256:
   - a099c09fcbaa0f830462ec8eb9f36127e41624ac8cb97d7886f2f489dadb2172
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 tanggal_pengundangan: '2014-10-02'
@@ -82,4 +82,3 @@ relations:
   - body
   - menimbang
   confidence: clean
-recheck: Lampiran tables (rule S44, parser v42)

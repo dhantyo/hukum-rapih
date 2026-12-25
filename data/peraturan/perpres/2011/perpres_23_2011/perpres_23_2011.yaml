@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_23_2011_2011-04-11.txt
   pasal_count: 14
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3190c85aaae92ed3d9f79d5235d3e1b2da09dc2c693360b2fcb3e89655b32ac7
   extra_pdf_sha256:
@@ -37,7 +37,7 @@ versions:
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9998
+    word_coverage: 0.9997
 tanggal_berlaku: '2011-04-11'
 lembaran_negara: 'LL : 16 HLM.'
 subjek: HAK ASASI MANUSIA - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
@@ -80,4 +80,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)
