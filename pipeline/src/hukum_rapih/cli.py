@@ -142,6 +142,7 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("text-queue", help="write queue/text-pages/<id>.yaml and page pictures for "
                        "the worst-read pages of the text store (downloads their PDFs)")
     p.add_argument("queue", type=Path, help="a checkout of the queue branch")
+    p.add_argument("--pages", type=int, help="pages waiting at a time (default: text_queue.QUEUE_PAGES)")
 
     sub.add_parser("apply-answers", help="move data/queue-answers/file-order/<id>.yaml onto "
                    "each record's bpk.file_order, store data/queue-answers/text-pages/<id>.yaml "
@@ -176,7 +177,7 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("text-store", help="read the PDFs that frenicohansen/idn-dharmasastra-archive "
                        "maps into data/sources/text, each judged ok, poor, bad, map or failed (decision 0033)")
     p.add_argument("--jenis", default="", help="comma-separated types, in the order to read them "
-                   "(default: uu,perppu,pp,perpres)")
+                   "(default: uu,perppu,pp,perpres; perda goes in its own repository: give its --data-dir)")
     p.add_argument("--limit", type=int, default=0, help="stop after N files (0 = all due)")
     p.add_argument("--only", default="", help="comma-separated file ids: just these, read again")
     p.add_argument("--retry-failed", action="store_true", help="read failed files again")
@@ -408,7 +409,7 @@ def main(argv: list[str] | None = None) -> int:
         from . import text_queue
 
         failed = 0
-        for line in text_queue.collect(args.data_dir, args.queue / text_queue.QUEUE):
+        for line in text_queue.collect(args.data_dir, args.queue / text_queue.QUEUE, args.pages):
             print(line, flush=True)
             failed += line.startswith("FAIL")
         return 1 if failed else 0
@@ -446,9 +447,9 @@ def main(argv: list[str] | None = None) -> int:
 
         root = args.data_dir / "sources" / "text"
         jenis = tuple(j for j in args.jenis.split(",") if j) or textstore.JENIS
-        unknown = set(jenis) - set(textstore.JENIS)
+        unknown = set(jenis) - set(textstore.READABLE)
         if unknown:
-            parser.error(f"text-store keeps only {', '.join(textstore.JENIS)}: not {', '.join(sorted(unknown))}")
+            parser.error(f"text-store reads only {', '.join(textstore.READABLE)}: not {', '.join(sorted(unknown))}")
         if args.report or args.index:
             from . import textstore_report
 

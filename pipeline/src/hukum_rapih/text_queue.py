@@ -27,9 +27,9 @@ from pydantic import BaseModel, Field, ValidationError, model_validator
 from . import USER_AGENT
 from .pdf.extract import Page
 from .textstore import (
-    JENIS,
     JUDGE_VERSION,
     PAGE_END,
+    READABLE,
     Checked,
     StoredText,
     all_files,
@@ -168,16 +168,17 @@ def pages_to_check(s: StoredText) -> list[int]:
     return sorted({*s.quality.low_pages, *s.quality.blank_pages} - done)
 
 
-def waiting(data_dir: Path) -> dict[str, tuple[StoredText, list[int]]]:
-    """Id -> stored text and its pages to compare, worst files first, up to ``QUEUE_PAGES``
-    pages (the worst file whole, however long). Texts with an answer waiting on main are left
-    out."""
+def waiting(data_dir: Path, limit: int | None = None) -> dict[str, tuple[StoredText, list[int]]]:
+    """Id -> stored text and its pages to compare, worst files first, up to ``limit``
+    pages (default ``QUEUE_PAGES``; the worst file whole, however long). Texts with an answer
+    waiting on main are left out."""
     answered = {p.stem for p in (data_dir / ANSWERS).glob("*.yaml")}
     found = [(s, pages) for s in stored_texts(text_root(data_dir))
              if s.id not in answered and (pages := pages_to_check(s))]
+    limit = QUEUE_PAGES if limit is None else limit
     out, total = {}, 0
     for s, pages in sorted(found, key=lambda f: (f[0].quality.known, f[0].id)):
-        if out and total + len(pages) > QUEUE_PAGES:
+        if out and total + len(pages) > limit:
             break
         out[s.id] = (s, pages)
         total += len(pages)
@@ -186,7 +187,7 @@ def waiting(data_dir: Path) -> dict[str, tuple[StoredText, list[int]]]:
 
 @functools.cache
 def _mappings(data_dir: Path) -> dict:
-    return {m.id: m for m in all_files(text_root(data_dir), JENIS)}
+    return {m.id: m for m in all_files(text_root(data_dir), READABLE)}
 
 
 def fetch(s: StoredText, to: Path, data_dir: Path) -> None:
@@ -234,10 +235,10 @@ def _remove(queue_dir: Path, id_: str) -> None:
     shutil.rmtree(queue_dir / id_, ignore_errors=True)
 
 
-def collect(data_dir: Path, queue_dir: Path) -> Iterator[str]:
+def collect(data_dir: Path, queue_dir: Path, limit: int | None = None) -> Iterator[str]:
     """Bring ``queue_dir`` in line with the text store: an entry with pictures for each text
     ``waiting``, written unless one for the same bytes and pages is there; other entries go."""
-    wanted = waiting(data_dir)
+    wanted = waiting(data_dir, limit)
     queue_dir.mkdir(parents=True, exist_ok=True)
     for old in sorted(queue_dir.glob("*.yaml")):
         if old.stem not in wanted or not _same_entry(old, *wanted[old.stem]):

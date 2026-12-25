@@ -54,7 +54,9 @@ from .sources import dharmasastra
 from .sources.dharmasastra import Mapping
 from .yamlio import load_yaml
 
-JENIS = ("uu", "perppu", "pp", "perpres")   # decision 0032; Perda belong to phase 3
+JENIS = ("uu", "perppu", "pp", "perpres")   # decision 0032: kept in this repository
+# Perda are kept in the repository hukum-rapih-perda and read only when asked for (decision 0085)
+READABLE = (*JENIS, "perda")
 PAGE_END = "\f"
 FILE_MINUTES = 30
 OPENING_CHARS = 4000   # of a text, in which a law prints its number and its Menimbang

@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import hashlib
 import io
+import re
 import shutil
 import tarfile
 from pathlib import Path
@@ -14,6 +15,7 @@ import pytest
 import yaml
 
 from hukum_rapih import textstore, textstore_report
+from hukum_rapih.cli import main
 from hukum_rapih.pdf import extract as pdf_extract
 from hukum_rapih.pdf.extract import Page, page_lines
 from hukum_rapih.sources import dharmasastra
@@ -46,7 +48,7 @@ def pdf_of(path: Path, *pages: list[str]) -> Path:
 
 def archive(monkeypatch, pdfs: dict[str, Path], originals: dict[str, Path] | None = None,
             bpk_url: str = "") -> list[str]:
-    """The archive maps each PDF (``pp/2020/<id>.yaml``) and archive.org serves it; returns the
+    """The archive maps each PDF (``<jenis>/2020/<id>.yaml``) and archive.org serves it; returns the
     ids downloaded. ``originals``: BPK's own file of a PDF the archive repaired, by id;
     ``bpk_url``: the one zip at BPK that all the PDFs come from."""
     buf = io.BytesIO()
@@ -58,7 +60,7 @@ def archive(monkeypatch, pdfs: dict[str, Path], originals: dict[str, Path] | Non
             if id_ in (originals or {}):
                 m |= {"repaired": True, "bpk_sha256": hashlib.sha256(originals[id_].read_bytes()).hexdigest()}
             data = yaml.safe_dump(m).encode()
-            info = tarfile.TarInfo(f"idn-dharmasastra-archive-main/data/mapping/pp/2020/{id_}.yaml")
+            info = tarfile.TarInfo(f"idn-dharmasastra-archive-main/data/mapping/{re.split('[-_]', id_)[0]}/2020/{id_}.yaml")
             info.size = len(data)
             tar.addfile(info, io.BytesIO(data))
     monkeypatch.setattr(dharmasastra, "tarball", lambda: buf.getvalue())
@@ -500,6 +502,20 @@ def test_a_second_run_reads_only_what_changed_since(tmp_path, monkeypatch):
     monkeypatch.setattr(textstore, "EXTRACT_VERSION", pdf_extract.EXTRACT_VERSION + 1)
     list(textstore.run(root, ("pp",), limit=1))
     assert len(fetched) == 1
+
+
+def test_perda_are_read_only_when_asked_for(tmp_path, monkeypatch):
+    fetched = archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW),
+                                    "perda-kab-kudus_5_2020": pdf_of(tmp_path / "b.pdf", LAW)})
+    here, perda = tmp_path / "here", tmp_path / "perda"
+
+    assert main(["--data-dir", str(here), "text-store"]) == 0
+    assert fetched == ["pp_5_2020"]
+
+    fetched.clear()
+    assert main(["--data-dir", str(perda), "text-store", "--jenis", "perda"]) == 0
+    assert fetched == ["perda-kab-kudus_5_2020"]
+    assert (perda / "sources/text/perda/2020/perda-kab-kudus_5_2020.txt").exists()
 
 
 def test_a_failed_file_is_read_again_only_when_asked(tmp_path, monkeypatch):

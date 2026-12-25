@@ -161,6 +161,8 @@ def test_the_queue_takes_the_worst_texts_first_up_to_its_size(tmp_path, monkeypa
     monkeypatch.setattr(text_queue, "QUEUE_PAGES", 4)
     assert {i: p for i, (_, p) in text_queue.waiting(tmp_path).items()} == {"pp_2_2020": [1, 2, 3],
                                                                             "pp_1_2020": [2]}
+    assert list(text_queue.waiting(tmp_path, limit=3)) == ["pp_2_2020"]      # a size asked for wins
+
     answer(tmp_path, "pp_2_2020", pages={1: {"same": True}})
     assert list(text_queue.waiting(tmp_path)) == ["pp_1_2020"]               # an answer is waiting
 
