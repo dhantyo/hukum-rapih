@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_4_2020_2020-01-17.txt
   pasal_count: 14
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a9f0f3c2eb7a6cd74f3678ba7afb95cfc8fcca08831b798597a4dc05523fde69
   extra_pdf_sha256:
@@ -42,7 +42,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0059
+    ocr_unknown_rate: 0.0056
 tanggal_pengundangan: '2020-01-22'
 tanggal_berlaku: '2020-01-22'
 lembaran_negara: 'LN.2020/NO.12, JDIH.SETKAB.GO.ID : 8 HLM.'
@@ -89,4 +89,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

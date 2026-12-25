@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_37_2021_2021-05-11.txt
   pasal_count: 2
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: aa76a6ad9089c432bd0e2446895c77a171396fe34d0c4b97378f65a0afb00198
   extra_pdf_sha256:
@@ -87,4 +87,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

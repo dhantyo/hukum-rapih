@@ -35,7 +35,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_44_2019_2019-07-03.txt
   pasal_count: 2
-  parser_version: 39
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c4ca6deb50b592a2214d4ccdc173388ad5bc6eb8e23947fa8279e0adfc982432
   extra_pdf_sha256:
@@ -48,7 +48,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 0.9991
-    ocr_unknown_rate: 0.002
+    ocr_unknown_rate: 0.0019
 tanggal_pengundangan: '2019-07-08'
 tanggal_berlaku: '2019-07-08'
 lembaran_negara: 'LN.2019/NO.125, SIPUU.SETKAB.GO.ID, LL : 6 HLM.'
@@ -83,4 +83,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

@@ -426,69 +426,29 @@ ATTACHMENT Lampiran
 
     (dalam ribuar. rupiah)
 
-    SEMULA MENJADI
+    TABLE
+      TR
+        TC
+        TC
+        TC
+          SEMULA
 
-    1.3 Pandemic Bond 449.894.102.393
+        TC
+          MENJADI
 
-    2 Pembiayaan Investasi -74.229.874.207 -229.324.135.317
+      TR
+        TC
+          1.3 2 2.1 2.1.1 2.1.2 2.1.3 2.1.4 2.1.5 2.1.6 2.1.7
 
-    2.1 Investasi kepada Badan -17.730.801.073 -15.980.801.073
+        TC
+          Pandemic Bond Pembiayaan Investasi Investasi kepada Badan Usaha Milik Negara Penyertaan Modal Negara kepada PT Perusahaan Listrik Negara (Persero) Penyertaan Modal Negara kepada PT Hutama Karya (Persero) Penyertaan Modal Negara kepada PT Sarana Multigriya Finansial (Persero) Penyertaan Modal Negara kepada PT Bahana Pembinaan Usaha Indonesia (Persero) Penyertaan Modal Negara kepada PT Geo Dipa Energi (Persero) Penyertaan Modal Negara kepada PT Permodalan Nasional Madani (Persero) Penyertaan Modal Negara kepada PT Pengembangan Armada Niaga Nasional (Persero)
 
-    Usaha Milik Negara
+        TC
+          -74.229.874.207 -17.730.801.073 -5.000.000.000 -3.500.000.000 -2.500.000.000 -268.017.000 -700.000.000 -1.000.000.000 -3.762.784.073
 
-    2.1.1 Penyertaan Modal -5.000.000.000 -5.000.000.000
+        TC
+          449.894.102.393 -229.324.135.317 -15.980.801.073 -5.000.000.000 -3.500.000.000 -1.750.000.000 -268.017.000 -700.000.000 -1.000.000.000 -3.762.784.073
 
-    Negara kepada
-
-    PT Perusahaan Listrik
-
-    Negara (Persero)
-
-    2.1.2 Penyertaan Modal -3.500.000.000 -3.500.000.000
-
-    Negara kepada PT
-
-    Hutama Karya (Persero)
-
-    2.1.3 Penyertaan Modal -2.500.000.000 -1.750.000.000
-
-    Negara kepada PT
-
-    Sarana Multigriya
-
-    Finansial (Persero)
-
-    2.1.4 Penyertaan Modal -268.017.000 -268.017.000
-
-    Negara kepada PT
-
-    Bahana Pembinaan
-
-    Usaha Indonesia
-
-    (Persero)
-
-    2.1.5 Penyertaan Modal -700.000.000 -700.000.000
-
-    Negara kepada PT Geo
-
-    Dipa Energi (Persero)
-
-    2.1.6 Penyertaan Modal -1.000.000.000 -1.000.000.000
-
-    Negara kepada PT
-
-    Permodalan Nasional
-
-    Madani (Persero)
-
-    2.1.7 Penyertaan Modal -3.762.784.073 -3.762.784.073
-
-    Negara kepada PT
-
-    Pengembangan Armada
-
-    Niaga Nasional (Persero)
 
     LAMPIRAN
 
@@ -888,11 +848,43 @@ ATTACHMENT Lampiran
 
     (dalam ribuan rupiah)
 
-    No Uraian Semula Menjadi
+    TABLE
+      TR
+        TC
+          No
 
-    2.2 Pendapatan Bea Keluar 2.600.570.000 1.750.000.000
+        TC
+          Uraian
 
-    TOTAL 1.865.702.816.382 1.462.629.688.832
+        TC
+          Semula
+
+        TC
+          Menjadi
+
+      TR
+        TC
+          2.2
+
+        TC
+          Pendapatan Bea Keluar
+
+        TC
+          2.600.570.000
+
+        TC
+          1.750.000.000
+
+      TR
+        TC{colspan 2}
+          TOTAL
+
+        TC
+          1.865.702.816.382
+
+        TC
+          1.462.629.688.832
+
 
     Memorandum Item: Semula Menjadi
 
@@ -1270,83 +1262,373 @@ ATTACHMENT Lampiran
 
     (dalam ribuan rupiah)
 
-    APBN 2020
+    TABLE
+      TR
+        TC{rowspan 2}
+          No.
 
-    KODE KEMENTERIAN
+        TC{rowspan 2}
+          KODE BA
 
-    No.
+        TC{rowspan 2}
+          KEMENTERIAN NEGARA/LEMBAGA
 
-    BA NEGARA/LEMBAGA Semula Menjadi
+        TC
+          APBN
 
-    1 001 MAJELIS 603.670.269 576.139.182
+        TC
+          2020
 
-    PERMUSYAWARATAN RAKYAT
+      TR
+        TC
+          Semula
 
-    2 002 DEWAN PERWAKILAN RAKYAT 5.118.911.439 4.897.999.780
+        TC
+          Menjadi
 
-    3 004 BADAN PEMERIKSA 3.537.736.904 3.457.674.941
+      TR
+        TC
+          1
 
-    KEUANGAN
+        TC
+          001
 
-    4 005 MAHKAMAH AGUNG 10.597.927.977 10.144.409.658
+        TC
+          MAJELIS PERMUSYAWARATAN RAKYAT
 
-    5 006 KEJAKSAAN REPUBLIK 7.072.505.795 6.031.143.712
+        TC
+          603.670.269
 
-    INDONESIA
+        TC
+          576.139.182
 
-    6 007 KEMENTERIAN SEKRETARIAT 2.022.092.613 1.809.835.170
+      TR
+        TC
+          2
 
-    NEGARA
+        TC
+          002
 
-    7 010 KEMENTERIAN DALAM 3.442.014.970 2.65:.114.970
+        TC
+          DEWAN PERWAKILAN RAKYAT
 
-    NEGERI
+        TC
+          5.118.911.439
 
-    8 011 KEMENTERIAN LUAR NEGERI 8.686.008.341 7.815.508.672
+        TC
+          4.897.999.780
 
-    9 012 KEMENTERIAN PERTAHANAN 131.182.597.806 122.447.750.368
+      TR
+        TC
+          3
 
-    10 013 KEMENTERIAN HUKUM DAN 13.846.453.723 13.405.453.723
+        TC
+          004
 
-    HAK ASASI MANUSIA RI
+        TC
+          BADAN PEMERIKSA KEUANGAN
 
-    11 015 KEMENTERIAN KEUANGAN 43.511.223.211 40.934.582.969
+        TC
+          3.537.736.904
 
-    12 018 KEMENTERIAN PERTANIAN 21.055.309.526 17.442.754.654
+        TC
+          3.457.674.941
 
-    13 019 KEMENTERIAN 2.952.007.554 2.377.577.972
+      TR
+        TC
+          4
 
-    PERINDUSTRIAN
+        TC
+          005
 
-    14 020 KEMENTERIAN ENERGI DAN 9.666.330.480 7.473.303.000
+        TC
+          MAHKAMAH AGUNG
 
-    SUMBER DAYA MINERAL
+        TC
+          10.597.927.977
 
-    15 022 KEMENTERIAN 43.111.911.239 36.984.775.822
+        TC
+          10.144.409.658
 
-    PERHUBUNGAN
+      TR
+        TC
+          5
 
-    16 023 KEMENTERIAN PENDIDIKAN 36.301.176.353 70.718.123.434
+        TC
+          006
 
-    DAN KEBUDAYAAN
+        TC
+          KEJAKSAAN REPUBLIK INDONESIA
 
-    17 024 KEMENTERIAN KESEHATAN 57.399.996.028 76.545.874.870
+        TC
+          7.072.505.795
 
-    18 025 KEMENTERIAN AGAMA 65.060.948.695 62.411.389.983
+        TC
+          6.031.143.712
 
-    19 026 KEMENTERIAN 6.909.858.970 5.490.140.992
+      TR
+        TC
+          6
 
-    KETENAGAKERJAAN
+        TC
+          007
 
-    20 027 KEMENTERIAN SOSIAL 62.767.643.594 60.686.767.230
+        TC
+          KEMENTERIAN SEKRETARIAT NEGARA
 
-    21 029 KEMENTERIAN LINGKUNGAN 9.319.325.816 7.736.642.116
+        TC
+          2.022.092.613
 
-    HIDUP DAN KEHUTANAN
+        TC
+          1.809.835.170
 
-    22 032 KEMENTERIAN KELAUTAN 6.448.661.749 5.300.705.838
+      TR
+        TC
+          7
 
-    DAN PERIKANAN
+        TC
+          010
+
+        TC
+          KEMENTERIAN DALAM NEGERI
+
+        TC
+          3.442.014.970
+
+        TC
+          2.65.114.970
+
+      TR
+        TC
+          8
+
+        TC
+          011
+
+        TC{rowspan 2}
+          KEMENTERIAN LUAR NEGERI KEMENTERIAN PERTAHANAN
+
+        TC
+          8.686.008.341
+
+        TC
+          7.815.508.672
+
+      TR
+        TC
+          9
+
+        TC
+          012
+
+        TC
+          131.182.597.806
+
+        TC
+          122.447.750.368
+
+      TR
+        TC
+          10
+
+        TC
+          013
+
+        TC
+          KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA RI
+
+        TC
+          13.846.453.723
+
+        TC
+          13.405.453.723
+
+      TR
+        TC
+          11
+
+        TC
+          015
+
+        TC
+          KEMENTERIAN KEUANGAN
+
+        TC
+          43.511.223.211
+
+        TC
+          40.934.582.969
+
+      TR
+        TC
+          12
+
+        TC
+          018
+
+        TC
+          KEMENTERIAN PERTANIAN
+
+        TC
+          21.055.309.526
+
+        TC
+          17.442.754.654
+
+      TR
+        TC
+          13
+
+        TC
+          019
+
+        TC
+          KEMENTERIAN PERINDUSTRIAN
+
+        TC
+          2.952.007.554
+
+        TC
+          2.377.577.972
+
+      TR
+        TC
+          14
+
+        TC
+          020
+
+        TC{rowspan 2}
+          KEMENTERIAN ENERGI DAN SUMBER DAYA MINERAL KEMENTERIAN PERHUBUNGAN
+
+        TC
+          9.666.330.480
+
+        TC
+          7.473.303.000
+
+      TR
+        TC
+          15
+
+        TC
+          022
+
+        TC
+          43.111.911.239
+
+        TC
+          36.984.775.822
+
+      TR
+        TC
+          16
+
+        TC
+          023
+
+        TC
+          KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN
+
+        TC
+          36.301.176.353
+
+        TC
+          70.718.123.434
+
+      TR
+        TC
+          17
+
+        TC
+          024
+
+        TC
+          KEMENTERIAN KESEHATAN
+
+        TC
+          57.399.996.028
+
+        TC
+          76.545.874.870
+
+      TR
+        TC
+          18
+
+        TC
+          025
+
+        TC{rowspan 2}
+          KEMENTERIAN AGAMA KEMENTERIAN KETENAGAKERJAAN
+
+        TC
+          65.060.948.695
+
+        TC
+          62.411.389.983
+
+      TR
+        TC
+          19
+
+        TC
+          026
+
+        TC
+          6.909.858.970
+
+        TC
+          5.490.140.992
+
+      TR
+        TC
+          20
+
+        TC
+          027
+
+        TC
+          KEMENTERIAN SOSIAL
+
+        TC
+          62.767.643.594
+
+        TC
+          60.686.767.230
+
+      TR
+        TC
+          21
+
+        TC
+          029
+
+        TC
+          KEMENTERIAN LINGKUNGAN HIDUP DAN KEHUTANAN
+
+        TC
+          9.319.325.816
+
+        TC
+          7.736.642.116
+
+      TR
+        TC
+          22
+
+        TC
+          032
+
+        TC
+          KEMENTERIAN KELAUTAN DAN PERIKANAN
+
+        TC
+          6.448.661.749
+
+        TC
+          5.300.705.838
+
 
     LAMPIRAN
 
@@ -1524,71 +1806,251 @@ ATTACHMENT Lampiran
 
     (dalam ribuan rupiah)
 
-    APBN 2020
+    TABLE
+      TR
+        TC{rowspan 2}
+          No.
 
-    KODE KEMENTERIAN
+        TC{rowspan 2}
+          KODE BA
 
-    No.
+        TC{rowspan 2}
+          KEMENTERIAN NEGARA/LEMBAGA
 
-    BA NEGARA/LEMBAGA Semula Menjadi
+        TC
+          APBN
 
-    51 077 MAHKAMAH KONSTITUSI RI 246.215.842 221.071.506
+        TC
+          2020
 
-    52 078 PUSAT PELAPORAN DAN 216.641.414 204.291.875
+      TR
+        TC
+          Semula
 
-    ANALISIS TRANSAKSI
+        TC
+          Menjadi
 
-    KEUANGAN
+      TR
+        TC
+          51
 
-    53 079 LEMBAGA ILMU 1.677.743.054 1.583.768.181
+        TC
+          077
 
-    PENGETAHUAN INDONESIA
+        TC
+          MAHKAMAH KONSTITUSI RI
 
-    54 080 BADAN TENAGA NUKLIR 710.673.109 715.802.416
+        TC
+          246.215.842
 
-    NASIONAL
+        TC
+          221.071.506
 
-    55 081 BADAN PENGKAJIAN DAN 2.039.572.705 1.636.012.451
+      TR
+        TC
+          52
 
-    PENERAPAN TEKNOLOGI
+        TC
+          078
 
-    56 082 LEMBAGA PENERBANGAN 916.605.926 746.795.079
+        TC
+          PUSAT PELAPORAN DAN ANALISIS TRANSAKSI KEUANGAN
 
-    DAN ANTARIKSA NASIONAL
+        TC
+          216.641.414
 
-    57 083 BADAN INFORMASI 811.539.501 611.250.366
+        TC
+          204.291.875
 
-    GEOSPASIAL
+      TR
+        TC
+          53
 
-    58 084 BADAN STANDARISASI 286.291.692 265.514.646
+        TC
+          079
 
-    NASIONAL
+        TC
+          LEMBAGA ILMU PENGETAHUAN INDONESIA
 
-    59 085 BADAN PENGAWAS TENAGA 126.644.533 116.155.670
+        TC
+          1.677.743.054
 
-    NUKLIR
+        TC
+          1.583.768.181
 
-    60 086 LEMBAGA ADMINISTRASI 338.732.136 305.044.603
+      TR
+        TC
+          54
 
-    NEGARA
+        TC
+          080
 
-    61 087 ARSIP NASIONAL REPUBLIK 190.757.216 178.979.768
+        TC
+          BADAN TENAGA NUKLIR NASIONAL
 
-    INDONESIA
+        TC
+          710.673.109
 
-    62 088 BADAN KEPEGAWAIAN 642.859.585 580.777.126
+        TC
+          715.802.416
 
-    NEGARA
+      TR
+        TC
+          55
 
-    63 089 BADAN PENGAWASAN 1.860.968.834 1.483.775.722
+        TC
+          081
 
-    KEUANGAN DAN
+        TC
+          BADAN PENGKAJIAN DAN PENERAPAN TEKNOLOGI
 
-    PEMBANGUNAN
+        TC
+          2.039.572.705
 
-    64 090 KEMENTERIAN 3.577.137.901 2.802.951.136
+        TC
+          1.636.012.451
 
-    PERDAGANGAN
+      TR
+        TC
+          56
+
+        TC
+          082
+
+        TC
+          LEMBAGA PENERBANGAN DAN ANTARIKSA NASIONAL
+
+        TC
+          916.605.926
+
+        TC
+          746.795.079
+
+      TR
+        TC
+          57
+
+        TC
+          083
+
+        TC
+          BADAN INFORMASI GEOSPASIAL
+
+        TC
+          811.539.501
+
+        TC
+          611.250.366
+
+      TR
+        TC
+          58
+
+        TC
+          084
+
+        TC
+          BADAN STANDARISASI NASIONAL
+
+        TC
+          286.291.692
+
+        TC
+          265.514.646
+
+      TR
+        TC
+          59
+
+        TC
+          085
+
+        TC
+          BADAN PENGAWAS TENAGA NUKLIR
+
+        TC
+          126.644.533
+
+        TC
+          116.155.670
+
+      TR
+        TC
+          60
+
+        TC
+          086
+
+        TC
+          LEMBAGA ADMINISTRASI NEGARA
+
+        TC
+          338.732.136
+
+        TC
+          305.044.603
+
+      TR
+        TC
+          61
+
+        TC
+          087
+
+        TC
+          ARSIP NASIONAL REPUBLIK INDONESIA
+
+        TC
+          190.757.216
+
+        TC
+          178.979.768
+
+      TR
+        TC
+          62
+
+        TC
+          088
+
+        TC
+          BADAN KEPEGAWAIAN NEGARA
+
+        TC
+          642.859.585
+
+        TC
+          580.777.126
+
+      TR
+        TC
+          63
+
+        TC
+          089
+
+        TC{rowspan 2}
+          BADAN PENGAWASAN KEUANGAN DAN PEMBANGUNAN KEMENTERIAN PERDAGANGAN
+
+        TC
+          1.860.968.834
+
+        TC
+          1.483.775.722
+
+      TR
+        TC
+          64
+
+        TC
+          090
+
+        TC
+          3.577.137.901
+
+        TC
+          2.802.951.136
+
 
     LAMPIRAN
 
@@ -1598,75 +2060,235 @@ ATTACHMENT Lampiran
 
     (dalam ribuan rupiah)
 
-    APBN 2020
+    TABLE
+      TR
+        TC{rowspan 2}
+          No.
 
-    KODE KEMENTERIAN
+        TC{rowspan 2}
+          KODE BA
 
-    No.
+        TC{rowspan 2}
+          KEMENTERIAN NEGARA/LEMBAGA
 
-    BA NEGARA/LEMBAGA Semula Menjadi
+        TC
+          APBN
 
-    65 092 KEMENTERIAN PEMUDA DAN 1.738.476.155 1.468.207.337
+        TC
+          2020
 
-    OLAH RAGA
+      TR
+        TC
+          Semula
 
-    66 093 KOMISI PEMBERANTASAN 922.575.256 859.975.256
+        TC
+          Menjadi
 
-    KORUPSI
+      TR
+        TC
+          65
 
-    67 095 DEWAN PERWAKILAN DAERAH 932.014.029 899.729.904
+        TC
+          092
 
-    (DPD)
+        TC
+          KEMENTERIAN PEMUDA DAN OLAH RAGA
 
-    68 100 KOMISI YUDISIAL RI 102.475.540 91.579.788
+        TC
+          1.738.476.155
 
-    69 103 BADAN NASIONAL 700.646.814 679.814.048
+        TC
+          1.468.207.337
 
-    PENANGGULANGAN BENCANA
+      TR
+        TC
+          66
 
-    70 104 BADAN NASIONAL 322.004.033 296.001.597
+        TC
+          093
 
-    PENEMPATAN DAN
+        TC
+          KOMISI PEMBERANTASAN KORUPSI
 
-    PERLINDUNGAN TENAGA
+        TC
+          922.575.256
 
-    KERJA INDONESIA
+        TC
+          859.975.256
 
-    71 106 LEMBAGA KEBIJAKAN 169.675.434 154.951.480
+      TR
+        TC
+          67
 
-    PENGADAAN BARANG/JASA
+        TC
+          095
 
-    PEMERINTAH
+        TC
+          DEWAN PERWAKILAN DAERAH (DPD)
 
-    72 107 BADAN NASIONAL PENCARIAN 2.253.647.651 1.815.640.233
+        TC
+          932.014.029
 
-    DAN PERTOLONGAN
+        TC
+          899.729.904
 
-    (BASARNAS)
+      TR
+        TC
+          68
 
-    73 108 KOMISI PENGAWAS 130.338.589 117.841.861
+        TC
+          100
 
-    PERSAINGAN USAHA
+        TC
+          KOMISI YUDISIAL RI
 
-    74 109 BADAN PENGEMBANGAN 215.921.503 189.881.016
+        TC
+          102.475.540
 
-    WILAYAH SURAMADU
+        TC
+          91.579.788
 
-    75 110 OMBUDSMAN REPUBLIK 166.309.152 153.900.955
+      TR
+        TC
+          69
 
-    INDONESIA
+        TC
+          103
 
-    76 111 BADAN NASIONAL 245.697.974 213.002.832
+        TC
+          BADAN NASIONAL PENANGGULANGAN BENCANA
 
-    PENGELOLA PERBATASAN
+        TC
+          700.646.814
 
-    77 112 BADAN PENGUSAHAAN 2.226.885.004 2.075.282.538
+        TC
+          679.814.048
 
-    KAWASAN PERDAGANGAN
+      TR
+        TC
+          70
 
-    BEBAS DAN PELABUHAN
+        TC
+          104
 
-    BEBAS BATAM
+        TC
+          BADAN NASIONAL PENEMPATAN DAN PERLINDUNGAN TENAGA KERJA INDONESIA
+
+        TC
+          322.004.033
+
+        TC
+          296.001.597
+
+      TR
+        TC
+          71
+
+        TC
+          106
+
+        TC
+          LEMBAGA KEBIJAKAN PENGADAAN BARANG/JASA PEMERINTAH
+
+        TC
+          169.675.434
+
+        TC
+          154.951.480
+
+      TR
+        TC
+          72
+
+        TC
+          107
+
+        TC
+          BADAN NASIONAL PENCARIAN DAN PERTOLONGAN (BASARNAS)
+
+        TC
+          2.253.647.651
+
+        TC
+          1.815.640.233
+
+      TR
+        TC
+          73
+
+        TC
+          108
+
+        TC
+          KOMISI PENGAWAS PERSAINGAN USAHA
+
+        TC
+          130.338.589
+
+        TC
+          117.841.861
+
+      TR
+        TC
+          74
+
+        TC
+          109
+
+        TC{rowspan 2}
+          BADAN PENGEMBANGAN WILAYAH SURAMADU OMBUDSMAN REPUBLIK INDONESIA
+
+        TC
+          215.921.503
+
+        TC
+          189.881.016
+
+      TR
+        TC
+          75
+
+        TC
+          110
+
+        TC
+          166.309.152
+
+        TC
+          153.900.955
+
+      TR
+        TC
+          76
+
+        TC
+          111
+
+        TC
+          BADAN NASIONAL PENGELOLA PERBATASAN
+
+        TC
+          245.697.974
+
+        TC
+          213.002.832
+
+      TR
+        TC
+          77
+
+        TC
+          112
+
+        TC
+          BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS DAN PELABUHAN BEBAS BATAM
+
+        TC
+          2.226.885.004
+
+        TC
+          2.075.282.538
+
 
     LAMPIRAN
 

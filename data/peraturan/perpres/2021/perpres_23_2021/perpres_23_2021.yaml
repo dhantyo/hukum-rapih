@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_23_2021_2021-04-01.txt
   pasal_count: 2
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2e70396e1f05ae76f41457c2daf8047b153d84b528c723518d80d0afef58e8f7
   extra_pdf_sha256:
@@ -44,7 +44,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0016
+    ocr_unknown_rate: 0.0015
 tanggal_pengundangan: '2021-04-06'
 tanggal_berlaku: '2021-04-06'
 lembaran_negara: 'LN.2021/No.92, jdih.setkab.go.id : 16 hlm.'
@@ -85,4 +85,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

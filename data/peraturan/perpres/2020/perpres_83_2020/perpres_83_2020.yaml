@@ -29,20 +29,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_83_2020_2020-07-24.txt
   pasal_count: 101
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5b0102a2467bb70e021c9bca46d4144962ecc11e7cd0fec5f30972be0311d0dc
   extra_pdf_sha256:
   - e330259d1ab270320ca885c66dd31b242e11c7383fbbd100b81a9f10ca7bfc48
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 1
+  ocr_fixed: 2
   ocr_unknown: 114
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0079
+    ocr_unknown_rate: 0.0077
 tanggal_pengundangan: '2020-07-27'
 tanggal_berlaku: '2020-07-27'
 lembaran_negara: 'LN.2020/NO.183, jdih.setkab.go.id : 55 hlm.'
@@ -75,4 +75,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

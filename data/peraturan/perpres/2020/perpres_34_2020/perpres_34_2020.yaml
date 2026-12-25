@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_34_2020_2020-02-20.txt
   pasal_count: 2
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 963a344bd2cedf5cee07261eb1eeb5fdc01c2cacdb6b21a8f3b212f1b3da732e
   extra_pdf_sha256:
@@ -44,7 +44,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0001
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2020-02-24'
 tanggal_berlaku: '2020-02-24'
 lembaran_negara: 'LN.2020/NO.58, JDIH.SETKAB.GO.ID : 4 HLM.'
@@ -76,4 +76,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)
