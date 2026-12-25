@@ -55,3 +55,4 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - Sample families: Minerba (UU 4/2009), PT (UU 40/2007), BUMN (UU 19/2003), Penanaman Modal (UU 25/2007).
 - BPK's modern spelling in retyped old laws (`docs/sources.md`).
 - Era sample check: two UU per decade, rendered PDF pages compared with the parsed text by eye.
+- Lampiran tables of scans (decision 0085): not read yet are tables printed sideways (a quarter of the sampled pages with a text layer), without rulings, or with shaded cells that mean something (a timeline).

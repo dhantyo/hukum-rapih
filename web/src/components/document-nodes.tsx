@@ -110,12 +110,21 @@ const TableCell = (props: { cell: AknNode }) => (
   <Show
     when={props.cell.tag === "th"}
     fallback={
-      <td class={css(styles.cell)}>
+      <td
+        class={css(styles.cell)}
+        colspan={props.cell.colspan}
+        rowspan={props.cell.rowspan}
+      >
         <DocumentNodes nodes={props.cell.children} />
       </td>
     }
   >
-    <th class={css(styles.cell, styles.headCell)} scope="col">
+    <th
+      class={css(styles.cell, styles.headCell)}
+      colspan={props.cell.colspan}
+      rowspan={props.cell.rowspan}
+      scope={props.cell.colspan === undefined ? "col" : "colgroup"}
+    >
       <DocumentNodes nodes={props.cell.children} />
     </th>
   </Show>

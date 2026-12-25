@@ -18,10 +18,15 @@ export interface AknNode {
   text?: string;
   /** for a `p`: its citations, in the order they stand in `text` */
   links?: TextLink[];
+  /** for a `th` or `td` over more than one row or column */
+  rowspan?: number;
+  colspan?: number;
   children: AknNode[];
 }
 
 const optionalText = v.optional(v.string());
+
+const optionalSpan = v.optional(v.pipe(v.number(), v.integer(), v.minValue(2)));
 
 const node: v.GenericSchema<AknNode> = v.object({
   tag: v.string(),
@@ -30,6 +35,8 @@ const node: v.GenericSchema<AknNode> = v.object({
   heading: optionalText,
   text: optionalText,
   links: v.optional(v.array(v.object({ text: v.string(), href: v.string() }))),
+  rowspan: optionalSpan,
+  colspan: optionalSpan,
   children: v.array(v.lazy(() => node)),
 });
 

@@ -255,19 +255,25 @@ def _indra_lines(conv, page) -> list[tuple]:
     """Indra's lines of a page as (x0, y0, x1, y1, text) in page coordinates, the shape of
     PyMuPDF's words, so ``rows`` joins lines printed level with each other ("Menimbang" and
     ": a. bahwa ...") as it joins words."""
+    scale = 72 / OCR_DPI
+    return [(*(v * scale for v in box), text) for box, text in indra_print(page_picture(page), conv)]
+
+
+def page_picture(page):
+    """The page in grey at ``OCR_DPI``, as an array of its pixels."""
     import numpy as np
     import pymupdf
 
     pix = page.get_pixmap(dpi=OCR_DPI, colorspace=pymupdf.csGRAY, alpha=False)
-    gray = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.stride)[:, : pix.width]
-    scale = 72 / OCR_DPI
-    out = []
-    for line in conv.ocr(np.ascontiguousarray(gray)).lines:
-        if not line.text.strip():
-            continue
-        x0, y0, x1, y1 = line.box
-        out.append((x0 * scale, y0 * scale, x1 * scale, y1 * scale, line.text))
-    return out
+    return np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.stride)[:, : pix.width].copy()
+
+
+def indra_print(picture, conv=None) -> list[tuple[tuple, str]]:
+    """Indra's lines of print in ``picture``: each one's box in its pixels, and its text."""
+    import numpy as np
+
+    lines = (conv or _indra()).ocr(np.ascontiguousarray(picture)).lines
+    return [(tuple(line.box), line.text) for line in lines if line.text.strip()]
 
 
 def visible(page, words: list[tuple]) -> list[tuple]:

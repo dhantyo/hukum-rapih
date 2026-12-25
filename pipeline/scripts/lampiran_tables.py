@@ -10,41 +10,84 @@ tables find_tables reads, and how well (docs/plan-one-akn-structure-2026-12.md, 
 
 from __future__ import annotations
 
+import os
 import sys
 import tempfile
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
+import httpx
 import pymupdf
 
-from hukum_rapih.pdf.tables import Tables, read_tables, write_tables
+from hukum_rapih.pdf.extract import Page
+from hukum_rapih.pdf.tables import PageTable, Tables, read_tables, tables_path, write_tables
 from hukum_rapih.pictures import lampiran_start
+from hukum_rapih.records import load_record
 from hukum_rapih.text_queue import fetch
-from hukum_rapih.textstore import stored_pages
+from hukum_rapih.textstore import StoredText, stored_pages
 
 DATA = Path(__file__).resolve().parents[2] / "data"
 
 
-def tables_of(meta: Path, pdf: Path) -> Tables:
-    """The tables on the Lampiran pages of the stored file ``meta``, read from its ``pdf``."""
-    stored, pages = stored_pages(meta)
-    start = lampiran_start(pages) or len(pages) + 1
+def is_attachment(stored: StoredText) -> bool:
+    """The file is joined after the law's own (decision 0023): all of it is Lampiran."""
+    law = "_".join(stored.id.split("_")[:3])
+    record = load_record(DATA / "peraturan" / stored.jenis / stored.tahun / law / f"{law}.yaml")
+    return any(stored.sha256 in (v.get("extra_pdf_sha256") or []) for v in record.get("versions") or [])
+
+
+def _page_tables(pdf: Path, numbers: list[int], pages: dict[int, Page]) -> list[PageTable]:
+    """The tables of the pages ``numbers``: a scanned page's from its picture."""
+    found = []
     with pymupdf.open(pdf) as doc:
-        found = [t for n in range(start, min(len(doc), len(pages)) + 1) if not pages[n - 1].ocr
-                 for t in read_tables(doc[n - 1], list(pages[n - 1].rows))]
-    return Tables(id=meta.stem, sha256=stored.sha256, tables=found)
+        for n in numbers:
+            rows = list(pages[n].rows)
+            if pages[n].ocr:
+                from hukum_rapih.pdf.extract import indra_print, page_picture
+                from hukum_rapih.pdf.scan_tables import read_scan
+
+                found += read_scan(page_picture(doc[n - 1]), rows, n, indra_print)
+            else:
+                found += read_tables(doc[n - 1], rows)
+    return found
+
+
+def tables_of(meta: Path, pdf: Path) -> Tables:
+    """The tables on the Lampiran pages of the stored file ``meta``, read from its ``pdf``, a
+    process for each core."""
+    stored, pages = stored_pages(meta)
+    start = 1 if is_attachment(stored) else lampiran_start(pages) or len(pages) + 1
+    numbers = list(range(start, len(pages) + 1))
+    cores = os.cpu_count() or 1
+    chunks = [numbers[k::cores] for k in range(cores)]
+    with ProcessPoolExecutor(cores) as pool:
+        found = [t for part in pool.map(_page_tables, [pdf] * cores, chunks,
+                                        [{n: pages[n - 1] for n in chunk} for chunk in chunks]) for t in part]
+    return Tables(id=meta.stem, sha256=stored.sha256, tables=sorted(found, key=lambda t: (t.page, t.first)))
 
 
 def main(file_ids: list[str]) -> None:
     for file_id in file_ids:
-        kind, _, year = file_id.split("_")[:3]
-        meta = DATA / "sources" / "text" / kind / year / f"{file_id}.yaml"
-        stored, _ = stored_pages(meta)
-        with tempfile.TemporaryDirectory() as tmp:
-            pdf = Path(tmp) / "file.pdf"
-            fetch(stored, pdf, DATA)
-            tables = tables_of(meta, pdf)
-        write_tables(DATA / "sources" / "tables", kind, year, tables)
-        print(f"{file_id}: {len(tables.tables)} page table(s)")
+        try:
+            read_file(file_id)
+        except (ValueError, httpx.HTTPError) as e:      # not to be had now: the others go on
+            print(f"{file_id}: skipped, {e}")
+
+
+def read_file(file_id: str) -> None:
+    """Read, keep and report the tables of one stored file; a file without any keeps none."""
+    kind, _, year = file_id.split("_")[:3]
+    meta = DATA / "sources" / "text" / kind / year / f"{file_id}.yaml"
+    stored, _ = stored_pages(meta)
+    with tempfile.TemporaryDirectory() as tmp:
+        pdf = Path(tmp) / "file.pdf"
+        fetch(stored, pdf, DATA)
+        tables = tables_of(meta, pdf)
+    root = DATA / "sources" / "tables"
+    if tables.tables or tables_path(root, kind, year, file_id).exists():
+        write_tables(root, kind, year, tables)
+    read = {t.page for t in tables.tables}
+    print(f"{file_id}: {len(tables.tables)} table(s) on {len(read)} of {stored.pages} page(s)")
 
 
 if __name__ == "__main__":

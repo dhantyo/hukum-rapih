@@ -52,6 +52,8 @@ def _node(element: etree._Element) -> Node:
     node: Node = {"tag": _tag(element), "children": []}
     if element.get("eId"):
         node["eId"] = element.get("eId")
+    if node["tag"] in ("th", "td"):       # a cell over several rows or columns (rule S44)
+        node |= {name: int(n) for name in ("rowspan", "colspan") if (n := element.get(name))}
     if node["tag"] == "p":
         node["text"] = _text(element)
         links = [{"text": _text(ref), "href": ref.get("href")} for ref in element.iterfind("{*}ref")]
