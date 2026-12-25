@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_83_1961_1961-04-17.txt
   pasal_count: 23
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3fb3659191fea2216cc2d5ac42bb5104a3a1dcd25f7410011e100da943aa5eb5
   checks:
@@ -64,4 +64,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/70246/pp-no-3-tahun-1969
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

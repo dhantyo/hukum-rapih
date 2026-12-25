@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_27_1968_1968-08-20.txt
   pasal_count: 23
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e913ebeefb1601f015e77aa90cbb322c4eb7ae8782a667080dbff6ecefe260e2
   checks:
@@ -83,4 +83,3 @@ bpk:
       url: null
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

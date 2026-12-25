@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_18_1967_1967-12-28.txt
   pasal_count: 8
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8b860a659e310ae45e586d4cdbb1f6fb1f6bf39a231debc46b2e79622430421d
   checks:
@@ -64,4 +64,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/70296/pp-no-10-tahun-1968
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_44_1963_1963-06-27.txt
   pasal_count: 25
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6b2bbb821907e1a741d5f4a5edc933473bd1d483c4802aa91b51872182f848a6
   checks:
@@ -60,4 +60,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/70135/pp-no-45-tahun-1970
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

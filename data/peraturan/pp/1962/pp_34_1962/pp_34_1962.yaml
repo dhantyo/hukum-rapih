@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_34_1962_1962-11-23.txt
   pasal_count: 25
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1972e63b4e706610dee709910f35966bbfaab8ba24ee0bc2665975af56e6913e
   checks:
@@ -69,4 +69,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/72304/pp-no-43-tahun-1963
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

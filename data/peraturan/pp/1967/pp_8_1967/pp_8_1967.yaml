@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_8_1967_1967-07-24.txt
   pasal_count: 22
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 43b428ff1c639622f6eba667c6be3a41bc098dec1a71ceaa685a0eb70ba3e13f
   checks:
@@ -59,4 +59,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/69630/pp-no-20-tahun-1970
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

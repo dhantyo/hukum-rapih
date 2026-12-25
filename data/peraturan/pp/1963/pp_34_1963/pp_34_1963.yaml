@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_34_1963_1963-06-03.txt
   pasal_count: 15
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3a00ff2946b157d5e9449e0cf1d93383b1d765a8ffbfb8a266f47dbb5b0483d8
   checks:
@@ -59,4 +59,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/69551/pp-no-60-tahun-1971
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

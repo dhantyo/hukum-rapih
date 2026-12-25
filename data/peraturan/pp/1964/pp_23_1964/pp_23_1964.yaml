@@ -33,7 +33,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_23_1964_1964-05-25.txt
   pasal_count: 7
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d158e78ba666ac74e204c95cc237f3efbfeebe8a595972ba70041b72bd672337
   checks:
@@ -65,4 +65,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/77561/pp-no-13-tahun-1952
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

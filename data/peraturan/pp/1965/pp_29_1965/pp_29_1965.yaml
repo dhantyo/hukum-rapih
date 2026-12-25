@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_29_1965_1965-07-06.txt
   pasal_count: 24
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 22ca479a9b1cd7d3ac9269b8b4ea81520c2867fc4976648ae7b3ab8d93691446
   checks:
@@ -71,4 +71,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/76820/pp-no-240-tahun-1961
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

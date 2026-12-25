@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_16_1962_1962-08-16.txt
   pasal_count: 25
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 325af19704d227699dd31e2a9dbc502e64e283942314e9617ae9a1f15e20d575
   checks:
@@ -60,4 +60,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/70887/pp-no-16-tahun-1966
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

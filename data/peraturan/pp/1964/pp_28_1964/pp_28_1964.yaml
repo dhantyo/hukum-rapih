@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_28_1964_1964-08-24.txt
   pasal_count: 24
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0f139ae7098fc3fef11f7a342064a5f402eef8751bb518f27199dde9191e09b8
   checks:
@@ -60,4 +60,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/67063/pp-no-1-tahun-1977
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

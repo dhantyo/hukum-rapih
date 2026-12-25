@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_21_1965_1965-05-17.txt
   pasal_count: 3
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 839adf7d4832373f8c445c6ffec1f337727a55f71d4cb8dca3f8790ec1aafcf7
   checks:
@@ -68,4 +68,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/72524/pp-no-33-tahun-1962
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

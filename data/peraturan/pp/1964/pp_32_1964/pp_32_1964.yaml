@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_32_1964_1964-09-08.txt
   pasal_count: 4
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: aaa6d80ab657e4530831f5f1756a23fa3e80f1f214f51378b6a0cdbb88db7d22
   checks:
@@ -62,4 +62,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/70790/pp-no-13-tahun-1967
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)
