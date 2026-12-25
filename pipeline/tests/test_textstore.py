@@ -276,8 +276,10 @@ def test_only_word_files_go_to_libreoffice(tmp_path):
     doc, xls = tmp_path / "a.doc", tmp_path / "b.xls"
     doc.write_bytes(OLE + b"\0" * 512 + WORD_STREAM)
     xls.write_bytes(OLE + b"\0" * 512 + "Workbook".encode("utf-16-le"))
-    files = [doc, xls, docx_of(tmp_path / "c.docx", LAW), pdf_of(tmp_path / "d.pdf", LAW)]
-    assert [is_word(f) for f in files] == [True, False, True, False]
+    rtf = tmp_path / "e.rtf"
+    rtf.write_bytes(rb"{\rtf1\ansi Pasal 1}")      # perda-kota-banjarmasin_25_2008, 2026-12-25
+    files = [doc, xls, docx_of(tmp_path / "c.docx", LAW), pdf_of(tmp_path / "d.pdf", LAW), rtf]
+    assert [is_word(f) for f in files] == [True, False, True, False, True]
 
 
 def test_a_text_stored_by_an_older_extraction_is_not_used(tmp_path, monkeypatch):

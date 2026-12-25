@@ -11,8 +11,15 @@ Date: 2026-12-25 · Decided by: the operator; change by Claude
   `hukum-rapih --data-dir <its data/> text-store --jenis perda`. Without `--jenis`, the text store
   reads the types of `JENIS` (`textstore.py`) as before.
 - Pages read poorly go to a model with their picture, as in decision
-  [0034](0034-a-model-reads-the-pages-ocr-could-not.md); `text-queue --pages N` sets how many wait
-  at a time.
+  [0034](0034-a-model-reads-the-pages-ocr-could-not.md), with a stricter mark: every OCR'd page under
+  `OCR_KNOWN` (`textstore.py`) of its words known, whatever the file's verdict
+  (`quality.doubtful_pages`; `text-queue --doubtful`, `--pages N` for how many wait at a time). Of the
+  2,293 OCR'd pages judged in a pilot of 300 files (2026-12-25), 516 are under it and 116 under
+  `PAGE_KNOWN`; 29 `poor` files had no page under `PAGE_KNOWN`, so none of theirs was queued.
+- The pictures of that queue are drawn where the model runs and are not committed: the full run is
+  about 20,000 pages, 3 GB at decision 0034's 150 KB. The model writes each page as a text file beside
+  its picture; `hukum-rapih answers-from-transcripts` turns those into answers and `apply-answers`
+  stores them.
 - The model copies a Perda page from its picture alone, without seeing OCR's rows. A word or number
   it cannot read is `⟦?⟧` in its row, never a guess, so one bad word does not lose the page. Of 24
   pages read twice by separate agents (2026-12-25), the two readings shared 99.1% of their words

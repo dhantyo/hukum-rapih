@@ -62,6 +62,9 @@ FILE_MINUTES = 30
 OPENING_CHARS = 4000   # of a text, in which a law prints its number and its Menimbang
 MIN_WORDS = 20        # a page with fewer words is not judged (a signature page, a cover)
 PAGE_KNOWN = 0.7      # a page below this is listed in ``low_pages``
+# An OCR'd page below this is listed in ``doubtful_pages``, whatever the verdict: a worn typescript
+# at 0.81 (Perda Kab. Kebumen 1/1977) has a wrong word in most lines (decision 0085)
+OCR_KNOWN = 0.9
 POOR = 0.9            # a file below this is poor
 BAD = 0.7             # ... and below this bad
 DOWNLOAD_TRIES = 3
@@ -106,6 +109,7 @@ class Quality(BaseModel):
     words: int
     known: float                                    # share of words that are known
     low_pages: list[int] = Field(default_factory=list)     # pages below PAGE_KNOWN
+    doubtful_pages: list[int] = Field(default_factory=list)   # OCR'd pages below OCR_KNOWN
     blank_pages: list[int] = Field(default_factory=list)   # a picture and no text read
     maps: list[int] = Field(default_factory=list)          # map sheets, not judged
     languages: dict[str, list[int]] = Field(default_factory=dict)   # language -> pages in it
@@ -360,6 +364,9 @@ def judge(pages: list[Page], pictures: set[int], checked: set[int]) -> tuple[Qua
     for n, (_, hit) in foreign.items():
         hits[n - 1] = hit
     low = [n for n in low if n not in foreign]
+    doubtful = [n for n, ws in enumerate(words, 1)
+                if pages[n - 1].ocr and n not in maps and n not in foreign and len(ws) >= MIN_WORDS
+                and hits[n - 1] / len(ws) < OCR_KNOWN]
     judged = [n for n in range(1, len(words) + 1) if n not in maps]
     total = sum(len(words[n - 1]) for n in judged)
     share = round(sum(hits[n - 1] for n in judged) / total, 3) if total else 0.0
@@ -368,7 +375,8 @@ def judge(pages: list[Page], pictures: set[int], checked: set[int]) -> tuple[Qua
              and n + 1 not in checked]
     pages_in = {**{n: lang for n, (lang, _) in foreign.items()}, **script}
     languages = {lang: sorted(n for n, lg in pages_in.items() if lg == lang) for lang in [*LANGUAGES, *SCRIPTS]}
-    quality = Quality(words=total, known=share, low_pages=low, blank_pages=blank, maps=maps,
+    quality = Quality(words=total, known=share, low_pages=low, doubtful_pages=doubtful,
+                      blank_pages=blank, maps=maps,
                       languages={lang: ns for lang, ns in languages.items() if ns})
     mostly_maps = bool(maps) and len(maps) >= MAP_SHARE * sum(bool(ws) for ws in words)
     return quality, *_verdict(quality, mostly_maps)

@@ -170,6 +170,44 @@ def test_the_queue_takes_the_worst_texts_first_up_to_its_size(tmp_path, monkeypa
     assert text_queue.waiting(tmp_path) == {}                                # to be judged again first
 
 
+def ocr_page(known: int, junk: int) -> dict:
+    words = PROSE.split()[1:2] * known + ["Ncgara"] * junk
+    return {"rows": [" ".join(words)], "gone": [], "ocr": True, "head_cut": False}
+
+
+def test_doubtful_ocr_pages_of_a_text_that_passes_are_queued_only_when_asked(tmp_path):
+    typed = {**ocr_page(89, 11), "ocr": False}
+    s = stored(tmp_path, "pp_1_2020", [ocr_page(900, 0), ocr_page(90, 10), ocr_page(89, 11), typed])
+    assert s.verdict == "ok"
+
+    assert text_queue.waiting(tmp_path) == {}
+    assert text_queue.doubtful_pages(s) == [3]
+
+    answer(tmp_path, "pp_1_2020", pages={3: {"same": True}})
+    list(text_queue.apply(tmp_path))
+    assert text_queue.doubtful_pages(reread(tmp_path, "pp_1_2020")) == []
+
+
+def test_transcripts_beside_the_pictures_replace_the_pages_they_copy(tmp_path):
+    s = stored(tmp_path, "pp_1_2020", text(JUNK_PAGE, JUNK_PAGE, JUNK_PAGE, JUNK_PAGE, JUNK_PAGE))
+    queue = tmp_path / "queue"
+    (queue / "pp_1_2020").mkdir(parents=True)
+    (queue / "pp_1_2020.yaml").write_text(yaml.safe_dump(
+        text_queue.queue_entry(s, [1, 2, 3, 4, 5], tmp_path)))
+    for n, transcript in {1: "~- 2 -\nNomor ⟦?⟧ Tahun 1977\n\n~Pasal 3 ...\n", 2: "⟦kosong⟧\n",
+                          3: "⟦tidak terbaca⟧\n", 4: "\n"}.items():
+        (queue / "pp_1_2020" / f"{n}.txt").write_text(transcript)
+
+    out = list(text_queue.answers_from_transcripts(tmp_path, queue, "a model"))
+    assert out == ["FAIL pp_1_2020 page 4: an empty transcript", "answer pp_1_2020: 3 of 5 page(s)"]
+    list(text_queue.apply(tmp_path))
+
+    new, pages = textstore.stored_pages(text_queue.meta_of(tmp_path, "pp_1_2020"))
+    assert (new.checked.read, new.checked.unreadable) == ([1, 2], [3])
+    assert pages[0].lines == ["Nomor ⟦?⟧ Tahun 1977"] and pages[1].rows == ()
+    assert list(pages[3].rows) == JUNK_PAGE                                   # no reading: as it was
+
+
 def test_collect_writes_each_page_with_its_picture_and_removes_what_is_done(tmp_path, monkeypatch):
     import pymupdf
 

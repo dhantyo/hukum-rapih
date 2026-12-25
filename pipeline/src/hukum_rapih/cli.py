@@ -16,6 +16,7 @@
     collect-queue    write the file-order queue for the agent routine (file_order.py)
     text-store       read the archive's PDFs once into data/sources/text, judged (textstore.py)
     text-queue       write the text-page queue for the agent routine (text_queue.py)
+    answers-from-transcripts   turn the page transcripts a model wrote into answers (text_queue.py)
     apply-answers    move the routine's merged answers onto their records and into the text
                      store (file_order.py, text_queue.py)
 """
@@ -143,6 +144,13 @@ def main(argv: list[str] | None = None) -> int:
                        "the worst-read pages of the text store (downloads their PDFs)")
     p.add_argument("queue", type=Path, help="a checkout of the queue branch")
     p.add_argument("--pages", type=int, help="pages waiting at a time (default: text_queue.QUEUE_PAGES)")
+    p.add_argument("--doubtful", action="store_true", help="also every OCR'd page under textstore.OCR_KNOWN "
+                   "of its words known (Perda, decision 0085)")
+
+    p = sub.add_parser("answers-from-transcripts", help="write data/queue-answers/text-pages/<id>.yaml from the "
+                       "queue/text-pages/<id>/<page>.txt a model wrote; apply-answers stores them")
+    p.add_argument("queue", type=Path, help="the folder text-queue wrote")
+    p.add_argument("--by", required=True, help="who read the pages")
 
     sub.add_parser("apply-answers", help="move data/queue-answers/file-order/<id>.yaml onto "
                    "each record's bpk.file_order, store data/queue-answers/text-pages/<id>.yaml "
@@ -409,7 +417,17 @@ def main(argv: list[str] | None = None) -> int:
         from . import text_queue
 
         failed = 0
-        for line in text_queue.collect(args.data_dir, args.queue / text_queue.QUEUE, args.pages):
+        pick = text_queue.doubtful_pages if args.doubtful else text_queue.pages_to_check
+        for line in text_queue.collect(args.data_dir, args.queue / text_queue.QUEUE, args.pages, pick):
+            print(line, flush=True)
+            failed += line.startswith("FAIL")
+        return 1 if failed else 0
+
+    if args.command == "answers-from-transcripts":
+        from . import text_queue
+
+        failed = 0
+        for line in text_queue.answers_from_transcripts(args.data_dir, args.queue / text_queue.QUEUE, args.by):
             print(line, flush=True)
             failed += line.startswith("FAIL")
         return 1 if failed else 0
