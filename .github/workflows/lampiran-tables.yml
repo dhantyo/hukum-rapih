@@ -25,6 +25,10 @@ jobs:
   read:
     runs-on: ubuntu-24.04
     timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3]   # each reads every fourth file
     defaults:
       run:
         working-directory: pipeline
@@ -39,26 +43,30 @@ jobs:
         env:
           ONLY: ${{ inputs.only }}
           KEEP: ${{ inputs.keep }}
-          BATCH: "20"
+          BATCH: "10"
+          PART: ${{ matrix.part }}
           OMP_NUM_THREADS: "1"   # a process for each core reads the pages
         run: |
           git config user.name "hukum-rapih bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          read -ra ids <<< "$ONLY"
+          read -ra all <<< "$ONLY"
+          ids=()
+          for ((k = PART; k < ${#all[@]}; k += 4)); do ids+=("${all[k]}"); done
+          [ "${#ids[@]}" -gt 0 ] || exit 0
           for ((k = 0; k < ${#ids[@]}; k += BATCH)); do
             uv run python scripts/lampiran_tables.py "${ids[@]:k:BATCH}" | tee -a "$GITHUB_STEP_SUMMARY"
             [ "$KEEP" = true ] || continue
             git add ../data/sources/tables
             git diff --cached --quiet && continue
             git commit -qm "tables: Lampiran tables of $(git diff --cached --name-only | wc -l) file(s)"
-            for attempt in 1 2 3; do
+            for attempt in 1 2 3 4 5 6 7 8; do   # the other parts push too
               git pull -q --no-rebase --no-edit origin "${GITHUB_REF_NAME}" && git push -q && break
-              sleep $((attempt * 10))
+              sleep $((attempt * 5 + PART))
             done
           done
       - name: Upload them to look at
         if: ${{ !inputs.keep }}
         uses: actions/upload-artifact@v4
         with:
-          name: lampiran-tables
+          name: lampiran-tables-${{ matrix.part }}
           path: data/sources/tables
