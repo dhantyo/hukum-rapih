@@ -199,7 +199,13 @@ def test_para_before_a_word_in_capitals_is_text():
     to_akn(to_bluebell(doc), "/akn/id/act/uu/2023/2", "act")
 
 
-def test_a_line_that_opens_with_the_letter_p_keeps_it():
-    """2026-12-25: Perpres 25/2026 prints "P ART I. D EFINITIONS"; Bluebell reads "P " as markup."""
-    xml = to_akn(f"BODY\n  ART 1 -\n    {escape('P ART I. D EFINITIONS')}\n", "/akn/id/act/perpres/2026/25", "act")
-    assert b">P ART I. D EFINITIONS<" in xml
+@pytest.mark.parametrize("line", ["P ART I. D EFINITIONS", "P.Madu P Baukalong", "PART.1 GENERAL"])
+def test_a_line_that_opens_like_a_bluebell_keyword_is_kept_whole(line):
+    """2026-12-25: Perpres 25/2026 lost the "P", Perpres 116/2024 the island "P.Madu"."""
+    xml = to_akn(f"BODY\n  ART 1 -\n    {escape(line)}\n", "/akn/id/act/perpres/2026/25", "act")
+    assert f">{line}<".encode() in xml
+
+
+def test_a_text_stored_before_the_letter_p_was_escaped_still_builds():
+    """2026-12-25: "P.Madu P Baukalong" stopped the site's deploy."""
+    assert b">P Baukalong<" in to_akn("BODY\n  ART 1 -\n    P.Madu P Baukalong\n", "/akn/id/act/perpres/2024/116", "act")
