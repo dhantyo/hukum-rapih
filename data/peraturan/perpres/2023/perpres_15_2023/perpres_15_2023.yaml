@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_15_2023_2023-02-20.txt
   pasal_count: 10
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ca82765d8703dd8026a230f7366b4baa43a00435d3a6e4fcef69a8d09967915d
   extra_pdf_sha256:
@@ -42,7 +42,7 @@ versions:
   - 6aa5b765ea2982eab962d66440dae6de23f53dc5870c7d7cbc1d05f1b0abc475
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 161
+  ocr_fixed: 156
   ocr_unknown: 4
   checks:
     version: 3
@@ -134,4 +134,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_84_2021_2021-09-09.txt
   pasal_count: 12
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2f249aece9a61ef423dca778b36a99ab95832a2b79406f2dfbeea2ae069b1b6f
   extra_pdf_sha256:
@@ -42,7 +42,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0018
+    ocr_unknown_rate: 0.0016
 tanggal_pengundangan: '2021-09-09'
 tanggal_berlaku: '2021-09-09'
 lembaran_negara: 'LN.2021/No.210, jdih.setneg.go.id : 8 hlm.'
@@ -74,4 +74,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

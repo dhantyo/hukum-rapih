@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_3_2022_2022-01-05.txt
   pasal_count: 99
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4a0e7186f5d80c036dc028e2b4a1126429d2ae9d6deede2f351915dcdb66e094
   extra_pdf_sha256:
@@ -37,13 +37,13 @@ versions:
   - c8e10df72cf671404d1d492ea124cb0bd693438e30a3fc03bcec8714445eecad
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 6
+  ocr_fixed: 5
   ocr_unknown: 163
   checks:
     version: 3
     failed: []
     word_coverage: 0.9999
-    ocr_unknown_rate: 0.0085
+    ocr_unknown_rate: 0.0083
 tanggal_pengundangan: '2022-01-05'
 tanggal_berlaku: '2022-01-05'
 lembaran_negara: 'LN.2022/No.6, jdih.setneg.go.id : 78 hlm.'
@@ -124,4 +124,3 @@ bpk:
       reason: map sheets
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

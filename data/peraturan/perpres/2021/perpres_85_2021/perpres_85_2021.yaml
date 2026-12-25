@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_85_2021_2021-09-09.txt
   pasal_count: 7
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4f13c23279a9109f0d0788ca9692cf941b6c16f25af81c697b98b7a86be29c04
   extra_pdf_sha256:
@@ -38,7 +38,7 @@ versions:
   - 952b0c4d50aa0fef855136e5e2a950c074ae1352a9e7e9cda245f3e5f6c7b6d1
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 3358
+  ocr_fixed: 3360
   ocr_unknown: 5
   checks:
     version: 3
@@ -100,4 +100,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

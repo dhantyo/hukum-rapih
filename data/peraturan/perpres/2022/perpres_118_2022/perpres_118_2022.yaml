@@ -30,20 +30,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_118_2022_2022-09-26.txt
   pasal_count: 13
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ec24ba954c60b89cb94720f8296f926925fff4546fb2d499f7f79ee61757bae6
   extra_pdf_sha256:
   - 40106070f3575af6b15bd065e3b9bba532421d60e561a31a572dfd3730514be9
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 6
+  ocr_fixed: 8
   ocr_unknown: 23
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0004
+    ocr_unknown_rate: 0.0003
 tanggal_pengundangan: '2022-09-26'
 tanggal_berlaku: '2022-09-26'
 lembaran_negara: 'LN.2022/No.189, jdih.setneg.go.id: 8 hlm.'
@@ -75,4 +75,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

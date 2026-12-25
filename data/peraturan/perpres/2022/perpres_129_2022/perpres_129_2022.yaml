@@ -32,7 +32,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_129_2022_2022-11-01.txt
   pasal_count: 2
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 84437ef4adcf391fb8e60d2932528143399e9624e39181f7537e72e7b9fe1123
   extra_pdf_sha256:
@@ -46,7 +46,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 0.9999
-    ocr_unknown_rate: 0.0002
+    ocr_unknown_rate: 0.0001
 tanggal_pengundangan: '2022-11-01'
 tanggal_berlaku: '2022-11-01'
 lembaran_negara: 'LN.2022/No.213, jdih.setneg.go.id: 4 hlm.'
@@ -88,4 +88,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

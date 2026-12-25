@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_115_2022_2022-09-14.txt
   pasal_count: 16
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1e562415b7275a9eb71c44565d1797bfe87d8eaf6d64e7b2cbc076fa1cc8dbc8
   extra_pdf_sha256:
@@ -43,7 +43,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0093
+    ocr_unknown_rate: 0.0089
 tanggal_pengundangan: '2022-09-14'
 tanggal_berlaku: '2022-09-14'
 lembaran_negara: 'LN.2022/No.184, jdih.setneg.go.id: 9 hlm.'
@@ -84,4 +84,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

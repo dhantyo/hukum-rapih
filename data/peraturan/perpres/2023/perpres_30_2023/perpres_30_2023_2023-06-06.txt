@@ -2921,7 +2921,7 @@ ATTACHMENT Lampiran II
 
     Singkatan Sistem Jaringan Energi dan Ketenagalistrikan
 
-    P. = Pulau
+    \P. = Pulau
 
     Kabel Bawah Laut
 
@@ -2983,7 +2983,7 @@ ATTACHMENT Lampiran II
 
     A B PL. Pangkalan Dodek)
 
-    P. Kuala Tanja P. Pandäng
+    \P. Kuala Tanja P. Pandäng
 
     N G Koga P. Salahnama
 
@@ -3235,7 +3235,7 @@ ATTACHMENT Lampiran III
 
     Singkatan
 
-    P. = Pulau telaah mikro - Peta Laut Indonesia Nomor 360 Tahun 2014, Peta Laut Indonesia
+    \P. = Pulau telaah mikro - Peta Laut Indonesia Nomor 360 Tahun 2014, Peta Laut Indonesia
 
     - Peta ini bukan referensi resmi mengenai garis-garis batas 353 Tahun 2008, dan Peta Laut Indonesia Nomor 354 Tahun 2012
 
@@ -3369,77 +3369,185 @@ ATTACHMENT Lampiran IV
 
     II. Program
 
-    NOMOR DAFTAR PROGRAM STRATEGIS LOKASI
+    TABLE
+      TR
+        TC
+          NOMOR
 
-    NASIONAL
+        TC
+          DAFTAR PROGRAM STRATEGIS NASIONAL
 
-    Program Pembangunan Smelter
+        TC
+          LOKASI
 
-    1. Pembangunan Smelter Kuala Provinsi Sumatera Utara
+      TR
+        TC{colspan 3}
+          Program Pembangunan Smelter
 
-    Tanjung
+      TR
+        TC
+          1.
 
-    Program Pembangunan Infrastruktur Ketenagalistrikan
+        TC
+          Pembangunan Smelter Kuala Tanjung
 
-    1. Pembangkitan Tenaga Listrik di Provinsi Aceh
+        TC
+          Provinsi Sumatera Utara
 
-    Kabupaten Aceh Tamiang
+      TR
+        TC{colspan 3}
+          Program Pembangunan Infrastruktur Ketenagalistrikan
 
-    2. Pembangkitan Tenaga Listrik di Provinsi Aceh
+      TR
+        TC
+          1.
 
-    Kabupaten Aceh Timur
+        TC
+          Pembangkitan Tenaga Listrik di Kabupaten Aceh Tamiang
 
-    3. Pembangkitan Tenaga Listrik di Provinsi Sumatera Utara
+        TC
+          Provinsi Aceh
 
-    Kota Medan
+      TR
+        TC
+          2.
 
-    4. Pembangkitan Tenaga Listrik di Provinsi Sumatera Utara
+        TC
+          Pembangkitan Tenaga Listrik di Kabupaten Aceh Timur
 
-    Kabupaten Asahan
+        TC
+          Provinsi Aceh
 
-    5. Pembangkitan Tenaga Listrik di Provinsi Sumatera Utara
+      TR
+        TC
+          3.
 
-    Kabupaten Batu Bara
+        TC
+          Pembangkitan Tenaga Listrik di Kota Medan
 
-    6. Pembangkitan Tenaga Listrik di Provinsi Sumatera Utara
+        TC
+          Provinsi Sumatera Utara
 
-    Kabupaten Deli Serdang
+      TR
+        TC
+          4.
 
-    7. Pembangkitan Tenaga Listrik di Provinsi Sumatera Utara
+        TC
+          Pembangkitan Tenaga Listrik di Kabupaten Asahan
 
-    Kabupaten Labuhan Batu
+        TC
+          Provinsi Sumatera Utara
 
-    8. Pembangkitan Tenaga Listrik di Provinsi Sumatera Utara
+      TR
+        TC
+          5.
 
-    Kabupaten Labuhan Batu Utara
+        TC
+          Pembangkitan Tenaga Listrik di Kabupaten Batu Bara
 
-    9. Pembangkitan Tenaga Listrik di Provinsi Sumatera Utara
+        TC
+          Provinsi Sumatera Utara
 
-    Kabupaten Langkat
+      TR
+        TC
+          6.
 
-    10. Pembangkitan Tenaga Listrik di Provinsi Sumatera Utara
+        TC
+          Pembangkitan Tenaga Listrik di Kabupaten Deli Serdang
 
-    Kabupaten Serdang Begadai
+        TC
+          Provinsi Sumatera Utara
 
-    11. Pembangkitan Tenaga Listrik - di Provinsi Riau
+      TR
+        TC
+          7.
 
-    Kota Dumai
+        TC
+          Pembangkitan Tenaga Listrik di Kabupaten Labuhan Batu
 
-    12. Pembangkitan Tenaga Listrik - di Provinsi Riau
+        TC
+          Provinsi Sumatera Utara
 
-    Kabupaten Bengkalis
+      TR
+        TC
+          8.
 
-    13. Pembangkitan Tenaga Listrik di Provinsi Riau
+        TC
+          Pembangkitan Tenaga Listrik di Kabupaten Labuhan Batu Utara
 
-    Kabupaten Rokan Hilir
+        TC
+          Provinsi Sumatera Utara
 
-    14. Pembangkitan Tenaga Listrik di Provinsi Riau
+      TR
+        TC
+          9.
 
-    Kabupaten Siak
+        TC
+          Pembangkitan Tenaga Listrik di Kabupaten Langkat
 
-    15. Pembangkitan Tenaga Listrik di Provinsi Kepulauan Riau
+        TC
+          Provinsi Sumatera Utara
 
-    Kabupaten Karimun
+      TR
+        TC
+          10.
+
+        TC
+          Pembangkitan Tenaga Listrik di Kabupaten Serdang Begadai
+
+        TC
+          Provinsi Sumatera Utara
+
+      TR
+        TC
+          11.
+
+        TC
+          Pembangkitan Tenaga Listrik diProvinsi Riau Kota Dumai
+
+        TC
+          Provinsi Riau
+
+      TR
+        TC
+          12.
+
+        TC
+          Pembangkitan Tenaga Listrik di Kabupaten Bengkalis
+
+        TC
+          Provinsi Riau
+
+      TR
+        TC
+          13.
+
+        TC
+          Pembangkitan Tenaga Listrik di Kabupaten Rokan Hilir
+
+        TC
+          Provinsi Riau
+
+      TR
+        TC
+          14.
+
+        TC
+          Pembangkitan Tenaga Listrik diProvinsi Riau Kabupaten Siak
+
+        TC
+          Provinsi Riau
+
+      TR
+        TC
+          15.
+
+        TC
+          Pembangkitan Tenaga Listrik di Kabupaten Karimun
+
+        TC
+          Provinsi Kepulauan Riau
+
 
     PRESIDEN REPUBLIK INDONESIA,
 
@@ -3525,7 +3633,7 @@ ATTACHMENT Lampiran V
 
     Singkatan
 
-    P. = Pulau
+    \P. = Pulau
 
     Tg. = Tanjung
 
@@ -3645,25 +3753,104 @@ ATTACHMENT Lampiran VI
 
     INDIKASI PROGRAM UTAMA PEMANFAATAN RUANG LAUT
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+    TABLE
+      TR
+        TH{rowspan 3}
+          PROGRAM UTAMA
 
-    INSTANSI
+        TH{rowspan 3}
+          LOKASI
 
-    SUMBER INSTANSI II III IV V
+        TH{rowspan 3}
+          SUMBER PENDANAAN
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+        TH{rowspan 3}
+          INSTANSI PENANGGUNG JAWAB
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
+        TH{rowspan 3}
+          INSTANSI TERKAIT
 
-    JAWAB
+        TH{colspan 5}
+          WAKTU DAN TAHAPAN PELAKSANAAN
 
-    2024) 2029) 2034) 2039) 2042
+      TR
+        TH
+          I
 
-    I. PERWUJUDAN STRUKTUR RUANG LAUT WILAYAH PERAIRAN
+        TH
+          II
 
-    A. Susunan Pusat Pertumbuhan Kelautan
+        TH
+          III
 
-    1. Pengembangan Pusat Pertumbuhan Kelautan dan Perikanan
+        TH
+          IV
+
+        TH
+          V
+
+      TR
+        TH
+          (2023-
+
+        TH
+          (2025-
+
+        TH
+          (2030-
+
+        TH
+          (2035-
+
+        TH
+          2040-
+
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          2024)
+
+        TC
+          2029)
+
+        TC
+          2034)
+
+        TC
+          2039)
+
+        TC
+          2042
+
+      TR
+        TC{colspan 10}
+          I. PERWUJUDAN STRUKTUR RUANG LAUT WILAYAH PERAIRAN
+
+      TR
+        TC{colspan 10}
+          A. Susunan Pusat Pertumbuhan Kelautan
+
+      TR
+        TC
+          1. Pengembangan Pusat Pertu
+
+        TC
+          mbuhan Kelautan dan Per e
+
+        TC
+          ikanan
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
 
     WAKTU DAN TAHAPAN PELAKSANAAN
 
@@ -3953,55 +4140,98 @@ ATTACHMENT Lampiran VI
 
     Utara;
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+    TABLE
+      TR
+        TH{rowspan 3}
+          PROGRAM UTAMA
 
-    INSTANSI
+        TH{rowspan 3}
+          LOKASI
 
-    SUMBER INSTANSI II III IV V
+        TH{rowspan 3}
+          SUMBER PENDANAAN
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+        TH{rowspan 3}
+          INSTANSI PENANGGUNG JAWAB
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
+        TH{rowspan 3}
+          INSTANSI TERKAIT
 
-    JAWAB
+        TH{colspan 5}
+          WAKTU DAN TAHAPAN PELAKSANAAN
 
-    2024) 2029) 2034) 2039) 2042
+      TR
+        TH
+          I
 
-    3. Pelabuhan
+        TH
+          II
 
-    Perikanan Tanjung
+        TH
+          III
 
-    Tiram di Kabupaten
+        TH
+          IV
 
-    Batu Bara Provinsi
+        TH
+          V
 
-    Sumatera Utara;
+      TR
+        TH
+          (2023-
 
-    4. Pelabuhan
+        TH
+          (2025-
 
-    Perikanan Pulau
+        TH
+          (2030-
 
-    TigaSeuneubok
+        TH
+          (2035-
 
-    Baroh di Kabupaten
+        TH
+          2040-
 
-    Aceh Timur Provinsi
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    Sumatera Utara;
+        TC
+          2029)
 
-    5. Pelabuhan
+        TC
+          2034)
 
-    Perikanan Dumai di
+        TC
+          2039)
 
-    Kota Dumai Provinsi
+        TC
+          2042
 
-    Riau;
+      TR
+        TC
+        TC
+          3. Pelabuhan Perikanan Tanjung Tiram di Kabupaten Batu Bara Provinsi Sumatera Utara;
 
-    6. Pelabuhan
+          4. Pelabuhan Perikanan Pulau TigaSeuneubok Baroh di Kabupaten Aceh Timur Provinsi Sumatera Utara;
 
-    Perikanan Idi di
+          5. Pelabuhan Perikanan Dumai di Kota Dumai Provinsi Riau;
 
-    Kabupaten Aceh
+          6. Pelabuhan Perikanan Idi di Kabupaten Aceh
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
 
     WAKTU DAN TAHAPAN PELAKSANAAN
 
@@ -4053,203 +4283,189 @@ ATTACHMENT Lampiran VI
 
     Sarana Pertahanan
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+    TABLE
+      TR
+        TH{rowspan 3}
+          PROGRAM UTAMA
 
-    INSTANSI
+        TH{rowspan 3}
+          LOKASI
 
-    SUMBER INSTANSI II III IV V
+        TH{rowspan 3}
+          SUMBER PENDANAAN
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+        TH{rowspan 3}
+          INSTANSI PENANGGUNG JAWAB
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
+        TH{rowspan 3}
+          INSTANSI TERKAIT
 
-    JAWAB
+        TH{colspan 5}
+          WAKTU DAN TAHAPAN PELAKSANAAN
 
-    2024) 2029) 2034) 2039) 2042
+      TR
+        TH
+          I
 
-    dan Keamanan di Timur Provinsi sumber lain
+        TH
+          II
 
-    Pelabuhan Laut Aceh; yang sah
+        TH
+          III
 
-    3. Pelabuhan Kuala
+        TH
+          IV
 
-    Beukah di
+        TH
+          V
 
-    Kabupaten Aceh
+      TR
+        TH
+          (2023-
 
-    Timur Provinsi
+        TH
+          (2025-
 
-    Aceh;
+        TH
+          (2030-
 
-    4. Pelabuhan
+        TH
+          (2035-
 
-    Belawan satu
+        TH
+          2040-
 
-    sistem dengan
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    Terminal
+        TC
+          2029)
 
-    Petikemas Belawan
+        TC
+          2034)
 
-    di Kota Medan
+        TC
+          2039)
 
-    Provinsi Sumatera
+        TC
+          2042
 
-    Utara;
+      TR
+        TC
+          dan Keamanan di Pelabuhan Laut
 
-    5. Pelabuhan
+        TC
+          Timur Provinsi Aceh;
 
-    Tanjung Balai
+          3. Pelabuhan Kuala Beukah di Kabupaten Aceh Timur Provinsi Aceh;
 
-    Asahan/Teluk
+          4. Pelabuhan Belawan satu sistem dengan Terminal Petikemas Belawan di Kota Medan Provinsi Sumatera Utara;
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+          5. Pelabuhan Tanjung Balai Asahan/Teluk
 
-    INSTANSI
+        TC
+          sumber lain yang sah
 
-    SUMBER INSTANSI II III IV V
+        TC
+        TC
+        TC
+          2024)
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+        TC
+          2029)
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
+        TC
+          2034)
 
-    JAWAB
+        TC
+          2039)
 
-    2024) 2029) 2034) 2039) 2042
+        TC
+          2042
 
-    Nibung di
+      TR
+        TC
+        TC
+          Nibung di Kabupaten Asahan Provinsi Sumatera Utara;
 
-    Kabupaten Asahan
+          6. Pelabuhan Sei Nangka di Kabupaten Asahan Provinsi Sumatera Utara;
 
-    Provinsi Sumatera
+          7. Pelabuhan Sei Sembilang di Kabupaten Asahan Provinsi Sumatera Utara;
 
-    Utara;
+          8. Pelabuhan Silau Baru di Kabupaten Asahan Provinsi Sumatera Utara;
 
-    6. Pelabuhan Sei
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    Nangka di
+        TC
+          2029)
 
-    Kabupaten Asahan
+        TC
+          2034)
 
-    Provinsi Sumatera
+        TC
+          2039)
 
-    Utara;
+        TC
+          2042
 
-    7. Pelabuhan Sei
+      TR
+        TC
+        TC
+          9. Pelabuhan Bagan Asahan di Kabupaten Asahan Provinsi Sumatera Utara;
 
-    Sembilang di
+          10. Pelabuhan Kuala Tanjung di Kabupaten Batubara Provinsi Sumatera Utara;
 
-    Kabupaten Asahan
+          11. Pelabuhan Tanjung Tiram di Kabupaten Batubara Provinsi Sumatera Utara;
 
-    Provinsi Sumatera
+          12. Pelabuhan Pangkalan Dodek di Kabupaten
 
-    Utara;
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    8. Pelabuhan Silau
+        TC
+          2029)
 
-    Baru di Kabupaten
+        TC
+          2034)
 
-    Asahan Provinsi
+        TC
+          2039)
 
-    Sumatera Utara;
+        TC
+          2042
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+      TR
+        TC
+        TC
+          Batubara Provinsi Sumatera Utara;
 
-    INSTANSI
+          13. Pelabuhan Kampung Lalang di Kabupaten Batubara Provinsi Sumatera Utara;
 
-    SUMBER INSTANSI II III IV V
+          14. Pelabuhan Perupuk/Medang Deras di Kabupaten Batubara Provinsi Sumatera Utara;
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+          15. Pelabuhan Tanjung Beringin di Kabupaten Serdang Bedagai
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
-
-    JAWAB
-
-    2024) 2029) 2034) 2039) 2042
-
-    9. Pelabuhan Bagan
-
-    Asahan di
-
-    Kabupaten Asahan
-
-    Provinsi Sumatera
-
-    Utara;
-
-    10. Pelabuhan Kuala
-
-    Tanjung di
-
-    Kabupaten
-
-    Batubara Provinsi
-
-    Sumatera Utara;
-
-    11. Pelabuhan
-
-    Tanjung Tiram di
-
-    Kabupaten
-
-    Batubara Provinsi
-
-    Sumatera Utara;
-
-    12. Pelabuhan
-
-    Pangkalan Dodek
-
-    di Kabupaten
-
-    WAKTU DAN TAHAPAN PELAKSANAAN
-
-    INSTANSI
-
-    SUMBER INSTANSI II III IV V
-
-    PROGRAM UTAMA LOKASI PENANGGUNG
-
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
-
-    JAWAB
-
-    2024) 2029) 2034) 2039) 2042
-
-    Batubara Provinsi
-
-    Sumatera Utara;
-
-    13. Pelabuhan
-
-    Kampung Lalang di
-
-    Kabupaten
-
-    Batubara Provinsi
-
-    Sumatera Utara;
-
-    14. Pelabuhan
-
-    Perupuk/Medang
-
-    Deras di
-
-    Kabupaten
-
-    Batubara Provinsi
-
-    Sumatera Utara;
-
-    15. Pelabuhan
-
-    Tanjung Beringin
-
-    di Kabupaten
-
-    Serdang Bedagai
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
 
     Provinsi..
 
@@ -4303,739 +4519,642 @@ ATTACHMENT Lampiran VI
 
     Serdang Bedagai
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+    TABLE
+      TR
+        TH{rowspan 3}
+          PROGRAM UTAMA
 
-    INSTANSI
+        TH{rowspan 3}
+          LOKASI
 
-    SUMBER INSTANSI II III IV V
+        TH{rowspan 3}
+          SUMBER PENDANAAN
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+        TH{rowspan 3}
+          INSTANSI PENANGGUNG JAWAB
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
+        TH{rowspan 3}
+          INSTANSI TERKAIT
 
-    JAWAB
+        TH{colspan 5}
+          WAKTU DAN TAHAPAN PELAKSANAAN
 
-    2024) 2029) 2034) 2039) 2042
+      TR
+        TH
+          I
 
-    Provinsi Sumatera
+        TH
+          II
 
-    Utara;
+        TH
+          III
 
-    19. Pelabuhan Pantai
+        TH
+          IV
 
-    Labu di Kabupaten
+        TH
+          V
 
-    Deli Serdang
+      TR
+        TH
+          (2023-
 
-    Provinsi Sumatera
+        TH
+          (2025-
 
-    Utara;
+        TH
+          (2030-
 
-    20. Pelabuhan Percut
+        TH
+          (2035-
 
-    di Kabupaten Deli
+        TH
+          2040-
 
-    Serdang Provinsi
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    Sumatera Utara;
+        TC
+          2029)
 
-    21. Pelabuhan Rantau
+        TC
+          2034)
 
-    Panjang di
+        TC
+          2039)
 
-    Kabupaten Deli
+        TC
+          2042
 
-    Serdang Provinsi
+      TR
+        TC
+        TC
+          Provinsi Sumatera Utara;
 
-    Sumatera Utara;
+          19. Pelabuhan Pantai Labu di Kabupaten Deli Serdang Provinsi Sumatera Utara;
+
+          20. Pelabuhan Percut di Kabupaten Deli Serdang Provinsi Sumatera Utara;
+
+          21. Pelabuhan Rantau Panjang di Kabupaten Deli Serdang Provinsi Sumatera Utara;
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
 
     22. Pelabuhan..
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+    TABLE
+      TR
+        TH{rowspan 3}
+          PROGRAM UTAMA
 
-    INSTANSI
+        TH{rowspan 3}
+          LOKASI
 
-    SUMBER INSTANSI II III IV V
+        TH{rowspan 3}
+          SUMBER PENDANAAN
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+        TH{rowspan 3}
+          INSTANSI PENANGGUNG JAWAB
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
+        TH{rowspan 3}
+          INSTANSI TERKAIT
 
-    JAWAB
+        TH{colspan 5}
+          WAKTU DAN TAHAPAN PELAKSANAAN
 
-    2024) 2029) 2034) 2039) 2042
+      TR
+        TH
+          I
 
-    22. Pelabuhan Sei
+        TH
+          II
 
-    Berombang di
+        TH
+          III
 
-    Kabupaten
+        TH
+          IV
 
-    Labuhan Batu
+        TH
+          V
 
-    Provinsi Sumatera
+      TR
+        TH
+          (2023-
 
-    Utara;
+        TH
+          (2025-
 
-    23. Pelabuhan
+        TH
+          (2030-
 
-    Tanjung Sarang
+        TH
+          (2035-
 
-    Elang di
+        TH
+          2040-
 
-    Kabupaten
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    Labuhan Batu
+        TC
+          2029)
 
-    Provinsi Sumatera
+        TC
+          2034)
 
-    Utara;
+        TC
+          2039)
 
-    24. Pelabuhan Ajamu
+        TC
+          2042
 
-    di Kabupaten
+      TR
+        TC
+        TC
+          22. Pelabuhan Sei Berombang di Kabupaten Labuhan Batu Provinsi Sumatera Utara;
 
-    Labuhan Batu
+          23. Pelabuhan Tanjung Sarang Elang di Kabupaten Labuhan Batu Provinsi Sumatera Utara;
 
-    Provinsi Sumatera
+          24. Pelabuhan Ajamu di Kabupaten Labuhan Batu Provinsi Sumatera Utara;
 
-    Utara;
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+        TC
+          2029)
 
-    INSTANSI
+        TC
+          2034)
 
-    SUMBER INSTANSI II III IV V
+        TC
+          2039)
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+        TC
+          2042
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
+      TR
+        TC
+        TC
+          25. Pelabuhan Gajah Mati di Kabupaten Labuhan Batu Provinsi Sumatera Utara;
 
-    JAWAB
+          26. Pelabuhan Pantai Pukat di Kabupaten Labuhan Batu Provinsi Sumatera Utara;
 
-    2024) 2029) 2034) 2039) 2042
+          27. Pelabuhan Sei Kubung di Kabupaten Labuhan Batu Provinsi Sumatera Utara;
 
-    25. Pelabuhan Gajah
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    Mati di Kabupaten
+        TC
+          2029)
 
-    Labuhan Batu
+        TC
+          2034)
 
-    Provinsi Sumatera
+        TC
+          2039)
 
-    Utara;
+        TC
+          2042
 
-    26. Pelabuhan Pantai
+      TR
+        TC
+        TC
+          28. Pelabuhan Simandulang di Kabupaten Labuhan Batu Utara Provinsi Sumatera Utara;
 
-    Pukat di
+          29. Pelabuhan Teluk Leidong di Kabupaten Labuhanbatu Utara Provinsi Sumatera Utara;
 
-    Kabupaten
+          30. Pelabuhan Pangkalan Brandan di Kabupaten Langkat Provinsi Sumatera Utara;
 
-    Labuhan Batu
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    Provinsi Sumatera
+        TC
+          2029)
 
-    Utara;
+        TC
+          2034)
 
-    27. Pelabuhan Sei
+        TC
+          2039)
 
-    Kubung di
+        TC
+          2042
 
-    Kabupaten
+      TR
+        TC
+        TC
+          31. Pelabuhan Pangkalan Susu di Kabupaten Langkat Provinsi Sumatera Utara;
 
-    Labuhan Batu
+          32. Pelabuhan Tanjung Pura di Kabupaten Langkat Provinsi Sumatera Utara;
 
-    Provinsi Sumatera
+          33. Pelabuhan Pulau Kampai di Kabupaten Langkat Provinsi Sumatera Utara;
 
-    Utara;
+          34. Pelabuhan Tapak Kuda di Kabupaten
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    INSTANSI
+        TC
+          2029)
 
-    SUMBER INSTANSI II III IV V
+        TC
+          2034)
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+        TC
+          2039)
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
+        TC
+          2042
 
-    JAWAB
+      TR
+        TC
+        TC
+          Langkat Provinsi Sumatera Utara;
 
-    2024) 2029) 2034) 2039) 2042
+          35. Pelabuhan Kuala Sarapuh di Kabupaten Langkat Provinsi Sumatera Utara;
 
-    28. Pelabuhan
+          36. Pelabuhan Tanjung Buton di Kabupaten Siak Provinsi Riau;
 
-    Simandulang di
+          37. Pelabuhan Selat Panjang di Kabupaten Kepulauan Meranti Provinsi Riau;
 
-    Kabupaten
+          38. Pelabuhan Bengkalis di
 
-    Labuhan Batu
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    Utara Provinsi
+        TC
+          2029)
 
-    Sumatera Utara;
+        TC
+          2034)
 
-    29. Pelabuhan Teluk
+        TC
+          2039)
 
-    Leidong di
+        TC
+          2042
 
-    Kabupaten
+      TR
+        TC
+        TC
+          Kabupaten Bengkalis Provinsi Kepulauan Riau;
 
-    Labuhanbatu
+          39. Pelabuhan Dumai di Kota Dumai Provinsi Riau;
 
-    Utara Provinsi
+          40. Pelabuhan Sungai Pakning di Kabupaten Bengkalis Provinsi Riau.
 
-    Sumatera Utara;
+          41. Pelabuhan Bagan Siapi-api di Kabupaten Rokan Hilir Provinsi Riau;
 
-    30. Pelabuhan
+          42. Pelabuhan Meranti/Dorak di Kabupaten
 
-    Pangkalan
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    Brandan di
+        TC
+          2029)
 
-    Kabupaten
+        TC
+          2034)
 
-    Langkat Provinsi
+        TC
+          2039)
 
-    Sumatera Utara;
+        TC
+          2042
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+      TR
+        TC
+        TC
+          Kepulauan Meranti Provinsi Riau;
 
-    INSTANSI
+          43. Pelabuhan Panipahan di Kabupaten Rokan Hilir Provinsi Riau;
 
-    SUMBER INSTANSI II III IV V
+          44. Pelabuhan Tanjung Medang di Kabupaten Bengkalis Provinsi Riau;
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+          45. Pelabuhan Lubuk Gaung di Kota Dumai Provinsi Riau;
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
+          46. Pelabuhan Pelintung di Kota
 
-    JAWAB
-
-    2024) 2029) 2034) 2039) 2042
-
-    31. Pelabuhan
-
-    Pangkalan Susu di
-
-    Kabupaten
-
-    Langkat Provinsi
-
-    Sumatera Utara;
-
-    32. Pelabuhan
-
-    Tanjung Pura di
-
-    Kabupaten
-
-    Langkat Provinsi
-
-    Sumatera Utara;
-
-    33. Pelabuhan Pulau
-
-    Kampai di
-
-    Kabupaten
-
-    Langkat Provinsi
-
-    Sumatera Utara;
-
-    34. Pelabuhan Tapak
-
-    Kuda di Kabupaten
-
-    WAKTU DAN TAHAPAN PELAKSANAAN
-
-    INSTANSI
-
-    SUMBER INSTANSI II III IV V
-
-    PROGRAM UTAMA LOKASI PENANGGUNG
-
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
-
-    JAWAB
-
-    2024) 2029) 2034) 2039) 2042
-
-    Langkat Provinsi
-
-    Sumatera Utara;
-
-    35. Pelabuhan Kuala
-
-    Sarapuh di
-
-    Kabupaten
-
-    Langkat Provinsi
-
-    Sumatera Utara;
-
-    36. Pelabuhan
-
-    Tanjung Buton di
-
-    Kabupaten Siak
-
-    Provinsi Riau;
-
-    37. Pelabuhan Selat
-
-    Panjang di
-
-    Kabupaten
-
-    Kepulauan Meranti
-
-    Provinsi Riau;
-
-    38. Pelabuhan
-
-    Bengkalis di
-
-    WAKTU DAN TAHAPAN PELAKSANAAN
-
-    INSTANSI
-
-    SUMBER INSTANSI II III IV V
-
-    PROGRAM UTAMA LOKASI PENANGGUNG
-
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
-
-    JAWAB
-
-    2024) 2029) 2034) 2039) 2042
-
-    Kabupaten
-
-    Bengkalis Provinsi
-
-    Kepulauan Riau;
-
-    39. Pelabuhan Dumai
-
-    di Kota Dumai
-
-    Provinsi Riau;
-
-    40. Pelabuhan Sungai
-
-    Pakning di
-
-    Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau.
-
-    41. Pelabuhan Bagan
-
-    Siapi-api di
-
-    Kabupaten Rokan
-
-    Hilir Provinsi Riau;
-
-    42. Pelabuhan
-
-    Meranti/Dorak di
-
-    Kabupaten
-
-    WAKTU DAN TAHAPAN PELAKSANAAN
-
-    INSTANSI
-
-    SUMBER INSTANSI II III IV V
-
-    PROGRAM UTAMA LOKASI PENANGGUNG
-
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
-
-    JAWAB
-
-    2024) 2029) 2034) 2039) 2042
-
-    Kepulauan Meranti
-
-    Provinsi Riau;
-
-    43. Pelabuhan
-
-    Panipahan di
-
-    Kabupaten Rokan
-
-    Hilir Provinsi Riau;
-
-    44. Pelabuhan
-
-    Tanjung Medang di
-
-    Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau;
-
-    45. Pelabuhan Lubuk
-
-    Gaung di Kota
-
-    Dumai Provinsi
-
-    Riau;
-
-    46. Pelabuhan
-
-    Pelintung di Kota
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
 
     Dumai..
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+    TABLE
+      TR
+        TH{rowspan 3}
+          PROGRAM UTAMA
 
-    INSTANSI
+        TH{rowspan 3}
+          LOKASI
 
-    SUMBER INSTANSI II III IV V
+        TH{rowspan 3}
+          SUMBER PENDANAAN
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+        TH{rowspan 3}
+          INSTANSI PENANGGUNG JAWAB
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
+        TH{rowspan 3}
+          INSTANSI TERKAIT
 
-    JAWAB
+        TH{colspan 5}
+          WAKTU DAN TAHAPAN PELAKSANAAN
 
-    2024) 2029) 2034) 2039) 2042
+      TR
+        TH
+          I
 
-    Dumai Provinsi
+        TH
+          II
 
-    Riau;
+        TH
+          III
 
-    47. Pelabuhan
+        TH
+          IV
 
-    Tanjung Kedadu di
+        TH
+          V
 
-    Kabupaten
+      TR
+        TH
+          (2023-
 
-    Kepulauan Meranti
+        TH
+          (2025-
 
-    Provinsi Riau;
+        TH
+          (2030-
 
-    48. Pelabuhan Buatan
+        TH
+          (2035-
 
-    di Kabupaten Siak
+        TH
+          2040-
 
-    Provinsi Riau;
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    49. Pelabuhan Sei Apit
+        TC
+          2029)
 
-    di Kabupaten Siak
+        TC
+          2034)
 
-    Provinsi Riau;
+        TC
+          2039)
 
-    50. Pelabuhan
+        TC
+          2042
 
-    Kurau/Selat
+      TR
+        TC
+        TC
+          Dumai Provinsi Riau;
 
-    Lalang di
+          47. Pelabuhan Tanjung Kedadu di Kabupaten Kepulauan Meranti Provinsi Riau;
 
-    Kabupaten Siak
+          48. Pelabuhan Buatan di Kabupaten Siak Provinsi Riau;
 
-    Provinsi Riau;
+          49. Pelabuhan Sei Apit di Kabupaten Siak Provinsi Riau;
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+          50. Pelabuhan Kurau/Selat Lalang di Kabupaten Siak Provinsi Riau;
 
-    INSTANSI
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    SUMBER INSTANSI II III IV V
+        TC
+          2029)
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+        TC
+          2034)
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
+        TC
+          2039)
 
-    JAWAB
+        TC
+          2042
 
-    2024) 2029) 2034) 2039) 2042
+      TR
+        TC
+        TC
+          51. Pelabuhan Siak Sri Indrapura di Kabupaten Siak Provinsi Riau;
 
-    51. Pelabuhan Siak Sri
+          52. Pelabuhan Sungai Siak di Kabupaten Siak Provinsi Riau;
 
-    Indrapura di
+          53. Pelabuhan Batu Panjang di Kabupaten Bengkalis Provinsi Riau;
 
-    Kabupaten Siak
+          54. Pelabuhan Batu Enam di Kabupaten Rokan Hilir Provinsi Riau;
 
-    Provinsi Riau;
+          55. Pelabuhan Sinaboi di Kabupaten
 
-    52. Pelabuhan Sungai
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    Siak di Kabupaten
+        TC
+          2029)
 
-    Siak Provinsi Riau;
+        TC
+          2034)
 
-    53. Pelabuhan Batu
+        TC
+          2039)
 
-    Panjang di
+        TC
+          2042
 
-    Kabupaten
+      TR
+        TC
+        TC
+          Rokan Hilir Provinsi Riau;
 
-    Bengkalis Provinsi
+          56. Pelabuhan Bulu Hala di Kabupaten Rokan Hilir Provinsi Riau;
 
-    Riau;
+          57. Pelabuhan Kubu di Kabupaten Rokan Hilir Provinsi Riau;
 
-    54. Pelabuhan Batu
+          58. Pelabuhan Pulau Halang di Kabupaten Rokan Hilir Provinsi Riau;
 
-    Enam di
+          59. Pelabuhan Pulau Jemur di Kabupaten Rokan Hilir Provinsi Riau;
 
-    Kabupaten Rokan
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    Hilir Provinsi Riau;
+        TC
+          2029)
 
-    55. Pelabuhan Sinaboi
+        TC
+          2034)
 
-    di Kabupaten
+        TC
+          2039)
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+        TC
+          2042
 
-    INSTANSI
+      TR
+        TC
+        TC
+          60. Pelabuhan Bandul di Kabupaten Bengkalis Provinsi Riau;
 
-    SUMBER INSTANSI II III IV V
+          61. Pelabuhan Buruk Bakul di Kabupaten Bengkalis Provinsi Riau;
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+          62. Pelabuhan Melibur di Kabupaten Bengkalis Provinsi Riau;
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
+          63. Pelabuhan Selat Baru di Kabupaten Bengkalis Provinsi Riau;
 
-    JAWAB
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    2024) 2029) 2034) 2039) 2042
+        TC
+          2029)
 
-    Rokan Hilir
+        TC
+          2034)
 
-    Provinsi Riau;
+        TC
+          2039)
 
-    56. Pelabuhan Bulu
+        TC
+          2042
 
-    Hala di Kabupaten
+      TR
+        TC
+        TC
+          64. Pelabuhan Teluk Rhu di Kabupaten Bengkalis Provinsi Riau;
 
-    Rokan Hilir
+          65. Pelabuhan Bantan Tengah di Kabupaten Bengkalis Provinsi Riau;
 
-    Provinsi Riau;
+          66. Pelabuhan Belitung di Kabupaten Bengkalis Provinsi Riau;
 
-    57. Pelabuhan Kubu di
+          67. Pelabuhan Bukit Batu di Kabupaten Bengkalis Provinsi Riau;
 
-    Kabupaten Rokan
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    Hilir Provinsi Riau;
+        TC
+          2029)
 
-    58. Pelabuhan Pulau
+        TC
+          2034)
 
-    Halang di
+        TC
+          2039)
 
-    Kabupaten Rokan
+        TC
+          2042
 
-    Hilir Provinsi Riau;
+      TR
+        TC
+        TC
+          68. Pelabuhan Darul Aman di Kabupaten Bengkalis Provinsi Riau;
 
-    59. Pelabuhan Pulau
+          69. Pelabuhan Gunap di Kabupaten Bengkalis Provinsi Riau;
 
-    Jemur di
+          70. Pelabuhan Lubuk Muda di Kabupaten Bengkalis Provinsi Riau;
 
-    Kabupaten Rokan
+          71. Pelabuhan Selat Morong di Kabupaten
 
-    Hilir Provinsi Riau;
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+        TC
+          2029)
 
-    INSTANSI
+        TC
+          2034)
 
-    SUMBER INSTANSI II III IV V
+        TC
+          2039)
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+        TC
+          2042
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
+      TR
+        TC
+        TC
+          Bengkalis Provinsi Riau;
 
-    JAWAB
+          72. Pelabuhan Tanjung Kapal di Kabupaten Bengkalis Provinsi Riau;
 
-    2024) 2029) 2034) 2039) 2042
+          73. Pelabuhan Teluk Pambang di Kabupaten Bengkalis Provinsi Riau; dan
 
-    60. Pelabuhan Bandul
+          74. Pelabuhan Titi Akar di Kabupaten Bengkalis Provinsi Riau.
 
-    di Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau;
-
-    61. Pelabuhan Buruk
-
-    Bakul di
-
-    Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau;
-
-    62. Pelabuhan Melibur
-
-    di Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau;
-
-    63. Pelabuhan Selat
-
-    Baru di Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau;
-
-    WAKTU DAN TAHAPAN PELAKSANAAN
-
-    INSTANSI
-
-    SUMBER INSTANSI II III IV V
-
-    PROGRAM UTAMA LOKASI PENANGGUNG
-
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
-
-    JAWAB
-
-    2024) 2029) 2034) 2039) 2042
-
-    64. Pelabuhan Teluk
-
-    Rhu di Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau;
-
-    65. Pelabuhan Bantan
-
-    Tengah di
-
-    Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau;
-
-    66. Pelabuhan
-
-    Belitung di
-
-    Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau;
-
-    67. Pelabuhan Bukit
-
-    Batu di Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau;
-
-    WAKTU DAN TAHAPAN PELAKSANAAN
-
-    INSTANSI
-
-    SUMBER INSTANSI II III IV V
-
-    PROGRAM UTAMA LOKASI PENANGGUNG
-
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
-
-    JAWAB
-
-    2024) 2029) 2034) 2039) 2042
-
-    68. Pelabuhan Darul
-
-    Aman di
-
-    Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau;
-
-    69. Pelabuhan Gunap
-
-    di Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau;
-
-    70. Pelabuhan Lubuk
-
-    Muda di
-
-    Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau;
-
-    71. Pelabuhan Selat
-
-    Morong di
-
-    Kabupaten
-
-    WAKTU DAN TAHAPAN PELAKSANAAN
-
-    INSTANSI
-
-    SUMBER INSTANSI II III IV V
-
-    PROGRAM UTAMA LOKASI PENANGGUNG
-
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
-
-    JAWAB
-
-    2024) 2029) 2034) 2039) 2042
-
-    Bengkalis Provinsi
-
-    Riau;
-
-    72. Pelabuhan
-
-    Tanjung Kapal di
-
-    Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau;
-
-    73. Pelabuhan Teluk
-
-    Pambang di
-
-    Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau; dan
-
-    74. Pelabuhan Titi
-
-    Akar di Kabupaten
-
-    Bengkalis Provinsi
-
-    Riau.
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
 
     WAKTU DAN TAHAPAN PELAKSANAAN
 
@@ -6065,101 +6184,175 @@ ATTACHMENT Lampiran VI
 
     Pertambangan
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+    TABLE
+      TR
+        TH{rowspan 3}
+          PROGRAM UTAMA
 
-    INSTANSI
+        TH{rowspan 3}
+          LOKASI
 
-    SUMBER INSTANSI I II III IV V
+        TH{rowspan 3}
+          SUMBER PENDANAAN
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+        TH{rowspan 3}
+          INSTANSI PENANGGUNG JAWAB
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
+        TH{rowspan 3}
+          INSTANSI TERKAIT
 
-    JAWAB
+        TH{colspan 5}
+          WAKTU DAN TAHAPAN PELAKSANAAN
 
-    2024) 2029) 2034) 2039) 2042
+      TR
+        TH
+          I
 
-    Minyak dan Gas
+        TH
+          II
 
-    Bumi di Wilayah
+        TH
+          III
 
-    Yurisdiksi Selaras
+        TH
+          IV
 
-    Dengan Koridor
+        TH
+          V
 
-    Pemasangan Pipa
+      TR
+        TH
+          (2023-
 
-    Bawah Laut Di
+        TH
+          (2025-
 
-    Wilayah Perairan
+        TH
+          (2030-
 
-    1.2. Pemasangan sebagian perairan APBN Kemen. ESDM Kemen. BUMN,
+        TH
+          (2035-
 
-    dan/atau sebelah timur Provinsi dan/atau Kemenhub
+        TH
+          2040-
 
-    Penempatan Pipa Aceh sumber lain
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          2024)
 
-    Bawah Laut yang sah
+        TC
+          2029)
 
-    Dengan
+        TC
+          2034)
 
-    Memperhatikan
+        TC
+          2039)
 
-    Upaya Pelindungan
+        TC
+          2042
 
-    Lingkungan Laut
+      TR
+        TC
+          Minyak dan Gas Bumi di Wilayah Yurisdiksi Selaras Dengan Koridor Pemasangan Pipa Bawah Laut Di Wilayah Perairan
 
-    WAKTU DAN TAHAPAN PELAKSANAAN
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          1.2. Pemasangan dan/atau Penempatan Pipa Bawah Laut Dengan Memperhatikan Upaya Pelindungan Lingkungan Laut
 
-    INSTANSI
+        TC
+          sebagian perairan sebelah timur Provinsi Aceh
 
-    SUMBER INSTANSI II III IV V
+        TC
+          APBN dan/atau sumber lain yang sah
 
-    PROGRAM UTAMA LOKASI PENANGGUNG
+        TC
+          Kemen. ESDM
 
-    PENDANAAN TERKAIT (2023- (2025- (2030- (2035
+        TC
+          Kemen. BUMN, Kemenhub
 
-    JAWAB
+        TC
+          2024)
 
-    2024) 2029) 2034) 2039) 2042
+        TC
+          2029)
 
-    2. Sistem Jaringan Telekomunikasi
+        TC
+          2034)
 
-    2.1. Penetapan Koridor 1. sebagian perairan APBN Kemen. ESDM Kemen. BUMN,
+        TC
+          2039)
 
-    Pemasangan sebelah timur dan/atau Kemenhub
+        TC
+          2042
 
-    dan/atau Provinsi Aceh; sumber lain
+      TR
+        TC{colspan 10}
+          2. Sistem Jaringan Telekomunikasi
 
-    Penempatan Kabel 2. sebagian perairan yang sah
+      TR
+        TC
+          2.1. Penetapan Koridor Pemasangan dan/atau Penempatan Kabel Bawah Laut
 
-    Bawah Laut sebelah timur
+        TC
+          1. sebagian perairan sebelah timur Provinsi Aceh;
 
-    Provinsi Sumatera
+          2. sebagian perairan sebelah timur Provinsi Sumatera Utara; dan
 
-    Utara; dan
+          3. sebagian perairan sebelah timur Provinsi Riau
 
-    3. sebagian perairan
+        TC
+          APBN dan/atau sumber lain yang sah
 
-    sebelah timur
+        TC
+          Kemen. ESDM
 
-    Provinsi Riau
+        TC
+          Kemen. BUMN, Kemenhub
 
-    2.2. Pemasangan 1. sebagian perairan APBN Kemen. ESDM Kemen. BUMN,
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          2.2. Pemasangan dan/atau Penempatan Kabel Bawah Laut Dengan Memperhatikan
 
-    dan/atau sebelah timur dan/atau Kemenhub
+        TC
+          1. sebagian perairan sebelah timur Provinsi Aceh;
 
-    Penempatan Kabel Provinsi Aceh; sumber lain
+          2. sebagian perairan sebelah timur
 
-    Bawah Laut yang sah
+        TC
+          APBN dan/atau sumber lain yang sah
 
-    2. sebagian perairan
+        TC
+          Kemen. ESDM
 
-    Dengan
+        TC
+          Kemen. BUMN, Kemenhub
 
-    sebelah timur
-
-    Memperhatikan
+        TC
+        TC
+        TC
+        TC
+        TC
 
     WAKTU DAN TAHAPAN PELAKSANAAN
 

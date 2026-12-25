@@ -803,7 +803,39 @@ ATTACHMENT Lampiran
 
     No Kode HS Uraian Barang MFN IM-PTA
 
-    (1) (2) (3) (4) (5)
+    TABLE
+      TR
+        TH
+          No
+
+        TH
+          Kode HS
+
+        TH
+          Uraian Barang
+
+        TH
+          MEN
+
+        TH
+          IM-PTA
+
+      TR
+        TH
+          (1)
+
+        TH
+          (2)
+
+        TH
+          (3)
+
+        TH
+          (4)
+
+        TH
+          (5)
+
 
     34 0709.99.20 - - - Lady's finger (Okra) 5% 4%
 
@@ -1271,69 +1303,55 @@ ATTACHMENT Lampiran
 
     Indonesia
 
-    No Kode HS Uraian Barang MFN IM-PTA
+    TABLE
+      TR
+        TH
+          No
 
-    (1) (2) (3) (4) (5)
+        TH
+          Kode HS
 
-    229 5205.21.00 | - - Ukuran 714,29 desiteks atau lebih (tidak melebihi nomor 8% 0%
+        TH
+          Uraian Barang
 
-    |metrik 14)
+        TH
+          MFN
 
-    230 5205.27.00 - - Ukuran kurang dari 106,38 desiteks tetapi tidak kurang 8% 0%
+        TH
+          IM-PTA
 
-    • dari 83,33 desiteks (melebihi nomor metrik 94 tetapi tidak
+      TR
+        TH
+          (1)
 
-    melebihi nomor metrik 120)
+        TH
+          (2)
 
-    231 5205.28.00 | - - Ukuran kurang dari 83,33 desiteks (melebihi nomor 8% 0%
+        TH
+          (3)
 
-    metrik 120)
+        TH
+          (4)
 
-    232 5205.31.00 - - Ukuran tiap benang tunggal 714,29 desiteks atau lebih 8% 0%
+        TH
+          (5)
 
-    (tidak melebihi nomor metrik 14 tiap benang tunggal)
+      TR
+        TC
+          229 230 231 232 233 234 235 236 237 238 239 240 241 242
 
-    233 5205.33.00 | - - Ukuran tiap benang tunggal kurang dari 232,56 desiteks 8% 0%
+        TC
+          5205.21.00 5205.27.00 5205.28.00 5205.31.00 5205.33.00 5205.41.00 5205.43.00 5205.46.00 5207.10.00 5207.90.00 7601.10.00 7604.10.10 7604.21.20 7605.29.90
 
-    tetapi tidak kurang dari 192,31 desiteks (melebihi nomor
+        TC
+          | - - Ukuran 714,29 desiteks atau lebih (tidak melebihi nomor | metrik 14) ¹ - - Ukuran kurang dari 106,38 desiteks tetapi tidak kurang; dari 83,33 desiteks (melebihi nomor metrik 94 tetapi tidak melebihi nomor metrik 120) | - - Ukuran kurang dari 83,33 desiteks (melebihi nomor metrik 120) • - - Ukuran tiap benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14 tiap benang tunggal) - - Ukuran tiap benang tunggal kurang dari 232,56 desiteks I tetapi tidak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal) - - Ukuran tiap benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14 tiap benang tunggal) - - Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tdak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal) 1 - - Ukuran tiap benang tunggal kurang dari 125 Desiteks tetapi tidak kurang dari 106,38 desiteks (melebihi nomor metrik 80 tetapi tidak melebihi nomor metrik 94 tiap benang tunggal) 1 - Mengandung kapas 85 % atau lebih menurut beratnya: - Lain-lain 1; - Aluminium, bukan paduan ! - - Batang dan batang kecil | - - - Aluminium spacers (profil berongga yang satu sisinya memiliki perforasi cahaya pada keseluruhan panjangnya) i - - - Lain-lain
 
-    metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang
+        TC
+          8% 8% 8% 8% 8% 8% 8% 8% 8% 8% 0% 5% 5% 10%
 
-    tunggal)
+        TC
+          0% 0% 0% 0% 0% 0% 0% 0% 6% 6% 0% 3% 0% 7%
 
-    234 5205.41.00 - - Ukuran tiap benang tunggal 714,29 desiteks atau lebih 8% 0%
-
-    (tidak melebihi nomor metrik 14 tiap benang tunggal)
-
-    235 5205.43.00 - - Ukuran tiap benang tunggal kurang dari 232,56 desiteks 8% 0%
-
-    tetapi ndak kurang dari 192,31 desiteks (melebihi nomor
-
-    metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang
-
-    tunggal)
-
-    236 5205.46.00 | - - Ukuran tiap benang tunggal kurang dari 125 Desiteks 8% 0%
-
-    tetapi tidak kurang dari 106,38 desiteks (melebihi nomor
-
-    metrik 80 tetapi tidak melebihi nomor metrik 94 tiap benang
-
-    tunggal)
-
-    237 5207.10.00: - Mengandung kapas 85 % atau lebih menurut beratnya 8% 6%
-
-    238 5207.90.00: - Lain-lain 8% 6%
-
-    239 7601.10.00 - Aluminium, bukan paduan 0% 0%
-
-    240 7604.10.10 - - Batang dan batang kecil 5% 3%
-
-    241 7604.21.20 { - - - Aluminium spacers (profil berongga yang satu sisinya 5% 0%
-
-    1 memiliki perforasi cahaya pada keseluruhan panjangnya)
-
-    242 |7605.29.90 | - - - Lain-lain 10% 7%
 
     Lampiran II
 
@@ -1737,9 +1755,39 @@ ATTACHMENT Lampiran
 
     Mozambik
 
-    No Kode HS Uraian Barang MFN IM-PTA
+    TABLE
+      TR
+        TH
+          No
 
-    (1) (2) (3) (4) (5)
+        TH
+          Kode HS
+
+        TH
+          Uraian Barang
+
+        TH
+          MFN
+
+        TH
+          IM-PTA
+
+      TR
+        TH
+          (1)
+
+        TH
+          (2)
+
+        TH
+          (3)
+
+        TH
+          (4)
+
+        TH
+          (5)
+
 
     selain jenis konifera yang tidak dirinci dalam subpos
 
@@ -1841,7 +1889,39 @@ ATTACHMENT Lampiran
 
     No Kode HS Uraian Barang MFN IM-PTA
 
-    (1) (2) (3) (4) (5)
+    TABLE
+      TR
+        TH
+          No
+
+        TH
+          Kode HS
+
+        TH
+          Uraian Barang
+
+        TH
+          MEN
+
+        TH
+          IM-PTA
+
+      TR
+        TH
+          (1)
+
+        TH
+          (2)
+
+        TH
+          (3)
+
+        TH
+          (4)
+
+        TH
+          (5)
+
 
     tidak bergelombang
 
@@ -4625,101 +4705,456 @@ ATTACHMENT Lampiran III
 
     Indonesia
 
-    Codigo do Taxa Taxa
+    TABLE
+      TR
+        TC
+          No
 
-    No Designação de mercadoria 8 Digitos
+        TC
+          Codigo do SH
 
-    SH Geral Preferencial
+        TC
+          Designação de mercadoria 8 Digitos
 
-    187 2501.00.20 Sal-gema não processado 10% 6%
+        TC
+          Taxa Geral
 
-    188 2504.10.00 Em pó ou em escamas 5% 4%
+        TC
+          Taxa Preferencial
 
-    189 2504.90.00 Outra 5% 4%
+      TR
+        TC
+          187
 
-    190 2505.90.00 Outras areias 5% 4%
+        TC
+          2501.00.20
 
-    191 2513.10.00 Pedra-pomes 5% 4%
+        TC
+          Sal-gema não processado
 
-    192 2513.20.00 Esmeril, corindo natural, granada natural e outros 5% 4%
+        TC
+          10%
 
-    abrasivos
+        TC
+          6%
 
-    naturais
+      TR
+        TC
+          188
 
-    193 2516.11.00 Em bruto ou desbastado 5% 4%
+        TC
+          2504.10.00
 
-    194 2516.12.10 - - - Blocks 5% 4%
+        TC
+          Em pó ou em escamas
 
-    195 2516.12.20 - - - Slabs 5% 4%
+        TC
+          5%
 
-    196 2516.20.10 Bruto ou grosseiramente aparado 5% 4%
+        TC
+          4%
 
-    197 2516.20.20 Simplesmente cortado à serta ou por outro meio, 5% 4%
+      TR
+        TC
+          189
 
-    em blocos ou placas de forma quadrada ou
+        TC{rowspan 2}
+          2504.90.00 2505.90.00 2513.10.00
 
-    retangular
+        TC{rowspan 3}
+          Outra Outras areias Pedra-pomes Esmeril, corindo natural, granada natural e outros abrasivos naturais
 
-    198 2516.90.00 Outras pedras de cantaria ou de construção 5% 4%
+        TC
+          5%
 
-    199 2701.11.00 Antracite 5% 4%
+        TC
+          4%
 
-    200 2701.12.10 Carvão metalurgico 5% 4%
+      TR
+        TC{rowspan 2}
+          190 191 192
 
-    201 2701.12.90 Outros 5% 4%
+        TC
+          5% 5%
 
-    202 2701.19.00 Outras hulhas 5% 4%
+        TC{rowspan 2}
+          4% 4% 4%
 
-    203 2701.20.00 Briquetes, bolas em aglomerados e combustíveis 5% 4%
+      TR
+        TC
+          2513.20.00
 
-    sólidos semelhantes, obtidos a
+        TC
+          5%
 
-    partir da hulha
+      TR
+        TC
+          193
 
-    204 2711.12.00 Propano 5% 0%
+        TC
+          2516.11.00
 
-    205. 2711.13.00 Butanos 5% 0%
+        TC
+          Em bruto ou desbastado
 
-    206 2711.14.90 Outros 5% 4%
+        TC
+          5%
 
-    207 2711.19.00 Outros 5% 4%
+        TC
+          4%
 
-    208 2711.21.10 De um tipo usado como combustivel para motores 5% 4%
+      TR
+        TC
+          194
 
-    209 2711.21.90 Outros 5% 4%
+        TC
+          2516.12.10
 
-    210 2711.29.00 Outros 5% 4%
+        TC
+          - - - Blocks
 
-    211 3808.91.10 preparação intermediária contendo 2 (metilpropil-5% 4%
+        TC
+          5%
 
-    metilcarbamato de fenol)
+        TC
+          4%
 
-    212 3808.91.20 Outros, pó para moldagem em bobinas de 5% 4%
+      TR
+        TC
+          195
 
-    mosquito-
+        TC
+          2516.12.20
 
-    213 3808.91.30 Em recipientes de aerossol 5% 4%
+        TC
+          - - - Slabs
 
-    214 3808.91.40 Bobinas repelentes de mosquitos 5% 4%
+        TC
+          5%
 
-    215 3808.91.50 Tapetes repelentes de mosquitos 5% 4%
+        TC
+          4%
 
-    Learn to pronounce
+      TR
+        TC
+          196
 
-    Tapetes repelentes de mosquitos
+        TC
+          2516.20.10
 
-    Learn to pronounce
+        TC{rowspan 7}
+          Bruto ou grosseiramente aparado Simplesmente cortado à serta ou por outro meio, em blocos ou placas de forma quadrada ou retangular Outras pedras de cantaria ou de construção Antracite Carvão metalurgico Outros Outras hulhas
 
-    Tapetes repelentes de mosquitos D245
+        TC
+          5%
 
-    216 3808.91.90 Outros 5% 4%
+        TC
+          4%
 
-    217 3808.92.11 Com um teor de Validamicina não superior a 3% 5% 4%
+      TR
+        TC
+          197
 
-    em peso líquido
+        TC
+          2516.20.20
 
-    218 3808.92.19 Outros 5% 4%
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          198
+
+        TC
+          2516.90.00
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          199
+
+        TC
+          2701.11.00
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          200
+
+        TC
+          2701.12.10
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          201
+
+        TC
+          2701.12.90
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          202
+
+        TC
+          2701.19.00
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          203
+
+        TC
+          2701.20.00
+
+        TC
+          Briquetes, bolas em aglomerados e combustíveis sólidos semelhantes, obtidos a partir da hulha
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          204
+
+        TC
+          2711.12.00
+
+        TC
+          Propano
+
+        TC
+          5%
+
+        TC
+          0%
+
+      TR
+        TC
+          205
+
+        TC
+          2711.13.00
+
+        TC
+          Butanos
+
+        TC
+          5%
+
+        TC
+          0%
+
+      TR
+        TC
+          206
+
+        TC
+          2711.14.90
+
+        TC
+          Outros
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          207
+
+        TC
+          2711.19.00
+
+        TC{rowspan 11}
+          Outros De um tipo usado como combustivel para motores Outros Outros preparação intermediária contendo 2 (metilpropil-metilcarbamato de fenol) Outros, pó para moldagem em bobinas de mosquito-Em recipientes de aerossol Bobinas repelentes de mosquitos Tapetes repelentes de mosquitos Learn to pronounce Tapetes repelentes de mosquitos Learn to pronounce Tapetes repelentes de mosquitos D245 Outros Com um teor de Validamicina não superior a 3% em peso líquido
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          208
+
+        TC
+          2711.21.10
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          209
+
+        TC
+          2711.21.90
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          210
+
+        TC
+          2711.29.00
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          211
+
+        TC
+          3808.91.10
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          212
+
+        TC
+          3808.91.20
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          213
+
+        TC
+          3808.91.30
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          214
+
+        TC
+          3808.91.40
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          215
+
+        TC
+          3808.91.50
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          216
+
+        TC
+          3808.91.90
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          217
+
+        TC
+          3808.92.11
+
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          218
+
+        TC
+          3808.92.19
+
+        TC
+          Outros
+
+        TC
+          5%
+
+        TC
+          4%
+
 
     ANEXO I
 
@@ -4727,99 +5162,374 @@ ATTACHMENT Lampiran III
 
     Indonesia
 
-    Codigo do Taxa Taxa
+    TABLE
+      TR
+        TC
+          No
 
-    No Designação de mercadoria 8 Digitos
+        TC
+          Codigo do SH
 
-    SH Geral Preferencial
+        TC
+          Designação de mercadoria 8 Digitos
 
-    219 3808.92.90 Outros 5% 4%
+        TC
+          Taxa Geral
 
-    220 3811.21.10 Colocar para venda a retalho 5% 4%
+        TC
+          Taxa Preferencial
 
-    221 3811.21.90 Outros 0% 0%
+      TR
+        TC
+          219
 
-    222 3825.50.00 Resíduos de licores de decapagem metálicos, 5% 3%
+        TC
+          3808.92.90
 
-    fluidos hidráulicos, fluidos de travões e fluidos
+        TC
+          Outros
 
-    anticongelantes.
+        TC
+          5%
 
-    223 4409.29.00 Outras 5% 0%
+        TC
+          4%
 
-    224 5201.00.00 Algodão não cardado nem penteado 0% 0%
+      TR
+        TC
+          220
 
-    225 5202.10.00 Desperdícios de fios 5% 4%
+        TC
+          3811.21.10
 
-    226 5202.91.00 Fiapos 5% 4%
+        TC
+          Colocar para venda a retalho
 
-    227 5202.99.00 Outros 5% 4%
+        TC
+          5%
 
-    228 5203.00.00 Algodão cardado ou penteado 5% 0%
+        TC
+          4%
 
-    229 5205.21.00 De título igual ou superior a 714,29 decitex (número 8% 0%
+      TR
+        TC
+          221
 
-    métrico não superior a 14)
+        TC
+          3811.21.90
 
-    230 5205.27.00 De tftulo inferior a 106,38 decitex mas não inferior a 8% 0%
+        TC{rowspan 2}
+          Outros Resíduos de licores de decapagem metálicos, fluidos hidráulicos, fluidos de travões e fluidos anticongelantes.
 
-    83,33 decitex
+        TC
+          0%
 
-    231 5205.28.00 De título inferior a de 83,33 decitex (número métrico 8% 0%
+        TC
+          0%
 
-    superior a 120)
+      TR
+        TC
+          222
 
-    232 5205.31.00 De titulo igual ou superior a 714,29 decitex por fio 8% 0%
+        TC
+          3825.50.00
 
-    simples (número métrico não
+        TC
+          5%
 
-    superior a 14, por fio simples)
+        TC
+          3%
 
-    233 5205.33.00 De título inferior a 232,56 decitex mas não inferior a 8% 0%
+      TR
+        TC
+          223
 
-    192,31 decitex, por
+        TC
+          4409.29.00
 
-    234 5205.41.00 De título igual ou superior a 714,29 decitex por fio 8% 0%
+        TC
+          Outras
 
-    simples (número métrico não
+        TC
+          5%
 
-    superior a 14, por fio simples)
+        TC
+          0%
 
-    235 5205.43.00 De título inferior a 232,56 decitex mas não inferior a 8% 0%
+      TR
+        TC
+          224
 
-    192,31 decitex, por
+        TC
+          5201.00.00
 
-    fio simples (número métrico superior a 43 mas não
+        TC
+          Algodão não cardado nem penteado
 
-    superior a 52,
+        TC
+          0%
 
-    por fio simples)
+        TC
+          0%
 
-    236 5205.46.00 De título inferior a 125 decitex mas não inferior a 8% 0%
+      TR
+        TC
+          225
 
-    106,38 decitex, por fio
+        TC
+          5202.10.00
 
-    simples (número métrico superior a 80 mas não
+        TC{rowspan 2}
+          Desperdícios de fios Fiapos
 
-    superior a 94,
+        TC
+          5%
 
-    por fio simples)
+        TC
+          4%
 
-    237 5207.10.00 Que contenham pelo menos 85%, em peso, de 8% 6%
+      TR
+        TC
+          226
 
-    algodão
+        TC
+          5202.91.00
 
-    238 5207.90.00 Outros 8% 6%
+        TC
+          5%
 
-    239 7601.10.00 Alumínio não ligado 0% 0%
+        TC
+          4%
 
-    240 7604.10.10 Barras e varas 5% 3%
+      TR
+        TC
+          227
 
-    241 7604.21.20 Espaçador de aluminio (perfil oco com um lado 5% 0%
+        TC
+          5202.99.00
 
-    tendo perfurações leves todo o seu comprimento)
+        TC{rowspan 3}
+          Outros Algodão cardado ou penteado De título igual ou superior a 714,29 decitex (número métrico não superior a 14)
 
-    242 7605.29.90 Outros 10% 7%
+        TC
+          5%
+
+        TC
+          4%
+
+      TR
+        TC
+          228
+
+        TC
+          5203.00.00
+
+        TC
+          5%
+
+        TC
+          0%
+
+      TR
+        TC
+          229
+
+        TC
+          5205.21.00
+
+        TC
+          8%
+
+        TC
+          0%
+
+      TR
+        TC
+          230
+
+        TC
+          5205.27.00
+
+        TC{rowspan 2}
+          De título inferior a 106,38 decitex mas não inferior a 83,33 decitex De título inferior a de 83,33 decitex (número métrico superior a 120)
+
+        TC
+          8%
+
+        TC
+          0%
+
+      TR
+        TC
+          231
+
+        TC
+          5205.28.00
+
+        TC
+          8%
+
+        TC
+          0%
+
+      TR
+        TC
+          232
+
+        TC
+          5205.31.00
+
+        TC{rowspan 2}
+          De titulo igual ou superior a 714,29 decitex por fio simples (número métrico não superior a 14, por fio simples) De título inferior a 232,56 decitex mas não inferior a 192,31 decitex, por
+
+        TC
+          8%
+
+        TC
+          0%
+
+      TR
+        TC
+          233
+
+        TC
+          5205.33.00
+
+        TC
+          8%
+
+        TC
+          0%
+
+      TR
+        TC
+          234
+
+        TC
+          5205.41.00
+
+        TC
+          De título igual ou superior a 714,29 decitex por fio simples (número métrico não superior a 14, por fio simples)
+
+        TC
+          8%
+
+        TC
+          0%
+
+      TR
+        TC
+          235
+
+        TC
+          5205.43.00
+
+        TC
+          De título inferior a 232,56 decitex mas não inferior a 192,31 decitex, por fio simples (número métrico superior a 43 mas não superior a 52, por fio simples)
+
+        TC
+          8%
+
+        TC
+          0%
+
+      TR
+        TC
+          236
+
+        TC
+          5205.46.00
+
+        TC{rowspan 2}
+          De título inferior a 125 decitex mas não inferior a 106,38 decitex, por fio simples (número métrico superior a 80 mas não superior a 94, por fio simples) Que contenham pelo menos 85%, em peso, de algodão
+
+        TC
+          8%
+
+        TC
+          0%
+
+      TR
+        TC
+          237
+
+        TC
+          5207.10.00
+
+        TC
+          8%
+
+        TC
+          6%
+
+      TR
+        TC
+          238
+
+        TC
+          5207.90.00
+
+        TC{rowspan 5}
+          Outros Alumínio não ligado Barras e varas Espaçador de aluminio (perfil oco com um lado tendo perfurações leves todo o seu comprimento) Outros
+
+        TC
+          8%
+
+        TC
+          6%
+
+      TR
+        TC
+          239
+
+        TC
+          7601.10.00
+
+        TC
+          0%
+
+        TC
+          0%
+
+      TR
+        TC
+          240
+
+        TC
+          7604.10.10
+
+        TC
+          5%
+
+        TC
+          3%
+
+      TR
+        TC
+          241
+
+        TC
+          7604.21.20
+
+        TC
+          5%
+
+        TC
+          0%
+
+      TR
+        TC
+          242
+
+        TC
+          7605.29.90
+
+        TC
+          10%
+
+        TC
+          7%
+
 
     ANEXO II
 
@@ -4939,111 +5649,432 @@ ATTACHMENT Lampiran III
 
     Moçambique
 
-    Codigo Taxa Taxa
+    TABLE
+      TR
+        TC
+          No
 
-    No Designação de mercadoria 8 Digitos
+        TC
+          Codigo do SH
 
-    do SH Geral Preferencial
+        TC
+          Designação de mercadoria 8 Digitos
 
-    preparações alimentícias à base de tais produtos
+        TC
+          Taxa Geral
 
-    37 1604.13.00 Sardinhas e sardinelas (Sardinhas*) e espadilha 20 7.5
+        TC
+          Taxa Preferencial
 
-    (anchoveta")
+      TR
+        TC{rowspan 4}
+          37 38 39
 
-    38 1604.14.00 Atuns, gaiado (bonitos-listrados*) (Sarda spp.) 20 10
+        TC{rowspan 2}
+          1604.13.00
 
-    39 1604.15.00 Sardas e cavalas (Cavalinhas*) 20 10
+        TC{rowspan 2}
+          preparações alimentícias à base de tais produtos Sardinhas e sardinelas (Sardinhas*) e espadilha (anchoveta“)
 
-    40 1604.19.00 Outros 20 10
+        TC
+        TC
+      TR
+        TC
+          20
 
-    41 1702.30.00 Glicose e xarope de glicose, que não contenham 7.5 2.5
+        TC
+          7.5
 
-    frutose (levulose) ou que
+      TR
+        TC
+          1604.14.00
 
-    contenham, em peso, no estado seco, menos de
+        TC{rowspan 5}
+          Atuns, gaiado (bonitos-listrados*) (Sarda spp.) Sardas e cavalas (Cavalinhas") Outros Glicose e xarope de glicose, que não contenham frutose (levulose) ou que contenham, em peso, no estado seco, menos de 20% de frutose (levulose) Outros, incluíndo o açúcar invertido e outros açúcares e xaropes de açúcares, que contenham, em peso, no estado seco, 50% de frutose (levulose)
 
-    20% de frutose (levulose)
+        TC
+          20
 
-    42 1702.90.00 Outros, incluíndo o açúcar invertido e outros 7.5 2.5
+        TC
+          10
 
-    açúcares e xaropes de açúcares, que
+      TR
+        TC
+          1604.15.00
 
-    contenham, em peso, no estado seco, 50% de
+        TC
+          20
 
-    frutose (levulose)
+        TC
+          10
 
-    43 1703.90.00 Outros 7.5 5
+      TR
+        TC
+          40
 
-    44 1805.00.00 Cacau em pó, sem adição de açúcar ou de outros 20 7.5
+        TC
+          1604.19.00
 
-    edulcorantes
+        TC
+          20
 
-    45 1901.90.00 Outros 7.5 2.5
+        TC
+          10
 
-    46 1902.30.00 Outros 20 15
+      TR
+        TC
+          41
 
-    47 1905.10.00 Produtos de padaria, pastelaria ou da indústria de 20 10
+        TC
+          1702.30.00
 
-    bolachas e
+        TC
+          7.5
 
-    biscoitos, mesmo adicionados de cacau; hóstias,
+        TC
+          2.5
 
-    cápsulas vazias para
+      TR
+        TC
+          42
 
-    medicamentos, obreias, pastas secas de farinha,
+        TC
+          1702.90.00
 
-    amido ou fécula em
+        TC
+          7.5
 
-    folhas e produtos semelhantes.
+        TC
+          2.5
 
-    48 1905.31.00 Bolachas e biscoites adicionados de edulcorantes 20 15
+      TR
+        TC
+          43
 
-    49 1905.32.00 Waffles e wafers 20 15
+        TC
+          1703.90.00
 
-    50 1905.90.00 Outros 20 15
+        TC
+          Outros
 
-    51 2008.20.00 - Pineapples: 20 7.5
+        TC
+          7.5
 
-    52 2101.11.00 Extractos, essências e concentrados 20 15
+        TC
+          5
 
-    53 2101.12.00 Preparações à base de extractos, essências ou 20 15
+      TR
+        TC
+          44
 
-    concentrados
+        TC
+          1805.00.00
 
-    54 2106.90.10 Aromatizantes e substâncias para dar sabor às 7.5 2.5
+        TC{rowspan 2}
+          Cacau em pó, sem adição de açúcar ou de outros edulcorantes Outros
 
-    preparações alimentares para
+        TC
+          20
 
-    55 2106.90.20 Produto composto para fortificação de alimentos 0 0
+        TC
+          7.5
 
-    destinados ao consumo humano
+      TR
+        TC
+          45
 
-    56 2106.90.30 Produto composto destinado ao consumo 7.5 2.5
+        TC
+          1901.90.00
 
-    humano, contendo alguns dos seguintes
+        TC
+          7.5
 
-    57 2106.90.90 Outros 20 15 --
+        TC
+          2.5
 
-    58 2302,30.00 De trigo 7.5 2.5
+      TR
+        TC
+          46
 
-    59 2515.12.00 Simplesmente cortados à serta ou por outro 7.5 2.5
+        TC
+          1902.30.00
 
-    meio, em blocos ou
+        TC{rowspan 2}
+          Outros Produtos de padaria, pastelaria ou da indústria de bolachas e biscoitos, mesmo adicionados de cacau; hóstias, cápsulas vazias para medicamentos, obreias, pastas secas de farinha, amido ou fécula em folhas e produtos semelhantes.
 
-    60 2522.10.00 Cal viva 7.5 2.5
+        TC
+          20
 
-    61 2522.20.00 Cal apagada 7.5 2.5
+        TC
+          15
 
-    62 2710.19.11 Destinados a ser utilizados como matéria prima 5 2.5
+      TR
+        TC
+          47
 
-    na indústria de síntese ou
+        TC
+          1905.10.00
 
-    63 2710.19.45 Destinado a outros usos 7.5 2.5
+        TC
+          20
 
-    64 2710.19.61 Acondicionados em recipientes de peso bruto não 7.5 2.5
+        TC
+          10
 
-    superior a 5Kg incluindo
+      TR
+        TC
+          48
+
+        TC
+          1905.31.00
+
+        TC
+          Bolachas e biscoites adicionados de edulcorantes
+
+        TC
+          20
+
+        TC
+          15
+
+      TR
+        TC
+          49
+
+        TC
+          1905.32.00
+
+        TC
+          Waffles e wafers
+
+        TC
+          20.
+
+        TC
+          15
+
+      TR
+        TC
+          50
+
+        TC
+          1905.90.00
+
+        TC
+          Outros
+
+        TC
+          20
+
+        TC
+          15
+
+      TR
+        TC
+          51
+
+        TC
+          2008.20.00
+
+        TC
+          - Pineapples:
+
+        TC
+          20
+
+        TC
+          7.5
+
+      TR
+        TC
+          52
+
+        TC
+          2101.11.00
+
+        TC{rowspan 2}
+          Extractos, essências e concentrados Preparações à base de extractos, essências ou concentrados
+
+        TC
+          20
+
+        TC
+          15
+
+      TR
+        TC
+          53
+
+        TC
+          2101.12.00
+
+        TC
+          20
+
+        TC
+          15
+
+      TR
+        TC
+          54
+
+        TC
+          2106.90.10
+
+        TC
+          Aromatizantes e substâncias para dar sabor às preparações alimentares para
+
+        TC
+          7.5
+
+        TC
+          2.5
+
+      TR
+        TC
+          55
+
+        TC
+          2106.90.20
+
+        TC
+          Produto composto para fortificação de alimentos destinados ao consumo humano
+
+        TC
+          0
+
+        TC
+          0
+
+      TR
+        TC
+          56
+
+        TC
+          2106.90.30
+
+        TC
+          Produto composto destinado ao consumo humano, contendo alguns dos seguintes
+
+        TC
+          7.5
+
+        TC
+          2.5
+
+      TR
+        TC
+          57
+
+        TC
+          2106.90.90
+
+        TC{rowspan 2}
+          Outros De trigo
+
+        TC
+          20
+
+        TC
+          15
+
+      TR
+        TC
+          58
+
+        TC
+          2302.30.00
+
+        TC
+          7.5
+
+        TC
+          2.5
+
+      TR
+        TC
+          59
+
+        TC
+          2515.12.00
+
+        TC
+          Simplesmente cortados à serta ou por outro meio, em blocos ou
+
+        TC
+          7.5
+
+        TC
+          2.5
+
+      TR
+        TC
+          60
+
+        TC
+          2522.10.00
+
+        TC{rowspan 5}
+          Cal viva Cal apagada Destinados a ser utilizados como matéria prima na indústria de sintese ou Destinado a outros usos Acondicionados em recipientes de peso bruto não superior a 5Kg incluindo
+
+        TC
+          7.5
+
+        TC
+          2.5
+
+      TR
+        TC
+          61
+
+        TC
+          2522.20.00
+
+        TC
+          7.5
+
+        TC
+          2.5
+
+      TR
+        TC
+          62
+
+        TC
+          2710.19.11
+
+        TC
+          5
+
+        TC
+          2.5
+
+      TR
+        TC
+          63
+
+        TC
+          2710.19.45
+
+        TC
+          7.5
+
+        TC
+          2.5
+
+      TR
+        TC
+          64
+
+        TC
+          2710.19.61
+
+        TC
+          7.5
+
+        TC
+          2.5
+
 
     ANEXO II
 
@@ -5277,109 +6308,397 @@ ATTACHMENT Lampiran III
 
     Moçambique
 
-    Codigo Taxa Taxa
+    TABLE
+      TR
+        TC
+          No
 
-    No Designação de mercadoria 8 Digitos
+        TC
+          Codigo do SH
 
-    do SH Geral Preferencial
+        TC
+          Designação de mercadoria 8 Digitos
 
-    123 4412.99.00 Outras 7.5 5
+        TC
+          Taxa Geral
 
-    124 4414.00.00 Molduras de madeira para quadros, fotografias, 20 7.5
+        TC
+          Taxa Preferencial
 
-    espelhos ou objectos
+      TR
+        TC
+          123
 
-    Semelhantes
+        TC
+          4412.99.00
 
-    125 4418.10.00 Janelas, janelas de sacada e respectivos 7.5 5
+        TC{rowspan 4}
+          Outras Molduras de madeira para quadros, fotografias, espelhos ou objectos Semelhantes Janelas, janelas de sacada e respectivos caixilhos e alizares Portas e respectivos calxilhos, alizares e soleiras
 
-    caixilhos e alizares
+        TC
+          7.5
 
-    126 4418.20.00 Portas e respectivos calxilhos, alizares e soleiras 7.5 5
+        TC
+          5
 
-    127 4420.10.00 Estatuetas e outros objectos de ornamentação de 20 15
+      TR
+        TC
+          124
 
-    madeira
+        TC
+          4414.00.00
 
-    128 4802.55.00 De peso igual ou superior a 40g/m2, mas não 2.5 0
+        TC
+          20
 
-    superior a 150 g/m2, em rolos
+        TC
+          7.5
 
-    129 4802.56.00 De peso igual ou superior a 40 g/m2, mas não 2.5 0
+      TR
+        TC
+          125
 
-    superior a 150 g/ m2, em folhas
+        TC
+          4418.10.00
 
-    em que um lado não seja superior a 435 mm e
+        TC
+          7.5
 
-    outro não seja superior
+        TC
+          5
 
-    130 4802.56.00 De peso igual ou superior a 40 g/m2, mas não 2.5 0
+      TR
+        TC
+          126
 
-    superior a 150 g/ m2, em folhas
+        TC
+          4418.20.00
 
-    131 4802.57.00 Outros, de peso igual ou superior a 40 g/m2 mas 2.5 0
+        TC
+          7.5
 
-    não superior a 150 g/ m2
+        TC
+          5
 
-    132 4802.57.00 Outros, de peso igual ou superior a 40 g/m2 mas 2.5 0
+      TR
+        TC
+          127
 
-    não superior a 150 g/ m
+        TC
+          4420.10.00
 
-    133 4802.58.10 Para uso em máquinas de Braille 0 0
+        TC
+          Estatuetas e outros objectos de ornamentação de madeira
 
-    134 4802.58.90 Outros 2.5 0
+        TC
+          20
 
-    135 4803.00.00 Toilet or facial tissue stock, towel or napkin stock 2.5 0
+        TC
+          15
 
-    and similar paper of a kind used for household or
+      TR
+        TC
+          128
 
-    sanitary purposes, cellulose wadding and webs of
+        TC
+          4802.55.00
 
-    cellulose fibres, whether or not creped, crinkled,
+        TC
+          De peso igual ou superior a 40g/m2, mas não superior a 150 g/m2, em rolos
 
-    embossed, perforated, surface-coloured, surface-
+        TC
+          2.5
 
-    decorated or printed, in rolls or sheets.
+        TC
+          0
 
-    136 4805.24.00 De peso não superior a 150 g/m2 7.5 5
+      TR
+        TC
+          129
 
-    137 4805.91.00 De peso não superior a 150 g/ m2 7.5 2.5
+        TC
+          4802.56.00
 
-    138 4809.20.00 | Papel autocopiativo 20 7.5
+        TC
+          De peso igual ou superior a 40 g/m2, mas não superior a 150 g/ m2, em folhas em que um lado não seja superior a 435 mm e outro não seja superior
 
-    139 4810.14.00 Em folhas em que um dos lados não seja 7.5 2.5
+        TC
+          2.5
 
-    superior a 435 mm e o outro não seja
+        TC
+          0
 
-    a superior 297 mm, quando não dobradas
+      TR
+        TC
+          130
 
-    140 4810.19.00 Outros 20 7.5
+        TC
+          4802.56.00
 
-    141 4810.29.00 Outros 20 7.5
+        TC
+          De peso igual ou superior a 40 g/m2, mas não superior a 150 g/ m2, em folhas
 
-    142 4810.92.00 De camadas múttiplas 20 7.5
+        TC
+          2.5
 
-    143 4813.90.00 Outros 7.5 2.5
+        TC
+          0
 
-    144 4818.30.00 Toalhas de mesa e guardanapos 20 7.5
+      TR
+        TC
+          131
 
-    145 4819.10.00 Caixas de papel ou cartão, canelados 7.5 2.5
+        TC
+          4802.57.00
 
-    (ondulados“)
+        TC{rowspan 2}
+          Outros, de peso igual ou superior a 40 g/m2 mas não superior a 150 g/ m2 Outros, de peso igual ou superior a 40 g/m2 mas não superior a 150 g/ m
 
-    146 4819.20.00 Caixas e cartonagens, dobráveis, de papel ou 7.5 2.5
+        TC
+          2.5
 
-    cartão, não canelados (não onduladoa*)
+        TC
+          0
 
-    147 4820.10.00 Livros de registo e de contabilidade, blocos de 7.5
+      TR
+        TC
+          132
 
-    notas, de encomendas, de
+        TC
+          4802.57.00
 
-    recibos, de apontamentos, de papel para cartas,
+        TC
+          2.5
 
-    agendas e artigos semelhantes
+        TC
+          0
 
-    148 4820.20.00 Cadernos 7.5
+      TR
+        TC
+          133
+
+        TC
+          4802.58.10
+
+        TC
+          Para uso em máquinas de Braille
+
+        TC
+          0
+
+        TC
+          0
+
+      TR
+        TC
+          134
+
+        TC
+          4802.58.90
+
+        TC
+          Outros
+
+        TC
+          2.5
+
+        TC
+          0
+
+      TR
+        TC
+          135
+
+        TC
+          4803.00.00
+
+        TC{rowspan 2}
+          Toilet or facial tissue stock, towel or napkin stock and similar paper of a kind used for household or sanitary purposes, cellulose wadding and webs of cellulose fibres, whether or not creped, crinkled, embossed, perforated, surface-coloured, surface-decorated or printed, in rolls or sheets. De peso não superior a 150 g/m2
+
+        TC
+          2.5
+
+        TC
+          0
+
+      TR
+        TC
+          136
+
+        TC
+          4805.24.00
+
+        TC
+          7.5
+
+        TC
+          5
+
+      TR
+        TC
+          137
+
+        TC
+          4805.91.00
+
+        TC
+          De peso não superior a 150 g/ m2
+
+        TC
+          7.5
+
+        TC
+          2.5 -
+
+      TR
+        TC
+          138
+
+        TC
+          4809.20.00
+
+        TC{rowspan 5}
+          Papel autocopiativo Em folhas em que um dos lados não seja superior a 435 mm e o outro não seja a superior 297 mm, quando não dobradas Outros Outros De camadas múltiplas
+
+        TC
+          20
+
+        TC
+          7.5
+
+      TR
+        TC
+          139
+
+        TC
+          4810.14.00
+
+        TC
+          7.5
+
+        TC
+          2.5
+
+      TR
+        TC
+          140
+
+        TC
+          4810.19.00
+
+        TC
+          20
+
+        TC
+          7.5
+
+      TR
+        TC
+          141
+
+        TC
+          4810.29.00
+
+        TC
+          20
+
+        TC
+          7.5
+
+      TR
+        TC
+          142
+
+        TC
+          4810.92.00
+
+        TC
+          20
+
+        TC
+          7.5
+
+      TR
+        TC
+          143
+
+        TC
+          4813.90.00
+
+        TC{rowspan 6}
+          Outros Toalhas de mesa e guardanapos Caixas de papel ou cartão, canelados (ondulados*) Caixas e cartonagens, dobráveis, de papel ou cartão, não canelados (não onduladoa") Livros de registo e de contabilidade, blocos de notas, de encomendas, de recibos, de apontamentos, de papel para cartas, agendas e artigos semelhantes Cadernos
+
+        TC
+          7.5
+
+        TC
+          2.5
+
+      TR
+        TC
+          144
+
+        TC
+          4818.30.00
+
+        TC
+          20
+
+        TC
+          7.5
+
+      TR
+        TC
+          145
+
+        TC
+          4819.10.00
+
+        TC
+          7.5
+
+        TC
+          2.5
+
+      TR
+        TC
+          146
+
+        TC
+          4819.20.00
+
+        TC
+          7.5
+
+        TC
+          2.5
+
+      TR
+        TC
+          147
+
+        TC
+          4820.10.00
+
+        TC
+          7.5
+
+        TC
+          5
+
+      TR
+        TC
+          148
+
+        TC
+          4820.20.00
+
+        TC
+          7.5
+
+        TC
+          5
+
 
     ANEXO II
 
@@ -5497,113 +6816,448 @@ ATTACHMENT Lampiran III
 
     Moçambique
 
-    Codigo Taxa Taxa
+    TABLE
+      TR
+        TC
+          No
 
-    No Designação de mercadoria 8 Digitos
+        TC
+          Codigo do SH
 
-    do SH Geral Preferencial
+        TC
+          Designação de mercadoria 8 Digitos
 
-    188 7316.00.00 Ancoras, fateixas, e suas partes, de ferro fundido, 7.5 5
+        TC
+          Taxa Geral
 
-    ferro ou aço
+        TC
+          Taxa Preferencial
 
-    189 8419.20.00 Esterilizadores médico-cirúrgicos ou de 5 2.5
+      TR
+        TC
+          188
 
-    laboratório
+        TC
+          7316.00.00
 
-    -
+        TC
+          Ancoras, fateixas, e suas partes, de ferro fundido, ferro ou aço
 
-    190 8422.40.00 Outras máquinas e aparelhos para empacotar ou 5 2.5
+        TC
+          7.5
 
-    embalar mercadorias (incluindo as
+        TC
+          5
 
-    máquinas e aparelhos para embalar com película
+      TR
+        TC
+          189
 
-    termo-retráctil)
+        TC
+          8419.20.00
 
-    191 8428.20.00 Aparelhos elevadores ou transportadores, 5 2.5
+        TC{rowspan 2}
+          Esterilizadores médico-cirúrgicos ou de laboratório Outras máquinas e aparelhos para empacotar ou embalar mercadorias (incluindo as máquinas e aparelhos para embalar com película termo-retráctil)
 
-    pneumáticos
+        TC
+          5
 
-    192 8507.10.00 De chumbo, do tipo utilizado para arranque dos 7.5 5
+        TC
+          2.5
 
-    motores de pistão
+      TR
+        TC
+          190
 
-    193 8527.29.00 Outros 20 15
+        TC
+          8422.40.00
 
-    194 8528.71.00 Não concebidos para incorporar um dispositivo 20 7.5
+        TC
+          5
 
-    de visualização ou um ecră (tela“),
+        TC
+          2.5
 
-    de video
+      TR
+        TC
+          191
 
-    195 8541.40.00 Dispositivos fotossensíveis semicondutores, 7.5 5
+        TC
+          8428.20.00
 
-    incluindo as células fotovoltaicas,
+        TC
+          Aparelhos elevadores ou transportadores, pneumáticos
 
-    mesmo montadas em módulos ou em painéis;
+        TC
+          5
 
-    díodos emissores de luz (LED)
+        TC
+          2.5
 
-    196 8711.20.00 Com motor de pistão alternativo de cilindrada 20 7.5
+      TR
+        TC
+          192
 
-    superior a 50 cm3 mas
+        TC
+          8507.10.00
 
-    não superior a 250 cm3
+        TC
+          De chumbo, do tipo utilizado para arranque dos motores de pistão
 
-    197 8713.10.00 Sem mecanismo de propulsão 5 2.5
+        TC
+          7.5
 
-    198 8902.00.00 E Barcos de pesca; navios-fábricas e outras 2.5 0
+        TC
+          5
 
-    embarcações para o
+      TR
+        TC
+          193 194
 
-    tratamento ou conservação de produtos da
+        TC
+          8527.29.00 8528.71.00
 
-    pesca.
+        TC
+          Outros Não concebidos para incorporar um dispositivo de visualização ou um ecră (tela*), de video
 
-    199 8907.10.00 Balsas insufláveis 2.5 0
+        TC
+          20 20
 
-    200 8907.90.00 Outras 2.5 0
+        TC
+          15 7.5
 
-    201 9001.50.00 Lentes de outras matérias, para óculos 0 0
+      TR
+        TC
+          195
 
-    202 9018.11.00 - - Electro-cardiographs 5 2.5
+        TC
+          8541.40.00
 
-    203 9018.12.00 Aparelhos de diagnóstico por varredura ultra-5 2.5
+        TC
+          Dispositivos fotossensíveis semicondutores, incluindo as células fotovoltaicas, mesmo montadas em módulos ou em painéis; díodos emissores de luz (LED)
 
-    sónica ("scanners")
+        TC
+          7.5
 
-    204 9018.31.00 Seringas, mesmo com agulhas 5 2.5
+        TC
+          5
 
-    205 9018.39.00 Outros 5 2.5
+      TR
+        TC
+          196
 
-    206 9018.90.00 Outros instrumentos e aparelhos 5 - 2.5
+        TC
+          8711.20.00
 
-    207 9021.10.00 Artigos e aparelhos ortopédicos ou para fracturas 5 2.5
+        TC{rowspan 2}
+          Com motor de pistão alternativo de cilindrada superior a 50 cm3 mas não superior a 250 cm3 Sem mecanismo de propulsão
 
-    208 9021.39.00 Outros 5 0
+        TC
+          20
 
-    209 9401.69.00 Outros 20 15
+        TC
+          7.5
 
-    210 9402.10.10 Cadeiras e suas partes medicinais 5 0
+      TR
+        TC
+          197
 
-    211 9402.10.20 Cadeiras de cabeleireiro e semelhantes, e suas 20 7.5
+        TC
+          8713.10.00
 
-    partes.
+        TC
+          5
 
-    212 9402.90.10 Móveis especialmente para uso médico. 5 0
+        TC
+          2.5
 
-    213 9403.60.00 Outros móveis de madeira 20 15
+      TR
+        TC
+          198
 
-    214 9507.10.00 Canas (Varas) de pesca 20 10
+        TC
+          8902.00.00
 
-    215 9507.20.00 Anzóis, mesmo montados em terminais 5 0
+        TC
+          Barcos de pesca; navios-fábricas e outras embarcações para o tratamento ou conservação de produtos da pesca.
 
-    (sedelas")
+        TC
+          2.5
 
-    216 9507.30.00 - Fishing reels 20 10
+        TC
+          0
 
-    217 | 9507.90.00 | Carretos (Molinetes*) de pesca 5 0
+      TR
+        TC
+          199
+
+        TC
+          8907.10.00
+
+        TC{rowspan 2}
+          Balsas insufláveis Outras
+
+        TC
+          2.5
+
+        TC
+          0
+
+      TR
+        TC
+          200
+
+        TC
+          8907.90.00
+
+        TC
+          2.5
+
+        TC
+          0
+
+      TR
+        TC
+          201
+
+        TC
+          9001.50.00
+
+        TC
+          Lentes de outras matérias, para óculos
+
+        TC
+          0
+
+        TC
+          0
+
+      TR
+        TC
+          202
+
+        TC
+          9018.11.00
+
+        TC{rowspan 2}
+          - - Electro-cardiographs Aparelhos de diagnóstico por varredura ultra-sónica ("scanners")
+
+        TC
+          5
+
+        TC
+          2.5
+
+      TR
+        TC
+          203
+
+        TC
+          9018.12.00
+
+        TC
+          5
+
+        TC
+          2.5
+
+      TR
+        TC
+          204
+
+        TC
+          9018.31.00
+
+        TC{rowspan 2}
+          Seringas, mesmo com agulhas Outros
+
+        TC
+          5
+
+        TC
+          2.5
+
+      TR
+        TC
+          205
+
+        TC
+          9018.39.00
+
+        TC
+          5
+
+        TC
+          2.5
+
+      TR
+        TC
+          206
+
+        TC
+          9018.90.00
+
+        TC{rowspan 5}
+          Outros instrumentos e aparelhos Artigos e aparelhos ortopédicos ou para fracturas Outros Outros Cadeiras e suas partes medicinais
+
+        TC
+          5
+
+        TC
+          2.5
+
+      TR
+        TC
+          207
+
+        TC
+          9021.10.00
+
+        TC
+          5
+
+        TC
+          2.5
+
+      TR
+        TC
+          208
+
+        TC
+          9021.39.00
+
+        TC
+          5
+
+        TC
+          0
+
+      TR
+        TC
+          209
+
+        TC
+          9401.69.00
+
+        TC
+          20
+
+        TC
+          15
+
+      TR
+        TC
+          210
+
+        TC
+          9402.10.10
+
+        TC
+          5
+
+        TC
+          0
+
+      TR
+        TC
+          211
+
+        TC
+          9402.10.20
+
+        TC
+          Cadeiras de cabeleireiro e semelhantes, e suas partes.
+
+        TC
+          20
+
+        TC
+          7.5
+
+      TR
+        TC
+          212
+
+        TC
+          9402.90.10
+
+        TC{rowspan 5}
+          Móveis especialmente para uso médico. Outros móveis de madeira Canas (Varas*) de pesca Anzóis, mesmo montados em terminais (sedelas*) - Fishing reels
+
+        TC
+          5
+
+        TC
+          0
+
+      TR
+        TC
+          213
+
+        TC
+          9403.60.00
+
+        TC
+          20
+
+        TC
+          15
+
+      TR
+        TC
+          214
+
+        TC
+          9507.10.00
+
+        TC
+          20
+
+        TC
+          10
+
+      TR
+        TC
+          215
+
+        TC
+          9507.20.00
+
+        TC
+          5
+
+        TC
+          0
+
+      TR
+        TC
+          216
+
+        TC
+          9507.30.00
+
+        TC
+          20
+
+        TC
+          10
+
+      TR
+        TC
+          217
+
+        TC
+          9507.90.00
+
+        TC
+          Carretos (Molinetes*) de pesca
+
+        TC
+          5
+
+        TC
+          0
+
 
     ANEXO III
 
@@ -6919,43 +8573,62 @@ ATTACHMENT Lampiran III
 
     Original (Duplicado/Triplicado)
 
-    1. Nome e Endereço do Exportador CERTIFICADO NO.
+    TABLE
+      TR
+        TH
+          1. Nome e Ender 1 E d er
 
-    INDONÉSIA – MOÇAMBIQUE
+        TH
+          eço do Exportador
 
-    ACORDO COMERCIAL PREFERENCIAL
+        TH{rowspan 3|colspan 3}
+          CERTIFICADO NO. INDONÉSIA – MOCAMBIQUE ACORDO COMERCIAL PREFERENCIAL CERTIFICADO DE ORIGEM (Declaração e Certificado Combinados) Formulário IM Emitido em (Pais) Ver Notas no Verso
 
-    2. Nome e Endereço do Consignatário CERTIFICADO DE ORIGEM
+      TR
+        TH
+          2. Nome e Ender n de
 
-    (Declaração e Certificado Combinados)
+        TH
+          eço do Consignatário
 
-    Formulário IM
+      TR
+        TH
+          3. Nome e Ender N n e E n r
 
-    3. Nome e Endereço do Produtor Emitido em _
+        TH
+          eço do Produtor
 
-    (Pais)
+      TR
+        TC
+          4. Meio de Trans Data de Partida Navio / Voo No. Porto de Carregar Porto de Descarre
 
-    Ver Notas no Verso
+        TC
+          porte e a rota (caso conheça) nento gamento
 
-    4. Meio de Transporte e a rota (caso conheça) 5. Apenas Para Uso Oficial
+        TC{colspan 3}
+          5. Apenas Para Uso Oficial Tratamento Preferencial Concedido sob IM-PTA Tratamento Preferencial Não Concedido (Indique as Reazões) Assinatura do Signatário Autorizado do País de Importação
 
-    Data de Partida |Tratamento Preferencial Concedido sob IM-PTA
+      TR
+        TC
+          6. Número do Item
 
-    Navio / Voo No. Tratamento Preferencial Não Concedido (Indique as Reazões)
+        TC{colspan 2}
+          7. Marcas e números nas embalagens; Número e tipo de embalalagens; descrição dos bens; Código HS da Parte importadora em seis dígitos
 
-    Porto de Carregamento
+        TC
+          8. Critério de Origem
 
-    Porto de Descarregamento Assinatura do Signatáro Autorizado do Pals de Importação
+        TC
+          9. Peso Bruto, 10. Número e data das Quantidade e facturas valor FOB (caso use critério QVC)
 
-    6. Número do 7. Marcas e números nas 8. Critério 9. Peso Bruto, 10. Número e data das
+      TR
+        TC{colspan 3}
+          l
 
-    Item embalagens; Número e tipo de de Quantidade e facturas
+        TC
+        TC
+          I
 
-    embalalagens; descrição dos bens; Origem valor FOB
-
-    Código HS da Parte importadora (caso use
-
-    em seis dígitos critério QVC)
 
     11. Declaração do Exportador 12. Certificação
 
@@ -7033,35 +8706,35 @@ ATTACHMENT Lampiran III
 
     qualificam-se para tratamento preferencial, da maneira mostrada na tabela a seguir:
 
-    Circunstâncias de produção ou fabricação no primeiro pais Inserir na Tabela 8
+    TABLE
+      TR
+        TC
+          Circunstâncias de produção ou fabricação no primeiro pais mencionado na Tabela 11deste formuiário
 
-    mencionado na Tabela 11deste formulário
+        TC
+          Inserir na Tabela 8
 
-    (a) Bens obtidos ou produzidos na totalidade no pais de exportação, “WO"
+      TR
+        TC
+          (a) Bens obtidos ou produzidos na totalidade no pais de exportação, satisfazendo a Regra 3
 
-    satisfazendo a Regra 3
+        TC
+          “WO"
 
-    (b) Bens trabalhados, mas não totalmente, obtidos ou produzidos na A percentagem actual do QVC, por
+      TR
+        TC
+          (b) Bens trabalhados, mas não totalmente, obtidos ou produzidos na Parte exportadora que satisfazem o parágrafo 1 da Regra 4
 
-    Parte exportadora que satisfazem o parágrafo 1 da Regra 4 exempio "45%”
+        TC
+          A percentagem actual do QVC, por exempio "45%”
 
-    (c) Bens que satisfazem o parágrafo 2 da Regra 4 (Regras
+      TR
+        TC
+          (c) Bens que satisfazem o parágrafo 2 da Regra 4 (Regras Específicas do Produto) • Mudança na Classificação Trarifária • Conteúdo do Valor de Qualificação • Fabricação ou Processamento Especifico • Critérios de Combinação
 
-    Específicas do Produto) "PSR (A regra actual do CTC, por
+        TC
+          "PSR (A regra actual do CTC, por exemplo “CC” ou "CTH" ou "CTSH")" "PSR (A percentagem actual do QVC, por exemplo "45%*)” *PSR (SP)" "PSR (O citério actual de combinação, por exemplo “CTSH + 35%")"
 
-    • Mudança na Classificação Trarifária exemplo “CC" ou “CTH" ou "CTSH")"
-
-    "PSR (A percentagem actual do QVC,
-
-    • Conteúdo do Valor de Qualificação por exemplo "45%*)”
-
-    \*PSR (SP)"
-
-    "PSR (O citério actual de combinação,
-
-    • Fabricação ou Processamento Específico por exemplo “CTSH + 35%")”
-
-    • Critérios de Combinação
 
     Tabela 9: O peso bruto em quilos deve ser mostrado aqui. Outras unidades de medida, tais como o volume ou número de
 
@@ -8245,29 +9918,39 @@ ATTACHMENT Lampiran III
 
     Indonesia
 
-    No HS Code Description of Goods MFN IM-PTA
+    TABLE
+      TR
+        TC
+          No
 
-    236 5205.46.00 - - Measuring per single yarn less than 125 decitex but 8% 0%
+        TC
+          HS Code
 
-    not less than 106.38 decitex (exceeding 80 metric
+        TC
+          Description of Goods
 
-    number but not exceeding 94 metric number per single
+        TC
+          MEN
 
-    yarn)
+        TC
+          IM-PTA
 
-    237 5207.10.00 - Containing 85 % or more by weight of cotton 8% 6%
+      TR
+        TC
+          236 237 238 239 240 241 242
 
-    238 5207.90.00 - Other 8% 6%
+        TC
+          5205.46.00 5207.10.00 5207.90.00 7601.10.00 7604.10.10 7604.21.20 7605.29.90
 
-    239 7601.10.00 - Aluminium, not alloyed 0% 0%
+        TC
+          - - Measuring per single yarn less than 125 decitex but not less than 106.38 decitex (exceeding 80 metric number but not exceeding 94 metric number per single yarn) - Containing 85 % or more by weight of cotton - Other - Aluminium, not alloyed - - Bars and rods - - - Aluminium spacers (hollow profiles with one side having light perforations along its whole length) - - - Other
 
-    240 7604.10.10 - - Bars and rods 5% 3%
+        TC
+          8% 8% 8% 0% 5% م 5% 10%
 
-    241 7604.21.20 - - - Aluminium spacers (hollow profiles with one side 5% 0%
+        TC
+          0% 6% 6% 0% 3% 0%
 
-    having light perforations along its whole length)
-
-    242 7605.29.90 - - - Other 10% 7%
 
     Annex Il
 
