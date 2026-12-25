@@ -30,18 +30,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_119_2022_2022-09-27.txt
   pasal_count: 64
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b09c2e15e265e0352f0f94e1badedb3ce4110a97ac56add56c9ab085e7179784
+  extra_pdf_sha256:
+  - 2c2426a7703da0804f4615d4334a89ee94591f3cefb5bcbd14f73787372000fd
+  - c61d816b96fd3a7bc9e2af6652a02b14b964a8a3e3ad108f4d1a05552d2ddc45
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 1
+  ocr_fixed: 2
   ocr_unknown: 106
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0077
+    ocr_unknown_rate: 0.0046
 tanggal_pengundangan: '2022-09-27'
 tanggal_berlaku: '2022-09-27'
 lembaran_negara: 'LN 2024 (192) : 72 hlm.; jdih.setneg.go.id'
@@ -193,4 +196,3 @@ bpk:
       reason: map sheets
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

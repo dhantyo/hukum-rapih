@@ -34,9 +34,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_36_2021_2021-05-11.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f8e404df9a7d7a233b4c43b3202150457f4d167d1c76e9fff028214c3f01bae3
+  extra_pdf_sha256:
+  - d5889bce4cfd407157addd3703321949c719bcdca4592d036b93e00eae0794fb
+  - 77d98945e8fca6ff038decd576a7733680ed5a69e27095f9a458b056ae47e58f
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -45,7 +48,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0076
+    ocr_unknown_rate: 0.0015
 tanggal_pengundangan: '2021-05-11'
 tanggal_berlaku: '2021-05-11'
 lembaran_negara: 'LN.2021/No.115, jdih.setneg.go.id : 4 hlm.'
@@ -87,4 +90,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

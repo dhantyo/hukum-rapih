@@ -29,18 +29,29 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_104_2021_2021-11-29.txt
   pasal_count: 14
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9a7020e262a3f0bb867532227144cfdd0d9c6f05a939eba9816cbd5727468ed3
+  extra_pdf_sha256:
+  - 299395de8748f4e4f6c7c927060ff3b1ade4de0a04426096c4aa9ccd9902022b
+  - 5e4ab69abd9982d1550b26f0443a6f8345f56e0b383c311b7cf7e0b8507ca3ef
+  - d35ac89d2442a3df2972f0fe9b40c38196de91e9741d62f15077ed0438e68b9b
+  - 55a42816c8b92f541f05c3c9c9e18f7638d4b02701eccdce73cee0d076896819
+  - f7e8fc83f53c1a47e4f38a5abca102c12805f870dd4d82ee4b2b532a40256db3
+  - 2fbb8e6a256a8567ef16f39c1a5909ce7aae9db24f92a6601efbb2bf54b636b6
+  - fa93347d4861dc332c42073c64901aa0b761f663d6969a80a10325826e28a84a
+  - 259b15fa60d0c8c46741ec0c071ba430e929cec64f7e6798827677702fb6a210
+  - 399a3f850ee8f26c569280f63b847e83bd72888a39512f55f41f3b3501c99d66
+  - c933c0a6f620ed0daf3a60c21e68abac2eaee32d6a2ad0a098e59834699492cc
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 7722
   ocr_unknown: 7
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0036
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2021-11-29'
 tanggal_berlaku: '2021-11-29'
 lembaran_negara: 'LN.2021/No.260, jdih.setneg.go.id : 11 hlm.'
@@ -160,4 +171,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

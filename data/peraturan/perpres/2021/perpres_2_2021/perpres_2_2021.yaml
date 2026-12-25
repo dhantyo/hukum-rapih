@@ -32,9 +32,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_2_2021_2021-01-04.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 71ed3ee90add38ff536b3944f91599c02675f5d2af16ccabd23db41ee1b17fcf
+  extra_pdf_sha256:
+  - 5d60a7569027dda8c3d67464d3ec162a97f2d2560e7c04e573871623fecc5a8d
+  - be6b341fd709e88d1e8ea4f7904b58e3cb3a8f06571a9e8b85da47fb5d27cf22
   ocr: true
   ocr_engine: indra
   ocr_fixed: 1
@@ -43,7 +46,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0318
+    ocr_unknown_rate: 0.0042
 tanggal_pengundangan: '2021-01-05'
 tanggal_berlaku: '2021-01-05'
 lembaran_negara: 'LN.2021/No.3, jdih.setkab.go.id : 4 hlm.'
@@ -84,4 +87,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

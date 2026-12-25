@@ -38,18 +38,25 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_74_2020_2020-07-02.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 26555771179574bd2d8f4bd7e5cff9356dcaf9259d2d674cd3a084f0f2beba39
+  extra_pdf_sha256:
+  - 9b40031cbb7fa4e8a8e9d110aac2459a11f606ce33b350ae46ab25a9a20d790e
+  - 581089f5b11fcf65e67b3af9474a7c827dbc76d26162fbb36c7a55f17769b24a
+  - c94668187c2773dab70c17ccfe0d3ec8552c15240687bd30895b266a08db297d
+  - c6244c52319ad5d3ad53ae1d4618139f6333ad8382e611b7588b5ab8e5e97b79
+  - 2db270bb050399883ef96f1a876eebd4687ec790238161cd44cf9deac6530f7f
+  - 0cf75e2590999080360d06403f7946248544b1246fcaae2b0d6dd96f362989c3
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 1
+  ocr_fixed: 11
   ocr_unknown: 6
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0094
+    ocr_unknown_rate: 0.0002
 tanggal_pengundangan: '2020-07-03'
 tanggal_berlaku: '2020-07-03'
 lembaran_negara: 'LN.2020/NO.160, JDIH.SETKAB.GO.ID : 4 HLM'
@@ -127,4 +134,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

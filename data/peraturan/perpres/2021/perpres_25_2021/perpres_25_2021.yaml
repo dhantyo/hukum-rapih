@@ -29,18 +29,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_25_2021_2021-04-06.txt
   pasal_count: 14
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1262943527b9c6c32bef0c0a4a5edb083d3bf56b130860e259bd959201db4162
+  extra_pdf_sha256:
+  - 9b1a5816f360db917d4de9e429c7446541c22595405fc43063cda46647e91a95
+  - a65a2ede789197516bbea3ed474a00745ecc409969c8e03b7985b8326f125ac4
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 2
   ocr_unknown: 3
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.003
+    ocr_unknown_rate: 0.0002
 tanggal_pengundangan: '2021-04-07'
 tanggal_berlaku: '2021-04-07'
 lembaran_negara: 'LN.2021/No.96, jdih.setkab.go.id : 7 hlm.'
@@ -81,4 +84,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

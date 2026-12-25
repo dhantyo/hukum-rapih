@@ -34,18 +34,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_90_2021_2021-10-06.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a354d02d77fa5a71c40b1a59f7dc8f44bcbc100ebf9f4194111d7766b160b223
+  extra_pdf_sha256:
+  - dbeaef0ec05a4c61e41f541c3e7f18fc51788835ed6d67e2e22cba8aebd922f6
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 35
   ocr_unknown: 10
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0196
+    ocr_unknown_rate: 0.0002
 tanggal_pengundangan: '2021-10-06'
 tanggal_berlaku: '2021-10-06'
 lembaran_negara: 'LN.2021/No.229, jdih.setneg.go.id : 4 hlm.'
@@ -79,4 +81,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

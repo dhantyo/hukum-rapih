@@ -31,9 +31,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_37_2021_2021-05-11.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: aa76a6ad9089c432bd0e2446895c77a171396fe34d0c4b97378f65a0afb00198
+  extra_pdf_sha256:
+  - 330bdf4b36474fac6eb1c4c647c8e27edd75addff7a5fec25fd6c773e026e06a
+  - 02e39e5aaffe7f91cccf08b3114a8f9000697e48caeb411dfdf5a8cd9cf80dce
   ocr: true
   ocr_engine: indra
   ocr_fixed: 1
@@ -42,7 +45,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0119
+    ocr_unknown_rate: 0.0006
 tanggal_pengundangan: '2021-05-11'
 tanggal_berlaku: '2021-05-11'
 lembaran_negara: 'LN.2021/No.116, jdih.setneg.go.id : 4 hlm.'
@@ -84,4 +87,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

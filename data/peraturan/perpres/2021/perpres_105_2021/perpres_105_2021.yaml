@@ -29,20 +29,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_105_2021_2021-12-10.txt
   pasal_count: 10
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fbcea82a9556e09770efde6b589b10141332f4e372051d009455fc03af4993e9
+  extra_pdf_sha256:
+  - 72b616459dca6acd4485ad329f23b5a3f06ebb74cdef864367c13d9f8c0a0dba
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 1
+  ocr_fixed: 8
   ocr_unknown: 45
   checks:
     version: 3
-    failed:
-    - name: ocr_unknown
-      detail: 0.0503 > 0.05
+    failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0503
+    ocr_unknown_rate: 0.0004
 tanggal_pengundangan: '2021-12-10'
 tanggal_berlaku: '2021-12-10'
 lembaran_negara: 'LN.2021/No.264, jdih.setneg.go.id : 6 hlm.'
@@ -74,4 +74,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

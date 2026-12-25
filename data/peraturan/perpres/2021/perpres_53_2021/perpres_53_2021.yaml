@@ -29,9 +29,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_53_2021_2021-06-08.txt
   pasal_count: 11
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e86c11810206a18dd31f366e085ba4cbbe53470d63074e1eb33a38f1b6115752
+  extra_pdf_sha256:
+  - f5adf4e8bdd85344eb2c8033fbccecc4eff034b4e7326ee28c501fe454d804cb
+  - 5b1f9c5338e6ea6fe7c6b7e59df7c15768a125926300132299f66894cae23d2d
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -40,7 +43,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0242
+    ocr_unknown_rate: 0.0031
 tanggal_pengundangan: '2021-06-08'
 tanggal_berlaku: '2021-06-08'
 lembaran_negara: 'LN.2021/No.135, jdih.setkab.go.id : 6 hlm.'
@@ -95,4 +98,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

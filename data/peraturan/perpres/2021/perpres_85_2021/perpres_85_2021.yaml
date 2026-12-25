@@ -29,18 +29,22 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_85_2021_2021-09-09.txt
   pasal_count: 7
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4f13c23279a9109f0d0788ca9692cf941b6c16f25af81c697b98b7a86be29c04
+  extra_pdf_sha256:
+  - 39b4d69474188816b29cdd218ec887f0195584dc738c0d0de680b784a46b8817
+  - 0c5346a00ca8889026d90ff996257cff15a24781efa2e5154f850189b6dc4efe
+  - 952b0c4d50aa0fef855136e5e2a950c074ae1352a9e7e9cda245f3e5f6c7b6d1
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 3358
   ocr_unknown: 5
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.004
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2021-09-09'
 tanggal_berlaku: '2021-09-09'
 lembaran_negara: 'LN.2021/No.211, jdih.setneg.go.id : 7 hlm.'
@@ -96,4 +100,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

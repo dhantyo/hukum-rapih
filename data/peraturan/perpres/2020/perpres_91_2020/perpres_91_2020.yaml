@@ -35,18 +35,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_91_2020_2020-09-14.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fae50d7b3bcda80c69d868f67e4fef08b48ff203a0a9f1f09f68e4215bf9456d
+  extra_pdf_sha256:
+  - d36f0d3740eeaddf222ddea65e290ed5c6929d226e5663a485d5461ffad34275
+  - bec24cb82305777e367a47450c5a0d8147d654f3673ba24da9bfa1c0d7e47740
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 2
   ocr_unknown: 4
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0073
+    ocr_unknown_rate: 0.0003
 tanggal_pengundangan: '2020-09-17'
 tanggal_berlaku: '2020-09-17'
 lembaran_negara: 'LN.2020/No.208, jdih.setkab.go.id : 3 hlm'
@@ -88,4 +91,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

@@ -31,9 +31,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_112_2021_2021-12-17.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3a64b244dd206838b67b722268288d9d8e85058c1e26f8b4c511d18162047692
+  extra_pdf_sha256:
+  - aeb5fddeccbe1bf916a735403eed64bf537f7ccadba304ca0227aa141c0c90fe
+  - d5bf8f7cc21e5eef1466a5feb53a0a98354942f287f8da348b7c07a2717b2b26
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -41,8 +44,8 @@ versions:
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9939
-    ocr_unknown_rate: 0.0057
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0007
 tanggal_pengundangan: '2021-12-17'
 tanggal_berlaku: '2021-12-17'
 lembaran_negara: 'LN.2021/No.274, jdih.setneg.go.id : 4 hlm.'
@@ -84,4 +87,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

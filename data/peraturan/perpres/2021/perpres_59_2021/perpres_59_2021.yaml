@@ -37,9 +37,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_59_2021_2021-06-16.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 114418e06be9b0de97986db6e9beaf3a7adc777c430ac5c61d865ea4edbb480a
+  extra_pdf_sha256:
+  - 87d09845228b59da59bf51159e97684a958996d251093e6fa2ae9267bbe5c2d3
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -48,7 +50,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0047
+    ocr_unknown_rate: 0.0013
 tanggal_pengundangan: '2021-06-16'
 tanggal_berlaku: '2021-06-16'
 lembaran_negara: 'LN.2021/No.140, jdih.setneg.go.id : 4 hlm.'
@@ -81,4 +83,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

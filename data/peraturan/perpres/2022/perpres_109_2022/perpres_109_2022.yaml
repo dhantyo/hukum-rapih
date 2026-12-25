@@ -38,9 +38,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_109_2022_2022-09-05.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c1bc66c802f4254da10eac862ae6627a64c16e85945da6118ca92d47940adb17
+  extra_pdf_sha256:
+  - 15d0781979e5a0fd7aac0444679fd6b69df555cece28117a711d8900f9d109b3
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -49,7 +51,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0065
+    ocr_unknown_rate: 0.0014
 tanggal_pengundangan: '2022-09-05'
 tanggal_berlaku: '2022-09-05'
 lembaran_negara: 'LN.2022/No.175, jdih.setneg.go.id: 5 hlm.'
@@ -91,4 +93,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

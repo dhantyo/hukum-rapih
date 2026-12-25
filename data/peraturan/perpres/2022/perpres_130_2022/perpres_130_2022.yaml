@@ -29,18 +29,24 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_130_2022_2022-11-30.txt
   pasal_count: 13
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ddd12102e65e839ab072c256d8c4c32b439466a220c101f580b9dc545f721d46
+  extra_pdf_sha256:
+  - e197ca2c21c4eea9e79e2d051338b65563ae5553e257a06b6675a529376b448d
+  - 322f7a6235e11140c413f2f88c6a3a636ebe9ed4ddeb8669c5efdb1f9515a23a
+  - f8350ed6b333727ef15d46e7979e084e8ff92cad07add4e103d98a2cc180a5aa
+  - 30b972f4b70304bc58fa41b743df3867705bce165bf8221463c9c04b87f1f89e
+  - 9c4b1be85c4f669f47e0b409b1c0ce697e6b1d209cc6f7b3db4d036eb4d7a097
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 419
   ocr_unknown: 9
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0045
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2022-11-30'
 tanggal_berlaku: '2022-11-30'
 lembaran_negara: 'LN.2022/No.215, jdih.setneg.go.id: 11 hlm.'
@@ -115,4 +121,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

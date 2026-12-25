@@ -31,9 +31,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_84_2020_2020-07-24.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: abfb22e89def7fed1bdc13138dd73c21919b3b821c4ce63baf2bfda53d09f37e
+  extra_pdf_sha256:
+  - 825fcfb039eed01c87f1b9d7dc554b9bc2a641d8aa21cc175659961a467c035b
+  - 9946a1504e8283bb7c5fb14abda1899878f7357f8b5c69a6cd9950cc55fe5a4e
   ocr: true
   ocr_engine: indra
   ocr_fixed: 1
@@ -42,7 +45,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0085
+    ocr_unknown_rate: 0.0027
 tanggal_pengundangan: '2020-07-27'
 tanggal_berlaku: '2020-07-27'
 lembaran_negara: 'LN.2020/NO.184, jdih.setneg.go.id : 4 hlm.'
@@ -84,4 +87,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

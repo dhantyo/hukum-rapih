@@ -33,9 +33,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_88_2020_2020-09-10.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 45a0019e52e020e1b2b9d886d8256ef6d76d1ddbc0dc9be9e9d32dc5548aab8a
+  extra_pdf_sha256:
+  - 2a11d292d67d9563bb5d9aded6b099ac4cc13d842d1cf03cfdfefbd05d4d86c5
+  - 558e82f63ba58e80ab250317fddc97a124a6b9e9094dbd19fd29e9d92cf9b93c
   ocr: true
   ocr_engine: indra
   ocr_fixed: 1
@@ -44,7 +47,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0082
+    ocr_unknown_rate: 0.0002
 tanggal_pengundangan: '2020-09-11'
 tanggal_berlaku: '2020-09-11'
 lembaran_negara: 'LN.2020/No.205, jdih.setkab.go.id : 3 hlm'
@@ -86,4 +89,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

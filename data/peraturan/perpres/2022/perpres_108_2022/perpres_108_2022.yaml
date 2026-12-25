@@ -29,18 +29,22 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_108_2022_2022-08-31.txt
   pasal_count: 9
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 59e8a8d1d1af112e0723d5ba40d9709a8820c3b5e3fa4dfb17e71793d7ed8dd6
+  extra_pdf_sha256:
+  - 4110022bcfc66f1c3852cb73e55bed2a92df3b93a26fc3cc2c993e431ccc1926
+  - d86a1fcfbe8ee255ddfce6a8cda03d82e16b7566ce04ef7c2e5d7ce0c7064614
+  - f31f7d2f4e31d03a36d88d1c9d11ff1f26f39b68f37cc5b563e0822a6f577bca
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 34
   ocr_unknown: 4
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0034
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2022-08-31'
 tanggal_berlaku: '2022-08-31'
 lembaran_negara: 'LN.2022/No.174, jdih.setneg.go.id: 7 hlm.'
@@ -90,4 +94,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

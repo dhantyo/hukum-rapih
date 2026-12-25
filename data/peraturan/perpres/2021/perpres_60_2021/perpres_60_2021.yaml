@@ -29,18 +29,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_60_2021_2021-06-22.txt
   pasal_count: 21
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ccbf68ab55e008d9cb48be9d652b09a8f92efe054df5670cd7665d17fa2033fb
+  extra_pdf_sha256:
+  - 6806cb2c799e12144378270b7ab23049dd537ea6b82edfe76759bca3cc6ecbd6
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 18
   ocr_unknown: 8
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9985
-    ocr_unknown_rate: 0.0038
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0003
 tanggal_pengundangan: '2021-06-30'
 tanggal_berlaku: '2021-06-30'
 lembaran_negara: 'LN.2021/No.143, jdih.setkab.go.id : 14 hlm.'
@@ -74,4 +76,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

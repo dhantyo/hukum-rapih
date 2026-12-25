@@ -31,9 +31,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_80_2020_2020-07-20.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4bb225727b55d7f57f1b58629dc63c3c047fa35ae799edb07d1d4d7b7e7b2312
+  extra_pdf_sha256:
+  - 5c8b20050c06bbbde43e52fe7170a2ce9e01f670b14eccdcc86d39859224404f
+  - 7649ffb15f508e32e0639be4f2d9d6438d1bd5a436210a88371ae9802a3e650f
   ocr: true
   ocr_engine: indra
   ocr_fixed: 2
@@ -42,7 +45,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0091
+    ocr_unknown_rate: 0.0001
 tanggal_pengundangan: '2020-07-20'
 tanggal_berlaku: '2020-07-20'
 lembaran_negara: 'LN.2020/NO.176, jdih.setneg.go.id : 4 hlm.'
@@ -84,4 +87,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

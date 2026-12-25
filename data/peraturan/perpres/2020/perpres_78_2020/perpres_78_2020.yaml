@@ -37,9 +37,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_78_2020_2020-07-16.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 870acbfadc5ebfa8e9058b13ed990fc6aeeeb86913549c5c685efd1ffe0e4028
+  extra_pdf_sha256:
+  - a36b187d024256086dfbc5f7c113338becd78ae40f3bb45d52f521f0d39d8f51
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -48,7 +50,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0046
+    ocr_unknown_rate: 0.0005
 tanggal_pengundangan: '2020-07-20'
 tanggal_berlaku: '2020-07-20'
 lembaran_negara: 'LN.2020/NO.173, jdih.setkab.go.id : 4 hlm.'
@@ -81,4 +83,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)
