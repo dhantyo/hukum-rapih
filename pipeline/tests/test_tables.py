@@ -181,3 +181,40 @@ def test_a_page_number_inside_a_tables_frame_is_not_a_row(monkeypatch):
         [table] = read_tables(page, ["- 2 -", "1. Kurikulum a. Penetapan", "b. Pengelolaan"])
 
     assert table.rows == [["1.", "Kurikulum", "a. Penetapan\nb. Pengelolaan"]]
+
+
+def test_a_heading_over_two_columns_keeps_them_apart(monkeypatch):         # 2026-12-25: PP 34/2015
+    def cells(*boxes):
+        return SimpleNamespace(cells=list(boxes))
+
+    found = SimpleNamespace(bbox=(40, 10, 360, 130), rows=[
+        cells((40, 10, 80, 70), (80, 10, 360, 40), None), cells(None, (80, 40, 220, 70), (220, 40, 360, 70)),
+        cells((40, 70, 80, 130), (80, 70, 220, 130), (220, 70, 360, 130))])
+    doc = pymupdf.open()
+    page = doc.new_page(width=400, height=300)
+    for x, y, text in [(45, 25, "NO"), (90, 25, "PENSIUN POKOK"), (90, 55, "LAMA"), (230, 55, "BARU"),
+                       (45, 95, "1"), (90, 95, "351.240"), (230, 95, "381.120")]:
+        page.insert_text((x, y), text, fontsize=9)
+    monkeypatch.setattr(type(page), "find_tables", lambda self, **_: SimpleNamespace(tables=[found]))
+
+    [table] = read_tables(page, ["NO PENSIUN POKOK", "LAMA BARU", "1 351.240 381.120"])
+
+    assert table.header == 2
+    assert table.rows == [["NO", "PENSIUN POKOK", ""], ["", "LAMA", "BARU"], ["1", "351.240", "381.120"]]
+    _, law = _lampiran(MARK + json.dumps({"header": 2, "rows": table.rows, "spans": [s.model_dump() for s in table.spans]}))
+    shown = _first(read_lampiran(to_akn_tree(to_bluebell(law), "/akn/id/act/pp/2015/34"))[0].nodes, "table")
+    assert [[(c["tag"], c.get("rowspan"), c.get("colspan")) for c in row["children"]] for row in shown["children"][:2]] == [
+        [("th", 2, None), ("th", None, 2)], [("th", None, None), ("th", None, None)]]
+
+
+def test_the_spans_of_a_later_page_move_down_with_its_rows():
+    head = [["NO", "POKOK", ""], ["", "LAMA", "BARU"]]
+    spans = [{"row": 0, "col": 0, "rows": 2, "cols": 1}, {"row": 0, "col": 1, "rows": 1, "cols": 2}]
+    group = {"row": 2, "col": 0, "rows": 1, "cols": 3}
+    lines = [MARK + json.dumps({"header": 2, "rows": [*head, *rows], "spans": more}) for rows, more in
+             [([["1", "2", "3"]], spans), ([["GOLONGAN II", "", ""], ["2", "5", "6"]], [*spans, group])]]
+
+    blocks, _ = _lampiran(*lines)
+
+    assert json.loads(blocks[0].text) == {"header": 2, "spans": [*spans, {**group, "row": 3}],
+                                          "rows": [*head, ["1", "2", "3"], ["GOLONGAN II", "", ""], ["2", "5", "6"]]}

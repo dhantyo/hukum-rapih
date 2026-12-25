@@ -1,0 +1,36 @@
+# 0085 A table of a scanned page is kept only when two readings of it agree
+
+Date: 2026-12-25 · Decided by the operator (rebuild the tables, with a safety check); change by Claude
+
+Most annexes of PP and Perpres are scans, and many are tables: salaries, budgets, tariffs. As lines
+their columns run together ("4. Jepang b. Ngurah Rai, Bali" in Perpres 69/2015). Builds on rule S44
+(`docs/parser-rules.md`) and the text store ([0033](0033-text-store.md)).
+
+## What
+
+- **The rulings give the cells** (`pdf/scan_tables.py`): long strokes, and dotted lines, are found in
+  the page's picture with OpenCV. The boxes they close in must fill a grid once each, else there is no
+  table. A heading over several columns keeps its span (`tables.Span`).
+- **Each cell is read apart from the others.** The cells are laid on a white sheet with space between
+  them and read by Indra, so no line of print crosses a border. A lone digit or dash the OCR misses is
+  looked at again.
+- **The page's stored text is the second reading.** The table is kept only when its numbers of two
+  digits or more are those of the stored lines it stands for, no more and no fewer, and it holds
+  `WORDS_AGREE` of their words. The page keeps its lines when they differ, when a cell with print
+  cannot be read, or when several printed rows stay run together in one.
+- `read_tables` holds the tables of PDFs with a text layer to the same check, and leaves a page printed
+  sideways as lines.
+- `lampiran-tables.yml` reads the files; a law takes its tables at its next reparse.
+
+## Why
+
+A budget with a digit lost is worse than lines a reader can see are jumbled: a first try read
+"2.998.606.225" as "2.998.606.22". Two readings of one picture seldom make the same mistake in the same
+number. The check costs tables: of 112 sampled scans with ruled tables it keeps 78.
+
+## What it costs
+
+- Both readings are Indra's, so a digit it always misreads passes. Numbers of one digit are not
+  compared, as the OCR of a whole page often misses them.
+- Tables without rulings, and those with a cell shaded to mean something (a timeline), stay lines.
+- A law can show some pages of a long table as a table and others as lines.
