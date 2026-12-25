@@ -228,6 +228,28 @@ relationships:
       - '32'
       - '33'
       - '36'
+  - id: uu_6_2017
+    at: Pasal 25
+    changes:
+      diubah:
+      - '1'
+      - '5'
+      - '6'
+      - '13'
+      - '14'
+      - '19'
+      - '28'
+      - '34'
+      - '35'
+      - '38'
+      disisipkan:
+      - 6A
+      dihapus:
+      - '36'
+      - '37'
+      - '39'
+      - '40'
+      - '41'
   - id: uu_31_2004
     at: Pasal 27
     changes:
@@ -563,6 +585,28 @@ relationships:
       dihapus:
       - '10'
       - '18'
+  - id: uu_3_2014
+    at: Pasal 44
+    changes:
+      diubah:
+      - '15'
+      - '50'
+      - '53'
+      - '57'
+      - '59'
+      - '84'
+      - '101'
+      - '104'
+      - '105'
+      - '106'
+      - '108'
+      - '115'
+      - '117'
+      disisipkan:
+      - 48A
+      - 105A
+      dihapus:
+      - '102'
   - id: uu_7_2014
     at: Pasal 46
     changes:
@@ -1024,6 +1068,20 @@ relationships:
       - '20'
       - '21'
       - '22'
+  - id: uu_35_2009
+    at: Pasal 63
+    changes:
+      diubah:
+      - '11'
+      - '15'
+      - '16'
+      - '18'
+      - '19'
+      - '22'
+      - '24'
+      - '26'
+      - '36'
+      - '39'
   - id: uu_18_2012
     at: Pasal 64
     changes:
@@ -2446,6 +2504,14 @@ relations:
   confidence: clean
 - mod: textualMod
   type: substitution
+  target: uu_6_2017
+  citation: Undang-Undang Nomor 6 Tahun 2017
+  at: Pasal 25
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: substitution
   target: uu_31_2004
   citation: Undang-Undang Nomor 31 Tahun 2004
   at: Pasal 27
@@ -2558,6 +2624,14 @@ relations:
   confidence: clean
 - mod: textualMod
   type: substitution
+  target: uu_3_2014
+  citation: Undang-Undang Nomor 3 Tahun 2014
+  at: Pasal 44
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: substitution
   target: uu_7_2014
   citation: Undang-Undang Nomor 7 Tahun 2014
   at: Pasal 46
@@ -2665,6 +2739,14 @@ relations:
   target: uu_5_1997
   citation: Undang-Undang Nomor 5 Tahun 1997
   at: Pasal 62
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: substitution
+  target: uu_35_2009
+  citation: Undang-Undang Nomor 35 Tahun 2009
+  at: Pasal 63
   evidence:
   - body
   confidence: clean
@@ -2969,6 +3051,14 @@ relations:
   target: uu_30_2014
   citation: Undang-Undang Nomor 30 Tahun 2014
   at: Pasal 175
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: substitution
+  target: uu_23_2014
+  citation: Undang-Undang Nomor 23 Tahun 2014
+  at: Pasal 176
   evidence:
   - body
   confidence: clean

@@ -35,6 +35,10 @@ _IN = r"(?:yang\s+diatur\s+)?(?:di\s?)?dalam\s+"
 LEAD_IN = re.compile(r"\b(?:beberapa\s+(?:ketentuan|pasal)\s+" + _IN + r"|pengaturan\s+baru\s+" + _IN
                      + r"|(?:ketentuan|di\s?antara)\s+(?:dalam\s+)?(?:Pasal|ayat|huruf|angka|Penjelasan)"
                      r"[^.;:]{0,120}?\s(?:" + _IN + r")?)(?=" + CITE.pattern + ")", re.IGNORECASE)
+# A citation misprinted in a lead-in of UU 11/2020: "Beberapa ketentuan dalam Undang-Undang 6 Tahun 2017"
+# (Pasal 25, 44), "… dalam Undang Nomor 23 Tahun 2014" (176), "Beberapa ketentuan Undang-Undang" (63).
+MISCITED = re.compile(r"\b(beberapa\s+ketentuan)\s+(?:dalam\s+)?Undang(?:-Undang)?\s+(?:Nomor\s+)?"
+                      r"(?=\d+\s+Tahun\s+\d{4}\s+tentang\b)", re.IGNORECASE)
 # What the lead-in says is done, after the citation, its title, publication data and chain; its colon
 # may be missing before the list (UU 11/2020, UU 36/2009).
 CHANGED = re.compile(r"\b(?:diubah|dihapus|disisipkan)\b(?:(?!\s1\.\s)[^:]){0,120}(?::|(?=\s1\.\s))",
@@ -100,7 +104,7 @@ def _lead_ins(body: str) -> list[_LeadIn]:
 def blocks(bluebell: str) -> tuple[Block, ...]:
     """Each law the BODY's lead-ins name, in order, with the changes to it; of two lead-ins for the
     same law the first counts."""
-    body = flatten(bluebell, ("BODY",))
+    body = MISCITED.sub(r"\1 dalam Undang-Undang Nomor ", flatten(bluebell, ("BODY",)))
     lead_ins = _lead_ins(body)
     out: dict[str, Block] = {}
     for lead, following in zip(lead_ins, [*lead_ins[1:], None]):
@@ -186,11 +190,11 @@ def amends(stated: list[dict], bluebell: str) -> list[dict]:
 
 def opens(bluebell: str, pasal: str, cite: str) -> bool:
     """Whether the first heading "Pasal ``pasal``" of the stored text is the one that opens this
-    law's changes to the law cited as ``cite`` ("Nomor 40 Tahun 2007"): the parser runs some of these
+    law's changes to the law cited as ``cite`` ("40 Tahun 2007"): the parser runs some of these
     headings into the text before them, and the amended law's own "Pasal 109" is quoted elsewhere."""
     lines = [line.strip() for line in bluebell.splitlines()]
     first = next((i for i, line in enumerate(lines) if line.startswith(f"ART {pasal} -")), None)
-    return first is not None and cite in " ".join(lines[first:first + HEADING_LINES])
+    return first is not None and f" {cite}" in " ".join(lines[first:first + HEADING_LINES])
 
 
 def relations(source: dict, bluebell: str, records: dict[str, dict]) -> list[dict]:

@@ -19,6 +19,8 @@ of [0083](0083-say-when-an-omnibus-change-is-not-in-the-text.md).
   (`pipeline/scripts/compare_omnibus.py`). For the first three, 92 changed pasal: 5 words or letters
   differ, each a slip of the OCR, and every pasal has the same lines. 61 more followed on 2026-12-25,
   each with the same pasal and lines in both copies; the script says what keeps the other 11 out.
+  It also looks for a change that was not recognised at all: UU 11/2020 misprints four citations
+  ("Undang-Undang 6 Tahun 2017"), so it changes 76 laws, not the 72 of decision 0083.
 - **UU 11/2020 and Perppu 2/2022 are two versions**, 2 November 2020 and 30 December 2022. UU 6/2023
   enacts the Perppu and shares its version. This is how the lawmaker counts: UU 2/2025 calls itself the
   fourth change of UU 4/2009, after UU 3/2020, UU 11/2020 and the Perppu, so that text has no gap now.

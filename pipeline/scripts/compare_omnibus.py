@@ -10,6 +10,7 @@ One line per law: its changed pasal, the words that differ, and what stands in t
 - ``lines``: split into other ayat or points in the two copies
 - ``unread``: an instruction or a wording that was not read, in the Perppu or in UU 11/2020
 - ``not in the law``: a changed pasal the stored text of the law does not have
+- ``missed``: a pasal of UU 11/2020 that changes the law and was not recognised as one
 - ``also by``: another omnibus law changes it too, and has no second copy to compare
 
 --words lists the words that differ.
@@ -27,13 +28,15 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "src"))
 
 from hukum_rapih import omnibus
-from hukum_rapih.amendments import Instruction, NewPasal
+from hukum_rapih.amendments import Instruction, NewPasal, flatten
 from hukum_rapih.records import load_record
 from hukum_rapih.relations import _pasal_numbers
 
 DATA = HERE.parent.parent / "data" / "peraturan"
 PERPPU, REPLACED, ENACTING = "perppu_2_2022", "uu_11_2020", "uu_6_2023"
 OTHERS = ("uu_7_2021", "uu_4_2023", "uu_1_2026")
+# The publication data every lead-in ends its citation with, then what it does.
+CHANGES = re.compile(r"Republik\s+Indonesia\s+Nomor\s+\d+\)[^.;:()]{0,60}\b(?:diubah|disisipkan|dihapus)\b[^:.;]{0,150}:")
 WORD = re.compile(r"\w+|\(\w+\)")
 
 
@@ -61,6 +64,17 @@ def changed(found: list[Instruction]) -> dict[str, NewPasal]:
 def unread(found: list[Instruction]) -> list[str]:
     return [i.header[:60] for i in found if not i.pasal and i.affects_wording] + [
         num for num, p in changed(found).items() if p.kind != "dihapus" and not p.text]
+
+
+def missed(bluebell: str, target: str) -> list[str]:
+    """Where the text cites ``target`` with its publication data and changes it, unless its block was
+    found: the block is missing when a lead-in is misprinted."""
+    if any(block.target == target for block in omnibus.blocks(bluebell)):
+        return []
+    _, number, year = target.split("_")
+    body = flatten(bluebell)
+    return [body[at.start():at.start() + 60] for at in re.finditer(rf"\b{number}\s+Tahun\s+{year}\s+tentang\b", body)
+            if CHANGES.search(body, at.end(), at.end() + 400)]
 
 
 def differing_words(one: str, other: str) -> list[tuple[str, str]]:
@@ -97,6 +111,7 @@ def compare(target: str, texts: dict[str, str]) -> tuple[int, list[tuple[str, st
                   != [(line.num, line.indent) for line in other[num].lines]],
         "unread": unread(perppu) + unread(replaced),
         "not in the law": sorted(one.keys() - known_pasal(target) - new),
+        "missed": missed(texts[REPLACED], target),
         "also by": [law for law in OTHERS if target in {t[0] for t in omnibus.targets(texts[law])}],
     }
     return len(one), words, {name: found for name, found in obstacles.items() if found}

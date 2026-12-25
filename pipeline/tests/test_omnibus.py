@@ -2,6 +2,7 @@
 
 import json
 
+import pytest
 import yaml
 from recfactory import make_record, make_version
 
@@ -57,8 +58,8 @@ def test_one_lead_in_is_no_omnibus_law():
 
 
 def test_only_a_heading_that_opens_the_change_can_be_linked():
-    assert opens(TEXT, "17", "Nomor 26 Tahun 2007")
-    assert not opens(TEXT, "18", "Nomor 27 Tahun 2007")      # run into the point before it
+    assert opens(TEXT, "17", "26 Tahun 2007")
+    assert not opens(TEXT, "18", "27 Tahun 2007")      # run into the point before it
 
 
 CIPTA_KERJA = f"""BODY
@@ -106,6 +107,15 @@ def test_a_lead_in_without_its_colon_still_opens_the_list():              # UU 1
     text = CIPTA_KERJA.replace("diubah sebagai berikut:\n\n      POINT 1.", "diubah sebagai berikut\n\n      POINT 1.", 1)
     assert [(p.num, p.kind) for i in instructions(text, "uu_40_2007") for p in i.pasal] == [
         ("2", "dihapus"), ("41", "dihapus"), ("1A", "disisipkan")]
+
+
+@pytest.mark.parametrize("cited", [        # UU 11/2020, Pasal 25, 63 and 176
+    "Beberapa ketentuan dalam Undang-Undang 40 Tahun 2007", "Beberapa ketentuan Undang-Undang Nomor 40 Tahun 2007",
+    "Beberapa ketentuan dalam Undang Nomor 40 Tahun 2007"])
+def test_a_misprinted_citation_still_names_the_law(cited):
+    text = CIPTA_KERJA.replace("Beberapa ketentuan dalam Undang-Undang Nomor 40 Tahun 2007", cited)
+    assert [target for target, _, _ in targets(text)] == ["uu_4_2009", "uu_40_2007"]
+    assert opens(text, "40", "40 Tahun 2007")
 
 
 def test_a_repealing_pasal_after_a_block_is_not_part_of_it():              # Perppu 2/2022, Pasal 115 and 116
