@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_59_2024_2024-09-13.txt
   pasal_count: 21
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ef7e465b32fe77cc659649ef579d4f471089ab116f29fd49117e40ef81a0601e
   ocr: true
@@ -62,4 +62,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

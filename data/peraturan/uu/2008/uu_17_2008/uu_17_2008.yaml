@@ -30,16 +30,12 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_2008_2008-05-07.txt
   pasal_count: 355
-  parser_version: 21
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3ab4cc456dfe4d10e4dff1ec88e395f926719622127bde6e4b20cb63a3738c41
   checks:
-    version: 2
-    failed:
-    - name: missed_heading
-      detail: body 259
-    - name: page_furniture
-      detail: page-turn 1
+    version: 3
+    failed: []
     word_coverage: 1.0
 pdf_sha256: 712431a078fbf4bf473aec4a9a967fef5895a65f56ed48587daeee90ee7de03b
 tanggal_pengundangan: '2008-05-07'
@@ -552,4 +548,3 @@ relations:
   - body
   - menimbang
   confidence: clean
-recheck: lines opening with a Bluebell keyword (2026-12-25)

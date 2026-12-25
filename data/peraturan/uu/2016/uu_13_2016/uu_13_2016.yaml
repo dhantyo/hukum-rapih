@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_13_2016_2016-08-26.txt
   pasal_count: 173
-  parser_version: 21
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 909a68bb95c996cc45e46de9ecfdfc898340938b3987bc30fb2824757a0b9367
   ocr: true
@@ -38,11 +38,11 @@ versions:
   ocr_fixed: 3
   ocr_unknown: 79
   checks:
-    version: 2
+    version: 3
     failed:
     - name: missed_heading
       detail: body 1
-    word_coverage: 0.9988
+    word_coverage: 0.9999
     ocr_unknown_rate: 0.0036
 pdf_sha256: 909a68bb95c996cc45e46de9ecfdfc898340938b3987bc30fb2824757a0b9367
 tanggal_pengundangan: '2016-08-26'
@@ -419,4 +419,3 @@ relations:
   - body
   - menimbang
   confidence: clean
-recheck: lines opening with a Bluebell keyword (2026-12-25)
