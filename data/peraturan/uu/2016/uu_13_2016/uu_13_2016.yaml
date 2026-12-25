@@ -16,6 +16,9 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/26629/UU%20Nomor%2013%20Tah
 relationships:
   amends: []
   amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   - uu_65_2024
   revokes:
   - uu_14_2001
@@ -100,6 +103,37 @@ history:
     date: '2016-08-26'
     date_basis: tanggal_berlaku
     text: uu_13_2016_2016-08-26.txt
+  - id: uu_13_2016_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 6
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_13_2016_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 6
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
   - id: uu_13_2016_2024-10-28
     kind: gabungan
     date: '2024-10-28'
@@ -111,7 +145,7 @@ history:
       diubah: 35
       disisipkan: 8
       dihapus: 3
-    missing_before: 2
+    missing_before: 0
     unreadable: []
     not_applied:
     - by: uu_65_2024
@@ -127,8 +161,80 @@ history:
       instruction: 27
       header: 'Bagian Kedua Bab VI diubah, sehingga berbunyi sebagai berikut:'
       affects_wording: false
-    complete: false
+    complete: true
   changes:
+  - pasal: '3'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_13_2016_2020-11-02
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_13_2016_2020-11-02
+    wording: read
+  - pasal: '82'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_13_2016_2020-11-02
+    wording: read
+  - pasal: '122'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_13_2016_2020-11-02
+    wording: read
+  - pasal: '123'
+    type: diubah
+    by: uu_11_2020
+    instruction: 5
+    point: uu_13_2016_2020-11-02
+    wording: read
+  - pasal: '124'
+    type: diubah
+    by: uu_11_2020
+    instruction: 6
+    point: uu_13_2016_2020-11-02
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_13_2016_2022-12-30
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_13_2016_2022-12-30
+    wording: read
+  - pasal: '82'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_13_2016_2022-12-30
+    wording: read
+  - pasal: '122'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_13_2016_2022-12-30
+    wording: read
+  - pasal: '123'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_13_2016_2022-12-30
+    wording: read
+  - pasal: '124'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 6
+    point: uu_13_2016_2022-12-30
+    wording: read
   - pasal: '1'
     type: diubah
     by: uu_65_2024

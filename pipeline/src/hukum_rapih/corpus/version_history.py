@@ -9,10 +9,9 @@ from __future__ import annotations
 from functools import reduce
 from typing import Any
 
-from ..amendments import Line, merged_lines
-from .jstext import locale_key
+from ..amendments import Line, merged_lines, pasal_order
 from .laws import Amendment, Laws
-from .pasal import PASAL_NUMBER, collect_pasal
+from .pasal import collect_pasal
 from .reader_text import Document
 from .regulations import Regulation, cite_id
 from .versions import ruling_names
@@ -20,15 +19,6 @@ from .versions import ruling_names
 # a pasal in one version: its lines as [number, text, indent], "d" (deleted) or "u" (its new
 # wording is not readable)
 Slot = list[list] | str
-
-
-def _number_order(num: str) -> tuple[int, tuple]:
-    """The order of pasal numbers in the data: 27 before 27A before 28. Ties on the number
-    are broken as ``localeCompare`` does, like the website."""
-    match = PASAL_NUMBER.fullmatch(num)
-    if match is None:
-        raise ValueError(f"Pasal number {num!r} does not start with a digit")
-    return int(match[1]), locale_key(match[2])
 
 
 def _line(num: str | None, text: str, indent: int) -> list:
@@ -96,5 +86,5 @@ def compare_data(laws: Laws, base: Regulation, original: Document) -> dict[str, 
     return {
         "versions": versions,
         "pasal": [[num, [[k, states[k].get(num)] for k in [0, *changed_in[num]]]]
-                  for num in sorted(changed_in, key=_number_order)],
+                  for num in sorted(changed_in, key=pasal_order)],
     }

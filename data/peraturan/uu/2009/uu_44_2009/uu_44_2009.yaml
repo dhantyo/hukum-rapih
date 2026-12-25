@@ -15,7 +15,10 @@ source_url: https://peraturan.bpk.go.id/Details/38789/uu-no-44-tahun-2009
 source_pdf_url: https://peraturan.bpk.go.id/Download/28118/UU%20Nomor%2044%20Tahun%202009.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   revokes: []
   revoked_by:
   - uu_17_2023
@@ -116,3 +119,162 @@ uji_materi:
     dalam amar putusan ini pada angka 1.1 dan angka 1.2; 2. Memerintahkan pemuatan
     putusan ini dalam Berita Negara Republik Indonesia sebagaimana mestinya. 3. Menolak
     permohonan Pemohon untuk selain dan selebihnya;'
+history:
+  points:
+  - id: uu_44_2009_2009-10-28
+    kind: asli
+    date: '2009-10-28'
+    date_basis: tanggal_berlaku
+    text: uu_44_2009_2009-10-28.txt
+  - id: uu_44_2009_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 10
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_44_2009_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 10
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '17'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_44_2009_2020-11-02
+    wording: read
+  - pasal: '24'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_44_2009_2020-11-02
+    wording: read
+  - pasal: '25'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_44_2009_2020-11-02
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_44_2009_2020-11-02
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: uu_11_2020
+    instruction: 5
+    point: uu_44_2009_2020-11-02
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: uu_11_2020
+    instruction: 6
+    point: uu_44_2009_2020-11-02
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_11_2020
+    instruction: 7
+    point: uu_44_2009_2020-11-02
+    wording: read
+  - pasal: '40'
+    type: diubah
+    by: uu_11_2020
+    instruction: 8
+    point: uu_44_2009_2020-11-02
+    wording: read
+  - pasal: '54'
+    type: diubah
+    by: uu_11_2020
+    instruction: 9
+    point: uu_44_2009_2020-11-02
+    wording: read
+  - pasal: '62'
+    type: diubah
+    by: uu_11_2020
+    instruction: 10
+    point: uu_44_2009_2020-11-02
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_44_2009_2022-12-30
+    wording: read
+  - pasal: '24'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_44_2009_2022-12-30
+    wording: read
+  - pasal: '25'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_44_2009_2022-12-30
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_44_2009_2022-12-30
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_44_2009_2022-12-30
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 6
+    point: uu_44_2009_2022-12-30
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 7
+    point: uu_44_2009_2022-12-30
+    wording: read
+  - pasal: '40'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 8
+    point: uu_44_2009_2022-12-30
+    wording: read
+  - pasal: '54'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 9
+    point: uu_44_2009_2022-12-30
+    wording: read
+  - pasal: '62'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 10
+    point: uu_44_2009_2022-12-30
+    wording: read

@@ -19,7 +19,6 @@ from pathlib import Path
 from typing import NamedTuple
 
 from .amendments import (
-    NOT_HEADING,
     Instruction,
     changes_of,
     flatten,
@@ -36,11 +35,13 @@ _IN = r"(?:yang\s+diatur\s+)?(?:di\s?)?dalam\s+"
 LEAD_IN = re.compile(r"\b(?:beberapa\s+(?:ketentuan|pasal)\s+" + _IN + r"|pengaturan\s+baru\s+" + _IN
                      + r"|(?:ketentuan|di\s?antara)\s+(?:dalam\s+)?(?:Pasal|ayat|huruf|angka|Penjelasan)"
                      r"[^.;:]{0,120}?\s(?:" + _IN + r")?)(?=" + CITE.pattern + ")", re.IGNORECASE)
-# What the lead-in says is done, after the citation, its title, publication data and chain.
-CHANGED = re.compile(r"\b(?:diubah|dihapus|disisipkan)\b[^:]{0,120}:", re.IGNORECASE)
-# The laws whose changes are merged, each after its changed pasal were compared in two PDFs: Perppu
-# 2/2022 and the Lampiran of UU 6/2023, which prints it again (decision 0084).
-MERGED = frozenset({"uu_4_2009", "uu_13_2003", "uu_40_2007"})
+# What the lead-in says is done, after the citation, its title, publication data and chain; its colon
+# may be missing before the list (UU 11/2020, UU 36/2009).
+CHANGED = re.compile(r"\b(?:diubah|dihapus|disisipkan)\b(?:(?!\s1\.\s)[^:]){0,120}(?::|(?=\s1\.\s))",
+                     re.IGNORECASE)
+# The laws whose changes are merged, by year: ``scripts/compare_omnibus.py`` found the same changes in
+# two PDFs, Perppu 2/2022 and the Lampiran of UU 6/2023, which prints it again (decision 0084).
+MERGED = frozenset(["uu_2_1981", "uu_5_1997", "uu_10_1997", "uu_36_1999", "uu_41_1999", "uu_29_2000", "uu_22_2001", "uu_2_2002", "uu_28_2002", "uu_32_2002", "uu_13_2003", "uu_19_2003", "uu_31_2004", "uu_38_2004", "uu_23_2007", "uu_25_2007", "uu_26_2007", "uu_40_2007", "uu_17_2008", "uu_20_2008", "uu_1_2009", "uu_4_2009", "uu_10_2009", "uu_18_2009", "uu_22_2009", "uu_30_2009", "uu_32_2009", "uu_33_2009", "uu_35_2009", "uu_36_2009", "uu_38_2009", "uu_39_2009", "uu_41_2009", "uu_44_2009", "uu_13_2010", "uu_1_2011", "uu_4_2011", "uu_6_2011", "uu_20_2011", "uu_24_2011", "uu_2_2012", "uu_16_2012", "uu_18_2013", "uu_19_2013", "uu_3_2014", "uu_6_2014", "uu_7_2014", "uu_21_2014", "uu_30_2014", "uu_32_2014", "uu_39_2014", "uu_7_2016", "uu_13_2016", "uu_20_2016", "uu_2_2017", "uu_6_2017", "uu_18_2017", "uu_8_2019", "uu_11_2019", "uu_17_2019", "uu_22_2019"])
 HEADING_LINES = 7    # a pasal's heading, its ayat label and the lead-in
 REACH = 6000         # a chain of eight amending laws, each with title and publication data
 # The omnibus law's own pasal the lead-in opens, with the purpose some state first: "Pasal 27
@@ -108,7 +109,8 @@ def _own_part(content: str, pasal: str) -> str:
     berikut:" or named by an instruction ("22. Pasal 25 dihapus.")."""
     if not pasal.isdigit():
         return content
-    after = re.compile(rf"(?<!berikut: )(?<!\d\. )\bPasal\s+{int(pasal) + 1}(?=\s)" + NOT_HEADING)
+    after = re.compile(rf"(?<!berikut: )(?<!\d\. )\bPasal\s+{int(pasal) + 1}(?=\s)"
+                       r"(?!\s+(?:ayat|huruf|angka|butir|dan|sampai|di\s?hapus|di\s?ubah)\b)")
     headings = [m for m in after.finditer(content) if OWN_TITLE.search(content, 0, m.start())]
     return content[:headings[-1].start()] if headings else content
 

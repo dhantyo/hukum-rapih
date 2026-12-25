@@ -15,7 +15,10 @@ source_url: https://peraturan.bpk.go.id/Details/38772/uu-no-33-tahun-2009
 source_pdf_url: https://peraturan.bpk.go.id/Download/28101/UU%20Nomor%2033%20Tahun%202009.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   revokes:
   - uu_8_1992
   revoked_by: []
@@ -90,3 +93,102 @@ relations:
   - body
   - menimbang
   confidence: clean
+history:
+  points:
+  - id: uu_33_2009_2009-10-08
+    kind: asli
+    date: '2009-10-08'
+    date_basis: tanggal_berlaku
+    text: uu_33_2009_2009-10-08.txt
+  - id: uu_33_2009_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 4
+      disisipkan: 0
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_33_2009_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 4
+      disisipkan: 0
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '14'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_33_2009_2020-11-02
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_33_2009_2020-11-02
+    wording: read
+  - pasal: '22'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_33_2009_2020-11-02
+    wording: read
+  - pasal: '78'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_33_2009_2020-11-02
+    wording: read
+  - pasal: '79'
+    type: dihapus
+    by: uu_11_2020
+    instruction: 5
+    point: uu_33_2009_2020-11-02
+    wording: none
+  - pasal: '14'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_33_2009_2022-12-30
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_33_2009_2022-12-30
+    wording: read
+  - pasal: '22'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_33_2009_2022-12-30
+    wording: read
+  - pasal: '78'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_33_2009_2022-12-30
+    wording: read
+  - pasal: '79'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_33_2009_2022-12-30
+    wording: none

@@ -56,8 +56,9 @@ HEAD = re.compile(
     r"|" + PASAL + r"\s+[0-9][0-9OIl]*[A-Z]{0,2}\s+(?:ayat\s+\S+\s+)?" + _CHANGED
     + r"|(?:Frasa\s+)?(?:(?:Bagian|Paragraf)\s+\S+(?:\s+\S+)?\s+(?:pada\s+)?)?(?:BAB|Bab)\s+\S+"
     r"(?:\s+[A-Z][A-Z,/-]*)*\s+" + _CHANGED     # its title in capitals, never a quoted pasal
+    + r"|(?:Bagian|Paragraf)\s+\S+\s+" + _CHANGED               # UU 11/2020, UU 30/2014
     + r"|Menambah(?:kan)?\s+(?:\S+\s+){0,2}(?:ketentuan|BAB|[Bb]ab|[Bb]agian|[Pp]aragraf|" + PASAL + r")\b"
-    r"|Mengubah\s+judul|Judul\s+(?:BAB|Bab|Bagian|Paragraf)|Penjelasan\s+(?:[Uu]mum|Pas[ai]l|ayat|huruf|angka))")
+    r"|Mengubah\s+judul|Judul\s+(?:BAB|[Bb]ab|[Bb]agian|[Pp]aragraf)|Penjelasan\s+(?:[Uu]mum|Pas[ai]l|ayat|huruf|angka))")
 # An instruction's number, printed with a dot or comma ("17.", OCR "l7,"): a bare digit is not
 # one ("angka 1 Pasal 5 dihapus").
 NUMBERED = re.compile(r"[0-9lI]{1,3}\s?[.,]\s+")
@@ -68,7 +69,9 @@ VERB = re.compile(r"di\s?(?:ubah|rubah|ganti|hapus|cabut|sisip|tambah)|disempurn
                   r"|harus\s+dibaca|[Mm]enambah|[Mm]engubah|perubahan\s+" + PASAL)
 # "sebagai berikut:"; "berbunyi berikut:" (UU 9/1994); the colon may be missing before the pasal
 # heading (2026-11-28: UU 19/2019, "sehingga berbunyi sebagai berikut Pasal 3 Komisi ...").
-FOLLOWS = re.compile(r"(?:berbunyi\s+(?:sebagai\s+)?|sebagai\s+)berikut(?:\s*:|(?=\s+Pasal\s+[0-9]))")
+# Misprinted in UU 11/2020: "sebagai berkut:" (UU 41/2009), "schingga berbunyi:" (UU 30/2014).
+FOLLOWS = re.compile(r"(?:berbunyi\s+(?:sebagai\s+)?|sebagai\s+)beri?kut(?:\s*:|(?=\s+Pasal\s+[0-9]))"
+                     r"|s[ec]hingga\s+berbunyi\s*:")
 # Where an instruction's header ends at the latest: a full stop before a capital letter or the
 # next number ("2. Pasal 7 dihapus. 3. Di antara ...").
 SENTENCE_END = re.compile(r"\.\s+(?=[A-Z0-9])")
@@ -77,6 +80,10 @@ SENTENCE_END = re.compile(r"\.\s+(?=[A-Z0-9])")
 POSITION = re.compile(r"(?:[Dd]i\s*antara|Antara)\s+(?:ketentuan\s+)?" + _UNIT + r"\s+\S+(?:\s+" + _UNIT
                       + r"\s+\S+)?\s+dan\s+(?:"
                       + _UNIT + r"\s+)?\S+|(?:[Ss]etelah|[Ss]esudah)\s+" + _UNIT + r"\s+\S+")
+# A place inside one pasal, which changes that pasal: "Di antara Pasal 1 angka 19 dan Pasal 1 angka 20
+# disisipkan 1 (satu) angka baru" (UU 11/2020, UU 30/2014).
+WITHIN = re.compile(r"antara\s+" + PASAL + r"\s+(" + NUM + r")\s+(?:ayat|huruf|angka)\s+\S+\s+dan\s+"
+                    + PASAL + r"\s+\1\s+(?:ayat|huruf|angka)\s")
 # a list of pasal numbers; not a count ("Pasal 17A dan 6 (enam) bab": UU 18/2025)
 _ITEM = r"(?:" + PASAL + r"\s+)?" + NUM + r"(?!\s*\()"
 _LISTED = _ITEM + r"(?:(?:\s*,\s*(?:dan\s+)?|\s+dan\s+)" + _ITEM + r")*"
@@ -102,6 +109,9 @@ PENJELASAN_ONLY = re.compile(r"(?:" + PASAL + r"\s+\S+|substansi)\s+tetap,?\s+(?
 # Bagian Kesatu ditambahkan 1 (satu) bagian", "Ketentuan Bagian Kedua Bab V diubah", "Menambah
 # BAB baru", "Mengubah judul Bab IV", "Frasa Bagian Pertama Pengertian pada BAB I ... dihapus".
 HEADING = re.compile(r"^\s*(?:(?:Di\s*antara|Setelah|Sesudah|Di\s+dalam)\s+(?:BAB|Bab|Bagian|Paragraf)\b"
+                     # "Di antara Pasal 46 dan Pasal 47 disisipkan 1 (satu) Bagian": Perppu 2/2022, UU 40/2004
+                     r"|Di\s*antara\s+Pasal\s+\S+\s+dan\s+(?:Pasal\s+)?\S+\s+disisipkan\s+\S+\s+\([^)]*\)\s+"
+                     r"(?:BAB|[Bb]ab|[Bb]agian|[Pp]aragraf)\b"
                      r"|(?:Ketentuan\s+)?(?:BAB|Bab|Bagian|Paragraf)\b[^,;:]{0,80}?\s+diubah\b"
                      r"|Menambah(?:kan)?\s+(?:\S+\s+){0,2}(?:BAB|[Bb]ab|[Bb]agian|[Pp]aragraf)\b|Mengubah\s+judul"
                      r"|Frasa\s)")
@@ -297,7 +307,7 @@ def instruction(n: int, chunk: str) -> Instruction:
     head, _, tail = header.partition("sehingga")
     # "sehingga Pasal 166 berbunyi": the pasal whose wording follows, printed whole (UU 10/2016)
     whole = re.match(r"\s*" + PASAL + r"\s+(" + NUM + r")\s+(?:berbunyi|menjadi)", tail)
-    whole_num = _num(whole[1]) if whole else None
+    whole_num = _num(whole[1]) if (whole := whole or WITHIN.search(head)) else None
     head = POSITION.sub(" ", head)
     inserted = [_inserted(x) for mm in INSERTED.finditer(head) for x in
                 re.findall(NUM + r"(?=[\s,.;:]|$)", re.sub(PASAL, " ", next(g for g in mm.groups() if g)))]
@@ -313,7 +323,7 @@ def instruction(n: int, chunk: str) -> Instruction:
     ins.pasal += _wording(content, targets, head, whole_num)
     if not ins.pasal:                           # about the Penjelasan or a heading, not wording
         heading = HEADING.match(header) and not re.search(r"Pas[ai]l\s+[0-9]", content)
-        ins.affects_wording = not (re.match(r"\s*(?:Penjelasan|Judul)\b", header)
+        ins.affects_wording = not (re.match(r"\s*(?:Penjelasan|(?:Ketentuan\s+)?[Jj]udul)\b", header)
                                    or PENJELASAN_ONLY.search(header) or heading)
     return ins
 
@@ -380,7 +390,7 @@ def _headings(content: str) -> list[str]:
         if before and not (before[0][-1] in ".:;" or before[0][0].isupper()):
             continue
         num = _num(m[1])
-        if re.match(r"\d", num) and (not out or _key(num) > _key(out[-1])):
+        if re.match(r"\d", num) and (not out or pasal_order(num) > pasal_order(out[-1])):
             out.append(num)
     return out
 
@@ -424,7 +434,7 @@ def changes_of(found: list[Instruction]) -> dict[str, list[str]]:
         for p in ins.pasal:
             out[p.kind].add(p.num)
     out["diubah"] -= out["disisipkan"] | out["dihapus"]
-    return {k: sorted(v, key=_key) for k, v in out.items() if v}
+    return {k: sorted(v, key=pasal_order) for k, v in out.items() if v}
 
 
 def _split_pasal(content: str, targets: list[tuple[str, str]],
@@ -434,10 +444,11 @@ def _split_pasal(content: str, targets: list[tuple[str, str]],
     ... diubah": "Pasal 3 ayat (2) Jumlah ...", UU 4/1978); its text is then that ayat."""
     found: list[tuple[int, int, str, str, str | None]] = []  # start, text start, num, kind, ayat
     pos = 0
-    for num, kind in sorted(targets, key=lambda t: _key(t[0])):
+    for num, kind in sorted(targets, key=lambda t: pasal_order(t[0])):
         named = "|".join(re.escape(x) for x in (ayat or {}).get(num, []))
         one = rf"(?:\s+ayat\s+({named}))?" if named else ""
-        pat = re.compile(rf"Pas[ai]l\s+{_ocr(num)}{one}(?=\s)" + NOT_HEADING)
+        # a heading may be printed twice (Perppu 2/2022, UU 17/2019 Pasal 73)
+        pat = re.compile(rf"(?:Pas[ai]l\s+{_ocr(num)}\s+)?Pas[ai]l\s+{_ocr(num)}{one}(?=\s)" + NOT_HEADING)
         m = pat.search(content, pos)
         if m:
             found.append((m.start(), m.end(), num, kind, m.group(1) if named else None))
@@ -479,7 +490,7 @@ def _narrow(p: NewPasal, named: list[str]) -> None:
         p.lines = _ayat_lines(p.text, printed)
 
 
-def _key(num: str) -> tuple[int, int, str]:
+def pasal_order(num: str) -> tuple[int, int, str]:
     """The order of pasal numbers: 3, 3A, 3Z, 3AA, 4."""
     m = re.match(r"(\d+)(.*)", num)
     return (int(m[1]), len(m[2]), m[2].upper()) if m else (10**6, 0, num)
@@ -567,7 +578,7 @@ def _ayat_key(label: str) -> tuple[int, str]:
 
 
 def _items(text: str, indent: int) -> list[Line]:
-    letters = _numbered(text, lambda k: f"{chr(96 + k)}.", range(1, 27), _letter_pattern)
+    letters = _numbered(text, lambda k: f"{_letter(k)}.", range(1, 53), _letter_pattern)
     first_digit = re.search(r"(?:^|\s)1\.\s", text)
     if len(letters) > 2 and first_digit and first_digit.start() < text.find(letters[1][1]) - 3:
         letters = []                            # "1. ... a. ... b. ... 2. ...": numbers first
@@ -576,7 +587,7 @@ def _items(text: str, indent: int) -> list[Line]:
         if len(digits) > 2:                     # definitions: "1. ... 2. ...", maybe with a. b.
             out = [Line(None, digits[0][1], max(indent - 1, 0))] if digits[0][1] else []
             for lab, body in digits[1:]:
-                sub = _numbered(body, lambda k: f"{chr(96 + k)}.", range(1, 27), _letter_pattern)
+                sub = _numbered(body, lambda k: f"{_letter(k)}.", range(1, 53), _letter_pattern)
                 if len(sub) > 2:
                     out.append(Line(lab, sub[0][1], indent))
                     out += [Line(sl, sb, indent + 1) for sl, sb in sub[1:]]
@@ -605,16 +616,26 @@ def _ayat_pattern(k: int) -> str:
 # Before a label printed without its dot: "terdiri atas: a instansi ...; dan b lembaga ..." (Perppu
 # 2/2022, Pasal 81 angka 3; 2026-12-24).
 _UNDOTTED = r"(?:(?<=[:;]\s)|(?<=;\sdan\s)|(?<=;\satau\s)|(?<=;\sdan/atau\s))"
-# Letters read as a digit after the point before: "f. ...; 8 masa kerja 6 (enam) tahun ...; h. ..."
-# (Perppu 2/2022, Pasal 81 angka 47), "k. ...; 1. Pekerja/Buruh ditahan ...; m. ..." (angka 45).
-_READ_AS_DIGIT = {"g": "8", "i": "1", "l": "1"}
+# Letters read as another sign after the point before: "f. ...; 8 masa kerja 6 (enam) tahun ...; h. ..."
+# (Perppu 2/2022, Pasal 81 angka 47), "k. ...; 1. Pekerja/Buruh ditahan ...; m. ..." (angka 45),
+# "n. ...; 0. pencegahan ...; p. ..." (Pasal 27 angka 2).
+_READ_AS = {"g": "8", "i": "1", "j": "i", "l": "1I", "o": "0"}
+
+
+def _letter(k: int) -> str:
+    """The k-th letter of a list: a to z, then aa, bb (UU 32/2009 Pasal 63)."""
+    turn, place = divmod(k - 1, 26)
+    return chr(97 + place) * (turn + 1)
 
 
 def _letter_pattern(k: int) -> str:
-    letter = chr(96 + k)
-    digit = _READ_AS_DIGIT.get(letter)
-    misread = rf"|(?<=;\s){digit}\.?" if digit else ""
-    return rf"(?:{letter}\.|{_UNDOTTED}{letter}{misread})"
+    letter = _letter(k)
+    after_point = _UNDOTTED.replace("[:;]", ";")
+    misread = rf"|{after_point}[{_READ_AS[letter]}]\.?" if letter in _READ_AS else ""
+    capital = rf"|{after_point}{letter.upper()}\."          # "u. ...; V. kawasan pariwisata" (Pasal 123)
+    if letter == "j":                                       # "3. penetapan ...; k. ..." (Pasal 42), no list
+        capital += rf"|{after_point}3\.(?=[^;]*;\s+k\.)"    # of numbers inside point i
+    return rf"(?:{letter}\.|{_UNDOTTED}{letter}{misread}{capital})"
 
 
 def _digit_pattern(k: int) -> str:

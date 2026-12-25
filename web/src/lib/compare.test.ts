@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import {
+  byNumber,
   compareColumns,
   pairOf,
   selectColumns,
@@ -239,12 +240,12 @@ describe(compareColumns, () => {
       },
     ]);
 
-    const byNumber = changed("4", byPosition.lines, {
+    const numbered = changed("4", byPosition.lines, {
       numbered: [sameLine("(1)", "satu"), sameLine("(2)", "dua")],
     });
 
     const view = compareColumns(versions, columns([0, 1]), {
-      pasal: [byNumber],
+      pasal: [numbered],
     });
 
     expect(view.rows[0].cells.map((cell) => cell.lines.length)).toStrictEqual([
@@ -282,5 +283,17 @@ describe(compareColumns, () => {
 
     expect(view.rows).toStrictEqual([]);
     expect(view.chosen).toStrictEqual(["c", "c"]);
+  });
+});
+
+describe(byNumber, () => {
+  it("puts 3AA after 3Z", () => {
+    expect(["4", "3B", "3AA", "3", "3Z"].toSorted(byNumber)).toStrictEqual([
+      "3",
+      "3B",
+      "3Z",
+      "3AA",
+      "4",
+    ]);
   });
 });

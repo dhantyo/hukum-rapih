@@ -15,7 +15,10 @@ source_url: https://peraturan.bpk.go.id/Details/47034/uu-no-2-tahun-1981
 source_pdf_url: https://peraturan.bpk.go.id/Download/35866/UU%20Nomor%202%20Tahun%201981.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   revokes: []
   revoked_by: []
   enacts: []
@@ -83,3 +86,90 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
+history:
+  points:
+  - id: uu_2_1981_1981-04-01
+    kind: asli
+    date: '1981-04-01'
+    date_basis: tanggal_berlaku
+    text: uu_2_1981_1981-04-01.txt
+  - id: uu_2_1981_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 4
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_2_1981_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 4
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '13'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_2_1981_2020-11-02
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_2_1981_2020-11-02
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_2_1981_2020-11-02
+    wording: read
+  - pasal: '24'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_2_1981_2020-11-02
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_2_1981_2022-12-30
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_2_1981_2022-12-30
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_2_1981_2022-12-30
+    wording: read
+  - pasal: '24'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_2_1981_2022-12-30
+    wording: read

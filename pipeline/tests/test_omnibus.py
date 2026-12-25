@@ -102,6 +102,17 @@ def test_a_lead_in_that_is_the_change_itself_is_one_instruction():      # Perppu
         ("53A", "disisipkan", "Jalan khusus.")]
 
 
+def test_a_lead_in_without_its_colon_still_opens_the_list():              # UU 11/2020, UU 36/2009
+    text = CIPTA_KERJA.replace("diubah sebagai berikut:\n\n      POINT 1.", "diubah sebagai berikut\n\n      POINT 1.", 1)
+    assert [(p.num, p.kind) for i in instructions(text, "uu_40_2007") for p in i.pasal] == [
+        ("2", "dihapus"), ("41", "dihapus"), ("1A", "disisipkan")]
+
+
+def test_a_repealing_pasal_after_a_block_is_not_part_of_it():              # Perppu 2/2022, Pasal 115 and 116
+    text = CIPTA_KERJA.replace("Staatsblad Tahun 1926 Nomor 226 dicabut", "Undang-Undang Nomor 3 Tahun 1982 dicabut")
+    assert [p.text for i in instructions(text, "uu_40_2007") for p in i.pasal][-1] == "Perseroan perorangan."
+
+
 def _save(root, law_id: str, text: str, day: str, **over) -> None:
     folder = root / "peraturan" / law_id.split("_")[0] / law_id.split("_")[2] / law_id
     folder.mkdir(parents=True)

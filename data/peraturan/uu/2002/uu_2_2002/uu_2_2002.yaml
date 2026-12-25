@@ -16,6 +16,9 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/32689/UU%20Nomor%202%20Tahu
 relationships:
   amends: []
   amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   - uu_5_2026
   revokes:
   - uu_28_1997
@@ -377,6 +380,37 @@ history:
     date: '2002-01-08'
     date_basis: tanggal_berlaku
     text: uu_2_2002_2002-01-08.txt
+  - id: uu_2_2002_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 1
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_2_2002_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 1
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
   - id: uu_2_2002_2026-06-17
     kind: gabungan
     date: '2026-06-17'
@@ -388,11 +422,23 @@ history:
       diubah: 10
       disisipkan: 7
       dihapus: 0
-    missing_before: 2
+    missing_before: 0
     unreadable: []
     not_applied: []
-    complete: false
+    complete: true
   changes:
+  - pasal: '15'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_2_2002_2020-11-02
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_2_2002_2022-12-30
+    wording: read
   - pasal: '9'
     type: diubah
     by: uu_5_2026

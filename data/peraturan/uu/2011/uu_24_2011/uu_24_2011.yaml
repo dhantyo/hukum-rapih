@@ -15,7 +15,10 @@ source_url: https://peraturan.bpk.go.id/Details/39268/uu-no-24-tahun-2011
 source_pdf_url: https://peraturan.bpk.go.id/Download/28701/UU%2024%20Tahun%202011.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   revokes:
   - uu_3_1992
   revoked_by: []
@@ -161,3 +164,78 @@ relations:
   evidence:
   - body
   confidence: clean
+history:
+  points:
+  - id: uu_24_2011_2011-11-25
+    kind: asli
+    date: '2011-11-25'
+    date_basis: tanggal_berlaku
+    text: uu_24_2011_2011-11-25.txt
+  - id: uu_24_2011_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 3
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_24_2011_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 3
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '6'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_24_2011_2020-11-02
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_24_2011_2020-11-02
+    wording: read
+  - pasal: '42'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_24_2011_2020-11-02
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_24_2011_2022-12-30
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_24_2011_2022-12-30
+    wording: read
+  - pasal: '42'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_24_2011_2022-12-30
+    wording: read

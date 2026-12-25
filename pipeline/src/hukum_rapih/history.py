@@ -147,7 +147,7 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
         kept = [change for change in changes if change["by"] not in undone]
         has = enacted_pasal | {change["pasal"] for change in kept}
         unreadable, blind = _still_unreadable(kept, unreadable), blind - undone
-        point.update(missing_before=missing, unreadable=sorted(unreadable, key=amendments._key),
+        point.update(missing_before=missing, unreadable=sorted(unreadable, key=amendments.pasal_order),
                      complete=missing == 0 and not unreadable and original is not None and not blind)
 
     undoings = _undoings(rec, recs)
@@ -220,7 +220,7 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
                                              "header": "teks perubahan belum dapat dibaca",
                                              "affects_wording": True})
         point["missing_before"] = missing
-        point["unreadable"] = sorted(unreadable, key=amendments._key)
+        point["unreadable"] = sorted(unreadable, key=amendments.pasal_order)
         if blind_here or not (found or enacts):
             blind.add(by)
         point["complete"] = (missing == 0 and not unreadable and original is not None

@@ -16,6 +16,9 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/340989/undang-undang%20nomo
 relationships:
   amends: []
   amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   - uu_1_2025
   - uu_16_2025
   revokes:
@@ -123,6 +126,45 @@ history:
     date: '2003-06-19'
     date_basis: tanggal_berlaku
     text: uu_19_2003_2003-06-19.txt
+  - id: uu_19_2003_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 1
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_11_2020
+      instruction: 1
+      header: 'Ketentuan judul BAB V diubah sehingga berbunyi sebagai berikut:'
+      affects_wording: false
+    complete: true
+  - id: uu_19_2003_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 1
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: perppu_2_2022
+      instruction: 1
+      header: 'Ketentuan judul BAB V diubah sehingga berbunyi sebagai berikut:'
+      affects_wording: false
+    complete: true
   - id: uu_19_2003_2025-02-24
     kind: gabungan
     date: '2025-02-24'
@@ -134,7 +176,7 @@ history:
       diubah: 37
       disisipkan: 140
       dihapus: 47
-    missing_before: 2
+    missing_before: 0
     unreadable: []
     not_applied:
     - by: uu_1_2025
@@ -366,7 +408,7 @@ history:
       header: 'Di antara Bab IXC dan Bab X disisipkan 1 (satu) bab, yakni Bab IXD
         sehingga berbunyi sebagai berikut:'
       affects_wording: false
-    complete: false
+    complete: true
   - id: uu_19_2003_2025-10-06
     kind: gabungan
     date: '2025-10-06'
@@ -378,7 +420,7 @@ history:
       diubah: 81
       disisipkan: 5
       dihapus: 2
-    missing_before: 2
+    missing_before: 0
     unreadable: []
     not_applied:
     - by: uu_16_2025
@@ -397,8 +439,20 @@ history:
       instruction: 56
       header: Penjelasan Pasal 56B diubah sebagaimana tercantum dalam penjelasan.
       affects_wording: false
-    complete: false
+    complete: true
   changes:
+  - pasal: '66'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_19_2003_2020-11-02
+    wording: read
+  - pasal: '66'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_19_2003_2022-12-30
+    wording: read
   - pasal: '1'
     type: diubah
     by: uu_1_2025

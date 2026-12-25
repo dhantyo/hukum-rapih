@@ -18,6 +18,9 @@ relationships:
   amended_by:
   - perppu_1_2004
   - uu_19_2004
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   revokes:
   - uu_5_1967
   revoked_by: []
@@ -275,6 +278,37 @@ history:
     unreadable: []
     not_applied: []
     complete: true
+  - id: uu_41_1999_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 2
+    counts:
+      diubah: 18
+      disisipkan: 3
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_41_1999_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 3
+    counts:
+      diubah: 18
+      disisipkan: 3
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
   changes:
   - pasal: 83A
     type: disisipkan
@@ -287,6 +321,258 @@ history:
     by: perppu_1_2004
     instruction: 1
     point: uu_41_1999_2004-03-11
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: uu_11_2020
+    instruction: 5
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: uu_11_2020
+    instruction: 6
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_11_2020
+    instruction: 7
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: 29A
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 8
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: 29B
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 8
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '30'
+    type: diubah
+    by: uu_11_2020
+    instruction: 9
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: uu_11_2020
+    instruction: 10
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_11_2020
+    instruction: 11
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '33'
+    type: diubah
+    by: uu_11_2020
+    instruction: 12
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '35'
+    type: diubah
+    by: uu_11_2020
+    instruction: 13
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '38'
+    type: diubah
+    by: uu_11_2020
+    instruction: 14
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '48'
+    type: diubah
+    by: uu_11_2020
+    instruction: 15
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '49'
+    type: diubah
+    by: uu_11_2020
+    instruction: 16
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '50'
+    type: diubah
+    by: uu_11_2020
+    instruction: 17
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: 50A
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 18
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '78'
+    type: diubah
+    by: uu_11_2020
+    instruction: 19
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '80'
+    type: diubah
+    by: uu_11_2020
+    instruction: 20
+    point: uu_41_1999_2020-11-02
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 6
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 7
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: 29A
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 8
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: 29B
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 8
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '30'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 9
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 10
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 11
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '33'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 12
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '35'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 13
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '38'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 14
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '48'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 15
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '49'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 16
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '50'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 17
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: 50A
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 18
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '78'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 19
+    point: uu_41_1999_2022-12-30
+    wording: read
+  - pasal: '80'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 20
+    point: uu_41_1999_2022-12-30
     wording: read
 relations:
 - mod: textualMod

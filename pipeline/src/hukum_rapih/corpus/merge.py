@@ -9,11 +9,11 @@ from __future__ import annotations
 import re
 from dataclasses import asdict, dataclass, replace
 
-from ..amendments import Line, merged_lines
+from ..amendments import Line, merged_lines, pasal_order
 from ..history import undone_by
 from .koleksi import Koleksi
 from .laws import Laws
-from .pasal import PASAL_NUMBER, collect_pasal
+from .pasal import collect_pasal
 from .reader_text import Document, Node
 from .regulations import cite_id
 from .write import UNDEFINED
@@ -29,14 +29,9 @@ class Merged:
     unreadable: dict[str, None]     # pasal whose latest change could not be read (an ordered set)
 
 
-def _sort_key(num: str) -> tuple[float, str]:
-    match = PASAL_NUMBER.fullmatch(num)
-    return (int(match[1]), match[2].upper()) if match else (float("inf"), num)
-
-
 def _before(a: str, b: str) -> bool:
     """Whether pasal ``a`` comes before pasal ``b`` (27 before 27A before 28)."""
-    return _sort_key(a) < _sort_key(b)
+    return pasal_order(a) < pasal_order(b)
 
 
 def lines_to_nodes(lines: list[dict]) -> list[Node]:

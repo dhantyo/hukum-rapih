@@ -16,6 +16,9 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/27840/UU%20Nomor%2006%20Tah
 relationships:
   amends: []
   amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   - uu_3_2024
   revokes: []
   revoked_by: []
@@ -187,6 +190,37 @@ history:
     date: '2014-01-15'
     date_basis: tanggal_berlaku
     text: uu_6_2014_2014-01-15.txt
+  - id: uu_6_2014_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 2
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_6_2014_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 2
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
   - id: uu_6_2014_2024-04-25
     kind: gabungan
     date: '2024-04-25'
@@ -198,7 +232,7 @@ history:
       diubah: 17
       disisipkan: 7
       dihapus: 0
-    missing_before: 1
+    missing_before: 0
     unreadable: []
     not_applied:
     - by: uu_3_2024
@@ -210,8 +244,32 @@ history:
       instruction: 10
       header: Penjelasan Pasal 48 diubah sebagaimana tercantum dalam penjelasan.
       affects_wording: false
-    complete: false
+    complete: true
   changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_6_2014_2020-11-02
+    wording: read
+  - pasal: '87'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_6_2014_2020-11-02
+    wording: read
+  - pasal: '1'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_6_2014_2022-12-30
+    wording: read
+  - pasal: '87'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_6_2014_2022-12-30
+    wording: read
   - pasal: '2'
     type: diubah
     by: uu_3_2024

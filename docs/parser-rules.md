@@ -263,7 +263,10 @@ some ayat in `test_corpus_collections.py`, the two `history.py` rules in `test_h
   place the header names (UU 11/2020 `Pasal 152B` between Pasal 153 and 154; `_placed`).
 - An ayat number after the word `ayat` starts no ayat (`Pasal 87 ayat (1) dan ayat (2) dihitung`,
   Perppu 2/2022; `_ayat_pattern`). A point may lack its dot after `:` or `;` (`terdiri atas: a
-  instansi`), and `g`, `i` and `l` may be read as `8` and `1` after `;` (`_letter_pattern`).
+  instansi`), and after `;` a letter may be read as another sign (`_READ_AS`: `g` as `8`, `o` as `0`) or
+  as a capital (`_letter_pattern`). After `z` come `aa`, `bb` (UU 32/2009 Pasal 63).
+- A place inside one pasal changes that pasal (`Di antara Pasal 1 angka 19 dan Pasal 1 angka 20
+  disisipkan 1 (satu) angka`, UU 11/2020; `WITHIN`).
 - An omnibus law's instructions stand in its own pasal, one block per law it changes (`omnibus.py`,
   decision 0084).
 - One change with no number, in Pasal I or in an old law's Pasal 1 followed by its
