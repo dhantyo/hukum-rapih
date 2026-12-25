@@ -32,7 +32,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_38_2012_2012-04-05.txt
   pasal_count: 5
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2977ac4bd29ccfbb44dca7007ee196cabb06dc8be1ae5c645d38f31cd7c32895
   extra_pdf_sha256:
@@ -124,4 +124,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)
