@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_23_2004_2004-08-05.txt
   pasal_count: 19
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7b17581869c7e50cb7cd6f91b5c8b4442fab797850fa8aacd29b4f3d9330ae5f
   checks:
@@ -59,4 +59,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/72812/pp-no-10-tahun-2018
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

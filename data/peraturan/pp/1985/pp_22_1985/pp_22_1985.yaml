@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_22_1985_1985-03-13.txt
   pasal_count: 28
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b2124e141df4b2904bdb85d7791bc4ec3dc62c7790c6ba0b1c6277cdcb133ea8
   checks:
@@ -95,4 +95,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/64945/pp-no-38-tahun-1983
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

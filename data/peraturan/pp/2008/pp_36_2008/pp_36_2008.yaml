@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_36_2008_2008-05-19.txt
   pasal_count: 7
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bcca2bee93b8af71b19542a3faa08150d6cc92e47d7ac25141a85ca2ac00e071
   checks:
@@ -66,4 +66,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52538/pp-no-50-tahun-2002
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

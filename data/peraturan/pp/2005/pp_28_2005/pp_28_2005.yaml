@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_28_2005_2005-07-05.txt
   pasal_count: 6
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4666e163eb96d27f6d5dd97290e0a75b54c7bcb20a624207424bcce5e696cc3d
   checks:
@@ -61,4 +61,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/4919/pp-no-7-tahun-2009
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

@@ -34,7 +34,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1975_1975-11-24.txt
   pasal_count: 4
-  parser_version: 27
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5a4090ec8d4dc54cd87d639e3ea51b3dd533200fc6d103ac0fe580c532ec8d72
   ocr: true
@@ -95,4 +95,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/49120/uu-no-15-tahun-1969
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

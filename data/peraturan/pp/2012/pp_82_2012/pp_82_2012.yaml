@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_82_2012_2012-10-12.txt
   pasal_count: 90
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 93dc195377ffca86128bce59ec7102efc103da6a89d934f8d1122bc3a16476a4
   checks:
@@ -59,4 +59,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/122030/pp-no-71-tahun-2019
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

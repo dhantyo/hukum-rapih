@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_41_2004_2004-10-18.txt
   pasal_count: 15
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6df2ff4eea5a25cafa25e792d321e130067719b145b85f1406eb1acb284bf731
   checks:
@@ -63,4 +63,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/105682/pp-no-26-tahun-2019
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

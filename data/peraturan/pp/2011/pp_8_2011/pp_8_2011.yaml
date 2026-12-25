@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_8_2011_2011-02-04.txt
   pasal_count: 31
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 81c9f4e47dac30a3cad6b5d0f5c11b9b280f0261c7f078c96888e9e8e4e58e52
   checks:
@@ -52,4 +52,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

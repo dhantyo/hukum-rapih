@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_9_2003_2003-02-17.txt
   pasal_count: 36
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e6452e8fddca3825d1dfb40a958fb4c3903ae3e7845901a5d3472bb86c09df10
   checks:
@@ -73,4 +73,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53660/pp-no-96-tahun-2000
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

@@ -29,18 +29,18 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_95_2021_2021-08-31.txt
   pasal_count: 106
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
-  pdf_sha256: 0a4e43957ca221703ae3368d6337ebd2a8725af195287bdbe75ca0c147ed5721
+  pdf_sha256: cf63cc23b3767cab39288cfa19186a1257a0fe8b448860329d8b38b63ad54b0e
   ocr: true
   ocr_engine: indra
   ocr_fixed: 1
-  ocr_unknown: 98
+  ocr_unknown: 97
   checks:
     version: 3
     failed: []
     word_coverage: 0.9999
-    ocr_unknown_rate: 0.008
+    ocr_unknown_rate: 0.0079
 tanggal_pengundangan: '2021-08-31'
 tanggal_berlaku: '2021-08-31'
 lembaran_negara: 'LN.2021/No.203, TLN No.6719, jdih.setneg.go.id : 58 hlm.'
@@ -71,4 +71,3 @@ bpk:
       url: null
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

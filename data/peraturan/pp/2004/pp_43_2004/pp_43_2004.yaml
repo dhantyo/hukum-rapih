@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_43_2004_2004-10-18.txt
   pasal_count: 60
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b2f2ee79b1f2f259a2c8da6d71c861ba8371c1b19dc0f4879eb9a12e3bd1454f
   checks:
@@ -53,4 +53,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

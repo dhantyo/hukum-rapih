@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_55_2005_2005-12-09.txt
   pasal_count: 72
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f3f6909cfa6046afad0ce56d3c6eace0333ab138e0356e3bfc7c6b1cfbc54214
   checks:
@@ -58,4 +58,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/256399/pp-no-37-tahun-2023
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

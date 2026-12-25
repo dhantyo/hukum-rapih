@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_37_2010_2010-02-18.txt
   pasal_count: 161
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 51542ed92f261e7575cfa7dcf7ef39756a336b4a311e11a48c717486ab89d926
   checks:
@@ -52,4 +52,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

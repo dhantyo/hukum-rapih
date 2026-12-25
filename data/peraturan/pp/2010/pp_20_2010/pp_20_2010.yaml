@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_20_2010_2010-02-01.txt
   pasal_count: 210
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: def42e9d3cb98532e91ba482716b4ea5caf1e444735aa2e67a1a79493dc98dee
   checks:
@@ -70,4 +70,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/54581/pp-no-82-tahun-1999
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

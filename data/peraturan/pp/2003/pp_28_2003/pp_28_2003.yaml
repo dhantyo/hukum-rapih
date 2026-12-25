@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_28_2003_2003-06-09.txt
   pasal_count: 8
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3add5e3fd8ebae7e84311ef594d227c05e67cb6b7d354d374f4c90288315718c
   checks:
@@ -63,4 +63,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/5426/pp-no-90-tahun-2013
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

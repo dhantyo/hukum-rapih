@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_29_2016_2016-07-14.txt
   pasal_count: 5
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ada4cca24e952b9d8475242ae356c36ebedc8ec77f0f081eb9a21ce567d73fa9
   ocr: true
@@ -72,4 +72,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/5728/pp-no-7-tahun-2016
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

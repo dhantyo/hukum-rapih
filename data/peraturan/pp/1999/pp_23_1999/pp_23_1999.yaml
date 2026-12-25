@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_23_1999_1999-04-12.txt
   pasal_count: 50
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c6387b7c58daadc4e2aab317790def4ea23920a2f6c99b9ec7bad67cac49a914
   checks:
@@ -61,4 +61,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/163995/pp-no-55-tahun-2021
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

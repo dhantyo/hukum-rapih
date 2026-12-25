@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_7_2019_2019-02-22.txt
   pasal_count: 46
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6fd773d18c0ae69772817aa002c970602d2ba02011742c8a833767ed9488aa94
   ocr: true
@@ -58,4 +58,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

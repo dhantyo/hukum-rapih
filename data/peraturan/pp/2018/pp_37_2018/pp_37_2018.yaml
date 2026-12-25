@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_37_2018_2018-08-01.txt
   pasal_count: 21
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a07e6240e0b2983bc54eb188aa6853ac267168660994fa780a692279d646d185
   ocr: true
@@ -60,4 +60,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

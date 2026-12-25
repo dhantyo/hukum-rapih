@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_2004_2004-01-14.txt
   pasal_count: 126
-  parser_version: 27
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f4668a56e9e027fde5c363e8626cc957d866ff30ea445a5c80f2d82d29a6c605
   checks:
@@ -189,4 +189,3 @@ relations:
   - body
   - menimbang
   confidence: clean
-recheck: lines opening with a Bluebell keyword (2026-12-25)

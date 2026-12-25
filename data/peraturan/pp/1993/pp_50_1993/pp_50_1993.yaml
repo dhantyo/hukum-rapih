@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_50_1993_1993-10-23.txt
   pasal_count: 10
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 14a94fc80c47337f634efcf03e3bd1dbdbc7389116af1d4749837ef196a75e9a
   checks:
@@ -70,4 +70,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/57682/pp-no-17-tahun-1992
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

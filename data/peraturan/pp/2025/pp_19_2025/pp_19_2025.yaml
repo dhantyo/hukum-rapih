@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_19_2025_2025-04-11.txt
   pasal_count: 11
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8b833728401a973ac2d4f13b5c68de5b1e885d3f9795c0ea5ba3aaf6adf9ae83
   ocr: true
@@ -67,4 +67,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/220075/pp-no-26-tahun-2022
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

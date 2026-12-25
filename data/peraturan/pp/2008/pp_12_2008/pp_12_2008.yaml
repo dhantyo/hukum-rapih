@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_12_2008_2008-02-04.txt
   pasal_count: 2
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4eece002d609162bcf2de161d998b03bf15fa01a0e532834fe512edb75414052
   ocr: true
@@ -139,4 +139,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52790/pp-no-28-tahun-2001
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

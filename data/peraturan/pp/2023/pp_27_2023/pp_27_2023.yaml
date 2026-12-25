@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_27_2023_2023-05-15.txt
   pasal_count: 13
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5dbedc9c4373f3b7b3180bf71ec29a303f70d0ffa3c2c039cb39ecb2f1a4e830
   ocr: true
@@ -58,4 +58,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

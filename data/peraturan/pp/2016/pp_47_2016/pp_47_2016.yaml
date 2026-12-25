@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_47_2016_2016-10-31.txt
   pasal_count: 30
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 777bc4fbd936da12b6068f03ecc9a7faa17067aa409c17ac39769ce40aa7c4b5
   ocr: true
@@ -63,4 +63,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_42_2020_2020-07-24.txt
   pasal_count: 46
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 342031a59b033927d49d42226722eb8049deb43b02e3c60b30b42e1a22967743
   ocr: true
@@ -60,4 +60,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

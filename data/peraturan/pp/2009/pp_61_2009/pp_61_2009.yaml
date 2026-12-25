@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_61_2009_2009-10-20.txt
   pasal_count: 168
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2583f940f4ac815552c03125c33213fbc157a39490450a1edfdfc4ef9be7f32c
   checks:
@@ -67,4 +67,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53067/pp-no-69-tahun-2001
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

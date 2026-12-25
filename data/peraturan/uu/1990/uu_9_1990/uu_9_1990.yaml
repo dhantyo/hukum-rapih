@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_1990_1990-10-18.txt
   pasal_count: 40
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 57ce08138563cfded6903c749ff6908ac90426aeaff0bacccb399e3c66f2e875
   ocr: true
@@ -39,7 +39,7 @@ versions:
   checks:
     version: 3
     failed: []
-    word_coverage: 1.0
+    word_coverage: 0.9998
     ocr_unknown_rate: 0.019
 pdf_sha256: 610da871ab9c84e616c6b5651b601fd0e91e05f807cd542ace1d6025b140924b
 tanggal_pengundangan: '1990-10-18'
@@ -68,4 +68,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/38598/uu-no-10-tahun-2009
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

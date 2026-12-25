@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_8_2004_2004-01-17.txt
   pasal_count: 2
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8b0fd2ee16aeb09396b2911a2b703d7ea7f4d956c6ad7b2a8366fb3321be2333
   checks:
@@ -66,4 +66,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/54699/pp-no-1-tahun-1998
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)
