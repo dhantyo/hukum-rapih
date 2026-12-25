@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_28_2019_2019-04-18.txt
   pasal_count: 12
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1670b248aa3f3bec03fc5d126ff147132925d9ad8e33e6723b82b107f68a6fa7
   extra_pdf_sha256:
@@ -44,7 +44,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 0.9999
-    ocr_unknown_rate: 0.0002
+    ocr_unknown_rate: 0.0001
 tanggal_pengundangan: '2019-04-18'
 tanggal_berlaku: '2019-05-03'
 lembaran_negara: 'LN.2019/NO.71, TLN NO.6335, LL SETKAB : 10 HLM.'
@@ -104,4 +104,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

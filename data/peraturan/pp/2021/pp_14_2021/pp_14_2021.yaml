@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_14_2021_2021-02-02.txt
   pasal_count: 2
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f7be3eb27067863d6b9609cf8561e357f85c9bfee0414aeda8d88176b8722bcd
   extra_pdf_sha256:
@@ -44,7 +44,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 0.9994
-    ocr_unknown_rate: 0.0075
+    ocr_unknown_rate: 0.0073
 tanggal_pengundangan: '2021-02-02'
 tanggal_berlaku: '2021-02-02'
 lembaran_negara: 'LN.2021/No.24, TLN No.6626, jdih.setkab.go.id : 162 hlm.'
@@ -83,4 +83,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

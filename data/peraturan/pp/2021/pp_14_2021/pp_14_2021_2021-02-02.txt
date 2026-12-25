@@ -6592,201 +6592,652 @@ ATTACHMENT Lampiran
 
     3. Kodefikasi Sumber Daya Peralatan Konstruksi
 
+    TABLE
+      TR
+        TH
+          No
+
+        TH
+          Kategori
+
+        TH
+          Kode
+
+        TH
+          Subkategori
+
+        TH
+          Kode
+
+        TH
+          KAPASITAS
+
+      TR
+        TC{rowspan 8}
+          1
+
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Excavator
+
+        TC
+          EXC
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Bulldozer
+
+        TC
+          BDZ
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Motor Grader
+
+        TC
+          MGD
+
+        TC
+          Net Power (HP); Blade Width (m)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Track Loader
+
+        TC
+          TLD
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Padfoot Rollers
+
+        TC
+          PFR
+
+        TC
+          Net Power (HP); Drum Width (m)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Soil Stabilizer
+
+        TC
+          SST
+
+        TC
+          Net Power (HP); Mixer Depth (mm)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Wheel Dozer
+
+        TC
+          WLD
+
+        TC
+          Net Power (HP); Blade Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Wheel Loader
+
+        TC
+          WLL
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC{rowspan 8}
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Wheel Loader
+
+        TC
+          WLL
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Backhoe Loader
+
+        TC
+          BLD
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Wheel Excavator
+
+        TC
+          WEX
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Skid Steer Loader
+
+        TC
+          SSL
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Tractor
+
+        TC
+          TRC
+
+        TC
+          Net Power (HP); Pulling Power (ton)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Surface Drill
+
+        TC
+          SFD
+
+        TC
+          Net Power (HP); Max Depth (m)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Landfill Compactor
+
+        TC
+          LFC
+
+        TC
+          Net Power (HP); Blade Capacity (m3)
+
+      TR
+        TC
+          Earth Works (Others)
+
+        TC
+          EW
+
+        TC
+          Others
+
+        TC
+          OEW
+
+        TC
+          (silahkan diisi oleh pemilik)
+
+      TR
+        TC{rowspan 6}
+          2
+
+        TC
+          Material Production
+
+        TC
+          MP
+
+        TC
+          Crushing and Screening Plants (portable)
+
+        TC
+          CPP
+
+        TC
+          Capacity (ton/h); Power (kVA)
+
+      TR
+        TC
+          Material Production
+
+        TC
+          MP
+
+        TC
+          Crushing and Screening Plants (stationary)
+
+        TC
+          CPS
+
+        TC
+          Capacity (ton/h); Power (kVA)
+
+      TR
+        TC
+          Material Production
+
+        TC
+          MP
+
+        TC
+          Asphalt Mixing Plants
+
+        TC
+          AMP
+
+        TC
+          Capacity (ton/h); Power (kVA)
+
+      TR
+        TC
+          Material Production
+
+        TC
+          MP
+
+        TC
+          Concrete Mixer
+
+        TC
+          CCM
+
+        TC
+          Net Power (Hp); Kapasitas Drum (liter)
+
+      TR
+        TC
+          Material Production
+
+        TC
+          MP
+
+        TC
+          Batching and Mixing Plants Concrete
+
+        TC
+          CBP
+
+        TC
+          Net Power (kw); Kapasitas Produksi (m3/jam)
+
+      TR
+        TC
+          Material Production (Others)
+
+        TC
+          MP
+
+        TC
+          Others
+
+        TC
+          OMP
+
+        TC
+          (silahkan diisi oleh pemilik)
+
+      TR
+        TC
+          3
+
+        TC
+          Lifting Equipment
+
+        TC
+          LTE
+
+        TC
+          Truck Crane
+
+        TC
+          TKC
+
+        TC
+          Net Power (Hp); Lifting Capacity (Ton)
+
+
     No Kategori Kode Subkategori Kode KAPASITAS
 
-    Net Power (HP); Bucket
+    TABLE
+      TR
+        TC{rowspan 6}
+        TC
+          Lifting Equipment
 
-    Earth Works EW Excavator EXC Capacity (m3)
+        TC
+          LTE
 
-    Net Power (HP); Bucket
+        TC
+          Truck Mounted Crane
 
-    Earth Works EW Bulldozer BDZ Capacity (m3)
+        TC
+          TMC
 
-    Net Power (HP); Blade
+        TC
+          Net Power (Hp); Lifting Capacity (Kg)
 
-    Earth Works EW Motor Grader MGD Width (m)
+      TR
+        TC
+          Lifting Equipment
 
-    Net Power (HP); Bucket
+        TC
+          LTE
 
-    Earth Works EW Track Loader TLD Capacity (m3)
+        TC
+          Tower Crane
 
-    1
+        TC
+          TWC
 
-    Net Power (HP); Drum
+        TC
+          Jib Max (Ton); Panjang Jib (m)
 
-    Earth Works EW Padfoot Rollers PFR Width (m)
+      TR
+        TC
+          Lifting Equipment
 
-    Net Power (HP); Mixer
+        TC
+          LTE
 
-    Earth Works EW Soil Stabilizer SST Depth (mm)
+        TC
+          Telescopic Handler
 
-    Net Power (HP); Blade
+        TC
+          TCH
 
-    Earth Works EW Wheel Dozer WLD Capacity (m3)
+        TC
+          Net Power (Hp); Lifting Capacity (Kg)
 
-    Net Power (HP); Bucket
+      TR
+        TC
+          Lifting Equipment
 
-    Earth Works EW Wheel Loader WLL Capacity (m3)
+        TC
+          LTE
 
-    No Kategori Kode Subkategori Kode KAPASITAS
+        TC
+          All-Terrain Crane
 
-    Net Power (HP); Bucket
+        TC
+          ATC
 
-    Earth Works EW Wheel Loader WLL Capacity (m3)
+        TC
+          Net Power (Hp); Lifting Capacity (Ton)
 
-    Net Power (HP); Bucket
+      TR
+        TC
+          Lifting Equipment
 
-    Earth Works EW Backhoe Loader BLD Capacity (m3)
+        TC
+          LTE
 
-    Net Power (HP); Bucket
+        TC
+          Lattice Boom Crawler Crane
 
-    Earth Works EW Wheel Excavator WEX Capacity (m3)
+        TC
+          LBC
 
-    Net Power (HP); Bucket
+        TC
+          Net Power (Hp); Lifting Capacity (Ton)
 
-    Earth Works EW Skid Steer Loader SSL Capacity (m3)
+      TR
+        TC
+          Lifting Equipment (Others)
 
-    Net Power (HP); Pulling
+        TC
+          LTE
 
-    Earth Works EW Tractor TRC Power (ton)
+        TC
+          Others
 
-    Net Power (HP); Max
+        TC
+          OLT
 
-    Earth Works EW Surface Drill SFD Depth (m)
+        TC
+          (silahkan diisi oleh pemilik)
 
-    Landfill Net Power (HP); Blade
+      TR
+        TC{rowspan 9}
+          4
 
-    Earth Works EW Compactor LFC Capacity (m3)
+        TC
+          Paving Equipment
 
-    Earth Works (silahkan diisi oleh
+        TC
+          PE
 
-    (Others) EW Others OEW pemilik)
+        TC
+          Asphalt Finisher (tracked)
 
-    Crushing and
+        TC
+          AFT
 
-    Capacity (ton/h); Power
+        TC
+          Net Power (kw); Paving Width (m)
 
-    Material Screening Plants
+      TR
+        TC
+          Paving Equipment
 
-    (kVA)
+        TC
+          PE
 
-    Production MP (portable) CPP
+        TC
+          Asphalt Finisher (wheeled)
 
-    Crushing and
+        TC
+          AFW
 
-    Capacity (ton/h); Power
+        TC
+          Net Power (kw); Paving Width (m)
 
-    Material Screening Plants
+      TR
+        TC
+          Paving Equipment
 
-    (kVA)
+        TC
+          PE
 
-    Production MP (stationary) CPS
+        TC
+          Concrete Paver
 
-    Material Asphalt Mixing Capacity (ton/h); Power
+        TC
+          CCP
 
-    Production MP Plants AMP (kVA)
+        TC
+          Net Power (Hp); Paving Width (m)
 
-    2
+      TR
+        TC
+          Paving Equipment
 
-    Material Net Power (Hp);
+        TC
+          PE
 
-    Production MP Concrete Mixer CCM Kapasitas Drum (liter)
+        TC
+          Bridge Finisher
 
-    Batching and Net Power (kw);
+        TC
+          BGF
 
-    Material Mixing Plants Kapasitas Produksi
+        TC
+          Net Power (Hp); Machine Length (m)
 
-    Production MP Concrete CBP (m3/jam)
+      TR
+        TC
+          Paving Equipment
 
-    Material
+        TC
+          PE
 
-    (silahkan diisi oleh
+        TC
+          Compactors
 
-    Production
+        TC
+          COM
 
-    pemilik)
+        TC
+          Net Power (Hp); Berat (Ton)
 
-    (Others) MP Others OMP
+      TR
+        TC
+          Paving Equipment
 
-    Lifting Net Power (Hp); Lifting
+        TC
+          PE
 
-    3
+        TC
+          Pneumatic Tire Roller
 
-    Equipment LTE Truck Crane TKC Capacity (Ton)
+        TC
+          PTR
 
-    No Kategori Kode Subkategori Kode KAPASITAS
+        TC
+          Net Power (Hp); Berat (Ton)
 
-    Lifting Truck Mounted Net Power (Hp); Lifting
+      TR
+        TC
+          Paving Equipment
 
-    Equipment LTE Crane TMC Capacity (Kg)
+        TC
+          PE
 
-    Lifting Jib Max (Ton); Panjang
+        TC
+          Double Drum Compactor
 
-    Equipment LTE Tower Crane TWC Jib (m)
+        TC
+          DDC
 
-    Lifting Telescopic Net Power (Hp); Lifting
+        TC
+          Net Power (Hp); Berat (Ton)
 
-    Equipment LTE Handler TCH Capacity (Kg)
+      TR
+        TC
+          Paving Equipment
 
-    Lifting Net Power (Hp); Lifting
+        TC
+          PE
 
-    Equipment LTE All-Terrain Crane ATC Capacity (Ton)
+        TC
+          Road Milling Machine
 
-    Lifting Lattice Boom Net Power (Hp); Lifting
+        TC
+          RMM
 
-    Equipment LTE Crawler Crane LBC Capacity (Ton)
+        TC
+          Net Power (Hp); Berat (Ton)
 
-    Lifting
+      TR
+        TC
+          Paving Equipment (Others)
 
-    (silahkan diisi oleh
+        TC
+          PE
 
-    Equipment
+        TC
+          Others
 
-    pemilik)
+        TC
+          OPE
 
-    (Others) LTE Others OLT
+        TC
+          (silahkan diisi oleh pemilik)
 
-    Paving Asphalt Finisher Net Power (kw); Paving
-
-    Equipment PE (tracked) AFT Width (m)
-
-    Paving Asphalt Finisher Net Power (kw); Paving
-
-    Equipment PE (wheeled) AFW Width (m)
-
-    Paving Net Power (Hp); Paving
-
-    Equipment PE Concrete Paver CCP Width (m)
-
-    Paving Net Power (Hp);
-
-    Equipment PE Bridge Finisher BGF Machine Length (m)
-
-    Paving Net Power (Hp); Berat
-
-    4 Equipment PE Compactors COM (Ton)
-
-    Paving Pneumatic Tire Net Power (Hp); Berat
-
-    Equipment PE Roller PTR (Ton)
-
-    Paving Double Drum Net Power (Hp); Berat
-
-    Equipment PE Compactor DDC (Ton)
-
-    Paving Road Milling Net Power (Hp); Berat
-
-    Equipment PE Machine RMM (Ton)
-
-    Paving
-
-    (silahkan diisi oleh
-
-    Equipment
-
-    pemilik)
-
-    (Others) PE Others OPE
 
     No Kategori Kode Subkategori Kode KAPASITAS
 
@@ -7064,149 +7515,266 @@ ATTACHMENT Lampiran
 
     KLASIFIKASI DAN SUBKLASIFIKASI TKK
 
-    KLASIFIKASI SUB KLASIFIKASI
+    TABLE
+      TR
+        TH
+          KLASIFIKASI
+
+        TH
+          SUB KLASIFIKASI
+
+      TR
+        TC
+          ARSITEKTUR
+
+        TC
+      TR
+        TC
+        TC
+          ARSITEKTURAL
+
+      TR
+        TC
+          SIPIL
+
+        TC
+      TR
+        TC{rowspan 23}
+        TC
+          GEDUNG
+
+      TR
+        TC
+          MATERIAL
+
+      TR
+        TC
+          JALAN
+
+      TR
+        TC
+          JEMBATAN
+
+      TR
+        TC
+          LANDASAN UDARA
+
+      TR
+        TC
+          TEROWONGAN
+
+      TR
+        TC
+          BENDUNG DAN BENDUNGAN
+
+      TR
+        TC
+          IRIGASI DAN RAWA
+
+      TR
+        TC
+          SUNGAI DAN PANTAI
+
+      TR
+        TC
+          AIR TANAH DAN AIR BAKU
+
+      TR
+        TC
+          BANGUNAN AIR MINUM
+
+      TR
+        TC
+          BANGUNAN AIR LIMBAH
+
+      TR
+        TC
+          BANGUNAN PERSAMPAHAN
+
+      TR
+        TC
+          DRAINASE PERKOTAAN
+
+      TR
+        TC
+          GEOTEKNIK DAN PONDASI
+
+      TR
+        TC
+          GEODESI
+
+      TR
+        TC
+          JALAN REL
+
+      TR
+        TC
+          BANGUNAN MENARA
+
+      TR
+        TC
+          BANGUNAN PELABUHAN
+
+      TR
+        TC
+          TESTING DAN ANALISIS TEKNIK
+
+      TR
+        TC
+          BANGUNAN LEPAS PANTAI
+
+      TR
+        TC
+          PEMBONGKARAN BANGUNAN
+
+      TR
+        TC
+          GROUTING
+
+      TR
+        TC
+          MEKANIKAL
+
+        TC
+      TR
+        TC{rowspan 7}
+        TC
+          TEKNIK TATA UDARA DAN REFRIGASI
+
+      TR
+        TC
+          PLUMBING DAN POMPA MEKANIK
+
+      TR
+        TC
+          PROTEKSI KEBAKARAN
+
+      TR
+        TC
+          TRANSPORTASI DALAM GEDUNG
+
+      TR
+        TC
+          TEKNIK MEKANIKAL
+
+      TR
+        TC
+          ALAT BERAT
+
+      TR
+        TC
+          TEKNIK LIFTING
+
+      TR
+        TC
+          TATA LINGKUNGAN
+
+        TC
+      TR
+        TC{rowspan 5}
+        TC
+          TEKNIK AIR MINUM
+
+      TR
+        TC
+          TEKNIK LINGKUNGAN
+
+      TR
+        TC
+          TEKNIK AIR LIMBAH
+
+      TR
+        TC
+          TEKNIK PERPIPAAN
+
+      TR
+        TC
+          TEKNIK PERSAMPAHAN
+
+      TR
+        TC
+          MANAJEMEN PELAKSANAAN
+
+        TC
+      TR
+        TC{rowspan 6}
+        TC
+          KESELAMATAN KONSTRUKSI
+
+      TR
+        TC
+          MANAJEMEN KONSTRUKSI/MANAJEMEN PROYEK
+
+      TR
+        TC
+          HUKUM KONTRAK KONSTRUKSI
+
+      TR
+        TC
+          PENGENDALIAN MUTU PEKERJAAN KONSTRUKSI
+
+      TR
+        TC
+          ESTIMASI BIAYA KONSTRUKSI
+
+      TR
+        TC
+          MANAJEMEN ASET HASIL PEKERJAAN KONSTRUKSI
+
+      TR
+        TC
+          ARSITEKTUR LANSKAP, ILUMINASI DAN DESAIN INTERIOR
+
+        TC
+      TR
+        TC{rowspan 3}
+        TC
+          ARSITEKTUR LANSKAP
+
+      TR
+        TC
+          TEKNIK ILUMINASI
+
+      TR
+        TC
+          DESAIN INTERIOR
+
+      TR
+        TC
+          PERENCANAAN WILAYAH DAN KOTA
+
+        TC
+      TR
+        TC{rowspan 3}
+        TC
+          PERENCANAAN WILAYAH
+
+      TR
+        TC
+          PERENCANAAN KOTA (URBAN PLANNING
+
+      TR
+        TC
+          PERANCANGAN KOTA (URBAN DESIGN)
+
+      TR
+        TC
+          SAINS DAN REKAYASA TEKNIK
+
+        TC
+      TR
+        TC{rowspan 3}
+        TC
+          INVESTASI INFRASTRUKTUR
+
+      TR
+        TC
+          KOMPUTASI KONSTRUKSI
+
+      TR
+        TC
+          PELEDAKAN
 
-    ARSITEKTUR
-
-    ARSITEKTURAL
-
-    SIPIL
-
-    GEDUNG
-
-    MATERIAL
-
-    JALAN
-
-    JEMBATAN
-
-    LANDASAN UDARA
-
-    TEROWONGAN
-
-    BENDUNG DAN BENDUNGAN
-
-    IRIGASI DAN RAWA
-
-    SUNGAI DAN PANTAI
-
-    AIR TANAH DAN AIR BAKU
-
-    BANGUNAN AIR MINUM
-
-    BANGUNAN AIR LIMBAH
-
-    BANGUNAN PERSAMPAHAN
-
-    DRAINASE PERKOTAAN
-
-    GEOTEKNIK DAN PONDASI
-
-    GEODESI
-
-    JALAN REL
-
-    BANGUNAN MENARA
-
-    BANGUNAN PELABUHAN
-
-    TESTING DAN ANALISIS TEKNIK
-
-    BANGUNAN LEPAS PANTAI
-
-    PEMBONGKARAN BANGUNAN
-
-    GROUTING
-
-    KLASIFIKASI SUB KLASIFIKASI
-
-    MEKANIKAL
-
-    TEKNIK TATA UDARA DAN
-
-    REFRIGASI
-
-    PLUMBING DAN POMPA MEKANIK
-
-    PROTEKSI KEBAKARAN
-
-    TRANSPORTASI DALAM GEDUNG
-
-    TEKNIK MEKANIKAL
-
-    ALAT BERAT
-
-    TEKNIK LIFTING
-
-    TATA LINGKUNGAN
-
-    TEKNIK AIR MINUM
-
-    TEKNIK LINGKUNGAN
-
-    TEKNIK AIR LIMBAH
-
-    TEKNIK PERPIPAAN
-
-    TEKNIK PERSAMPAHAN
-
-    MANAJEMEN PELAKSANAAN
-
-    KESELAMATAN KONSTRUKSI
-
-    MANAJEMEN
-
-    KONSTRUKSI/MANAJEMEN
-
-    PROYEK
-
-    HUKUM KONTRAK KONSTRUKSI
-
-    PENGENDALIAN MUTU
-
-    PEKERJAAN KONSTRUKSI
-
-    ESTIMASI BIAYA KONSTRUKSI
-
-    MANAJEMEN ASET HASIL
-
-    PEKERJAAN KONSTRUKSI
-
-    ARSITEKTUR LANSKAP,
-
-    ILUMINASI DAN DESAIN
-
-    INTERIOR
-
-    ARSITEKTUR LANSKAP
-
-    TEKNIK ILUMINASI
-
-    DESAIN INTERIOR
-
-    PERENCANAAN WILAYAH
-
-    DAN KOTA
-
-    PERENCANAAN WILAYAH
-
-    PERENCANAAN KOTA (URBAN
-
-    PLANNING
-
-    PERANCANGAN KOTA (URBAN
-
-    DESIGN)
-
-    SAINS DAN REKAYASA
-
-    TEKNIK
-
-    INVESTASI INFRASTRUKTUR
-
-    KOMPUTASI KONSTRUKSI
-
-    PELEDAKAN
 
     IV. Format surat permohonan, salinan daftar pengalaman kerja, surat
 
@@ -7264,35 +7832,56 @@ ATTACHMENT Lampiran
 
     Surat Tanggal:.
 
-    No. Dokumen Ada Tidak Ada
+    TABLE
+      TR
+        TC
+          No.
 
-    Sertifikat Kompetensi Kerja
+        TC
+          Dokumen
 
-    1.
+        TC
+          Ada
 
-    kualifikasi ahli;
+        TC
+          Tidak Ada
 
-    salinan Kartu Tanda
+      TR
+        TC
+          1.
 
-    2. Penduduk (KTP) Pemohon
+        TC
+          Sertifikat Kompetensi Kerja kualifikasi ahli;
 
-    yang masih berlaku;
+        TC
+        TC
+      TR
+        TC
+          2.
 
-    salinan Kartu Nomor Pokok
+        TC
+          salinan Kartu Tanda Penduduk (KTP) Pemohon yang masih berlaku;
 
-    3. Wajib Pajak (NPWP)
+        TC
+        TC
+      TR
+        TC
+          3.
 
-    perorangan
+        TC
+          salinan Kartu Nomor Pokok Wajib Pajak (NPWP) perorangan
 
-    surat pernyataan dari
+        TC
+        TC
+      TR
+        TC
+          4.
 
-    pemohon yang menyatakan
+        TC
+          surat pernyataan dari pemohon yang menyatakan bahwa seluruh data dalam dokumen yang disampaikan adalah benar
 
-    4. bahwa seluruh data dalam
-
-    dokumen yang disampaikan
-
-    adalah benar
+        TC
+        TC
 
     Sekretariat LPJK
 
@@ -7388,39 +7977,56 @@ ATTACHMENT Lampiran
 
     Surat Tanggal:.
 
-    No. Dokumen Ada Tidak Ada
+    TABLE
+      TR
+        TC
+          No.
 
-    Sertifikat Kompetensi Kerja
+        TC
+          Dokumen
 
-    1. kualifikasi Teknisi/ analis
+        TC
+          Ada
 
-    dan operator;
+        TC
+          Tidak Ada
 
-    salinan Kartu Tanda
+      TR
+        TC
+          1.
 
-    2. Penduduk (KTP) Pemohon
+        TC
+          Sertifikat Kompetensi Kerja kualifikasi Teknisi/ analis dan operator;
 
-    yang masih berlaku;
+        TC
+        TC
+      TR
+        TC
+          2.
 
-    salinan Kartu Nomor Pokok
+        TC
+          salinan Kartu Tanda Penduduk (KTP) Pemohon yang masih berlaku;
 
-    Wajib Pajak (NPWP)
+        TC
+        TC
+      TR
+        TC
+          3.
 
-    3.
+        TC
+          salinan Kartu Nomor Pokok Wajib Pajak (NPWP) perorangan (Khusus Teknisi/ Analis)
 
-    perorangan (Khusus
+        TC
+        TC
+      TR
+        TC
+          4.
 
-    Teknisi/ Analis)
+        TC
+          surat pernyataan dari pemohon yang menyatakan bahwa seluruh data dalam dokumen yang disampaikan adalah benar
 
-    surat pernyataan dari
-
-    pemohon yang menyatakan
-
-    4. bahwa seluruh data dalam
-
-    dokumen yang disampaikan
-
-    adalah benar
+        TC
+        TC
 
     Sekretariat LPJK
 
@@ -7510,35 +8116,56 @@ ATTACHMENT Lampiran
 
     Surat Tanggal:.
 
-    No. Dokumen Ada Tidak Ada
+    TABLE
+      TR
+        TC
+          No.
 
-    Sertifikat Kompetensi Kerja
+        TC
+          Dokumen
 
-    1.
+        TC
+          Ada
 
-    kualifikasi Ahli;
+        TC
+          Tidak Ada
 
-    salinan Kartu Tanda
+      TR
+        TC
+          1.
 
-    2. Penduduk (KTP) Pemohon
+        TC
+          Sertifikat Kompetensi Kerja kualifikasi Ahli;
 
-    yang masih berlaku;
+        TC
+        TC
+      TR
+        TC
+          2.
 
-    salinan Kartu Nomor Pokok
+        TC
+          salinan Kartu Tanda Penduduk (KTP) Pemohon yang masih berlaku;
 
-    3. Wajib Pajak (NPWP)
+        TC
+        TC
+      TR
+        TC
+          3.
 
-    perorangan
+        TC
+          salinan Kartu Nomor Pokok Wajib Pajak (NPWP) perorangan
 
-    surat pernyataan dari
+        TC
+        TC
+      TR
+        TC
+          4.
 
-    pemohon yang menyatakan
+        TC
+          surat pernyataan dari pemohon yang menyatakan bahwa seluruh data dalam dokumen yang disampaikan adalah benar
 
-    4. bahwa seluruh data dalam
-
-    dokumen yang disampaikan
-
-    adalah benar
+        TC
+        TC
 
     Sekretariat LPJK
 
@@ -7634,35 +8261,56 @@ ATTACHMENT Lampiran
 
     Surat Tanggal:.
 
-    No. Dokumen Ada Tidak Ada
+    TABLE
+      TR
+        TC
+          No.
 
-    Sertifikat Kompetensi Kerja
+        TC
+          Dokumen
 
-    1.
+        TC
+          Ada
 
-    kualifikasi Ahli;
+        TC
+          Tidak Ada
 
-    salinan Kartu Tanda
+      TR
+        TC
+          1.
 
-    2. Penduduk (KTP) Pemohon
+        TC
+          Sertifikat Kompetensi Kerja kualifikasi Ahli;
 
-    yang masih berlaku;
+        TC
+        TC
+      TR
+        TC
+          2.
 
-    salinan Kartu Nomor Pokok
+        TC
+          salinan Kartu Tanda Penduduk (KTP) Pemohon yang masih berlaku;
 
-    3. Wajib Pajak (NPWP)
+        TC
+        TC
+      TR
+        TC
+          3.
 
-    perorangan
+        TC
+          salinan Kartu Nomor Pokok Wajib Pajak (NPWP) perorangan
 
-    surat pernyataan dari
+        TC
+        TC
+      TR
+        TC
+          4.
 
-    pemohon yang menyatakan
+        TC
+          surat pernyataan dari pemohon yang menyatakan bahwa seluruh data dalam dokumen yang disampaikan adalah benar
 
-    4. bahwa seluruh data dalam
-
-    dokumen yang disampaikan
-
-    adalah benar
+        TC
+        TC
 
     Sekretariat LPJK
 
@@ -7722,31 +8370,89 @@ ATTACHMENT Lampiran
 
     Perusahaan Pemberi Kerja
 
-    Periode
+    TABLE
+      TR
+        TC
+          No.
 
-    Nama Jabatan (waktu
+        TC
+          Nama Pekerjaan
 
-    Nama Nilai Lokasi
+        TC
+          Nilai Pekerjaan
 
-    No. Penyedia pada mulai s.d.
+        TC
+          Lokasi Pekerjaan
 
-    Pekerjaan Pekerjaan Pekerjaan
+        TC
+          Nama Penyedia Jasa
 
-    Jasa Pekerjaan waktu
+        TC
+          Jabatan pada Pekerjaan
 
-    selesai)
+        TC
+          Periode (waktu mulai s.d. waktu selesai)
 
-    1
+      TR
+        TC
+          1
 
-    2
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          2
 
-    3
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          3
 
-    4
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          4
 
-    5
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          5
 
-    dst.
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          dst.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
 
     Format
 
@@ -8618,49 +9324,55 @@ ATTACHMENT Lampiran
 
     Kegiatan PKB (dibagi daring/luring)
 
-    2 Pendidikan 16 – 24 JP: 5 a. Bukti kelulusan/ 1. Terverifikasi/Tidak
+    TABLE
+      TR
+        TC
+          2
 
-    Singkat sertifikat / Surat Terverifikasi
+        TC
+          Pendidikan Singkat (Courses)
 
-    25 – 40 JP: 10
+        TC
+          16 – 24 JP: 5 25 – 40 JP: 10 41 – 56 JP: 15 >56 JP: 20 (1 JP = 45 menit)
 
-    (Courses) Tanda Lulus yang 2. Umum/Khusus
+        TC
+          a. Bukti kelulusan/ sertifikat / Surat Tanda Lulus yang dikeluarkan oleh lembaga penyelenggara Pendidikan;
 
-    41 – 56 JP: 15 dikeluarkan oleh 3. Luring/Daring
+          b. Jadwal pendidikan/ silabus/ringkasan materi; dan
 
-    lembaga 4. Nasional/
+          c. Informasi lembaga penyelenggara Pendidikan.
 
-    >56 JP: 20 penyelenggara Internasional
+        TC
+          1. Terverifikasi/Tidak Terverifikasi
 
-    Pendidikan;
+          2. Umum/Khusus
 
-    (1 JP = 45 menit)
+          3. Luring/Daring
 
-    b. Jadwal pendidikan/
+          4. Nasional/ Internasional
 
-    silabus/ringkasan
+      TR
+        TC
+          3
 
-    materi; dan
+        TC
+          Pelatihan Kerja Formal
 
-    c. Informasi lembaga
+        TC
+          2 – 3 hari: 5 4 – 5 hari: 10 6 – 9 hari: 15 10 hari: 16
 
-    penyelenggara
+        TC
+          a. Bukti kelulusan/ sertifikat / Surat Tanda Lulus yang dikeluarkan oleh lembaga;penyelengg ara Pendidikan;
 
-    Pendidikan.
+        TC
+          1. Terverifikasi/Tidak Terverifikasi
 
-    3 Pelatihan 2 – 3 hari: 5 a. Bukti kelulusan/ 1. Terverifikasi/Tidak
+          2. Umum/Khusus
 
-    Kerja Formal sertifikat / Surat Terverifikasi
+          3. Luring/Daring
 
-    4 – 5 hari: 10
+          4. Nasional/ Internasional
 
-    Tanda Lulus yang 2. Umum/Khusus
-
-    6 – 9 hari: 15 dikeluarkan oleh 3. Luring/Daring
-
-    lembaga; penyelengg 4. Nasional/
-
-    10 hari: 16 ara Pendidikan; Internasional
 
     Unsur Berkas Kelengkapan
 
@@ -8792,43 +9504,55 @@ ATTACHMENT Lampiran
 
     Kegiatan PKB (dibagi daring/luring)
 
-    4. Nasional/
+    TABLE
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+          4. Nasional/ Internasional.
 
-    Internasional.
+      TR
+        TC
+          4
 
-    4 Paten atau Perorangan:75 Sertifikat paten 1. Umum/Khusus
+        TC
+          Paten atau Hak atas Kekayaan Intelektual
 
-    Hak atas
+        TC
+          Perorangan:75 Bersama:Masing– masing 50 Per Produk
 
-    Kekayaan
+        TC
+          Sertifikat paten
 
-    Intelektual
+        TC
+          1. Umum/Khusus
 
-    Bersama:Masing–
+      TR
+        TC
+          5
 
-    masing 50
+        TC
+          Penulisan Makalah untuk Pertemuan Profesi
 
-    Per Produk
+        TC
+          Seminar Nasional/ Lokal (makalah tidak direview):10 Seminar Nasional/ Lokal (makalah direview):15 Seminar Internasional (makalah tidak direview):15
 
-    5 Penulisan Seminar Nasional/ Lokal (makalah a. Cover 1. Terverifikasi/Tidak
+        TC
+          a. Cover
 
-    Makalah tidak direview):10 b. Daftar Isi Prosiding Terverifikasi;
+          b. Daftar Isi Prosiding atau Fotokopi Makalah
 
-    untuk atau Fotokopi 2. Umum/Khusus;
+          c. Bukti keikutsertaan pertemuan profesi
 
-    Seminar Nasional/ Lokal (makalah Makalah dan
+        TC
+          1. Terverifikasi/Tidak Terverifikasi;
 
-    Pertemuan
+          2. Umum/Khusus; dan
 
-    direview):15 c. Bukti keikutsertaan 3. Luring/Daring.
+          3. Luring/Daring.
 
-    Profesi
-
-    pertemuan profesi
-
-    Seminar Internasional (makalah tidak
-
-    direview):15
 
     Unsur Berkas Kelengkapan
 
@@ -8836,49 +9560,45 @@ ATTACHMENT Lampiran
 
     Kegiatan PKB (dibagi daring/luring)
 
-    Seminar Internasional (makalah
+    TABLE
+      TR
+        TC
+        TC
+        TC
+          Seminar Internasional (makalah direview): 20 Per Produk
 
-    direview): 20
+        TC
+        TC
+      TR
+        TC{rowspan 2}
+          6
 
-    Per Produk
+        TC{rowspan 2}
+          Penulisan untuk Majalah dan Jurnal
 
-    6 Penulisan Jurnal Nasional Tidak Terakreditasi:10 a. Cover 1. Tidak Terverifikasi
+        TC
+          Jurnal Nasional Tidak Terakreditasi:10 Jurnal Nasional Terakreditasi: 20 Jurnal Internasional Tidak Terakreditasi: 15 Jurnal Internasional Terakreditasi: 25 Majalah Umum dan Koran: 10 Per Produk
 
-    untuk Majalah b. Daftar Isi (Dapat diverifikasi
+        TC
+          a. Cover
 
-    Jurnal Nasional Terakreditasi: 20
+          b. Daftar Isi Jurnal/Majalah maupun Fotokopi Makalah
 
-    dan Jurnal Jurnal/ Majalah dan validasi
+        TC
+          1. Tidak Terverifikasi (Dapat diverifikasi dan validasi penyelenggaranya atau tidak dapat diverifikasi dan validasi penyelenggaranya); dan
 
-    Jurnal Internasional Tidak maupun Fotokopi penyelenggaranya
+          2. Umum/Khusus.
 
-    Terakreditasi Makalah atau tidak dapat
+      TR
+        TC
+          Artikel Daring:5 Per Produk
 
-    15
+        TC
+          Printout artikel
 
-    diverifikasi dan
+        TC
+          1. Tidak Terverifikasi (Dapat diverifikasi dan validasi penyelenggaranya atau tidak dapat
 
-    Jurnal Internasional Terakreditasi: 25 validasi
-
-    penyelenggaranya);
-
-    Majalah Umum dan Koran: 10
-
-    dan
-
-    2. Umum/Khusus.
-
-    Per Produk
-
-    Artikel Daring:5 Printout artikel 1. Tidak Terverifikasi
-
-    (Dapat diverifikasi
-
-    dan validasi
-
-    Per Produk penyelenggaranya
-
-    atau tidak dapat
 
     Unsur Berkas Kelengkapan
 
@@ -9160,55 +9880,179 @@ ATTACHMENT Lampiran
 
     342
 
-    Penugasan
+    TABLE
+      TR
+        TC
+        TC
+          Penugasan Kerja
 
-    Kerja
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          c.
 
-    Partisipasi
+        TC
+          Partisipasi Dalam Pertemuan Profesi
 
-    Dalam
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          1
 
-    C.
+        TC
+          Peserta Pertemuan Profesi
 
-    Pertemuan
+        TC
+          1,0
 
-    Profesi
+        TC
+          0,8
 
-    Peserta
+        TC
+          0,25
 
-    1 Pertemuan 1,0 0,8 0,25 0,8 1,0 1,0 0,8 1,0 2,0 3,0
+        TC
+          -
 
-    Profesi
+        TC
+          0,8
 
-    Partisipasi
+        TC
+          1,0
 
-    2 dalam 1,0 0,8 0,25 0,8 1,0 1,0 0,8 1,0 2,0 3,0
+        TC
+          1,0
 
-    Kepanitiaan
+        TC
+          0,8
 
-    Sayembara/
+        TC
+          1,0
 
-    Kompetisi,
+        TC
+          2,0
 
-    Paparan,
+        TC
+          3,0
 
-    Paten, Hak
+      TR
+        TC
+          2
 
-    D. atas
+        TC
+          Partisipasi dalam Kepanitiaan
 
-    Kekayaan
+        TC
+          1,0
 
-    Intelektual
+        TC
+          0,8
 
-    dan Karya
+        TC
+          0,25
 
-    Tulis
+        TC
+          -
 
-    Sayembara/
+        TC
+          0,8
 
-    1 1,0 0,8 0,25 0,8 1,0 1,0 2,0 3,0
+        TC
+          1,0
 
-    Kompetisi
+        TC
+          1,0
+
+        TC
+          0,8
+
+        TC
+          1,0
+
+        TC
+          2,0
+
+        TC
+          3,0
+
+      TR
+        TC
+          D.
+
+        TC
+          Sayembara/ Kompetisi, Paparan, Paten, Hak atas Kekayaan Intelektual dan Karya Tulis
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          1
+
+        TC
+          Sayembara/ Kompetisi
+
+        TC
+          1,0
+
+        TC
+          0,8
+
+        TC
+          0,25
+
+        TC
+          -
+
+        TC
+          0,8
+
+        TC
+          1,0
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          1,0
+
+        TC
+          2,0
+
+        TC
+          3,0
+
 
     Jenis Sifat VI
 
@@ -9246,65 +10090,287 @@ ATTACHMENT Lampiran
 
     dasi
 
-    Paparan dan
+    TABLE
+      TR
+        TC
+          2
 
-    2 Laporan Tek 1,0 0,8 0,25 0,8 1,0 1,0 0,8 1,0 2,0 3,0
+        TC
+          Paparan dan Laporan Tek nis Internal
 
-    nis Internal
+        TC
+          1,0
 
-    Paparan
+        TC
+          0,8
 
-    dalam
+        TC
+          0,25
 
-    3 1,0 0,8 0,25 0,8 1,0 1,0 0,8 1,0 2,5 4,0
+        TC
+          -
 
-    Pertemuan
+        TC
+          0,8
 
-    Teknis
+        TC
+          1,0
 
-    Paten atau
+        TC
+          1,0
 
-    Hak atas
+        TC
+          0,8
 
-    4 0,8 1,0
+        TC
+          1,0
 
-    Kekayaan
+        TC
+          2,0
 
-    Intelektual
+        TC
+          3,0
 
-    Penulisan
+      TR
+        TC
+          3
 
-    Makalah
+        TC
+          Paparan dalam Pertemuan Teknis
 
-    5 untuk 1,0 0,8 0,25 0,8 1,0 1,0 0,8
+        TC
+          1,0
 
-    Pertemuan
+        TC
+          0,8
 
-    Profesi
+        TC
+          0,25
 
-    Penulisan
+        TC
+          -
 
-    untuk
+        TC
+          0,8
 
-    6 1,0 0,8 0,8 1,0
+        TC
+          1,0
 
-    Majalah dan
+        TC
+          1,0
 
-    Jurnal
+        TC
+          0,8
 
-    Penulisan
+        TC
+          1,0 1
 
-    Buku/
+        TC
+          2,5
 
-    7 1,0 0,8 0,8 1,0 1,0 2,0 3,0
+        TC
+          4,0
 
-    Bahan Ajar/
+      TR
+        TC
+          4
 
-    Modul
+        TC
+          Paten atau Hak atas Kekayaan Intelektual
 
-    g Pengajaran 1,0 0,8 0,25 0,8 1,0 1,0 0,8 1,0 2,0 3,0
+        TC
+          -
 
-    sebagai
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          0,8
+
+        TC
+          1,0
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+      TR
+        TC
+          5
+
+        TC
+          Penulisan Makalah untuk Pertemuan Profesi
+
+        TC
+          1,0
+
+        TC
+          0,8
+
+        TC
+          0,25
+
+        TC
+          -
+
+        TC
+          0,8
+
+        TC
+          1,0
+
+        TC
+          1,0
+
+        TC
+          0,8
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+      TR
+        TC
+          6
+
+        TC
+          Penulisan untuk Majalah dan Jurnal
+
+        TC
+          -
+
+        TC
+          1,0
+
+        TC
+          0,8
+
+        TC
+          -
+
+        TC
+          0,8
+
+        TC
+          1,0
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          -
+
+      TR
+        TC
+          7
+
+        TC
+          Penulisan Buku/ Bahan Ajar/ Modul
+
+        TC
+          -
+
+        TC
+          1,0
+
+        TC
+          0,8
+
+        TC
+          -
+
+        TC
+          0,8
+
+        TC
+          1,0
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          1,0
+
+        TC
+          2,0
+
+        TC
+          3,0
+
+      TR
+        TC
+          8
+
+        TC
+          Pengajaran sebagai
+
+        TC
+          1,0
+
+        TC
+          0,8
+
+        TC
+          0,25
+
+        TC
+          -
+
+        TC
+          0,8
+
+        TC
+          1,0
+
+        TC
+          1,0
+
+        TC
+          0,8
+
+        TC
+          1,0
+
+        TC
+          2,0
+
+        TC
+          3,0
+
 
     Jenis Sifat Metode ngkat
 
@@ -10042,115 +11108,214 @@ ATTACHMENT Lampiran
 
     PROGRAM PENGEMBANGAN USAHA BERKELANJUTAN/PENGEMBANGAN KEPROFESIAN BERKELANJUTAN
 
-    PENCAPAIAN TAHUN
+    TABLE
+      TR
+        TH
+        TH{colspan 4}
+          PENCAPAIAN TAHUN
 
-    NO JENIS KEGIATAN NAMA KEGIATAN TARGET PESERTA JUMLAH PESERTA
+      TR
+        TC
+          NO
 
-    1.
+        TC
+          JENIS KEGIATAN
 
-    (sertakan hasil risalah
+        TC
+          NAMA KEGIATAN
 
-    1 FOCUS GROUP DISCUSSION 2.
+        TC
+          TARGET PESERTA
 
-    Focus Group Discussion)
+        TC
+          JUMLAH PESERTA
 
-    3.
+      TR
+        TC
+          1
 
-    1.
+        TC
+          FOCUS GROUP DISCUSSION
 
-    (sertakan dokumen
+        TC
+          1. 2. 3.
 
-    2 WORKSHOP 2.
+        TC
+          (sertakan hasil risalah Focus Group Discussion)
 
-    workshop)
+        TC
+      TR
+        TC
+          2
 
-    3.
+        TC
+          WORKSHOP
 
-    1.
+        TC
+          1. 2. 3.
 
-    (sertakan dokumen
+        TC
+          (sertakan dokumen workshop)
 
-    3 SEMINAR/ KONFERENSI 2.
+        TC
+      TR
+        TC
+          3
 
-    prosiding)
+        TC
+          SEMINAR/ KONFERENSI
 
-    3.
+        TC
+          1. 2. 3.
 
-    1.
+        TC
+          (sertakan dokumen prosiding)
 
-    (sertakan dokumen
+        TC
+      TR
+        TC
+          4
 
-    4 PERTEMUAN ILMIAH 2.
+        TC
+          PERTEMUAN ILMIAH
 
-    prosiding)
+        TC
+          1. 2. 3.
 
-    3.
+        TC
+          (sertakan dokumen prosiding)
 
-    1. (sertakan dokumen
+        TC
+      TR
+        TC
+          5
 
-    5 PELATIHAN
+        TC
+          PELATIHAN
 
-    2. kegiatan pelatihan)
+        TC
+          1. 2.
 
-    PENCAPAIAN TAHUN
+        TC
+          (sertakan dokumen kegiatan pelatihan)
 
-    NO JENIS KEGIATAN NAMA KEGIATAN TARGET PESERTA JUMLAH PESERTA
+        TC
+      TR
+        TC
+          NO
 
-    1. (sertakan dokumen
+        TC
+          JENIS KEGIATAN
 
-    6 PENDIDIKAN
+        TC
+          NAMA KEGIATAN
 
-    2. kegiatan pendidikan)
+        TC
+          TARGET PESERTA
 
-    1. (sertakan laporan
+        TC
+          JUMLAH PESERTA
 
-    7 PENDAMPINGAN HUKUM
+      TR
+        TC
+          6
 
-    2. pendampingan hukum)
+        TC
+          PENDIDIKAN
 
-    PROGRAM PENGEMBANGAN USAHA
+        TC
+          1. 2.
 
-    BERKELANJUTAN /PENGEMBANGAN 1. (sertakan rencana
+        TC
+          (sertakan dokumen kegiatan pendidikan)
 
-    8
+        TC
+      TR
+        TC
+          7
 
-    KEPROFESIAN BERKELANJUTAN/ 2. program)
+        TC
+          PENDAMPINGAN HUKUM
 
-    PEMBINAAN 5 TAHUN KEDEPAN
+        TC
+          1. 2.
 
-    PEMBELAJARAN TEKSTUAL
+        TC
+          (sertakan laporan pendampingan hukum)
 
-    (dokumen laporan
+        TC
+      TR
+        TC
+          8
 
-    DAN/ATAU INTERAKTIF BERBASIS 1.
+        TC
+          PROGRAM PENGEMBANGAN USAHA BERKELANJUTAN /PENGEMBANGAN KEPROFESIAN BERKELANJUTAN/ PEMBINAAN 5 TAHUN KEDEPAN
 
-    9 Pengembangan Usaha
+        TC
+          1. 2.
 
-    TEKNOLOGI INFORMASI JARAK 2.
+        TC
+          (sertakan rencana program)
 
-    Berkelanjutan)
+        TC
+      TR
+        TC
+          9
 
-    JAUH*
+        TC
+          PEMBELAJARAN TEKSTUAL DAN/ATAU INTERAKTIF BERBASIS TEKNOLOGI INFORMASI JARAK JAUH*
 
-    (dokumen laporan
+        TC
+          1. 2.
 
-    BIMBINGAN TEKNIS DAN/ATAU 1.
+        TC
+          (dokumen laporan Pengembangan Usaha Berkelanjutan)
 
-    10 Pengembangan Usaha
+        TC
+      TR
+        TC
+          10
 
-    PENDAMPINGAN INSENTIF* 2.
+        TC
+          BIMBINGAN TEKNIS DAN/ATAU PENDAMPINGAN INSENTIF*
 
-    Berkelanjutan)
+        TC
+          1. 2.
 
-    PENCAPAIAN TAHUN
+        TC
+          (dokumen laporan Pengembangan Usaha Berkelanjutan)
 
-    NO JENIS KEGIATAN NAMA KEGIATAN TARGET PESERTA JUMLAH PESERTA
+        TC
+      TR
+        TC
+          NO
 
-    1. (dokumen laporan
+        TC
+          JENIS KEGIATAN
 
-    11 KEGIATAN LAINNYA
+        TC
+          NAMA KEGIATAN
 
-    2. kegiatan)
+        TC
+          TARGET PESERTA
+
+        TC
+          JUMLAH PESERTA
+
+      TR
+        TC
+          11
+
+        TC
+          KEGIATAN LAINNYA
+
+        TC
+          1. 2.
+
+        TC
+          (dokumen laporan kegiatan)
+
+        TC
 
     ..(nama Asosiasi)
 
@@ -10696,141 +11861,333 @@ ATTACHMENT Lampiran
 
     Peralatan 10
 
-    Teknologi 10
+    TABLE
+      TR
+        TH{rowspan 2}
+        TH{colspan 3}
+          Teknologi
 
-    Sumber Daya Manusia 10
+        TH{colspan 2}
+          10
 
-    3 Pemberdayaan kepada anggota
+        TH{rowspan 2}
+        TH{rowspan 2}
+      TR
+        TH{colspan 3}
+          Sumber Daya Manusia
 
-    Laporan pelaksanaan pengembangan usaha atau pengembangan profesi
+        TH{colspan 2}
+          10
 
-    berkelanjutan dalam 2 (dua) tahun terakhir dengan jumlah kegiatan paling sedikit
+      TR
+        TC{rowspan 9}
+          3
 
-    sebagai berikut:
+        TC{colspan 7}
+          Pemberdayaan kepada anggota
 
-    Jumlah PKB/PUB per
+      TR
+        TC{rowspan 7}
+          1
 
-    Kategori
+        TC{colspan 4}
+          Laporan pelaksanaan pengembangan usaha atau pengembangan profesi berkelanjutan dalam 2 (dua) tahun terakhir dengan jumlah kegiatan paling sedikit sebagai berikut:
 
-    Tahun (min.)
+        TC{rowspan 7}
+        TC
+      TR
+        TC{colspan 3}
+          Kategori
 
-    1 Asosiasi Badan Usaha 10
+        TC
+          Jumlah PKB/PUB per Tahun (min.)
 
-    Asosiasi Profesi
+        TC{rowspan 6}
+      TR
+        TC{colspan 3}
+          Asosiasi Badan Usaha
 
-    1) Asosiasi Profesi Umum 12
+        TC
+          10
 
-    2) Asosiasi Profesi Khusus 6
+      TR
+        TC{colspan 4}
+          Asosiasi Profesi
 
-    Asosiasi terkait Rantai Pasok Terkait 1
+      TR
+        TC
+          1)
 
-    Program pengembangan usaha atau pengembangan profesi berkelanjutan untuk 5
+        TC{colspan 2}
+          Asosiasi Profesi Umum
 
-    2
+        TC
+          12
 
-    (lima) tahun kedepan
+      TR
+        TC
+          2)
 
-    4 Pemilihan pengurus secara demokratis
+        TC{colspan 2}
+          Asosiasi Profesi Khusus
+
+        TC
+          6
+
+      TR
+        TC{colspan 3}
+          Asosiasi terkait Rantai Pasok Terkait
+
+        TC
+          1
+
+      TR
+        TC
+          2
+
+        TC
+          F Program o of (lima) tal (1 (1 (1 i n)) t
+
+        TC
+          pengembangan usaha atau p hun kedepan h
+
+        TC
+          ngembangan a
+
+        TC
+          1 profesi berkelanjutan untuk 5
+
+        TC
+        TC
+      TR
+        TC
+          4
+
+        TC{colspan 7}
+          Pemilihan pengurus secara demokratis
+
 
     PRE IDEN
 
     REPUBLIK INDONESIA
 
-    musyawarah nasional atau kongres, dan/atau, musyawarah daerah atau sesuai
+    TABLE
+      TR
+        TC{rowspan 2}
+        TC
+          1
 
-    1
+        TC
+          musyawarah nasional atau kongres, dan/atau, musyawarah daerah atau sesuai dengan Anggaran Dasar/Anggaran Rumah Tangga
 
-    dengan Anggaran Dasar/Anggaran Rumah Tangga
+        TC
+        TC
+      TR
+        TC
+          2
 
-    susunan pengurus asosiasi pusat dan/atau daerah, paling sedikit memuat ketua,
+        TC
+          susunan pengurus asosiasi pusat dan/atau daerah, paling sedikit memuat ketua, sekretaris/sekjen, bendahara, dan dewan etik
 
-    2
+        TC
+        TC
+      TR
+        TC{rowspan 4}
+          5
 
-    sekretaris/sekjen, bendahara, dan dewan etik
+        TC{colspan 4}
+          Sarana dan prasarana di tingkat pusat dan daerah yang memiliki cabang
 
-    5 Sarana dan prasarana di tingkat pusat dan daerah yang memiliki cabang
+      TR
+        TC
+          1
 
-    1 Gedung Kantor (dilengkapi foto)
+        TC
+          Gedung Kantor (dilengkapi foto)
 
-    2 Sumber Daya Manusia (Karyawan/Pegawai) (dilengkapi dengan Surat Keputusan)
+        TC
+        TC
+      TR
+        TC
+          2
 
-    3 Perlengkapan kantor
+        TC
+          Sumber Daya Manusia (Karyawan/Pegawai) (dilengkapi dengan Surat Keputusan)
 
-    6 Pelaksanaan kewajiban sesuai dengan ketentuan peraturan perundang-undangan
+        TC
+        TC
+      TR
+        TC
+          3
 
-    Akta notaris atas pendirian asosiasi
+        TC
+          Perlengkapan kantor
 
-    Pengesahan Badan Hukum Perkumpulan dari Kementerian Hukum dan Hak Asasi
+        TC
+        TC
+      TR
+        TC{rowspan 7}
+          6
 
-    2
+        TC{colspan 4}
+          Pelaksanaan kewajiban sesuai dengan ketentuan peraturan perundang-undangan
 
-    Manusia
+      TR
+        TC
+          1
 
-    3 Anggaran dasar dan anggaran rumah tangga
+        TC
+          Akta notaris atas pendirian asosiasi
 
-    Surat keterangan domisili atau keterangan lain yang menunjukkan tempat kantor
+        TC
+        TC
+      TR
+        TC
+          2
 
-    4
+        TC
+          Pengesahan Badan Hukum Perkumpulan dari Kementerian Hukum dan Hak Asasi Manusia
 
-    asosiasi berada
+        TC
+        TC
+      TR
+        TC
+          3
 
-    5 Nomor pokok wajib pajak atas nama asosiasi
+        TC
+          Anggaran dasar dan anggaran rumah tangga
 
-    Seluruh karyawan asosiasi telah terdaftar sebagai anggota aktif Badan
+        TC
+        TC
+      TR
+        TC
+          4
 
-    6 Penyelenggara Jaminan Sosial Ketenagakerjaan dan Badan Penyelenggara Jaminan
+        TC
+          Surat keterangan domisili atau keterangan lain yang menunjukkan tempat kantor asosiasi berada
 
-    Sosial Kesehatan
+        TC
+        TC
+      TR
+        TC
+          5
 
-    Surat pernyataan tidak dalam sengketa kepengurusan asosiasi, yang
+        TC
+          Nomor pokok wajib pajak atas nama asosiasi
 
-    7
+        TC
+        TC
+      TR
+        TC
+          6
 
-    ditandatangani oleh ketua umum/ketua atau sebutan lain
+        TC
+          Seluruh karyawan asosiasi telah terdaftar sebagai anggota aktif Badan Penyelenggara Jaminan Sosial Ketenagakerjaan dan Badan Penyelenggara Jaminan Sosial Kesehatan
 
-    Dokumen kode etik, dokumen kode tata laku profesi, dan keberadaan dewan etik
+        TC
+        TC
+      TR
+        TC{rowspan 8}
+        TC
+          7
 
-    8
+        TC
+          Surat pernyataan tidak dalam sengketa kepengurusan asosiasi, yang ditandatangani oleh ketua umum/ketua atau sebutan lain
 
-    atau sebutan lain
+        TC
+        TC
+      TR
+        TC
+          8
 
-    9 Dokumen program kerja asosiasi
+        TC
+          Dokumen kode etik, dokumen kode tata laku profesi, dan keberadaan dewan etik atau sebutan lain
 
-    Laporan keuangan tahun terakhir asosiasi sebelum pengajuan permohonan
+        TC
+        TC
+      TR
+        TC
+          9
 
-    10 akreditasi yang telah diaudit kantor akuntan publik yang memiliki izin sesuai
+        TC
+          Dokumen program kerja asosiasi
 
-    dengan ketentuan peraturan perundang-undangan
+        TC
+        TC
+      TR
+        TC
+          10
 
-    11. Pedoman praktik profesi bagi Asosiasi Profesi
+        TC
+          Laporan keuangan tahun terakhir asosiasi sebelum pengajuan permohonan akreditasi yang telah diaudit kantor akuntan publik yang memiliki izin sesuai dengan ketentuan peraturan perundang-undangan
 
-    Pengurus Asosiasi Badan Usaha tidak merangkap sebagai pengurus pada
+        TC
+        TC
+      TR
+        TC
+          11.
 
-    12
+        TC
+          Pedoman praktik profesi bagi Asosiasi Profesi
 
-    Asosiasi Badan Usaha yang lain yang dibuktikan dengan surat pernyataan
+        TC
+        TC
+      TR
+        TC
+          12
 
-    Pengurus Asosiasi Profesi tidak merangkap sebagai pengurus pada Asosiasi
+        TC
+          Pengurus Asosiasi Badan Usaha tidak merangkap sebagai pengurus pada Asosiasi Badan Usaha yang lain yang dibuktikan dengan surat pernyataan
 
-    13
+        TC
+        TC
+      TR
+        TC
+          13
 
-    Profesi yang lain yang dibuktikan dengan surat pernyataan
+        TC
+          Pengurus Asosiasi Profesi tidak merangkap sebagai pengurus pada Asosiasi Profesi yang lain yang dibuktikan dengan surat pernyataan
 
-    Pengurus Asosiasi terkait Rantai Pasok Konstruksi tidak merangkap sebagai
+        TC
+        TC
+      TR
+        TC
+          14
 
-    14 pengurus pada Asosiasi terkait Rantai Pasok Konstruksi yang lain yang
+        TC
+          Pengurus Asosiasi terkait Rantai Pasok Konstruksi tidak merangkap sebagai pengurus pada Asosiasi terkait Rantai Pasok Konstruksi yang lain yang dibuktikan dengan surat pernyataan
 
-    dibuktikan dengan surat pernyataan
+        TC
+        TC
 
-    7 Laporan tahunan asosiasi atau membuat surat kesanggupan untuk pertama kali
+    TABLE
+      TR
+        TC
+          7
 
-    8 Pakta integritas, yang ditandatangani oleh ketua umum/ketua atau sebutan lain
+        TC
+          Laporan tahunan asosiasi atau membuat surat kesanggupan untuk pertama kali
 
-    Surat pernyataan yang menyatakan kebenaran isi dokumen di atas materai, yang ditandatangani
+        TC
+        TC
+      TR
+        TC
+          8
 
-    9
+        TC
+          Pakta integritas, yang ditandatangani oleh ketua umum/ketua atau sebutan lain
 
-    oleh ketua umum/ketua atau sebutan lain
+        TC
+        TC
+      TR
+        TC
+          9
+
+        TC
+          Surat pernyataan yang menyatakan kebenaran isi dokumen di atas materai, yang ditandatangani oleh ketua umum/ketua atau sebutan lain
+
+        TC
+        TC
 
     \* Jumlah dan sebaran anggota dinilai dari jumlah anggota tetap Asoasiasi Badan Usaha yang memiliki Izin Usaha Jasa Konstruksi
 
@@ -10848,41 +12205,110 @@ ATTACHMENT Lampiran
 
     Tabel 2. Pemenuhan terhadap Dokumen tambahan lain
 
-    Pelaksanaan Sah, Benar
+    TABLE
+      TR
+        TH{rowspan 2}
+          No
 
-    No Bukti Dokumen tambahan lain
+        TH{rowspan 2}
+          Bukti Dokumen tambahan lain
 
-    Ada Tidak Ya Tidak
+        TH{colspan 2}
+          Pelaksanaan
 
-    1 Salinan sistem manajemen mutu atau dokumen mutu
+        TH{colspan 2}
+          Sah, Benar
 
-    Salinan copy perjanjian kerja sama/nota kesepahaman
+      TR
+        TH
+          Ada
 
-    2
+        TH
+          Tidak
 
-    bersama dengan organisasi internasional
+        TH
+          Ya
 
-    Salinan copy perjanjian kerja sama/ nota kesepahaman
+        TH
+          Tidak
 
-    3 bersama dengan Kementerian/Lembaga /Pemerintah
+      TR
+        TC
+          1
 
-    Daerah/Institusi lainnya
+        TC
+          Salinan sistem manajemen mutu atau dokumen mutu
 
-    Salinan laporan pengabdian masyarakat atau tanggung
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          2
 
-    4
+        TC
+          Salinan copy perjanjian kerja sama/nota kesepahaman bersama dengan organisasi internasional
 
-    jawab sosial
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          3
 
-    5 Salinan dokumen partisipasi perumusan kebijakan
+        TC
+          Salinan copy perjanjian kerja sama/ nota kesepahaman bersama dengan Kementerian/Lembaga/Pemerintah Daerah/Institusi lainnya
 
-    6 Salinan publikasi ilmiah bagi Asosiasi Profesi
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          4
 
-    Surat pernyataan yang menyatakan ketersediaan sarana
+        TC
+          Salinan laporan pengabdian masyarakat atau tanggung jawab sosial
 
-    7 dan prasarana pusat dan daerah lainnya yang meliputi
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          5
 
-    situs web dan/atau pangkalan data sistem informasi
+        TC
+          Salinan dokumen partisipasi perumusan kebijakan
+
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          6
+
+        TC
+          Salinan publikasi ilmiah bagi Asosiasi Profesi
+
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          7
+
+        TC
+          Surat pernyataan yang menyatakan ketersediaan sarana dan prasarana pusat dan daerah lainnya yang meliputi situs web dan/atau pangkalan data sistem informasi
+
+        TC
+        TC
+        TC
+        TC
 
     Tabel 3. Pembobotan Jumlah Anggota dan Sebaran (20%)
 
@@ -11392,9 +12818,27 @@ ATTACHMENT Lampiran
 
     4. Tingkat Keselamatan Kerja
 
-    a. Tingkat keselamatan kerja ringan 6
+    TABLE
+      TR
+        TC
+          a.
 
-    b. Tingkat keselamatan kerja berat 10
+        TC
+          Tingkat keselamatan kerja ringan
+
+        TC
+          6
+
+      TR
+        TC
+          b.
+
+        TC
+          Tingkat keselamatan kerja berat
+
+        TC
+          10
+
 
     23
 
@@ -11438,11 +12882,32 @@ ATTACHMENT Lampiran
 
     •
 
-    3. Kesesuaian Kualitas Hasil Pekerjaan Fisik Terpasang
+    TABLE
+      TR
+        TC
+          3.%
 
-    Kesesuaian kualitas hasil pekerjaan fisik terpasang dengan standar mutu dalam 20%
+        TC
+          Kesesuaian Kualitas Hasil Pekeriaan Fisik Terpasang
 
-    dokumen kontrak
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC{colspan 2}
+          Kesesuaian kualitas hasil pekerjaan fisik terpasang dengan standar mutu dalam dokumen kontrak
+
+        TC
+          20%
+
+        TC
+          • • •
+
+        TC
+          • • •.
+
 
     Bobot Nilai Nilai Kinerja
 
@@ -11502,21 +12967,121 @@ ATTACHMENT Lampiran
 
     20
 
-    1. 80 % - 100 % 90 % - 100 % 85 % - 100% Sangat Baik AAA
+    TABLE
+      TR
+        TC
+          1.
 
-    2. 70 % - 79 % 80 % - 89 % 75% - 84% Baik AA
+        TC
+          80 % - 100 %
 
-    3. 60 % - 69 % 70 % - 79 % 65% - 74% Cukup Baik A
+        TC
+          90 % - 100 %
 
-    4. 50 % - 59 % 60 % - 69 % 55% - 64% Sedang B
+        TC
+          85 % - 100%
 
-    5. 40 % - 49 % 50 ¾ - 59 % 45% - 54% Rendah C
+        TC
+          Sangat Baik
 
-    Sangat
+        TC
+          AAA
 
-    6. < 39 % < 49 % < 44% D
+      TR
+        TC
+          2.
 
-    Rendah
+        TC
+          70 % - 79 %
+
+        TC
+          80 % - 89 %
+
+        TC
+          75% - 84%
+
+        TC
+          Baik
+
+        TC
+          AA
+
+      TR
+        TC
+          3.
+
+        TC
+          60 ¾ - 69 %
+
+        TC
+          70 % - 79 %
+
+        TC
+          65% - 74%
+
+        TC
+          Cukup Baik
+
+        TC
+          A
+
+      TR
+        TC
+          4.
+
+        TC
+          .50 % - 59 %
+
+        TC
+          60 ¾ - 69 %
+
+        TC
+          55% - 64%
+
+        TC
+          Sedang
+
+        TC
+          B
+
+      TR
+        TC
+          5.
+
+        TC
+          40 % - 49 %
+
+        TC
+          50 % - 59 %
+
+        TC
+          45% - 54%
+
+        TC
+          Rendah
+
+        TC
+          C
+
+      TR
+        TC
+          6.
+
+        TC
+          < 39 %
+
+        TC
+          < 49 %
+
+        TC
+          < 44%
+
+        TC
+          Sangat Rendah
+
+        TC
+          D
+
 
     B.PENILAIAN KINERJA PENYEDIA JASA SESAAT PEKERJAAN KONSTRUKSI
 
@@ -11536,37 +13101,33 @@ ATTACHMENT Lampiran
 
     1. Konstruksi
 
-    a. Kesesuaian jumlah KTA
+    TABLE
+      TR
+        TC
+          a.
 
-    TAb
+        TC
+          Kesesuaian jumlah tenaga ahli (KTA)
 
-    tenaga ahli (KTA)
+        TC
+          -
 
-    Keterangan:
+        TC
+          KTA Keterangan: TAb= Jumlah tenaga ahli yang dibutuhkan sesuai kontrak TAt = Jumlah tenaga ahli yang tersedia di proyek
 
-    TAb= Jumlah tenaga ahli yang
+      TR
+        TC
+          b
 
-    dibutuhkan sesuai kontrak
+        TC
+          b. Kesesuaian disiplin ilmu tenaga ahli (KDI)
 
-    TAt = Jumlah tenaga ahli yang
+        TC
+          -
 
-    tersedia di proyek
+        TC
+          K Keterangan: DIb = Jumlah disiplin ilmu tenaga ahli yang dibutuhkan sesuai kontrak DIt = Jumlah disiplin ilmu tenaga ahli yang tersedia di proyek
 
-    b. Kesesuaian disiplin KD
-
-    ilmu tenaga ahli (KDI)
-
-    Keterangan:
-
-    DIb = Jumlah disiplin ilmu tenaga ahli
-
-    yang dibutuhkan sesuai
-
-    kontrak
-
-    DIt = Jumlah disiplin ilmu tenaga ahli
-
-    yang tersedia di proyek
 
     No Indikaton
 
@@ -12072,43 +13633,33 @@ ATTACHMENT Lampiran
 
     1. Umum Layanan Usaha Pengkajian
 
-    a. Kesesuaian jumlah KT
+    TABLE
+      TR
+        TC
+          a.
 
-    Ab
+        TC
+          Kesesuaian jumlah tenaga ahli (KTA)
 
-    tenaga ahli (KTA)
+        TC
+          -
 
-    Keterangan:
+        TC
+          KTA = Keterangan: TAb = Jumlah tenaga ahli yang dibutuhkan sesuai kontrak TAt = Jumlah tenaga ahli yang tersedia di proyek
 
-    TAb = Jumlah tenaga ahli yang
+      TR
+        TC
+          b.
 
-    dibutuhkan sesuai
+        TC
+          Kesesuaian disiplin ilmu tenaga ahli (KDI)
 
-    kontrak
+        TC
+          -
 
-    TAt = Jumlah tenaga ahli yang
+        TC
+          D DIb Keterangan: DIb = Jumlah disiplin ilmu tenaga ahli yang dibutuhkan sesuai kontrak DIt = Jumlah disiplin ilmu tenaga ahli yang tersedia di proyek
 
-    tersedia di proyek
-
-    b. Kesesuaian disiplin D
-
-    ilmu tenaga ahli (KDI)
-
-    Keterangan:
-
-    DIb = Jumlah disiplin ilmu
-
-    tenaga ahli yang
-
-    dibutuhkan sesuai
-
-    kontrak
-
-    DIt = Jumlah disiplin ilmu
-
-    tenaga ahli yang tersedia
-
-    di proyek
 
     Indikato Satuan
 
@@ -12400,37 +13951,30 @@ ATTACHMENT Lampiran
 
     1. Kesesuaian Tenaga Ahli Perencanaan
 
-    a. Kesesuaian jumlah KTA
+    TABLE
+      TR
+        TC
+          a.
 
-    tenaga ahli (KTA)
+        TC
+          Kesesuaian jumlah tenaga ahli (KTA)
 
-    Keterangan:
+        TC
+          -
 
-    TAb = Jumlah tenaga ahli yang
+        TC
+          KTA Keterangan: TAb = Jumlah tenaga ahli yang dibutuhkan sesuai kontrak TAt = Jumlah tenaga ahli yang tersedia di proyek
 
-    dibutuhkan sesuai kontrak
+      TR
+        TC
+          b.
 
-    TAt = Jumlah tenaga ahli yang
+        TC{colspan 2}
+          Kesesuaian disiplin ilmu tenaga ahli (KDI)
 
-    tersedia di proyek
+        TC
+          K Keterangan: DIb = Jumlah disiplin ilmu tenaga ahli yang dibutuhkan sesuai 1 kontrak DIt = Jumlah disiplin ilmu tenaga ahli yang tersedia di proyek
 
-    b. Kesesuaian disiplin KI = 2
-
-    DIb
-
-    ilmu tenaga ahli (KDI)
-
-    Keterangan:
-
-    DIb = Jumlah disiplin ilmu tenaga
-
-    ahli yang dibutuhkan sesuai
-
-    kontrak
-
-    DIt = Jumlah disiplin ilmu tenaga
-
-    ahli yang tersedia di proyek
 
     No Indikator at an
 
@@ -12680,37 +14224,33 @@ ATTACHMENT Lampiran
 
     11. Kesesuaian Tenaga Ahli Perancangan
 
-    a. Kesesuaian jumlah KTA
+    TABLE
+      TR
+        TC
+          a.
 
-    TAb
+        TC
+          Kesesuaian jumlah tenaga ahli (KTA)
 
-    tenaga ahli (KTA)
+        TC
+          -
 
-    Keterangan:
+        TC
+          KT TAb Keterangan: TAb = Jumlah tenaga ahli yang dibutuhkan sesuai kontrak TAt = Jumlah tenaga ahli yang tersedia di proyek
 
-    TAb = Jumlah tenaga ahli yang
+      TR
+        TC
+          b.
 
-    dibutuhkan sesuai kontrak
+        TC
+          Kesesuaian disiplin ilmu tenaga ahli (KDI)
 
-    TAt = Jumlah tenaga ahli yang
+        TC
+          -
 
-    tersedia di proyek
+        TC
+          D Dib Keterangan: DIb = Jumlah disiplin ilmu tenaga ahli yang dibutuhkan sesuai kontrak DIt = Jumlah disiplin ilmu tenaga ahli yang tersedia di proyek
 
-    b. Kesesuaian disiplin K DI
-
-    ilmu tenaga ahli (KDI)
-
-    Keterangan:
-
-    DIb = Jumlah disiplin ilmu tenaga
-
-    ahli yang dibutuhkan
-
-    sesuai kontrak
-
-    DIt = Jumlah disiplin ilmu tenaga
-
-    ahli yang tersedia di proyek
 
     c. Kesesuaian..
 
@@ -13358,39 +14898,30 @@ ATTACHMENT Lampiran
 
     1. Pelaksanaan Konstruksi
 
-    a. Kesesuaian jumlah KT
+    TABLE
+      TR
+        TC
+          a.
 
-    tenaga ahli (KTA)
+        TC
+          Kesesuaian jumlah tenaga ahli (KTA)
 
-    Keterangan:
+        TC
+          -
 
-    TAb = Jumlah tenaga ahli yang
+        TC
+          KT TAb Keterangan: TAb = Jumlah tenaga ahli yang dibutuhkan sesuai kontrak TAt = Jumlah tenaga ahli yang tersedia di proyek
 
-    dibutuhkan sesuai kontrak
+      TR
+        TC
+          b.
 
-    TAt = Jumlah tenaga ahli yang
+        TC{colspan 2}
+          Kesesuaian disiplin ilmu tenaga ahli (KDI)
 
-    tersedia di proyek
+        TC
+          KD DIb Keterangan: Dib = Jumlah disiplin ilmu tenaga ahli yang dibutuhkan sesuai kontrak DIt = Jumlah disiplin ilmu tenaga ahli yang tersedia di proyek
 
-    b. Kesesuaian disiplin K DI
-
-    DIb
-
-    ilmu tenaga ahli (KDI)
-
-    Keterangan:
-
-    Dib = Jumlah disiplin ilmu
-
-    tenaga ahli yang
-
-    dibutuhkan sesuai kontrak
-
-    DIt = Jumlah disiplin ilmu
-
-    tenaga ahli yang tersedia
-
-    di proyek
 
     Indikator atuan
 
@@ -13792,63 +15323,43 @@ ATTACHMENT Lampiran
 
     1. Spesialis
 
-    a. Kesesuaian jumlah KTA=
+    TABLE
+      TR
+        TC
+          a.
 
-    tenaga ahli (KTA)
+        TC
+          Kesesuaian jumlah tenaga ahli (KTA)
 
-    Keterangan:
+        TC
+          -
 
-    TAb = Jumlah tenaga ahli
+        TC
+          KTA TAb Keterangan: TAb = Jumlah tenaga ahli yang dibutuhkan sesuai kontrak TAt = Jumlah tenaga ahli vang tersedia di proyek
 
-    yang dibutuhkan
+      TR
+        TC{colspan 2}
+          b. Kesesuaian disiplin ilmu tenaga ahli (KDI)
 
-    sesuai kontrak
+        TC
+          -
 
-    TAt Jumlah tenaga ahli
+        TC
+          D DIb Keterangan: DIb = Jumlah disiplin ilmu tenaga ahli yang dibutuhkan sesuai kontrak DIt = Jumlah disiplin ilmu tenaga ahli yang tersedia di proyek
 
-    vang tersedia di proyek
+      TR
+        TC
+          C.
 
-    b. Kesesuaian disiplin KD
+        TC
+          Kesesuaian pengalaman kerja tenaga ahli (KPT) Catatan: Jumlah jenis dan Pengalaman kerja
 
-    Dib
+        TC
+          -
 
-    ilmu tenaga ahli (KDI)
+        TC
+          KPT) Keterangan N= Jumlah jenis tenaga ahli 1 Jenis tenaga ahli
 
-    Keterangan:
-
-    DIb = Jumlah disiplin ilmu
-
-    tenaga ahli yang
-
-    dibutuhkan sesuai
-
-    kontrak
-
-    DIt = Jumlah disiplin ilmu
-
-    tenaga ahli yang
-
-    tersedia di proyek
-
-    c. Kesesuaian KPT)
-
-    pengalaman kerja
-
-    tenaga ahli (KPT)
-
-    Keterangan
-
-    N = Jumlah jenis tenaga
-
-    ahli
-
-    Catatan: i
-
-    Jenis tenaga ahli
-
-    Jumlah jenis dan
-
-    Pengalaman kerja
 
     tenaga ahli maksimal Tb = Jumlah tenaga ahli
 

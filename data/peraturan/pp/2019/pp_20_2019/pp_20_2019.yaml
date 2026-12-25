@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_20_2019_2019-03-13.txt
   pasal_count: 9
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3354d5ee6671173c2c84d9340d0caa874e8da1e401064fc984973401e27cf0c4
   extra_pdf_sha256:
@@ -133,4 +133,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

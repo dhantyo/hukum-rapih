@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_24_2018_2018-06-21.txt
   pasal_count: 107
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 33bdb19616e14dc279ca63906efa56b9128ef3098c104add31e7bfceee6be108
   extra_pdf_sha256:
@@ -42,7 +42,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 0.9999
-    ocr_unknown_rate: 0.002
+    ocr_unknown_rate: 0.0019
 tanggal_pengundangan: '2018-06-21'
 tanggal_berlaku: '2018-06-21'
 lembaran_negara: 'LN.2018/NO.90, TLN NO.6215, LL SETKAB : 59 HLM.'
@@ -80,4 +80,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

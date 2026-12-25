@@ -2427,99 +2427,328 @@ ATTACHMENT Lampiran
 
     3) Spesialis saraf +/- +/- +/- +/-
 
-    KELAS KELAS KELAS KELAS
+    TABLE
+      TR
+        TC
+          NO.
 
-    NO. JENIS PELAYANAN
+        TC
+          JENIS PELAYANAN
 
-    A B C D
+        TC
+          KELAS A
 
-    4) Spesialis jantung
+        TC
+          KELAS B
 
-    dan pembuluh +/- +/- +/- +/-
+        TC
+          KELAS C
 
-    darah
+        TC
+          KELAS D
 
-    5) Spesialis kulit dan
+      TR
+        TC
+        TC
+          4) Spesialis jantung dan pembuluh darah
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    kelamin
+        TC
+          +/-
 
-    6) Spesialis
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    kedokteran jiwa
+      TR
+        TC
+        TC
+          5) Spesialis kulit dan kelamin
 
-    7) Spesialis paru +/- +/- +/- +/-
+        TC
+          +/-
 
-    8) Spesialis orthopedi
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    dan traumatologi
+        TC
+          +/-
 
-    9) Spesialis urologi +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          6) Spesialis kedokteran jiwa
 
-    10) Spesialis bedah
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    saraf
+        TC
+          +/-
 
-    11) Spesialis bedah +/-
+        TC
+          +/-
 
-    plastik rekonstruksi +/- +/- +/-
+      TR
+        TC
+        TC
+          7) Spesialis paru
 
-    dan estetika
+        TC
+          +/-
 
-    12) Spesialis bedah
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    anak
+        TC
+          +/-
 
-    13) Spesialis bedah
+      TR
+        TC
+        TC
+          8) Spesialis orthopedi dan traumatologi
 
-    toraks kardiak dan +/- +/- +/- +/-
+        TC
+          +/-
 
-    vaskuler
+        TC
+          +/-
 
-    14) Spesialis
+        TC
+          +/-
 
-    kedokteran forensik +/- +/- +/- +/-
+        TC
+          +/-
 
-    dan medikolegal
+      TR
+        TC
+        TC
+          9) Spesialis urologi
 
-    15) Spesialis bedah
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    mulut
+        TC
+          +/-
 
-    16) Spesialis
+        TC{rowspan 2}
+          +/-+/-
 
-    konservasi/endodon +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          10) Spesialis bedah saraf
 
-    si
+        TC
+          +/-
 
-    17) Spesialis orthodonti +/- +/- +/- +/-
+        TC
+          +/-
 
-    18) Spesialis periodonti +/- +/- +/- +/-
+        TC
+          +/-
 
-    19) Spesialis
+      TR
+        TC
+        TC
+          11) Spesialis bedah plastik rekonstruksi dan estetika
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    prosthodonti
+        TC
+          +/-
 
-    20) Spesialis pedodonti +/- +/- +/- +/-
+        TC
+          +/-
 
-    21) Spesialis penyakit
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          12) Spesialis bedah anak
 
-    mulut
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          13) Spesialis bedah toraks kardiak dan vaskuler
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          14) Spesialis kedokteran forensik dan medikolegal
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          15) Spesialis bedah mulut
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          16) Spesialis konservasi/endodon si
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          17) Spesialis orthodonti
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          18) Spesialis periodonti
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC{rowspan 2}
+          +/-+/-
+
+      TR
+        TC
+        TC
+          19) Spesialis prosthodonti
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          20) Spesialis pedodonti
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+          -
+
+        TC
+          21) Spesialis penyakit mulut
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
 
     KELAS KELAS KELAS KELAS
 
@@ -2613,181 +2842,676 @@ ATTACHMENT Lampiran
 
     (b) Tropik infeksi +/- +/- +/- +/-
 
-    KELAS KELAS KELAS KELAS
+    TABLE
+      TR
+        TH
+          NO.
 
-    NO. JENIS PELAYANAN
+        TH
+          JENIS PELAYANAN
 
-    A B C D
+        TH
+          KELAS A
 
-    (c) Ginjal
+        TH
+          KELAS B
 
-    +/- +/- +/- +/-
+        TH
+          KELAS C
 
-    hipertensi
+        TH
+          KELAS D
 
-    (d) Rematologi +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          (c) Ginjal hipertensi
 
-    (e) Endokrin
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    metabolik
+        TC
+          +/-
 
-    (f) Alergi
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          (d) Rematologi
 
-    imunologi
+        TC
+          +/-
 
-    (g) Psikosomatis +/- +/- +/- +/-
+        TC
+          +/-
 
-    (h) Geriatri +/- +/- +/- +/-
+        TC
+          +/-
 
-    (i) Kardiovaskuler +/- +/- +/- +/-
+        TC
+          +/-
 
-    () Pulmonologi +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          (e) Endokrin metabolik
 
-    (k) Hematologi
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    onkologi
+        TC
+          +/-
 
-    3) Subspesialis anak
+        TC
+          +/-
 
-    (a) Respirologi +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          (f) Alergi imunologi
 
-    (b) Neurologi +/- +/- +/- +/-
+        TC
+          +/-
 
-    (c) Hematologi
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    onkologi
+        TC
+          +/-
 
-    (d) Nefrologi +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          (g) Psikosomatis
 
-    (e) Emergensi dan
+        TC
+          +/-
 
-    Rawat Intensif +/- +/- +/- +/-
+        TC
+          +/-
 
-    Anak (ERIA)
+        TC
+          +/-
 
-    (f) Neonatologi +/- +/- +/- +/-
+        TC
+          +/-
 
-    (g) Endokrinologi +- +/- +/- +/-
+      TR
+        TC
+        TC
+          (h) Geriatri
 
-    (h) Kardiologi +/- +/- +/- +/-
+        TC
+          +/-
 
-    (i) Alergi
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    imunologi
+        TC
+          +/-
 
-    (i) Pediatri sosial
+      TR
+        TC
+        TC
+          (i) Kardiovaskuler
 
-    tumbuh +/- +/- +/- +/-
+        TC
+          +/-
 
-    kembang
+        TC
+          +/-
 
-    (k) Pencitraan
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    pediatri
+      TR
+        TC
+        TC
+          (j) Pulmonologi
 
-    (1) Nutrisi dan
+        TC
+          +/-
 
-    penyakit +/- +/- +/- +/-
+        TC
+          +/-
 
-    metabolik
+        TC
+          +/-
 
-    KELAS KELAS KELAS KELAS
+        TC
+          +/-
 
-    NO. JENIS PELAYANAN
+      TR
+        TC
+        TC
+          (k) Hematologi onkologi
 
-    A B C D
+        TC
+          +/-
 
-    (m) Infeksi dan
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    penyakit tropik
+        TC
+          +/-
 
-    4) Subspesialis
+      TR
+        TC
+        TC
+          3) Subspesialis anak
 
-    obstetri dan
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          (a) Respirologi
 
-    ginekologi
+        TC
+          +/-
 
-    (a) Feto maternal +/- +/- +/- +/-
+        TC
+          +/-
 
-    (b) Fertilitas dan
+        TC
+          +/-
 
-    endokrinologi +/- +/- +/- +/-
+        TC
+          +/-
 
-    reproduksi
+      TR
+        TC
+        TC
+          (b) Neurologi
 
-    (c) Onkologi
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    ginekologi
+        TC
+          +/-
 
-    (d) Uroginekologi
+        TC
+          +/-
 
-    dan +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          (c) Hematologi onkologi
 
-    rekonstruksi
+        TC
+          +/-
 
-    (e) Obstetri
+        TC
+          +/-
 
-    ginekologi +/- +/- +/- +/-
+        TC
+          +/-
 
-    sosial
+        TC
+          +/-
 
-    • Subspesialis lain
+      TR
+        TC
+        TC
+          (d) Nefrologi
 
-    1) Kedokteran jiwa +/- +/- +/- +/-
+        TC
+          +/-
 
-    2) Mata +/- +/- +/- +/-
+        TC
+          +/-
 
-    3) Telinga hidung
+        TC
+          +/-
 
-    tenggorok dan
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          (e) Emergensi dan Rawat Intensif Anak (ERIA)
 
-    bedah kepala leher
+        TC
+          +/-
 
-    (THT-KL)
+        TC
+          +/-
 
-    4) Paru +/- +/- +/- +/-
+        TC
+          +/-
 
-    5) Saraf +/- +/- +/- +/-
+        TC
+          +/-
 
-    6) Jantung dan
+      TR
+        TC
+        TC
+          (f) Neonatologi
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    pembuluh darah
+        TC
+          +/-
 
-    7) Orthopedi dan
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    traumatologi
+      TR
+        TC
+        TC
+          (g) Endokrinologi
 
-    8) Kulit dan kelamin +/- +/- +/- +/-
+        TC
+          +/-
 
-    9) Anestesi dan terapi
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    intensif
+        TC
+          +/-
 
-    10) Radiologi +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          (h) Kardiologi
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          (i) Alergi imunologi
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC{rowspan 2}
+          +/-+/-
+
+      TR
+        TC
+        TC
+          (j) Pediatri sosial tumbuh kembang
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          (k) Pencitraan pediatri
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          (1) Nutrisi dan penyakit metabolik
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          (m) Infeksi dan penyakit tropik
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          4) Subspesialis obstetri dan ginekologi
+
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          (a) Feto maternal
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          (b) Fertilitas dan endokrinologi reproduksi
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          (c) Onkologi ginekologi
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          (d) Uroginekologi dan rekonstruksi
+
+        TC
+          +/-
+
+        TC
+          +-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          (e) Obstetri ginekologi sosial
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          • Subspesialis lain
+
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          1) Kedokteran jiwa
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          2) Mata
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          3) Telinga hidung tenggorok dan bedah kepala leher (THT-KL)
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          4) Paru
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          5) Saraf
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          6) Jantung dan pembuluh darah
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC{rowspan 2}
+          +/-+/-
+
+      TR
+        TC
+        TC
+          7) Orthopedi dan traumatologi
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          8) Kulit dan kelamin
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          9) Anestesi dan terapi intensif
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          10) Radiologi
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
 
     KELAS KELAS KELAS KELAS
 
@@ -3579,95 +4303,238 @@ ATTACHMENT Lampiran
 
     f) Imunologi paru +/- +/- +/- +/-
 
-    KELAS KELAS KELAS KELAS
+    TABLE
+      TR
+        TC
+          NO.
 
-    NO. JENIS KETENAGAAN
+        TC
+          JENIS KETENAGAAN
 
-    A B C D
+        TC
+          KELAS A
 
-    5) Saraf dan/atau Dokter
+        TC
+          KELAS B
 
-    spesialis dengan
+        TC
+          KELAS C
 
-    kualifikasi tambahan
+        TC
+          KELAS D
 
-    a) Stroke dan
+      TR
+        TC
+        TC
+          5) Saraf dan/atau Dokter spesialis dengan kualifikasi tambahan
 
-    +/- +/- +/- +/-
+          a) Stroke dan
 
-    Neurovaskular
+        TC
+          +l-
 
-    b) Fungsi luhur
+        TC
+          +l-
 
-    +/- +/- +/- +/-
+        TC
+          +l-
 
-    (Neurobehaviour)
+        TC
+          +l-
 
-    c) Neuroinfeksi dan
+      TR
+        TC
+        TC
+          Neurovaskuiar
 
-    +/- +/- +/- +/-
+          b) Fungsi luhur (Neurobehauiour)
 
-    Imunologi
+        TC
+          +l-
 
-    d) Neuro onkologi +/- +/- +/- +/-
+        TC
+          +l-
 
-    e) Neurofisiologi dan
+        TC
+          +l-
 
-    +/- +/- +/- +/-
+        TC
+          +l-
 
-    Neuromuskular
+      TR
+        TC
+        TC
+          c) Neuroinfeksi dan
 
-    f) Epilepsi +/- +/- +/- +/-
+        TC
+          +l-
 
-    g) Neuropediatri +/- +/- +/- +/-
+        TC
+          +l-
 
-    h) Nyeri +/- +/- +/- +/-
+        TC
+          +l-
 
-    i) Nyeri kepala +/- +/- +/- +/-
+        TC
+          +l-
 
-    j) Movement disorder/
+      TR
+        TC
+        TC
+          Imunologi
 
-    +/- +/- +/- +/-
+          d) Neuro onkologi
 
-    Gangguan gerak
+        TC
+          +l-
 
-    k) Sleep disorder +/- +/- +/- +/-
+        TC
+          +l-
 
-    l) Neuro-otologi dan
+        TC
+          +l-
 
-    +/- +/- +/- +/-
+        TC
+          +l-
 
-    Vertigo
+      TR
+        TC
+        TC
+          e) Neurofisiologi dan
 
-    m) Neurorestorasi +/- +/- +/- +/-
+        TC
+          +l-
 
-    n) Neurotrauma +/- +/- +/- +/-
+        TC
+          +l-
 
-    o) Neurointensif +/- +/- +/- +/-
+        TC
+          +l-
 
-    p) Neuroimejing +/- +/- +/- +/-
+        TC
+          +l-
 
-    q) Neurogeriatri +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          Neuromuskular
 
-    r) Neurointervensi +/- +/- +/- +/-
+          f) Epilepsi
 
-    6) Bedah Saraf dan/atau
+          g) Neuropediatri
 
-    Dokter spesialis dengan
+          h) Nyeri
 
-    kualifikasi tambahan
+          i) Nyeri kepala
 
-    a) Neurotrauma +/- +/- +/- +/-
+          j) Mouement disorderl
 
-    b) Neuro onkologi +/- +/- +/- +/-
+        TC
+          +l-+l-+l-+l-+l-
 
-    c) Neurospine +/- +/- +/- +/-
+        TC
+          +l-+l-+l-+l-+l-
 
-    d) Neurofungsional +/- +/- +/- +/-
+        TC
+          +l-+l-+l-+l-+l-
 
-    e) Neuropediatri +/- +/- +/- +/-
+        TC
+          +l-+l-+l-+l-+l-
 
-    f) Neurovaskular +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          Gangguan gerak
+
+          k) Sleep disorder
+
+        TC
+          +l-
+
+        TC
+          +l-
+
+        TC
+          +l-
+
+        TC
+          +l-
+
+      TR
+        TC
+        TC
+          l) Neuro-otologi dan
+
+        TC
+          +l-
+
+        TC
+          +l-
+
+        TC
+          +l-
+
+        TC
+          +l-
+
+      TR
+        TC
+        TC
+          Vertigo
+
+          m) Neurorestorasi
+
+          n) Neurotrauma
+
+          o) Neurointensif
+
+          p) Neuroimejing
+
+          q) Neurogeriatri
+
+          r) Neurointervensi
+
+        TC
+          +l-+l-+l-+l-+l-+l-
+
+        TC
+          +l-+l-+l-+l-+l-+l-
+
+        TC
+          +l-+l-+l-+l-+l-+l-
+
+        TC
+          +l-+l-+l-+l-+l-+l-
+
+      TR
+        TC
+        TC
+          6) Bedah Saraf dan/atau Dokter spesialis dengan kualifikasi tambahan
+
+          a) Neurotrauma
+
+          b) Neuro onkologi
+
+          c) Neurospine
+
+          d) Neurofungsional
+
+          e) Neuropediatri
+
+          f) Neurovaskular
+
+        TC
+          +l-+l-+l-+l-+l-+l-
+
+        TC
+          +l-+/-+l-+l-+l-+l-
+
+        TC
+          +l-+l-+l-+l-+l-+l-
+
+        TC
+          +l-+l-+l-+l-+l-+l-
+
 
     KELAS KELAS KELAS KELAS
 
@@ -3753,93 +4620,335 @@ ATTACHMENT Lampiran
 
     injury
 
-    KELAS KELAS KELAS KELAS
+    TABLE
+      TR
+        TC
+          NO.
 
-    NO. JENIS KETENAGAAN
+        TC
+          JENIS KETENAGAAN
 
-    A B C D
+        TC
+          KELAS A
 
-    9) Bedah anak dan/atau
+        TC
+          KELAS B
 
-    Dokter spesialis dengan
+        TC
+          KELAS C
 
-    kualifikasi tambahan
+        TC
+          KELAS D
 
-    a) Bedah digestif anak +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          9) Bedah anak dan/atau Dokter spesialis dengan kualifikasi tambahan
 
-    b) Urogenital anak +/- +- +/- +/-
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          a) Bedah digestif anak
 
-    10) Kulit dan Kelamin
+        TC
+          +/-
 
-    dan/atau Dokter
+        TC
+          +/-
 
-    spesialis dengan
+        TC
+          +/-
 
-    kualifikasi tambahan
+        TC
+          +/-
 
-    a) Dermatologi tropis +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          b) Urogenital anak
 
-    b) Venereologi +/- +/- +/- +/-
+        TC
+          +/-
 
-    c) Dermato alergi
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    imunologi
+        TC
+          +/-
 
-    d) Dermatologi anak +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          10) Kulit dan Kelamin dan/atau Dokter spesialis dengan kualifikasi tambahan
 
-    e) Dermatologi kosmetik
+        TC
+        TC
+        TC
+        TC{rowspan 4}
+          +/-+/-+/-
 
-    +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          a) Dermatologi tropis
 
-    dan estetik
+        TC
+          +/-
 
-    f) Onkologi dan bedah
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    kulit
+      TR
+        TC
+        TC
+          b) Venereologi
 
-    11) Anestesi dan terapi
+        TC
+          +/-
 
-    intensif dan/atau
+        TC
+          +/-
 
-    Dokter spesialis dengan
+        TC
+          +/-
 
-    kualifikasi tambahan
+      TR
+        TC
+        TC
+          c) Dermato alergi imunologi
 
-    a) Intensive care +/- +/- +/- +/-
+        TC
+          +/-
 
-    b) Neuroanestesi +/- +/- +/- +/-
+        TC
+          +/-
 
-    c) Pediatrik anestesi +/- +/- +/- +/-
+        TC
+          +/-
 
-    d) Regional anestesi +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          d) Dermatologi anak
 
-    e) Terapi nyeri +/- +/- +/- +/-
+        TC
+          +/-
 
-    f) Kardiovaskuler
+        TC
+          +/-
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    anestesi
+        TC{rowspan 2}
+          +/-+/-
 
-    g) Obstetrik anestesi +/- +/- +/- +/-
+      TR
+        TC
+        TC
+          e) Dermatologi kosmetik dan estetik
 
-    12) Radiologi dan/atau
+        TC
+          +/-
 
-    Dokter spesialis dengan
+        TC
+          +/-
 
-    kualifikasi tambahan
+        TC
+          +/-
 
-    a) Neuroradiologi kepala
+      TR
+        TC
+        TC
+          f) Onkologi dan bedah kulit
 
-    +/- +/- +/- +/-
+        TC
+          +/-
 
-    leher
+        TC
+          +/-
 
-    b) Radiologi abdomen +/- +/- +/- +/-
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          11) Anestesi dan terapi intensif dan/atau Dokter spesialis dengan kualifikasi tambahan
+
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          a) Intensive care
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          b) Neuroanestesi
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC{rowspan 2}
+          +/-+/-
+
+      TR
+        TC
+        TC
+          c) Pediatrik anestesi
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          d) Regional anestesi
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          e) Terapi nyeri
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          f) Kardiovaskuler anestesi
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC{rowspan 2}
+          +/-+/-
+
+      TR
+        TC
+        TC
+          g) Obstetrik anestesi
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          12) Radiologi dan/atau Dokter spesialis dengan kualifikasi tambahan
+
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          a) Neuroradiologi kepala leher
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          b) Radiologi abdomen
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
 
     KELAS KELAS KELAS KELAS
 
@@ -5259,27 +6368,75 @@ ATTACHMENT Lampiran
 
     29. KETERSEDIAAN TEMPAT TIDUR RAWAT INAP DAN PERALATAN
 
-    KETERSEDIAAN TEMPAT TIDUR KELAS KELAS KELAS
+    TABLE
+      TR
+        TC
+          NO
 
-    NO
+        TC
+          KETERSEDIAAN TEMPAT TIDUR DAN JENIS PERALATAN
 
-    DAN JENIS PERALATAN A B C
+        TC
+          KELAS A
 
-    1. Peralatan di ruang rawat inap + + +
+        TC
+          KELAS B
 
-    a. Jumlah tempat tidur rawat
+        TC
+          KELAS C
 
-    inap
+      TR
+        TC
+          1.
 
-    1) Penanaman Modal Dalam
+        TC
+          Peralatan di ruang rawat inap
 
-    14 12 10
+        TC
+          +
 
-    Negeri (PMDN)
+        TC
+          +
 
-    2) Penanaman Modal Asing 14 atau
+        TC
+          +
 
-    (PMA) sesuai dengan
+      TR
+        TC
+        TC
+          a. Jumlah tempat tidur rawat inap
+
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          1) Penanaman Modal Dalam Negeri (PMDN)
+
+        TC
+          14
+
+        TC
+          12
+
+        TC
+          10
+
+      TR
+        TC
+        TC
+          2) Penanaman Modal Asing (PMA)
+
+        TC
+          14 atau sesuai dengan
+
+        TC
+          -
+
+        TC
+          -
+
 
     KETERSEDIAAN TEMPAT TIDUR KELAS KELAS KELAS
 
@@ -6837,21 +7994,103 @@ ATTACHMENT Lampiran
 
     24. Sistem
 
-    KELAS KELAS KELAS
+    TABLE
+      TR
+        TC
+          NO.
 
-    NO. NAMA BANGUNAN DAN PRASARANA
+        TC
+          NAMA BANGUNAN DAN PRASARANA
 
-    A B C
+        TC
+          KELAS A
 
-    24. Sistem gas medic + + +
+        TC
+          KELAS B
 
-    25. Sistem elektrikal + + +
+        TC
+          KELAS C
 
-    26. Sistem tata udara + + +
+      TR
+        TC
+          24.
 
-    27. Ambulans + + +
+        TC
+          Sistem gas medic
 
-    28. Ruang dan sistem prasarana lainnya +/- +/- +/-
+        TC
+          +
+
+        TC
+          +
+
+        TC
+          +
+
+      TR
+        TC
+          25.
+
+        TC
+          Sistem elektrikal
+
+        TC
+          +
+
+        TC
+          +
+
+        TC
+          +
+
+      TR
+        TC
+          26.
+
+        TC
+          Sistem tata udara
+
+        TC
+          +
+
+        TC
+          +
+
+        TC
+          +
+
+      TR
+        TC
+          27.
+
+        TC
+          Ambulans
+
+        TC
+          +
+
+        TC
+          +
+
+        TC
+          +
+
+      TR
+        TC
+          28.
+
+        TC
+          Ruang dan sistem prasarana lainnya
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
 
     2. KETERSEDIAAN TEMPAT TIDUR RAWAT INAP DAN PERALATAN
 
@@ -8587,13 +9826,46 @@ ATTACHMENT Lampiran
 
     +
 
-    NO. NAMA BANGUNAN DAN PRASARANA KELAS KELAS KELAS
+    TABLE
+      TR
+        TC
+          NO.
 
-    A B C
+        TC
+          NAMA BANGUNAN DAN PRASARANA
 
-    35. Ambulans
+        TC
+          KELAS A
 
-    36. Ruang dan sistem prasarana lainnya +/- +/- +/-
+        TC
+          KELAS B
+
+      TR
+        TC
+          35.
+
+        TC
+          Ambulans
+
+        TC
+          +
+
+        TC
+          +
+
+      TR
+        TC
+          36.
+
+        TC
+          Ruang dan sistem prasarana lainnya
+
+        TC
+          +/-
+
+        TC
+          /-
+
 
     2. KETERSEDIAAN TEMPAT TIDUR RAWAT INAP DAN PERALATAN
 
@@ -9551,15 +10823,51 @@ ATTACHMENT Lampiran
 
     +/-
 
-    KELAS KELAS KELAS
+    TABLE
+      TR
+        TC
+          NO.
 
-    NO. JENIS PELAYANAN
+        TC
+          JENIS PELAYANAN
 
-    A B C
+        TC
+          KELAS A
 
-    k. Manajemen Rumah Sakit + + +
+        TC
+          KELAS B
 
-    1. Pelayanan penunjang lain +/- +/- +/-
+        TC
+          KELAS C
+
+      TR
+        TC
+        TC
+          k. Manajemen Rumah Sakit
+
+        TC
+          +
+
+        TC
+          +
+
+        TC
+          +
+
+      TR
+        TC
+        TC
+          1. Pelayanan penunjang lain
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
 
     Keterangan:
 
@@ -9779,27 +11087,111 @@ ATTACHMENT Lampiran
 
     C. SUMBER DAYA MANUSIA
 
-    KELAS KELAS KELAS
+    TABLE
+      TR
+        TC
+          NO
 
-    NO JENIS KETENAGAAN
+        TC
+          JENIS KETENAGAAN
 
-    A B C
+        TC
+          KELAS A
 
-    1. Tenaga medis
+        TC
+          KELAS B
 
-    a. Dokter +/- +/- +/-
+        TC
+          KELAS C
 
-    b. Dokter gigi +/- +/- +/-
+      TR
+        TC
+          1.
 
-    c. Dokter spesialis sesuai
+        TC
+          Tenaga medis
 
-    kekhususannya
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          a. Dokter
 
-    1) saraf + + +
+        TC
+          +/-
 
-    2) bedah saraf + + +
+        TC
+          +/-
 
-    3) anestesi + + +
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          b. Dokter gigi
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+        TC
+          +/-
+
+      TR
+        TC
+        TC
+          c. Dokter spesialis sesuai kekhususannya
+
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          1) saraf
+
+        TC
+          +
+
+        TC
+          +
+
+        TC
+          +
+
+      TR
+        TC
+        TC
+          2) bedah saraf
+
+        TC
+          +
+
+        TC
+          +
+
+        TC
+          +
+
+      TR
+        TC
+        TC
+          3) anestesi
+
+        TC
+          +
+
+        TC
+          +
+
+        TC
+          +
+
 
     NO KELAS KELAS KELAS
 
@@ -10809,45 +12201,142 @@ ATTACHMENT Lampiran
 
     C. SUMBER DAYA MANUSIA
 
-    NO. KELAS KELAS KELAS
+    TABLE
+      TR
+        TC
+          NO.
 
-    JENIS KETENAGAAN
+        TC
+          JENIS KETENAGAAN
 
-    A B C
+        TC
+          KELAS A
 
-    1. Tenaga medis
+        TC
+          KELAS B
 
-    a. Dokter +/- +/-
+        TC
+          KELAS C
 
-    +/-
+      TR
+        TC
+          1.
 
-    b. Dokter gigi +/- +/- +/-
+        TC
+          Tenaga medis
 
-    c. Dokter spesialis sesuai
+        TC
+        TC
+        TC{rowspan 5}
+          +/-+
 
-    kekhususannya
+      TR
+        TC
+        TC
+          a. Dokter
 
-    1) Bedah +
+        TC
+          +/-
 
-    + +
+        TC
+          +/-
 
-    2) Anak +
+      TR
+        TC
+        TC
+          b. Dokter gigi
 
-    + +
+        TC
+          +/-
 
-    3) Penyakit dalam +
+        TC
+          +/-
 
-    + +
+      TR
+        TC
+        TC
+          c. Dokter spesialis sesuai kekhususannya
 
-    4) Obstetri dan ginekologi + +
+        TC
+        TC
+      TR
+        TC
+        TC
+          1) Bedah
 
-    +
+        TC
+          +
 
-    5) Onkologi radiasi +
+        TC
+          +
 
-    + +
+      TR
+        TC
+        TC
+          2) Anak
 
-    6) Kedokteran nuklir
+        TC
+          +
+
+        TC
+          +
+
+        TC
+          +
+
+      TR
+        TC
+        TC
+          3) Penyakit dalam
+
+        TC
+          +
+
+        TC
+          +
+
+        TC
+          +
+
+      TR
+        TC
+        TC
+          4) Obstetri dan ginekologi
+
+        TC
+          +
+
+        TC
+          +
+
+        TC
+          +
+
+      TR
+        TC
+        TC
+          5) Onkologi radiasi
+
+        TC
+          +
+
+        TC
+          +
+
+        TC{rowspan 2}
+          +
+
+      TR
+        TC
+        TC
+          6) Kedokteran nuklir
+
+        TC
+          +
+
+        TC
+          +
+
 
     + +
 
@@ -10937,15 +12426,55 @@ ATTACHMENT Lampiran
 
     diperlukan (sesuai kebutuhan)
 
-    KELAS KELAS KELAS
+    TABLE
+      TR
+        TC
+          NO.
 
-    NO. JENIS KETENAGAAN
+        TC
+          JENIS KETENAGAAN
 
-    A B C
+        TC
+          KELAS A
 
-    5. Tenaga manajemen Rumah Sakit
+        TC
+          KELAS B
 
-    6. Tenaga non kesehatan + + +
+        TC
+          KELAS C
+
+      TR
+        TC
+          5.
+
+        TC
+          Tenaga manajemen Rumah Sakit
+
+        TC
+          +
+
+        TC
+          +
+
+        TC
+          +
+
+      TR
+        TC
+          6.
+
+        TC
+          Tenaga non kesehatan
+
+        TC
+          +
+
+        TC
+          +
+
+        TC
+          +
+
 
     Keterangan:
 

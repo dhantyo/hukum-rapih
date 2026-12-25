@@ -28,14 +28,14 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_28_2021_2021-02-02.txt
   pasal_count: 175
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 38d0caa83252c7ec1b71f3d455a84279a09e11cb64017c08693b929ebf2223f9
   extra_pdf_sha256:
   - b33578c68a2f2ebebd989f1f1bae6b67b721dca9938d9aa1f141391282de64cc
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 5
+  ocr_fixed: 11
   ocr_unknown: 23
   checks:
     version: 3
@@ -92,4 +92,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)
