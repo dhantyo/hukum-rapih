@@ -79,7 +79,9 @@ def _check_no_leaked_markup(xml, printed: frozenset[str]) -> None:
     # keyword-like word in the law's own text is not ("TR: Tegangan Rendah", UU 59/2024), nor is
     # a line the writer escaped: a treaty's "ARTICLE 9" (2026-11-28: UU 15/2009; 2026-12-24:
     # Perpres 4/2004, after the closing), "PARA PEJABAT BERWENANG" (2026-11-28: UU 2/2023)
-    keywords = "|".join(sorted(KEYWORDS, key=len, reverse=True))
+    # "P" is no mark of a leak: Bluebell takes it off the line, so one left in the text was printed
+    # ("P.Madu P Baukalong" of Perpres 116/2024, stored unescaped, 2026-12-25)
+    keywords = "|".join(sorted(KEYWORDS - {"P"}, key=len, reverse=True))
     leaked = re.compile(rf"^(?:{keywords})(?:\s|$)")
     for p in xml.iter("{*}p"):
         text = " ".join("".join(p.itertext()).split())

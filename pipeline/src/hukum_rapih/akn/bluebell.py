@@ -46,8 +46,9 @@ def escape(text: str) -> str:
     text = text.replace("\\", "\\\\")
     for pair in ("**", "//", "__", "{{"):
         text = text.replace(pair, "\\" + pair)
-    first = text.split(" ", 1)[0]
-    if first in KEYWORDS or first.startswith("*"):
+    # a keyword can carry a class or attributes: "P.Madu" (an island, Perpres 116/2024), "PART{…}"
+    first = re.split(r"[\s.{]", text, maxsplit=1)[0]
+    if first in KEYWORDS or text.startswith("*"):
         text = "\\" + text
     return text
 
