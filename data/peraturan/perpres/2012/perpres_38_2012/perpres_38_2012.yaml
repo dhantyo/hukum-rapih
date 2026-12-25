@@ -104,4 +104,14 @@ bpk:
         Pemerintah Nomor 11 Tahun 2011
       url: https://peraturan.bpk.go.id/Details/41197/perpres-no-27-tahun-2011
       note: null
+  file_order:
+    order:
+    - 69100
+    - 69101
+    - 69102
+    - 69103
+    - 249942
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

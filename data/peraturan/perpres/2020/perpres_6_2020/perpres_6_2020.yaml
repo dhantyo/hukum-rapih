@@ -74,4 +74,11 @@ bpk:
         Ketahanan Nasional
       url: https://peraturan.bpk.go.id/Details/40270/perpres-no-36-tahun-2016
       note: null
+  file_order:
+    order:
+    - 122174
+    - 122175
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

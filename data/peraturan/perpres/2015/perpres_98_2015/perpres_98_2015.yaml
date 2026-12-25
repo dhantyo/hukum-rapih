@@ -82,4 +82,11 @@ bpk:
         Jakarta Bogor Depok Dan Bekasi
       url: https://peraturan.bpk.go.id/Details/40970/perpres-no-65-tahun-2016
       note: null
+  file_order:
+    order:
+    - 258276
+    - 258277
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

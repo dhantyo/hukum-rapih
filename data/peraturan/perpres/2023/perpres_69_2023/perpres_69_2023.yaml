@@ -203,4 +203,44 @@ bpk:
     bytes: 4449542
     archive_url: null
   status_peraturan: null
+  file_order:
+    order:
+    - 332960
+    - 332978
+    - 332979
+    skip:
+    - bpk_file_id: 332961
+      reason: map sheets
+    - bpk_file_id: 332962
+      reason: map sheets
+    - bpk_file_id: 332963
+      reason: map sheets
+    - bpk_file_id: 332964
+      reason: map sheets
+    - bpk_file_id: 332966
+      reason: map sheets
+    - bpk_file_id: 332967
+      reason: map sheets
+    - bpk_file_id: 332968
+      reason: map sheets
+    - bpk_file_id: 332969
+      reason: map sheets
+    - bpk_file_id: 332970
+      reason: map sheets
+    - bpk_file_id: 332972
+      reason: map sheets
+    - bpk_file_id: 332973
+      reason: map sheets
+    - bpk_file_id: 332974
+      reason: map sheets
+    - bpk_file_id: 332975
+      reason: map sheets
+    - bpk_file_id: 332980
+      reason: map sheets
+    - bpk_file_id: 332981
+      reason: map sheets
+    - bpk_file_id: 332982
+      reason: map sheets
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

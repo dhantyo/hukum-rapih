@@ -87,4 +87,13 @@ bpk:
       tentang: Rencana Kerja Pemerintah Tahun 2022
       url: https://peraturan.bpk.go.id/Details/177760/perpres-no-85-tahun-2021
       note: null
+  file_order:
+    order:
+    - 189708
+    - 189709
+    - 189710
+    - 189711
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

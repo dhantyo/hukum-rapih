@@ -66,7 +66,7 @@ def _xml_bytes(xml) -> bytes:
 def _escaped_lines(text: str) -> frozenset[str]:
     """The lines ``bluebell.escape`` marked as printed text because they open with a keyword
     ("\\ARTICLE 1" of a treaty), as they read without the marks."""
-    lines = (line.strip() for line in text.splitlines())
+    lines = (" ".join(line.split()) for line in text.splitlines())
     return frozenset(line.replace("\\", "") for line in lines if line.startswith("\\"))
 
 
@@ -82,7 +82,7 @@ def _check_no_leaked_markup(xml, printed: frozenset[str]) -> None:
     keywords = "|".join(sorted(KEYWORDS, key=len, reverse=True))
     leaked = re.compile(rf"^(?:{keywords})(?:\s|$)")
     for p in xml.iter("{*}p"):
-        text = "".join(p.itertext()).strip()
+        text = " ".join("".join(p.itertext()).split())
         if leaked.match(text) and text.replace("\\", "") not in printed:
             raise LeakedMarkupError(f"{p.get('eId')}: markup in text: {text[:80]!r}")
 

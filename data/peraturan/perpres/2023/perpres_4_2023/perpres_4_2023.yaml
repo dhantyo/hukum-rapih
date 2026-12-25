@@ -389,4 +389,86 @@ bpk:
     bytes: 1334861
     archive_url: null
   status_peraturan: null
+  file_order:
+    order:
+    - 299414
+    - 299433
+    - 299434
+    - 299450
+    - 299451
+    - 299464
+    - 299465
+    skip:
+    - bpk_file_id: 299417
+      reason: map sheets
+    - bpk_file_id: 299418
+      reason: map sheets
+    - bpk_file_id: 299419
+      reason: map sheets
+    - bpk_file_id: 299420
+      reason: map sheets
+    - bpk_file_id: 299421
+      reason: map sheets
+    - bpk_file_id: 299425
+      reason: map sheets
+    - bpk_file_id: 299426
+      reason: map sheets
+    - bpk_file_id: 299427
+      reason: map sheets
+    - bpk_file_id: 299428
+      reason: map sheets
+    - bpk_file_id: 299429
+      reason: map sheets
+    - bpk_file_id: 299430
+      reason: map sheets
+    - bpk_file_id: 299432
+      reason: map sheets
+    - bpk_file_id: 299435
+      reason: map sheets
+    - bpk_file_id: 299437
+      reason: map sheets
+    - bpk_file_id: 299438
+      reason: map sheets
+    - bpk_file_id: 299440
+      reason: map sheets
+    - bpk_file_id: 299441
+      reason: map sheets
+    - bpk_file_id: 299442
+      reason: map sheets
+    - bpk_file_id: 299443
+      reason: map sheets
+    - bpk_file_id: 299444
+      reason: map sheets
+    - bpk_file_id: 299445
+      reason: map sheets
+    - bpk_file_id: 299446
+      reason: map sheets
+    - bpk_file_id: 299448
+      reason: map sheets
+    - bpk_file_id: 299449
+      reason: map sheets
+    - bpk_file_id: 299452
+      reason: map sheets
+    - bpk_file_id: 299453
+      reason: map sheets
+    - bpk_file_id: 299454
+      reason: map sheets
+    - bpk_file_id: 299455
+      reason: map sheets
+    - bpk_file_id: 299456
+      reason: map sheets
+    - bpk_file_id: 299457
+      reason: map sheets
+    - bpk_file_id: 299458
+      reason: map sheets
+    - bpk_file_id: 299459
+      reason: map sheets
+    - bpk_file_id: 299460
+      reason: map sheets
+    - bpk_file_id: 299461
+      reason: map sheets
+    - bpk_file_id: 299462
+      reason: map sheets
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

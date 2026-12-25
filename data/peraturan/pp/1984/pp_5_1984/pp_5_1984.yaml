@@ -67,4 +67,11 @@ bpk:
       tentang: Tanda Kehormatan Satyalancana Pendidikan
       url: https://peraturan.bpk.go.id/Details/52274/pp-no-55-tahun-2003
       note: null
+  file_order:
+    order:
+    - 61787
+    - 315479
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

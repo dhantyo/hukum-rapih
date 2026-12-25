@@ -104,4 +104,14 @@ bpk:
         Pemerintah Nomor 34 Tahun 2014
       url: https://peraturan.bpk.go.id/Details/41562/perpres-no-73-tahun-2014
       note: null
+  file_order:
+    order:
+    - 70849
+    - 70850
+    - 70851
+    - 70852
+    - 70853
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

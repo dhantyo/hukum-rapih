@@ -13,6 +13,13 @@ get no role.
 - A file boundary is a hard break: no line joins across it.
 - The joined text must open with the law's front matter and its pasal must run on across each
   joint; otherwise the record is flagged and the stored text stays.
+- `pipeline/scripts/order_by_name.py` writes the order where BPK's file names settle it
+  (2026-12-25: 432 PP and Perpres): the law's own files, then the others by the number in their
+  names, or as BPK lists them when none has one. It skips maps, files read with too many unknown
+  words and copies of the law's own Lampiran; the page of a law that names a Lampiran its text
+  lacks says so. Zips, unread files and half-numbered names are left to the routine.
+- The check on unknown OCR words counts those of the law's own file: a joined treaty in French or
+  a list of villages is well read and unknown to the dictionaries.
 - Until a record is ordered, the file named by the law's citation alone is read, else the first
   one not named a Penjelasan, then the Penjelasan files (`files_to_read` in
   `sources/peraturan_bpk.py`; 2026-12-24: BPK lists a Lampiran or a translation first for 18

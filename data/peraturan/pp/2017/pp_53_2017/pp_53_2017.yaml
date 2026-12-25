@@ -68,4 +68,11 @@ bpk:
         Kegiatan Usaha Hulu Minyak dan Gas Bumi
       url: https://peraturan.bpk.go.id/Details/176199/pp-no-93-tahun-2021
       note: null
+  file_order:
+    order:
+    - 118662
+    - 118663
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

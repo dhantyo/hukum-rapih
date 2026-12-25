@@ -75,4 +75,11 @@ bpk:
         Ekonomi Nasional
       url: https://peraturan.bpk.go.id/Details/141403/perpres-no-82-tahun-2020
       note: null
+  file_order:
+    order:
+    - 254624
+    - 254625
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

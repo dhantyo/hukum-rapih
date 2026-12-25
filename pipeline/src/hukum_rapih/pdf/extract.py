@@ -55,6 +55,7 @@ NEVER_CONTENT_RE = re.compile(
 )
 # Running header on pages 2+: "PRESIDEN" / "REPUBLIK INDONESIA", including OCR variants
 # (FRESIDEN, PRES IDEN, REPUEUK, TNDONESIA, ...). Only removed in a page's header zone.
+LAMPIRAN_HEAD_RE = re.compile(r"LAMPIRAN(?:\s+[IVXLC\d]+(?:\.?[A-Z](?:\.\d+)?)?)?$")
 RUNNING_HEADER_RE = re.compile(
     r"^(?:SALINAN"
     r"|[FP]RE\s*S\s*I\s*DEN"
@@ -99,8 +100,14 @@ class Page:
     head_cut: bool = False               # edges.py took off its header
 
     @property
+    def cut(self) -> frozenset[int]:
+        """``gone`` without a Lampiran's heading, which the State Secretariat's scans print where
+        the pages after it have their number (P28; 2026-12-25: PP 9/2024's ten annexes)."""
+        return frozenset(i for i in self.gone if not LAMPIRAN_HEAD_RE.match(self.rows[i].strip()))
+
+    @property
     def lines(self) -> list[str]:
-        return [r for i, r in enumerate(self.rows) if i not in self.gone]
+        return [r for i, r in enumerate(self.rows) if i not in self.cut]
 
 
 def page_lines(pdf: Path, stats: dict | None = None, ocr: bool = True) -> list[list[str]]:
@@ -119,8 +126,8 @@ def note_pages(pages: list[Page], stats: dict) -> list[list[str]]:
     stats["ocr_scanned"] = [n for n, p in enumerate(pages) if p.ocr]   # for clean_lines: pages to spell-fix
     stats["edge_head"] = [n for n, p in enumerate(pages) if p.head_cut]  # clean_lines leaves their header alone
     for n, p in enumerate(pages):
-        stats["edge_lines"] += [p.rows[i] for i in sorted(p.gone)]
-        stats["edge_at"] += [(n + 1, p.rows[i]) for i in sorted(p.gone)]
+        stats["edge_lines"] += [p.rows[i] for i in sorted(p.cut)]
+        stats["edge_at"] += [(n + 1, p.rows[i]) for i in sorted(p.cut)]
     return [p.lines for p in pages]
 
 

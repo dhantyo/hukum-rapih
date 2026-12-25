@@ -141,4 +141,12 @@ bpk:
       tentang: Peraturan Gaji Anggota Tentara Nasional Indonesia
       url: https://peraturan.bpk.go.id/Details/52790/pp-no-28-tahun-2001
       note: null
+  file_order:
+    order:
+    - 34388
+    skip:
+    - bpk_file_id: 34965
+      reason: repeats the law's own file
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

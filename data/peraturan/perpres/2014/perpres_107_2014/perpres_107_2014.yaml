@@ -70,4 +70,12 @@ bpk:
         Negara
       url: https://peraturan.bpk.go.id/Details/41865/perpres-no-114-tahun-2015
       note: null
+  file_order:
+    order:
+    - 66697
+    skip:
+    - bpk_file_id: 256781
+      reason: repeats the law's own file
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

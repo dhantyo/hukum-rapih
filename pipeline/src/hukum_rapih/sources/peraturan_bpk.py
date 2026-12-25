@@ -706,7 +706,7 @@ def reparse(data_dir: Path, only: set[str] | None = None) -> Iterator[str]:
         wanted = files_to_read(rec.get("bpk") or {})
         if not wanted or not files_done(rec) or text_current(rec):
             continue
-        stored = [_stored(f, rec) for f in wanted]
+        stored = [stored_file(f, rec) for f in wanted]
         if all(stored):
             note = "from the text store, " + retext(stored[0], rec, path.parent, stored[1:])
         elif all(f.get("archive_url") for f in wanted):
@@ -724,7 +724,7 @@ def reparse(data_dir: Path, only: set[str] | None = None) -> Iterator[str]:
         yield f"ok   {rec['id']}: reparsed, {note}"
 
 
-def _stored(f: dict, rec: dict) -> StoredPdf | None:
+def stored_file(f: dict, rec: dict) -> StoredPdf | None:
     """The BPK file ``f`` of ``rec`` as the text store holds it, by whichever bytes it read. The
     archive unpacks a zip, and the record holds the hash of any one of its files."""
     from ..textstore import stored_body, stored_original, stored_pdf

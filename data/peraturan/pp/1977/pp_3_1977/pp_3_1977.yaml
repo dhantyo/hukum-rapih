@@ -70,4 +70,11 @@ bpk:
         Perseroan (Persero) PT. Kodja.
       url: https://peraturan.bpk.go.id/Details/63580/pp-no-59-tahun-1990
       note: null
+  file_order:
+    order:
+    - 57639
+    - 315519
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

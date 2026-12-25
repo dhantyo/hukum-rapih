@@ -120,4 +120,17 @@ bpk:
         Teknis Dana Alokasi Khusus Fisik
       url: https://peraturan.bpk.go.id/Details/338421/perpres-no-71-tahun-2025
       note: null
+  file_order:
+    order:
+    - 343278
+    - 343612
+    - 343613
+    - 343615
+    - 343617
+    - 343620
+    - 343630
+    - 343652
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

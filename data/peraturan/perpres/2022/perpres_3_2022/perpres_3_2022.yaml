@@ -105,4 +105,20 @@ bpk:
     bytes: 1674094
     archive_url: null
   status_peraturan: null
+  file_order:
+    order:
+    - 190849
+    - 190853
+    - 190856
+    skip:
+    - bpk_file_id: 190850
+      reason: map sheets
+    - bpk_file_id: 190851
+      reason: map sheets
+    - bpk_file_id: 190852
+      reason: map sheets
+    - bpk_file_id: 190855
+      reason: map sheets
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

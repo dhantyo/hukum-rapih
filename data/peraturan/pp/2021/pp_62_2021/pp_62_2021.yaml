@@ -80,4 +80,11 @@ bpk:
         Pada Lembaga Ilmu Pengetahuan Indonesia
       url: https://peraturan.bpk.go.id/Details/5753/pp-no-32-tahun-2016
       note: null
+  file_order:
+    order:
+    - 158854
+    - 158855
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

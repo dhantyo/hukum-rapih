@@ -75,4 +75,11 @@ bpk:
         Pada Kementerian Kelautan Dan Perikanan
       url: https://peraturan.bpk.go.id/Details/5652/pp-no-75-tahun-2015
       note: null
+  file_order:
+    order:
+    - 168710
+    - 168711
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

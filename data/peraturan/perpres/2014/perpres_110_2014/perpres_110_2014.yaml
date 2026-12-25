@@ -67,4 +67,12 @@ bpk:
       tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pemuda dan Olahraga
       url: https://peraturan.bpk.go.id/Details/106013/perpres-no-14-tahun-2019
       note: null
+  file_order:
+    order:
+    - 66702
+    skip:
+    - bpk_file_id: 256790
+      reason: repeats the law's own file
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

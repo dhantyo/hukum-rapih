@@ -151,4 +151,20 @@ bpk:
         Indonesia
       url: https://peraturan.bpk.go.id/Details/5476/pp-no-38-tahun-2014
       note: null
+  file_order:
+    order:
+    - 28772
+    - 28787
+    - 28788
+    - 28789
+    - 28791
+    - 28792
+    - 28793
+    - 28794
+    - 28795
+    - 28796
+    - 28797
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

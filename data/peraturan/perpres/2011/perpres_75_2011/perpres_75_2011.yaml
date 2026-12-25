@@ -87,4 +87,12 @@ bpk:
         Pemerintah Republik Rakyat Tiongkok)
       url: https://peraturan.bpk.go.id/Details/110258/perpres-no-41-tahun-2019
       note: null
+  file_order:
+    order:
+    - 69597
+    - 248183
+    - 248193
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)

@@ -79,5 +79,12 @@ bpk:
     bytes: 650117
     archive_url: null
   status_peraturan: null
+  file_order:
+    order:
+    - 261833
+    - 30016
+    - 30017
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-parser_version_tried: 39
+recheck: file order set (decision 0023)

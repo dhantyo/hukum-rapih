@@ -79,4 +79,11 @@ bpk:
         Pada Lembaga Ilmu Pengetahuan Indonesia
       url: https://peraturan.bpk.go.id/Details/5321/pp-no-106-tahun-2012
       note: null
+  file_order:
+    order:
+    - 28213
+    - 28214
+    skip: []
+    reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
+recheck: file order set (decision 0023)
