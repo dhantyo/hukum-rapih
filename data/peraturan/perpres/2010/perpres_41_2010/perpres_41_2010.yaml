@@ -29,13 +29,15 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_41_2010_2010-06-17.txt
   pasal_count: 6
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3e7bd800cdebd10e44e2fee6d26cf56837e505d5c40b903a0b28f08160a3e955
+  extra_pdf_sha256:
+  - ba4e1cb83e21ab8e52c7ecc60fd03f0b5a291f9dad54d4270b40eade00e0dc5f
   checks:
     version: 3
     failed: []
-    word_coverage: 0.993
+    word_coverage: 0.9991
 tanggal_berlaku: '2010-06-17'
 lembaran_negara: 'LL SETKAB : 4 HLM'
 subjek: PERTAHANAN DAN KEAMANAN, MILITER - KEBIJAKAN PEMERINTAH
@@ -72,4 +74,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

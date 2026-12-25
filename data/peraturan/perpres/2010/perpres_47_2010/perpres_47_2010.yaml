@@ -34,7 +34,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_47_2010_2010-07-19.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: feac14ce39fbd3c163505d7367940f65900675b575f720b567a4ede248775550
   checks:
@@ -73,4 +73,3 @@ bpk:
       reason: read with too many unknown words
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

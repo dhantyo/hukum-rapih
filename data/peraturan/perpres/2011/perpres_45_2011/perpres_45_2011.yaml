@@ -29,13 +29,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_45_2011_2011-07-27.txt
   pasal_count: 124
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
-  pdf_sha256: 3e42e5c86a760d89fe95f786c8f5108cd148401d6b3d2f9c44f998bd98335142
+  pdf_sha256: 4847c47d80d3bb884cf0975569788042aa4700b2276d00b3ce8ad189353860dd
+  extra_pdf_sha256:
+  - c48443c4442288172b408625e950bb074626df62d2bfa7e8648421ac381a4116
+  - 0788143cbe994a357061adfd54e3f5660d54a34f7d4f0dac6538f632069316a6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_berlaku: '2011-07-27'
 lembaran_negara: 'LL SETKAB : 94 HLM'
 subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
@@ -92,4 +100,3 @@ bpk:
       reason: read with too many unknown words
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

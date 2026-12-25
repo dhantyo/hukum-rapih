@@ -34,13 +34,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_45_2010_2010-06-21.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 753478ff24dd8a8c59339f41bb38af353667b501f244acc3005d53283f7c383f
+  extra_pdf_sha256:
+  - 69a86e5de5d18b659382b3656edd0324f69b3ab2dfd03c5828f51610717dfdfc
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 87
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9921
+    word_coverage: 0.9994
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2010-06-21'
 tanggal_berlaku: '2010-06-21'
 lembaran_negara: 'LN.2010/NO.80, LL SETKAB : 3 HLM'
@@ -72,4 +79,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

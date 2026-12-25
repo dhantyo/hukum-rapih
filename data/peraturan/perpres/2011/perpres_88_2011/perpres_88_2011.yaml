@@ -28,15 +28,36 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_88_2011_2011.txt
   pasal_count: 145
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 85b70d50bb20bf7ba768dc4ec8fcaabc0ae8b16e8c4b8aa05ad454c07749651d
+  extra_pdf_sha256:
+  - b053cdf402899e0b54b0da1258e9316f16bd8c4aa106863501dfad8e1102d1eb
+  - 963494155c5a0231b5b24adb18288be27243b338485af7f9d47bc36734ccc590
+  - 6ffcf5378f9b0e3ef3365ce9bf6802b5f05375febc8e8b4297da148dc8aa7bbc
+  - 678dc84808a3898318329436c7049669ceff15d6fab65c3d64020bb08ab91e11
+  - 33b6b8d61fb24e68cb4d18c4aa0a8f57068885e91cb944cc253ae2b8ff19a230
+  - 9ad67615a14eee06675a82024bf4a1ee723103f0885aa099ae1e57b0f3432fa5
+  - 1a198812324d2cbd253f85651285debe473a3e6f2bf89291855ee8cee19efc36
+  - 4dd3827f7a61b9e1564c9effbd5f5096ae354d6029f420b42db9d351a788f211
+  - cf8a21365ee1bde2da64e282ea756c061bc2b66f1d160e6c939f55d66aa7f1c2
+  - e6255c56e20d19ed0253f56bc7bc5f623904e41a3aa881150ced5f136da235c4
+  - 3b88f808d561ad9d7fc32487ae3f79d1be404a2bb180e76b753654f8f6d2bd87
+  - d48fc9e31823218c140acd5afc243e2376cc4945ca764d5b06930a2ab875db02
+  - b481e592d46943d89a14b647a58fb2736a6b579d6024b3e54c8b1def88026869
+  - 5965cb11f2ca319b47d9ff1eb44a56515db1dd65191cd032634c97b62a90ec87
+  - 9ea769ab4d889bd720ce2b9e424ea579eecc2162ce92ecc0908f41403de67dd6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 15
+  ocr_unknown: 0
   checks:
     version: 3
     failed:
     - name: no_closing_date
       detail: no date of signing
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2011-12-02'
 lembaran_negara: 'LN.2011/NO.128, LL SETKAB : 152 HLM'
 subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
@@ -193,4 +214,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

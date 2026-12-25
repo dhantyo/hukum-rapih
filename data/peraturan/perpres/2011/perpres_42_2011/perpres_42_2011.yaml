@@ -35,13 +35,22 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_42_2011_2011-07-14.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c33e8a6b37d01bba1792ea3045cfcc78d0c50c76a0da6b4683111acb7788ce6d
+  extra_pdf_sha256:
+  - 0ae9b84ad2586c2c3665900990aa19fe31e30fbd2e4c49d5c39a25c288b41ae5
+  - 9c7afe9ffd84938e0accba50dd5b2ea58a977a2867e6cc76d06bfdfb4750c153
+  - 5db9b68942ec908b9448ee8a76d9ed059b90a4ac312868a8cd6b9244926df95f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 9
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2011-07-14'
 tanggal_berlaku: '2011-07-14'
 lembaran_negara: 'LN.2011/NO.68, LL SETKAB : 3 HLM'
@@ -91,4 +100,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

@@ -40,13 +40,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_48_2010_2010-07-19.txt
   pasal_count: 4
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f78042c2f0fbb7e6ad4df85dfeee936bc2cbeff4b6e27f6da15e060b42853bdc
+  extra_pdf_sha256:
+  - cb2bec13ef1ebcee0443d715ce43d0bab18fd5d7a36f4c73bbfb11867a31663f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 63
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9949
+    word_coverage: 0.9986
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2010-07-19'
 tanggal_berlaku: '2010-07-19'
 lembaran_negara: 'LN.2010/NO.88, LL SETKAB : 4 HLM'
@@ -78,4 +85,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

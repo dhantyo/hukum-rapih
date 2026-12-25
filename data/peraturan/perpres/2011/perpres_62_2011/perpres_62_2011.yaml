@@ -29,13 +29,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_62_2011_2011-09-20.txt
   pasal_count: 148
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0258fb2b99d3d22b062a0f11e89b7b5046d9fa6f1d0146ff7528f91ee0ae7c29
+  extra_pdf_sha256:
+  - 2f645f1318e995562ca55fbe037e7e674b048c0e84e11a6782f3faabe33d6752
+  - 8269d130de9f2f6238cefc6a1dad5f8a467d78a4a0f94f408f29cbdb9391178d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 29
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_berlaku: '2011-09-20'
 lembaran_negara: 'LL SETKAB : 123 HLM'
 subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
@@ -85,4 +93,3 @@ bpk:
       reason: read with too many unknown words
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

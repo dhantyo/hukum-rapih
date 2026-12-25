@@ -30,13 +30,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_19_2011_2011-03-11.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 31a5c4b0bbd9e278c0ad0971fc7ab54c2a00523e904bb3ad59e9b3ace40f71d2
+  extra_pdf_sha256:
+  - a1399759f747b19c79a456cd71ea95e8bcc03a62e1af185ffb5cb99655668b4e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 60
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2011-03-11'
 tanggal_berlaku: '2011-03-11'
 lembaran_negara: 'LN.2011/NO.37, LL SETKAB : 3 HLM'
@@ -68,4 +75,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

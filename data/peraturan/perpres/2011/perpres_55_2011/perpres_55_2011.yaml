@@ -29,13 +29,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_55_2011_2011-09-09.txt
   pasal_count: 153
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c9fe80ed41e769ebb05285647cb9f0f1299f39a6a9263a8c263f3f16074ef4cd
+  extra_pdf_sha256:
+  - 46a479fa668c0dd7ffccde12c77f6e06144b0d50e723da3e136cc5a009fba28f
+  - 65df6c98b0ce8c73be12e06b70b8731cbd0e0a6ff842862334d8dd303f62c6c2
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 0.9999
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2011-09-09'
 tanggal_berlaku: '2011-09-09'
 lembaran_negara: 'LL SETKAB : 116 HLM'
@@ -86,4 +94,3 @@ bpk:
       reason: read with too many unknown words
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

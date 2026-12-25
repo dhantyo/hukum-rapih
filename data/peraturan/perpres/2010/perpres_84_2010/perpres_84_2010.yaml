@@ -34,13 +34,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_84_2010_2010-12-28.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c5dcb8058517446ab41016823562944c839019b9cf8102531b1709263632277a
+  extra_pdf_sha256:
+  - ba2fde11d08892a707dfa3f222badf936de44014e2a76697b3dda82228c068dd
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
-    word_coverage: 0.993
+    word_coverage: 0.9996
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2010-12-28'
 tanggal_berlaku: '2010-12-28'
 lembaran_negara: 'LN.2010/NO.154, LL SETKAB : 3 HLM'
@@ -72,4 +79,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

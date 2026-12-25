@@ -32,13 +32,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_81_2011_2011-11-15.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6ba7c7bce34484afc76054d665b9e25826ff5ab3d2d1616f7c3d07fe4590217d
+  extra_pdf_sha256:
+  - c7745573cabc385f2634d7dbc40ae7a210e609c842c6f88c00623f9861fd67b6
+  - c1d92854d7d82d3f49fc4a9508822dff40af57067b4890154130084d5197d9ca
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9922
+    word_coverage: 0.9984
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2011-11-15'
 tanggal_berlaku: '2011-11-15'
 lembaran_negara: 'LN.2011/NO.110, LL SETKAB : 3 HLM'
@@ -79,4 +87,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

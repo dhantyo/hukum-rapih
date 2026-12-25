@@ -37,13 +37,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_75_2011_2011-10-11.txt
   pasal_count: 3
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bdc465ade03773eec55701d12e03f619f9d552c39d0f3f56cfa64d3da559236d
+  extra_pdf_sha256:
+  - d3a4459ad695b0f3eef6876671be2989e13eb41cea45a6c7df04ac203247bf5e
+  - f2462f666febdca7e75d65c64d19a98dbbb3f1f42b78084626858146c37decb6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2011-10-11'
 tanggal_berlaku: '2011-10-11'
 lembaran_negara: 'LN.2011/NO.100, LL SETKAB : 4 HLM'
@@ -95,4 +103,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

@@ -33,7 +33,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_47_2008_2008-07-04.txt
   pasal_count: 2
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 87c943c8812aa2c1cbbc438f52a24976eddad31ad91f99a9c9de0a2ad6aa5362
   checks:
@@ -63,4 +63,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/42564/perpres-no-30-tahun-2005
       note: null
 uji_materi: null
-recheck: Lampiran headings (rules S51, S52, parser v41)
