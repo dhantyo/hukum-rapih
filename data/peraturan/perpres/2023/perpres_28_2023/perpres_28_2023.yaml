@@ -29,19 +29,19 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_28_2023_2023-05-30.txt
   pasal_count: 29
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e55a3181050d0b6bc14d3104c59ef56d314f8b6ee3d3c0551b64b47e4dde787f
   extra_pdf_sha256:
   - 69d4d7a8651bc489e85751474368813402b2e6bf97f8c545bb0045a0dd4955c3
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 7
+  ocr_fixed: 8
   ocr_unknown: 24
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9852
+    word_coverage: 0.9999
     ocr_unknown_rate: 0.0021
 tanggal_pengundangan: '2023-05-30'
 tanggal_berlaku: '2023-05-30'
@@ -76,4 +76,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

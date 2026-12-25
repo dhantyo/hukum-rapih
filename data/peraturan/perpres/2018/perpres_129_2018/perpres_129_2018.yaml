@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_129_2018_2018-11-29.txt
   pasal_count: 12
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f2aa8a364b273a21989c43c393d4caea0c6e32b78cbc15eca5bddcd915d700cb
   extra_pdf_sha256:
@@ -254,4 +254,3 @@ bpk:
       reason: read with too many unknown words
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)
