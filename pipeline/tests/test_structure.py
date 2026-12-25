@@ -197,3 +197,9 @@ def test_para_before_a_word_in_capitals_is_text():
     UU 2/2023 kept its old text over "PARA PEJABAT BERWENANG")."""
     doc = parse_lines(["Pasal 1", "PARA PEJABAT BERWENANG", "Pasal 2", "Teks."])
     to_akn(to_bluebell(doc), "/akn/id/act/uu/2023/2", "act")
+
+
+def test_a_line_that_opens_with_the_letter_p_keeps_it():
+    """2026-12-25: Perpres 25/2026 prints "P ART I. D EFINITIONS"; Bluebell reads "P " as markup."""
+    xml = to_akn(f"BODY\n  ART 1 -\n    {escape('P ART I. D EFINITIONS')}\n", "/akn/id/act/perpres/2026/25", "act")
+    assert b">P ART I. D EFINITIONS<" in xml

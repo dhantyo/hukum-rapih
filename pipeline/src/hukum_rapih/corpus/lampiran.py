@@ -22,9 +22,10 @@ PAGE_BYTES = 400_000
 # "dimuat dalam Lampiran Undang-undang ini", "tercantum dalam lampiran dan merupakan bagian yang tidak
 # terpisahkan dari Undang-Undang ini"; 2026-12-14: 219 UU and Perppu say so and their text holds no
 # Lampiran, most of them budgets of the 1950s whose tables were not read
+# 2026-12-25: so do some 600 PP and Perpres, among them those whose map sheets no text can show
 NAMES_ITS_LAMPIRAN = re.compile(
     r"(?i)\blampiran(?:-lampiran)?\b[^.;]{0,60}?"
-    r"\b(?:undang-undang|peraturan pemerintah pengganti undang-undang)\s+ini\b")
+    r"\b(?:undang-undang|peraturan (?:pemerintah(?: pengganti undang-undang)?|presiden))\s+ini\b")
 UNREAD = Lampiran("Lampiran", [], missing=True)
 PICTURES_PATH = "/gambar/"          # the site serves R2's ``pictures/<image>`` here
 

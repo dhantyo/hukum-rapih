@@ -56,3 +56,25 @@ def test_a_file_joined_in_a_lampiran_continues_it():                      # UU 6
     doc = parse_files([LAW + ["LAMPIRAN", "Tabel 1"], ["Tabel 2"]])
     assert blocks(doc, "lampiran", "lampiran_text") == [
         ("lampiran", "LAMPIRAN", ""), ("lampiran_text", "", "Tabel 1"), ("lampiran_text", "", "Tabel 2")]
+
+
+def test_a_joined_file_headed_by_its_number_and_the_law_opens_the_next_lampiran():
+    """2026-12-25: Perpres 60/2022 prints LAMPIRAN I, IIA, IIB ... each as a file of its own."""
+    law = ["UNDANG-UNDANG REPUBLIK INDONESIA", "NOMOR 13 TAHUN 2014"]
+    doc = parse_files([LAW, ["LAMPIRAN I", *law, "Peta."], ["PRESIDEN", "REPUBLIK INDONESIA", "LAMPIRAN IIA", *law, "Tabel."],
+                       ["LAMPIRAN IIB", "PERATURAN PRESIDEN", "NOMOR 1 TAHUN 2010", "Bukan judul."]])
+    assert [label for _, label, _ in blocks(doc, "lampiran")] == ["LAMPIRAN I", "LAMPIRAN IIA"]
+    assert "ATTACHMENT Lampiran IIA" in to_bluebell(doc)
+
+
+@pytest.mark.parametrize("heading", ["LAMPIRAN II", "LAMPIRAN"], ids=["Perpres 129/2018", "Perpres 54/2020"])
+def test_a_lampiran_heading_printed_on_every_page_opens_one_lampiran(heading):
+    page = [heading, "RINCIAN PENERIMAAN", "(dalam ribuan rupiah)", *(f"{n} 000" for n in range(9))]
+    doc = parse_files([LAW, page + page + page])
+    assert [label for _, label, _ in blocks(doc, "lampiran")] == [heading]
+
+
+def test_a_second_lampiran_under_the_same_bare_heading_is_a_lampiran_of_its_own():
+    lines = [f"{n} 000" for n in range(9)]
+    doc = parse_files([LAW, ["LAMPIRAN", "DAFTAR A", *lines, "LAMPIRAN", "DAFTAR B", *lines]])
+    assert [label for _, label, _ in blocks(doc, "lampiran")] == ["LAMPIRAN", "LAMPIRAN"]

@@ -135,3 +135,9 @@ def test_a_page_that_starts_a_pasal_again_replaces_the_copy_before_it():   # UU 
     # the heading alone, or other words after it, stay as printed
     assert clean_lines([["x", "Pasal 9"], ["Pasal 9", "y"]]) == ["x", "Pasal 9", "Pasal 9", "y"]
     assert clean_lines([["Pasal 9", "(1) satu"], ["Pasal 9", "(1) dua"]]) == ["Pasal 9", "(1) satu", "Pasal 9", "(1) dua"]
+
+
+def test_a_lampiran_heading_in_the_page_numbers_place_is_kept():         # 2026-12-25: PP 9/2024
+    first = extract.Page(("PRESIDEN", "REPUBLIK INDONESIA", "LAMPIRAN IIA", "DAFTAR A-I"), frozenset({0, 1, 2}), ocr=True)
+    second = extract.Page(("PRESIDEN", "REPUBLIK INDONESIA", "- 2 -", "1.560.800"), frozenset({0, 1, 2}), ocr=True)
+    assert extract.note_pages([first, second], {}) == [["LAMPIRAN IIA", "DAFTAR A-I"], ["1.560.800"]]

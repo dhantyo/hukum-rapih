@@ -79,6 +79,8 @@ def test_a_long_table_goes_on_over_pages_with_its_heading_rows_on_each(monkeypat
     ("Anggaran ditetapkan seperti yang dinyatakan pada lampiran-lampiran\n    undang-undang ini.", True),
     ("Peta tercantum dalam lampiran dan merupakan bagian tidak terpisahkan dari Undang-Undang ini.",
      True),
+    ("Peta tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.", True),
+    ("Daftar tercantum dalam Lampiran Peraturan Pemerintah ini.", True),
     ("Daftar itu dimuat dalam Lampiran Undang-Undang Nomor 5 Tahun 2003.", False),  # another law's
     ("Isi.\n\nATTACHMENT Penjelasan\n  Lampiran Undang-Undang ini cukup jelas.", False),
 ])

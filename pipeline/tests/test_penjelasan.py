@@ -231,17 +231,17 @@ def test_numbered_lampiran_after_the_signatures_are_read_one_by_one():   # UU 5/
 
 
 @pytest.mark.parametrize(("cover", "labels", "heading_as_text"), [
-    (6, ["LAMPIRAN I", "LAMPIRAN II"], 1),                 # a cover page, then the same Lampiran
-    (7, ["LAMPIRAN I", "LAMPIRAN I", "LAMPIRAN II"], 0),   # more than a cover: read as printed
+    (6, ["LAMPIRAN", "LAMPIRAN II"], 1),               # a cover page, then the same Lampiran
+    (7, ["LAMPIRAN", "LAMPIRAN", "LAMPIRAN II"], 0),   # more than a cover: read as printed
 ])
 def test_a_lampiran_heading_printed_again_after_its_cover_page_is_the_same_lampiran(cover, labels, heading_as_text):
     # 2026-12-19: UU 1/2021 printed each annex's heading on its cover page and again over the
-    # annex, and listed each annex twice (rule S45)
+    # annex, and listed each annex twice (rule S45; a numbered heading is S52's at any distance)
     title = ["SEBAGAIMANA DIRUJUK DALAM PASAL 2.4", *["KETENTUAN ASAL BARANG"] * (cover - 1)]
-    doc = parse_lines(LAW + ["Disahkan di Jakarta", "LAMPIRAN I", *title, "LAMPIRAN I",
+    doc = parse_lines(LAW + ["Disahkan di Jakarta", "LAMPIRAN", *title, "LAMPIRAN",
                              "MENGACU PADA PASAL 2.4", "LAMPIRAN II", "PENJADWALAN KOMITMEN TARIF"])
     assert [b.label for b in kinds(doc, "lampiran")] == labels
-    assert [b.text for b in kinds(doc, "lampiran_text")].count("LAMPIRAN I") == heading_as_text
+    assert [b.text for b in kinds(doc, "lampiran_text")].count("LAMPIRAN") == heading_as_text
 
 
 @pytest.mark.parametrize(("label", "name"), [

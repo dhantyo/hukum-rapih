@@ -26,7 +26,8 @@ from .tables import join as join_tables
 from .tables import table_of
 from .vocabulary import CLOSING_LINES, PEMBUKAAN_HEADS
 
-PARSER_VERSION = 40  # 40: a misread heading word, "Pasai 385" (rule L31; 2026-12-24: PP 22/2021)
+PARSER_VERSION = 41  # 41: in a Lampiran, "LAMPIRAN IIA" over the law's own name and number is the law's next Lampiran, and that heading printed where the other pages have their number is not cut as a page header (rules S51, S52, P28; 2026-12-25: Perpres 60/2022, PP 9/2024), and printed again on each page it is text (Perpres 129/2018)
+# 40: a misread heading word, "Pasai 385" (rule L31; 2026-12-24: PP 22/2021)
 # 39: a body of Roman units ("I. Pasal 2 sub B dibaca:", "II. …") right under Menetapkan with no Pasal 1 is read as those units, the numeral as printed; an amending law's first "Pasal II" before another "Pasal II" is its Pasal I, kept as printed (rules L30, S50, S3; 2026-12-24: PP 28/1949, PP 38/1954, Perpres 27/1963 and PP 6/1997 gave no pasal). 38: a page that starts a pasal again from its heading, repeating word for word what the page before printed of it, replaces that copy, and so does a page scanned twice (rule P27; 2026-12-24: UU 9/1990 printed Pasal 9 (1) a. to c. twice, its retyped page 5 starting the pasal again, and its last page twice). 37: a pasal named by words ("Pasal tunggal", "Satu-satunya pasal.", "Pasal penutup") is a pasal without a number, its heading as printed; a body of diktum units ("Pertama:", "KEDUA.") with no Pasal 1 is read as those units; "Pasal l" before "Pasal 2" and "Pasal. 1" are Pasal 1; a control code a font gives for a symbol is the replacement mark (rules L2, L29, L30, S49, S50; 2026-12-24: UU 9/1949, PP 8/1946, PP 13/1958, Perpres 14/1965 and PP 46/2005 gave no pasal, Perpres 38/2014 no valid XML). 36: government site marks are page furniture wherever printed (a bare "depkumham.go.id", "www.bphn.go.id", a "jdih.*.go.id" stamp), and so is a serial or site mark before page-turn words ("SK No 081129 A Pasal 72 . .."); the copy certification's lines are kept apart as left_out, which word coverage does not count (rules P12, P19, S25; 2026-12-23: PP 10/2011 kept 40 marks, UU 71/1958 to UU 80/1958 the BPHN footer, and short PP failed word coverage on the certification alone). 35: before a pasal's first ayat, "(1)" after a lettered item ending in a colon opens a list in that item, not an ayat; a Penjelasan list may start as the first line under a pasal; "Pasal 2. …" is a page-turn word (rules S48, S36, P21; 2026-12-23: UU 1/1962 ran Pasal 1's points b to p into ayat (6) and kept "Pasal 2. …" in the text). 34: a Pembukaan head whose colon was read as a full stop or a "1" ("Menimbang. a. bahwa", "Menimbang 1 a. bahwa") still opens its list at "a." (rule L13; 2026-12-20: UU 62/2024 and UU 9/2023 had every Menimbang point run into one paragraph). 33: an amendment point's verb is looked for down to the end of its sentence, not only on its next line, and in a Lampiran a closing line of a part the law's closing already holds, or one with blanks ("TAHUN ... NOMOR ..."), is the Lampiran's text (rules S42, S47; 2026-12-19: UU 13/2022 read points 18 and 19 into the quoted Pasal 99 and its Lampiran II examples into its closing). 32: a Lampiran heading right after a line showing an example ("Contoh:") is the example, text of the Lampiran (rule S46; 2026-12-19: UU 12/2011 read two quoted headings as Lampiran II and Lampiran I again). 31: a Lampiran's heading printed again after its cover page of a few title lines is the same Lampiran, the heading a line of its text (rule S45; 2026-12-19: UU 1/2021 listed each of its 17 annexes twice). 30: a heading row each page of a Lampiran table repeats, with no row numbering the columns, is the joined table's heading, printed once (rule S44; 2026-12-18: UU 10/2008's electoral districts had "NO. PROVINSI ..." as a row on each page). 29: "Agar setiap orang mengetahuinya," followed by a capitalised subject opens a pasal's sentence, not the closing (rule L21; 2026-12-16: UU 10/2004 and UU 12/2011 lost every pasal after the one on promulgation to the closing). 28: a Lampiran table read from the PDF and kept in data/sources/tables is a table, its pages joined into one, written as a Bluebell TABLE (rule S44, plan step 6; 2026-12-14: UU 23/2014 had its 144 table pages as lines of five columns run together). 27: a Lampiran printed after the closing in a form L23 does not read ("LAMPIRAN 1", "LAMPIRAN A", "LAMPIRAN UNDANG-UNDANG 1950 No. 12") is a Lampiran, and "LAMPIRAN 2" in "LAMPIRAN 1" the next one (rule S43, plan step 6; 2026-12-14: UU 5/2003 and 17 other laws had it as closing text); "LAMPIRAN GAMBAR LIHAT FISIK" is a note (UU 15/1958); an attachment keeps its Roman number ("Lampiran II", was "Lampiran Ii"). 26: an amending law's quoted wording is read as its own structure in a QUOTE under the change that brings it, no longer as Pasal I's text and ayat (rule S42, plan step 5; 2026-12-14: UU 16/2019 and 206 other amending laws read quoted ayat as their own). 25: "Presiden Republik Indonesia," in small letters is the jabatan, no longer run into the title (2026-12-14: UU 7/1951 and 171 other old laws). 24: "Mendengar" and "Memperhatikan" are Pembukaan heads, no longer run into the Mengingat list; the Pembukaan's parts are named in the stored text (akn/pembukaan.py, decision 0037; 2026-12-14: Perppu 44/1960). 23: notes about the copy (BPK's "CATATAN", "Kutipan:", "Sumber: LN", a picture Lampiran's menu text, an erratum under "CATATAN") are kept apart as Catatan, not law text (2026-12-14: UU 5/1968, UU 14/1969, UU 10/1970; plan step 3). 22: a letter-spaced "P E N J E L A S A N" is the Penjelasan heading and ends a copy certification (2026-12-13: UU 9/1990 lost its Penjelasan after "Salinan sesuai dengan aslinya"). 21: the Penjelasan's structure (decision 0021): "(2)" printed without "Ayat", "Ayat (2a)" and "Huruf 1" are labels; a list after a colon is read as items; "Angka 1" with no Pasal I printed opens Pasal I; "Fatsal pertama. …" run into its text is a pasal; the heading keeps only its title and a paragraph starts at each sentence end under a pasal too; "Mengetahui:" and djpp footers leave the last entry (2026-11-28: UU 1/1974 "(2)", Perppu 2/2022 "Huruf 1", UU 13/1997, UU 1/1945, UU 13/1952 one block, UU 30/1964, UU 9/1976). 20: a joined file (decision 0023) with no Penjelasan or Lampiran heading of its own starts a Lampiran once the law's own text has ended, and a copy certification ends with its file; "PARA PEJABAT" in a text is no longer taken for leaked markup (2026-11-28: UU 13/2014 and 17 other ratification laws had the treaty, a file of its own, as Penjelasan or closing text; UU 2/2023). 19: a treaty's ARTICLE or PART line printed in a Lampiran no longer fails the AKN leak check (2026-11-28: UU 15/2009, UU 21/2009, UU 26/2014 kept their old text). 18: in a Lampiran, only a Penjelasan heading naming the law itself opens its Penjelasan; an enacted Perppu's stays in the Lampiran (2026-11-27: UU 9/2017 had the Perppu's heading for its Penjelasan, its own lost in the Lampiran). 17: a heading after "… berbunyi sebagai berikut:" is the amended law's quoted pasal, never a skipped or misprinted number of the law's own (UU 7/2021 lost Pasal 5 and 8). 16: page header and footer of scanned pages removed by where the OCR put them, not by their (misread) text (pdf/edges.py). 15: misread words of scanned pages corrected when the spell check is confident (pdf/ocr_fix.py, decision 0013). 14: scanned pages read with Indra OCR instead of Tesseract (decision 0012; parser unchanged). 13: misprinted pasal numbers confirmed by the next heading ("Pasal 9" twice, UU 19/1948). 12: OCR letters for digits in heading numbers ("Pasal S1"), spaced marks ("Pasal 84 ,"); amending Penjelasan: Angka above Ayat (UU 11, 12, 13/2022). 11: OCR specks after a Pasal heading ("Pasal 4 :", UU 29/2024); parallel OCR (same words). 10: OCR speck before a Pasal heading ("' Pasal 8", UU 135/2024). 9: browser print headers/footers dropped; separate Penjelasan PDF read (UU 19/2003). 8: v7 dropped a Penjelasan after a copy certification (UU 2/2025): fixed;
 #                    Penjelasan of amending laws (Pasal I/II), OCR '1. UMUM'.
 #                   7: amending laws keep quoted articles in Pasal I, white (hidden)
@@ -81,7 +82,9 @@ BLANK_RE = re.compile(r"…|\.\s?\.\s?\.")
 # line rule L23 leaves out ("LAMPIRAN 1", "LAMPIRAN A", "LAMPIRAN UNDANG-UNDANG 1950 No. 12")
 LOOSE_LAMPIRAN_RE = re.compile(r"LAMPIRAN(?:[\s.:]|$)")
 # a Lampiran heading that is only its number: Roman, Arabic or a letter ("LAMPIRAN. 1", "LAMPIRAN A")
-LAMPIRAN_NUMBER_RE = re.compile(r"LAMPIRAN[.:]?\s*([IVXLC]+|\d+[A-Z]?|[A-Z])\.?$")
+# with a part's letter and number ("LAMPIRAN IIA", "LAMPIRAN I.B.1")
+LAMPIRAN_NUMBER_RE = re.compile(r"LAMPIRAN[.:]?\s*([IVXLC]+(?:\.?[A-Z](?:\.\d+)?)?|\d+[A-Z]?|[A-Z])\.?$")
+OWN_NUMBER_RE = re.compile(r"NOMOR\s+\d+\s+TAHUN\s+\d{4}$")
 # a line that shows an example: what follows it is quoted ("Contoh:", "Contoh: LAMPIRAN I")
 EXAMPLE_RE = re.compile(r"Contoh\b", re.IGNORECASE)
 
@@ -1047,6 +1050,18 @@ def next_lampiran(ctx: Context, line: Line, view: View) -> bool:
     return bool(here) and here[1] == _number_after(ctx)
 
 
+OWN_NAME_LINES = 3   # after a Lampiran's heading: "PERATURAN PRESIDEN REPUBLIK INDONESIA" / "NOMOR 60 TAHUN 2022"
+
+
+def own_lampiran(ctx: Context, line: Line, view: View) -> bool:
+    """A numbered heading over the law's own number and year opens the law's next Lampiran, in
+    whatever form its number is printed (S51; 2026-12-25: Perpres 60/2022's "LAMPIRAN IIA" and
+    "LAMPIRAN IIB" were text of Lampiran I). A treaty's own annexes name no Indonesian law."""
+    return bool(LAMPIRAN_NUMBER_RE.match(line.text)) and any(
+        OWN_NUMBER_RE.match(ln.text) and " ".join(ln.text.split()) in " ".join(ctx.doc.blocks[0].text.split())
+        for ln in view.ahead(OWN_NAME_LINES))
+
+
 COVER_LINES = 6     # the most title lines a Lampiran's cover page prints under its heading (S45)
 
 
@@ -1062,6 +1077,22 @@ def lampiran_again(ctx: Context, line: Line, view: View) -> bool:
 
 
 EXAMPLE_LINES = 3   # the most lines the sentence showing an example runs to (S46)
+
+
+def running_lampiran(ctx: Context, line: Line, view: View) -> bool:
+    """The open Lampiran's heading again is one each page prints, a line of its text: with a number,
+    or over a line the Lampiran already holds (S52; 2026-12-25: Perpres 129/2018 printed "LAMPIRAN
+    II" / "RINCIAN PENERIMAAN NEGARA BUKAN PAJAK" on every page and got a Lampiran II for each;
+    Perpres 54/2020 a bare "LAMPIRAN")."""
+    return bool(LOOSE_LAMPIRAN_RE.match(line.text)) and heading_repeats(ctx, line, view)
+
+
+def heading_repeats(ctx: Context, line: Line, view: View) -> bool:
+    """Walks back over the open Lampiran, so only for a heading line: one has 100,000 lines."""
+    since = list(takewhile(lambda b: b.kind != "lampiran", reversed(ctx.doc.blocks)))
+    label = ctx.doc.blocks[-len(since) - 1].label
+    return line.text.upper().split() == label.upper().split() and (
+        bool(LAMPIRAN_NUMBER_RE.match(label)) or any(ln.text == b.text for ln in view.ahead(1) for b in since))
 
 
 def quoted_lampiran(ctx: Context, line: Line, view: View) -> bool:
@@ -1108,7 +1139,7 @@ def file_opens_no_part(ctx: Context, line: Line, view: View) -> bool:
     ratifies (S34, UU 13/2014)."""
     head = (line, *view.ahead(FILE_HEAD_LINES - 1))
     return file_starts(ctx, line, view) and not any(
-        Kind.PENJELASAN in ln or Kind.LAMPIRAN in ln for ln in head)
+        Kind.PENJELASAN in ln or Kind.LAMPIRAN in ln or LAMPIRAN_NUMBER_RE.match(ln.text) for ln in head)
 
 
 def take_unheaded_lampiran(ctx: Context, line: Line, view: View) -> int:
@@ -1344,7 +1375,9 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         Cell("closing_in_lampiran", ("S47",), Kind.CLOSING, own_closing_line, take_closing_line),
         Cell("quoted_lampiran", ("S46",), Kind.LAMPIRAN, quoted_lampiran, take_lampiran_text),
         Cell("lampiran_again", ("S45",), Kind.LAMPIRAN, lampiran_again, take_lampiran_text),
+        Cell("running_lampiran", ("S52",), None, running_lampiran, take_lampiran_text),
         Cell("lampiran_in_lampiran", ("S23",), Kind.LAMPIRAN, always, take_lampiran),
+        Cell("own_lampiran", ("S51",), None, own_lampiran, take_lampiran),
         Cell("next_lampiran", ("S43",), None, next_lampiran, take_lampiran),
         Cell("salinan_in_lampiran", ("S24",), Kind.SALINAN, always, take_salinan_quietly, State.SALINAN),
         Cell("lampiran_text", ("S23",), None, always, take_lampiran_text),
@@ -1379,7 +1412,8 @@ def parse_pdf(pdf: Path | StoredPdf, extra: Sequence[Path | StoredPdf] = (), sta
     publishes as a separate file (UU 19/2003) or a treaty the law ratifies (UU 13/2014). A
     ``StoredPdf`` is read from the text store alone (decision 0033).
     ``stats``: filled by the page reading (OCR pages, the header/footer lines cut by position,
-    ...) and with the cleaned ``lines`` the parser read, for a caller that wants to see them."""
+    ...), with the cleaned ``lines`` the parser read, for a caller that wants to see them, and
+    with ``own_suspects``, the words the OCR spell fix left unknown in ``pdf`` itself."""
     from .extract import clean_lines, page_lines
 
     stats = stats if stats is not None else {}
@@ -1387,6 +1421,7 @@ def parse_pdf(pdf: Path | StoredPdf, extra: Sequence[Path | StoredPdf] = (), sta
     for path in (pdf, *extra):     # pages read once into the text store are not read again (0033)
         pages = stored_lines(path, stats)
         files.append(clean_lines(page_lines(path, stats) if pages is None else pages, stats))
+        stats.setdefault("own_suspects", sum(len(f.suspects) for f in stats.get("ocr_fixes") or []))   # of ``pdf``
     stats["lines"] = [line for lines in files for line in lines]
     doc = parse_files(files)
     if stats.get("ocr_pages"):

@@ -234,7 +234,7 @@ class StoredPdf(NamedTuple):
     sha256: str
 
 
-def _stored_meta(sha256: str) -> Path | None:
+def stored_meta(sha256: str) -> Path | None:
     root = store_dir()
     return _by_sha256(root).get(sha256) if root and root.is_dir() else None
 
@@ -285,7 +285,7 @@ def sha256_of(pdf: Path | StoredPdf) -> str:
 def stored_lines(pdf: Path | StoredPdf, stats: dict) -> list[list[str]] | None:
     """``page_lines(pdf, stats)`` from the store, without reading the PDF's pages again, when the
     store holds a current text of these exact bytes; else None (never for a ``StoredPdf``)."""
-    meta = _stored_meta(sha256_of(pdf))
+    meta = stored_meta(sha256_of(pdf))
     return lines_of(meta, stats) if meta else None
 
 

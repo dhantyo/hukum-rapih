@@ -228,7 +228,9 @@ def convert_pdf(pdf: Path | StoredPdf, rec: dict, folder: Path, source: str,
                 return f"kept old text ({reason})"
         to_akn(text, rec["akn"], "act")                    # validates structure and markup
         pdf_words = read_words(stats["lines"], doc.left_out)
-        ocr_unknown = len(doc.ocr_fixes.suspects) if doc.ocr_fixes else None
+        # of the law's own file: a joined treaty in French or a list of villages is well read and
+        # unknown to the dictionaries (2026-12-25: 28 Perpres kept their text without it)
+        ocr_unknown = stats["own_suspects"] if doc.ocr_fixes else None
         checks = run_checks(rec, text, pdf_words, ocr_unknown)
         if old and (folder / old[0]["text"]).exists():
             stored = run_checks(rec, (folder / old[0]["text"]).read_text(), pdf_words,
