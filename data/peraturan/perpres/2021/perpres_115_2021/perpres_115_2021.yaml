@@ -38,7 +38,7 @@ versions:
   - 1e775ce4a2af66cee2c3c9bcffc57a9f9cfd8f11e549f3434d5b19dd0bd734bc
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 63
+  ocr_fixed: 61
   ocr_unknown: 3
   checks:
     version: 3
@@ -100,4 +100,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables read from the pages (decision 0085)
