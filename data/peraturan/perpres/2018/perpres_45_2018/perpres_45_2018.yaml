@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_45_2018_2018-06-06.txt
   pasal_count: 121
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f95bfa36a420629fbc7c4287ee251f119e0c30e9aa0ec3b894fa2ea0c33cb68b
   ocr: true
@@ -83,4 +83,3 @@ bpk:
       reason: map sheets
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

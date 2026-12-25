@@ -36,18 +36,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_33_2017_2017-03-22.txt
   pasal_count: 2
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e7f2a79a5b12334fb2a730635f11622a08580e461e31f6b89de4a26b701dc1b8
+  extra_pdf_sha256:
+  - b1cace1c4d6126e518562b05563a840973095823125b038ea0ab4b565d619acd
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 1
   ocr_unknown: 2
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0036
+    ocr_unknown_rate: 0.0006
 tanggal_pengundangan: '2017-03-23'
 tanggal_berlaku: '2017-03-23'
 lembaran_negara: 'LN. 2017/ No. 61 , LL SETNEG : 4 HLM'
@@ -79,4 +81,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

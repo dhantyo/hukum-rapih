@@ -30,9 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_5_2020_2020-01-17.txt
   pasal_count: 14
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f9187aa8488e9f591b85dcc7a7e6827c559e923ed432dc3480d77ad3e704125f
+  extra_pdf_sha256:
+  - 2a3d8c5bfd905553ab7168a1df7c3a80a4443a96404068bc1ad1dc32d929219d
   ocr: true
   ocr_engine: indra
   ocr_fixed: 3
@@ -41,7 +43,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0049
+    ocr_unknown_rate: 0.0043
 tanggal_pengundangan: '2020-01-22'
 tanggal_berlaku: '2020-01-22'
 lembaran_negara: 'LN.2020/NO.13, JDIH.SETKAB.GO.ID : 8 HLM.'
@@ -81,4 +83,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

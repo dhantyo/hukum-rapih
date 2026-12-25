@@ -35,9 +35,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_61_2017_2017-07-10.txt
   pasal_count: 2
-  parser_version: 40
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 851346294997d8daec2f203fcde512f7c75855df2871a26522872c3c2038fb24
+  extra_pdf_sha256:
+  - c4453ccb9ec79e2b14663919468988053aa1c20ca8a2b74cc155f289c34e9470
+  - 0132b638929237ce059c51be8d9d58a7cf0967f64817002b74d7261026e890d5
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -45,7 +48,7 @@ versions:
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9937
+    word_coverage: 0.9994
     ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2017-07-11'
 tanggal_berlaku: '2017-07-11'
@@ -87,4 +90,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

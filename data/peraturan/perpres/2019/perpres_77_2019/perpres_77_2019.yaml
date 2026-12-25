@@ -35,9 +35,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_77_2019_2019-11-12.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f6b76b8bcee940535ef41314b758465ba37befaee0c8917b3d2993fce8311158
+  extra_pdf_sha256:
+  - af6063006648098417d8130635956b9e1452d89d2320260465909558b22c635f
   ocr: true
   ocr_engine: indra
   ocr_fixed: 2
@@ -46,7 +48,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0038
+    ocr_unknown_rate: 0.0017
 tanggal_pengundangan: '2019-11-13'
 tanggal_berlaku: '2019-11-13'
 lembaran_negara: 'LN.2019/NO.216, JDIH.SETNEG.GO.ID : 4 HLM.'
@@ -88,4 +90,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

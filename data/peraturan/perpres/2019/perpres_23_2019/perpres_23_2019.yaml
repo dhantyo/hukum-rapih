@@ -41,18 +41,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_23_2019_2019-04-26.txt
   pasal_count: 2
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b064801445ac593751203b8976f8a1b15c6cde0b3c8f0035d7b22710967146fb
+  extra_pdf_sha256:
+  - 0d943fb7a11925b813d54e22a46ad23b39be143acd2718d2fdf3136f0142378f
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 3
   ocr_unknown: 11
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9957
-    ocr_unknown_rate: 0.0151
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.0032
 tanggal_pengundangan: '2019-04-29'
 tanggal_berlaku: '2019-04-29'
 lembaran_negara: 'LN.2019/NO.79, LL SETNEG : 4 HLM.'
@@ -84,4 +86,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

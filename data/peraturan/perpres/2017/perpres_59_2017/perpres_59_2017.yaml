@@ -29,9 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_59_2017_2017-07-04.txt
   pasal_count: 22
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2907e306561ab4f602e6bb0e9a11c6bb322cd3d6212905896e6cfc412b4c7ac5
+  extra_pdf_sha256:
+  - 3f78518efcf5d5443959ae4a5cdd965f7625c7797fdc055018ba62f1b5219ced
   checks:
     version: 3
     failed: []
@@ -67,4 +69,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

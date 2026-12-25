@@ -37,18 +37,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_34_2018_2018-04-10.txt
   pasal_count: 2
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 454094eb0ef3fc1e771b294920417c810949c7f961f82d07c2d2bca711668c49
+  extra_pdf_sha256:
+  - 7054b44f2345c3be66b96ceb421a5fc2b5d9d045d07758ff0ab72f1e9fc01133
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 1
   ocr_unknown: 5
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9947
-    ocr_unknown_rate: 0.0085
+    word_coverage: 0.9974
+    ocr_unknown_rate: 0.0042
 tanggal_pengundangan: '2018-04-11'
 tanggal_berlaku: '2018-04-11'
 lembaran_negara: 'LN.2018/NO.58, LL SETKAB : 4 HLM.'
@@ -81,4 +83,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

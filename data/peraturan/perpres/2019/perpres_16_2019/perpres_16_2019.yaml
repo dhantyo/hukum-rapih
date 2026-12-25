@@ -32,18 +32,23 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_16_2019_2019-03-13.txt
   pasal_count: 5
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ccc16fe326a6f53657ed26a2fee8dc6ea52735f0ec7b7642a1072f015488acb9
+  extra_pdf_sha256:
+  - 0d911d986c72f467094c3f32c95bd00172d1e128bd8cdebce4cba63826f0f892
+  - 3d26a910abf849679f4d6051594a3306d9fa64fd336ae51e4eae260c95fe435f
+  - 671e605f17fcc23e4edf2d909f8276a88decebde13fd0b9d2ac9057f919ac9f2
+  - 8599930ce06d90282aa5aaf8b7446b2531d978381cc9f949fce243aa0dcb0c2a
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 1
   ocr_unknown: 2
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0037
+    ocr_unknown_rate: 0.0007
 tanggal_pengundangan: '2019-03-13'
 tanggal_berlaku: '2019-03-13'
 lembaran_negara: 'LN.2019/NO.51, LL SETKAB : 4 HLM'
@@ -122,4 +127,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

@@ -30,18 +30,22 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_49_2018_2018-07-11.txt
   pasal_count: 132
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dfd05913e25c1ba2783addcd76cc3fc968e2cf64e937f4b0813c3def71127d80
+  extra_pdf_sha256:
+  - a0fa16d05c3970982a8919be9bf60b618aa14a9f520287d30f4a26d646d4f3b4
+  - facf9d6ddd227e638b7dece7c3cbfea7a51ca21472cd010765ec85b51bc52614
+  - 8b5991338372e4ebadd124d0dd129ba8308f7ac88d633240a67785b61e759a62
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 2
+  ocr_fixed: 7
   ocr_unknown: 1147
   checks:
     version: 3
     failed: []
     word_coverage: 0.9999
-    ocr_unknown_rate: 0.0341
+    ocr_unknown_rate: 0.0196
 tanggal_pengundangan: '2018-07-13'
 tanggal_berlaku: '2018-07-13'
 lembaran_negara: 'LN.2018/NO.98, LL SETKAB : 156 HLM.'
@@ -91,4 +95,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)
