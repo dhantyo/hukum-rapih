@@ -33,18 +33,22 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_67_2022_2022-04-27.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 450ab8758a91e6b6949ce460b1792024b8dfb7846cd9586490f769b983112173
+  extra_pdf_sha256:
+  - 257cc62d9bc6affe0f936e453689421baa64e3586671e43072cd79f81bc6e129
+  - 48897e925bc06a0e65be14405d9152fe27250ab7d1f6a4d74243c69f6c8ca3e3
+  - 35daad86a7877a5774dce6fd09f6a3bbd18c97a834e116b7aa0f84e1b78942e8
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 3
+  ocr_fixed: 12
   ocr_unknown: 12
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0239
+    ocr_unknown_rate: 0.0006
 tanggal_pengundangan: '2022-04-27'
 tanggal_berlaku: '2022-04-27'
 lembaran_negara: 'LN.2022/No.107, jdih.setneg.go.id: 4 hlm.'
@@ -95,4 +99,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

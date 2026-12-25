@@ -33,9 +33,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_10_2023_2023-01-20.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e4a37059fba10480066995f5e412d6fb2d1ced0c44f77e26b9ff766773159616
+  extra_pdf_sha256:
+  - 0f11d93d8fa698dcb241ae420ddd3bb27c8c1af5be88f4eb312c4a847fa8163c
+  - c3fc3756d1e80ed348e2698421330a44adb28ef7c702cd0d2f307795a6052d45
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -44,7 +47,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0182
+    ocr_unknown_rate: 0.0008
 tanggal_pengundangan: '2023-01-20'
 tanggal_berlaku: '2023-01-20'
 lembaran_negara: 'LN.2023/No.19, jdih.setneg.go.id: 4 hlm.'
@@ -86,4 +89,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

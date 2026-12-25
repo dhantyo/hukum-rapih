@@ -30,9 +30,14 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_60_2022_2022-04-12.txt
   pasal_count: 133
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 275a5a7cd6a5fd6882f966cbff531d81e9330a512f78911e204e7d88b52cd441
+  extra_pdf_sha256:
+  - 8cdf1f3b75075ff4df7867a71490e3082899e1ff01d2113b1b41eecbadf73922
+  - c2f497a757a15a3b6c72cc067bb264da287e62fd5225d493e79e109c8e406c67
+  - 11afe8c8447e5cbcee8acdbffc55746bb42e97752e54a66fb1bb4c8bdafb25f4
+  - 25cbd3d265c5622bf338a508c28eb848211569219f3d9ccc448707fad453e2c9
   ocr: true
   ocr_engine: indra
   ocr_fixed: 25
@@ -41,7 +46,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0306
+    ocr_unknown_rate: 0.0136
 tanggal_pengundangan: '2022-04-12'
 tanggal_berlaku: '2022-04-12'
 lembaran_negara: 'LN.2022/No.96, jdih.setneg.go.id: 171 hlm.'
@@ -127,4 +132,3 @@ bpk:
       reason: read with too many unknown words
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

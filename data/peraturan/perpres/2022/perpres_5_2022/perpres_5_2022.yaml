@@ -29,9 +29,14 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_5_2022_2022-01-05.txt
   pasal_count: 82
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f4fe387361f6def0eff15636c0bac9ba51b9ea9f55c520eacda7eccfeac9945e
+  extra_pdf_sha256:
+  - 9f7fa5df64183b6943dc9f4de6d78bf4de5a588d01ddb6e20be9a33f1a593aeb
+  - f25eb033e92b8559f80ec5735ab71798c28a518ef19b8f4e738590852e044e5a
+  - 4d86ff4ad2d2c0b7bad7afa1ec4636fa5b1d56d0f73c671847d948107a72e1ac
+  - a724c93cbf709ed718dea4a7a99aa1c211022bbd5c74e0956bb9846c8235fe88
   ocr: true
   ocr_engine: indra
   ocr_fixed: 1
@@ -39,8 +44,8 @@ versions:
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9997
-    ocr_unknown_rate: 0.0081
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0065
 tanggal_pengundangan: '2022-01-05'
 tanggal_berlaku: '2022-01-05'
 lembaran_negara: 'LN.2022/No.8, jdih.setneg.go.id : 49 hlm.'
@@ -119,4 +124,3 @@ bpk:
       reason: map sheets
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

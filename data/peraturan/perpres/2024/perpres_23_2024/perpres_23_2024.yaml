@@ -30,18 +30,23 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_23_2024_2024-02-13.txt
   pasal_count: 126
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dafe09dbbd5b87bbab1f7639bcb17329a41cbe31c72caf4f1d424c57c44f78a8
+  extra_pdf_sha256:
+  - d4c9c62580ba1e04945ca3c2e08c1402e129ccb638e8b20608046fa145311fe5
+  - 08aabdfb9b01a09eba74a88e452d5267320c82d8de9558393a57f772b92eb049
+  - f3f84cf3326114275af7ef5b8a87fb532b919d69437948cf649fe6fbc5b7148f
+  - 464970fc31862b102e9f49c948c12680d421d7dcb95d3823f108ed17a6df3ed7
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 6
   ocr_unknown: 555
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0199
+    ocr_unknown_rate: 0.0102
 tanggal_pengundangan: '2024-02-13'
 tanggal_berlaku: '2024-02-13'
 lembaran_negara: 'LN 2024 (36) : 141 hlm.; jdih.setneg.go.id'
@@ -100,4 +105,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

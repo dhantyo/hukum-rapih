@@ -29,18 +29,23 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_64_2022_2022-04-18.txt
   pasal_count: 159
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a02bfdaf761cff5546ab7c0219ad3ba9b1beb0bd5c8f41c2d0d129cf32b9d57b
+  extra_pdf_sha256:
+  - 4fdee6e21f29bcc4138a98a7d2710fd641c58df0e661071f2026cbe595bf68e3
+  - e572b89d1cfe52204896ba8b74e61ea0b291a18994916d3e6ee2a5b119e00ca5
+  - c095e390163e70e9edae90d5617f16ee78c0a189c033bab508a3ef405aab07b5
+  - c10f1dc05445902e8157c0af87f09340987aed5fb0fee606291e0c09911fa27f
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 2
+  ocr_fixed: 13
   ocr_unknown: 726
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0193
+    ocr_unknown_rate: 0.0118
 tanggal_pengundangan: '2022-04-18'
 tanggal_berlaku: '2022-04-18'
 lembaran_negara: 'LN.2022/No.104, jdih.setneg.go.id: 202 hlm.'
@@ -99,4 +104,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

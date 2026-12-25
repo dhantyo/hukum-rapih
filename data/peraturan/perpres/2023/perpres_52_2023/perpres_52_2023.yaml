@@ -29,18 +29,22 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_52_2023_2023-09-06.txt
   pasal_count: 9
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e51265892df28e7e31a4dcfec0f550ea71b62ca52f91285a14dadddac4d3d4b6
+  extra_pdf_sha256:
+  - 64cfae16636a42ddc4c7d985f3e1bbe05283503ddab1b4369cf6ca6af114c940
+  - a9a8e6721ff638143565259504a4fb7376f50442e416e1821b5df0933daa43dd
+  - 35d08859214d419e6c61cc711d6358b9035d697ff0185cfb440fe91889ed1e1c
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 17
   ocr_unknown: 4
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0034
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2023-09-06'
 tanggal_berlaku: '2023-09-06'
 lembaran_negara: LN 2023 (111):7 hlm., jdih.setneg.go.id
@@ -90,4 +94,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

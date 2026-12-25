@@ -33,18 +33,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_76_2022_2022-04-28.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 00d7c7835b81a9c230a63dff0930d570347d7b7aed83bfe79cf7b75287ddef8b
+  extra_pdf_sha256:
+  - 63ce542092c001a7fa129becdb9f7b1f056f322521b6bb2f9e887dc2db47b51b
+  - 8a5a0d6bd449c1adff2bb79dbcb76b053acb61346218b8784a1570d875dd0eb5
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 2
+  ocr_fixed: 9
   ocr_unknown: 10
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0209
+    ocr_unknown_rate: 0.0003
 tanggal_pengundangan: '2022-04-28'
 tanggal_berlaku: '2022-04-28'
 lembaran_negara: 'LN.2022/No.117, jdih.setneg.go.id: 4 hlm.'
@@ -86,4 +89,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

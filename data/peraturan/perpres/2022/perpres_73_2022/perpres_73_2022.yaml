@@ -35,18 +35,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_73_2022_2022-04-27.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4ef0071d4d57e78ec439bbb252296328241dbfbd975b7332fcc915a0f79d960e
+  extra_pdf_sha256:
+  - 14c5f4713cad80bf2f7e1769d1b49e20338b0a944eab17579e03660a5fb138ac
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 11
   ocr_unknown: 4
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.007
+    ocr_unknown_rate: 0.0003
 tanggal_pengundangan: '2022-04-27'
 tanggal_berlaku: '2022-04-27'
 lembaran_negara: 'LN.2022/No.113, jdih.setneg.go.id: 4 hlm.'
@@ -79,4 +81,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

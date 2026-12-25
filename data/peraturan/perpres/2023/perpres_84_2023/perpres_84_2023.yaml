@@ -29,18 +29,22 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_84_2023_2023-12-29.txt
   pasal_count: 4
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5531fa4d3998e2168b0319eb7f38364a09ec1d5879280785ab8ffb86dda14f69
+  extra_pdf_sha256:
+  - 8350a5fc40b5765244204e7ef2defdbf9b6a16f98f41ea67e8032aa5a0bd7ffc
+  - 14eab13bff2fb7497a3343b4bd05021bf15b44ba4c22cc201a13700650ba42a5
+  - 658cb709d70a6185419f018f0a4dd528d7742fcd366af15cb0fb1bff4d18dc31
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 21
   ocr_unknown: 5
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0073
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2023-12-29'
 tanggal_berlaku: '2023-12-29'
 lembaran_negara: 'LN 2023 (173) : 4 hlm., jdih.setneg.go.id'
@@ -90,4 +94,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

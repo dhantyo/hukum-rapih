@@ -29,18 +29,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_7_2022_2022-01-11.txt
   pasal_count: 17
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c71c04f3a8846de0dbac0e3ed9676037a2c2e45bd60b1ce3a916f11f80204641
+  extra_pdf_sha256:
+  - 2fc789db31c172bc6bb90676295202deb553c42fbf6f3094bce4cbdfa3237c10
+  - 48d152526ff211ee7fb5f6b42f1ba56d60dabcb7b720f63f23fd3dc49a1f7222
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 1
+  ocr_fixed: 93
   ocr_unknown: 4
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0011
+    ocr_unknown_rate: 0.0001
 tanggal_pengundangan: '2022-01-11'
 tanggal_berlaku: '2022-01-11'
 lembaran_negara: 'LN.2022/No.11, jdih.setneg.go.id : 20 hlm.'
@@ -82,4 +85,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

@@ -29,18 +29,29 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_201_2024_2024-11-30.txt
   pasal_count: 13
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c82eb3991e169595e42335341864f6077b5ee3704ce2ef2aa012a76a5f62076f
+  extra_pdf_sha256:
+  - 2e560ab2ac292c49c8a60f36a9b7bf270db370e44d922ba01b0fc5a34482a252
+  - a6ac56d0c82a372c0c533b67c2adbfcd60c76367c08a672cd6ff8eefff000f19
+  - 1954681a7ce16d92c4b45d20095c7dce82a9e24ec5a18bbb4b8cbcceaee7606d
+  - 3045e0b2694c91abd7a41e6c8f191f824a8ef3ebd93496686180c88e3c14462d
+  - 7bf69055aa9bb4bc1e8d3a4851246a96f507c7c2ba788146552f3bac14205202
+  - 4bab50af4d7a9686d4d134f42f4d5fed42b618775b3a49d43da513985d5aa241
+  - a62b5f3a1e7a72a54259aeda2f6255782811ad2ca03f7c3de3c95243ea9ea610
+  - b10929c21136bfdd974d701620a3b69fac41324f5e7774fbe69ef3694b0a159c
+  - e3a5bf5be7aa7da06115abd95770df281f05a64378f273f312ff39c004d68052
+  - 2c5b7657315afab40cf3b4de21fbf9af30b71f4b3d48f2affee7b2b4c8e30b3f
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 7
   ocr_unknown: 9
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0041
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2024-11-30'
 tanggal_berlaku: '2024-11-30'
 lembaran_negara: 'LN 2024 (398) : 13 hlm.; jdih.setneg.go.id'
@@ -153,4 +164,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

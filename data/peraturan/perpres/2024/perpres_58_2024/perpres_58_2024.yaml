@@ -33,9 +33,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_58_2024_2024-04-30.txt
   pasal_count: 2
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1212417ec7e8152a7bd73827377a1877ed15d9039fc43637bdbe8a7e4b60aa7f
+  extra_pdf_sha256:
+  - 8a5363c630cd9a951f2086a7b6b412778f032a1c1a0a9705c94f274565718392
+  - c23f36e3e18e0ba874bd69df770e61d7b2bb7d556d8bebc5c81b05813bfb156a
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -44,7 +47,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0078
+    ocr_unknown_rate: 0.0018
 tanggal_pengundangan: '2024-04-30'
 tanggal_berlaku: '2024-04-30'
 lembaran_negara: 'LN 2024 (80) : 4 hlm.; jdih.setneg.go.id'
@@ -86,4 +89,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

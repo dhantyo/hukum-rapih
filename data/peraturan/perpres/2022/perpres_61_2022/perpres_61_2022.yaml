@@ -34,9 +34,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_61_2022_2022-04-12.txt
   pasal_count: 2
-  parser_version: 38
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5bb443e2cbdbc671b9f7f34ce1d2e9dcc80cf0a9a1a0f46e4b1e3293e05bb244
+  extra_pdf_sha256:
+  - 08328b1cfcf39b10e5f6d9f441c511ca40006f289a1cb22f9b4700a1425fad0f
+  - c3b84c7b1fdbb95dbe4a6f3fd33bb7b32bb3e1ab2fd6a614c0bfb35da42a7a21
   ocr: true
   ocr_engine: indra
   ocr_fixed: 2
@@ -45,7 +48,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0233
+    ocr_unknown_rate: 0.0013
 tanggal_pengundangan: '2022-04-12'
 tanggal_berlaku: '2022-04-12'
 lembaran_negara: 'LN.2022/No.97, jdih.setneg.go.id: 4 hlm.'
@@ -87,4 +90,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)
