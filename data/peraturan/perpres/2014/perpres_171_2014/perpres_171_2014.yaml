@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_171_2014_2014-11-19.txt
   pasal_count: 8
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f289090097fcdde1efa72c294eaeeb0096a36fb4fbb6d05461d94d95968c1718
   extra_pdf_sha256:
@@ -81,4 +81,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

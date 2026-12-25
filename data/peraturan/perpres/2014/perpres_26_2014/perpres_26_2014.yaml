@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_26_2014_2014-04-14.txt
   pasal_count: 8
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 55bee553ddc1182f51ffcd27b5881e706e9398b8645b7b8871790b72fff1b558
   extra_pdf_sha256:
@@ -42,7 +42,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 0.996
-    ocr_unknown_rate: 0.0038
+    ocr_unknown_rate: 0.0037
 tanggal_pengundangan: '2014-04-16'
 tanggal_berlaku: '2014-04-16'
 lembaran_negara: 'LN.2014/NO.77, LL SETKAB : 6 HLM.'
@@ -87,4 +87,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_77_2014_2014-07-23.txt
   pasal_count: 133
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 02f2b75d4491e26fad1dc2167daab2e0cf67097286806f008ca444ccb3825c83
   extra_pdf_sha256:
@@ -224,4 +224,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

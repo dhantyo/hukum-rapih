@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_168_2014_2014-11-19.txt
   pasal_count: 8
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 225163ad39357bed08570fa58eaa37169ba01f3b7e68b33d7cc32ab5644ea7c8
   extra_pdf_sha256:
@@ -81,4 +81,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_58_2014_2014-06-11.txt
   pasal_count: 50
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e51baa19a61049cca6d9c7f558b2745e34e9c7e9e455c5906e241ce4a1cb712f
   extra_pdf_sha256:
@@ -42,7 +42,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 0.9997
-    ocr_unknown_rate: 0.0232
+    ocr_unknown_rate: 0.0227
 tanggal_pengundangan: '2014-06-20'
 tanggal_berlaku: '2014-06-20'
 lembaran_negara: 'LN.2014/NO.101, LL SETKAB : 38 HLM.'
@@ -94,4 +94,3 @@ bpk:
       reason: read with too many unknown words
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_57_2014_2014-06-11.txt
   pasal_count: 138
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8a303790334d5487569184b374d747e3872276bdfdc7a2712a3d7cfce07e6d0e
   extra_pdf_sha256:
@@ -48,13 +48,13 @@ versions:
   - 8f2463b29042dbcb0745f66ae31c82e2b4f51bc7f8b9e656ec1b35796a0d68e6
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 19
+  ocr_fixed: 16
   ocr_unknown: 996
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0126
+    ocr_unknown_rate: 0.0121
 tanggal_pengundangan: '2014-06-20'
 tanggal_berlaku: '2014-06-20'
 lembaran_negara: 'LN.2014/NO.136, LL SETKAB : 162 HLM.'
@@ -203,4 +203,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)

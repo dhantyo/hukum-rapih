@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_15_2014_2014-02-12.txt
   pasal_count: 12
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2f4a4577610f8088f16febfae20402476f7bcc0650f09e1187c4e4a39e801eeb
   extra_pdf_sha256:
@@ -42,7 +42,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 0.9973
-    ocr_unknown_rate: 0.0035
+    ocr_unknown_rate: 0.0032
 tanggal_pengundangan: '2014-02-14'
 tanggal_berlaku: '2014-02-14'
 lembaran_negara: 'LN.2014/NO.34, LL SETKAB : 8 HLM.'
@@ -96,4 +96,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables (rule S44, parser v42)
