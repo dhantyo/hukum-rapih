@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_141_2018_2018-12-31.txt
   pasal_count: 15
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f6d8592ad503f2d08cbf665881816cf36cbc75e0fd76bc1fefd9f84a113070d5
   ocr: true
@@ -58,4 +58,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_127_1961_1961-04-17.txt
   pasal_count: 26
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 391fb0149be9d4548847934cd578ba832ab43c469e8aaf3da81e0d7751ff7ed9
   checks:
@@ -61,4 +61,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/63858/pp-no-8-tahun-1988
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_60_2023_2023-09-26.txt
   pasal_count: 16
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 429da1201f5a5fe9ebd3ad3aaad420f9d9e384b911875fdefceb8336cdb2ef44
   ocr: true
@@ -59,4 +59,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

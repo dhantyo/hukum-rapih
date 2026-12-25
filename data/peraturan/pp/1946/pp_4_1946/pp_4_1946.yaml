@@ -29,9 +29,9 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_4_1946_1946-06-06.txt
   pasal_count: 10
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
-  pdf_sha256: 7e621e0d8bd23255f38c8f6986b08b62a83d7a38185f02ca637cb4afefa2f14d
+  pdf_sha256: 7c55504190762d01a678bde31fd912a3a8f0b6689f458de8869374bca40ecebb
   checks:
     version: 3
     failed: []
@@ -54,4 +54,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

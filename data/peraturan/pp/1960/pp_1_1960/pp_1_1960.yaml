@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_1_1960_1960-01-16.txt
   pasal_count: 3
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0c841b1bc86c1d812c21e101f5126f4a749d1fe03fae90e8e540dc4b6a210b11
   checks:
@@ -61,4 +61,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/75291/pp-no-50-tahun-1960
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

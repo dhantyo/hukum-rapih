@@ -32,14 +32,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2005_2005-01-04.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ee45232ff5e1cd1e1dc055c90dea5fed58297ecd9aca53bedb21f2014b2f41c9
   checks:
-    version: 2
-    failed:
-    - name: missed_heading
-      detail: body 1
+    version: 3
+    failed: []
     word_coverage: 0.9967
 tanggal_pengundangan: '2005-01-04'
 tanggal_berlaku: '2005-01-04'
@@ -58,4 +56,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

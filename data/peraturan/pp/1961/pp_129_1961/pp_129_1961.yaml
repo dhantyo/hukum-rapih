@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_129_1961_1961-04-17.txt
   pasal_count: 24
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 654ee3253dbe24c4ba3be19de5bd61e728ef3b0f486d67d5e631ea74f2a5688e
   checks:
@@ -62,4 +62,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/69329/pp-no-2-tahun-1971
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

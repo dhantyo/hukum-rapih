@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_21_1948_1948-09-09.txt
   pasal_count: 27
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 52b4d543fcae756345c5bf7bd8eabb417bd5df48ded4a2750dec5b9c909f49e5
   checks:
@@ -84,4 +84,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/64130/pp-no-17-tahun-1949
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

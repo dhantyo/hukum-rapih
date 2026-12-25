@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_17_2011_2011-03-04.txt
   pasal_count: 45
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d9a164028d8367e5d358318dd70fd6ca3db4c1a25e6c2c608db03bc83510d869
   checks:
@@ -60,4 +60,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/42552/perpres-no-17-tahun-2005
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

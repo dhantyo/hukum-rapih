@@ -29,9 +29,9 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_8_1947_1947-04-28.txt
   pasal_count: 7
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
-  pdf_sha256: b48d80a8d2d2a5a807be5283d55e08ae95d5ffc0c90086fe7f0f7b57bf0b8591
+  pdf_sha256: 1fe3838c73162ed3a1cd31a1db1aac58f6d7413c1ca1c6566e5817c68eb4ed12
   checks:
     version: 3
     failed: []
@@ -53,4 +53,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

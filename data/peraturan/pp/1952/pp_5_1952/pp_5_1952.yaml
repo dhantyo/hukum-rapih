@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_5_1952_1952-01-29.txt
   pasal_count: 4
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ec37cbb074a4e34306bb81d8a341d60d25af5f78268f67278e5f3e4e3483269a
   checks:
@@ -57,4 +57,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

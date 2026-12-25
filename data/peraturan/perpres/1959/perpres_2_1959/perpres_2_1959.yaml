@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_2_1959_1959-07-27.txt
   pasal_count: 5
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bc031f34dc4a58d7f5e130e91f559a545529a49bef0c0d5ced43979824170b2c
   checks:
@@ -61,4 +61,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/42376/perpres-no-3-tahun-1959
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

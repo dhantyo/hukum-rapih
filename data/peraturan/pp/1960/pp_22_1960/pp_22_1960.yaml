@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_22_1960_1960-04-23.txt
   pasal_count: 3
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e4e1dcf6f9e6c449f232a1451c8b3860bcce9d276239c8cbe74c1261cfe277d5
   checks:
@@ -66,4 +66,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/77405/pp-no-10-tahun-1951
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

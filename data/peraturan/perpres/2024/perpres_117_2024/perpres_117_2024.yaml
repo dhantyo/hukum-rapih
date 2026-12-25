@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_117_2024_2024-10-11.txt
   pasal_count: 91
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: cb1ace3e0bc31dc2d5fa032f848a3165eebb8c3462c246ff10f29a7b04b9be03
   ocr: true
@@ -59,4 +59,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

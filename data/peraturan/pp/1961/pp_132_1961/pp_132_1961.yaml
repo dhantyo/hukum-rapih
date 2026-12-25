@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_132_1961_1961-04-17.txt
   pasal_count: 26
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3c1e3a2e794c15fb0b45ee502e1905e2a37bc46f06bf167079deb974e0f34613
   checks:
@@ -60,4 +60,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/70247/pp-no-19-tahun-1969
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

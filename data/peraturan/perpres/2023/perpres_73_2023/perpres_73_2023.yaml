@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_73_2023_2023-11-08.txt
   pasal_count: 27
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8a8904e64c6407d1393304214e1130754089bfd5c90cf8d8bb855eecb0938dca
   ocr: true
@@ -66,4 +66,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/41483/perpres-no-1-tahun-2014
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

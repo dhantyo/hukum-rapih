@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_2_1957_1957-01-16.txt
   pasal_count: 21
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d8068f93067c6bbd31d9a72e320f6982929205aa4c4b02d27a1825e34fa1bf30
   checks:
@@ -72,4 +72,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/76719/pp-no-27-tahun-1957
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

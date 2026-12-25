@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_49_2024_2024-04-03.txt
   pasal_count: 11
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b4e630407ee5c4dabe6451b041afdae5b77428b5d746e2696809b1b3dc00478d
   ocr: true
@@ -58,4 +58,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

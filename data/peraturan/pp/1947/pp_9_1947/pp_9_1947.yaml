@@ -30,9 +30,9 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_9_1947_1947-04-30.txt
   pasal_count: 20
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
-  pdf_sha256: 8492b08756ced7b1280e83ae7269e6f27fc13823efa1b15f544ae5f6f98456b4
+  pdf_sha256: 15aa1e040ecac760e40591b15312e0bba27618100565a621aaa9d4c56304dfcd
   checks:
     version: 3
     failed: []
@@ -61,4 +61,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/75019/pp-no-47-tahun-1960
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

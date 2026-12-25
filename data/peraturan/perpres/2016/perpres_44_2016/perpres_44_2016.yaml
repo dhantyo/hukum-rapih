@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_44_2016_2016-05-12.txt
   pasal_count: 16
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ca61adcc4fc9b19f7597e43ab31ab2633c137b7d6559be5f796d9c4a316c7f92
   ocr: true
@@ -72,4 +72,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40388/perpres-no-39-tahun-2014
       note: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)

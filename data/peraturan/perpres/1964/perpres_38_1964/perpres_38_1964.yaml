@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_38_1964_1964-12-12.txt
   pasal_count: 10
-  parser_version: 39
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3831fa465a183e1f562ec992cccea34ddb74a928ff35c9985d05a5e0f1ea4291
   checks:
@@ -56,4 +56,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines opening with a Bluebell keyword (2026-12-25)
