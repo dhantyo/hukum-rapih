@@ -17,7 +17,8 @@ their columns run together ("4. Jepang b. Ngurah Rai, Bali" in Perpres 69/2015).
 - **The page's stored text is the second reading.** The table is kept only when its numbers of two
   digits or more are those of the stored lines it stands for, no more and no fewer, and it holds
   `WORDS_AGREE` of their words. The page keeps its lines when they differ, when a cell with print
-  cannot be read, or when several printed rows stay run together in one.
+  cannot be read, when a cell holds a mark that is no character (a status circle was read as "0"), or
+  when several printed rows stay run together in one.
 - `read_tables` holds the tables of PDFs with a text layer to the same check, and leaves a page printed
   sideways as lines.
 - `lampiran-tables.yml` reads the files; a law takes its tables at its next reparse.

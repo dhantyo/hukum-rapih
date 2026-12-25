@@ -44,7 +44,12 @@ SPECK = 15               # joined dark pixels; fewer are a speck of the scan
 SIDE_RULED = 0.8         # share of a cell's side that a ruling must cover
 DASH_WIDE = 45           # pixels; a wider stroke is what is left of a ruling
 GLYPHS = 5               # copies of a lone character read as a word
+AMOUNT = re.compile(r"\d{1,3}(?:[.,]\d{3})+|\d{4,}")
 ZEROS = str.maketrans("OoQD", "0000")
+BULLETS = ("•", "·", "■", "●", "○")
+SYMBOL = re.compile(r"[\sOoQ0•●○◦]+[\d.,]*")   # a circle, as the OCR reads it, beside a number or alone
+SYMBOL_TALL = 18         # pixels
+SYMBOL_WIDE = 0.88       # of its height; a printed 0 is narrower
 ONES = str.maketrans("Il|", "111")
 SAME_GLYPH = 0.8         # share of the copies that must be read as one character
 ZERO = re.compile(r"[-\s.]*[OoQ0][.\s]*")
@@ -298,6 +303,58 @@ def unmerge(cells: list[Cell]) -> list[Cell]:
     return out
 
 
+def split_columns(cells: list[Cell], gray: np.ndarray, mask: np.ndarray, read: Read) -> list[Cell]:
+    """The cells with each one that reaches over several columns only for a gap in the ruling between
+    them cut there and read again: it holds a digit, prints in at least two of the columns, and no
+    print crosses the border the other rows have (2026-12-25: PP 18/2019 had "2 1.560.801 s.d.
+    1.574.500" in one cell)."""
+    lefts = {c.slot.col: c.box[0] for c in cells}
+    out = []
+    for cell in cells:
+        parts = _columns_of(cell, lefts)
+        printed = [part for part in parts if _printed(_print_of(gray, mask, part.box))]
+        borders = [part.box[0] - cell.box[0] + RULING_THICK for part in parts[1:]]
+        # what stands on the border itself is what is left of its ruling
+        crossed = any(left < x - 2 * RULING_THICK and left + width > x for x in borders
+                      for left, _, width, _ in _printed(_print_of(gray, mask, cell.box)))
+        if len(printed) < 2 or crossed or not any(ch.isdigit() for ch in cell.text):
+            out.append(cell)
+            continue
+        for part in printed:
+            part.lines = read_alone(gray, mask, part, read, 1.5) or read_glyph(gray, mask, part, read)
+        out += parts
+    return out
+
+
+def _columns_of(cell: Cell, lefts: dict[int, int]) -> list[Cell]:
+    """The part of ``cell`` in each column it reaches over; none when it stands in one."""
+    columns = range(cell.slot.col, cell.slot.col + cell.slot.colspan)
+    if len(columns) < 2 or any(k not in lefts for k in columns):
+        return []
+    borders = [cell.box[0], *(lefts[k] for k in columns[1:]), cell.box[2] + 2 * RULING_THICK]
+    return [Cell((left, cell.box[1], right - 2 * RULING_THICK, cell.box[3]), cell.slot._replace(col=k, colspan=1))
+            for k, (left, right) in zip(columns, pairwise(borders), strict=True)]
+
+
+def has_symbol(gray: np.ndarray, mask: np.ndarray, cell: Cell) -> bool:
+    """The cell holds a mark that is no character, such as a status circle in a colour the text
+    cannot show (2026-12-25: Perpres 115/2021's were read as "0")."""
+    if cell.text in BULLETS:
+        return True
+    if not SYMBOL.fullmatch(cell.text):
+        return False
+    pieces = _printed(_print_of(gray, mask, cell.box))
+    return any(h >= SYMBOL_TALL and w >= SYMBOL_WIDE * h for _, _, w, h in pieces)
+
+
+def dashes(gray: np.ndarray, mask: np.ndarray, cells: list[Cell]) -> None:
+    """A dash read as a bullet is a dash, by its shape."""
+    for cell in cells:
+        pieces = _printed(_print_of(gray, mask, cell.box)) if cell.text in BULLETS else []
+        if len(pieces) == 1 and 2 * pieces[0][3] <= pieces[0][2] <= DASH_WIDE:
+            cell.lines = [(cell.lines[0][0], "-")]
+
+
 def split_rows(cells: list[Cell], look: Callable[[Cell], list[tuple[Box, str]] | None]) -> list[Cell] | None:
     """The cells with each ruled row that holds several printed rows cut into them (2026-12-25: PP
     18/2019 rules only round its ten pension rows). A place left empty is looked at again on its
@@ -328,7 +385,7 @@ def _printed_rows(here: list[Cell]) -> list[tuple[int, int]] | None:
     print a number on (nearly) all of its lines and no column runs on without one."""
     levels = _levels([line for cell in here for line in cell.lines])
     filled = [_levels(c.lines) for c in here if c.lines]
-    if len(levels) < 3 or len(filled) < 2 or any(c.slot.rowspan > 1 for c in here) or not all(
+    if len(levels) < 2 or len(filled) < 2 or any(c.slot.rowspan > 1 for c in here) or not all(
             len(column) >= MOSTLY * len(levels) and all(any(ch.isdigit() for _, t in line for ch in t) for line in column)
             for column in filled):
         return None
@@ -339,9 +396,9 @@ def _printed_rows(here: list[Cell]) -> list[tuple[int, int]] | None:
 
 
 def _run_together(cells: list[Cell]) -> bool:
-    """Several numbers stand one under the other in two columns of one row: rows not told apart."""
-    piled = Counter(c.slot.row for c in cells if sum(bool(numbers(line[0][1])) for line in _levels(c.lines)) >= 3)
-    return any(columns >= 2 for columns in piled.values())
+    """Amounts stand one under the other in a cell: rows not told apart (2026-12-25: Perpres
+    129/2018 had "1.440.553.463 1.200.000.000" beside two names)."""
+    return any(sum(bool(AMOUNT.fullmatch(" ".join(text for _, text in line))) for line in _levels(c.lines)) >= 2 for c in cells)
 
 
 def _stored_range(cells: list[Cell], stored: list[list[str]]) -> tuple[int, int]:
@@ -365,6 +422,10 @@ def read_table(gray: np.ndarray, mask: np.ndarray, cells: list[Cell], stored: li
     for cell in cells:
         if not cell.lines and (seen := look(cell)):
             cell.lines = seen
+    dashes(gray, mask, cells)
+    cells = split_columns(cells, gray, mask, read)
+    if any(has_symbol(gray, mask, cell) for cell in cells):
+        return None
     if not any(cell.lines for cell in cells):
         return None
     at = _stored_range(cells, [row.split() for row in stored])

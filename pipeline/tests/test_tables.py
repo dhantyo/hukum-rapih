@@ -218,3 +218,38 @@ def test_the_spans_of_a_later_page_move_down_with_its_rows():
 
     assert json.loads(blocks[0].text) == {"header": 2, "spans": [*spans, {**group, "row": 3}],
                                           "rows": [*head, ["1", "2", "3"], ["GOLONGAN II", "", ""], ["2", "5", "6"]]}
+
+
+def _joined(*tables: dict) -> dict:
+    blocks, _ = _lampiran(*(MARK + json.dumps(table) for table in tables))
+    return json.loads(blocks[0].text)
+
+
+def test_a_row_that_runs_on_under_a_tall_cell_joins_the_tall_cell():               # 2026-12-25: Perpres 59/2017
+    page_1 = {"header": 0, "rows": [["1", "Miskin", "Kementerian Sosial;"], ["", "Rentan", ""]],
+              "spans": [{"row": 0, "col": 2, "rows": 2, "cols": 1}]}
+    page_2 = {"header": 0, "rows": [["", "", "Kementerian Kesehatan."], ["2", "Lansia", "Bappenas"]]}
+    assert _joined(page_1, page_2)["rows"] == [
+        ["1", "Miskin", "Kementerian Sosial; Kementerian Kesehatan."], ["", "Rentan", ""], ["2", "Lansia", "Bappenas"]]
+
+
+def test_a_later_page_without_the_heading_keeps_its_first_rows():
+    rows = [["1", "Satu", "a"]], [["2", "Dua", "b"]], [["3", "Tiga", "c"]]
+    pages = [{"header": 2, "rows": [*HEAD, *rows[0]]}, {"header": 0, "rows": rows[1]}, {"header": 0, "rows": [*HEAD, *rows[2]]}]
+    assert _joined(*pages)["rows"] == [*HEAD, *rows[0], *rows[1], *rows[2]]
+
+
+def test_a_heading_most_pages_repeat_is_the_heading_once():                         # 2026-12-25: Perpres 49/2021
+    heading, misread = ["No.", "BIDANG USAHA", "KEMITRAAN", "SEKTOR DAN KBLI"], ["No.", "BIDANG USAHA", "KEMITRAAN", "SEKTOR DAN KBLL"]
+    long = [*heading, *"abcdefg"]                                                   # one word in many misread
+    pages = [[long, ["1", "Jagung", *"x" * 9]], [["2", "Kedelai", *"x" * 9]], [[*misread, *"abcdefg"], ["3", "Rotan", *"x" * 9]]]
+    blocks, doc = _lampiran(*(MARK + json.dumps({"header": 0, "rows": rows}) for rows in pages))
+    joined = json.loads(blocks[0].text)
+    assert doc.left_out == [*misread, *"abcdefg"]                    # not words the text lost
+    assert joined["header"] == 1 and [row[1] for row in joined["rows"]] == ["BIDANG USAHA", "Jagung", "Kedelai", "Rotan"]
+
+
+def test_a_span_over_a_place_with_text_never_hides_the_text():
+    _, doc = _lampiran(MARK + json.dumps({"header": 0, "rows": [["1", "Kementerian Sosial"], ["2", "Kementerian Kesehatan"]],
+                                          "spans": [{"row": 0, "col": 1, "rows": 2, "cols": 1}]}))
+    assert "Kementerian Kesehatan" in to_bluebell(doc)

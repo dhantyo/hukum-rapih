@@ -12,7 +12,9 @@ from __future__ import annotations
 import json
 import re
 from collections import Counter
+from collections.abc import Iterable
 from dataclasses import replace
+from itertools import takewhile
 from pathlib import Path
 
 import pymupdf
@@ -134,10 +136,15 @@ def _cells(table, words: list[Word]) -> tuple[list[list[str]], list[Span]]:
                      else "" for k in columns])
         for col, k in enumerate(columns):
             if c := row.cells[k]:
-                across = sum(row.cells[columns[n]] is None and lefts[n] < c[2] - SNAP for n in range(col + 1, len(columns)))
-                down = sum(top < c[3] - SNAP for top in tops[r + 1:])
+                across = _run(row.cells[columns[n]] is None and lefts[n] < c[2] - SNAP for n in range(col + 1, len(columns)))
+                down = _run(table.rows[n].cells[k] is None and tops[n] < c[3] - SNAP for n in range(r + 1, len(tops)))
                 spans += [Span(row=r, col=col, rows=1 + down, cols=1 + across)] if across or down else []
     return rows, spans
+
+
+def _run(covered: Iterable[bool]) -> int:
+    """How many places in a row are covered, up to the first that is not."""
+    return sum(1 for _ in takewhile(bool, covered))
 
 
 def kept_rows(rows: list[list[str]], spans: list[Span]) -> tuple[list[list[str]], list[Span]]:
@@ -291,26 +298,56 @@ def _join_cell(before: str, after: str) -> str:
     return before + gap + after
 
 
-def join(tables: list[dict]) -> dict:
-    """The tables of consecutive pages as one: each later page's repeated header is dropped and a
-    row that runs on from the page before is joined to that row, cell by cell."""
+def join(tables: list[dict]) -> tuple[dict, list[str]]:
+    """The tables of consecutive pages as one, and the text left out of it: each later page's
+    repeated header is dropped and a row that runs on from the page before is joined to that row,
+    cell by cell."""
     first, rows = tables[0], [list(r) for r in tables[0]["rows"]]
     header = first["header"] or _repeated_heading(tables)
-    spans = list(first.get("spans", []))
+    spans, dropped = list(first.get("spans", [])), []
     for table in tables[1:]:
-        cut = table["header"] or header
+        cut = table["header"] or (header if _alike(table["rows"][:header], rows[:header]) else 0)
+        dropped += [cell for row in table["rows"][:cut] for cell in row if cell]
         body = table["rows"][cut:]
         if body and rows and _runs_on(body[0]) and len(body[0]) == len(rows[-1]):
-            rows[-1] = [_join_cell(a, b) for a, b in zip(rows[-1], body[0], strict=True)]
+            for col, text in enumerate(body[0]):
+                row, start = _cell_over(spans, len(rows) - 1, col)
+                rows[row][start] = _join_cell(rows[row][start], text)
             body, cut = body[1:], cut + 1
         spans += [{**s, "row": s["row"] - cut + len(rows)} for s in table.get("spans", []) if s["row"] >= cut]
         rows += body
-    return {"header": header, "rows": rows, **({"spans": spans} if spans else {})}
+    return {"header": header, "rows": rows, **({"spans": spans} if spans else {})}, dropped
+
+
+def _cell_over(spans: list[dict], row: int, col: int) -> tuple[int, int]:
+    """The place of the cell that stands at ``row`` and ``col``: another's when it reaches there."""
+    return next(((s["row"], s["col"]) for s in spans if s["row"] <= row < s["row"] + s["rows"]
+                 and s["col"] <= col < s["col"] + s["cols"]), (row, col))
+
+
+def places_covered(table: dict) -> tuple[dict[tuple[int, int], dict], set[tuple[int, int]]]:
+    """The table's spans by their place, and the places they cover. A span over a place that holds
+    text is left out: the text is shown rather than the span."""
+    rows, spans, covered = table["rows"], {}, set()
+    for s in table.get("spans", []):
+        under = {(r, c) for r in range(s["row"], s["row"] + s["rows"]) for c in range(s["col"], s["col"] + s["cols"])}
+        under.discard((s["row"], s["col"]))
+        if all(r < len(rows) and not rows[r][c] for r, c in under) and not under & covered:
+            spans[s["row"], s["col"]] = s
+            covered |= under
+    return spans, covered
+
+
+ALIKE = 0.9     # share of a heading's words a later page must repeat; OCR misreads one now and then
+
+
+def _alike(a: list[list[str]], b: list[list[str]]) -> bool:
+    one, other = (Counter(" ".join(cell for row in rows for cell in row).lower().split()) for rows in (a, b))
+    return bool(one) and sum((one & other).values()) >= ALIKE * max(sum(one.values()), sum(other.values()))
 
 
 def _repeated_heading(tables: list[dict]) -> int:
-    """1 when every later page opens with the first page's first row: a heading printed again on
-    each page with no row numbering the columns under it (2026-12-18: UU 10/2008's electoral
-    districts, "NO. PROVINSI JUMLAH KURSI ..." over each page); else 0."""
-    heading = tables[0]["rows"][:1]
-    return int(len(tables) > 1 and all(table["rows"][:1] == heading for table in tables[1:]))
+    """1 when a later page opens with the first page's first row: a heading printed again with no
+    row numbering the columns under it (2026-12-18: UU 10/2008's electoral districts, "NO. PROVINSI
+    JUMLAH KURSI ..." over each page; 2026-12-25: Perpres 49/2021, over most)."""
+    return int(any(_alike(table["rows"][:1], tables[0]["rows"][:1]) for table in tables[1:]))
