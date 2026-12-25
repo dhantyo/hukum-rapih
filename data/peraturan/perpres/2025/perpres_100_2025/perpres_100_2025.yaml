@@ -31,9 +31,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_100_2025_2025-10-06.txt
   pasal_count: 2
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4a3c3a265cffe9ef36b12978cfa3d84cde0bbd221c262049edf0cc11134ab57f
+  extra_pdf_sha256:
+  - 97cc616a1dd431d22455e4dc7cce1a51515f59e03e32de25680e2d8763b41534
+  - 713834a884b71f37d8fe239858df8f5833ca3e72de832ce9da5485c9d22754aa
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -42,7 +45,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0179
+    ocr_unknown_rate: 0.0008
 tanggal_pengundangan: '2025-10-06'
 tanggal_berlaku: '2025-10-06'
 lembaran_negara: 'LN 2025 (160): 3 hlm.; jdih.setneg.go.id'
@@ -83,4 +86,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

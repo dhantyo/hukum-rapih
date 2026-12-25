@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_22_1997_1997-07-07.txt
   pasal_count: 8
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7da850bded3eacfdedd1fb486d931411ed73c8eac1e6ae09b1d3ee95a23d497c
   checks:
@@ -85,4 +85,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52756/pp-no-17-tahun-2001
       note: null
 uji_materi: null
-recheck: Lampiran headings (rules S51, S52, parser v41)

@@ -33,9 +33,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_25_2026_2026-04-24.txt
   pasal_count: 2
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 470c1fbec5f403d6de84486098db5a3ccc456dd08afc8f9f576e17d7752b7e0b
+  extra_pdf_sha256:
+  - e3d08bded639792198615a4edad709dfd242fb0250fe9b38569a00a43ebf3b09
+  - 14c47ef665b659087b8ac50dd8e60a80f775c6e2727cf5aa24f649a36e919f62
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -44,7 +47,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0167
+    ocr_unknown_rate: 0.0002
 tanggal_pengundangan: '2026-04-24'
 tanggal_berlaku: '2026-04-24'
 lembaran_negara: 'LN 2026 (46) : 3 hlm.; jdih.setneg.go.id'
@@ -85,4 +88,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

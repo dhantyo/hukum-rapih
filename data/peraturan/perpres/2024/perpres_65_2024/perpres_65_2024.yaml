@@ -33,18 +33,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_65_2024_2024-06-25.txt
   pasal_count: 2
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1a42b02d8dbfa3ddae7b3d0fbf13ce426bcd507ebfb7deb54f48c48a5af7017d
+  extra_pdf_sha256:
+  - 554a7ba5bea2bdcbd4a86a702e02fb6d918f88d2e7e4a6af707ba30c76950830
+  - a7ecd8ac0588e09ff10cad5f7fdc1a58e262dedc71b10f6cbbed5dc0640ac860
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 1
   ocr_unknown: 6
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0095
+    ocr_unknown_rate: 0.0024
 tanggal_pengundangan: '2024-06-25'
 tanggal_berlaku: '2024-06-25'
 lembaran_negara: 'LN 2024 (94) : 4 hlm.; jdih.setneg.go.id'
@@ -86,4 +89,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

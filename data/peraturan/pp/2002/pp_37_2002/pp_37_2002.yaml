@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_37_2002_2002-06-28.txt
   pasal_count: 16
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1fa6a177e969269d7ab9f05d5f3d97739b7bcd6f4f6037079c9718b57a0271cb
   checks:
@@ -57,4 +57,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: Lampiran headings (rules S51, S52, parser v41)

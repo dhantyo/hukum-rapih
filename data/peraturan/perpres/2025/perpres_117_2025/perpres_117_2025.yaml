@@ -29,18 +29,24 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_117_2025_2025-11-20.txt
   pasal_count: 15
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5d42d9a32f7a7aa2c93abd1b014bbcdb9cf6910395e6190261b5d0fa700d45d5
+  extra_pdf_sha256:
+  - 541c246a7005d29a312f29b9d964c4e1d6e13635384627da7b78587febf08273
+  - 282347246d9b35d745a420d6c7065937782fed8734d2e57ed8f9b3dbb6ea961c
+  - 57658fe35d30e682139178c656fb6357ab972069e892d023dd6f6206e02f5881
+  - 63897b73674149990e7a717c86d168dc26b6adbb48df5ff03cb6f5e40a9b2096
+  - 07e822de27a7bd6468692a2741aa390bdb37bf84bb5c609886dab57cee734b50
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 1144
   ocr_unknown: 16
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0067
+    ocr_unknown_rate: 0.0001
 tanggal_pengundangan: '2025-11-20'
 tanggal_berlaku: '2025-11-20'
 lembaran_negara: 'LN 2025 (185) : 12 hlm.; jdih.setneg.go.id'
@@ -108,4 +114,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

@@ -29,18 +29,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_79_2025_2025-06-30.txt
   pasal_count: 4
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3d7a5ea79a4b1bfc893b8144b6167060ae8411f1f449fcf9e72fb88809fa5880
+  extra_pdf_sha256:
+  - d797a6842bdf1144d9536a6f9d6f4050284f1508aed8ebde5cc759afee42dbb9
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 204
   ocr_unknown: 7
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0118
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2025-06-30'
 tanggal_berlaku: '2025-06-30'
 lembaran_negara: 'LN 2025 (113) : 4 hlm.; https://jdih.bappenas.go.id/'
@@ -72,4 +74,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

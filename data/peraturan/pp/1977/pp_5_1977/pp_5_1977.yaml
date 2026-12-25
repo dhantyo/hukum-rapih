@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_5_1977_1977-02-08.txt
   pasal_count: 8
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5e2d1b85fca0b055e73628e760db657ce31f917767e42dac93d38e7f3872fff9
   ocr: true
@@ -70,4 +70,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/66906/pp-no-8-tahun-1978
       note: null
 uji_materi: null
-recheck: Lampiran headings (rules S51, S52, parser v41)

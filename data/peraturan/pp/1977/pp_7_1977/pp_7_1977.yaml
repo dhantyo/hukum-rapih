@@ -29,15 +29,22 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_7_1977_1977-03-01.txt
   pasal_count: 26
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e3e57c68a6cdd2fa9083574ebe967215812c7e81b79603f165646b16f41fcbae
+  extra_pdf_sha256:
+  - 6b26e74af91b62e6897e39b6cbe3a178de6fca549cfe769da92cd8072a637916
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 0
   checks:
     version: 3
     failed:
     - name: missed_heading
       detail: penjelasan 3
-    word_coverage: 0.9987
+    word_coverage: 0.999
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '1977-03-01'
 tanggal_berlaku: '1977-04-01'
 lembaran_negara: 'LN. 1977/ No. 11, TLN No. 3098, LL Setkab : 11 HLM'
@@ -212,4 +219,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

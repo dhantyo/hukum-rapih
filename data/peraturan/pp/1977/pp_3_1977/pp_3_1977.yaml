@@ -30,13 +30,20 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_3_1977_1977-02-02.txt
   pasal_count: 4
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a1a4b868714125020d755c14f12cb6600a0aae5ebbdc5e2cc3204959475fbf65
+  extra_pdf_sha256:
+  - 3891ed41cd561baeaa195aff7183d89918bc810c4b04da69998b7b93732c960a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9932
+    word_coverage: 0.9954
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '1977-02-02'
 tanggal_berlaku: '1977-02-02'
 lembaran_negara: 'LN. 1977/ No. 4, LL Setkab : 4 HLM'
@@ -77,4 +84,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

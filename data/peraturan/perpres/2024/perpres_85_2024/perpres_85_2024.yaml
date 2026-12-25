@@ -31,18 +31,25 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_85_2024_2024-08-16.txt
   pasal_count: 140
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6316c422f902e338cb57ae07552145a88bf9b83756375e04c8354b85815c14fe
+  extra_pdf_sha256:
+  - e3e2362bcf564b0f6ee730c449cf3cb1e1cc811d982d5a7249f76b88bf460c72
+  - 18da61a0c27107ac3a9f7bbd6148c259cb733fcd6e668b3268151e1afba750d0
+  - 285881d766cb79d94291da957ab88fc8d2d79a8d31cc7c93bed2f244faf8272c
+  - c38f2d13a09c29a9eff1cd5a334832c32083ae896a78896fe1b71f607b8e16c1
+  - 1567427bce230a9cbc8d5ec2627e06d263201117cc1b01cecebea298c0c10a0a
+  - ccac2f20097c804d612d09103574d2a0bf9bf8b2e488674c3f247a5ec81703a2
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 1
   ocr_unknown: 774
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0201
+    ocr_unknown_rate: 0.0111
 tanggal_pengundangan: '2024-08-16'
 tanggal_berlaku: '2024-08-16'
 lembaran_negara: 'LN 2024 (175) : 190 hlm.; jdih.setneg.go.id'
@@ -119,4 +126,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

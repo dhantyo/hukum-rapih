@@ -29,9 +29,16 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_34_2003_2003-07-08.txt
   pasal_count: 8
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 64e297f00726df4eb461fdd5a2a7c46c9ae5551e5a160ca393c9328337e40b4b
+  extra_pdf_sha256:
+  - 9049da7a9f09fdc3c4d0b2c7c35833e9b9d0b4a8761ec622a21c809204a9d2fd
+  - 69dda520eb090747a10ec9caa3474d9cf20c9d9ec411a54662b606c7aa479d66
+  - fcadefadb9e809a141f7b6c73404553c6b1e545a09c52cef6416b5fec86b7ed7
+  - 2433b4be102982e330f7a4ed194528a71ef5e092361298d1a0f02a315abf39af
+  - b97f579212ab6ebcc732e96caabc591287f96e66e4dc3062c2f8217d1a5225b6
+  - 17bbed28fdbce5565ab6181f9b5704a6ab28c81197c78a13862518333160b22e
   checks:
     version: 3
     failed: []
@@ -112,4 +119,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

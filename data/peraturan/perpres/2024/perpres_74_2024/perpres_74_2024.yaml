@@ -34,18 +34,21 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_74_2024_2024-07-09.txt
   pasal_count: 2
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0e1979c0a536e8cd2bccff60919bfc47dd1c4c3c1359d2c612fb55a9d4dce5f7
+  extra_pdf_sha256:
+  - d64e645b9f30880f8ea3fbba1e95338b052f216d64e25cc5f8f6a3749e362798
+  - c371035e1bb30914c592ba7c9e39f05c255a00ce0a25382dd70b42db74702912
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 3
   ocr_unknown: 5
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0085
+    ocr_unknown_rate: 0.0002
 tanggal_pengundangan: '2024-07-09'
 tanggal_berlaku: '2024-07-09'
 lembaran_negara: 'LN 2024 (132) : 4 hlm., jdih.setneg.go.id'
@@ -87,4 +90,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

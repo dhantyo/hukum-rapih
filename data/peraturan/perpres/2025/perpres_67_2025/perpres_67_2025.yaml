@@ -37,9 +37,12 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_67_2025_2025-06-04.txt
   pasal_count: 2
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 85a52d50136915b06877e15e3ece667ec025c73da07acda3183f558a48462e11
+  extra_pdf_sha256:
+  - 572300f3d904561c3185cff9e8b55f35e215b1917108771ddb7a905215718abe
+  - c3244e01021279d667bacb1b0281ef4d7468cfa4e9c7c741e5bd62e11ef09002
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
@@ -48,7 +51,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0077
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '2025-06-04'
 tanggal_berlaku: '2025-06-04'
 lembaran_negara: 'LN 2025 (95) : 5 hlm.; jdih.setneg.go.id'
@@ -89,4 +92,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

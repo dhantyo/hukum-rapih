@@ -28,13 +28,20 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_33_1977_1977-11-25.txt
   pasal_count: 24
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ae3d40a0303b65bf256f167fee89576e03772c7f7ff22ca399037856c3fa2180
+  extra_pdf_sha256:
+  - 1bc39e2e5c02c646370c1fa90904db655eff582a56a75c84b0395337d8145acf
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 5
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9991
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '1977-11-26'
 tanggal_berlaku: '1977-11-26'
 lembaran_negara: 'LN. 1977/ No. 54, TLN No. 3112, LL Setkab : 15 HLM'
@@ -85,4 +92,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

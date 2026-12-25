@@ -30,13 +30,20 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_45_1990_1990-09-06.txt
   pasal_count: 2
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b5f3dc3086523cfb686ff9483e4781474048949f0bd75a5cbfa219d590b66580
+  extra_pdf_sha256:
+  - 2f53f8aa990545efcb2c28426a76e16ba7efd5c3aba59a0628fc4293cf62571c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 17
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9986
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '1990-09-06'
 tanggal_berlaku: '1990-09-06'
 lembaran_negara: 'LN. 1990, No. 61, TLN No. 3424, LL Setkab : 7 HLM'
@@ -74,4 +81,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

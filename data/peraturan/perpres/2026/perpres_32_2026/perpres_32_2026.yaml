@@ -33,18 +33,20 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_32_2026_2026-05-13.txt
   pasal_count: 2
-  parser_version: 37
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 64f8699ecd0211f9d57a0f0791c4fa810bf4b72f614ca5b8ca5f5484d626babb
+  extra_pdf_sha256:
+  - 893e8d70efaefe1aa81e850dffad5ab4292848392034f1b03590e66184359f40
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 0
+  ocr_fixed: 9
   ocr_unknown: 8
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0116
+    ocr_unknown_rate: 0.0002
 tanggal_pengundangan: '2026-05-13'
 tanggal_berlaku: '2026-05-13'
 lembaran_negara: 'LN 2026 (57) : 4 hlm.; jdih.setneg.go.id'
@@ -76,4 +78,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)

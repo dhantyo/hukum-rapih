@@ -29,13 +29,20 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_5_1984_1984-02-25.txt
   pasal_count: 9
-  parser_version: 36
+  parser_version: 41
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d0908552a107da8eb4aecfb39df5e7bab6b58c0ba90268e3fd0cb06ac7667868
+  extra_pdf_sha256:
+  - fc3b4aac90a5fe8b3bd97f4a7d7b12eda7a6a00c6d93d23387ba425b10401fd2
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 0
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 tanggal_pengundangan: '1984-02-25'
 tanggal_berlaku: '1984-02-25'
 lembaran_negara: 'LN.1984/NO.5, TLN NO.3267, LL DITJENPP : 3 HLM.'
@@ -74,4 +81,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: file order set (decision 0023)
