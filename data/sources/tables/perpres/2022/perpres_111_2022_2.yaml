@@ -23,7 +23,7 @@ tables:
 
       10. Pemerintah Daerah Provinsi;
 
-      11. Pemerintah Daerah Kabupaten /Kota.'
+      11. Pemerintah Daerah Kabupaten/Kota.'
   - - ''
     - ''
     - '2.3 Meningkatnya cakupan kepesertaan Sistem Jaminan Sosial Nasional Jaminan Sosial Bidang Ketenagakerjaan
@@ -53,9 +53,9 @@ tables:
   header: 0
   rows:
   - - TUJUAN OLORAL
-    - SARAN GL
-    - GADARAN TIB 2
-    - T/TRA
+    - SASARAN QLORAL
+    - GARARAN TIB
+    - INSTANSI/LEMBRAGA PE
   - - ''
     - ''
     - Badan Penyelenggara Jaminan Sosial Ketenagakerjaan).
@@ -67,7 +67,7 @@ tables:
 
       9. Pemerintah Daerah Provinsi;
 
-      10. Pemerintah Daerah Kabupaten/Kota.'
+      10. Pemerintah Daerah Kabupaten /Kota.'
   - - ''
     - 3. Pada tahun 2030, menjamin bahwa semua laki-laki dan perempuan, khususnya masyarakat miskin dan
       rentan memiliki hak yang sama terhadap sumber daya ekonomi, serta akses terhadap pelayanan dasar,
@@ -88,6 +88,49 @@ tables:
   spans:
   - row: 1
     col: 0
+    rows: 2
+    cols: 1
+- page: 8
+  first: 4
+  last: 22
+  header: 0
+  rows:
+  - - TUJUAN OLOBAL
+    - BASARAN GLO
+    - SASA A
+    - LISTANSI/LE A
+  - - ''
+    - ''
+    - ''
+    - '7. Pemerintah Daerah Provinsi;
+
+      8. Pemerintah Daerah Kabupaten /Kota.'
+  - - ''
+    - ''
+    - '4.2 Persentase potensi kehilangan PDB akibat dampak bencana (persen PDB) sebesar 0,10% (Sumber
+      data: RPJMN 2020-2024).'
+    - '1. Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan;
+
+      2. Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional;
+
+      3. Kementerian Keuangan;
+
+      4. Kementerian Pekerjaan Umum dan Perumahan Rakyat;
+
+      5. Kementerian Sosial;
+
+      6. Badan Nasional Penanggulangan Bencana;
+
+      7. Pemerintah Daerah Provinsi;
+
+      8. Pemerintah Daerah Kabupaten /Kota.'
+  spans:
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 1
     rows: 2
     cols: 1
 - page: 11
@@ -159,6 +202,62 @@ tables:
 
       10. Pemerintah Daerah Provinsi;'
   spans: []
+- page: 13
+  first: 4
+  last: 23
+  header: 0
+  rows:
+  - - TUJUAN GLOBAL
+    - 8 BASARAN G at
+    - SASARAN TFB
+    - INSTANSI/LIMRAGA PELAK
+  - - ''
+    - ''
+    - ''
+    - 11. Pemerintah Daerah Kabupaten /Kota.
+  - - II. Menghilangkan kelaparan, mencapai ketahanan pangan dan gizi yang baik, serta meningkatkan pertanian
+      berkelanjutan.
+    - 1. Pada tahun 2030, menghilangkan kelaparan dan menjamin akses bagi semua orang, khususnya orang
+      miskin dan mereka yang berada dalam kondisi rentan, termasuk bayi, terhadap makanan yang aman, bergizi,
+      dan cukup sepanjang tahun.
+    - '1.1 Menurunnya prevalensi ketidakcukupan konsumsi pangan (Prevalence of Undernourishment-PoU) menjadi
+      5%. Tahun dasar 2020: 8,34% (Sumber data: Survei Sosial Ekonomi Nasional).'
+    - '1. Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan;
+
+      2. Kementerian Koordinator Bidang Perekonomian;
+
+      3. Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional;
+
+      4. Kementerian Keuangan;
+
+      5. Kementerian Kesehatan;
+
+      6. Kementerian Pertanian;
+
+      7. Kementerian Kelautan dan Perikanan;
+
+      8. Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi;
+
+      9. Kementerian Sosial;'
+  - - ''
+    - ''
+    - '1.2 Menurunnya prevalensi penduduk yang mengalami kerawanan pangan sedang atau berat (Food Insecurity
+      Experience Scale/ FIES) menjadi 4%. Tahun dasar 2020: 5,12% (Sumber data: Survei Sosial Ekonomi
+      Nasional).'
+    - ''
+  spans:
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 2
+    cols: 1
 - page: 14
   first: 3
   last: 23
@@ -208,11 +307,11 @@ tables:
     rows: 3
     cols: 1
   - row: 2
-    col: 3
+    col: 1
     rows: 2
     cols: 1
   - row: 2
-    col: 1
+    col: 3
     rows: 2
     cols: 1
 - page: 17
@@ -231,7 +330,7 @@ tables:
 
       10. Pemerintah Daerah Provinsi;
 
-      11. Pemerintah Daerah Kabupaten/Kota.'
+      11. Pemerintah Daerah Kabupaten /Kota.'
   - - ''
     - 3. Pada tahun 2030, menggandakan produktivitas pertanian dan pendapatan produsen makanan skala kecil,
       khususnya perempuan, masyarakat penduduk asli, keluarga petani, penggembala dan nelayan, termasuk
@@ -297,14 +396,14 @@ tables:
     rows: 2
     cols: 1
 - page: 20
-  first: 4
+  first: 3
   last: 23
   header: 0
   rows:
   - - TUJUAN GLOBAL
-    - BAARAN OI
-    - SARADAY TPB 2
-    - 1/2 MR ARA
+    - ASADAN c)
+    - SASARAN TES 2024
+    - INSTANSI/IMDAGA PE
   - - III. Menjamin kehidupan yang sehat dan meningkatkan kesejahteraan seluruh penduduk semua usia.
     - 1. Pada tahun 2030, mengurangi rasio angka kematian ibu hingga kurang dari 70 per 100.000 kelahiran
       hidup.
@@ -336,7 +435,7 @@ tables:
     - ''
   spans:
   - row: 1
-    col: 3
+    col: 0
     rows: 2
     cols: 1
   - row: 1
@@ -344,7 +443,7 @@ tables:
     rows: 2
     cols: 1
   - row: 1
-    col: 0
+    col: 3
     rows: 2
     cols: 1
 - page: 22
@@ -395,9 +494,9 @@ tables:
   header: 0
   rows:
   - - TUJUAN GLOBAL
-    - '- BAGARAN OLO'
-    - CASARAN TPB 2024
-    - INSTANICASADA PELAR
+    - SASARAN GLOBAI
+    - GASARAN TPB 2024
+    - INSTANDI LESADA PEL
   - - ''
     - hepatitis, penyakit bersumber air, serta penyakit menular lainnya.
     - '0,18 (Sumber data: Kementerian Kesehatan).'
@@ -477,9 +576,9 @@ tables:
   header: 0
   rows:
   - - TUJUAN GLOBAL
-    - BASARAH GLOBAL
+    - BASARAR GLOBAL
     - SASARAN TPB 2024
-    - INSTANSI/IEMSAGA PELANSANA
+    - INSTANDI LESNAGA PELANSANA
   - - ''
     - ''
     - '(Sumber data: Global Tuberculosis Report 2020).'
@@ -505,6 +604,53 @@ tables:
 
       12. Badan Riset dan Inovasi'
   spans: []
+- page: 26
+  first: 3
+  last: 23
+  header: 0
+  rows:
+  - - TUJUAN GLOBAL
+    - '- SASARAN GLOBAL'
+    - SASARAN TES 2024
+    - AMBI/IELRAGA PEI
+  - - ''
+    - ''
+    - ''
+    - 'Nasional;
+
+      13. Badan Pengawas Obat dan Makanan;
+
+      14. Badan Penyelenggara Jaminan Sosial Kesehatan;
+
+      15. Pemerintah Daerah Provinsi;
+
+      16. Pemerintah Daerah Kabupaten /Kota.'
+  - - ''
+    - ''
+    - '3.3 Meningkatnya jumlah kabupaten /kota yang mencapai eliminasi malaria menjadi 405. Tahun dasar
+      2020: 312 (Sumber data: Kementerian Kesehatan).'
+    - '1. Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan;
+
+      2. Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional;
+
+      3. Kementerian Keuangan;
+
+      4. Kementerian Kesehatan;
+
+      5. Kementerian Dalam Negeri;
+
+      6. Kementerian Sosial;
+
+      7. Kementerian Pendidikan,'
+  spans:
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
 - page: 27
   first: 3
   last: 23
@@ -540,11 +686,11 @@ tables:
     - 1. Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan;
   spans:
   - row: 1
-    col: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 1
-    col: 1
+    col: 0
     rows: 2
     cols: 1
 - page: 28
@@ -553,9 +699,9 @@ tables:
   header: 0
   rows:
   - - TUJUAN GLOBAL
-    - SASARAN GLOBAL
-    - SASARAN TPB 2024
-    - INTAMBI/UMMAD PES ANA
+    - SASARAH GLOBAL
+    - SASARAN TPS 2024
+    - STANSI/LEMNAGA PIANA
   - - ''
     - ''
     - '(Sumber data: Kementerian Kesehatan).'
@@ -584,10 +730,6 @@ tables:
   spans:
   - row: 1
     col: 0
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 1
     rows: 2
     cols: 1
 - page: 30
@@ -741,11 +883,11 @@ tables:
       3. Kementerian Keuangan;'
   spans:
   - row: 1
-    col: 1
+    col: 0
     rows: 2
     cols: 1
   - row: 1
-    col: 0
+    col: 1
     rows: 2
     cols: 1
 - page: 37
@@ -891,7 +1033,7 @@ tables:
 
       8. Pemerintah Daerah Provinsi;
 
-      9. Pemerintah Daerah Kabupaten /Kota.'
+      9. Pemerintah Daerah Kabupaten/Kota.'
   - - ''
     - ''
     - '9.2 Meningkatnya persentase puskesmas dengan ketersediaan obat esensial menjadi 96%. Tahun dasar
@@ -911,11 +1053,11 @@ tables:
       7. Kementerian Perhubungan;'
   spans:
   - row: 1
-    col: 1
+    col: 0
     rows: 2
     cols: 1
   - row: 1
-    col: 0
+    col: 1
     rows: 2
     cols: 1
 - page: 42
@@ -952,52 +1094,6 @@ tables:
 
       8. Badan Kepegawaian Negara;'
   spans: []
-- page: 46
-  first: 3
-  last: 25
-  header: 0
-  rows:
-  - - TUJUAN GLOBAL
-    - SASARAN GLOBAL
-    - SASARAN TPB 2024
-    - 'INSTANSI/LEMBAGA PELAKSANA
-
-      1. Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan;
-
-      2. Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional;
-
-      3. Kementerian Keuangan;
-
-      4. Kementerian Agama;
-
-      5. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi.
-
-      1. Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan;
-
-      2. Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional;
-
-      3. Kementerian Keuangan;'
-  - - ''
-    - 3. Pada tahun 2030, menjamin akses yang sama bagi semua perempuan dan laki-laki, terhadap pendidikan
-      teknik, kejuruan dan pendidikan tinggi, termasuk universitas, yang terjangkau dan berkualitas.
-    - '3.1 Meningkatnya Angka Partisipasi Kasar (APK) Perguruan Tinggi (PT) menjadi 32,28%. Tahun dasar
-      2020: 30,85% (Sumber data: Survei Sosial Ekonomi Nasional).'
-    - ''
-  - - ''
-    - 4. Pada tahun 2030, meningkatkan secara signifikan jumlah pemuda dan orang dewasa yang memiliki
-      keterampilan yang relevan, termasuk keterampilan teknik dan kejuruan, untuk pekerjaan, pekerjaan
-      yang layak dan kewirausahaan.
-    - 4.1 Meningkatnya pemanfaatan Teknologi Informasi dan Komunikasi (TIK) dalam pembelajaran.
-    - ''
-  spans:
-  - row: 0
-    col: 3
-    rows: 3
-    cols: 1
-  - row: 1
-    col: 0
-    rows: 2
-    cols: 1
 - page: 47
   first: 3
   last: 27
@@ -1009,7 +1105,7 @@ tables:
     - INSTANSI/LEMBAGA PELAKSANA
   - - ''
     - ''
-    - '-'
+    - ''
     - '4. Kementerian Komunikasi dan Informatika;
 
       5. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi;
@@ -1026,7 +1122,7 @@ tables:
       untuk semua tingkat pendidikan dan pelatihan kejuruan, bagi masyarakat rentan termasuk penyandang
       cacat, masyarakat penduduk asli, dan anak-anak dalam kondisi rentan.
     - '5.1 Meningkatnya rasio Angka Partisipasi Kasar (APK) untuk 20% Termiskin dan 20% Terkaya untuk
-      tingkat SMA/SMK/MA/ Sederajat menjadi sebesar 0,83 dan tingkat Pendidikan Tinggi menjadi sebesar
+      tingkat SMA/SMK/MA/Sederajat menjadi sebesar 0,83 dan tingkat Pendidikan Tinggi menjadi sebesar
       0,32. Tahun dasar 2020: SMA/Sederajat sebesar 0,77; dan Pendidikan Tinggi sebesar 0,28 (Sumber data:
       Survei Sosial Ekonomi Nasional).'
     - '1. Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan;
@@ -1085,16 +1181,16 @@ tables:
   last: 23
   header: 0
   rows:
-  - - TUJUAN GLOBAL
-    - AN OLON
-    - SASARAN TPB
-    - 2)
+  - - TUJUAH GLOBAL
+    - SASARAN GIOR
+    - BASARAN TPB
+    - '2'
   - - ''
     - ''
     - ''
     - '8. Kementerian Hukum dan Hak Asasi Manusia;
 
-      9. Kejaksaan Agung Republik Indonesia;
+      9. Kejaksaan Agung Republik lndonesia;
 
       10. Mahkamah Agung;
 
@@ -1112,7 +1208,7 @@ tables:
 
       17. Badan Pelindungan Pekerja Migran Indonesia;
 
-      18. Kementerian Komunikasi dan Informatika;
+      18. Kementerian Komunikasi dan lnformatika;
 
       19. Kementerian Dalam Negeri;'
   spans: []
@@ -1163,8 +1259,8 @@ tables:
   rows:
   - - TUJUAN GLOBAL
     - SASARAN GLOBAL
-    - '- BALARAN TIB 2024'
-    - ISTANSI/LIMPAGA PELANSANA
+    - SARARAN TFB 2024
+    - STANSI/LIMPAGA PELANSANA
   - - ''
     - ''
     - ''
@@ -1193,6 +1289,42 @@ tables:
       2. Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional;
 
       3. Kementerian Keuangan;'
+  spans:
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+- page: 58
+  first: 3
+  last: 23
+  header: 0
+  rows:
+  - - TUJUAN GLOBAL
+    - SASARAN OLOBAL
+    - BASARAN TES 2024
+    - INSTANSI/LEMBAGA PELAKSANA
+  - - ''
+    - ''
+    - ''
+    - '4. Kementerian Pemberdayaan Perempuan dan Perlindungan Anak;
+
+      5. Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional;
+
+      6. Pemerintah Daerah Provinsi;
+
+      7. Pemerintah Daerah Kabupaten /Kota.'
+  - - ''
+    - 7. Meningkatkan penggunaan teknologi yang memampukan, khususnya teknologi informasi dan komunikasi
+      untuk meningkatkan pemberdayaan perempuan.
+    - '7.1 Meningkatnya proporsi individu yang menguasai/memiliki telepon genggam menjadi 75,7%. Tahun
+      dasar 2020: 57,48% (Sumber data: Survei Sosial Ekonomi Nasional).'
+    - '1. Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan;
+
+      2. Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional;
+
+      3. Kementerian Keuangan;
+
+      4. Kementerian Pemberdayaan Perempuan dan Perlindungan Anak;'
   spans:
   - row: 1
     col: 0
@@ -1252,7 +1384,7 @@ tables:
     - SASARAN GLOBAL
     - SASARAN TPB 2024
     - INSTANSI/LEMBAGA PELAKSANA
-  - - VI. Menjamin ketersediaan serta pengelolaan air bersih dan sanitasi yang berkelanjutan untuk semua.
+  - - ''
     - ''
     - ''
     - '4. Kementerian Pemberdayaan Perempuan dan Perlindungan Anak;
@@ -1264,7 +1396,7 @@ tables:
       7. Pemerintah Daerah Provinsi;
 
       8. Pemerintah Daerah Kabupaten/Kota.'
-  - - ''
+  - - VI. Menjamin ketersediaan serta pengelolaan air bersih dan sanitasi yang berkelanjutan untuk semua.
     - 1. Pada tahun 2030, mencapai akses universal dan merata terhadap air minum yang aman dan terjangkau
       bagi semua.
     - '1.1 Persentase rumah tangga yang menempati hunian dengan akses air minum layak 100% (dengan akses
@@ -1279,11 +1411,7 @@ tables:
       4. Kementerian Kesehatan;
 
       5. Pemerintah Daerah Provinsi;'
-  spans:
-  - row: 1
-    col: 0
-    rows: 2
-    cols: 1
+  spans: []
 - page: 61
   first: 3
   last: 23
@@ -1331,10 +1459,10 @@ tables:
   - - ''
     - ''
     - '2.2 Persentase rumah tangga yang masih mempraktikkan Buang Air Besar Sembarangan (BABS) di tempat
-      terbuka sebesar 0%. Tahun dasar 2020: 6,19% (Sumber data: Survei Sosial Ekonomi Nasional).'
+      terbuka sebesar 0%. Tahun dasar 2020: 6,19%. (Sumber data: Survei Sosial Ekonomi Nasional).'
     - '6. Pemerintah Daerah Provinsi;
 
-      7. Pemerintah Daerah Kabupaten/Kota.'
+      7. Pemerintah Daerah Kabupaten /Kota.'
   - - ''
     - ''
     - '2.3 Jumlah sambungan rumah yang terlayani SPALD-T skala permukiman /kota /regional (SR) sebesar
@@ -1410,7 +1538,7 @@ tables:
     - SASARAN TPB 2024
     - INSTANSI/LEMBAGA PELAKSANA
   - - ''
-    - Pemerintah 2022)
+    - Pemerintah 2022).
     - 'dan Perumahan Rakyat;
 
       4. Kementerian Dalam Negeri;
@@ -1525,15 +1653,54 @@ tables:
     col: 0
     rows: 2
     cols: 1
+- page: 68
+  first: 3
+  last: 22
+  header: 0
+  rows:
+  - - TUJUAN GLOBAL
+    - SASARAN GLOBAL
+    - SABARAN TPB 2024
+    - DOTA / 1
+  - - ''
+    - ''
+    - Energi dan Sumber Daya Mineral).
+    - 'Perencanaan Pembangunan Nasional;
+
+      3. Kementerian Keuangan;
+
+      4. Kementerian Energi dan Sumber Daya Mineral;
+
+      5. Kementerian Lingkungan Hidup dan Kehutanan;
+
+      6. Pemerintah Daerah Provinsi;
+
+      7. Pemerintah Daerah Kabupaten /Kota.'
+  - - ''
+    - 4. Pada tahun 2030, memperluas infrastruktur dan meningkatkan teknologi untuk penyediaan layanan
+      energi modern dan berkelanjutan bagi semua negara-negara berkembang, khususnya negara kurang berkembang,
+      negara berkembang pulau kecil dan negara berkembang.
+    - '4.1 Kapasitas terpasang pembangkit listrik dari energi terbarukan menjadi 69,04 Watt/Kapita. Tahun
+      dasar 2020: 38,77 Watt/Kapita (Sumber data: Kementerian Energi dan Sumber Daya Mineral).'
+    - '1. Kementerian Koordinator Bidang Kemaritiman dan Investasi;
+
+      2. Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional;
+
+      3. Kementerian Keuangan;'
+  spans:
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
 - page: 69
   first: 3
   last: 22
   header: 0
   rows:
   - - TUJUAN GLOBAL
-    - SA N GLOBA
+    - SAS RAY OLO
     - SASARAN TPB 2024
-    - IESTANSI/LEMBAGA PII ARSA NA
+    - INSTANSI/LEMBAGA PELANCA
   - - ''
     - ''
     - ''
@@ -1543,7 +1710,7 @@ tables:
 
       6. Pemerintah Daerah Provinsi;
 
-      7. Pemerintah Daerah Kabupaten /Kota.'
+      7. Pemerintah Daerah Kabupaten/Kota.'
   - - VIII. Meningkatkan pertumbuhan ekonomi yang inklusif dan berkelanjutan, kesempatan kerja yang produktif
       dan menyeluruh, serta pekerjaan yang layak untuk semua.
     - 1. Mempertahankan pertumbuhan ekonomi per kapita sesuai dengan kondisi nasional dan khususnya, setidaknya
@@ -1896,12 +2063,12 @@ tables:
     - 1. Kementerian Perindustrian;
   spans:
   - row: 1
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 1
     col: 1
     rows: 2
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 4
     cols: 1
   - row: 3
     col: 1
@@ -2030,11 +2197,11 @@ tables:
     - ''
   spans:
   - row: 2
-    col: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 2
-    col: 1
+    col: 0
     rows: 3
     cols: 1
   - row: 2
@@ -2157,7 +2324,7 @@ tables:
 
       7. Pemerintah Daerah Provinsi;
 
-      8. Pemerintah Daerah Kabupaten /Kota.'
+      8. Pemerintah Daerah Kabupaten/Kota.'
   spans: []
 - page: 94
   first: 3
@@ -2166,7 +2333,7 @@ tables:
   rows:
   - - TUJUAN GLOBAL
     - SASARAN GLOBAL
-    - SASARAN TPB 2024
+    - SASARAN TPE 2024
     - INSTANSI/LEMBAGA PELAKSANA
   - - ''
     - transportasi yang aman, terjangkau, mudah diakses dan berkelanjutan untuk semua, meningkatkan keselamatan
@@ -2209,7 +2376,7 @@ tables:
     - INSTANSI/LEMBAGA PELAKSANA
   - - ''
     - ''
-    - '-'
+    - ''
     - '8. Kementerian Lingkungan Hidup dan Kehutanan;
 
       9. Badan Meteorologi, Klimatologi, dan Geofisika;
@@ -2220,7 +2387,7 @@ tables:
 
       12. Pemerintah Daerah Provinsi;
 
-      13. Pemerintah Daerah Kabupaten/Kota;
+      13. Pemerintah Daerah Kabupaten /Kota;
 
       14. Badan Penanggulangan Bencana Daerah (BPBD) Provinsi/Kabupaten/Kota.'
   - - ''
@@ -2237,6 +2404,62 @@ tables:
   spans:
   - row: 1
     col: 0
+    rows: 2
+    cols: 1
+- page: 97
+  first: 4
+  last: 26
+  header: 0
+  rows:
+  - - TUJUAN GLOBAL
+    - SASARAN GLOBAL
+    - '4'
+    - INTA BI/TSMRAGA PI
+  - - ''
+    - ''
+    - '(Sumber data: RPJMN 2020-2024).'
+    - '4. Kementerian Pekerjaan Umum dan Perumahan Rakyat;
+
+      5. Kementerian Lingkungan Hidup dan Kehutanan;
+
+      6. Pemerintah Daerah Provinsi;
+
+      7. Pemerintah Daerah Kabupaten/Kota.'
+  - - ''
+    - ''
+    - '5.2 Jumlah sampah yang terkelola secara nasional mencapai 339,4 juta ton (kumulatif). Tahun dasar
+      2019: 67,45 juta ton (Sumber data: RPJMN 2020-2024)'
+    - ''
+  - - ''
+    - ''
+    - 5.3 Rata-rata tahunan materi patrikulat halus PM 10 kurang dari 40 mikrogram/m3.
+    - '1. Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional;
+
+      2. Kementerian Lingkungan Hidup dan Kehutanan;
+
+      3. Pemerintah Daerah Provinsi;
+
+      4. Pemerintah Daerah Kabupaten /Kota.'
+  - - ''
+    - ''
+    - '5.4 Indeks Kualitas Udara (IKU) sebesar 84,50. Tahun dasar 2019: 86,57 (Sumber data: Rencana Kerja
+      Pemerintah 2021).'
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 3
     rows: 2
     cols: 1
 - page: 98
@@ -2315,7 +2538,7 @@ tables:
   spans: []
 - page: 103
   first: 3
-  last: 20
+  last: 19
   header: 0
   rows:
   - - TUJUAN GLOBAL
@@ -2342,21 +2565,89 @@ tables:
 
       8. Pemerintah Daerah Provinsi;
 
-      9. Pemerintah Daerah Kabupaten /Kota.'
+      9. Pemerintah Daerah Kabupaten/Kota.'
   spans: []
-- page: 105
+- page: 104
   first: 4
+  last: 19
+  header: 0
+  rows:
+  - - TUJUAN GLOBAL
+    - RAN GIORAL
+    - SA RAN
+    - INTA GI/LEMBAGA
+  - - ''
+    - ''
+    - '2.3 Meningkatnya persentase penurunan tingkat konsumsi bahan bakar perusak ozon dari baseline sebesar
+      25,25% (Sumber data: RPJMN 2020-2024)'
+    - '1. Kementerian Koordinator Bidang Kemaritiman dan Investasi;
+
+      2. Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional;
+
+      3. Kementerian Keuangan;
+
+      4. Kementerian Lingkungan Hidup dan Kehutanan;
+
+      5. Kementerian Energi dan Sumber Daya Mineral;
+
+      6. Kementerian Perindustrian;
+
+      7. Kementerian Perdagangan;
+
+      8. Pemerintah Daerah Provinsi;
+
+      9. Pemerintah Daerah Kabupaten/Kota.'
+  spans: []
+- page: 106
+  first: 3
+  last: 26
+  header: 0
+  rows:
+  - - TUJUAN GLOBAL
+    - SASARAN GLOBAL
+    - SASARAN TPB 2024
+    - INSTANSI/LEMBAGA PELAKSANA
+  - - ''
+    - 3. Pada tahun 2030, secara substansial mengurangi produksi limbah melalui pencegahan, pengurangan,
+      daur ulang, dan penggunaan kembali.
+    - '3.1 Jumlah sampah yang terkelola secara nasional mencapai 339,4 juta ton (kumulatif). Tahun dasar
+      2019: 67,45 juta ton (Sumber data: RPJMN 2020-2024).'
+    - '1. Kementerian Koordinator Bidang Kemaritiman dan Investasi;
+
+      2. Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional;
+
+      3. Kementerian Keuangan;
+
+      4. Kementerian Lingkungan Hidup dan Kehutanan;
+
+      5. Kementerian Pertanian;
+
+      6. Kementerian Kelautan dan Perikanan;
+
+      7. Kementerian Perindustrian;
+
+      8. Kementerian Pekerjaan Umum dan Perumahan Rakyat;
+
+      9. Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi;
+
+      10. Pemerintah Daerah Provinsi;
+
+      11. Pemerintah Daerah Kabupaten /Kota.'
+  spans: []
+- page: 108
+  first: 3
   last: 21
   header: 0
   rows:
   - - TUJUAN GLOBAL
-    - SASARAN GLO
-    - y
-    - INTANGLEMBADA PERA
+    - SASARAN GLOBAL
+    - SAB SARAN TPB 2024
+    - TILANET /MRAGA DELARMA 7 4
   - - ''
-    - ''
-    - '2.4 Meningkatnya jumlah limbah B3 yang terkelola sebesar 539,8 juta ton (kumulatif). Tahun dasar
-      2018: 367,3 juta ton (Sumber data: RPJMN 2020-2024).'
+    - 5. Mempromosikan praktek pengadaan publik yang berkelanjutan, sesuai dengan kebijakan dan prioritas
+      nasional.
+    - '5.1 Meningkatnya jumlah produk ramah lingkungan yang teregister dan masuk dalam pengadaan barang
+      dan jasa pemerintah menjadi sebanyak 25 produk (Sumber data: RPJMN 2020-2024).'
     - '1. Kementerian Koordinator Bidang Kemaritiman dan Investasi;
 
       2. Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional;
@@ -2367,16 +2658,54 @@ tables:
 
       5. Kementerian Perindustrian;
 
-      6. Kementerian Pekerjaan Umum dan Perumahan Rakyat;
+      6. Kementerian Pariwisata dan Ekonomi Kreatif/Badan Pariwisata dan Ekonomi Kreatif;
 
-      7. Kementerian Kesehatan;
+      7. Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah;
 
-      8. Kementerian Energi dan Sumber Daya Mineral;
+      8. Pemerintah Daerah Provinsi;
 
-      9. Pemerintah Daerah Provinsi;
-
-      10. Pemerintah Daerah Kabupaten /Kota.'
+      9. Pemerintah Daerah Kabupaten /Kota.'
   spans: []
+- page: 110
+  first: 3
+  last: 23
+  header: 0
+  rows:
+  - - TUJUAN GLOBAL
+    - BASADAN GI 0
+    - SASARAN TPB 2024
+    - INTAMBI/USADA PEL
+  - - ''
+    - 6. Pada tahun 2030, menjamin bahwa masyarakat di mana pun memiliki informasi yang relevan dan kesadaran
+      terhadap pembangunan berkelanjutan dan gaya hidup yang selaras dengan alam.
+    - '6.1 Meningkatnya jumlah satuan pendidikan formal dan lembaga/komunitas masyarakat peduli dan berbudaya
+      lingkungan hidup sebanyak 1.080 unit (Sumber data: RPJMN 2020-2024).'
+    - '1. Kementerian Koordinator Bidang Perekonomian;
+
+      2. Kementerian Koordinator Bidang Kemaritiman dan Investasi;
+
+      3. Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional;
+
+      4. Kementerian Keuangan;
+
+      5. Kementerian Lingkungan Hidup dan Kehutanan;
+
+      6. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi;
+
+      7. Pemerintah Daerah Provinsi;
+
+      8. Pemerintah Daerah Kabupaten /Kota.'
+  - - ''
+    - 7. Mengembangkan dan menerapkan perangkat untuk memantau dampak
+    - 7.1 Menguatnya pilar pertumbuhan dan daya saing ekonomi melalui peningkatan
+    - '1. Kementerian Koordinator Bidang Perekonomian;
+
+      2. Kementerian Koordinator Bidang'
+  spans:
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
 - page: 112
   first: 4
   last: 25
@@ -2417,14 +2746,14 @@ tables:
     cols: 1
 - page: 113
   first: 3
-  last: 23
+  last: 22
   header: 0
   rows:
-  - - TUJUAN GLOBAL XIII. Mengambil tindakan cepat untuk mengatasi perubahan iklim dan dampaknya.
+  - - TUJUAN GLOBAL
     - SASARAN GLOBAL
     - SASARAN TPB 2024
     - INSTANSI/LEMBAGA PELAKSANA
-  - - ''
+  - - XIII. Mengambil tindakan cepat untuk mengatasi perubahan iklim dan dampaknya.
     - 1. Memperkuat kapasitas ketahanan dan adaptasi terhadap bahaya terkait iklim dan bencana alam di
       semua negara.
     - '1.1 Rata-rata korban akibat bencana hidrometeorologi di daerah rawan bencana maksimal sebesar 0,2
@@ -2449,12 +2778,38 @@ tables:
 
       10. Pemerintah Daerah Kabupaten/Kota;
 
-      11. Badan Penanggulangan Bencana Daerah (BPBD) Provinsi/Kabupaten /Kota.'
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+      11. Badan Penanggulangan Bencana Daerah (BPBD) Provinsi/Kabupaten/Kota.'
+  spans: []
+- page: 117
+  first: 4
+  last: 20
+  header: 0
+  rows:
+  - - TUJUAN GLOBAL
+    - SASARAN GLOE
+    - SASARAN TE
+    - INSTANSI/I IMDAGA
+  - - ''
+    - 3. Meningkatkan pendidikan, penumbuhan kesadaran, serta kapasitas manusia dan kelembagaan terkait
+      mitigasi, adaptasi, pengurangan dampak dan peringatan dini perubahan iklim.
+    - '3.1 Meningkatnya jumlah satuan pendidikan formal dan lembaga /komunitas masyarakat peduli dan berbudaya
+      lingkungan hidup sebanyak 1.080 unit (Sumber data: RPJMN 2020-2024).'
+    - '1. Kementerian Koordinator Bidang Perekonomian;
+
+      2. Kementerian Koordinator Bidang Kemaritiman dan Investasi;
+
+      3. Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional;
+
+      4. Kementerian Keuangan;
+
+      5. Kementerian Lingkungan Hidup dan Kehutanan;
+
+      6. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi;
+
+      7. Pemerintah Daerah Provinsi;
+
+      8. Pemerintah Daerah Kabupaten /Kota.'
+  spans: []
 - page: 118
   first: 3
   last: 31
@@ -2499,14 +2854,14 @@ tables:
     rows: 2
     cols: 1
 - page: 119
-  first: 4
+  first: 3
   last: 19
   header: 0
   rows:
   - - TUJUAN GLOBAL
-    - SASARAN OLOBAL
-    - '(3) ABARAN TPB:'
-    - INOTANEI/LEMBAOA PI
+    - SASARAN GLOBAL
+    - BASARAN TPB 2024
+    - INSTANSI/IEMBAGA PEL
   - - ''
     - ''
     - ''
@@ -2760,7 +3115,7 @@ tables:
 
       7. Pemerintah Daerah Provinsi;
 
-      8. Pemerintah Daerah Kabupaten /Kota.'
+      8. Pemerintah Daerah Kabupaten/Kota.'
   spans: []
 - page: 128
   first: 3
@@ -2875,7 +3230,7 @@ tables:
 
       6. Pemerintah Daerah Provinsi;
 
-      7. Pemerintah Daerah Kabupaten /Kota.'
+      7. Pemerintah Daerah Kabupaten/Kota.'
   - - ''
     - ''
     - '3.2 Persentase orang tidak mampu yang menerima layanan hukum berupa pos bantuan hukum sebesar 100%,
@@ -2890,11 +3245,11 @@ tables:
       4. Mahkamah Agung.'
   spans:
   - row: 1
-    col: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 1
-    col: 1
+    col: 0
     rows: 2
     cols: 1
 - page: 133
@@ -2944,7 +3299,7 @@ tables:
   - - ''
     - ''
     - '5.2 Meningkatnya persentase Instansi Pemerintah dengan Indeks Reformasi Birokrasi \geq Baik untuk
-      Kementerian /Lembaga: 100%, Provinsi: 85%, Kabupaten/Kota: 70% Tahun dasar 2020: Kementerian Lembaga:
+      Kementerian/Lembaga: 100%, Provinsi: 85%, Kabupaten/Kota: 70% Tahun dasar 2020: Kementerian Lembaga:
       96,39%, Provinsi: 79,41%, Kabupaten/Kota: 24,41% (Sumber data: Kementerian Pendayagunaan Aparatur
       Negara dan Reformasi Birokrasi).'
     - '1. Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan;
@@ -2959,7 +3314,7 @@ tables:
 
       6. Pemerintah Daerah Provinsi;
 
-      7. Pemerintah Daerah Kabupaten/Kota.'
+      7. Pemerintah Daerah Kabupaten /Kota.'
   spans: []
 - page: 138
   first: 3
@@ -2996,11 +3351,11 @@ tables:
       4. Badan Pusat Statistik.'
   spans:
   - row: 1
-    col: 1
+    col: 0
     rows: 2
     cols: 1
   - row: 1
-    col: 0
+    col: 1
     rows: 2
     cols: 1
 - page: 140
@@ -3192,11 +3547,11 @@ tables:
 
       3. Kementerian Keuangan;
 
-      4. I Kementerian Dalam Negeri;
+      4. Kementerian Dalam Negeri;
 
       5. Pemerintah Daerah Provinsi;
 
-      6. Pemerintah Daerah Kabupaten/Kota.'
+      6. Pemerintah Daerah Kabupaten /Kota.'
   spans: []
 - page: 153
   first: 3
@@ -3250,7 +3605,7 @@ tables:
     - SASARAN TPB 2024
     - INSTANSI/LEMBAGA PELAKSANA
   - - ''
-    - 10. Mendorong dan meningkatkan kerja sama pemerintah-swasta dan masyarakat sipil yang efektif, berdasarkan
+    - 10.Mendorong dan meningkatkan kerja sama pemerintah-swasta dan masyarakat sipil yang efektif, berdasarkan
       pengalaman dan bersumber pada strategi kerja sama.
     - '10.1 Mengoptimalkan dan menyinergikan pemanfaatan sumber-sumber pendanaan pembangunan. (Dengan
       meningkatnya jumlah proyek yang ditawarkan untuk dilaksanakan dengan skema Kerja sama Pemerintah
@@ -3276,11 +3631,11 @@ tables:
       2. Kementerian Koordinator Bidang Kemaritiman dan Investasi;'
   spans:
   - row: 1
-    col: 1
+    col: 0
     rows: 2
     cols: 1
   - row: 1
-    col: 0
+    col: 1
     rows: 2
     cols: 1
 - page: 156
@@ -3319,7 +3674,7 @@ tables:
 
       6. Pemerintah Daerah Provinsi;
 
-      7. Pemerintah Daerah Kabupaten/Kota.'
+      7. Pemerintah Daerah Kabupaten /Kota.'
   - - ''
     - ''
     - '11.2 Meningkatnya penggunaan standar dan metodologi statistik internasional di Indonesia (Sumber
@@ -3331,11 +3686,11 @@ tables:
     rows: 3
     cols: 1
   - row: 2
-    col: 3
+    col: 1
     rows: 2
     cols: 1
   - row: 2
-    col: 1
+    col: 3
     rows: 2
     cols: 1
 - page: 157
