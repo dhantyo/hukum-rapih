@@ -460,7 +460,7 @@ tables:
     - '159.799'
     - 3.968.015
   - - 79 7 7
-    - '''Provinsi Riau'
+    - Provinsi Riau
     - 191.976.107
     - 9.511.579
     - 201.487.686
@@ -2578,6 +2578,81 @@ tables:
     - 23.969.202
     - 602.163.227
   spans: []
+- page: 52
+  first: 7
+  last: 19
+  header: 0
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - PPh Pasal 21
+    - PPh Pasal 25/29
+    - JUMLAH
+  - - '1'
+    - '2'
+    - '3'
+    - '4'
+    - 5 = 3 + 4
+  - - '529'
+    - Kab. Pegunungan Arfak
+    - 1.546.791
+    - '56.196'
+    - 1.602.987
+  - - '530'
+    - Provinsi Sulawesi Barat
+    - 11.141.654
+    - '171.729'
+    - 11.313.383
+  - - '531'
+    - Kab. Majene
+    - 2.442.533
+    - '33.095'
+    - 2.475.628
+  - - '532'
+    - Kab. Mamuju
+    - 5.517.819
+    - '91.620'
+    - 5.609.439
+  - - '533'
+    - Kab. Polewali Mandar
+    - 3.500.067
+    - '64.380'
+    - 3.564.447
+  - - '534'
+    - Kab. Mamasa
+    - 1.735.409
+    - '22.572'
+    - 1.757.981
+  - - '535'
+    - Kab. Pasangkayu Kab. Manuju Tengah
+    - 2.080.200
+    - '29.751'
+    - 2.109.951
+  - - '536'
+    - ''
+    - 1.436.451
+    - '16.175'
+    - 1.452.626
+  - - '537'
+    - Provinsi Kalimantan Utara
+    - 19.572.024
+    - 1.877.333
+    - 21.449.357
+  - - '538'
+    - Kab. Bulungan
+    - 8.514.249
+    - '312.697'
+    - 8.826.946
+  - - 539 ,
+    - Kab. Malinau
+    - 4.323.469
+    - '214.996'
+    - 4.538.465
+  spans:
+  - row: 8
+    col: 1
+    rows: 2
+    cols: 1
 - page: 54
   first: 7
   last: 20
@@ -11062,7 +11137,7 @@ tables:
     - 11.102.969
     - 3.334.685
   - - '264'
-    - '|Kab. Mempawah'
+    - Kab. Mempawah
     - 3.606.775
     - 1.824.474
     - '162.872'
@@ -11330,118 +11405,6 @@ tables:
     cols: 1
   - row: 11
     col: 1
-    rows: 2
-    cols: 1
-- page: 194
-  first: 7
-  last: 20
-  header: 5
-  rows:
-  - - 'NO'
-    - NAMA DAERAH
-    - BAGI RATA
-    - BAGIAN DAERAH
-    - ''
-    - ''
-  - - ''
-    - ''
-    - ''
-    - SEKTOR
-    - ''
-    - ''
-  - - ''
-    - ''
-    - ''
-    - PERKEBUNAN
-    - PERHUTANAN
-    - PERTAMBANGAN
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - MINYAK BUMI DAN GAS BUMI
-  - - '1'
-    - '2'
-    - '3'
-    - '4'
-    - '5'
-    - '6'
-  - - '281'
-    - Kab. Katingan
-    - 3.606.775
-    - 9.965.543
-    - 4.773.197
-    - 1.978.332
-  - - '282'
-    - Kab. Seruyan
-    - 3.606.775
-    - 31.946.759
-    - 5.820.676
-    - 1.865.611
-  - - '283'
-    - Kab. Sukamara
-    - 3.606.775
-    - 5.106.817
-    - '-'
-    - '857.209'
-  - - '284'
-    - Kab. Lamandau
-    - 3.606.775
-    - 12.429.884
-    - 2.990.255
-    - 1.051.299
-  - - '285'
-    - Kab. Gunung Mas
-    - 3.606.775
-    - 8.178.385
-    - 3.508.234
-    - 1.328.523 8
-  - - '286'
-    - Kab. Pulang Pisau
-    - 3.606.775
-    - 5.484.087
-    - •
-    - 1.284.799
-  - - '287'
-    - Kab. Murung Raya
-    - 3.606.775
-    - '105.850'
-    - 4.273.399
-    - 2.415.937
-  - - '288'
-    - Kab. Barito Timur
-    - 3.606.775
-    - 4.319.362
-    - '81.376'
-    - 1.767.499
-  spans:
-  - row: 0
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 1
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 2
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 2
-    col: 4
     rows: 2
     cols: 1
 - page: 201
@@ -19000,7 +18963,7 @@ tables:
     - '-'
     - 1.840.284
   - - '22'
-    - '| Kab. Bener Meriah'
+    - Kab. Bener Meriah
     - '230.623'
     - '-'
     - '-'
@@ -19962,6 +19925,108 @@ tables:
     col: 1
     rows: 2
     cols: 1
+- page: 345
+  first: 7
+  last: 22
+  header: 2
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - MINYAK BUMI
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - 15%
+    - 0,50%
+    - Tambahan dalam rangka Otsus
+    - Sub Jumlah
+  - - '1'
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - 6=3+4+5
+  - - '100'
+    - Kab. Penukal Abab Lematang Ilir
+    - 11.784.374
+    - '392.812'
+    - '-'
+    - 12.177.186
+  - - '101'
+    - Kab. Musi Rawas Utara
+    - 13.560.140
+    - '452.005'
+    - '-'
+    - 14.012.145
+  - - '102'
+    - Provinsi Lampung
+    - 41.599.050
+    - 1.408.029
+    - '-'
+    - 43.007.079
+  - - '103'
+    - Kab. Lampung Barat
+    - 5.637.098
+    - '186.477'
+    - '-'
+    - 5.823.575
+  - - '104'
+    - Kab. Lampung Selatan
+    - 5.637.098
+    - '186.477'
+    - '-'
+    - 5.823.575
+  - - '105'
+    - Kab. Lampung Tengah
+    - 5.637.098
+    - '186.477'
+    - '-'
+    - 5.823.575
+  - - '106'
+    - Kab. Lampung Utara
+    - 5.637.098
+    - '186.477'
+    - '-'
+    - 5.823.575
+  - - '107'
+    - Kab. Lampung Timur
+    - 23.295.908
+    - '775.104'
+    - '-'
+    - 24.071.012
+  - - '108'
+    - Kab. Tanggamus
+    - 5.637.098
+    - '186.477'
+    - '-'
+    - 5.823.575
+  - - '109'
+    - Kab. Tulang Bawang
+    - 5.637.098
+    - '186.477'
+    - '-'
+    - 5.823.575
+  - - '110'
+    - Kab. Way Kanan
+    - 5.637.098
+    - '186.477'
+    - '-'
+    - 5.823.575
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
 - page: 347
   first: 7
   last: 22
@@ -20770,7 +20835,7 @@ tables:
   - - ''
     - ''
     - 15%
-    - 1 0,50%
+    - 0,50%
     - Tambahan dalam rangka Otsus
     - Sub Jumlah 6=3+4+5 18.679
   - - '1'
@@ -20990,7 +21055,7 @@ tables:
   - - ''
     - ''
     - 15%
-    - I 0,50%
+    - 0,50%
     - Tambahan dalam rangka Otsus
     - Sub Jumlah
   - - '1'
@@ -21005,7 +21070,7 @@ tables:
     - 1.007.164
     - '-'
     - 31.318.983
-  - - 255 I
+  - - '255'
     - Kab. Kutai Timur
     - 33.187.399
     - 1.103.017
@@ -25575,7 +25640,7 @@ tables:
   - - '1'
     - '2'
     - '3'
-    - I
+    - '4'
     - '5'
     - 6 = 3 + 4 + 5
   - - '166'
