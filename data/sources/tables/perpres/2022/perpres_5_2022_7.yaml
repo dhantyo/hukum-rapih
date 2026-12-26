@@ -63,10 +63,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -82,6 +78,10 @@ tables:
     col: 3
     rows: 2
     cols: 2
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
 - page: 3
   first: 3
   last: 20
@@ -514,13 +514,13 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 3
-    rows: 2
-    cols: 2
-  - row: 0
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 2
 - page: 11
   first: 3
   last: 25
