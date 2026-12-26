@@ -10,7 +10,15 @@ from hukum_rapih import history
 from hukum_rapih import relations as relationships
 from hukum_rapih.corpus.collection_export import export_collections
 from hukum_rapih.corpus.laws import Laws
-from hukum_rapih.omnibus import instructions, opens, relations, targets
+from hukum_rapih.omnibus import (
+    instructions,
+    instructions_for,
+    opens,
+    relations,
+    relations_through,
+    targets,
+    through,
+)
 
 LN = "(Lembaran Negara Republik Indonesia Tahun 2007 Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 4725)"
 TEXT = f"""BODY
@@ -196,3 +204,37 @@ def test_the_changes_of_a_repealed_omnibus_law_end_where_the_next_one_changes_th
 
 def _listed(laws: Laws) -> list[int]:
     return [len(laws.regulations.listed_amends(laws.regulations.get(i))) for i in ("perppu_2_2022", "uu_6_2023")]
+
+
+# UU 4/2026 on UU 4/2023: changes to the omnibus law's own pasal, and inside its blocks
+SECOND = """BODY
+  ART I -
+    Beberapa ketentuan dalam Undang-Undang Nomor 6 Tahun 2023 tentang Cipta Kerja diubah sebagai berikut:
+
+    POINT 1.
+      Ketentuan Pasal 2 pada angka 1 dalam Pasal 39 diubah sehingga berbunyi sebagai berikut: Pasal 2 Izin diberikan menteri. 2. Di antara angka 1 dan angka 2 dalam Pasal 39 disisipkan 2 (dua) angka, yakni angka 1a dan angka 1b sehingga berbunyi sebagai berikut: 1a. Di antara Pasal 2 dan Pasal 3 disisipkan 1 (satu) pasal, yakni Pasal 2A sehingga berbunyi sebagai berikut: Pasal 2A Pengawasan. 1b. Pasal 5 dihapus. 3. Pasal 41 pada angka 2 dalam Pasal 40 dihapus. 4. Ketentuan Pasal 41 diubah sehingga berbunyi sebagai berikut: Pasal 41 Staatsblad dicabut. 5. Di antara Pasal 41 dan Pasal 42 disisipkan 1 (satu) pasal, yakni Pasal 41A sehingga berbunyi sebagai berikut: Pasal 41A Ketentuan lain diubah sebagai berikut: 1. Ketentuan Pasal 4 diubah sehingga berbunyi sebagai berikut: Pasal 4 Santunan.
+
+  ART II -
+    Undang-Undang ini mulai berlaku pada tanggal diundangkan.
+"""
+
+
+def test_a_change_inside_a_block_is_one_of_the_law_the_block_changes():
+    changed = {law: [(p.num, p.kind, p.text) for i in found for p in i.pasal]
+               for law, found in through(SECOND, CIPTA_KERJA).items()}
+    assert changed["uu_4_2009"] == [("2", "diubah", "Izin diberikan menteri."), ("2A", "disisipkan", "Pengawasan."),
+                                    ("5", "dihapus", "")]
+    assert changed["uu_40_2007"] == [("41", "dihapus", "")]
+    # the omnibus law's own pasal, not Pasal 2 and Pasal 4 of the laws quoted in it
+    own = instructions_for(SECOND, None, CIPTA_KERJA)
+    assert [p.num for i in own for p in i.pasal] == ["41", "41A"]
+    # its blocks are shown as printed, so its text is not complete
+    assert [i.affects_wording for i in own if not i.pasal] == [True, True]
+
+
+def test_the_laws_changed_inside_a_block_are_recorded():
+    records = {"uu_4_2009": {"year": 2009}, "uu_40_2007": {"year": 2007}}
+    found = relations_through({"id": "uu_4_2026", "year": 2026}, SECOND, CIPTA_KERJA, records)
+    assert [(r["target"], r["at"], r["confidence"]) for r in found] == [
+        ("uu_4_2009", "Pasal I", "clean"), ("uu_40_2007", "Pasal I", "clean")]
+    assert relations_through({"id": "uu_4_2026", "year": 2026}, SECOND, _base("Biasa"), records) == []

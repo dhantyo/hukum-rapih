@@ -75,7 +75,7 @@ class Laws:
         self._amending: dict[tuple[str, str], dict | None] = {}
         self._rows: dict[str, list] = {}
         self._omnibus = [law for law in self.regulations.all if law.unread_changes]
-        self._omnibus_text: dict[str, str] = {}
+        self._texts: dict[str, str] = {}
 
     def pictures(self, law: Regulation) -> dict[str, list[dict]]:
         """The kept pictures of a law's Lampiran (decision 0024), by the Lampiran's name."""
@@ -104,7 +104,7 @@ class Laws:
             law = self.regulations.get(law_id)
             self._amending[law_id, target] = law and omnibus.split_for(
                 {"id": law.id, "relationships": law.relationships, "versions": law.versions},
-                law.folder, target)
+                law.folder, target, self._text_of(target))
         return self._amending[law_id, target]
 
     def change_href(self, by: str, target: str) -> str | None:
@@ -113,14 +113,19 @@ class Laws:
         at = (amends_entry(law, target) or {}).get("at")
         return href if at is None else self._pasal_href(law, at.removeprefix("Pasal "), target)
 
+    def _text_of(self, law_id: str) -> str:
+        """The stored Bluebell text of a law, "" when we have none."""
+        if law_id not in self._texts:
+            law = self.regulations.get(law_id)
+            self._texts[law_id] = (law.folder / law.text_version["text"]).read_text() \
+                if law and law.has_text else ""
+        return self._texts[law_id]
+
     def _pasal_href(self, source: Regulation, pasal: str, target: str) -> str | None:
         """The pasal of an omnibus law that changes ``target``, or the law where the heading of that
         pasal is not one we can link."""
         href, law = self.href(source.id), self.regulations.get(target)
-        if source.id not in self._omnibus_text:
-            self._omnibus_text[source.id] = (source.folder / source.text_version["text"]).read_text() \
-                if source.has_text else ""
-        opens = omnibus.opens(self._omnibus_text[source.id], pasal, f"{law.number} Tahun {law.year}")
+        opens = omnibus.opens(self._text_of(source.id), pasal, f"{law.number} Tahun {law.year}")
         return f"{href}#pasal-{pasal_key(pasal)}" if href and opens else href
 
     def has_amendment_steps(self, law: Regulation) -> bool:

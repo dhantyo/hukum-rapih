@@ -255,7 +255,7 @@ class GabunganPoint(_Model):
     after: list[str]
     order: int                 # "Perubahan Pertama" -> 1
     counts: Counts
-    # the omnibus laws a new one replaced, whose changes end here (decision 0085)
+    # the omnibus laws a new one replaced, whose changes end here (decision 0086)
     undoes: list[str] | None = None
     missing_before: int        # earlier amendments we do not have
     unreadable: list[str]      # pasal whose new wording could not be read, so far
