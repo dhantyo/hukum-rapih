@@ -1303,69 +1303,55 @@ ATTACHMENT Lampiran
 
     Indonesia
 
-    No Kode HS Uraian Barang MFN IM-PTA
+    TABLE
+      TR
+        TH
+          No
 
-    (1) (2) (3) (4) (5)
+        TH
+          Kode HS
 
-    229 5205.21.00 | - - Ukuran 714,29 desiteks atau lebih (tidak melebihi nomor 8% 0%
+        TH
+          Uraian Barang
 
-    |metrik 14)
+        TH
+          MFN
 
-    230 5205.27.00 - - Ukuran kurang dari 106,38 desiteks tetapi tidak kurang 8% 0%
+        TH
+          IM-PTA
 
-    • dari 83,33 desiteks (melebihi nomor metrik 94 tetapi tidak
+      TR
+        TH
+          (1)
 
-    melebihi nomor metrik 120)
+        TH
+          (2)
 
-    231 5205.28.00 | - - Ukuran kurang dari 83,33 desiteks (melebihi nomor 8% 0%
+        TH
+          (3)
 
-    metrik 120)
+        TH
+          (4)
 
-    232 5205.31.00 - - Ukuran tiap benang tunggal 714,29 desiteks atau lebih 8% 0%
+        TH
+          (5)
 
-    (tidak melebihi nomor metrik 14 tiap benang tunggal)
+      TR
+        TC
+          229 230 231 232 233 234 235 236 237 238 239 240 241 242
 
-    233 5205.33.00 | - - Ukuran tiap benang tunggal kurang dari 232,56 desiteks 8% 0%
+        TC
+          5205.21.00 5205.27.00 5205.28.00 5205.31.00 5205.33.00 5205.41.00 5205.43.00 5205.46.00 5207.10.00 5207.90.00 7601.10.00 7604.10.10 7604.21.20 7605.29.90
 
-    tetapi tidak kurang dari 192,31 desiteks (melebihi nomor
+        TC
+          - - Ukuran 714,29 desiteks atau lebih (tidak melebihi nomor | metrik 14) - - Ukuran kurang dari 106,38 desiteks tetapi tidak kurang dari 83,33 desiteks (melebihi nomor metrik 94 tetapi tidak melebihi nomor metrik 120) - - Ukuran kurang dari 83,33 desiteks (melebihi nomor metrik 120) - - Ukuran tiap benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14 tiap benang tunggal) - - Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal) - - Ukuran tiap benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14 tiap benang tunggal) - - Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tdak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal) - - Ukuran tiap benang tunggal kurang dari 125 Desiteks tetapi tidak kurang dari 106,38 desiteks (melebihi nomor metrik 80 tetapi tidak melebihi nomor metrik 94 tiap benang tunggal) - Mengandung kapas 85 % atau lebih menurut beratnya - Lain-lain - Aluminium, bukan paduan - - Batang dan batang kecil - - - Aluminium spacers (profil berongga yang satu sisinya memiliki perforasi cahaya pada keseluruhan panjangnya) - - - Lain-lain
 
-    metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang
+        TC
+          8% 8% 8% 8% 8% 8% 8% 8% 8% 8% 0% 5% 5% 10%
 
-    tunggal)
+        TC
+          0% 0% 0% 0% 0% 0% 0% 0% 6% 6% 0% 3% 0% 7%
 
-    234 5205.41.00 - - Ukuran tiap benang tunggal 714,29 desiteks atau lebih 8% 0%
-
-    (tidak melebihi nomor metrik 14 tiap benang tunggal)
-
-    235 5205.43.00 - - Ukuran tiap benang tunggal kurang dari 232,56 desiteks 8% 0%
-
-    tetapi ndak kurang dari 192,31 desiteks (melebihi nomor
-
-    metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang
-
-    tunggal)
-
-    236 5205.46.00 | - - Ukuran tiap benang tunggal kurang dari 125 Desiteks 8% 0%
-
-    tetapi tidak kurang dari 106,38 desiteks (melebihi nomor
-
-    metrik 80 tetapi tidak melebihi nomor metrik 94 tiap benang
-
-    tunggal)
-
-    237 5207.10.00: - Mengandung kapas 85 % atau lebih menurut beratnya 8% 6%
-
-    238 5207.90.00: - Lain-lain 8% 6%
-
-    239 7601.10.00 - Aluminium, bukan paduan 0% 0%
-
-    240 7604.10.10 - - Batang dan batang kecil 5% 3%
-
-    241 7604.21.20 { - - - Aluminium spacers (profil berongga yang satu sisinya 5% 0%
-
-    1 memiliki perforasi cahaya pada keseluruhan panjangnya)
-
-    242 |7605.29.90 | - - - Lain-lain 10% 7%
 
     Lampiran II
 
@@ -5705,7 +5691,7 @@ ATTACHMENT Lampiran III
           -
 
         TC
-          • i
+          •
 
         TC{rowspan 2}
           preparações alimentícias à base de tais produtos Sardinhas e sardinelas (Sardinhas*) e espadilha (anchoveta")
@@ -6961,7 +6947,7 @@ ATTACHMENT Lampiran III
           8527.29.00 8528.71.00
 
         TC
-          Outros Não concebidos para incorporar um dispositivo de visualização ou um ecră (tela*), de video
+          Outros -Não concebidos para incorporar um dispositivo de visualização ou um ecră (tela*), de video
 
         TC
           20 20
@@ -8619,7 +8605,7 @@ ATTACHMENT Lampiran III
     TABLE
       TR
         TH
-          1. Nome e Ender E En d
+          1. Nome e Ende E nd
 
         TH
           eço do Exportador
@@ -8632,14 +8618,14 @@ ATTACHMENT Lampiran III
           2. Nome e Endei o n ne E
 
         TH
-          reço do Consignatário
+          e reço do Consignatário
 
       TR
         TH
-          3.. Nome e Ender n m n 1 e n el
+          3 3 3. Nome e Ende 3 3 3 e n n e
 
         TH
-          reço do Produtor
+          e eço do Produtor
 
       TR
         TC{colspan 2}
@@ -12013,7 +11999,7 @@ ATTACHMENT Lampiran III
           (b) Goods worked upon but not wholly obtained or produced in the exporting Party satisfying paragraph 1 of Rule 4
 
         TC
-          I The actual Percentage of QVC, example "45%”
+          The actual Percentage of QVC, example "45%”
 
       TR
         TC

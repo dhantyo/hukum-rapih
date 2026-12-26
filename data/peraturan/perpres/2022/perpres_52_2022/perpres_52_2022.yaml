@@ -44,7 +44,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0131
+    ocr_unknown_rate: 0.0132
 tanggal_pengundangan: '2022-04-06'
 tanggal_berlaku: '2022-04-06'
 lembaran_negara: 'LN.2022/No. 87, jdih.setneg.go.id: 21 hlm.'
@@ -85,4 +85,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables read again (rule S44)

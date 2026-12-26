@@ -6253,65 +6253,219 @@ ATTACHMENT Lampiran I
 
     Tabel 1-12 Ukuran Perabot Ruang Kelas
 
-    Jenis Jumlah P T
+    TABLE
+      TR
+        TC
+          No.
 
-    No. Ket.*)
+        TC
+          Jenis Perabot
 
-    Perabot (buah) (cm) (cm) (cm)
+        TC
+          Jumlah (buah)
 
-    Lemari tertutup
+        TC
+          \P (cm)
 
-    Lemari/rak
+        TC
+          L (cm)
 
-    1 1 120 60 180 dan dapat
+        TC
+          T (cm)
 
-    buku
+        TC
+          Ket.*)
 
-    dikunci
+      TR
+        TC
+          1
 
-    Meja siswa Sudut tidak
+        TC
+          Lemari/rak buku
 
-    2 28 60 55 65-71
+        TC
+          1
 
-    tunggal lancip
+        TC
+          120
 
-    Meja siswa Sudut tidak
+        TC
+          60
 
-    3 14 120 55 65-71
+        TC
+          180
 
-    ganda lancip
+        TC
+          Lemari tertutup dan dapat dikunci
 
-    Sudut tidak
+      TR
+        TC
+          2
 
-    4 Meja guru 1 75 60 71-74
+        TC
+          Meja siswa tunggal
 
-    lancip
+        TC
+          28
 
-    36-39 Kelas I - III
+        TC
+          60
 
-    5 Kursi siswa 28 40-44 38-40
+        TC
+          55
 
-    40-43 Kelas IV – VI
+        TC
+          65-71
 
-    6 Kursi guru 1 45 40 45
+        TC
+          Sudut tidak lancip
 
-    7 Papan tulis 1 240 120
+      TR
+        TC
+          3
 
-    Rak hasil Dapat berupa
+        TC
+          Meja siswa ganda
 
-    karya rak terbuka
+        TC
+          14
 
-    8 1 120 60 180
+        TC
+          120
 
-    Peserta atau lemari
+        TC
+          55
 
-    Didik
+        TC
+          65-71
 
-    Papan 0,3-
+        TC
+          Sudut tidak lancip
 
-    9 1 120 60
+      TR
+        TC
+          4
 
-    pajang 0.9
+        TC
+          Meja guru
+
+        TC
+          1
+
+        TC
+          75
+
+        TC
+          60
+
+        TC
+          71-74
+
+        TC
+          Sudut tidak lancip
+
+      TR
+        TC
+          5
+
+        TC
+          Kursi siswa
+
+        TC
+          28
+
+        TC
+          40-44
+
+        TC
+          38-40
+
+        TC
+          36-39 40-43
+
+        TC
+          Kelas I – III Kelas IV – VI
+
+      TR
+        TC
+          6
+
+        TC
+          Kursi guru
+
+        TC
+          1
+
+        TC
+          45
+
+        TC
+          40
+
+        TC
+          45
+
+        TC
+      TR
+        TC
+          7
+
+        TC
+          Papan tulis
+
+        TC
+          1
+
+        TC
+          240
+
+        TC
+          120
+
+        TC
+        TC
+      TR
+        TC
+          8
+
+        TC
+          Rak hasil karya Peserta Didik
+
+        TC
+          1
+
+        TC
+          120
+
+        TC
+          60
+
+        TC
+          180
+
+        TC
+          Dapat berupa rak terbuka atau lemari
+
+      TR
+        TC
+          9
+
+        TC
+          Papan pajang
+
+        TC
+          1
+
+        TC
+          120
+
+        TC
+          0,3-0,9
+
+        TC
+          60
+
+        TC
 
     Keterangan:
 
@@ -10602,15 +10756,15 @@ ATTACHMENT Lampiran I
 
           d. Tabung Reaksi
 
-          e. Penjepit Tabung Reaksi 1
+          e. Penjepit Tabung Reaksi
 
           f. Pipet Tetes
 
-          g. Lumpang Alu 1
+          g. Lumpang Alu
 
           h. Plat Tetes
 
-          i. Sikat Pembersih Tabung Reaksi 1
+          i. Sikat Pembersih Tabung Reaksi
 
           j. Benedict, 500 mL
 
@@ -17726,142 +17880,35 @@ ATTACHMENT Lampiran I
 
     Tabel 1-53 Kelengkapan dan Luas Ruang UKS
 
-    TABLE
-      TR
-        TH{rowspan 2|colspan 2}
-          Kelengkapan dan luas ruang
+    Dimensi
 
-        TH{colspan 4}
-          Dimensi
+    Kelengkapan dan luas ruang P (m) L (m) Vol. Luas
 
-      TR
-        TH
-          \P (m)
+    (m2)
 
-        TH
-          L (m)
+    1 ruang rawat 4,4 2,5 1 11
 
-        TH
-          Vol.
+    (dibagi 2 untuk putra dan
 
-        TH
-          Luas (m2)
+    putri)
 
-      TR
-        TC
-          1
+    2 ruang tunggu 3 2,5 1 7,5
 
-        TC
-          ruang rawat (dibagi 2 untuk putra dan putri)
+    3 ruang dokter jaga & 3 2,5 1 7,5
 
-        TC
-          4,4
+    perawat
 
-        TC
-          2,5
+    4 toilet dan area tempat cuci 1,6 2,5 1 4
 
-        TC
-          1
+    tangan
 
-        TC
-          11
+    5 selasar 6 2 1 12
 
-      TR
-        TC
-          2
+    luas bangunan 42
 
-        TC
-          ruang tunggu
+    luas yang diperhitungkan:
 
-        TC
-          3
-
-        TC
-          2,5
-
-        TC
-          1
-
-        TC
-          7,5
-
-      TR
-        TC
-          3
-
-        TC
-          ruang dokter jaga & perawat
-
-        TC
-          3
-
-        TC
-          2,5
-
-        TC
-          1
-
-        TC
-          7,5
-
-      TR
-        TC
-          4
-
-        TC
-          toilet dan area tempat cuci tangan
-
-        TC
-          1,6
-
-        TC
-          2,5
-
-        TC
-          1
-
-        TC
-          4
-
-      TR
-        TC
-          5
-
-        TC
-          selasar
-
-        TC
-          6
-
-        TC
-          2
-
-        TC
-          1
-
-        TC
-          12
-
-      TR
-        TC{colspan 5}
-          luas bangunan
-
-        TC
-          42
-
-      TR
-        TC
-          u
-
-        TC
-          as yang diperhitungkan: x 5) + (0,5 x 6 x 2) =
-
-        TC
-        TC
-        TC
-        TC
-          36
-
+    (6 x 5) + (0,5 x 6 x 2) = 36
 
     Gambar 1-159 Contoh Denah dan Penempatan Mebeler pada Ruang UKS
 
@@ -29137,7 +29184,7 @@ ATTACHMENT Lampiran I
           6 buah/sekolah
 
         TC
-          Khusus untuk tunanetra. - Berfungsi sebagai alat bantu berhitung. - Ukuran bervariasi. - Bahan kayu/plastik, manik-manik.
+          - Khusus untuk tunanetra. - Berfungsi sebagai alat bantu berhitung. - Ukuran bervariasi. - Bahan kayu/plastik, manik-manik.
 
       TR
         TC
@@ -42497,7 +42544,7 @@ ATTACHMENT Lampiran I
           Area kerja Finishing Desain Interior
 
         TC
-          4 m² per peserta didik |
+          4 m² per peserta didik
 
         TC
           Kapasitas untuk 12 peserta didik.
@@ -42513,7 +42560,7 @@ ATTACHMENT Lampiran I
           Area Praktik Mata Pelajaran Pilihan
 
         TC
-          4 m² per peserta didik |
+          4 m² per peserta didik
 
         TC
           Kapasitas untuk 12 peserta didik.
@@ -42529,7 +42576,7 @@ ATTACHMENT Lampiran I
           Area kerja Pembuatan Komponen Interior dan Perakitan
 
         TC
-          4 m² per peserta didik |
+          4 m² per peserta didik
 
         TC
           Kapasitas untuk 12 peserta didik.
@@ -42539,13 +42586,13 @@ ATTACHMENT Lampiran I
 
       TR
         TC
-          4!
+          4
 
         TC
           Sub ruang Praktik Pembuatan Furniture
 
         TC
-          4 m² per peserta didik |
+          4 m² per peserta didik
 
         TC
           Kapasitas untuk 12 peserta didik.
@@ -42555,13 +42602,13 @@ ATTACHMENT Lampiran I
 
       TR
         TC
-          5 !
+          5
 
         TC
           Sub ruang Gambar dan Desain Nirmana Datar dan Ruang
 
         TC
-          4 m² per peserta didik |
+          4 m² per peserta didik
 
         TC
           Kapasitas untuk 12 peserta didik.
@@ -42571,7 +42618,7 @@ ATTACHMENT Lampiran I
 
       TR
         TC
-          6 1
+          6
 
         TC
           Sub ruang Instruktur dan Penyimpanan
@@ -43320,19 +43367,19 @@ ATTACHMENT Lampiran I
 
     TABLE
       TR
-        TH
+        TC
           No
 
-        TH
+        TC
           Nama Alat
 
-        TH
+        TC
           Fungsi
 
-        TH
+        TC
           Rasio
 
-        TH
+        TC
           Spesifikasi
 
       TR
@@ -43407,117 +43454,127 @@ ATTACHMENT Lampiran I
         TC
           ange intensitas cahaya antara 1 – 100.000 Lux
 
+
+    No Nama Alat Fungsi Rasio Spesifikasi
+
+    7 Digital Untuk 2 Unit / Measurement Caliber
+
+    Colorimeter mengukur Ruang q4mm/98mm/916mm
+
+    warna Praktik Alternative Measurement
+
+    Condition Observer:CIE 10°
+
+    Standard observer Light source:
+
+    D50 D65 F11(TL84) Contain
+
+    light way:SCI SCE Measurement
+
+    Range L: 0 to 100 Repeated
+
+    Accuracy E<0.05 (take the
+
+    deviation average after 30 times
+
+    measuring the whiteboard)
+
+    Table Difference E<0.2
+
+    Measurement Interval 0.5 Sec.
+
+    Storage Capacity Type sample
+
+    data: 100 with testing sample
+
+    data: 200 Language
+
+    8 Electrical Untuk 2 Unit / Voltage: 220 V/240 V – 50
+
+    Hand Drill melubangi Ruang HZ/60 HZ
+
+    benda kerja Praktik Power: ± 550W
+
+    Keyless chuck
+
+    No load speed: up to 2000rpm
+
+    Drilling capacity:
+
+    - steel: ± 12 mm
+
+    - wood: ± 22 mm
+
+    9 Electrical Menghaluskan 2 Unit / Daya Listrik: 500 Watt sd 750
+
+    Hand permukaan Ruang Watt, 220 V/240V – 50 Hz/60
+
+    Planner Kayu Praktik Hz
+
+    Kedalaman serut 1 mm sd 1,5
+
+    mm
+
+    10 Manual Mengebor 3 Set / O/ A Length= 255 mm, O/ A
+
+    Hand Drill manual Ruang Length= 10 inch, Chuck Size=
+
+    Praktik 16 mm, Chuck Size= 5/8 inch,
+
+    Box/ Ctn= 6/24
+
+    11 Manual Mengetam 4 Set / Ketam manual:
+
+    Hand permukaan Ruang Handle metal
+
+    Planner kayu Praktik Blade 5cm
+
+    adjustable blade
+
+    12 Pahat Ukir Untuk 6 Set / 17 penguku bentuk kuku
+
+    Kayu memahat Ruang 10 penyilat bentuk datar garis
+
+    Set(carving Praktik 5 kol bentuk cekung huruf U
+
+    chisel set 3 coret bentuk siku huruf V
+
+    wood) 1 ganden
+
+    1 kotak
+
+    1 batu asah
+
+    13 Portable Untuk 2 Unit / Voltage/Frequency: 220 V – 50
+
+    Belt Sander memotong dan Ruang HZ
+
+    membelah Praktik Input power: ± 1300 W
+
+    balok dan No Load speed: ± 4700 rpm
+
+    papan kayu Bevel cut: 0 - 45°
+
+    Cutting capacity: 90° @ 65 mm,
+
+    45° @ 45 mm
+
+    TABLE
       TR
         TC
-          7
+          No
 
         TC
-          Digital Colorimeter
+          Nama Alat
 
         TC
-          Untuk mengukur warna
+          Fungsi
 
         TC
-          2 Unit / Ruang Praktik
+          Rasio
 
         TC
-          Measurement Caliber 4mm/98mm/q16mm Alternative Measurement Condition Observer:CIE 10° Standard observer Light source: D50 D65 F11(TL84) Contain light way:SCI SCE Measurement Range L: 0 to 100 Repeated Accuracy E<0.05 (take the deviation average after 30 times measuring the whiteboard) Table Difference E<0.2 Measurement Interval 0.5 Sec. Storage Capacity Type sample data: 100 with testing sample data: 200 Language
-
-      TR
-        TC
-          8
-
-        TC
-          Electrical Hand Drill
-
-        TC
-          Untuk melubangi benda kerja
-
-        TC
-          2 Unit / Ruang Praktik
-
-        TC
-          Voltage: 220 V/240 V – 50 HZ/60 HZ Power: ± 550W Keyless chuck No load speed: up to 2000rpm Drilling capacity: - steel: ± 12 mm - wood: ± 22 mm
-
-      TR
-        TC
-          9
-
-        TC
-          Electrical Hand Planner
-
-        TC
-          Menghaluskan permukaan Kayu
-
-        TC
-          2 Unit / Ruang Praktik
-
-        TC
-          Daya Listrik: 500 Watt sd 750 Watt, 220 V/240V – 50 Hz/60 Hz Kedalaman serut 1 mm sd 1,5 mm
-
-      TR
-        TC
-          10
-
-        TC
-          Manual Hand Drill
-
-        TC
-          Mengebor manual
-
-        TC
-          3 Set / Ruang Praktik
-
-        TC
-          O/ A Length= 255 mm, O/ A Length= 10 inch, Chuck Size= 16 mm, Chuck Size= 5/8 inch, Box/ Ctn= 6/24
-
-      TR
-        TC
-          11
-
-        TC
-          Manual Hand Planner
-
-        TC
-          Mengetam permukaan kayu
-
-        TC
-          4 Set / Ruang Praktik
-
-        TC
-          Ketam manual: Handle metal Blade 5cm adjustable blade
-
-      TR
-        TC
-          12
-
-        TC
-          Pahat Ukir Kayu Set(carving chisel set wood)
-
-        TC
-          Untuk memahat
-
-        TC
-          6 Set / Ruang Praktik
-
-        TC
-          17 penguku bentuk kuku 10 penyilat bentuk datar garis 5 kol bentuk cekung huruf U 3 coret bentuk siku huruf V 1 ganden 1 kotak 1 batu asah
-
-      TR
-        TC
-          13
-
-        TC
-          Portable Belt Sander
-
-        TC
-          Untuk memotong dan membelah balok dan papan kayu
-
-        TC
-          2 Unit / Ruang Praktik
-
-        TC
-          Voltage/Frequency: 220 V – 50 HZ Input power: ± 1300 W No Load speed: ± 4700 rpm Bevel cut: 0 - 45° Cutting capacity: 90° @ 65 mm, 45° @ 45 mm
+          Spesifikasi
 
       TR
         TC
@@ -44972,6 +45029,100 @@ ATTACHMENT Lampiran I
 
     Pemesinan
 
+    No Nama Alat Fungsi Rasio Spesifikasi
+
+    1 Bench Lathe Untuk membubut 12 Distance between centers mm
+
+    Machine 1 benda kerja dari Unit/ 1000,
+
+    Meter logam sesuai Ruang Spindle diameter mm approx.
+
+    dengan yang Praktik ф38,
+
+    diinginkan dengan Taper of spindle M.T.5,
+
+    panjang maksimal Standard accessories:
+
+    1 meter. Three jaw chuck,
+
+    Four jaw chuck,
+
+    Steady rest,
+
+    Follow rest,
+
+    Working light,
+
+    Coolant system,
+
+    Foot brake,
+
+    Tools and tool box,
+
+    Cutting Tools.
+
+    2. CNC Untuk membentuk 3 Unit/ Distance between center: up to
+
+    Cylindrical benda kerja Ruang 250 mm,
+
+    Grinder menggunakan Praktik Grinding dia: up to 150 mm,
+
+    mesin gerinda Wheel dia: approx. 400 mm,
+
+    yang dikontrol Workpiece length: up to 250 mm,
+
+    memakai program Workhead Speed: up to 1000 rpm
+
+    berbasis komputer. Memiliki Port USB
+
+    3 CNC Lathe Untuk membubut 3 Unit/ CNC-controlled Flat Bed Lathe
+
+    Machine benda kerja Ruang Machine.
+
+    memakai program Praktik Distance Between
+
+    komputer Centers: approx. 1000 mm
+
+    (Computer Standard Accessory: 3-Jaw
+
+    Numerically Chuck,
+
+    Control) Coolant System,
+
+    Tools and Tool-box.
+
+    Cutting Tools.
+
+    Memiliki Port USB
+
+    4 CNC Lathe Pelatihan 3 Unit/ Distance Between Centers:
+
+    Trainer penggunaan mesin Ruang approx. 320 mm,
+
+    bubut CNC sama Praktik Axis Motor and Drive Servo Motor
+
+    seperti aslinya, with Servo Drives
+
+    dan hasilnya dapat
+
+    diaplikasikan
+
+    secara langsung.
+
+    5 CNC Milling 5 Untuk memfrais 1 Unit/ Ukuran Meja: 500 x 400 mm,
+
+    Axis benda kerja logam Ruang Jarak Pergerakan Sumbu: X
+
+    dengan 5 axis, Praktik 400mm, Y 330mm, Z 400 mm, A
+
+    memakai program 110° ~ 110°, C 0° ~ 360°;
+
+    Numeric Spindle Capacity: 5.5 HP;
+
+    Control/CNC Kecepatan Maksimal: 10000
+
+    RPM
+
     TABLE
       TR
         TH
@@ -44991,83 +45142,11 @@ ATTACHMENT Lampiran I
 
       TR
         TC
-          1
-
         TC
-          Bench Lathe Machine 1 Meter
-
         TC
-          Untuk membubut benda kerja dari logam sesuai dengan yang diinginkan dengan panjang maksimal 1 meter.
-
         TC
-          12 Unit/ Ruang Praktik
-
         TC
-          Distance between centers mm 1000, Spindle diameter mm approx. 438, Taper of spindle M.T.5, Standard accessories: Three jaw chuck, Four jaw chuck, Steady rest, Follow rest, Working light, Coolant system, Foot brake, Tools and tool box, Cutting Tools.
-
-      TR
-        TC
-          2
-
-        TC
-          CNC Cylindrical Grinder
-
-        TC
-          Untuk membentuk benda kerja menggunakan mesin gerinda yang dikontrol memakai program berbasis komputer.
-
-        TC
-          3 Unit/ Ruang Praktik
-
-        TC
-          Distance between center: up to 250 mm, Grinding dia: up to 150 mm, Wheel dia: approx. 400 mm, Workpiece length: up to 250 mm, Workhead Speed: up to 1000 rpm Memiliki Port USB
-
-      TR
-        TC
-          3
-
-        TC
-          CNC Lathe Machine
-
-        TC
-          Untuk membubut benda kerja memakai program komputer (Computer Numerically Control)
-
-        TC
-          3 Unit/ Ruang Praktik
-
-        TC
-          CNC-controlled Flat Bed Lathe Machine. Distance Between Centers: approx. 1000 mm Standard Accessory: 3-Jaw Chuck, Coolant System, Tools and Tool-box. Cutting Tools. Memiliki Port USB
-
-      TR
-        TC
-          4
-
-        TC
-          CNC Lathe Trainer
-
-        TC
-          Pelatihan penggunaan mesin bubut CNC sama seperti aslinya, dan hasilnya dapat diaplikasikan secara langsung.
-
-        TC
-          3 Unit/ Ruang Praktik
-
-        TC
-          Distance Between Centers: approx. 320 mm, Axis Motor and Drive Servo Motor with Servo Drives
-
-      TR
-        TC
-          5
-
-        TC
-          CNC Milling 5 Axis
-
-        TC
-          Untuk memfrais benda kerja logam dengan 5 axis, memakai program Numeric Control/CNC
-
-        TC
-          1 Unit/ Ruang Praktik
-
-        TC
-          Ukuran Meja: 500 x 400 mm, Jarak Pergerakan Sumbu: X 400mm, Y 330mm, Z 400 mm, A 110° ~ 110°, C 0° ~ 360°; Spindle Capacity: 5.5 HP; Kecepatan Maksimal: 10000 RPM Memiliki Port USB
+          Memiliki Port USB
 
       TR
         TC
@@ -49236,7 +49315,7 @@ ATTACHMENT Lampiran I
           Digunakan untuk pembelajaran mengenai suatu sistem hidrolik, lengkap beserta komponenkomponen hidrolik, serta pengaplikasiannya dalam sistem otomasi industri
 
         TC
-          2 Set/ I Ruang Praktik
+          2 Set/ Ruang Praktik
 
         TC
           Hydraulic power unit:
@@ -57518,7 +57597,7 @@ ATTACHMENT Lampiran I
           3 Unit/ Ruang Praktik
 
         TC
-          Rentang pengukuran: 0.20 ~ 20Kgf Tingkat akurasi: ± 5%, ± 0,05 Kgf Rentang Pengujian Probe: 20 mm Periode Tes: Manual (per Keterampilan Operator) Waktu Kerja Berkelanjutan:> 24 jam Daya: 110V 60Hz 10W atau sesuai kebutuhan Dimensi: 320 * 180 * 110 mm3 Berat: 5KG (111bs)
+          Rentang pengukuran: 0.20 ~ 20Kgf Tingkat akurasi: ± 5%, ± 0,05 Kgf Rentang Pengujian Probe: 20 mm Periode Tes: Manual (per Keterampilan Operator) Waktu Kerja Berkelanjutan:> 24 jam Daya: 110V 60Hz 10W atau sesuai kebutuhan ke Dimensi: 320 * 180 * 110 mm3 Berat: 5KG (11lbs)
 
       TR
         TC
@@ -77804,7 +77883,7 @@ ATTACHMENT Lampiran I
         TC
         TC
         TC
-          • Inflow Velocity 0.53±0.025 m/s • Down flow Velocity 0.33±0.025 m/s • HEPA Filter Two, 99.999% efficiency at 0.3µm. • Filter life indicator. • Toughened glass. Anti UV. • Noise EN1249 s 58 dB / NSF49 s 61dB UV Lamp 30W*1 UV timer, UV life indicator, emission of 253.7 nanometers for most efficient decontamination • Illumination 21000Lux • Consumption 500W • Display LCD display • Control System • Microprocessor • Airflow System 70%, air recirculation, 30% air exhaust • Work Surface Height 750mm with optional base stand • Power Supply AC 220 V±10%, 50/60Hz; 110V±10%, 60Hz
+          • Inflow Velocity 0.53±0.025 m/s • Down flow Velocity 0.33±0.025 m/s • HEPA Filter Two, 99.999% efficiency at 0.3µm. • Filter life indicator. • Toughened glass. Anti UV. • Noise EN1249 \\leq 58 dB / NSF49 s 61dB UV Lamp 30W*1 UV timer, UV life indicator, emission of 253.7 nanometers for most efficient decontamination • Illumination \\geq1000Lux • Consumption 500W • Display LCD display • Control System • Microprocessor • Airflow System 70%, air recirculation, 30% air exhaust • Work Surface Height 750mm with optional base stand • Power Supply AC 220 V±10%, 50/60Hz; 110V±10%, 60Hz
 
       TR
         TC
@@ -79998,7 +80077,7 @@ ATTACHMENT Lampiran I
           2 Unit/ Ruang Praktik
 
         TC
-          Spesifikasi: Spindle Gauge: 70mm Mengangkat: 205 180 155mm Jumlah Spindle: 600-1008 Diameter cincin: q38, Ф42, Ф45mm Twist: 300–1600 (T/m) Jumlah benang: 97.2-4.9tex (6-12Ne) Kecepatan Spindle: 15000-22000 (rpm) Draft Rasio: 10-50 Hidrolik Motor: 370 W Jarak antara Spindle dari sisi kiri dan kanan: 70mm Motor utama: 380v50Hz Spindle Drive: 4 spindle drive Speed: approx. 18.000 Rpm Spindle gauge mm: approx. 70 Bobbin length mm: approx. 190 Number of spindel: approx 100 sp
+          Spesifikasi: Spindle Gauge: 70mm Mengangkat: 205 180 155mm Jumlah Spindle: 600-1008 Diameter cincin: 938, Ф42, Ф45mm Twist: 300–1600 (T/m) Jumlah benang: 97.2-4.9tex (6–12Ne) Kecepatan Spindle: 15000-22000 (rpm) Draft Rasio: 10-50 Hidrolik Motor: 370 W Jarak antara Spindle dari sisi kiri dan kanan: 70mm Motor utama: 380v50Hz Spindle Drive: 4 spindle drive Speed: approx. 18.000 Rpm Spindle gauge mm: approx. 70 Bobbin length mm: approx. 190 Number of spindel: approx 100 sp
 
       TR
         TC
@@ -82487,7 +82566,7 @@ ATTACHMENT Lampiran I
           1 Unit/ Ruang Praktik
 
         TC
-          statically protected by a cut-out set at85°C Feed pumps: inside the reactor, set point within range ambient to 55°C, the jacket is thermo 200W heating jacket with PID control from a temperature sensor positioned 25mm diameter Bio-balls packing: Temperature for each reactor: control capacity: 5 litres packed volume: 4 litr1 50mm dia x 250mm high Reactor Reactors: Two, indentical -nominal
+          statically protected by a cut-out set at85°C Feed pumps: inside the reactor, set point within range ambient to 55°C, the jacket is thermo 200W heating jacket with PID control from a temperature sensor positioned 25mm diameter Bio-balls packing: Temperature for each reactor: control capacity: 5 litres packed volume: 4 litr150mm dia x 250mm high Reactor Reactors: Two, indentical -nominal
 
       TR
         TC
@@ -84126,7 +84205,7 @@ ATTACHMENT Lampiran I
           Lemari alat
 
         TC
-          2 buah per sub ruang atau' area praktik
+          2 buah per sub ruang atau area praktik
 
         TC
           Ukuran memadai untuk menyimpan peralatan dan perkakas praktik
@@ -99653,7 +99732,7 @@ ATTACHMENT Lampiran I
           1 Unit/ Ruang Praktik
 
         TC
-          ·Motor,: 1.100 watt Tekanan udara,: 0.5-0.75 MPa Dimensi mesin,: ±1900x1000x1950 (LxWxH) Tipe pendorong,: Pneumatik
+          Motor,: 1.100 watt Tekanan udara,: 0.5-0.75 MPa Dimensi mesin,: ±1900x1000x1950 (LxWxH) Tipe pendorong,: Pneumatik
 
       TR
         TC
@@ -114102,6 +114181,138 @@ ATTACHMENT Lampiran I
 
     TABLE
       TR
+        TC
+          No
+
+        TC
+          Nama Alat
+
+        TC
+          Fungsi
+
+        TC
+          Rasio
+
+        TC
+          Spesifikasi
+
+      TR
+        TC
+          1
+
+        TC
+          Air Blast Freezer
+
+        TC
+          Pembekuan ikan hasil panen/ hasil
+
+        TC
+          3 Unit/ Ruang Praktik
+
+        TC
+          Material: Stainless Steel 201 or 304 Packing Size: 1380*860*2050mm
+
+
+    No Nama Alat Fungsi Rasio Spesifikasi
+
+    tangkap/hasil Refrigerant: R404a
+
+    olahan. Temperature: -14°C--18°C
+
+    Capacity: 1000 liter
+
+    Size: 1320*780*2010mm
+
+    Dimensi min. 225 x 80 x 90 cm
+
+    Kapasitas min. 900 kg.
+
+    2 Autoclave Untuk 1 Unit/ Kapasitas: Minimal 15 L
+
+    mensterilisasi Ruang Pengaturan waktu: 1-99 menit
+
+    suatu benda Praktik Pengaturan suhu: Kira-kira. RT
+
+    dengan +5~126°C
+
+    menggunakan Konsumsi daya: Maksimum 2 kW
+
+    uap bersuhu dan
+
+    bertekanan
+
+    tinggi.
+
+    3 Automatic Digunakan untuk 1 Unit/ Material: Stainless steel.
+
+    Pasta Filling pembelajaran Ruang Suit bottleneck diameter: 250mm
+
+    Machine tentang proses Praktik Filling heads: 2/ 4/ 6/8 (can be
+
+    pengemasan selected)
+
+    hasil olahan Production speed: 30–60 pcs/min
+
+    berupa pasta. Air pressure: 0.4 – 0.6 mpa
+
+    Filling range: 50-100
+
+    ml/ 100–300ml/ 3001000ml/ 1000–
+
+    5000ml
+
+    Voltage: AC220V
+
+    Power: 0.8KW
+
+    4 Bowl Digunakan untuk 1 Unit/ Power: approx. 900 W
+
+    Chopper membuat dan Ruang Voltage/ Frequency: 220V/ 50Hz
+
+    mencampur Praktik Productivity: approx. 100 Kg/ h
+
+    adonan daging.
+
+    5 Combi Chiller Untuk tempat 1 Unit/ Material: stainless steel
+
+    Freezer penyimpanan. Ruang Daya listrik: ± 450 watt.
+
+    Cabinet Praktik Kapasitas ± 600 liter
+
+    6 Continous Mesin press 2 Unit/ Kapasitas meja konveyor: maks. 3
+
+    band sealer kemasan plastik. Ruang kg.
+
+    Praktik Lebar penyegelan: ±1,2 cm
+
+    Suhu: 0-300 °C
+
+    Daya: ± 500 watt
+
+    Kecepatan: 0-21 m/menit
+
+    7 Desikator Sebagai tempat 6 Unit/ Volume: 18,5 Liter.
+
+    penyimpanan Ruang ID bibir: 332mm
+
+    bahan yang Praktik OD bibir: 380mm +/- 2
+
+    mudah Diameter: 300mm (30cm)
+
+    terpengaruh oleh Tinggi: 420mm (42cm)
+
+    kelembapan.
+
+    Sebagai tempat
+
+    untuk
+
+    mendinginkan
+
+    atau
+
+    TABLE
+      TR
         TH
           No
 
@@ -114119,116 +114330,12 @@ ATTACHMENT Lampiran I
 
       TR
         TC
-          1
+        TC
+        TC
+          mengeringkan alat / bahan.
 
         TC
-          Air Blast Freezer
-
         TC
-          Pembekuan ikan hasil panen/ hasil tangkap/hasil olahan.
-
-        TC
-          3 Unit/ Ruang Praktik
-
-        TC
-          Material: Stainless Steel 201 or 304 Packing Size: 1380*860*2050mm Refrigerant: R404a Temperature: -14°C--18°C Capacity: 1000 liter Size: 1320*780*2010mm Dimensi min. 225 x 80 x 90 cm Kapasitas min. 900 kg.
-
-      TR
-        TC
-          2
-
-        TC
-          Autoclave
-
-        TC
-          Untuk mensterilisasi suatu benda dengan menggunakan uap bersuhu dan bertekanan tinggi.
-
-        TC
-          1 Unit/ Ruang Praktik
-
-        TC
-          Kapasitas: Minimal 15 L Pengaturan waktu: 1-99 menit Pengaturan suhu: Kira-kira. RT +5~126°C Konsumsi daya: Maksimum 2 kW
-
-      TR
-        TC
-          3
-
-        TC
-          Automatic Pasta Filling Machine
-
-        TC
-          Digunakan untuk pembelajaran tentang proses pengemasan hasil olahan berupa pasta.
-
-        TC
-          1 Unit/ Ruang Praktik
-
-        TC
-          Material: Stainless steel. Suit bottleneck diameter: \\geq50mm Filling heads: 2/ 4/ 6/ 8 (can be selected) Production speed: 30-60 pcs/ min Air pressure: 0.4 - 0.6 mpa Filling range: 50-100 ml/100-300ml/ 3001000ml/ 1000-5000ml Voltage: AC220V Power: 0.8KW
-
-      TR
-        TC
-          4
-
-        TC
-          Bowl Chopper
-
-        TC
-          Digunakan untuk membuat dan mencampur adonan daging.
-
-        TC
-          1 Unit/ Ruang Praktik
-
-        TC
-          Power: approx. 900 W Voltage/ Frequency: 220V/ 50Hz Productivity: approx. 100 Kg/h
-
-      TR
-        TC
-          5
-
-        TC
-          Combi Chiller Freezer Cabinet
-
-        TC
-          Untuk tempat penyimpanan.
-
-        TC
-          1 Unit/ Ruang Praktik
-
-        TC
-          Material: stainless steel Daya listrik: ± 450 watt. Kapasitas ± 600 liter
-
-      TR
-        TC
-          6
-
-        TC
-          Continous band sealer
-
-        TC
-          Mesin press kemasan plastik.
-
-        TC
-          2 Unit/ Ruang Praktik
-
-        TC
-          Kapasitas meja konveyor: maks. 3 kg. Lebar penyegelan: ±1,2 cm Suhu: 0-300 °C Daya: ± 500 watt Kecepatan: 0-21 m/menit
-
-      TR
-        TC
-          7
-
-        TC
-          Desikator
-
-        TC
-          Sebagai tempat penyimpanan bahan yang mudah terpengaruh oleh kelembapan. Sebagai tempat untuk mendinginkan atau mengeringkan alat / bahan.
-
-        TC
-          6 Unit/ Ruang Praktik
-
-        TC
-          Volume: 18,5 Liter. ID bibir: 332mm OD bibir: 380mm +/- 2 Diameter: 300mm (30cm) Tinggi: 420mm (42cm)
-
       TR
         TC
           8
@@ -117155,55 +117262,133 @@ ATTACHMENT Lampiran I
           1 Unit/ Ruang Praktik
 
         TC
-          Body Terbuat dari bahan stainlessteel / bahan yang tahan karat, roller terbuat dari tembaga, karet rollet terbuat dari bahan karet yang tahan air laut, sumber tenaga motor hidrolik, kecepatan putar 0 – 220 Rpm, kecepatan rata-rata 270 meter/menit, kekuatan Tarik minimal 200 K
+          Body Terbuat dari bahan stainlessteel / bahan yang tahan karat, roller terbuat dari tembaga, karet rollet terbuat dari bahan karet yang tahan air laut, sumber tenaga motor hidrolik, kecepatan putar 0 – 220 Rpm, kecepatan rata-rata 270
+
+
+    No Nama Alat Fungsi Rasio Spesifikasi
+
+    meter/menit, kekuatan Tarik
+
+    minimal
+
+    200 K
+
+    25 MCU Digunakan 1 Unit/ Power output: ± 5 V dc voltage
+
+    Training Set sebagai Ruang source ±
+
+    perangkat Praktik 12 V dc voltage source
+
+    untuk Part list:
+
+    pelatihan/perco Workbench, Power Supply, Signal
+
+    baan tentang generator, Digital Circuit
+
+    micro common
+
+    computer dasar. experiment box, Gate circuit
+
+    experiment
+
+    box, Components
+
+    box, Analog circuit experiment
+
+    box, MCU
+
+    module, Convert and extend
+
+    module,
+
+    Sensor adaptor module, Relay
+
+    Module,
+
+    Command module, Indicator
+
+    module
+
+    1, Indicator module 2, Motor
+
+    module,
+
+    Motor experiments, Tower light,
+
+    Traffic
+
+    light Simulator, Cable set,
+
+    Manual book,
+
+    Experiment module
+
+    26 Meja Kerja Ukuran 9 Unit/ Dimensi 900 x 500 x 450 mm,
+
+    atau Desk memadai untuk Ruang material
+
+    Single bekerja di meja Praktik MFC
+
+    Drawer dengan nyaman
+
+    27 Mesin Bubut Untuk 1 Unit/ Swing over bed mm approx.
+
+    Manual pengenalan dan Ruang 4355, Swing
+
+    (Lathe pelatihan Praktik over carriage mm approx.q220,
+
+    Machine) pengerjaan Swing
+
+    benda kerja over gap mm appox. $500, Width
+
+    menggunakan of bedway mm approx. 186,
+
+    mesin bubut Distance between
+
+    manual. centers mm 1000, Taper of
+
+    spindle M.T.5,
+
+    Spindle diameter mm approx.
+
+    938, Range
+
+    of speed rpm 70-2000.
+
+    Standard accessories: Three jaw
+
+    chuck,
+
+    Four jaw chuck, Steady rest,
+
+    Follow rest,
+
+    Working light, Coolant system,
+
+    TABLE
+      TR
+        TH
+          No
+
+        TH
+          Nama Alat
+
+        TH
+          Fungsi
+
+        TH
+          Rasio
+
+        TH
+          Spesifikasi
 
       TR
         TC
-          25
-
         TC
-          MCU Training Set
-
         TC
-          Digunakan sebagai perangkat untuk pelatihan/perco baan tentang micro computer dasar.
-
         TC
-          1 Unit/ Ruang Praktik
-
         TC
-          Power output: ± 5 V dc voltage source ± 12 V dc voltage source Part list: Workbench, Power Supply, Signal generator, Digital Circuit common experiment box, Gate circuit experiment box, Components box, Analog circuit experiment box, MCU module, Convert and extend module, Sensor adaptor module, Relay Module, Command module, Indicator module 1, Indicator module 2, Motor module, Motor experiments, Tower light, Traffic light Simulator, Cable set, Manual book, Experiment module
-
-      TR
-        TC
-          26
-
-        TC
-          Meja Kerja atau Desk Single Drawer
-
-        TC
-          Ukuran memadai untuk bekerja di meja dengan nyaman
-
-        TC
-          9 Unit/ Ruang Praktik
-
-        TC
-          Dimensi 900 x 500 x 450 mm, material MFC
-
-      TR
-        TC
-          27
-
-        TC
-          Mesin Bubut Manual (Lathe Machine)
-
-        TC
-          Untuk pengenalan dan pelatihan pengerjaan benda kerja menggunakan mesin bubut manual.
-
-        TC
-          1 Unit/ Ruang Praktik
-
-        TC
-          Swing over bed mm approx. 4355, Swing over carriage mm approx.q220, Swing over gap mm appox. φ500, Width of bedway mm approx. 186, Distance between centers mm 1000, Taper of spindle M.T.5, Spindle diameter mm approx. q38, Range of speed rpm 70~2000. Standard accessories: Three jaw chuck, Four jaw chuck, Steady rest, Follow rest, Working light, Coolant system, Foot brake, Tools and tool box
+          Foot brake, Tools and tool box
 
       TR
         TC
@@ -119251,7 +119436,7 @@ ATTACHMENT Lampiran I
           1 Unit/ Ruang Praktik
 
         TC
-          Swing over bed mm approx. q355, Swing over carriage mm approx.9220, Swing
+          Swing over bed mm approx. q355, Swing over carriage mm approx.q220, Swing
 
       TR
         TC
@@ -132950,7 +133135,7 @@ ATTACHMENT Lampiran I
         TC
         TC
         TC
-          Jumlah in in
+          Jumlah in in Il a
 
         TC
           Luas Ruang Praktik
@@ -143400,7 +143585,7 @@ ATTACHMENT Lampiran I
           Sub ruang logistik
 
         TC
-          4 m² per peserta didik
+          4 m2 per peserta didik
 
         TC
           Kapasitas untuk 9 peserta didik.
@@ -143432,7 +143617,7 @@ ATTACHMENT Lampiran I
           Sub ruang instruktur dan penyimpanan
 
         TC
-          6 m2 per Instruktur
+          6 m² per Instruktur
 
         TC
           Kapasitas untuk 5 instruktur.
@@ -143530,7 +143715,7 @@ ATTACHMENT Lampiran I
           Meja alat
 
         TC
-          1 buah per sub ruang atau’ area praktik
+          1 buah per sub ruang atau area praktik
 
         TC
           Ukuran memadai untuk menempatkan peralatan pada meja alat di sub ruang atau area praktik
