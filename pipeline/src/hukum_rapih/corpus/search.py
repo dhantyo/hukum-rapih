@@ -99,22 +99,31 @@ def search_filters(jenis: str, year: int | str | None, status: str | None) -> di
     return {name: [str(value)] for name, value in values.items() if value}
 
 
+def _record(page: str, title: str, filters: dict[str, list[str]], anchor: str | None,
+            label: str, content: str) -> list[Record]:
+    if not _SEARCHABLE.search(content):
+        return []
+    return [Record(f"{page}#{anchor}" if anchor else page, content, title, label, filters)]
+
+
+def article_records(page: str, title: str, text: dict[str, Any],
+                    filters: dict[str, list[str]]) -> list[Record]:
+    """The records of the pasal of one page's body, in the order of the page."""
+    articles = []
+    for node in _articles(text["body"]):
+        element = element_id(node, False)
+        anchor = alias_of(element, text["anchors"]) or element
+        articles += _record(page, title, filters, anchor, _article_label(node),
+                            f"{_article_label(node)}. {_join(node['children'])}")
+    return articles
+
+
 def text_records(page: str, title: str, text: dict[str, Any],
                  filters: dict[str, list[str]]) -> list[Record]:
     """The records of one page's reader text, in the order of the page; ``title`` is its heading
     and ``filters`` are the page's (``search_filters``)."""
-    anchors = text["anchors"]
-
     def record(anchor: str | None, label: str, content: str) -> list[Record]:
-        if not _SEARCHABLE.search(content):
-            return []
-        return [Record(f"{page}#{anchor}" if anchor else page, content, title, label, filters)]
-
-    articles = []
-    for node in _articles(text["body"]):
-        element = element_id(node, False)
-        articles += record(alias_of(element, anchors) or element, _article_label(node),
-                           f"{_article_label(node)}. {_join(node['children'])}")
+        return _record(page, title, filters, anchor, label, content)
 
     explanations = []
     for node in _explanation_nodes(text["penjelasan"]):
@@ -127,7 +136,7 @@ def text_records(page: str, title: str, text: dict[str, Any],
 
     return [
         *record(None, "Pembukaan", _join([*text["preface"], *text["preamble"]])),
-        *articles,
+        *article_records(page, title, text, filters),
         *record(CONCLUSIONS_ID, "Pengesahan dan pengundangan", _join(text["conclusions"])),
         *explanations,
     ]

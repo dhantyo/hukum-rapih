@@ -12,11 +12,12 @@ describe(overflowShard, () => {
     expect(overflowShard(pathname)).toBeUndefined();
   });
 
-  it("spreads the baked answers and the search index over every overflow Worker", () => {
+  it("spreads the baked answers and the search indexes over every overflow Worker", () => {
     const shards = new Set(
       Array.from({ length: 30 }, (_, index) => [
         overflowShard(`/_static/b/getLaw-1.${index}.txt`),
         overflowShard(`/search-index/r/fragment/${index}.pf_fragment`),
+        overflowShard(`/ask-index/r/fragment/${index}.pf_fragment`),
       ]).flat()
     );
 

@@ -74,6 +74,7 @@ describe("the path of a page built ahead of time", () => {
       "/uu/60/2024/lampiran/1/2/",
       "/ruu/perampasan-aset/",
       "/topik/",
+      "/tanya/",
       "/topik/pertambangan-migas-mineral-dan-energi/",
       "/uu/11/2008/bandingkan/",
       "/perppu/2/2022/bandingkan/",
