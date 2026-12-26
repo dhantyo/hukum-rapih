@@ -32,7 +32,9 @@ tables:
     - ''
     - ''
     - (2021-2024)
-    - (2025-2029)
+    - '2025 0 •
+
+      2029) •'
     - (2030-2034)
     - (2035-2039)
     - (2040)
@@ -58,9 +60,9 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 5
-    rows: 1
-    cols: 5
+    col: 1
+    rows: 3
+    cols: 1
   - row: 0
     col: 2
     rows: 3
@@ -74,9 +76,9 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 1
-    rows: 3
-    cols: 1
+    col: 5
+    rows: 1
+    cols: 5
   - row: 0
     col: 0
     rows: 3
@@ -176,19 +178,7 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 0
     col: 2
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 3
     rows: 3
     cols: 1
   - row: 0
@@ -199,6 +189,18 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 3
+    cols: 1
   - row: 3
     col: 1
     rows: 1
@@ -231,7 +233,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -313,7 +315,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -395,7 +397,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -439,6 +441,14 @@ tables:
     - ''
   spans:
   - row: 0
+    col: 4
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -454,14 +464,6 @@ tables:
     col: 3
     rows: 3
     cols: 1
-  - row: 0
-    col: 4
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
 - page: 6
   first: 3
   last: 23
@@ -666,7 +668,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -709,18 +711,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 3
-    cols: 1
-  - row: 0
     col: 3
     rows: 3
     cols: 1
@@ -732,6 +722,18 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
 - page: 11
   first: 3
   last: 24
@@ -1050,7 +1052,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -1075,7 +1077,7 @@ tables:
     - Pembangunan, peningkatan dan/atau pemantapan pusat kegiatan pertanian
     - Kawasan Perkotaan Kaliwungu
     - APBN, APBD Provinsi, APBD Kabupaten, dan/atau sumber lain yang sah
-    - Kementan, Kemen PUPR, Pemprov, • Pemkab, dan/atau Masyarakat
+    - Kementan, Kemen PUPR, Pemprov, Pemkab, dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -1269,7 +1271,7 @@ tables:
     - Pembangunan, peningkatan dan/atau pemantapan pusat kegiatan pertanian
     - Kawasan Perkotaan Weleri
     - APBN, APBD Provinsi, APBD Kabupaten, dan/atau sumber lain yang sah
-    - Kementan, Kemen PUPR, Pemprov, • Pemkab,dan/ atau Masyarakat
+    - Kementan, Kemen PUPR, Pemprov, Pemkab,dan/ atau Masyarakat
     - ''
     - ''
     - ''
@@ -1358,7 +1360,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -1383,7 +1385,7 @@ tables:
     - Pembangunan, peningkatan dan/atau pemantapan pusat kegiatan pertanian
     - Kawasan Perkotaan Boja
     - APBN, APBD Provinsi, APBD Kabupaten, dan/atau sumber lain yang sah
-    - Kementan, Kemen PUPR, Pemprov, Pemkab, dan/atau Masyarakat
+    - Kementan, Kemen PUPR, Pemprov, • Pemkab, dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -1446,9 +1448,9 @@ tables:
     - ''
     - I
     - II
-    - III
+    - IIII
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -1501,6 +1503,14 @@ tables:
     - ''
   spans:
   - row: 0
+    col: 4
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -1516,14 +1526,6 @@ tables:
     col: 3
     rows: 3
     cols: 1
-  - row: 0
-    col: 4
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
   - row: 4
     col: 1
     rows: 1
@@ -1605,6 +1607,10 @@ tables:
     - ''
   spans:
   - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -1624,10 +1630,6 @@ tables:
     col: 4
     rows: 3
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
   - row: 4
     col: 1
     rows: 1
@@ -1656,7 +1658,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -1747,7 +1749,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -1818,7 +1820,7 @@ tables:
   last: 23
   header: 3
   rows:
-  - - 'No'
+  - - 'NO'
     - PROGRAM UTAMA
     - LOKASI
     - SUMBER PENDANAAN
@@ -1837,7 +1839,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -1852,7 +1854,7 @@ tables:
     - kegiatan pariwisata
     - Demak
     - Kabupaten, dan/atau sumber lain yang sah
-    - Baparekraf, Pemprov, Pemkab, dan/atau Masyarakat
+    - Baparekraf, • Pemprov, Pemkab, dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -1941,7 +1943,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -1966,7 +1968,7 @@ tables:
     - Pembangunan, peningkatan dan/atau pemantapan pusat kegiatan pertanian
     - Kawasan Perkotaan Mranggen
     - APBN, APBD Provinsi, APBD Kabupaten, dan/atau sumber lain yang sah
-    - Kementan, Kemen PUPR, Pemprov, Pemkab, dan/atau Masyarakat
+    - Kementan, Kemen PUPR, Pemprov, • Pemkab, dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -2035,7 +2037,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -2239,7 +2241,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -2401,7 +2403,7 @@ tables:
   last: 23
   header: 3
   rows:
-  - - 'No'
+  - - 'NO'
     - PROGRAM UTAMA
     - LOKASI
     - SUMBER PENDANAAN
@@ -2420,7 +2422,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -2501,186 +2503,6 @@ tables:
     col: 1
     rows: 1
     cols: 9
-- page: 29
-  first: 3
-  last: 24
-  header: 3
-  rows:
-  - - 'NO'
-    - PROGRAM UTAMA
-    - LOKASI
-    - SUMBER PENDANAAN
-    - PELAKSANA
-    - WAKTU PELAKSANAAN
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - I
-    - II
-    - III
-    - IV
-    - v
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - (2021-2024)
-    - (2025-2029)
-    - (2030-2034)
-    - (2035-2039)
-    - (2040)
-  - - c.
-    - Pembangunan, peningkatan dan/atau pemantapan pusat perdagangan skala regional
-    - Kawasan Perkotaan Ambarawa
-    - APBN, APBD Provinsi, APBD Kabupaten, dan/atau sumber lain yang sah
-    - Kemendag, Pemprov, Pemkab, dan/atau Masyarakat
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - d.
-    - Pembangunan, peningkatan dan/atau pemantapan pusat kegiatan pertahanan dan keamanan negara
-    - Kawasan Perkotaan Ambarawa
-    - APBN
-    - Kemhan, TNI, dan/atau Polri
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - e
-    - Pembangunan, peningkatan dan/atau pemantapan pusat kegiatan pertanian
-    - Kawasan Perkotaan Ambarawa
-    - APBN, APBD Provinsi, APBD Kabupaten,
-    - Kementan, Kemen PUPR, Pemprov,
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  spans:
-  - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-- page: 30
-  first: 3
-  last: 22
-  header: 3
-  rows:
-  - - 'NO'
-    - PROGRAM UTAMA
-    - LOKASI
-    - SUMBER PENDANAAN
-    - PELAKSANA
-    - WAKTU PELAKSANAAN
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - I
-    - II
-    - III
-    - IV
-    - v
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - (2021-2024)
-    - (2025-2029)
-    - (2030-2034)
-    - (2035-2039)
-    - (2040)
-  - - ''
-    - ''
-    - ''
-    - dan/atau sumber lain yang sah
-    - Pemkab, dan/atau Masyarakat
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - f
-    - Pembangunan, peningkatan dan/atau pemantapan pusat kegiatan perikanan
-    - Kawasan Perkotaan Ambarawa
-    - APBN, APBD Provinsi, APBD Kabupaten, dan/atau sumber lain yang sah
-    - KKP, Pemprov, Pemkab, dan/atau Masyarakat
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - g.
-    - Pembangunan, peningkatan dan/atau pemantapan pusat kegiatan pariwisata
-    - Kawasan Perkotaan Ambarawa
-    - APBN, APBD Provinsi, APBD Kabupaten,
-    - Kemdikbudristek, Kemenparekraf/ Baparekraf,
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  spans:
-  - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
 - page: 31
   first: 3
   last: 22
@@ -2705,7 +2527,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -2820,11 +2642,11 @@ tables:
     - (2030-2034)
     - (2035-2039)
     - (2040)
-  - - C
+  - - c.
     - Pembangunan, peningkatan dan/atau pemantapan pusat kegiatan perdagangan dan jasa
     - Kawasan Perkotaan Bawen
     - APBN, APBD Provinsi, APBD Kabupaten, dan/atau sumber lain yang sah
-    - Kemendag, Pemprov, Pemkab, dan/atau Masyarakat
+    - Kemendag, Pemprov, Pemkab, • dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -3094,7 +2916,7 @@ tables:
     - II
     - III
     - IV
-    - v
+    - V
   - - ''
     - ''
     - ''
@@ -3125,7 +2947,7 @@ tables:
     - ''
     - ''
     - ''
-  - - f
+  - - f.
     - Pembangunan, peningkatan dan/atau pemantapan pusat pelayanan pendidikan tinggi
     - Kawasan Perkotaan Salatiga
     - APBN dan/atau sumber lain yang sah
@@ -3264,6 +3086,96 @@ tables:
     col: 1
     rows: 1
     cols: 9
+- page: 37
+  first: 3
+  last: 25
+  header: 3
+  rows:
+  - - 'NO'
+    - PROGRAM UTAMA
+    - LOKASI
+    - SUMBER PENDANAAN
+    - PELAKSANA
+    - WAKTU PELAKSANAAN
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - I
+    - II
+    - III
+    - IV
+    - v
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - (2021-2024)
+    - (2025-2029)
+    - (2030-2034)
+    - (2035-2039)
+    - (2040)
+  - - ''
+    - ''
+    - ''
+    - sumber lain yang sah
+    - Masyarakat
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - d.
+    - Pembangunan, peningkatan dan/atau pemantapan pusat kegiatan industri
+    - Kawasan Perkotaan Purwodadi
+    - APBN, APBD Provinsi, APBD Kabupaten, dan/atau sumber lain yang sah
+    - Kemenperin, Pemprov, Pemkab, dan/atau Masyarakat
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - e
+    - Pembangunan, peningkatan dan/atau pemantapan pusat kegiatan pertanian
+    - Kawasan Perkotaan Purwodadi
+    - APBN, APBD Provinsi, APBD Kabupaten, dan/atau sumber lain yang sah
+    - Kementan, Kemen PUPR, Pemprov, Pemkab, dan/atau Masyarakat
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
 - page: 38
   first: 3
   last: 21
@@ -3368,6 +3280,124 @@ tables:
     col: 1
     rows: 1
     cols: 9
+- page: 39
+  first: 3
+  last: 24
+  header: 3
+  rows:
+  - - 'NO'
+    - PROGRAM UTAMA
+    - LOKASI
+    - SUMBER PENDANAAN
+    - PELAKSANA
+    - WAKTU PELAKSANAAN
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - I
+    - II
+    - III
+    - IV
+    - v
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - (2021-2024)
+    - (2025-2029)
+    - (2030-2034)
+    - (2035-2039)
+    - (2040)
+  - - ''
+    - ''
+    - ''
+    - dan/atau sumber lain yang sah
+    - dan/atau Masyarakat
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - c
+    - Pembangunan, peningkatan dan/atau pemantapan pusat kegiatan pertanian
+    - Kawasan Perkotaan Gubug
+    - APBN, APBD Provinsi, APBD Kabupaten, dan/atau sumber lain yang sah
+    - Kementan, Kemen PUPR, Pemprov, Pemkab, dan/atau Masyarakat
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '3.'
+    - Pusat Pertumbuhan Kelautan
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 3.1.
+    - Pusat Pertumbuhan Kelautan dan Perikanan
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - a.
+    - Pembangunan, peningkatan dan/atau pemantapan sentra kegiatan perikanan tangkap
+    - Kecamatan Bonang di Kabupaten
+    - APBN dan/atau sumber lain yang
+    - KKP, Kementerian Agraria dan Tata
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 5
+    col: 1
+    rows: 1
+    cols: 9
+  - row: 6
+    col: 1
+    rows: 1
+    cols: 9
 - page: 40
   first: 3
   last: 25
@@ -3435,6 +3465,10 @@ tables:
     - ''
   spans:
   - row: 0
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -3444,10 +3478,6 @@ tables:
     cols: 1
   - row: 0
     col: 2
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 3
     rows: 3
     cols: 1
   - row: 0
@@ -3638,7 +3668,7 @@ tables:
     - ''
     - I
     - II
-    - III
+    - IIII
     - IV
     - v
   - - ''
@@ -3675,6 +3705,10 @@ tables:
     - ''
   spans:
   - row: 0
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -3684,10 +3718,6 @@ tables:
     cols: 1
   - row: 0
     col: 2
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 3
     rows: 3
     cols: 1
   - row: 0
@@ -4865,7 +4895,7 @@ tables:
     - II
     - III
     - IV
-    - v
+    - V
   - - ''
     - ''
     - ''
@@ -5263,7 +5293,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -5815,7 +5845,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -5949,10 +5979,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
     col: 1
     rows: 3
     cols: 1
@@ -5972,6 +5998,10 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
 - page: 71
   first: 3
   last: 23
@@ -6522,10 +6552,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
     col: 1
     rows: 3
     cols: 1
@@ -6545,6 +6571,10 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
 - page: 79
   first: 3
   last: 24
@@ -6764,7 +6794,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -6817,15 +6847,15 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
     col: 1
     rows: 3
     cols: 1
   - row: 0
     col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -7038,7 +7068,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -7065,7 +7095,7 @@ tables:
     - 5. Stasiun Godong, Stasiun Gubug, Stasiun Karangjati, Stasiun Ngrombo, Stasiun
     - Kecamatan Godong, Kecamatan Gubug,
     - APBN, APBD Provinsi, APBD Kabupaten, dan/atau sumber
-    - Kemenhub, Pemprov, Pemkab, dan/atau
+    - Kemenhub, Pemprov, Pemkab, • dan/atau
     - ''
     - ''
     - ''
@@ -7201,7 +7231,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -7227,7 +7257,7 @@ tables:
       meliputi Stasiun Demak
     - Kabupaten Demak
     - APBN, APBD Provinsi, APBD Kabupaten, dan/atau sumber lain yang sah
-    - Kemenhub, Pemprov, Pemkab, dan/atau Masyarakat
+    - Kemenhub, Pemprov, Pemkab, • dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -7256,7 +7286,7 @@ tables:
   - - ''
     - a. Pembangunan, peningkatan dan/atau pemantapan Pelabuhan utama yaitu Pelabuhan
     - Kecamatan Semarang Utara di Kota Semarang dan Kecamatan
-    - APBN, APBD Provinsi, APBD ; Kabupaten, APBD Kota,
+    - APBN, APBD Provinsi, APBD , Kabupaten, APBD Kota,
     - Kemenhub, Pemprov, Pemkab, Pemkot,
     - ''
     - ''
@@ -7264,10 +7294,6 @@ tables:
     - ''
     - ''
   spans:
-  - row: 0
-    col: 0
-    rows: 3
-    cols: 1
   - row: 0
     col: 1
     rows: 3
@@ -7288,6 +7314,10 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
   - row: 5
     col: 1
     rows: 1
@@ -7320,7 +7350,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -7363,15 +7393,15 @@ tables:
     - ''
   spans:
   - row: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
     col: 0
     rows: 3
     cols: 1
   - row: 0
     col: 1
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 2
     rows: 3
     cols: 1
   - row: 0
@@ -8931,13 +8961,9 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 4
+    col: 0
     rows: 3
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
   - row: 0
     col: 1
     rows: 3
@@ -8951,9 +8977,13 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
+    col: 4
     rows: 3
     cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
 - page: 107
   first: 3
   last: 23
@@ -9025,7 +9055,11 @@ tables:
     rows: 1
     cols: 5
   - row: 0
-    col: 4
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 0
@@ -9037,11 +9071,7 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
+    col: 4
     rows: 3
     cols: 1
   - row: 5
@@ -9162,7 +9192,7 @@ tables:
     - II
     - III
     - IV
-    - v
+    - V
   - - ''
     - ''
     - ''
@@ -9229,6 +9259,10 @@ tables:
     rows: 1
     cols: 5
   - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
     col: 1
     rows: 3
     cols: 1
@@ -9242,10 +9276,6 @@ tables:
     cols: 1
   - row: 0
     col: 4
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 0
     rows: 3
     cols: 1
   - row: 4
@@ -9354,7 +9384,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -9379,15 +9409,7 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
     col: 1
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 2
     rows: 3
     cols: 1
   - row: 0
@@ -9396,6 +9418,14 @@ tables:
     cols: 1
   - row: 0
     col: 4
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
     rows: 3
     cols: 1
   - row: 0
@@ -10006,7 +10036,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -10049,15 +10079,7 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
     col: 1
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 2
     rows: 3
     cols: 1
   - row: 0
@@ -10072,6 +10094,14 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
 - page: 121
   first: 3
   last: 25
@@ -10377,7 +10407,7 @@ tables:
     - II
     - III
     - IV
-    - v
+    - V
   - - ''
     - ''
     - ''
@@ -10469,7 +10499,7 @@ tables:
     - (2035-2039)
     - (2040)
   - - ''
-    - 8) CAT Semarang-Demak
+    - 8) CAT Semarang– Demak
     - sebagian wilayah Kabupaten Demak, Kabupaten Semarang, Kota Semarang dan Kabupaten Grobogan
     - APBN, APBD Provinsi, APBD Kabupaten, dan/atau APBD Kota
     - Kemen PUPR, Kemen ESDM, Kemen LHK, Pemprov, Pemkab, dan/atau Pemkot
@@ -10510,18 +10540,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 3
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 3
-    cols: 1
-  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -10533,6 +10551,18 @@ tables:
     col: 2
     rows: 3
     cols: 1
+  - row: 0
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
   - row: 4
     col: 1
     rows: 1
@@ -10779,11 +10809,7 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 4
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -10795,11 +10821,15 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 3
+    col: 4
     rows: 3
     cols: 1
   - row: 0
-    col: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 3
     rows: 3
     cols: 1
 - page: 130
@@ -11087,7 +11117,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -11187,7 +11217,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -11464,7 +11494,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -11745,7 +11775,7 @@ tables:
     - II
     - III
     - IV
-    - v
+    - V
   - - ''
     - ''
     - ''
@@ -12299,7 +12329,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -12489,7 +12519,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -12727,11 +12757,11 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 0
-    col: 1
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -13139,7 +13169,7 @@ tables:
     - II
     - III
     - IV
-    - v
+    - V
   - - ''
     - ''
     - ''
@@ -13229,7 +13259,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -13711,6 +13741,100 @@ tables:
     col: 5
     rows: 1
     cols: 5
+- page: 164
+  first: 3
+  last: 24
+  header: 3
+  rows:
+  - - 'NO'
+    - PROGRAM UTAMA
+    - LOKASI
+    - SUMBER PENDANAAN
+    - PELAKSANA
+    - WAKTU PELAKSANAAN
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - I
+    - II
+    - III
+    - IV
+    - v
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - (2021-2024)
+    - (2025-2029)
+    - (2030-2034)
+    - (2035-2039)
+    - (2040)
+  - - ''
+    - ''
+    - Kecamatan Brati, Kecamatan Klambu, dan Kecamatan Grobogan di Kabupaten Grobogan
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '2'
+    - Zona Lindung L2 Kawasan Perlindungan Setempat
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - a. Pengembangan, rehabilitasi, revitalisasi dan peningkatan fungsi sempadan pantai
+    - – Kecamatan Rowosari, Kecamatan Kangkung, Kecamatan Cepiring,
+    - APBN, APBD Provinsi, APBD Kabupaten, APBD Kota, dan/atau sumber lain yang sah
+    - Kemen PUPR, Kemen LHK, KKP, Pemprov, Pemkab, Pemkot, dan/atau
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 1
+    cols: 9
 - page: 165
   first: 3
   last: 26
@@ -13967,7 +14091,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -14127,7 +14251,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -14242,7 +14366,7 @@ tables:
     - 1. Embung Triharjo, Embung Sojomerto dan Embung Kedungasri
     - Kecamatan Gemuh dan Kecamatan Ringinarum di Kabupaten Kendal
     - APBN, APBD Provinsi, APBD Kabupaten dan/atau sumber lain yang sah
-    - Kemen PUPR, Kemen LHK, Pemprov, • Pemkab, dan/atau Masyarakat
+    - Kemen PUPR, Kemen LHK, Pemprov, Pemkab, dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -14402,7 +14526,7 @@ tables:
     - 5. Bendung Karet Bonang Sungai Tuntang, Bendung Karet Kali Kontrak dan Bendung Karet Jebor
     - Kecamatan Bonang dan Kecamatan Wedung di Kabupaten Demak
     - APBN, APBD Provinsi, APBD Kabupaten dan/atau sumber lain yang sah
-    - Kemen PUPR, Kemen LHK, Pemprov, • Pemkab, dan/atau Masyarakat
+    - Kemen PUPR, Kemen LHK, Pemprov, Pemkab, dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -14412,7 +14536,7 @@ tables:
     - 6. Danau Rawapening
     - Kecamatan Ambarawa, Kecamatan Bawen, Kecamatan Tuntang dan Kecamatan Banyubiru di
     - APBN, APBD Provinsi, APBD Kabupaten dan/atau sumber lain yang sah
-    - Kemen PUPR, Kemen LHK, Pemprov, • Pemkab, dan/atau Masyarakat
+    - Kemen PUPR, Kemen LHK, Pemprov, Pemkab, dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -14467,7 +14591,7 @@ tables:
     - II
     - III
     - IV
-    - v
+    - V
   - - ''
     - ''
     - ''
@@ -14494,7 +14618,7 @@ tables:
     - Kecamatan Bawen, Kecamatan Bringin, Kecamatan Getasan, Kecamatan Suruh, dan Kecamatan Ungaran Timur
       di Kabupaten Semarang
     - APBN, APBD Provinsi, APBD Kabupaten dan/atau sumber lain yang sah
-    - Kemen PUPR, Kemen LHK, Pemprov, •Pemkab, dan/atau Masyarakat
+    - Kemen PUPR, Kemen LHK, Pemprov, • Pemkab, dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -14639,7 +14763,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -14664,7 +14788,7 @@ tables:
     - 11. Waduk Tegalrejo
     - Kecamatan Grobogan di Kabupaten Grobogan
     - APBN, APBD Provinsi, APBD Kabupaten dan/atau sumber lain yang sah
-    - Kemen PUPR, Kemen LHK, Pemprov, Pemkab, dan/atau Masyarakat
+    - Kemen PUPR, Kemen LHK, Pemprov, •Pemkab, dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -15028,7 +15152,7 @@ tables:
     - 1) Kawasan imbuhan air tanah Semarang-Demak
     - sebagian wilayah Kabupaten Demak, Kabupaten Semarang, Kota Semarang, dan Kabupaten Grobogan
     - APBN, APBD Provinsi, APBD Kabupaten, APBD Kota dan/atau sumber lain yang sah
-    - Kemen ESDM, Kemen LHK, Pemprov, Pemkab, Pemkot, dan/atau Masyarakat
+    - Kemen ESDM, Kemen LHK, Pemprov, Pemkab, • Pemkot, dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -15083,7 +15207,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -15239,7 +15363,7 @@ tables:
   - - ''
     - ''
     - Sidorejo di Kota Salatiga; - Kecamatan Tembalang, Kecamatan Gunungpati, Kecamatan Banyumanik, Kecamatan
-      Ngaliyan, dan Kecamatan Mijen di Kota Semarang; dan - Kecamatan
+      Ngaliyan, dan Kecamatan Mijen di Kota Semarang; dan Kecamatan
     - ''
     - ''
     - ''
@@ -15296,7 +15420,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -15390,7 +15514,7 @@ tables:
     - ''
   - - '5'
     - Zona Lindung L5 Kawasan Lin
-    - idung Lainnya g
+    - idung Lainnya
     - ''
     - ''
     - ''
@@ -15433,10 +15557,6 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 3
-    rows: 3
-    cols: 1
-  - row: 0
     col: 4
     rows: 3
     cols: 1
@@ -15444,6 +15564,10 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 3
+    rows: 3
+    cols: 1
 - page: 188
   first: 3
   last: 26
@@ -15548,7 +15672,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -15589,21 +15713,21 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 2
-    rows: 3
-    cols: 1
-  - row: 0
     col: 3
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 4
     rows: 3
     cols: 1
   - row: 0
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 3
+    cols: 1
 - page: 190
   first: 3
   last: 27
@@ -15746,7 +15870,7 @@ tables:
       a. kawasan peruntukan permukiman teratur dengan kepadatan tinggi dan/atau permukiman dengan'
     - 'ditetapkan di sebagian wilayah: - Kecamatan Brangsong, Kecamatan Cepiring, Kecamatan Gemuh,'
     - APBN, APBD Provinsi, APBD Kabupaten, APBD Kota, dan/atau sumber lain yang sah
-    - Kemen PUPR, Kemendagri, Kemendag, Kemendikbudrist •ek, Kemenpora, Kemenkes, Kemenhub, Kemenperin,
+    - Kemen PUPR, Kemendagri, Kemendag, Kemendikbudrist ek, Kemenpora, Kemenkes, Kemenhub, Kemenperin,
       Kemhan, TNI,
     - ''
     - ''
@@ -15966,7 +16090,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -16021,7 +16145,7 @@ tables:
     cols: 5
 - page: 196
   first: 3
-  last: 26
+  last: 24
   header: 3
   rows:
   - - 'NO'
@@ -16043,7 +16167,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -16058,7 +16182,7 @@ tables:
     - '1. kawasan peruntukan pariwisata skala regional; dan/atau
 
       m. kawasan peruntukan budi daya perikanan.'
-    - dan - Kecamatan Banyumanik, Kecamatan Candisari, Kecamatan Gajahmungku r, Kecamatan Gayamsari, Kecamatan
+    - dan Kecamatan Banyumanik, Kecamatan Candisari, Kecamatan Gajahmungku r, Kecamatan Gayamsari, Kecamatan
       Genuk, Kecamatan Ngaliyan, Kecamatan Pedurungan, Kecamatan
     - ''
     - ''
@@ -16363,7 +16487,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -16718,7 +16842,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -16742,7 +16866,7 @@ tables:
     - 'ditetapkan di sebagian wilayah: - Kecamatan Boja di Kabupaten Kendal; Kecamatan Ambarawa, Kecamatan
       Bandungan, Kecamatan Bawen, Kecamatan Jambu,'
     - APBN, APBD Provinsi, APBD Kabupaten, APBD Kota, dan/atau sumber lain yang sah
-    - Kemen PUPR, Kementan, Kemendag, Kemendikbudris tek, Kemenparekraf/ Baparekraf, Pemprov, Pemkab,
+    - Kemen PUPR, Kementan, Kemendag, Kemendikbudris • tek, Kemenparekraf/ Baparekraf, Pemprov, Pemkab,
       Pemkot, dan/atau Masyarakat
     - ''
     - ''
@@ -16767,13 +16891,13 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 4
-    rows: 3
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 4
+    rows: 3
+    cols: 1
 - page: 209
   first: 3
   last: 25
@@ -16892,7 +17016,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -17048,7 +17172,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -17072,11 +17196,15 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 0
-    col: 1
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -17091,10 +17219,6 @@ tables:
     col: 4
     rows: 3
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
 - page: 213
   first: 3
   last: 25
@@ -17239,7 +17363,7 @@ tables:
     cols: 1
 - page: 217
   first: 3
-  last: 26
+  last: 24
   header: 3
   rows:
   - - 'NO'
@@ -17274,7 +17398,7 @@ tables:
     - (2040)
   - - ''
     - ''
-    - Mijen, Kecamatan Tembalang dan Kecamatan Ngaliyan di Kota Semarang; dan - Kecamatan Brati, Kecamatan
+    - Mijen, Kecamatan Tembalang dan Kecamatan Ngaliyan di Kota Semarang; dan Kecamatan Brati, Kecamatan
       Grobogan, Kecamatan Gubug, Kecamatan
     - ''
     - ''
@@ -17293,14 +17417,6 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 2
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 3
-    cols: 1
-  - row: 0
     col: 4
     rows: 3
     cols: 1
@@ -17308,6 +17424,14 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 3
+    cols: 1
 - page: 218
   first: 3
   last: 25
@@ -17403,7 +17527,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -17665,7 +17789,7 @@ tables:
     cols: 5
 - page: 224
   first: 3
-  last: 26
+  last: 24
   header: 3
   rows:
   - - 'NO'
@@ -17687,7 +17811,7 @@ tables:
     - II
     - III
     - IV
-    - v
+    - V
   - - ''
     - ''
     - ''
@@ -17829,7 +17953,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -17949,7 +18073,7 @@ tables:
     cols: 1
 - page: 228
   first: 3
-  last: 24
+  last: 22
   header: 3
   rows:
   - - 'NO'
@@ -18004,7 +18128,7 @@ tables:
     - ''
   - - ''
     - Kawasan peruntukan hutan produksi tetap
-    - 'ditetapkan di sebagian wilayah: - Kecamatan Boja, Kecamatan Brangsong, Kecamatan Gemuh, Kecamatan'
+    - 'ditetapkan di sebagian wilayah: Kecamatan Boja, Kecamatan Brangsong, Kecamatan Gemuh, Kecamatan'
     - APBN, APBD Provinsi, APBD Kabupaten, APBD Kota dan/atau sumber lain yang sah
     - Kemen LHK, Pemprov, Pemkab, Pemkot, dan/atau Masyarakat
     - ''
@@ -18220,8 +18344,8 @@ tables:
     - (2040)
   - - ''
     - ''
-    - Kabupaten Demak; - Kecamatan Bancak, Kecamatan Bandungan, Kecamatan Banyubiru, Kecamatan Bergas,
-      Kecamatan Bringin, Kecamatan Getasan, Kecamatan Jambu,
+    - Kabupaten Demak; Kecamatan Bancak, Kecamatan Bandungan, Kecamatan Banyubiru, Kecamatan Bergas, Kecamatan
+      Bringin, Kecamatan Getasan, Kecamatan Jambu,
     - ''
     - ''
     - ''
@@ -18349,7 +18473,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -18381,21 +18505,21 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 2
-    rows: 3
-    cols: 1
-  - row: 0
     col: 3
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 4
     rows: 3
     cols: 1
   - row: 0
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 3
+    cols: 1
 - page: 234
   first: 3
   last: 24
@@ -18443,8 +18567,8 @@ tables:
     - ''
     - ''
   - - '7'
-    - Zona Pembangunan Pelabuhan (Zona U3)
-    - ''
+    - 'Zona Pembangunan Pelabuha:'
+    - a (Zona U3)
     - ''
     - ''
     - ''
@@ -18470,17 +18594,13 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 4
-    rows: 3
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 5
-  - row: 4
-    col: 1
-    rows: 1
-    cols: 9
+  - row: 0
+    col: 4
+    rows: 3
+    cols: 1
 - page: 235
   first: 3
   last: 25
@@ -18505,7 +18625,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -18610,7 +18730,7 @@ tables:
     - nasional
     - ''
     - Kabupaten, APBD Kota dan/atau sumber lain yang sah
-    - jawab), KKP, Kemen PUPR, • dan/atau Masyarakat
+    - jawab), KKP, Kemen PUPR, dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -18620,7 +18740,7 @@ tables:
     - d. Pembangunan dan peningkatan pengelolaan pelabuhan kargo
     - Zona U3
     - APBN, APBD Provinsi, APBD Kabupaten, APBD Kota dan/atau sumber lain yang sah
-    - Kemenhub (Penanggung-jawab), Kemen PUPR, Kemen BUMN, dan/atau Masyarakat
+    - Kemenhub (Penanggung-jawab), Kemen PUPR, Kemen • BUMN, dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -18638,10 +18758,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -18657,6 +18773,10 @@ tables:
     col: 3
     rows: 3
     cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
   - row: 0
     col: 4
     rows: 3
@@ -18710,7 +18830,7 @@ tables:
     - f. Pembangunan dan peningkatan pengelolaan pelabuhan khusus
     - Zona U3
     - APBN, APBD Provinsi, APBD Kabupaten, APBD Kota dan/atau sumber lain yang sah
-    - Kemenhub (Penanggung-jawab), KKP, Kemen PUPR, •Kemen BUMN, dan/atau Masyarakat
+    - Kemenhub (Penanggung-jawab), KKP, Kemen PUPR, Kemen BUMN, dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -18728,11 +18848,15 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 0
-    col: 1
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -18747,10 +18871,6 @@ tables:
     col: 4
     rows: 3
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
 - page: 238
   first: 3
   last: 24
@@ -19036,7 +19156,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -19087,21 +19207,21 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 2
-    rows: 3
-    cols: 1
-  - row: 0
     col: 3
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 4
     rows: 3
     cols: 1
   - row: 0
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 3
+    cols: 1
 - page: 242
   first: 3
   last: 25
@@ -19368,7 +19488,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -19620,7 +19740,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -19691,7 +19811,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -19781,7 +19901,7 @@ tables:
     - II
     - III
     - IV
-    - v
+    - V
   - - ''
     - ''
     - ''
@@ -19824,9 +19944,13 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 5
-    rows: 1
-    cols: 5
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
   - row: 0
     col: 2
     rows: 3
@@ -19840,13 +19964,9 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 3
-    cols: 1
+    col: 5
+    rows: 1
+    cols: 5
 - page: 252
   first: 3
   last: 24
@@ -19971,7 +20091,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -20141,7 +20261,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -20156,7 +20276,7 @@ tables:
     - ''
     - ''
     - ''
-    - jawab), KKP. (Penanggung-jawab), Kemhan, TNI, Polri, Kemenhub, Pemprov, Pemkab dan/atau Pemkot
+    - jawab), KKP (Penanggung-jawab), Kemhan, TNI, Polri, Kemenhub, Pemprov, Pemkab dan/atau Pemkot
     - ''
     - ''
     - ''
@@ -20383,6 +20503,88 @@ tables:
     col: 1
     rows: 1
     cols: 9
+- page: 258
+  first: 3
+  last: 25
+  header: 3
+  rows:
+  - - 'NO'
+    - PROGRAM UTAMA
+    - LOKASI
+    - SUMBER PENDANAAN
+    - PELAKSANA
+    - WAKTU PELAKSANAAN
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - I
+    - II
+    - III
+    - IV
+    - v
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - (2021-2024)
+    - (2025-2029)
+    - (2030-2034)
+    - (2035-2039)
+    - (2040)
+  - - ''
+    - jembatan, area Pembangunan bandar udara dan/atau pelabuhan dengan Pembangunan kegiatan pemanfaatan
+      ruang (Zona R-a)
+    - Demak; dan Kecamatan Genuk, Kecamatan Semarang Utara dan Kecamatan Tugu di Kota Semarang
+    - ''
+    - Pemkot, dan/atau Masyarakat
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - b. Zona yang dikembangkan sebagai kawasan peruntukan industri dengan prasarana dan sarana serta
+      kegiatan pemanfaatan ruang
+    - Kecamatan Brangsong, Kecamatan Kendal, Kecamatan Kaliwungu,
+    - APBN, APBD Provinsi, APBD Kabupaten, APBD Kota dan/atau sumber lain yang sah
+    - Kemen PUPR, Kemen ESDM, KKP, Kemenperin, KLHK, Pemprov, Pemkab,
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
 - page: 259
   first: 3
   last: 24
@@ -20407,7 +20609,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -20863,7 +21065,7 @@ tables:
       kawasan rawan bencana pada: - Zona L2, Zona L5, Zona B1, Zona B2, Zona B4, Zona B5, Zona R dan wilayah'
     - Kawasan Perkotaan Kedungsepur
     - APBN, APBD Provinsi, APBD Kabupaten, APBD Kota, dan/atau sumber lain yang sah
-    - Kemen PUPR, Kemen ESDM, BNPB, Pemprov, Pemkab, Pemkot, dan/atau Masyarakat
+    - Kemen PUPR, Kemen ESDM, BNPB, Pemprov, Pemkab, • Pemkot, dan/atau Masyarakat
     - ''
     - ''
     - ''
@@ -20922,7 +21124,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -21066,7 +21268,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -21138,7 +21340,7 @@ tables:
     - II
     - III
     - IV
-    - v
+    - V
   - - ''
     - ''
     - ''
@@ -21167,6 +21369,10 @@ tables:
     rows: 3
     cols: 1
   - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 1
     rows: 3
     cols: 1
@@ -21182,10 +21388,6 @@ tables:
     col: 4
     rows: 3
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
 - page: 271
   first: 3
   last: 24
@@ -21210,7 +21412,7 @@ tables:
     - II
     - III
     - IV
-    - V
+    - v
   - - ''
     - ''
     - ''
@@ -21223,8 +21425,8 @@ tables:
     - (2040)
   - - ''
     - '- Zona B1, Zona B2, Zona B3, Zona U3, Zona U11, dan Zona R pada kawasan yang berpotensi dan/atau
-      pernah mengalami bencana alam gempa bumi dan bahaya ikutannya; dan - Zona L2, Zona L5, Zona B1,
-      Zona B2, Zona B4, Zona B5, dan Zona R yang berada pada kawasan pesisir pantai'
+      pernah mengalami bencana alam gempa bumi dan bahaya ikutannya; dan Zona L2, Zona L5, Zona B1, Zona
+      B2, Zona B4, Zona B5, dan Zona R yang berada pada kawasan pesisir pantai'
     - ''
     - ''
     - ''
