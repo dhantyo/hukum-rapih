@@ -93,11 +93,11 @@ tables:
     - Kayu lapis, panel veneer dan kayu dilaminasi semacam itu.
   - - '4412.31'
     - '- Kayu lapis lainnya, hanya terdiri dari lembaran kayu (selain bambu), dengan ketebalan setiap
-      lapisan tidak melebihi 6 mm: – Dengan paling tidak satu lapisan luar dari kayu tropis yang ditentukan
+      lapisan tidak melebihi 6 mm: - Dengan paling tidak satu lapisan luar dari kayu tropis yang ditentukan
       dalam Subpos Catatan 2 pada Bab ini'
   - - '4412.32'
     - '- Kayu lapis lainnya, hanya terdiri dari lembaran kayu (selain bambu), dengan ketebalan setiap
-      lapisan tidak melebihi 6 mm: -Dengan paling tidak satu lapisan luar dari kayu non konifera'
+      lapisan tidak melebihi 6 mm: --Dengan paling tidak satu lapisan luar dari kayu non konifera'
   - - '4412.39'
     - '- Kayu lapis lainnya, hanya terdiri dari lembaran kayu (selain bambu), dengan ketebalan setiap
       lapisan tidak melebihi 6 mm: -- Lain-lain'
@@ -277,7 +277,7 @@ tables:
   - - Ex. 9403.90
     - '- Bagian – Lain-lain (HS. 9403.90.90 di Indonesia)'
   - - Ex. 9406.00
-    - 'Bangunan prapabrikasi - Lain-lain bangunan prapabrikasi : - dari kayu (HS 9406.00.92 di Indonesia).'
+    - 'Bangunan prapabrikasi - Lain-lain bangunan prapabrikasi : -- dari kayu (HS 9406.00.92 di Indonesia).'
   spans: []
 - page: 32
   first: 1
@@ -329,36 +329,6 @@ tables:
     - Ukiran, cetakan dan litograf asli. Kayu dalam bentuk kayu bulat atau bujur sangkar dengan proses
       sederhana di permukaan, diukir atau dirajut atau dicat, tidak
   spans: []
-- page: 36
-  first: 9
-  last: 27
-  header: 0
-  rows:
-  - - Jenis izin atau Hak
-    - Keterangan
-    - Kepemilikan lahan/ pengelola atau pemanfaat sumber daya
-    - Standar legalitas yang berlaku
-  - - IUPHHK-HA/HPH
-    - Izin usaha pemanfaatan kayu dari hutan produksi alam
-    - Hutan negara/ dikelola perusahaan
-    - '1'
-  - - IUPHHK-HTI/HPHTI
-    - Izin usaha pemanfaatan hasil hutan kayu dalam hutan tanaman Industri
-    - Hutan negara/ dikelola perusahaan
-    - '1'
-  - - IUPHHK-RE
-    - Izin usaha pemanfaatan hasil hutan kayu restorasi ekosistem
-    - Hutan negara/ dikelola perusahaan
-    - '1'
-  - - Hak Pengelolaan Hutan (Perum Perhutani)
-    - Hak untuk mengelola hutan tanaman Industri
-    - Hutan negara/ dikelola perusahaan milik negara
-    - '1'
-  - - IUPHHK- HTR
-    - Izin usaha pemanfaatan hasil hutan kayu dalam
-    - Hutan negara/ dikelola
-    - '2'
-  spans: []
 - page: 37
   first: 0
   last: 28
@@ -389,7 +359,7 @@ tables:
     - Milik pribadi/ dimanfaatkan untuk kepentingan pribadi
     - '3'
   - - IPK/ILS
-    - Izin Pemanfaatan Kayu/Izin Lainnya yang Sah dari kawasan non-hutan atau dari hutan produksi terbuka
+    - Izin Pemanfaatan Kayu/lzin Lainnya yang Sah dari kawasan non-hutan atau dari hutan produksi terbuka
     - Milik negara/ dimanfaatkan untuk kepentingan pribadi
     - '4'
   - - IUIPHHK
@@ -423,6 +393,109 @@ tables:
     - Tidak dapat diterapkan
     - '5'
   spans: []
+- page: 40
+  first: 2
+  last: 21
+  header: 0
+  rows:
+  - - 'No'
+    - Prinsip
+    - Kriteria
+    - Indikator
+    - Verifier
+    - Peraturan Terkait1
+  - - '1.'
+    - 1. P1. Kepastian areal dan hak pemanfaatan
+    - K1.1 Areal unit manajemen hutan terletak di kawasan hutan produksi
+    - 1.1.1 Pemegang izin mampu menunjukkan keabsahan izin usaha pemanfaatan hasil hutan kayu (IUPHHK)
+    - Dokumen legal terkait perizinan usaha
+    - Peraturan Pemerintah Nomor 72 Tahun 2010 Peraturan Menteri Kehutanan Nomor P.12/Menhut-II/2010 Peraturan
+      Menteri Kehutanan Nomor P.30/2014 Peraturan Menteri Kehutanan Nomor P.31/2014 Peraturan Menteri
+      Kehutanan Nomor P.33/2014
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Bukti pemenuhan kewajiban iuran izin usaha pemanfaatan hasil hutan kayu.
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Bukti legal izin pemanfaatan area lainnya (jika ada)
+    - ''
+  spans:
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 3
+    cols: 1
+- page: 41
+  first: 0
+  last: 19
+  header: 0
+  rows:
+  - - 'No'
+    - Prinsip
+    - Kriteria
+    - Indikator
+    - Verifier
+    - Peraturan Terkait1
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Peraturan Menteri Kehutanan Nomor P.76/2014
+  - - '2.'
+    - P2. Memenuhi sistem dan prosedur penebangan yang sah
+    - K2.1 Pemegang izin memiliki rencana penebangan pada areal tebangan yang disahkan oleh pejabat yang
+      berwenang
+    - 2.1.1 RKUPHHK/RPKH dan Rencana Kerja Tahunan (RKT/Bagan Kerja/RTT) disahkan oleh yang berwenang
+    - Dokumen RKUPHHK/RPKH dan lampirannya yang disusun berdasarkan IHMB/risalah hutan dan dilaksanakan
+      oleh personil teknis yang berwenang (Ganis PHPL Timber Cruising dan/atau Canhut)
+    - Peraturan Menteri Kehutanan Nomor P.62/Menhut-II/2008 Peraturan Menteri Kehutanan Nomor P.56/Menhut-II/2009
+      Peraturan Menteri Kehutanan Nomor P.60/Menhut-li/2011 Peraturan Menteri Kehutanan Nomor P.33/Menhut-II/2014
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Dokumen RKT/RTT yang sah yang disusun berdasarkan RKU/RPKH
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Peta rencana penataan areal kerja yang dibuat oleh personil
+    - ''
+  spans:
+  - row: 2
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 2
+    col: 5
+    rows: 3
+    cols: 1
 - page: 42
   first: 0
   last: 2
@@ -682,6 +755,86 @@ tables:
     - ''
     - ''
   spans: []
+- page: 50
+  first: 0
+  last: 24
+  header: 0
+  rows:
+  - - 'No'
+    - Prinsip
+    - Kriteria
+    - Indikator
+    - Verifier
+    - Peraturan Terkait
+  - - ''
+    - ''
+    - ''
+    - 4.1.2 Pemegang izin memiliki laporan pelaksanaan Rencana Kelola Lingkungan (RKL) dan Rencana Pemantauan
+      Lingkungan (RPL) yang menunjukkan penerapan tindakan untuk mengatasi dampak lingkungan dan menyediakan
+      manfaat sosial
+    - Dokumen RKL dan RPL
+    - Peraturan Pemerintah 27/2012 Peraturan Menteri Lingkungan Hidup 0/2012
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Bukti pelaksanaan pengelolaan dan pemantauan dampak penting aspek fisik-kimia, biologi dan sosial
+    - ''
+  - - '5'
+    - 5. P5. Pemenuhan terhadap peraturan
+    - K5.1Pemenuhan ketentuan Keselamatan dan
+    - 5.1.1 Prosedur dan implementasi K3
+    - Implementasi prosedur K3
+    - Peraturan Pemerintah 50/2012
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Ketersediaan peralatan K3
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Catatan kecelakaan kerja
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 5
+    rows: 3
+    cols: 1
 - page: 51
   first: 0
   last: 16
@@ -758,6 +911,53 @@ tables:
     col: 2
     rows: 2
     cols: 1
+- page: 53
+  first: 1
+  last: 19
+  header: 0
+  rows:
+  - - 'No'
+    - Prinsip
+    - Kriteria
+    - Indikator
+    - Verifier
+    - Peraturan Terkait
+  - - '1'
+    - 1. P1. Kepastian areal dan hak pemanfaatan
+    - K1.1 Areal pemegang izin terletak di kawasan hutan produksi
+    - 1.1.1. Pemegang izin mampu menunjukkan keabsahan izin usaha pemanfaatan hasil hutan kayu (IUPHHK)
+    - Dokumen legal terkait perizinan usaha
+    - Peraturan Menteri Kehutanan Nomor P.55/Menhut-II/2011 Peraturan Menteri Kehutanan Nomor P.37/Menhut-II/2007
+      Peraturan Menteri Kehutanan Nomor P.49/Menhut-II/2008 Peraturan Menteri Kehutanan Nomor P.12/Menhut-II/2010
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Bukti pemenuhan kewajiban iuran izin usaha pemanfaatan hasil hutan kayu (IIUPHHK)
+    - ''
+  - - '2.'
+    - P2. Memenuhi sistem dan prosedur
+    - K2.1 Pemegang izin memiliki rencana
+    - 2.1.1 Rencana Kerja Tahunan (RKT/Bagan Kerja) disahkan oleh
+    - Dokumen RKT/Bagan Kerja yang telah disahkan oleh pejabat yang berwenang
+    - Peraturan Menteri Kehutanan Nomor P.62/Menhut-II/2008
+  spans:
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 2
+    cols: 1
 - page: 54
   first: 0
   last: 18
@@ -796,11 +996,7 @@ tables:
     - ''
   spans:
   - row: 1
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 1
+    col: 5
     rows: 2
     cols: 1
   - row: 1
@@ -812,6 +1008,14 @@ tables:
     rows: 2
     cols: 1
   - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
     col: 5
     rows: 2
     cols: 1
@@ -829,10 +1033,6 @@ tables:
     cols: 1
   - row: 3
     col: 3
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 5
     rows: 2
     cols: 1
 - page: 55
@@ -941,6 +1141,85 @@ tables:
     col: 5
     rows: 2
     cols: 1
+- page: 58
+  first: 0
+  last: 29
+  header: 0
+  rows:
+  - - 'No'
+    - Prinsip
+    - Kriteria
+    - Indikator
+    - •Verifier
+    - Peraturan Terkait
+  - - ''
+    - terkait dengan penebangan
+    - (EIA) yang disetujui dan telah menerapkan langkah-langkah yang diidentifikasi di dalamnya. 3
+    - mencakup seluruh area kerja.
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 3.1.2 Pemegang izin memiliki manajemen lingkungan dan memantau laporan implementasi yang diambil
+      untuk mengurangi dampak lingkungan dan memberikan manfaat sosial.
+    - Dokumen pemantauan dan pengelolaan lingkungan yang relevan
+    - Peraturan Pemerintah No. 27/2014 Peraturan Menteri Lingkungan Hidup No. 05/2012
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Bukti pelaksanaan manajemen lingkungan dan pemantauan dampak lingkungan dan 58ocial yang signifikan
+    - ''
+  - - '4.'
+    - P4. Kepatuhan dengan hukum dan peraturan ketenagakerjaan
+    - K4.1 Pemenuhan persyaratan keselamatan dan kesehatan kerja (K3)
+    - 4.1.1 Ketersediaan prosedur K3 dan implementasinya
+    - Implementasi prosedur K3
+    - Peraturan Pemerintah No. 50/2012 Peraturan Menteri Ketenagakerjaan dan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Peralatan K3
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 5
+    rows: 2
+    cols: 1
 - page: 59
   first: 0
   last: 13
@@ -971,6 +1250,49 @@ tables:
     cols: 1
   - row: 1
     col: 1
+    rows: 2
+    cols: 1
+- page: 60
+  first: 1
+  last: 20
+  header: 0
+  rows:
+  - - 'No'
+    - Prinsip
+    - Kriteria
+    - Indikator
+    - Verifier
+    - Peraturan Terkait
+  - - '1.'
+    - P1. Kepemilikan kayu dapat dibuktikan keabsahannya
+    - K1.1 Keabsahan hak milik dalam hubunganny a dengan areal penebangan kayu
+    - 1.1.1 Pemilik hutan hak mampu menunjukkan keabsahan haknya
+    - Dokumen kepemilikan/ penguasaan lahan yang sah (alas titel/dokumen yang diakui otoritas yang berwenang)
+    - Undang-undang Nomor 5 Tahun 1960 Peraturan Menteri Kehutanan Nomor P.33/Menhut-II/2010 Peraturan
+      Pemerintah Nomor 12 Tahun 1998 Peraturan Menteri Perdagangan Nomor 36/M-DAG/PER/9/2007 Peraturan
+      Menteri Perdagangan Nomor 37/M-DAG/PER/9/2007 Undang-undang Nomor 6 Tahun 1983
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Dokumen legalitas pemegang HGU yang sah. Akte Perusahaan SIUP (Surat Izin Usaha Perdagangan) TDP
+      (Tanda Daftar Perusahaan) NPWP (Nomor Pokok Wajib Pajak) Dokumen K3
+    - ''
+  spans:
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 3
     rows: 2
     cols: 1
 - page: 61
@@ -1022,11 +1344,11 @@ tables:
     rows: 3
     cols: 1
   - row: 1
-    col: 3
+    col: 5
     rows: 2
     cols: 1
   - row: 1
-    col: 5
+    col: 3
     rows: 2
     cols: 1
 - page: 62
@@ -1159,11 +1481,11 @@ tables:
     rows: 3
     cols: 1
   - row: 1
-    col: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 1
-    col: 1
+    col: 0
     rows: 3
     cols: 1
   - row: 2
@@ -1171,6 +1493,56 @@ tables:
     rows: 2
     cols: 1
   - row: 2
+    col: 5
+    rows: 2
+    cols: 1
+- page: 66
+  first: 1
+  last: 20
+  header: 0
+  rows:
+  - - 'No'
+    - Prinsip
+    - Kriteria
+    - Indikator
+    - Verifier
+    - Peraturan Terkait
+  - - '1'
+    - 1. P1. Kepastian areal dan hak pemanfaatan
+    - K.1.1 Izin pemanfaatan hasil hutan kayu pada penggunaan kawasan hutan negara untuk kegiatan non-kehutanan
+      yang tidak mengubah status hutan
+    - 1.1.1 Pelaku usaha memiliki Izin Lainnya yang Sah (ILS)/lzin Pemanfaatan Kayu (IPK) pada areal pinjam
+      pakai yang terletak di kawasan hutan produksi
+    - ILS/IPK untuk pemanfaatan hasil hutan kayu pada areal pinjam pakai (termasuk penilaian dampak lingkungan
+      yang berlaku/dokumen AMDAL untuk kegiatan non-kehutanan)
+    - Peraturan Pemerintah Nomor PP27/2012 Peraturan Menteri Kehutanan Nomor P.18/Menhut-II/2011 Peraturan
+      Menteri Kehutanan Nomor P59/2011 Peraturan Menteri Lingkungan Hidup Nomor 05/2012
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Peta lampiran ILS/IPK pada areal izin pinjam pakai dan kesesuaiannya di lapangan
+    - ''
+  - - ''
+    - ''
+    - K1.2 Izin pemanfaatan hasil hutan
+    - 1.2.1 Pelaku usaha memiliki IPK pada areal konversi yang
+    - Izin usaha dan lampiran petanya (bagi pemegang IPK sama dengan pemegang izin usaha)
+    - Peraturan Pemerintah Nomor PP27/2012
+  spans:
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 1
     col: 5
     rows: 2
     cols: 1
@@ -1322,6 +1694,59 @@ tables:
     col: 1
     rows: 2
     cols: 1
+- page: 69
+  first: 0
+  last: 18
+  header: 0
+  rows:
+  - - 'No'
+    - Prinsip
+    - . Kriteria
+    - Indikator
+    - Verifier
+    - Peraturan Terkait
+  - - '2.'
+    - P2. Kesesuaian dengan sistem dan prosedur penebangan serta pengangkutan kayu
+    - K2.1 Kesesuaian rencana dan implemetasi IPK/ILS
+    - 2.1.1 IPK/ILS mempunyai rencana kerja yang telah disahkan
+    - Dokumen rencana IPK/ILS (survey potensi)
+    - Peraturan Menteri Kehutanan Nomor P.62/Menhut-II/2008 Peraturan Menteri Kehutanan Nomor P.53/Menhut-II/2009
+  - - ''
+    - ''
+    - ''
+    - 2.1.2 Pelaku usaha mampu menunjukkan bahwa kayu bulat yang dihasilkan dari IPK/ILS dapat dilacak
+      keabsahannya
+    - Dokumen potensi tegakan pada areal konversi
+    - Peraturan Menteri Kehutanan Nomor P.62/Menhut-II/2008 Peraturan Menteri Kehutanan Nomor P.55/Menhut-II/2006
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Dokumen produksi kayu (LHP)
+    - ''
+  - - ''
+    - ''
+    - K2.2 Memenuhi kewajiban pembayaran pungutan
+    - 2.2.1 Pemegang izin mampu menunjukkan bukti pelunasan iuran kehutanan
+    - Bukti pembayaran DR, PSDH dan pengganti nilai tegakan
+    - Peraturan Menteri Kehutanan Nomor P.18/Menhut-II/2007
+  spans:
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 5
+    rows: 2
+    cols: 1
 - page: 71
   first: 0
   last: 4
@@ -1348,7 +1773,7 @@ tables:
   - - 'No'
     - Prinsip
     - Kriteria
-    - indikator
+    - Indikator
     - Verifier
     - Peraturan Terkait
   - - ''
@@ -1460,7 +1885,7 @@ tables:
     - ''
     - ''
     - 1.3.2 Importir mempunyai sistem due deligence
-    - Importir mempunyai modu! due diligence/prosedur and bukti penerapanya
+    - Importir mempunyai modul due diligence/prosedur and bukti penerapanya
     - Peraturan Menteri Kehutanan Nomor P.43/2014
   - - ''
     - ''
@@ -1617,6 +2042,55 @@ tables:
     cols: 1
   - row: 2
     col: 5
+    rows: 2
+    cols: 1
+- page: 80
+  first: 0
+  last: 21
+  header: 0
+  rows:
+  - - 'No'
+    - Prinsip
+    - Kriteria
+    - Indikator
+    - Verifier
+    - Peraturan Terkait
+  - - ''
+    - ''
+    - 'terdaftar secara sah atau dengan bukti pendirian Catatan: Tidak berlaku untuk eksportir non-produsen
+      terdaftar'
+    - 1. 5. 4 Identitas formal dari tiap anggota koperasi
+    - KTP
+    - Peraturan Menteri Kehutanan Nomor P.43/2014
+  - - '2'
+    - P2. Unit usaha mempunyai dan menerapkan sistem penelusuran kayu yang menjamin keterlacakan
+    - K2.1 Keberadaan dan penerapan sistem penelusuran bahan bakudan hasil olahannya
+    - 2.1.1 Unit usaha mampu membuktikan bahwa bahan baku yang diterima berasal dari sumber yang sah
+    - Dokumen jual beli/nota atau kontrak suplai bahan baku dan atau bukti pembelian dan dilengkapi dengan
+      dokumen angkutan hasil hutan yang sah
+    - Peraturan Menteri Kehutanan Nomor P.30/Menhut-II/2012 Peraturan Menteri Kehutanan Nomor P.41/Menhut-II/2014
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Berita acara serah terima kayu dan /atau bukti serah terima dan atau berita acara pemeriksaan dan
+      dilengkapi
+    - ''
+  spans:
+  - row: 2
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
     rows: 2
     cols: 1
 - page: 81
@@ -2431,12 +2905,12 @@ tables:
     - ''
     - ''
     - ''
-  - - '15'
+  - - 15 1
     - Dokumen kepemilikan lahan yang sah (alas titel)
     - Badan pertanahan di pusat (BPN) atau di i provinsi/kabupaten
     - '3'
   - - '16'
-    - iPeta lokasi lahan milik
+    - Peta lokasi lahan milik
     - Badan pertanahan di pusat (BPN) atau di provinsi/kabupaten
     - '3'
   - - '17'
@@ -2448,9 +2922,9 @@ tables:
     - ''
     - ''
   - - '18'
-    - 'Izin pemanfaatan kayu: ILS/IPK termasuk ijin peralatan Dinas provinsi dan kabupaten yang membidangi'
-    - kehutanan
-    - i 3
+    - 'Izin pemanfaatan kayu: ILS/IPK termasuk ijin peralatan'
+    - Dinas provinsi dan kabupaten yang membidangi kehutanan
+    - '3'
   spans:
   - row: 0
     col: 0
@@ -2474,15 +2948,14 @@ tables:
     - Kemenhut (BAPLAN) dan UPT Kemenhut (BPKH)
     - '3'
   - - '21'
-    - 1. Rencana Kerja IPK/ILS
+    - Rencana Kerja IPK/ILS
     - Dinas kabupaten yang membidangi kehutanan
     - '3'
-  - - '22'
-    - Data inventarisasi tegakan pada areal konversi (bagian Dinas kabupaten yang membidangi kehutanan
-      dari rencana kerja IPK/ILS)
+  - - 22 1
+    - Data inventarisasi tegakan pada areal konversi (bagian dari rencana kerja IPK/ILS)
     - Dinas kabupaten yang membidangi kehutanan
     - '3'
-  - - '23'
+  - - 23 1
     - Laporan Hasil Produksi (LHP)
     - Dinas kabupaten yang membidangi kehutanan
     - '3'
@@ -2530,22 +3003,21 @@ tables:
   last: 13
   header: 0
   rows:
-  - - 31 | 1
-    - Rencana Pemenuhan Bahan Baku Industri (RPBBI) untuk Industri Primer Hasil Hutan (IPHH)
-    - iUntuk industri primer dan terintegrasi yang berkapasitas di atas 6.000 m3 terdapat pada Kementerian
-      Kehutanan (BUK), kapasitas di bawah 6.000 m3 terdapat pada dinas propinsi yang membidangi kehutanan,
-      kapasitas di bawah 2.000 m3 terdapat pada dinas kabupaten yang membidangi kehutanan; Salinan terdapat
-      pada dinas provinsi dan kabupaten yang membidangi kehutanan
-    - (1 3
-  - - 32 1
-    - Eksportir Terdaftar Produk Industri Kehutanan (ETPIK) Kementerian Perdagangan
+  - - 31 |
+    - 1 untuk Industri Primer Hasil Hutan (IPHH)
+    - Rencana Pemenuhan Bahan Baku Industri (RPBBI) iUntuk industri primer dan terintegrasi yang 1 berkapasitas
+      di atas 6.000 m3 terdapat pada Kementerian Kehutanan (BUK), kapasitas di bawah 6.000 m3 terdapat
+      pada dinas propinsi yang membidangi kehutanan, kapasitas di bawah 2.000 m3 terdapat pada dinas kabupaten
+      yang membidangi kehutanan; Salinan terdapat pada dinas provinsi dan kabupaten yang membidangi kehutanan
+    - '3'
+  - - '32'
+    - 1. Eksportir Terdaftar Produk Industri Kehutanan (ETPIK)
     - Kementerian Perdagangan
     - '3'
   - - '33'
-    - Dokumen pengangkutan (SKSKB, FAKB, SKAU Kepala desa (SKAU); Salinan terdapat pada dinas dan/atau
-      FAKO)
-    - kabupaten yang membidangi kehutanan (SKSKB-KR, SKAU), dan dinas propinsi yang membidangi kehutanan
-      (FAKO)
+    - Dokumen pengangkutan (SKSKB, FAKB, SKAU dan/atau FAKO) 1
+    - Kepala desa (SKAU); Salinan terdapat pada dinas kabupaten yang membidangi kehutanan (SKSKB-KR, SKAU),
+      dan dinas propinsi yang membidangi kehutanan (FAKO)
     - '3'
   - - '34'
     - Laporan Mutasi Kayu Bulat (LMKB/LMKBK)
@@ -2559,19 +3031,18 @@ tables:
   rows:
   - - '-'
     - penilai kesesuaian (LP dan LV)
+    - (b) Nama dan alamat dari masing-masing lembaga
     - '-'
-    - (b) Nama dan alamat dari masing-masing lembaga  Komite Akreditasi Nasional (KAN)
     - ''
-    - '-'
+    - Komite Akreditasi Nasional (KAN)
   - - setiap sertifikat rahasia dagang oleh lembaga penilai
     - 'Laporan status penilaian/verifikasi:'
     - (c) Daftar personil (auditor, pengambil keputusan) untuk (d)Klarifikasi tentang informasi yang dikategorikan
-      (e)Rencana audit termasuk didalamnya informasi tentang waktu dan tempat konsultasi publik, pengumuman
-      audit oleh lembaga penilai, resume publik hasil audit, laporan rekapitulasi penerbitan sertifikat
-    - Lembaga Penilai (LP) dan Lembaga Verifikasi (LV)
+      tentang waktu dan tempat konsultasi publik, pengumuman audit oleh lembaga penilai, resume publik
+      hasil audit, laporan rekapitulasi penerbitan sertifikat
+    - (e)Rencana audit termasuk didalamnya informasi Lembaga Penilai (LP) dan Lembaga Verifikasi (LV)
     - ''
     - Lembaga Penilai (LP) dan Lembaga Verifikasi (LV), Lembaga Penilai (LP) dan Lembaga Verifikasi (LV)
-      Lembaga Penilai (LP) dan Lembaga Verifikasi (LV)
   - - (b) Nama dan alamat dari masing-masing lembaga penilai kesesuaian (LP dan LV)
     - pencabutan, dan perubahannya
     - (a) Keputusan sertifikasi (lulus, gagal, masih dalam proses), serta penerbitan sertifikat, penangguhan,
@@ -2641,8 +3112,8 @@ tables:
   - - 4409.10 Ex. 4409.29
     - Wood (including strips and friezes for parquet flooring, not assembled) continuously shaped (tongued,
       grooved, rebated, chamfered, V-jointed, beaded, moulded, rounded or the like) along any of its edges,
-      ends or faces, whether or not planed, sanded or end-jointed. Coniferous - Non-coniferous – other
-      (not from rattan)
+      ends or faces, whether or not planed, sanded or end-jointed. Coniferous Non-coniferous – other (not
+      from rattan)
   - - Ex. 4410.11
     - Particle board, oriented strand board (OSB) and similar board (for example, waferboard) of wood
       or other ligneous materials, whether or not agglomerated with resins or other organic binding substances
@@ -2650,7 +3121,7 @@ tables:
   - - Ex. 4410.12
     - Of wood -- Oriented strand board (OSB) (not from bamboo nor rattan)
   - - Ex. 4410.19
-    - Of wood -- Other (not from bamboo nor rattan)
+    - '- Of wood -- Other (not from bamboo nor rattan)'
   - - Ex. 4411
     - Fibreboard of wood or other ligneous materials, whether or not bonded with resins or other organic
       substances (not from bamboo nor rattan)
@@ -2664,18 +3135,18 @@ tables:
     - DESCRIPTION
   - - '4412.31'
     - 'Other plywood, consisting solely of sheets of wood (other than bamboo), each ply not exceeding
-      6 mm thickness: -- With at least one outer ply of tropical wood specified in Subheading Note 2 to
+      6 mm thickness: - With at least one outer ply of tropical wood specified in Subheading Note 2 to
       this Chapter'
   - - '4412.32'
     - 'Other plywood, consisting solely of sheets of wood (other than bamboo), each ply not exceeding
       6 mm thickness: -- Other, with at least one outer ply of non-coniferous wood'
   - - '4412.39'
     - '- Other plywood, consisting solely of sheets of wood (other than bamboo), each ply not exceeding
-      6 mm thickness: - Other'
+      6 mm thickness: -- Other'
   - - Ex. 4412.94
-    - 'Other: - Blockboard, laminboard and battenboard (not from rattan)'
+    - 'Other: -- Blockboard, laminboard and battenboard (not from rattan)'
   - - Ex. 4412.99
-    - 'Other: -- Other: -- Barecore (wood waste glued together) (not from rattan) and --- Other (not from
+    - 'Other: -- Other: - Barecore (wood waste glued together) (not from rattan) and --- Other (not from
       rattan)'
   - - Ex. 4413
     - Densified wood, in blocks, plates, strips or profile shapes (not from bamboo nor rattan)
@@ -2712,13 +3183,13 @@ tables:
       (Prohibited from export under the Indonesian law. In line with Article 3(3) of the VPA, products
       under this HS code may not be FLEGT licensed and therefore may not be imported into the United Kingdom).
   - - Ex.4421.90
-    - Other articles of wood Other -- Match splints (not from bamboo nor rattan) and - Other ---Wooden
+    - Other articles of wood Other - Match splints (not from bamboo nor rattan) and -- Other ---Wooden
       paving blocks (not from bamboo nor rattan)
   - - Ex. 4421.90
-    - Other - Other -- Wood in the form of logs or squared logs with simple process in the surface, carved
-      or finely threaded or painted, does not have significant added-value and no significant change in
-      shape (HS Ex. 4421.90.99.00 in Indonesia) (Prohibited from export under the Indonesian law. In line
-      with Article 3(3) of the VPA, products under this HS code may not be FLEGT licensed and therefore
+    - Other -- Other --- Wood in the form of logs or squared logs with simple process in the surface,
+      carved or finely threaded or painted, does not have significant added-value and no significant change
+      in shape (HS Ex. 4421.90.99.00 in Indonesia) (Prohibited from export under the Indonesian law. In
+      line with Article 3(3) of the VPA, products under this HS code may not be FLEGT licensed and therefore
       may not be imported into the United Kingdom).
   spans: []
 - page: 228
@@ -2855,13 +3326,13 @@ tables:
       a thickness exceeding 6 mm.
   - - Ex. 4420.90
     - Wood marquetry and inlaid wood; caskets and cases for jewellery or cutlery, and similar articles,
-      of wood. - Other - Wood in the form of logs or squared logs with simple process in the surface,
+      of wood. - Other -- Wood in the form of logs or squared logs with simple process in the surface,
       carved or finely threaded or painted, does not have significant added-value and no significant change
       in shape (HS Ex. 4420.90.90.00 in Indonesia).
   - - Ex. 4421.90
-    - Other articles of wood. - Other - Other - Wood in the form of logs or squared logs with simple process
-      in the surface, carved or finely threaded or painted, does not have significant added-value and
-      no significant change in shape (HS Ex. 4421.90.99.00 in Indonesia).
+    - Other articles of wood. - Other -- Other -- Wood in the form of logs or squared logs with simple
+      process in the surface, carved or finely threaded or painted, does not have significant added-value
+      and no significant change in shape (HS Ex. 4421.90.99.00 in Indonesia).
   - - Ex. 9702.00
     - Original engravings, prints and lithographs. Wood in the form of logs or squared logs with simple
       process in the surface, carved or finely threaded or painted, does not have significant added-value
@@ -2951,6 +3422,54 @@ tables:
     - Not applicable
     - '5'
   spans: []
+- page: 235
+  first: 1
+  last: 16
+  header: 0
+  rows:
+  - - 'No'
+    - Principles
+    - Criteria
+    - Indicators
+    - Verifiers
+    - Related Regulations1
+  - - '1'
+    - P1. Legal status of area and right to utilise
+    - K1.1 Forest management unit (concessionaires) is located within the production forest zone.
+    - 1.1.1 Permit holder can demonstrate that the timber utilisation permit (IUPHHK) is valid.
+    - Forest concession right certificate.
+    - Government Regulation PP72/2010 Regulation of the Minister for Forestry P12/2010 Regulation of the
+      Minister for Forestry P.30/2014 Regulation of the Minister for Forestry P.31/2014 Regulation of
+      the Minister for Forestry P.33/2014
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Proof of payment for the timber forest product utilisation permit.
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Proof of other legal area utilization permit (if any)
+    - ''
+  spans:
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 3
+    cols: 1
 - page: 238
   first: 0
   last: 22
@@ -3018,7 +3537,7 @@ tables:
   - - ''
     - ''
     - ''
-    - 3.1.3The round logs have been harvested in the areas set out in the forest utilisation permit
+    - 3.1.3 The round logs have been harvested in the areas set out in the forest utilisation permit
     - Timber administration marks/barcode (PUHH) on logs
     - Regulation of the Minister for Forestry P41/2014 Regulation of the Minister for Forestry P42/2014
   - - ''
@@ -3173,6 +3692,178 @@ tables:
     col: 5
     rows: 2
     cols: 1
+- page: 243
+  first: 0
+  last: 20
+  header: 0
+  rows:
+  - - 'No'
+    - Principles
+    - Criteria
+    - Indicators
+    - Verifiers
+    - Related Regulations1
+  - - '5.'
+    - 5. P5. Compliance with labour laws and regulations
+    - K5.1 Fulfilment of occupational safety and health (OSH) requirements
+    - 5.1.1 Availability of OSH procedures and their implementation
+    - Implementation of OSH procedures
+    - Government Regulation PP50/2012 Regulation of the Minister for Manpower & Transmigration 8/2010
+      Regulation of the Minister for Manpower & Transmigration 609/2012
+  - - ''
+    - ''
+    - ''
+    - ''
+    - OSH equipment
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Accident records
+    - ''
+  - - ''
+    - ''
+    - K5.2 Fulfilment of workers' rights
+    - 5.2.1 Freedom of association for workers
+    - Workers belong to workers unions or company policies allow workers to establish or get involved
+      in union activities
+    - Act 13/2003 Regulation of the Minister for Manpower & Transmigration 16/2011
+  - - ''
+    - ''
+    - ''
+    - 5.2.2 Existence of collective labour agreements
+    - Collective labour agreement documents or company policy documents on labour rights
+    - Act 13/2003 Regulation of the Minister for Manpower & Transmigration 16/2011
+  spans:
+  - row: 1
+    col: 1
+    rows: 5
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 2
+    rows: 2
+    cols: 1
+- page: 245
+  first: 2
+  last: 19
+  header: 0
+  rows:
+  - - 'No'
+    - Principles
+    - Criteria
+    - Indicators
+    - Verifiers
+    - Related Regulations
+  - - '1'
+    - 1. P1. Legal status of area and right to utilise
+    - K1.1 Forest management unit is located within the production forest zone.
+    - 1.1.1 Permit holder can demonstrate that the timber utilisation permit (IUPHHK) is valid.
+    - Forest concession right certificate
+    - Regulation of the Minister for Forestry P37/2007 Regulation of the Minister for Forestry P49/2008
+      Regulation of the Minister for Forestry P12/2010 Regulation of the Minister for Forestry P55/2011
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Proof of payment for the timber forest product utilisation permit.
+    - ''
+  - - ''
+    - ''
+    - K1.2 Business unit in the form of group.
+    - 1.2.1 The business group is legally established.
+    - Deed or proof of establishment.
+    - Regulation of the Minister for Forestry
+  spans:
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 2
+    cols: 1
+- page: 246
+  first: 0
+  last: 19
+  header: 0
+  rows:
+  - - 'No'
+    - Principles
+    - Criteria
+    - Indicators
+    - Verifiers
+    - Related Regulations
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - P43/2014
+  - - 4. 2
+    - 2. P2. Comply with the system and procedures for harvesting
+    - K2.1 Permit holder has a harvesting plan for the cutting area that has been approved by the competent
+      administrative authorities
+    - 2.1.1 The competent administrative authority has approved the annual work plan document.
+    - Approved annual work plan document.
+    - Regulation of the Minister for Forestry P62/2008
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Map indicating logging exclusion zones in the annual work plan and evidence of implementation on
+      the ground.
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Harvesting block location are clearly marked and can be verified on the ground.
+    - ''
+  - - ''
+    - ''
+    - K2.2 Work plan is valid
+    - 2.2.1 Forest permit holder has a valid work plan in compliance with applicable regulations.
+    - Timber Forest Product Utilisation Master Plan document and attachments (on-going applications are
+      acceptable)
+    - Regulation of the Minister for Forestry P62/2008
+  spans:
+  - row: 2
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 2
+    col: 5
+    rows: 3
+    cols: 1
 - page: 247
   first: 0
   last: 21
@@ -3283,6 +3974,81 @@ tables:
     col: 5
     rows: 2
     cols: 1
+- page: 250
+  first: 0
+  last: 23
+  header: 0
+  rows:
+  - - 'No'
+    - Principles
+    - Criteria
+    - Indicators
+    - Verifiers
+    - Related Regulations
+  - - ''
+    - harvesting
+    - ''
+    - 3.1.2 Permit holder has environmental management and monitoring implementation reports taken to
+      mitigate environmental impacts and provide social benefits.
+    - Relevant environmental management and monitoring documents
+    - Government Regulation PP27/2012 Regulation of the Minister for Environment 05/2012
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Proof of implementation of environmental management and monitoring of significant environmental
+      and social impacts
+    - ''
+  - - '4'
+    - P4. Complianc e with labour laws and regulations
+    - K4.1 Fulfilment of occupational safety and health (OSH) requirements
+    - 4.1.1 Availability of OSH procedures and their implementation
+    - Implementation of OSH procedures
+    - Government Regulation PP50/2012 Regulation of the Minister for Manpower & Transmigration 8/2010
+      Regulation of the Minister for Manpower & Transmigration 609/2012
+  - - ''
+    - ''
+    - ''
+    - ''
+    - OSH equipment
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 3
+    rows: 2
+    cols: 1
 - page: 251
   first: 0
   last: 3
@@ -3301,6 +4067,49 @@ tables:
     - There are no underage workers
     - Act 23/2002 Act 13/2003
   spans: []
+- page: 252
+  first: 1
+  last: 22
+  header: 0
+  rows:
+  - - No.
+    - Principles
+    - Criteria
+    - Indicators
+    - Verifiers
+    - Related Regulations
+  - - '1.'
+    - P1. Timber ownership can be verified
+    - K1.1 Legality of ownership or land title in relation to the timber harvesting area.
+    - 1.1.1 Private land or forest owner can prove ownership or use rights of the land.
+    - Valid land ownership or land tenure documents (land title documents recognized by competent authorities)
+    - Act 5/1960 Regulation of the Minister for Forestry P33/2010 Government Regulation PP12/1998 Regulation
+      of the Minister for Trade 36/2007 Regulation of the Minister for Trade 37/2007 Act 6/1983 Regulation
+      of the
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Land Cultivation Right. Deed of Establishment of the Company Business licence for companies engaging
+      in trading business (SIUP) Company registration (TDP) Tax payer registration
+    - ''
+  spans:
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 2
+    cols: 1
 - page: 253
   first: 0
   last: 17
@@ -3460,11 +4269,61 @@ tables:
     rows: 3
     cols: 1
   - row: 2
-    col: 3
+    col: 5
     rows: 2
     cols: 1
   - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+- page: 257
+  first: 2
+  last: 19
+  header: 0
+  rows:
+  - - No.
+    - Principles
+    - Criteria
+    - Indicators
+    - Verifiers
+    - Related Regulations
+  - - '1'
+    - 1. P1. Legal status of area and right to utilise
+    - K1.1.Timber harvesting permit within non-forest zone without altering the legal status of the forest.
+    - '1.1.1 Harvesting operation authorised under Other Legal Permit (ILS) / conversion permits (IPK)
+      in a lease area Notes: This also applies for area previously categorized as Reforestation-based
+      Plantation Forest (HTHR)'
+    - ILS/IPK permits for harvesting operations in the lease area (including applicable environmental
+      impact assessment/EIA document of non forestry business)
+    - Government Regulation PP27/2012 Regulation of the Minister for Forestry P18/2011 Regulation of the
+      Minister for Forestry P59/2011 Regulation of the Minister for Environment 05/2012
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Maps attached to the ILS/IPK permits of the lease area and evidence of compliance on the ground.
+    - ''
+  - - ''
+    - ''
+    - K1. 2.Timber harvesting permit
+    - 1. 2.1 Timber harvesting
+    - Business permit and maps
+    - Government Regulation
+  spans:
+  - row: 1
     col: 5
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 3
     rows: 2
     cols: 1
 - page: 261
@@ -3536,6 +4395,57 @@ tables:
   - row: 3
     col: 3
     rows: 2
+    cols: 1
+- page: 263
+  first: 1
+  last: 20
+  header: 0
+  rows:
+  - - No.
+    - Principles
+    - Criteria
+    - Indicators
+    - Verifiers
+    - Related Regulations
+  - - '1.'
+    - P1. Business units support the realization of legal trade in timber.
+    - 'K1.1. Timber forest product processing industry is in possession of valid permits, in the form
+      of: (a) Processing industry, and/or (b) Exporters of processed products'
+    - 1.1.1 Processing industry units are in possession of valid permits
+    - The deed of establishment of the company and latest amendments to the deed (the Company's Establishment
+      Deed)
+    - Act 6/1983 Act 3/2014 Government Regulation PP74/2011 Government Regulation PP27/2012 Regulation
+      of the Minister for Law & Human Rights M.01-HT.10/2006 Regulation of the Minister for Trade 36/2007
+      Regulation of the Minister for
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Permit to engage in trading business (Business Licence /SIUP) or trading permit, which may be Industrial
+      Business Permit (IUI) or Industrial Registration Certificate (TDI)
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Nuisance/disturbance permit (permit issued to the
+    - ''
+  spans:
+  - row: 1
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 3
     cols: 1
 - page: 264
   first: 0
@@ -3756,11 +4666,7 @@ tables:
     - ''
   spans:
   - row: 1
-    col: 0
-    rows: 5
-    cols: 1
-  - row: 1
-    col: 1
+    col: 5
     rows: 5
     cols: 1
   - row: 1
@@ -3772,7 +4678,11 @@ tables:
     rows: 5
     cols: 1
   - row: 1
-    col: 5
+    col: 0
+    rows: 5
+    cols: 1
+  - row: 1
+    col: 1
     rows: 5
     cols: 1
 - page: 268
@@ -4125,7 +5035,7 @@ tables:
   - - ''
     - ''
     - ''
-    - '2.1.4 Production process with another party (another industry or with artisans/ household industries)
+    - ':2.1.4 Production process with another party (another industry or with artisans/ household industries)
       provides for tracking of timber. Note: Not applicable for artisan/household industry, depots, and
       non-producer timber registered.'
     - Legality certificate (S-LK) or suppliers declaration of conformity (DKP)
@@ -4314,6 +5224,60 @@ tables:
     col: 5
     rows: 3
     cols: 1
+- page: 278
+  first: 0
+  last: 23
+  header: 0
+  rows:
+  - - No.
+    - Principles
+    - Criteria
+    - Indicators
+    - Verifiers
+    - Related Regulations
+  - - '4.'
+    - P4. Fulfilment of labour regulations as far as processing industry is concerned
+    - K.4.1 Fulfilment of occupational safety and health (OSH) requirements
+    - 4.1.1 Availability of OSH procedures and implementation
+    - OSH procedures or In the case of artisan/household industry, first aid and safety equipment
+    - Government Regulation PP50/2012 Regulation of the Minister for Manpower & Transmigration 8/2010
+      Regulation of the Minister for Manpower & Transmigration 609/2012
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Implementation of OSH procedures.
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - 'Accident records Note: Not applicable for artisan/household industry.'
+    - ''
+  - - ''
+    - ''
+    - 'K.4.2Fulfilment of the rights of workers Note: Not applicable for artisan/household'
+    - 4.2.1 Freedom of association for workers
+    - Trade union or a company policy that allows employees/ workers to establish a trade union or get
+      involved in trade union
+    - Regulation of the Minister for Manpower & Transmigration 16/2001
+  spans:
+  - row: 1
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 3
+    cols: 1
 - page: 279
   first: 0
   last: 8
@@ -4412,7 +5376,7 @@ tables:
       detailed to allow for classification into the HS.
   - - Box 10
     - HS code
-    - For the ‘Original’, 'Copy for Customs at Destination’ and 'Copy for Importer' indicate the four-digit
+    - For the ‘Original’, ‘Copy for Customs at Destination’ and 'Copy for Importer’ indicate the four-digit
       or six-digit commodity code established pursuant to the Harmonised Commodity Description and Coding
       System. For copies for use within Indonesia (copies (iv) to (vii) as set out in Article 3.1 of Annex
       IV) indicate the ten-digit commodity code in accordance with the Indonesia Customs Tariff Book.
@@ -4549,7 +5513,7 @@ tables:
     - 'Timber utilisation licences: ILS/IPK including equipment permit'
     - Provincial and district forestry offices
     - '3'
-  - - 19 (1.
+  - - '19'
     - Maps annexed to ILS/IPK
     - Provincial and district forestry offices
     - '3'

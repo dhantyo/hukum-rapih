@@ -102,30 +102,6 @@ tables:
     - (1) None (2) None (3) None (4) Unbound
     - ''
   spans: []
-- page: 23
-  first: 3
-  last: 24
-  header: 0
-  rows:
-  - - Sector or Subsector
-    - Limitation on Market Access
-    - Limitation on National Treatment
-    - Additional Commitments
-  - - Facsimile services (7521** + 7529**)
-    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
-    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
-    - ''
-  - - Electronic mail (7523**)
-    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
-    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
-    - ''
-  - - Voice Mail (7523**)
-    - (1) Subject to commercial arrangements with licensed operator(s) (2) None (3) None (4) Unbound,
-      except as indicated in the horizontal section
-    - (1) None (2) None (3) None, except as indicated in the horizontal section (4) Unbound, except as
-      indicated in the horizontal section
-    - ''
-  spans: []
 - page: 25
   first: 3
   last: 22
@@ -192,37 +168,6 @@ tables:
       indicated in the horizontal section
     - ''
   spans: []
-- page: 31
-  first: 3
-  last: 26
-  header: 0
-  rows:
-  - - Sector or Subsector
-    - Limitation on Market Access
-    - Limitation on National Treatment
-    - Additional Commitments
-  - - CONSTRUCTION AND RELATED ENGINEERING SERVICES
-    - ''
-    - ''
-    - ''
-  - - Pre-erection Work at Construction Site (CPC511) Construction Work for Buildings (CPC512) Construction
-      Work for Civil Engineering (CPC513) Assembly and Erection of Prefabricated Constructions (CPC514)
-      Special Trade Construction (CPC515) Installation Work (CPC516) Building Completion and Finishing
-      Work (CPC517) Renting services related to equipment for construction or demolition of building or
-      civil engineering works with operator (CPC 518)
-    - (1) Unbound* (2) None (3) Foreign Citizen registered may hold up to maximum 55% equity (4) Unbound,
-      except as indicated in the horizontal section
-    - (1) Unbound* (2) None (3) Unbound (4) Unbound
-    - ''
-  spans:
-  - row: 1
-    col: 0
-    rows: 0
-    cols: 4
-  - row: 1
-    col: 0
-    rows: 1
-    cols: 4
 - page: 33
   first: 3
   last: 21
@@ -312,10 +257,18 @@ tables:
     rows: 1
     cols: 4
 - page: 39
-  first: 7
+  first: 4
   last: 39
   header: 0
   rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - TRANSPORT SERVICES
+    - ''
+    - ''
+    - ''
   - - A. Maritime Transport Services Passenger transportation (CPC7211)
     - (1) None (2) None (3) Foreign equity participation shall not exceed 51% (4) None, except as indicated
       in the horizontal section.
@@ -344,13 +297,17 @@ tables:
     - '(1) None (2) None (3) a) The supply of international maritime transport, excluding vessels for
       the carriage and transportation of energy goods, foreign equity participation shall not exceed 54%
 
-      b) The supply of internationa! maritime transport of energy goods: unbound (4) None, except as indicated
+      b) The supply of international maritime transport of energy goods: unbound (4) None, except as indicated
       in the horizontal section.'
     - (1) None (2) None (3) None, except as indicated in the horizontal section (4) None, except as indicated
       in the horizontal section.
     - ''
   spans:
-  - row: 0
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 4
+  - row: 2
     col: 3
     rows: 2
     cols: 1
@@ -364,7 +321,7 @@ tables:
     - Limitation on National Treatment
     - Additional Commitments
   - - B. Internal Waterways Transport Services Passenger transportation (CPC7221)
-    - (1) None (2) None (3) Foreign equity participation shall not exceed 51% (4) None, except as'indicated
+    - (1) None (2) None (3) Foreign equity participation shall not exceed 51% (4) None, except as indicated
       in the horizontal section.
     - (1) None (2) None (3) None, except as indicated in the horizontal section (4) None, except as indicated
       in the horizontal section.
@@ -397,7 +354,7 @@ tables:
       indicated in the horizontal section
     - (1) None (2) None (3) None (4) Unbound
     - ''
-  - - E. Rail Transport Services Passenger transportation · (CPC 7111)
+  - - 'E. Rail Transport Services Passenger transportation: (CPC 7111)'
     - (1) None (2) None (3) Foreign equity participation should not exceed 51% (4) Unbound, except as
       indicated in the horizontal section
     - (1) None (2) None (3) None (4) Unbound
@@ -465,31 +422,6 @@ tables:
       to senior positions.
     - (3) None
     - ''
-  spans: []
-- page: 51
-  first: 4
-  last: 37
-  header: 0
-  rows:
-  - - Sector or Subsector
-    - Limitation on Market Access
-    - Limitation on National Treatment
-    - Additional Commitments
-  - - ''
-    - 'Persons responsible for setting up of a commercial establishment: Persons working in an executive
-      or managerial position, receiving remuneration from an entity as defined below, who are responsible
-      for the setting up, in Cambodia, of a commercial presence of a service provider of a Member, that
-      will support employment of persons described in a, b, and c below. The subject persons are not subject
-      to a maximum duration of stay. Intra-Corporate Transferees Natural persons who have been employed
-      by a juridical person of another member for a period of not less than 1 year and who seek temporary
-      entry to provide services through a branch, subsidiary and affiliate in Cambodia and who are:
-
-      a) Executives: without requiring compliance with labour market tests, persons within an organisation
-      who primarily direct the management of the organisation, exercise wide latitude in decision-making,
-      and receive only general supervision or direction from higher-level executives, the board of directors,
-      or shareholders of the'
-    - ''
-    - ERTIFI
   spans: []
 - page: 53
   first: 3
@@ -582,11 +514,39 @@ tables:
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - ''
   spans: []
-- page: 61
-  first: 8
-  last: 24
+- page: 59
+  first: 4
+  last: 20
   header: 0
   rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - B. Computer and Related Services
+    - ''
+    - ''
+    - ''
+  - - (a) Consultancy services related to the installation of computer hardware (CPC 841) (b) Software
+      implementation services (CPC 842) (c) Data processing services (CPC 843) (d) Data base services
+      (CPC 844) (e) Other (CPC 845+849)
+    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
+    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 4
+- page: 61
+  first: 7
+  last: 24
+  header: 1
+  rows:
+  - - F. Other Business Services
+    - ''
+    - ''
+    - ''
   - - Advertising services (CPC 871)
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
@@ -596,7 +556,11 @@ tables:
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - ''
-  spans: []
+  spans:
+  - row: 0
+    col: 0
+    rows: 1
+    cols: 4
 - page: 63
   first: 8
   last: 23
@@ -613,6 +577,53 @@ tables:
     - (1) Unbound (2) None (3) Unbound (4) Unbound, except as indicated in the horizontal section
     - ''
   spans: []
+- page: 67
+  first: 4
+  last: 22
+  header: 0
+  rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - CONSTRUCTION AND RELATED ENGINEERING SERVICES
+    - ''
+    - ''
+    - ''
+  - - General Construction Work for Buildings (CPC 512) General Construction Work for Civil Engineering
+      (CPC 513) Installation and Assembly Work (CPC 514, CPC 516) Building Completion and Finishing Work
+      (CPC 517) Other (CPC 511, 515, 518)
+    - (1) Unbound* (2) None (3) None (4) Unbound, except as indicated in the horizontal section
+    - (1) Unbound* (2) None (3) None (4) Unbound, except as indicated in the horizontal section
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 4
+- page: 71
+  first: 4
+  last: 18
+  header: 0
+  rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - EDUCATIONAL SERVICES
+    - ''
+    - ''
+    - ''
+  - - Higher education services (CPC 923) Adult education (CPC 924) Other education services (CPC 929)
+    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
+    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
+    - Cambodia will seek to establish an independent national accrediting process for market purposes
+      in education and professional services which is in keeping with global practice.
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 4
 - page: 73
   first: 4
   last: 27
@@ -622,7 +633,11 @@ tables:
     - Limitation on Market Access
     - Limitation on National Treatment
     - Additional Commitments
-  - - Specialised medical services (CPC 93122) Dental services (CPC 93123"*) These services are limited
+  - - HEALTHCARE SERVICES
+    - ''
+    - ''
+    - ''
+  - - Specialised medical services (CPC 93122) Dental services (CPC 93123**) These services are limited
       only to orthodontic services, oral surgery, and other specialised dental services
     - (1) None (2) None (3) Provision of services is permitted through a joint venture with Cambodian
       juridical persons (4) Unbound, except as indicated in the horizontal section
@@ -633,7 +648,11 @@ tables:
       (4) Unbound, except as indicated in the horizontal section
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - ''
-  spans: []
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 4
 - page: 75
   first: 6
   last: 18
@@ -649,6 +668,56 @@ tables:
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - ''
   spans: []
+- page: 77
+  first: 4
+  last: 36
+  header: 0
+  rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - TRANSPORT SERVICES
+    - ''
+    - ''
+    - ''
+  - - Maritime Transport Services
+    - ''
+    - ''
+    - ''
+  - - International transport (Freight and passengers) (CPC7211 and 7212), excluding cabotage
+    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section.
+    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section.
+    - 'Where not otherwise made available to the international maritime transport suppliers pursuant to
+      Article XXVIII (c) (ii), no measures shall be applied which deny reasonable and non-discriminatory
+      access to the following services:
+
+      1. Towing and tug assistance;
+
+      2. Provisioning, fuelling and watering;
+
+      3. Garbage collecting and ballast waste disposal;
+
+      4. Emergency repair facilities;
+
+      5. Lightering and water taxi services;
+
+      6. Ship agencies;
+
+      7. Custom brokers;
+
+      8. Stevedoring and terminal services;
+
+      9. Surveying and classification services.'
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 4
+  - row: 2
+    col: 0
+    rows: 1
+    cols: 4
 - page: 79
   first: 3
   last: 24
@@ -681,7 +750,7 @@ tables:
     cols: 4
 - page: 81
   first: 4
-  last: 13
+  last: 26
   header: 0
   rows:
   - - Sector or Subsector
@@ -692,12 +761,10 @@ tables:
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - ''
-  spans: []
-- page: 81
-  first: 15
-  last: 26
-  header: 0
-  rows:
+  - - Rail Transport Services
+    - ''
+    - ''
+    - ''
   - - Passenger Transportation (CPC 7111); Exclude cabotage
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
@@ -706,12 +773,20 @@ tables:
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - ''
-  spans: []
+  spans:
+  - row: 2
+    col: 0
+    rows: 1
+    cols: 4
 - page: 83
-  first: 8
+  first: 7
   last: 30
-  header: 0
+  header: 1
   rows:
+  - - Pipeline Transport Services
+    - ''
+    - ''
+    - ''
   - - Transport of fuels (CPC 7131) Transport of other goods (CPC 7139)
     - (1) Services must be provided through a contract of concession granted by the State on case-by-
       cases basis. (2) None (3) Services must be provided through a contract of concession granted by
@@ -725,7 +800,11 @@ tables:
       section.
     - (1) Unbound (2) None (3) Unbound (4) Unbound, except as indicated in the horizontal section.
     - ''
-  spans: []
+  spans:
+  - row: 0
+    col: 0
+    rows: 1
+    cols: 4
 - page: 91
   first: 3
   last: 32
@@ -842,29 +921,6 @@ tables:
       and having qualification A/Big. (4) As specified in the Horizontal Section'
     - '-'
   spans: []
-- page: 99
-  first: 3
-  last: 27
-  header: 0
-  rows:
-  - - Sector or Subsector
-    - Limitation on Market Access
-    - Limitation on National Treatment
-    - Additional Commitments
-  - - Input Preparation Services (CPC 84310)
-    - (1) None (2) None (3) Jointventure with foreign equity participation not exceeding 70 per cent (4)
-      Unbound except for director and technical expert
-    - (1) None (2) None (3) None (4) As specified in the Horizontal Section
-    - ''
-  - - System Analysis Services (CPC 84320) Time Sharing Services (CPC 84330) Other Data Processing Services
-      (CPC 84390)
-    - (1) None (2) None (3) Only through a locally incorporated joint-venture corporation in the form
-      of Limited Liability Enterprise (Perseroan Terbatas/PT) with Indonesian individuals or Indonesian-controlled
-      corporations or both and the agregateforeign shareholding in the joint-venture corporation shall
-      not exceed 49 per cent (4) Unbound except for director and technical expert
-    - (1) None (2) None (3) None (4) As specified in the Horizontal Section
-    - ERT
-  spans: []
 - page: 101
   first: 4
   last: 20
@@ -876,36 +932,11 @@ tables:
     - Additional Commitments
   - - Other Computer Services (CPC 849)
     - (1) None (2) None (3) Only through a locally incorporated joint-venture corporation in the form
-      of Limited Liability Enterprise (Perseroan Terbatas/PT) with Indonesian individuals or Indonesian-controlled
+      of Limited Liabillty Enterprise (Perseroan Terbatas/PT) with Indonesian individuals or Indonesian-controlled
       corporations or both and the agregateforeign shareholding in the joint-venture corporation shall
       not exceed 49 per cent (4) Unbound except for director and technical expert
     - (1) None (2) None (3) None (4) As specified in the Horizontal Section
     - ''
-  spans: []
-- page: 103
-  first: 8
-  last: 32
-  header: 0
-  rows:
-  - - Advertising Services (CPC 871)
-    - (1) None (2) None (3) Joint venture with foreign equity participation up to 51% (4) Unbound
-    - '(1) None (2) None (3) a. Subject to qualification and Licensing requirement and procedure including
-      registration.
-
-      b. Have the obligation to cooperate with educational institution in providing internship programme
-      for at least 100 person per year
-
-      c. Must joint in Indonesian Advertising Association (4) Unbound'
-    - ''
-  - - Market Research Services (CPC 86401)
-    - (1) None (2) None (3) Joint venture with foreign equity participation up to 51%. (4) Unbound except
-      as indicated in the Horizontal Section
-    - '(1) None (2) None (3) a. Subject to qualification and Licensing requirement and procedure including
-      registration.
-
-      b. Have the obligation to cooperate with educational institution in providing internship programme
-      for at least 100 person per year (4) Unbound except as indicated in the Horizontal Section'
-    - ERT
   spans: []
 - page: 107
   first: 3
@@ -1011,7 +1042,7 @@ tables:
     - (1) None (2) None (3) Joint venture with foreign equity participation up to 49%. (4) Natural persons
       for management and technical expert for JVC is limited to 20 persons in total
     - (1) None (2) None (3) None (4) As specified in the Horizontal Section
-    - TIFI
+    - If If I
   spans: []
 - page: 117
   first: 3
@@ -1070,10 +1101,18 @@ tables:
     rows: 1
     cols: 4
 - page: 121
-  first: 6
+  first: 3
   last: 35
   header: 0
   rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - EDUCATION SERVICES
+    - ''
+    - ''
+    - ''
   - - 'B. Secondary education services: Technical and vocational secondary education services (electronic
       automotive) (CPC 92230)'
     - (1) None (2) None (3) Joint venture with foreign equity participation up to 49% (4) As indicated
@@ -1087,9 +1126,9 @@ tables:
       (Polytechnique Machine and Electrical) (CPC 92310)
     - (1) None (2) None (3) Joint venture with foreign equity participation up to 51%
     - (1) None (2) None (3) (a) Subject to Qualification and Licensing requirement and procedure including
-      registration, (b) Foreign Education Institutions are required to colaborate with local education
+      registration. (b) Foreign Education Institutions are required to colaborate with local education
       in Jakarta, Surabaya, Bandung, Yogyakarta and Medan.
-    - 3/ un
+    - III
   - - ''
     - (4) As indicated in the Horizontal Section
     - (4) Subject to Qualification and Licensing requirement and procedure including registration
@@ -1097,9 +1136,13 @@ tables:
   spans:
   - row: 1
     col: 0
+    rows: 1
+    cols: 4
+  - row: 3
+    col: 0
     rows: 2
     cols: 1
-  - row: 1
+  - row: 3
     col: 3
     rows: 2
     cols: 1
@@ -1129,11 +1172,11 @@ tables:
       safety. The product will be used as a new material or energy power - In site hazardous waste treatment
       facility services for the treatment of waste of mining product and waste of fly ash and bottom ash
       of coal product'
-    - (1) None (2) None (3) Joint venture with foreign equily participation up to 51% (4) As indicated
+    - (1) None (2) None (3) Joint venture with foreign equity participation up to 51% (4) As indicated
       in the Horizontal Sections
     - (1) None (2) None (3) Subject to qualification and registration requirement and procedure (4) Subject
       to qualification and registration requirement and procedure
-    - 8/
+    - 3/
   spans:
   - row: 1
     col: 0
@@ -1207,6 +1250,44 @@ tables:
     col: 0
     rows: 1
     cols: 4
+- page: 133
+  first: 4
+  last: 27
+  header: 0
+  rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - B. Travel Agencies and Tour Operators
+    - ''
+    - ''
+    - ''
+  - - Travel Agent and Tour Operator Services (TA&TO) (CPC 7471)
+    - (1) None (2) None (3) Maximum services providers 55 TA &TO There should be license from Regional
+      Investment Coordinating Body to establish TA&TO in Badung and Denpasar districts (Bali), except
+      for special TA & TO i.e. ones which manage tourist demo a certain country (4) Unbound except for
+      TechnicalAdvisors
+    - (1) None (2) None (3) Tour operator must be inbound tour operator in Jakarta and Bali (4) As specified
+      in the Horizontal Section
+    - ''
+  - - C. Tourist Guide Services
+    - ''
+    - ''
+    - ''
+  - - Tour Leader Services (CPC 74710)
+    - (1) None (2) None (3) Unbound (4) Unbound
+    - (1) None (2) None (3) Unbound (4) Unbound
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 4
+  - row: 3
+    col: 0
+    rows: 1
+    cols: 4
 - page: 139
   first: 3
   last: 24
@@ -1269,6 +1350,32 @@ tables:
     col: 0
     rows: 1
     cols: 4
+- page: 157
+  first: 3
+  last: 26
+  header: 0
+  rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - (c) Taxation consulting services (Part of CPC 863)
+    - (1) None (2) None (3) As specified in the horizontal section (4) Unbound
+    - (1) None (2) None (3) Unbound (4) Unbound
+    - ''
+  - - (d) Architectural services (CPC 8671)
+    - (1) None (2) None (3) As specified in the horizontal section (4) As indicated in the Horizontal
+      Section
+    - (1) None (2) None (3) As indicated in the Horizontal Section (4) As indicated in the Horizontal
+      Section
+    - ''
+  - - (e) Engineering services (CPC 8672)
+    - (1) None (2) None (3) As specified in the horizontal Section' (4) Unbound, except as indicated in
+      the horizontal section
+    - (1) None (2) None (3) As specified in the horizontal Section (4) Unbound, except as indicated in
+      the horizontal section
+    - ''
+  spans: []
 - page: 159
   first: 3
   last: 24
@@ -1340,10 +1447,18 @@ tables:
     - ''
   spans: []
 - page: 165
-  first: 7
+  first: 3
   last: 31
   header: 0
   rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - 2. COMMUNICATIONS SERVICES
+    - ''
+    - '-'
+    - ''
   - - A. Postal services (CPC 7511)
     - (1) Unbound, due to lack of technical feasibility (2) None (3) Unbound (4) Unbound
     - (1) Unbound, due to lack of technical feasibility (2) None (3) Unbound (4) Unbound
@@ -1368,14 +1483,14 @@ tables:
   header: 0
   rows:
   - - (h) Electronic-mail (CPC 7523**) (i) Voice mail (CPC 7523**) (j) Online information and data base
-      retrieval (CPC 7523**) (k) Enhanced / value-added facsimile services, incl, store and forward, store
+      retrieval (CPC 7523**) (k) Enhanced / value-added facsimile services, incl. store and forward, store
       and retrieve (CPC 7523**)
-    - (1) None (2) None (3) None’ (4) Unbound, except as indicated in the horizontal section
+    - (1) None (2) None (3) None‘ (4) Unbound, except as indicated in the horizontal section
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - ''
   - - (j) Electronic data interchange (EDI) (CPC 7523**) (m) On-line information and / or data processing
       (incl transaction processing) (CPC 843**)
-    - (1) None (2) None (3) Nonea (4) Unbound, except as indicated in the Horizontal Section
+    - (1) None (2) None (3) None b (4) Unbound, except as indicated in the Horizontal Section
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the Horizontal Section
     - ''
   spans: []
@@ -1404,14 +1519,48 @@ tables:
       as indicated in the horizontal section
     - ''
   spans: []
+- page: 171
+  first: 3
+  last: 20
+  header: 0
+  rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - 4. DISTRIBUTION SERVICES
+    - ''
+    - ''
+    - ''
+  - - A. Commission agents’ services Sale on a fee or contract basis of textiles, clothing and footwear
+      (Part of CPC 621) B. Wholesale trade services Wholesale trade services on a fee or contract basis
+      of textiles, clothing and footwear (Part of CPC 622) D. Franchising included only for textiles,
+      clothing and footwear (Part of CPC 8929)
+    - (1) None (2) None (3) Joint venture with Lao services providers is required. Foreign equity participation
+      is limited to 49 %. Subject to meeting economic needs test (4) Unbound
+    - (1) None (2) None (3) Unbound (4) Unbound
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 4
 - page: 175
-  first: 7
+  first: 3
   last: 27
   header: 0
   rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - 8. HEALTH RELATED AND SOCIAL S
+    - IERVICE ES E
+    - '-'
+    - ''
   - - Medical and Dental services (CPC 9312) - General and Medical services (CPC 93121) - Specialized
       Medical services (CPC 93122)
-    - '(1) None (2) None (4) a. Joint-venture with Lao services suppliers and foreign equity participation
+    - '(1) None (2) None (5) a. Joint-venture with Lao services suppliers and foreign equity participation
       limited to 49%.
 
       b. In accordance with domestic laws and regulations. (4) Unbound'
@@ -1488,6 +1637,29 @@ tables:
     col: 0
     rows: 1
     cols: 4
+- page: 187
+  first: 4
+  last: 27
+  header: 0
+  rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - ''
+    - 'c) business visitors being persons not based within Malaysia, receiving no remuneration from a
+      source located within Malaysia, who have been employed for at least one year by a foreign service
+      supplier, whose entry and temporary stay is for the purposes of negotiating for the sale of services
+      or entering into agreements to sell services for that service supplier and who will not engage in
+      direct sales to the general public.
+
+      3. Entry and stay of natural! persons defined in categories 1
+
+      a) and b) and 2 a) and b) shall not exceed a total of five years. For category 2 c), the period
+      of stay shall not exceed a total of 90 days.'
+    - ''
+    - ''
+  spans: []
 - page: 190
   first: 6
   last: 26
@@ -1547,7 +1719,30 @@ tables:
       acting or both. Aggregate foreign shareholding in the joint venture corporation shall not exceed
       51 per cent (4) Unbound, except as indicated in the horizontal section
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
+    - '-'
+  spans: []
+- page: 207
+  first: 8
+  last: 31
+  header: 0
+  rows:
+  - - Services incidental to energy distribution CPC 887 Consulting services related to the advisory,
+      guidance and operational assistance concerning management of the transmission of non-conventional
+      energy, power plant and network.
+    - (1) None (2) None (3) Foreign equity shall not exceed 51 per cent (4) Unbound, except as indicated
+      in the horizontal section
+    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - ''
+  - - Executive search services CPC 87201
+    - (1) None (2) None (3) Foreign equity shall not exceed 51 per cent (4) Unbound, except as indicated
+      in the horizontal section
+    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
+    - ''
+  - - Alarm monitoring system services CPC 87303
+    - (1) None (2) None (3) Foreign equity shall not exceed 51 per cent (4) Unbound, except as indicated
+      in the horizontal section
+    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
+    - '-'
   spans: []
 - page: 209
   first: 3
@@ -1593,7 +1788,7 @@ tables:
   spans: []
 - page: 213
   first: 4
-  last: 36
+  last: 35
   header: 0
   rows:
   - - Sector or Subsector
@@ -1619,6 +1814,49 @@ tables:
     - (1) None (2) None (3) None (4) Unbound except as indicated in the horizontal section
     - ''
   spans: []
+- page: 215
+  first: 5
+  last: 29
+  header: 1
+  rows:
+  - - COMMUNICATIONS SERVICES
+    - ''
+    - ''
+    - ''
+  - - Courier services CPC 7512
+    - (1) None (2) None (3) Foreign equity shall not exceed 51 per cent. (4) Unbound, except as indicated
+      in the horizontal section
+    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
+    - ''
+  - - Telecommunication Services
+    - ''
+    - ''
+    - ''
+  - - 'Basic Telecommunications
+
+      1. Voice service (wired or wireless) (CPC 7521)
+
+      2. Packet-switched data transmission services, including frame-relay services (CPC 7523)
+
+      3. Circuit switched data transmission services (CPC 7523)
+
+      4. Facsimile Service (CPC 7521**, PCPC 7529**)
+
+      5. Private leased circuit service (CPC 7522** & CPC 7523**)'
+    - (1) None (2) None (3) Foreign shareholding of up to 70 per cent in these service providers is allowed
+      (4) Unbound
+    - (1) None (2) None (3) None (4) Unbound
+    - Pro-competition regulatory principle in respect of interconnection arrangement and competition (Refer
+      to Annex I)
+  spans:
+  - row: 0
+    col: 0
+    rows: 1
+    cols: 4
+  - row: 2
+    col: 0
+    rows: 1
+    cols: 4
 - page: 217
   first: 6
   last: 21
@@ -1643,7 +1881,7 @@ tables:
   - - Mobile data services (CPC 7523)
     - (1) None (2) None (3) Foreign shareholding of up to 70 per cent is allowed (4) Two specialists/experts
       for each institution, for a maximum period of two years, subject to domestic regulations.
-    - (1) None (2) None (3) Noñe (4) Unbound except for the categories of natural persons referred to
+    - (1) None (2) None (3) None (4) Unbound except for the categories of natural persons referred to
       under market access
     - ''
   - - Interconnection services (CPC 7525 and 76250) Integrated telecommunication services (CPC 7526, 75260)
@@ -1668,6 +1906,32 @@ tables:
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - ''
   spans: []
+- page: 223
+  first: 8
+  last: 33
+  header: 1
+  rows:
+  - - DISTRIBUTION SERVICES
+    - ''
+    - ''
+    - ''
+  - - Commission agents’ services (CPC 621*) Only for textiles, clothing and footwear
+    - (1) None (2) None (3) Foreign equity shall not exceed 51 per cent (4) Unbound, except as indicated
+      in the horizontal section
+    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
+    - ''
+  - - Wholesale, and Retail Trade Businesses (CPC 6111, 6113, 6121, 6130, 6221, 6222, 6223, 6224, 6225,
+      6226, 6227, 6228, 631, 632)
+    - (1) Unbound (2) None (3) Aggregate foreign equity is allowed up to 51 per cent. Minimum foreign
+      capital investment in respective formats of businesses is as per the Guidelines on Foreign Participation
+      in Distributive Trade Services.
+    - (1) Unbound (2) None (3) Unbound
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 1
+    cols: 4
 - page: 228
   first: 3
   last: 35
@@ -1692,6 +1956,28 @@ tables:
   - - of evaluating business opportunities.
     - rueweal |euogen սo սօրյալայդ
     - ssadoy lexity uo սօրդյայդ
+  spans: []
+- page: 229
+  first: 4
+  last: 34
+  header: 0
+  rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - ''
+    - c) Contractual Service Suppliers (i) Independent Professionals - the natural person has obtained
+      a service contract in the territory of the Member where the service is to be provided; - possess
+      appropriate educational and professional qualification relevant to the service to be provided and/or
+      recognized by and registered with professional bodies; - commitment relates only to the service
+      activity which is subject of the contract; it does not confer entitlement to exercise the professional
+      title; - commitment applies only to the list of sectors specified in the schedule. (ii) Emplovees
+      of Juridical Persons - Engaged in the supply of a service on a temporary basis as employees of a
+      juridical person supplying the service, with no commercial presence in the territory of the Member
+      where the service is to be provided;
+    - ''
+    - ''
   spans: []
 - page: 235
   first: 3
@@ -1758,29 +2044,68 @@ tables:
       except as indicated in the horizontal section
     - ''
   spans: []
-- page: 255
-  first: 3
+- page: 251
+  first: 8
   last: 36
+  header: 0
+  rows:
+  - - Maritime agency services Covering marketing and sales of maritime transport and related services
+      and acting on behalf of the companies organising the call of the ship or taking over cargoes when
+      required (CPC 7454*)
+    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
+    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
+    - ''
+  - - OTHER SERVICES
+    - ''
+    - ''
+    - ''
+  - - 'Skills training services covering the provision of training for technical, supervisory and production
+      related functional levels in new and emerging technologies as follows:
+
+      1) automated manufacturing technology;
+
+      2) advanced materials technology;
+
+      3) biotechnology;
+
+      4) electronics;
+
+      5) information technology; and
+
+      6) avionics/aviation technology (CPC 97090)'
+    - (1) None (2) None (3) Only through a locally incorporated joint-venture corporation with Malaysian
+      individuals or Malaysian-controlled corporations or both and aggregate foreign shareholding in the
+      joint-venture corporation shall not exceed 70 per cent; and (4) Unbound, except as indicated in
+      the horizontal section
+    - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 4
+- page: 253
+  first: 4
+  last: 6
   header: 0
   rows:
   - - Sector or Subsector
     - Limitation on Market Access
     - Limitation on National Treatment
     - Additional Commitments
-  - - ''
+  - - I. HORIZONTAL COMMITMENTS
     - ''
-    - formed in Myanmar may be assumed as the resident foreigners. The existing Notification No. 124/2006
-      by the Ministry of Finance and Revenue determined that the income tax for the resident foreigners
-      earn income in foreign currency under the head "Salaries" shall be paid at the rate of 15% (fifteen
-      percent) in such foreign currency. - However, the income of the resident foreigner who operating
-      economic enterprises such as companies formed in Myanmar shall be calculated in accordance with
-      clause 5 (B) of the Income Tax Regulation and paid in foreign currency. The corporate tax rate is
-      30% (thirty percent) - A judicial person may perform service to client in Myanmar but are not allowed
-      to practice in Myanmar courts of law, (b) The commercial presence of foreign services provider shall
-      be subject to the licensing by the government authorities concerned (c) According to the Land Nationalization
-      Act 1953 and the
-    - ERTIFIE
-  spans: []
+    - ''
+    - ''
+  - - All Sectors; For a service supplier of ar
+    - iother Party who is natural person of that Party
+    - / but is not national of that Party in mode 1, 2,
+    - '3, 4: unbound'
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 4
 - page: 257
   first: 3
   last: 29
@@ -1804,32 +2129,6 @@ tables:
       contents, volume, time frame in English of respective countries.
     - ''
   spans: []
-- page: 265
-  first: 3
-  last: 33
-  header: 0
-  rows:
-  - - Sector or Sub-sector
-    - Limitation on Market Access
-    - Limitation on National Treatment
-    - Additional Commitments
-  - - Urban Planning Services (CPC 86741)
-    - (1) Unbound (2) None (3) As indicated in the Horizontal Commitments (4) As indicated in the Horizontal
-      Commitments
-    - (1) None (2) None (3) As indicated in the Horizontal Commitments (4) As indicated in the Horizontal!
-      Commitments
-    - Subject to horizontal commitments
-  - - Landscape architectural services (CPC 86742)
-    - '(1) Unbound due to technical feasibility (2) None (3) a. Commercial presence of foreign suppliers
-      and/or providers are permitted in accordance with the Union of Myanmar Foreign Investment Law 1988
-      and the Myanmar Companies Act 1914 under this law: (i) 100 % foreign Investment or (ii) Joint venture
-      with a Myanmar citizen or enterprises with a Minimum of 35 % equity is permitted.
-
-      b. Foreign organisations and persons are not allowed to own a land in Myanmar. However, land may
-      be acquired on long term lease, depending on the individual circumstances'
-    - (1) None (2) None (3) As indicated in market access column
-    - 3/ 1
-  spans: []
 - page: 273
   first: 6
   last: 15
@@ -1843,33 +2142,6 @@ tables:
     - (1) None (2) None (3) None (4) None
     - (1) None (2) None (3) Unbound (4) None
     - ''
-  spans: []
-- page: 283
-  first: 4
-  last: 32
-  header: 0
-  rows:
-  - - Sector or Sub-sector
-    - Limitation on Market Access
-    - Limitation on National Treatment
-    - Additional Commitments
-  - - Voice mail (CPC 7523**)
-    - '(1) None # (2) None *# (3) According to Myanmar''s foreign investment policy and other relevant
-      policies, proposals by "foreign entities” to provide Services inside Myanmar either with 100% foreign
-      investment or with JV arrangements between a foreign entity(ies) and Myanmar citizens or enterprises
-      (with minimum equity of 35%) require notification and prior approval from the Government of the
-      Union of Myanmar. The proposed investment may be refused subject to such implications as financial
-      arrangements , security risk involved, and compliance with existing conditions. # (4) Subject to
-      the Union of Myanmar Foreign Investment Law, Labour Laws, Immigration Laws. #'
-    - '(1) None # (2) None # (3) a. Foreign service suppliers and / or providers have to comply with existing
-      Laws, rules and regulations concerning investment, taxations, immigration and labour
-
-      b. Foreign organisations and persons are not allowed to own and in Myanmar. However, Land may be
-      acquired on long term lease, depending on the individual circumstances. # (4) Natural persons require
-      approval from the related departments and will be subject to the existing laws, rules, and regulations.
-      #'
-    - '*Subject to utilisation of the National Gateway only # Subject to compliance with the provisions
-      of existing rules and regulations as well as directives of telecom regulatory body'
   spans: []
 - page: 297
   first: 3
@@ -2003,7 +2275,7 @@ tables:
       authority. (b) The immigration rules and procedures shall abide by any expatriate when entering
       into Myanmar. (c) Any expatriate in Myanmar shall abide by the laws, rules and regulations of the
       Union of Myanmar and that they shall not interfere in the internal affairs of the country. (d) Individual
-      services providers who work with the approval of respective authorities shall register themselves
+      services providers who work with the approval of respective authorities shal! register themselves
       with the Department of Labour, the Ministry of Labour.
     - ''
   spans: []
@@ -2047,7 +2319,7 @@ tables:
       as follows: (i) in the case of individual, a foreigner whose resides in Myanmar for not less than
       one hundred and eighty three days during the income year; (ii) in the case of an company , a company
       formed under the Myanmar Companies Act or any other existing Law wholly or partly with Foreigner
-      share - holders; (iii) in the case of as association of persons other than a company, an association
+      share - holders; (i) in the case of as association of persons other than a company, an association
       formed wholly or partly with Foreigners and where the control, management and decision making of
       its affairs is situated and exercised wholly in the Union of Myanmar .'
     - ''
@@ -2066,7 +2338,7 @@ tables:
       of Labour and Immigration Laws, Management level is allowed to stay up to one year and may extendable
       thereon, subject to the approval of concerned agencies.
     - '(4) a. Any expatriate engaged in Joint venture, representative offices or other type of judicial
-      person and individual services providers shali receive the approval of the respective authority.
+      person and individual services providers shall receive the approval of the respective authority.
 
       b. The immigration rules and procedures shall abide by any expatriate when entering into Myanmar.
 
@@ -2408,6 +2680,59 @@ tables:
     col: 0
     rows: 1
     cols: 4
+- page: 391
+  first: 4
+  last: 42
+  header: 0
+  rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - C. Telecommunication Services
+    - ''
+    - ''
+    - ''
+  - - 'The following services are offered only on a facilities basis, for public use, using either wired
+      or wireless technology except cable television (CATV).
+
+      a. Voice telephone services (CPC 7521) - Local services - Toll services • Domestic • International
+
+      b. Packet-switched data transmission services (CPC 7523**)
+
+      c. Circuit-switched data transmission services (CPC 7523**)
+
+      d. Telex Services (CPC 7523**)
+
+      e. Telegraph Services (CPC 7522)'
+    - '(1) Subject to commercial arrangement with licensed operators (2) None (3) Entry is subject to
+      the following requirements and conditions:
+
+      a) Franchise from Congress of the Philippines
+
+      b) Certificate of Public Convenience and Necessity (CPCN) from the National Telecommunications Commission
+
+      c) Foreign equity is permitted up to 40%.
+
+      d) Resale of private leased lines is not allowedf.
+
+      e) Private leased circuit services shall not be connected to a public network (PSTN).
+
+      f) Call back, dial back and other similar schemes, which result in the same operation, are not authorised.'
+    - '(1) None (2) None (3) Entry is subject to the following requirements and conditions:
+
+      a) The number of non-Filipino citizens in the Board of Directors of an entity shall be proportionate
+      to the aggregate share of foreign capital of that entity.
+
+      b) All executives and managers must be citizens of the Philippines. Limitations listed in the horizontal
+      section shall also apply.'
+    - The Philippine Reference Paper on Regulatory Principles will be reviewed in the future in accordance
+      with the developments of its laws and regulations.
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 4
 - page: 395
   first: 4
   last: 37
@@ -2482,30 +2807,6 @@ tables:
       horizontal section
     - (1) None (2) None (3) All executives and managing officers must be Filipino citizens (4) Unbound
     - ''
-  spans: []
-- page: 405
-  first: 6
-  last: 28
-  header: 0
-  rows:
-  - - B. Wholesale trade services Wholesale trade services of fur articles (CPC 62234)
-    - (1) None (2) None (3) Up to 51 per cent foreign equity participation is allowed (4) Unbound, except
-      as indicated in the horizontal section
-    - (1) None (2) None (3) None, except for paid-in capital requirements and as indicated in the horizontal
-      section (4) Unbound
-    - ''
-  - - C. Retailing Services Wholesaling services of snowmobiles and related parts and accessories (CPC
-      6121**)
-    - (1) Unbound* (2) None (3) Up to 51% foreign equity participation is allowed. (4) Unbound
-    - (1) Unbound* (2) None (3) None, except for paid-in capital requirements and as indicated in the
-      horizontal section (4) Unbound
-    - ''
-  - - D. Franchising Services (CPC 8929)
-    - (1) None (2) None (3) Up to 51% foreign equity participation is allowed. (4) Unbound, except as
-      indicated in the horizontal section
-    - (1) None (2) None (3) None, except for paid-in capital requirements and as indicated in the horizontal
-      section (4) Unbound
-    - CERTI
   spans: []
 - page: 407
   first: 3
@@ -2628,7 +2929,7 @@ tables:
     - ''
   spans: []
 - page: 421
-  first: 4
+  first: 3
   last: 22
   header: 0
   rows:
@@ -2640,7 +2941,7 @@ tables:
     - (1) None (2) None (3) Bareboat charter or lease contract subject to approval by the Maritime Industry
       Authority (MARINA) (4) None
     - (1) None (2) None (3) None (4) None
-    - ''
+    - '-'
   - - Maintenance and repair of vessels
     - (1) Unbound due to lack of technical feasibility (2) Any repairs, conversion or drydocking of Philippine-owned
       or registered vessels are required to be done at domestic repair yards registered with the Maritime
@@ -2724,10 +3025,18 @@ tables:
     - ''
   spans: []
 - page: 431
-  first: 7
+  first: 3
   last: 21
   header: 0
   rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - OTHER SERVICES NOT INCLUDED ELSEWHERE
+    - ''
+    - ''
+    - ''
   - - Services related to the supply of energy Oil Terminals/Depot
     - (1) Unbound* (2) None (3) None Limitations listed in the horizontal section shall also apply (4)
       Unbound
@@ -2739,7 +3048,11 @@ tables:
       (4) Unbound
     - (1) Unbound* (2) None (3) None (4) Unbound
     - ''
-  spans: []
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 4
 - page: 433
   first: 3
   last: 17
@@ -2770,7 +3083,7 @@ tables:
     - (1) Unbound* (2) None (3) None, except that electric cooperative operation is limited to Filipinos
       (4) Unbound
     - (1) Unbound* (2) None (3) None (4) Unbound
-    - '-'
+    - ''
   - - Religious services (CPC 95910)
     - (1) None (2) None (3) Up to 51 per cent foreign equity is allowed (4) Unbound
     - (1) None (2) None (3) None, except as indicated in the horizontal section (4) Unbound
@@ -2811,11 +3124,11 @@ tables:
     - Market access and national treatment are based on reciprocity in mutual concessions, but not necessarily
       in the same areas, as established under bilateral Air Services Agreements
     - All countries.
-    - Indefinite Singapore will periodically review this in the light of international developments
+    - Indefinite Singapore wil! periodically review this in the light of international developments
     - Currently, the conditions and level of market access granted in air transport services are primarily
       governed by other multilateral agreements and/or bilateral air services agreements. In addition,
       the “Annex on Air Transport Services" contained in the GATS currently has only limited application
-      to measures affecting the air transport services sector.
+      to measures affecling the air transport services sector.
   - - 'Maritime Transport Services: - Storage and warehousing - Freight forwarding - Inland trucking -
       Container station and depot services'
     - The undertaking of the commitments to bind the current level of market access and treatment to services
@@ -2826,6 +3139,30 @@ tables:
     - Some of Singapore's trading partners do not accord Singapore companies satisfactory access to maritime
       transport services in their territories
   spans: []
+- page: 447
+  first: 4
+  last: 16
+  header: 0
+  rows:
+  - - Sector or Subsector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - BUSINESS SERVICES A. Professional Services
+    - ''
+    - ''
+    - ''
+  - - Accounting/ Auditing (CPC 8621)
+    - (1) None, other than public accountants must be effectively resident in Singapore or at least one
+      of the partners of the firm must be effectively resident in Singapore (2) None (3) As in mode 1
+      (4) Unbound, except as indicated in the horizontal section
+    - (1) None (2) None (3) None (4) Unbound
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 4
 - page: 455
   first: 6
   last: 17
@@ -3072,13 +3409,38 @@ tables:
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - (1) None (2) None (3) None (4) Unbound
     - ''
-  - - Other Tourism Services International hotel operator, - Tourism consultancy services, Convention
+  - - Other Tourism Services International hotel operator, - Tourism consultancy services, - Convention
       centre, - Tourist resorts include hotel, - Marinas, golf course and other - Sport facilities - Hotel
       management - Professional Congress Organisers
     - (1) None (2) None (3) None (4) Unbound, except as indicated in the horizontal section
     - (1) None (2) None (3) None (4) Unbound
     - IF IF
   spans: []
+- page: 487
+  first: 6
+  last: 24
+  header: 1
+  rows:
+  - - TRANSPORT SERVICES Maritime Transport Services
+    - ''
+    - ''
+    - ''
+  - - International Maritime Passenger and Freight Transport (CPC 7211 and CPC 7212) Less Cabotage
+    - (1) None (2) None (3) None, except on the registration of Singapore flag ships as specified in the
+      Merchant Shipping Act (4) Unbound, except as indicated in the horizontal commitments
+    - (1) None (2) None (3) None, except on the registration of Singapore flag ships as specified in the
+      Merchant Shipping Act (4) Unbound, except as indicated in the horizontal commitments
+    - ''
+  - - Maintenance and repair vessels (CPC 8868*)
+    - (1) Unbound* (2) None (3) Foreign equity allowable up to a maximum of 51% (4) Unbound, except as
+      indicated in the horizontal section
+    - (1) Unbound* (2) None (3) None (4) Unbound
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 1
+    cols: 4
 - page: 489
   first: 6
   last: 24
@@ -3303,7 +3665,7 @@ tables:
     - (1) None (2) None (3) As indicated in 3.3 of the horizontal section (4) Unbound
     - (1) None (2) None (3) None (4) Unbound
     - ''
-  - - '(e) Other Leasing or rental services concerning furniture (CPC Version 1.1: 73230**)'
+  - - '(e) Other Leasing or rental services concerning furniture (CPC Version 1,1: 73230**)'
     - (1) None (2) None (3) As indicated in 3.1 of the horizontal section (4) Unbound
     - (1) None (2) None (3) None (4) Unbound
     - ''
@@ -3463,7 +3825,7 @@ tables:
   rows:
   - - 'E. Other: Retail sales of motor fuel and fuel oil'
     - (1) Unbound* (2) None (3) As indicated in 3.3 of the horizontal section (4) Unbound
-    - (1) Unbound* (2) None (3) Nane (4) Unbound
+    - (1) Unbound* (2) None (3) None (4) Unbound
     - ''
   - - 'E. Other: Mail order retail trade services of Books, newspapers, magazines and stationery (CPC
       Version 1.1: part of 623)'
@@ -3485,21 +3847,6 @@ tables:
       1.1: part of 94390)'
     - (1) Unbound* (2) None (3) As indicated in 3.1 of the horizontal section (4) Unbound
     - (1) Unbound* (2) None (3) None (4) Unbound
-    - ''
-  spans: []
-- page: 577
-  first: 6
-  last: 23
-  header: 0
-  rows:
-  - - 'C. Social services Day-care services for children with disabilities (CPC Version 1.1: part of 93321)'
-    - (1) None (2) None (3) As indicated in 3.1 of the horizontal section (4) Unbound
-    - (1) None (2) None (3) None (4) Unbound
-    - ''
-  - - D. Other Diagnostic imaging services without analysis or interpretation, e.g. x-ray, ultrasound,
-      and magnetic resonance imaging (MRI)
-    - (1) None (2) None (3) As indicated in 3.1 of the horizontal section (4) Unbound
-    - (1) None (2) None (3) None (4) Unbound
     - ''
   spans: []
 - page: 583
@@ -3573,7 +3920,7 @@ tables:
   last: 27
   header: 1
   rows:
-  - - F. Road Transport Services Other non-scheduled passenger transportation - -
+  - - F. Road Transport Services Other non-scheduled passenger transportation
     - ''
     - ''
     - ''
@@ -3839,7 +4186,7 @@ tables:
   - - (e) Sound recording
     - (1) Unbound. (2) None (3) Unbound. (4) Unbound, except as indicated in the horizontal section.
     - (1) Unbound. (2) None (3) Unbound. (4) Unbound, except as indicated in the horizontal section.
-    - FE E ED D -
+    - E ED ED
   spans: []
 - page: 653
   first: 7
