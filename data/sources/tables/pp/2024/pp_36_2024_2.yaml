@@ -316,6 +316,41 @@ tables:
     - per permohonan per kegiatan
     - 2.780.000,00
   spans: []
+- page: 8
+  first: 3
+  last: 33
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - K. Penerbitan Persetujuan Teknis Pembuangan Air Limbah Ke Badan Air Permukaan/Pembuangan Air Limbah
+      Ke Formasi Tertentu/Pemanfaatan Air Limbah Ke Formasi Tertentu/ Pemanfaatan Air Limbah untuk Aplikasi
+      Ke Tanah/Pembuangan Air Limbah Ke Laut/Pembuangan Emisi
+    - per permohonan per kegiatan
+    - 3.675.000,00
+  - - 'L. Surat Kelayakan Operasional: Pembuangan Air Limbah Ke Badan Air Permukaan/Pembuangan Air Limbah
+      Ke Formasi Tertentu/ Pemanfaatan Air Limbah Ke Formasi Tertentu/ Pemanfaatan Air Limbah untuk Aplikasi
+      Ke Tanah/Pembuangan Air Limbah Ke Laut/Pembuangan Emisi'
+    - per permohonan per kegiatan
+    - 3.675.000,00
+  - - M. Perizinan Berusaha Pengumpulan Air Limbah
+    - per permohonan per kegiatan
+    - 3.675.000,00
+  - - 'N. Perizinan Berusaha Treatment dan Pembuangan Air Limbah: Tidak Berbahaya /Berbahaya'
+    - per permohonan per kegiatan
+    - 3.675.000,00
+  - - II. PEMANFAATAN HUTAN
+    - ''
+    - ''
+  - - A. Dana Reboisasi (DR)
+    - ''
+    - '-'
+  - - 1. Kayu Bulat Tumbuh Alami pada Perizinan Berusaha Pemanfaatan Hutan dan Persetujuan Pemerintah
+      Pengelolaan Perhutanan Sosial
+    - ''
+    - ''
+  spans: []
 - page: 9
   first: 3
   last: 35
@@ -1143,7 +1178,11 @@ tables:
   - - 2) Kawasan Suaka Alam (Cagar Alam/Suaka Margasatwa)
     - ''
     - ''
-  spans: []
+  spans:
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
 - page: 29
   first: 3
   last: 35
@@ -1305,63 +1344,6 @@ tables:
     - ''
     - ''
   spans: []
-- page: 33
-  first: 3
-  last: 22
-  header: 0
-  rows:
-  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
-    - SATUAN
-    - TARIF (Rupiah)
-  - - 1) Di Bawah 1 Bulan
-    - per orang
-    - 5.000.000,00
-  - - 2) 1 s.d. 6 Bulan
-    - per orang
-    - 10.000.000,00
-  - - 3) Di Atas 6 s.d. 12 Bulan
-    - per orang
-    - 15.000.000,00
-  - - b. Warga Negara Indonesia
-    - ''
-    - ''
-  - - 1) Di Bawah 1 Bulan
-    - per orang
-    - 100.000,00
-  - - 2) 1 s.d. 6 Bulan
-    - per orang
-    - 150.000,00
-  - - 3) Di Atas 6 s.d. 12 Bulan
-    - per orang
-    - 250.000,00
-  - - 2. Kawasan Suaka Alam (Cagar Alam/Suaka Margasatwa)
-    - ''
-    - ''
-  - - a. Warga Negara Asing
-    - ''
-    - ''
-  - - 1) Di Bawah 1 Bulan
-    - per orang
-    - 7.500.000,00
-  - - 2) 1 s.d. 6 Bulan
-    - per orang
-    - 12.500.000,00
-  - - 3) Di Atas 6 s.d. 12 Bulan
-    - per orang
-    - 17.500.000,00
-  - - b. Warga Negara Indonesia
-    - ''
-    - ''
-  - - 1) Di Bawah 1 Bulan
-    - per orang
-    - 125.000,00
-  - - 2) 1 s.d. 6 Bulan
-    - per orang
-    - 175.000,00
-  - - 3) Di Atas 6 s.d. 12 Bulan
-    - per orang
-    - 300.000,00
-  spans: []
 - page: 34
   first: 3
   last: 37
@@ -1382,7 +1364,7 @@ tables:
     - ''
   - - A. Pelatihan Audit Lingkungan/ Pemanfaatan Limbah B3 Industri Bernilai Ekonomi/Teknologi Pengolahan
       Air Limbah Industri/Peningkatan Kinerja Proper Industri/Pengelolaan Limbah Rumah Sakit/Pengelolaan
-      Lingkungan Hidup Sektor Pertambangan/Pengelolaan Limbah Perhotelan/Analisis Risiko Perbankan Bidang
+      Lingkungan Hidup Sektor Pertambangan / Pengelolaan Limbah Perhotelan/Analisis Risiko Perbankan Bidang
       Lingkungan Hidup
     - per orang per 3 hari
     - 4.500.000,00
@@ -1488,54 +1470,6 @@ tables:
   - - b) Wisatawan Nusantara
     - per orang per hari
     - 20.000,00
-  spans: []
-- page: 37
-  first: 3
-  last: 30
-  header: 0
-  rows:
-  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
-    - SATUAN
-    - TARIF (Rupiah)
-  - - c) Rombongan Pelajar/ Mahasiswa Nusantara (Minimal 5 Orang)
-    - per orang per hari
-    - 10.000,00
-  - - 3) Taman Nasional Kelas 3
-    - ''
-    - ''
-  - - a) Wisatawan Mancanegara
-    - per orang per hari
-    - 150.000,00
-  - - b) Wisatawan Nusantara
-    - per orang per hari
-    - 10.000,00
-  - - c) Rombongan Pelajar/ Mahasiswa Nusantara (Minimal 5 Orang)
-    - per orang per hari
-    - 5.000,00
-  - - b. Tiket Masuk Kendaraan Darat
-    - ''
-    - ''
-  - - 1) Roda 2 (Dua)
-    - per unit per hari
-    - 5.000,00
-  - - 2) Roda 4 (Empat)
-    - per unit per hari
-    - 10.000,00
-  - - 3) Roda 6 (Enam) atau Lebih
-    - per unit per hari
-    - 50.000,00
-  - - 4) Sepeda
-    - per unit per hari
-    - 2.000,00
-  - - 5) Kuda
-    - per ekor per hari
-    - 1.500,00
-  - - c. Tiket Masuk Kendaraan Air
-    - ''
-    - ''
-  - - 1) Kapal Motor 40 s.d. 100 PK
-    - per unit per hari
-    - 100.000,00
   spans: []
 - page: 38
   first: 3
@@ -1723,8 +1657,8 @@ tables:
       Nasional/Taman Wisata Alam
     - per unit per trip
     - 2.000.000,00
-  - - D. Tiket Masuk Wisatawan Nusantara/ Rombongan Pelajardi Taman Nasional/Taman Wisata Alam/Taman Buru/Suaka
-      Margasatwa pada Hari Libur/Cuti Bersama/Hari Raya
+  - - D. Tiket Masuk Wisatawan Nusantara/ Rombongan Pelajar di Taman Nasional/Taman Wisata Alam/Taman
+      Buru/Suaka Margasatwa pada Hari Libur/Cuti Bersama/Hari Raya
     - per orang per hari
     - 150% x Tarif Normal
   - - E. Pungutan Kegiatan Wisata Alam dan Kegiatan Lainnya (di Luar Area Perizinan Berusaha Pengusahaan
@@ -1773,8 +1707,8 @@ tables:
   - - b. Pengambilan Gambar Komersial
     - ''
     - ''
-  - - 1) Videografi yang Dipergunakan untuk Iklan Produk/Iklan Jasa/Video Clip/ Film/Drama / Sinetron
-      /FTV| Web Drama/Reality Show dan Sejenisnya
+  - - 1) Videografi yang Dipergunakan untuk Iklan Produk/Iklan Jasa/ Video Clip/ Film/Drama / Sinetron
+      |FTV| Web Drama/Reality Show dan Sejenisnya
     - ''
     - ''
   spans: []
@@ -1813,7 +1747,7 @@ tables:
   - - c. Penggunaan Fasilitas Penunjang untuk Kegiatan Bidang Konservasi Sumber Daya Alam dan Ekosistem
     - ''
     - ''
-  - - 1) Pondok Wisata /Pondok Tamu/ Guest House
+  - - 1) Pondok Wisata/Pondok Tamu/ Guest House
     - ''
     - ''
   - - a) Deluxe
@@ -2019,6 +1953,57 @@ tables:
     - per sampel
     - 150.000,00
   spans: []
+- page: 49
+  first: 3
+  last: 30
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - o. Kadar Zat Terbang (Volatile Matter)
+    - per sampel
+    - 100.000,00
+  - - p. Kadar Karbon Terikat (Fixed Carbon)
+    - per sampel
+    - 50.000,00
+  - - q. Daya Serap terhadap Yodium (12)
+    - per sampel
+    - 100.000,00
+  - - r. Daya Serap terhadap Benzena (CH6)
+    - per sampel
+    - 120.000,00
+  - - s. Daya Serap terhadap Khloroform (CHCl3)
+    - per sampel
+    - 100.000,00
+  - - t. Daya Serap terhadap Formaldehida
+    - per sampel
+    - 100.000,00
+  - - u. Daya Serap terhadap Tetra Khlorokarbon (CCla)
+    - per sampel
+    - 100.000,00
+  - - v. Daya Serap terhadap Metilena Biru
+    - per sampel
+    - 150.000,00
+  - - w. Daya serap terhadap Asam Asetat (CH3COOH)
+    - per sampel
+    - 100.000,00
+  - - x. Identifikasi Komponen Kimia
+    - per sampel
+    - 550.000,00
+  - - y. Derajat Kristalinitas
+    - per sampel
+    - 300.000,00
+  - - z. Micro Fibril Angle (MFA)
+    - per sampel
+    - 300.000,00
+  - - aa. Preferred Orientation (PO)
+    - per sampel
+    - 300.000,00
+  - - bb. Analisis Jaringan/ Komponen dengan Scanning Electron Microscope
+    - per sampel
+    - 300.000,00
+  spans: []
 - page: 50
   first: 3
   last: 27
@@ -2027,7 +2012,7 @@ tables:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
     - TARIF (Rupiah)
-  - - cc. Analisis Komponen dengan Energy Dispersive X-Ray (EDX/ EDS)
+  - - cc. Analisis Komponen dengan Energy Dispersive X-Ray (EDX/EDS)
     - per sampel
     - 300.000,00
   - - dd. Pembuatan Arang (Skala Lab)
@@ -2183,10 +2168,10 @@ tables:
   - - 4) Amoniak (NH3) Metode Biru Indofenol
     - per sampel
     - 235.000,00
-  - - 5) Klorin Bebas (Cl2) dan Klorindioksida (ClO2) Metode lodometrik
+  - - 5) Klorin Bebas (Cl2) dan Klorindioksida (CO2) Metode lodometrik
     - per sampel
     - 130.000,00
-  - - 6) Klorin Bebas (Cl2) Metode Ortotoluidin
+  - - 6) Klorin Bebas (Clb) Metode Ortotoluidin
     - per sampel
     - 205.000,00
   - - 7) Hidrogen Florida (HF) Metode Lanthanum Alizarin
@@ -2324,7 +2309,7 @@ tables:
   - - d. Pengukuran Noise Criteria Indoor
     - per ruangan
     - 296.000,00
-  - - e. Pengukuran Reverberation Time (waktu Dengung) Ruangan
+  - - e. Pengukuran Reverberation Time(waktu Dengung) Ruangan
     - per ruangan
     - 500.000,00
   - - f. Transmition Loss dan Absorption Test
@@ -2450,8 +2435,8 @@ tables:
   - - 17) Arsenik (As)/Selenium (Se) dengan Metode Spectrofotometri Serapan Atom (SSA)
     - per sampel
     - 200.000,00
-  - - 18) Cadmium (Cd)/Besi (Fe)/ Tembaga (Cu)/ Nikel (Ni)/ Seng (Zn)/Timbal (Pb)/ Perak (Ag)/Cobalt (Co)/
-      Mangan (Mn) dengan Metode Spectrofotometri Serapan Atom (SSA)
+  - - 18) Cadmium (Cd)/ Besi (Fe)/ Tembaga (Cu)/ Nikel (Ni)/ Seng (Zn)/Timbal (Pb)/ Perak (Ag)/Cobalt
+      (Co)/ Mangan (Mn) dengan Metode Spectrofotometri Serapan Atom (SSA)
     - per sampel per pengujian
     - 75.000,00
   - - 19) Tembaga (Cu)/Timbal (Pb)/Kadmium(Cd)/ Nikel (Ni)/Besi (Fe)/Seng (Zn)/ Perak(Ag)/Mangan (Mn)/
@@ -2489,7 +2474,7 @@ tables:
   - - 38) Minyak dan Lemak Metode Gravimetrik
     - per sampel
     - 250.000,00
-  - - 39) Zat Organik sebagai KMO4 Metode Titrimetrik
+  - - 39) Zat Organik sebagai KMn4 Metode Titrimetrik
     - per sampel
     - 75.000,00
   - - 40) Potassium Absorption Ratio (PAR)/ Sodium Absorption Ratio (SAR) Metode Titrimetrik-Perhitungan
@@ -2603,8 +2588,8 @@ tables:
     - ''
   - - a. Destruksi Timbal (Pb), Tembaga (Cu)/ Cadmium (Cd)/ Seng (Zn)/ Mangan (Mn)/Perak (Ag), Cobalt
       (Co), Chrom (Cr) Total/Besi (Fe), Nikel (Ni)/ Arsenik (As)/ Selenium (Se)/ Alumunium (Al), Barium
-      (Ba)/ Boron (B)/ Stanum (Sn)/ Vanadium (V)/ Berilium (Be)/ Titanium (Ti)/ Stibium (Sb)/ Bismuth
-      (Bi) Magnesium (Mg)/ Natrium (Na)/ Kalium (K)
+      (Ba)/ Boron (B)/ Stanum (Sn)/ Vanadium (V)/Berilium (Be)/ Titanium (Ti)/Stibium (Sb)/ Bismuth (Bi)
+      Magnesium (Mg)/ Natrium (Na)/ Kalium (K)
     - per sampel per pengujian
     - 130.000,00
   - - b. Toxicity Characteristic Leaching Procedure (TCLP) untuk Parameter Anorganik/ Parameter Organik
@@ -2631,7 +2616,7 @@ tables:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
     - TARIF (Rupiah)
-  - - g. Timbal (Pb)/Tembaga (Cu)/Kadmium (Cđ)/ Seng (Zn)/ Mangan (Mn)/ Perak (Ag)/ Cobalt (Co)/Krom Total
+  - - g. Timbal (Pb)/Tembaga (Cu)/Kadmium (Cđ)/Seng (Zn)/ Mangan (Mn)/Perak (Ag)| Cobalt (Co)/Krom Total
       (Cr Total)/Nikel (Ni)/Arsen (As) dengan Metode Spektrofotometri Serapan Atom (SSA)
     - per sampel per pengujian
     - 95.000,00
@@ -2686,7 +2671,7 @@ tables:
       Chromatography
     - per sampel
     - 4.078.000,00
-  - - u. Organotin/Pestisida Organofosfat/ Pestisida Organoklorin / Phenol/ Polychlorynate Byphenil (PCB)
+  - - u. Organotin/Pestisida Organofosfat/Pestisida Organoklorin / Phenol/ Polychlorynate Byphenil (PCB)
       Metode Gas Chromatography
     - per sampel per pengujian
     - 1.250.000,00
@@ -2730,7 +2715,7 @@ tables:
   - - 15. Laboratorium Kalibrasi
     - ''
     - ''
-  - - a. Kalibrasi Peralatan Monitor Udara Otomatis untuk SO2/ CO/ NOx/ NO2/O3
+  - - a. Kalibrasi Peralatan Monitor Udara Otomatis untuk SO2/ CO/ NOx/ NO2/ O3
     - per alat per parameter
     - 4.174.000,00
   - - b. Kalibrasi Peralatan Monitor Udara Otomatis untuk Volume
@@ -3356,7 +3341,7 @@ tables:
   - - b. Bidang Pemanfaatan Air dan Energi Air (Rencana Kerja Tahunan/Laporan Kerja Tahunan/Laporan Pemanfaatan
       Air/ Produksi Energi Air)
     - per keterlamba-tan
-    - 10% x Tarif luran Perizinan Berusaha
+    - 10% x Tarif Iuran Perizinan Berusaha
   - - c. Bidang Pemanfaatan Jasa Lingkungan Wisata Alam (Rencana Karya Lima Tahunan PB-PSWA/Rencana Karya
       Tahunan PB-PSWA/Laporan Keuangan PB-PSWA/Laporan Tahunan PB-PSWA/Laporan Semester pada PB-PJWA)
     - per keterlamba-tan
@@ -3784,7 +3769,7 @@ tables:
     - per pelanggaran
     - 5.000.000,00
   - - 10) Tidak Menyampaikan Laporan Pelaksanaan Penanggulangan Pencemaran Udara Kepada Menteri, Gubernur,
-      dan Bupati/Wali Kota Terhadap Penghentian Pencemaran Udara Oleh Penanggung Jawab Usaha dan/atau
+      dan Bupati/ Wali Kota Terhadap Penghentian Pencemaran Udara Oleh Penanggung Jawab Usaha dan/atau
       Kegiatan
     - per pelanggaran
     - 5.000.000,00
@@ -4497,7 +4482,7 @@ tables:
   - - d) Tidak Menyusun dan Menyampaikan Laporan Pengolahan Limbah B3
     - per pelanggaran
     - 15.000.000,00
-  - - e) Tidak Menyusun dan Menyampaikan Laporan Uji Coba Pengolahan Limbah B3, Bagi I Pengolahan Limbah
+  - - e) Tidak Menyusun dan Menyampaikan Laporan Uji Coba Pengolahan Limbah B3, Bagi Pengolahan Limbah
       B3 Dengan Cara Termal dan/atau Dengan Cara Lain Sesuai Dengan Perkembangan Teknologi
     - per pelanggaran
     - 10.000.000,00
@@ -4926,7 +4911,7 @@ tables:
       Limbah yang Dilakukan Dumping (Pembuangan)
     - per pelanggaran
     - 25.000.000,00
-  - - f) Tidak Melakukan Pencatatan Nama dan Jumlah Limbah B3 yang Akan Di Dumping (Pembuangan)
+  - - f Tidak Melakukan Pencatatan Nama dan Jumlah Limbah B3 yang Akan Di Dumping (Pembuangan)
     - per pelanggaran
     - 25.000.000,00
   - - g) Tidak Melakukan Pemantauan Kualitas Air Laut Pada Titik Penaatan
