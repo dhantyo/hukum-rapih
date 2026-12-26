@@ -34,8 +34,8 @@ tables:
     - ''
     - ''
     - ''
-  - - '1. Pusat Pelayanan Kawa as sa:'
-    - k o o o t t a
+  - - 1. Pusat Pelayanan Kaw 1
+    - r
     - ''
     - ''
     - ''
@@ -54,19 +54,19 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 5
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
     col: 0
     rows: 3
     cols: 1
   - row: 0
     col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -115,7 +115,7 @@ tables:
     - ''
     - ''
   - - a. Pengembangan sub pusat pelayanan kawasan perkotaan
-    - Blok I.A.3, Blok I.D.3, dan Blok L.F. 1
+    - Blok .A.3, Blok I.D.3, dan Blok L.F. 1
     - ''
     - ''
     - ''
@@ -129,7 +129,7 @@ tables:
     - ''
     - ''
   - - a. Pengembangan pusat pelayanan lingkungan kelurahan
-    - Blok I.B.3, Blok I.E.2, Blok I.F.1, dan Blok I.F.2
+    - Blok I.B.3, Blok I.E.2, Blok I.F.1, dan Blok L.F.2
     - ''
     - ''
     - ''
@@ -142,7 +142,14 @@ tables:
     - ''
     - ''
     - ''
-  - - 1. Jalan Umum 1.1 Jalan Kolektor Primer
+  - - 1. Jalan Umum
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 1.1 Jalan Kolektor Primer
     - ''
     - ''
     - ''
@@ -158,11 +165,11 @@ tables:
     - Kementerian Pekerjaan Umum dan Perumahan Rakyat (PUPR) dan/atau Masyarakat
   spans:
   - row: 0
-    col: 6
+    col: 0
     rows: 3
     cols: 1
   - row: 0
-    col: 5
+    col: 1
     rows: 3
     cols: 1
   - row: 0
@@ -170,11 +177,11 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 0
+    col: 5
     rows: 3
     cols: 1
   - row: 0
-    col: 1
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -201,96 +208,10 @@ tables:
     col: 0
     rows: 1
     cols: 7
-- page: 3
-  first: 3
-  last: 24
-  header: 3
-  rows:
-  - - PROGRAM PRIORITAS
-    - LOKASI
-    - WAKTU PELAKSANAAN
-    - ''
-    - ''
-    - SUMBER PEMBIAYAAN
-    - INSTANSI PELAKSANA
-  - - ''
-    - ''
-    - Pembangunan Jangka Menengah (PJM) 1
-    - ''
-    - Pembangunan Jangka Menengah (PJM) 2 S/D 5
-    - ''
-    - ''
-  - - ''
-    - ''
-    - '2023'
-    - '2024'
-    - ''
-    - ''
-    - ''
-  - - b. Pemeliharaan jaringan jalan kolektor primer
-    - SWP D
-    - ''
-    - ''
-    - ''
-    - APBN dan/atau sumber lain yang sah
-    - Kementerian PUPR dan/atau Masyarakat
-  - - c. Peningkatan jalan yang terintegrasi dengan simpul transportasi (Terminal Tipe C)
-    - SWP D
-    - ''
-    - ''
-    - ''
-    - APBN dan/atau sumber lain yang sah
-    - Kementerian PUPR dan/atau Masyarakat
-  - - 1.2 Jalan Strategis Nasiona
-    - '1'
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - a. Pembangunan dan peningkatan jaringan jalan strategis nasional
-    - SWP A, SWP B, dan SWP C
-    - ''
-    - ''
-    - ''
-    - APBN dan/atau sumber lain yang sah
-    - Kementerian PUPR dan/atau Masyarakat
-  - - b. Pemeliharaan jaringan jalan strategis nasional
-    - SWP A, SWP B, dan SWP C
-    - ''
-    - ''
-    - ''
-    - APBN dan/atau sumber lain yang sah
-    - Kementerian PUPR dan/atau Masyarakat
-  spans:
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 5
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 0
+  - row: 9
     col: 0
-    rows: 3
-    cols: 1
-  - row: 1
-    col: 2
     rows: 1
-    cols: 2
-  - row: 1
-    col: 4
-    rows: 2
-    cols: 1
+    cols: 7
 - page: 4
   first: 3
   last: 24
@@ -347,7 +268,11 @@ tables:
     - Kementerian PUPR
   spans:
   - row: 0
-    col: 6
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 0
@@ -359,11 +284,7 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -1089,19 +1010,19 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 5
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
     col: 0
     rows: 3
     cols: 1
   - row: 0
     col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -1120,81 +1041,6 @@ tables:
     col: 0
     rows: 1
     cols: 7
-- page: 16
-  first: 3
-  last: 11
-  header: 3
-  rows:
-  - - PROGRAM PRIORITAS
-    - LOKASI
-    - WAKTU PELAKSANAAN
-    - ''
-    - ''
-    - SUMBER PEMBIAYAAN
-    - INSTANSI PELAKSANA
-  - - ''
-    - ''
-    - Pembangunan Jangka Menengah (PJM) 1
-    - ''
-    - Pembangunan Jangka Menengah (PJM) 2 S/D 5
-    - ''
-    - ''
-  - - ''
-    - ''
-    - '2023'
-    - '2024'
-    - ''
-    - ''
-    - ''
-  - - ''
-    - Blok I.F.2, dan Blok I.F.3
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  spans:
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 5
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 1
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 2
-    rows: 1
-    cols: 2
-- page: 16
-  first: 14
-  last: 26
-  header: 0
-  rows:
-  - - Blok I.A.1, Blok I.A.2, Blok I.A.3, Blok I.B.1, Blok I.B.2, Blok I.B.3, Blok I.D.1, Blok I.D.2,
-      Blok I.D.3, Blok I.E.1, Blok I.E.2, Blok I.E.3, Blok I.F.1,
-    - ''
-    - ''
-    - ''
-    - APBD
-    - Dinas PUPR Kab. Boven Digoel
-  spans: []
 - page: 17
   first: 3
   last: 26
@@ -1209,8 +1055,8 @@ tables:
     - INSTANSI PELAKSANA
   - - ''
     - ''
-    - embang g Menen e e e er
-    - a 1 an Jang! h (PJM) 1 1
+    - embang e ar n Menen he e
+    - an Jang h (PJM) 1 V
     - Pembangunan Jangka Menengah (PJM) 2 S/D 5
     - ''
     - ''
@@ -1222,7 +1068,7 @@ tables:
     - ''
     - ''
   - - ''
-    - Blok I.F.2, dan Blok I.F.3
+    - Blok I.F.2, dan Blok L.F.3
     - ''
     - ''
     - ''
@@ -1237,7 +1083,7 @@ tables:
     - ''
   - - a. Pembangunan bak penampungan air hujan
     - Blok I.A.1, Blok I.A.2, Blok I.A.3, Blok I.B.1, Blok I.B.2, Blok I.B.3, Blok I.D.1, Blok I.D.2,
-      Blok I.D.3, Blok I.E.1, Blok I.E.2, Blok I.E.3, Blok I.F.1, Blok I.F.2,
+      Blok I.D.3, Blok I.E. 1, Blok I.E.2, Blok I.E.3, Blok I.F. 1, Blok I.F.2,
     - ''
     - ''
     - ''
@@ -1245,11 +1091,7 @@ tables:
     - Dinas PUPR Kab. Boven Digoel
   spans:
   - row: 0
-    col: 5
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 6
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -1261,7 +1103,11 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -1299,7 +1145,7 @@ tables:
     - ''
     - ''
   - - ''
-    - dan Blok L.F.3
+    - dan Blok I.F.3
     - ''
     - ''
     - ''
@@ -1325,7 +1171,11 @@ tables:
       Lingkungan Hidup dan Pertanahan (LH) Kab. Boven Digoel, Dinas PUPR Kab. Boven Digoel, dan/atau Masyarakat
   spans:
   - row: 0
-    col: 6
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 0
@@ -1337,11 +1187,7 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -1370,8 +1216,8 @@ tables:
     - INSTANSI PELAKSANA
   - - ''
     - ''
-    - Pembangunan Jangka Menengah (PJM) 1
-    - ''
+    - embang g M V M e enen e e e
+    - a a an Jang J a g h (PJM) 1 1
     - Pembangunan Jangka Menengah (PJM) 2 S/D 5
     - ''
     - ''
@@ -1395,14 +1241,6 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 5
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -1410,14 +1248,18 @@ tables:
     col: 1
     rows: 3
     cols: 1
+  - row: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 3
+    cols: 1
   - row: 1
     col: 4
     rows: 2
     cols: 1
-  - row: 1
-    col: 2
-    rows: 1
-    cols: 2
 - page: 20
   first: 15
   last: 28
@@ -1452,6 +1294,87 @@ tables:
     col: 0
     rows: 1
     cols: 7
+- page: 21
+  first: 3
+  last: 27
+  header: 3
+  rows:
+  - - PROGRAM PRIORITAS
+    - LOKASI
+    - WAKTU PELAKSANAAN
+    - ''
+    - ''
+    - SUMBER PEMBIAYAAN
+    - INSTANSI PELAKSANA
+  - - ''
+    - ''
+    - Pembangunan Jangka Menengah (PJM) 1
+    - ''
+    - Pembangunan Jangka Menengah (PJM) 2 S/D 5
+    - ''
+    - ''
+  - - ''
+    - ''
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+    - ''
+  - - b. Pengembangan prasarana dan sarana pendukung TPS3R
+    - Blok I.A.1, Blok I.B.2, Blok I.D.1, Blok I.D.3, Blok I.F.1, dan Blok I.F.3
+    - ''
+    - ''
+    - ''
+    - APBN dan/atau APBD
+    - Dinas PUPR Prov. Papua, Dinas LH Prov. Papua, Dinas PUPR Kab. Boven Digoel, dan Dinas LH Kab. Boven
+      Digoel
+  - - 'J. PERWUJUDAN JALUR EV
+
+      1. Evakuasi Bencana'
+    - AKUA s SI I E BEN E
+    - CANA c
+    - ''
+    - ''
+    - ''
+    - ''
+  - - a. Pengembangan Jalur Evakuasi (Jalan Kolektor Primer, Jalan Strategis Nasional, Jalan Lokal Primer)
+    - SWP A, SWP B, SWP D, SWP E, dan SWP F
+    - ''
+    - ''
+    - ''
+    - APBN dan/atau APBD
+    - Kementerian PUPR, Badan Nasional Penanggulangan Bencana (BNPB), Badan Penanggulangan Bencana Daerah
+      Prov. Papua (BPBD Prov. Papua), Dinas PUPR Prov. Papua, Badan Penanggulangan Bencana Daerah Kab.
+      Boven Digoel (BPBD Kab. Boven Digoel),
+  spans:
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 1
+    col: 4
+    rows: 2
+    cols: 1
 - page: 22
   first: 3
   last: 24
@@ -1663,7 +1586,7 @@ tables:
     - ''
     - ''
   - - ''
-    - Blok I.E.1, Blok I.E.3, Blok I.F.1, dan Blok I.F.3
+    - Blok I.E.1, Blok I.E.3, Blok I.F. 1, dan Blok L.F.3
     - ''
     - ''
     - ''
@@ -1671,7 +1594,7 @@ tables:
     - ''
   - - c. Pembangunan tanggul pada sempadan sungai
     - Blok I.A.1, Blok I.A.2, Blok I.B.2, Blok I.D.1, Blok I.D.2, Blok I.D.3, Blok I.E.1, Blok I.E.3,
-      Blok I.F. 1, dan Blok I.F.3
+      Blok I.F.1, dan Blok I.F.3
     - ''
     - ''
     - ''
@@ -1679,11 +1602,11 @@ tables:
     - Kementerian PUPR, Dinas PUPR Prov. Papua, Dinas PUPR Kab. Boven Digoel, dan/atau Masyarakat
   spans:
   - row: 0
-    col: 6
+    col: 0
     rows: 3
     cols: 1
   - row: 0
-    col: 5
+    col: 1
     rows: 3
     cols: 1
   - row: 0
@@ -1691,11 +1614,11 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 1
+    col: 5
     rows: 3
     cols: 1
   - row: 0
-    col: 0
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -1735,14 +1658,14 @@ tables:
   - - d. Pengawasan/ Pembatasan terhadap kegiatan pemanfaatan pembangunan/ pengembangan pada sempadan
       sungai dan sempadan mata air
     - Blok I.A.1, Blok I.A.2, Blok I.B.2, Blok I.D.1, Blok I.D.2, Blok I.D.3, Blok I.E.1, Blok I.E.3,
-      Blok I.F.1, dan Blok I.F.3
+      Blok I.F.1, dan Blok L.F.3
     - ''
     - ''
     - ''
     - APBD
     - Dinas PUPR Kab. Boven Digoel
-  - - 2. Zona Ruang Terbuka Hija 2.1 Taman Kecamatan/Dist
-    - in (RTH T H tr rik ( (RT 2 7 1 T
+  - - 2. Zona Ruang Terbuka Hijau (RTH) 2.1 Taman Kecamatan/Distrik (RTH-3)
+    - ''
     - ''
     - ''
     - ''
@@ -1757,23 +1680,23 @@ tables:
     - Dinas PUPR Kab. Boven Digoel, Dinas LH Kab. Boven Digoel
   spans:
   - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
     col: 2
     rows: 1
     cols: 3
-  - row: 0
-    col: 5
-    rows: 3
-    cols: 1
   - row: 0
     col: 0
     rows: 3
     cols: 1
   - row: 0
     col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -1784,6 +1707,102 @@ tables:
     col: 4
     rows: 2
     cols: 1
+  - row: 4
+    col: 0
+    rows: 1
+    cols: 7
+- page: 27
+  first: 3
+  last: 27
+  header: 3
+  rows:
+  - - PROGRAM PRIORITAS
+    - LOKASI
+    - WAKTU PELAKSANAAN
+    - ''
+    - ''
+    - SUMBER PEMBIAYAAN
+    - INSTANSI PELAKSANA
+  - - ''
+    - ''
+    - Pembangunan Jangka Menengah (PJM) 1
+    - ''
+    - Pembangunan Jangka Menengah (PJM) 2 S/D 5
+    - ''
+    - ''
+  - - ''
+    - ''
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+    - ''
+  - - 2.2 Taman Kelurahan/Kam
+    - pung (RTH-4)
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - a. Penataan dan pemeliharaan taman pada zona taman kelurahan
+    - Blok I.A.3, Blok I.B.1, Blok I.B.2, Blok I.D.1, Blok I.D.2, Blok I.E.1, Blok I.E.2, Blok I.E.3,
+      Blok I.F.1, Blok I.F.3
+    - ''
+    - ''
+    - ''
+    - APBD
+    - Dinas PUPR Kab. Boven Digoel, Dinas LH Kab. Boven Digoel
+  - - 2.3 Pemakaman (RTH-7)
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - a. Pengembangan dan penataan pemakaman
+    - Blok I.A.3, Blok I.B.3, Blok I.D.2, Blok I.E.1, Blok I.E.3, dan Blok I.F.2
+    - ''
+    - ''
+    - ''
+    - APBD
+    - Dinas PUPR Kab. Boven Digoel, Dinas LH Kab. Boven Digoel
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 1
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 1
+    cols: 6
+  - row: 5
+    col: 0
+    rows: 1
+    cols: 7
 - page: 28
   first: 3
   last: 22
@@ -1933,9 +1952,9 @@ tables:
     col: 0
     rows: 1
     cols: 7
-- page: 31
+- page: 30
   first: 3
-  last: 25
+  last: 8
   header: 3
   rows:
   - - PROGRAM PRIORITAS
@@ -1959,26 +1978,13 @@ tables:
     - ''
     - ''
     - ''
-  - - c. Pengembangan prasarana dan sarana pendukung kegiatan hortikultura
-    - Blok I.A.3, Blok I.B.2, Blok I.E.2, Blok I.E.3, Blok I.F.2, dan Blok L.F.3
-    - ''
-    - ''
-    - ''
-    - APBN dan/atau APBD
-    - Kementan, Dinas Pertanian dan Tanaman Pangan Prov. Papua, Dinas Tanaman Pangan, Holtikultura, Peternakan
-      dan Perikanan Kab. Boven Digoel, dan/atau Masyarakat
-  - - d. Pengembangan usaha budi daya tanaman hortikultura (cabai, ketimun, kangkung, terong, kacang panjang,
-      labu, ubi kayu, ubi jalar, semangka, rambutan, jambu,
-    - Blok I.A.3, Blok I.B.2, Blok I.E.2, Blok I.E.3, Blok I.F.2, dan Blok L.F.3
-    - ''
-    - ''
-    - ''
-    - APBN dan/atau APBD
-    - Kementan, Dinas Pertanian dan Tanaman Pangan Prov. Papua, Dinas Tanaman Pangan, Holtikultura, Peternakan
-      dan Perikanan Kab. Boven Digoel, dan/atau Masyarakat
   spans:
   - row: 0
-    col: 6
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 0
@@ -1990,17 +1996,103 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
+    col: 6
     rows: 3
     cols: 1
   - row: 1
     col: 2
     rows: 1
     cols: 2
+  - row: 1
+    col: 4
+    rows: 2
+    cols: 1
+- page: 30
+  first: 12
+  last: 26
+  header: 0
+  rows:
+  - - a. Pengembangan lahan untuk zona peruntukkan pertanian hortikultura
+    - Blok I.A.3, Blok I.B.2, Blok I.E.2, Blok I.E.3, Blok I.F.2, dan Blok L.F.3
+    - ''
+    - ''
+    - ''
+    - APBN dan/atau APBD
+    - Kementerian Pertanian (Kementan), Dinas Pertanian dan Tanaman Pangan Prov. Papua, Dinas Tanaman
+      Pangan, Holtikultura, Peternakan dan Perikanan Kab. Boven Digoel, dan/atau Masyarakat
+  - - b. Pengembangan ekstensifikasi pertanian hortikultura (usaha agribisnis)
+    - Blok I.A.3, Blok I.B.2, Blok I.E.2, Blok I.E.3, Blok I.F.2, dan Blok I.F.3
+    - ''
+    - ''
+    - ''
+    - APBN dan/atau APBD
+    - Kementan, Dinas Pertanian dan Tanaman Pangan Prov. Papua, Dinas Tanaman Pangan, Holtikultura, Peternakan
+      dan Perikanan Kab. Boven Digoel, dan/atau Masyarakat
+  spans: []
+- page: 31
+  first: 3
+  last: 25
+  header: 3
+  rows:
+  - - PROGRAM PRIORITAS
+    - LOKASI
+    - WAKTU PELAKSANAAN
+    - ''
+    - ''
+    - SUMBER PEMBIAYAAN
+    - INSTANSI PELAKSANA
+  - - ''
+    - ''
+    - P embang a g M Le e e enen e e e
+    - an Jang! a n gl h (PJM) 1 h 1
+    - Pembangunan Jangka Menengah (PJM) 2 S/D 5
+    - ''
+    - ''
+  - - ''
+    - ''
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+    - ''
+  - - c. Pengembangan prasarana dan sarana pendukung kegiatan hortikultura
+    - Blok I.A.3, Blok I.B.2, Blok I.E.2, Blok I.E.3, Blok I.F.2, dan Blok L.F.3
+    - ''
+    - ''
+    - ''
+    - APBN dan/atau APBD
+    - Kementan, Dinas Pertanian dan Tanaman Pangan Prov. Papua, Dinas Tanaman Pangan, Holtikultura, Peternakan
+      dan Perikanan Kab. Boven Digoel, dan/atau Masyarakat
+  - - d. Pengembangan usaha budi daya tanaman hortikultura (cabai, ketimun, kangkung, terong, kacang panjang,
+      labu, ubi kayu, ubi jalar, semangka, rambutan, jambu,
+    - Blok I.A.3, Blok I.B.2, Blok I.E.2, Blok I.E.3, Blok I.F.2, dan Blok I.F.3
+    - ''
+    - ''
+    - ''
+    - APBN dan/atau APBD
+    - Kementan, Dinas Pertanian dan Tanaman Pangan Prov. Papua, Dinas Tanaman Pangan, Holtikultura, Peternakan
+      dan Perikanan Kab. Boven Digoel, dan/atau Masyarakat
+  spans:
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
   - row: 1
     col: 4
     rows: 2
@@ -2046,7 +2138,7 @@ tables:
     - ''
     - ''
   - - a. Pengembangan prasarana dan sarana pendukung kegiatan perkebunan
-    - Blok I.A.3, Blok I.B.2, Blok I.B.3, Blok I.D.1, Blok I.D.2, Blok I.D.3, Blok I.E. 1, Blok I.E.3,
+    - Blok I.A.3, Blok I.B.2, Blok I.B.3, Blok I.D.1, Blok I.D.2, Blok I.D.3, Blok I.E.1, Blok I.E.3,
       dan Blok L.F.2
     - ''
     - ''
@@ -2060,19 +2152,19 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 5
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
     col: 0
     rows: 3
     cols: 1
   - row: 0
     col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -2431,79 +2523,6 @@ tables:
     col: 4
     rows: 2
     cols: 1
-- page: 37
-  first: 3
-  last: 10
-  header: 3
-  rows:
-  - - PROGRAM PRIORITAS
-    - LOKASI
-    - WAKTU PELAKSANAAN
-    - ''
-    - ''
-    - SUMBER PEMBIAYAAN
-    - INSTANSI PELAKSANA
-  - - ''
-    - ''
-    - Pembangunan Jangka Menengah (PJM) 1
-    - ''
-    - Pembangunan Jangka Menengah (PJM) 2 S/D 5
-    - ''
-    - ''
-  - - ''
-    - ''
-    - '2023'
-    - '2024'
-    - ''
-    - ''
-    - ''
-  - - 5. Zona Perumahan (R)
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - 5.1 Rumah Kepadatan Sed
-    - n g g
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  spans:
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 5
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 1
-    col: 2
-    rows: 1
-    cols: 2
-  - row: 1
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 7
 - page: 38
   first: 3
   last: 26
@@ -2531,8 +2550,8 @@ tables:
     - ''
     - ''
   - - b. Pengembangan dan peningkatan sarana dan prasarana minimal di perumahan kepadatan sedang
-    - Blok I.D.1, Blok I.D.2, Blok I.D.3, Blok I.E.1, Blok I.E.2, Blok I.E.3, Blok I.F.1, Blok I.F.2,
-      dan Blok L.F.3
+    - Blok I.D.1, Blok I.D.2, Blok I.D.3, Blok I.E. 1, Blok I.E.2, Blok I.E.3, Blok I.F. 1, Blok I.F.2,
+      dan Blok I.F.3
     - ''
     - ''
     - ''
@@ -2540,7 +2559,7 @@ tables:
     - Dinas PUPR Kab. Boven Digoel dan/atau Masyarakat
   - - c. Pembangunan rumah layak huni dan peningkatan kualitas rumah tidak layak huni sesuai karakteristik
       budaya di perumahan kepadatan sedang
-    - Blok I.D.1, Blok I.D.2, Blok I.D.3, Blok I.E.1, Blok I.E.2, Blok I.E.3, Blok I.F. 1, Blok I.F.2,
+    - Blok I.D.1, Blok I.D.2, Blok I.D.3, Blok I.E.1, Blok I.E.2, Blok I.E.3, Blok I.F.1, Blok I.F.2,
     - ''
     - ''
     - ''
@@ -2548,7 +2567,7 @@ tables:
     - Dinas PUPR Kab. Boven Digoel dan/atau Masyarakat
   spans:
   - row: 0
-    col: 6
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -2564,69 +2583,7 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 1
-    col: 2
-    rows: 1
-    cols: 2
-  - row: 1
-    col: 4
-    rows: 2
-    cols: 1
-- page: 39
-  first: 3
-  last: 10
-  header: 3
-  rows:
-  - - PROGRAM PRIORITAS
-    - LOKASI
-    - WAKTU PELAKSANAAN
-    - ''
-    - ''
-    - SUMBER PEMBIAYAAN
-    - INSTANSI PELAKSANA
-  - - ''
-    - ''
-    - Pembangunan Jangka Menengah (PJM) 1
-    - ''
-    - Pembangunan Jangka Menengah (PJM) 2 S/D 5
-    - ''
-    - ''
-  - - ''
-    - ''
-    - '2023'
-    - '2024'
-    - ''
-    - ''
-    - ''
-  - - ''
-    - dan Blok I.F.3
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  spans:
-  - row: 0
     col: 6
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 5
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 0
     rows: 3
     cols: 1
   - row: 1
@@ -2639,7 +2596,7 @@ tables:
     cols: 1
 - page: 40
   first: 3
-  last: 16
+  last: 27
   header: 3
   rows:
   - - PROGRAM PRIORITAS
@@ -2665,19 +2622,43 @@ tables:
     - ''
   - - c. Pembangunan rumah layak huni dan peningkatan kualitas rumah tidak layak huni sesuai karakteristik
       budaya di perumahan kepadatan rendah
-    - Blok I.A.1, Blok I.A.2, Blok I.A.3, Blok I.B.1, Blok I.B.2, dan Blok 1.B.3
+    - Blok I.A.1, Blok I.A.2, Blok I.A.3, Blok I.B.1, Blok I.B.2, dan Blok L.B.3
     - ''
     - ''
     - ''
     - APBD dan/atau sumber lain yang sah
     - Dinas PUPR Kab. Boven Digoel dan/atau Masyarakat
+  - - Zona Perdagangan Jasa
+    - (K) ( ( (
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 6.1 Perdagangan dan Jasa Skala Kota (K-1)
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - a. Pengembangan dan peningkatan pusat perbelanjaan dan niaga pada zona perdagangan dan jasa skala
+      kota
+    - Blok I.D.3 dan Blok I.E.1
+    - ''
+    - ''
+    - ''
+    - APBN dan/atau APBD
+    - Kementerian Perdagangan (Kemendag), Dinas Perindustrian, Perdagangan, Koperasi, UKM, dan Tenaga
+      Kerja Prov.Papua, Dinas Koperasi, UKM, Perindustrian dan Perdagangan Kab. Boven Digoel, dan/atau
+      Masyarakat
   spans:
   - row: 0
-    col: 6
+    col: 0
     rows: 3
     cols: 1
   - row: 0
-    col: 5
+    col: 1
     rows: 3
     cols: 1
   - row: 0
@@ -2685,11 +2666,11 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 0
+    col: 5
     rows: 3
     cols: 1
   - row: 0
-    col: 1
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -2700,6 +2681,10 @@ tables:
     col: 4
     rows: 2
     cols: 1
+  - row: 5
+    col: 0
+    rows: 1
+    cols: 7
 - page: 41
   first: 3
   last: 27
@@ -2786,8 +2771,8 @@ tables:
     - INSTANSI PELAKSANA
   - - ''
     - ''
-    - embang e an n g M V M M Le e e e nen n
-    - aan Jangl 1 ng h (PJM) 1 1
+    - Pembangunan Jangka Menengah (PJM) 1
+    - ''
     - Pembangunan Jangka Menengah (PJM) 2 S/D 5
     - ''
     - ''
@@ -2837,9 +2822,95 @@ tables:
     rows: 3
     cols: 1
   - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 1
     col: 4
     rows: 2
     cols: 1
+- page: 44
+  first: 3
+  last: 23
+  header: 3
+  rows:
+  - - PROGRAM PRIORITAS
+    - LOKASI
+    - WAKTU PELAKSANAAN
+    - ''
+    - ''
+    - SUMBER PEMBIAYAAN
+    - INSTANSI PELAKSANA
+  - - ''
+    - ''
+    - Pembangunan Jangka Menengah (PJM) 1
+    - ''
+    - Pembangunan Jangka Menengah (PJM) 2 S/D 5
+    - ''
+    - ''
+  - - ''
+    - ''
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+    - ''
+  - - pendukung pada kegiatan pasar, pertokoan, dan pusat perbelanjaan/ perdagangan serta niaga pada perdagangan
+      dan jasa skala WP
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 6.3 Perdagangan dan Jasa Skala SWP (K-3)
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - a. Pengembangan dan peningkatan pusat perbelanjaan dan niaga pada zona perdagangan dan jasa skala
+      SWP
+    - Blok I.F.3
+    - ''
+    - ''
+    - ''
+    - APBD
+    - Dinas Koperasi, UKM, Perindustrian dan Perdagangan Kab. Boven Digoel
+  spans:
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 1
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 0
+    rows: 1
+    cols: 7
 - page: 45
   first: 3
   last: 25
@@ -2854,8 +2925,8 @@ tables:
     - INSTANSI PELAKSANA
   - - ''
     - ''
-    - Pembangunan Jangka Menengah (PJM) 1
-    - ''
+    - embang e e n Meneng en n
+    - aan Jangl h (PJM) 1 J
     - Pembangunan Jangka Menengah (PJM) 2 S/D 5
     - ''
     - ''
@@ -2883,15 +2954,11 @@ tables:
     - Dinas Koperasi, UKM, Perindustrian dan Perdagangan Kab. Boven Digoel
   spans:
   - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
     col: 2
     rows: 1
     cols: 3
   - row: 0
-    col: 5
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -2899,17 +2966,17 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
     rows: 3
     cols: 1
   - row: 1
     col: 4
     rows: 2
     cols: 1
-  - row: 1
-    col: 2
-    rows: 1
-    cols: 2
 - page: 46
   first: 3
   last: 26
@@ -2998,9 +3065,9 @@ tables:
     col: 0
     rows: 1
     cols: 7
-- page: 47
+- page: 48
   first: 3
-  last: 22
+  last: 25
   header: 3
   rows:
   - - PROGRAM PRIORITAS
@@ -3024,56 +3091,43 @@ tables:
     - ''
     - ''
     - ''
-  - - ''
-    - dan Blok IF.1
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - 8. Zona Sarana Pelayanan U
-    - Imun (S (SPU) S PI P
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - 8.1 SPU Skala Kota (SPU-1)
-    - '-'
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - a. Pengembangan dan peningkatan fungsi pelayanan pendidikan pada zona sarana pelayanan umum pendidikan
-      skala kota
+  - - b. Pengembangan dan penyediaan jaringan sarana prasarana dan utilitas pendukung pada zona sarana
+      pelayanan umum pendidikan skala kota
     - Blok I.E.1
     - ''
     - ''
     - ''
     - APBN dan/atau APBD
-    - Kementerian Pendidikan dan Kebudayaan (Kemendikbud), Dinas Kebudayaan dan Pendidikan Prov. Papua,
-      Dinas PUPR Prov. Papua, Dinas Pendidikan dan Kebudayaan Kab. Boven Digoel, Dinas PUPR Kab. Boven
-      Digoel, dan/atau Masyarakat
+    - Kemendikbud, Dinas Kebudayaan dan Pendidikan Prov. Papua, Dinas PUPR Prov. Papua, Dinas Pendidikan
+      dan Kebudayaan Kab. Boven Digoel, Dinas PUPR Kab. Boven Digoel, dan/atau Masyarakat
+  - - c. Pengembangan dan peningkatan fungsi pelayanan kesehatan pada zona sarana pelayanan umum kesehatan
+      skala kota
+    - Blok I.D.2
+    - ''
+    - ''
+    - ''
+    - APBN dan/atau APBD
+    - Kementerian Kesehatan (Kemenkes), Dinas Kesehatan Prov. Papua, Dinas PUPR Prov. Papua, Dinas Kesehatan
+      Kab. Boven Digoel, Dinas PUPR Kab. Boven Digoel dan/atau Masyarakat
   spans:
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
   - row: 0
     col: 2
     rows: 1
     cols: 3
-  - row: 0
-    col: 5
-    rows: 3
-    cols: 1
   - row: 0
     col: 0
     rows: 3
     cols: 1
   - row: 0
     col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -3424,7 +3478,11 @@ tables:
     - Dinas PUPR Provinsi Papua Selatan, Dinas PUPR Kab. Boven Digoel, dan/atau Masyarakat
   spans:
   - row: 0
-    col: 6
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 0
@@ -3436,11 +3494,7 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -3524,6 +3578,91 @@ tables:
     col: 4
     rows: 2
     cols: 1
+- page: 55
+  first: 3
+  last: 27
+  header: 3
+  rows:
+  - - PROGRAM PRIORITAS
+    - LOKASI
+    - WAKTU PELAKSANAAN
+    - ''
+    - ''
+    - SUMBER PEMBIAYAAN
+    - INSTANSI PELAKSANA
+  - - ''
+    - ''
+    - Pembangunan Jangka Menengah (PJM) 1
+    - ''
+    - Pembangunan Jangka Menengah (PJM) 2 S/D 5
+    - ''
+    - ''
+  - - ''
+    - ''
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+    - ''
+  - - i. Pengembangan sarana prasarana olahraga skala kecamatan
+    - Blok I.E.1, Blok I.F.1, dan Blok I.F.2
+    - ''
+    - ''
+    - ''
+    - APBD dan/atau sumber lain yang sah
+    - Dinas PUPR Prov. Papua, Dinas PUPR Kab. Boven Digoel, Dispora Prov. Papua, Dinas Dispora Kab. Boven
+      Digoel, dan/atau Masyarakat
+  - - 8.3 SPU Skala Kelurahan s
+    - P
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - a. Pengembangan dan peningkatan fungsi pelayanan pendidikan pada zona sarana pelayanan umum pendidikan
+      skala kelurahan
+    - Blok I.A.1, Blok I.B.1, Blok I.E.1, Blok I.E.2, Blok I.F.1, Blok I.F.2, dan Blok L.F.3
+    - ''
+    - ''
+    - ''
+    - APBD dan/atau sumber lain yang sah
+    - Dinas PUPR Kab. Boven Digoel, Dinas Dikbud Kab. Boven Digoel, dan/atau Masyarakat
+  - - b. Pengembangan dan penyediaan jaringan sarana prasarana dan utilitas pendukung pada
+    - Blok I.A.1, Blok I.B.1, Blok I.E.1, Blok I.E.2, Blok I.F. 1,
+    - ''
+    - ''
+    - ''
+    - APBD dan/atau sumber lain yang sah
+    - Dinas PUPR Kab. Boven Digoel, Dinas Dikbud Kab. Boven Digoel, dan/atau Masyarakat
+  spans:
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 1
+    col: 4
+    rows: 2
+    cols: 1
 - page: 56
   first: 3
   last: 24
@@ -3551,7 +3690,7 @@ tables:
     - ''
     - ''
   - - zona sarana pelayanan umum pendidikan skala kelurahan
-    - Blok I.F.2, dan Blok L.F.3
+    - Blok I.F.2, dan Blok I.F.3
     - ''
     - ''
     - ''
@@ -3559,14 +3698,14 @@ tables:
     - ''
   - - c. Pengembangan dan peningkatan fungsi pelayanan kesehatan pada zona sarana pelayanan umum kesehatan
       skala kelurahan
-    - Blok I.E.1 dan Blok I.E.3
+    - Blok I.E. 1 dan Blok I.E.3
     - ''
     - ''
     - ''
     - APBD, dan/atau sumber lain yang sah
     - Dinas PUPR Kab. Boven Digoel, Dinkes Kab. Boven Digoel, dan/atau Masyarakat
   - - d. Pengembangan dan penyediaan jaringan sarana prasarana dan utilitas pendukung pada
-    - Blok I.E.1 dan Blok I.E.3
+    - Blok I.E. 1 dan Blok I.E.3
     - ''
     - ''
     - ''
@@ -3574,15 +3713,11 @@ tables:
     - Dinas PUPR Kab. Boven Digoel, Dinkes Kab. Boven Digoel, dan/atau Masyarakat
   spans:
   - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
     col: 2
     rows: 1
     cols: 3
   - row: 0
-    col: 5
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -3590,7 +3725,11 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -3719,13 +3858,20 @@ tables:
     - ''
     - APBD, dan/atau sumber lain yang sah
     - Dinas PUPR Kab. Boven Digoel, Dinas Dispora Kab. Boven Digoel, dan/atau Masyarakat
-  - - 9. Zona Campuran (C) 9.1 Campuran Intensitas Ti
-    - ( ( C. 1)
+  - - 9. Zona Campuran (C)
     - ''
     - ''
     - ''
     - ''
-    - '-'
+    - ''
+    - ''
+  - - 9.1 Campuran Intensitas Ti
+    - ( (C C- - 1)
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
   - - a. Penetapan dan pengembangan zona campuran intensitas tinggi
     - Blok I.D.2 dan Blok I.D.3
     - ''
@@ -3744,11 +3890,11 @@ tables:
       Masyarakat
   spans:
   - row: 0
-    col: 6
+    col: 0
     rows: 3
     cols: 1
   - row: 0
-    col: 5
+    col: 1
     rows: 3
     cols: 1
   - row: 0
@@ -3756,11 +3902,11 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 0
+    col: 5
     rows: 3
     cols: 1
   - row: 0
-    col: 1
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -3771,6 +3917,10 @@ tables:
     col: 4
     rows: 2
     cols: 1
+  - row: 5
+    col: 0
+    rows: 1
+    cols: 7
 - page: 60
   first: 3
   last: 25
@@ -3805,21 +3955,21 @@ tables:
     - APBN dan/atau APBD
     - Kemenhub, Kementerian BUMN, Dishub Kab. Boven Digoel, Dinas PUPR Kab. Boven Digoel
   - - d. Pengembangan dan penyediaan jaringan sarana prasarana dan utilitas pendukung pada zona transportasi
-    - Blok I.D.3, Blok I.E.1, dan Blok L.F.3
+    - Blok I.D.3, Blok I.E.1, dan Blok I.F.3
     - ''
     - ''
     - ''
     - APBN, APBD, dan/atau sumber lain yang sah
     - Kemenhub, Dishub Kab. Boven Digoel, dan/atau Masyarakat
-  - - 11. Zona Pertahanan dan K.
+  - - 11. Zona Pertahanan dan K
     - an (H
-    - I
+    - ''
     - ''
     - ''
     - ''
     - ''
   - - a. Pengembangan dan penyediaan jaringan sarana prasarana dan utilitas pendukung pada zona hankam
-    - Blok I.D.2, Blok I.E.1, dan Blok L.F. 1
+    - Blok I.D.2, Blok I.E.1, dan Blok I.F.1
     - ''
     - ''
     - ''
@@ -3827,11 +3977,7 @@ tables:
     - Kementerian Pertahanan (Kemhan)
   spans:
   - row: 0
-    col: 5
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 6
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -3843,7 +3989,11 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -3858,9 +4008,9 @@ tables:
     col: 2
     rows: 1
     cols: 5
-- page: 61
+- page: 62
   first: 3
-  last: 26
+  last: 9
   header: 3
   rows:
   - - PROGRAM PRIORITAS
@@ -3884,44 +4034,14 @@ tables:
     - ''
     - ''
     - ''
-  - - b. Pengembangan dan peningkatan zona hankam (Polsek, Koramil, Pos Pamtas)
-    - Blok I.D.2, Blok I.E.1, dan Blok I.F.1
-    - ''
-    - ''
-    - ''
-    - APBN
-    - Kemhan
-  - - 12. Zona Peruntukkan Lainnya (PL) 12.1 Instalasi Pengelolaan Air Minum (IPAM) (PL-3)
+  - - 13. Zona Hutan Produksi (KHP)
     - ''
     - ''
     - ''
     - ''
     - ''
     - ''
-  - - a. Pengembangan dan peningkatan pelayanan jaringan sarana dan prasarana pengolah air baku menjadi
-      air minum
-    - Blok I.F.3
-    - ''
-    - ''
-    - ''
-    - APBN, APBD, dan/atau sumber lain yang sah
-    - Kementerian PUPR, Dinas PUPR Kab. Boven Digoel, dan/atau Masyarakat
-  - - b. Pengembangan dan peningkatan prasarana pengambilan atau penyadapan air
-    - Blok I.F.3
-    - ''
-    - ''
-    - ''
-    - APBN, APBD, dan/atau sumber lain yang sah
-    - Kementerian PUPR, Dinas PUPR Kab. Boven Digoel, dan/atau Masyarakat
   spans:
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 3
-    cols: 1
   - row: 0
     col: 2
     rows: 1
@@ -3934,6 +4054,14 @@ tables:
     col: 1
     rows: 3
     cols: 1
+  - row: 0
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 3
+    cols: 1
   - row: 1
     col: 2
     rows: 1
@@ -3942,7 +4070,7 @@ tables:
     col: 4
     rows: 2
     cols: 1
-  - row: 4
+  - row: 3
     col: 0
     rows: 1
     cols: 7

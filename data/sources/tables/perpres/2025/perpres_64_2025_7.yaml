@@ -21,7 +21,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI/PIHAK TERKAIT
+    - INSTANSI/PIHAK TERNATI
     - ''
     - ''
     - ''
@@ -43,7 +43,7 @@ tables:
     - ''
     - ''
     - 2025-
-    - '2030'
+    - 2030-
     - 2035-
     - 2040-
   - - ''
@@ -74,19 +74,15 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 4
-  - row: 0
     col: 4
     rows: 1
     cols: 2
   - row: 0
-    col: 3
-    rows: 4
-    cols: 1
+    col: 6
+    rows: 2
+    cols: 4
   - row: 0
-    col: 2
+    col: 0
     rows: 4
     cols: 1
   - row: 0
@@ -94,7 +90,11 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
     rows: 4
     cols: 1
   - row: 1
@@ -164,7 +164,7 @@ tables:
     - ''
     - 'Provinsi Nusa Tenggara Timur
 
-      7. Pelabuhan Tenau /Kupang, Kota Kupang, Provinsi Nusa Tenggara Timur
+      7. Pelabuhan Tenau/Kupang, Kota Kupang, Provinsi Nusa Tenggara Timur
 
       8. Pelabuhan Lewoleba, Kabupaten Lembata, Provinsi Nusa Tenggara Timur
 
@@ -178,19 +178,15 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 4
-  - row: 0
     col: 4
     rows: 1
     cols: 2
   - row: 0
-    col: 3
-    rows: 4
-    cols: 1
+    col: 6
+    rows: 2
+    cols: 4
   - row: 0
-    col: 2
+    col: 0
     rows: 4
     cols: 1
   - row: 0
@@ -198,18 +194,124 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 2
     rows: 4
     cols: 1
-  - row: 1
-    col: 5
-    rows: 3
+  - row: 0
+    col: 3
+    rows: 4
     cols: 1
   - row: 1
     col: 4
     rows: 3
     cols: 1
+  - row: 1
+    col: 5
+    rows: 3
+    cols: 1
 - page: 12
+  first: 3
+  last: 27
+  header: 4
+  rows:
+  - - No.
+    - PROGRAM UTAMA
+    - LOKASI PROGRAM
+    - SUMBER PENDANAAN
+    - PELAKSANA PROGRAM
+    - ''
+    - WAKTU DAN TAHAPAN PELAKSANAAN
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - INSTANSI/PIHAK TERKAIT
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - I
+    - III
+    - III
+    - IV
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 2025-
+    - 2030-
+    - 2035-
+    - 2040-
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2029'
+    - '2034'
+    - '2039'
+    - '2044'
+  - - ''
+    - ''
+    - 'Provinsi Nusa Tenggara Timur
+
+      10. Pelabuhan Baa, Kabupaten Rote Ndao, Provinsi Nusa Tenggara Timur 11.Pelabuhan Ndao, Kabupaten
+      Rote Ndao, Provinsi Nusa Tenggara Timur 12.Pelabuhan Seba, Kabupaten Sabu Raijua, Provinsi Nusa
+      Tenggara Timur'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 4
+  - row: 1
+    col: 4
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 3
+    cols: 1
+- page: 13
   first: 3
   last: 27
   header: 4
@@ -266,11 +368,9 @@ tables:
     - '2044'
   - - ''
     - ''
-    - 'Provinsi Nusa Tenggara Timur
-
-      10. Pelabuhan Baa, Kabupaten Rote Ndao, Provinsi Nusa Tenggara Timur 11.Pelabuhan Ndao, Kabupaten
-      Rote Ndao, Provinsi Nusa Tenggara Timur 12.Pelabuhan Seba, Kabupaten Sabu Raijua, Provinsi Nusa
-      Tenggara Timur'
+    - 13. Pelabuhan Waikelo, Kabupaten Sumba Barat Daya, Provinsi Nusa Tenggara Timur 14.Pelabuhan Waingapu,
+      Kabupaten Sumba Timur, Provinsi Nusa Tenggara Timur 15.Pelabuhan Wini, Kabupaten Timur Tengah Utara,
+      Provinsi
     - ''
     - ''
     - ''
@@ -280,13 +380,13 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 4
+    col: 0
+    rows: 4
+    cols: 1
   - row: 0
-    col: 4
-    rows: 1
-    cols: 2
+    col: 1
+    rows: 4
+    cols: 1
   - row: 0
     col: 2
     rows: 4
@@ -296,19 +396,19 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 1
-    rows: 4
-    cols: 1
+    col: 4
+    rows: 1
+    cols: 2
   - row: 0
-    col: 0
-    rows: 4
-    cols: 1
+    col: 6
+    rows: 2
+    cols: 4
   - row: 1
-    col: 5
+    col: 4
     rows: 3
     cols: 1
   - row: 1
-    col: 4
+    col: 5
     rows: 3
     cols: 1
 - page: 14
@@ -371,7 +471,9 @@ tables:
     - 'Nusa Tenggara Timur 16.Pelabuhan Moru, Kabupaten Alor, Provinsi Nusa Tenggara Timur 17.Pelabuhan
       Ippi, Kabupaten Ende, Provinsi Nusa Tenggara Timur
 
-      18. Pelabuhan Lamakera, Kabupaten Flores Timur, Provinsi Nusa Tenggara Timur 19.Pelabuhan Menanga,'
+      18. Pelabuhan Lamakera, Kabupaten Flores Timur, Provinsi Nusa Tenggara Timur
+
+      19. Pelabuhan Menanga,'
     - ''
     - ''
     - ''
@@ -381,15 +483,7 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 4
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 3
+    col: 0
     rows: 4
     cols: 1
   - row: 0
@@ -401,9 +495,17 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 3
     rows: 4
     cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 4
   - row: 1
     col: 4
     rows: 3
@@ -413,107 +515,6 @@ tables:
     rows: 3
     cols: 1
 - page: 15
-  first: 3
-  last: 27
-  header: 4
-  rows:
-  - - No.
-    - PROGRAM UTAMA
-    - LOKASI PROGRAM
-    - SUMBER PENDANAAN
-    - PELAKSANA PROGRAM
-    - ''
-    - WAKTU DAN TAHAPAN PELAKSANAAN
-    - ''
-    - ''
-    - ''
-  - - ''
-    - ''
-    - ''
-    - ''
-    - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI/PIHAK TBRKAIT
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - I
-    - II
-    - III
-    - IV
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - 2025-
-    - 2030-
-    - 2035-
-    - 2040-
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '2029'
-    - '2034'
-    - '2039'
-    - '2044'
-  - - ''
-    - ''
-    - 'Kabupaten Flores Timur, Provinsi Nusa Tenggara Timur
-
-      20. Pelabuhan Terong /Waiwerang, Kabupaten Flores Timur, Provinsi Nusa Tenggara Timur 21.Pelabuhan
-      Waiwuring, Kabupaten Flores Timur, Provinsi Nusa Tenggara Timur'
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  spans:
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 4
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 2
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 1
-    col: 4
-    rows: 3
-    cols: 1
-  - row: 1
-    col: 5
-    rows: 3
-    cols: 1
-- page: 16
   first: 3
   last: 27
   header: 4
@@ -570,10 +571,11 @@ tables:
     - '2044'
   - - ''
     - ''
-    - '22. Pelabuhan Nunbaun Sabu (Namosain), Kabupaten Kupang, Provinsi Nusa Tenggara Timur
+    - 'Kabupaten Flores Timur, Provinsi Nusa Tenggara Timur
 
-      23. Pelabuhan Wulandoni, Kabupaten Lembata, Provinsi Nusa Tenggara Timur 24.Pelabuhan P. Mules,
-      Kabupaten Manggarai,'
+      20. Pelabuhan Terong /Waiwerang, Kabupaten Flores Timur, Provinsi Nusa Tenggara Timur
+
+      21. Pelabuhan Waiwuring, Kabupaten Flores Timur, Provinsi Nusa Tenggara Timur'
     - ''
     - ''
     - ''
@@ -587,13 +589,102 @@ tables:
     rows: 2
     cols: 4
   - row: 0
-    col: 4
-    rows: 1
-    cols: 2
+    col: 2
+    rows: 4
+    cols: 1
   - row: 0
     col: 3
     rows: 4
     cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 4
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 3
+    cols: 1
+- page: 16
+  first: 3
+  last: 27
+  header: 4
+  rows:
+  - - No.
+    - PROGRAM UTAMA
+    - LOKASI PROGRAM
+    - SUMBER PENDANAAN
+    - PELAKSANA PROGRAM
+    - ''
+    - WAKTU DAN TAHAPAN PELAKSANAAN
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - INSTANSI/PIHAK TERKATT
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - I
+    - II
+    - III
+    - IV
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 2025-
+    - 2030-
+    - 2035-
+    - 2040-
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2029'
+    - '2034'
+    - '2039'
+    - '2044'
+  - - ''
+    - ''
+    - '22. Pelabuhan Nunbaun Sabu (Namosain), Kabupaten Kupang, Provinsi Nusa Tenggara Timur
+
+      23. Pelabuhan Wulandoni, Kabupaten Lembata, Provinsi Nusa Tenggara Timur 24.Pelabuhan P. Mules,
+      Kabupaten Manggarai,'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans:
   - row: 0
     col: 1
     rows: 4
@@ -603,15 +694,27 @@ tables:
     rows: 4
     cols: 1
   - row: 0
+    col: 3
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 4
+  - row: 0
     col: 0
     rows: 4
     cols: 1
   - row: 1
-    col: 5
+    col: 4
     rows: 3
     cols: 1
   - row: 1
-    col: 4
+    col: 5
     rows: 3
     cols: 1
 - page: 17
@@ -634,7 +737,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI/PIHAK TBRKAIT
+    - INSTANSI/PIHAK TERKAIT
     - ''
     - ''
     - ''
@@ -691,9 +794,13 @@ tables:
     rows: 2
     cols: 4
   - row: 0
-    col: 4
-    rows: 1
-    cols: 2
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
   - row: 0
     col: 2
     rows: 4
@@ -703,19 +810,15 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 1
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 4
-    cols: 1
+    col: 4
+    rows: 1
+    cols: 2
   - row: 1
-    col: 5
+    col: 4
     rows: 3
     cols: 1
   - row: 1
-    col: 4
+    col: 5
     rows: 3
     cols: 1
 - page: 18
@@ -738,7 +841,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI/PIHAK TERKATT
+    - INSTANSI/PIHAK TERIKAIT
     - ''
     - ''
     - ''
@@ -779,8 +882,9 @@ tables:
 
       28. Pelabuhan Aimere, Kabupaten Ngada, Provinsi Nusa Tenggara Timur
 
-      29. Pelabuhan Maumbawa, Kabupaten Ngada, Provinsi Nusa Tenggara Timur 30.Pelabuhan Biu, Kabupaten
-      Sabu Raijua, Provinsi'
+      29. Pelabuhan Maumbawa, Kabupaten Ngada, Provinsi Nusa Tenggara Timur
+
+      30. Pelabuhan Biu, Kabupaten Sabu Raijua, Provinsi'
     - ''
     - ''
     - ''
@@ -790,35 +894,35 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 4
-  - row: 0
     col: 4
     rows: 1
     cols: 2
   - row: 0
-    col: 3
-    rows: 4
-    cols: 1
+    col: 6
+    rows: 2
+    cols: 4
   - row: 0
     col: 2
     rows: 4
     cols: 1
   - row: 0
-    col: 1
+    col: 3
     rows: 4
     cols: 1
   - row: 0
     col: 0
     rows: 4
     cols: 1
-  - row: 1
-    col: 5
-    rows: 3
+  - row: 0
+    col: 1
+    rows: 4
     cols: 1
   - row: 1
     col: 4
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 5
     rows: 3
     cols: 1
 - page: 19
@@ -892,34 +996,34 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 4
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 2
+    col: 2
+    rows: 4
+    cols: 1
   - row: 0
     col: 3
     rows: 4
     cols: 1
   - row: 0
-    col: 2
+    col: 4
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 4
+  - row: 0
+    col: 0
     rows: 4
     cols: 1
   - row: 0
     col: 1
     rows: 4
     cols: 1
-  - row: 0
-    col: 0
-    rows: 4
-    cols: 1
   - row: 1
-    col: 5
+    col: 4
     rows: 3
     cols: 1
   - row: 1
-    col: 4
+    col: 5
     rows: 3
     cols: 1
