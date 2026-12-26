@@ -168,44 +168,49 @@ def numbers(text: str) -> Counter[str]:
 def _words(text: str) -> Counter[str]:
     return Counter(re.findall(r"[a-z]{3,}", text.lower()))
 
-def _lone_digits(text: str) -> Counter[str]:
-    return Counter(re.findall(r"(?<!\S)\d(?!\S)", text))
+def _parted(text: str) -> Counter[str]:
+    """The numbers of ``text`` whose first digit a space sets apart ("1 250.000"), as digits.
+    ``numbers`` leaves out a digit that stands alone; one that stands elsewhere, as the "1" over a
+    first column, is no part of a number."""
+    return Counter(first + re.sub(r"\D", "", rest) for first, rest in re.findall(r"(?<!\S)(\d)\s+(\d[\d.,]*\d)", text))
 
 
 def agree(text: str, stored: str) -> bool:
     """Whether ``text`` holds the numbers of ``stored`` and no others, and its words."""
     words = _words(stored)
     kept = sum((words & _words(text)).values()) >= WORDS_AGREE * sum(words.values())
-    return kept and same_numbers(numbers(text), numbers(stored), _lone_digits(text), _lone_digits(stored))
+    return kept and same_numbers(numbers(text), numbers(stored), _parted(text), _parted(stored))
 
 
 NONE: Counter[str] = Counter()
 
 
-def same_numbers(a: Counter[str], b: Counter[str], lone_a: Counter[str] = NONE, lone_b: Counter[str] = NONE) -> bool:
+def same_numbers(a: Counter[str], b: Counter[str], parted_a: Counter[str] = NONE, parted_b: Counter[str] = NONE) -> bool:
     """Whether the two readings hold the same digits, one number read as several at a space
-    ("1.872 .900", "1 250.000") counting as the same. ``numbers`` leaves out digits that stand alone:
-    ``lone_a`` and ``lone_b`` are those of each reading, for the pieces."""
+    ("1.872 .900", "1 250.000") counting as the same. ``parted_a`` and ``parted_b`` are the ``_parted`` numbers
+    of each reading."""
     left, right = a - b, b - a
-    for whole, pieces, lone in ((left, right, lone_b), (right, left, lone_a)):
+    for whole, pieces, parted in ((left, right, parted_b), (right, left, parted_a)):
         for number in list(whole.elements()):
-            if cut := _cut(number, pieces, lone):
+            if cut := _cut(number, pieces, parted):
                 whole.subtract([number])
                 pieces.subtract(piece for piece in cut if len(piece) > 1)
     return not +left and not +right
 
 
-def _cut(number: str, pieces: Counter[str], lone: Counter[str]) -> list[str]:
-    """``number`` as two or more of ``pieces`` in a row, its first digit perhaps a ``lone`` one; empty
+def _cut(number: str, pieces: Counter[str], parted: Counter[str]) -> list[str]:
+    """``number`` as two or more of ``pieces`` in a row, or as a ``parted`` number and pieces; empty
     when they do not make it up."""
-    for k in range(1, len(number) - 1):
-        head, tail = number[:k], number[k:]
-        if (pieces if k > 1 else lone)[head] > 0:
-            rest = pieces - Counter([head])
-            if rest[tail] > 0:
-                return [head, tail]
-            if more := _cut(tail, rest, NONE):
-                return [head, *more]
+    heads = [(whole, [whole[0], whole[1:]]) for whole in parted if number.startswith(whole) and pieces[whole[1:]] > 0]
+    heads += [(number[:k], [number[:k]]) for k in range(2, len(number) - 1) if pieces[number[:k]] > 0]
+    for head, cut in heads:
+        tail, rest = number[len(head):], pieces - Counter(cut)
+        if not tail:
+            return cut
+        if rest[tail] > 0:
+            return [*cut, tail]
+        if more := _cut(tail, rest, NONE):
+            return [*cut, *more]
     return []
 
 
@@ -214,15 +219,15 @@ def agrees(table: PageTable, stored: list[str], printed: list[str]) -> bool:
     rows it stands for, and the numbers of each of its rows stand on one ``printed`` line of the page
     (2026-12-26: rows of Perpres 129/2018 held the amounts of the row above, every number of the page
     being there). The lines are the stored rows, or a straightened page's read again."""
-    lines = [(numbers(line), _lone_digits(line)) for line in printed]
-    level = all(any(_holds_numbers(line, lone, row) for line, lone in lines) for row in map(_row_numbers, table.rows) if row)
+    lines = [(numbers(line), _parted(line)) for line in printed]
+    level = all(any(_holds_numbers(line, parted, row) for line, parted in lines) for row in map(_row_numbers, table.rows) if row)
     return level and agree(" ".join(cell for row in table.rows for cell in row), " ".join(stored))
 
 
-def _holds_numbers(line: Counter[str], lone: Counter[str], row: Counter[str]) -> bool:
+def _holds_numbers(line: Counter[str], parted: Counter[str], row: Counter[str]) -> bool:
     """``line`` has the numbers of ``row``, one read as several at a space counting too."""
     rest = line - row
-    return all(_cut(number, rest, lone) for number in (row - line).elements())
+    return all(_cut(number, rest, parted) for number in (row - line).elements())
 
 
 def _row_numbers(row: list[str]) -> Counter[str]:

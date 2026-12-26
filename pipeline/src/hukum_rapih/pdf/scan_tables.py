@@ -37,6 +37,7 @@ MIN_CELLS = 6
 RULING_THICK = 9         # pixels at DPI a cell's box reaches into the rulings round it
 GAP = 70                 # white pixels between cells on the sheet the OCR reads
 INK = 140                # darker than this is print
+SLIVER = 225             # darker than this is a ruling's sliver, its pale edge too
 MOSTLY = 0.7             # share of the printed rows a column must fill to be told apart by rows
 LONG_RULING = 0.2        # share of the page's width a ruling must run to show the page's slant
 LEVEL = 4                # pixels; the page is turned when its rulings rise by more over its width
@@ -220,16 +221,24 @@ def _ruled_round(box: Box, mask: np.ndarray) -> bool:
 
 def _print_of(gray: np.ndarray, mask: np.ndarray, box: Box) -> np.ndarray:
     """A cell's picture with the rulings round it painted white; a digit printed against a
-    ruling keeps what stands clear of it."""
+    ruling keeps what stands clear of it. A sliver the mask leaves of a ruling at the cell's side is
+    white too (2026-12-26: Perpres 76/2023 had "1 320.434.742", printed "320.434.742")."""
     left, top = max(box[0] - RULING_THICK, 0), max(box[1] - RULING_THICK, 0)
     area = np.s_[top:box[3] + RULING_THICK, left:box[2] + RULING_THICK]
     picture = gray[area].copy()
     picture[mask[area] > 0] = 255
+    if not picture.size:
+        return picture
+    _, labels, stats, _ = cv2.connectedComponentsWithStats((picture < SLIVER).astype(np.uint8), connectivity=8)
+    slivers = [n for n, (x, _, w, _, _) in enumerate(stats) if n and (x + w <= RULING_THICK or x >= picture.shape[1] - RULING_THICK)]
+    picture[np.isin(labels, slivers)] = 255
     return picture
 
 
 def _printed(picture: np.ndarray) -> list[tuple[int, int, int, int]]:
     """The joined pieces of print of a cell's picture, as (left, top, width, height), specks left out."""
+    if not picture.size:                    # a cell narrower than its rulings
+        return []
     _, _, stats, _ = cv2.connectedComponentsWithStats((picture < INK).astype(np.uint8), connectivity=8)
     return [(int(x), int(y), int(w), int(h)) for x, y, w, h, area in stats[1:] if area >= SPECK]
 

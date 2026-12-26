@@ -267,7 +267,9 @@ def test_a_table_is_kept_only_with_every_amount_on_its_printed_line(rows, kept):
     assert agrees(PageTable(page=1, first=0, last=1, header=0, rows=rows), lines, lines) is kept
 
 
-@pytest.mark.parametrize(("stored", "same"), [("1 250.000", True), ("7 250.000", False), ("250.000", False)])
+@pytest.mark.parametrize(("stored", "same"), [
+    ("1 250.000", True), ("1 250 .000", True), ("7 250.000", False), ("250.000", False), ("1 Pegawai 250.000", False),
+])
 def test_a_first_digit_set_apart_counts_only_when_it_is_printed(stored, same):
     from hukum_rapih.pdf.tables import agree
 
