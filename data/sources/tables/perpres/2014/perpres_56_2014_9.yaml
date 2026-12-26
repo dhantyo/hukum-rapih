@@ -53,10 +53,10 @@ tables:
   - - 1.2.
     - WS Sumbawa
     - WS Strategis Nasional
-    - 'a. mendayagunakan sumber air pada WS Sumbawa untuk melayani PKW Sumbawa Besar dan PKW Raba b, mendayagunakan
-      sumber air pada WS Sumbawa untuk melayani Kawasan Andalan Sumbawa dan Sekitarnya
+    - 'a. mendayagunakan sumber air pada WS Sumbawa untuk melayani PKW Sumbawa Besar dan PKW Raba
 
-      c. merehabilitasi DAS Rea, DAS Palaparado, DAS Moyo, DAS Hodo, DAS Kambu, dan DAS Nangagali yang
+      b. mendayagunakan sumber air pada WS Sumbawa untuk melayani Kawasan Andalan Sumbawa dan Sekitarnya
+      C. merehabilitasi DAS Rea, DAS Palaparado, DAS Moyo, DAS Hodo, DAS Kambu, dan DAS Nangagali yang
       sudah kritis
 
       d. memanfaatkan ruang pada kawasan di sekitar WS Sumbawa dengan tetap menjaga kelestarian lingkungan
@@ -167,14 +167,14 @@ tables:
       d. memanfaatkan ruang pada kawasan di sekitar WS Noelmina dengan tetap menjaga kelestarian lingkungan
       dan fungsi lindung kawasan
 
-      c. mengendalikan pemanfaatan ruang pada sempadan sungai yang dapat mengganggu fungsi sungai pada
+      e. mengendalikan pemanfaatan ruang pada sempadan sungai yang dapat mengganggu fungsi sungai pada
       WS Noelmina
 
       f. mengembangkan kawasan di sekitar WS Noelmina secara selaras dengan pemanfaatan ruang pada WS
       di Negara Timor Leste
 
       g. mempertahankan luasan dan tutupan vegetasi pada kawasan berfungsi lindung di daerah hulu DAS
-      Noclmina, DAS Noel Muke, DAS Taeusapi, DAS Noelfail, DAS Sitoto, DAS Metan, DAS Noeltermanu, DAS
+      Noelmina, DAS Noel Muke, DAS Taeusapi, DAS Noelfail, DAS Sitoto, DAS Metan, DAS Noeltermanu, DAS
       Noelkapasali, DAS Noelmulubeno, DAS Noelnunkurus, DAS Noelnoni, DAS Noelbikoen, DAS Noelamabi, DAS
       Manikin, dan DAS Noelbaki yang memiliki kemampuan tinggi untuk meresapkan air
 
@@ -186,11 +186,11 @@ tables:
   last: 24
   header: 0
   rows:
-  - - NO.
+  - - NO. II. II.1.
     - JARINGAN SUMBER DAYA AIR
     - JENIS
     - STRATEGI OPERASIONALISASI
-  - - II. II.1.
+  - - ''
     - Prasarana Sumber Daya Air
     - ''
     - ''
@@ -216,9 +216,9 @@ tables:
       Bendungan Kolhua yang berada di Kota Kupang untuk melayani PKN Kupang, PKW Soe, PKW Kefamenanu serta
       Kawasan Andalan Kupang dan Sekitarnya'
   spans:
-  - row: 1
+  - row: 0
     col: 0
-    rows: 2
+    rows: 3
     cols: 1
   - row: 1
     col: 1
@@ -233,14 +233,14 @@ tables:
     - JARINGAN SUMBER DAYA AIR
     - JENIS
     - STRATEGI OPERASIONALISASI
-  - - ''
+  - - II.2.
     - ''
     - ''
     - 'e. memanfaatkan ruang pada kawasan di sekitar bendungan beserta waduknya dengan tetap menjaga kelestarian
       lingkungan dan fungsi lindung kawasan
 
       f. mengendalikan pemanfaatan ruang yang dapat menganggu fungsi bendungan'
-  - - II.2.
+  - - ''
     - Bendung
     - Prasarana Air Baku bagi Kawasan Andalan
     - 'a. mengembangkan dan memelihara bendung di WS Lombok untuk melayani Kawasan Andalan Lombok dan
@@ -262,13 +262,48 @@ tables:
       dan fungsi lindung kawasan
 
       g. mengendalikan pemanfaatan ruang yang dapat menganggu fungsi bendung'
+  spans:
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+- page: 10
+  first: 3
+  last: 20
+  header: 0
+  rows:
+  - - NO.
+    - JARINGAN SUMBER DAYA AIR
+    - JENIS
+    - STRATEGI OPERASIONALISASI
+  - - ''
+    - ''
+    - ''
+    - 'b. memanfaatkan ruang pada kawasan di sekitar prasarana penyediaan air baku dengan menggunakan
+      metode pengawetan air dengan tetap menjaga kelestarian lingkungan dan fungsi lindung kawasan
+
+      c. mengendalikan pemanfaatan ruang yang dapat menganggu fungsi prasarana penyediaan air baku dengan
+      menggunakan metode pengawetan air'
+  - - I.5.
+    - Embung
+    - Prasarana Air Baku bagi Kawasan Pertanian Tanaman Pangan
+    - 'a. mengembangkan dan memelihara embung untuk memenuhi kebutuhan air baku pada kawasan pertanian
+      di Kabupaten Lombok Barat, Kabupaten Lombok Tengah, Kabupaten Lombok Timur, Kabupaten Sumbawa, Kabupaten
+      Dompu, Kabupaten Bima, Kabupaten Manggarai, Kabupaten Ngada, Kabupaten Ende, Kabupaten Sikka, Kabupaten
+      Flores Timur, Kabupaten Alor, Kabupaten Belu, Kabupaten Timor Tengah Utara, Kabupaten Timor Tengah
+      Selatan, Kabupaten Malaka, Kabupaten Kupang, Kabupaten Sumba Timur, dan Kabupaten Sumba Barat
+
+      b. memanfaatkan ruang pada kawasan di sekitar embung dengan tetap menjaga kelestarian lingkungan
+      dan fungsi lindung kawasan
+
+      c. mengendalikan pemanfaatan ruang yang dapat menganggu fungsi embung'
   spans: []
 - page: 11
   first: 3
   last: 23
   header: 0
   rows:
-  - - No.
+  - - NO.
     - JARINGAN SUMBER DAYA AIR
     - JENIS
     - STRATEGI OPERASIONALISASI
@@ -277,10 +312,13 @@ tables:
     - Prasarana Air Baku bagi Kawasan Pertanian Tanaman Pangan
     - 'a. meningkatkan fungsi, mengembangkan, dan memelihara jaringan irigasi pada DI Jurang Sate Hulu,
       DI Jurang Sate Hilir, DI Mujur II, DI Batu Jai, DI Surabaya, DI Jurang Batu, dan DI Pengga yang
-      melayani Kawasan Andalan Lombok dan Sekitarnya b, meningkatkan fungsi, mengembangkan, dan memelihara
-      jaringan irigasi pada DI Bendungan Batu Bulan dan DI Mamak yang melayani Kawasan Andalan Sumbawa
-      dan Sekitarnya c, meningkatkan fungsi, mengembangkan, dan memelihara jaringan irigasi pada DI Pelaparado
-      yang melayani Kawasan Andalan Bima
+      melayani Kawasan Andalan Lombok dan Sekitarnya
+
+      b. meningkatkan fungsi, mengembangkan, dan memelihara jaringan irigasi pada DI Bendungan Batu Bulan
+      dan DI Mamak yang melayani Kawasan Andalan Sumbawa dan Sekitarnya
+
+      c. meningkatkan fungsi, mengembangkan, dan memelihara jaringan irigasi pada DI Pelaparado yang melayani
+      Kawasan Andalan Bima
 
       d. meningkatkan fungsi, mengembangkan, dan memelihara jaringan irigasi pada DI Mbay, DI Penginer,
       DI Ngada, DI Way Dingin Way Laku, DI Way Mantar, DI Way Musur, Way Bobo, Way Peot, DI Lembor, DI
@@ -289,7 +327,7 @@ tables:
       e. meningkatkan fungsi, mengembangkan, dan memelihara jaringan irigasi pada DI Benlelang yang melayani
       kawasan pertanian pangan di Pulau Alor
 
-      f. meningkatkan fungsi, mengembangkan, dan memelihara jaringan irigasi pada Dl Batu Merah, DI Lokopehapo,
+      f. meningkatkan fungsi, mengembangkan, dan memelihara jaringan irigasi pada DI Batu Merah, DI Lokopehapo,
       DI Manikin, DI Oesao, DI Tilong, DI Beluana, DI Haekto, DI Mena, DI Hackesak, DI Malaka, DI Baus,
       dan DI Bena yang melayani Kawasan Andalan Kupang dan Sekitarnya'
   spans: []
