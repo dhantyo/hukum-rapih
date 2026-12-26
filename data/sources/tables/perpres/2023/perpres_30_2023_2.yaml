@@ -63,7 +63,7 @@ tables:
     - Pembangkitan Tenaga Listrik di Kabupaten Serdang Begadai
     - Provinsi Sumatera Utara
   - - '11.'
-    - Pembangkitan Tenaga Listrik diProvinsi Riau Kota Dumai
+    - Pembangkitan Tenaga Listrik di Kota Dumai
     - Provinsi Riau
   - - '12.'
     - Pembangkitan Tenaga Listrik di Kabupaten Bengkalis
@@ -72,7 +72,7 @@ tables:
     - Pembangkitan Tenaga Listrik di Kabupaten Rokan Hilir
     - Provinsi Riau
   - - '14.'
-    - Pembangkitan Tenaga Listrik diProvinsi Riau Kabupaten Siak
+    - Pembangkitan Tenaga Listrik di Kabupaten Siak
     - Provinsi Riau
   - - '15.'
     - Pembangkitan Tenaga Listrik di Kabupaten Karimun
@@ -336,10 +336,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
     col: 1
     rows: 3
     cols: 1
@@ -359,6 +355,10 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
 - page: 51
   first: 3
   last: 27
@@ -848,18 +848,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 3
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -871,6 +859,18 @@ tables:
     col: 2
     rows: 3
     cols: 1
+  - row: 0
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
 - page: 58
   first: 3
   last: 27
@@ -1546,14 +1546,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 4
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -1569,6 +1561,14 @@ tables:
     col: 3
     rows: 3
     cols: 1
+  - row: 0
+    col: 4
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
 - page: 66
   first: 3
   last: 26
@@ -1890,10 +1890,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
     col: 3
     rows: 3
     cols: 1
@@ -1901,6 +1897,10 @@ tables:
     col: 4
     rows: 3
     cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
   - row: 0
     col: 0
     rows: 3
@@ -1982,11 +1982,11 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 5
-    rows: 1
-    cols: 5
+    col: 0
+    rows: 3
+    cols: 1
   - row: 0
-    col: 4
+    col: 1
     rows: 3
     cols: 1
   - row: 0
@@ -1998,13 +1998,13 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 1
+    col: 4
     rows: 3
     cols: 1
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
+    col: 5
+    rows: 1
+    cols: 5
 - page: 93
   first: 3
   last: 28
