@@ -47,7 +47,7 @@ tables:
     - Lombok Tengah
     - Pujut
   - - ''
-    - Pink Beach/Pantai Tangsi
+    - Pink Beach/ Pantai Tangsi
     - Lombok Timur
     - Jerowaru
   - - ''
@@ -170,6 +170,115 @@ tables:
     col: 0
     rows: 1
     cols: 7
+- page: 41
+  first: 12
+  last: 36
+  header: 0
+  rows:
+  - - No.
+    - Target Komunitas
+    - Topik Prioritas
+  - - '1.'
+    - 1. Komponen Masyarakat Secara Umum
+    - Pengikutsertaan masyarakat dalam kegiatan Kepariwisataan di destinasi.
+  - - ''
+    - ''
+    - Pendidikan dan pelatihan serta bantuan kepada masyarakat sekitar destinasi, termasuk terkait peningkatan
+      kapasitas untuk melayani wisata minat khusus seperti olahraga, wisata petualangan, dan lain-lain.
+  - - ''
+    - ''
+    - Review dan evaluasi program sadar wisata yang sudah dilakukan.
+  - - ''
+    - ''
+    - Rancang ulang program sadar wisata dengan menggunakan pengalaman terbaik internasional.
+  - - ''
+    - ''
+    - 'Pelatihan dan pendampingan di desa-desa wisata untuk memaksimalkan pelatihan sesuai dengan lingkungan
+      kerja terutama terkait dengan pengembangan desa wisata, antara lain melalui: • Peningkatan kapasitas
+      pengelolaan kawasan wisata berbasis potensi lokal dan berkelanjutan. • Peningkatan kapasitas kepemanduan
+      dan sertifikasi (seperti manajemen kawasan, administrasi dan keuangan, pelatihan selam, dan lain-lain).'
+  - - ''
+    - ''
+    - Pelatihan pengelolaan biaya operasional untuk Program Sadar Wisata.
+  spans:
+  - row: 1
+    col: 1
+    rows: 6
+    cols: 1
+- page: 53
+  first: 3
+  last: 46
+  header: 0
+  rows:
+  - - KTA
+    - Tahapan Pengembangan
+    - Jumlah (Kamar)
+    - Lokasi
+  - - ''
+    - Tahap 3 (tahun 2030-2034)
+    - '11.300'
+    - Sub KTA Sekotong, Sub KTA Praya Mandalika
+  - - ''
+    - Tahap 4 (tahun 2035-2039)
+    - '13.000'
+    - Sub KTA Sekotong, Sub KTA Praya Mandalika, Sub KTA Pantai Pink
+  - - ''
+    - Tahap 5 (tahun 2040-2044)
+    - '16.000'
+    - Sub KTA Sekotong, Sub KTA Praya Mandalika, Sub KTA Pantai Pink
+  - - Mataram
+    - Tahap 1 (tahun 2020-2024)
+    - '-'
+    - '-'
+  - - ''
+    - Tahap 2 (tahun 2025-2029)
+    - '3.200'
+    - Sub KTA Mataram
+  - - ''
+    - Tahap 3 (tahun 2030-2034)
+    - '3.200'
+    - Sub KTA Mataram
+  - - ''
+    - Tahap 4 (tahun 2035-2039)
+    - '1.300'
+    - Sub KTA Suranadi
+  - - ''
+    - Tahap 5 (tahun 2040-2044)
+    - '-'
+    - '-'
+  - - Rinjani
+    - Tahap 1 (tahun 2020-2024)
+    - '-'
+    - I
+  - - ''
+    - Tahap 2 (tahun 2025-2029)
+    - '-'
+    - '-'
+  - - ''
+    - Tahap 3 (tahun 2030-2034)
+    - '800'
+    - Sub KTA Rinjani
+  - - ''
+    - Tahap 4 (tahun 2035-2039)
+    - '2.200'
+    - Zona Inti Benang Kelambu, Benang Stokel, dan Sembalun di Sub KTA Rinjani
+  - - ''
+    - Tahap 5 (tahun 2040-2044)
+    - '4.200'
+    - Sembalun dan Sambelia di Sub KTA Rinjani
+  spans:
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 0
+    rows: 5
+    cols: 1
+  - row: 9
+    col: 0
+    rows: 5
+    cols: 1
 - page: 78
   first: 4
   last: 19
@@ -532,7 +641,7 @@ tables:
     - 2020-2024
     - Dinas Pariwisata Provinsi NTB
   - - 1.1.36
-    - Perumusan Perantara Bisnis pada beberapa Kabupaten/Kota
+    - Perumusan Perantara Bisnis pada beberapa Kabupaten /Kota
     - Pulau Lombok
     - 4 Lokasi
     - 2020-2024
@@ -947,7 +1056,7 @@ tables:
     - '2023'
     - Dinas Pekerjaan Umum dan Penataan Ruang Provinsi NTB
   - - 2.1.13
-    - Pelebaran Jalan Pancor Rempung
+    - Pelebaran Jalan Pancor -Rempung
     - Menghubungkan Sub KTA Pantai Pink ke KTA Rinjani
     - 4,41 Kilometer
     - '2023'
@@ -1191,7 +1300,7 @@ tables:
     - Sub KTA Senggigi (Pelabuhan Senggigi)
     - 250 M2
     - '2020'
-    - UPTD Senggigi, Dinas Perhubungan Kabupaten Lombok Barat, Dinas Perhubungan Provinsi NTB
+    - 'UPTD Senggigi, Dinas Perhubungan Kabupaten Lombok Barat, Dinas Perhubungan Provinsi NTB:'
   - - 2.2.2
     - Pengembangan Area Parkir
     - Sub KTA Senggigi (Pelabuhan Senggigi)
@@ -1269,7 +1378,7 @@ tables:
     - Tahun
     - Instansi Pelaksana
   - - 2.2.10
-    - Perpanjangan /Ekstensi Dock
+    - Perpanjangan/Ekstensi Dock
     - Sub KTA Gili (Pelabuhan Teluk Nara)
     - 700 M2
     - '2020'
@@ -1564,7 +1673,7 @@ tables:
     - Instansi Pelaksana
   - - 2.3.25
     - Perbaikan Infrastruktur Area Parkir (Kendaraan Pribadi)
-    - Sub KTA Gili Sulat (Pelabuhan Ferry Kayangan)
+    - Sub Gili Sulat (Pelabuhan Ferry Kayangan)
     - 4.000 M2
     - 2020-2024
     - PT ASDP Indonesia Ferry (Persero)
@@ -1593,6 +1702,52 @@ tables:
     - 2020-2024
     - PT ASDP Indonesia Ferry (Persero)
   spans: []
+- page: 115
+  first: 3
+  last: 23
+  header: 0
+  rows:
+  - - 'No'
+    - Kegiatan
+    - Lokasi
+    - Target
+    - Tahun
+    - Instansi Pelaksana
+  - - 2.3.30
+    - Pengembangan Dermaga I
+    - Sub KTA Gili Sulat (Pelabuhan Ferry Kayangan)
+    - 580 M2
+    - 2020-2024
+    - PT ASDP Indonesia Ferry (Persero)
+  - - '2.4'
+    - Transportasi Tidak Bermotor
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 2.4.1
+    - Pengembangan Jalan Akses Kendaraan Tidak Bermotor
+    - Sub KTA Gili Tramena (Pemenang)
+    - 0,25 Kilometer
+    - '2022'
+    - Dinas Pekerjaan Umum dan Penataan Ruang Kabupaten Lombok Utara
+  - - 2.4.2
+    - Revitalisasi Jalan Akses Kendaraan Tidak Bermotor
+    - Sub KTA Senggigi (Pantai Senggigi)
+    - 0,11 Kilometer
+    - '2022'
+    - Dinas Perhubungan Provinsi NTB
+  - - 2.4.3
+    - Konstruksi Tempat Parkir
+    - Sub KTA Senggigi (Pantai Senggigi)
+    - 350 M2
+    - '2022'
+    - Dinas Perhubungan Mataram, Forum Lalu Lintas dan Angkutan Jalan Provinsi NTB, Kementerian Perhubungan
+  spans:
+  - row: 2
+    col: 1
+    rows: 1
+    cols: 5
 - page: 116
   first: 3
   last: 21
@@ -1712,7 +1867,7 @@ tables:
   spans: []
 - page: 119
   first: 3
-  last: 19
+  last: 17
   header: 0
   rows:
   - - 'No'
@@ -2130,7 +2285,7 @@ tables:
     - Tahun
     - Instansi Pelaksana
   - - 2.6.4
-    - Penyusunan Studi _ untuk Pembangunan Satu Instalasi Pengolahan Lumpur Tinja (IPLT) untuk Melayani
+    - Penyusunan Studi untuk Pembangunan Satu Instalasi Pengolahan Lumpur Tinja (IPLT) untuk Melayani
       Bagian Selatan Kabupaten Lombok Barat
     - Sekotong, Kabupaten Lombok Barat
     - 1 Dokumen
@@ -2206,7 +2361,7 @@ tables:
     - Dinas Lingkungan Hidup, Perumahan, dan Kawasan Kabupaten Lombok Utara, Dinas Pekerjaan Umum dan
       Penataan Ruang Provinsi NTB
   - - 2.6.12
-    - Pembangunan IPAL Masing-masing di Gili Meno (100 M³/hari) dan Gili Air (150 Ma/hari)
+    - Pembangunan IPAL Masing-masing di Gili Meno (100 M³/hari) dan Gili Air (150 M²/hari)
     - Gili Tramena, Kecamatan Pemenang, Kabupaten Lombok Utara
     - 2 Paket
     - 2022-2023
@@ -2218,7 +2373,7 @@ tables:
     - '2023'
     - Dinas Pekerjaan Umum dan Penataan Ruang Provinsi NTB
   - - 2.6.14
-    - Pembangunan IPLT untuk Kabupaten Lombok Utara (9 M3)
+    - Pembangunan IPLT untuk Kabupaten Lombok Utara (9 M²)
     - Gili Tramena (Kecamatan Pemenang, Kecamatan Tanjung, Kabupaten Lombok Utara)
     - 1 Paket
     - '2022'
@@ -2764,7 +2919,7 @@ tables:
     - 2021-2022
     - Dinas Lingkungan Hidup, Perumahan, dan Kawasan Permukiman Kabupaten Lombok Utara
   - - 2.7.28
-    - '- Pengadaan Dump Truck'
+    - Pengadaan Dump Truck
     - Sub KTA Gili Tramena, Kecamatan Tanjung
     - 2 Unit
     - 2021-2022
@@ -2868,7 +3023,7 @@ tables:
   - - 2.7.39
     - Perluasan TPA
     - Sub KTA Gili Tramena (TPA Jugil)
-    - 2,89 Ha
+    - 2,89 Hа
     - '2024'
     - Kementerian PUPR
   - - 2.7.40
@@ -3348,13 +3503,13 @@ tables:
     - '2021'
     - Dinas Pekerjaan Umum dan Penataan Ruang Kabupaten Lombok Utara
   - - 2.8.5
-    - Perencanaan Teknis -DED Drainase Perkotaan 3.411 Ha
+    - Perencanaan Teknis - DED Drainase Perkotaan 3.411 Ha
     - Sub KTA Gili Tramena dan Sub KTA Senggigi, Kecamatan Batulayar
     - 2 Dokumen
     - '2021'
     - Dinas Pekerjaan Umum dan Penataan Ruang Kabupaten Lombok Utara dan Kabupaten Lombok Barat
   - - 2.8.6
-    - Perencanaan Teknis -DED Drainase Perkotaan 12.954 Ha
+    - Perencanaan Teknis - DED Drainase Perkotaan 12.954 Ha
     - Sub KTA Gili Tramena, Kecamatan Pemenang
     - 1 Dokumen
     - '2021'
@@ -3531,7 +3686,7 @@ tables:
     - 2021-2022
     - Dinas Lingkungan Hidup, Perumahan, dan Kawasan Permukiman Kabupaten Lombok Utara
   - - 2.8.25
-    - Konstruksi Bangunan Pengendali Kerusakan Air di Wilayah Muara dan Pesisir
+    - '- Konstruksi Bangunan Pengendali Kerusakan Air di Wilayah Muara dan Pesisir'
     - Sub KTA Gili Tramena, Kecamatan Tanjung
     - 60 Unit
     - 2021-2022
@@ -3796,7 +3951,7 @@ tables:
     - Instansi Pelaksana
   - - 2.8.52
     - Konstruksi Bangunan Pengendali Kerusakan Air di Wilayah Muara dan Pesisir
-    - Sub Sekotong, Belongas
+    - Sub KTA Sekotong, Belongas
     - 4 Ha
     - '2024'
     - Kementerian PUPR
@@ -4178,7 +4333,7 @@ tables:
     - Sub KTA Gili Tramena, Pelabuhan Bangsal
     - 1 Paket
     - '2021'
-    - Dinas Perhubungan Kelautan dan Perikanan Kabupaten Lombok Utara,_ Dinas Kebudayaan dan Pariwisata
+    - Dinas Perhubungan Kelautan dan Perikanan Kabupaten Lombok Utara, Dinas Kebudayaan dan Pariwisata
       Kabupaten Lombok Utara, Dinas Pekerjaan Umum dan Penataan Ruang Kabupaten Lombok Utara
   - - 2.10.3
     - Pembangunan Great Street
@@ -4337,7 +4492,7 @@ tables:
     - Sub KTA Gili Tramena, Tanjung-Medana
     - 2 Paket
     - '2021'
-    - Dinas Perhubungan Kelautan dan Perikanan Kabupaten Lombok Utara,_ Dinas Kebudayaan dan Pariwisata,
+    - Dinas Perhubungan Kelautan dan Perikanan Kabupaten Lombok Utara, Dinas Kebudayaan dan Pariwisata,
       Dinas Pekerjaan Umum dan Penataan Ruang Kabupaten Lombok Utara, Investasi Swasta
   - - 2.10.18
     - Pembangunan Club House
@@ -4400,7 +4555,7 @@ tables:
     - Sub KTA Senggigi
     - 2 Paket
     - '2021'
-    - Dinas Pariwisata Kabupaten Lombok Barat, _ Dinas Pekerjaan Umum dan Penataan Ruang Kabupaten Lombok
+    - Dinas Pariwisata Kabupaten Lombok Barat, Dinas Pekerjaan Umum dan Penataan Ruang Kabupaten Lombok
       Barat
   - - 2.10.24
     - Pengembangan Jalur Publik Sepanjang Jalan Utama Jalur Pejalan Kaki dan Jalur Sepeda
@@ -4545,7 +4700,7 @@ tables:
     - Sub KTA Senggigi, Desa Pusuk
     - 1 Paket
     - '2024'
-    - Dinas Pariwisata Kabupaten Lombok Barat, _ Dinas Pekerjaan Umum dan Penataan Ruang Kabupaten Lombok
+    - Dinas Pariwisata Kabupaten Lombok Barat, Dinas Pekerjaan Umum dan Penataan Ruang Kabupaten Lombok
       Barat
   - - 2.10.37
     - Pengembangan Jalur Trekking Hutan
@@ -4580,7 +4735,7 @@ tables:
       Ruang Kota Mataram, Investasi Swasta
   - - 2.10.40
     - Pengembangan Jalur Pejalan Kaki Sepanjang Jalan Utama
-    - Sub Mataram, Ampenan Selaparang
+    - Sub KTA Mataram, Ampenan Selaparang
     - 1 Paket
     - '2023'
     - Kementerian PUPR
@@ -5379,7 +5534,7 @@ tables:
     - Kementerian PUPR
   - - 2.11.10
     - Penyediaan Fasilitas Viewpoint sebagai Titik Evakuasi dan Meeting Point
-    - Sub KTA Sekotong, Sub KTA Praya - Mandalika, Mandalika, Mekaki
+    - Sub KTA Sekotong, Sub KTA Praya Mandalika, Mandalika, Mekaki
     - 2 Paket
     - 2022 - 2023
     - Kementerian PUPR
@@ -5389,33 +5544,6 @@ tables:
     - 12 Jalur
     - 2020 - 2021
     - Badan Nasional Penanggulangan Bencana
-  spans: []
-- page: 227
-  first: 3
-  last: 19
-  header: 0
-  rows:
-  - - 'No'
-    - Kegiatan
-    - Lokasi
-    - Target
-    - Tahun
-    - Instansi Pelaksana
-  - - ''
-    - ''
-    - Selong Belanak, Mawun, Desa Sade dan Ende, Teluk Awang), Sub KTA Pantai Pink (Pantai Surga, Pantai
-      Pink, Pelabuhan Tanjung Luar)
-    - ''
-    - ''
-    - ''
-  - - 2.11.12
-    - Peningkatan Kualitas Konstruksi Sekolah dan Rumah Sakit
-    - Sub KTA Sekotong (Gita Nada, Gili Gede, Mekaki, Belongas), Sub KTA Praya – Mandalika (Mandalika,
-      Selong Belanak, Mawun, Desa Sade dan Ende, Teluk Awang), Sub KTA Pantai Pink (Pantai Surga, Pantai
-      Pink, Pelabuhan Tanjung Luar)
-    - 12 Paket
-    - 2022 - 2024
-    - Kementerian PUPR
   spans: []
 - page: 228
   first: 3
@@ -5513,7 +5641,7 @@ tables:
     - Tahun
     - Instansi Pelaksana
   - - 2.12.3
-    - Pembangunan Rumah Toko (Ruko) dengan Luas 75 M2 di lokasi inti.
+    - Pembangunan Rumah Toko (Ruko) dengan Luas 75 M² di lokasi inti.
     - Sub KTA Gili Tramena, (Tanjung-Medana, Pemenang), Sub KTA Senggigi (Senggigi-Desa Pusuk), dan Sub
       KTA Mataram (Ampenan Selaparang)
     - 20 Unit
@@ -6370,7 +6498,7 @@ tables:
     - 2020 - 2024
     - Dinas Pariwisata dan Kebudayaan Kabupaten Lombok Tengah
   - - 3.1.35
-    - Pelatihan dan Pendampingan Upgrading dan Upskilling Kepada Tenaga Kerjadi Industri Pariwisata dan
+    - Pelatihan dan Pendampingan Upgrading dan Upskilling Kepada Tenaga Kerja di Industri Pariwisata dan
       Guru/Dosen
     - Sub KTA Gili Tramena, Desa Medana
     - 5 Kegiatan
@@ -6647,8 +6775,8 @@ tables:
     - 2020 - 2024
     - Dinas Pariwisata Kabupaten Lombok Barat, Dinas Perindustrian dan Perdagangan Kabupaten Lombok Barat
   - - 3.1.61
-    - Pelibatan Masyarakat dalam Kegiatan Destinasi
-    - Sub KTA Sekotong (Desa Kepariwisataan diSekotong Barat, Gita Nada)
+    - Pelibatan Masyarakat dalam Kegiatan Kepariwisataan di Destinasi
+    - Sub KTA Sekotong (Desa Sekotong Barat, Gita Nada)
     - 5 Kegiatan
     - 2020 - 2024
     - Dinas Pendidikan dan Kebudayaan Kabupaten Lombok Barat, Dinas Pariwisata Kabupaten Lombok Barat
@@ -6799,7 +6927,7 @@ tables:
     - Sub KTA Gili Tramena (Desa Gili Indah)
     - 1 Paket
     - 2020 - 2024
-    - Dinas Kebudayaan dan Pariwisata Kabupaten Lombok Utara,_ Dinas Koperasi, Perdagangan, Perindustrian,
+    - Dinas Kebudayaan dan Pariwisata Kabupaten Lombok Utara, Dinas Koperasi, Perdagangan, Perindustrian,
       dan KUKM Kabupaten Lombok Utara
   - - 3.1.76
     - Penyediaan Sarana Prasarana Pariwisata
@@ -6961,7 +7089,7 @@ tables:
     - 2020 - 2024
     - Kementerian Investasi/BKPM, Kemenparekraf/ Baparekraf
   - - 4.1.3
-    - Penyusunan Peta Peluang Investasi dan Investment Project Ready to Offer (I-PRO)
+    - Penyusunan _ Peta Peluang Investasi dan Investment Project Ready to Offer (I-PRO)
     - Seluruh Sub KTA di Pulau Lombok
     - 5 Paket
     - 2020 - 2024
@@ -7000,7 +7128,7 @@ tables:
     - Dinas Pariwisata Provinsi NTB, Dinas PMPTSP Provinsi NTB, Badan Promosi Pariwisata Daerah Provinsi
       NTB
   - - 4.2.2
-    - Penerbitan Kontrak untuk Kerjasama Pemasaran Pariwisata dengan Para Pemangku Kepentingan dan Investor
+    - Penerbitan Kontrak untuk Kerjasama Pemasaran Pariwisata dengan Para__ Pemangku Kepentingan dan Investor
     - Pulau Lombok
     - 5 Dokumen
     - '2022'
@@ -7035,7 +7163,7 @@ tables:
     - 2022 - 2025
     - Kemenparekraf/ Baparekraf
   - - 4.2.5
-    - Program Pelibatan Inftuencers dan Familirization Trip (famtrip) untuk Promosi Pariwisata
+    - Program Pelibatan Influencers dan Familirization Trip (famtrip) untuk Promosi Pariwisata
     - Pulau Lombok
     - 5 Paket
     - 2022 - 2025

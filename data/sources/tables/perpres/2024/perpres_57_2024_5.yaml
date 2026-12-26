@@ -2271,7 +2271,7 @@ tables:
     - 72 m2
   - - '2'
     - Sub ruang Laboratorium Produksi Pakan
-    - 4 m² per peserta didik
+    - 4 m2 per peserta didik
     - Kapasitas untuk 12 peserta didik.
     - 48 m²
   - - '3'
@@ -2288,7 +2288,7 @@ tables:
     - Area praktik kerja untuk mata pelajaran pilihan
     - 4 m² per peserta didik
     - Kapasitas untuk 12 peserta didik.
-    - 48 m2
+    - 48 m²
   - - '6'
     - Sub ruang instruktur dan penyimpanan
     - 6 m2 per instruktur
@@ -2501,7 +2501,7 @@ tables:
     - Mesin press kemasan plastik.
     - 2 Unit/ Ruang Praktik
     - 'Kapasitas meja konveyor : maks. 3 kg. Lebar penyegelan : ±1,2 cm Suhu : 0-300 oC Daya : ± 500 watt
-      Kecepatan : 0-21 m/ menit'
+      Kecepatan : 0-21 m/menit'
   - - '18'
     - Cool Box
     - Alat penentu baringan/penen tu arah
@@ -2880,9 +2880,9 @@ tables:
     - Proofer Roti
     - Untuk mengembangka n roti.
     - 2 Unit/ Ruang Praktik
-    - 'Bahan: Baja tahan karat, Kapasitas : minimal 6 Tray, Daya: \leq 1200 Watt Fitur: Termometer, Pengatur
+    - 'Bahan: Baja tahan karat, Kapasitas : minimal 6 Tray, Daya: < 1200 Watt Fitur: Termometer, Pengatur
       Suhu, Pengatur Kelembaban, Roda + Rem Kaki Konfigurasi minimal : Bahan: Baja tahan karat, Kapasitas
-      : minimal 6 Tray, Daya: \leq 1200 Watt Fitur: Termometer, Pengatur Suhu, Pengatur Kelembaban, Roda
+      : minimal 6 Tray, Daya: < 1200 Watt Fitur: Termometer, Pengatur Suhu, Pengatur Kelembaban, Roda
       + Rem Kaki'
   - - '60'
     - Refrigerator Side by Side
@@ -2981,14 +2981,14 @@ tables:
     - Alat untuk mengukur kekentalan bahan cair.
     - 2 Unit/ Ruang Praktik
     - 'Rentang pengukuran: 1 ~ 2 Å-106mPa.s Jenis Rotor: 1 #, 2 #, 3 # dan 4 #rotor; (Anda dapat menentukan
-      viskositas serendah 0.1mPa.s dengan 0 # rotor.) Kecepatan Rotor: 0.3,0.6,1.5,3,6,12,30,60 rpm; otomatis
+      viskositas serendah 0.1mPa.s dengan O # rotor.) Kecepatan Rotor: 0.3,0.6,1.5,3,6,12,30,60 rpm; otomatis
       Sumber Tenaga: 220V ± 10% 50z ± 10%.'
   - - '71'
     - Peralatan Distilasi (Distillaton Apparatus)
     - Digunakan untuk distilasi
     - 1 Unit/ Ruang Praktik
-    - '- Daya pemanas: maks. 1000W, penyesuaian terus menerus - Silinder penerima: minimal 90ml, pembagian
-      skala 1ml - Labu destilasi: minimal 120ml - Termometer: kira-kira. (-2~ 300)°C dan (-2~400)°C. Nilai
+    - '– Daya pemanas: maks. 1000W, penyesuaian terus menerus - Silinder penerima: minimal 90ml, pembagian
+      skala 1ml – Labu destilasi: minimal 120ml - Termometer: kira-kira. (-2~ 300)°C dan (-2~400)°C. Nilai
       pembagian 1 °C - Papan pendukung labu diameter SiC untuk setiap lubang minimal 30mm, 35mm, dan 45mm'
   spans: []
 - page: 63
@@ -3005,8 +3005,8 @@ tables:
     - Grain Moisture Tester
     - Untuk mengukur kadar air pada biji-bijian.
     - 7 Unit/ Ruang Praktik
-    - '- Test object: nonmetallic granulated materials such as wheat, rapeseed, soybean, vegetable seed,
-      corn, feed, etc. - Test range: 3-35% - Attached function: volume-weight conversion display, sample
+    - '– Test object: nonmetallic granulated materials such as wheat, rapeseed, soybean, vegetable seed,
+      corn, feed, etc. – Test range: 3-35% – Attached function: volume-weight conversion display, sample
       weight display, temperature display, average moisture content calculation'
   - - '2'
     - Haemoceto meter
@@ -3024,7 +3024,7 @@ tables:
     - 1 Unit/ Ruang Praktik
     - 'Dilengkapi dengan pengatur suhu dan pengatur waktu. Microcomputer normal type. Incubator electrical
       requirements: AC 220V±10%/50Hz±2%. Power consumption: approx. 250W Temperature range: approx. +5°C-65°C.
-      Shelves: Min. 2 pcs. Timing Range 1-999 min. Volume approx. 50 Liter.'
+      Shelves: Min. 2 pcs. Timing Range 1~999 min. Volume approx. 50 Liter.'
   - - '5'
     - Laminary Air Flow
     - Untuk tempat melakukan kegiatan inokulasi pada kultur jaringan atau mikrobiologi secara aseptic.
@@ -3119,7 +3119,7 @@ tables:
     - Digunakan untuk mengukur kekerasan tanah.
     - 6 Unit/ Ruang Praktik
     - 'Maximum load: 100 Kg (Kg and N can be switched. - Resolution: 0.1Kg. - Accuracy: ±0.5%. - Measuring
-      depth: Approx. 0-400mm.'
+      depth: Approx. 0~400mm.'
   spans: []
 - page: 66
   first: 3
@@ -3321,6 +3321,49 @@ tables:
     - 'Luas area yg dicakup : 150 m2 Pipa utama : size 32 - 160 mm PVC size 1 - 6 inch Pipa infus diameter
       16 mm Mini valve : 16 mm Katup pelepas udara : 1/2 -2 inch Saluran cabang : Drip line : 20 mm, 16
       mm, 12 mm, 6 mm Drip tape : 16 mm, 12 mm'
+  spans: []
+- page: 70
+  first: 3
+  last: 51
+  header: 0
+  rows:
+  - - 'No'
+    - Nama Alat
+    - Fungsi
+    - Rasio
+    - Spesifikasi
+  - - '6'
+    - Huller gabah
+    - Untuk memecah kulit dan memisahkan butir beras dengan kulit gabah.
+    - 2 Unit/ ruang praktik
+    - Diesel penggerak approx.min.8,5 HP
+  - - '7'
+    - Las Busur Manual (Manual Arc welding machine) (SMAW)
+    - Untuk mengenalkan dan memberi keterampilan mengelas menggunakan las busur manual (arc welding machine).
+    - 2 Unit/ Ruang Praktik
+    - Current range up to 200 A. Rated duty cycle approx. 60%. Input voltage 1 PH 220 V. Frequency 50/60
+      Hz
+  - - '8'
+    - Las oxy-acetylen e
+    - Untuk mengenalkan dan memberi Keterampilan mengelas dan memotong logam dengan menggunakan gas oksigen
+      dan asetilin.
+    - 2 Unit/ Ruang Praktik
+    - Cutting welding torch set O2 Regulator C2H2 (acetylene) Regulator , Gas welding hose 6m, Gas welding
+      connector and clamp, Flashback arrester. Consist of :Oxy-acetylene welding torch set
+  - - '9'
+    - Mesin Bubut Manual (Lathe Machine)
+    - Untuk pengenalan dan pelatihan pengerjaan benda kerja menggunakan mesin bubut manual.
+    - 1 Unit/ Ruang Praktik
+    - 'Swing over bed mm approx. q355,Swing over carriage mm approx.q220, Swing over gap mm appox. 500,
+      Width of bed-way mm approx. 186, Distance between centers mm 1000,Taper of spindle M.T.5, Spindle
+      diameter mm approx. $38, Range of speed rpm 70-2000. Standard accessories: Three jaw chuck, Four
+      jaw chuck, Steady rest, Follow rest, Working light, Coolant system, Foot brake, Tools and tool box.'
+  - - '10'
+    - Mesin Gerinda Potong
+    - Untuk mengenalkan dan memberi keterampilan memotong bahan baku produksi menggunakan mesin gerindapotong.
+    - 2 Unit/ Ruang Praktik
+    - '• Square 115x115mm • Rectangle 150x102mm • Max cutting capacity: • Round pipe 115mm • No-Load Speed:
+      3800rpm • Cutting disc size: min. 355mm • Voltage: 220V/50HZ • Power: 2000W'
   spans: []
 - page: 71
   first: 3
@@ -3698,8 +3741,8 @@ tables:
     - Digunakan untuk pembelajaran tentang proses pengemasan hasil olahan berupa pasta.
     - 1 Unit/ Ruang Praktik
     - 'Material : Stainless steel. Suit bottleneck diameter: 250mm Filling heads: 2/4/ 6/8 (can be selected)
-      Production speed: 30-60 pcs/min Air pressure: 0.4 - 0.6 mpa Filling range: 50–100 ml/ 100-300ml/
-      3001000ml/ 1000-50 00ml Voltage: AC220V Power: 0.8KW'
+      Production speed: 30-60 pcs/min Air pressure: 0.4 – 0.6 mpa Filling range: 50-100 ml/ 100-300ml/3001000ml/
+      1000-50 00ml Voltage: AC220V Power: 0.8KW'
   - - '3'
     - Centrifuge
     - Untuk mengurangi cairan pada makanan.
@@ -4181,6 +4224,59 @@ tables:
     - 3 Unit/ Ruang Praktik
     - 'Material: Stainless Steel 201 or 304 Packing Size: 1380*860*2050mm'
   spans: []
+- page: 89
+  first: 3
+  last: 51
+  header: 0
+  rows:
+  - - 'No'
+    - Nama Alat
+    - Fungsi
+    - Rasio
+    - Spesifikasi
+  - - ''
+    - ''
+    - tangkap/hasil olahan.
+    - ''
+    - 'Refrigerant: R404a Temperature: -14°C--18°C Capacity : 1000 liter Size: 1320*780*2010mm Dimensi
+      min. 225 x 80 x 90 cm Kapasitas min. 900 kg.'
+  - - '2'
+    - Autoclave
+    - Untuk mensterilisasi suatu benda dengan menggunakan uap bersuhu dan bertekanan tinggi.
+    - 1 Unit/ Ruang Praktik
+    - 'Kapasitas : Minimal 15 L Pengaturan waktu: 1-99 menit Pengaturan suhu: Kira-kira. RT +5~126°C Konsumsi
+      daya : Maksimum 2 kW'
+  - - '3'
+    - Automatic Pasta Filling Machine
+    - Digunakan untuk pembelajaran tentang proses pengemasan hasil olahan berupa pasta.
+    - 1 Unit/ Ruang Praktik
+    - 'Material : Stainless steel. Suit bottleneck diameter: \geq50mm Filling heads: 2/ 4/ 6/ 8 (can be
+      selected) Production speed: 30-60 pcs/ min Air pressure: 0.4 - 0.6 mpa Filling range: 50-100 ml/100-300ml/
+      3001000ml/ 1000-5000ml Voltage: AC220V Power: 0.8KW'
+  - - '4'
+    - Bowl Chopper
+    - Digunakan untuk membuat dan mencampur adonan daging.
+    - 1 Unit/ Ruang Praktik
+    - 'Power: approx. 900 W Voltage/ Frequency: 220V/ 50Hz Productivity: approx. 100 Kg/h'
+  - - '5'
+    - Combi Chiller Freezer Cabinet
+    - Untuk tempat penyimpanan.
+    - 1 Unit/ Ruang Praktik
+    - 'Material: stainless steel Daya listrik: ± 450 watt. Kapasitas ± 600 liter'
+  - - '6'
+    - Continous band sealer
+    - Mesin press kemasan plastik.
+    - 2 Unit/ Ruang Praktik
+    - 'Kapasitas meja konveyor : maks. 3 kg. Lebar penyegelan : ±1,2 cm Suhu : 0-300 °C Daya : ± 500 watt
+      Kecepatan : 0-21 m/menit'
+  - - '7'
+    - Desikator
+    - Sebagai tempat penyimpanan bahan yang mudah terpengaruh oleh kelembapan. Sebagai tempat untuk mendinginkan
+      atau
+    - 6 Unit/ Ruang Praktik
+    - 'Volume : 18,5 Liter. ID bibir : 332mm OD bibir : 380mm +/- 2 Diameter : 300mm (30cm) Tinggi : 420mm
+      (42cm)'
+  spans: []
 - page: 90
   first: 3
   last: 51
@@ -4201,12 +4297,12 @@ tables:
     - Untuk memecah biji-bijian agar pakan homogen
     - 3 Unit/ Ruang Praktik
     - 'Kapasitas : ± 50-60 kg/ jam Material : Stainless Steel Kecepatan Rotasi : approx. 9000 Rpm Penggerak
-      : motor bensin approx.5.5HP'
+      : motor bensin approx. 5.5HP'
   - - '9'
     - Drying Oven
     - Digunakan untuk mengeringkan atau menurunkan kandungan air pada suatu produk.
     - 2 Unit/ Ruang Praktik
-    - 'Range: room temperature~300°C Precision: ±1 °C Capacity/ Volume : Min. 140L. Power: approx. 2 kW'
+    - 'Range: room temperature-300°C Precision: ±1 °C Capacity/ Volume : Min. 140L. Power: approx. 2 kW'
   - - '10'
     - High speed automatic filling and packaging machine
     - Mengemas produk olahan yang berkecepatan tinggi dan produkberbentuk granular (snack) dan sebagainya.
@@ -4226,7 +4322,7 @@ tables:
     - Meat Grinder
     - Digunakan untuk menggiling daging.
     - 3 Unit/ Ruang Praktik
-    - 'Material: stainless steel Productivity: approx. 120kg/h Power: approx. 850W'
+    - 'Material: stainless steel Productivity: approx. 120kg/ h Power: approx. 850W'
   - - '13'
     - Mesin Cetak Bakso
     - Untuk mencetak bakso.
@@ -4335,7 +4431,7 @@ tables:
       by air flap control in 10 % steps Vent : connection with restrictor flap Standard equipment : Internals
       : 1 stainless steel grid(s), electropolished Works calibration certificate : Calibration at +160°C
       Door : Fully insulated stainless steel door with 2-point locking (compressiondoor lock) Stainless
-      steel interior Interior : Easy-to-clean interior,made of stainless steel, reinforced by deep drawn
+      steel interior Interior : Easy-to-clean interior, made of stainless steel, reinforced by deep drawn
       ribbing with integrated and protected large-area heating on four sides Volume : 53 liter'
   - - '20'
     - Refrigerator side by side
@@ -4359,7 +4455,7 @@ tables:
     - Silent Cutter
     - Digunakan untuk mencampur adonanbakso, bumbu dan daging ikan.
     - 3 Unit/ Ruang Praktik
-    - 'Capacity: min. SL. Voltage/ Frequency: 220V/ 50Hz Productivity: approx. 80 Kg/h Power: approx.
+    - 'Capacity: min. SL. Voltage/ Frequency: 220V/ 50Hz Productivity: approx. 80 Kg/ h Power: approx.
       0.37 kW'
   spans: []
 - page: 94
@@ -4740,8 +4836,8 @@ tables:
     - Waterbath
     - Untuk memekarkan irisan jaringan dengan pengaturan suhu tertentu.
     - 2 Unit/ Ruang Praktik
-    - 'Temp Range: Room Temp to 75 C +/- 1° C Capacity: approx. 2 Liters (1/2 gallon) Size Glass Tray
-      (included): Min. 10” (W) x 6.5” (D) x 2” (H) Overall Size: Min. 14” x 14” x 4” Power Requirements:
+    - 'Temp Range: Room Temp to 75° C +/- 1° C Capacity: approx. 2 Liters (1/2 gallon) Size Glass Tray
+      (included): Min. 10” (W) x 6.5” (D) x 2” (H) Overall Size: Min. 14” x 14” x 4" Power Requirements:
       approx. 300W (110V, 60Hz)'
   - - '15'
     - Laboratory Muffle Furnace
@@ -4864,7 +4960,7 @@ tables:
     - Digunakan untuk mengukur kadar oksigen yang dibutuhkan untuk mengoksidasi bahan-bahan organik yang
       terdapat dalam air.
     - 1 Unit/ Ruang Praktik
-    - '• Range: Dissolved Oxygen: 0% to 500% air saturation; O to 50 mg/L; -5C to 45C; Temperature: -5C
+    - '• Range: Dissolved Oxygen: 0% to 500% air saturation; 0 to 50 mg/L; -5C to 45C; Temperature: -5C
       to 45C. • Resolution: Dissolved Oxygen: 0.1% air saturation or 1% selectable; 0.01 mg/L or 0.1 mg/L
       selectable; 0.1C; Temperature: 0.1C. • Accuracy: Dissolved Oxygen: 0% to 200%: 2% air sat. or 2%
       of reading, whichever is greater; 200% to 500%: 6% of reading; 0 to 20 mg/L; 0.3 mg/L or 2% of reading,
@@ -4876,7 +4972,7 @@ tables:
     - Digunakan untuk melakukan pemisahan dan identifikasi senyawa dalam bentuk cair.
     - 1 Unit/ Ruang Praktik
     - 'Infusion Method : Micro-volume series double plunger - Max Infusion Pressure : 0 ~ 9999 Psi -Flow
-      setting range : 0,001 ~ 9,999 L/min – Pump Sealability : Pressure approx. 5400 Psi, pressure drop
+      setting range : 0,001 ~ 9,999 L/min - Pump Sealability : Pressure approx. 5400 Psi, pressure drop
       less than 400 Psi - Time program function: Yes'
   spans: []
 - page: 107
@@ -4902,7 +4998,7 @@ tables:
     - 4 Unit/ Ruang Praktik
     - '• Measuring principle: 90°scattered light • Measuring range(NTU): 0-400 • Minimum display(NTU):
       0.01 • Zero drift: ±1.5% (F.S 30min) • Display value stability: ±1.5% (F.S 30min) • Repeatability:
-      $2% • Display accuracy: ±6%'
+      \leq2% • Display accuracy: ±6%'
   - - '15'
     - Komputer Client
     - Untuk mengolah data, kata dan gambar.
@@ -4914,7 +5010,7 @@ tables:
     - Tv Layar Besar
     - Untuk penayangan kegiatan langsung atau online saat pembelajaran
     - 1 Unit/ Ruang Praktik
-    - 'Spesifikasi: Smart technology One Remote Control Ukuran layar ; 45” - 75” Quantum Dot Technology
+    - 'Spesifikasi: Smart technology One Remote Control Ukuran layar ; 45” -– 75” Quantum Dot Technology
       Ambient Mode Direct Full Array'
   spans: []
 - page: 108
@@ -5511,6 +5607,44 @@ tables:
       rollet terbuat dari bahan karet yang tahan air laut, sumber tenaga motor hidrolik, kecepatan putar
       0 – 220 Rpm, kecepatan rata-rata 270
   spans: []
+- page: 121
+  first: 3
+  last: 52
+  header: 0
+  rows:
+  - - 'No'
+    - Nama Alat
+    - Fungsi
+    - Rasio
+    - Spesifikasi
+  - - ''
+    - ''
+    - ''
+    - ''
+    - meter/menit, kekuatan Tarik minimal 200 K
+  - - '25'
+    - MCU Training Set
+    - Digunakan sebagai perangkat untuk pelatihan/perco baan tentang micro computer dasar.
+    - 1 Unit/ Ruang Praktik
+    - 'Power output: ± 5 V dc voltage source ± 12 V dc voltage source Part list: Workbench, Power Supply,
+      Signal generator, Digital Circuit common experiment box, Gate circuit experiment box, Components
+      box, Analog circuit experiment box, MCU module, Convert and extend module, Sensor adaptor module,
+      Relay Module, Command module, Indicator module 1, Indicator module 2, Motor module, Motor experiments,
+      Tower light, Traffic light Simulator, Cable set, Manual book, Experiment module'
+  - - '26'
+    - Meja Kerja atau Desk Single Drawer
+    - Ukuran memadai untuk bekerja di meja dengan nyaman
+    - 9 Unit/ Ruang Praktik
+    - Dimensi 900 x 500 x 450 mm, material MFC
+  - - '27'
+    - Mesin Bubut Manual (Lathe Machine)
+    - Untuk pengenalan dan pelatihan pengerjaan benda kerja menggunakan mesin bubut manual.
+    - 1 Unit/ Ruang Praktik
+    - 'Swing over bed mm approx. 4355, Swing over carriage mm approx.q220, Swing over gap mm appox. φ500,
+      Width of bedway mm approx. 186, Distance between centers mm 1000, Taper of spindle M.T.5, Spindle
+      diameter mm approx. q38, Range of speed rpm 70~2000. Standard accessories: Three jaw chuck, Four
+      jaw chuck, Steady rest, Follow rest, Working light, Coolant system,'
+  spans: []
 - page: 122
   first: 3
   last: 53
@@ -5881,7 +6015,7 @@ tables:
     - perairan pada batas maksimal jarak pada alat tersebut.
     - ''
     - '5-1000, * meters, feet, fathoms, passi/ braza can be changed on the system menu; – Range Shift
-      Up to 1000 meters (3000 feet, 600 fathoms, 600 passi/braza); – Display Mode: High Frequency'
+      Up to 1000 meters (3000 feet, 600 fathoms, 600 passi/braza); - Display Mode: High Frequency'
   - - '7'
     - GPS Plotter with Echo Sounder
     - Untuk mengetahui posisi jejak perjalanan kapal, mengukur kedalaman perairan, mengetahui bentuk dasar
@@ -5892,7 +6026,7 @@ tables:
       2. Physical – Display: Minimum 7 inches Color TFT dayview LCD
 
       3. GPS receiver characteristics – Receiver: - Interfaces: NMEA 4. AIS interface - Data input: NMEA
-      0183, RS232.5. Echo sounder – Basic Range: Meters* feet, fathoms – Range Shift: Up to 1000 meters
+      0183, R232.5. Echo sounder – Basic Range: Meters* feet, fathoms - Range Shift: Up to 1000 meters
       – Display Mode: High Frequency and A-scope Display -Zoom Display: Marker Zoom, Bottom'
   - - '8'
     - Gyro Compass
@@ -5901,8 +6035,8 @@ tables:
     - 1 Unit/ Ruang Praktik
     - 'Life of gyrosphere: more than 10000h Mean time between failures: more than 2000 h Settle point
       error: not exceed +0.75° x Sec Repeatability error of settle point headings: not exceed 0.25° x
-      sec. Heading error in straight and uniform sailing: not exceed +1° x sec\phi. Error due to rapid
-      alteration of speed of 20knots:'
+      sec. Heading error in straight and uniform sailing: not exceed +1° x secq. Error due to rapid alteration
+      of speed of 20knots:'
   spans: []
 - page: 132
   first: 3
@@ -5920,7 +6054,7 @@ tables:
     - 3 alat/R uang Praktik
     - 'Frekuensi Singleband UHF, Sinyal - Quick Call II, DTMF, limited MDC1200, daya : 4 – 7 W (UHF),
       Battery – 8 jam (High Power), 10 jam(Low Power) - With Standard Hi- kapasitas batteray NiMH bat-tery
-      HNN9008A, frekuensi: UHF : 403 – 470MHz, Channels 128, Charger Adaptor,Antena'
+      HNN9008A, frekuensi: UHF : 403 – 470MHz, Channels 128, Charger Adaptor, Antena'
   - - '10'
     - Isyarat Bendera Internasion al
     - Berbagai jenis bendera isyarat internasional di kapal dengan warna yang berbeda digunakan untuk
@@ -6031,7 +6165,7 @@ tables:
       kelengkapan GMDSS
     - ''
     - 'Communication Mode: Simplex/Semiduplex Emission Class: J3E, H3E, A1A, F1B DSC touch screen Interface:
-      LAN, RS422 input (GPS )Include: - Transceiver - Control Unit - Antenna Coupler - Handset - Cable
+      LAN, RS422 input (GPS JInclude: - Transceiver - Control Unit - Antenna Coupler - Handset - Cable
       & Accessories - Printer - NBDP Terminal - External Speaker - TX/RX Antenna - DSC RX Antenna - Power
       supply'
   - - '19'
@@ -6112,13 +6246,13 @@ tables:
     - ''
     - ''
     - ''
-    - 'Display. - 1 set of PC for GMDSS Display - 1 set of PC for Conning Display - 1 set of PC for Navigational
+    - 'Display. - 1 set of PC for GMDSS Display - 1 set of PC for Conning Display – 1 set of PC for Navigational
       Aids Display. - 1 set of PC for Overhead Nautical Instruments Panel Display with 3 units Monitor.
       - 1 set of Steering Console - 1 set of Sound Library- 1 unit of Printer - 1 unit of Networking System
       - 1 set of CCTV - 1 set of Instrument Console and Visual, including: mock up bridge / console and
       visual frame (represent real 225 degree of view) - 1 unit of Chart table - 1 unit of Fire extinguisher
       Minimum Software of Ship Bridge Simulator: - Instructor Software - Instructor Main Display Module
-      - GMDSS Module – RADAR ARPA Repeater Module - ENC Chart Module - Trainee Software - Visualization
+      - GMDSS Module – RADAR ARPA Repeater Module - ENC Chart Module - Trainee Software – Visualization
       System Module - RADAR ARPA Module - ECDIS Module - GMDSS Module - Conning Module - Navigational
       Aids Module - Overhead Nautical Instruments Panel Module'
   - - '27'
@@ -6609,7 +6743,7 @@ tables:
     - Mesin Bubut Manual
     - Untuk pengenalan dan pelatihan pengerjaan benda
     - 1 Unit/ Ruang Praktik
-    - Swing over bed mm approx. q355, Swing over carriage mm approx.q220, Swing
+    - Swing over bed mm approx. q355, Swing over carriage mm approx.9220, Swing
   spans: []
 - page: 149
   first: 3
@@ -6736,14 +6870,14 @@ tables:
     - 'Minimum Hardware of Ship Machinery Operation Simulator: - Instructor Room - 1 set of PC for instructor
       - 1 unit of Handset - 1 unit of Printer - 1 unit of Projector - 1 set of Single Engine Console -
       Trainee Station - 10 set of Personal Computer - 10 unit of Handset - 1 unit of Networking System
-      – 1 set of CCTV - 1 unit of Fire extinguisher Minimum Software of Ship Machinery Operation Simulator:
-      - Instructor Software - Instructor Control Station – Trainee Software - The trainee station is intended
+      - 1 set of CCTV - 1 unit of Fire extinguisher Minimum Software of Ship Machinery Operation Simulator:
+      - Instructor Software - Instructor Control Station - Trainee Software - The trainee station is intended
       for: modeling of work propulsion control system; modeling work of main engine; modeling of work
       ME service systems; modeling of work auxiliary systems; modeling work of electric power plant; presentation
       to the operator of mimic panel of simulated systems of main engine; presentation of the information
       about work of elements of systems of main engine; presentation of the help information; presentation
       to the operator of the information about meaning of parameters of functioning of main engine. -
-      Propulsion control and monitoring system - Ship Power Plant Systems - Main Systems – Auxiliary Systems'
+      Propulsion control and monitoring system - Ship Power Plant Systems - Main Systems - Auxiliary Systems'
   spans: []
 - page: 152
   first: 3
@@ -7021,7 +7155,7 @@ tables:
     - 1 Unit/ Ruang Praktik
     - Frequency approx. 406.040MHz - Output Power approx. 5W ± 2dB Homer - Frequency approx. 121.5MHz
       - Output Power approx. 50mW ±3dB GPS Receiver - Type Built-in GNSS antenna - Center Frequency L1
-      approx 1575.42MHz – Satellites Tracked 50
+      approx 1575.42MHz - Satellites Tracked 50
   - - '5'
     - GPS Plotter with Echo Sounder
     - Untuk mengetahui posisi jejak perjalanan kapal, mengukur kedalaman perairan, mengetahui bentuk dasar
@@ -7031,17 +7165,17 @@ tables:
 
       2. Physical - Display: Minimum 7 inches Color TFT dayview LCD
 
-      3. GPS receiver characteristics – Receiver: - Interfaces: NMEA 4. AIS interface – Data input: NMEA
-      0183, RS232.5. Echo sounder – Basic Range: Meters* feet, fathoms – Range Shift: Up to 1000 meters
-      - Display Mode: High Frequency and A-scope Display -Zoom Display: Marker Zoom, Bottom'
+      3. GPS receiver characteristics – Receiver: - Interfaces: NMEA 4. AIS interface - Data input: NMEA
+      0183, RS232.5. Echo sounder - Basic Range: Meters* feet, fathoms - Range Shift: Up to 1000 meters
+      - Display Mode: High Frequency and A-scope Display – Zoom Display: Marker Zoom, Bottom'
   - - '6'
     - Gyro Compass
     - Untuk menentukan arah dan haluan kapal dan mengambil baringan suatu benda darat guna penentuan posisi
       kapal di laut.
     - 1 Unit/ Ruang Praktik
     - 'Life of gyrosphere: more than 10000h Mean time between failures: more than 2000 h Settle point
-      error: not exceed +0.75° x Secq Repeatability error of settle point headings: not exceed 0.25° x
-      sec\phi. Heading error in straight and uniform sailing: not exceed +1° x secq. Error due to rapid
+      error: not exceed +0.75° x Seco Repeatability error of settle point headings: not exceed 0.25° x
+      secq. Heading error in straight and uniform sailing: not exceed +1° x sec\phi. Error due to rapid
       alteration of speed of 20knots:'
   - - '7'
     - Kapal Latih
@@ -7151,13 +7285,13 @@ tables:
     - 'TX Frequency: 1605.0-27500.0 kHz RX Frequency: 100.0-29999.99 kHz Working Channel: approx. 300
       channels. Communication Mode: Simplex/Semiduplex Emission Class: J3E, H3E, A1A, F1B DSC touch screen
       Interface: LAN, RS422 input (GPS )Include: – Transceiver - Control Unit - Antenna Coupler - Handset
-      – Cable & Accessories - Printer - NBDP Terminal – External Speaker – TX/RX Antenna - DSC RX Antenna
+      - Cable & Accessories - Printer - NBDP Terminal - External Speaker - TX/RX Antenna - DSC RX Antenna
       - Power supply'
   - - '15'
     - Navtex Receiver
     - Sebagai kelengkapan GMDSS Navtex Receiver.
     - 1 Unit/ Ruang Praktik
-    - 'Receiving Frequency: 518kHz, 490kHz and 4209.5kHz – Mode of Reception: F1B Display - Display System:
+    - 'Receiving Frequency: 518kHz, 490kHz and 4209.5kHz - Mode of Reception: F1B Display - Display System:
       min. 5" - Display Modes: Message List, Main'
   spans: []
 - page: 161
@@ -7256,15 +7390,15 @@ tables:
     - 1 Unit/ Ruang Praktik
     - 'Minimum Hardware of Ship Bridge Simulator: - 1 set of PC for instructor - 2 sets of Server for
       Visualization System with 7 unit LED Display minimum 55” UHD / 4K (represent real 225 degree of
-      view) – 1 set of PC for RADAR ARPA Display - 1 set of PC for ECDIS Display. – 1 set of PC for GMDSS
-      Display - 1 set of PC for Conning Display – 1 set of PC for Navigational Aids Display. – 1 set of
+      view) – 1 set of PC for RADAR ARPA Display - 1 set of PC for ECDIS Display. - 1 set of PC for GMDSS
+      Display - 1 set of PC for Conning Display – 1 set of PC for Navigational Aids Display. - 1 set of
       PC for Overhead Nautical Instruments Panel Display with 3 units Monitor. - 1 set of Steering Console
       - 1 set of Sound Library- 1 unit of Printer - 1 unit of Networking System - 1 set of CCTV - 1 set
       of Instrument Console and Visual, including: mock up bridge / console and visual frame (represent
-      real 225 degree of view) – 1 unit of Chart table - 1 unit of Fire extinguisher Minimum Software
+      real 225 degree of view) - 1 unit of Chart table - 1 unit of Fire extinguisher Minimum Software
       of Ship Bridge Simulator: - Instructor Software - Instructor Main Display Module - GMDSS Module
-      – RADAR ARPA Repeater Module – ENC Chart Module - Trainee Software – Visualization System Module
-      - RADAR ARPA Module - ECDIS Module - GMDSS Module - Conning Module – Navigational Aids Module -
+      - RADAR ARPA Repeater Module – ENC Chart Module - Trainee Software - Visualization System Module
+      - RADAR ARPA Module - ECDIS Module - GMDSS Module - Conning Module - Navigational Aids Module -
       Overhead Nautical Instruments Panel Module'
   spans: []
 - page: 164
@@ -7335,7 +7469,7 @@ tables:
     - ''
     - udara, dan altitude
     - ''
-    - '30000- 110000 Pa – Altitude Range: +9000m ~ Om - Format komunikasi Hardware Interface: RS232,RS485
+    - '30000~ 110000 Pa – Altitude Range: +9000m ~ Om - Format komunikasi Hardware Interface: RS232,RS485
       Baud Rate: 2400,4800, 9600, 19200, 38400'
   - - '4'
     - LCD Projector
@@ -7394,7 +7528,7 @@ tables:
     - Jumlah Luas Ruang Praktik
     - ''
     - ''
-    - 270 m²
+    - 270 m2
   spans:
   - row: 6
     col: 1
@@ -7671,7 +7805,7 @@ tables:
     - Luas
   - - '1'
     - Sub ruang praktik perencanaan dan disain perjalanan wisata
-    - 4 m2 per peserta didik
+    - 4 m² per peserta didik
     - Kapasitas untuk 12 peserta didik.
     - 48 m2
   - - '2'
@@ -7688,7 +7822,7 @@ tables:
     - Ruang laboratorium praktik pemasaran secara digital
     - 4 m² per peserta didik
     - Kapasitas untuk 12 peserta didik.
-    - 48 m2
+    - 48 m²
   - - '5'
     - Area praktik kerja untuk mata pelajaran pilihan
     - 4 m² per peserta didik
@@ -8041,7 +8175,7 @@ tables:
     - 3-Speed Blower
     - Untuk mempercepat proses pengeringan pada karpet, sofa, dan lantai
     - 4 Unit/ Ruang Praktik
-    - 'Power: approx. 900W, Voltage: 220-240V, Rotation speed: low, medium, high, 3 steps air flow rate,
+    - 'Power: approx. 900W, Voltage: 220–240V, Rotation speed: low, medium, high, 3 steps air flow rate,
       Cable length: approx. 5 m'
   - - '2'
     - Air Conditioning
@@ -8119,7 +8253,7 @@ tables:
   - - '14'
     - Bill tray
     - Baki kecil untuk meletakan bill pembayaran
-    - 1 buah/meja
+    - buah/meja
     - Bahan dasar kayu
   - - '15'
     - Body Blown Machine
@@ -8277,7 +8411,7 @@ tables:
   - - '41'
     - Dessert knife
     - Pisau untuk menyantap hidangan pertama atau penutup
-    - 1 buah/siswa
+    - buah/siswa
     - Bahan dasar stainless steel
   - - '42'
     - Dessert plate
@@ -8293,7 +8427,7 @@ tables:
     - Dinner Collector Cart
     - Untuk alat kebersihan
     - 2 Unit/ Ruang Praktik
-    - '3 Levels Large Dinner Cart With Bucket) Size: min. 900 x 400 x 200 mm'
+    - '3 Levels Large Dinner Cart (With Bucket) Size: min. 900 x 400 x 200 mm'
   spans: []
 - page: 183
   first: 3
@@ -8742,7 +8876,7 @@ tables:
   - - '111'
     - Salt shaker
     - Untuk menyimpan garam dan lada
-    - 1 buah /meja
+    - 1 buah meja
     - Bahan dasar keramik
   - - '112'
     - Sauce boat atau gravy boat
@@ -8762,7 +8896,7 @@ tables:
   - - '115'
     - Serving spoon
     - Sendok makan besar untuk menyajikan makanan ke piring tamu
-    - 1 buah/siswa
+    - buah/siswa
     - Bahan dasar stainless steel
   - - '116'
     - Shot glass
@@ -9877,7 +10011,7 @@ tables:
     - Screen Projector
     - Untuk tampilan layar projector
     - 1 Unit/ Ruang Praktik
-    - Ukuran besar free standing 84" x 84”
+    - Ukuran besar free standing 84” x 84”
   - - '4'
     - Mesin Kasir portable
     - Untuk menghitung jumlah makanan/minum an yang dipesan
@@ -10162,7 +10296,7 @@ tables:
     - Hydro Facial Machine
     - Untuk peremajaan kulit dan mengurangi penuaan
     - 1 Unit/ Ruang Praktik
-    - 'Input Power: 220V; 50Hz/60Hz Vacuum range: up to 600mmHg Radio Frequency: approx.1 MHz'
+    - 'Input Power: 220V; 50Hz/60Hz Vacuum range: up to 600mmHg Radio Frequency: approx. 1MHz'
   - - '27'
     - Jepit Bergigi
     - Untuk menjepit rambut
@@ -10719,7 +10853,7 @@ tables:
     - Hydro Facial Machine
     - Untuk peremajaan kulit dan mengurangi penuaan
     - 1 Unit/ Ruang Praktik
-    - 'Input Power: 220V; 50Hz/60Hz Vacuum range: up to 600mmHg Radio Frequency: approx.1MHz'
+    - 'Input Power: 220V; 50Hz/60Hz Vacuum range: up to 600mmHg Radio Frequency: approx. 1MHz'
   - - '22'
     - Infra Red Sliming Blanket
     - Untuk body sliming
@@ -10898,7 +11032,7 @@ tables:
     - Luas
   - - '1'
     - Sub ruang praktik melukis konvensional
-    - 4 m² per peserta didik
+    - 4 m2 per peserta didik
     - Kapasitas untuk 12 peserta didik.
     - 48 m²
   spans: []
@@ -11161,7 +11295,7 @@ tables:
     - 48 m²
   - - '2'
     - Sub ruang Desain Seni Patung dengan Teknik Modeling, Plastering, Pahatan, Perakitan dan Digital.
-    - 4 m² per peserta didik
+    - 4 m2 per peserta didik
     - Kapasitas untuk 12 peserta didik.
     - 48 m²
   - - '3'
@@ -11171,7 +11305,7 @@ tables:
     - 48 m²
   - - '4'
     - Sub ruang Pameran Seni Patung
-    - 4 m² per peserta didik
+    - 4 m2 per peserta didik
     - Kapasitas untuk 12 peserta didik.
     - 48 m²
   - - '5'
@@ -11183,7 +11317,7 @@ tables:
     - Sub ruang instruktur dan penyimpanan
     - 6 m² per Instruktur
     - Kapasitas untuk 5 instruktur.
-    - 30 m2
+    - 30 m²
   spans: []
 - page: 232
   first: 3
@@ -11420,7 +11554,7 @@ tables:
     - Palu Besi
     - Untuk membantu dalam proses pembentukan benda
     - 2 Unit/ Ruang Praktik
-    - 'Bahan : Baja Karbon Ukuran : 2 1b, 3 lb Kekerasan : 45 - 59 hrc'
+    - 'Bahan : Baja Karbon Ukuran : 2 1b, 3 Ib Kekerasan : 45 - 59 hrc'
   spans: []
 - page: 236
   first: 40
@@ -11436,7 +11570,7 @@ tables:
     - Sub ruang Gambar Desain Berbasis Perangkat Lunak
     - 4 m² per peserta didik
     - Kapasitas untuk 18 peserta didik.
-    - 72 m²
+    - 72 m2
   spans: []
 - page: 237
   first: 3
@@ -11769,8 +11903,8 @@ tables:
     - 1 Set / Ruang Praktik
     - 'Circular @90°: up to 228 mm (9"), Rectangle @90°: up to 120x400 mm (5''x16") Blade speed: @60 Hz:
       25-120 MPM / 100-402 FPM range; Circular @45°: up to 150 mm (6"), Rectangle @45°: up to 150x190
-      mm (6''x7.5’), Blade speed: @50 Hz: approx. 20-100 MPM / 80-330 FPM Blade size: min. 25 x 0.8 x
-      3200 mm, Motor power ± 1.5 KW, Controls: V-Bell'
+      mm (6"x7.5"), Blade speed: @50 Hz: approx. 20-100 MPM / 80-330 FPM Blade size: min. 25 x 0.8 x 3200
+      mm, Motor power ± 1.5 KW, Controls: V-Bell'
   - - '29.'
     - Mesin Las Laser
     - Untuk mengelas atau menyambung benda kerja
@@ -12035,7 +12169,7 @@ tables:
     - Area Praktik Mata Pelajaran Pilihan
     - 4 m² per peserta didik
     - Kapasitas untuk 12 peserta didik.
-    - 48 m2
+    - 48 m²
   - - '6'
     - Sub ruang instruktur dan ruang simpan
     - 6 m² per instruktur
@@ -12204,7 +12338,7 @@ tables:
   - - '11'
     - Mesin Cutting Print
     - Untuk mencetak dan memotong hasil desain sesuai ukuran
-    - 1 Unit Ruang Praktik
+    - 1 Unit I Ruang Praktik
     - 'Printing resolutions: up to 1440 dpi Print width: ± 63" Cutting speed: up to 300 mm/s Power Supply:
       Single-phase AC 220V/240V – 50 Hz/60 Hz'
   - - '12'
@@ -12242,7 +12376,7 @@ tables:
   - - '15'
     - Mesin Potong Full Program
     - Untuk memotong hasil produksi
-    - 1 Unit Ruang Praktik
+    - 1 Unit I Ruang Praktik
     - 'Digital display full program hidraulic clamp press chrome table sensor pengaman air-ball table
       tombol otomatis max. Cutting size: 115 cm spek sbb : Lebar max cutting 1150 mm Kecepatan potong
       sekitar 45 kali/menit Daya motor utama sekitar 4 kw Pompa angin daya motor sekitar 0.75kw Pakan
@@ -12250,7 +12384,7 @@ tables:
   - - '16'
     - Printer A4
     - Untuk mencetak pada kertas A4
-    - 1 Unit I Ruang Praktik
+    - 1 Unit Ruang Praktik
     - Print speed up to 33 ppm Print resolution up to 5760 dpi x 1440 dpi Dimensi 472 x 130 x 222 mm (WxHxD)
   spans: []
 - page: 254
@@ -13963,7 +14097,7 @@ tables:
     - Digunakan untuk proses pembuatan logam / peleburan logam, dimana besi bekas dipanaskan dan dicairankan
       dengan busur listrik yang berasal dari elektroda ke besi bekas di dalam tanur.
     - 1 Set/ Ruang Praktik
-    - 'Tegangan: 110 V/220 V/380 V, Daya (w) : approx. 1,5 KVA, Temperature 0 – 1100 C, Kapasitas approx.
+    - 'Tegangan: 110 V/220 V/380 V, Daya (w) : approx. 1,5 KVA, Temperature 0 - 1100 C, Kapasitas approx.
       3 kg, Dimensi(l * w * h): 170mm * 200mm * 350mm, ruang Ukuran: Dia63 * 165mm, Elemen pemanas: SIC
       Ruang dengan tidak ada retak, tidak ada distorsi pengiriman Dengan: wadah; penjepit; kacamata; sarung
       tangan; penggantian sekering aplikasi: peleburan Logam, Membuat perhiasan; Perlakuan panas; Penggunaan
@@ -13989,7 +14123,7 @@ tables:
     - Palu
     - Untuk menempa besi
     - 18 Unit/ Ruang Praktik
-    - 'Bahan : Baja Karbon, Palu tempa 3 Ib, kekerasan : 45 -59 hrc. Untuk membuat dasaran pada permukaan
+    - 'Bahan : Baja Karbon, Palu tempa 3 lb, kekerasan : 45 -59 hrc. Untuk membuat dasaran pada permukaan
       ukiran tekan.'
   - - '4'
     - LCD Projector
@@ -14119,7 +14253,7 @@ tables:
     - CNC Band Saw
     - Untuk menggergaji kayu secara vertical dengan cnc control
     - 2 Unit/ Ruang Praktik
-    - 'Blade Speed: 20-100 m/min (66-330 fpm). Blade Size (LxWxT): 6600 x 54 x 1.3 mm (260''x 2''x 0.05").
+    - 'Blade Speed: 20–100 m/min (66-330 fpm). Blade Size (LxWxT): 6600 x 54 x 1.3 mm (260"x 2"x 0.05").
       Blade Motor: 7.5 HP (5.625 kW). Hydraulic Motor: 3 HP (2.25 kW). Coolant Motor: 1/2 HP (0.375 kW).
       Automatic Indexing Length1500 mm (59"), Max. 6500 mm (256") Workbed Height: 1085 mm (42.7").'
   spans: []
@@ -14442,7 +14576,7 @@ tables:
     - ''
     - ''
     - ''
-    - 5 coret bentuk huruf V, 1 ganden, 1 batu asah
+    - 5 coret bentuk huruf V, 1 ganden , 1 batu asah
   - - '6'
     - Spray gun
     - Alat yang dapat membuat cairan menjadi partikel-partikel kecil yang mudah tersebar
@@ -14457,7 +14591,7 @@ tables:
       cooling'
   - - '8'
     - Alat Ukur Kerja Bubut
-    - Untuk mengukur diameter , ketebalan, kedalaman hasil bubutan.
+    - Untuk mengukur diameter, ketebalan, kedalaman hasil bubutan.
     - 16 Unit/ Ruang Praktik
     - 'Spesifikasi: Alat ukur jangka putar, jangka sorong, jangka dalam'
   - - '9'
@@ -14669,7 +14803,7 @@ tables:
     - Chimes Tubular Bell
     - Untuk menghasilkan suara, Tubular Bells dipukul
     - 9 Unit/ Ruang Praktik
-    - 1,5 oktaf C5 - F6 Range, 1.5" Brass Tubes, Silvery Chrome Plating
+    - 1,5 oktaf C5 – F6 Range, 1.5" Brass Tubes, Silvery Chrome Plating
   spans: []
 - page: 305
   first: 3
@@ -14977,7 +15111,7 @@ tables:
     - 4 Unit/ Ruang Praktik
     - 'Spesifications : Body Finish : Gold lacquer Auxiliary Keys : High F , Front F Key buttons material
       : Polyester Thumb hook : Adjustable Key : Eb Included Accessories : Mouthpiece AS-4C • Weight:14.6
-      lbs. • Manufacturer Part Number:MG16XU'
+      Ibs. • Manufacturer Part Number:MG16XU'
   - - '49'
     - Speaker Aktif
     - Digunakan setelah proses mixing and mastering untuk mendengarkan hasil akhir lagu.
@@ -15169,17 +15303,17 @@ tables:
     - Sub ruang praktik bersama
     - 4 m² per peserta didik
     - Kapasitas untuk 12 peserta didik.
-    - 48 m²
+    - 48 m2
   - - '3'
     - Sub ruang pagelaran Tari
     - 4 m² per peserta didik
     - Kapasitas untuk 18 peserta didik.
-    - 72 m2
+    - 72 m²
   - - '4'
     - Sub ruang praktik/studio rekam
     - 4 m² per peserta didik
     - Kapasitas untuk 9 peserta didik.
-    - 36 m2
+    - 36 m²
   - - '5'
     - Area Praktik Mata Pelajaran Pilihan
     - 4 m² per peserta didik
@@ -15193,7 +15327,7 @@ tables:
   rows:
   - - '6'
     - Sub ruang instruktur dan penyimpanan
-    - 6 m2 per instruktur
+    - 6 m² per instruktur
     - Kapasitas untuk 5 instruktur.
     - 30 m2
   - - ''
@@ -15567,7 +15701,7 @@ tables:
       rentang frekuensi dari 50 Hz - 12 kHz 1 buah mic yang di juga bisa pergunakan untuk Floor Tom, Kick
       Drum, Djemb, Cajon dengan rentang frekuensi dari 40 Hz 10 kHz 1 buah mic yang dipergunakan untuk
       Kick Drum, dengan rentang frekuensi 30 Hz - 10 kHz 2 buah mic yang di juga bisa pergunakan untuk
-      Overheads, cymbals, hihat, alat perkusi dengan rentang frekuensi 100 Hz - 20 kHz.
+      Overheads, cymbals, hihat, alat perkusi dengan rentang frekuensi 100 Hz – 20 kHz.
   - - '9'
     - Rebab
     - Instrumen untuk mengelaborasi dan menghiasi melodi dasar
@@ -15668,12 +15802,12 @@ tables:
     - 36 m2
   - - '3'
     - Sub ruang praktik bersama
-    - 4 m² per peserta didik
+    - 4 m2 per peserta didik
     - Kapasitas untuk 12 peserta didik.
     - 48 m²
   - - '4'
     - Sub ruang pagelaran pedalangan
-    - 4 m2 per peserta didik
+    - 4 m² per peserta didik
     - Kapasitas untuk 18 peserta didik.
     - 72 m2
   spans: []
@@ -16172,7 +16306,7 @@ tables:
     - Lampu Profil Standar
     - Jenis lampu tungsten, Kekuatan up to 750 Watt.
     - 1 Set/ Ruang Praktik
-    - Jumlah 18 buah (@ 2 lampu untuk 1 titik area, Dilengkapi C clamp.
+    - Jumlah 18 buah @ 2 lampu untuk 1 titik area, Dilengkapi C clamp.
   - - '14'
     - Laptop
     - Untuk mengolah data, kata dan gambar.
@@ -16591,8 +16725,8 @@ tables:
     - 3 Unit/ Ruang Praktik
     - 'Circular @90°: up to 228 mm (9"), Rectangle @90°: up to 120x400 mm (5''x16") Blade speed: @60 Hz:
       25-120 MPM / 100-402 FPM range; Circular @45°: up to 150 mm (6"), Rectangle @45°: up to 150x190
-      mm (6"x7.5"), Blade speed: @50 Hz: approx. 20-100 MPM / 80-330 FPM Blade size: min. 25 x 0.8 x 3200
-      mm, Motor power ± 1.5 KW, Controls: V-Bell'
+      mm (6''x7.5"), Blade speed: @50 Hz: approx. 20-100 MPM / 80-330 FPM Blade size: min. 25 x 0.8 x
+      3200 mm, Motor power ± 1.5 KW, Controls: V-Bell'
   - - '10'
     - Mesin gerinda meja
     - Untuk menggerinda atau memotong logam, tetapi dengan menggunakan batu atau mata yang sesuai.
@@ -16909,20 +17043,20 @@ tables:
     - FM (Stereo) Transceiver Trainer Module
     - Digunakan sebagai perangkat untuk pelatihan tentang penyebaran dan penerimaan gelombang FM
     - 6 Unit/ Ruang Praktik
-    - 'Transmitter Section Frequency Range : 88~108MHz(2-channels) RF Output : 100mW Deviation : ±75kHz
-      Audio Input : 0--40dB for Microphone Receiver Section Frequency Range : 88~108MHz(FM Broadcasting
+    - 'Transmitter Section Frequency Range : 88-108MHz(2-channels) RF Output : 100mW Deviation : ±75kHz
+      Audio Input : 0~-40dB for Microphone Receiver Section Frequency Range : 88-108MHz(FM Broadcasting
       Band) Frequency : 10.7MHz'
   - - '9'
     - Headphone
     - digunakan untuk mendengarkan suara.
     - 6 Unit/ Ruang Praktik
     - 'Transducer principle: Dynamic, closed Frequency Response: min. range 20Hz – 20 kHz Impedance: min.
-      55 Ohms Sensitivitų: min. 106dB'
+      55 Ohms Sensitivity: min. 106dB'
   - - '10'
     - Hybrid Telepon
     - Sebuah alat yang mengkonversi sambungan telepon biasa ke mixer siaran
     - 2 Unit/ Ruang Praktik
-    - 'Audio Input: (Dari Studio Room) 10K\Omega seimbang OdBu 6.35mm 3-pin plug Audio Output: (Untuk
+    - 'Audio Input: (Dari Studio Room) 10K\Omega seimbang OdBu 6.35mm 3-pin plug Audio Output: [Untuk
       Studio Room) 20\Omega seimbang OdBu 6.35mm 3-pin plug (Mixed output) 600\Omega'
   - - '11'
     - Kabel Transmisi Dan Konektor Untuk Transmisi Pemancar
@@ -17217,10 +17351,10 @@ tables:
     - Kamera untuk meliput sebuah peristiwa, kejadian ataupun sebuah berita
     - 4 Unit/ Ruang Praktik
     - 'Body and Lens Camera Effective pixels minimum 1920 x 1080 Sensor: CMOS, minimium 20MP sensor, approx.
-      14.2MP effective pixels Lens: minimum 12x optical zoom, – Built-in Optical filters Built-in LCD
-      Monitor minimum 3.5"", View finder 0.39” Minimum 2 media card slots Wireless: NFC, Wireless LAN
-      Battery operating time minimum 120 min. Compact and light body and lens Include : Wireless microphone
-      system (Consists of handheld microphone and portable tuner), and tripod.'
+      14.2MP effective pixels Lens: minimum 12x optical zoom, -Built-in Optical filters Built-in LCD Monitor
+      minimum 3.5"", View finder 0.39" Minimum 2 media card slots Wireless: NFC, Wireless LAN Battery
+      operating time minimum 120 min. Compact and light body and lens Include : Wireless microphone system
+      (Consists of handheld microphone and portable tuner), and tripod.'
   - - '9'
     - Kamera Prompter/ Telepromp ter
     - digunakan untuk membaca teks berita yang disiarkan
@@ -17250,9 +17384,9 @@ tables:
     - Komputer Client
     - Alat yang dipakai untuk mengolah data
     - 36 Unit/ Ruang Praktik
-    - 'Processor up to 4.5 GHz 12 MB Cache, RAM: min. 8 GB DDR5 Storage: min. 512 GB SSD DVD-RW I/O: USB
-      port HDMI dan VGA port Serial Port, Paralel Port Audio In-Out Optical USB Mouse and Keyboard Layar
-      min. 21.5" FHD Operating System Original. Garansi : 3 Tahun suku cadang & service'
+    - 'Processor up to 4.5 GHz 12 MB Cache, RAM: min. 8 GB DDR5 Storage: min. 512 GB SSD DVD-RW I/ O:
+      USB port HDMI dan VGA port Serial Port, Paralel Port Audio In-Out Optical USB Mouse and Keyboard
+      Layar min. 21.5" FHD Operating System Original. Garansi : 3 Tahun suku cadang & service'
   - - '12'
     - Lampu Studio
     - Untuk penerangan agar cahaya yang mengenai objek memenuhi kebutuhan kamera
@@ -17265,7 +17399,7 @@ tables:
     - Lensa untuk pengambilan foto dan video. Mempermudah mengambil blur objek
     - 4 Unit/ Ruang Praktik
     - Ukuran Filter 58mm Lens Type Telephoto Zoom Image Stabilization Yes Min. JarakFokus 3.61' (1.1 m)
-      Angle of View 27° – 6° Groups / Elements 10 / 12
+      Angle of View 27° - 6° Groups / Elements 10 / 12
   - - '14'
     - Microphon e
     - Alat yang digunakan untuk menghantarkan getaran suara kepada out speaker
@@ -17612,12 +17746,12 @@ tables:
     - Lensa untuk pengambilan foto dan video. Mempermuda h mengambil blur objek
     - 4 Unit/ Ruang Praktik
     - Ukuran Filter 58mm Lens Type Telephoto Zoom Image Stabilization Yes Min. JarakFokus 3.61' (1.1 m)
-      Angle of View 27° – 6° Groups / Elements 10 / 12
+      Angle of View 27° - 6° Groups / Elements 10 / 12
   - - '18'
     - Lensa Wide
     - Lensa untuk pengambilan foto dan video. Mempermuda h memperbesar objek
     - 4 Unit/ Ruang Praktik
-    - 'Focal length 8mm – 15mm EF-Mount Lens/Full-Frame Format Aperture Range: f/4 to f/22 Two Ultra-Low
+    - 'Focal length 8mm - 15mm EF-Mount Lens/Full-Frame Format Aperture Range: f/4 to f/22 Two Ultra-Low
       Dispersion Elements Sub Wavelength and Fluorine Coatings'
   - - '19'
     - Master Makeup Kit
@@ -17649,7 +17783,7 @@ tables:
     - 'INTERIOR (L x W x H): 29.59 inch x 15.50 inch x 9.38 inch (75.2 x 39.4 x 23.8 cm) EXTERIOR (L X
       W X D): 32.58 inch x 18.40 inch x 11.02 inch (82.8 x 46.7 x 28 cm) LID DEPTH: 2.00 inch (5.1 cm)
       BOTTOM DEPTH: 7.38 inch (18.7 cm) TOTAL DEPTH: 9.38 inch (23.8 cm) INT VOLUME: 2.49 ft3 (0.071 m3)
-      WEHT WITH FOAM: 17.60 lbs (8 kg)'
+      WEHT WITH FOAM: 17.60 Ibs (8 kg)'
   spans: []
 - page: 369
   first: 3
@@ -17665,7 +17799,7 @@ tables:
     - ''
     - ''
     - ''
-    - 'WEHT WITHOUT FOAM: 14.06 lbs (6.4 kg) BUOYANCY: 169.20'
+    - 'WEHT WITHOUT FOAM: 14.06 Ibs (6.4 kg) BUOYANCY: 169.20'
   - - '24'
     - Reflektor Cahaya
     - Memantulkan cahaya
@@ -17697,12 +17831,12 @@ tables:
       Input Voltages : 220V, 50Hz secara manual Tipe Amplifier : Dual AB monolithic Drivers : 5" woofers,
       20mm Silk dome tweeters'
   - - '29'
-    - Sound System for Monitor Audio Editing Audio Mixing
+    - Sound System for Monitor Audio Editing 1 Audio Mixing
     - Digunakan untuk memonitor dan memasukkan suara
     - 2 Set/ Ruang Praktik
     - 'Tipe : 2.0 powered sistem speaker bergaya rak buku (speaker aktif) Daya Output : approx..150W daya
       total (50W RMS / 75W per channel), AES Inputs : 1/8" (3.5mm) stereo mini-jack, RCA L/R Outputs :
-      RCA L/R audio (full-range, adjustable), USB Type A (power/charging) Input Voltages : 220V, 50z'
+      RCA L/R audio (full-range, adjustable), USB Type A (power/charging) Input Voltages : 220V, 50Hz'
   - - '30'
     - Stereo Amplifier
     - Digunakan untuk mengatur audio
@@ -17743,7 +17877,7 @@ tables:
     - Spesifikasi
   - - '6'
     - Lowel Dp Focus Flood Light (120-240 Vac)
-    - Digunakan untuk menambah fokus cahaya pada bagian cahaya yang kurang
+    - Digunakan untuk menambah fokus cahaya - pada bagian cahaya yang kurang
     - 2 Unit/ Ruang Praktik
     - 1250 Total Watt Impact Brand Stands, Soft Kit Case, 120-240 VAC / 12-30 VDC Ini bohlam EMD 750W,
       Tota-Light FTK 500W dan reflektor standarm footcandle pada titik penuh dari jarak 10' (3 m)
@@ -18140,7 +18274,7 @@ tables:
     - Luas
   - - '3'
     - Sub ruang praktik pola dan potong
-    - 4 m² per peserta didik
+    - 4 m²2 per peserta didik
     - Kapasitas untuk 9 peserta didik.
     - 36 m2
   - - '4'
@@ -18157,12 +18291,12 @@ tables:
     - Area praktik mata pelajaran pilihan
     - 4 m² per peserta didik
     - Kapasitas untuk 12 peserta didik.
-    - 48 m²
+    - 48 m2
   - - '7'
     - Sub ruang instruktur dan penyimpanan
     - 6 m² per instruktur
     - Kapasitas untuk 5 instruktur
-    - 30 m2
+    - 30 m²
   - - ''
     - Jumlah Luas Ruang Praktik
     - ''
@@ -18341,8 +18475,8 @@ tables:
     - Digunakan untuk menyulam secara otomatis, pola tertanam pada komputer dan tercetak otomatis di atas
       kain
     - 1 Unit/ Ruang Praktik
-    - '1. Kecepatan : 1200 rpm· 2. Berat :450 kgs · 3. Dimensi: 146 x 113 x 90· 4. Area bordir : 600 x
-      400mm · 5. Bonus : 2 cap driver , lcap hoop station , 4 cap hoops.'
+    - '1. Kecepatan : 1200 rpm · 2. Berat :450 kgs · 3. Dimensi: 146 x 113 x 90 · 4. Area bordir : 600
+      x 400mm · 5. Bonus : 2 cap driver , 1cap hoop station , 4 cap hoops.'
   - - '13'
     - Mesin Bordir Manual
     - Untuk menjahit biasa dan untuk membuat hiasan sulam (bordir).
@@ -18609,7 +18743,7 @@ tables:
     - Untuk mengukur indeks bias cairan, padatan dalam cairan atau serbuk.
     - 3 Unit/ Ruang Praktik
     - 'Refractive index, temperature, brix, brix after temperature correction are all displayed through
-      the LCD screen -Measurement range: 1.3000 – 1.7000 (\eta D) / Brix (%) 0.0 – 95.0% – Temperature
+      the LCD screen -Measurement range: 1.3000 – 1.7000 (\eta D) / Brix (%) 0.0 – 95.0% -Temperature
       measurement: 0-70 C'
   - - '19'
     - Atomic Absorption Spectrophotomete r
@@ -18715,8 +18849,8 @@ tables:
     - Digunakan untuk melakukan pemisahan dan identifikasi senyawa dalam bentuk cair.
     - 1 Unit/ Ruang Praktik
     - 'Infusion Method : Micro-volume series double plunger - Max Infusion Pressure : 0 ~ 9999 Psi – Flow
-      setting range : 0,001 ~ 9,999 L/min – Pump Sealability : Pressure approx. 5400 Psi, pressure drop
-      less than 400 Psi - Time program function: Yes - Ambient Temperature Range : 4 ~ 40C UV visible
+      setting range : 0,001 ~ 9,999 L/min - Pump Sealability : Pressure approx. 5400 Psi, pressure drop
+      less than 400 Psi – Time program function: Yes – Ambient Temperature Range : 4 ~ 40C UV visible
       variable wavelength detector Wavelength Range : 190 ~ 700 nm Linear Range : \geq 104 Min. Spectral
       bandwidth : 6nm Min. Flow cell volume : 8µL Min. Optical distance : 10 mm'
   - - '26'
@@ -18738,7 +18872,7 @@ tables:
       terdapat dalam larutan
     - 4 Unit/ Ruang Praktik
     - 'Measuring Scales : Optical rotation, Specific rotation, Z international sugar scale, %concentration
-      (g/ml, g/100ml ) - Measuring Range : ± 3600 / ± 259 0Z,'
+      (g/ml, g/ 100ml ) - Measuring Range : ± 3600 / ± 259 0Z,'
   spans: []
 - page: 393
   first: 3
@@ -18778,6 +18912,49 @@ tables:
     - 3 Unit/ Ruang Praktik
     - 'Measuring principle: 90°scattered light Measuring range(NTU): 0-400 Minimum display(NTU): 0.01
       Zero drift: ±1.5% (F.S 30min)'
+  spans: []
+- page: 394
+  first: 3
+  last: 55
+  header: 0
+  rows:
+  - - 'No'
+    - Nama Alat
+    - Fungsi
+    - Rasio
+    - Spesifikasi
+  - - ''
+    - ''
+    - ''
+    - ''
+    - 'Display value stability: ±1.5% (F.S 30min) • Repeatability: 52% • Display accuracy: ±6%'
+  - - '32'
+    - UV-VIS Spectrophotomete r
+    - Untuk mengukur transmitansi, reflektansi dan absorbsi dari cuplikan sebagai fungsi dari panjang
+      gelombang di daerah ultraviolet dan daerah tampak.
+    - 1 Unit/ Ruang Praktik
+    - 'Optical system: CT grating monochromator Wavelength range: 195 – 1020 nm Spectral bandwidth: ±
+      4 nm Wavelength repeatability: 1 nm Display modes: 4 LCD'
+  - - '33'
+    - 'Viscosimeter Viscosity bath : Viscositymeter'
+    - Viscosity is a measure of a fluid’s resistance to flow. It is one of the most important properties
+      of a fluid and plays avery prominent role in the petroleum industry.
+    - 1 Unit/ Ruang Praktik
+    - 'Voltage: 110 V10%; 220 V10% Frequency 60 Hz10%; 50 Hz10% Measurement Range 1-1100000 mPas 5Rotor
+      Specification Measurement Error 2% (Newton Liquid) Rotor Velocity 6 rpm, 12 rpm, 30 rpm, and 60
+      rpm(automatic) Ambient Temperature 5C-35C Relation Humidity <=80% Dimensions 370 mm 325 mm 280 mm
+      Net Weight 6.8 kg'
+  - - '34'
+    - Water Content Apparatius
+    - Alat ini digunakan untuk penentuan kadar air pada produk migas dengan metoda distilasi.
+    - 3 Unit/ Ruang Praktik
+    - Sesuai ASTM D95, E123 dan D244 Terdiri dari glass still, 400 mm condenser, 10 mL receiver and 1000
+      mL flask. Dilengkapi 750W heating mantle with control, 500–1000ml capacity
+  - - '35'
+    - Dress form
+    - boneka jahit yang terbuat dari sterefoam dan
+    - 36 Unit/ Ruang Praktik
+    - patung torso (batang tubuh) manusia dari bahu
   spans: []
 - page: 395
   first: 3
@@ -19147,7 +19324,7 @@ tables:
     - Persentase peningkatan jumlah masyarakat yang memanfaatkan layanan perpustakaan
     - Meningkat dari tahun sebelumnya
     - Persen
-    - Masyarakat yang memanfaatkan layanan perpustakaan umum provinsi dan kabupaten/kota
+    - Masyarakat yang memanfaatkan layanan perpustakaan umum provinsi dan kabupaten /kota
     - Membandingkan jumlah masyarakat yang memanfaatkan perpustakaan secara langsung (onsite) dan dalam
       jaringan (online) pada periode tahun berjalan dengan tahun berikutnya
   spans: []
@@ -19246,14 +19423,14 @@ tables:
     - ''
   spans:
   - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 1
     col: 2
     rows: 3
     cols: 1
   - row: 1
     col: 3
-    rows: 3
-    cols: 1
-  - row: 1
-    col: 0
     rows: 3
     cols: 1
