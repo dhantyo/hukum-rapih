@@ -330,7 +330,7 @@ tables:
   - - ''
     - ''
     - ''
-    - i. memanfaatkan ruang di dalam Daerah Lingkungan Kerja Pelabuhan dan Dacrah Lingkungan Kepentingan
+    - i. memanfaatkan ruang di dalam Dacrah Lingkungan Kerja Pelabuhan dan Daerah Lingkungan Kepentingan
       Pelabuhan harus mendapatkan izin sesuai dengan ketentuan peraturan perundang-undangan
   - - IV.2.
     - Sorong-Waisai
@@ -367,7 +367,7 @@ tables:
     - 'h. memanfaatkan ruang di dalam dan di sekitar pelabuhan penyeberangan harus memperhatikan kebutuhan
       ruang untuk operasional dan pengembangan kawasan pelabuhan
 
-      i. memanfaatkan ruang di dalam Daerah Lingkungan Kerja Pelabuhan dan Dacrah Lingkungan Kepentingan
+      i. memanfaatkan ruang di dalam Daerah Lingkungan Kerja Pelabuhan dan Daerah Lingkungan Kepentingan
       Pelabuhan harus mendapatkan izin sesuai dengan ketentuan peraturan perundang-undangan'
   - - IV.3.
     - Biak-Serui-Waren-Sarmi-Jayapura
@@ -380,9 +380,8 @@ tables:
       Sabuk Utara untuk meningkatkan keterkaitan antarwilayah
 
       c. mengembangkan jaringan transportasi penyeberangan yang terpadu dengan Jaringan Jalan Lintas Utara
-      Pulau Papua dan Jaringan Jalur Kereta Api Lintas Pulau Papua
-
-      d. menerapkan ketentuan mengenai keselamatan dan keamanan pelayaran
+      Pulau Papua dan Jaringan Jalur Kereta Api Lintas Pulau Papua d, menerapkan ketentuan mengenai keselamatan
+      dan keamanan pelayaran
 
       e. membatasi pemanfaatan perairan yang berdampak pada keberadaan alur penyeberangan'
   spans: []
@@ -425,7 +424,7 @@ tables:
   last: 24
   header: 0
   rows:
-  - - No.
+  - - NO.
     - JARINGAN TRANSPORTASI PENYEBRANGAN
     - FUNGSI
     - STRATEGI OPERASIONALISASI
@@ -522,7 +521,7 @@ tables:
       h. memanfaatkan ruang di dalam dan di sekitar pelabuhan penyeberangan harus memperhatikan kebutuhan
       ruang untuk operasional dan pengembangan kawasan pelabuhan
 
-      1. memanfaatkan ruang di dalam Daerah Lingkungan Kerja Pelabuhan dan Daerah Lingkungan Kepentingan
+      i. memanfaatkan ruang di dalam Daerah Lingkungan Kerja Pelabuhan dan Daerah Lingkungan Kepentingan
       Pelabuhan harus mendapatkan izin sesuai dengan ketentuan peraturan perundang-undangan'
   spans: []
 - page: 19
@@ -642,11 +641,13 @@ tables:
     - i. memanfaatkan ruang di dalam Daerah Lingkungan Kerja Pelabuhan dan Daerah Lingkungan Kepentingan
       Pelabuhan harus mendapatkan izin sesuai dengan ketentuan peraturan perundang-undangan
   - - V. V.1.
-    - Lintas Penyeberangan untuk 1 Sorong-Pulau Fani
-    - Membuka Keteriso Meningkatkan Keterkaitan Antarpulau dan Wilayah
-    - 'lasian Wilayah
-
-      a. mengembangkan pelabuhan penyeberangan yang dilengkapi dengan depo BBM untuk mendukung kelancaran
+    - Lintas Penyeberangan untuk Membuka Keterisolasian Wilayah
+    - ''
+    - ''
+  - - ''
+    - Sorong-Pulau Fani
+    - Meningkatkan Keterkaitan Antarpulau dan Wilayah
+    - 'a. mengembangkan pelabuhan penyeberangan yang dilengkapi dengan depo BBM untuk mendukung kelancaran
       akses jaringan transportasi Kawasan Perbatasan, kawasan tertinggal dan terisolasi termasuk PPKT,
       dan Kampung Masyarakat Adat
 
@@ -663,7 +664,15 @@ tables:
       f. melarang kegiatan di ruang udara bebas di atas perairan yang berdampak pada keberadaan alur penyeberangan
 
       g. melarang kegiatan di bawah perairan yang berdampak pada keberadaan alur penyeberangan'
-  spans: []
+  spans:
+  - row: 2
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 1
+    cols: 3
 - page: 23
   first: 3
   last: 23
@@ -741,7 +750,7 @@ tables:
     - JARINGAN TRANSPORTASI PENYEBRANGAN
     - FUNGSI
     - STRATEGI OPERASIONALISASI
-  - - V.4.
+  - - ''
     - ''
     - ''
     - 'd. menerapkan ketentuan mengenai keselamatan dan keamanan pelayaran
@@ -755,9 +764,9 @@ tables:
       h. memanfaatkan ruang di dalam dan di sekitar pelabuhan penyeberangan harus memperhatikan kebutuhan
       ruang untuk operasional dan pengembangan kawasan pelabuhan
 
-      i. memanfaatkan ruang di dalam Daerah Lingkungan Kerja Pelabuhan dan Dacrah Lingkungan Kepentingan
+      1. memanfaatkan ruang di dalam Daerah Lingkungan Kerja Pelabuhan dan Dacrah Lingkungan Kepentingan
       Pelabuhan harus mendapatkan izin sesuai dengan ketentuan peraturan perundang-undangan'
-  - - ''
+  - - V.4.
     - Sarmi-Pulau Liki
     - Meningkatkan Keterkaitan Antarpulau dan Wilayah
     - 'a. mengembangkan pelabuhan penyeberangan yang dilengkapi dengan depo BBM untuk mendukung kelancaran
@@ -766,11 +775,7 @@ tables:
 
       b. mengembangkan lintas penyeberangan Sarmi-Pulau Liki untuk meningkatkan keterkaitan antarpulau
       dan antarwilayah'
-  spans:
-  - row: 1
-    col: 0
-    rows: 2
-    cols: 1
+  spans: []
 - page: 26
   first: 3
   last: 25
@@ -815,7 +820,7 @@ tables:
     - JARINGAN TRANSPORTASI PENYEBRANGAN
     - FUNGSI
     - STRATEGI OPERASIONALISASI
-  - - '-'
+  - - ''
     - ''
     - ''
     - 'b. mengembangkan lintas penyeberangan Biak-Sorendiweri-Pulau Bepondi untuk meningkatkan keterkaitan
@@ -830,10 +835,9 @@ tables:
 
       f. melarang kegiatan di ruang udara bebas di atas perairan yang berdampak pada keberadaan alur penyeberangan
 
-      g. melarang kegiatan di bawah perairan yang berdampak pada keberadaan alur penyeberangan
-
-      h. memanfaatkan ruang di dalam dan di sekitar pelabuhan penyeberangan harus memperhatikan kebutuhan
-      ruang untuk operasional dan pengembangan kawasan pelabuhan
+      g. melarang kegiatan di bawah perairan yang berdampak pada keberadaan alur penyeberangan h, memanfaatkan
+      ruang di dalam dan di sekitar pelabuhan penyeberangan harus memperhatikan kebutuhan ruang untuk
+      operasional dan pengembangan kawasan pelabuhan
 
       i. memanfaatkan ruang di dalam Daerah Lingkungan Kerja Pelabuhan dan Daerah Lingkungan Kepentingan
       Pelabuhan harus mendapatkan izin sesuai dengan ketentuan peraturan perundang-undangan'
@@ -907,14 +911,12 @@ tables:
   last: 11
   header: 0
   rows:
-  - - NO.
+  - - No.
     - JARINGAN TRANSPORTASI PENYEBRANGAN
     - FUNGSI
-    - STRATEGI OPERASIONALISASI
-  - - ''
-    - ''
-    - ''
-    - 'g. memanfaatkan ruang di dalam dan di sekitar pelabuhan penyeberangan harus memperhatikan kebutuhan
+    - 'STRATEGI OPERASIONALISASI
+
+      g. memanfaatkan ruang di dalam dan di sekitar pelabuhan penyeberangan harus memperhatikan kebutuhan
       ruang untuk operasional dan pengembangan kawasan pelabuhan
 
       h. memanfaatkan ruang di dalam Daerah Lingkungan Kerja Pelabuhan dan Daerah Lingkungan Kepentingan
