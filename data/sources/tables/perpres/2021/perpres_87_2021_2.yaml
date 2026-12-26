@@ -92,6 +92,32 @@ tables:
     col: 0
     rows: 1
     cols: 3
+- page: 6
+  first: 3
+  last: 8
+  header: 0
+  rows:
+  - - No.
+    - Daerah Operasional
+    - Jalur
+    - Jumlah Stasiun
+  - - '3.'
+    - Daop 3 Cirebon
+    - Cikampek-Cirebon
+    - '19'
+  - - ''
+    - ''
+    - -Cirebon-Tegal -
+    - '10'
+  - - ''
+    - ''
+    - Cirebon-Prupuk
+    - '10'
+  spans:
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
 - page: 10
   first: 18
   last: 29
