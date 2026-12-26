@@ -1,6 +1,117 @@
 id: perpres_66_2023_28
 sha256: 1ed523e3f4e49d5a9d35542f859e902eba9f2031bd2d5a46241117c0e71b389f
 tables:
+- page: 8
+  first: 3
+  last: 24
+  header: 3
+  rows:
+  - - 'NO'
+    - PROGRAM PRIORITAS
+    - LOKASI
+    - WAKTU PELAKSANAAN
+    - ''
+    - ''
+    - SUMBER PENDANAAN
+    - INSTANSI PELAKSANA
+  - - ''
+    - ''
+    - ''
+    - PEMBANGUNAN JANGKA MENENGAH (PJM)-1 (2023-2024)
+    - ''
+    - PJM-2 S/D 5 (2025-2042)
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - sumber lain yang sah
+    - (Kemenhub) dan/atau Masyarakat
+  - - b.
+    - Pemeliharaan terminal barang internasional
+    - Blok I.C.3
+    - ''
+    - ''
+    - ''
+    - APBN dan/atau sumber lain yang sah
+    - Kemenhub dan/atau Masyarakat
+  - - c
+    - JARINGAN ENERGI
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '1.'
+    - Infrastruktur Pembangkitan Listrik dan Sarana Pendukungnya
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - Pengembangan dan peningkatan Pembangkit Listrik Tenaga Diesel (PLTD)
+    - Blok I.A.7
+    - ''
+    - ''
+    - ''
+    - APBN, APBD dan/atau sumber lain yang sah
+    - Kementerian Energi dan Sumber Daya Mineral (Kemen ESDM), Kementerian Badan Usaha Milik Negara (Kemen
+      BUMN) dan/atau Masyarakat
+  spans:
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 1
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 5
+    col: 1
+    rows: 1
+    cols: 7
+  - row: 6
+    col: 1
+    rows: 1
+    cols: 7
 - page: 10
   first: 3
   last: 23
@@ -26,7 +137,7 @@ tables:
     - ''
     - ''
     - '2023'
-    - 8. 2024
+    - '2024'
     - ''
     - ''
     - ''
@@ -55,7 +166,7 @@ tables:
     - APBN, APBD, dan/atau sumber lain yang sah
     - Kemen Kominfo, Kemen BUMN, Diskominfo Kabupaten Kapuas Hulu dan/atau Masyarakat
   - - E
-    - JARINGAN SUMBER DAYA AIR
+    - JARINGAN SUMBER DAYA AIR Sistem Jaringan Irigasi
     - ''
     - ''
     - ''
@@ -63,7 +174,7 @@ tables:
     - ''
     - ''
   - - '1'
-    - Sistem Jaringan Irigasi
+    - ''
     - ''
     - ''
     - ''
@@ -96,11 +207,11 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 6
+    col: 7
     rows: 3
     cols: 1
   - row: 0
-    col: 7
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -117,99 +228,8 @@ tables:
     cols: 7
   - row: 6
     col: 1
-    rows: 1
-    cols: 7
-  - row: 7
-    col: 1
-    rows: 1
-    cols: 7
-- page: 13
-  first: 3
-  last: 24
-  header: 3
-  rows:
-  - - 'NO'
-    - PROGRAM PRIORITAS
-    - LOKASI
-    - WAKTU PELAKSANAAN
-    - ''
-    - ''
-    - SUMBER PENDANAAN
-    - INSTANSI PELAKSANA
-  - - ''
-    - ''
-    - ''
-    - PEMBANGUNAN JANGKA MENENGAH (PJM)-1 (2023-2024)
-    - ''
-    - PJM-2 S/D 5 (2025-2042)
-    - ''
-    - ''
-  - - ''
-    - ''
-    - ''
-    - '2023'
-    - '2024'
-    - ''
-    - ''
-    - ''
-  - - b.
-    - Pengembangan dan peningkatan jaringan drainase saluran primer ruas jalan arteri sekunder dan kolektor
-      sekunder yang melewati
-    - melewati SWP A, SWP B, dan SWP C
-    - ''
-    - ''
-    - ''
-    - APBN, APBD dan/atau sumber lain yang sah
-    - Kemen PUPR, DPU, BM, dan SDA Kabupaten Kapuas Hulu dan/atau Masyarakat
-  - - c.
-    - Pengembangan dan peningkatan jaringan drainase saluran primer ruas Bts. Serawak-Nanga Badau
-    - melewati SWP C
-    - ''
-    - ''
-    - ''
-    - APBN, APBD dan/atau sumber lain yang sah
-    - Kemen PUPR, DPU, BM, dan SDA Kabupaten Kapuas Hulu dan/atau Masyarakat
-  - - d.
-    - Pengembangan dan peningkatan jaringan drainase saluran primer ruas Nanga Badau-Lanjak
-    - melewati SWP A dan SWP C
-    - ''
-    - ''
-    - ''
-    - APBN, APBD dan/atau sumber lain yang sah
-    - Kemen PUPR, DPU, BM, dan SDA Kabupaten Kapuas Hulu dan/atau Masyarakat
-  spans:
-  - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 3
-    cols: 1
-  - row: 1
-    col: 3
-    rows: 1
-    cols: 2
-  - row: 1
-    col: 5
     rows: 2
-    cols: 1
+    cols: 7
 - page: 18
   first: 3
   last: 21
@@ -332,114 +352,9 @@ tables:
     col: 1
     rows: 1
     cols: 7
-- page: 23
+- page: 26
   first: 3
-  last: 24
-  header: 3
-  rows:
-  - - 'NO'
-    - PROGRAM PRIORITAS
-    - LOKASI
-    - WAKTU PELAKSANAAN
-    - ''
-    - ''
-    - SUMBER PENDANAAN
-    - INSTANSI PELAKSANA
-  - - ''
-    - ''
-    - ''
-    - PEMBANGUNAN JANGKA MENENGAH (PJMJ-1 (2023-2024)
-    - ''
-    - PJM-2 S/D 5 (2025-2042)
-    - ''
-    - ''
-  - - ''
-    - ''
-    - ''
-    - '2023'
-    - '2024'
-    - ''
-    - ''
-    - ''
-  - - ''
-    - terbangun yang memiliki sempadan sungai
-    - Blok I.A.5, Blok I.A.6, Blok I.A.7, Blok I.A.8, Blok I.A.9, Blok I.B.1, Blok I.B.2, Blok I.C.1,
-      Blok I.C.3, Blok I.C.4, Blok I.D.1, Blok I.D.2, dan Blok I.D.3
-    - ''
-    - ''
-    - ''
-    - sumber lain yang sah
-    - Kaper Kabupaten Kapuas Hulu, dan/atau Masyarakat
-  - - '2'
-    - Zona Ruang Terbuka Hijau (RTH)
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - '2.1'
-    - Rimba Kota (RTH-1)
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - a.
-    - Pemeliharaan vegetasi dan rehabilitasi lahan kritis pada zona rimba kota
-    - Blok I.A.2, Blok I.A.3, Blok I.A.4, Blok I.A.5, Blok I.A.6, Blok I.A.7, Blok I.A.9, Blok I.B.1,
-      Blok I.B.2, Blok 1.C.1,
-    - ''
-    - ''
-    - ''
-    - APBD dan/atau sumber lain yang sah
-    - DLHK Provinsi Kalimantan Barat, DPUPR Provinsi Kalimantan Barat, DLH, Pera, dan Kaper Kabupaten
-      Kapuas Hulu,
-  spans:
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 1
-    col: 3
-    rows: 1
-    cols: 2
-  - row: 1
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 4
-    col: 1
-    rows: 1
-    cols: 7
-  - row: 5
-    col: 1
-    rows: 1
-    cols: 7
-- page: 27
-  first: 3
-  last: 29
+  last: 23
   header: 3
   rows:
   - - 'NO'
@@ -466,40 +381,53 @@ tables:
     - ''
     - ''
     - ''
+  - - 2.4.
+    - Pemakaman (RTH-7)
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
   - - a.
-    - Pengawasan terhadap kegiatan pemanfaatan /pembangunan di zona badan air
-    - Blok I.A.1, Blok I.A.2, Blok I.A.3, Blok I.A.4, Blok I.A.5, Blok I.A.6, Blok I.A.7, Blok L.A.8,
-      Blok I.A.9, Blok I.B.1, Blok I.B.2, Blok I.C.1, Blok I.C.3, Blok I.C.4, Blok I.D. 1, Blok I.D.2,
-      dan Blok I.D.3
+    - Pengembangan dan pemeliharaan zona pemakaman
+    - Blok I.A.7, Blok I.C.2, dan Blok I.D.3
     - ''
     - ''
     - ''
-    - APBN, APBD, dan/atau sumber lain yang sah
-    - Kemen PUPR, DPUPR Provinsi Kalimantan Barat, DPU, BM, dan SDA Kabupaten Kapuas Hulu, dan/atau Masyarakat
+    - APBD dan/atau sumber lain yang sah
+    - DPU, BM, dan SDA Kabupaten Kapuas Hulu, dan/atau Masyarakat
   - - b.
-    - Pemertahanan zona badan air
-    - Blok I.A.1, Blok I.A.2, Blok I.A.3, Blok I.A.4, Blok I.A.5, Blok I.A.6, Blok I.A.7, Blok I.A.8,
-      Blok I.A.9, Blok I.B.1, Blok I.B.2, Blok I.C.1, Blok I.C.3, Blok I.C.4,
+    - Penentuan dan penetapan batas pemakaman
+    - Blok I.A.7, Blok I.C.2, dan Blok I.D.3
     - ''
     - ''
     - ''
-    - APBN, APBD, dan/atau sumber lain yang sah
-    - Kemen PUPR, DPUPR Provinsi Kalimantan Barat, DPU, BM, dan SDA Kabupaten Kapuas Hulu, dan/atau Masyarakat
+    - APBD dan/atau sumber lain yang sah
+    - DPU, BM, dan SDA Kabupaten Kapuas Hulu, dan/atau Masyarakat
+  - - c.
+    - Pengembangan dan penataan petak pemakaman dengan pola teratur
+    - Blok I.A.7, Blok I.C.2, dan Blok I.D.3
+    - ''
+    - ''
+    - ''
+    - APBD dan/atau sumber lain yang sah
+    - DPU, BM, dan SDA Kabupaten Kapuas Hulu, dan/atau Masyarakat
+  - - '3'
+    - Badan Air (BA)
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
   spans:
-  - row: 0
-    col: 7
-    rows: 3
-    cols: 1
   - row: 0
     col: 3
     rows: 1
     cols: 3
   - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 2
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -507,17 +435,33 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
+    col: 2
     rows: 3
     cols: 1
-  - row: 1
-    col: 5
-    rows: 2
+  - row: 0
+    col: 6
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 3
     cols: 1
   - row: 1
     col: 3
     rows: 1
     cols: 2
+  - row: 1
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 1
+    cols: 7
+  - row: 7
+    col: 1
+    rows: 1
+    cols: 7
 - page: 29
   first: 3
   last: 24
@@ -580,15 +524,7 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 2
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -596,7 +532,15 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -616,7 +560,7 @@ tables:
   last: 25
   header: 3
   rows:
-  - - 'No'
+  - - 'NO'
     - PROGRAM PRIORITAS
     - LOKASI
     - WAKTU PELAKSANAAN
@@ -643,7 +587,7 @@ tables:
   - - ''
     - kelapa sawit yang terintegrasi dengan budi daya ternak
     - Blok I.A.5, Blok I.A.6, Blok I.A.7, Blok I.A.8, Blok I.A.9, Blok I.B.1, Blok I.B.2, Blok I.C.1,
-      Blok I.C.3, Blok I.C.4, Blok I.D. 1, Blok .D.2, Blok I.D.3, dan Blok I.D.4
+      Blok I.C.3, Blok I.C.4, Blok I.D.1, Blok I.D.2, Blok I.D.3, dan Blok I.D.4
     - ''
     - ''
     - ''
@@ -660,19 +604,7 @@ tables:
     - Kementan, DPTPH Provinsi Kalimantan Barat, DPTPH Kabupaten Kapuas Hulu dan/atau Masyarakat
   spans:
   - row: 0
-    col: 7
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 2
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -680,7 +612,19 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 6
     rows: 3
     cols: 1
   - row: 1
@@ -691,78 +635,6 @@ tables:
     col: 5
     rows: 2
     cols: 1
-- page: 36
-  first: 3
-  last: 22
-  header: 2
-  rows:
-  - - 'NO'
-    - PROGRAM PRIORITAS
-    - LOKASI
-    - WAKTU PELAKSANAAN
-    - ''
-    - ''
-    - SUMBER PENDANAAN
-    - INSTANSI PELAKSANA
-  - - ''
-    - ''
-    - ''
-    - PEMBANGUNAN JANGKA MENENGAH (PJM)-1 (2023-2024)
-    - ''
-    - PJM-2 S/D 5 (2025-2042)
-    - ''
-    - ''
-  - - '4.'
-    - Zona Kawasan Peruntukan Industri (KPI)
-    - ''
-    - '2023'
-    - '2024'
-    - ''
-    - ''
-    - ''
-  - - a.
-    - Pengembangan dan peningkatan zona kawasan peruntukan industri
-    - Blok I.B.2, Blok I.C.3, Blok I.D.2, Blok I.D.3, dan Blok I.D.4
-    - ''
-    - ''
-    - ''
-    - APBN, APBD, dan/atau sumber lain yang sah
-    - Kementerian Perindustrian (Kemenperin), Dinas Perindustrian dan Perdagangan (Disperindag) Provinsi
-      Kalimantan Barat, Dinas Tenaga Kerja, Perindustrian, dan Transmigrasi (DTKPT) Kabupaten Kapuas Hulu,
-      dan/atau Masyarakat
-  spans:
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 3
-    rows: 1
-    cols: 2
-  - row: 2
-    col: 1
-    rows: 1
-    cols: 7
 - page: 38
   first: 3
   last: 21
@@ -942,7 +814,7 @@ tables:
   last: 23
   header: 3
   rows:
-  - - 'NO'
+  - - 'No'
     - PROGRAM PRIORITAS
     - LOKASI
     - WAKTU PELAKSANAAN
@@ -1000,15 +872,7 @@ tables:
     - Masyarakat
   spans:
   - row: 0
-    col: 7
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 6
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -1020,7 +884,15 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 7
     rows: 3
     cols: 1
   - row: 1
@@ -1101,11 +973,7 @@ tables:
       Provinsi Kalimantan
   spans:
   - row: 0
-    col: 7
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 6
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -1113,7 +981,7 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 2
+    col: 6
     rows: 3
     cols: 1
   - row: 0
@@ -1121,7 +989,11 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 7
     rows: 3
     cols: 1
   - row: 1
@@ -1195,19 +1067,7 @@ tables:
     - Kemen PUPR, DPU, BM, dan SDA Kabupaten Kapuas Hulu, dan/atau Masyarakat
   spans:
   - row: 0
-    col: 7
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 2
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -1215,17 +1075,29 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 0
+    col: 2
     rows: 3
     cols: 1
-  - row: 1
-    col: 5
-    rows: 2
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 3
     cols: 1
   - row: 1
     col: 3
     rows: 1
     cols: 2
+  - row: 1
+    col: 5
+    rows: 2
+    cols: 1
   - row: 3
     col: 1
     rows: 1

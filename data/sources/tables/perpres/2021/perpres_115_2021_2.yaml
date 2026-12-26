@@ -117,48 +117,6 @@ tables:
     - 9,3-9,5
     - 5,5
   spans: []
-- page: 37
-  first: 16
-  last: 29
-  header: 0
-  rows:
-  - - Uraian
-    - '20201'
-    - Outlook 20212
-  - - Neraca Pembayaran Secara Keseluruhan
-    - 2,6
-    - 11,8
-  - - Neraca Transaksi Berjalan (% PDB)
-    - -4,3 -0,4
-    - (3,9) (0,3)
-  - - Neraca Perdagangan Barang
-    - 28,2
-    - 38,1
-  - - Neraca Perdagangan Jasa
-    - -9,6
-    - (14,2)
-  - - Neraca Pendapatan Primer
-    - -28,9
-    - (33,9)
-  - - Neraca Pendapatan Sekunder
-    - 5,9
-    - 6,0
-  - - Neraca Modal dan Finansial
-    - 7,6
-    - 17,0
-  - - Investasi Langsung
-    - 13,6
-    - 20,0
-  - - Investasi Portofolio
-    - 3,4
-    - 10,0
-  - - Investasi Lainnya
-    - -9,4
-    - (13,0)
-  - - Posisi Cadangan Devisa - dalam bulan impor
-    - 135,9 10,2
-    - 147,7 8,3
-  spans: []
 - page: 39
   first: 9
   last: 21
@@ -222,7 +180,7 @@ tables:
     - 6,493)
   - - Tingkat Kemiskinan (%)
     - 10,19
-    - 9,5-10,1
+    - 9,5–10,1
   - - Rasio Gini (nilai)
     - 0,385
     - 0,377-0,382
@@ -230,7 +188,7 @@ tables:
     - 71,94
     - 72,60-72,65
   - - Penurunan Emisi GRK
-    - '25.93'
+    - 25,93
     - 23,55
   - - Indikator Pembangunan
     - ''
@@ -238,7 +196,7 @@ tables:
   - - Nilai Tukar Petani (NTP)
     - 101,65
     - 102-104
-  - - Nilai Tukar Nelayan (NTN)
+  - - Nilai Tukar Nelayan (NTN]
     - 100,22
     - 102-104
   spans: []
@@ -338,7 +296,7 @@ tables:
   header: 0
   rows:
   - - Uraian
-    - RPJMNN
+    - RPJMNS
     - Sasaranb)
   - - Neraca Pembayaran Secara Keseluruhan
     - 5,6
@@ -354,7 +312,7 @@ tables:
     - (12,1)-(13,2)
   - - Pendapatan Primer
     - -35,9
-    - (35,3]-(38,5)
+    - (35,3)-(38,5)
   - - Pendapatan Sekunder
     - 7,9
     - 6,3-6,5
@@ -544,16 +502,16 @@ tables:
 - page: 74
   first: 5
   last: 16
-  header: 0
+  header: 2
   rows:
   - - Indikator
+    - Target Tahun 2022
     - ''
     - ''
     - ''
     - ''
-    - I Target t
-    - Tahun b u
-    - '2022'
+    - ''
+    - ''
     - ''
     - ''
     - ''
@@ -568,7 +526,7 @@ tables:
     - Lampung
     - Kep. Babel
     - Kep. Riau
-  - - Pertumbuhan Ekonomia
+  - - Pertumbuhan Ekonomial
     - 3,74-4,25
     - 5,18-5,50
     - 5,41-5,60
@@ -585,7 +543,7 @@ tables:
     - 5,99-6,28
     - 6,40-6,55
     - 6,77-7,10
-    - 11,43– 11,94
+    - 11,43– 11.94
     - 13,80-14,20
     - 11,82-12,30
     - 3,75-4,55
@@ -601,6 +559,104 @@ tables:
     - 3,85-4,63
     - 4,45-4,94
     - 8,20-9,21
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 1
+    cols: 10
+- page: 76
+  first: 5
+  last: 16
+  header: 2
+  rows:
+  - - Indikator
+    - Target Tahun 2022
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - DKI Jakarta
+    - Jawa Barat
+    - Jawa Tengah
+    - D. I. Yogyakarta
+    - Jawa Timur
+    - Banten
+    - Bali
+  - - Pertumbuhan Ekonomia)
+    - 5,76-5,98
+    - 4,74-5,18
+    - 4,96-5,43
+    - 5,03-5,48
+    - 5,16– 5,48
+    - 5,00-5,48
+    - 5,50-5,77
+  - - Tingkat Kemiskinanb]
+    - 3,45-3,90
+    - 6,86-7,50
+    - 10,27– 11,42
+    - 11,00– 11,70
+    - 10,47– 10,76
+    - 4,99-5,18
+    - 1,90-3,12
+  - - Tingkat Pengangguran Terbukab
+    - 6,98-8,38
+    - 8,73-9,57
+    - 5,40-5,89
+    - 3,57-4,45
+    - 4,23-5,58
+    - 8,18– 8,92
+    - 1,79-2,68
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 1
+    cols: 7
+- page: 79
+  first: 27
+  last: 35
+  header: 0
+  rows:
+  - - Indikator
+    - ''
+    - T T
+    - arget Tahun 2 g n 2
+    - '022'
+    - ''
+  - - ''
+    - Kalimantan Barat
+    - Kalimantan Tengah
+    - Kalimantan Selatan
+    - Kalimantan Timur
+    - Kalimantan Utara
+  - - Pertumbuhan Ekonomia
+    - 5,26-5,67
+    - 5,64-5.97
+    - 4,50-4,80
+    - 5,30-5,55
+    - 5,40-5,73
+  - - Tingkat Kemiskinan»
+    - 6,25-7,23
+    - 4,43-4,80
+    - 3,99-4,60
+    - 5,32-5,80
+    - 6,10-6,80
+  - - Tingkat Pengangguran Terbukab)
+    - 4,22-5,29
+    - 3,70-4,49
+    - 4,03-4,91
+    - 5,93-6,79
+    - 4,24-4,53
   spans:
   - row: 0
     col: 0
@@ -704,6 +760,442 @@ tables:
   - row: 0
     col: 0
     rows: 2
+    cols: 1
+- page: 98
+  first: 25
+  last: 46
+  header: 0
+  rows:
+  - - Major Project
+    - No.
+    - Proyek Prioritas
+    - Nilai Investasi BUMN (Rp Miliar)
+  - - Akselerasi Pengembangan Energi Terbarukan dan Konservasi Energi
+    - '1'
+    - Proyek Fasilitas Pengelolaan Sampah (FPSA) Wilayah Layanan Barat DKI Jakarta
+    - 3.931,87
+  - - ''
+    - '2'
+    - Pengembangan Pabrik Katalis Merah Putih
+    - ''
+  - - ''
+    - '3'
+    - Pembangunan Green Refinery RU III Plaju
+    - ''
+  - - ''
+    - '4'
+    - Pengembangan Biomassa untuk Suplai PLTU Batubara
+    - ''
+  - - Destinasi Pariwisata Prioritas
+    - '5'
+    - Pengembangan KEK Tanamori Labuan Bajo
+    - 32.127,58
+  - - ''
+    - '6'
+    - Pembangunan Jalan Tol Ruas Probolinggo Banyuwangi
+    - ''
+  - - ''
+    - '7'
+    - Marina Labuan Bajo
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 4
+    cols: 1
+  - row: 5
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 5
+    col: 3
+    rows: 3
+    cols: 1
+- page: 99
+  first: 3
+  last: 54
+  header: 0
+  rows:
+  - - Major Project
+    - No.
+    - Proyek Prioritas
+    - Nilai Investasi BUMN (Rp Miliar)
+  - - ''
+    - '8'
+    - Pembangunan Jalan Tol Bogor Ciawi Sukabumi
+    - ''
+  - - ''
+    - '9'
+    - Pembangunan Jalan Tol Yogyakarta-Bawen
+    - ''
+  - - ''
+    - '10'
+    - Pembangunan Jalan Tol Solo-Yogyakarta-Kulonprogo
+    - ''
+  - - ''
+    - '11'
+    - Pengembangan Pelabuhan Benoa (Pengembangan Bali Maritime Tourism Hub)
+    - ''
+  - - ''
+    - '12'
+    - Pengembangan Transportasi Darat untuk Mendukung 10 Wilayah Pariwisata Prioritas
+    - ''
+  - - ''
+    - '13'
+    - Pembangunan Jalan Tol Malang-Kepanjen
+    - ''
+  - - ''
+    - '14'
+    - Pembangunan Tol Serang Panimbang
+    - ''
+  - - Industri 4.0 di 6 Subsektor Prioritas
+    - '15'
+    - Hilirisasi Batubara menjadi Gas Batubara DME
+    - 5.028,83
+  - - ''
+    - '16'
+    - Optimalisasi dan Efisiensi Pabrik Pusri-IIIB
+    - ''
+  - - ''
+    - '17'
+    - Pembangunan Pabrik Amurea Bintuni
+    - ''
+  - - ''
+    - '18'
+    - Pembangunan Pabrik Methanol Bintuni
+    - ''
+  - - ''
+    - '19'
+    - Optimalisasi dan Efisiensi Pabrik Pupuk NPK
+    - ''
+  - - ''
+    - '20'
+    - Pengembangan Fasilitas Pemanfaatan Side Product Pabrik AIF3-II
+    - ''
+  - - ''
+    - '21'
+    - Pengembangan Produk Adjacent Chemical Pabrik Ammonium Nitrat
+    - ''
+  - - ''
+    - '22'
+    - Pembangunan Pabrik Nitrobenzene dan PAP di Cilacap
+    - ''
+  - - ''
+    - '23'
+    - Pendirian Pabrik untuk Peningkatan Fasilitas Natural Extract Alat Kesehatan Domestik
+    - ''
+  - - ''
+    - '24'
+    - Pengembangan Pesawat N219 untuk Wilayah 3T
+    - ''
+  - - Revitalisasi Tambak di Kawasan Sentra Produksi Udang dan Bandeng
+    - '25'
+    - Peningkatan Tambak Perikanan Budidaya
+    - 62,20
+  spans:
+  - row: 1
+    col: 0
+    rows: 7
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 7
+    cols: 1
+  - row: 8
+    col: 0
+    rows: 10
+    cols: 1
+  - row: 8
+    col: 3
+    rows: 10
+    cols: 1
+- page: 101
+  first: 16
+  last: 47
+  header: 0
+  rows:
+  - - Major Project
+    - No.
+    - Proyek Prioritas
+    - Nilai Investasi BUMN (Rp Miliar)
+  - - Pembangunan Wilayah Batam-Bintan
+    - '1'
+    - Pengembangan Bandara Hang Nadim
+    - 882,00
+  - - 'Pemulihan Pascabencana: Kota Palu dan Sekitarnya, Pulau Lombok dan Sekitarnya, serta Kawasan Pesisir
+      Selat Sunda'
+    - '2'
+    - Pembangunan Jalan Tol Gedebage-Tasikmalaya-Cilacap
+    - 9.276,00
+  - - Pembangunan Ibu Kota Negara (IKN)
+    - '3'
+    - Pembangunan Infrastruktur Jaringan Utama Telekomunikasi (Akses, Backbone, Core System)
+    - 798,60
+  - - ''
+    - '4'
+    - Pembangunan Infrastruktur Jaringan Telekomunikasi (BTS)
+    - ''
+  - - ''
+    - '5'
+    - 'Jaringan Interkoneksi (merupakan bagian dari Proyek Prioritas Pembangunan Jaringan Transmisi dan
+      Gardu Induk: Backbone Interkoneksi Kalimantan)'
+    - ''
+  - - ''
+    - '6'
+    - 'Jaringan Transmisi Tegangan Tinggi (merupakan bagian dari Proyek Prioritas Pembangunan Jaringan
+      Transmisi dan Gardu Induk: Backbone Interkoneksi Kalimantan)'
+    - ''
+  spans:
+  - row: 3
+    col: 3
+    rows: 4
+    cols: 1
+  - row: 3
+    col: 0
+    rows: 4
+    cols: 1
+- page: 102
+  first: 5
+  last: 29
+  header: 0
+  rows:
+  - - Major Project
+    - No.
+    - Proyek Prioritas
+    - Nilai Investasi BUMN (Rp Miliar)
+  - - Reformasi Sistem Kesehatan Nasional
+    - '1'
+    - Proyek Pengembangan Vaksin COVID-19, Fasilitas Pengembangan Produk Skala Pilot dan Biosimilar (Trastuzumab),
+      Proyek Fasilitas Yeast-Based (Produksi Bulk Hepatitis B, Insulin, Hpv)
+    - 9.503,50
+  - - ''
+    - '2'
+    - Peningkatan Kualitas Pelayanan RS Holding BUMN
+    - ''
+  - - ''
+    - '3'
+    - Pengembangan Fasilitas RnD dan Produksi untuk Vaksin Non-EPI
+    - ''
+  - - ''
+    - '4'
+    - Pengembangan Vaksin COVID-19, termasuk Vaksin Merah Putih
+    - ''
+  - - ''
+    - '5'
+    - Membangun Ekosistem Kesehatan melalui Sinergi Holding Farmasi dengan IHC
+    - ''
+  - - ''
+    - '6'
+    - Integrated Digital Health Care Super Apps
+    - ''
+  - - ''
+    - '7'
+    - Budidaya Tanaman dan Pengembangan Fasilitas Ekstraksi, Fraksionasi, dan Isolasi Produk Herbal
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 7
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 7
+    cols: 1
+- page: 104
+  first: 3
+  last: 49
+  header: 0
+  rows:
+  - - Major Project
+    - No.
+    - Proyek Prioritas
+    - Nilai Investasi BUMN (Rp Miliar)
+  - - ''
+    - '15'
+    - Pembangunan Kilang Olefin
+    - ''
+  - - ''
+    - '16'
+    - RDMP Rescaling RU IV Cilacap
+    - ''
+  - - ''
+    - '17'
+    - RDMP Rescaling RU V Balikpapan
+    - ''
+  - - ''
+    - '18'
+    - RDMP Rescaling RU VI Balongan
+    - ''
+  - - Infrastruktur Jaringan Gas Kota untuk 4 Juta Sambungan Rumah
+    - '19'
+    - 'Pembangunan Jaringan Gas Kota:
+
+      1. DKI Jakarta
+
+      2. Tangerang
+
+      3. Bekasi
+
+      4. Karawang
+
+      5. Cirebon
+
+      6. Cilegon
+
+      7. Bogor
+
+      8. Semarang
+
+      9. Bojonegoro
+
+      10. Surabaya
+
+      11. Sidoarjo
+
+      12. Pasuruan
+
+      13. Medan
+
+      14. Dumai
+
+      15. Batam
+
+      16. Palembang
+
+      17. Lampung'
+    - 8.000,00
+  - - Pengamanan Pesisir 5 Perkotaan Pantura Jawa
+    - '20'
+    - Pembangunan Jalan Tol Semarang-Demak
+    - 1.879,62
+  - - 'Penyediaan Tenaga Listrik: Pembangkit Listrik 27.000 MW, Transmisi 19.000 kms dan Gardu Induk 38.000
+      MVA'
+    - '21'
+    - Co-firing Pembangkit Batu Bara
+    - 24.251,22
+  - - ''
+    - '22'
+    - 'Pembangunan Pembangkit Listrik: Pembangkit Listrik Terbarukan Lainnya'
+    - ''
+  - - ''
+    - '23'
+    - 'Pembangunan Jaringan Transmisi dan Gardu Induk: Backbone Interkoneksi Sumatera'
+    - ''
+  - - ''
+    - '24'
+    - 'Pembangunan Jaringan Transmisi dan Gardu Induk: Backbone Interkoneksi Kalimantan'
+    - ''
+  - - ''
+    - '25'
+    - 'Pembangunan Jaringan Transmisi dan Gardu Induk: Backbone Interkoneksi Sulawesi'
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 4
+    cols: 1
+  - row: 7
+    col: 0
+    rows: 5
+    cols: 1
+  - row: 7
+    col: 3
+    rows: 5
+    cols: 1
+- page: 105
+  first: 3
+  last: 41
+  header: 0
+  rows:
+  - - Major Project
+    - No.
+    - Proyek Prioritas
+    - Nilai Investasi BUMN (Rp Miliar)
+  - - ''
+    - '26'
+    - 'Pembangunan Jaringan Transmisi dan Gardu Induk: Backbone Interkoneksi Nusa Tenggara'
+    - ''
+  - - ''
+    - '27'
+    - Advance Metering Infrastructure (AMI)
+    - ''
+  - - ''
+    - '28'
+    - Infrastruktur Pengisian Listrik untuk Kendaraan Bermotor Listrik
+    - ''
+  - - ''
+    - '29'
+    - 'Pembangunan Jaringan Distribusi dan Gardu Distribusi: Penuntasan dan Perbaikan Akses Tenaga Listrik'
+    - ''
+  - - Rumah Susun Perkotaan (1 Juta)
+    - '30'
+    - Revitalisasi Rumah Susun dan Integrated Transportation Project
+    - Data belum tersedia
+  - - 'Sistem Angkutan Umum Massal di 6 Wilayah Metropolitan: Jakarta, Surabaya, Bandung, Medan, Semarang,
+      dan Makassar'
+    - '31'
+    - Pembangunan LRT Jabodebek
+    - 1.683,00
+  - - ''
+    - '32'
+    - Pengembangan Transportasi Massal (Armada Bus) Perkotaan di 6 Kota Metropolitan
+    - ''
+  - - Transformasi Digital
+    - '33'
+    - National Data Exchange Platform (Satu Data)
+    - ''
+  - - ''
+    - '34'
+    - 2nd Internet International Gateway (Wave broadband)
+    - ''
+  - - ''
+    - '35'
+    - Sistem Komunikasi Kabel Laut (SKKL) Papua Utara (PATARA)
+    - ''
+  - - ''
+    - '36'
+    - Hyperscale Data Center
+    - 2.612,47
+  - - ''
+    - '37'
+    - Digitalisasi SPBU
+    - ''
+  - - ''
+    - '38'
+    - Percepatan Pengembangan Digital PLN
+    - ''
+  - - ''
+    - '39'
+    - Program Digital Talent Incubator dan Digital Transformation Lab (ITDRI PEN)
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 4
+    cols: 1
+  - row: 6
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 6
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 8
+    col: 0
+    rows: 7
     cols: 1
 - page: 157
   first: 3
@@ -815,7 +1307,7 @@ tables:
     - 5,79-6,15
     - 7,90
   - - '1.2'
-    - IPM KTI (nilai min-maks)»)
+    - IPM KTI (nilai min-maks)»
     - 60,84-76,61
     - 60,44-76,24
     - 61,38-77,53
@@ -836,19 +1328,19 @@ tables:
     - ''
     - ''
   - - '2.1'
-    - Laju pertumbuhan PDRB KBI (%/tahun)a
+    - Laju pertumbuhan PDRB KBI (%/tahuna
     - 5,24
     - -2,29
     - 4,91
     - 4,99-5,33
     - 6,30
   - - '2.2'
-    - IPM KBI (nilai min-maks)»
-    - 69,57-80,76
+    - IPM KBI (nilai min-maks)9)
+    - 69,57– 80,76
     - 69,69-80,77
-    - 70,02-82,44
+    - 70,02– 82,44
     - 70,51– 82,99
-    - 71,90– 84,23
+    - 71,90-84,23
   - - '2.3'
     - Persentase penduduk miskin KBI (%)el
     - 8,61
@@ -858,9 +1350,13 @@ tables:
     - 6,33
   spans:
   - row: 0
-    col: 4
-    rows: 1
-    cols: 3
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
     col: 2
     rows: 2
@@ -870,13 +1366,9 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
+    col: 4
+    rows: 1
+    cols: 3
   - row: 2
     col: 1
     rows: 1
@@ -885,6 +1377,369 @@ tables:
     col: 1
     rows: 1
     cols: 6
+- page: 168
+  first: 5
+  last: 44
+  header: 2
+  rows:
+  - - No.
+    - Indikator
+    - Baseline 2019
+    - Realisasi 2020
+    - Target
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - '2021'
+    - '2022'
+    - '2024'
+  - - '1'
+    - Rasio pertumbuhan investasi kawasan (KEK/KI/DPP/KPBPB) terhadap pertumbuhan investasi wilayah
+    - N/A
+    - -0,29%)
+    - '>1'
+    - '>1'
+    - '>1'
+  - - '2'
+    - 'Jumlah kawasan pusat pertumbuhan yang difasilitasi dan dikembangkan:'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- Destinasi Pariwisata Prioritas (DPP) (jumlah destinasi)'
+    - 3 (nasional)
+    - '10'
+    - '10'
+    - '10'
+    - 10 (kumulatif)
+  - - ''
+    - '- Destinasi Pariwisata Pengembangan dan Revitalisasi (jumlah destinasi)'
+    - N/A
+    - '9'
+    - '9'
+    - '9'
+    - 9 (kumulatif)
+  - - ''
+    - '- KEK berbasis pariwisata dan industri (kawasan)'
+    - 15 (kumulatif nasional)
+    - '12'
+    - 11 (kumulatif)
+    - 14 (kumulatif)
+    - 18 (kumulatif)
+  - - ''
+    - '- KI Prioritas dan KI Pengembangan (jumlah KI)'
+    - 8 (kumulatif nasional)
+    - '5'
+    - 7 (kumulatif) |
+    - 11 (kumulatif)
+    - 27 (kumulatif)
+  - - ''
+    - '- Kawasan Perdagangan Bebas dan Pelabuhan Bebas (jumlah KPBPB)'
+    - '2'
+    - '2'
+    - '2'
+    - '2'
+    - '2'
+  - - '3'
+    - 'Persentase pengembangan sektor unggulan per tahunb:'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- Kelapa Sawit (%)'
+    - 9,9
+    - 2,5
+    - 2,9
+    - 5,9
+    - 6,0
+  - - ''
+    - '- Kakao (%)'
+    - -4,3
+    - -2,9
+    - 2,1
+    - 2,5
+    - 2,7
+  - - ''
+    - '- Kopi (%)'
+    - -0,5
+    - 0,2
+    - 1,5
+    - 1,5
+    - 1,5
+  - - ''
+    - '- Kelapa (%)'
+    - -0,01
+    - -0,1
+    - 0,2
+    - 0,7
+    - 0,9
+  - - ''
+    - '- Tebu (%)'
+    - 2,6
+    - -4,3
+    - 10,9
+    - 6,0
+    - 1,5
+  - - ''
+    - '- Karet (%)'
+    - -9,1
+    - -12,6
+    - 8,2
+    - 0,9
+    - 1,9
+  - - ''
+    - '- Lada (%)'
+    - -0,7
+    - 0,7
+    - 1,0
+    - 0,1
+    - 0,4
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+- page: 170
+  first: 3
+  last: 63
+  header: 2
+  rows:
+  - - No.
+    - Indikator
+    - Baseline 2019
+    - Realisasi 2020
+    - Target
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - '2021'
+    - '2022'
+    - '2024'
+  - - '12'
+    - Jumlah Rencana Detail Tata Ruang di Ibu Kota Negara (IKN) Ibu Kota Negara (IKN] (jumlah materi teknis
+      dan Rancangan Peraturan)
+    - '0'
+    - '2'
+    - '2'
+    - '1'
+    - '0'
+  - - '13'
+    - Jumlah Dokumen Harmonisasi RPerpres Rencana Tata Ruang (RTR) Kawasan Strategis Nasional (KSN) IKN
+      yang diselesaikan (dokumen)
+    - '0'
+    - '0'
+    - '10'
+    - '0'
+    - '0'
+  - - '14'
+    - Jumlah Dokumen Harmonisasi Rancangan Peraturan Rencana Detail Tata Ruang (RDTR) di IKN yang diselesaikan
+      (dokumen)
+    - '0'
+    - '0'
+    - '281'
+    - '4'
+    - '0'
+  - - '15'
+    - Rata-rata nilai indeks desa untuk mengukur perkembangan status desa
+    - '56,52 (Mandiri: 1.444; Berkem-bang: 54.291; Tertinggal; 19.152)'
+    - 58,71
+    - 59,65
+    - 61,00
+    - '62,05 (Mandiri: 6.444; Berkem-bang: 59.291; Tertinggal: 9.152)'
+  - - '16'
+    - Persentase kemiskinan perdesaan (%)
+    - 12,60
+    - 13,20
+    - 11,80 – 12,30
+    - 11,20 -11,70
+    - 9,90 – 10,40
+  - - '17'
+    - Jumlah revitalisasi Badan Usaha Milik (BUM) Desa berdasarkan status (BUM Desa)
+    - 'Maju: 600; Berkem-bang: 5.000'
+    - 'Maju: 800; Berkem-bang: 6.000'
+    - 'Maju: 1.080; Berkem-bang: 7.000'
+    - 'Maju: 1.250; Berkem-bang: 8.000'
+    - 'Maju: 1.800; Berkem-bang: 10.000'
+  - - '18'
+    - Jumlah revitalisasi BUMDes Bersama berdasarkan status (Bumdes)
+    - 'Maju: 120; Berkem-bang: 200'
+    - 'Maju: 130; Berkem-bang: 210'
+    - 'Maju: 150; Berkem-bang: 240'
+    - 'Maju: 170; Berkem-bang: 260'
+    - 'Maju: 200; Berkem-bang: 300'
+  - - '19'
+    - Rata-rata nilai Indeks Perkembangan 62 Kawasan Perdesaan Prioritas Nasional (KPPN)
+    - 51,10
+    - 61,32%)
+    - 54,14
+    - 55,66
+    - 58,70
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+- page: 171
+  first: 3
+  last: 46
+  header: 2
+  rows:
+  - - No.
+    - Indikator
+    - Baseline 2019
+    - Realicaci 2020
+    - Target
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - '2021'
+    - '2022'
+    - '2024'
+  - - '20'
+    - Rata-rata nilai Indeks Perkembangan 52 Kawasan Transmigrasi yang direvitalisasi
+    - 46,55
+    - 48,74
+    - 50,93
+    - 53,12
+    - 57,50
+  - - '21'
+    - Jumlah kecamatan lokasi prioritas perbatasan negara yang ditingkatkan kesejahteraan dan tata kelolanya
+      (kecamatan)
+    - '187'
+    - '2224'
+    - '569'
+    - '112'
+    - '222'
+  - - '22'
+    - Rata-rata nilai Indeks Pengelolaan Kawasan Perbatasan (IPKP) di 18 Pusat Kegiatan Strategis Nasional
+      (PKSN)
+    - 0,42
+    - 0,434
+    - 0,454
+    - 0,47
+    - 0,52
+  - - '23'
+    - Jumlah daerah tertinggal (kabupaten)
+    - '62'
+    - '62'
+    - N/AW
+    - N/A
+    - 37 (terentas-kan 25 kabupaten)
+  - - '24'
+    - Persentase penduduk miskin di daerah tertinggal (%)
+    - 25,85
+    - 25,32
+    - 24,7-25,2
+    - 24,3-24,8
+    - 23,5-24
+  - - '25'
+    - Rata-rata IPM di daerah tertinggal (nilai)
+    - 58,91
+    - 59,02
+    - 60-60,5
+    - 60,7-61,2
+    - 62,2-62,7
+  - - '26'
+    - Persentase pelayanan publik yang berhasil dipulihkan (%)
+    - N/A
+    - '29'
+    - '35'
+    - '50'
+    - '100'
+  - - '27'
+    - Jumlah daerah yang memiliki Pelayanan Terpadu Satu Pintu (PTSP) Prima berbasis elektronik (kab/kota)
+    - '159'
+    - '22'
+    - '75'
+    - '74'
+    - '76'
+  - - '28'
+    - Jumlah daerah dengan penerimaan daerah meningkat (daerah)
+    - '313'
+    - '328'
+    - '349'
+    - '409'
+    - '542'
+  - - '29'
+    - Jumlah daerah dengan realisasi belanjanya berkualitas (daerah)
+    - '102'
+    - '51'
+    - '210'
+    - '318'
+    - '542'
+  - - '30'
+    - Persentase capaian SPM di daerah (%)
+    - 74,24
+    - 55,29
+    - 74,28
+    - 82,85
+    - '100'
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
 - page: 172
   first: 3
   last: 55
@@ -1017,7 +1872,7 @@ tables:
     - '2022'
     - '2024'
   - - '49'
-    - Jumiah RPerpres RTR KSN yang diselesaikan (materi teknis dan RPerpres)
+    - Jumlah RPerpres RTR KSN yang diselesaikan (materi teknis dan RPerpres)
     - '10'
     - '2'
     - '3'
@@ -1032,9 +1887,9 @@ tables:
     - '2'
   spans:
   - row: 0
-    col: 4
-    rows: 1
-    cols: 3
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
     col: 2
     rows: 2
@@ -1044,9 +1899,9 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
+    col: 4
+    rows: 1
+    cols: 3
   - row: 0
     col: 0
     rows: 2
@@ -1201,11 +2056,11 @@ tables:
     - '2021'
     - '2022'
     - '2024'
-  - - 2 •
+  - - J
     - Pengendalian Penduduk dan P.
-    - enguatan Ta
-    - ta Kelola Ke e
-    - pendudukan d
+    - enguatan Ta 1 a
+    - ta Kelola K a
+    - pendudukan
     - ''
     - ''
   - - Meningkatnya cakupan pendaftaran penduduk dan pencatatan sipil dan menguatnya sistem pemutakhiran
@@ -1233,14 +2088,6 @@ tables:
     - 100,00
   spans:
   - row: 0
-    col: 4
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -1248,6 +2095,14 @@ tables:
     col: 1
     rows: 2
     cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
   - row: 0
     col: 2
     rows: 2
@@ -1611,14 +2466,14 @@ tables:
     - '2021'
     - '2022'
     - '2024'
-  - - PD
+  - - 2. •
     - nfrastruktur Pelayanan Dasar
     - ''
     - ''
     - ''
     - ''
     - ''
-  - - Meningkatnya akses masyarakat terhadap perumahan dan permukiman layak, aman, dan terjangkau
+  - - Meningkatnya akses masyarakat terhadap perumahan dan permnkiman layak, aman, dan terjangkau
     - ''
     - ''
     - ''
@@ -1636,18 +2491,10 @@ tables:
     - Persentase rumah tangga yang menempati hunian dengan kecukupan luas lantai per kapita (%)
     - 91,624
     - 92,15
-    - '92.67'
+    - 92,67
     - '94'
     - '9521'
   spans:
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 3
   - row: 0
     col: 0
     rows: 2
@@ -1656,6 +2503,14 @@ tables:
     col: 1
     rows: 2
     cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
   - row: 0
     col: 2
     rows: 2
