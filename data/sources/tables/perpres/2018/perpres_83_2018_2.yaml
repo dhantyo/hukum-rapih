@@ -69,15 +69,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 14
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 15
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -85,11 +81,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
     rows: 2
     cols: 1
   - row: 0
@@ -693,11 +693,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -705,11 +705,11 @@ tables:
     rows: 1
     cols: 8
   - row: 0
-    col: 3
+    col: 15
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -717,7 +717,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 15
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -814,6 +814,117 @@ tables:
     cols: 1
   - row: 0
     col: 4
+    rows: 2
+    cols: 1
+- page: 8
+  first: 4
+  last: 28
+  header: 2
+  rows:
+  - - No.
+    - Program
+    - Kegiatan
+    - Sasaran
+    - Target/ Output
+    - Jangka Waktu
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Penanggung Jawab
+    - Instansi Terkait
+    - Sumber Dana
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2018'
+    - '2019'
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - '2025'
+    - ''
+    - ''
+    - ''
+  - - '1'
+    - Pengenda-lian Sam-pah pada Daerah Aliran Sungai
+    - Penyediaan prasarana pengambilan sampah di sungai
+    - Tersedianya prasarana pengambilan sampah di sungai
+    - Wilayah kerja 30 Balai Be-sar Wila-yah Su-ngai/Ba-lai Wila-yah Su-ngai
+    - '5'
+    - '5'
+    - '5'
+    - '5'
+    - '4'
+    - '3'
+    - '2'
+    - '1'
+    - Kementerian Pekerjaan Umum dan Perumahan Rakyat (KemenPUPR)
+    - KLHK, Kemen-dagri, Kemen-perin, Pemda
+    - APBN, APBD, dan sumber dana lainnya yang sah sesu-ai ketentuan peraturan perundang-undangan
+  - - ''
+    - ''
+    - Pengelolaan sampah terma-suk sampah plastik di ka-bupaten/kota
+    - Tersedianya sa-rana pengelola-an sampah ter-masuk sampah plastik di Tem-pat Pengolahan Sampah Reduce-Reuse-Recycle
+      (TPS 3R) dan pembangunan Pusat Daur Ulang (PDU)
+    - 301 ka-bupaten/ kota
+    - '69'
+    - '72'
+    - '50'
+    - '30'
+    - '20'
+    - '20'
+    - '20'
+    - '20'
+    - KemenPUPR
+    - KLHK, Kemen-dagri, Pemda
+    - APBN, APBD, dan sumber dana lainnya yang sah sesu-ai ketentuan peraturan perundang-undangan
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 8
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 13
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 1
     rows: 2
     cols: 1
 - page: 9
@@ -1001,15 +1112,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 8
   - row: 0
-    col: 15
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -1030,6 +1137,10 @@ tables:
     cols: 1
   - row: 0
     col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
     rows: 2
     cols: 1
   - row: 2
@@ -1169,6 +1280,145 @@ tables:
   - row: 2
     col: 1
     rows: 3
+    cols: 1
+- page: 12
+  first: 3
+  last: 31
+  header: 2
+  rows:
+  - - No.
+    - Program
+    - Kegiatan
+    - Sasaran
+    - Target /Outpu t
+    - Jangka Waktu
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Penanggung Jawab
+    - Instansi Terkait
+    - Sumber Dana
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2018'
+    - '2019'
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - '2025'
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Meningkatkan jumlah sam-pah plastik yang termanfa-atkan
+    - Pengurangan sampah plastik melalui prinsip circular economy
+    - 1.810 ton sampah plastik yang terman-faatkan
+    - '75'
+    - '85'
+    - '100'
+    - '150'
+    - '200'
+    - '300'
+    - '400'
+    - '500'
+    - KLHK
+    - Kemenperin, Ke-mendag, Kemen-ristekdikti, Pem-da, swasta, masyarakat
+    - APBN, APBD, dan sumber dana lainnya yang sah sesu-ai ketentuan peraturan perundang-undangan
+  - - '3'
+    - Pengenda-lian Sam-pah Plas-tik dari Sektor Industri Hilir
+    - Meningkatkan penggunaan sampah plastik sebagai bahan tambahan (adi-tif) pembuatan jalan (Kegiatan
+      Pemanfaatan Aspal Plastik)
+    - Penetapan Pera-turan Menteri tentang Penerap-an Teknologi Sampah Plastik untuk Konstruk-si Jalan
+    - 1 Pera-turan Menteri
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - KemenPUPR
+    - Kemenko Mari-tim, Kemen-BUMN, KLHK, KemendesPDT, Kemenperin, Kemendagri, BPPT, Pemda
+    - APBN, APBD, dan sumber dana lainnya yang sah sesuai ketentuan peraturan perundang-undangan
+  - - ''
+    - ''
+    - ''
+    - Peningkatan penggunaan sampah plastik sebagai bahan tambahan pem-buatan jalan dan jembatan
+    - 77 kegi-atan/ paket kegiat-an
+    - '7'
+    - '10'
+    - '10'
+    - '10'
+    - '10'
+    - '10'
+    - '10'
+    - '10'
+    - KemenPUPR
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 8
+  - row: 0
+    col: 13
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 15
+    rows: 2
     cols: 1
 - page: 13
   first: 3
@@ -1390,22 +1640,6 @@ tables:
     - APBN, APBD, dan sumber dana lainnya yang sah sesu-ai ketentuan peraturan perundang-undangan
   spans:
   - row: 0
-    col: 13
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 15
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 8
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -1419,6 +1653,22 @@ tables:
     cols: 1
   - row: 0
     col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 8
+  - row: 0
+    col: 13
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
     rows: 2
     cols: 1
   - row: 0
@@ -1523,6 +1773,18 @@ tables:
     - APBN, APBD, dan sumber dana lainnya yang sah
   spans:
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 8
+  - row: 0
     col: 14
     rows: 2
     cols: 1
@@ -1531,11 +1793,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 8
-  - row: 0
-    col: 0
+    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -1544,14 +1802,6 @@ tables:
     cols: 1
   - row: 0
     col: 13
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -1692,6 +1942,386 @@ tables:
   - row: 2
     col: 0
     rows: 3
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 3
+    cols: 1
+- page: 18
+  first: 3
+  last: 31
+  header: 2
+  rows:
+  - - No.
+    - Program
+    - Kegiatan
+    - Sasaran
+    - Target /Output
+    - Jangka Waktu
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Penanggung Jawab
+    - Instansi Terkait
+    - Sumber Dana
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2018'
+    - '2019'
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - '2025'
+    - ''
+    - ''
+    - ''
+  - - '2'
+    - Pengelola-an Sam-pah Plastik yang Ber-asal dari Kegiatan di Kawas-an Wisata Bahari
+    - Penyusunan Standar Opera-sional Prosedur (SOP) pengelo-laan sampah dari kegiatan di destinasi wisa-ta
+      bahari
+    - Terbitnya pera-turan tentang SOP pengelolaan sampah dari ke-giatan di desti-nasi wisata bahari
+    - 1 Pera-turan Menteri Pariwi-sata
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - Kemenpar
+    - KLHK, KKP, KemenPUPR, Pemda
+    - APBN, APBD
+  - - ''
+    - ''
+    - Penerapan SOP pengelolaan sampah dari kegiatan di destinasi wisata bahari
+    - Terlaksananya SOP pengelolaan sampah dari kegiatan di des-tinasi wisata bahari
+    - Imple-mentasi SOP pe-ngelola-an sam-pah di destina-si wisa-ta bahari
+    - v
+    - v
+    - v
+    - V
+    - V
+    - v
+    - v
+    - v
+    - Kemenpar
+    - KLHK, KKP, KemenPUPR, Pemda, masyarakat
+    - APBN, APBD, dan sumber dana lainnya yang sah sesuai ketentuan peraturan perundang-undangan
+  - - ''
+    - ''
+    - Membangun sarana dan prasarana pengelolaan sampah di kawasan desti-
+    - Tersedianya sarana dan pra-sarana pengelo-laan sampah plastik di kawas-an destinasi
+    - Sarana dan prasa-rana di 17 ka-wasan
+    - '3'
+    - '2'
+    - '2'
+    - '2'
+    - '2'
+    - '2'
+    - '2'
+    - '2'
+    - KemenPUPR
+    - KLHK, KKP, Kemenpar, Ke-mendagri, Pemda
+    - APBN, APBD, dan sumber dana lainnya yang sah sesuai ketentuan
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 8
+  - row: 0
+    col: 13
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 3
+    cols: 1
+- page: 19
+  first: 3
+  last: 28
+  header: 2
+  rows:
+  - - No.
+    - Program
+    - Kegiatan
+    - Sasaran
+    - Target /Output
+    - Jangka Waktu
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Penanggung Jawab
+    - Instansi Terkait
+    - Sumber Dana
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2018'
+    - '2019'
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - '2025'
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - nasi wisata bahari
+    - wisata bahari
+    - destina-si wisa-ta ba-hari
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - peraturan perundang-undangan
+  - - '3'
+    - Pengelola-an Sam-pah Plas-tik yang Berasal dari Kegi-atan Kela-utan dan Perikanan
+    - Penyusunan SOP kegiatan perikanan tangkap yang ramah ling-kungan
+    - Tersedianya peraturan tentang SOP kegiatan perikanan tang-kap yang ramah lingkungan
+    - 1 Pera-turan Menteri Kelaut-an dan Peri-kanan
+    - '-'
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - KKP
+    - KLHK, Pemda
+    - APBN, APBD, dan sumber dana lainnya yang sah sesu-ai ketentuan peraturan perundang-undangan
+  - - ''
+    - ''
+    - Penyusunan SOP kegiatan perikanan bu-didaya yang ramah ling-kungan
+    - Tersedianya peraturan tentang SOP kegiatan perikanan budidaya yang ramah lingkungan
+    - 1 Pera-turan Direk-tur Jen-deral
+    - '-'
+    - '-'
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - KKP
+    - KLHK, Pemda, masyarakat
+    - APBN, APBD, dan sumber dana lainnya yang sah sesuai ketentuan peraturan perundang-undangan
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 8
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 13
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
+- page: 20
+  first: 3
+  last: 31
+  header: 2
+  rows:
+  - - No.
+    - Program
+    - Kegiatan
+    - Sasaran
+    - Target /Output
+    - Jangka Waktu
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Penanggung Jawab
+    - Instansi Terkait
+    - Sumber Dana
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2018'
+    - '2019'
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - '2025'
+    - ''
+    - ''
+    - ''
+  - - '4'
+    - Pengelola-an Sam-pah yang Berasal dari Akti-vitas di Pesisir dan Pulau-Pulau Kecil
+    - Membangun fasilitas Tempat Penampungan Sementara (TPS) atau Pusat Daur Ulang di pulau-pulau kecil
+      terluar
+    - Tersedianya fasilitas TPS atau pusat daur ulang di pulau-pulau kecil ter-luar
+    - Fasilitas TPS di 39 pulau
+    - '5'
+    - '5'
+    - '5'
+    - '5'
+    - '5'
+    - '5'
+    - '5'
+    - '4'
+    - KKP
+    - KemenPUPR, Kemendagri, KLHK, Badan Nasional Penge-lola Perbatasan (BNPP), Pemda
+    - APBN, APBD, dan sumber dana lainnya yang sah sesuai ketentuan peraturan perundang-undangan
+  - - ''
+    - ''
+    - Penanggu-langan sam-pah plastik di laut yang mencakup persoalan lintas batas negara
+    - Terbangunnya kerja sama inter-nasional penanggulangan sampah plastik di laut
+    - Kesepa-katan inter-nasio-nal me-ngenai penang-gulang-an sampah plastik di laut
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - Kementerian Luar Negeri (Kemenlu)
+    - Kemenko Maritim, KemenPUPR, KLHK, KKP, Kemenhub, Kemendag
+    - APBN dan sumber dana lainnya yang sah sesuai ketentuan peraturan perundang-undangan
+  - - ''
+    - ''
+    - Menyelengga-rakan aksi bersama
+    - Terselenggaranya aksi bersama pembersihan
+    - 160 ke-giatan
+    - '20'
+    - '20'
+    - '20'
+    - '20'
+    - '20'
+    - '20'
+    - '20'
+    - '20'
+    - Kemenko Maritim
+    - KKP, KLHK, Kemenhub, Pemda, masya-
+    - APBN, APBD, dan sumber dana lainnya
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 8
+  - row: 0
+    col: 13
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
     cols: 1
   - row: 2
     col: 1
@@ -1904,6 +2534,118 @@ tables:
     col: 14
     rows: 2
     cols: 1
+- page: 23
+  first: 3
+  last: 31
+  header: 2
+  rows:
+  - - No.
+    - Program
+    - Kegiatan
+    - Sasaran
+    - Target /Output
+    - Jangka Waktu
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Penanggung Jawab
+    - Instansi Terkait
+    - Sumber Dana
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2018'
+    - '2019'
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - '2025'
+    - ''
+    - ''
+    - ''
+  - - '2.'
+    - Memper-kuat Ke-lembagaan
+    - Mendorong komitmen eksekutif (pusat dan daerah) untuk memprioritas-kan alokasi anggaran di sektor
+      pengelo-laan sampah plastik
+    - Prioritas aloka-si anggaran untuk pengelolaan sampah plastik
+    - Prioritas alokasi anggaran untuk kegiatan pengelo-laan sampah plastik yang ter-cantum dalam Rencana
+      Aksi Na-sional tahun berjalan
+    - V
+    - v
+    - v
+    - V
+    - V
+    - V
+    - V
+    - v
+    - KemenPPN/ Bappenas
+    - Kemenkeu, KLHK, Kemen-dagri, KKP, KemenPUPR, Kemenhub, Sekretariat Kabinet (Setkab), Pemda
+    - APBN, APBD
+  - - ''
+    - ''
+    - Pelaksanaan pembinaan umum di daerah terkait pengelolaan sampah plastik
+    - Terlaksananya pembinaan umum (asis-tensi, super-visi, koordina-si, bimbingan teknis, peman-
+    - 34 provinsi
+    - '5'
+    - '5'
+    - '5'
+    - '5'
+    - '5'
+    - '5'
+    - '4'
+    - '-'
+    - Kemendagri
+    - Setkab, Pemda
+    - APBN, APBD
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 8
+  - row: 0
+    col: 13
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 2
+    cols: 1
 - page: 24
   first: 3
   last: 30
@@ -2003,11 +2745,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 13
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 0
     col: 5
     rows: 1
     cols: 8
   - row: 0
-    col: 15
+    col: 14
     rows: 2
     cols: 1
   - row: 0
@@ -2018,14 +2768,6 @@ tables:
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 13
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 14
-    rows: 2
-    cols: 1
   - row: 2
     col: 0
     rows: 2
@@ -2034,8 +2776,8 @@ tables:
     col: 1
     rows: 2
     cols: 1
-- page: 25
-  first: 3
+- page: 26
+  first: 4
   last: 30
   header: 2
   rows:
@@ -2071,42 +2813,38 @@ tables:
     - ''
     - ''
     - ''
-  - - ''
-    - Penegak-an Hukum
-    - Pemberian re-ward and pu-nishment kepada Pemda, pengelola, dan masyarakat atas ketaatan dan pelang-garan
-      SOP pengelolaan sampah di ka-wasan desti-nasi wisata ba-hari
-    - Meningkatnya ketaatan Pem-da, pengelola, dan masyara-kat dalam menjaga keber-sihan kawasan destinasi
-      wisa-ta bahari
-    - Reward and pu-nishment di kawa-san desti-nasi wi-sata ba-hari prio-ritas na-sional
-    - v
-    - v
-    - V
-    - V
-    - V
-    - V
-    - v
-    - v
-    - Kemenpar
-    - KKP, KLHK, Kemendagri, Pemda
-    - APBN, APBD
-  - - ''
-    - ''
-    - Penyusunan regulasi Stan-dar Nasional Indonesia (SNI) plastik yang mudah terurai dan dapat didaur
-      ulang secara wajib
-    - Ditetapkannya peraturan menteri tentang SNI plastik yang mudah terurai dan dapat didaur ulang secara
-      wajib
-    - 2 Pera-turan Menteri
+  - - '1.'
+    - Memacu Inovasi Pengelola-an dan Mengatasi Pencemar-an Sampah di Laut melalui Riset dan Pengem-bangan
+    - Penyusunan kajian penye-baran industri daur ulang plastik ke dae-rah destinasi wisata
+    - Tersusunnya kajian penye-baran industri daur ulang plastik ke dae-rah destinasi wisata
+    - 2 kajian
     - '-'
-    - '-'
-    - '-'
+    - '1'
     - '1'
     - '-'
     - '-'
-    - '1'
+    - '-'
+    - '-'
     - '-'
     - Kemenperin
-    - KLHK, Badan Standardisasi Nasional (BSN)
-    - APBN dan sumber dana lainnya yang sah sesuai ketentuan pe-raturan perun-dang-undangan
+    - Kemenpar, Pemda
+    - APBN, APBD, dan sumber dana lainnya yang sah sesuai ketentuan peraturan perundang-undangan
+  - - ''
+    - ''
+    - Mendorong penemuan ba-han pengganti plastik dengan bahan yang ramah ling-kungan
+    - Terciptanya bahan pengganti plastik dengan bahan yang ramah lingkungan
+    - 27 ba-han dari hasil pe-nelitian (dianta-ranya penemu-an mate-rial alat tangkap ikan)
+    - '4'
+    - '3'
+    - '4'
+    - '3'
+    - '4'
+    - '3'
+    - '3'
+    - '3'
+    - Kemenristek-dikti
+    - Kemenperin, KLHK, KKP, Bekraf, BPPT, LIPI, Pemda, perguruan tinggi
+    - APBN, APBD, dan sumber dana lainnya yang sah sesuai ketentuan peraturan perundang-undangan
   spans:
   - row: 0
     col: 0
@@ -2142,10 +2880,6 @@ tables:
     cols: 1
   - row: 0
     col: 15
-    rows: 2
-    cols: 1
-  - row: 2
-    col: 0
     rows: 2
     cols: 1
   - row: 2
@@ -2241,13 +2975,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 8
-  - row: 0
     col: 4
     rows: 2
     cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 8
   - row: 0
     col: 13
     rows: 2
@@ -2335,30 +3069,6 @@ tables:
     - APBN, APBD, dan sumber dana lainnya yang sah sesu-ai ketentuan peraturan perundang-undangan
   spans:
   - row: 0
-    col: 15
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 8
-  - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 13
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -2367,7 +3077,31 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 8
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 0
     col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 13
     rows: 2
     cols: 1
   - row: 2
