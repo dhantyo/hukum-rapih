@@ -33,7 +33,7 @@ tables:
   - - i) Jaring Hela Udang Berkantong
     - per GT
     - 268.000,00
-  - - j) Jaring Hela lkan Berkantong
+  - - j) Jaring Hela Ikan Berkantong
     - per GT
     - 268.000,00
   - - k) Bouke Ami
@@ -402,7 +402,7 @@ tables:
       Alat Transportasi Lain
     - per liter
     - Rp 60,00 + Tarif PDAM (Tarif PDAM) + (20% x Tarif PDAM)
-  - - 5. PelayananPengadaan Air Berasal dari Air Laut-Sea Water Reverse Osmosis (SWRO)
+  - - 5. Pelayanan Pengadaan Air Berasal dari Air Laut-Sea Water Reverse Osmosis (SWRO)
     - ''
     - ''
   - - a. Dengan Pengantaran Truk Tangki Air ke Lokasi Pemesan
@@ -479,7 +479,7 @@ tables:
     - ''
   - - Pembuatan Film/Video untuk Komersial
     - ''
-    - • f
+    - f
   - - 1. Domestik
     - per kegiatan
     - 700.000,00
@@ -544,6 +544,51 @@ tables:
     - per unit per bulan
     - 55.000,00
   spans: []
+- page: 15
+  first: 3
+  last: 45
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - G. Pelayanan Kebersihan
+    - ''
+    - ''
+  - - 1. Kebersihan di Kawasan Pelabuhan Perikanan
+    - ''
+    - ''
+  - - a. Bangunan Permanen Tertutup
+    - ''
+    - ''
+  - - 1) Pelabuhan Perikanan Samudera Nizam Zachman
+    - per m2 per bulan
+    - 500,00
+  - - 2) Pelabuhan Perikanan Samudera Lainnya, Pelabuhan Perikanan Nusantara, Pelabuhan Perikanan Pantai,
+      dan Pangkalan Pendaratan Ikan
+    - per m2 per bulan
+    - 200,00
+  - - b. Perkantoran/Pertokoan
+    - ''
+    - ''
+  - - 1) Pelabuhan Perikanan Samudera Nizam Zachman
+    - per m2 per bulan
+    - 2.000,00
+  - - 2) Pelabuhan Perikanan Samudera Lainnya, Pelabuhan Perikanan Nusantara, Pelabuhan Perikanan Pantai,
+      dan Pangkalan Pendaratan Ikan
+    - per m2 per bulan
+    - 200,00
+  - - c. Rumah Makan/Kios
+    - ''
+    - ''
+  - - 1) Pelabuhan Perikanan Samudera Nizam Zachman
+    - per m² per bulan
+    - 2.000,00
+  spans:
+  - row: 5
+    col: 2
+    rows: 2
+    cols: 1
 - page: 16
   first: 3
   last: 45
@@ -556,7 +601,7 @@ tables:
     - per m² per bulan
     - 1.500,00
   - - 3) Pelabuhan Perikanan Nusantara, Pelabuhan Perikanan Pantai, dan Pangkalan Pendaratan Ikan
-    - per m² per bulan
+    - per m2 per bulan
     - 1.000,00
   - - 2. Kebersihan Kolam Pelabuhan
     - ''
@@ -579,7 +624,7 @@ tables:
   - - a. Orang
     - per orang per sekali masuk
     - 5.000,00
-  - - b. Kendaraan Golongan 1 (R2/R3)
+  - - b. Kendaraan Golongan I (R2/R3)
     - per unit per sekali masuk
     - 2.000,00
   - - c. Kendaraan Golongan II (R4)
@@ -736,55 +781,6 @@ tables:
     - per hari
     - 500.000,00
   spans: []
-- page: 21
-  first: 3
-  last: 42
-  header: 0
-  rows:
-  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
-    - SATUAN
-    - TARIF (Rupiah)
-  - - b) Tanpa Air Conditioner
-    - per hari
-    - 150.000,00
-  - - 2) Mahasiswa/Pelajar (di Luar Peserta Didik di Lingkungan KKP)/ Instansi Pemerintah (di Luar Lingkungan
-      KKP)
-    - ''
-    - ''
-  - - a) Air Conditioner
-    - per hari
-    - 250.000,00
-  - - b) Tanpa Air Conditioner
-    - per hari
-    - 75.000,00
-  - - h. Ruang Pertemuan/Aula
-    - ''
-    - ''
-  - - 1) Tanpa Air Conditioner Kapasitas s30 orang
-    - per hari
-    - 200.000,00
-  - - 2) Tanpa Air Conditioner Kapasitas 231 s.d. 50 orang
-    - per hari
-    - 250.000,00
-  - - 3) Tanpa Air Conditioner kapasitas 251 orang
-    - per hari
-    - 300.000,00
-  - - 4) Air Conditioner Kapasitas \leq30 orang
-    - per hari
-    - 250.000,00
-  - - 5) Air Conditioner Kapasitas 231 s.d.50 orang
-    - per hari
-    - 350.000,00
-  - - 6) Air Conditioner Kapasitas 251 s.d. 100 orang
-    - per hari
-    - 500.000,00
-  - - 7) Air Conditioner Kapasitas 2101 s.d. 150 orang
-    - per hari
-    - 750.000,00
-  - - 8) Air Conditioner Kapasitas 2150 orang
-    - per hari
-    - 1.000.000,00
-  spans: []
 - page: 22
   first: 3
   last: 44
@@ -802,7 +798,7 @@ tables:
   - - 2) Kelompok Kegiatan Non-Bisnis
     - per unit per hari
     - 1.250.000,00
-  - - j. Bak __ Semen untuk Pembenihan /Pembesaran Ikan
+  - - j. Bak Semen untuk Pembenihan/Pembesaran Ikan
     - per m3 per bulan
     - 3.500,00
   - - k. Bak Semen (Back Yard 10 m3)
@@ -881,8 +877,110 @@ tables:
     - ''
     - ''
   - - 1. Pelayanan Pengadaan Es
-    - per Kg K
-    - 150,00 + Faktor
+    - per Kg
+    - 150,00 + Faktor F
+  spans: []
+- page: 24
+  first: 3
+  last: 36
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - 2. Pelayanan Penggunaan Ruang Pendingin, Freezer, dan Cold Storage
+    - ''
+    - ''
+  - - a. Pembekuan (Freezen)
+    - per kg per hari
+    - 500,00 + Tarif PLN
+  - - b. Gedung Beku (Cold Storage)
+    - ''
+    - ''
+  - - 1) Volume >500 kg
+    - per kg per hari
+    - 15,00 + Tarif PLN
+  - - 2) Volume s500 kg
+    - per kg per hari
+    - 20,00 + Tarif PLN
+  - - c. Chest Freezer
+    - per kg per hari
+    - 1.500,00
+  - - d. Plugging Container
+    - ''
+    - '-'
+  - - 1) 20' Reefer Container
+    - per hari
+    - 340.000,00
+  - - 2) 40' Reefer Container
+    - per hari
+    - 425.000,00
+  - - 3. Pelayanan Penggunaan Peralatan di Kawasan Pelabuhan Perikanan
+    - ''
+    - ''
+  - - a. Pelayanan Tangki Bahan Bakar Minyak dan Instalasinya
+    - per m3
+    - 7.500,00
+  - - b. Pelayanan Tangki Air dan Instalasinya
+    - per m3
+    - 2.500,00
+  - - 4. Pelayanan Penggunaan Peralatan Pengembangan Penangkapan Ikan
+    - ''
+    - ''
+  - - a. Portable/Handy GSP
+    - per unit per hari
+    - 20.000,00
+  spans: []
+- page: 25
+  first: 3
+  last: 43
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - b. Underwater Digital Camera
+    - per unit per hari
+    - 150.000,00
+  - - c. Perlengkapan Selam
+    - per unit per hari
+    - 75.000,00
+  - - d. Genset (Generator)
+    - per unit per hari
+    - 5.000,00
+  - - e. Breaking Strength
+    - per contoh
+    - 20.000,00
+  - - f. Cetakan (Moulding) Partisi Rumah Ikan
+    - per unit per hari
+    - 100.000,00
+  - - g. Dinamometer
+    - per unit per hari
+    - 200.000,00
+  - - h. Alat Penangkapan Ikan
+    - ''
+    - '-'
+  - - 1) Long Line
+    - per unit per hari
+    - 200.000,00
+  - - 2) Purse Seine
+    - per unit per hari
+    - 200.000,00
+  - - 3) Gillnet
+    - per unit per hari
+    - 100.000,00
+  - - 4) Trammel Net
+    - per unit per hari
+    - 50.000,00
+  - - 5) Payang
+    - per unit per hari
+    - 100.000,00
+  - - 6) Alat Penangkapan Ikan Lainnya
+    - per unit per hari
+    - 30.000,00
+  - - i. Gas Analiyzer
+    - per unit per hari
+    - 40.000,00
   spans: []
 - page: 26
   first: 3
@@ -1098,7 +1196,7 @@ tables:
     - 1.500,00
   - - 7. Pelayanan Penggunaan Peralatan Riset
     - ''
-    - '4'
+    - '1'
   - - a. Geodetic-Global Positioning System (GPS)
     - per unit per hari
     - 800.000,00
@@ -1108,7 +1206,7 @@ tables:
   - - c. Fish Finder-Global Positioning System (GPS)
     - per unit per hari
     - 700.000,00
-  - - d. Printer A0 (Plotten)
+  - - d. Printer AO (Plotten)
     - per unit per hari
     - 4.000.000,00
   - - e. Handy Camera
@@ -1366,7 +1464,7 @@ tables:
   - - sss. Ion Analyzer
     - per unit per hari
     - 530.000,00
-  - - ttt. Alat Selam (Masker, Snorkel, Buoyancy Compensator Device, Wetsuit, Fin, Booties, Regulaton
+  - - ttt. Alat Selam (Masker, Snorkel, Buoyancy Compensator Device, Wetsuit, Fin, Booties, Regulator)
     - per set per hari
     - 450.000,00
   - - uuu. Plankton Net (Fito/Zoo)
@@ -1465,7 +1563,7 @@ tables:
   - - o. Alat Pengelasan
     - per meter lari
     - 50.000,00
-  - - p. Diesel Injector Test Bench (Kalibrasi Injecton)
+  - - p. Diesel Injector Test Bench (Kalibrasi Injector)
     - per kalibrasi
     - 10.000,00
   - - q. Diesel Injector Test Bench (Kalibrasi Pompa Injeksi)
@@ -1561,7 +1659,7 @@ tables:
   - - f. Dump Truck
     - ''
     - ''
-  - - 1) Kapasitas \leq5 m3
+  - - 1) Kapasitas s5 m3
     - per jam per unit
     - 43.500,00
   - - 2) Kapasitas >5 m3
@@ -1691,6 +1789,57 @@ tables:
     - per hari per boks
     - 640.000,00
   spans: []
+- page: 45
+  first: 3
+  last: 36
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - 5. Penumpukan Setelah Masa Karantina atau Penitipan Kontainer (Kosong)
+    - ''
+    - I
+  - - a. 20' Reefer/ Non Reefer
+    - ''
+    - ''
+  - - 1) Hari ke- 1
+    - per hari per boks
+    - 45.000,00
+  - - 2) Hari ke- 2
+    - per hari per boks
+    - 90.000,00
+  - - 3) Hari ke- 3
+    - per hari per boks
+    - 135.000,00
+  - - 4) Hari ke- 4 dst
+    - per hari per boks
+    - 180.000,00
+  - - b. 40' Reefer/ Non Reefer
+    - ''
+    - ''
+  - - 1) Hari ke- 1
+    - per hari per boks
+    - 90.000,00
+  - - 2) Hari ke- 2
+    - per hari per boks
+    - 180.000,00
+  - - 3) Hari ke- 3
+    - per hari per boks
+    - 270.000,00
+  - - 4) Hari ke- 4 dst
+    - per hari per boks
+    - 360.000,00
+  - - 6. Pemakaian Listrik Masa Karantina
+    - ''
+    - ''
+  - - a. 20' Reefer
+    - per 8 jam
+    - 115.000,00
+  - - b. 40' Reefer
+    - per 8 jam j ja
+    - 165.000,00
+  spans: []
 - page: 47
   first: 3
   last: 38
@@ -1742,6 +1891,63 @@ tables:
     - per contoh h
     - 100.000,00 1 1
   spans: []
+- page: 48
+  first: 3
+  last: 30
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - 2) Escherichia Coli
+    - per contoh
+    - 375.000,00
+  - - 3) Bakteri Pereduksi Sulfit
+    - per contoh
+    - 100.000,00
+  - - p. Total Plate Count (TPC)/Angka Lempeng Total (ALT)
+    - per contoh
+    - 100.000,00
+  - - q. Total Bakteri pada Air Tambak/Laut/Total Bakteri pada Sedimen Tambak/Laut
+    - per contoh
+    - 50.000,00
+  - - r. Total Vibrio pada Air Tambak/Laut/Total Vibrio pada Sedimen Tambak/Laut
+    - per contoh
+    - 55.000,00
+  - - 2. Abiotik
+    - ''
+    - ''
+  - - a. Suhu
+    - per contoh
+    - 1.000,00
+  - - b. Karbondioksida
+    - per contoh
+    - 25.000,00
+  - - c. Total Bahan Organik
+    - per contoh
+    - 30.000,00
+  - - d. Chemical Oxygen Demand (COD) Titrasi
+    - per contoh
+    - 120.000,00
+  - - e. Chemical Oxygen Demand (COD Spectrophotometer)
+    - per contoh
+    - 120.000,00
+  - - 'f. Chemical Oxygen Demand (COD Tes Kit) Carbon Oxygen Demand (COD)
+
+      g. Nitrogen Total (Test Kit)'
+    - per contoh
+    - 80.000,00
+  - - ''
+    - per contoh
+    - 75.000,00
+  - - h. Besi (Fe)
+    - per contoh
+    - 30.000,00
+  spans:
+  - row: 12
+    col: 0
+    rows: 2
+    cols: 1
 - page: 49
   first: 3
   last: 34
@@ -1816,7 +2022,7 @@ tables:
   - - aa. Preparasi Logam (Pb/Cu/Cd/Zn/Hg) Contoh Air (Metode Spektrofotometri Serapan Atom (SSA))
     - per contoh
     - 125.000,00
-  - - bb. Baca Kandungan Logam Berat Metode Contoh Air (Metode Spektrofotometri Serapan Atom Flame)
+  - - bb. Baca Kandungan Logam Berat Metode Contoh Air (Metode_ Spektrofotometri Serapan Atom Flame)
     - ''
     - ''
   - - 1) Pb/Cu/Cd/Zn
@@ -1900,10 +2106,10 @@ tables:
   - - 2) pH Meter
     - per contoh
     - 15.000,00
-  - - zz. Substrat
+  - - zz. Substrat aaa. Nitrogen Organik (Kit)
     - per contoh
     - 75.000,00
-  - - aaa. Nitrogen Organik (Kit)
+  - - ''
     - per contoh
     - 150.000,00
   - - bbb. Nitrogen Bebas
@@ -1936,7 +2142,7 @@ tables:
   - - kkk. Analisa Total Hemocyte Count (THO
     - per contoh
     - 50.000,00
-  - - Ill. Analisa Sulfur Phosphate (SP)
+  - - 1ll. Analisa Sulfur Phosphate (SP)
     - per contoh
     - 40.000,00
   - - mmm. Analisa Sulfur Potassium Chloride (SKCL)
@@ -1945,7 +2151,11 @@ tables:
   - - F. Pelayanan Pemeriksaan Hama/ Kesehatan/Penyakit Ikan
     - ''
     - ''
-  spans: []
+  spans:
+  - row: 4
+    col: 0
+    rows: 2
+    cols: 1
 - page: 55
   first: 3
   last: 35
@@ -2063,7 +2273,7 @@ tables:
   - - 1) Deoxyribonucleic Acid (DNA) dengan Single Step
     - per parameter per contoh
     - 250.000,00
-  - - 2) Deoxyribonucleic Acid (DNA) dengan Nested Step/ Polymerase Chain Reaction (PCR) Toll Like Receptor-3
+  - - 2) Deoxyribonucleic Acid (DNA) dengan Nested Step| Polymerase Chain Reaction (PCR) Toll Like Receptor-3
       (TLR-3)
     - per penyakit per contoh
     - 300.000,00
@@ -2098,7 +2308,7 @@ tables:
   - - 1) Angka Lempeng Total (ALT)/ Total Plate Count (TPC)
     - per contoh
     - 75.000,00
-  - - 2) Angka Lempeng Totai (ALT) Termofil Aerob/ Mesofil Aerob
+  - - 2) Angka Lempeng Total (ALT) Termofil Aerob/ Mesofil Aerob
     - per contoh
     - 100.000,00
   - - 3) Angka Lempeng Total (Termofil Anaerob)
@@ -2119,7 +2329,7 @@ tables:
   - - e. Identifikasi Escherichia Coli
     - per contoh
     - 300.000,00
-  - - f. Vibrio Cholerae/Vibrio Parahaemolyticus
+  - - f. Vibrio Cholerae / Vibrio Parahaemolyticus
     - per contoh
     - 375.000,00
   - - g. Salmonella
@@ -2462,6 +2672,69 @@ tables:
     col: 1
     rows: 1
     cols: 2
+- page: 70
+  first: 3
+  last: 39
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - 5. Ekstraksi Deoxyribonucleic Acid (DNA) Bakteri
+    - per contoh
+    - 280.000,00
+  - - 6. Uji Aktivitas Antioksidan
+    - per contoh
+    - 290.000,00
+  - - 7. Uji Protein Terlarut
+    - per contoh
+    - 80.000,00
+  - - '8. Uji Toksisitas Brine Shrimp Lethality Test (BSLT)
+
+      9. Uji Sitotoksik Tetrazolium Method (MTT)'
+    - per contoh
+    - 215.000,00
+  - - ''
+    - per mikroplate
+    - 3.400.000,00
+  - - 10. Uji Elektroforesis Protein
+    - per contoh
+    - 400.000,00
+  - - 11. Flowcytometry (Tanpa Reagen Pewarna Contoh)
+    - per contoh
+    - 200.000,00
+  - - 1. Bioassay
+    - ''
+    - ''
+  - - 1. Toksisitas
+    - ''
+    - ''
+  - - a. Akut (Invivo-Metode LD50 dengan Hewan Uji Mencit 50 Ekor)
+    - per satu bahan uji
+    - 3.150.000,00
+  - - b. Letal (Invivo-Metode LC50 dengan Hewan Uji Ikan Nila/Ikan Mas)
+    - per satu bahan uji
+    - 2.450.000,00
+  - - 2. Uji Sensitivitas
+    - per contoh
+    - 150.000,00
+  - - 3. Uji Bioassay terhadap Udang Windu
+    - per contoh
+    - 300.000,00
+  - - 4. Uji Bioassay terhadap Ikan Liar
+    - per contoh
+    - 300.000,00
+  - - 5. Uji Akumulasi
+    - per contoh
+    - 300.000,00
+  - - J. Bahan Acuan
+    - ''
+    - ''
+  spans:
+  - row: 4
+    col: 0
+    rows: 2
+    cols: 1
 - page: 71
   first: 3
   last: 36
@@ -2552,10 +2825,12 @@ tables:
   - - 10. Vaksin Ikan Bakterial Recombinant
     - per contoh
     - 10.000.000,00
-  - - 11. Probiotik Tunggal
+  - - '11. Probiotik Tunggal
+
+      12. Probiotik Campuran'
     - per contoh
     - 1.500.000,00
-  - - 12. Probiotik Campuran
+  - - ''
     - per contoh
     - 2.000.000,00
   - - N. Pengujian Khusus Sediaan Farmasetik dan Premiks
@@ -2573,7 +2848,11 @@ tables:
   - - c. Titrimetri
     - per parameter per contoh
     - 240.000,00
-  spans: []
+  spans:
+  - row: 10
+    col: 0
+    rows: 2
+    cols: 1
 - page: 74
   first: 3
   last: 33
@@ -2847,12 +3126,60 @@ tables:
   - - VI. PENDIDIKAN KELAUTAN DAN PERIKANAN
     - ''
     - ''
-  - - A.Pendaftaran dan Seleksi Program Diploma 1/Diploma 2
+  - - A. Pendaftaran dan Seleksi Program Diploma 1/Diploma 2
     - ''
     - ''
   - - 1. Biaya Pendaftaran
     - per calon siswa atau taruna
     - 20.000,00
+  spans: []
+- page: 81
+  first: 3
+  last: 38
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - 2. Biaya Seleksi
+    - per calon siswa atau taruna
+    - 65.000,00
+  - - B.Pendaftaran dan Seleksi Program Diploma 3/Diploma 4
+    - ''
+    - ''
+  - - 1. Biaya Pendaftaran
+    - per calon taruna
+    - 25.000,00
+  - - 2. Biaya Seleksi
+    - per calon taruna
+    - 65.000,00
+  - - C.Biaya Pendidikan Program Diploma 1/ Diploma 2/Diploma 3
+    - per taruna per semester
+    - 100.000,00
+  - - D.Biaya Pendidikan Program Diploma 4
+    - per taruna per semester
+    - 150.000,00
+  - - E. Pendaftaran dan Pendidikan Program Pasca Sarjana
+    - ''
+    - ''
+  - - 1. Biaya Pendaftaran
+    - per calon mahasiswa
+    - 200.000,00
+  - - 2. Biaya Pendidikan
+    - per mahasiswa per semester
+    - 6.525.000,00
+  - - VII. PELATIHAN KELAUTAN DAN PERIKANAN
+    - ''
+    - ''
+  - - A. Pelayanan Pelaksanaan Ujian Profesi
+    - ''
+    - ''
+  - - 1. Ahli Nautika Penangkapan Ikan (ANKAPIN)
+    - ''
+    - '-'
+  - - a. Ahli Nautika Penangkapan Ikan I
+    - per peserta
+    - 585.000,00
   spans: []
 - page: 82
   first: 3
@@ -2898,6 +3225,48 @@ tables:
     - ''
   - - a. Basic Safety Training International/ Standard of Training Certification and Watchkeeping for
       Fishing Vessel Personnel (STCW) 2010
+    - ''
+    - ''
+  spans: []
+- page: 83
+  first: 3
+  last: 37
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - 1) Di Pulau Jawa
+    - per orang
+    - 1.350.000,00
+  - - 2) Di Luar Pulau Jawa
+    - per orang
+    - 1.400.000,00
+  - - b. Basic Safety Training Non Konvensi (Kapal Layar Motor)
+    - ''
+    - ''
+  - - 1) Di Pulau Jawa
+    - per orang
+    - 600.000,00
+  - - 2) Di Luar Pulau Jawa
+    - per orang
+    - 600.000,00
+  - - c. Revalidasi Basic Safety Training
+    - per orang
+    - 500.000,00
+  - - d. Pelatihan Ahli Nautika Penangkapan Ikan (ANKAPIN) yang Telah Terakreditasi
+    - ''
+    - ''
+  - - 1) Ahli Nautika Penangkapan I (1200 Jam)
+    - per paket per orang
+    - 19.162.500,00
+  - - 2) Ahli Nautika Penangkapan II (600 Jam)
+    - per paket per orang
+    - 9.662.500,00
+  - - 3) Ahli Nautika Penangkapan III (248 Jam)
+    - per paket per orang
+    - 3.900.000,00
+  - - e. Pelatihan Ahli Teknika Penangkapan Ikan (ATKAPIN) yang Telah Terakreditasi
     - ''
     - ''
   spans: []
@@ -3017,7 +3386,7 @@ tables:
     - per orang per hari
     - 330.000,00
   - - 4) Pelatihan Peinbuatan Pakan Ikan
-    - per orang per hari a ri i
+    - per orang per e I hari ar ri i
     - 330.000,00
   spans: []
 - page: 87
@@ -3059,8 +3428,8 @@ tables:
     - per orang per hari
     - 330.000,00
   - - 10) Pelatihan Mikrobiologi Dalam Pengolahan dan Keamanan Pangan
-    - per orang per hari h a
-    - 330.000,00
+    - per orang per hari
+    - 330.000,00 0
   - - 11) Pelatihan Fish Jelly Product (3 Hari, Minimal 2 Orang)
     - per paket per orang
     - 1.175.000,00
@@ -3133,7 +3502,7 @@ tables:
     - per orang per hari
     - 320.000,00
   - - 2) Organik di Kolam
-    - per orang per hari a ar
+    - per orang per hari ri
     - 320.000,00
   - - 3) Pelatihan Budidaya di Keramba Jaring Apung
     - per orang per hari
@@ -3211,6 +3580,54 @@ tables:
     - per orang per hari
     - 310.000,00
   spans: []
+- page: 92
+  first: 3
+  last: 35
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - 7) Pelatihan Manajemen Kawasan Konservasi Laut bagi Manajer Kawasan Konservasi Laut
+    - per orang per hari
+    - 310.000,00
+  - - C.Pendidikan dan Pelatihan Jabatan Fungsional
+    - ''
+    - ''
+  - - 1. Pelatihan Tingkat Dasar
+    - ''
+    - ''
+  - - a. Keterampilan
+    - per orang
+    - 5.360.000,00
+  - - b. Keahlian
+    - per orang
+    - 5.360.000,00
+  - - 2. Tingkat Menengah
+    - ''
+    - ''
+  - - a. Alih Jenjang Jabatan Fungsional Pengawas Perikanan
+    - per orang
+    - 5.360.000,00
+  - - b. Perjenjangan Jabatan Fungsional Pengawas Perikanan
+    - per orang
+    - 2.470.000,00
+  - - 3. Diklat Teknis Fungsional Pengawas Perikanan
+    - per orang
+    - 3.960.000,00
+  - - D.Konsultasi dan Bimbingan Teknis
+    - ''
+    - ''
+  - - 1. Bidang Pengembangan Penangkapan Ikan
+    - per orang per hari
+    - 75.000,00
+  - - 2. Bidang Pembudidayaan Ikan
+    - ''
+    - ''
+  - - a. Konsultasi Perekayasa
+    - per orang per bulan
+    - 1.000.000,00
+  spans: []
 - page: 93
   first: 3
   last: 38
@@ -3283,7 +3700,7 @@ tables:
     - per hari
     - 3.000.000,00
   - - IX. SERTIFIKASI
-    - ג
+    - د
     - ''
   - - A. Pelayanan Teknis Sertifikasi Produk Perikanan
     - ''
@@ -3292,7 +3709,7 @@ tables:
     - per permohonan
     - 4.540.000,00
   - - 2. Surat Persetujuan Penggunaan Tanda SNI
-    - ueuoyo d Jad INS Ladds tod
+    - per SPPT SNI p per permohonan
     - 465.000,00
   - - 3. Surveilan Sertifikasi Produk
     - ''
@@ -3355,16 +3772,22 @@ tables:
   - - 10. Kerapu
     - per kg
     - sesuai dengan HPI
-  - - 11. Pari
+  - - '11. Pari
+
+      12. Cumi-Cumi (Loligo)'
     - per kg
     - sesuai dengan HPI
-  - - 12. Cumi-Cumi (Loligo)
+  - - ''
     - per kg
     - sesuai dengan HPI
   - - 13. Nus (Sepia)
     - per kg
     - sesuai dengan HPI
-  spans: []
+  spans:
+  - row: 11
+    col: 0
+    rows: 2
+    cols: 1
 - page: 97
   first: 3
   last: 29
@@ -3427,6 +3850,78 @@ tables:
   - - a. Larva
     - per 100 ekor
     - 600,00
+  spans: []
+- page: 98
+  first: 3
+  last: 26
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - b. Benih
+    - per ekor
+    - 130,00
+  - - c. Calon Induk
+    - per ekor
+    - 5.400,00
+  - - d. Induk
+    - per ekor
+    - 14.500,00
+  - - e. Konsumsi
+    - per kg
+    - 19.000,00
+  - - f. Induk Afkir
+    - per kg
+    - 18.700,00
+  - - 4. Kodok Lembu
+    - ''
+    - ''
+  - - a. Benih
+    - per ekor
+    - 1.000,00
+  - - b. Calon Induk
+    - per ekor
+    - 25.000,00
+  - - c. Induk
+    - per ekor
+    - 50.000,00
+  - - d. Induk Afkir
+    - per kg
+    - 10.000,00
+  - - 5. Lele
+    - ''
+    - ''
+  - - a. Larva
+    - per 100 ekor
+    - 200,00
+  - - b. Benih
+    - per ekor
+    - 195,00
+  - - c. Calon Induk
+    - per ekor
+    - 25.000,00
+  - - d. Induk
+    - per ekor
+    - 62.000,00
+  - - e. Konsumsi
+    - per kg
+    - 15.000,00
+  - - f. Induk Afkir
+    - per kg
+    - 15.000,00
+  - - 6. Udang Galah
+    - ''
+    - ''
+  - - a. Benih
+    - per ekor
+    - 50,00
+  - - b. Tokolan
+    - per 100 ekor
+    - 25.000,00
+  - - c. Calon Induk
+    - per ekor
+    - 3.000,00
   spans: []
 - page: 99
   first: 3
@@ -3499,6 +3994,78 @@ tables:
   - - d. Induk
     - per ekor
     - 104.000,00
+  spans: []
+- page: 100
+  first: 3
+  last: 26
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - e. Konsumsi
+    - per kg
+    - 15.000,00
+  - - f. Induk Afkir
+    - per kg
+    - 15.000,00
+  - - 10. Gabus
+    - ''
+    - ''
+  - - a. Larva
+    - per 100 ekor
+    - 500,00
+  - - b. Benih
+    - per ekor
+    - 400,00
+  - - c. Calon Induk
+    - per kg
+    - 32.000,00
+  - - d. Induk
+    - per kg
+    - 40.000,00
+  - - e. Konsumsi
+    - per kg
+    - 32.000,00
+  - - f. Induk Afkir
+    - per kg
+    - 32.000,00
+  - - 11. Ikan Koi
+    - ''
+    - '-'
+  - - a. Benih
+    - per ekor
+    - 9.000,00
+  - - b. Calon Induk
+    - per ekor
+    - 205.000,00
+  - - c. Induk
+    - per ekor
+    - 400.000,00
+  - - d. Induk Afkir
+    - per kg
+    - 75.000,00
+  - - 12. Ikan Koki
+    - ''
+    - ''
+  - - a. Benih
+    - per ekor
+    - 5.300,00
+  - - b. Calon Induk
+    - per ekor
+    - 15.000,00
+  - - c. Induk
+    - per ekor
+    - 36.000,00
+  - - d. Induk Afkir
+    - per ekor
+    - 3.000,00
+  - - 13. Siklid
+    - ''
+    - ''
+  - - a. Benih
+    - per ekor
+    - 2.500,00
   spans: []
 - page: 102
   first: 3
@@ -3607,7 +4174,7 @@ tables:
   - - a. Telur
     - per 1000 butir
     - 1.600,00
-  - - ◦ b. Benih
+  - - • b. Benih
     - per 100 ekor
     - 2.000,00
   - - c. Gelondong
@@ -3641,6 +4208,84 @@ tables:
     - per ekor
     - 100.000,00
   spans: []
+- page: 105
+  first: 3
+  last: 26
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - 2) Betina
+    - per ekor
+    - 300.000,00
+  - - d. Konsumsi
+    - per kg
+    - 57.000,00
+  - - e. Induk Afkir
+    - per kg
+    - 48.000,00
+  - - 29. Udang Vaname
+    - ''
+    - ''
+  - - a. Nauplius
+    - per 1 juta ekor
+    - 500.000,00
+  - - b. Benih
+    - per 100 ekor
+    - 1.500,00
+  - - c. Calon Induk
+    - per ekor
+    - 10.000,00
+  - - d. Konsumsi
+    - per kg
+    - 55.000,00
+  - - e. Induk Afkir
+    - per kg
+    - 80.000,00
+  - - 30. Kepiting
+    - ''
+    - ''
+  - - a. Benih
+    - per ekor
+    - 230,00
+  - - b. Calon Induk
+    - per ekor
+    - 30.000,00
+  - - c. Induk
+    - per ekor
+    - 52.000,00
+  - - 'd. Konsumsi
+
+      e. Induk Afkir'
+    - per kg
+    - 50.000,00
+  - - ''
+    - per kg
+    - 50.000,00
+  - - 31. Kuda Laut
+    - ''
+    - ''
+  - - a. Benih
+    - per ekor
+    - 3.000,00
+  - - b. Induk
+    - per ekor
+    - 15.000,00
+  - - 32. Baronang
+    - ''
+    - ''
+  - - a. Benih
+    - per ekor
+    - 500,00
+  - - b. Konsumsi
+    - per kg
+    - 20.000, 00
+  spans:
+  - row: 14
+    col: 0
+    rows: 2
+    cols: 1
 - page: 106
   first: 3
   last: 26
@@ -3772,11 +4417,7 @@ tables:
   - - d. Calon Induk
     - per kg
     - 50.000,00
-  spans:
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
+  spans: []
 - page: 108
   first: 3
   last: 28
@@ -3840,7 +4481,7 @@ tables:
     - per ekor
     - 10.000,00
   - - c. Konsumsi
-    - per kg e r
+    - per kg r
     - 200.000,00
   spans: []
 - page: 109
@@ -3889,7 +4530,7 @@ tables:
     - 390.000,00
   - - 45. Bubara (Kuwe)
     - ''
-    - ''
+    - t
   - - a. Benih
     - per ekor
     - 2.000,00
@@ -3977,29 +4618,96 @@ tables:
     - 117.000,00
   - - 'i. Clownfish varian Black Photon
 
-      1) Benih
-
-      2) Calon Induk'
+      1) Benih'
     - ''
     - ''
   - - ''
     - per ekor
     - 19.000,00
-  - - ''
+  - - 2) Calon Induk
     - per ekor
     - 82.000,00
-  - - ). Cardinal Fish/ Banggai
+  - - j. Cardinal Fish/ Banggai
     - ''
     - ''
   spans:
   - row: 17
     col: 0
-    rows: 3
+    rows: 2
     cols: 1
   - row: 20
     col: 0
     rows: 1
     cols: 2
+- page: 111
+  first: 3
+  last: 25
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - 1) Benih
+    - per ekor
+    - 1.000,00
+  - - 2) Calon Induk
+    - per ekor
+    - 5.000,00
+  - - k. Plati-Induk
+    - per ekor
+    - 2.500,00
+  - - 1. Gupy-Induk
+    - per ekor r
+    - 2.500,00
+  - - m. Botia
+    - per ekor
+    - 4.000,00
+  - - 47. Teripang
+    - ''
+    - ''
+  - - a. Benih (25 gr-50 gr)
+    - per ekor
+    - 500,00
+  - - b. Calon Induk
+    - per ekor
+    - 15.000,00
+  - - c. Konsumsi
+    - per kg
+    - 30.000,00
+  - - 48. Kerapu Sunu
+    - ''
+    - ''
+  - - a. Telur
+    - per 1000 butir
+    - 1.000,00
+  - - b. Benih
+    - per ekor
+    - 1.500,00
+  - - c. Gelondongan
+    - per ekor
+    - 4.000,00
+  - - d. Calon Induk
+    - per kg
+    - 100.000,00
+  - - e. Induk
+    - per kg
+    - 125.000,00
+  - - f. Konsumsi
+    - per kg
+    - 65.000,00
+  - - 49. Kakap Merah
+    - ''
+    - ''
+  - - a. Telur
+    - per 1000 butir
+    - 1.000,00
+  - - b. Benih
+    - per ekor
+    - 500,00
+  - - c. Gelondongan
+    - per ekor
+    - 1.200,00
+  spans: []
 - page: 113
   first: 3
   last: 26
@@ -4134,70 +4842,6 @@ tables:
   - - 25. Rolade
     - per kg r
     - 58.000,00
-  spans: []
-- page: 116
-  first: 3
-  last: 28
-  header: 0
-  rows:
-  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
-    - SATUAN
-    - TARIF (Rupiah)
-  - - D.Hasil Samping Kegiatan Pelatihan dan Pendidikan Mekanisasi Perikanan
-    - ''
-    - ''
-  - - 1. Perahu Fiber
-    - per unit
-    - 13.000.000,00
-  - - 2. Zinc Anoda
-    - per buah
-    - 150.000,00
-  - - 3. Propeller Aluminium
-    - per buah
-    - 50.000,00
-  - - 4. Propeller Kuningan
-    - per buah
-    - 100.000,00
-  - - E. Hasil Samping Kegiatan Penelitian dan Pengembangan, Penjualan Produk Perekayasaan Teknologi,
-      dan Penjualan Biotik
-    - ''
-    - ''
-  - - 1. Seluang
-    - per kg
-    - 20.000,00
-  - - 2. Gulamo
-    - per kg
-    - 10.000,00
-  - - 3. Lampam/Tengadak/Tawes
-    - per kg
-    - 10.000,00
-  - - 4. Lumajang
-    - per kg
-    - 15.000,00
-  - - 5. Si Hitam
-    - per kg
-    - 15.000,00
-  - - 6. Juaro
-    - per kg
-    - 15.000,00
-  - - 7. Tapa
-    - per kg
-    - 20.000,00
-  - - 8. Teri
-    - per kg
-    - 25.000,00
-  - - 9. Belanak
-    - per kg
-    - 15.000,00
-  - - 10. Sengarat
-    - per kg
-    - 40.000,00
-  - - 11. Semah (Sungai)
-    - per kg
-    - 40.000,00
-  - - 12. Semah (Tor sp.)
-    - ''
-    - ''
   spans: []
 - page: 117
   first: 3
@@ -4567,49 +5211,6 @@ tables:
     - per ekor
     - 4.000,00
   spans: []
-- page: 125
-  first: 3
-  last: 35
-  header: 1
-  rows:
-  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
-    - TARIF SATUAN (Rupiah)
-    - ''
-  - - 6. Pelayanan Editing Audiovisual di Bidang Kelautan dan Perikanan
-    - per judul
-    - 5.000.000,00
-  - - 7. Kajian Pengembangan Wisata Bahari Pesisir
-    - per kajian
-    - 240.000.000,00
-  - - 8. Kajian Proses Pemetaan Usaha Pemanfaatan Sumber Daya Laut dan Pesisir
-    - per kajian
-    - 320.000.000,00
-  - - 9. Kajian Teknologi Ekstrasi Energi Laut
-    - per kajian
-    - 200.000.000,00
-  - - 10.Kajian Bangunan Laut dan Pantai
-    - per kajian
-    - 380.000.000,00
-  - - '11. Teknologi Penginderaan Jauh untuk Perikanan: Sosialisasi Pemanfaatan Peta Fishing Ground'
-    - per kegiatan
-    - 22.360.000,00
-  - - XI. TANDA MASUK DAN KARCIS MASUK KAWASAN KONSERVASI
-    - ''
-    - ''
-  - - A. Tanda Masuk Kawasan Konservasi untuk Penelitian Komersial dan Pendidikan
-    - ''
-    - ''
-  - - 1) Penelitian Warga Negara Indonesia
-    - ''
-    - ''
-  - - a. s.d. 1 bulan
-    - per orang per penelitian
-    - 100.000,00
-  spans:
-  - row: 0
-    col: 1
-    rows: 1
-    cols: 2
 - page: 126
   first: 3
   last: 39
@@ -4717,11 +5318,7 @@ tables:
   - - 2) Karcis Masuk Tahunan
     - ''
     - ''
-  spans:
-  - row: 8
-    col: 1
-    rows: 2
-    cols: 1
+  spans: []
 - page: 128
   first: 3
   last: 40
@@ -5032,6 +5629,46 @@ tables:
     - per SAJI-DN
     - 540.000,00
   spans: []
+- page: 136
+  first: 3
+  last: 36
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - 2. Surat Angkut Jenis Ikan Luar Negeri (SAJI-LN)
+    - per SAJI-LN
+    - 840.000,00
+  - - I. Rekomendasi Pemanfaatan Jenis yang Mempunyai Kemiripan dengan Jenis Ikan Dilindungi, Dibatasi
+      Pemanfaatannya, dan/atau Dilarang Ekspor dalam Negeri dan Luar Negeri
+    - per rekomendasi
+    - 540.000,00
+  - - J. Rekomendasi Pemanfaatan Pulau-Pulau Kecil dengan Luas di Bawah 100 km2
+    - per ha
+    - 25.460.000,00
+  - - K. Pemanfaatan Pulau-Pulau Kecil dan Perairan di Sekitarnya dalam rangka Penanaman Modal Asing
+    - per ha
+    - 5% x Faktor S
+  - - L. Kegiatan Pemanfaatan Pasir Laut
+    - ''
+    - ''
+  - - 1. Pemanfaatan Dalam Negeri
+    - per m3
+    - 30% x Volume x Harga Patokan
+  - - 2. Pemanfaatan Luar Negeri
+    - per m3
+    - 35% x Volume x Harga Patokan
+  - - M. Kegiatan Pengeboran Minyak dan Gas Bumi
+    - ''
+    - ''
+  - - 1. Pemanfaatan Ruang Perairan Saat Pembangunan Anjungan sampai radius 500 meter
+    - per anjungan
+    - 17.320.000.000,00
+  - - '2. Pemanfaatan Kolom Air Anjungan Saat Operasional Sampai Radius 500 meter:'
+    - ''
+    - ''
+  spans: []
 - page: 137
   first: 3
   last: 34
@@ -5099,8 +5736,8 @@ tables:
     - per m3 per tahun
     - 2.500,00
   - - e. Instalasi Keamanan meliputi Instalasi Keamanan di Laut
-    - per m3 per er tahun n
-    - 2.500,00
+    - per m3 per tahun
+    - 2.500,00 0
   - - 2. Berdampak Tinggi terhadap Ekosistem Laut
     - ''
     - ''
@@ -5169,8 +5806,8 @@ tables:
     - ''
   - - 1. Jenis Ikan Dilindungi Terbatas di Luar Ketentuan Perlindungannya dan Jenis Ikan yang Dibatasi
       Pemanfaatannya dari Hasil Pengambilan di Habitat Alam
-    - per ekor/per r r P kg/per liter/ g K e te per lembar/ I ar r per pcs e
-    - 8% x harga patokan
+    - per ekor/per r P CI er kg/per liter/ k g g g/ te e r r per lembar/ per pcs P e P c
+    - 8% x harga h patokan
   - - 2. Jenis Ikan Dilindungi Penuh Turunan Kedua (F2)
     - per ekor/per kg/per liter/ per lembar/ per pcs
     - 4% x harga patokan
@@ -5186,7 +5823,7 @@ tables:
   - - 3. Jenis Ikan Dilindungi Penuh Turunan Ketiga (F3) dan seterusnya
     - per ekor/per kg/per liter/ per lembar/ per pcs
     - 2% x harga patokan
-  - - 4. Jenis Ikan yang Dibatasi Pemanfaatannya Hasil Pembesaran /Perbanyakan
+  - - 4. Jenis Ikan yang Dibatasi Pemanfaatannya Hasil Pembesaran/Perbanyakan
     - per ekor/per kg/per liter/ per lembar/ per pcs
     - 5% x harga patokan
   - - 5. Jenis Ikan yang Mempunyai Kemiripan dengan Jenis Ikan Dilindungi, Dibatasi Pemanfaatannya, dan/atau
@@ -5221,7 +5858,7 @@ tables:
       Masuk dalam Appendiks, Dilarang Ekspor, dan/atau Dibatasi Pemanfaatannya'
     - per ekor/per kg/per liter/ per lembar/ per pcs/per satuan lainnya
     - 5.000% x harga patokan
-  - - C.Pelanggaran atas Pengelolaan Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus
+  - - C. Pelanggaran atas Pengelolaan Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus
       spp.) di Wilayah Negara Republik Indonesia
     - ''
     - ''
@@ -5260,7 +5897,7 @@ tables:
       kepada Pusat Pengendali Sistem Pemantauan Kapal Perikanan
     - per pelanggaran per 6 jam per pelanggan (pengguna)
     - 100.000,00
-  - - E. Pelanggaran atas Kewajiban Pengguna Sistem Pemantauan Kapal Perikanan
+  - - E.Pelanggaran atas Kewajiban Pengguna Sistem Pemantauan Kapal Perikanan
     - ''
     - ''
   - - 1. Pengguna Sistem Pemantauan Kapal Perikanan Mematikan Alat Transmitter Sistem Pemantauan Kapal
@@ -5293,11 +5930,11 @@ tables:
       Kesesuaian Ruang Laut yang Tidak Sah
     - per ha
     - 18.680.000,00
-  - - G. Pelanggaran Tindakan Tidak Melaporkan Pendirian dan/atau Penempatan Bangunan dan Instalasi di
+  - - G.Pelanggaran Tindakan Tidak Melaporkan Pendirian dan/atau Penempatan Bangunan dan Instalasi di
       Laut Kepada Menteri yang Menyelenggarakan Urusan Pemerintahan di Bidang Kelautan
     - per hari keterlambatan
     - 5.000.000,00
-  - - H. Pelanggaran Tindakan Tidak Menyampaikan Laporan Tertulis Secara Berkala Setiap 1 (Satu) Tahun
+  - - H.Pelanggaran Tindakan Tidak Menyampaikan Laporan Tertulis Secara Berkala Setiap 1 (Satu) Tahun
       Sekali Kepada Menteri yang Menyelenggarakan Urusan Pemerintahan di Bidang Kelautan
     - per hari keterlambatan
     - 5.000.000,00
@@ -5319,7 +5956,7 @@ tables:
       Ruang Penghidupan dan Akses Nelayan Kecil, Nelayan Tradisional, dan Pembudi daya Ikan Kecil
     - per pelanggaran
     - 100% x Tarif Izin Persetujuan Kesesuaian
-  - - K.Pelanggaran terhadap Ketentuan Perlindungan dan Perizinan Pemanfaatan Jenis Ikan yang Dilindungi
+  - - K. Pelanggaran terhadap Ketentuan Perlindungan dan Perizinan Pemanfaatan Jenis Ikan yang Dilindungi
       dan/atau Jenis Ikan yang Tercantum dalam Daftar CITES
     - per ekor/per kg/per lembar/per satuan lainnya
     - 50 x Harga Patokan
