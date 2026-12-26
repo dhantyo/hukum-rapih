@@ -1158,7 +1158,7 @@ tables:
   - - '4'
     - Mesin Ulir Pipa (Pipe Thread Machine)
     - 1 Unit/Ruang Praktik
-    - 'Untuk membuat ulir pada pipa. Spesifikasi: Threading Cap: 1/2” - 4" Power Supply: 220 V / 240 V
+    - 'Untuk membuat ulir pada pipa. Spesifikasi: Threading Cap: 1/2” - 4” Power Supply: 220 V / 240 V
       – 50Hz/60 Hz Motor Power: \leq 750 W Rotation Speed: 8-24 r/ min G.W./N.W.: 150 / 135 kg MEAS: 100
       x 70 x 65 cm'
   - - '5'
@@ -1865,8 +1865,8 @@ tables:
   - - ''
     - ''
     - ''
-    - 'Simplex: Up to 18ipm/ 10ipm, Duplex: 8.7ipm/ 6.0ipm ISO 24734.2, A3 (Black/Colour) Simplex: Up
-      to 10ipm/ 5.0ipm, Duplex: 6.0ipm/ 3.7ipm Photo Default -10x15cm/4x6*2#3 Approx. 42 sec per photo
+    - 'Simplex: Up to 18ipm/ 10ipm, Duplex: 8.7ipm/ 6.0ipm ISO 24734.2, A3 (Black/ Colour) Simplex: Up
+      to 10ipm/ 5.0ipm, Duplex: 6.0ipm/ 3.7ipm Photo Default -10x15cm/ 4x6*2#3 Approx. 42 sec per photo
       (Border)/ 52 sec per photo (Borderless)'
   - - '7'
     - Laser Cutter Cutting Plotter
@@ -2136,7 +2136,7 @@ tables:
     - Mesin Bubut Manual (Lathe Machine)
     - 4 Set/Ruang Praktik
     - 'Untuk pengenalan dan pelatihan pengerjaan benda kerja menggunakan mesin bubut manual. Swing over
-      bed mm approx. q350, Swing over carriage mm approx.220, Swing over gap mm appox. $500, Width of
+      bed mm approx. q350, Swing over carriage mm approx.q220, Swing over gap mm appox. 500, Width of
       bed-way mm approx. 186, Distance between centers mm 1000, Taper of spindle M.T.5, Spindle diameter
       mm approx. $38, Range of speed rpm 70-2000. Standard accessories: Three jaw chuck, Four jaw chuck,
       Steady rest, Follow rest, Working light, Coolant system, Foot brake, Tools and tool box.'
@@ -2658,8 +2658,8 @@ tables:
       690 mm Crosshead Speed: approx. 0,0005~1000mm/min Crosshead speed accuracy: ±0.1% Crosshead random
       speed: approx. 0.0001mm/ min step in crosshead speed range Crosshead speed and load capacity: Maximum
       load capacity in full speed range Crosshead return speed: approx. 1000mm/ min or 500mm/ min Load
-      Measurement Accuracy: ±0.5% of reading (within range of 1/1 - 1/ 500 of load cell rating) Load range:
-      Fully automatic range switching (up to 128 folds) Sampling speed: approx. 1msec Safety function
+      Measurement Accuracy: ±0.5% of reading (within range of 1/ 1 - 1/ 500 of load cell rating) Load
+      range: Fully automatic range switching (up to 128 folds) Sampling speed: approx. 1msec Safety function
       for overload: Provided'
   - - '27'
     - Mesin Bubut CNC Slant Bed (Slant Bed CNC Lathe Machine)
@@ -2715,12 +2715,12 @@ tables:
     - Meja Persiapan dan Pengecekan
     - 4 Set/Ruang Praktik
     - 'Untuk persiapan dan pengecekan hasil dari pemesinan. Dimension: approx. 2500 x 800 x 850 mm Frame
-      made by steel plate with thickness : approx. 2.8 mm Bench top is constructed from merbau/jati wood
+      made by steel plate with thickness : approx. 2.8 mm Bench top is constructed from merbau/ jati wood
       with min 50 mm thickness Finishing with Epoxy - Polyester powder (electrostatic) coated'
   - - '31'
     - Horisontal Bandsaw
     - 1 Set/Ruang Praktik
-    - Untuk memotong benda kerja yang besar menjadi bagian kecil sebelum dilakukan proses pembubutan /pengelasan.
+    - Untuk memotong benda kerja yang besar menjadi bagian kecil sebelum dilakukan proses pembubutan/pengelasan.
   spans: []
 - page: 101
   first: 3
@@ -2744,8 +2744,8 @@ tables:
     - Meja Kerja Bangku (Work Bench)
     - 9 Set/Ruang Praktik
     - 'Untuk tempat kerja bangku. Konfigurasi minimal : - Table for 2 persons - Dimension ( L X WXH )
-      : min. 2400 x 700 x 800 mm - Frame made by steel plate with thickness : min 2.5 mm - Bench top is
-      constructed from wood with min. 50 mm thickness - Include 2 pcs american bench vise 4”'
+      : min. 2400 x 700 x 800 mm - Frame made by steel plate with thickness : min 2.5 mm Bench top is
+      constructed from wood with min. 50 mm thickness Include 2 pes american bench vise 4”'
   - - '33'
     - Bench Grinder
     - 2 Set/Ruang Praktik
@@ -3164,29 +3164,6 @@ tables:
       kontaktor, resistor, relay, motor dan lampu. Topik pembelajaran dasar kelistrikan seperti membuat
       rangkaian listrik, pengukuran menggunakan multimeter dan perhitungan hukum Ohm pada rangkaian kelistrikan
   spans: []
-- page: 117
-  first: 3
-  last: 20
-  header: 0
-  rows:
-  - - 'No'
-    - Jenis
-    - Rasio
-    - Deskripsi
-  - - '3.'
-    - Laboratorium dasar teknik elektro
-    - 4 m²/ peserta didik
-    - Kapasitas untuk 12 peserta didik Luas minimum adalah 48 m²
-  - - '4'
-    - 4. Area kerja pemeliharaan
-    - 4 m²/ peserta didik
-    - Kapasitas untuk 12 peserta didik Luas minimum adalah 48 m²
-  - - '5'
-    - 5. Ruang instruktur dan penyimpanan (RIS)
-    - 6 m²/instruktur
-    - Luas R. Instruktur adalah 27 m² Kapasitas untuk 9 orang Luas R. Penyimpanan adalah 27 m² . Luas
-      minimum RIS adalah 54 m²
-  spans: []
 - page: 119
   first: 3
   last: 32
@@ -3249,24 +3226,6 @@ tables:
     - 'untuk mempelajari kombinasi pneumatik dan hidrolik industri yang dikontrol oleh PLC. Output voltage
       380V/ 220V , DC voltage 24V. The supply voltage: three-phase five-wire AC 380 V ± 5%, 50Hz; control
       voltage: DC 24V/+12 V; Machine capacity: s 1 kVA;'
-  spans: []
-- page: 121
-  first: 3
-  last: 26
-  header: 0
-  rows:
-  - - 'No'
-    - Nama Alat
-    - Rasio
-    - Deskripsi
-  - - '6'
-    - Mesin bubut manual (Bench Lathe Machine) 1 Meter
-    - 15 Unit/Ruang Praktik
-    - 'Untuk membubut benda kerja dari logam sesuai dengan yang diinginkan dengan panjang maksimal 1 meter.
-      Konfigurasi minimal : - Swing over carriage min. p200 mm - Swing over gap up to p500 mm Distance
-      between centers min. 900 mm - Spindle diameter min. 935 - Spindle speed min. 1900 rpm - Width of
-      bed-way mm approx. 180 Standard accessories: - Three jaw chuck - Four jaw chuck - Steady rest -
-      Follow rest - Working light - Coolant system - Foot brake Tools and tool box'
   spans: []
 - page: 122
   first: 3
@@ -3736,7 +3695,7 @@ tables:
     - ''
     - ''
     - '- Wheel: 0-600rpm/ O300mm - Wheel: 0~450rpm - Rotary Direction: CCW - Machine Control Panel: Power
-      ON/OFF - SW/ Disk Rotation: START-STOP - SW/ Rotary Speed SW - Wheel Cooling Device: Water-Cooled
+      ON/ OFF - SW/ Disk Rotation: START-STOP - SW/ Rotary Speed SW - Wheel Cooling Device: Water-Cooled
       System (by Manual Type Nozzle)'
   - - '18'
     - Metal Specimen Cutting Machine
@@ -3899,7 +3858,7 @@ tables:
   - - '4'
     - 3D Printer
     - 3 Unit/Ruang Praktik
-    - 'Untuk mencetak gambar hasil dari modeling 3 Dimensi. Build volume size : min. X*Y°Z 401x401x401
+    - 'Untuk mencetak gambar hasil dari modeling 3 Dimensi. Build volume size : min. X*Y*Z 401x401x401
       mm'
   spans: []
 - page: 150
@@ -4323,7 +4282,7 @@ tables:
       table vertical travel : 270 mm Leading surface of the planer to bed out of the maximum distance
       : 550 mm The maximum displacement of the ram : 170 mm Maximum turning angle of the worktable (no
       vice) : +90° Maximum turning angle of the worktable (vice) : +55° The turret maximum vertical travel
-      : 110 mm Number of ram strokes per minute : 32, 50, 80, 125, times min The ram back and forth a
+      : 1 10 mm Number of ram strokes per minute : 32, 50, 80, 125, times min The ram back and forth a
       table feed amount Wheeled round a tooth (vertical) : 0.18 mm Wheeled round a tooth (horizontal)
       : 0.21 mm Wheeled round 4 tooth (vertical) :'
   spans: []
@@ -4367,7 +4326,7 @@ tables:
     - 6 m²/peserta didik
     - Kapasitas untuk 9 peserta didik. Luas minimum adalah 54 m².
   - - '2'
-    - Bengkel otomotif (chasis)
+    - 2. Bengkel otomotif (chasis)
     - 9 m²/peserta didik
     - Kapasitas untuk 9 peserta didik. Luas minimum adalah 81 m².
   - - '3'
@@ -4471,12 +4430,12 @@ tables:
   - - ''
     - ''
     - ''
-    - '- DC 12V Car Battery and Alternator - Cooling System - Exhaust System - Ignition Switch (Key S/W)
-      - Control box, fuel tank - Molding type safety guard is installed - Fuel Pressure Gauge - Battery
+    - '- DC 12V Car Battery and Alternator - Cooling System - Exhaust System - Ignition Switch (Key S/
+      W) - Control box, fuel tank - Molding type safety guard is installed - Fuel Pressure Gauge - Battery
       Voltage Gauge'
   - - '3'
-    - Pemindai Otomotif/Alat Diagnostik (Automotive Scannner/ Diagno stic Tool)
-    - 6 Unit/Ruang Praktik
+    - Pemindai Otomotif/ Alat Diagnostik (Automotive Scannner/ Diagno stic Tool)
+    - 6 Unit/ Ruang Praktik
     - 'Untuk mengetahui dan mendiagnosa kinerja engine secara menyeluruh baik pada engine dengan bahan
       bakar bensin maupun bahan bakar solar, yang sudah menggunakan control electronic (ECU), dan dapat
       menginformasikan bilamana terdapat kegagalan fungsi dari sensor-sensor yang ada. Konfigurasi : Baterai
@@ -4611,32 +4570,6 @@ tables:
       plier-8", Diagonal Cutting plier-7",Water pump plier-10", Slip-Joint jaw plier-8" , Ball head hex
       key'
   spans: []
-- page: 177
-  first: 3
-  last: 38
-  header: 0
-  rows:
-  - - 'No'
-    - Nama Alat
-    - Rasio
-    - Deskripsi
-  - - ''
-    - ''
-    - ''
-    - 'Hex bit socket: H4x55, H5x55, H6x55, H7x55, H8x55, H10x55, H12x55, H14x55, H17x55mm 71pc bit socket
-      set Length-30mm: H5,H6,H7,H8,H10,H12mm,T20,T2 5,T30,T40,T45,T50,T55,M5,M6,M8, M10,M12mm Length-75mm:
-      H5,H6,H7,H8,H10,H12mm,T20,T2 5,T30,T40,T45,T50,T55,M5,M6,M8, M10,M12mm Length-50mm: PH1,2,3,R0,
-      1,2,T6,T7,T8,T9,T10,T1 5,720,T25,T27,T30,H2,H2.5,H3,H4 ,H5 4,6,8 1,2,3 6,8,10 Bit adopter x 2Pcs:
-      1/ 2",3/8" x H10, Magnetic Screwdriver x 1Pcs'
-  - - '13'
-    - Vehicle Mechanical Tool Set
-    - 18 Unit/Ruang Praktik
-    - 'Untuk membantu bongkar pasang engine, baik melepas baut maupun mengendurkan baut, dll. 7 drawers
-      cabinet. Drawer 1 contains of: Combination Wrenches 15° Offset Ring Set (16pcs): 6, 7, 8, 9, 10,
-      11, 12, 13, 14, 15, 16, 17, 18, 19, 22, 24mm Double Hinged Socket Wrenches Set (7pcs): 8x9, 10x11,
-      12x13, 14x15, 16x17, 18x19, 20x22mm Flare Nut Wrenches Set (6pcs): 8x10, 10x12, 11x13, 12x14, 17x19,
-      19x22mm 1/2" Bit Socket Set (13pcs) Drawer 2 contains of:'
-  spans: []
 - page: 178
   first: 3
   last: 39
@@ -4654,7 +4587,7 @@ tables:
       12, 13, 14, 15, 16, 17, 18, 19mm Double Open End Wrenches Set (11pcs): 6x7, 8x9, 10x11, 12x13, 14x15,
       16x17, 18x19, 20x22, 21x23, 24x27, 30x32mm Drawer 3 contains of: Circlip Pliers Set (4pcs): External
       Straight Nose 180mm, External Bent Nose 185mm, Internal Straight Nose 170mm, Internal Bent Nose
-      170mm Torks Screwdriver Set (10pcs): 6, 7, 8, 9, 10, 15, 20, 25, 27, 30 1/2" Socket Set (26pcs):
+      170mm Torks Screwdriver Set (10pcs): 6, 7, 8, 9, 10, 15, 20, 25, 27, 30 1/ 2" Socket Set (26pcs):
       Sockets, 6-Point: 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 27, 28, 30, 32,
       34mm. Ratchet Handle 36T. Extension Bars: 150, 250mm. Sliding T Bar 300mm. Universal Joint, 78mm.
       Drawer 4 contains of: Tool Set (3pcs): Adjustable Wrench 250mm, Water Pump Pliers 250mm, Curved
@@ -4692,13 +4625,13 @@ tables:
   - - ''
     - ''
     - ''
-    - '(9): 12x(75/100/125/150/200/250/3 00) (): 14x(75/ 100/ 125/150/200/250/3 00) (+): 1x(75/100/125/150/200/250/30
-      0) (+): 2x(75/ 100/ 125/ 150/200/250/30 0 (+): 3x(75/100/125/150/200/250/30 0) (+): 4x(75/ 100/
-      125/ 150/200/250/30 0) (-): 5x(25/38/ 50) (+): 2x(25/38/50) 1/4" Socket and Tool Set (43pcs): Sockets
-      6-Point: 4, 5, 5.5, 6, 7, 8, 9, 10, 11, 12, 13, 14mm Deep Sockets, 6-Point: 4, 5, 5.5, 6, 7, 8,
-      9, 10, 11, 12, 13, 14mm Ratchet Handle 36T Extension Bars 50/ 75/ 100mm Sliding T Bar 115mm Spinner
-      Handle 145mm Universal Joint 40mm 3/8" x 1/4" Square Adapter 12pcs Bit Sockets 32mm Speed Extension
-      Bar 150mm 3/8" Socket Set (26pcs):'
+    - '(): 12x(75/100/125/150/200/250/3 00) (f): 14x(75/100/125/150/200/250/3 00) (+): 1x(75/ 100/ 125/
+      150/200/250/30 0) (+): 2x(75/100/ 125/ 150/200/250/30 0) (+): 3x(75/ 100/ 125/ 150/200/250/30 0)
+      (+): 4x(75/ 100/125/150/200/250/30 0) (-): 5x(25/ 38/ 50) (+): 2x(25/ 38/ 50) 1/4" Socket and Tool
+      Set (43pcs): Sockets 6-Point: 4, 5, 5.5, 6, 7, 8, 9, 10, 11, 12, 13, 14mm Deep Sockets, 6-Point:
+      4, 5, 5.5, 6, 7, 8, 9, 10, 11, 12, 13, 14mm Ratchet Handle 36T Extension Bars 50/ 75/ 100mm Sliding
+      T Bar 115mm Spinner Handle 145mm Universal Joint 40mm 3/8" x 1/4" Square Adapter 12pcs Bit Sockets
+      32mm Speed Extension Bar 150mm 3/ 8" Socket Set (26pcs):'
   spans: []
 - page: 181
   first: 3
@@ -4717,9 +4650,9 @@ tables:
       6 contains of: Hex Screwdriver Set (8pcs): 2, 2.5, 3, 4, 5, 6, 8, 10 Hex Nutspinner Set (5pcs):
       9, 10, 11, 12, 13 Drawer 7 contains of: 1/2" Screw Repair Tools Set (23pcs): Adapter 3/8" x 5/ 16"Hex
       Coupler 5/ 16''x1/2" 1/ 2" Impact Driver Nut Splitter: 9-12mm(5/ 16"-1/2"), 12-16mm(1/2"-5/8"),
-      16-22mm(5/8"-7/8"). 5/ 16" Bits 36mm: (-) 8.0, 10.0 & (+) 2, 3 5/ 16" Bits 80mm: : (-) 8.0, 10.0
-      & (+) 2, 3 Stud Extractor: 6, 8, 10, 12mm Extractor Bits: 1/8", 1/4", 5/16", 7/16", 9/16" 3/8" &
-      1/2" Tool Set (15pcs): 3/8" Magnetic Spark Plug Sockets: 16, 21mm 3/8" Deep Socket 21mm'
+      16-22mm(5/8"-7/8"). 5/16" Bits 36mm: (-) 8.0, 10.0 & (+) 2, 3 5/ 16" Bits 80mm: : (-) 8.0, 10.0
+      & (+) 2, 3 Stud Extractor: 6, 8, 10, 12mm Extractor Bits: 1/8", 1/4", 5/ 16", 7/ 16", 9/16" 3/8"
+      & 1/2" Tool Set (15pcs): 3/8" Magnetic Spark Plug Sockets: 16, 21mm 3/8" Deep Socket 21mm'
   spans: []
 - page: 182
   first: 3
@@ -6695,7 +6628,7 @@ tables:
       data secara live. - Rechargeable Battery - Diagnostic S/ W Fully Compatible with the Scantool Unit
       - External Memory approx. 16GB SD Card - LCD min. 7” TFT LCD (1024 X 600 pixel) - Input Devices
       Touch Screen - Housing Material PC + ABS resin with rubber shrouds - External COM port min. 1 X
-      USB/ Micro USB - WiFi Module On-board - AC/DC Adapter - Input Power Vehicle Batery or 100 ~ 240V
+      USB/ Micro USB - WiFi Module On-board - AC/ DC Adapter - Input Power Vehicle Batery or 100 ~ 240V
       AC - Frequency 50/ 60 Hz - Full Diagnostic Functions - Manual Book
   - - '14'
     - Kompresor udara (Air Compressor)
@@ -7419,11 +7352,11 @@ tables:
     - Electrical Storage Oscilloscope
     - 2 Unit/Ruang Praktik
     - Untuk mengukur tegangan, gelombang, grafik kerja dari sensor-sensor yang mendukung EMS. Channels
-      2 Bandwidth approx. 25MHz Sample Rate approx. 250MS/ s Rise Time s14ns Memory Depth approx. 25kpts
-      Waveform Acquisition Rate 22000wfms/s Vertical Sensitivity approx. 1mV/div-20V/div Timebase Range
-      10ns/div-50s/div Storage Setup, Wave,Bitmap Trigger Modes Edge, Pluse, Video, Alternate Interface
+      2 Bandwidth approx. 25MHz Sample Rate approx. 250MS/ s Rise Time \leq14ns Memory Depth approx. 25kpts
+      Waveform Acquisition Rate \geq2000wfms/s Vertical Sensitivity approx. 1mV/ div-20V/ div Timebase
+      Range 10ns/div-50s/div Storage Setup, Wave,Bitmap Trigger Modes Edge, Pluse, Video, Alternate Interface
       USB OTG, Pass/ Fail General Characteristic Power 100-240VAC, 40-440Hz Display approx. 7 Inches 64K
-      Color TFT LCD, approx. 400×240 Standard Accessories Probex2 (1x,10× switchable), Power Cord, USB
+      Color TFT LCD, approx. 400x240 Standard Accessories Probex2 (1×,10x switchable), Power Cord, USB
       Cable, PC Software CD
   spans: []
 - page: 277
@@ -7597,7 +7530,7 @@ tables:
     - 'Untuk memberikan input daya, pada saat pengetesan kelistrikan bodi kendaraan yang membutuhkan power
       DC setara dengan aki mobil. Tegangan Keluaran 0-32V Output Saat Ini 0 ~ 5A Regulasi Beban Tegangan
       0.01% + 3mV Saat ini 0,2% + 3mA Regulasi Daya Tegangan 0.01% + 3mV Saat ini 0,1% + 3mA Kebisingan
-      Tegangan 1mVrms 3mArms . saat ini Akurasi Tampilan ±1% rdg+2digit Keteguhan (MTBF)22000h Karakteristik
+      Tegangan 1mVrms 3mArms . saat ini Akurasi Tampilan ±1% rdg+2digit Keteguhan (MTBF)z2000h Karakteristik
       umum Tegangan Input Catu Daya : 115VAC/230VA ; Frekuensi : 47Hz/63Hz'
   - - '20'
     - Motor Starter & Alternator Test Bench
@@ -10280,7 +10213,7 @@ tables:
       screw-type fuse, change-over switch, solenoid, cross switch, position switch Training components
       4: Plate equipped with AC over-current relay, DC low current relay, DC over-current relay, rectifier
       Training components 5: Plate equipped with lamp socket,ballast and starter Training components 6:
-      with three groups 100\Omega×2/ 1.3A resistance.'
+      with three groups 100\Omega×2/1.3A resistance.'
   spans: []
 - page: 398
   first: 3
@@ -10396,9 +10329,10 @@ tables:
   - - ''
     - Electromechanica l Integration Training Equipment)
     - ''
-    - 'berbagai macam bahan material produksi. Konfigurasi minimal : - Input Voltage 220V/380V - Air compressor
-      - Training platform - Material conveyor components - Belt conveyer components - Detection unit Terminal
-      block - Warning Lights - Sampling and testing materials, Experiment module Safety tube'
+    - 'berbagai macam bahan material produksi. Konfigurasi minimal : - Input Voltage 220V/ 380V - Air
+      compressor - Training platform - Material conveyor components - Belt conveyer components - Detection
+      unit Terminal block - Warning Lights - Sampling and testing materials, Experiment module Safety
+      tube'
   - - '10'
     - Sistem Pelatihan Pneumatik Dasar (Basic Pneumatic Training System)
     - 1 Set/Ruang Praktik
@@ -10949,6 +10883,35 @@ tables:
       range of 1/ 1 - 1/ 500 of load cell rating) Load range: Fully automatic range switching (up to 128
       folds) Sampling speed: approx. 1msec Safety function for overload: Provided'
   spans: []
+- page: 424
+  first: 3
+  last: 39
+  header: 0
+  rows:
+  - - 'No'
+    - Nama Alat
+    - Rasio
+    - Deskripsi
+  - - '25.'
+    - Fluorescent Dye Penetrant Kit
+    - 2 Unit/ruang praktik siswa
+    - Untuk menguji hasil pengelasan dengan menggunakan ultraviolet. Applications Includes (2) approx.
+      10.5 oz. Cleaner and Remover, approx. 12.0 oz. Solvent Based Developer, LED UV Lamp, (4) Towels,
+      SCRUBS (R) Hand Cleaner, DYKEM (R) Brite-Mark Yellow Paint Marker, Shop Cloth, Carrying Case
+  - - '26.'
+    - Welding X-ray Testing Equipment
+    - 1 Unit/ruang praktik siswa
+    - Untuk menganalisa hasil sambungan las dan mengetahui keretakan serta kekuatannya. Max. penetration
+      thickness (A3 steel) 40mm Double-face lead foil intensifying screen Pb approx. 0.03 Focal distance
+      approx. 600mm, Exposure time approx. 5 minutes negative film, dark room processing Developing time
+      approx. 5 minutes Negative film blackness 21.5 Power supply AC 220V±10%/50-60Hz Power capacity approx.
+      2.5 Output voltage 150-250 Output current approx. 4mA Wave range+1% Focus size approx. 2.0×2.0 Ray
+      radiation angle45+5° sensitivity approx. 1.8% X ray controller X ray generator
+  - - '27.'
+    - Cooler Mesin Las TIG
+    - 2 Unit/ruang praktik siswa
+    - Untuk mendinginkan holder las TIG pada saat proses pengelasan.
+  spans: []
 - page: 425
   first: 3
   last: 36
@@ -11075,8 +11038,8 @@ tables:
     - Jenis
     - Rasio
     - Deskripsi
-  - - '1.'
-    - Area kerja plat
+  - - '1'
+    - 1. Area kerja plat
     - 4 m²/peserta didik
     - Kapasitas untuk 18 peserta didik Luas minimum adalah 72 m²
   - - '2'
@@ -11091,11 +11054,49 @@ tables:
     - 4. Area kerja fabrikasi logam masinal
     - 4 m²/peserta didik
     - Kapasitas untuk 12 peserta didik Luas minimum adalah 48 m²
-  - - '5'
-    - 5. Ruang instruktur dan penyimpanan (RIS)
+  - - '5.'
+    - Ruang instruktur dan penyimpanan (RIS)
     - 6 m²/instruktur
     - Luas R. Instruktur adalah 27 m² Kapasitas untuk 9 orang Luas R. Penyimpanan adalah 27 m² Luas minimum
       RIS adalah 54 m²
+  spans: []
+- page: 432
+  first: 4
+  last: 32
+  header: 0
+  rows:
+  - - No.
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '1'
+    - 1. Kursi kerja
+    - 18 buah/ruang praktik
+    - 'Ukuran memadai untuk duduk dengan nyaman. Peruntukan: R.Instruktur 12 buah, R. Simpan 2 buah, Area
+      bengkel 4 buah.'
+  - - '2'
+    - 2. Meja kerja
+    - 9 buah/ruang praktik
+    - 'Ukuran memadai untuk melakukan pekerjaan. Peruntukan: R.Instruktur 6 buah, R. Simpan 1 buah, Area
+      bengkel 2 buah.'
+  - - '3'
+    - 3. Bangku kerja
+    - 9 buah/ruang praktik
+    - 'Ukuran memadai untuk melakukan pekerjaan. Peruntukan: area/sub ruang praktik 9 buah.'
+  - - '4'
+    - 4. Meja alat
+    - 6 buah/ruang praktik
+    - 'Ukuran memadai untuk menempatkan peralatan. Peruntukan: area/sub ruang praktik 5 buah, R. Simpan
+      1 buah.'
+  - - '5'
+    - 5. Meja persiapan
+    - 6 buah/ruang praktik
+    - 'Ukuran memadai untuk mempersiapkan pekerjaan. Peruntukan: area/sub ruang praktik 6 buah.'
+  - - '6'
+    - 6. Stool/ Kursi kerja bengkel
+    - 18 buah/ruang praktik
+    - 'Ukuran memadai untuk duduk pada saat melakukan pekerjaan praktik. Peruntukan: area/sub ruang praktik
+      18 buah.'
   spans: []
 - page: 433
   first: 3
@@ -11297,7 +11298,7 @@ tables:
     - 1 Unit/Ruang Praktik
     - 'Untuk melakukan pengujian komposisi kimia dari unsur Potassium (K) hingga Uranium (U). - Handheld
       EDXRF analyser - Large area, high resolution Silicon Drift (SDD) detector - Rh target X-ray tube
-      approx. 4 W; 40 kV max., 200 μA max. - Fixed filter. - Measurement spot size: approx. 10.7 mm x
+      approx. 4 W; 40 kV max., 200 µA max. - Fixed filter. - Measurement spot size: approx. 10.7 mm x
       9.4 mm. - Screen and operating system: approx. 4” touch screen, display resolution: approx. 480
       (H) x 800 (V) dots. - Capable of holding approx. 100,000 results with spectra and images (if camera
       fitted)'
@@ -11305,9 +11306,9 @@ tables:
     - Surface Roughness Tester
     - 1 Unit/Ruang Praktik
     - 'Untuk mengukur kekasaran permukaan sample. Measurement parameters : Ra, Rz, Rp, Rv, Rq, RSm, Rmr
-      (c), R\delta c, Rt, Rsk, Rku, Rmax, RMS, RmaxD, R3z, Rk, Rpk, Ruk, Rprofile, BAC, ADC, Pa, Pz, Pp,
-      Pv, Pq, PSm, Pmr (c), Pбc, Pt, Psk, Pku, Pprofile, Wa, Wz, Wp, Wv, Wq, WSm, Wmr (c), W\delta c,
-      Wt, Wprofile, WCA, WCM, Sm, S, tp, Pc, Pc/HSC, Mr1, Mr2, A1, A2, R/ Profile, F/ Pprofile, F/ Pprofile,'
+      (c), Rठc, Rt, Rsk, Rku, Rmax, RMS, RmaxD, R3z, Rk, Rpk, Ruk, Rprofile, BAC, ADC, Pa, Pz, Pp, Pv,
+      Pq, PSm, Pmr (c), Pбc, Pt, Psk, Pku, Pprofile, Wa, Wz, Wp, Wv, Wq, WSm, Wmr (c), W5c, Wt, Wprofile,
+      WCA, WCM, Sm, S, tp, Pc, Pc/HSC, Mr1, Mr2, A1, A2, R/ Profile, F/ Pprofile, F/ Pprofile,'
   spans: []
 - page: 440
   first: 3
@@ -11324,7 +11325,7 @@ tables:
     - 'F/ Wprofile Measuring Range : Vertical Range : 800 µm Horizontal Range : 25 mm Vertical Resolution
       : 0.0064 µm Pick-up updown stroke : 33mm Magnification Vertical : 100, 200, 500, 1,000, 2,000, 5,000,
       10,000, 20,000, 50 ,000, 100,000, & Auto Horizontal : 1 ~1,000, 25mm/\lambda c, 50mm/\lambda c Cut-off
-      Roughness : \lambda c 0.08, 0.25, 0.8, 2.5, 8.0 mm,'
+      Roughness : c 0.08, 0.25, 0.8, 2.5, 8.0 mm,'
   - - '15'
     - Digital Hardness Tester
     - 1 unit/ruang praktik
@@ -11579,7 +11580,7 @@ tables:
   - - '6'
     - Handycam
     - 1 Unit/Rua ng Praktik
-    - 'Merekam Video, Gerakan gambar dan suara. Spesifikasi: Single 1m Exmor RS CMOS Sensor. UHD 4K (3840
+    - 'Merekam Video, Gerakan gambar dan suara. Spesifikasi: Single 1” Exmor RS CMOS Sensor. UHD 4K (3840
       x 2160) up to 30p. HD up to 120 fps. G Lens with 12x Optical Zoom. 18/ 24x Clear Image Zoom/ 48x
       Digital Zoom. Discrete Manual Focus, Zoom, Iris Rings.'
   spans: []
@@ -11722,7 +11723,7 @@ tables:
     - Rasio
     - Deskripsi
   - - '1'
-    - 1 Area kerja arus gerak barang dan pengendalian
+    - Area kerja arus gerak barang dan pengendalian
     - 6 m²/peserta didik
     - Kapasitas untuk 9 peserta didik. Luas minimum adalah 54 m².
   spans: []
@@ -12100,7 +12101,7 @@ tables:
     - 5 Set/Ruang Praktik
     - 'Digunakan sebagai perangkat untuk menjelaskan tentang modul training radio seperti catu daya dan
       pemrosesan audio - video, transmisi inframerah, transmisi wireless, modul radio, modul interphone
-      dan modul televisi. Input power : AC 220V/ 380V Output voltage : AC 220V Part list : Training platform,
+      dan modul televisi. Input power : AC 220V/380V Output voltage : AC 220V Part list : Training platform,
       Power supply module, Audio and video input module, Audio frequency module, Power amplifier module,
       Waveform generation module, Infrared module, Wireless module, Radio'
   spans: []
@@ -12818,7 +12819,7 @@ tables:
     - Mesin bubut manual (Bench Lathe Machine) 1 Meter
     - 5 Unit/Ruang Praktik
     - 'Untuk membubut benda kerja dari logam sesuai dengan yang diinginkan dengan panjang maksimal 1 meter.
-      Konfigurasi minimal : - Swing over carriage min. φ200 mm - Swing over gap up to $500 mm - Distance
+      Konfigurasi minimal : - Swing over carriage min. 200 mm - Swing over gap up to φ500 mm - Distance
       between centers min. 900 mm - Spindle diameter min. $35 - Spindle speed min. 1900 rpm - Width of
       bed-way mm approx. 180'
   spans: []
@@ -12917,7 +12918,7 @@ tables:
     - 'Konfigurasi minimal : - Bed type : Slant Bed/ Flat Bed Slant Saddle - Swing over bed : min. Ø 400
       mm - Max workpiece dia : min. Ø 250 mm - Distance Between Centers : min. 400 mm - Max Travel of
       X-Axis : 150 mm - Max Travel of Z-Axis : 500 mm - Spindle bore : min. Ø 50 mm - Spindle Speed :
-      range. 50-4000 RPM - Main Motor : min. 5 KW - Number of tool in turret : min. 8 pcs Standard accessories:
+      range. 50-4000 RPM - Main Motor : min. 5 KW - Number of tool in turret : min. 8 pes Standard accessories:
       - 3 Jaws chuck, Worklight, Coolant System, Auto lubrication system, Tools and Tool-box.'
   - - '21'
     - Mesin Bubut CNC (CNC Lathe Machine)
@@ -14592,7 +14593,7 @@ tables:
     - 5 Set/Ruang Praktik
     - 'Digunakan untuk pembelajaran mengenai sistim otomasi lengkap dengan berbagai macam aktuator dan
       sensor untuk pendeteksian berbagai macam bahan material produksi. Konfigurasi minimal : - Input
-      Voltage 220V/380V - Air compressor - Training platform - Material conveyor components - Belt conveyer
+      Voltage 220V/ 380V - Air compressor - Training platform - Material conveyor components - Belt conveyer
       components - Detection unit - Terminal block - Warning Lights - Sampling and testing materials,
       Experiment module Safety tube'
   - - '7'
@@ -14750,7 +14751,7 @@ tables:
     - Alat Pelatihan Sistem Elektro Pneumatik Lanjut (Advanced Electro Pneumatic Training System)
     - 5 Set/Ruang Praktik
     - 'Digunakan sebagai perangkat pelatihan pneumatik tingkat lanjut dimana menggunakan PLC. Konfigurasi
-      minimal : - Input power: 220V/380V - Output power: DC Voltage - Complete with components: Workbench,
+      minimal : - Input power: 220V/ 380V - Output power: DC Voltage - Complete with components: Workbench,
       Air compressor, Air distribution, Actuator Cylinder, Solenoid control valves, Single and double
       pneumatic controls, Air Service unit, Flow Control Valve, Directional Control valve, Sensor, Pressure
       Control Valve, Test and download wires, PLC module and software, Hose, Relay Module, Button Module,Tools'
@@ -15353,6 +15354,25 @@ tables:
     - Ruang praktik instalasi
     - 6 m²/peserta didik
     - Kapasitas untuk 9 peserta didik. Luas minimum adalah 54 m².
+  spans: []
+- page: 597
+  first: 3
+  last: 13
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '4'
+    - Laboratorium kendali komunikasi
+    - 6 m²/peserta didik
+    - Kapasitas untuk 9 peserta didik. Luas minimum adalah 54 m².
+  - - '5'
+    - Ruang instruktur dan penyimpanan (RIS)
+    - 6 m²/ instruktur
+    - Luas R. Instruktur adalah 27 m². Kapasitas untuk 9 orang. Luas R. Penyimpanan adalah 27m². Luas
+      minimum RIS adalah 54 m².
   spans: []
 - page: 597
   first: 16
