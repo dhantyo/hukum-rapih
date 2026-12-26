@@ -112,7 +112,7 @@ tables:
       d. Pemerintah daerah.'
     - X
     - X
-    - X
+    - x
     - 'Tersosialisasinya pedoman pelaksana PKBN di:
 
       a. lingkup pendidikan, di satuan pendidikan pada setiap jalur, jenjang, dan jenis pendidikan;
@@ -123,11 +123,11 @@ tables:
     - Jumlah instansi terkait yang telah diberikan sosialisasi dan diseminasi pedoman PKBN.
   spans:
   - row: 0
-    col: 7
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 8
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -143,11 +143,11 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 0
+    col: 7
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 8
     rows: 2
     cols: 1
 - page: 6
@@ -273,22 +273,18 @@ tables:
     - 'a. Kementerian/ lembaga terkait; dan
 
       b. Pemerintah daerah.'
-    - X
     - x
+    - X
     - X
     - Terintegrasinya PKBN ke dalam 1 lingkup pekerjaan.
     - Laporan pengintegrasian PKBN dalam lingkup pekerjaaan.
   spans:
   - row: 0
-    col: 4
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 7
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 8
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -300,11 +296,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 8
     rows: 2
     cols: 1
 - page: 8
@@ -430,7 +430,7 @@ tables:
 
       b. Jumlah kader Bela Negara.'
   - - 3. !
-    - Sosialisasi dan diseminasi ! serta Diklat Bela Negara di lingkup pekerjaan.
+    - Sosialisasi dan diseminasi. serta Diklat Bela Negara di lingkup pekerjaan.
     - 'a. Kementerian Ketenagakerjaan;
 
       b. Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi;
@@ -446,113 +446,26 @@ tables:
     - X
     - X
     - x
-    - '• a. Tersosialisasinya nilai dasar Bela Negara di lingkup pekerjaan.
+    - 'a. Tersosialisasinya nilai dasar Bela Negara di lingkup pekerjaan.
 
       b. Terbangunnya sikap dan perilaku yang mencerminkan nilai dasar Bela Negara di lingkup pekerjaan.'
     - 'a. Laporan kegiatan sosialisasi dan diseminasi serta Diklat Bela Negara.
 
       b. Jumlah kader Bela Negara.'
-  - - 4. 1
-    - Sosialisasi dan diseminasi . yang dilakukan oleh
+  - - '4'
+    - 4. Sosialisasi dan diseminasi ; yang dilakukan oleh
     - a. Kementerian/ lembaga
     - Kementerian/ lembaga pemerintah
-    - X
-    - X
+    - x
+    - x
     - x
     - a. Tersosialisasinya nilai dasar Bela
     - a. Laporan kegiatan
   spans:
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 8
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-- page: 10
-  first: 3
-  last: 23
-  header: 2
-  rows:
-  - - 'NO'
-    - PROGRAM KEGIATAN RANBN
-    - PENYELENGGARA
-    - INSTANSI TERKAIT
-    - JANGKA WAKTU
-    - ''
-    - ''
-    - INDIKATOR KEBERHASILAN
-    - OUTPUT
-  - - ''
-    - ''
-    - ''
-    - ''
-    - '2022'
-    - '2023'
-    - '2024'
-    - ''
-    - ''
-  - - '1'
-    - kementerian/lembaga pemerintah nonkementerian terkait, Tentara Nasional Indonesia, Kepolisian Negara
-      Republik Indonesia, dan pemerintah daerah yang dikoordinasikan dengan Kementerian Pendidikan, Kebudayaan,
-      Riset, dan. Teknologi pada lingkup pendidikan.
-    - 'pemerintah nonkementerian terkait;
-
-      b. Tentara Nasional Indonesia;
-
-      c. Kepolisian Negara Republik Indonesia; dan
-
-      d. Pemerintah daerah.'
-    - nonkementerian terkait.
-    - ''
-    - ''
-    - ''
-    - 'Negara di lingkungan pendidikan.
-
-      b. Terbangunnya sikap dan perilaku yang mencerminkan nilai dasar Bela Negara di lingkup pendidikan.'
-    - 'sosialisasi dan diseminasi Bela Negara.
-
-      b. Jumlah kader Bela Negara.'
-  - - 5. !
-    - Sosialisasi dan diseminasi yang dilakukan oleh kementerian /lembaga pemerintah nonkementerian terkait,
-      Tentara Nasional Indonesia, Kepolisian Negara Republik Indonesia, dan
-    - 'a. Kementerian/ lembaga pemerintah nonkementerian terkait;
-
-      b. Tentara Nasional Indonesia;
-
-      c. Kepolisian Negara'
-    - Kementerian/ lembaga pemerintah nonkementerian terkait.
-    - X
-    - X
-    - X
-    - 'a. Tersosialisasinya nilai dasar Bela Negara di lingkungan pendidikan.
-
-      b. Terbangunnya sikap dan perilaku yang mencerminkan nilai'
-    - 'a. Laporan kegiatan sosialisasi dan diseminasi Bela Negara.
-
-      b. Jumlah'
-  spans:
   - row: 0
     col: 2
     rows: 2
@@ -570,15 +483,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 8
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
     rows: 2
     cols: 1
 - page: 11
@@ -615,10 +524,10 @@ tables:
     - ''
     - dasar Bela Negara di lingkup pendidikan.
     - kader Bela Negara.
-  - - '!'
-    - 6. ! Sosialisasi dan diseminasi serta Diklat yang dilakukan oleh kementerian/lembaga pemerintah
-      nonkementerian terkait, Tentara Nasional Indonesia, Kepolisian Negara Republik Indonesia, dan pemerintah
-      daerah yang dikoordinasikan dengan Kementerian Dalam Negeri pada lingkup masyarakat.
+  - - 6. !
+    - 'Sosialisasi dan diseminasi : serta Diklat yang dilakukan oleh kementerian/lembaga pemerintah nonkementerian
+      terkait, Tentara Nasional Indonesia, Kepolisian Negara Republik Indonesia, dan pemerintah daerah
+      yang dikoordinasikan dengan Kementerian Dalam Negeri pada lingkup masyarakat.'
     - 'a. Kementerian/ lembaga pemerintah nonkementerian terkait;
 
       b. Tentara Nasional Indonesia;
@@ -629,23 +538,125 @@ tables:
     - Kementerian/ lembaga pemerintah nonkementerian terkait.
     - X
     - X
-    - x
+    - X
     - 'a. Tersosialisasinya nilai dasar Bela Negara di lingkup masyarakat.
 
       b. Terbangunnya sikap dan perilaku yang mencerminkan nilai dasar Bela Negara di lingkup masyarakat.'
     - 'a. Laporan kegiatan sosialisasi dan diseminasi serta Diklat Bela Negara.
 
       b. Jumlah kader Bela Negara.'
-  - - 7. 1
-    - Sosialisasi dan diseminasi. serta Diklat Bela Negara yang dilakukan oleh
+  - - '7'
+    - '7. Sosialisasi dan diseminasi : serta Diklat Bela Negara yang dilakukan oleh'
     - a. Kementerian/ lembaga pemerintah
     - Kementerian/ lembaga pemerintah nonkementerian
     - X
     - X
-    - X
-    - a. Tersosialisasinya 4 nilai dasar Bela Negara di lingkup
+    - x
+    - a. Tersosialisasinya nilai dasar Bela Negara di lingkup
     - a. Laporan kegiatan sosialisasi
   spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
+    rows: 2
+    cols: 1
+- page: 12
+  first: 3
+  last: 23
+  header: 2
+  rows:
+  - - 'NO'
+    - PROGRAM KEGIATAN RANBN
+    - PENYELENGGARA
+    - INSTANSI TERKAIT
+    - JANGKA WAKTU
+    - ''
+    - ''
+    - INDIKATOR KEBERHASILAN
+    - OUTPUT
+  - - ''
+    - ''
+    - ''
+    - ''
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - I I I I
+    - kementerian /lembaga pemerintah nonkementerian terkait, Tentara Nasional Indonesia, _ Kepolisian
+      Negara Republik Indonesia, dan pemerintah daerah yang dikoordinasikan dengan Kementerian Agama pada
+      lingkup masyarakat.
+    - 'nonkementerian terkait;
+
+      b. Tentara Nasional Indonesia;
+
+      c. Kepolisian Negara Republik Indonesia; dan
+
+      d. Pemerintah daerah.'
+    - terkait.
+    - ''
+    - ''
+    - ''
+    - 'masyarakat.
+
+      b. Terbangunnya sikap dan perilaku yang mencerminkan nilai dasar Bela Negara di lingkup masyarakat.'
+    - 'dan diseminasi serta Diklat Bela Negara.
+
+      b. Jumlah kader Bela Negara.'
+  - - 8. !
+    - Sosialisasi dan diseminasi serta Diklat Bela Negara yang dilakukan oleh kementerian /lembaga pemerintah
+      nonkementerian terkait dan pemerintah daerah yang dikoordinasikan Kementerian Pendayagunaan Aparatur
+      Negara dan
+    - 'a. Kementerian/ lembaga pemerintah nonkementerian terkait; dan
+
+      b. Pemerintah daerah.'
+    - Kementerian/ lembaga pemerintah nonkementerian terkait.
+    - X
+    - x
+    - X
+    - 'a. Tersosialisasinya nilai dasar Bela Negara di lingkup pekerjaan.
+
+      b. Terbangunnya sikap dan perilaku yang mencerminkan nilai dasar Bela Negara di lingkup pekerjaan.'
+    - 'a. Laporan kegiatan sosialisasi dan diseminasi serta Diklat Bela Negara.
+
+      b. Jumlah kader Bela Negara.'
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 3
     rows: 2
@@ -662,6 +673,45 @@ tables:
     col: 8
     rows: 2
     cols: 1
+- page: 14
+  first: 3
+  last: 11
+  header: 2
+  rows:
+  - - 'NO'
+    - PROGRAM KEGIATAN RANBN
+    - PENYELENGGARA
+    - INSTANSI TERKAIT
+    - JANGKA WAKTU
+    - ''
+    - ''
+    - INDIKATOR KEBERHASILAN
+    - OUTPUT
+  - - ''
+    - ''
+    - ''
+    - ''
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - I
+    - 'c. Tentara Nasional Indonesia;
+
+      d. Kepolisian Negara Republik Indonesia; dan
+
+      e. Pemerintah daerah.'
+    - ''
+    - ''
+    - ''
+    - mencerminkan nilai dasar Bela Negara di lingkup pendidikan, lingkup masyarakat, dan lingkup pekerjaan.
+    - 'kerangka penguatan pedoman PKBN.
+
+      b. Jumlah kader Bela Negara.'
+  spans:
   - row: 0
     col: 1
     rows: 2
@@ -671,7 +721,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
     col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
     rows: 2
     cols: 1
 - page: 15
@@ -793,7 +859,7 @@ tables:
     - '2024'
     - ''
     - ''
-  - - '1'
+  - - ''
     - lingkup pekerjaan.
     - I
     - 'terkait;
@@ -812,15 +878,7 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 4
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 8
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -836,7 +894,101 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
+    rows: 2
+    cols: 1
+- page: 17
+  first: 3
+  last: 23
+  header: 2
+  rows:
+  - - 'NO'
+    - PROGRAM KEGIATAN RANBN
+    - PENYELENGGARA
+    - INSTANSI TERKAIT
+    - JANGKA WAKTU
+    - ''
+    - ''
+    - INDIKATOR KEBERHASILAN
+    - OUTPUT
+  - - ''
+    - ''
+    - ''
+    - ''
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 'c. Tentara Nasional Indonesia;
+
+      d. Kepolisian Negara Republik Indonesia; dan
+
+      e. Pemerintah daerah.'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 2. |
+    - 'Pengembangan sarana digital mencakup:
+
+      a. Aplikasi Sistem Informasi Komunikasi.
+
+      b. Database pelaksanaan PKBN di lingkup pendidikan, lingkup masyarakat, dan lingkup pekerjaan.'
+    - Kementerian Pertahanan.
+    - 'a. Kementerian/ lembaga pemerintah nonkementerian terkait;
+
+      b. Lembaga negara;
+
+      c. Tentara Nasional Indonesia;
+
+      d. Kepolisian Negara Republik Indonesia; dan
+
+      e. Pemerintah daerah.'
+    - X
+    - X
+    - X
+    - Terlaksananya pengembangan sarana digital PKBN.
+    - Terwujudnya sarana digital PKBN.
+  spans:
+  - row: 0
     col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
     rows: 2
     cols: 1
 - page: 18
@@ -942,7 +1094,7 @@ tables:
     - ''
     - ''
   - - '1.'
-    - Rembuk nasional tentang PKBN-RANBN di lingkup pendidikan, lingkup masyarakat, dan lingkup pekerjaan.
+    - Rembuk nasional tentang PKBN-RANBN di lingkup 1 pendidikan, lingkup masyarakat, dan lingkup pekerjaan.
     - Kementerian 1 Pertahanan.
     - 'a. Kementerian/ lembaga pemerintah nonkementerian terkait;
 
@@ -956,22 +1108,18 @@ tables:
     - X
     - X
     - X
-    - 'Tersusunnya rencana . aksi dan penganggaran : PKBN-RANBN secara terintegrasi di lingkup; pendidikan,
-      lingkup. masyarakat, dan : lingkup pekerjaan sebagai salah satu ! program prioritas: dalam Rencana
-      Kerja Pemerintah.'
+    - 'Tersusunnya rencana. aksi dan penganggaran : PKBN-RANBN secara terintegrasi di lingkup| pendidikan,
+      lingkup: masyarakat, dan : lingkup pekerjaan'' sebagai salah satu ! program prioritas| dalam Rencana
+      Kerja : Pemerintah.'
     - Ditetapkannya rencana aksi dan penganggaran PKBN-RANBN secara terintegrasi di lingkup pendidikan,
       lingkup masyarakat, dan lingkup pekerjaan
   spans:
   - row: 0
-    col: 4
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 7
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 8
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -983,11 +1131,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 8
     rows: 2
     cols: 1
 - page: 20
@@ -1034,7 +1186,7 @@ tables:
       d. Kepolisian Negara Republik Indonesia; dan
 
       e. Pemerintah daerah.'
-    - x
+    - X
     - x
     - X
     - 'a. Tersusunnya buku Indeks Bela Negara.
@@ -1045,15 +1197,11 @@ tables:
       b. Hasil pengukuran Indeks Bela Negara.'
   spans:
   - row: 0
-    col: 8
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 7
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -1065,11 +1213,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 8
     rows: 2
     cols: 1
 - page: 21
@@ -1096,10 +1248,10 @@ tables:
     - ''
     - ''
   - - '3.'
-    - 'Pengawasan dan evaluasi 1 Kementerian terhadap pelaksanaan 1 PKBN-RANBN di:'
-    - Pertahanan bekerja sama dengan Kementerian Koordinator Bidang | Politik, Hukum, dan Keamanan, Kementerian
-      Koordinator Bidang Pembangunan Manusia dan Kebudayaan, dan Kementerian Perencanaan Pembangunan Nasional/Badan
-      Perencanaan
+    - 'Pengawasan dan evaluasi ! terhadap pelaksanaan ! PKBN-RANBN di:'
+    - Kementerian Pertahanan bekerja sama dengan Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan,
+      Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan, dan Kementerian Perencanaan Pembangunan
+      Nasional/Badan Perencanaan
     - 'a. Kementerian/ lembaga pemerintah nonkementerian terkait;
 
       b. Tentara Nasional Indonesia;
@@ -1107,7 +1259,7 @@ tables:
       c. Kepolisian Negara Republik Indonesia; dan
 
       d. Pemerintah daerah.'
-    - X
+    - x
     - X
     - X
     - 'a. Terwujudnya kunjungan kerja untuk kegiatan pengawasan dan evaluasi pelaksanaan PKBN-RANBN.
@@ -1118,23 +1270,7 @@ tables:
       pendidikan, lingkup masyarakat, dan lingkup pekerjaan.
   spans:
   - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 8
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -1142,7 +1278,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
     rows: 2
     cols: 1
 - page: 22
@@ -1169,9 +1321,7 @@ tables:
     - ''
     - ''
   - - ''
-    - '1 1
-
-      a. lingkup pendidikan;
+    - 'a. lingkup pendidikan;
 
       b. lingkup masyarakat; dan
 
@@ -1195,23 +1345,7 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 8
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -1219,7 +1353,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
     rows: 2
     cols: 1
 - page: 23
@@ -1246,7 +1396,7 @@ tables:
     - ''
     - ''
   - - ''
-    - 1 I I
+    - ''
     - '2. Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi;
 
       3. Tentara Nasional Indonesia; dan
@@ -1258,8 +1408,8 @@ tables:
     - ''
     - ''
     - ''
-  - - '4'
-    - 4. Rapat koordinasi dan evaluasi pelaksanaan PKBN-RANBN di tahun berjalan lingkup pendidikan, lingkup
+  - - '4.'
+    - Rapat koordinasi dan evaluasi pelaksanaan PKBN-RANBN di tahun berjalan lingkup pendidikan, lingkup
       masyarakat, dan lingkup pekerjaan.
     - Kementerian Pertahanan.
     - 'a. Kementerian/ lembaga pemerintah nonkementerian terkait;
@@ -1268,22 +1418,14 @@ tables:
 
       c. Tentara Nasional Indonesia;'
     - X
-    - X
+    - x
     - x
     - a. Terselenggaranya evaluasi yang objektif terhadap pelaksanaan program PKBN-RANBN di lingkup pendidikan,
       lingkup masyarakat, dan lingkup pekerjaan.
     - Laporan hasil rapat koordinasi dan evaluasi pelaksanaan PKBN-RANBN di lingkup pendidikan,
   spans:
   - row: 0
-    col: 8
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 7
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -1299,7 +1441,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
     rows: 2
     cols: 1
 - page: 24
@@ -1338,14 +1488,6 @@ tables:
     - lingkup masyarakat, dan lingkup pekerjaan.
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -1359,6 +1501,14 @@ tables:
     cols: 3
   - row: 0
     col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
