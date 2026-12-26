@@ -1247,10 +1247,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 1
     cols: 3
@@ -1258,6 +1254,10 @@ tables:
     col: 6
     rows: 1
     cols: 3
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
 - page: 7
   first: 3
   last: 26
@@ -1713,15 +1713,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 6
+    rows: 1
+    cols: 3
+  - row: 0
     col: 2
     rows: 2
     cols: 1
   - row: 0
     col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 6
     rows: 1
     cols: 3
 - page: 9
@@ -2626,6 +2626,122 @@ tables:
     - '110'
     - '4'
     - '4.159'
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 3
+- page: 13
+  first: 3
+  last: 13
+  header: 2
+  rows:
+  - - Strulktur
+    - Jenis
+    - Lokasi
+    - Lintang Selatan
+    - ''
+    - ''
+    - Bujur Timur
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Derajat
+    - Menit
+    - Detik
+    - Derajat
+    - Menit
+    - Detik
+  - - ''
+    - ''
+    - ''
+    - '6'
+    - '42'
+    - '29.977'
+    - '110'
+    - '6'
+    - '53.652'
+  - - ''
+    - ''
+    - ''
+    - '6'
+    - '42'
+    - '20.948'
+    - '110'
+    - '6'
+    - '22.337'
+  - - ''
+    - ''
+    - ''
+    - '6'
+    - '38'
+    - '48.425'
+    - '110'
+    - '8'
+    - '29.895'
+  - - ''
+    - ''
+    - ''
+    - '6'
+    - '38'
+    - '56.120'
+    - '110'
+    - '7'
+    - '51.056'
+  - - ''
+    - ''
+    - ''
+    - '6'
+    - '44'
+    - '22.836'
+    - '110'
+    - '1'
+    - '23.900'
+  - - ''
+    - ''
+    - ''
+    - '6'
+    - '44'
+    - '4.119'
+    - '110'
+    - '1'
+    - '50.688'
+  - - ''
+    - ''
+    - ''
+    - '6'
+    - '42'
+    - '27.824'
+    - '109'
+    - '59'
+    - '56.690'
+  - - ''
+    - ''
+    - ''
+    - '6'
+    - '42'
+    - '37.370'
+    - '109'
+    - '59'
+    - '16.921'
   spans:
   - row: 0
     col: 0
