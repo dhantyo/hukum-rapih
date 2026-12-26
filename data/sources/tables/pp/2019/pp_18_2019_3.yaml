@@ -24,10 +24,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 1
-    rows: 1
-    cols: 2
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -35,6 +31,10 @@ tables:
     col: 0
     rows: 2
     cols: 1
+  - row: 0
+    col: 1
+    rows: 1
+    cols: 2
 - page: 3
   first: 6
   last: 10

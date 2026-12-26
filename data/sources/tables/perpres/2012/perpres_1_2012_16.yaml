@@ -26,32 +26,6 @@ tables:
     col: 0
     rows: 1
     cols: 4
-- page: 10
-  first: 3
-  last: 33
-  header: 0
-  rows:
-  - - Sector or Sub-sector
-    - Limitation on Market Access
-    - Limitation on National Treatment
-    - Additional Commitments
-  - - Urban Planning Services (CPC 86741)
-    - (1) Unbound (2) None (3) As indicated in the Horizontal Commitments (4) As indicated in the Horizontal
-      Commitments
-    - (1) None (2) None (3) As indicated in the Horizontal Commitments (4) As indicated in the Horizontal
-      Commitments
-    - Subject to horizontal commitments
-  - - Landscape architectural services (CPC 86742)
-    - '(1) Unbound due to technical feasibility (2) None (3) a. Commercial presence of foreign suppliers
-      and/or providers are permitted in accordance with the Union of Myanmar Foreign Investment Law 1988
-      and the Myanmar Companies Act 1914 under this law: (i) 100 % foreign Investment or (ii) Joint venture
-      with a Myanmar citizen or enterprises with a Minimum of 35 % equity is permitted.
-
-      b. Foreign organisations and persons are not allowed to own a land in Myanmar. However, land may
-      be acquired on long term lease, depending on the individual circumstances'
-    - (1) None (2) None (3) As indicated in market access column
-    - f
-  spans: []
 - page: 16
   first: 6
   last: 35
@@ -199,41 +173,6 @@ tables:
       Companies Act 1914.
     - ''
   spans: []
-- page: 48
-  first: 3
-  last: 25
-  header: 0
-  rows:
-  - - Sector or Sub-sector
-    - Limitation on Market Access
-    - Limitation on National Treatment
-    - Additional Commitments
-  - - EDUCATION SERVICES
-    - ''
-    - ''
-    - ''
-  - - Higher education services (CPC 923) - Post-secondary education services (CPC 9231) - Other higher
-      education Services (CPC 9239)
-    - (1) None (2) None (3) As indicated in the Horizontal Commitments. (4) As indicated in the Horizontal
-      Commitments.
-    - (1) None (2) None (3) Unbound (4) Unbound
-    - Subject to horizontal commitments Due to existing Regulations of education, all kinds of education
-      services are to be regulated by Ministry of Education.
-  - - Adult education services (CPC 924/9240) - Language courses and training - Business courses
-    - (1) None (2) None (3) As indicated in the Horizontal Commitments. (4) As indicated in the Horizontal
-      Commitments.
-    - (1) None (2) None (3) Unbound (4) Unbound
-    - Subject to horizontal commitments Due to existing Regulations of education, all kinds of education
-      services are to be regulated by Ministry of Education.
-  spans:
-  - row: 1
-    col: 0
-    rows: 0
-    cols: 4
-  - row: 1
-    col: 0
-    rows: 1
-    cols: 4
 - page: 50
   first: 3
   last: 35
@@ -260,11 +199,11 @@ tables:
       Laws, management, professional and technical experts unless mentioned otherwise are allowed to stay
       one year and may extend thereon (4) Unbound'
     - '(1) None (2) None (3) a. Foreign service suppliers and/or providers have to comply with existing
-      laws, rules and regulations concening investment, taxation, immigration and labour
+      laws, rules and regulations concerning investment, taxation, immigration and labour
 
       b. Foreign organisations and persons are not allowed to own land in Myanmar. However, land may be
       on long term lease, depending on individual circumstances (4) Unbound'
-    - '-'
+    - ''
   spans:
   - row: 1
     col: 0
@@ -465,7 +404,7 @@ tables:
       risk involved and compliance with existing conditions (b) Incorporation of an enterprise, not involving
       a state enterprise is to be made under the Myanmar Companies Act 1914. Minimum share Capital requirements
       for companies and branches are as follows, - Service Company-equivalent of K 300,000 in USD. - Industrial
-      Company-equivalent of K 1000,000 in USD. Under this Law,; If the investment involves a state enterprise,
+      Company-equivalent of K 1000,000 in USD. Under this Law; If the investment involves a state enterprise,
       incorporation shall be made under the Myanmar Companies Act 1914 , Partnership Act 1932, Myanmar
       Company Rules 1940, Special Company Act (1950), Special Company Act (Amendment) Act, 1955, 1959.
     - 'According to the Notification No. 115/2006, income tax shall be paid in foreign currency of non-resident
@@ -474,7 +413,7 @@ tables:
       follows: (i) in the case of individual, a foreigner who resides in Myanmar for not less than one
       hundred and eighty- three days during the income year; (ii) in the case of a company, a company
       formed under the Myanmar Companies Act or any other existing law wholly or partly with foreigner
-      share-holders; (i) in the case of an association of persons other than a company, an association
+      share-holders; (iii) in the case of an association of persons other than a company, an association
       formed wholly or partly with foreigners and where the control, management and decision making of
       its affairs is situated and exercised wholly in the Union of Myanmar.'
     - ''
@@ -580,5 +519,29 @@ tables:
 
       d. Individual service provider who works with approval of respective authority shall register themselves
       with the Department of Labour.'
+    - ''
+  spans: []
+- page: 97
+  first: 3
+  last: 35
+  header: 0
+  rows:
+  - - Sector or Sub-sector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - ''
+    - ''
+    - 'Limitation on National Treatment In this regards, foreign workers and staffs who working at least
+      one year in Myanmar and the foreign enterprises formed in Myanmar may be assumed as the resident
+      foreigners. The existing Notification No. 124/2006 announced by the Ministry of Finance and Revenue
+      determined that the income tax for the resident foreigners ean income in foreign currency under
+      the head "Salaries” shall be paid at the rate of 15%(fifteen percent) in such foreign currency.
+      However, the income of the resident foreigner who operating economic enterprises such as companies
+      formed in Myanmar shall be calculated in accordance with clause 5 (B) of the Income Tax Regulation
+      and paid in foreign currency. The corporate tax rate is 30% (thirty percent)
+
+      b. Foreigners are not allowed to own land in Myanmar. However, land may be acquired on long lease,
+      depending on the individual circumstances.'
     - ''
   spans: []

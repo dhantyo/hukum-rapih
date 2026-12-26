@@ -12,7 +12,7 @@ tables:
     - MENJADI
   - - 1.3 2 2.1 2.1.1 2.1.2 2.1.3 2.1.4 2.1.5 2.1.6 2.1.7
     - Pandemic Bond Pembiayaan Investasi Investasi kepada Badan Usaha Milik Negara Penyertaan Modal Negara
-      kepada PT Perusahaan Listrik Negara (Persero) Penyertaan Modal Negara kepada PT Hutama Karya (Persero)
+      kepada PT Perusahaan Listrik Negara (Persero) Penyertaan Modal Negara kepada l PT Hutama Karya (Persero)
       Penyertaan Modal Negara kepada PT Sarana Multigriya Finansial (Persero) Penyertaan Modal Negara
       kepada PT Bahana Pembinaan Usaha Indonesia (Persero) Penyertaan Modal Negara kepada PT Geo Dipa
       Energi (Persero) Penyertaan Modal Negara kepada PT Permodalan Nasional Madani (Persero) Penyertaan
@@ -96,12 +96,12 @@ tables:
     - 2.65.114.970
   - - '8'
     - '011'
-    - KEMENTERIAN LUAR NEGERI KEMENTERIAN PERTAHANAN
+    - KEMENTERIAN LUAR NEGERI
     - 8.686.008.341
     - 7.815.508.672
   - - '9'
     - '012'
-    - ''
+    - KEMENTERIAN PERTAHANAN
     - 131.182.597.806
     - 122.447.750.368
   - - '10'
@@ -126,12 +126,12 @@ tables:
     - 2.377.577.972
   - - '14'
     - '020'
-    - KEMENTERIAN ENERGI DAN SUMBER DAYA MINERAL KEMENTERIAN PERHUBUNGAN
+    - KEMENTERIAN ENERGI DAN SUMBER DAYA MINERAL
     - 9.666.330.480
     - 7.473.303.000
   - - '15'
     - '022'
-    - ''
+    - KEMENTERIAN PERHUBUNGAN
     - 43.111.911.239
     - 36.984.775.822
   - - '16'
@@ -146,12 +146,12 @@ tables:
     - 76.545.874.870
   - - '18'
     - '025'
-    - KEMENTERIAN AGAMA KEMENTERIAN KETENAGAKERJAAN
+    - KEMENTERIAN AGAMA
     - 65.060.948.695
     - 62.411.389.983
   - - '19'
     - '026'
-    - ''
+    - KEMENTERIAN KETENAGAKERJAAN
     - 6.909.858.970
     - 5.490.140.992
   - - '20'
@@ -179,18 +179,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 9
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 15
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 19
     col: 2
     rows: 2
     cols: 1
