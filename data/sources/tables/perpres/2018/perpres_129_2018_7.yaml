@@ -1,6 +1,314 @@
 id: perpres_129_2018_7
 sha256: d54c30f2a0d18a932204ec20da34383caac9ce6874f4c98d509eaf7cfc16cb5b
 tables:
+- page: 1
+  first: 7
+  last: 27
+  header: 5
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - I
+    - Provinsi Aceh
+    - '-'
+    - 9.099.517
+    - '419.209'
+    - 54.221.483
+  - - '1'
+    - Kab. Aceh Barat
+    - 3.753.163
+    - 3.041.486
+    - '-'
+    - 1.358.876
+  - - '2'
+    - Kab. Aceh Besar
+    - 3.753.163
+    - '-'
+    - '914.994'
+    - 1.890.877
+  - - '3'
+    - Kab. Aceh Selatan
+    - 3.753.163
+    - '153.985'
+    - '-'
+    - 1.822.727
+  - - '4'
+    - Kab. Aceh Singkil
+    - 3.753.163
+    - 7.976.737
+    - '-'
+    - 1.473.314
+  - - '5'
+    - Kab. Aceh Tengah
+    - 3.753.163
+    - '17.218'
+    - '623.461'
+    - 1.698.693
+  - - '6'
+    - Kab. Aceh Tenggara
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.735.482
+  - - '7'
+    - Kab. Aceh Timur
+    - 3.753.163
+    - 6.177.009
+    - '-'
+    - 16.266.592
+  - - '8'
+    - Kab. Aceh Utara
+    - 3.753.163
+    - 1.736.215
+    - '-'
+    - 66.543.496
+  - - '9'
+    - Kab. Bireuen
+    - 3.753.163
+    - '548.401'
+    - '-'
+    - 3.076.811
+  - - '10'
+    - Kab. Pidie
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.824.257
+  - - '11'
+    - Kab. Simeulue
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.551.590
+  - - '12'
+    - Kota Banda Aceh
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.077.974
+  - - '13'
+    - Kota Sabang
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.148.754
+  - - '14'
+    - Kota Langsa
+    - 3.753.163
+    - 1.167.927
+    - '-'
+    - 1.231.063
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 2
+  first: 7
+  last: 27
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - I
+    - Provinsi Aceh
+    - '-'
+    - '638.495'
+    - '6.255'
+    - 64.384.959
+  - - '1'
+    - Kab. Aceh Barat
+    - '-'
+    - '661.124'
+    - '1.088'
+    - 5.062.574
+  - - '2'
+    - Kab. Aceh Besar
+    - '-'
+    - 1.092.233
+    - '1.088'
+    - 3.899.192
+  - - '3'
+    - Kab. Aceh Selatan
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.977.800
+  - - '4'
+    - Kab. Aceh Singkil
+    - '-'
+    - '-'
+    - '1.088'
+    - 9.451.139
+  - - '5'
+    - Kab. Aceh Tengah
+    - '-'
+    - '-'
+    - '1.088'
+    - 2.340.460
+  - - '6'
+    - Kab. Aceh Tenggara
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.736.570
+  - - '7'
+    - Kab. Aceh Timur
+    - '-'
+    - '-'
+    - '1.088'
+    - 22.444.689
+  - - '8'
+    - Kab. Aceh Utara
+    - '-'
+    - '-'
+    - '1.088'
+    - 68.280.799
+  - - '9'
+    - Kab. Bireuen
+    - '-'
+    - '-'
+    - '1.088'
+    - 3.626.300
+  - - '10'
+    - Kab. Pidie
+    - '-'
+    - '438.084'
+    - '1.088'
+    - 2.263.429
+  - - '11'
+    - Kab. Simeulue
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.552.678
+  - - '12'
+    - Kota Banda Aceh
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.079.062
+  - - '13'
+    - Kota Sabang
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.149.842
+  - - '14'
+    - Kota Langsa
+    - '-'
+    - '-'
+    - '1.088'
+    - 2.400.078
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
 - page: 3
   first: 7
   last: 27
@@ -128,17 +436,17 @@ tables:
     - '-'
   spans:
   - row: 0
-    col: 2
-    rows: 1
-    cols: 4
+    col: 0
+    rows: 4
+    cols: 1
   - row: 0
     col: 1
     rows: 4
     cols: 1
   - row: 0
-    col: 0
-    rows: 4
-    cols: 1
+    col: 2
+    rows: 1
+    cols: 4
   - row: 1
     col: 2
     rows: 1
@@ -309,6 +617,160 @@ tables:
     col: 4
     rows: 2
     cols: 1
+- page: 6
+  first: 7
+  last: 42
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '15'
+    - Kota Lhokseumawe
+    - '-'
+    - '-'
+    - '1.088'
+    - 21.669.234
+  - - '16'
+    - Kab. Gayo Lues
+    - '-'
+    - '-'
+    - '1.088'
+    - 2.203.669
+  - - '17'
+    - Kab. Aceh Barat Daya
+    - '-'
+    - '262.941'
+    - '1.088'
+    - 2.472.163
+  - - '18'
+    - Kab. Aceh Jaya
+    - '-'
+    - '-'
+    - '1.088'
+    - 2.393.746
+  - - '19'
+    - Kab. Nagan Raya
+    - '-'
+    - '99.600'
+    - '1.088'
+    - 7.708.831
+  - - '20'
+    - Kab. Aceh Tamiang
+    - '-'
+    - '-'
+    - '1.088'
+    - 88.485.276
+  - - '21'
+    - Kab. Bener Meriah
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.348.496
+  - - '22'
+    - Kab. Pidie Jaya
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.295.946
+  - - '23'
+    - Kota Subulussalam
+    - '-'
+    - '-'
+    - '1.088'
+    - 2.697.868
+  - - II
+    - Provinsi Sumatera Utara
+    - 3.755.976
+    - 3.464.478
+    - '10.696'
+    - 133.075.160
+  - - '1'
+    - Kab. Asahan
+    - '-'
+    - '-'
+    - '1.088'
+    - 36.632.494
+  - - '2'
+    - Kab. Dairi
+    - '-'
+    - '858.984'
+    - '1.088'
+    - 2.787.705
+  - - '3'
+    - Kab. Deli Serdang
+    - '105.639'
+    - '-'
+    - '1.088'
+    - 29.430.551
+  - - '4'
+    - Kab. Karo
+    - '640.873'
+    - '-'
+    - '1.088'
+    - 2.235.514
+  - - '5'
+    - Kab. Labuhanbatu
+    - '-'
+    - '-'
+    - '1.088'
+    - 33.529.890
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
 - page: 7
   first: 7
   last: 27
@@ -463,6 +925,622 @@ tables:
     col: 4
     rows: 1
     cols: 2
+- page: 8
+  first: 7
+  last: 43
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - Jumlah
+    - Total
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - Sektor Lainnya
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (15)
+    - (16)
+    - (17)=(11+12+13+14+15+16)
+    - (18)=(3+10+17)
+  - - '15'
+    - Kota Lhokseumawe
+    - '-'
+    - '34'
+    - '677.164'
+    - 26.099.561
+  - - '16'
+    - Kab. Gayo Lues
+    - '-'
+    - '34'
+    - '69.585'
+    - 6.026.417
+  - - '17'
+    - Kab. Aceh Barat Daya
+    - '8.217'
+    - '34'
+    - '86.716'
+    - 6.312.042
+  - - '18'
+    - Kab. Aceh Jaya
+    - '-'
+    - '34'
+    - '82.375'
+    - 6.229.284
+  - - '19'
+    - Kab. Nagan Raya
+    - '3.113'
+    - '34'
+    - '303.418'
+    - 11.765.412
+  - - '20'
+    - Kab. Aceh Tamiang
+    - '-'
+    - '34'
+    - 2.831.089
+    - 95.069.528
+  - - '21'
+    - Kab. Bener Meriah
+    - '-'
+    - '34'
+    - '42.140'
+    - 5.143.799
+  - - '22'
+    - Kab. Pidie Jaya
+    - '-'
+    - '34'
+    - '40.665'
+    - 5.089.774
+  - - '23'
+    - Kota Subulussalam
+    - '-'
+    - '34'
+    - '100.951'
+    - 6.551.982
+  - - II
+    - Provinsi Sumatera Utara
+    - '28.871'
+    - '89'
+    - 1.329.265
+    - 134.404.425
+  - - '1'
+    - Kab. Asahan
+    - '-'
+    - '43'
+    - 1.899.549
+    - 42.285.206
+  - - '2'
+    - Kab. Dairi
+    - '34.001'
+    - '43'
+    - '112.117'
+    - 6.652.985
+  - - '3'
+    - Kab. Deli Serdang
+    - '-'
+    - '43'
+    - 1.443.113
+    - 34.626.827
+  - - '4'
+    - Kab. Karo
+    - '-'
+    - '43'
+    - '89.522'
+    - 6.078.199
+  - - '5'
+    - Kab. Labuhanbatu
+    - '-'
+    - '43'
+    - 1.732.061
+    - 39.015.114
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+- page: 9
+  first: 7
+  last: 44
+  header: 5
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '6'
+    - Kab. Langkat
+    - 3.753.163
+    - 28.127.541
+    - '-'
+    - 113.580.610
+  - - '7'
+    - Kab. Mandailing Natal
+    - 3.753.163
+    - 7.723.027
+    - '499.167'
+    - 2.590.780
+  - - '8'
+    - Kab. Nias
+    - 3.753.163
+    - '-'
+    - '-'
+    - '862.131'
+  - - '9'
+    - Kab. Simalungun
+    - 3.753.163
+    - 37.188.247
+    - 1.015.668
+    - 3.031.439
+  - - '10'
+    - Kab. Tapanuli Selatan
+    - 3.753.163
+    - 4.037.168
+    - '717.681'
+    - 1.926.976
+  - - '11'
+    - Kab. Tapanuli Tengah
+    - 3.753.163
+    - 3.618.877
+    - '856.419'
+    - 1.923.239
+  - - '12'
+    - Kab. Tapanuli Utara
+    - 3.753.163
+    - '-'
+    - 1.005.218
+    - 1.802.043
+  - - '13'
+    - Kab. Toba Samosir
+    - 3.753.163
+    - '99.912'
+    - '-'
+    - 1.321.153
+  - - '14'
+    - Kota Binjai
+    - 3.753.163
+    - '659.457'
+    - '-'
+    - 3.781.641
+  - - '15'
+    - Kota Medan
+    - 3.753.163
+    - '-'
+    - '-'
+    - 6.419.414
+  - - '16'
+    - Kota Pematang Siantar
+    - 3.753.163
+    - '40.048'
+    - '-'
+    - '894.754'
+  - - '17'
+    - Kota Sibolga
+    - 3.753.163
+    - '-'
+    - '-'
+    - '910.549'
+  - - '18'
+    - Kota Tanjung Balai
+    - 3.753.163
+    - 15.119.527
+    - '-'
+    - '908.035'
+  - - '19'
+    - Kota Tebing Tinggi
+    - 3.753.163
+    - '-'
+    - '-'
+    - '912.510'
+  - - '20'
+    - Kota Padang Sidempuan
+    - 3.753.163
+    - '135.632'
+    - '-'
+    - 1.301.168
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 10
+  first: 7
+  last: 44
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '6'
+    - Kab. Langkat
+    - '57.104'
+    - '-'
+    - '1.088'
+    - 141.766.343
+  - - '7'
+    - Kab. Mandailing Natal
+    - 1.425.254
+    - '483.238'
+    - '1.088'
+    - 12.722.554
+  - - '8'
+    - Kab. Nias
+    - '-'
+    - '-'
+    - '1.088'
+    - '863.219'
+  - - '9'
+    - Kab. Simalungun
+    - '1.043'
+    - '-'
+    - '1.088'
+    - 41.237.485
+  - - '10'
+    - Kab. Tapanuli Selatan
+    - 3.563.240
+    - 11.899.977
+    - '1.088'
+    - 22.146.130
+  - - '11'
+    - Kab. Tapanuli Tengah
+    - '151.698'
+    - '107.974'
+    - '1.304'
+    - 6.659.511
+  - - '12'
+    - Kab. Tapanuli Utara
+    - 4.698.967
+    - '377.484'
+    - '1.088'
+    - 7.884.800
+  - - '13'
+    - Kab. Toba Samosir
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.422.153
+  - - '14'
+    - Kota Binjai
+    - '-'
+    - '-'
+    - '1.088'
+    - 4.442.186
+  - - '15'
+    - Kota Medan
+    - '-'
+    - '-'
+    - '2.088'
+    - 6.421.502
+  - - '16'
+    - Kota Pematang Siantar
+    - '-'
+    - '-'
+    - '1.088'
+    - '935.890'
+  - - '17'
+    - Kota Sibolga
+    - '-'
+    - '-'
+    - '1.700'
+    - '912.249'
+  - - '18'
+    - Kota Tanjung Balai
+    - '-'
+    - '-'
+    - '6.143'
+    - 16.033.705
+  - - '19'
+    - Kota Tebing Tinggi
+    - '-'
+    - '-'
+    - '1.088'
+    - '913.598'
+  - - '20'
+    - Kota Padang Sidempuan
+    - '211.645'
+    - '67.799'
+    - '1.088'
+    - 1.717.332
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 11
+  first: 7
+  last: 40
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+    - Panas Bumi
+  - - (1)
+    - (2)
+    - (11)
+    - (12)
+    - (13)
+    - (14)
+  - - '6'
+    - Kab. Langkat
+    - 1.484.509
+    - '-'
+    - 4.495.899
+    - '2.260'
+  - - '7'
+    - Kab. Mandailing Natal
+    - '407.604'
+    - '23.052'
+    - '102.552'
+    - '56.416'
+  - - '8'
+    - Kab. Nias
+    - '-'
+    - '-'
+    - '34.126'
+    - '-'
+  - - '9'
+    - Kab. Simalungun
+    - 1.962.713
+    - '46.904'
+    - '119.994'
+    - '41'
+  - - '10'
+    - Kab. Tapanuli Selatan
+    - '213.073'
+    - '33.143'
+    - '76.276'
+    - '141.045'
+  - - '11'
+    - Kab. Tapanuli Tengah
+    - '190.996'
+    - '39.550'
+    - '76.128'
+    - '6.005'
+  - - '12'
+    - Kab. Tapanuli Utara
+    - '-'
+    - '46.422'
+    - '71.331'
+    - '186.001'
+  - - '13'
+    - Kab. Toba Samosir
+    - '5.273'
+    - '-'
+    - '52.296'
+    - '-'
+  - - '14'
+    - Kota Binjai
+    - '34.805'
+    - '-'
+    - '149.690'
+    - '-'
+  - - '15'
+    - Kota Medan
+    - '-'
+    - '-'
+    - '254.102'
+    - '-'
+  - - '16'
+    - Kota Pematang Siantar
+    - '2.114'
+    - '-'
+    - '35.417'
+    - '-'
+  - - '17'
+    - Kota Sibolga
+    - '-'
+    - '-'
+    - '36.043'
+    - '-'
+  - - '18'
+    - Kota Tanjung Balai
+    - '797.975'
+    - '-'
+    - '35.943'
+    - '-'
+  - - '19'
+    - Kota Tebing Tinggi
+    - '-'
+    - '-'
+    - '36.120'
+    - '-'
+  - - '20'
+    - Kota Padang Sidempuan
+    - '7.158'
+    - '-'
+    - '51.505'
+    - '8.378'
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 1
+    cols: 2
 - page: 12
   first: 7
   last: 28
@@ -494,7 +1572,7 @@ tables:
     - ''
   - - (1)
     - (2)
-    - (15) (6)
+    - (15)
     - (16)
     - (17)=(11+12+13+14+15+16)
     - (18)=(3+10+17)
@@ -590,7 +1668,11 @@ tables:
     - 5.540.263
   spans:
   - row: 0
-    col: 5
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 1
     rows: 4
     cols: 1
   - row: 0
@@ -598,11 +1680,7 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 2
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 1
+    col: 5
     rows: 4
     cols: 1
   - row: 0
@@ -617,9 +1695,317 @@ tables:
     col: 3
     rows: 2
     cols: 1
-- page: 19
+- page: 13
   first: 7
-  last: 27
+  last: 43
+  header: 5
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '21'
+    - Kab. Pakpak Bharat
+    - 3.753.163
+    - '65.221'
+    - '105.998'
+    - 1.510.491
+  - - '22'
+    - Kab. Nias Selatan
+    - 3.753.163
+    - '-'
+    - 1.397.722
+    - 2.423.967
+  - - '23'
+    - Kab. Humbang Hasundutan
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.741.107
+  - - '24'
+    - Kab. Serdang Bedagai
+    - 3.753.163
+    - 30.710.020
+    - '-'
+    - 2.211.378
+  - - '25'
+    - Kab. Samosir
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.137.558
+  - - '26'
+    - Kab. Batu Bara
+    - 3.753.163
+    - 10.590.187
+    - '-'
+    - 1.395.360
+  - - '27'
+    - Kab. Padang Lawas
+    - 3.753.163
+    - 6.319.161
+    - 1.293.959
+    - 3.389.420
+  - - '28'
+    - Kab. Padang Lawas Utara
+    - 3.753.163
+    - 5.406.703
+    - '461.566'
+    - 1.774.582
+  - - '29'
+    - Kab. Labuhanbatu Selatan
+    - 3.753.163
+    - 51.191.271
+    - 1.350.321
+    - 1.753.641
+  - - '30'
+    - Kab. Labuhanbatu Utara
+    - 3.753.163
+    - 25.419.261
+    - '670.508'
+    - 2.148.383
+  - - '31'
+    - Kab. Nias Utara
+    - 3.753.163
+    - '57.283'
+    - '-'
+    - 1.213.205
+  - - '32'
+    - Kab. Nias Barat
+    - 3.753.163
+    - '-'
+    - '-'
+    - '839.438'
+  - - '33'
+    - Kota Gunungsitoli
+    - 3.753.163
+    - '-'
+    - '-'
+    - '783.085'
+  - - III
+    - Provinsi Sumatera Barat
+    - '-'
+    - 10.041.583
+    - '822.685'
+    - 7.094.736
+  - - '1'
+    - Kab. Limapuluh Kota
+    - 3.753.163
+    - '452.655'
+    - '-'
+    - 1.907.598
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 14
+  first: 7
+  last: 43
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '21'
+    - Kab. Pakpak Bharat
+    - '-'
+    - '62.459'
+    - '1.088'
+    - 1.745.257
+  - - '22'
+    - Kab. Nias Selatan
+    - '-'
+    - '-'
+    - '1.088'
+    - 3.822.777
+  - - '23'
+    - Kab. Humbang Hasundutan
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.742.195
+  - - '24'
+    - Kab. Serdang Bedagai
+    - '-'
+    - '-'
+    - '1.088'
+    - 32.922.486
+  - - '25'
+    - Kab. Samosir
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.138.646
+  - - '26'
+    - Kab. Batu Bara
+    - '-'
+    - '-'
+    - '1.088'
+    - 11.986.635
+  - - '27'
+    - Kab. Padang Lawas
+    - '-'
+    - '-'
+    - '1.088'
+    - 11.003.628
+  - - '28'
+    - Kab. Padang Lawas Utara
+    - 4.168.440
+    - '-'
+    - '1.088'
+    - 11.812.379
+  - - '29'
+    - Kab. Labuhanbatu Selatan
+    - '-'
+    - '-'
+    - '1.088'
+    - 54.296.321
+  - - '30'
+    - Kab. Labuhanbatu Utara
+    - '-'
+    - '-'
+    - '1.088'
+    - 28.239.240
+  - - '31'
+    - Kab. Nias Utara
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.271.576
+  - - '32'
+    - Kab. Nias Barat
+    - '-'
+    - '-'
+    - '1.088'
+    - '840.526'
+  - - '33'
+    - Kota Gunungsitoli
+    - '-'
+    - '-'
+    - '1.088'
+    - '784.173'
+  - - III
+    - Provinsi Sumatera Barat
+    - '120.901'
+    - '704.082'
+    - '5.167'
+    - 18.789.154
+  - - '1'
+    - Kab. Limapuluh Kota
+    - '-'
+    - '200.930'
+    - '1.088'
+    - 2.562.271
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 15
+  first: 7
+  last: 45
   header: 4
   rows:
   - - No.
@@ -652,103 +2038,265 @@ tables:
     - (12)
     - (13)
     - (14)
-  - - '2'
-    - Kab. Agam
-    - '111.511'
+  - - '21'
+    - Kab. Pakpak Bharat
+    - '3.442'
+    - '4.895'
+    - '59.790'
     - '-'
-    - '49.868'
+  - - '22'
+    - Kab. Nias Selatan
     - '-'
-  - - '3'
-    - Kab. Kepulauan Mentawai
+    - '64.548'
+    - '95.949'
     - '-'
-    - '64.291'
-    - '60.997'
-    - '-'
-  - - '4'
-    - Kab. Padang Pariaman
-    - '-'
-    - '-'
-    - '43.887'
-    - '-'
-  - - '5'
-    - Kab. Pasaman
+  - - '23'
+    - Kab. Humbang Hasundutan
     - '-'
     - '-'
-    - '47.789'
+    - '68.919'
     - '-'
-  - - '6'
-    - Kab. Pesisir Selatan
-    - '261.726'
+  - - '24'
+    - Kab. Serdang Bedagai
+    - 1.620.807
     - '-'
-    - '71.830'
-    - '899'
-  - - '7'
-    - Kab. Sijunjung
-    - '19.850'
-    - '9.406'
-    - '54.666'
+    - '87.534'
     - '-'
-  - - '8'
-    - Kab. Solok
-    - '8.175'
-    - '-'
-    - '51.745'
-    - '-'
-  - - '9'
-    - Kab. Tanah Datar
-    - '3.434'
-    - '-'
-    - '37.981'
-    - '-'
-  - - '10'
-    - Kota Bukit Tinggi
+  - - '25'
+    - Kab. Samosir
     - '-'
     - '-'
-    - '15.506'
+    - '45.028'
     - '-'
-  - - '11'
-    - Kota Padang Panjang
+  - - '26'
+    - Kab. Batu Bara
+    - '558.927'
+    - '-'
+    - '55.233'
+    - '-'
+  - - '27'
+    - Kab. Padang Lawas
+    - '333.511'
+    - '59.756'
+    - '134.165'
+    - '-'
+  - - '28'
+    - Kab. Padang Lawas Utara
+    - '285.354'
+    - '21.315'
+    - '70.244'
+    - '165.001'
+  - - '29'
+    - Kab. Labuhanbatu Selatan
+    - 2.701.762
+    - '62.359'
+    - '69.415'
+    - '-'
+  - - '30'
+    - Kab. Labuhanbatu Utara
+    - 1.341.572
+    - '30.964'
+    - '85.040'
+    - '-'
+  - - '31'
+    - Kab. Nias Utara
+    - '3.023'
+    - '-'
+    - '48.023'
+    - '-'
+  - - '32'
+    - Kab. Nias Barat
     - '-'
     - '-'
-    - '19.466'
+    - '33.228'
     - '-'
-  - - '12'
-    - Kota Padang
-    - '12.125'
-    - '-'
-    - '60.524'
-    - '-'
-  - - '13'
-    - Kota Payakumbuh
+  - - '33'
+    - Kota Gunungsitoli
     - '-'
     - '-'
-    - '17.719'
+    - '30.997'
     - '-'
-  - - '14'
-    - Kota Sawahlunto
+  - - III
+    - Provinsi Sumatera Barat
+    - '557.866'
+    - '68.557'
+    - '394.152'
+    - '6.717'
+  - - '1'
+    - Kab. Limapuluh Kota
+    - '18.861'
     - '-'
-    - '-'
-    - '19.762'
-    - '-'
-  - - '15'
-    - Kota Solok
-    - '-'
-    - '-'
-    - '22.263'
-    - '-'
-  - - '16'
-    - Kota Pariaman
-    - '-'
-    - '-'
-    - '30.231'
+    - '52.989'
     - '-'
   spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
   - row: 0
     col: 2
     rows: 1
     cols: 4
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 1
+    cols: 2
+- page: 16
+  first: 7
+  last: 43
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - Jumlah
+    - Total
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - Sektor Lainnya
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (15)
+    - (16)
+    - (17)=(11+12+13+14+15+16)
+    - (18)=(3+10+17)
+  - - '21'
+    - Kab. Pakpak Bharat
+    - '2.472'
+    - '43'
+    - '70.642'
+    - 5.569.062
+  - - '22'
+    - Kab. Nias Selatan
+    - '-'
+    - '43'
+    - '160.540'
+    - 7.736.480
+  - - '23'
+    - Kab. Humbang Hasundutan
+    - '-'
+    - '43'
+    - '68.962'
+    - 5.564.320
+  - - '24'
+    - Kab. Serdang Bedagai
+    - '-'
+    - '43'
+    - 1.708.384
+    - 38.384.033
+  - - '25'
+    - Kab. Samosir
+    - '-'
+    - '43'
+    - '45.071'
+    - 4.936.880
+  - - '26'
+    - Kab. Batu Bara
+    - '-'
+    - '43'
+    - '614.203'
+    - 16.354.001
+  - - '27'
+    - Kab. Padang Lawas
+    - '-'
+    - '43'
+    - '527.475'
+    - 15.284.266
+  - - '28'
+    - Kab. Padang Lawas Utara
+    - '-'
+    - '43'
+    - '541.957'
+    - 16.107.499
+  - - '29'
+    - Kab. Labuhanbatu Selatan
+    - '-'
+    - '43'
+    - 2.833.579
+    - 60.883.063
+  - - '30'
+    - Kab. Labuhanbatu Utara
+    - '-'
+    - '43'
+    - 1.457.619
+    - 33.450.022
+  - - '31'
+    - Kab. Nias Utara
+    - '-'
+    - '43'
+    - '51.089'
+    - 5.075.828
+  - - '32'
+    - Kab. Nias Barat
+    - '-'
+    - '43'
+    - '33.271'
+    - 4.626.960
+  - - '33'
+    - Kota Gunungsitoli
+    - '-'
+    - '43'
+    - '31.040'
+    - 4.568.376
+  - - III
+    - Provinsi Sumatera Barat
+    - '39.116'
+    - '287'
+    - 1.066.695
+    - 19.855.849
+  - - '1'
+    - Kab. Limapuluh Kota
+    - '5.581'
+    - '30'
+    - '77.461'
+    - 6.392.895
+  spans:
   - row: 0
     col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 0
@@ -758,17 +2306,317 @@ tables:
   - row: 1
     col: 2
     rows: 1
-    cols: 4
-  - row: 2
-    col: 4
-    rows: 1
     cols: 2
   - row: 2
     col: 3
     rows: 2
     cols: 1
+- page: 18
+  first: 7
+  last: 44
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '2'
+    - Kab. Agam
+    - '-'
+    - '-'
+    - '1.088'
+    - 4.472.618
+  - - '3'
+    - Kab. Kepulauan Mentawai
+    - '-'
+    - '-'
+    - '1.088'
+    - 4.511.467
+  - - '4'
+    - Kab. Padang Pariaman
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.581.023
+  - - '5'
+    - Kab. Pasaman
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.721.501
+  - - '6'
+    - Kab. Pesisir Selatan
+    - '32.366'
+    - '-'
+    - '1.088'
+    - 8.900.776
+  - - '7'
+    - Kab. Sijunjung
+    - '-'
+    - '38.484'
+    - '1.088'
+    - 2.822.591
+  - - '8'
+    - Kab. Solok
+    - '-'
+    - '1.409'
+    - '1.088'
+    - 2.061.520
+  - - '9'
+    - Kab. Tanah Datar
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.450.822
+  - - '10'
+    - Kota Bukit Tinggi
+    - '-'
+    - '-'
+    - '1.088'
+    - '559.296'
+  - - '11'
+    - Kota Padang Panjang
+    - '-'
+    - '-'
+    - '1.088'
+    - '701.868'
+  - - '12'
+    - Kota Padang
+    - '-'
+    - 1.901.238
+    - '1.088'
+    - 4.372.167
+  - - '13'
+    - Kota Payakumbuh
+    - '-'
+    - '-'
+    - '1.088'
+    - '638.961'
+  - - '14'
+    - Kota Sawahlunto
+    - '-'
+    - '623.594'
+    - '1.088'
+    - 1.336.101
+  - - '15'
+    - Kota Solok
+    - '-'
+    - '-'
+    - '1.088'
+    - '802.567'
+  - - '16'
+    - Kota Pariaman
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.089.405
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
   - row: 2
     col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 20
+  first: 7
+  last: 44
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - Jumlah
+    - Total
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - Sektor Lainnya
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (15)
+    - (16)
+    - (17)=(11+12+13+14+15+16)
+    - (18)=(3+10+17)
+  - - '2'
+    - Kab. Agam
+    - '-'
+    - '30'
+    - '161.409'
+    - 8.387.190
+  - - '3'
+    - Kab. Kepulauan Mentawai
+    - '-'
+    - '30'
+    - '125.318'
+    - 8.389.948
+  - - '4'
+    - Kab. Padang Pariaman
+    - '-'
+    - '30'
+    - '43.917'
+    - 5.378.103
+  - - '5'
+    - Kab. Pasaman
+    - '-'
+    - '30'
+    - '47.819'
+    - 5.522.483
+  - - '6'
+    - Kab. Pesisir Selatan
+    - '-'
+    - '30'
+    - '334.485'
+    - 12.988.424
+  - - '7'
+    - Kab. Sijunjung
+    - '1.069'
+    - '30'
+    - '85.021'
+    - 6.660.775
+  - - '8'
+    - Kab. Solok .
+    - '39'
+    - '30'
+    - '59.989'
+    - 5.874.672
+  - - '9'
+    - Kab. Tanah Datar
+    - '-'
+    - '30'
+    - '41.445'
+    - 5.245.430
+  - - '10'
+    - Kota Bukit Tinggi
+    - '-'
+    - '30'
+    - '15.536'
+    - 4.327.995
+  - - '11'
+    - Kota Padang Panjang
+    - '-'
+    - '30'
+    - '19.496'
+    - 4.474.527
+  - - '12'
+    - Kota Padang
+    - '52.812'
+    - '30'
+    - '125.491'
+    - 8.250.821
+  - - '13'
+    - Kota Payakumbuh
+    - '-'
+    - '30'
+    - '17.749'
+    - 4.409.873
+  - - '14'
+    - Kota Sawahlunto
+    - '17.322'
+    - '30'
+    - '37.114'
+    - 5.126.378
+  - - '15'
+    - Kota Solok
+    - '-'
+    - '30'
+    - '22.293'
+    - 4.578.023
+  - - '16'
+    - Kota Pariaman
+    - '-'
+    - '30'
+    - '30.261'
+    - 4.872.829
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 3
     rows: 2
     cols: 1
 - page: 21
@@ -1079,6 +2927,160 @@ tables:
     col: 4
     rows: 2
     cols: 1
+- page: 23
+  first: 7
+  last: 44
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+    - Panas Bumi
+  - - (1)
+    - (2)
+    - (11)
+    - (12) )
+    - (13)
+    - (14)
+  - - '17'
+    - Kab. Pasaman Barat
+    - '533.712'
+    - '-'
+    - '54.550'
+    - '-'
+  - - '18'
+    - Kab. Dharmasraya
+    - '348.027'
+    - '3.792'
+    - '36.097'
+    - '-'
+  - - '19'
+    - Kab. Solok Selatan
+    - '356.176'
+    - '13.920'
+    - '40.433'
+    - '12.534'
+  - - IV
+    - Provinsi Riau
+    - 2.249.085
+    - '604.894'
+    - 21.683.673
+    - '-'
+  - - '1'
+    - Kab. Bengkalis
+    - '600.899'
+    - '261.926'
+    - 51.797.550
+    - '-'
+  - - '2'
+    - Kab. Indragiri Hilir
+    - 1.147.320
+    - '235.317'
+    - '154.698'
+    - '-'
+  - - '3'
+    - Kab. Indragiri Hulu
+    - 1.091.201
+    - '87.831'
+    - 1.739.907
+    - '-'
+  - - '4'
+    - Kab. Kampar
+    - 1.439.260
+    - '222.397'
+    - 6.235.262
+    - '-'
+  - - '5'
+    - Kab. Kuantan Singingi
+    - '531.762'
+    - '157.013'
+    - '85.966'
+    - '-'
+  - - '6'
+    - Kab. Pelalawan
+    - 1.026.577
+    - '758.806'
+    - 1.693.817
+    - '-'
+  - - '7'
+    - Kab. Rokan Hilir
+    - '944.617'
+    - '56.116'
+    - 7.154.993
+    - '-'
+  - - '8'
+    - Kab. Rokan Hulu
+    - 1.495.849
+    - '43.727'
+    - '777.938'
+    - '-'
+  - - '9'
+    - Kab. Siak
+    - '638.352'
+    - '362.321'
+    - 14.437.203
+    - '-'
+  - - '10'
+    - Kota Dumai
+    - '555'
+    - '101.919'
+    - '753.044'
+    - '-'
+  - - '11'
+    - Kota Pekanbaru
+    - '71.048'
+    - '1.302'
+    - '497.946'
+    - '-'
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 1
+    cols: 2
 - page: 24
   first: 7
   last: 27
@@ -1110,8 +3112,8 @@ tables:
     - ''
   - - (1)
     - (2)
-    - (15)
-    - (16)
+    - (15) (6)
+    - (16) (
     - (17)=(11+12+13+14+15+16)
     - (18)=(3+10+17)
   - - '17'
@@ -1206,11 +3208,7 @@ tables:
     - 20.895.011
   spans:
   - row: 0
-    col: 4
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 5
+    col: 1
     rows: 4
     cols: 1
   - row: 0
@@ -1218,11 +3216,631 @@ tables:
     rows: 1
     cols: 2
   - row: 0
-    col: 1
+    col: 4
     rows: 4
     cols: 1
   - row: 0
     col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+- page: 25
+  first: 7
+  last: 27
+  header: 5
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '12'
+    - Kab. Kepulauan Meranti
+    - 3.753.163
+    - '200.324'
+    - 3.366.040
+    - 42.191.079
+  - - v
+    - Provinsi Jambi
+    - '-'
+    - 10.635.453
+    - 3.968.396
+    - 96.827.746
+  - - '1'
+    - Kab. Batang Hari
+    - 3.753.163
+    - 7.022.980
+    - 2.904.129
+    - 67.182.233
+  - - '2'
+    - Kab. Bungo
+    - 3.753.163
+    - 4.637.076
+    - '100.415'
+    - 9.079.470
+  - - '3'
+    - Kab. Kerinci
+    - 3.753.163
+    - '987.581'
+    - '-'
+    - 1.510.643
+  - - '4'
+    - Kab. Merangin
+    - 3.753.163
+    - 1.518.917
+    - '-'
+    - 5.600.956
+  - - '5'
+    - Kab. Muaro Jambi
+    - 3.753.163
+    - 11.136.079
+    - '268.781'
+    - 72.161.637
+  - - '6'
+    - Kab. Sarolangun
+    - 3.753.163
+    - 1.848.557
+    - 2.757.281
+    - 26.075.534
+  - - '7'
+    - Kab. Tanjung Jabung Barat
+    - 3.753.163
+    - 7.820.333
+    - 4.153.404
+    - 99.048.970
+  - - '8'
+    - Kab. Tanjung Jabung Timur
+    - 3.753.163
+    - 2.770.129
+    - 1.415.492
+    - 53.852.706
+  - - '9'
+    - Kab. Tebo
+    - 3.753.163
+    - 4.800.159
+    - 4.274.083
+    - 16.314.889
+  - - '10'
+    - Kota Jambi
+    - 3.753.163
+    - '-'
+    - '-'
+    - 35.719.524
+  - - '11'
+    - Kota Sungai Penuh
+    - 3.753.163
+    - '-'
+    - '-'
+    - '764.421'
+  - - VI
+    - Provinsi Sumatera Selatan
+    - '-'
+    - 29.043.278
+    - 8.895.670
+    - 529.524.038
+  - - '1'
+    - Kab. Lahat
+    - 3.753.163
+    - 3.537.151
+    - 1.184.918
+    - 63.775.606
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 26
+  first: 7
+  last: 27
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '12'
+    - Kab. Kepulauan Meranti
+    - '-'
+    - 2.500.658
+    - '1.088'
+    - 48.259.189
+  - - v
+    - Provinsi Jambi
+    - '188.056'
+    - 2.231.131
+    - '2.992'
+    - 113.853.774
+  - - '1'
+    - Kab. Batang Hari
+    - '-'
+    - '513.989'
+    - '1.088'
+    - 77.624.419
+  - - '2'
+    - Kab. Bungo
+    - '-'
+    - 1.602.029
+    - '1.088'
+    - 15.420.078
+  - - '3'
+    - Kab. Kerinci
+    - '690.510'
+    - '-'
+    - '1.088'
+    - 3.189.822
+  - - '4'
+    - Kab. Merangin
+    - '-'
+    - '32.344'
+    - '1.088'
+    - 7.153.305
+  - - '5'
+    - Kab. Muaro Jambi
+    - '-'
+    - '36.059'
+    - '1.088'
+    - 83.603.644
+  - - '6'
+    - Kab. Sarolangun
+    - '-'
+    - 6.387.921
+    - '1.088'
+    - 37.070.381
+  - - '7'
+    - Kab. Tanjung Jabung Barat
+    - '-'
+    - '5.641'
+    - '1.088'
+    - 111.029.436
+  - - '8'
+    - Kab. Tanjung Jabung Timur
+    - '-'
+    - '223'
+    - '1.088'
+    - 58.039.638
+  - - '9'
+    - Kab. Tebo
+    - '-'
+    - '346.319'
+    - '1.088'
+    - 25.736.538
+  - - '10'
+    - Kota Jambi
+    - '-'
+    - '-'
+    - '1.088'
+    - 35.720.612
+  - - '11'
+    - Kota Sungai Penuh
+    - '61.714'
+    - '-'
+    - '1.088'
+    - '827.223'
+  - - VI
+    - Provinsi Sumatera Selatan
+    - '748.475'
+    - 36.655.874
+    - '4.801'
+    - 604.872.136
+  - - '1'
+    - Kab. Lahat
+    - '43.629'
+    - 24.481.184
+    - '1.088'
+    - 93.023.576
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 27
+  first: 7
+  last: 45
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+    - Panas Bumi
+  - - (1)
+    - (2)
+    - (11)
+    - (12)
+    - (13)
+    - (14)
+  - - '12'
+    - Kab. Kepulauan Meranti
+    - '8.903'
+    - '130.902'
+    - 1.406.369
+    - '-'
+  - - v
+    - Provinsi Jambi
+    - '709.030'
+    - '231.490'
+    - 4.841.387
+    - '9.403'
+  - - '1'
+    - Kab. Batang Hari
+    - '273.116'
+    - '98.821'
+    - 1.959.482
+    - '-'
+  - - '2'
+    - Kab. Bungo
+    - '180.331'
+    - '3.417'
+    - '264.818'
+    - '-'
+  - - '3'
+    - Kab. Kerinci
+    - '38.406'
+    - '-'
+    - '44.060'
+    - '20.140'
+  - - '4'
+    - Kab. Merangin
+    - '59.069'
+    - '-'
+    - '163.361'
+    - '-'
+  - - '5'
+    - Kab. Muaro Jambi
+    - '433.070'
+    - '9.146'
+    - 2.104.714
+    - '-'
+  - - '6'
+    - Kab. Sarolangun
+    - '71.888'
+    - '93.824'
+    - '760.536'
+    - '-'
+  - - '7'
+    - Kab. Tanjung Jabung Barat
+    - '304.124'
+    - '141.331'
+    - 2.888.928
+    - '-'
+  - - '8'
+    - Kab. Tanjung Jabung Timur
+    - '107.727'
+    - '48.166'
+    - 1.570.704
+    - '-'
+  - - '9'
+    - Kab. Tebo
+    - '186.673'
+    - '145.438'
+    - '475.851'
+    - '-'
+  - - '10'
+    - Kota Jambi
+    - '-'
+    - '-'
+    - 1.041.819
+    - '-'
+  - - '11'
+    - Kota Sungai Penuh
+    - '-'
+    - '-'
+    - '22.296'
+    - '1.800'
+  - - VI
+    - Provinsi Sumatera Selatan
+    - 1.290.812
+    - '370.653'
+    - 14.709.001
+    - '20.791'
+  - - '1'
+    - Kab. Lahat
+    - '157.207'
+    - '45.257'
+    - 2.214.431
+    - '1.515'
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 1
+    cols: 2
+- page: 28
+  first: 7
+  last: 43
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - Jumlah
+    - Total
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - Sektor Lainnya
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (15)
+    - (16)
+    - (17)=(11+12+13+14+15+16)
+    - (18)=(3+10+17)
+  - - '12'
+    - Kab. Kepulauan Meranti
+    - '83.355'
+    - '36'
+    - 1.629.565
+    - 53.641.917
+  - - v
+    - Provinsi Jambi
+    - '111.557'
+    - '150'
+    - 5.903.017
+    - 119.756.791
+  - - '1'
+    - Kab. Batang Hari
+    - '14.991'
+    - '32'
+    - 2.346.442
+    - 83.724.024
+  - - '2'
+    - Kab. Bungo
+    - '46.726'
+    - '32'
+    - '495.324'
+    - 19.668.565
+  - - '3'
+    - Kab. Kerinci
+    - '-'
+    - '32'
+    - '102.638'
+    - 7.045.623
+  - - '4'
+    - Kab. Merangin
+    - '943'
+    - '32'
+    - '223.405'
+    - 11.129.873
+  - - '5'
+    - Kab. Muaro Jambi
+    - '1.052'
+    - '32'
+    - 2.548.014
+    - 89.904.821
+  - - '6'
+    - Kab. Sarolangun
+    - '186.314'
+    - '32'
+    - 1.112.594
+    - 41.936.138
+  - - '7'
+    - Kab. Tanjung Jabung Barat
+    - '165'
+    - '32'
+    - 3.334.580
+    - 118.117.179
+  - - '8'
+    - Kab. Tanjung Jabung Timur
+    - '7'
+    - '32'
+    - 1.726.636
+    - 63.519.437
+  - - '9'
+    - Kab. Tebo
+    - '10.101'
+    - '32'
+    - '818.095'
+    - 30.307.796
+  - - '10'
+    - Kota Jambi
+    - '-'
+    - '32'
+    - 1.041.851
+    - 40.515.626
+  - - '11'
+    - Kota Sungai Penuh
+    - '-'
+    - '32'
+    - '24.128'
+    - 4.604.514
+  - - VI
+    - Provinsi Sumatera Selatan
+    - 1.018.219
+    - '133'
+    - 17.409.609
+    - 622.281.745
+  - - '1'
+    - Kab. Lahat
+    - '850.041'
+    - '38'
+    - 3.268.489
+    - 100.045.228
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 1
@@ -1360,17 +3978,17 @@ tables:
     - 508.670.276
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 3
+    col: 1
+    rows: 4
+    cols: 1
   - row: 0
     col: 2
     rows: 4
     cols: 1
   - row: 0
-    col: 1
-    rows: 4
-    cols: 1
+    col: 3
+    rows: 1
+    cols: 3
   - row: 0
     col: 0
     rows: 4
@@ -1380,11 +3998,165 @@ tables:
     rows: 1
     cols: 3
   - row: 2
-    col: 4
+    col: 3
     rows: 2
     cols: 1
   - row: 2
-    col: 3
+    col: 4
+    rows: 2
+    cols: 1
+- page: 30
+  first: 7
+  last: 44
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '2'
+    - Kab. Musi Banyuasin
+    - '-'
+    - 7.858.220
+    - '1.088'
+    - 706.609.595
+  - - '3'
+    - Kab. Musi Rawas
+    - '5.654'
+    - '387.198'
+    - '1.088'
+    - 198.398.113
+  - - '4'
+    - Kab. Muara Enim
+    - 2.467.604
+    - 104.833.000
+    - '1.018'
+    - 514.830.234
+  - - '5'
+    - Kab. Ogan Komering Ilir
+    - '-'
+    - '-'
+    - '1.088'
+    - 56.208.760
+  - - '6'
+    - Kab. Ogan Komering Ulu
+    - '60.402'
+    - 4.306.260
+    - '1.088'
+    - 72.353.863
+  - - '7'
+    - Kota Palembang
+    - '-'
+    - '-'
+    - '1.797'
+    - 3.761.688
+  - - '8'
+    - Kota Prabumulih
+    - '-'
+    - '10.494'
+    - '1.088'
+    - 92.222.457
+  - - '9'
+    - Kota Pagar Alam
+    - '211.901'
+    - '-'
+    - '1.088'
+    - 2.527.282
+  - - '10'
+    - Kota Lubuk Linggau
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.500.193
+  - - '11'
+    - Kab. Banyuasin
+    - '-'
+    - '37.063'
+    - '1.088'
+    - 65.118.308
+  - - '12'
+    - Kab. Ogan Ilir
+    - '-'
+    - '-'
+    - '1.088'
+    - 62.637.280
+  - - '13'
+    - Kab. OKU Timur
+    - '-'
+    - '956.431'
+    - '1.088'
+    - 6.960.548
+  - - '14'
+    - Kab. OKU Selatan
+    - '131.932'
+    - '47.396'
+    - '1.088'
+    - 4.078.092
+  - - '15'
+    - Kab. Empat Lawang
+    - '-'
+    - '-'
+    - '1.088'
+    - 3.473.954
+  - - '16'
+    - Kab. Penukal Abab Lematang Ilir
+    - '-'
+    - 1.376.228
+    - '1.088'
+    - 513.376.125
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
     rows: 2
     cols: 1
 - page: 31
@@ -1541,6 +4313,622 @@ tables:
     col: 4
     rows: 1
     cols: 2
+- page: 32
+  first: 7
+  last: 44
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - Jumlah
+    - Total
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - Sektor Lainnya
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (15)
+    - (16)
+    - (17)=(11+12+13+14+15+16)
+    - (18)=(3+10+17)
+  - - '2'
+    - Kab. Musi Banyuasin
+    - '272.855'
+    - '38'
+    - 24.792.404
+    - 735.155.162
+  - - '3'
+    - Kab. Musi Rawas
+    - '13.444'
+    - '38'
+    - 6.984.585
+    - 209.135.861
+  - - '4'
+    - Kab. Muara Enim
+    - 3.640.030
+    - '28'
+    - 17.952.269
+    - 536.537.365
+  - - '5'
+    - Kab. Ogan Komering Ilir
+    - '-'
+    - '38'
+    - 2.289.856
+    - 62.251.779
+  - - '6'
+    - Kab. Ogan Komering Ulu
+    - '149.523'
+    - '38'
+    - 2.531.976
+    - 78.639.002
+  - - '7'
+    - Kota Palembang
+    - '-'
+    - '62'
+    - '130.614'
+    - 7.645.465
+  - - '8'
+    - Kota Prabumulih
+    - '364'
+    - '38'
+    - 3.202.168
+    - 99.177.788
+  - - '9'
+    - Kota Pagar Alam
+    - '-'
+    - '38'
+    - '92.173'
+    - 6.372.618
+  - - '10'
+    - Kota Lubuk Linggau
+    - '-'
+    - '38'
+    - '52.090'
+    - 5.305.446
+  - - '11'
+    - Kab. Banyuasin
+    - '1.287'
+    - '38'
+    - 2.461.875
+    - 71.333.346
+  - - '12'
+    - Kab. Ogan Ilir
+    - '-'
+    - '38'
+    - 2.239.423
+    - 68.629.866
+  - - '13'
+    - Kab. OKU Timur
+    - '33.209'
+    - '38'
+    - '268.788'
+    - 10.982.499
+  - - '14'
+    - Kab. OKU Selatan
+    - '1.646'
+    - '38'
+    - '151.257'
+    - 7.982.512
+  - - '15'
+    - Kab. Empat Lawang
+    - '-'
+    - '38'
+    - '133.325'
+    - 7.360.442
+  - - '16'
+    - Kab. Penukal Abab Lematang Ilir
+    - '47.786'
+    - '38'
+    - 17.854.592
+    - 534.983.880
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+- page: 33
+  first: 7
+  last: 43
+  header: 5
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '17'
+    - Kab. Musi Rawas Utara
+    - 3.753.163
+    - 8.084.795
+    - '130.112'
+    - 11.789.604
+  - - VII
+    - Provinsi Bengkulu
+    - '-'
+    - 5.098.326
+    - '41.104'
+    - 3.948.343
+  - - '1'
+    - Kab. Bengkulu Selatan
+    - 3.753.163
+    - '82.958'
+    - '-'
+    - 1.237.711
+  - - '2'
+    - Kab. Bengkulu Utara
+    - 3.753.163
+    - 6.445.065
+    - '-'
+    - 1.932.467
+  - - '3'
+    - Kab. Rejang Lebong
+    - 3.753.163
+    - '9.419'
+    - '-'
+    - 1.421.112
+  - - '4'
+    - Kota Bengkulu
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.314.113
+  - - '5'
+    - Kab. Kaur
+    - 3.753.163
+    - '562.374'
+    - '-'
+    - 1.771.236
+  - - '6'
+    - Kab. Seluma
+    - 3.753.163
+    - 2.331.614
+    - '-'
+    - 1.763.034
+  - - '7'
+    - Kab. Mukomuko
+    - 3.753.163
+    - 9.335.727
+    - '164.418'
+    - 1.936.045
+  - - '8'
+    - Kab. Lebong
+    - 3.753.163
+    - '6.632'
+    - '-'
+    - 1.793.259
+  - - '9'
+    - Kab. Kepahiang
+    - 3.753.163
+    - '42.242'
+    - '-'
+    - 1.447.995
+  - - '10'
+    - Kab. Bengkulu Tengah
+    - 3.753.163
+    - 1.577.274
+    - '-'
+    - 1.176.400
+  - - VIII
+    - Provinsi Lampung
+    - '-'
+    - 14.565.837
+    - '381.901'
+    - 10.964.684
+  - - '1'
+    - Kab. Lampung Barat
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.535.627
+  - - '2'
+    - Kab. Lampung Selatan
+    - 3.753.163
+    - 2.790.799
+    - '-'
+    - 3.137.490
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 34
+  first: 7
+  last: 43
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '17'
+    - Kab. Musi Rawas Utara
+    - '72.778'
+    - 2.330.027
+    - '1.088'
+    - 22.408.404
+  - - VII
+    - Provinsi Bengkulu
+    - '429.301'
+    - 1.108.050
+    - '2.720'
+    - 10.627.844
+  - - '1'
+    - Kab. Bengkulu Selatan
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.321.757
+  - - '2'
+    - Kab. Bengkulu Utara
+    - '238.226'
+    - 2.002.070
+    - '1.088'
+    - 10.618.916
+  - - '3'
+    - Kab. Rejang Lebong
+    - '68.678'
+    - '-'
+    - '1.088'
+    - 1.500.297
+  - - '4'
+    - Kota Bengkulu
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.315.201
+  - - '5'
+    - Kab. Kaur
+    - '105.129'
+    - '3.507'
+    - '1.088'
+    - 2.443.334
+  - - '6'
+    - Kab. Seluma
+    - '-'
+    - '50.380'
+    - '1.088'
+    - 4.146.116
+  - - '7'
+    - Kab. Mukomuko
+    - '7.823'
+    - '-'
+    - '1.088'
+    - 11.445.101
+  - - '8'
+    - Kab. Lebong
+    - 1.297.347
+    - '11.855'
+    - '1.088'
+    - 3.110.181
+  - - '9'
+    - Kab. Kepahiang
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.491.325
+  - - '10'
+    - Kab. Bengkulu Tengah
+    - '-'
+    - 2.364.390
+    - '1.088'
+    - 5.119.152
+  - - VIII
+    - Provinsi Lampung
+    - 4.288.964
+    - '553.759'
+    - '4.079'
+    - 30.759.224
+  - - '1'
+    - Kab. Lampung Barat
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.536.715
+  - - '2'
+    - Kab. Lampung Selatan
+    - '35.815'
+    - '852.409'
+    - '1.088'
+    - 6.817.601
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 35
+  first: 7
+  last: 43
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+    - Panas Bumi
+  - - (1)
+    - (2)
+    - (11)
+    - (12)
+    - (13)
+    - (14)
+  - - '17'
+    - Kab. Musi Rawas Utara
+    - '359.324'
+    - '4.970'
+    - '409.361'
+    - '2.527'
+  - - VII
+    - Provinsi Bengkulu
+    - '226.592'
+    - '1.370'
+    - '131.611'
+    - '14.310'
+  - - '1'
+    - Kab. Bengkulu Selatan
+    - '3.687'
+    - '-'
+    - '41.257'
+    - '-'
+  - - '2'
+    - Kab. Bengkulu Utara
+    - '286.447'
+    - '-'
+    - '64.416'
+    - '7.941'
+  - - '3'
+    - Kab. Rejang Lebong
+    - '419'
+    - '-'
+    - '47.370'
+    - '2.289'
+  - - '4'
+    - Kota Bengkulu
+    - '-'
+    - '-'
+    - '43.804'
+    - '-'
+  - - '5'
+    - Kab. Kaur
+    - '24.994'
+    - '-'
+    - '59.041'
+    - '3.504'
+  - - '6'
+    - Kab. Seluma
+    - '103.627'
+    - '-'
+    - '58.768'
+    - '-'
+  - - '7'
+    - Kab. Mukomuko
+    - '414.921'
+    - '6.622'
+    - '64.535'
+    - '261'
+  - - '8'
+    - Kab. Lebong
+    - '295'
+    - '-'
+    - '59.775'
+    - '43.245'
+  - - '9'
+    - Kab. Kepahiang
+    - '1.877'
+    - '-'
+    - '48.267'
+    - '-'
+  - - '10'
+    - Kab. Bengkulu Tengah
+    - '70.101'
+    - '-'
+    - '39.213'
+    - '-'
+  - - VIII
+    - Provinsi Lampung
+    - '647.371'
+    - '14.852'
+    - '365.489'
+    - '142.965'
+  - - '1'
+    - Kab. Lampung Barat
+    - '-'
+    - '-'
+    - '51.188'
+    - '-'
+  - - '2'
+    - Kab. Lampung Selatan
+    - '124.036'
+    - '-'
+    - '104.583'
+    - '1.194'
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 1
+    cols: 2
 - page: 36
   first: 7
   last: 27
@@ -1668,11 +5056,7 @@ tables:
     - 10.829.027
   spans:
   - row: 0
-    col: 5
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 4
+    col: 1
     rows: 4
     cols: 1
   - row: 0
@@ -1680,7 +5064,11 @@ tables:
     rows: 1
     cols: 2
   - row: 0
-    col: 1
+    col: 4
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 0
@@ -1822,17 +5210,17 @@ tables:
     - 89.637.681
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 3
+    col: 1
+    rows: 4
+    cols: 1
   - row: 0
     col: 2
     rows: 4
     cols: 1
   - row: 0
-    col: 1
-    rows: 4
-    cols: 1
+    col: 3
+    rows: 1
+    cols: 3
   - row: 0
     col: 0
     rows: 4
@@ -1842,11 +5230,473 @@ tables:
     rows: 1
     cols: 3
   - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
     col: 4
+    rows: 2
+    cols: 1
+- page: 38
+  first: 7
+  last: 43
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '3'
+    - Kab. Lampung Tengah
+    - '-'
+    - '95.686'
+    - '1.088'
+    - 26.293.027
+  - - '4'
+    - Kab. Lampung Utara
+    - '-'
+    - '-'
+    - '1.088'
+    - 7.366.493
+  - - '5'
+    - Kab. Lampung Timur
+    - '-'
+    - '931'
+    - '1.088'
+    - 12.025.252
+  - - '6'
+    - Kab. Tanggamus
+    - 17.120.041
+    - 1.098.490
+    - '1.088'
+    - 20.734.052
+  - - '7'
+    - Kab. Tulang Bawang
+    - '-'
+    - '-'
+    - '1.088'
+    - 13.279.811
+  - - '8'
+    - Kab. Way Kanan
+    - '-'
+    - '55.703'
+    - '1.088'
+    - 9.022.709
+  - - '9'
+    - Kota Bandar Lampung
+    - '-'
+    - '-'
+    - '1.088'
+    - 2.674.533
+  - - '10'
+    - Kota Metro
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.258.728
+  - - '11'
+    - Kab. Pesawaran
+    - '-'
+    - '111.817'
+    - '1.088'
+    - 1.940.136
+  - - '12'
+    - Kab. Pringsewu
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.276.370
+  - - '13'
+    - Kab. Mesuji
+    - '-'
+    - '-'
+    - '1.088'
+    - 13.069.380
+  - - '14'
+    - Kab. Tulang Bawang Barat
+    - '-'
+    - '-'
+    - '1.088'
+    - 3.747.707
+  - - '15'
+    - Kab. Pesisir Barat
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.994.385
+  - - IX
+    - Provinsi DKI Jakarta
+    - '-'
+    - '-'
+    - '253.819'
+    - 49.824.337
+  - - x
+    - Provinsi Jawa Barat
+    - 32.921.215
+    - 7.384.284
+    - '7.738'
+    - 147.758.021
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 39
+  first: 7
+  last: 42
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+    - Panas Bumi
+  - - (1)
+    - (2)
+    - (11)
+    - (12)
+    - (13)
+    - (14)
+  - - '3'
+    - Kab. Lampung Tengah
+    - '942.273'
+    - '-'
+    - '166.504'
+    - '-'
+  - - '4'
+    - Kab. Lampung Utara
+    - '199.886'
+    - '-'
+    - '95.599'
+    - '-'
+  - - '5'
+    - Kab. Lampung Timur
+    - '34.320'
+    - '-'
+    - '375.035'
+    - '-'
+  - - '6'
+    - Kab. Tanggamus
+    - '2.996'
+    - '-'
+    - '81.568'
+    - '570.668'
+  - - '7'
+    - Kab. Tulang Bawang
+    - '450.407'
+    - '-'
+    - '104.819'
+    - '-'
+  - - '8'
+    - Kab. Way Kanan
+    - '233.946'
+    - '36.192'
+    - '92.383'
+    - '-'
+  - - '9'
+    - Kota Bandar Lampung
+    - '-'
+    - '-'
+    - '89.115'
+    - '-'
+  - - '10'
+    - Kota Metro
+    - '-'
+    - '-'
+    - '41.921'
+    - '-'
+  - - '11'
+    - Kab. Pesawaran
+    - '462'
+    - '-'
+    - '60.561'
+    - '-'
+  - - '12'
+    - Kab. Pringsewu
+    - '-'
+    - '-'
+    - '42.509'
+    - '-'
+  - - '13'
+    - Kab. Mesuji
+    - '487.846'
+    - '23.215'
+    - '49.827'
+    - '-'
+  - - '14'
+    - Kab. Tulang Bawang Barat
+    - '93.507'
+    - '-'
+    - '54.757'
+    - '-'
+  - - '15'
+    - Kab. Pesisir Barat
+    - '19.804'
+    - '-'
+    - '51.590'
+    - '-'
+  - - IX
+    - Provinsi DKI Jakarta
+    - '-'
+    - '-'
+    - 1.652.351
+    - '-'
+  - - x
+    - Provinsi Jawa Barat
+    - '139.305'
+    - '51.233'
+    - '746.981'
+    - '274.343'
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 2
+    col: 2
     rows: 2
     cols: 1
   - row: 2
     col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 1
+    cols: 2
+- page: 41
+  first: 7
+  last: 44
+  header: 5
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '1'
+    - Kab. Bandung
+    - 3.753.163
+    - 13.077.273
+    - '209.952'
+    - 6.797.257
+  - - '2'
+    - Kab. Bekasi
+    - 3.753.163
+    - '-'
+    - '-'
+    - 48.898.248
+  - - '3'
+    - Kab. Bogor
+    - 3.753.163
+    - 4.443.671
+    - 1.553.305
+    - 10.007.539
+  - - '4'
+    - Kab. Ciamis
+    - 3.753.163
+    - '672.129'
+    - 1.118.013
+    - 3.245.073
+  - - '5'
+    - Kab. Cianjur
+    - 3.753.163
+    - 3.962.257
+    - 2.885.802
+    - 5.859.338
+  - - '6'
+    - Kab. Cirebon
+    - 3.753.163
+    - '-'
+    - '286.153'
+    - 12.646.647
+  - - '7'
+    - Kab. Garut
+    - 3.753.163
+    - 9.024.961
+    - '620.504'
+    - 5.631.765
+  - - '8'
+    - Kab. Indramayu
+    - 3.753.163
+    - 1.577.928
+    - 1.313.308
+    - 107.691.073
+  - - '9'
+    - Kab. Karawang
+    - 3.753.163
+    - '-'
+    - 1.205.785
+    - 37.060.562
+  - - '10'
+    - Kab. Kuningan
+    - 3.753.163
+    - '28.024'
+    - 1.214.125
+    - 3.139.447
+  - - '11'
+    - Kab. Majalengka
+    - 3.753.163
+    - 1.213.943
+    - '265.920'
+    - 13.243.185
+  - - '12'
+    - Kab. Purwakarta
+    - 3.753.163
+    - '758.893'
+    - 1.088.386
+    - 2.810.196
+  - - '13'
+    - Kab. Subang
+    - 3.753.163
+    - 4.026.179
+    - '626.384'
+    - 57.745.831
+  - - '14'
+    - Kab. Sukabumi
+    - 3.753.163
+    - 6.334.819
+    - 4.181.285
+    - 6.120.175
+  - - '15'
+    - Kab. Sumedang
+    - 3.753.163
+    - '76.328'
+    - '942.054'
+    - 3.078.613
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
     rows: 2
     cols: 1
 - page: 42
@@ -2003,6 +5853,314 @@ tables:
     col: 4
     rows: 2
     cols: 1
+- page: 43
+  first: 7
+  last: 43
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+    - Panas Bumi
+  - - (1)
+    - (2)
+    - (11)
+    - (12)
+    - (13)
+    - (14)
+  - - '1'
+    - Kab. Bandung
+    - '690.189'
+    - '9.696'
+    - '269.058'
+    - 2.306.005
+  - - '2'
+    - Kab. Bekasi
+    - '-'
+    - '-'
+    - 1.935.556
+    - '-'
+  - - '3'
+    - Kab. Bogor
+    - '234.527'
+    - '71.732'
+    - '396.132'
+    - '818.856'
+  - - '4'
+    - Kab. Ciamis
+    - '35.473'
+    - '51.630'
+    - '128.451'
+    - '270'
+  - - '5'
+    - Kab. Cianjur
+    - '209.119'
+    - '133.268'
+    - '231.932'
+    - '1.640'
+  - - '6'
+    - Kab. Cirebon
+    - '-'
+    - '13.215'
+    - '500.596'
+    - '-'
+  - - '7'
+    - Kab. Garut
+    - '476.317'
+    - '28.655'
+    - '222.924'
+    - 1.259.680
+  - - '8'
+    - Kab. Indramayu
+    - '83.280'
+    - '60.649'
+    - 4.262.772
+    - '-'
+  - - '9'
+    - Kab. Karawang
+    - '-'
+    - '55.684'
+    - 1.466.981
+    - '-'
+  - - '10'
+    - Kab. Kuningan
+    - '1.479'
+    - '56.069'
+    - '124.270'
+    - '-'
+  - - '11'
+    - Kab. Majalengka
+    - '64.069'
+    - '12.280'
+    - '524.209'
+    - '291'
+  - - '12'
+    - Kab. Purwakarta
+    - '40.053'
+    - '50.262'
+    - '111.237'
+    - '843'
+  - - '13'
+    - Kab. Subang
+    - '212.493'
+    - '28.927'
+    - 2.285.772
+    - '-'
+  - - '14'
+    - Kab. Sukabumi
+    - '334.338'
+    - '193.094'
+    - '242.257'
+    - '807.398'
+  - - '15'
+    - Kab. Sumedang
+    - '4.028'
+    - '43.505'
+    - '121.862'
+    - '167'
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 1
+    cols: 2
+- page: 44
+  first: 7
+  last: 43
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - Jumlah
+    - Total
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - Sektor Lainnya
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (15)
+    - (16)
+    - (17)=(11+12+13+14+15+16)
+    - (18)=(3+10+17)
+  - - '1'
+    - Kab. Bandung
+    - '3.255'
+    - '43'
+    - 3.278.246
+    - 85.456.178
+  - - '2'
+    - Kab. Bekasi
+    - '11.910'
+    - '62'
+    - 1.947.528
+    - 54.901.398
+  - - '3'
+    - Kab. Bogor
+    - '865.304'
+    - '43'
+    - 2.386.594
+    - 64.692.539
+  - - '4'
+    - Kab. Ciamis
+    - '1.302'
+    - '43'
+    - '217.169'
+    - 9.046.352
+  - - '5'
+    - Kab. Cianjur
+    - '4.020'
+    - '43'
+    - '580.022'
+    - 17.184.671
+  - - '6'
+    - Kab. Cirebon
+    - '101.146'
+    - '48'
+    - '615.005'
+    - 19.857.457
+  - - '7'
+    - Kab. Garut
+    - '23.654'
+    - '43'
+    - 2.011.273
+    - 53.463.839
+  - - '8'
+    - Kab. Indramayu
+    - '-'
+    - '80'
+    - 4.406.781
+    - 118.744.276
+  - - '9'
+    - Kab. Karawang
+    - '425'
+    - '43'
+    - 1.523.133
+    - 43.554.462
+  - - '10'
+    - Kab. Kuningan
+    - '-'
+    - '43'
+    - '181.861'
+    - 8.317.708
+  - - '11'
+    - Kab. Majalengka
+    - '-'
+    - '43'
+    - '600.892'
+    - 19.085.555
+  - - '12'
+    - Kab. Purwakarta
+    - '23.036'
+    - '43'
+    - '225.474'
+    - 9.240.462
+  - - '13'
+    - Kab. Subang
+    - '-'
+    - '43'
+    - 2.527.235
+    - 68.679.880
+  - - '14'
+    - Kab. Sukabumi
+    - '125.223'
+    - '43'
+    - 1.702.353
+    - 45.653.833
+  - - '15'
+    - Kab. Sumedang
+    - '1.302'
+    - '43'
+    - '170.907'
+    - 8.059.272
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
 - page: 45
   first: 7
   last: 27
@@ -2130,10 +6288,6 @@ tables:
     - 4.563.098
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
     col: 1
     rows: 4
     cols: 1
@@ -2141,6 +6295,10 @@ tables:
     col: 2
     rows: 4
     cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
   - row: 0
     col: 0
     rows: 4
@@ -2284,7 +6442,11 @@ tables:
     - 7.956.712
   spans:
   - row: 0
-    col: 5
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
     rows: 4
     cols: 1
   - row: 0
@@ -2292,11 +6454,7 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 1
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 1
@@ -2304,13 +6462,13 @@ tables:
     rows: 1
     cols: 3
   - row: 2
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 2
     col: 2
     rows: 1
     cols: 2
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
 - page: 47
   first: 7
   last: 27
@@ -2341,7 +6499,7 @@ tables:
     - Minyak Bumi dan Gas Bumi
     - Panas Bumi
   - - (1)
-    - (2) -
+    - (2)
     - (11)
     - (12)
     - (13)
@@ -2438,13 +6596,13 @@ tables:
     - '-'
   spans:
   - row: 0
-    col: 2
-    rows: 1
-    cols: 4
-  - row: 0
     col: 1
     rows: 4
     cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
   - row: 0
     col: 0
     rows: 4
@@ -2454,6 +6612,10 @@ tables:
     rows: 1
     cols: 4
   - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
     col: 3
     rows: 2
     cols: 1
@@ -2461,10 +6623,6 @@ tables:
     col: 4
     rows: 1
     cols: 2
-  - row: 2
-    col: 2
-    rows: 2
-    cols: 1
 - page: 48
   first: 7
   last: 27
@@ -2617,6 +6775,314 @@ tables:
     cols: 2
   - row: 2
     col: 3
+    rows: 2
+    cols: 1
+- page: 49
+  first: 7
+  last: 39
+  header: 5
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '3'
+    - Kab. Batang
+    - 3.753.163
+    - 5.528.742
+    - 1.096.636
+    - 2.182.994
+  - - '4'
+    - Kab. Blora
+    - 3.753.163
+    - '-'
+    - 10.320.089
+    - 71.897.240
+  - - '5'
+    - Kab. Boyolali
+    - 3.753.163
+    - '-'
+    - 1.981.498
+    - 2.571.212
+  - - '6'
+    - Kab. Brebes
+    - 3.753.163
+    - '583.116'
+    - 4.324.411
+    - 4.868.113
+  - - '7'
+    - Kab. Cilacap
+    - 3.753.163
+    - 4.829.506
+    - 3.130.067
+    - 5.546.265
+  - - '8'
+    - Kab. Demak
+    - 3.753.163
+    - '-'
+    - '365.218'
+    - 4.094.141
+  - - '9'
+    - Kab. Grobogan
+    - 3.753.163
+    - '-'
+    - 8.196.216
+    - 6.983.624
+  - - '10'
+    - Kab. Jepara
+    - 3.753.163
+    - 3.522.441
+    - 1.093.396
+    - 3.366.913
+  - - '11'
+    - Kab. Karanganyar
+    - 3.753.163
+    - 1.616.157
+    - '21.360'
+    - 2.259.118
+  - - '12'
+    - Kab. Kebumen
+    - 3.753.163
+    - '-'
+    - 1.707.519
+    - 3.501.308
+  - - '13'
+    - Kab. Kendal
+    - 3.753.163
+    - 4.879.904
+    - 1.678.964
+    - 3.476.784
+  - - '14'
+    - Kab. Klaten
+    - 3.753.163
+    - '-'
+    - '104.927'
+    - 3.078.903
+  - - '15'
+    - Kab. Kudus
+    - 3.753.163
+    - '-'
+    - '235.310'
+    - 3.116.987
+  - - '16'
+    - Kab. Magelang
+    - 3.753.163
+    - '47.943'
+    - '489.883'
+    - 3.073.908
+  - - '17'
+    - Kab. Pati
+    - 3.753.163
+    - '790.072'
+    - 2.196.588
+    - 3.586.377
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 50
+  first: 7
+  last: 27
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '3'
+    - Kab. Batang
+    - '13.761'
+    - '-'
+    - '1.088'
+    - 8.823.221
+  - - '4'
+    - Kab. Blora
+    - '-'
+    - '-'
+    - '1.088'
+    - 82.218.417
+  - - '5'
+    - Kab. Boyolali
+    - '-'
+    - '-'
+    - '1.088'
+    - 4.553.798
+  - - '6'
+    - Kab. Brebes
+    - '8.737'
+    - '49.533'
+    - '1.088'
+    - 9.834.998
+  - - '7'
+    - Kab. Cilacap
+    - '-'
+    - 1.499.444
+    - '5.126'
+    - 15.010.408
+  - - '8'
+    - Kab. Demak
+    - '-'
+    - '-'
+    - '1.088'
+    - 4.460.447
+  - - '9'
+    - Kab. Grobogan
+    - '-'
+    - '2.209'
+    - '1.088'
+    - 15.183.137
+  - - '10'
+    - Kab. Jepara
+    - '-'
+    - '19.665'
+    - '1.088'
+    - 8.003.503
+  - - '11'
+    - Kab. Karanganyar
+    - '-'
+    - '-'
+    - '1.088'
+    - 3.897.723
+  - - '12'
+    - Kab. Kebumen
+    - '-'
+    - '3.131'
+    - '1.091'
+    - 5.213.049
+  - - '13'
+    - Kab. Kendal
+    - '5.545'
+    - '-'
+    - '1.088'
+    - 10.042.285
+  - - '14'
+    - Kab. Klaten
+    - '-'
+    - '-'
+    - '1.088'
+    - 3.184.918
+  - - '15'
+    - Kab. Kudus
+    - '-'
+    - '-'
+    - '1.088'
+    - 3.353.385
+  - - '16'
+    - Kab. Magelang
+    - '-'
+    - '-'
+    - '1.088'
+    - 3.612.822
+  - - '17'
+    - Kab. Pati
+    - '-'
+    - '13.945'
+    - '6.481'
+    - 6.593.463
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
     rows: 2
     cols: 1
 - page: 51
@@ -2900,23 +7366,23 @@ tables:
     - 10.588.850
   spans:
   - row: 0
-    col: 4
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 4
-    cols: 1
-  - row: 0
     col: 2
     rows: 1
     cols: 2
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
   - row: 0
     col: 1
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 4
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 1
@@ -2925,6 +7391,160 @@ tables:
     cols: 2
   - row: 2
     col: 3
+    rows: 2
+    cols: 1
+- page: 53
+  first: 7
+  last: 27
+  header: 5
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '18'
+    - Kab. Pekalongan
+    - 3.753.163
+    - 1.587.842
+    - 1.818.188
+    - 2.452.604
+  - - '19'
+    - Kab. Pemalang
+    - 3.753.163
+    - '795.583'
+    - 2.747.930
+    - 3.609.066
+  - - '20'
+    - Kab. Purbalingga
+    - 3.753.163
+    - '-'
+    - '504.707'
+    - 2.372.565
+  - - '21'
+    - Kab. Purworejo
+    - 3.753.163
+    - '-'
+    - 1.135.729
+    - 2.137.911
+  - - '22'
+    - Kab. Rembang
+    - 3.753.163
+    - '-'
+    - 2.112.456
+    - 2.418.923
+  - - '23'
+    - Kab. Semarang
+    - 3.753.163
+    - 3.667.144
+    - '799.991'
+    - 2.476.670
+  - - '24'
+    - Kab. Sragen
+    - 3.753.163
+    - '583.731'
+    - '674.405'
+    - 2.506.053
+  - - '25'
+    - Kab. Sukoharjo
+    - 3.753.163
+    - '337.231'
+    - '10.571'
+    - 2.223.006
+  - - '26'
+    - Kab. Tegal
+    - 3.753.163
+    - '135.221'
+    - 2.069.313
+    - 3.650.959
+  - - '27'
+    - Kab. Temanggung
+    - 3.753.163
+    - '517.438'
+    - 1.108.017
+    - 1.973.382
+  - - '28'
+    - Kab. Wonogiri
+    - 3.753.163
+    - '-'
+    - 1.098.724
+    - 2.873.727
+  - - '29'
+    - Kab. Wonosobo
+    - 3.753.163
+    - '141.383'
+    - '186.288'
+    - 2.285.668
+  - - '30'
+    - Kota Magelang
+    - 3.753.163
+    - '-'
+    - '-'
+    - '485.968'
+  - - '31'
+    - Kota Pekalongan
+    - 3.753.163
+    - '-'
+    - '-'
+    - '988.636'
+  - - '32'
+    - Kota Salatiga
+    - 3.753.163
+    - '81.701'
+    - '-'
+    - '617.942'
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
     rows: 2
     cols: 1
 - page: 55
@@ -2957,7 +7577,7 @@ tables:
     - Minyak Bumi dan Gas Bumi
     - Panas Bumi
   - - (1)
-    - (2)
+    - (2) .
     - (11)
     - (12)
     - (13)
@@ -3058,21 +7678,17 @@ tables:
     rows: 1
     cols: 4
   - row: 0
-    col: 1
+    col: 0
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 1
     rows: 4
     cols: 1
   - row: 1
     col: 2
     rows: 1
     cols: 4
-  - row: 2
-    col: 4
-    rows: 1
-    cols: 2
   - row: 2
     col: 2
     rows: 2
@@ -3081,6 +7697,10 @@ tables:
     col: 3
     rows: 2
     cols: 1
+  - row: 2
+    col: 4
+    rows: 1
+    cols: 2
 - page: 56
   first: 7
   last: 27
@@ -3112,7 +7732,7 @@ tables:
     - ''
   - - (1)
     - (2)
-    - (15) -
+    - (15)
     - (16)
     - (17)=(11+12+13+14+15+16)
     - (18)=(3+10+17)
@@ -3208,11 +7828,11 @@ tables:
     - 4.478.341
   spans:
   - row: 0
-    col: 5
+    col: 0
     rows: 4
     cols: 1
   - row: 0
-    col: 4
+    col: 1
     rows: 4
     cols: 1
   - row: 0
@@ -3220,11 +7840,11 @@ tables:
     rows: 1
     cols: 2
   - row: 0
-    col: 1
+    col: 4
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 1
@@ -3362,9 +7982,9 @@ tables:
     - 2.167.793
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 3
+    col: 0
+    rows: 4
+    cols: 1
   - row: 0
     col: 1
     rows: 4
@@ -3374,19 +7994,19 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 0
-    rows: 4
-    cols: 1
+    col: 3
+    rows: 1
+    cols: 3
   - row: 1
     col: 3
     rows: 1
     cols: 3
   - row: 2
-    col: 4
+    col: 3
     rows: 2
     cols: 1
   - row: 2
-    col: 3
+    col: 4
     rows: 2
     cols: 1
 - page: 58
@@ -3516,10 +8136,6 @@ tables:
     - 6.191.269
   spans:
   - row: 0
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 0
     col: 1
     rows: 4
     cols: 1
@@ -3527,6 +8143,10 @@ tables:
     col: 2
     rows: 1
     cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
   - row: 0
     col: 5
     rows: 4
@@ -3543,6 +8163,160 @@ tables:
     col: 4
     rows: 2
     cols: 1
+- page: 59
+  first: 7
+  last: 29
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+    - Panas Bumi
+  - - (1)
+    - (2).
+    - (11)
+    - (12)
+    - (13)
+    - (14)
+  - - '33'
+    - Kota Semarang
+    - '-'
+    - '21.744'
+    - '149.732'
+    - '-'
+  - - '34'
+    - Kota Surakarta
+    - '-'
+    - '-'
+    - '44.377'
+    - '-'
+  - - '35'
+    - Kota Tegal
+    - '-'
+    - '-'
+    - '25.933'
+    - '-'
+  - - XII
+    - Provinsi DI Yogyakarta
+    - '69'
+    - '-'
+    - '79.134'
+    - '-'
+  - - '1'
+    - Kab. Bantul
+    - '-'
+    - '-'
+    - '76.908'
+    - '-'
+  - - '2'
+    - Kab. Gunung Kidul
+    - '-'
+    - '-'
+    - '73.665'
+    - '-'
+  - - '3'
+    - Kab. Kulon Progo
+    - '345'
+    - '-'
+    - '43.250'
+    - '-'
+  - - '4'
+    - Kab. Sleman
+    - '-'
+    - '-'
+    - '88.005'
+    - '-'
+  - - '5'
+    - Kota Yogyakarta
+    - '-'
+    - '-'
+    - '34.706'
+    - '-'
+  - - XIII
+    - Provinsi Jawa Timur
+    - '306.105'
+    - '455.942'
+    - 2.669.264
+    - '-'
+  - - '1'
+    - Kab. Bangkalan
+    - '-'
+    - '6.655'
+    - '327.760'
+    - '-'
+  - - '2'
+    - Kab. Banyuwangi
+    - '462.045'
+    - '221.126'
+    - '169.693'
+    - '-'
+  - - '3'
+    - Kab. Blitar
+    - 73.481.
+    - '51.810'
+    - '109.366'
+    - '-'
+  - - '4'
+    - Kab. Bojonegoro
+    - '-'
+    - '320.150'
+    - 6.818.934
+    - '-'
+  - - '5'
+    - Kab. Bondowoso
+    - '107.836'
+    - '75.168'
+    - '75.271'
+    - '-'
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 1
+    cols: 2
 - page: 60
   first: 7
   last: 27
@@ -3670,7 +8444,15 @@ tables:
     - 10.202.745
   spans:
   - row: 0
-    col: 5
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
     rows: 4
     cols: 1
   - row: 0
@@ -3678,15 +8460,7 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 2
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 1
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 1
@@ -3978,13 +8752,13 @@ tables:
     - '-'
   spans:
   - row: 0
-    col: 2
-    rows: 1
-    cols: 4
-  - row: 0
     col: 1
     rows: 4
     cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
   - row: 0
     col: 0
     rows: 4
@@ -3993,168 +8767,168 @@ tables:
     col: 2
     rows: 1
     cols: 4
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
   - row: 2
     col: 4
     rows: 1
     cols: 2
-  - row: 2
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 2
-    col: 2
-    rows: 2
-    cols: 1
-- page: 65
+- page: 64
   first: 7
-  last: 27
-  header: 5
+  last: 38
+  header: 4
   rows:
   - - No.
     - Nama Daerah
-    - Bagi Rata
-    - Bagian Daerah
+    - Biaya Pemungutan
     - ''
-    - ''
+    - Jumlah
+    - Total
   - - ''
-    - ''
     - ''
     - Sektor
     - ''
     - ''
+    - ''
   - - ''
     - ''
-    - ''
-    - Perkebunan
-    - Perhutanan
     - Pertambangan
+    - Sektor Lainnya
+    - ''
+    - ''
   - - ''
     - ''
+    - Non Minyak Bumi Gas Bumi Lainnya
     - ''
     - ''
     - ''
-    - Minyak Bumi dan Gas Bumi
   - - (1)
     - (2)
-    - (3)
-    - (4)
-    - (5)
-    - (6)
-  - - '21'
-    - Kab. Ponorogo
-    - 3.753.163
-    - '17.507'
-    - 3.084.769
-    - 2.861.544
-  - - '22'
-    - Kab. Probolinggo
-    - 3.753.163
-    - '469.945'
-    - 1.399.761
-    - 3.956.483
-  - - '23'
-    - Kab. Sampang
-    - 3.753.163
+    - (15)
+    - (16)
+    - (17)=(11+12+13+14+15+16)
+    - (18)=(3+10+17)
+  - - '6'
+    - Kab. Gresik
+    - '4.617'
+    - '328'
+    - '978.830'
+    - 32.883.883
+  - - '7'
+    - Kab. Jember
     - '-'
-    - '40.902'
-    - 5.003.311
-  - - '24'
-    - Kab. Sidoarjo
-    - 3.753.163
+    - '43'
+    - '783.451'
+    - 22.651.149
+  - - '8'
+    - Kab. Jombang
+    - '3.860'
+    - '38'
+    - '226.412'
+    - 10.156.340
+  - - '9'
+    - Kab. Kediri
     - '-'
+    - '38'
+    - '514.713'
+    - 16.155.063
+  - - '10'
+    - Kab. Lamongan
     - '-'
-    - 15.438.516
-  - - '25'
-    - Kab. Situbondo
-    - 3.753.163
-    - 1.053.783
-    - 2.198.657
-    - 2.546.867
-  - - '26'
-    - Kab. Sumenep
-    - 3.753.163
+    - '38'
+    - '324.442'
+    - 12.776.363
+  - - '11'
+    - Kab. Lumajang
     - '-'
-    - 1.250.181
-    - 14.020.052
-  - - '27'
-    - Kab. Trenggalek
-    - 3.753.163
-    - '214.568'
-    - '949.705'
-    - 2.265.065
-  - - '28'
-    - Kab. Tuban
-    - 3.753.163
+    - '38'
+    - '348.934'
+    - 12.299.782
+  - - '12'
+    - Kab. Madiun
     - '-'
-    - 7.442.572
-    - 22.340.750
-  - - '29'
-    - Kab. Tulungagung
-    - 3.753.163
-    - '52.472'
-    - 3.710.822
-    - 2.747.865
-  - - '30'
-    - Kota Blitar
-    - 3.753.163
+    - '38'
+    - '230.959'
+    - 9.825.494
+  - - '13'
+    - Kab. Magetan
     - '-'
-    - '7.134'
-    - '628.647'
-  - - '31'
-    - Kota Kediri
-    - 3.753.163
+    - '38'
+    - '80.580'
+    - 6.084.360
+  - - '14'
+    - Kab. Malang
+    - '1.494'
+    - '46'
+    - '769.635'
+    - 22.934.361
+  - - '15'
+    - Kab. Mojokerto
+    - '4.501'
+    - '38'
+    - '209.431'
+    - 9.725.742
+  - - '16'
+    - Kab. Nganjuk
     - '-'
-    - '77.447'
-    - '812.699'
-  - - '32'
-    - Kota Madiun
-    - 3.753.163
+    - '38'
+    - '240.574'
+    - 10.319.586
+  - - '17'
+    - Kab. Ngawi
     - '-'
+    - '38'
+    - '310.089'
+    - 11.784.365
+  - - '18'
+    - Kab. Pacitan
+    - '311'
+    - '38'
+    - '77.074'
+    - 6.015.485
+  - - '19'
+    - Kab. Pamekasan
     - '-'
-    - '696.964'
-  - - '33'
-    - Kota Malang
-    - 3.753.163
-    - '-'
-    - '-'
-    - 1.970.507
-  - - '34'
-    - Kota Mojokerto
-    - 3.753.163
-    - '-'
-    - '-'
-    - '733.995'
-  - - '35'
-    - Kota Pasuruan
-    - 3.753.163
-    - '-'
-    - '-'
-    - '878.813'
+    - '38'
+    - '151.888'
+    - 8.271.760
+  - - '20'
+    - Kab. Pasuruan
+    - '6.354'
+    - '38'
+    - '257.941'
+    - 11.106.069
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 2
+    col: 1
     rows: 4
     cols: 1
   - row: 0
-    col: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
     rows: 4
     cols: 1
   - row: 0
     col: 0
     rows: 4
     cols: 1
-  - row: 1
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 2
-    col: 4
-    rows: 2
+  - row: 0
+    col: 5
+    rows: 4
     cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
   - row: 2
     col: 3
     rows: 2
@@ -4313,6 +9087,160 @@ tables:
     col: 4
     rows: 2
     cols: 1
+- page: 67
+  first: 7
+  last: 27
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+    - Panas Bumi
+  - - (1)
+    - (2)
+    - (11)
+    - (12)
+    - (13)
+    - (14)
+  - - '21'
+    - Kab. Ponorogo
+    - '851'
+    - '128.532'
+    - '99.359'
+    - '-'
+  - - '22'
+    - Kab. Probolinggo
+    - '22.845'
+    - '58.323'
+    - '137.378'
+    - '-'
+  - - '23'
+    - Kab. Sampang
+    - '-'
+    - '1.704'
+    - '173.726'
+    - '-'
+  - - '24'
+    - Kab. Sidoarjo
+    - '-'
+    - '-'
+    - '536.060'
+    - '-'
+  - - '25'
+    - Kab. Situbondo
+    - '51.226'
+    - '91.611'
+    - '88.433'
+    - '-'
+  - - '26'
+    - Kab. Sumenep
+    - '-'
+    - '52.091'
+    - '486.807'
+    - '-'
+  - - '27'
+    - Kab. Trenggalek
+    - '10.430'
+    - '39.571'
+    - '78.648'
+    - '-'
+  - - '28'
+    - Kab. Tuban
+    - '-'
+    - '310.107'
+    - '775.720'
+    - '-'
+  - - '29'
+    - Kab. Tulungagung
+    - '2.551'
+    - '154.618'
+    - '95.412'
+    - '-'
+  - - '30'
+    - Kota Blitar
+    - '-'
+    - '297'
+    - '21.828'
+    - '-'
+  - - '31'
+    - Kota Kediri
+    - '-'
+    - '3.227'
+    - '28.219'
+    - '-'
+  - - '32'
+    - Kota Madiun
+    - '-'
+    - '-'
+    - '24.200'
+    - '-'
+  - - '33'
+    - Kota Malang
+    - '-'
+    - '-'
+    - '68.420'
+    - '-'
+  - - '34'
+    - Kota Mojokerto
+    - '-'
+    - '-'
+    - '25.486'
+    - '-'
+  - - '35'
+    - Kota Pasuruan
+    - '-'
+    - '-'
+    - '30.514'
+    - '-'
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 1
+    cols: 2
 - page: 68
   first: 7
   last: 27
@@ -4467,6 +9395,314 @@ tables:
     col: 3
     rows: 2
     cols: 1
+- page: 69
+  first: 7
+  last: 39
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2) .
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '36'
+    - Kota Probolinggo
+    - 3.753.163
+    - '24.403'
+    - '-'
+    - 1.366.900
+  - - '37'
+    - Kota Surabaya
+    - 3.753.163
+    - '-'
+    - '-'
+    - 6.309.611
+  - - '38'
+    - Kota Batu
+    - 3.753.163
+    - '-'
+    - '543.333'
+    - '976.522'
+  - - XIV
+    - Provinsi Kalimantan Barat
+    - '-'
+    - 34.291.363
+    - 5.901.528
+    - 10.417.500
+  - - '1'
+    - Kab. Bengkayang
+    - 3.753.163
+    - 9.681.844
+    - '-'
+    - 2.269.956
+  - - '2'
+    - Kab. Landak
+    - 3.753.163
+    - 10.164.814
+    - '153.536'
+    - 3.192.902
+  - - '3'
+    - Kab. Kapuas Hulu
+    - 3.753.163
+    - 12.084.615
+    - 1.158.924
+    - 5.294.494
+  - - '4'
+    - Kab. Ketapang
+    - 3.753.163
+    - 38.778.342
+    - 8.839.592
+    - 5.454.823
+  - - '5'
+    - Kab. Mempawah
+    - 3.753.163
+    - 1.145.385
+    - '55.415'
+    - 1.466.088
+  - - '6'
+    - Kab. Sambas
+    - 3.753.163
+    - 8.822.773
+    - '-'
+    - 3.114.397
+  - - '7'
+    - Kab. Sanggau
+    - 3.753.163
+    - 21.069.537
+    - 3.281.291
+    - 3.466.253
+  - - '8'
+    - Kab. Sintang
+    - 3.753.163
+    - 13.836.378
+    - 5.624.389
+    - 4.305.235
+  - - '9'
+    - Kota Pontianak
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.934.250
+  - - '10'
+    - Kota Singkawang
+    - 3.753.163
+    - '20.099'
+    - '-'
+    - 1.112.718
+  - - '11'
+    - Kab. Sekadau
+    - 3.753.163
+    - 5.662.116
+    - '255.124'
+    - 2.122.393
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 70
+  first: 7
+  last: 27
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '36'
+    - Kota Probolinggo
+    - '-'
+    - '-'
+    - '5.145'
+    - 1.396.448
+  - - '37'
+    - Kota Surabaya
+    - '-'
+    - '-'
+    - '2.346'
+    - 6.311.957
+  - - '38'
+    - Kota Batu
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.520.943
+  - - XIV
+    - Provinsi Kalimantan Barat
+    - '-'
+    - 1.707.011
+    - '5.764'
+    - 52.323.166
+  - - '1'
+    - Kab. Bengkayang
+    - '-'
+    - '29.602'
+    - '1.088'
+    - 11.982.490
+  - - '2'
+    - Kab. Landak
+    - '-'
+    - '202.411'
+    - '1.088'
+    - 13.714.751
+  - - '3'
+    - Kab. Kapuas Hulu
+    - '-'
+    - '39.291'
+    - '1.088'
+    - 18.578.412
+  - - '4'
+    - Kab. Ketapang
+    - '-'
+    - 2.341.614
+    - '1.088'
+    - 55.415.459
+  - - '5'
+    - Kab. Mempawah
+    - '-'
+    - '163.214'
+    - '1.088'
+    - 2.831.190
+  - - '6'
+    - Kab. Sambas
+    - '-'
+    - '20.070'
+    - '4.665'
+    - 11.961.905
+  - - '7'
+    - Kab. Sanggau
+    - '-'
+    - 3.713.958
+    - '1.088'
+    - 31.532.127
+  - - '8'
+    - Kab. Sintang
+    - '-'
+    - '253.723'
+    - '1.088'
+    - 24.020.813
+  - - '9'
+    - Kota Pontianak
+    - '-'
+    - '-'
+    - '5.336'
+    - 1.939.586
+  - - '10'
+    - Kota Singkawang
+    - '-'
+    - '46'
+    - '1.088'
+    - 1.133.951
+  - - '11'
+    - Kab. Sekadau
+    - '-'
+    - '28.632'
+    - '1.088'
+    - 8.069.353
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
 - page: 71
   first: 7
   last: 27
@@ -4598,13 +9834,13 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 0
     col: 2
     rows: 1
     cols: 4
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
   - row: 1
     col: 2
     rows: 1
@@ -4902,10 +10138,6 @@ tables:
     - 2.671.125
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
     col: 1
     rows: 4
     cols: 1
@@ -4913,6 +10145,10 @@ tables:
     col: 2
     rows: 4
     cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
   - row: 0
     col: 0
     rows: 4
@@ -4929,6 +10165,314 @@ tables:
     col: 4
     rows: 2
     cols: 1
+- page: 74
+  first: 7
+  last: 31
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '12'
+    - Kab. Melawi
+    - '-'
+    - '313'
+    - '1.088'
+    - 9.217.613
+  - - '13'
+    - Kab. Kayong Utara
+    - '-'
+    - '6.227'
+    - '1.088'
+    - 6.503.563
+  - - '14'
+    - Kab. Kubu Raya
+    - '-'
+    - '28.943'
+    - '1.088'
+    - 12.391.451
+  - - XV
+    - Provinsi Kalimantan Tengah
+    - '-'
+    - 14.622.118
+    - '3.807'
+    - 90.108.006
+  - - '1'
+    - Kab. Barito Selatan
+    - '-'
+    - 3.466.236
+    - '1.088'
+    - 8.086.067
+  - - '2'
+    - Kab. Barito Utara
+    - '-'
+    - 19.014.127
+    - '1.088'
+    - 32.060.102
+  - - '3'
+    - Kab. Kapuas
+    - '-'
+    - 9.042.971
+    - '1.088'
+    - 27.293.085
+  - - '4'
+    - Kab. Kotawaringin Barat
+    - '-'
+    - '83.242'
+    - '1.088'
+    - 43.432.480
+  - - '5'
+    - Kab. Kotawaringin Timur
+    - '-'
+    - 1.659.418
+    - '1.088'
+    - 80.885.110
+  - - '6'
+    - Kota Palangkaraya
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.287.605
+  - - '7'
+    - Kab. Katingan
+    - '-'
+    - 1.477.341
+    - '1.088'
+    - 17.264.344
+  - - '8'
+    - Kab. Seruyan
+    - '-'
+    - '81.275'
+    - '1.088'
+    - 58.749.083
+  - - '9'
+    - Kab. Sukamara
+    - '-'
+    - '-'
+    - '1.088'
+    - 9.282.675
+  - - '10'
+    - Kab. Lamandau
+    - '-'
+    - '170.505'
+    - '1.088'
+    - 26.591.843
+  - - '11'
+    - Kab. Gunung Mas
+    - '-'
+    - 1.554.689
+    - '1.088'
+    - 15.658.050
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 75
+  first: 7
+  last: 27
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+    - Panas Bumi
+  - - (1)
+    - (2)
+    - (11)
+    - (12)
+    - (13)
+    - (14)
+  - - '12'
+    - Kab. Melawi
+    - '226.461'
+    - '69.883'
+    - '100.014'
+    - '-'
+  - - '13'
+    - Kab. Kayong Utara
+    - '192.483'
+    - '7.270'
+    - '82.018'
+    - '-'
+  - - '14'
+    - Kab. Kubu Raya
+    - '353.951'
+    - '99.424'
+    - '93.541'
+    - '-'
+  - - XV
+    - Provinsi Kalimantan Tengah
+    - 3.510.110
+    - '621.189'
+    - '609.074'
+    - '-'
+  - - '1'
+    - Kab. Barito Selatan
+    - '11.596'
+    - '19.709'
+    - '109.122'
+    - '-'
+  - - '2'
+    - Kab. Barito Utara
+    - '102.728'
+    - '61.166'
+    - '251.001'
+    - '-'
+  - - '3'
+    - Kab. Kapuas
+    - '451.613'
+    - '96.062'
+    - '111.215'
+    - '-'
+  - - '4'
+    - Kab. Kotawaringin Barat
+    - 1.378.510
+    - '182.460'
+    - '74.045'
+    - '-'
+  - - '5'
+    - Kab. Kotawaringin Timur
+    - 2.828.671
+    - '94.004'
+    - '108.639'
+    - '-'
+  - - '6'
+    - Kota Palangkaraya
+    - '-'
+    - '-'
+    - '37.523'
+    - '-'
+  - - '7'
+    - Kab. Katingan
+    - '209.566'
+    - '239.109'
+    - '98.298'
+    - '-'
+  - - '8'
+    - Kab. Seruyan
+    - 1.812.495
+    - '283.619'
+    - '108.639'
+    - '-'
+  - - '9'
+    - Kab. Sukamara
+    - 280.154.
+    - '-'
+    - '60.597'
+    - '-'
+  - - '10'
+    - Kab. Lamandau
+    - '682.627'
+    - '224.414'
+    - '66.265'
+    - '-'
+  - - '11'
+    - Kab. Gunung Mas
+    - '222.202'
+    - '194.550'
+    - '77.908'
+    - '-'
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 1
+    cols: 2
 - page: 76
   first: 7
   last: 27
@@ -5056,11 +10600,7 @@ tables:
     - 19.951.250
   spans:
   - row: 0
-    col: 5
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 4
+    col: 1
     rows: 4
     cols: 1
   - row: 0
@@ -5068,7 +10608,11 @@ tables:
     rows: 1
     cols: 2
   - row: 0
-    col: 1
+    col: 4
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 0
@@ -5081,6 +10625,160 @@ tables:
     cols: 2
   - row: 2
     col: 3
+    rows: 2
+    cols: 1
+- page: 77
+  first: 7
+  last: 44
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2) .
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '12'
+    - Kab. Pulang Pisau
+    - 3.753.163
+    - 3.048.027
+    - '-'
+    - 2.510.675
+  - - '13'
+    - Kab. Murung Raya
+    - 3.753.163
+    - '14.284'
+    - 1.597.150
+    - 4.501.404
+  - - '14'
+    - Kab. Barito Timur
+    - 3.753.163
+    - 2.340.064
+    - '-'
+    - 3.888.051
+  - - XVI
+    - Provinsi Kalimantan Selatan
+    - '-'
+    - 7.965.375
+    - '492.205'
+    - 21.284.390
+  - - '1'
+    - Kab. Banjar
+    - 3.753.163
+    - 2.079.208
+    - '96.747'
+    - 4.191.779
+  - - '2'
+    - Kab. Barito Kuala
+    - 3.753.163
+    - 5.048.697
+    - '-'
+    - 2.729.799
+  - - '3'
+    - Kab. Hulu Sungai Selatan
+    - 3.753.163
+    - 1.078.870
+    - '13.892'
+    - 2.053.735
+  - - '4'
+    - Kab. Hulu Sungai Tengah
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.773.495
+  - - '5'
+    - Kab. Hulu Sungai Utara
+    - 3.753.163
+    - '297.081'
+    - '-'
+    - 2.063.764
+  - - '6'
+    - Kab. Kotabaru
+    - 3.753.163
+    - 9.110.209
+    - '316.594'
+    - 2.906.206
+  - - '7'
+    - Kab. Tabalong
+    - 3.753.163
+    - '952.218'
+    - '386.391'
+    - 51.896.712
+  - - '8'
+    - Kab. Tanah Laut
+    - 3.753.163
+    - 5.177.401
+    - '151.754'
+    - 2.094.075
+  - - '9'
+    - Kab. Tapin
+    - 3.753.163
+    - 3.463.550
+    - '10.428'
+    - 2.513.834
+  - - '10'
+    - Kota Banjarbaru
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.134.294
+  - - '11'
+    - Kota Banjarmasin
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.779.637
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
     rows: 2
     cols: 1
 - page: 78
@@ -5210,7 +10908,7 @@ tables:
     - 1.780.725
   spans:
   - row: 0
-    col: 5
+    col: 1
     rows: 4
     cols: 1
   - row: 0
@@ -5218,7 +10916,7 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 1
+    col: 5
     rows: 4
     cols: 1
   - row: 0
@@ -5230,11 +10928,165 @@ tables:
     rows: 1
     cols: 3
   - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
     col: 4
     rows: 2
     cols: 1
+- page: 79
+  first: 7
+  last: 29
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+    - Panas Bumi
+  - - (1)
+    - (2)
+    - (11)
+    - (12)
+    - (13)
+    - (14)
+  - - '12'
+    - Kab. Pulang Pisau
+    - '118.534'
+    - '-'
+    - '73.228'
+    - '-'
+  - - '13'
+    - Kab. Murung Raya
+    - '555'
+    - '54.347'
+    - '131.291'
+    - '-'
+  - - '14'
+    - Kab. Barito Timur
+    - '91.002'
+    - '-'
+    - '113.401'
+    - '-'
+  - - XVI
+    - Provinsi Kalimantan Selatan
+    - '354.017'
+    - '19.141'
+    - '709.480'
+    - '-'
+  - - '1'
+    - Kab. Banjar
+    - '92.409'
+    - '3.762'
+    - '139.726'
+    - '-'
+  - - '2'
+    - Kab. Barito Kuala
+    - '224.387'
+    - '-'
+    - '90.993'
+    - '-'
+  - - '3'
+    - Kab. Hulu Sungai Selatan
+    - '47.950'
+    - '540'
+    - '68.458'
+    - '-'
+  - - '4'
+    - Kab. Hulu Sungai Tengah
+    - '-'
+    - '-'
+    - '59.116'
+    - '-'
+  - - '5'
+    - Kab. Hulu Sungai Utara
+    - '13.204'
+    - '-'
+    - '68.792'
+    - '-'
+  - - '6'
+    - Kab. Kotabaru
+    - '404.898'
+    - '12.312'
+    - '96.874'
+    - '-'
+  - - '7'
+    - Kab. Tabalong
+    - '42.321'
+    - '15.026'
+    - 1.729.890
+    - '-'
+  - - '8'
+    - Kab. Tanah Laut
+    - '230.107'
+    - '5.902'
+    - '69.803'
+    - '-'
+  - - '9'
+    - Kab. Tapin
+    - 153.936.
+    - '406'
+    - '83.794'
+    - '-'
+  - - '10'
+    - Kota Banjarbaru
+    - '-'
+    - '-'
+    - '37.810'
+    - '-'
+  - - '11'
+    - Kota Banjarmasin
+    - '-'
+    - '-'
+    - '59.321'
+    - '-'
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 4
   - row: 2
     col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
     rows: 1
     cols: 2
 - page: 80
@@ -5518,9 +11370,9 @@ tables:
     - 1.424.403
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 3
+    col: 0
+    rows: 4
+    cols: 1
   - row: 0
     col: 1
     rows: 4
@@ -5530,9 +11382,9 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 0
-    rows: 4
-    cols: 1
+    col: 3
+    rows: 1
+    cols: 3
   - row: 1
     col: 3
     rows: 1
@@ -5541,6 +11393,160 @@ tables:
     col: 3
     rows: 2
     cols: 1
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 82
+  first: 7
+  last: 37
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '12'
+    - Kab. Balangan
+    - '-'
+    - 8.207.713
+    - '1.088'
+    - 16.335.350
+  - - '13'
+    - Kab. Tanah Bumbu
+    - '-'
+    - 44.704.288
+    - '1.088'
+    - 52.226.337
+  - - XVII
+    - Provinsi Kalimantan Timur
+    - '-'
+    - 67.398.765
+    - '2.720'
+    - 369.550.901
+  - - '1'
+    - Kab. Berau
+    - '-'
+    - 28.038.912
+    - '1.088'
+    - 61.361.474
+  - - '2'
+    - Kab. Kutai Kartanegara
+    - '-'
+    - 113.854.139
+    - '1.088'
+    - 961.184.559
+  - - '3'
+    - Kab. Kutai Barat
+    - '-'
+    - 23.845.287
+    - '1.088'
+    - 50.368.187
+  - - '4'
+    - Kab. Kutai Timur
+    - '-'
+    - 74.707.197
+    - '1.088'
+    - 186.797.604
+  - - '5'
+    - Kab. Paser
+    - '-'
+    - 21.497.259
+    - '1.088'
+    - 57.977.149
+  - - '6'
+    - Kota Balikpapan
+    - '-'
+    - '60.295'
+    - '1.088'
+    - 4.502.048
+  - - '7'
+    - Kota Bontang
+    - '-'
+    - '28.554'
+    - '1.088'
+    - 61.652.926
+  - - '8'
+    - Kota Samarinda
+    - '-'
+    - 7.101.400
+    - '1.088'
+    - 27.545.303
+  - - '9'
+    - Kab. Penajam Paser Utara
+    - '-'
+    - '49.467'
+    - '1.088'
+    - 58.161.853
+  - - '10'
+    - Kab. Mahakam Ulu
+    - '-'
+    - '412.550'
+    - '1.088'
+    - 8.652.501
+  - - XVIII
+    - Provinsi Sulawesi Utara
+    - 2.749.534
+    - 7.322.047
+    - '6.855'
+    - 15.083.428
+  - - '1'
+    - Kab. Bolaang Mongondow
+    - '-'
+    - 1.461.130
+    - '1.088'
+    - 2.996.981
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
   - row: 2
     col: 4
     rows: 2
@@ -5672,17 +11678,17 @@ tables:
     - '-'
   spans:
   - row: 0
-    col: 2
-    rows: 1
-    cols: 4
+    col: 0
+    rows: 4
+    cols: 1
   - row: 0
     col: 1
     rows: 4
     cols: 1
   - row: 0
-    col: 0
-    rows: 4
-    cols: 1
+    col: 2
+    rows: 1
+    cols: 4
   - row: 1
     col: 2
     rows: 1
@@ -5692,13 +11698,13 @@ tables:
     rows: 2
     cols: 1
   - row: 2
-    col: 4
-    rows: 1
-    cols: 2
-  - row: 2
     col: 2
     rows: 2
     cols: 1
+  - row: 2
+    col: 4
+    rows: 1
+    cols: 2
 - page: 84
   first: 7
   last: 27
@@ -5980,11 +11986,11 @@ tables:
     - 27.316.306
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 4
     cols: 1
   - row: 0
-    col: 1
+    col: 0
     rows: 4
     cols: 1
   - row: 0
@@ -6469,6 +12475,468 @@ tables:
     col: 3
     rows: 2
     cols: 1
+- page: 89
+  first: 7
+  last: 36
+  header: 5
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '1'
+    - Kab. Banggai
+    - 3.753.163
+    - 1.603.552
+    - '414.709'
+    - 83.877.260
+  - - '2'
+    - Kab. Banggai Kepulauan
+    - 3.753.163
+    - '94.681'
+    - '-'
+    - 1.710.358
+  - - '3'
+    - Kab. Buol
+    - 3.753.163
+    - 3.642.853
+    - '-'
+    - 1.698.373
+  - - '4'
+    - Kab. Toli-Toli
+    - 3.753.163
+    - '112.191'
+    - '307.952'
+    - 1.824.356
+  - - '5'
+    - Kab. Donggala
+    - 3.753.163
+    - 1.203.008
+    - '-'
+    - 2.516.290
+  - - '6'
+    - Kab. Morowali
+    - 3.753.163
+    - '796.211'
+    - '-'
+    - 2.313.462
+  - - '7'
+    - Kab. Poso.
+    - 3.753.163
+    - '604.709'
+    - '-'
+    - 2.873.142
+  - - '8'
+    - Kota Palu
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.067.456
+  - - '9'
+    - Kab. Parigi Moutong
+    - 3.753.163
+    - '1.784'
+    - '-'
+    - 2.638.837
+  - - '10'
+    - Kab. Tojo Una Una
+    - 3.753.163
+    - '-'
+    - '-'
+    - 2.339.955
+  - - '11'
+    - Kab. Sigi
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.779.146
+  - - '12'
+    - Kab. Banggai Laut
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.313.484
+  - - '13'
+    - Kab. Morowali Utara
+    - 3.753.163
+    - 4.293.842
+    - '-'
+    - 3.313.106
+  - - XX
+    - Provinsi Sulawesi Selatan
+    - '-'
+    - 2.012.888
+    - '49.220'
+    - 15.746.231
+  - - '1'
+    - Kab. Bantaeng
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.499.160
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 90
+  first: 7
+  last: 29
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '1'
+    - Kab. Banggai
+    - '-'
+    - '58.756'
+    - '1.088'
+    - 85.955.365
+  - - '2'
+    - Kab. Banggai Kepulauan
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.806.127
+  - - '3'
+    - Kab. Buol
+    - '-'
+    - '30.276'
+    - '1.088'
+    - 5.372.590
+  - - '4'
+    - Kab. Toli-Toli
+    - '-'
+    - '31.770'
+    - '1.088'
+    - 2.277.357
+  - - '5'
+    - Kab. Donggala
+    - '-'
+    - '173.144'
+    - '1.088'
+    - 3.893.530
+  - - '6'
+    - Kab. Morowali
+    - '-'
+    - 2.600.117
+    - '1.088'
+    - 5.710.878
+  - - '7'
+    - 'Kab. Poso:'
+    - '-'
+    - '-'
+    - '1.088'
+    - 3.478.939
+  - - '8'
+    - Kota Palu
+    - '-'
+    - '133.042'
+    - '1.088'
+    - 1.201.586
+  - - '9'
+    - Kab. Parigi Moutong
+    - '-'
+    - '23.441'
+    - '1.088'
+    - 2.665.150
+  - - '10'
+    - Kab. Tojo Una Una
+    - '-'
+    - '-'
+    - '1.088'
+    - 2.341.043
+  - - '11'
+    - Kab. Sigi
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.780.234
+  - - '12'
+    - Kab. Banggai Laut
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.314.572
+  - - '13'
+    - Kab. Morowali Utara
+    - '-'
+    - '292.524'
+    - '1.088'
+    - 7.900.560
+  - - XX
+    - Provinsi Sulawesi Selatan
+    - '-'
+    - 6.455.893
+    - '6.537'
+    - 24.270.769
+  - - '1'
+    - Kab. Bantaeng
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.500.248
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 91
+  first: 7
+  last: 27
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+    - Panas Bumi
+  - - (1)
+    - (2)
+    - (11)
+    - (12)
+    - (13)
+    - (14)
+  - - '1'
+    - Kab. Banggai
+    - '71.269'
+    - '16.128'
+    - 2.795.909
+    - '-'
+  - - '2'
+    - Kab. Banggai Kepulauan
+    - '4.208'
+    - '-'
+    - '57.012'
+    - '-'
+  - - '3'
+    - Kab. Buol
+    - '161.905'
+    - '-'
+    - '56.612'
+    - '-'
+  - - '4'
+    - Kab. Toli-Toli
+    - '4.986'
+    - '11.976'
+    - '60.812'
+    - '-'
+  - - '5'
+    - Kab. Donggala
+    - '53.467'
+    - '-'
+    - '83.876'
+    - '-'
+  - - '6'
+    - Kab. Morowali
+    - '35.387'
+    - '-'
+    - '77.115'
+    - '-'
+  - - '7'
+    - Kab. Poso
+    - '26.876'
+    - '-'
+    - '95.771'
+    - '-'
+  - - '8'
+    - Kota Palu
+    - '-'
+    - '-'
+    - '35.582'
+    - '-'
+  - - '9'
+    - Kab. Parigi Moutong
+    - '79'
+    - '-'
+    - '87.961'
+    - '-'
+  - - '10'
+    - Kab. Tojo Una Una
+    - '-'
+    - '-'
+    - '77.998'
+    - '-'
+  - - '11'
+    - Kab. Sigi
+    - '-'
+    - '-'
+    - '59.305'
+    - '-'
+  - - '12'
+    - Kab. Banggai Laut
+    - '-'
+    - '-'
+    - '43.783'
+    - '-'
+  - - '13'
+    - Kab. Morowali Utara
+    - '190.837'
+    - '-'
+    - '110.437'
+    - '-'
+  - - XX
+    - Provinsi Sulawesi Selatan
+    - '44.731'
+    - '957'
+    - '262.437'
+    - '-'
+  - - '1'
+    - Kab. Bantaeng
+    - '-'
+    - '-'
+    - '56.219'
+    - '-'
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 1
+    cols: 2
 - page: 92
   first: 7
   last: 27
@@ -6596,23 +13064,23 @@ tables:
     - 5.309.671
   spans:
   - row: 0
-    col: 4
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 4
-    cols: 1
-  - row: 0
     col: 2
     rows: 1
     cols: 2
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
   - row: 0
     col: 1
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 4
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 1
@@ -6621,6 +13089,160 @@ tables:
     cols: 2
   - row: 2
     col: 3
+    rows: 2
+    cols: 1
+- page: 93
+  first: 7
+  last: 44
+  header: 5
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '2'
+    - Kab. Barru
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.423.623
+  - - '3'
+    - Kab. Bone
+    - 3.753.163
+    - '408.555'
+    - '-'
+    - 4.458.640
+  - - '4'
+    - Kab. Bulukumba
+    - 3.753.163
+    - 1.632.830
+    - '-'
+    - 1.888.108
+  - - '5'
+    - Kab. Enrekang
+    - 3.753.163
+    - '139.376'
+    - '-'
+    - 1.935.875
+  - - '6'
+    - Kab. Gowa
+    - 3.753.163
+    - '496.952'
+    - '196.879'
+    - 2.514.400
+  - - '7'
+    - Kab. Jeneponto
+    - 3.753.163
+    - '553.603'
+    - '-'
+    - 1.907.275
+  - - '8'
+    - Kab. Luwu
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.845.389
+  - - '9'
+    - Kab. Luwu Utara
+    - 3.753.163
+    - '507.434'
+    - '-'
+    - 2.769.462
+  - - '10'
+    - Kab. Maros
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.582.789
+  - - '11'
+    - Kab. Pangkajene Kepulauan
+    - 3.753.163
+    - '-'
+    - '-'
+    - 2.332.833
+  - - '12'
+    - Kota Palopo
+    - 3.753.163
+    - '-'
+    - '-'
+    - '920.475'
+  - - '13'
+    - Kab. Luwu Timur
+    - 3.753.163
+    - '876.983'
+    - '-'
+    - 1.997.482
+  - - '14'
+    - Kab. Pinrang
+    - 3.753.163
+    - '32.320'
+    - '-'
+    - 1.867.627
+  - - '15'
+    - Kab. Sinjai
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.444.739
+  - - '16'
+    - Kab. Kepulauan Selayar
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.984.839
+  spans:
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
     rows: 2
     cols: 1
 - page: 94
@@ -6750,10 +13372,6 @@ tables:
     - 1.985.927
   spans:
   - row: 0
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 0
     col: 1
     rows: 4
     cols: 1
@@ -6763,6 +13381,10 @@ tables:
     cols: 3
   - row: 0
     col: 5
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
     rows: 4
     cols: 1
   - row: 1
@@ -6904,11 +13526,173 @@ tables:
     - '-'
   spans:
   - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
     col: 2
     rows: 1
     cols: 4
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 1
+    cols: 2
+- page: 96
+  first: 7
+  last: 28
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - Jumlah
+    - Total
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - Sektor Lainnya
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (15)
+    - (16)
+    - (17)=(11+12+13+14+15+16)
+    - (18)=(3+10+17)
+  - - '2'
+    - Kab. Barru
+    - '4'
+    - '41'
+    - '53.431'
+    - 5.231.407
+  - - '3'
+    - Kab. Bone.
+    - '670'
+    - '41'
+    - '188.338'
+    - 8.827.653
+  - - '4'
+    - Kab. Bulukumba
+    - '-'
+    - '42'
+    - '152.487'
+    - 7.427.698
+  - - '5'
+    - Kab. Enrekang
+    - '25'
+    - '41'
+    - '79.630'
+    - 5.909.787
+  - - '6'
+    - Kab. Gowa
+    - '162'
+    - '41'
+    - '127.954'
+    - 7.094.760
+  - - '7'
+    - Kab. Jeneponto
+    - '-'
+    - '41'
+    - '99.244'
+    - 6.314.373
+  - - '8'
+    - Kab. Luwu
+    - '-'
+    - '41'
+    - '69.243'
+    - 5.668.883
+  - - '9'
+    - Kab. Luwu Utara
+    - '1.589'
+    - '41'
+    - '130.857'
+    - 7.204.380
+  - - '10'
+    - Kab. Maros
+    - '209.403'
+    - '41'
+    - '268.799'
+    - 11.189.925
+  - - '11'
+    - Kab. Pangkajene Kepulauan
+    - '213.105'
+    - '41'
+    - '300.627'
+    - 12.070.518
+  - - '12'
+    - Kota Palopo
+    - '-'
+    - '41'
+    - '34.559'
+    - 4.709.285
+  - - '13'
+    - Kab. Luwu Timur
+    - '541.229'
+    - '41'
+    - '660.025'
+    - 21.721.510
+  - - '14'
+    - Kab. Pinrang
+    - '-'
+    - '41'
+    - '71.693'
+    - 5.725.891
+  - - '15'
+    - Kab. Sinjai
+    - '-'
+    - '41'
+    - '54.219'
+    - 5.253.209
+  - - '16'
+    - Kab. Kepulauan Selayar
+    - '-'
+    - '41'
+    - '74.472'
+    - 5.813.562
+  spans:
   - row: 0
     col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 0
@@ -6918,17 +13702,317 @@ tables:
   - row: 1
     col: 2
     rows: 1
-    cols: 4
-  - row: 2
-    col: 4
-    rows: 1
     cols: 2
   - row: 2
     col: 3
     rows: 2
     cols: 1
+- page: 97
+  first: 7
+  last: 27
+  header: 5
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '17'
+    - Kab. Sidenreng Rappang
+    - 3.753.163
+    - '107.892'
+    - '-'
+    - 2.170.562
+  - - '18'
+    - Kab. Soppeng
+    - 3.753.163
+    - '43.630'
+    - '-'
+    - 1.490.311
+  - - '19'
+    - Kab. Takalar
+    - 3.753.163
+    - 2.205.623
+    - '-'
+    - 1.448.096
+  - - '20'
+    - Kab. Tana Toraja
+    - 3.753.163
+    - '111.606'
+    - '-'
+    - 1.277.797
+  - - '21'
+    - Kab. Wajo
+    - 3.753.163
+    - '860.942'
+    - '-'
+    - 18.265.482
+  - - '22'
+    - Kota Pare-pare
+    - 3.753.163
+    - '-'
+    - '-'
+    - '956.337'
+  - - '23'
+    - Kota Makassar
+    - 3.753.163
+    - '-'
+    - '-'
+    - 3.801.925
+  - - '24'
+    - Kab. Toraja Utara
+    - 3.753.163
+    - '73.807'
+    - '-'
+    - 1.201.699
+  - - XXI
+    - Provinsi Sulawesi Tenggara
+    - '-'
+    - 1.671.504
+    - '8.341'
+    - 6.531.950
+  - - '1'
+    - Kab. Buton
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.113.736
+  - - '2'
+    - Kab. Konawe
+    - 3.753.163
+    - 1.419.398
+    - '-'
+    - 1.622.952
+  - - '3'
+    - Kab. Kolaka
+    - 3.753.163
+    - 2.883.398
+    - '-'
+    - 1.484.023
+  - - '4'
+    - Kab. Muna
+    - 3.753.163
+    - '-'
+    - '33.364'
+    - 1.267.906
+  - - '5'
+    - Kota Kendari
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.296.106
+  - - '6'
+    - Kota Bau-bau
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.267.460
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 98
+  first: 7
+  last: 28
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '17'
+    - Kab. Sidenreng Rappang
+    - '-'
+    - '87'
+    - '1.088'
+    - 2.279.629
+  - - '18'
+    - Kab. Soppeng
+    - '-'
+    - '2.556'
+    - '1.088'
+    - 1.537.585
+  - - '19'
+    - Kab. Takalar
+    - '-'
+    - '-'
+    - '1.088'
+    - 3.654.807
+  - - '20'
+    - Kab. Tana Toraja
+    - '-'
+    - '11.446'
+    - '1.088'
+    - 1.401.937
+  - - '21'
+    - Kab. Wajo
+    - '-'
+    - '-'
+    - '1.088'
+    - 19.127.512
+  - - '22'
+    - Kota Pare-pare
+    - '-'
+    - '-'
+    - '1.088'
+    - '957.425'
+  - - '23'
+    - Kota Makassar
+    - '-'
+    - '-'
+    - '1.106'
+    - 3.803.031
+  - - '24'
+    - Kab. Toraja Utara
+    - '-'
+    - '44.495'
+    - '1.088'
+    - 1.321.089
+  - - XXI
+    - Provinsi Sulawesi Tenggara
+    - '-'
+    - 4.304.313
+    - '4.795'
+    - 12.520.903
+  - - '1'
+    - Kab. Buton
+    - '-'
+    - '480.310'
+    - '1.593'
+    - 1.595.639
+  - - '2'
+    - Kab. Konawe
+    - '-'
+    - '255.754'
+    - '1.268'
+    - 3.299.372
+  - - '3'
+    - Kab. Kolaka
+    - '-'
+    - 5.613.168
+    - '1.088'
+    - 9.981.677
+  - - '4'
+    - Kab. Muna
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.302.358
+  - - '5'
+    - Kota Kendari
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.297.194
+  - - '6'
+    - Kota Bau-bau
+    - '-'
+    - '33.614'
+    - '1.088'
+    - 1.302.162
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
   - row: 2
     col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
     rows: 2
     cols: 1
 - page: 99
@@ -7062,11 +14146,11 @@ tables:
     rows: 1
     cols: 4
   - row: 0
-    col: 1
+    col: 0
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 1
     rows: 4
     cols: 1
   - row: 1
@@ -7074,17 +14158,17 @@ tables:
     rows: 1
     cols: 4
   - row: 2
-    col: 4
-    rows: 1
-    cols: 2
+    col: 2
+    rows: 2
+    cols: 1
   - row: 2
     col: 3
     rows: 2
     cols: 1
   - row: 2
-    col: 2
-    rows: 2
-    cols: 1
+    col: 4
+    rows: 1
+    cols: 2
 - page: 100
   first: 7
   last: 27
@@ -7116,7 +14200,7 @@ tables:
     - ''
   - - (1)
     - (2)
-    - (15) -
+    - (15)
     - (16)
     - (17)=(11+12+13+14+15+16)
     - (18)=(3+10+17)
@@ -7212,10 +14296,6 @@ tables:
     - 5.104.157
   spans:
   - row: 0
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 0
     col: 1
     rows: 4
     cols: 1
@@ -7223,6 +14303,10 @@ tables:
     col: 2
     rows: 1
     cols: 2
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
   - row: 0
     col: 4
     rows: 4
@@ -7237,6 +14321,314 @@ tables:
     cols: 2
   - row: 2
     col: 3
+    rows: 2
+    cols: 1
+- page: 101
+  first: 7
+  last: 27
+  header: 5
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '7'
+    - Kab. Konawe Selatan
+    - 3.753.163
+    - '758.401'
+    - '-'
+    - 2.352.763
+  - - '8'
+    - Kab. Bombana
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.833.646
+  - - '9'
+    - Kab. Wakatobi
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.557.583
+  - - '10'
+    - Kab. Kolaka Utara
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.742.629
+  - - '11'
+    - Kab. Konawe Utara
+    - 3.753.163
+    - 1.491.942
+    - '-'
+    - 2.025.744
+  - - '12'
+    - Kab. Buton Utara
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.406.165
+  - - '13'
+    - Kab. Konawe Kepulauan
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.260.914
+  - - '14'
+    - Kab. Kolaka Timur
+    - 3.753.163
+    - '132.879'
+    - '-'
+    - 1.448.410
+  - - '15'
+    - Kab. Muna Barat
+    - 3.753.163
+    - '-'
+    - '-'
+    - '939.629'
+  - - '16'
+    - Kab. Buton Tengah
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.573.376
+  - - '17'
+    - Kab. Buton Selatan
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.934.759
+  - - XXII
+    - Provinsi Bali
+    - '-'
+    - '206.986'
+    - '-'
+    - 2.996.263
+  - - '1'
+    - Kab. Badung
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.187.446
+  - - '2'
+    - Kab. Bangli
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.080.899
+  - - '3'
+    - Kab. Buleleng
+    - 3.753.163
+    - '56.561'
+    - '-'
+    - 2.049.665
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 102
+  first: 7
+  last: 27
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '7'
+    - Kab. Konawe Selatan
+    - '-'
+    - 5.228.520
+    - '1.088'
+    - 8.340.772
+  - - '8'
+    - Kab. Bombana
+    - '-'
+    - '482.597'
+    - '1.088'
+    - 2.317.331
+  - - '9'
+    - Kab. Wakatobi
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.558.671
+  - - '10'
+    - Kab. Kolaka Utara
+    - '-'
+    - 2.278.469
+    - '1.088'
+    - 4.022.186
+  - - '11'
+    - Kab. Konawe Utara
+    - '-'
+    - 2.768.483
+    - '1.088'
+    - 6.287.257
+  - - '12'
+    - Kab. Buton Utara
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.407.253
+  - - '13'
+    - Kab. Konawe Kepulauan
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.262.002
+  - - '14'
+    - Kab. Kolaka Timur
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.582.377
+  - - '15'
+    - Kab. Muna Barat
+    - '-'
+    - '-'
+    - '1.088'
+    - '940.717'
+  - - '16'
+    - Kab. Buton Tengah
+    - '-'
+    - '48.053'
+    - '1.088'
+    - 1.622.517
+  - - '17'
+    - Kab. Buton Selatan
+    - '-'
+    - '28.286'
+    - '1.088'
+    - 1.964.133
+  - - XXII
+    - Provinsi Bali
+    - '105.797'
+    - '-'
+    - '10.397'
+    - 3.319.443
+  - - '1'
+    - Kab. Badung
+    - '25.682'
+    - '-'
+    - '1.291'
+    - 1.214.419
+  - - '2'
+    - Kab. Bangli
+    - '4.896'
+    - '-'
+    - '1.088'
+    - 1.086.883
+  - - '3'
+    - Kab. Buleleng
+    - '66.178'
+    - '-'
+    - '8.847'
+    - 2.181.251
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
     rows: 2
     cols: 1
 - page: 103
@@ -7366,13 +14758,13 @@ tables:
     - '2.298'
   spans:
   - row: 0
-    col: 2
-    rows: 1
-    cols: 4
-  - row: 0
     col: 1
     rows: 4
     cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
   - row: 0
     col: 0
     rows: 4
@@ -7382,15 +14774,169 @@ tables:
     rows: 1
     cols: 4
   - row: 2
-    col: 4
-    rows: 1
-    cols: 2
-  - row: 2
     col: 3
     rows: 2
     cols: 1
   - row: 2
     col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 1
+    cols: 2
+- page: 104
+  first: 7
+  last: 43
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - Jumlah
+    - Total
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - Sektor Lainnya
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (15) -
+    - (16)
+    - (17)=(11+12+13+14+15+16)
+    - (18)=(3+10+17)
+  - - '7'
+    - Kab. Konawe Selatan
+    - '196.070'
+    - '41'
+    - '322.260'
+    - 12.416.195
+  - - '8'
+    - Kab. Bombana
+    - '18.097'
+    - '41'
+    - '86.900'
+    - 6.157.394
+  - - '9'
+    - Kab. Wakatobi
+    - '-'
+    - '41'
+    - '58.450'
+    - 5.370.284
+  - - '10'
+    - Kab. Kolaka Utara
+    - '85.443'
+    - '41'
+    - '150.833'
+    - 7.926.182
+  - - '11'
+    - Kab. Konawe Utara
+    - '103.818'
+    - '41'
+    - '254.421'
+    - 10.294.841
+  - - '12'
+    - Kab. Buton Utara
+    - '-'
+    - '41'
+    - '52.772'
+    - 5.213.188
+  - - '13'
+    - Kab. Konawe Kepulauan
+    - '-'
+    - '41'
+    - '47.325'
+    - 5.062.490
+  - - '14'
+    - Kab. Kolaka Timur
+    - '-'
+    - '41'
+    - '61.000'
+    - 5.396.540
+  - - '15'
+    - Kab. Muna Barat
+    - '-'
+    - '41'
+    - '35.277'
+    - 4.729.157
+  - - '16'
+    - Kab. Buton Tengah
+    - '1.802'
+    - '41'
+    - '60.845'
+    - 5.436.525
+  - - '17'
+    - Kab. Buton Selatan
+    - '1.061'
+    - '41'
+    - '73.655'
+    - 5.790.951
+  - - XXII
+    - Provinsi Bali
+    - '-'
+    - '289'
+    - '92.208'
+    - 3.411.651
+  - - '1'
+    - Kab. Badung
+    - '-'
+    - '45'
+    - '42.168'
+    - 5.009.750
+  - - '2'
+    - Kab. Bangli
+    - '-'
+    - '38'
+    - '37.739'
+    - 4.877.785
+  - - '3'
+    - Kab. Buleleng
+    - '-'
+    - '307'
+    - '76.523'
+    - 6.010.937
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 3
     rows: 2
     cols: 1
 - page: 105
@@ -7520,9 +15066,9 @@ tables:
     - 1.152.209
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 3
+    col: 0
+    rows: 4
+    cols: 1
   - row: 0
     col: 1
     rows: 4
@@ -7532,19 +15078,19 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 0
-    rows: 4
-    cols: 1
+    col: 3
+    rows: 1
+    cols: 3
   - row: 1
     col: 3
     rows: 1
     cols: 3
   - row: 2
-    col: 4
+    col: 3
     rows: 2
     cols: 1
   - row: 2
-    col: 3
+    col: 4
     rows: 2
     cols: 1
 - page: 106
@@ -7678,7 +15224,7 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 5
+    col: 0
     rows: 4
     cols: 1
   - row: 0
@@ -7686,7 +15232,7 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 1
@@ -7732,7 +15278,7 @@ tables:
     - Panas Bumi
   - - (1)
     - (2)
-    - (11) -
+    - (11)
     - (12)
     - (13)
     - (14)
@@ -7828,13 +15374,13 @@ tables:
     - '-'
   spans:
   - row: 0
-    col: 2
-    rows: 1
-    cols: 4
-  - row: 0
     col: 1
     rows: 4
     cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
   - row: 0
     col: 0
     rows: 4
@@ -7844,17 +15390,17 @@ tables:
     rows: 1
     cols: 4
   - row: 2
-    col: 4
-    rows: 1
-    cols: 2
+    col: 2
+    rows: 2
+    cols: 1
   - row: 2
     col: 3
     rows: 2
     cols: 1
   - row: 2
-    col: 2
-    rows: 2
-    cols: 1
+    col: 4
+    rows: 1
+    cols: 2
 - page: 108
   first: 7
   last: 27
@@ -8007,6 +15553,160 @@ tables:
     cols: 2
   - row: 2
     col: 3
+    rows: 2
+    cols: 1
+- page: 109
+  first: 7
+  last: 33
+  header: 5
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '9'
+    - Kab. Sumbawa Barat
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.099.356
+  - - '10'
+    - Kab. Lombok Utara
+    - 3.753.163
+    - '-'
+    - '49.276'
+    - '944.592'
+  - - XXIV
+    - Provinsi Nusa Tenggara Timur
+    - '-'
+    - '222.604'
+    - '127.104'
+    - 7.883.974
+  - - '1'
+    - Kab. Alor
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.654.137
+  - - '2'
+    - Kab. Belu
+    - 3.753.163
+    - '-'
+    - '-'
+    - '958.929'
+  - - '3'
+    - Kab. Ende
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.488.837
+  - - '4'
+    - Kab. Flores Timur
+    - 3.753.163
+    - '82.354'
+    - '-'
+    - 1.729.325
+  - - '5'
+    - Kab. Kupang
+    - 3.753.163
+    - '-'
+    - '450.201'
+    - 2.040.272
+  - - '6'
+    - Kab. Lembata
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.298.990
+  - - '7'
+    - Kab. Manggarai
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.340.567
+  - - '8'
+    - Kab. Ngada
+    - 3.753.163
+    - '183.055'
+    - '-'
+    - 1.025.279
+  - - '9'
+    - Kab. Sikka
+    - 3.753.163
+    - '50.187'
+    - '-'
+    - 1.560.449
+  - - '10'
+    - Kab. Sumba Barat
+    - 3.753.163
+    - '49.170'
+    - '58.217'
+    - '981.294'
+  - - '11'
+    - Kab. Sumba Timur
+    - 3.753.163
+    - '429.759'
+    - '-'
+    - 2.299.877
+  - - '12'
+    - Kab. Timor Tengah Selatan
+    - 3.753.163
+    - '-'
+    - '-'
+    - 2.172.681
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
     rows: 2
     cols: 1
 - page: 111
@@ -8163,160 +15863,6 @@ tables:
     col: 4
     rows: 1
     cols: 2
-- page: 112
-  first: 7
-  last: 27
-  header: 4
-  rows:
-  - - No.
-    - Nama Daerah
-    - Biaya Pemungutan
-    - ''
-    - Jumlah
-    - Total
-  - - ''
-    - ''
-    - Sektor
-    - ''
-    - ''
-    - ''
-  - - ''
-    - ''
-    - Pertambangan
-    - Sektor Lainnya
-    - ''
-    - ''
-  - - ''
-    - ''
-    - Non Minyak Bumi Gas Bumi Lainnya
-    - ''
-    - ''
-    - ''
-  - - (1)
-    - (2)
-    - (15) (6)
-    - (16) ( (1 1
-    - (17)=(11+12+13+14+15+16)
-    - (18)=(3+10+17)
-  - - '9'
-    - Kab. Sumbawa Barat
-    - '486.492'
-    - '38'
-    - '524.702'
-    - 19.389.271
-  - - '10'
-    - Kab. Lombok Utara
-    - '-'
-    - '38'
-    - '34.889'
-    - 4.783.008
-  - - XXIV
-    - Provinsi Nusa Tenggara Timur
-    - '4.376'
-    - '212'
-    - '238.600'
-    - 8.828.221
-  - - '1'
-    - Kab. Alor
-    - '-'
-    - '88'
-    - '57.523'
-    - 5.467.368
-  - - '2'
-    - Kab. Belu
-    - '-'
-    - '38'
-    - '33.334'
-    - 4.746.514
-  - - '3'
-    - Kab. Ende
-    - '-'
-    - '38'
-    - '55.279'
-    - 5.400.457
-  - - '4'
-    - Kab. Flores Timur
-    - '-'
-    - '134'
-    - '64.183'
-    - 5.632.871
-  - - '5'
-    - Kab. Kupang
-    - '-'
-    - '38'
-    - '89.639'
-    - 6.334.363
-  - - '6'
-    - Kab. Lembata
-    - '-'
-    - '38'
-    - '45.142'
-    - 5.098.383
-  - - '7'
-    - Kab. Manggarai
-    - '2.073'
-    - '116'
-    - '67.088'
-    - 5.752.398
-  - - '8'
-    - Kab. Ngada
-    - '-'
-    - '38'
-    - '49.137'
-    - 5.144.188
-  - - '9'
-    - Kab. Sikka
-    - '-'
-    - '40'
-    - '56.662'
-    - 5.421.621
-  - - '10'
-    - Kab. Sumba Barat
-    - '-'
-    - '38'
-    - '38.927'
-    - 4.881.859
-  - - '11'
-    - Kab. Sumba Timur
-    - '1.524'
-    - '38'
-    - '102.310'
-    - 6.630.076
-  - - '12'
-    - Kab. Timor Tengah Selatan
-    - '15.291'
-    - '38'
-    - '90.769'
-    - 6.458.082
-  spans:
-  - row: 0
-    col: 2
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 4
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 1
-    col: 2
-    rows: 1
-    cols: 2
-  - row: 2
-    col: 3
-    rows: 2
-    cols: 1
 - page: 113
   first: 7
   last: 24
@@ -8426,17 +15972,17 @@ tables:
     - 2.612.659
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 3
+    col: 1
+    rows: 4
+    cols: 1
   - row: 0
     col: 2
     rows: 4
     cols: 1
   - row: 0
-    col: 1
-    rows: 4
-    cols: 1
+    col: 3
+    rows: 1
+    cols: 3
   - row: 0
     col: 0
     rows: 4
@@ -8446,11 +15992,147 @@ tables:
     rows: 1
     cols: 3
   - row: 2
-    col: 4
+    col: 3
     rows: 2
     cols: 1
   - row: 2
-    col: 3
+    col: 4
+    rows: 2
+    cols: 1
+- page: 114
+  first: 7
+  last: 38
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '13'
+    - Kab. Timor Tengah Utara
+    - '-'
+    - '17.667'
+    - '1.088'
+    - 1.640.888
+  - - '14'
+    - Kota Kupang
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.142.671
+  - - '15'
+    - Kab. Rote Ndao
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.447.991
+  - - '16'
+    - Kab. Manggarai Barat
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.616.127
+  - - '17'
+    - Kab. Nagekeo
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.262.692
+  - - '18'
+    - Kab. Sumba Barat Daya
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.581.870
+  - - '19'
+    - Kab. Sumba Tengah
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.249.569
+  - - '20'
+    - Kab. Manggarai Timur
+    - '-'
+    - '68.559'
+    - '1.088'
+    - 1.479.520
+  - - '21'
+    - Kab. Sabu Raijua
+    - '-'
+    - '-'
+    - '1.088'
+    - '748.858'
+  - - '22'
+    - Kab. Malaka
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.008.069
+  - - XXV
+    - Provinsi Maluku
+    - '-'
+    - 2.337.093
+    - '6.989'
+    - 14.387.377
+  - - '1'
+    - Kab. Maluku Tenggara Barat
+    - '-'
+    - '-'
+    - '1.088'
+    - 2.706.735
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
     rows: 2
     cols: 1
 - page: 115
@@ -8852,11 +16534,7 @@ tables:
     - 6.975.800
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 2
+    col: 0
     rows: 4
     cols: 1
   - row: 0
@@ -8864,9 +16542,13 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 2
     rows: 4
     cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
   - row: 1
     col: 3
     rows: 1
@@ -8875,6 +16557,160 @@ tables:
     col: 3
     rows: 2
     cols: 1
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 118
+  first: 7
+  last: 27
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '2'
+    - Kab. Maluku Tengah
+    - '-'
+    - '-'
+    - '1.360'
+    - 4.816.638
+  - - '3'
+    - Kab. Maluku Tenggara
+    - '-'
+    - '-'
+    - '2.170'
+    - 1.911.307
+  - - '4'
+    - Kab. Buru
+    - '-'
+    - '-'
+    - '1.088'
+    - 3.022.444
+  - - '5'
+    - Kota Ambon
+    - '-'
+    - '-'
+    - '1.096'
+    - 1.538.615
+  - - '6'
+    - Kab. Seram Bagian Barat
+    - '-'
+    - '-'
+    - '1.088'
+    - 2.809.185
+  - - '7'
+    - Kab. Seram Bagian Timur
+    - '-'
+    - '-'
+    - '1.088'
+    - 22.091.224
+  - - '8'
+    - Kab. Kepulauan Aru
+    - '-'
+    - '-'
+    - '15.715'
+    - 3.272.388
+  - - '9'
+    - Kota Tual
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.265.611
+  - - '10'
+    - Kab. Maluku Barat Daya
+    - '-'
+    - 9.348.374
+    - '1.088'
+    - 11.890.221
+  - - '11'
+    - Kab. Buru Selatan
+    - '-'
+    - '- -'
+    - '1.088'
+    - 2.225.142
+  - - XXVI
+    - Provinsi Papua
+    - '-'
+    - 34.791.210
+    - '7.887'
+    - 67.361.111
+  - - '1'
+    - Kab. Biak Numfor
+    - '-'
+    - '557.980'
+    - '1.088'
+    - 4.061.435
+  - - '2'
+    - Kab. Jayapura
+    - '-'
+    - '-'
+    - '1.088'
+    - 4.846.040
+  - - '3'
+    - Kab. Jayawijaya
+    - '-'
+    - '252.515'
+    - '1.088'
+    - 2.659.475
+  - - '4'
+    - Kab. Merauke
+    - '-'
+    - '-'
+    - '1.088'
+    - 19.948.136
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
   - row: 2
     col: 4
     rows: 2
@@ -9160,11 +16996,7 @@ tables:
     - 24.441.792
   spans:
   - row: 0
-    col: 4
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 5
+    col: 1
     rows: 4
     cols: 1
   - row: 0
@@ -9172,11 +17004,15 @@ tables:
     rows: 1
     cols: 2
   - row: 0
-    col: 1
+    col: 4
     rows: 4
     cols: 1
   - row: 0
     col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 1
@@ -9649,6 +17485,160 @@ tables:
     col: 4
     rows: 1
     cols: 2
+- page: 124
+  first: 7
+  last: 42
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - Jumlah
+    - Total
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - Sektor Lainnya
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (15) -
+    - (16)
+    - (17)=(11+12+13+14+15+16)
+    - (18)=(3+10+17)
+  - - '5'
+    - Kab. Mimika
+    - 3.933.785
+    - '34'
+    - 4.199.214
+    - 141.517.296
+  - - '6'
+    - Kab. Nabire
+    - '-'
+    - '34'
+    - '278.839'
+    - 11.558.616
+  - - '7'
+    - Kab. Paniai
+    - '7.619'
+    - '34'
+    - '72.690'
+    - 6.151.918
+  - - '8'
+    - Kab. Puncak Jaya
+    - '11.953'
+    - '34'
+    - '98.302'
+    - 6.997.128
+  - - '9'
+    - Kab. Kepulauan Yapen
+    - '-'
+    - '34'
+    - '76.297'
+    - 6.270.968
+  - - '10'
+    - Kota Jayapura
+    - '-'
+    - '34'
+    - '40.045'
+    - 5.074.657
+  - - '11'
+    - Kab. Sarmi
+    - '42.917'
+    - '34'
+    - '207.301'
+    - 10.506.188
+  - - '12'
+    - Kab. Keerom
+    - '-'
+    - '34'
+    - '144.128'
+    - 8.104.092
+  - - '13'
+    - Kab. Yahukimo
+    - '74.763'
+    - '34'
+    - '208.917'
+    - 10.647.434
+  - - '14'
+    - Kab. Pegunungan Bintang
+    - '121.930'
+    - '34'
+    - '251.285'
+    - 12.045.582
+  - - '15'
+    - Kab. Tolikara
+    - '56.002'
+    - '34'
+    - '152.858'
+    - 8.797.496
+  - - '16'
+    - Kab. Boven Digoel
+    - '-'
+    - '34'
+    - '420.209'
+    - 16.101.941
+  - - '17'
+    - Kab. Mappi
+    - '-'
+    - '34'
+    - '186.600'
+    - 9.820.081
+  - - '18'
+    - Kab. Asmat
+    - '-'
+    - '34'
+    - '163.927'
+    - 9.162.765
+  - - '19'
+    - Kab. Waropen
+    - '-'
+    - '34'
+    - '162.048'
+    - 9.100.732
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
 - page: 125
   first: 7
   last: 27
@@ -9776,11 +17766,7 @@ tables:
     - 2.540.480
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 2
+    col: 0
     rows: 4
     cols: 1
   - row: 0
@@ -9788,19 +17774,177 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 2
     rows: 4
     cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
   - row: 1
     col: 3
     rows: 1
     cols: 3
   - row: 2
-    col: 4
+    col: 3
     rows: 2
     cols: 1
   - row: 2
-    col: 3
+    col: 4
+    rows: 2
+    cols: 1
+- page: 126
+  first: 7
+  last: 27
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '20'
+    - Kab. Supiori
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.934.103
+  - - '21'
+    - Kab. Mamberamo Raya
+    - '-'
+    - '-'
+    - '1.088'
+    - 7.846.507
+  - - '22'
+    - Kab. Mamberamo Tengah
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.348.229
+  - - '23'
+    - Kab. Yalimo
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.253.759
+  - - '24'
+    - Kab. Lanny Jaya
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.549.379
+  - - '25'
+    - Kab. Nduga
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.775.399
+  - - '26'
+    - Kab. Dogiyai
+    - '-'
+    - '-'
+    - '1.088'
+    - 2.399.947
+  - - '27'
+    - Kab. Puncak
+    - '-'
+    - 1.556.271
+    - '1.088'
+    - 4.182.928
+  - - '28'
+    - Kab. Intan Jaya
+    - '-'
+    - '831.076'
+    - '1.088'
+    - 3.279.133
+  - - '29'
+    - Kab. Deiyai
+    - '-'
+    - '-'
+    - '1.088'
+    - 3.463.188
+  - - XXVII
+    - Provinsi Maluku Utara
+    - '7.045'
+    - 1.705.270
+    - '3.088'
+    - 8.493.463
+  - - '1'
+    - Kab. Halmahera Tengah
+    - '-'
+    - '276.499'
+    - '1.088'
+    - 3.222.263
+  - - '2'
+    - Kota Ternate
+    - '-'
+    - '-'
+    - '1.088'
+    - 2.096.377
+  - - '3'
+    - Kab. Halmahera Barat
+    - '28.181'
+    - '235.695'
+    - '1.088'
+    - 2.506.514
+  - - '4'
+    - Kab. Halmahera Timur
+    - '-'
+    - '925.414'
+    - '1.088'
+    - 5.050.850
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
     rows: 2
     cols: 1
 - page: 128
@@ -9930,11 +18074,7 @@ tables:
     - 9.004.617
   spans:
   - row: 0
-    col: 4
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 5
+    col: 1
     rows: 4
     cols: 1
   - row: 0
@@ -9942,11 +18082,15 @@ tables:
     rows: 1
     cols: 2
   - row: 0
-    col: 1
+    col: 4
     rows: 4
     cols: 1
   - row: 0
     col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 1
@@ -9955,6 +18099,160 @@ tables:
     cols: 2
   - row: 2
     col: 3
+    rows: 2
+    cols: 1
+- page: 130
+  first: 7
+  last: 28
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagian Daerah
+    - ''
+    - ''
+    - Jumlah
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - ''
+    - Sektor Lainnya
+    - ''
+  - - ''
+    - ''
+    - Panas Bumi
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10) = (4+5+6+7+8+9)
+  - - '5'
+    - Kab. Halmahera Selatan
+    - '-'
+    - '774.935'
+    - '2.561'
+    - 6.241.472
+  - - '6'
+    - Kab. Halmahera Utara
+    - '-'
+    - 3.841.013
+    - '1.088'
+    - 5.934.441
+  - - '7'
+    - Kab. Kepulauan Sula
+    - '-'
+    - '143.182'
+    - '1.088'
+    - 2.964.483
+  - - '8'
+    - Kota Tidore Kepulauan
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.753.038
+  - - '9'
+    - Kab. Pulau Morotai
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.847.965
+  - - '10'
+    - Kab. Pulau Taliabu
+    - '-'
+    - '624.341'
+    - '1.088'
+    - 2.356.454
+  - - XXVIII
+    - Provinsi Banten
+    - '81'
+    - 1.577.289
+    - '2.341'
+    - 10.385.096
+  - - '1'
+    - Kab. Lebak
+    - '324'
+    - 1.169.544
+    - '1.088'
+    - 10.017.226
+  - - '2'
+    - Kab. Pandeglang
+    - '-'
+    - 4.084.332
+    - '1.088'
+    - 11.117.208
+  - - '3'
+    - Kab. Serang
+    - '-'
+    - 1.033.902
+    - '1.088'
+    - 5.227.252
+  - - '4'
+    - Kab. Tangerang
+    - '-'
+    - '-'
+    - '1.249'
+    - 6.034.268
+  - - '5'
+    - Kota Cilegon
+    - '-'
+    - '21.379'
+    - '1.088'
+    - 1.211.487
+  - - '6'
+    - Kota Tangerang
+    - '-'
+    - '-'
+    - '1.436'
+    - 3.820.529
+  - - '7'
+    - Kota Serang
+    - '-'
+    - '-'
+    - '1.088'
+    - 1.504.352
+  - - '8'
+    - Kota Tangerang Selatan
+    - '-'
+    - '-'
+    - '1.241'
+    - 2.608.068
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 4
     rows: 2
     cols: 1
 - page: 132
@@ -10238,10 +18536,6 @@ tables:
     - 1.356.703
   spans:
   - row: 0
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 0
     col: 1
     rows: 4
     cols: 1
@@ -10253,6 +18547,10 @@ tables:
     col: 3
     rows: 1
     cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
   - row: 1
     col: 3
     rows: 1
@@ -10300,7 +18598,7 @@ tables:
     - (8)
     - (9)
     - (10) = (4+5+6+7+8+9)
-  - - XXIX
+  - - XXIX 1
     - Provinsi Bangka Belitung
     - '-'
     - 11.870.624
@@ -10396,7 +18694,7 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 5
+    col: 0
     rows: 4
     cols: 1
   - row: 0
@@ -10404,7 +18702,7 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 1
@@ -10412,13 +18710,167 @@ tables:
     rows: 1
     cols: 3
   - row: 2
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 2
     col: 2
     rows: 1
     cols: 2
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 136
+  first: 7
+  last: 43
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - Jumlah
+    - Total
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - Sektor Lainnya
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (15)
+    - (16)
+    - (17)=(11+12+13+14+15+16)
+    - (18)=(3+10+17)
+  - - XXIX
+    - Provinsi Bangka Belitung
+    - '329.740'
+    - '60'
+    - '689.954'
+    - 21.853.007
+  - - '1'
+    - Kab. Bangka
+    - '310.838'
+    - '38'
+    - '586.954'
+    - 19.965.809
+  - - '2'
+    - Kab. Belitung
+    - '86.610'
+    - '76'
+    - '390.517'
+    - 13.858.887
+  - - '3'
+    - Kota Pangkal Pinang
+    - '1.307'
+    - '38'
+    - '48.150'
+    - 5.188.044
+  - - '4'
+    - Kab. Bangka Selatan
+    - '230.876'
+    - '38'
+    - '355.063'
+    - 14.007.269
+  - - '5'
+    - Kab. Bangka Tengah
+    - '209.953'
+    - '38'
+    - '335.113'
+    - 13.346.335
+  - - '6'
+    - Kab. Bangka Barat
+    - '518.877'
+    - '38'
+    - '826.306'
+    - 26.840.122
+  - - '7'
+    - Kab. Belitung Timur
+    - '290.237'
+    - '38'
+    - '633.645'
+    - 20.893.632
+  - - XXX
+    - Provinsi Gorontalo
+    - '1.210'
+    - '68'
+    - '145.365'
+    - 3.254.477
+  - - '1'
+    - Kab. Boalemo
+    - '-'
+    - '34'
+    - '84.533'
+    - 6.184.655
+  - - '2'
+    - Kab. Gorontalo
+    - '249'
+    - '34'
+    - '75.066'
+    - 5.951.636
+  - - '3'
+    - Kota Gorontalo
+    - '-'
+    - '34'
+    - '21.954'
+    - 4.477.645
+  - - '4'
+    - Kab. Pohuwato
+    - '894'
+    - '34'
+    - '116.023'
+    - 7.065.972
+  - - '5'
+    - Kab. Bone Bolango
+    - '1.693'
+    - '34'
+    - '49.572'
+    - 5.389.035
+  - - '6'
+    - Kab. Gorontalo Utara
+    - '794'
+    - '34'
+    - '81.750'
+    - 6.315.383
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
 - page: 138
   first: 7
   last: 27
@@ -10454,14 +18906,14 @@ tables:
     - (8)
     - (9)
     - (10) = (4+5+6+7+8+9)
-  - - XXXI
+  - - XXXI 1
     - Provinsi Kepulauan Riau
     - '-'
     - 5.364.507
     - '4.515'
     - 33.226.193
   - - '1'
-    - Kab. Natuna
+    - Kab. Natuna.
     - '-'
     - '-'
     - '1.088'
@@ -10546,7 +18998,11 @@ tables:
     - 7.297.617
   spans:
   - row: 0
-    col: 5
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
     rows: 4
     cols: 1
   - row: 0
@@ -10554,11 +19010,7 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 1
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 1
@@ -10566,13 +19018,167 @@ tables:
     rows: 1
     cols: 3
   - row: 2
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 2
     col: 2
     rows: 1
     cols: 2
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+- page: 140
+  first: 7
+  last: 44
+  header: 4
+  rows:
+  - - No.
+    - Nama Daerah
+    - Biaya Pemungutan
+    - ''
+    - Jumlah
+    - Total
+  - - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pertambangan
+    - Sektor Lainnya
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Non Minyak Bumi Gas Bumi Lainnya
+    - ''
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (15)
+    - (16)
+    - (17)=(11+12+13+14+15+16)
+    - (18)=(3+10+17)
+  - - XXXI
+    - Provinsi Kepulauan Riau
+    - '178.817'
+    - '150'
+    - 1.113.491
+    - 34.339.684
+  - - '1'
+    - Kab. Natuna
+    - '-'
+    - '36'
+    - 1.974.468
+    - 64.961.691
+  - - '2'
+    - Kab. Kepulauan Anambas
+    - '-'
+    - '36'
+    - 1.041.118
+    - 35.987.717
+  - - '3'
+    - Kab. Karimun
+    - '702.414'
+    - '103'
+    - '821.151'
+    - 29.127.859
+  - - '4'
+    - Kota Batam
+    - '-'
+    - '157'
+    - '188.253'
+    - 9.589.005
+  - - '5'
+    - Kota Tanjung Pinang
+    - '-'
+    - '62'
+    - '86.077'
+    - 6.421.558
+  - - '6'
+    - Kab. Lingga
+    - '1.134'
+    - '36'
+    - '141.087'
+    - 8.015.859
+  - - '7'
+    - Kab. Bintan
+    - '11.720'
+    - '171'
+    - '201.812'
+    - 9.527.186
+  - - XXXII
+    - Provinsi Papua Barat
+    - '42.579'
+    - '69'
+    - 2.226.087
+    - 133.461.558
+  - - '1'
+    - Kab. Fak Fak
+    - '122'
+    - '41'
+    - '370.076'
+    - 13.671.229
+  - - '2'
+    - Kab. Manokwari
+    - '304.226'
+    - '41'
+    - '572.348'
+    - 19.588.116
+  - - '3'
+    - Kab. Sorong
+    - '20.194'
+    - '41'
+    - 5.968.230
+    - 167.538.590
+  - - '4'
+    - Kota Sorong
+    - '16.652'
+    - '129'
+    - '125.831'
+    - 7.234.477
+  - - '5'
+    - Kab. Raja Ampat
+    - '9.457'
+    - '41'
+    - '283.773'
+    - 11.604.196
+  - - '6'
+    - Kab. Sorong Selatan
+    - '-'
+    - '41'
+    - '297.806'
+    - 11.348.586
+  spans:
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
 - page: 141
   first: 7
   last: 27
@@ -10700,17 +19306,17 @@ tables:
     - 46.156.184
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 3
+    col: 1
+    rows: 4
+    cols: 1
   - row: 0
     col: 2
     rows: 4
     cols: 1
   - row: 0
-    col: 1
-    rows: 4
-    cols: 1
+    col: 3
+    rows: 1
+    cols: 3
   - row: 0
     col: 0
     rows: 4
@@ -10720,11 +19326,11 @@ tables:
     rows: 1
     cols: 3
   - row: 2
-    col: 4
+    col: 3
     rows: 2
     cols: 1
   - row: 2
-    col: 3
+    col: 4
     rows: 2
     cols: 1
 - page: 143
@@ -10858,11 +19464,11 @@ tables:
     rows: 1
     cols: 4
   - row: 0
-    col: 1
+    col: 0
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 1
     rows: 4
     cols: 1
   - row: 1
@@ -10870,17 +19476,17 @@ tables:
     rows: 1
     cols: 4
   - row: 2
-    col: 4
-    rows: 1
-    cols: 2
+    col: 2
+    rows: 2
+    cols: 1
   - row: 2
     col: 3
     rows: 2
     cols: 1
   - row: 2
-    col: 2
-    rows: 2
-    cols: 1
+    col: 4
+    rows: 1
+    cols: 2
 - page: 144
   first: 7
   last: 28
@@ -11008,11 +19614,7 @@ tables:
     - 68.417.792
   spans:
   - row: 0
-    col: 5
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 4
+    col: 1
     rows: 4
     cols: 1
   - row: 0
@@ -11020,11 +19622,15 @@ tables:
     rows: 1
     cols: 2
   - row: 0
-    col: 1
+    col: 4
     rows: 4
     cols: 1
   - row: 0
     col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 1
@@ -11033,6 +19639,106 @@ tables:
     cols: 2
   - row: 2
     col: 3
+    rows: 2
+    cols: 1
+- page: 145
+  first: 7
+  last: 25
+  header: 5
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '1'
+    - Kab. Bulungan
+    - 3.753.163
+    - 8.606.820
+    - 6.450.368
+    - 48.556.253
+  - - '2'
+    - Kab. Malinau.
+    - 3.753.163
+    - '191.146'
+    - 9.815.602
+    - 7.241.136
+  - - '3'
+    - Kab. Nunukan
+    - 3.753.163
+    - 12.115.628
+    - 3.033.075
+    - 20.087.900
+  - - '4'
+    - Kota Tarakan
+    - 3.753.163
+    - '-'
+    - '-'
+    - 101.918.057
+  - - '5'
+    - Kab. Tana Tidung
+    - 3.753.163
+    - 4.700.750
+    - 1.249.523
+    - 6.821.392
+  - - ''
+    - Jumlah
+    - 1.910.361.666
+    - 2.011.562.100
+    - 551.075.400
+    - 11.307.063.910
+  spans:
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
     rows: 2
     cols: 1
 - page: 146
@@ -11101,12 +19807,6 @@ tables:
     - '1.088'
     - 13.266.015
   - - ''
-    - '-'
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
     - Jumlah
     - 234.373.500
     - 1.368.713.700
@@ -11114,7 +19814,7 @@ tables:
     - 15.473.914.510
   spans:
   - row: 0
-    col: 5
+    col: 1
     rows: 4
     cols: 1
   - row: 0
@@ -11122,11 +19822,11 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 1
+    col: 0
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 1
@@ -11134,13 +19834,13 @@ tables:
     rows: 1
     cols: 3
   - row: 2
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 2
     col: 2
     rows: 1
     cols: 2
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
 - page: 147
   first: 7
   last: 18
@@ -11218,11 +19918,11 @@ tables:
     rows: 1
     cols: 4
   - row: 0
-    col: 1
+    col: 0
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 1
     rows: 4
     cols: 1
   - row: 1
@@ -11230,17 +19930,17 @@ tables:
     rows: 1
     cols: 4
   - row: 2
-    col: 4
-    rows: 1
-    cols: 2
+    col: 2
+    rows: 2
+    cols: 1
   - row: 2
     col: 3
     rows: 2
     cols: 1
   - row: 2
-    col: 2
-    rows: 2
-    cols: 1
+    col: 4
+    rows: 1
+    cols: 2
 - page: 148
   first: 7
   last: 18
@@ -11314,7 +20014,7 @@ tables:
     - 17.925.485.546
   spans:
   - row: 0
-    col: 5
+    col: 1
     rows: 4
     cols: 1
   - row: 0
@@ -11326,11 +20026,11 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 1
+    col: 0
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 5
     rows: 4
     cols: 1
   - row: 1

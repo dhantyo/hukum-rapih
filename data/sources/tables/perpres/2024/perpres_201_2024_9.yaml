@@ -126,7 +126,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -340,6 +340,104 @@ tables:
     col: 7
     rows: 2
     cols: 1
+- page: 4
+  first: 6
+  last: 19
+  header: 4
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - BANTUAN OPERASIONAL SATUAN PENDIDIKAN (BOSP)
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - BANTUAN OPERASIONAL SEKOLAH
+    - ''
+    - BANTUAN OPERASIONAL PENYELENGGARAAN PAUD
+    - ''
+  - - ''
+    - ''
+    - REGULER
+    - KINERJA
+    - REGULER
+    - KINERJA
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '16'
+    - Kota Lhokseumawe
+    - 26.338.090
+    - '721.500'
+    - 2.740.500
+    - '15.000'
+  - - '17'
+    - Kab. Gayo Lues
+    - 16.322.489
+    - '592.500'
+    - 1.825.226
+    - '30.000'
+  - - '18'
+    - Kab. Aceh Barat Daya
+    - 18.325.040
+    - 1.002.500
+    - 3.701.400
+    - '45.000'
+  - - '19'
+    - Kab. Aceh Jaya
+    - 13.237.195
+    - '724.500'
+    - 3.127.040
+    - '0'
+  - - '20'
+    - Kab. Nagan Raya
+    - 23.886.542
+    - 1.222.500
+    - 3.291.060
+    - '75.000'
+  - - '21'
+    - Kab. Aceh Tamiang
+    - 37.818.100
+    - 1.586.750
+    - 3.277.200
+    - '90.000'
+  - - '22'
+    - Kab. Bener Meriah
+    - 24.716.977
+    - 1.120.000
+    - 3.550.426
+    - '105.000'
+  - - '23'
+    - Kab. Pidie Jaya
+    - 17.381.500
+    - '887.500'
+    - 2.576.399
+    - '60.000'
+  spans:
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 1
+    col: 4
+    rows: 1
+    cols: 2
 - page: 5
   first: 6
   last: 23
@@ -510,7 +608,7 @@ tables:
     - '500.000'
     - 4.920.175
   - - '18'
-    - Kab. Aceh Barat Dava
+    - Kab. Aceh Barat Daya
     - 51.835.970
     - '444.250'
     - '0'
@@ -594,7 +692,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -620,7 +718,7 @@ tables:
     - '0'
     - '0'
   - - '18'
-    - Kab. Aceh Barat Dava
+    - Kab. Aceh Barat Daya
     - '0'
     - 6.214.213
     - 9.665.139
@@ -776,7 +874,7 @@ tables:
     - '0'
     - 124.894.238
   - - '23'
-    - Kab. Pidie Java
+    - Kab. Pidie Jaya
     - '0'
     - '0'
     - '0'
@@ -1726,7 +1824,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -2292,7 +2390,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ KOTA
+    - BOK KABUPATEN/ КОТА
     - ''
     - ''
     - ''
@@ -2465,7 +2563,7 @@ tables:
     - '0'
     - '0'
     - 105.506.017
-  - - '46'
+  - - 46 -
     - Kab. Pakpak Bharat
     - '0'
     - '0'
@@ -3501,13 +3599,13 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 2
-    rows: 1
-    cols: 4
-  - row: 0
     col: 6
     rows: 3
     cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
   - row: 1
     col: 2
     rows: 1
@@ -3704,7 +3802,7 @@ tables:
     - 2.385.100
     - '30.000'
   - - '70'
-    - Kota Padang Panjang
+    - Kota Padang Paniang
     - 9.097.500
     - '385.750'
     - 1.348.800
@@ -5126,7 +5224,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -5325,6 +5423,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -5332,10 +5434,6 @@ tables:
     col: 3
     rows: 2
     cols: 1
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 3
   - row: 0
     col: 7
     rows: 2
@@ -5692,7 +5790,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/
+    - BOK KABUPATEN/ КОТА
     - ''
     - ''
     - ''
@@ -5765,15 +5863,15 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 0
     col: 2
     rows: 1
     cols: 4
   - row: 0
     col: 6
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 1
@@ -5954,13 +6052,13 @@ tables:
     - 7.575.356
     - '90.000'
   - - '99'
-    - Kab. Tanjung Jabung Barat
+    - Kab. Taniung Jabung Barat
     - 44.611.250
     - 1.141.250
     - 5.730.675
     - '0'
   - - '100'
-    - Kab. Taniung Jabung Timur
+    - Kab. Tanjung Jabung Timur
     - 30.276.041
     - 1.331.500
     - 4.451.230
@@ -6066,14 +6164,14 @@ tables:
     - '0'
     - '0'
   - - '99'
-    - Kab. Taniung Jabung Barat
+    - Kab. Tanjung Jabung Barat
     - 2.743.900
     - '45.000'
     - 54.272.075
     - '0'
     - '0'
   - - '100'
-    - Kab. Taniung Jabung Timur
+    - Kab. Tanjung Jabung Timur
     - '430.560'
     - '90.000'
     - 36.579.331
@@ -6126,11 +6224,11 @@ tables:
     rows: 3
     cols: 1
   - row: 2
-    col: 5
+    col: 6
     rows: 2
     cols: 1
   - row: 2
-    col: 6
+    col: 5
     rows: 2
     cols: 1
 - page: 56
@@ -6181,7 +6279,7 @@ tables:
     - '850.000'
     - 4.597.500
   - - '99'
-    - Kab. Tanjung Jabung Barat
+    - Kab. Taniung Jabung Barat
     - 75.493.129
     - 1.675.750
     - 4.167.194
@@ -6258,7 +6356,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -6416,7 +6514,7 @@ tables:
     - '0'
     - 162.937.702
   - - '100'
-    - Kab. Tanjung Jabung Timur
+    - Kab. Taniung Jabung Timur
     - '0'
     - '0'
     - '0'
@@ -6570,6 +6668,135 @@ tables:
     col: 4
     rows: 1
     cols: 2
+- page: 60
+  first: 6
+  last: 23
+  header: 4
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - BANTUAN OPERASIONAL SATUAN PENDIDIKAN (BOSP)
+    - ''
+    - ''
+    - BANTUAN OPERASIONAL PENYELENGGARAAN MUSEUM DAN TAMAN BUDAYA
+    - ''
+  - - ''
+    - ''
+    - BANTUAN OPERASIONAL PENYELENGGARAAN PENDIDIKAN KESETARAAN
+    - ''
+    - TOTAL BOSP
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - MUSEUM
+    - TAMAN BUDAYA
+  - - ''
+    - ''
+    - REGULER
+    - KINERJA
+    - ''
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+  - - '104'
+    - Provinsi Sumatera Selatan
+    - '0'
+    - '0'
+    - 547.447.076
+    - 3.200.000
+    - 1.868.215
+  - - '105'
+    - Kab. Lahat
+    - '804.600'
+    - '45.000'
+    - 62.431.654
+    - '0'
+    - '0'
+  - - '106'
+    - Kab. Musi Banyuasin
+    - 1.312.300
+    - '90.000'
+    - 124.005.463
+    - '0'
+    - '0'
+  - - '107'
+    - Kab. Musi Rawas
+    - 1.372.700
+    - '90.000'
+    - 63.372.007
+    - '0'
+    - '0'
+  - - '108'
+    - Kab. Muara Enim
+    - 1.502.800
+    - '135.000'
+    - 100.328.200
+    - '0'
+    - '0'
+  - - '109'
+    - Kab. Ogan Komering Ilir
+    - 1.081.600
+    - '90.000'
+    - 122.068.472
+    - '0'
+    - '0'
+  - - '110'
+    - Kab. Ogan Komering Ulu
+    - '770.300'
+    - '90.000'
+    - 54.470.324
+    - '0'
+    - '0'
+  - - '111'
+    - Kota Palembang
+    - 3.754.300
+    - '360.000'
+    - 233.802.450
+    - 1.520.000
+    - '0'
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 2
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 1
+    col: 4
+    rows: 3
+    cols: 1
+  - row: 2
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 6
+    rows: 2
+    cols: 1
 - page: 61
   first: 6
   last: 24
@@ -6894,10 +7121,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -6907,6 +7130,10 @@ tables:
     cols: 3
   - row: 0
     col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
 - page: 64
@@ -7764,7 +7991,7 @@ tables:
     - '599.937'
     - 6.445.830
   - - '125'
-    - Kab. Rejang Lebong
+    - Kab. Reiang Lebong
     - 67.389.038
     - 1.182.500
     - '0'
@@ -7874,7 +8101,7 @@ tables:
     - '0'
     - '0'
   - - '125'
-    - Kab. Rejang Lebong
+    - Kab. Reiang Lebong
     - '0'
     - 8.437.806
     - 11.521.301
@@ -7993,7 +8220,7 @@ tables:
     - '0'
     - 178.417.033
   - - '125'
-    - Kab. Reiang Lebong
+    - Kab. Rejang Lebong
     - '0'
     - '0'
     - '0'
@@ -8018,11 +8245,11 @@ tables:
     - 107.538.781
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -8393,7 +8620,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -9044,15 +9271,15 @@ tables:
     rows: 3
     cols: 1
   - row: 1
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 1
     col: 2
     rows: 1
     cols: 2
   - row: 1
     col: 4
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 5
     rows: 2
     cols: 1
 - page: 83
@@ -9614,11 +9841,11 @@ tables:
     rows: 1
     cols: 2
   - row: 1
-    col: 4
+    col: 5
     rows: 2
     cols: 1
   - row: 1
-    col: 5
+    col: 4
     rows: 2
     cols: 1
 - page: 88
@@ -10091,7 +10318,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -10124,7 +10351,7 @@ tables:
     - '477.423'
     - '0'
   - - '155'
-    - Kab. Cianiur
+    - Kab. Cianjur
     - '0'
     - 22.179.443
     - 43.860.406
@@ -10160,19 +10387,19 @@ tables:
     - '0'
   spans:
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 0
     col: 2
     rows: 1
     cols: 4
   - row: 0
     col: 6
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 1
@@ -10282,11 +10509,11 @@ tables:
     - 737.116.905
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -10501,21 +10728,21 @@ tables:
     - '0'
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 4
     cols: 1
   - row: 0
-    col: 1
+    col: 5
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 0
     rows: 4
     cols: 1
   - row: 0
     col: 2
     rows: 1
     cols: 3
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 2
   - row: 1
     col: 2
     rows: 2
@@ -11292,11 +11519,11 @@ tables:
     - '0'
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 0
-    col: 1
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -11509,7 +11736,7 @@ tables:
     - 16.731.320
     - '105.000'
   - - '183'
-    - Kab. Boyolali
+    - Kab. Bovolali
     - 91.465.500
     - 3.620.000
     - 16.172.400
@@ -11789,7 +12016,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -11850,17 +12077,13 @@ tables:
     - '661.581'
     - '0'
   - - '183'
-    - Kab. Bovolali
+    - Kab. Boyolali
     - '0'
     - 11.752.528
     - 17.339.061
     - '341.030'
     - '0'
   spans:
-  - row: 0
-    col: 0
-    rows: 3
-    cols: 1
   - row: 0
     col: 1
     rows: 3
@@ -11871,6 +12094,10 @@ tables:
     cols: 4
   - row: 0
     col: 6
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 0
     rows: 3
     cols: 1
   - row: 1
@@ -11980,11 +12207,11 @@ tables:
     - 345.706.149
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -12355,7 +12582,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ KOTA
+    - BOK KABUPATEN/ КОТА
     - ''
     - ''
     - ''
@@ -12796,6 +13023,109 @@ tables:
     col: 6
     rows: 2
     cols: 1
+- page: 116
+  first: 6
+  last: 24
+  header: 2
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - TUNJANGAN GURU ASN DAERAH
+    - ''
+    - ''
+    - DANA BANTUAN PENGEMBANGAN PROGRAM PERPUSTAKAAN DAERAH
+    - BANTUAN OPERASIONAL KELUARGA BERENCANA
+  - - ''
+    - ''
+    - TUNJANGAN PROFESI GURU
+    - TAMBAHAN PENGHASILAN GURU
+    - TUNJANGAN KHUSUS GURU
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (12)
+    - (13)
+    - (14)
+    - (15)
+    - (16)
+  - - '192'
+    - Kab. Klaten
+    - 233.598.537
+    - 1.561.250
+    - '0'
+    - '750.000'
+    - 14.130.700
+  - - '193'
+    - Kab. Kudus
+    - 122.981.478
+    - '0'
+    - '0'
+    - '0'
+    - 7.751.545
+  - - '194'
+    - Kab. Magelang
+    - 197.593.625
+    - 1.708.750
+    - '286.042'
+    - '798.050'
+    - 16.258.100
+  - - '195'
+    - Kab. Pati
+    - 236.188.832
+    - 1.861.000
+    - '0'
+    - '0'
+    - 13.641.414
+  - - '196'
+    - Kab. Pekalongan
+    - 179.161.102
+    - '753.500'
+    - '0'
+    - '750.000'
+    - 11.097.000
+  - - '197'
+    - Kab. Pemalang
+    - 282.471.056
+    - '858.500'
+    - '0'
+    - '750.000'
+    - 15.600.000
+  - - '198'
+    - Kab. Purbalingga
+    - 198.979.479
+    - '914.750'
+    - '0'
+    - '750.000'
+    - 11.000.000
+  - - '199'
+    - Kab. Purworeio
+    - 176.723.099
+    - '821.500'
+    - '0'
+    - '750.000'
+    - 11.898.198
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
 - page: 117
   first: 6
   last: 25
@@ -13080,7 +13410,7 @@ tables:
     - 15.007.200
     - '450.000'
   - - '203'
-    - Kab. Sukohario
+    - Kab. Sukoharjo
     - 81.259.200
     - 2.617.750
     - 11.728.800
@@ -13192,7 +13522,7 @@ tables:
     - '0'
     - '0'
   - - '203'
-    - Kab. Sukoharjo
+    - Kab. Sukohario
     - 1.496.100
     - '90.000'
     - 97.311.850
@@ -13307,7 +13637,7 @@ tables:
     - 1.000.000
     - 10.695.470
   - - '203'
-    - Kab. Sukohario
+    - Kab. Sukoharjo
     - 157.270.264
     - '639.239'
     - '0'
@@ -13417,7 +13747,7 @@ tables:
     - '0'
     - '0'
   - - '203'
-    - Kab. Sukoharjo
+    - Kab. Sukohario
     - '0'
     - 7.397.942
     - 9.656.564
@@ -13794,11 +14124,11 @@ tables:
     - '0'
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 4
     cols: 1
   - row: 0
-    col: 1
+    col: 0
     rows: 4
     cols: 1
   - row: 0
@@ -13950,7 +14280,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -14004,7 +14334,7 @@ tables:
     - '234.863'
     - '0'
   - - '214'
-    - Provinsi DI Yogvakarta
+    - Provinsi DI Yogyakarta
     - 4.508.536
     - '0'
     - '0'
@@ -14124,7 +14454,7 @@ tables:
     - '0'
     - 119.047.382
   - - '214'
-    - Provinsi DI Yogvakarta
+    - Provinsi DI Yogyakarta
     - '505.690'
     - 3.106.500
     - '0'
@@ -14243,11 +14573,11 @@ tables:
     - '810.000'
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 0
-    col: 1
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -14516,7 +14846,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -14926,11 +15256,11 @@ tables:
     - '0'
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 4
     cols: 1
   - row: 0
-    col: 1
+    col: 0
     rows: 4
     cols: 1
   - row: 0
@@ -15082,7 +15412,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -15350,7 +15680,7 @@ tables:
     - 23.331.890
     - '75.000'
   - - '236'
-    - Kab. Nganjuk
+    - Kab. Nganiuk
     - 102.197.370
     - 4.058.250
     - 18.250.940
@@ -15463,7 +15793,7 @@ tables:
     - '0'
     - '0'
   - - '236'
-    - Kab. Nganiuk
+    - Kab. Nganjuk
     - 1.513.990
     - '90.000'
     - 126.770.550
@@ -15492,6 +15822,10 @@ tables:
     - '0'
   spans:
   - row: 0
+    col: 5
+    rows: 2
+    cols: 2
+  - row: 0
     col: 0
     rows: 4
     cols: 1
@@ -15503,10 +15837,6 @@ tables:
     col: 2
     rows: 1
     cols: 3
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 2
   - row: 1
     col: 2
     rows: 2
@@ -15717,6 +16047,10 @@ tables:
     - '0'
   spans:
   - row: 0
+    col: 6
+    rows: 3
+    cols: 1
+  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -15728,10 +16062,6 @@ tables:
     col: 2
     rows: 1
     cols: 4
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
   - row: 1
     col: 2
     rows: 1
@@ -15806,7 +16136,7 @@ tables:
     - '0'
     - 339.787.355
   - - '236'
-    - Kab. Nganjuk
+    - Kab. Nganiuk
     - '400.660'
     - '0'
     - '650.000'
@@ -15916,7 +16246,7 @@ tables:
     - 18.688.320
     - '15.000'
   - - '244'
-    - Kab. Sidoario
+    - Kab. Sidoarjo
     - 237.422.750
     - 4.543.750
     - 39.215.460
@@ -16144,7 +16474,7 @@ tables:
     - '750.000'
     - 9.635.939
   - - '244'
-    - Kab. Sidoario
+    - Kab. Sidoarjo
     - 250.774.682
     - 2.113.750
     - '0'
@@ -16413,19 +16743,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
     col: 4
     rows: 1
     cols: 3
   - row: 0
     col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
     rows: 2
     cols: 1
 - page: 149
@@ -16507,11 +16837,11 @@ tables:
     - '15.000'
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 0
-    col: 1
+    col: 0
     rows: 3
     cols: 1
   - row: 0
@@ -16519,11 +16849,11 @@ tables:
     rows: 1
     cols: 4
   - row: 1
-    col: 2
+    col: 4
     rows: 1
     cols: 2
   - row: 1
-    col: 4
+    col: 2
     rows: 1
     cols: 2
 - page: 150
@@ -16780,7 +17110,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -16865,15 +17195,15 @@ tables:
     rows: 3
     cols: 1
   - row: 1
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 1
     col: 2
     rows: 1
     cols: 2
   - row: 1
     col: 4
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 5
     rows: 2
     cols: 1
 - page: 153
@@ -17198,13 +17528,13 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 2
-    rows: 1
-    cols: 3
-  - row: 0
     col: 5
     rows: 2
     cols: 2
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
   - row: 1
     col: 2
     rows: 2
@@ -18380,7 +18710,7 @@ tables:
     - (15)
     - (16)
   - - '272'
-    - Kab. Kavong Utara
+    - Kab. Kayong Utara
     - 43.043.414
     - '915.000'
     - 3.184.046
@@ -18478,7 +18808,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -18497,7 +18827,7 @@ tables:
     - '295.376'
     - '0'
   - - '273'
-    - Kab. Kubu Rava
+    - Kab. Kubu Raya
     - '0'
     - 12.123.718
     - 23.335.815
@@ -18960,7 +19290,7 @@ tables:
     - '0'
     - 3.592.200
   - - '282'
-    - Kab. Seruvan
+    - Kab. Seruyan
     - 45.440.888
     - '834.000'
     - 6.907.558
@@ -19044,7 +19374,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -19138,124 +19468,6 @@ tables:
     cols: 1
   - row: 1
     col: 5
-    rows: 2
-    cols: 1
-- page: 173
-  first: 6
-  last: 22
-  header: 2
-  rows:
-  - - 'NO'
-    - NAMA DAERAH
-    - DANA PELAYANAN PERLINDUNGAN PEREMPUAN DAN ANAK
-    - DANA PENGUATAN KAPASITAS KELEMBAGAAN SENTRA IKM
-    - DANA KETAHANAN PANGAN DAN PERTANIAN
-    - ''
-    - ''
-    - TOTAL DAK NONFISIK T.A. 2025
-  - - ''
-    - ''
-    - ''
-    - ''
-    - PANGAN
-    - PERTANIAN
-    - BANTUAN OPERASIONAL PENYULUH PERTANIAN
-    - ''
-  - - (1)
-    - (2)
-    - (22)
-    - (23)
-    - (24)
-    - (25)
-    - (26)
-    - (27)
-  - - '280'
-    - Kota Palangkaraya
-    - '505.690'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 137.183.861
-  - - '281'
-    - Kab. Katingan
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 151.709.614
-  - - '282'
-    - Kab. Seruyan
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 113.958.457
-  - - '283'
-    - Kab. Sukamara
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 51.842.819
-  - - '284'
-    - Kab. Lamandau
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 78.124.214
-  - - '285'
-    - Kab. Gunung Mas
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 140.443.840
-  - - '286'
-    - Kab. Pulang Pisau
-    - '0'
-    - '0'
-    - '400.000'
-    - 1.897.600
-    - '0'
-    - 112.141.653
-  - - '287'
-    - Kab. Murung Raya
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 132.473.348
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 7
     rows: 2
     cols: 1
 - page: 174
@@ -19478,11 +19690,11 @@ tables:
     rows: 3
     cols: 1
   - row: 2
-    col: 5
+    col: 6
     rows: 2
     cols: 1
   - row: 2
-    col: 6
+    col: 5
     rows: 2
     cols: 1
 - page: 176
@@ -19687,13 +19899,13 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 2
-    rows: 1
-    cols: 4
-  - row: 0
     col: 6
     rows: 3
     cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
   - row: 1
     col: 2
     rows: 1
@@ -19801,11 +20013,11 @@ tables:
     - 154.674.872
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -20099,7 +20311,7 @@ tables:
     - '0'
     - 3.744.900
   - - '299'
-    - Kota Baniarbaru
+    - Kota Banjarbaru
     - 58.506.296
     - '454.500'
     - '0'
@@ -20176,7 +20388,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -20610,11 +20822,11 @@ tables:
     rows: 3
     cols: 1
   - row: 2
-    col: 5
+    col: 6
     rows: 2
     cols: 1
   - row: 2
-    col: 6
+    col: 5
     rows: 2
     cols: 1
 - page: 186
@@ -20718,6 +20930,124 @@ tables:
     cols: 1
   - row: 0
     col: 6
+    rows: 2
+    cols: 1
+- page: 187
+  first: 6
+  last: 25
+  header: 3
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - BANTUAN OPERASIONAL KESEHATAN (BOK)
+    - ''
+    - ''
+    - ''
+    - DANA PENINGKATAN KAPASITAS KOPERASI DAN UMK
+  - - ''
+    - ''
+    - BOK DINAS
+    - ''
+    - BOK PENGAWASAN OBAT DAN MAKANAN
+    - BOK PUSKESMAS
+    - ''
+  - - ''
+    - ''
+    - BOK PROVINSI
+    - BOK KABUPATEN/
+    - ''
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (17)
+    - (18)
+    - (19)
+    - (20)
+    - (21)
+  - - '304'
+    - Kab. Berau
+    - '0'
+    - 7.456.171
+    - 10.684.658
+    - '291.747'
+    - '0'
+  - - '305'
+    - Kab. Kutai Kartanegara
+    - '0'
+    - 13.350.035
+    - 23.187.882
+    - '0'
+    - '0'
+  - - '306'
+    - Kab. Kutai Barat
+    - '0'
+    - 6.695.577
+    - 13.357.023
+    - '362.507'
+    - '0'
+  - - '307'
+    - Kab. Kutai Timur
+    - '0'
+    - 4.354.423
+    - 19.797.057
+    - '0'
+    - '0'
+  - - '308'
+    - Kab. Paser
+    - '0'
+    - 3.546.919
+    - 12.008.623
+    - '0'
+    - '0'
+  - - '309'
+    - Kota Balikpapan
+    - '0'
+    - 6.512.677
+    - 24.624.573
+    - '365.752'
+    - '0'
+  - - '310'
+    - Kota Bontang
+    - '0'
+    - 3.724.230
+    - 1.779.955
+    - '202.417'
+    - '0'
+  - - '311'
+    - Kota Samarinda
+    - '0'
+    - 12.936.184
+    - 21.292.340
+    - '421.563'
+    - '0'
+  spans:
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 6
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 1
+    col: 4
     rows: 2
     cols: 1
 - page: 188
@@ -21012,7 +21342,7 @@ tables:
     - '0'
     - '0'
   - - '317'
-    - Kab. Kepulauan Sangihe
+    - Kab. Kepulauan Sangihe.
     - '614.500'
     - '45.000'
     - 27.114.574
@@ -21038,6 +21368,10 @@ tables:
     rows: 4
     cols: 1
   - row: 0
+    col: 5
+    rows: 2
+    cols: 2
+  - row: 0
     col: 1
     rows: 4
     cols: 1
@@ -21045,10 +21379,6 @@ tables:
     col: 2
     rows: 1
     cols: 3
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 2
   - row: 1
     col: 2
     rows: 2
@@ -21443,7 +21773,7 @@ tables:
     - Kab. Minahasa Selatan
     - 26.872.004
     - 1.542.500
-    - 2.100.282,
+    - 2.100.282.
     - '15.000'
   - - '322'
     - Kota Tomohon
@@ -21631,6 +21961,109 @@ tables:
     col: 6
     rows: 2
     cols: 1
+- page: 196
+  first: 6
+  last: 24
+  header: 2
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - TUNJANGAN GURU ASN DAERAH
+    - ''
+    - ''
+    - DANA BANTUAN PENGEMBANGAN PROGRAM PERPUSTAKAAN DAERAH
+    - BANTUAN OPERASIONAL KELUARGA BERENCANA
+  - - ''
+    - ''
+    - TUNJANGAN PROFESI GURU
+    - TAMBAHAN PENGHASILAN GURU
+    - TUNJANGAN KHUSUS GURU
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (12)
+    - (13)
+    - (14)
+    - (15)
+    - (16)
+  - - '320'
+    - Kab. Kepulauan Talaud
+    - 38.283.856
+    - '809.000'
+    - '994.410'
+    - '0'
+    - 4.514.004
+  - - '321'
+    - Kab. Minahasa Selatan
+    - 61.395.930
+    - '300.000'
+    - '278.830'
+    - '0'
+    - 5.096.387
+  - - '322'
+    - Kota Tomohon
+    - 28.249.377
+    - '219.276'
+    - '0'
+    - '750.000'
+    - 2.132.956
+  - - '323'
+    - Kab. Minahasa Utara
+    - 53.610.614
+    - '426.101'
+    - '812.343'
+    - '500.000'
+    - 4.418.190
+  - - '324'
+    - Kab. Kepulauan Siau Tagulandang Biaro
+    - 19.803.439
+    - '697.500'
+    - '652.345'
+    - '0'
+    - 2.459.354
+  - - '325'
+    - Kota Kotamobagu
+    - 29.043.551
+    - '606.500'
+    - '0'
+    - '0'
+    - 2.053.522
+  - - '326'
+    - Kab. Bolaang Mongondow Utara
+    - 25.940.449
+    - '522.076'
+    - '0'
+    - '0'
+    - 3.125.866
+  - - '327'
+    - Kab. Minahasa Tenggara
+    - 34.010.320
+    - '384.500'
+    - '0'
+    - '0'
+    - 4.079.219
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
 - page: 197
   first: 6
   last: 25
@@ -21722,6 +22155,10 @@ tables:
     - '0'
   spans:
   - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -21729,10 +22166,6 @@ tables:
     col: 1
     rows: 3
     cols: 1
-  - row: 0
-    col: 2
-    rows: 1
-    cols: 4
   - row: 0
     col: 6
     rows: 3
@@ -22087,11 +22520,11 @@ tables:
     rows: 3
     cols: 1
   - row: 2
-    col: 5
+    col: 6
     rows: 2
     cols: 1
   - row: 2
-    col: 6
+    col: 5
     rows: 2
     cols: 1
 - page: 201
@@ -22186,13 +22619,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 1
-    cols: 3
-  - row: 0
     col: 5
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
   - row: 0
     col: 6
     rows: 2
@@ -22219,7 +22652,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ KOTA
+    - BOK KABUPATEN/ КОТА
     - ''
     - ''
     - ''
@@ -23219,11 +23652,11 @@ tables:
     rows: 3
     cols: 1
   - row: 2
-    col: 5
+    col: 6
     rows: 2
     cols: 1
   - row: 2
-    col: 6
+    col: 5
     rows: 2
     cols: 1
 - page: 211
@@ -23351,7 +23784,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -23785,11 +24218,11 @@ tables:
     rows: 3
     cols: 1
   - row: 2
-    col: 5
+    col: 6
     rows: 2
     cols: 1
   - row: 2
-    col: 6
+    col: 5
     rows: 2
     cols: 1
 - page: 216
@@ -24116,6 +24549,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -24127,10 +24564,6 @@ tables:
     col: 4
     rows: 1
     cols: 3
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
 - page: 219
   first: 5
   last: 18
@@ -24442,11 +24875,15 @@ tables:
     - 9.659.835
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -24455,10 +24892,6 @@ tables:
     cols: 3
   - row: 0
     col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
     rows: 2
     cols: 1
 - page: 222
@@ -24483,7 +24916,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -25615,7 +26048,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -25814,10 +26247,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -25827,6 +26256,10 @@ tables:
     cols: 3
   - row: 0
     col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
 - page: 234
@@ -25901,7 +26334,7 @@ tables:
     - 7.280.640
     - '165.000'
   - - '391'
-    - Kab. Gianyar
+    - Kab. Gianvar
     - 72.784.350
     - 1.691.500
     - 7.730.070
@@ -26181,7 +26614,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -26688,7 +27121,7 @@ tables:
     - 415.962.013
     - 2.459.478
     - 2.277.161
-    - '750.000'
+    - .750.000
     - '200.000'
   - - '398'
     - Kab. Bima
@@ -27313,7 +27746,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -27382,6 +27815,10 @@ tables:
     - '0'
   spans:
   - row: 0
+    col: 6
+    rows: 3
+    cols: 1
+  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -27393,10 +27830,6 @@ tables:
     col: 2
     rows: 1
     cols: 4
-  - row: 0
-    col: 6
-    rows: 3
-    cols: 1
   - row: 1
     col: 2
     rows: 1
@@ -28055,11 +28488,11 @@ tables:
     rows: 1
     cols: 4
   - row: 1
-    col: 2
+    col: 4
     rows: 1
     cols: 2
   - row: 1
-    col: 4
+    col: 2
     rows: 1
     cols: 2
 - page: 255
@@ -29330,7 +29763,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ KOTA
+    - BOK KABUPATEN/ КОТА
     - ''
     - ''
     - ''
@@ -29424,124 +29857,6 @@ tables:
     cols: 1
   - row: 1
     col: 5
-    rows: 2
-    cols: 1
-- page: 268
-  first: 6
-  last: 22
-  header: 2
-  rows:
-  - - 'NO'
-    - NAMA DAERAH
-    - DANA PELAYANAN PERLINDUNGAN PEREMPUAN DAN ANAK
-    - DANA PENGUATAN KAPASITAS KELEMBAGAAN SENTRA IKM
-    - DANA KETAHANAN PANGAN DAN PERTANIAN
-    - ''
-    - ''
-    - TOTAL DAK NONFISIK T.A. 2025
-  - - ''
-    - ''
-    - ''
-    - ''
-    - PANGAN
-    - PERTANIAN
-    - BANTUAN OPERASIONAL PENYULUH PERTANIAN
-    - ''
-  - - (1)
-    - (2)
-    - (22)
-    - (23)
-    - (24)
-    - (25)
-    - (26)
-    - (27)
-  - - '432'
-    - Kab. Kepulauan Tanimbar
-    - '400.660'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 88.022.341
-  - - '433'
-    - Kab. Maluku Tengah
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 252.457.959
-  - - '434'
-    - Kab. Maluku Tenggara
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 101.448.607
-  - - '435'
-    - Kab. Buru
-    - '505.690'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 128.124.095
-  - - '436'
-    - Kota Ambon
-    - '505.690'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 170.785.359
-  - - '437'
-    - Kab. Seram Bagian Barat
-    - '400.660'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 159.491.386
-  - - '438'
-    - Kab. Seram Bagian Timur
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 127.783.907
-  - - '439'
-    - Kab. Kepulauan Aru
-    - '400.660'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 131.968.698
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 7
     rows: 2
     cols: 1
 - page: 269
@@ -29690,7 +30005,7 @@ tables:
     - '0'
     - '0'
   - - '441'
-    - Kab. Maluku Barat Dava
+    - Kab. Maluku Barat Daya
     - '87.260'
     - '0'
     - 30.782.565
@@ -29718,7 +30033,7 @@ tables:
     - '0'
     - '0'
   - - '445'
-    - Kab. Javapura
+    - Kab. Jayapura
     - 2.078.660
     - '135.000'
     - 58.908.079
@@ -30078,7 +30393,7 @@ tables:
     - '0'
     - 131.112.042
   - - '447'
-    - Kota Javapura
+    - Kota Jayapura
     - '0'
     - '0'
     - '0'
@@ -30095,6 +30410,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -30106,10 +30425,6 @@ tables:
     col: 4
     rows: 1
     cols: 3
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
 - page: 274
   first: 6
   last: 19
@@ -30661,10 +30976,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -30674,6 +30985,10 @@ tables:
     cols: 3
   - row: 0
     col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
 - page: 279
@@ -31028,7 +31343,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -31438,11 +31753,11 @@ tables:
     - '0'
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 4
     cols: 1
   - row: 0
-    col: 1
+    col: 0
     rows: 4
     cols: 1
   - row: 0
@@ -31467,6 +31782,227 @@ tables:
     cols: 1
   - row: 2
     col: 6
+    rows: 2
+    cols: 1
+- page: 286
+  first: 6
+  last: 24
+  header: 2
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - TUNJANGAN GURU ASN DAERAH
+    - ''
+    - ''
+    - DANA BANTUAN PENGEMBANGAN PROGRAM PERPUSTAKAAN DAERAH
+    - BANTUAN OPERASIONAL KELUARGA BERENCANA
+  - - ''
+    - ''
+    - TUNJANGAN PROFESI GURU
+    - TAMBAHAN PENGHASILAN GURU
+    - TUNJANGAN KHUSUS GURU
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (12)
+    - (13)
+    - (14)
+    - (15)
+    - (16)
+  - - '464'
+    - Provinsi Banten
+    - 325.296.646
+    - 5.041.413
+    - '746.513'
+    - '0'
+    - '200.000'
+  - - '465'
+    - Kab. Lebak
+    - 273.401.422
+    - 3.294.750
+    - 11.297.752
+    - '750.000'
+    - 14.830.800
+  - - '466'
+    - Kab. Pandeglang
+    - 299.062.849
+    - 1.709.500
+    - '0'
+    - '0'
+    - 15.549.600
+  - - '467'
+    - Kab. Serang
+    - 239.801.928
+    - '895.000'
+    - '0'
+    - '0'
+    - 15.034.915
+  - - '468'
+    - Kab. Tangerang
+    - 336.465.308
+    - 1.687.750
+    - '0'
+    - '0'
+    - 19.763.916
+  - - '469'
+    - Kota Cilegon
+    - 91.440.295
+    - '491.736'
+    - '0'
+    - '0'
+    - 3.709.446
+  - - '470'
+    - Kota Tangerang
+    - 219.922.157
+    - 3.586.250
+    - '0'
+    - '0'
+    - 7.393.140
+  - - '471'
+    - Kota Serang
+    - 122.635.702
+    - '933.952'
+    - '0'
+    - '500.000'
+    - 6.271.738
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+- page: 287
+  first: 6
+  last: 25
+  header: 3
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - BANTUAN OPERASIONAL KESEHATAN (BOK)
+    - ''
+    - ''
+    - ''
+    - DANA PENINGKATAN KAPASITAS KOPERASI DAN UMK
+  - - ''
+    - ''
+    - BOK DINAS
+    - ''
+    - BOK PENGAWASAN OBAT DAN MAKANAN
+    - BOK PUSKESMAS
+    - ''
+  - - ''
+    - ''
+    - BOK PROVINSI
+    - BOK KABUPATEN/ КОТА
+    - ''
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (17)
+    - (18)
+    - (19)
+    - (20)
+    - (21)
+  - - '464'
+    - Provinsi Banten
+    - 18.569.584
+    - '0'
+    - '0'
+    - '0'
+    - 6.694.587
+  - - '465'
+    - Kab. Lebak
+    - '0'
+    - 10.777.264
+    - 26.538.682
+    - '357.039'
+    - '0'
+  - - '466'
+    - Kab. Pandeglang
+    - '0'
+    - 16.804.045
+    - 33.513.467
+    - '374.837'
+    - '0'
+  - - '467'
+    - Kab. Serang
+    - '0'
+    - 12.356.747
+    - 24.973.222
+    - '491.675'
+    - 1.684.020
+  - - '468'
+    - Kab. Tangerang
+    - '0'
+    - 23.314.582
+    - 32.602.819
+    - '706.606'
+    - 1.235.059
+  - - '469'
+    - Kota Cilegon
+    - '0'
+    - 5.288.813
+    - 6.655.323
+    - '509.998'
+    - 3.435.769
+  - - '470'
+    - Kota Tangerang
+    - '0'
+    - 15.933.489
+    - 18.519.252
+    - '0'
+    - '0'
+  - - '471'
+    - Kota Serang
+    - '0'
+    - 6.382.362
+    - 12.130.188
+    - '379.493'
+    - 1.156.344
+  spans:
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 6
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 1
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 5
     rows: 2
     cols: 1
 - page: 288
@@ -31572,6 +32108,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -31579,10 +32119,6 @@ tables:
     col: 3
     rows: 2
     cols: 1
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 3
   - row: 0
     col: 7
     rows: 2
@@ -31783,6 +32319,10 @@ tables:
     - '0'
   spans:
   - row: 0
+    col: 5
+    rows: 2
+    cols: 2
+  - row: 0
     col: 0
     rows: 4
     cols: 1
@@ -31794,10 +32334,6 @@ tables:
     col: 2
     rows: 1
     cols: 3
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 2
   - row: 1
     col: 2
     rows: 2
@@ -32028,11 +32564,11 @@ tables:
     rows: 1
     cols: 2
   - row: 1
-    col: 4
+    col: 5
     rows: 2
     cols: 1
   - row: 1
-    col: 5
+    col: 4
     rows: 2
     cols: 1
 - page: 293
@@ -32505,7 +33041,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ КОТА
+    - BOK KABUPATEN/ KOTA
     - ''
     - ''
     - ''
@@ -34055,13 +34591,13 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 2
-    rows: 1
-    cols: 3
-  - row: 0
     col: 5
     rows: 2
     cols: 2
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
   - row: 1
     col: 2
     rows: 2
@@ -34071,11 +34607,11 @@ tables:
     rows: 3
     cols: 1
   - row: 2
-    col: 5
+    col: 6
     rows: 2
     cols: 1
   - row: 2
-    col: 6
+    col: 5
     rows: 2
     cols: 1
 - page: 311
@@ -34162,11 +34698,11 @@ tables:
     - '200.000'
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -34637,11 +35173,11 @@ tables:
     rows: 3
     cols: 1
   - row: 2
-    col: 5
+    col: 6
     rows: 2
     cols: 1
   - row: 2
-    col: 6
+    col: 5
     rows: 2
     cols: 1
 - page: 316
@@ -34769,7 +35305,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ KOTA
+    - BOK KABUPATEN/ КОТА
     - ''
     - ''
     - ''
@@ -35179,10 +35715,6 @@ tables:
     - '0'
   spans:
   - row: 0
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 0
     col: 1
     rows: 4
     cols: 1
@@ -35194,6 +35726,10 @@ tables:
     col: 5
     rows: 2
     cols: 2
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
   - row: 1
     col: 2
     rows: 2
@@ -35591,7 +36127,7 @@ tables:
     - '135.680'
     - '15.000'
   - - '530'
-    - Kab. Deivai
+    - Kab. Deiyai
     - 39.669.956
     - '92.500'
     - 2.752.048
@@ -35640,11 +36176,11 @@ tables:
     rows: 1
     cols: 4
   - row: 1
-    col: 2
+    col: 4
     rows: 1
     cols: 2
   - row: 1
-    col: 4
+    col: 2
     rows: 1
     cols: 2
 - page: 325
@@ -35868,10 +36404,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 1
-    cols: 3
-  - row: 0
     col: 5
     rows: 2
     cols: 1
@@ -35879,6 +36411,10 @@ tables:
     col: 6
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
 - page: 327
   first: 5
   last: 24
@@ -35901,7 +36437,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ KOTA
+    - BOK KABUPATEN/ КОТА
     - ''
     - ''
     - ''
@@ -35927,7 +36463,7 @@ tables:
     - '0'
     - '0'
   - - '530'
-    - Kab. Deiyai
+    - Kab. Deivai
     - '0'
     - 6.238.399
     - 16.116.774
@@ -35986,133 +36522,15 @@ tables:
     rows: 3
     cols: 1
   - row: 1
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 1
     col: 2
     rows: 1
     cols: 2
   - row: 1
     col: 4
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 5
-    rows: 2
-    cols: 1
-- page: 328
-  first: 6
-  last: 22
-  header: 2
-  rows:
-  - - 'NO'
-    - NAMA DAERAH
-    - DANA PELAYANAN PERLINDUNGAN PEREMPUAN DAN ANAK
-    - DANA PENGUATAN KAPASITAS KELEMBAGAAN SENTRA IKM
-    - DANA KETAHANAN PANGAN DAN PERTANIAN
-    - ''
-    - ''
-    - TOTAL DAK NONFISIK T.A. 2025
-  - - ''
-    - ''
-    - ''
-    - ''
-    - PANGAN
-    - PERTANIAN
-    - BANTUAN OPERASIONAL PENYULUH PERTANIAN
-    - ''
-  - - (1)
-    - (2)
-    - (22)
-    - (23)
-    - (24)
-    - (25)
-    - (26)
-    - (27)
-  - - '528'
-    - Kab. Puncak
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 36.373.550
-  - - '529'
-    - Kab. Intan Jaya
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 33.013.577
-  - - '530'
-    - Kab. Deiyai
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 71.548.575
-  - - '531'
-    - Provinsi Papua Pegunungan
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 5.348.424
-  - - '532'
-    - Kab. Jayawijaya
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 148.292.121
-  - - '533'
-    - Kab. Yahukimo
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 194.768.882
-  - - '534'
-    - Kab. Pegunungan Bintang
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 103.880.710
-  - - '535'
-    - Kab. Tolikara
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 99.353.007
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 7
     rows: 2
     cols: 1
 - page: 329
@@ -36268,7 +36686,7 @@ tables:
     - '0'
     - '0'
   - - '538'
-    - Kab. Lanny Jaya
+    - Kab. Lannv Java
     - 5.372.034
     - '0'
     - 71.783.142
@@ -36426,6 +36844,14 @@ tables:
     - 2.951.008
   spans:
   - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -36437,14 +36863,6 @@ tables:
     col: 2
     rows: 1
     cols: 3
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
 - page: 332
   first: 6
   last: 25
@@ -36467,7 +36885,7 @@ tables:
   - - ''
     - ''
     - BOK PROVINSI
-    - BOK KABUPATEN/ KOTA
+    - BOK KABUPATEN/ КОТА
     - ''
     - ''
     - ''
@@ -36536,6 +36954,10 @@ tables:
     - '0'
   spans:
   - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -36543,10 +36965,6 @@ tables:
     col: 1
     rows: 3
     cols: 1
-  - row: 0
-    col: 2
-    rows: 1
-    cols: 4
   - row: 0
     col: 6
     rows: 3
@@ -36561,124 +36979,6 @@ tables:
     cols: 1
   - row: 1
     col: 5
-    rows: 2
-    cols: 1
-- page: 333
-  first: 6
-  last: 22
-  header: 2
-  rows:
-  - - 'NO'
-    - NAMA DAERAH
-    - DANA PELAYANAN PERLINDUNGAN PEREMPUAN DAN ANAK
-    - DANA PENGUATAN KAPASITAS KELEMBAGAAN SENTRA IKM
-    - DANA KETAHANAN PANGAN DAN PERTANIAN
-    - ''
-    - ''
-    - TOTAL DAK NONFISIK T.A. 2025
-  - - ''
-    - ''
-    - ''
-    - ''
-    - PANGAN
-    - PERTANIAN
-    - BANTUAN OPERASIONAL PENYULUH PERTANIAN
-    - ''
-  - - (1)
-    - (2)
-    - (22)
-    - (23)
-    - (24)
-    - (25)
-    - (26)
-    - (27)
-  - - '536'
-    - Kab. Mamberamo Tengah
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 35.912.789
-  - - '537'
-    - Kab. Yalimo
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 52.295.155
-  - - '538'
-    - Kab. Lanny Jaya
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 115.120.805
-  - - '539'
-    - Kab. Nduga
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 40.434.100
-  - - '540'
-    - Provinsi Papua Barat Daya
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 9.739.824
-  - - '541'
-    - Kab. Sorong
-    - '400.660'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 158.251.423
-  - - '542'
-    - Kota Sorong
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 134.827.362
-  - - '543'
-    - Kab. Raja Ampat
-    - '400.660'
-    - '0'
-    - '0'
-    - '0'
-    - '0'
-    - 92.515.296
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 7
     rows: 2
     cols: 1
 - page: 334
@@ -36838,6 +37138,10 @@ tables:
     - 50.316.185
   spans:
   - row: 0
+    col: 5
+    rows: 2
+    cols: 2
+  - row: 0
     col: 0
     rows: 4
     cols: 1
@@ -36849,10 +37153,6 @@ tables:
     col: 2
     rows: 1
     cols: 3
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 2
   - row: 1
     col: 2
     rows: 2
@@ -37119,6 +37419,10 @@ tables:
     - 146.677.929.010
   spans:
   - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -37138,10 +37442,6 @@ tables:
     col: 4
     rows: 1
     cols: 3
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
 - page: 339
   first: 6
   last: 27
@@ -37157,7 +37457,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -37409,7 +37709,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -37491,7 +37791,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -37655,7 +37955,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -37901,7 +38201,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -38065,7 +38365,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
     - ''
   - - (1)
     - (2)
@@ -38207,13 +38507,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 1
-    cols: 2
-  - row: 0
     col: 5
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
 - page: 352
   first: 5
   last: 25
@@ -38229,7 +38529,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -38311,7 +38611,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -38393,7 +38693,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
     - ''
   - - (1)
     - (2)
@@ -38475,7 +38775,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -38885,7 +39185,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -39049,7 +39349,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
     - ''
   - - (1)
     - (2)
@@ -39213,7 +39513,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -39295,7 +39595,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -39377,7 +39677,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -39705,7 +40005,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -39761,15 +40061,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 1
     cols: 2
   - row: 0
     col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
 - page: 371
@@ -39869,7 +40169,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
     - ''
   - - (1)
     - (2)
@@ -39951,7 +40251,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
     - ''
   - - (1)
     - (2)
@@ -40253,6 +40553,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -40260,10 +40564,6 @@ tables:
     col: 2
     rows: 1
     cols: 2
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
 - page: 377
   first: 5
   last: 25
@@ -40279,7 +40579,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -40443,7 +40743,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
     - ''
   - - (1)
     - (2)
@@ -40771,7 +41071,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -40823,6 +41123,10 @@ tables:
     - '-'
   spans:
   - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -40834,10 +41138,6 @@ tables:
     col: 2
     rows: 1
     cols: 2
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
 - page: 384
   first: 5
   last: 25
@@ -40853,7 +41153,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
     - ''
   - - (1)
     - (2)
@@ -40991,6 +41291,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -40998,10 +41302,6 @@ tables:
     col: 2
     rows: 1
     cols: 2
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
 - page: 386
   first: 5
   last: 25
@@ -41099,7 +41399,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -41237,15 +41537,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 1
     cols: 2
   - row: 0
     col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
 - page: 389
@@ -41323,13 +41623,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 1
-    cols: 2
-  - row: 0
     col: 5
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
 - page: 390
   first: 6
   last: 27
@@ -41405,13 +41705,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 1
-    cols: 2
-  - row: 0
     col: 5
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
 - page: 391
   first: 6
   last: 27
@@ -41591,7 +41891,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -41755,7 +42055,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
     - ''
   - - (1)
     - (2)
@@ -41986,7 +42286,7 @@ tables:
     col: 5
     rows: 2
     cols: 1
-- page: 399
+- page: 398
   first: 6
   last: 26
   header: 2
@@ -42002,6 +42302,88 @@ tables:
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
     - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6=3+4+5)
+  - - '415'
+    - Kab. Manggarai
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '416'
+    - Kab. Ngada
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '417'
+    - Kab. Sikka
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '418'
+    - Kab. Sumba Barat
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '419'
+    - Kab. Sumba Timur
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '420'
+    - Kab. Timor Tengah Selatan
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '421'
+    - Kab. Timor Tengah Utara
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+- page: 399
+  first: 6
+  last: 26
+  header: 2
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - PINJAMAN LUAR NEGERI YANG DITERUSHIBAHKAN
+    - ''
+    - HIBAH LUAR NEGERI YANG DITERUSHIBAHKAN
+    - TOTAL HIBAH KEPADA DAERAH
+  - - ''
+    - ''
+    - MASS RAPID TRANSIT (MRT) PROJECT
+    - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -42083,7 +42465,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -42143,13 +42525,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 1
-    cols: 2
-  - row: 0
     col: 5
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
 - page: 401
   first: 6
   last: 26
@@ -42165,7 +42547,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -42225,13 +42607,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 1
-    cols: 2
-  - row: 0
     col: 5
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
 - page: 402
   first: 5
   last: 25
@@ -42293,6 +42675,88 @@ tables:
     - '-'
   - - '449'
     - Kab. Keerom
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+- page: 403
+  first: 6
+  last: 27
+  header: 2
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - PINJAMAN LUAR NEGERI YANG DITERUSHIBAHKAN
+    - ''
+    - HIBAH LUAR NEGERI YANG DITERUSHIBAHKAN
+    - TOTAL HIBAH KEPADA DAERAH
+  - - ''
+    - ''
+    - MASS RAPID TRANSIT (MRT) PROJECT
+    - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6=3+4+5)
+  - - '450'
+    - Kab. Waropen
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '451'
+    - Kab. Supiori
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '452'
+    - Kab. Mamberamo Raya
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '453'
+    - Provinsi Maluku Utara
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '454'
+    - Kab. Halmahera Tengah
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '455'
+    - Kota Ternate
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '456'
+    - Kab. Halmahera Barat
     - '-'
     - '-'
     - '-'
@@ -42389,13 +42853,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 1
-    cols: 2
-  - row: 0
     col: 5
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
 - page: 405
   first: 6
   last: 26
@@ -42713,6 +43177,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -42720,10 +43188,6 @@ tables:
     col: 2
     rows: 1
     cols: 2
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
 - page: 409
   first: 5
   last: 25
@@ -42903,7 +43367,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -43231,7 +43695,7 @@ tables:
     - ''
     - MASS RAPID TRANSIT (MRT) PROJECT
     - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
-    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL
     - ''
   - - (1)
     - (2)
@@ -44221,7 +44685,7 @@ tables:
     - 1.200.000.000
   spans:
   - row: 0
-    col: 7
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -44233,7 +44697,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 7
     rows: 2
     cols: 1
   - row: 0
@@ -44981,6 +45445,87 @@ tables:
     - 5.428.710
     - 136.787.632
   spans: []
+- page: 434
+  first: 5
+  last: 19
+  header: 0
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - JUMLAH DESA
+    - ALOKASI DASAR
+    - ALOKASI FORMULA
+  - - (1)
+    - (2)
+    - (3)
+    - (5)
+    - (6)
+  - - '66'
+    - Kab. Indragiri Hilir
+    - '197'
+    - 117.659.920
+    - 56.933.253
+  - - '67'
+    - Kab. Indragiri Hulu
+    - '178'
+    - 105.990.575
+    - 43.172.634
+  - - '68'
+    - Kab. Kampar
+    - '242'
+    - 150.675.978
+    - 74.090.319
+  - - '69'
+    - Kab. Kuantan Singingi
+    - '218'
+    - 123.440.806
+    - 45.019.224
+  - - '70'
+    - Kab. Pelalawan
+    - '104'
+    - 64.011.805
+    - 37.303.101
+  - - '71'
+    - Kab. Rokan Hilir
+    - '159'
+    - 101.624.956
+    - 50.055.060
+  - - '72'
+    - Kab. Rokan Hulu
+    - '139'
+    - 89.750.538
+    - 46.992.831
+  - - '73'
+    - Kab. Siak
+    - '122'
+    - 75.543.069
+    - 35.924.481
+  - - '74'
+    - Kab. Kepulauan Meranti
+    - '96'
+    - 55.536.476
+    - 29.537.574
+  - - '75'
+    - Kab. Batanghari
+    - '110'
+    - 65.309.304
+    - 28.960.773
+  - - '76'
+    - Kab. Bungo
+    - '141'
+    - 83.728.065
+    - 32.689.362
+  - - '77'
+    - Kab. Kerinci
+    - '285'
+    - 153.732.012
+    - 44.423.781
+  - - '78'
+    - Kab. Merangin
+    - '205'
+    - 115.615.215
+    - 47.418.723
+  spans: []
 - page: 435
   first: 5
   last: 19
@@ -45548,6 +46093,87 @@ tables:
     - 4.911.690
     - 118.442.267
   spans: []
+- page: 442
+  first: 5
+  last: 19
+  header: 0
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - JUMLAH DESA
+    - ALOKASI DASAR
+    - ALOKASI FORMULA
+  - - (1)
+    - (2)
+    - (3)
+    - (5)
+    - (6)
+  - - '118'
+    - Kab. Mesuji
+    - '105'
+    - 63.479.809
+    - 22.988.970
+  - - '119'
+    - Kab. Tulang Bawang Barat
+    - '100'
+    - 62.856.441
+    - 24.529.422
+  - - '120'
+    - Kab. Pesisir Barat
+    - '116'
+    - 65.065.668
+    - 23.523.627
+  - - '121'
+    - Kab. Bandung
+    - '270'
+    - 210.425.798
+    - 175.155.621
+  - - '122'
+    - Kab. Bekasi
+    - '179'
+    - 138.224.925
+    - 141.159.129
+  - - '123'
+    - Kab. Bogor
+    - '416'
+    - 322.920.103
+    - 287.052.915
+  - - '124'
+    - Kab. Ciamis
+    - '258'
+    - 177.543.664
+    - 81.655.239
+  - - '125'
+    - Kab. Cianjur
+    - '354'
+    - 255.862.467
+    - 173.410.494
+  - - '126'
+    - Kab. Cirebon
+    - '412'
+    - 293.219.766
+    - 158.777.970
+  - - '127'
+    - Kab. Garut
+    - '421'
+    - 303.843.402
+    - 177.212.211
+  - - '128'
+    - Kab. Indramayu
+    - '309'
+    - 221.104.200
+    - 121.696.485
+  - - '129'
+    - Kab. Karawang
+    - '297'
+    - 215.895.951
+    - 131.449.833
+  - - '130'
+    - Kab. Kuningan
+    - '361'
+    - 229.155.134
+    - 97.778.523
+  spans: []
 - page: 443
   first: 5
   last: 19
@@ -45790,6 +46416,87 @@ tables:
     - '-'
     - 14.735.070
     - 380.321.503
+  spans: []
+- page: 448
+  first: 5
+  last: 19
+  header: 0
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - JUMLAH DESA
+    - ALOKASI DASAR
+    - ALOKASI FORMULA
+  - - (1)
+    - (2)
+    - (3)
+    - (5)
+    - (6)
+  - - '157'
+    - Kab. Pekalongan
+    - '272'
+    - 176.327.373
+    - 76.541.193
+  - - '158'
+    - Kab. Pemalang
+    - '212'
+    - 150.822.179
+    - 97.620.396
+  - - '159'
+    - Kab. Purbalingga
+    - '224'
+    - 151.741.977
+    - 81.044.133
+  - - '160'
+    - Kab. Purworejo
+    - '469'
+    - 264.303.377
+    - 87.467.247
+  - - '161'
+    - Kab. Rembang
+    - '287'
+    - 173.037.975
+    - 59.974.536
+  - - '162'
+    - Kab. Semarang
+    - '208'
+    - 138.811.699
+    - 61.461.036
+  - - '163'
+    - Kab. Sragen
+    - '196'
+    - 135.010.585
+    - 68.210.772
+  - - '164'
+    - Kab. Sukoharjo
+    - '150'
+    - 104.536.707
+    - 52.242.876
+  - - '165'
+    - Kab. Tegal
+    - '281'
+    - 199.950.352
+    - 110.235.420
+  - - '166'
+    - Kab. Temanggung
+    - '266'
+    - 165.983.971
+    - 62.574.249
+  - - '167'
+    - Kab. Wonogiri
+    - '251'
+    - 164.448.883
+    - 75.780.921
+  - - '168'
+    - Kab. Wonosobo
+    - '236'
+    - 152.058.730
+    - 74.575.119
+  - - '169'
+    - Kab. Bantul
+    - '75'
+    - 57.997.452
+    - 60.465.252
   spans: []
 - page: 449
   first: 5
@@ -46439,6 +47146,91 @@ tables:
     - 52.927.281
     - 33.569.418
   spans: []
+- page: 457
+  first: 5
+  last: 19
+  header: 0
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - ALOKASI AFIRMASI
+    - ALOKASI KINERJA
+    - TOTAL
+  - - (1)
+    - (2) Kab. Sanggau
+    - (7)
+    - (8)
+    - (9)
+  - - '209'
+    - ''
+    - '-'
+    - 5.170.200
+    - 162.606.767
+  - - '210'
+    - Kab. Sintang
+    - '-'
+    - 15.252.090
+    - 331.878.451
+  - - '211'
+    - Kab. Sekadau
+    - '-'
+    - 4.136.160
+    - 88.816.554
+  - - '212'
+    - Kab. Melawi
+    - '-'
+    - 6.721.260
+    - 147.349.494
+  - - '213'
+    - Kab. Kayong Utara
+    - '-'
+    - 2.068.080
+    - 44.398.097
+  - - '214'
+    - Kab. Kubu Raya
+    - '-'
+    - 4.911.690
+    - 133.321.470
+  - - '215'
+    - Kab. Barito Selatan
+    - '-'
+    - 3.619.140
+    - 69.178.143
+  - - '216'
+    - Kab. Barito Utara
+    - '-'
+    - 3.102.120
+    - 78.122.694
+  - - '217'
+    - Kab. Kapuas
+    - 1.024.470
+    - 8.530.830
+    - 190.243.667
+  - - '218'
+    - Kab. Kotawaringin Barat
+    - '-'
+    - 3.360.630
+    - 74.606.263
+  - - '219'
+    - Kab. Kotawaringin Timur
+    - '-'
+    - 5.377.008
+    - 150.151.398
+  - - '220'
+    - Kab. Katingan
+    - 1.593.620
+    - 4.963.392
+    - 135.917.825
+  - - '221'
+    - Kab. Seruyan
+    - '-'
+    - 4.136.160
+    - 90.632.859
+  spans:
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
 - page: 458
   first: 5
   last: 19
@@ -46450,7 +47242,7 @@ tables:
     - ALOKASI DASAR
     - ALOKASI FORMULA
   - - (1)
-    - (2) ___
+    - ()
     - (3)
     - (5)
     - (6)
@@ -47738,6 +48530,87 @@ tables:
     - '97'
     - 53.932.391
     - 19.585.020
+  spans: []
+- page: 475
+  first: 5
+  last: 19
+  header: 0
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - ALOKASI AFIRMASI
+    - ALOKASI KINERJA
+    - TOTAL
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+  - - '326'
+    - Kab. Flores Timur
+    - '-'
+    - 9.047.850
+    - 176.511.494
+  - - '327'
+    - Kab. Kupang
+    - 5.941.926
+    - 6.462.750
+    - 147.903.278
+  - - '328'
+    - Kab. Lembata
+    - 5.122.350
+    - 2.068.080
+    - 112.346.928
+  - - '329'
+    - Kab. Manggarai
+    - 1.707.450
+    - 4.549.776
+    - 123.365.629
+  - - '330'
+    - Kab. Ngada
+    - 5.463.840
+    - 7.496.790
+    - 145.996.713
+  - - '331'
+    - Kab. Sikka
+    - 4.928.839
+    - '413.616'
+    - 147.124.963
+  - - '332'
+    - Kab. Sumba Barat
+    - 2.048.940
+    - 2.274.888
+    - 56.584.567
+  - - '333'
+    - Kab. Sumba Timur
+    - 3.642.560
+    - 5.687.220
+    - 128.096.914
+  - - '334'
+    - Kab. Timor Tengah Selatan
+    - 15.059.709
+    - 10.340.400
+    - 242.970.904
+  - - '335'
+    - Kab. Timor Tengah Utara
+    - 6.044.373
+    - 5.790.624
+    - 156.381.635
+  - - '336'
+    - Kab. Rote Ndao
+    - 3.187.240
+    - 4.394.670
+    - 99.236.385
+  - - '337'
+    - Kab. Manggarai Barat
+    - 4.894.690
+    - 6.462.750
+    - 143.972.946
+  - - '338'
+    - Kab. Nagekeo
+    - 1.479.790
+    - 3.308.928
+    - 78.306.129
   spans: []
 - page: 476
   first: 5
@@ -49986,6 +50859,124 @@ tables:
     - Kab. Tojo Una-Una
     - 14.575.435
   spans: []
+- page: 502
+  first: 6
+  last: 41
+  header: 0
+  rows:
+  - - 'No'
+    - Nama Daerah (2)
+    - Alokasi
+  - - (1)
+    - ''
+    - (3)
+  - - '341'
+    - Kab. Sigi
+    - 21.514.135
+  - - '342'
+    - Kab. Banggai Laut
+    - '-'
+  - - '343'
+    - Kab. Morowali Utara
+    - 14.937.448
+  - - '344'
+    - Provinsi Sulawesi Selatan
+    - 30.573.393
+  - - '345'
+    - Kab. Bantaeng
+    - 8.036.282
+  - - '346'
+    - Kab. Barru
+    - 8.317.131
+  - - '347'
+    - Kab. Bone
+    - 16.811.049
+  - - '348'
+    - Kab. Bulukumba
+    - 6.764.223
+  - - '349'
+    - Kab. Enrekang
+    - 14.387.618
+  - - '350'
+    - Kab. Gowa
+    - 22.030.352
+  - - '351'
+    - Kab. Jeneponto
+    - '-'
+  - - '352'
+    - Kab. Luwu
+    - 7.204.292
+  - - '353'
+    - Kab. Luwu Utara
+    - '-'
+  - - '354'
+    - Kab. Maros
+    - '-'
+  - - '355'
+    - Kab. Pangkajene dan Kepulauan
+    - 7.111.125
+  - - '.356'
+    - Kota Palopo
+    - 6.442.293
+  - - '357'
+    - Kab. Luwu Timur
+    - 6.943.228
+  - - '358'
+    - Kab. Pinrang
+    - 7.723.545
+  - - '359'
+    - Kab. Sinjai
+    - 7.933.742
+  - - '360'
+    - Kab. Kepulauan Selayar
+    - 6.852.700
+  - - '361'
+    - Kab. Sidenreng Rappang
+    - 6.994.773
+  - - '362'
+    - Kab. Soppeng
+    - 15.317.134
+  - - '363'
+    - Kab. Takalar
+    - 8.016.881
+  - - '364'
+    - Kab. Tana Toraja
+    - '-'
+  - - '365'
+    - Kab. Wajo
+    - 15.641.362
+  - - '366'
+    - Kota Parepare
+    - '-'
+  - - '367'
+    - Kota Makassar
+    - '-'
+  - - '368'
+    - Kab. Toraja Utara
+    - 7.048.676
+  - - '369'
+    - Provinsi Sulawesi Tenggara
+    - '-'
+  - - '370'
+    - Kab. Buton
+    - '-'
+  - - '371'
+    - Kab. Konawe
+    - 7.933.428
+  - - '372'
+    - Kab. Kolaka
+    - 6.907.218
+  - - '373'
+    - Kab. Muna
+    - '-'
+  - - '374'
+    - Kota Kendari
+    - 6.849.441
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
 - page: 506
   first: 6
   last: 41

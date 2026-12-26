@@ -252,7 +252,7 @@ tables:
   - - 1) Semester antara
     - per SKS
     - Rp 220.000,00
-  - - 2) Cuti akademik*
+  - - 2) Cuti akademik'
     - per mahasiswa per semester
     - Rp 500.000,00
   - - 3) Sidang Tesis
@@ -794,7 +794,7 @@ tables:
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
-    - TARIE
+    - TARIF
   - - 2. Siswa mulai Tahun Akademik 2021/2022
     - per siswa per semester
     - Rp 600.000,00
@@ -1404,7 +1404,9 @@ tables:
   - - 41. Kriteria Uji Kimia
     - ''
     - ''
-  - - a. Oksida logam
+  - - 'i
+
+      a. Oksida logam'
     - per contoh
     - Rp 120.000,00
   - - b. Oksida Non Logam
@@ -2654,10 +2656,12 @@ tables:
   - - 41. Sekop
     - per contoh
     - Rp 380.000,00
-  - - 42. Cangkul
+  - - '42. Cangkul
+
+      43. Linggis'
     - per contoh
     - Rp 730.000,00
-  - - 43. Linggis
+  - - ''
     - per contoh
     - Rp 260.000,00
   - - 44. Kored
@@ -2672,10 +2676,12 @@ tables:
   - - 47. Rubber Seal
     - per contoh
     - Rp 2.010.000,00
-  - - 48. Paku
+  - - '48. Paku
+
+      49. Kawat baja Karbon rendah'
     - per contoh
     - Rp 960.000,00
-  - - 49. Kawat baja Karbon rendah
+  - - ''
     - per contoh
     - Rp 760.000,00
   - - 50. Katup pintu kuningan berulir 1.0Mpa, dan 1,5 Mpa dan 1,5 Mpa
@@ -2696,7 +2702,15 @@ tables:
   - - 55. Barang Logam
     - ''
     - ''
-  spans: []
+  spans:
+  - row: 10
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 16
+    col: 0
+    rows: 2
+    cols: 1
 - page: 50
   first: 3
   last: 29
@@ -2789,7 +2803,7 @@ tables:
   - - b. Pemotongan dan persiapan batang uji bahan baja karbon dengan api atau gergaji atau disk untuk
     - ''
     - ''
-  - - 1) Tebal 0 mm - 30 mm
+  - - 1) Tebal 0 mm – 30 mm
     - per batang
     - Rp 30.000,00
   - - 2) Tebal 31 mm - 80 mm
@@ -3795,81 +3809,6 @@ tables:
     - per contoh
     - Rp 41.000,00
   spans: []
-- page: 68
-  first: 3
-  last: 29
-  header: 0
-  rows:
-  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
-    - SATUAN
-    - TARIF
-  - - ee. Penta Chloro Phenol (PCP)
-    - per contoh
-    - Rp 887.000,00
-  - - ff. Derajat keasaman (pH)
-    - per contoh
-    - Rp 41.000,00
-  - - gg. Derajat Polimerisasi
-    - per contoh
-    - Rp 82.000,00
-  - - hh. Total ekstrak
-    - per contoh
-    - Rp 41.000,00
-  - - ii. Kesadahan
-    - per contoh
-    - Rp 34.000,00
-  - - jj. Zat bukan penyamak
-    - per contoh
-    - Rp 41.000,00
-  - - kk. Persiapan contoh produk kulit, karet, plastik, dan lingkungan
-    - per contoh
-    - Rp 53.000,00
-  - - ll. Kadar Vinyl Chlorin Monomer (VCM)
-    - per contoh
-    - Rp 526.000,00
-  - - mm. Kekeruhan
-    - per contoh
-    - Rp 55.000,00
-  - - nn. Kekentalan jenis
-    - per contoh
-    - Rp 89.000,00
-  - - oo. Konsumsi Kalium Permanganat (KMNO4)
-    - per contoh
-    - Rp 55.000,00
-  - - pp. Konsumsi Timbal (Pb)
-    - per contoh
-    - Rp 55.000,00
-  - - qq. Kandungan logam berbahaya
-    - per contoh
-    - Rp 102.000,00
-  - - rr. Pengembangan atau swelling
-    - per contoh
-    - Rp 70.000,00
-  - - ss. Penyerapan air
-    - per contoh
-    - Rp 41.000,00
-  - - tt. Perendaman
-    - per contoh
-    - Rp 83.000,00
-  - - uu. Perubahan kekerasan
-    - per contoh
-    - Rp 60.000,00
-  - - vv. Perubahan tegangan putus dan perpanjangan putus
-    - per contoh
-    - Rp 112.000,00
-  - - ww. Kadar logam
-    - per contoh
-    - Rp 124.000,00
-  - - xx. Bilangan peroksin
-    - per contoh
-    - Rp 70.000,00
-  - - yy. Temperatur defleksi
-    - per contoh
-    - Rp 48.000,00
-  - - zz. Derajat pelarutan
-    - per contoh
-    - Rp 107.000,00
-  spans: []
 - page: 69
   first: 3
   last: 29
@@ -3945,81 +3884,6 @@ tables:
     - per contoh
     - Rp 109.000,00
   spans: []
-- page: 71
-  first: 3
-  last: 28
-  header: 0
-  rows:
-  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
-    - SATUAN
-    - TARIE
-  - - qq. Tambah tembus air
-    - per contoh
-    - Rp 34.000,00
-  - - rr. Tebal rata-rata
-    - per contoh
-    - Rp 34.000,00
-  - - ss. Tegangan putus dan perpanjangan putus
-    - per contoh
-    - Rp 61.000,00
-  - - tt. Tembus air
-    - per contoh
-    - Rp 55.000,00
-  - - uu. Tembus uap air atau water vapour permeability
-    - per contoh
-    - Rp 41.000,00
-  - - vv. Waktu vulkanisasi karet
-    - per contoh
-    - Rp 61.000,00
-  - - ww. Berat jenis
-    - per contoh
-    - Rp 34.000,00
-  - - xx. Penyamakan
-    - per contoh
-    - Rp 34.000,00
-  - - yy. Distorsi
-    - per contoh
-    - Rp 49.000,00
-  - - 22. Efektifitas uliran dan tutup
-    - per contoh
-    - Rp 27.000,00
-  - - aaa. Kerapatan massa
-    - per contoh
-    - Rp 41.000,00
-  - - bbb. Penyerapan
-    - per contoh
-    - Rp 41.000,00
-  - - ccc. Kekuatan pegangan
-    - per contoh
-    - Rp 34.000,00
-  - - ddd. Organoleptik
-    - per contoh
-    - Rp 41.000,00
-  - - eee. Permeabilitas terhadap uap air
-    - per contoh
-    - Rp 137.000,00
-  - - fff. Pembelahan
-    - per contoh
-    - Rp 34.000,00
-  - - ggg. Kebocoran
-    - per contoh
-    - Rp 34.000,00
-  - - hhh. Kerapatan curah
-    - per contoh
-    - Rp 41.000,00
-  - - iii. Kelunturan warna kering dan basah
-    - per contoh
-    - Rp 150.000,00
-  - - jjj. Kekakuan
-    - per contoh
-    - Rp 184.000,00
-  - - kkk. Berat sepatu
-    - per contoh
-    - Rp 34.000,00
-  - - Ill. Drop test
-    - per contoh
-    - Rp 34.000,00
-  spans: []
 - page: 72
   first: 3
   last: 27
@@ -4079,7 +3943,7 @@ tables:
   - - cccc. Energi absorption
     - per contoh
     - Rp 125.000,00
-  - - dddd.Koefisien Gesekan
+  - - dddd. Koefisien Gesekan
     - per contoh
     - Rp 40.000,00
   - - eeee. Hidrolisis
@@ -4121,7 +3985,7 @@ tables:
   - - 4) Karet bantalan jembatan
     - per contoh
     - Rp 390.000,00
-  - - 5) Karet isolasi (insulation rubber)
+  - - 5) Karet isolasi (insulation rubben
     - per contoh
     - Rp 640.000,00
   - - 6) Karet perapat (seal) sambungan pipa Poly Vinyl Chloride (PVC)
@@ -4165,7 +4029,7 @@ tables:
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
-    - TARIE
+    - TARIF
   - - 17) Kulit imitasi untuk jok
     - per contoh
     - Rp 901.000,00
@@ -4237,7 +4101,7 @@ tables:
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
-    - TARIF
+    - TARIE
   - - e. Barang kulit
     - ''
     - ''
@@ -4373,7 +4237,7 @@ tables:
   - - 10) Identifikasi kulit imitasi dari Poly Vinyl Chloride (PVC)
     - per contoh
     - Rp 430.000,00
-  - - 11) Persiapan cuplikan uji bantalan jembatan/ dermaga/ v-belt/roll karet
+  - - 11) Persiapan cuplikan uji bantalan jembatan/ dermaga / v-belt/roll karet
     - per parameter
     - Rp 53.000,00
   - - 12) Pembuatan kompon
@@ -4519,7 +4383,7 @@ tables:
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
-    - TARIE
+    - TARIF
   - - 3. Udara Ambien
     - ''
     - ''
@@ -4597,7 +4461,7 @@ tables:
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
-    - TARIE
+    - TARIF
   - - u. Sulfur Dioksida (SO2)
     - per contoh
     - Rp 330.000,00
@@ -4661,7 +4525,7 @@ tables:
   - - 6) Hidrogen Florida (HF)
     - per contoh
     - Rp 239.000,00
-  - - 7) Klor bebas (Cl2) udara emisi
+  - - 7)Klor bebas (Cl2) udara emisi
     - per contoh
     - Rp 150.000,00
   spans: []
@@ -4672,7 +4536,7 @@ tables:
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
-    - TARIE
+    - TARIF
   - - 8) Emisi ammonia
     - per contoh
     - Rp 220.000,00
@@ -4747,7 +4611,7 @@ tables:
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
-    - TARIR
+    - TARIF
   - - n. pH Tanah
     - per contoh
     - Rp 25.000,00
@@ -4938,7 +4802,7 @@ tables:
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
-    - TARIE
+    - TARIF
   - - 18. Kelarutan dalam air
     - per contoh
     - Rp 46.000,00
@@ -5185,7 +5049,7 @@ tables:
   - - 17. Termometer digital dengan sensor thermokopel
     - ''
     - ''
-  - - a. \leq 600°C
+  - - a. \leq600°C
     - per alat
     - Rp 450.000,00
   - - b. > 600°C
@@ -5203,7 +5067,7 @@ tables:
   - - 21. Termometer infra red
     - ''
     - ''
-  - - a. s 800°C
+  - - a. \leq 800°C
     - per unit
     - Rp 500.000,00
   - - b. > 800°C
@@ -5212,7 +5076,7 @@ tables:
   - - 22. Termometer klinik
     - per alat
     - Rp 330.000,00
-  - - 23. Rekaman temperatur (temperature recorder
+  - - 23. Rekaman temperatur (temperature recorden
     - per alat
     - Rp 450.000,00
   - - 24. Thermokopel
@@ -5266,7 +5130,7 @@ tables:
   - - 5. Calibration tester (laser enterverometer)
     - ''
     - ''
-  - - a. 0 mm - 25 mm, resolusi 0,001mm
+  - - a. 0 mm – 25 mm, resolusi 0,001mm
     - per alat
     - Rp 1.200.000,00
   - - b. 0 mm – 5 mm, resolusi 0,0002 mm
@@ -5557,7 +5421,7 @@ tables:
   - - 62. Uji Computer Numerical Control (CNC)
     - per alat
     - Rp 5.500.000,00
-  - - 63. Thickness tester/ Dial indicator
+  - - 63. Thickness tester/Dial indicator
     - per alat
     - Rp 240.000,00
   - - 64. Thickness foil
@@ -5684,6 +5548,87 @@ tables:
     - per alat
     - Rp 200.000,00
   spans: []
+- page: 97
+  first: 3
+  last: 27
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF
+  - - 4. Gelas ukur
+    - ''
+    - ''
+  - - a. kapasitas <100 mL
+    - per alat
+    - Rp 156.000,00
+  - - b. kapastitas 2100 mL
+    - per alat
+    - Rp 177.000,00
+  - - 5. Labu ukur
+    - ''
+    - ''
+  - - a. <1000 mL
+    - per alat
+    - Rp 150.000,00
+  - - b. \geq1000 mL
+    - per alat
+    - Rp 175.000,00
+  - - 6. Piknometer
+    - per alat
+    - Rp 150.000,00
+  - - 7. Mikropipet
+    - per alat
+    - Rp 150.000,00
+  - - 8. Pipet ukur
+    - per alat
+    - Rp 185.000,00
+  - - 9. Pipet volume
+    - per alat
+    - Rp 167.000,00
+  - - 10. Refraktometer, 2 titik
+    - per alat
+    - Rp 400.000,00
+  - - G. Kalibrasi Instrumen
+    - ''
+    - ''
+  - - 1. Uji kabut garam
+    - ''
+    - ''
+  - - a. lengkap
+    - per alat
+    - Rp 500.000,00
+  - - b. parameter tekanan
+    - per alat
+    - Rp 100.000,00
+  - - c. parameter suhu
+    - per alat
+    - Rp 200.000,00
+  - - 2. Atomic absorption spectro (AAS)
+    - per alat
+    - Rp 750.000,00
+  - - 3. Auto sorter
+    - per alat
+    - Rp 95.000,00
+  - - 4. Basic titrino
+    - per alat
+    - Rp 200.000,00
+  - - 5. Brightness tester
+    - per alat
+    - Rp 325.000,00
+  - - 6. Classifiber
+    - per alat
+    - Rp 325.000,00
+  - - 7. Cloth weigth/gramasi/ cutter sample
+    - per alat
+    - Rp 130.000,00
+  - - 8. Cod reactor
+    - per alat
+    - Rp 350.000,00
+  - - 9. Colour meter
+    - per alat
+    - Rp 325.000,00
+  spans: []
 - page: 98
   first: 3
   last: 29
@@ -5692,7 +5637,7 @@ tables:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
     - TARIF
-  - - 10. Counter meter/ folding/inspection machine
+  - - 10. Counter meter/folding/inspection machine
     - per alat
     - Rp 160.000,00
   - - 11. Crease recovery
@@ -5766,7 +5711,7 @@ tables:
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
-    - TARIR
+    - TARIE
   - - 30. Iron tester/heat transfer label/fusing machine
     - per alat
     - Rp 180.000,00
@@ -5794,7 +5739,7 @@ tables:
   - - 38. Ketidakrataan benang
     - per alat
     - Rp 260.000,00
-  - - 39. Ketebalan/ Thickness tester
+  - - 39. Ketebalan/Thickness tester
     - per alat
     - Rp 325.000,00
   - - 40. Konduktometer
@@ -5812,7 +5757,7 @@ tables:
   - - 44. Mesin uji micro computer universal
     - per alat
     - Rp 800.000,00
-  - - 45. Mesin las/welding machine
+  - - 45. Mesin las/ welding machine
     - per alat
     - Rp 650.000,00
   - - 46. Micronaire
@@ -5878,7 +5823,7 @@ tables:
   - - 63. Spektroquant nova
     - per alat
     - Rp 350.000,00
-  - - 64. Spesific gravity/ Hydrometer
+  - - 64. Spesific gravity/Hydrometer
     - per alat
     - Rp 325.000,00
   - - 65. Spray tester
@@ -5944,7 +5889,7 @@ tables:
   - - 82. Water pass
     - per alat
     - Rp 250.000,00
-  - - 83. Water permeability tester/hydrotester / w\nu p rotating tester
+  - - 83. Water permeability tester/hydrotester / wup rotating tester
     - per alat
     - Rp 155.000,00
   - - 84. Jasa kalibrasi in situ
@@ -6283,7 +6228,7 @@ tables:
   - - i. Analisis kapang khamir menggunakan metode uji Bacteriological Analytical Manual (BAM)
     - per orang per 2 hari
     - Rp 2.500.000,00
-  - - i. Analisis Listeria.sp dan Listeria monocytogenes menggunakan metode uji Association of Official
+  - - j. Analisis Listeria.sp dan Listeria monocytogenes menggunakan metode uji Association of Official
       Analytical Chemist (AOAC)
     - per orang per 4 hari
     - Rp 4.800.000,00
@@ -6333,20 +6278,20 @@ tables:
   - - 'v. Mikrobiologi: Angka lempeng total, Eschericia Coli, kapang, dan khamir'
     - per orang per 5 hari
     - Rp 6.000.000,00
-  - - w. Operasional Atomic Absorption Spectrophotometer (AAS)
+  - - W. Operasional Atomic Absorption Spectrophotometer (AAS)
     - per orang per 3 hari
     - Rp 3.600.000,00
   - - X. Operasional Gas Chromatography (GC)
     - per orang per 3 hari
     - Rp 3.600.000,00
-  - - y. Operasional High Performance Liquid Chromatography (HPLC)
+  - - 8. Operasional High Performance Liquid Chromatography (HPLC)
     - per orang per 3 hari
     - Rp 3.600.000,00
-  - - z. Pemanis buatan (sakarin dan siklamat)
+  - - 2. Pemanis buatan (sakarin dan siklamat)
     - per orang per 3 hari
     - Rp 3.600.000,00
   - - aa. Pengawet (asam benzoat dengan High Performance Liquid Chromatography (HPLC); asam sorbat dengan
-      High Performance Liquid Chromatography (HPLC) dan spectro fotometri)
+      High Performance Liquid Chromatography (HPLC) dan spectrofotometri)
     - per orang per 4 hari
     - Rp 3.600.000,00
   spans: []
@@ -6382,7 +6327,7 @@ tables:
   - - ii. Vitamin C dengan High Performance Liquid Chromatography (HPLC)
     - per orang per 2 hari
     - Rp 2.500.000,00
-  - - jj. Vitamin A, D, E
+  - - ii. Vitamin A, D, E
     - per orang per 5 hari
     - Rp 6.000.000,00
   - - kk. Vitamin B1 dan B2
@@ -6424,10 +6369,10 @@ tables:
   - - h. Pengolahan buah-buahan
     - per orang per 4 hari
     - Rp 4.000.000,00
-  - - 1. ___ Pengolahan jagung
+  - - i. Pengolahan jagung
     - per orang per 4 hari
     - Rp 4.000.000,00
-  - - j. Pengolahan jahe
+  - - 3. Pengolahan jahe
     - per orang per 3 hari
     - Rp 3.200.000,00
   - - k. Pengolahan kacang-kacangan
@@ -6454,7 +6399,7 @@ tables:
   - - r. Pengolahan lidah buaya
     - per orang per 2 hari
     - Rp 2.000.000,00
-  - - 8. Pengolahan pisang
+  - - s. Pengolahan pisang
     - per orang per 3 hari
     - Rp 3.000.000,00
   - - t. Pengolahan teh dan pengembangan produk minuman teh
@@ -6469,7 +6414,7 @@ tables:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
     - TARIF
-  - - u.Pengolahan terong pirus (terong belanda)
+  - - u. Pengolahan terong pirus (terong belanda)
     - per orang per 2 hari
     - Rp 2.000.000,00
   - - v.Pengolahan tomat dan cabe
@@ -6478,7 +6423,7 @@ tables:
   - - w. Pengolahan produk gambir
     - per orang per 5 hari
     - Rp 4.000.000,00
-  - - x.Pengolahan aneka emping
+  - - x. Pengolahan aneka emping
     - per orang per 3 hari
     - Rp 3.000.000,00
   - - y. Pemurnian minyak klentik
@@ -6487,7 +6432,7 @@ tables:
   - - 3. Pengolahan hasil perikanan dan hasil laut
     - ''
     - ''
-  - - a.Pengolahan rumput laut
+  - - a. Pengolahan rumput laut
     - per orang per 3 hari
     - Rp 3.200.000,00
   - - b. Pengolahan hasil perikanan
@@ -6595,7 +6540,7 @@ tables:
   - - NN. Rancang Bangun Alat Pengolahan Makanan dan Minuman
     - per orang per 7 hari
     - Rp 6.000.000,00
-  - - O0. Teknik Analisis Makanan Minuman
+  - - OO. Teknik Analisis Makanan Minuman
     - per orang per 5 hari
     - Rp 7.000.000,00
   - - PP. Pengelasan Logam
@@ -6736,7 +6681,7 @@ tables:
   - - 36. Teknisi penguji komponen otomotif
     - per orang per 10 hari
     - Rp 5.000.000,00
-  - - 37. Teknisi laboratorium(laboratory technician)
+  - - 37. Teknisi laboratorium (laboratory technician)
     - per orang per 5 hari
     - Rp 3.500.000,00
   - - 38. Pengawas korosi (corrosian inspector)
@@ -6946,7 +6891,7 @@ tables:
   - - 26. Workshop jumputan dan sasirangan
     - ''
     - ''
-  - - a. Warga Negara Indonesia
+  - - a.Warga Negara Indonesia
     - per orang
     - Rp 140.000,00
   - - b. Warga Negara Asing
@@ -6955,10 +6900,10 @@ tables:
   - - 27. Workshop kerajinan anyaman
     - ''
     - ''
-  - - a.Warga Negara Indonesia
+  - - a. Warga Negara Indonesia
     - per orang
     - Rp 120.000,00
-  - - b. Warga Negara Asing
+  - - b.Warga Negara Asing
     - per orang
     - Rp 225.000,00
   - - 28. Workshop elektroplating
@@ -7109,7 +7054,7 @@ tables:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
     - TARIF
-  - - 8. Desain mode/ fashion
+  - - 8. Desain mode/fashion
     - per orang per 4 hari
     - Rp 4.500.000,00
   - - 9. Desain bordir
@@ -7325,7 +7270,7 @@ tables:
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
-    - TARIE
+    - TARIF
   - - 7. Teknologi penyamakan kulit cakar ayam
     - per orang per 8 hari
     - Rp 4.175.000,00
@@ -8598,7 +8543,7 @@ tables:
   - - 1) Melekatkan malam menggunakan canting tulis untuk 2,5 m
     - per potong kain
     - Rp 300.000,00
-  - - 2) Menutup bagian 1 motif berwarna untuk 2,5 m
+  - - 2) Menutup bagian motif berwarna untuk 2,5 m
     - per potong kain
     - Rp 125.000,00
   - - c. Pembuatan pola batik cap
@@ -9031,7 +8976,7 @@ tables:
   - - i. Digital multimeter
     - per alat per perusahaan
     - Rp 750.000,00
-  - - J. Distance meter
+  - - j. Distance meter
     - per alat per perusahaan
     - Rp 350.000,00
   - - k. Tachometer
@@ -9358,7 +9303,7 @@ tables:
   - - b. Kamar AC 2 tempat tidur (bed)
     - per kamar per hari
     - Rp 180.000,00
-  - - c. Kamar AC 3 tempat tidur (bed)
+  - - c.Kamar AC 3 tempat tidur (bed)
     - per kamar per hari
     - Rp 225.000,00
   - - G. Balai Diklat Industri Denpasar

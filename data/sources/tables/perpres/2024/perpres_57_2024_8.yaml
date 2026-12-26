@@ -110,6 +110,58 @@ tables:
     col: 0
     rows: 2
     cols: 1
+- page: 81
+  first: 8
+  last: 42
+  header: 0
+  rows:
+  - - 'NO'
+    - MENU KEGIATAN
+    - RINCIAN MENU KEGIATAN
+  - - '1'
+    - Penanganan Jalan
+    - 'a. Penanganan Long Segment Merupakan penanganan jalan yang menerus yang bisa lebih dari satu ruas
+      yang dilaksanakan dengan tujuan untuk mendapatkan kondisi jalan mantap dan sesuai ketentuan teknis
+      yang berlaku. Lingkup penanganan long segment mencakup: • pemeliharaan rutin; • pemeliharaan berkala;
+      • peningkatan/rekontruksi.'
+  - - ''
+    - ''
+    - b. Peningkatan/rekonstruksi Drainase merupakan kegiatan penanganan Drainase untuk menangani kondisi
+      rusak menjadi kondisi baik sesuai dengan umur rencana yang ditetapkan
+  - - ''
+    - ''
+    - c. Peningkatan/rekonstruksi Trotoar merupakan kegiatan penanganan Trotoar untuk menangani kondisi
+      rusak menjadi kondisi baik sesuai dengan umur rencana yang ditetapkan
+  - - '2'
+    - Penanganan Jembatan
+    - a. Pemeliharaan Berkala Jembatan merupakan kegiatan penanganan terhadap setiap kerusakan yang diperhitungkan
+      dalam desain agar penurunan kondisi jembatan dapat dikembalikan pada kondisi kemantapan sesuai rencana.
+  - - ''
+    - ''
+    - b. Penggantian Jembatan merupakan pekerjaan yang menghubungkan dua ruas jalan yang terputus akibat
+      adanya rintangan atau merupakan pekerjaan mengganti bagian elemen atau struktur yang telah mengalami
+      kerusakan berat dan tidak berfungsi.
+  - - ''
+    - ''
+    - c. Pembangunan Jembatan merupakan pemindahan lokasi jembatan dari pekerjaan pondasi, bangunan bawah,
+      dan bangunan atas.
+  spans:
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 3
+    cols: 1
 - page: 87
   first: 4
   last: 24
@@ -639,6 +691,74 @@ tables:
     col: 4
     rows: 2
     cols: 1
+- page: 111
+  first: 27
+  last: 39
+  header: 0
+  rows:
+  - - 'No'
+    - Menu Kegiatan
+    - Rincian Menu Kegiatan
+  - - '1'
+    - Pengembangan dan Pembangunan Sistem Pengelolaan Air Limbah Domestik Terpusat (SPALD-T)
+    - Pembangunan IPAL Skala Perkotaan /Permukiman
+  - - ''
+    - ''
+    - Penambahan Pipa Pengumpul dan SR untuk Kabupaten/Kota yang Telah Memiliki SPALD-T Skala Perkotaan/Permukiman
+  - - '2'
+    - Pembangunan Sistem Pengelolaan Air Limbah Domestik Setempat (SPALD-S)
+    - Pembangunan Tangki Septik Komunal
+  - - ''
+    - ''
+    - Pembangunan Tangki Septik Skala Individual Perkotaan
+  spans:
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
+- page: 112
+  first: 3
+  last: 13
+  header: 0
+  rows:
+  - - 'No'
+    - Menu Kegiatan
+    - Rincian Menu Kegiatan
+  - - ''
+    - ''
+    - Pembangunan Tangki Septik Skala Individual Perdesaan
+  - - ''
+    - ''
+    - Pengadaan Truk Tinja
+  - - ''
+    - ''
+    - Pembangunan/Peningkatan/Rehab ilitasi Instalasi Pengolahan Lumpur Tinja (IPLT)
+  - - '3'
+    - Penyediaan Sarana dan Prasarana Pengelolaan Sampah
+    - Pembangunan TPS3R
+  - - ''
+    - ''
+    - Peningkatan/Rehabilitasi TPS3R
+  - - ''
+    - ''
+    - Pembangunan TPST
+  spans:
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 3
+    cols: 1
 - page: 117
   first: 26
   last: 36
@@ -802,15 +922,15 @@ tables:
     - Masyarakat
   spans:
   - row: 1
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 1
     col: 3
     rows: 2
     cols: 1
   - row: 1
     col: 4
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 6
     rows: 2
     cols: 1
 - page: 122
@@ -1286,7 +1406,7 @@ tables:
       k) memiliki sole agent/agen resmi di indonesia.'
   - - '3'
     - Spectrophotometer Portable
-    - 'a) Ruangan dilengkapi AC dan alat pemantau suհս dan kelembaban
+    - 'a) Ruangan dilengkapi AC dan alat pemantau suhu dan kelembaban
 
       b) Larutan Standar Induk dan / atau CRM sesuai dengan parameter yang diuji'
     - 'a) wavelength range meliputi range panjang gelombang daerah UV dan visible;
@@ -1312,7 +1432,7 @@ tables:
 
       d) Ruangan dilengkapi AC dan alat pemantau suhu dan kelembaban.
 
-      e) Ukuran ruangan minimal : 7,5 m2.'
+      e) Ukuran ruangan minimal : 7,5 m².'
     - 'a) limit deteksi < Baku mutu lingkungan.
 
       b) autosampler;
@@ -1327,7 +1447,7 @@ tables:
 
       g) memiliki sole agent atau agen resmi di indonesia.'
   - - '6'
-    - pH meter Benchtop dan/atau portable
+    - pH meter Benchtop dan /atau portable
     - Ruangan dilengkapi AC dan alat pemantau suhu dan kelembaban
     - 'a) Kalibrasi pH otomatis dengan buffer tertelusur pada NIST
 
@@ -2022,7 +2142,7 @@ tables:
 
       b. Jumlah hari operasional dari truck tersebut dari bulan Januari - Juni
 
-      c. Rata-rata sampah terkelola (yang diangkut) per_ hari sebelum mendapatkan truck (ton/hari) Jika
+      c. Rata-rata sampah terkelola (yang diangkut) per hari sebelum mendapatkan truck (ton/hari) Jika
       ada jembatan timbang Pemerintah daerah diminta menyampaikan sampah terkelola /terangkut (ton) berdasarkan
       catatan/data dari jembatan timbang dari bulan Januari - Juni.'
     - • Masyarakat • Pengelola DTW • Pengunjung DTW
@@ -2185,7 +2305,7 @@ tables:
 
       c. Rata-rata sampah terkelola per hari dari masing-masing rincian menu (ton/hari) pada tahun sebelum
       mendapatkan rincian menu tersebut Perhitungan Sampah Terkelola per unit compactor truck: Sampah
-      terkelola per unit compactor truck (ton) Sampah terkelola per hari (ton/hari) × jumlah hari operasional
+      terkelola per unit compactor truck (ton) = Sampah terkelola per hari (ton/hari) × jumlah hari operasional
       (hari) *) Catatan: Perhitungan dilakukan dari akumulasi bulan Januari sampai Juni (dilaporkan pada
       bulan Juni)'
     - • Pengunjung DTW
@@ -2485,31 +2605,6 @@ tables:
       kali dalam satu tahun setelah musim penghujan) V = [! (b1 + b2)h]H 2 V = A H.
     - Masyarakat di sekitar kawasan hutan yang masuk dalam lokasi Food Estate
   spans: []
-- page: 260
-  first: 3
-  last: 16
-  header: 0
-  rows:
-  - - Bidang
-    - Menu
-    - Rincian Menu Kegiatan
-    - Indikator Capaian
-    - Cara Perhitungan
-    - Penerima Manfaat
-  - - ''
-    - ''
-    - ''
-    - ''
-    - berjalan (dilaporkan pada bulan Juni tahun berjalan)
-    - ''
-  - - Kehutanan
-    - Rehabilitasi Hutan dan Lahan di luar kawasan hutan
-    - Pembangunan Gully Plug
-    - Jumlah sedimen yang tertampung
-    - 'Menggunakan pendekatan rumus volume prisma (luas alas x tinggi) V = [! (b1 + b2)h|H 2 V = A .H.
-      Keterangan: b1 : panjang ujung alur (b1)'
-    - Masyarakat di sekitar kawasan hutan yang masuk dalam lokasi Food Estate
-  spans: []
 - page: 261
   first: 3
   last: 21
@@ -2597,6 +2692,27 @@ tables:
       = P.L.(m2)'
     - ''
   spans: []
+- page: 265
+  first: 3
+  last: 19
+  header: 0
+  rows:
+  - - Bidang
+    - Menu
+    - Rincian Menu Kegiatan
+    - Indikator Capaian
+    - Cara Perhitungan
+    - Penerima Manfaat
+  - - ''
+    - ''
+    - ''
+    - ''
+    - 'Av = Luas dinding sumur dengan penampang lingkaran=\pi .D.H(m2) = Luas dinding sumur dengan penampang
+      segi empat = 2.P.L.(m²) Perhitungan rumus durasi hujan efektif : te (jam) = 0,9 xR 0.92 60 *Perhitungan
+      dilakukan dari akumulasi bulan Januari sampai Juni tahun berjalan (dilaporkan pada bulan Juni tahun
+      berjalan)'
+    - ''
+  spans: []
 - page: 274
   first: 25
   last: 40
@@ -2670,9 +2786,9 @@ tables:
     - 'Diklasifikasikan berdasarkan pagu alokasi per kegiatan: < 3Milyar: 2% 3-6 Milyar: 4% > 6 Milyar:
       5%'
     - Masyarakat Desa
-    - '$ Ket: a = % peningkatan jumlah desa dengan permukaan jalan antar desa terluas diperkeras b = jumlah
-      desa dengan permukaan jalan antar desa terluas diperkeras t-1 c = jumlah desa dengan permukaan jalan
-      antar desa terluas diperkeras t-2 d = total jumlah desa di kabupaten/kota'
+    - '$2 Ket: a = % peningkatan jumlah desa dengan permukaan jalan antar desa terluas diperkeras b =
+      jumlah desa dengan permukaan jalan antar desa terluas diperkeras t-1 c = jumlah desa dengan permukaan
+      jalan antar desa terluas diperkeras t-2 d = total jumlah desa di kabupaten/kota'
   - - '2'
     - Peningkatan Jalan Desa Strategis
     - Persentase desa dengan jalan antar desa terluas aspal/lapen/be ton hasil DAK Transportasi Perdesaan
@@ -2828,6 +2944,190 @@ tables:
     col: 11
     rows: 1
     cols: 2
+- page: 295
+  first: 14
+  last: 39
+  header: 0
+  rows:
+  - - ''
+    - Menu Kegiatan
+    - Rincian Kegiatan
+    - Komponen
+    - Satuan Output
+    - Detail Komponen (opsional)
+  - - '1'
+    - Rehabilitasi/ Peningkatan Fasilitas Pelabuhan
+    - a. Rehabilitasi Fasilitas Sisi Darat
+    - 1) Rehabilitasi gedung terminal
+    - Paket
+    - '-'
+  - - ''
+    - ''
+    - ''
+    - 2) Rehabilitasi gudang
+    - Paket
+    - '-'
+  - - ''
+    - ''
+    - ''
+    - 3) Rehabilitasi lapangan penumpukan
+    - Paket
+    - '-'
+  - - ''
+    - ''
+    - ''
+    - 4) Rehabilitasi jalan lingkungan dan areal parkir
+    - Paket
+    - 'a) Perkerasan jalan lingkungan pelabuhan.
+
+      b) Perkerasan areal parkir siap muat kendaraan.
+
+      c) Rehabilitasi pagar pelabuhan.'
+  - - ''
+    - ''
+    - ''
+    - 5) Pengadaan perlengkapan zonasi di pelabuhan
+    - Paket
+    - Pengadaan dan pemasangan rambu
+  - - ''
+    - ''
+    - ''
+    - 6) Pengadaan lampu penerangan di areal pelabuhan
+    - Paket
+    - Pengadaan lampu penerangan di areal pelabuhan
+  spans:
+  - row: 1
+    col: 1
+    rows: 6
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 6
+    cols: 1
+- page: 296
+  first: 3
+  last: 55
+  header: 0
+  rows:
+  - - ''
+    - Menu Kegiatan
+    - Rincian Kegiatan
+    - Komponen
+    - Satuan Output
+    - Detail Komponen (opsional)
+  - - ''
+    - ''
+    - b. Rehabilitasi /Peningkat an Fasilitas Sisi Perairan
+    - 1) Rehabilitasi/ peningkatan dermaga
+    - Paket
+    - 'a) Rehabilitasi dermaga (tipe ponton, moveable bridge, plensengan dan platform).
+
+      b) Rehabilitasi breasting dolphin.
+
+      c) Rehabilitasi mooring dolphin.
+
+      d) Rehabilitasi catwalk dan railing dermaga.
+
+      e) Rehabilitasi talud / revertment'
+  - - ''
+    - ''
+    - ''
+    - 2) Rehabilitasi/ peningkatan trestle
+    - Paket
+    - 'a) Rehabilitasi struktur bawah trestle.
+
+      b) Rehabilitasi struktur atas trestle.
+
+      c) Rehabilitasi pagar railing.
+
+      d) Pengadaan dan pemasangan lampu penerangan.'
+  - - ''
+    - ''
+    - ''
+    - 3) Rehabilitasi/ peningkatan causeway
+    - Paket
+    - 'a) Rehabilitasi struktur atas.
+
+      b) Rehabilitasi revertment causeway.
+
+      c) Rehabilitasi pagar railing.'
+  - - ''
+    - ''
+    - ''
+    - 4) Rehabilitasi kelengkapan dermaga
+    - Paket
+    - 'a) Pengadaan dan pemasangan frontal frame.
+
+      b) Pengadaan dan pemasangan rubber fender.
+
+      c) Pengadaan dan pemasangan bollard.
+
+      d) Pengadaan dan pemasangan lampu penerangan di dermaga.
+
+      e) Pengadaan sign post di pelabuhan.'
+  - - '2'
+    - Pengadaan Sarana (Moda) Transportasi Perairan
+    - Pembangunan Bus Air Roro
+    - ''
+    - Unit
+    - ''
+  - - ''
+    - ''
+    - Pembangunan Bus Air
+    - ''
+    - Unit
+    - ''
+  - - ''
+    - ''
+    - Pembangunan Kapal Penumpang Kecepatan Tinggi
+    - ''
+    - Unit
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 4
+    cols: 1
+- page: 303
+  first: 15
+  last: 46
+  header: 0
+  rows:
+  - - No.
+    - Kriteria Umum
+    - Kriteria Khusus
+    - Keterangan
+  - - '1.'
+    - Data perencanaan teknis kapal
+    - 'Kesiapan data perencanaan teknis pengadaan sarana (moda) transportasi perairan, berupa :
+
+      a. TOR;
+
+      b. RAB;
+
+      c. Gambar rencana umum;
+
+      d. Spesifikasi teknis;'
+    - -TOR dan RAB yang ditandatangani oleh pejabat berwenang. -Gambar rencana umum dan spesifikasi teknis
+      yang di tanda tangani oleh konsultan perencana yang disetujui oleh kepala dinas.
+  - - '2.'
+    - Data dukung teknis Sub Bidang Pengadaan Sarana (Moda) Transportasi Perairan
+    - a. Surat penyataan bahwa kapal akan di bangun dengan regulasi klas dan sesuai dengan aturan yang
+      berlaku (konstruksi, permesinan dan perlistrikan, perlengkapan keselamatan, navigasi dan komunikasi)
+    - '- Ditandatangani oleh kepala dinas'
+  - - ''
+    - ''
+    - b. Kesiapan operator kapal (kelembagaan dalam mengoperasikan kapal)
+    - -Dioperasikan oleh BUMD, dibuktikan dengan akta perusahaan BUMD,
+  spans:
+  - row: 2
+    col: 1
+    rows: 2
+    cols: 1
 - page: 304
   first: 3
   last: 44
@@ -3233,7 +3533,7 @@ tables:
     - Bobot (%)
     - Cara Perhitungan *)
   - - Rehabilitasi/ Peningkatan Fasilitas Pelabuhan
-    - '- Rehabilitasi Fasilitas Sisi Darat - Rehabilitasi Peningkatan Fasilitas Sisi Perairan'
+    - '- Rehabilitasi Fasilitas Sisi Darat - Rehabilitasi I Peningkatan Fasilitas Sisi Perairan'
     - Masyarakat pengguna jasa transportasi
     - Jumlah Trip/Trayek yang dilayani
     - 5 Persen
@@ -3287,7 +3587,7 @@ tables:
     - 5 Persen
     - Trip
     - '50'
-    - (Trip T-2 Trip T-3)/ Trip T-3 * 100
+    - (Trip T-2 -Trip T-3)/ Trip T-3 * 100
   - - ''
     - ''
     - ''
@@ -3367,7 +3667,7 @@ tables:
     rows: 3
     cols: 1
 - page: 336
-  first: 4
+  first: 5
   last: 24
   header: 0
   rows:

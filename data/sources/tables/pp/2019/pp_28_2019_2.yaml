@@ -563,11 +563,11 @@ tables:
   - - ''
     - 1) Berita Acara Penghadapan
     - per berita acara
-    - Rp 20.000,00
+    - Rp 20.000,00 Rp 20.000,00
   - - ''
     - 2) Berita Acara Pencatatan Harta Peninggalan /Harta Persekutuan, Harta Kekayaan
     - per berita acara
-    - Rp 20.000,00
+    - ''
   - - ''
     - 3) Berita Acara Pembuatan Penyumpahan
     - per berita acara
@@ -592,7 +592,11 @@ tables:
     - 12. Berita Acara Pembukaan dan Pembacaan Wasiat Tertutup/Rahasia
     - per wasiat
     - Rp 500.000,00
-  spans: []
+  spans:
+  - row: 4
+    col: 3
+    rows: 2
+    cols: 1
 - page: 13
   first: 3
   last: 30
@@ -691,7 +695,7 @@ tables:
     - ''
     - ''
   - - ''
-    - 1) Nilai Hasil Pemberesan sampai dengan Rp50.000.000.000,0 0 (Lima Puluh Miliar Rupiah)
+    - 1) Nilai Hasil Pemberesan sampai dengan Rp50.000.000.000,0 O (Lima Puluh Miliar Rupiah)
     - per budel
     - 7,5% dari Nilai Hasil Pemberesan di Luar Utang
   spans: []
@@ -725,6 +729,46 @@ tables:
     - per budel
     - 1 % dari Harta Debitur Apabila Debitur sebagai Pemohon atau 1% dari Tagihan Apabila Kreditur sebagai
       Pemohon
+  spans: []
+- page: 17
+  first: 3
+  last: 35
+  header: 0
+  rows:
+  - - NO.
+    - JENIS PNBP
+    - SATUAN
+    - TARIF
+  - - ''
+    - d. Penjualan Harta yang Dikuasai oleh Kreditur Lain atau Kreditur Pemegang Jaminan Kebendaan
+    - per budel
+    - 1% dari Hasil Penjualan
+  - - ''
+    - e. Penyerahan Uang Pihak Ketiga setelah 30 Tahun
+    - per budel
+    - 100% dari Uang Pihak Ketiga yang Ditetapkan Pengadilan Negeri untuk Diserahkan ke Kas Negara
+  - - ''
+    - E. FIDUSIA
+    - ''
+    - ''
+  - - ''
+    - 1. Pendaftaran Jaminan Fidusia
+    - ''
+    - ''
+  - - ''
+    - a. Untuk Nilai Penjaminan sampai dengan Rp50.000.000,00 (Lima Puluh Juta Rupiah)
+    - per sertifikat
+    - Rp 50.000,00
+  - - ''
+    - b. Untuk Nilai Penjaminan di atas Rp50.000.000,00 (Lima Puluh Juta Rupiah) sampai dengan Rp100.000.000,00
+      (Seratus Juta Rupiah)
+    - per sertifikat
+    - Rp 100.000,00
+  - - ''
+    - c. Untuk Nilai Penjaminan di atas Rp100.000.000,00 (Seratus Juta Rupiah) sampai dengan Rp250.000.000,00
+      (Dua Ratus Lima Puluh Juta Rupiah)
+    - per sertifikat
+    - Rp 200.000,00
   spans: []
 - page: 18
   first: 3
@@ -970,7 +1014,7 @@ tables:
     - ''
     - ''
   - - ''
-    - Pencarian/Unduh (Search/ Download)Data Penyidik Pegawai Negeri Sipil Secara Online
+    - Pencarian/Unduh (Search/ Download) Data Penyidik Pegawai Negeri Sipil Secara Online
     - per pencarian
     - Rp 50.000,00
   - - ''
@@ -1045,7 +1089,7 @@ tables:
     - 12. Pemberitahuan Pembubaran Persekutuan Perdata
     - Per Surat Pemberitahuan
     - Rp 50.000,00
-  - - II.
+  - - I.
     - PENDIDIKAN DAN PELATIHAN
     - ''
     - ''
@@ -1685,7 +1729,7 @@ tables:
     - ''
     - ''
   - - ''
-    - 1) Usaha Mikro, Usaha Kecil, - Lembaga Pendidikan, dan Lembaga Penelitian dan Pengembangan Pemerintah
+    - 1) Usaha Mikro, Usaha Kecil, Lembaga Pendidikan, dan Lembaga Penelitian dan Pengembangan Pemerintah
     - ''
     - ''
   - - ''
@@ -1952,8 +1996,8 @@ tables:
     - Rp 0,00
   - - ''
     - b) Biaya Tiap Klaim
-    - per klaim
-    - Rp 0,00
+    - per klaim -
+    - Rip 0,00
   - - ''
     - 5) Tahun Ke-5 (Tahun Kelima Sejak Tanggal Penerimaan Permohonan Paten)
     - ''
@@ -2047,7 +2091,7 @@ tables:
     - per klaim
     - Rp 250.000,00
   - - ''
-    - 11) Tahun Ke-11 (Tahun Kesebelas - Sejak Tanggal Penerimaan Permohonan Paten)
+    - 11) Tahun Ke-11 (Tahun Kesebelas Sejak Tanggal Penerimaan Permohonan Paten)
     - ''
     - ''
   - - ''
@@ -2811,7 +2855,7 @@ tables:
     - ''
   - - ''
     - a. Usaha Mikro dan Usaha Kecil
-    - per permohonan
+    - perpermohonan
     - Rp 400.000,00
   - - ''
     - b. Umum
@@ -2872,8 +2916,8 @@ tables:
     - ''
     - ''
   - - ''
-    - a. Usaha Mikro dan -Usaha Kecil
-    - per permohonan
+    - a. Usaha Mikro dan Usaha Kecil
+    - perpermohonan
     - Rp 150.000,00
   - - ''
     - b. Umum
@@ -3436,7 +3480,7 @@ tables:
     - per tindakan
     - Rp 120.000,00
   - - ''
-    - f. Syringe/Infusion Pump
+    - f. Syringe/ Infusion Pump
     - per tindakan
     - Rp 60.000,00
   - - ''
@@ -3482,7 +3526,7 @@ tables:
     - per tindakan
     - Rp 100.000,00
   - - ''
-    - o. Pasang Chateter Urine
+    - 0. Pasang Chateter Urine
     - per tindakan
     - Rp 80.000,00
   - - ''
@@ -3534,7 +3578,7 @@ tables:
     - ''
     - ''
   - - ''
-    - 1) Intip (tanpa Print Out
+    - 1) Intip (tanpa Print Out)
     - per tindakan
     - Rp 40.000,00
   - - ''
@@ -3572,7 +3616,7 @@ tables:
     - per tindakan
     - Rp 60.000,00
   - - ''
-    - dd. Incisi/Excisi (Benda Tumor Jinak)
+    - dd. Incisi/ Excisi (Benda Tumor Jinak)
     - per tindakan
     - Rp 400.000,00
   - - ''
@@ -3620,72 +3664,6 @@ tables:
     - per tindakan
     - Rp 240.000,00
   spans: []
-- page: 70
-  first: 3
-  last: 30
-  header: 0
-  rows:
-  - - NO.
-    - JENIS PNBP
-    - SATUAN
-    - TARIF
-  - - ''
-    - pp. Suntik Intra Lesi
-    - per tindakan
-    - Rp 240.000,00
-  - - ''
-    - q. Cabut Wire
-    - per tindakan
-    - Rp 60.000,00
-  - - ''
-    - rr. ___ Lepas Catheter
-    - per tindakan
-    - Rp 40.000,00
-  - - ''
-    - ss. Resusitasi Kardio Pulmoner
-    - per tindakan
-    - Rp 560.000,00
-  - - ''
-    - tt. Oksigen (O2) maksimum 6 Liter per Menit
-    - ''
-    - ''
-  - - ''
-    - 1) Pemakaian sampai dengan 6 Jam
-    - per tindakan
-    - Rp 32.000,00
-  - - ''
-    - 2) Pemakaian lebih dari 6 Jam sampai dengan 12 Jam
-    - per tindakan
-    - Rp 48.000,00
-  - - ''
-    - 3) Pemakaian lebih dari 12 Jam per Hari
-    - per tindakan
-    - Rp 96.000,00
-  - - ''
-    - uu. Bilas Lambung
-    - per tindakan
-    - Rp 76.000,00
-  - - ''
-    - vv. Blader Training
-    - per tindakan
-    - Rp 85.000,00
-  - - ''
-    - ww. Clisma
-    - per tindakan
-    - Rp 16.000,00
-  - - ''
-    - xx. Cukur Gundul
-    - per tindakan
-    - Rp 80.000,00
-  - - ''
-    - yy. Melakukan Penis/ Vulva Hygine
-    - per tindakan
-    - Rp 16.000,00
-  - - ''
-    - 72. Mengganti Botol Water Sealed Drainase (WSD)
-    - per tindakan
-    - Rp 20.000,00
-  spans: []
 - page: 71
   first: 3
   last: 30
@@ -3720,7 +3698,7 @@ tables:
     - per tindakan
     - Rp 80.000,00
   - - ''
-    - ggg. Spoeling Naso Gastric Tube (NGT)
+    - geg. Spoeling Naso Gastric Tube (NGT)
     - per tindakan
     - Rp 68.000,00
   - - ''
@@ -3732,7 +3710,7 @@ tables:
     - per tindakan
     - Rp 60.000,00
   - - ''
-    - iii. Perawatan Luka Besar dan Sulit
+    - iij. Perawatan Luka Besar dan Sulit
     - per tindakan
     - Rp 128.000,00
   - - ''
@@ -4000,7 +3978,7 @@ tables:
     - paket
     - Rp 176.000,00
   - - ''
-    - c. 31 km sampai dengan 50 km
+    - C. 31 km sampai dengan 50 km
     - paket
     - Rp 256.000,00
   - - ''
@@ -4012,11 +3990,11 @@ tables:
     - ''
     - ''
   - - ''
-    - 1. Oral Diagnosis / Oral Medicine
+    - 1. Oral Diagnosis/ Oral Medicine
     - ''
     - ''
   - - ''
-    - a. Oral__ Diagnosis (Pasien Baru)
+    - a. Oral Diagnosis (Pasien Baru)
     - per kunjungan
     - Rp 48.000,00
   - - ''
@@ -4028,7 +4006,7 @@ tables:
     - per kunjungan
     - Rp 160.000,00
   - - ''
-    - d. ___ Radiografi Periapikal
+    - d. Radiografi Periapikal
     - per film
     - Rp 80.000,00
   - - ''
@@ -4098,6 +4076,68 @@ tables:
     - per gigi
     - Rp 200.000,00
   spans: []
+- page: 77
+  first: 3
+  last: 31
+  header: 0
+  rows:
+  - - NO.
+    - JENIS PNBP
+    - SATUAN
+    - TARIF
+  - - ''
+    - c. Tambalan Komposit Besar
+    - per gigi
+    - Rp 280.000,00
+  - - ''
+    - d. Tambalan Komposit Kecil
+    - per gigi
+    - Rp 240.000,00
+  - - ''
+    - e. Tambalan Glass Ionomer
+    - per gigi
+    - Rp 240.000,00
+  - - ''
+    - f. Tambalan Kompomer
+    - per gigi
+    - Rp 280.000,00
+  - - ''
+    - g. Pit and Fissure Sealant (F VII) Light Curing (LC)
+    - per tindakan
+    - Rp 160.000,00
+  - - ''
+    - h. Pulp Caping/Keping Pulpa
+    - per gigi
+    - Rp 160.000,00
+  - - ''
+    - i. Aplikasi Fluor
+    - per rahang atas dan rahang bawah
+    - Rp 320.000,00
+  - - ''
+    - 1. Pulpektomi Akar Tunggal
+    - per gigi
+    - Rp 200.000,00
+  - - '-'
+    - k. Pulpektomi Akar Ganda
+    - per gigi
+    - Rp 280.000,00
+  - - ''
+    - 1. Pulpotomii
+    - per gigi
+    - Rp 400.000,00
+  - - ''
+    - m. Penambalan Fraktur (Kls I) Gigi Tetap
+    - per gigi
+    - Rp 240.000,00
+  - - ''
+    - n. Penambalan Fraktur (Kls II) Gigi Tetap
+    - per gigi
+    - Rp 400.000,00
+  spans:
+  - row: 9
+    col: 0
+    rows: 2
+    cols: 1
 - page: 78
   first: 3
   last: 32
@@ -4124,7 +4164,7 @@ tables:
     - per gigi
     - Rp 240.000,00
   - - ''
-    - s. Pengisian Saluran Akar Tunggal Sulung
+    - S. Pengisian Saluran Akar Tunggal Sulung
     - per gigi
     - Rp 320.000,00
   - - ''
@@ -4140,7 +4180,7 @@ tables:
     - per gigi
     - Rp 560.000,00
   - - ''
-    - W. Crown Loop/Band Loop
+    - w. Crown Loop/Band Loop
     - per gigi
     - Rp 1.200.000,00
   - - ''
@@ -4155,6 +4195,64 @@ tables:
     - z. Alat Ortho Cekat Fase I
     - per rahang
     - Rp 6.400.000,00
+  spans: []
+- page: 79
+  first: 3
+  last: 31
+  header: 0
+  rows:
+  - - NO.
+    - JENIS PNBP
+    - SATUAN
+    - TARIF
+  - - ''
+    - aa. Dental Health Education (DHE) OP
+    - per kunjungan
+    - Rp 280.000,00
+  - - ''
+    - bb. Alat Ortho Lepas
+    - per rahang
+    - Rp 1.600.000,00
+  - - ''
+    - cc. Splinting dengan Alat Cekat
+    - per rahang
+    - Rp 1.600.000,00
+  - - ''
+    - dd. Scalling gigi
+    - per rahang
+    - Rp 120.000,00
+  - - ''
+    - ee. Cabut Gigi Sulung Topikal
+    - per gigi
+    - Rp 240.000,00
+  - - ''
+    - ff. Cabut Gigi Sulung dengan Injeksi
+    - per gigi
+    - Rp 280.000,00
+  - - ''
+    - gg. Cabut Gigi Tetap
+    - per gigi
+    - Rp 400.000,00
+  - - ''
+    - hh. Premedikasi
+    - per lembar
+    - Rp 120.000,00
+  - - ''
+    - ii. Spece Mainteiner Acrylic
+    - per buah
+    - Rp 400.000,00
+  - - ''
+    - ij. Dental Health Education (DHE) + Oral Prophylaxis Rahang Atas/Rahang Bawah
+    - per tindakan
+    - Rp 112.000,00
+  - - ''
+    - kk. Dental Health Education (DHE) + Oral Prophylaxis + Scalling Rahang Atas/Rahang Bawah
+    - per tindakan
+    - Rp 160.000,00
+  - - ''
+    - 11. Tambalan Fuji IX, Fuji II, Miracle Mix
+    - per tindakan
+    - Rp 136.000,00
   spans: []
 - page: 81
   first: 3
@@ -4194,7 +4292,7 @@ tables:
     - per elemen
     - Rp 105.000,00
   - - ''
-    - c. Bongkar Crown/ Inlay/ Onlay
+    - c. Bongkar Crown/Inlay/ Onlay
     - per elemen
     - Rp 240.000,00
   - - ''
@@ -4256,7 +4354,7 @@ tables:
     - per gigi
     - Rp 450.000,00
   - - ''
-    - p. Penutupan Pit dan Fisur dengan Komposit
+    - P. Penutupan Pit dan Fisur dengan Komposit
     - per gigi
     - Rp 180.000,00
   spans: []
@@ -4294,7 +4392,7 @@ tables:
     - per elemen
     - Rp 1.250.000,00
   - - ''
-    - w. Pin Stabilok
+    - W. Pin Stabilok
     - per buah
     - Rp 120.000,00
   - - ''
@@ -4356,7 +4454,7 @@ tables:
     - per gigi
     - Rp 900.000,00
   - - ''
-    - e. Pulpektomi/ PSA Akar Tunggal (Kunjungan I)
+    - e. Pulpektomi/PSA Akar Tunggal (Kunjungan I)
     - per gigi
     - Rp 240.000,00
   - - ''
@@ -4382,7 +4480,7 @@ tables:
     - per gigi
     - Rp 280.000,00
   - - ''
-    - 1. Preparasi Saluran Akar Khusus (Akar Bengkok, Posisi sulit) Kunjungan II dst
+    - i. Preparasi Saluran Akar Khusus (Akar Bengkok, Posisi sulit) Kunjungan II dst
     - per gigi
     - Rp 360.000,00
   - - ''
@@ -4584,7 +4682,7 @@ tables:
     - SATUAN
     - TARIF
   - - ''
-    - g. Bedah Flap
+    - 8. Bedah Flap
     - per segmen
     - Rp 600.000,00
   - - ''
@@ -4616,7 +4714,7 @@ tables:
     - per gigi
     - Rp 160.000,00
   - - ''
-    - o. Mouth Guard/ Night Guard
+    - 0. Mouth Guard/ Night Guard
     - per rahang
     - Rp 900.000,00
   - - ''
@@ -4624,15 +4722,15 @@ tables:
     - per gigi
     - Rp 160.000,00
   - - ''
-    - q. Kontrol/ Premedikas i
+    - q. Kontrol/ Premedikas i i
     - per gigi
     - Rp 140.000,00
   - - ''
-    - T. Flap dengan GTR
+    - r. Flap dengan GTR
     - per gigi
     - Rp 1.500.000,00
   - - ''
-    - S. Hemiseksi
+    - s. Hemiseksi
     - per gigi
     - Rp 900.000,00
   - - ''
@@ -5062,7 +5160,7 @@ tables:
     - per rahang
     - Rp 8.500.000,00
   - - ''
-    - f. Alat Ortodontik Cekat Bahan Damon/ Kristal (Rahang Atas dan Rahang Bawah)
+    - f. Alat Ortodontik Cekat Bahan Damon| Kristal (Rahang Atas dan Rahang Bawah)
     - per rahang
     - Rp 12.000.000,00
   - - ''
@@ -5078,7 +5176,7 @@ tables:
     - per rahang
     - Rp 1.750.000,00
   - - ''
-    - 3. Kontrol Alat Cekat
+    - j. Kontrol Alat Cekat
     - per kunjungan
     - Rp 200.000,00
   - - ''
@@ -5124,7 +5222,7 @@ tables:
     - per rahang
     - Rp 700.000,00
   - - ''
-    - 8. Kontrol Emergency
+    - s. Kontrol Emergency
     - per kunjungan
     - Rp 420.000,00
   - - ''
@@ -5148,11 +5246,11 @@ tables:
     - per tindakan
     - Rp 15.612.000,00
   - - ''
-    - y. Trainer/TMJ
+    - y. Trainer/ TMJ
     - per tindakan
     - Rp 574.000,00
   - - ''
-    - 2. Trainer Kls II/ Kls III
+    - 2. Trainer Kls II/Kls III
     - per tindakan
     - Rp 714.000,00
   - - ''
@@ -5695,7 +5793,7 @@ tables:
     - per tindakan
     - Rp 640.000,00
   - - ''
-    - I. MATA
+    - 1. MATA
     - ''
     - ''
   - - ''
@@ -6572,7 +6670,7 @@ tables:
     - per tindakan
     - Rp 256.000,00
   - - ''
-    - d. Secret/Papsmear
+    - d. Secret/ Papsmear
     - ''
     - ''
   - - ''
@@ -7936,7 +8034,7 @@ tables:
     - per kelompok per bulan
     - Rp 115.200,00
   - - ''
-    - 2) Nonanggota (Non Member)
+    - 2) Nonanggota (Non Member
     - per orang per kunjungan
     - Rp 19.200,00
   - - ''
@@ -8124,7 +8222,7 @@ tables:
     - ''
     - ''
   - - ''
-    - a. Uji Fungsi/Assesment
+    - a. Uji Fungsi/ Assesment
     - ''
     - ''
   - - ''
@@ -9978,11 +10076,11 @@ tables:
     - per tindakan
     - Rp 288.800,00
   - - ''
-    - k. Anti Hepatitis A Virus Immunoglobulin M/ Anti HAV IgM
+    - k. Anti Hepatitis A Virus Immunoglobulin M| Anti HAV IgM
     - per tindakan
     - Rp 260.000,00
   - - ''
-    - 1. Anti-Hepatitis B Envelope Antibody/Anti HBe
+    - 1. Anti-Hepatitis B Envelope Antibody|Anti HBe
     - per tindakan
     - Rp 358.400,00
   - - ''
@@ -9998,7 +10096,7 @@ tables:
     - per tindakan
     - Rp 1.008.000,00
   - - ''
-    - p. Triiodothyronine/T3
+    - p. Triiodothyronine /T3
     - ''
     - ''
   - - ''
@@ -10048,11 +10146,11 @@ tables:
     - per tindakan
     - Rp 180.000,00
   - - ''
-    - r. Free Triiodothyronine / FT3
+    - r. Free Triodothyronine / FT3
     - per tindakan
     - Rp 243.200,00
   - - ''
-    - s. Free Called Thyroxine/FT4
+    - s. Free Called Thyroxine / FT4
     - per tindakan
     - Rp 209.600,00
   - - ''
@@ -10072,7 +10170,7 @@ tables:
     - per tindakan
     - Rp 186.400,00
   - - ''
-    - x. Anti Toxoplasma Immunoglobulin M|Anti Toxoplasma IgM
+    - x. Anti Toxoplasma Immunoglobulin M| Anti Toxoplasma IgM
     - per tindakan
     - Rp 186.400,00
   - - ''
@@ -10094,11 +10192,11 @@ tables:
     - SATUAN
     - TARIF
   - - ''
-    - aa. Anti Rubella Immunoglobulin G| Anti Rubella lgG
+    - aa. Anti Rubella Immunoglobulin G/Anti Rubella IgG
     - per tindakan
     - Rp 201.600,00
   - - ''
-    - bb. Anti Rubella Immunoglobulin M/ Anti Rubella IgM
+    - bb. Anti Rubella Immunoglobulin M/Anti Rubella IgM
     - per tindakan
     - Rp 256.000,00
   - - ''
@@ -10122,7 +10220,7 @@ tables:
     - per tindakan
     - Rp 192.800,00
   - - ''
-    - hh. Anti Herpes Simplex Virus 2 Immunoglobulin M/Anti HSV-2 IgM
+    - hh. Anti Herpes Simplex Virus 2 Immunoglobulin M/ Anti HSV-2 IgM
     - per tindakan
     - Rp 192.800,00
   - - ''
@@ -10164,7 +10262,7 @@ tables:
     - per tindakan
     - Rp 52.000,00
   - - ''
-    - 11. Venereal Disease Reasearch Laboratory (VDRL)/Rapid Plasma Reagin
+    - 11. Venereal Disease Reasearch Laboratory (VDRL)/ Rapid Plasma Reagin
     - ''
     - ''
   - - ''
@@ -10234,11 +10332,11 @@ tables:
     - SATUAN
     - TARIF
   - - ''
-    - o0. Anti Dengue Immunoglobulin G| Anti Dengue IgG
+    - o0. Anti Dengue Immunoglobulin G/Anti Dengue IgG
     - per tindakan
     - Rp 149.600,00
   - - ''
-    - pp. Anti Dengue Immunoglobulin M/Anti Dengue IgM
+    - pp. Anti Dengue Immunoglobulin M| Anti Dengue IgM
     - per tindakan
     - Rp 150.000,00
   - - ''
@@ -10426,7 +10524,7 @@ tables:
     - per tindakan
     - Rp 368.000,00
   - - ''
-    - ccc. Anti TB/lgG TB
+    - ccc. Anti TB/IgG TB
     - ''
     - ''
   - - ''
@@ -10748,8 +10846,102 @@ tables:
     - per tindakan
     - Rp 264.000,00
   spans: []
+- page: 166
+  first: 4
+  last: 28
+  header: 0
+  rows:
+  - - NO.
+    - JENIS PNBP
+    - SATUAN
+    - TARIF
+  - - ''
+    - 3) Kelas III
+    - per tindakan
+    - Rp 256.000,00
+  - - ''
+    - 4) Rawat Jalan
+    - per tindakan
+    - Rp 264.000,00
+  - - ''
+    - h. Kultur Cairan Tubuh (BACTEC)
+    - ''
+    - ''
+  - - ''
+    - 1) Kelas I
+    - per tindakan
+    - Rp 272.000,00
+  - - ''
+    - 2) Kelas II
+    - per tindakan
+    - Rp 264.000,00
+  - - ''
+    - 3) Kelas III
+    - per tindakan
+    - Rp 256.000,00
+  - - ''
+    - 4) Rawat Jalan
+    - per tindakan
+    - Rp 264.000,00
+  - - ''
+    - i. Kultur Jamur
+    - ''
+    - ''
+  - - ''
+    - 1) Kelas I
+    - per tindakan
+    - Rp 88.000,00
+  - - ''
+    - 2) Kelas II
+    - per tindakan
+    - Rp 80.000,00
+  - - ''
+    - 3) Kelas III
+    - per tindakan
+    - Rp 80.000,00
+  - - ''
+    - 4) Rawat Jalan
+    - per tindakan
+    - Rp 80.000,00
+  - - ''
+    - j. Kultur BTA
+    - ''
+    - ''
+  - - ''
+    - 1) Kelas I
+    - per tindakan
+    - Rp 176.000,00
+  - - ''
+    - 2) Kelas II
+    - per tindakan
+    - Rp 168.000,00
+  - - ''
+    - 3) Kelas III
+    - per tindakan
+    - Rp 160.000,00
+  - - ''
+    - 4) Rawat Jalan
+    - per tindakan
+    - Rp 168.000,00
+  - - ''
+    - k. Kultur Anaerob/Lain-lain
+    - ''
+    - ''
+  - - ''
+    - 1) Kelas I
+    - per tindakan
+    - Rp 312.000,00
+  - - ''
+    - 2) Kelas II
+    - per tindakan
+    - Rp 304.000,00
+  - - ''
+    - 3) Kelas III
+    - per tindakan
+    - Rp 296.000,00
+  spans: []
 - page: 167
-  first: 3
+  first: 4
   last: 25
   header: 0
   rows:
@@ -11550,7 +11742,7 @@ tables:
     - per tindakan
     - Rp 126.800,00
   - - ''
-    - i. Genu/Ankle/ Elbow/ Wrist/Pedis/Tangan/ Bahu
+    - i. Genu/Ankle/Elbow/ Wrist/Pedis/Tangan/ Bahu
     - ''
     - ''
   - - ''
@@ -11608,7 +11800,7 @@ tables:
     - per tindakan
     - Rp 116.200,00
   - - ''
-    - 1. Vertebra Cervicalis AP/ Lat
+    - 1. Vertebra Cervicalis AP / Lat
     - ''
     - ''
   - - ''
@@ -11868,7 +12060,7 @@ tables:
   - - ''
     - g. Cor Analisa
     - ''
-    - ''
+    - '-'
   - - ''
     - 1) Kelas I
     - per tindakan
@@ -11913,11 +12105,7 @@ tables:
     - 3) Rawat Jalan
     - per tindakan
     - Rp 887.100,00
-  spans:
-  - row: 9
-    col: 3
-    rows: 2
-    cols: 1
+  spans: []
 - page: 180
   first: 3
   last: 27
@@ -11928,7 +12116,7 @@ tables:
     - SATUAN
     - TARIF
   - - ''
-    - j. Blass Nier Oversight (BNO) IntraVenous Pyelography (IVP)
+    - j. Blass Nier Oversight (BNO) Intra Venous Pyelography (IVP)
     - ''
     - ''
   - - ''

@@ -289,32 +289,6 @@ tables:
     - unit
   spans: []
 - page: 90
-  first: 17
-  last: 21
-  header: 0
-  rows:
-  - - 'No'
-    - Nama
-    - Jabatan
-    - Status (PNS/Non PNS)
-  - - '1'
-    - ''
-    - Penanggung jawab/…
-    - ''
-  - - '2'
-    - ''
-    - Bagian/divisi..
-    - ''
-  - - '3'
-    - ''
-    - ''
-    - ''
-  - - Dst
-    - ''
-    - ''
-    - ''
-  spans: []
-- page: 90
   first: 23
   last: 27
   header: 0
@@ -422,7 +396,7 @@ tables:
     - Jenis Kelamin
   - - '1'
     - ''
-    - Penanggung jawab/…
+    - Penanggung jawab/….
     - ''
   - - '2'
     - ''
@@ -964,7 +938,7 @@ tables:
     - Unit water treatment
     - Min 3 m3 / jam
   - - '4.'
-    - IPAL/ Waste - Water Treatment Plant (WWTP)
+    - IPAL/ Waste Water Treatment Plant (WWTP)
     - Min. 50 m3 /hari
   - - '5.'
     - Genset
@@ -1227,8 +1201,8 @@ tables:
     - ''
     - kondensasi uap air atau lemak pada lantai, dinding atau langit-langit, dan membuang aroma tidak
       sedap.
-  - - '6'
-    - 6. Pencahayaan
+  - - '6.'
+    - Pencahayaan
     - '1) Ruangan pemasaran dapat dilengkapi dengan lampu penerangan yang dilengkapi dengan pelindung
       untuk menghindari pecahan lampu mengkontaminasi produk.
 
@@ -1240,7 +1214,7 @@ tables:
       out (FIFO).
   - - '8.'
     - Saluran pembuangan / Drainase
-    - '1) Ruang pemasaran ikan segar/hidup harus dilengkapi dengan saluran pembuangan (drainase) dengan
+    - '1) Ruang - pemasaran ikan segar/hidup harus dilengkapi dengan saluran pembuangan (drainase) dengan
       kapasitas yang memadai. Saluran harus terbuat dari bahan yang kedap air,rata tidak berpori, dan
       halus agar aliran air lancar serta mudah dibersihkan.
 
@@ -1654,7 +1628,7 @@ tables:
     - Tunggang Pasang < 3,0 m
   - - Dermaga untuk kapal besar (kedalaman kolam \geq 4,5 m)
     - +0,5~1,5
-    - +1,0-2,0
+    - +1,0~2,0
   - - Dermaga untuk kapal kecil (kedalaman kolam < 4,5 m)
     - +0,3~1,0
     - +0,5~1,5
@@ -1668,7 +1642,7 @@ tables:
     - Lebar apron minimum (Wa)
   - - Dp < 4,5 m
     - 10 m
-  - - 4,5 s Dp < 7,5 m
+  - - 4,5 \leq Dp < 7,5 m
     - 15 m
   - - Dp \geq 7,5 m
     - 20 m
