@@ -23,8 +23,8 @@ tables:
     - '80'
     - m²
   - - u 1 1 u a
-    - yang diperhitungkan = 64 + (16 x 0,5]
-    - 7 72 2 2 2 2 m n n n 2
+    - yang diperhitungkan = 64 + (16 x 0,5
+    - 7 7 7 72 2 2 2 2 m n n n 2
     - ''
   spans:
   - row: 3
@@ -7353,10 +7353,10 @@ tables:
     - 2 Unit/Ruang Praktik
     - Untuk mengukur tegangan, gelombang, grafik kerja dari sensor-sensor yang mendukung EMS. Channels
       2 Bandwidth approx. 25MHz Sample Rate approx. 250MS/ s Rise Time \leq14ns Memory Depth approx. 25kpts
-      Waveform Acquisition Rate \geq2000wfms/s Vertical Sensitivity approx. 1mV/ div-20V/ div Timebase
-      Range 10ns/div-50s/div Storage Setup, Wave,Bitmap Trigger Modes Edge, Pluse, Video, Alternate Interface
+      Waveform Acquisition Rate 22000wfms/s Vertical Sensitivity approx. 1mV/div-20V/div Timebase Range
+      10ns/div-50s/div Storage Setup, Wave,Bitmap Trigger Modes Edge, Pluse, Video, Alternate Interface
       USB OTG, Pass/ Fail General Characteristic Power 100-240VAC, 40-440Hz Display approx. 7 Inches 64K
-      Color TFT LCD, approx. 400x240 Standard Accessories Probex2 (1×,10x switchable), Power Cord, USB
+      Color TFT LCD, approx. 400×240 Standard Accessories Probex2 (1×,10× switchable), Power Cord, USB
       Cable, PC Software CD
   spans: []
 - page: 277
@@ -7530,7 +7530,7 @@ tables:
     - 'Untuk memberikan input daya, pada saat pengetesan kelistrikan bodi kendaraan yang membutuhkan power
       DC setara dengan aki mobil. Tegangan Keluaran 0-32V Output Saat Ini 0 ~ 5A Regulasi Beban Tegangan
       0.01% + 3mV Saat ini 0,2% + 3mA Regulasi Daya Tegangan 0.01% + 3mV Saat ini 0,1% + 3mA Kebisingan
-      Tegangan 1mVrms 3mArms . saat ini Akurasi Tampilan ±1% rdg+2digit Keteguhan (MTBF)z2000h Karakteristik
+      Tegangan 1mVrms 3mArms . saat ini Akurasi Tampilan ±1% rdg+2digit Keteguhan (MTBF)22000h Karakteristik
       umum Tegangan Input Catu Daya : 115VAC/230VA ; Frekuensi : 47Hz/63Hz'
   - - '20'
     - Motor Starter & Alternator Test Bench
@@ -10883,35 +10883,6 @@ tables:
       range of 1/ 1 - 1/ 500 of load cell rating) Load range: Fully automatic range switching (up to 128
       folds) Sampling speed: approx. 1msec Safety function for overload: Provided'
   spans: []
-- page: 424
-  first: 3
-  last: 39
-  header: 0
-  rows:
-  - - 'No'
-    - Nama Alat
-    - Rasio
-    - Deskripsi
-  - - '25.'
-    - Fluorescent Dye Penetrant Kit
-    - 2 Unit/ruang praktik siswa
-    - Untuk menguji hasil pengelasan dengan menggunakan ultraviolet. Applications Includes (2) approx.
-      10.5 oz. Cleaner and Remover, approx. 12.0 oz. Solvent Based Developer, LED UV Lamp, (4) Towels,
-      SCRUBS (R) Hand Cleaner, DYKEM (R) Brite-Mark Yellow Paint Marker, Shop Cloth, Carrying Case
-  - - '26.'
-    - Welding X-ray Testing Equipment
-    - 1 Unit/ruang praktik siswa
-    - Untuk menganalisa hasil sambungan las dan mengetahui keretakan serta kekuatannya. Max. penetration
-      thickness (A3 steel) 40mm Double-face lead foil intensifying screen Pb approx. 0.03 Focal distance
-      approx. 600mm, Exposure time approx. 5 minutes negative film, dark room processing Developing time
-      approx. 5 minutes Negative film blackness 21.5 Power supply AC 220V±10%/50-60Hz Power capacity approx.
-      2.5 Output voltage 150-250 Output current approx. 4mA Wave range+1% Focus size approx. 2.0×2.0 Ray
-      radiation angle45+5° sensitivity approx. 1.8% X ray controller X ray generator
-  - - '27.'
-    - Cooler Mesin Las TIG
-    - 2 Unit/ruang praktik siswa
-    - Untuk mendinginkan holder las TIG pada saat proses pengelasan.
-  spans: []
 - page: 425
   first: 3
   last: 36
@@ -11726,6 +11697,29 @@ tables:
     - Area kerja arus gerak barang dan pengendalian
     - 6 m²/peserta didik
     - Kapasitas untuk 9 peserta didik. Luas minimum adalah 54 m².
+  spans: []
+- page: 454
+  first: 3
+  last: 26
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi
+  - - '2'
+    - Ruang pergudangan dan model distribusi barang
+    - 6 m²/peserta didik
+    - Kapasitas untuk 18 peserta didik. Luas minimum adalah 108 m².
+  - - '3'
+    - Ruang administrasi pergudangan
+    - 6 m²/peserta didik
+    - Kapasitas untuk 9 peserta didik. Luas minimum adalah 54 m².
+  - - '4'
+    - Ruang instruktur dan penyimpanan (RIS)
+    - 6 m²/ instruktur
+    - Luas R. Instruktur adalah 27 m². Kapasitas untuk 9 orang. Luas R. Penyimpanan adalah 27 m². Luas
+      minimum RIS adalah 54 m².
   spans: []
 - page: 454
   first: 29

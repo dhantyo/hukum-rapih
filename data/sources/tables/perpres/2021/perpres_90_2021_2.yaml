@@ -17,6 +17,41 @@ tables:
     - (4)
     - (5)
   spans: []
+- page: 18
+  first: 3
+  last: 34
+  header: 2
+  rows:
+  - - 'No'
+    - Kode HS
+    - Uraian Barang
+    - MFN
+    - IM-PTA
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+  - - 229 230 231 232 233 234 235 236 237 238 239 240 241 242
+    - 5205.21.00 5205.27.00 5205.28.00 5205.31.00 5205.33.00 5205.41.00 5205.43.00 5205.46.00 5207.10.00
+      5207.90.00 7601.10.00 7604.10.10 7604.21.20 7605.29.90
+    - '- - Ukuran 714,29 desiteks atau lebih (tidak melebihi nomor | metrik 14) - - Ukuran kurang dari
+      106,38 desiteks tetapi tidak kurang dari 83,33 desiteks (melebihi nomor metrik 94 tetapi tidak melebihi
+      nomor metrik 120) - - Ukuran kurang dari 83,33 desiteks (melebihi nomor metrik 120) - - Ukuran tiap
+      benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14 tiap benang tunggal) -
+      - Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks
+      (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal) - - Ukuran
+      tiap benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14 tiap benang tunggal)
+      - - Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tdak kurang dari 192,31 desiteks
+      (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal) - - Ukuran
+      tiap benang tunggal kurang dari 125 Desiteks tetapi tidak kurang dari 106,38 desiteks (melebihi
+      nomor metrik 80 tetapi tidak melebihi nomor metrik 94 tiap benang tunggal) - Mengandung kapas 85
+      % atau lebih menurut beratnya - Lain-lain - Aluminium, bukan paduan - - Batang dan batang kecil
+      - - - Aluminium spacers (profil berongga yang satu sisinya memiliki perforasi cahaya pada keseluruhan
+      panjangnya) - - - Lain-lain'
+    - 8% 8% 8% 8% 8% 8% 8% 8% 8% 8% 0% 5% 5% 10%
+    - 0% 0% 0% 0% 0% 0% 0% 0% 6% 6% 0% 3% 0% 7%
+  spans: []
 - page: 23
   first: 3
   last: 4
@@ -414,7 +449,7 @@ tables:
     - Taxa Geral
     - Taxa Preferencial
   - - '-'
-    - • i
+    - •
     - preparações alimentícias à base de tais produtos Sardinhas e sardinelas (Sardinhas*) e espadilha
       (anchoveta")
     - ''
@@ -805,7 +840,7 @@ tables:
     - '5'
   - - 193 194
     - 8527.29.00 8528.71.00
-    - Outros Não concebidos para incorporar um dispositivo de visualização ou um ecră (tela*), de video
+    - Outros -Não concebidos para incorporar um dispositivo de visualização ou um ecră (tela*), de video
     - 20 20
     - 15 7.5
   - - '195'
@@ -962,7 +997,7 @@ tables:
   last: 19
   header: 3
   rows:
-  - - 1. Nome e Ender E En d
+  - - 1. Nome e Ende E nd
     - eço do Exportador
     - CERTIFICADO NO. INDONÉSIA – MOCAMBIQUE ACORDO COMERCIAL PREFERENCIAL CERTIFICADO DE ORIGEM (Declaração
       e Certificado Combinados) Formulário IM Emitido em (Pais) Ver Notas no Verso
@@ -970,13 +1005,13 @@ tables:
     - ''
     - ''
   - - 2. Nome e Endei o n ne E
-    - reço do Consignatário
+    - e reço do Consignatário
     - ''
     - ''
     - ''
     - ''
-  - - 3. . Nome e Ender n m n 1 e n el
-    - reço do Produtor
+  - - 3 3 3. Nome e Ende 3 3 3 e n n e
+    - e eço do Produtor
     - ''
     - ''
     - ''
@@ -1071,7 +1106,7 @@ tables:
     - '"W"'
   - - (b) Goods worked upon but not wholly obtained or produced in the exporting Party satisfying paragraph
       1 of Rule 4
-    - I The actual Percentage of QVC, example "45%”
+    - The actual Percentage of QVC, example "45%”
   - - (c) Goods satisfying paragraph 2 of Rule 4 (Product Specific Rules) • Change in Tariff Classification
       • Qualifying Vaiue Content • Specific Manufacturing or Processing • Combination Criteria
     - '"PSR (The actual CTC rule, example "CC” or "CTH” or "CTSH")" “PSR (The actual Percentage of QVC,
