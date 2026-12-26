@@ -1,112 +1,6 @@
 id: perpres_201_2024_6
 sha256: 7bf69055aa9bb4bc1e8d3a4851246a96f507c7c2ba788146552f3bac14205202
 tables:
-- page: 3
-  first: 7
-  last: 21
-  header: 3
-  rows:
-  - - KODE
-    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
-    - SD
-    - JENIS BELANJA
-    - ''
-    - ''
-    - ''
-    - JUMLAH
-  - - ''
-    - ''
-    - ''
-    - BELANJA PEGAWAI
-    - BELANJA BARANG
-    - BELANJA MODAL
-    - BELANJA HIBAH
-    - ''
-  - - (1)
-    - (2)
-    - (3)
-    - (4)
-    - (5)
-    - (6)
-    - (7)
-    - (8)
-  - - O1
-    - PELAYANAN UMUM
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 202.659.932
-    - 202.659.932
-  - - '01.90'
-    - PELAYANAN UMUM LAINNYA
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 202.659.932
-    - 202.659.932
-  - - 999.02.07
-    - Program Pengelolaan Hibah Negara
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 202.659.932
-    - 202.659.932
-  - - ''
-    - Pengelolaan Hibah kepada Pemerintah Asing/Lembaga Asing dan Banking Commission
-    - RM
-    - '0'
-    - '0'
-    - '0'
-    - 202.659.932
-    - 202.659.932
-  - - '1'
-    - Hibah kepada Pemerintah Asing/Lembaga Asing
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 202.577.723
-    - 202.577.723
-  - - '2'
-    - Banking Commission
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - '82.209'
-    - '82.209'
-  - - ''
-    - JUMLAH TOTAL
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 202.659.932
-    - 202.659.932
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 4
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
 - page: 5
   first: 7
   last: 21
@@ -155,6 +49,104 @@ tables:
     - '0'
     - 294.265.596.651
     - 294.265.596.651
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+- page: 6
+  first: 6
+  last: 21
+  header: 3
+  rows:
+  - - KODE
+    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - SD
+    - JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - JUMLAH
+  - - ''
+    - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA MODAL
+    - BELANJA SUBSIDI
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+  - - '04.01'
+    - PERDAGANGAN, PENGEMBANGAN USAHA, KOPERASI DAN USAHA KECIL DAN MENENGAH
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 38.671.110.991
+    - 38.671.110.991
+  - - 999.07.11
+    - Program Pengelolaan Subsidi
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 293.620.451
+    - 293.620.451
+  - - ''
+    - Pengelolaan Subsidi Kredit Program
+    - RM
+    - '0'
+    - '0'
+    - '0'
+    - 293.620.451
+    - 293.620.451
+  - - '1'
+    - Skema Subsidi Resi Gudang
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 4.163.967
+    - 4.163.967
+  - - '2'
+    - Subsidi Bunga Pinjaman Penyelenggaraan Cadangan Pangan Pemerintah
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 289.456.484
+    - 289.456.484
+  - - 999.07.11
+    - Program Pengelolaan Subsidi
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 38.377.490.540
+    - 38.377.490.540
   spans:
   - row: 0
     col: 0
@@ -261,6 +253,128 @@ tables:
     - '0'
     - 44.156.510.917
     - 44.156.510.917
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+- page: 8
+  first: 7
+  last: 21
+  header: 3
+  rows:
+  - - KODE
+    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - SD
+    - JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - JUMLAH
+  - - ''
+    - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA MODAL
+    - BELANJA SUBSIDI
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+  - - '1'
+    - Subsidi Pupuk
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 44.156.510.917
+    - 44.156.510.917
+  - - '04.05'
+    - BAHAN BAKAR DAN ENERGI
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 203.412.226.980
+    - 203.412.226.980
+  - - 999.07.11
+    - Program Pengelolaan Subsidi
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 203.412.226.980
+    - 203.412.226.980
+  - - ''
+    - Pengelolaan Subsidi Energi
+    - RM
+    - '0'
+    - '0'
+    - '0'
+    - 203.412.226.980
+    - 203.412.226.980
+  - - '1'
+    - Subsidi Jenis Bahan Bakar Tertentu (JBT)
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 26.662.717.151
+    - 26.662.717.151
+  - - '2'
+    - Subsidi LPG Tabung 3 Kg
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 87.002.997.463
+    - 87.002.997.463
+  - - '3'
+    - Subsidi Listrik
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 89.746.512.366
+    - 89.746.512.366
+  - - '04.08'
+    - TRANSPORTASI
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 7.775.497.263
+    - 7.775.497.263
+  - - 999.07.11
+    - Program Pengelolaan Subsidi
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 4.797.057.860
+    - 4.797.057.860
   spans:
   - row: 0
     col: 0
@@ -396,112 +510,6 @@ tables:
     col: 7
     rows: 2
     cols: 1
-- page: 10
-  first: 7
-  last: 19
-  header: 3
-  rows:
-  - - KODE
-    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
-    - SD
-    - JENIS BELANJA
-    - ''
-    - ''
-    - ''
-    - JUMLAH
-  - - ''
-    - ''
-    - ''
-    - BELANJA PEGAWAI
-    - BELANJA BARANG
-    - BELANJA MODAL
-    - BELANJA SUBSIDI
-    - ''
-  - - (1)
-    - (2)
-    - (3)
-    - (4)
-    - (5)
-    - (6)
-    - (7)
-    - (8)
-  - - '1'
-    - PSO kepada Perum LKBN Antara
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 184.628.830
-    - 184.628.830
-  - - '04.90'
-    - EKONOMI LAINNYA
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 65.621.670
-    - 65.621.670
-  - - 999.07.11
-    - Program Pengelolaan Subsidi
-    - RM
-    - '0'
-    - '0'
-    - '0'
-    - 65.621.670
-    - 65.621.670
-  - - ''
-    - Pengelolaan Subsidi Bunga Pinjaman Daerah
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 65.621.670
-    - 65.621.670
-  - - '1'
-    - Subsidi Bunga Pinjaman Daerah
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 65.621.670
-    - 65.621.670
-  - - '06'
-    - PERUMAHAN DAN FASILITAS UMUM
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 11.038.880
-    - 11.038.880
-  - - '06.90'
-    - PERUMAHAN DAN FASILITAS UMUM LAINNYA
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 11.038.880
-    - 11.038.880
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 4
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
 - page: 11
   first: 7
   last: 20
@@ -587,80 +595,6 @@ tables:
     - '0'
     - 5.489.523.439
     - 5.489.523.439
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 4
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-- page: 12
-  first: 7
-  last: 15
-  header: 3
-  rows:
-  - - KODE
-    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
-    - SD
-    - JENIS BELANJA
-    - ''
-    - ''
-    - ''
-    - JUMLAH
-  - - ''
-    - ''
-    - ''
-    - BELANJA PEGAWAI
-    - BELANJA BARANG
-    - BELANJA MODAL
-    - BELANJA SUBSIDI
-    - ''
-  - - (1)
-    - (2)
-    - (3)
-    - (4)
-    - (5)
-    - (6)
-    - (7)
-    - (8)
-  - - '1'
-    - 1. Subsidi Bunga Kredit Perumahan
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 4.511.523.439
-    - 4.511.523.439
-  - - '2'
-    - 2. Subsidi Bantuan Uang Muka Perumahan
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 978.000.000
-    - 978.000.000
-  - - ''
-    - JUMLAH TOTAL
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 307.931.929.010
-    - 307.931.929.010
   spans:
   - row: 0
     col: 0
@@ -1081,7 +1015,7 @@ tables:
     - ''
     - ''
     - ''
-    - JUMLAH
+    - JUMAH
   - - ''
     - ''
     - ''

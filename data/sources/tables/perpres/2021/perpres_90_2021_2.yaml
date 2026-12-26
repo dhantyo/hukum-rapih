@@ -17,41 +17,6 @@ tables:
     - (4)
     - (5)
   spans: []
-- page: 18
-  first: 3
-  last: 34
-  header: 2
-  rows:
-  - - 'No'
-    - Kode HS
-    - Uraian Barang
-    - MFN
-    - IM-PTA
-  - - (1)
-    - (2)
-    - (3)
-    - (4)
-    - (5)
-  - - 229 230 231 232 233 234 235 236 237 238 239 240 241 242
-    - 5205.21.00 5205.27.00 5205.28.00 5205.31.00 5205.33.00 5205.41.00 5205.43.00 5205.46.00 5207.10.00
-      5207.90.00 7601.10.00 7604.10.10 7604.21.20 7605.29.90
-    - '| - - Ukuran 714,29 desiteks atau lebih (tidak melebihi nomor | metrik 14) ¹ - - Ukuran kurang
-      dari 106,38 desiteks tetapi tidak kurang ; dari 83,33 desiteks (melebihi nomor metrik 94 tetapi
-      tidak melebihi nomor metrik 120) | - - Ukuran kurang dari 83,33 desiteks (melebihi nomor metrik
-      120) • - - Ukuran tiap benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14
-      tiap benang tunggal) - - Ukuran tiap benang tunggal kurang dari 232,56 desiteks I tetapi tidak kurang
-      dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang
-      tunggal) - - Ukuran tiap benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik
-      14 tiap benang tunggal) - - Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tdak kurang
-      dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang
-      tunggal) 1 - - Ukuran tiap benang tunggal kurang dari 125 Desiteks tetapi tidak kurang dari 106,38
-      desiteks (melebihi nomor metrik 80 tetapi tidak melebihi nomor metrik 94 tiap benang tunggal) 1
-      - Mengandung kapas 85 % atau lebih menurut beratnya : - Lain-lain 1 ; - Aluminium, bukan paduan
-      ! - - Batang dan batang kecil | - - - Aluminium spacers (profil berongga yang satu sisinya memiliki
-      perforasi cahaya pada keseluruhan panjangnya) i - - - Lain-lain'
-    - 8% 8% 8% 8% 8% 8% 8% 8% 8% 8% 0% 5% 5% 10%
-    - 0% 0% 0% 0% 0% 0% 0% 0% 6% 6% 0% 3% 0% 7%
-  spans: []
 - page: 23
   first: 3
   last: 4
@@ -84,6 +49,195 @@ tables:
     - (4)
     - (5)
   spans: []
+- page: 64
+  first: 3
+  last: 50
+  header: 0
+  rows:
+  - - 'No'
+    - Codigo do SH
+    - Designação de mercadoria 8 Digitos
+    - Taxa Geral
+    - Taxa Preferencial
+  - - '187'
+    - 2501.00.20
+    - Sal-gema não processado
+    - 10%
+    - 6%
+  - - '188'
+    - 2504.10.00
+    - Em pó ou em escamas
+    - 5%
+    - 4%
+  - - '189'
+    - 2504.90.00
+    - Outra Outras areias Pedra-pomes Esmeril, corindo natural, granada natural e outros abrasivos naturais
+    - 5%
+    - 4%
+  - - '190'
+    - 2505.90.00
+    - ''
+    - 5%
+    - 4%
+  - - '191'
+    - 2513.10.00
+    - ''
+    - 5%
+    - 4%
+  - - '192'
+    - 2513.20.00
+    - ''
+    - 5%
+    - 4%
+  - - '193'
+    - 2516.11.00
+    - Em bruto ou desbastado
+    - 5%
+    - 4%
+  - - '194'
+    - 2516.12.10
+    - '- - - Blocks'
+    - 5%
+    - 4%
+  - - '195'
+    - 2516.12.20
+    - '- - - Slabs'
+    - 5%
+    - 4%
+  - - '196'
+    - 2516.20.10
+    - Bruto ou grosseiramente aparado Simplesmente cortado à serra ou por outro meio, em blocos ou placas
+      de forma quadrada ou retangular Outras pedras de cantaria ou de construção Antracite Carvão metalurgico
+      Outros Outras hulhas
+    - 5%
+    - 4%
+  - - '197'
+    - 2516.20.20
+    - ''
+    - 5%
+    - 4%
+  - - '198'
+    - 2516.90.00
+    - ''
+    - 5%
+    - 4%
+  - - '199'
+    - 2701.11.00
+    - ''
+    - 5%
+    - 4%
+  - - '200'
+    - 2701.12.10
+    - ''
+    - 5%
+    - 4%
+  - - '201'
+    - 2701.12.90
+    - ''
+    - 5%
+    - 4%
+  - - '202'
+    - 2701.19.00
+    - ''
+    - 5%
+    - 4%
+  - - '203'
+    - 2701.20.00
+    - Briquetes, bolas em aglomerados e combustíveis sólidos semelhantes, obtidos a partir da hulha
+    - 5%
+    - 4%
+  - - '204'
+    - 2711.12.00
+    - Propano
+    - 5%
+    - 0%
+  - - '205'
+    - 2711.13.00
+    - Butanos
+    - 5%
+    - 0%
+  - - '206'
+    - 2711.14.90
+    - Outros
+    - 5%
+    - 4%
+  - - '207'
+    - 2711.19.00
+    - Outros De um tipo usado como combustivel para motores Outros Outros preparação intermediária contendo
+      2 (metilpropil-metilcarbamato de fenol) Outros, pó para moldagem em bobinas de mosquito-Em recipientes
+      de aerossol Bobinas repelentes de mosquitos Tapetes repelentes de mosquitos Learn to pronounce Tapetes
+      repelentes de mosquitos Learn to pronounce Tapetes repelentes de mosquitos D245 Outros Com um teor
+      de Validamicina não superior a 3% em peso líquido
+    - 5%
+    - 4%
+  - - '208'
+    - 2711.21.10
+    - ''
+    - 5%
+    - 4%
+  - - '209'
+    - 2711.21.90
+    - ''
+    - 5%
+    - 4%
+  - - '210'
+    - 2711.29.00
+    - ''
+    - 5%
+    - 4%
+  - - '211'
+    - 3808.91.10
+    - ''
+    - 5%
+    - 4%
+  - - '212'
+    - 3808.91.20
+    - ''
+    - 5%
+    - 4%
+  - - '213'
+    - 3808.91.30
+    - ''
+    - 5%
+    - 4%
+  - - '214'
+    - 3808.91.40
+    - ''
+    - 5%
+    - 4%
+  - - '215'
+    - 3808.91.50
+    - ''
+    - 5%
+    - 4%
+  - - '216'
+    - 3808.91.90
+    - ''
+    - 5%
+    - 4%
+  - - '217'
+    - 3808.92.11
+    - ''
+    - 5%
+    - 4%
+  - - '218'
+    - 3808.92.19
+    - Outros
+    - 5%
+    - 4%
+  spans:
+  - row: 3
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 10
+    col: 2
+    rows: 7
+    cols: 1
+  - row: 21
+    col: 2
+    rows: 11
+    cols: 1
 - page: 65
   first: 3
   last: 49
@@ -107,7 +261,7 @@ tables:
   - - '221'
     - 3811.21.90
     - Outros Resíduos de licores de decapagem metálicos, fluidos hidráulicos, fluidos de travões e fluidos
-      anticongelantes.
+      anticongelantes. Outras
     - 0%
     - 0%
   - - '222'
@@ -117,22 +271,22 @@ tables:
     - 3%
   - - '223'
     - 4409.29.00
-    - Outras
+    - ''
     - 5%
     - 0%
   - - '224'
     - 5201.00.00
-    - Algodão não cardado nem penteado
+    - Algodão não cardado nem penteado Desperdícios de fios
     - 0%
     - 0%
   - - '225'
     - 5202.10.00
-    - Desperdícios de fios Fiapos
+    - ''
     - 5%
     - 4%
   - - '226'
     - 5202.91.00
-    - ''
+    - Fiapos
     - 5%
     - 4%
   - - '227'
@@ -154,7 +308,9 @@ tables:
   - - '230'
     - 5205.27.00
     - De título inferior a 106,38 decitex mas não inferior a 83,33 decitex De título inferior a de 83,33
-      decitex (número métrico superior a 120)
+      decitex (número métrico superior a 120) De título igual ou superior a 714,29 decitex por fio simples
+      (número métrico não superior a 14, por fio simples) De título inferior a 232,56 decitex mas não
+      inferior a 192,31 decitex, por
     - 8%
     - 0%
   - - '231'
@@ -164,8 +320,7 @@ tables:
     - 0%
   - - '232'
     - 5205.31.00
-    - De titulo igual ou superior a 714,29 decitex por fio simples (número métrico não superior a 14,
-      por fio simples) De título inferior a 232,56 decitex mas não inferior a 192,31 decitex, por
+    - ''
     - 8%
     - 0%
   - - '233'
@@ -181,7 +336,7 @@ tables:
     - 0%
   - - '235'
     - 5205.43.00
-    - De título inferior a 232,56 decitex mas não inferior a 192,31 decitex, por fio simples (número métrico
+    - De titulo inferior a 232,56 decitex mas não inferior a 192,31 decitex, por fio simples (número métrico
       superior a 43 mas não superior a 52, por fio simples)
     - 8%
     - 0%
@@ -199,13 +354,13 @@ tables:
     - 6%
   - - '238'
     - 5207.90.00
-    - Outros Alumínio não ligado Barras e varas Espaçador de aluminio (perfil oco com um lado tendo perfurações
-      leves todo o seu comprimento) Outros
+    - Outros
     - 8%
     - 6%
   - - '239'
     - 7601.10.00
-    - ''
+    - Alumínio não ligado Barras e varas Espaçador de aluminio (perfil oco com um lado tendo perfurações
+      leves todo o seu comprimento) Outros
     - 0%
     - 0%
   - - '240'
@@ -226,9 +381,9 @@ tables:
   spans:
   - row: 3
     col: 2
-    rows: 2
+    rows: 3
     cols: 1
-  - row: 7
+  - row: 6
     col: 2
     rows: 2
     cols: 1
@@ -238,17 +393,205 @@ tables:
     cols: 1
   - row: 12
     col: 2
-    rows: 2
-    cols: 1
-  - row: 14
-    col: 2
-    rows: 2
+    rows: 4
     cols: 1
   - row: 18
     col: 2
     rows: 2
     cols: 1
-  - row: 20
+  - row: 21
+    col: 2
+    rows: 4
+    cols: 1
+- page: 67
+  first: 3
+  last: 55
+  header: 0
+  rows:
+  - - 'No'
+    - Codigo do SH
+    - Designação de mercadoria 8 Digitos
+    - Taxa Geral
+    - Taxa Preferencial
+  - - '-'
+    - • i
+    - preparações alimentícias à base de tais produtos Sardinhas e sardinelas (Sardinhas*) e espadilha
+      (anchoveta")
+    - ''
+    - ''
+  - - '37'
+    - 1604.13.00
+    - ''
+    - '20'
+    - '7.5'
+  - - '38'
+    - 1604.14.00
+    - Atuns, gaiado (bonitos-listrados*) (Sarda spp.)
+    - '20'
+    - '10'
+  - - '39'
+    - 1604.15.00
+    - Sardas e cavalas (Cavalinhas*) Outros Glicose e xarope de glicose, que não contenham frutose (levulose)
+      ou que contenham, em peso, no estado seco, menos de 20% de frutose (levulose) Outros, incluíndo
+      o açúcar invertido e outros açúcares e xaropes de açúcares, que contenham, em peso, no estado seco,
+      50% de frutose (levulose)
+    - '20'
+    - '10'
+  - - '40'
+    - 1604.19.00
+    - ''
+    - '20'
+    - '10'
+  - - '41'
+    - 1702.30.00
+    - ''
+    - '7.5'
+    - '2.5'
+  - - '42'
+    - 1702.90.00
+    - ''
+    - '7.5'
+    - '2.5'
+  - - '43'
+    - 1703.90.00
+    - Outros
+    - '7.5'
+    - '5'
+  - - '44'
+    - 1805.00.00
+    - Cacau em pó, sem adição de açúcar ou de outros edulcorantes Outros
+    - '20'
+    - '7.5'
+  - - '45'
+    - 1901.90.00
+    - ''
+    - '7.5'
+    - '2.5'
+  - - '46'
+    - 1902.30.00
+    - Outros
+    - '20'
+    - '15'
+  - - '47'
+    - 1905.10.00
+    - Produtos de padaria, pastelaria ou da indústria de bolachas e biscoitos, mesmo adicionados de cacau;
+      hóstias, cápsulas vazias para medicamentos, obreias, pastas secas de farinha, amido ou fécula em
+      folhas e produtos semelhantes. Bolachas e biscoites adicionados de edulcorantes
+    - '20'
+    - '10'
+  - - '48'
+    - 1905.31.00
+    - ''
+    - '20'
+    - '15'
+  - - '49'
+    - 1905.32.00
+    - Waffies e wafers
+    - '20.'
+    - '15'
+  - - '50'
+    - 1905.90.00
+    - Outros
+    - '20'
+    - '15'
+  - - '51'
+    - 2008.20.00
+    - '- Pineapples :'
+    - '20'
+    - '7.5'
+  - - '52'
+    - 2101.11.00
+    - Extractos, essências e concentrados Preparações à base de extractos, essências ou concentrados Aromatizantes
+      e substâncias para dar sabor às preparações alimentares para
+    - '20'
+    - '15'
+  - - '53'
+    - 2101.12.00
+    - ''
+    - '20'
+    - '15'
+  - - '54'
+    - 2106.90.10
+    - ''
+    - '7.5'
+    - '2.5'
+  - - '55'
+    - 2106.90.20
+    - Produto composto para fortificação de alimentos destinados ao consumo humano
+    - '0'
+    - '0'
+  - - '56'
+    - 2106.90.30
+    - Produto composto destinado ao consumo humano, contendo alguns dos seguintes Outros De trigo
+    - '7.5'
+    - '2.5'
+  - - '57'
+    - 2106.90.90
+    - ''
+    - '20'
+    - '15'
+  - - '58'
+    - 2302,30.00
+    - ''
+    - '7.5'
+    - '2.5'
+  - - '59'
+    - 2515.12.00
+    - Simplesmente cortados à serra ou por outro meio, em blocos ou
+    - '7.5'
+    - '2.5'
+  - - '60'
+    - 2522.10.00
+    - Cal viva Cal apagada Destinados a ser utilizados como matéria prima na indústria de síntese ou Destinado
+      a outros usos Acondicionados em recipientes de peso bruto não superior a 5Kg incluindo
+    - '7.5'
+    - '2.5'
+  - - '61'
+    - 2522.20.00
+    - ''
+    - '7.5'
+    - '2.5'
+  - - '62'
+    - 2710.19.11
+    - ''
+    - '5'
+    - '2.5'
+  - - '63'
+    - 2710.19.45
+    - ''
+    - '7.5'
+    - '2.5'
+  - - '64'
+    - 2710.19.61
+    - ''
+    - '7.5'
+    - '2.5'
+  spans:
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 9
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 12
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 17
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 21
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 25
     col: 2
     rows: 5
     cols: 1
@@ -619,26 +962,31 @@ tables:
   last: 19
   header: 3
   rows:
-  - - 1. Nome e Ender 1 E d er
+  - - 1. Nome e Ender E En d
     - eço do Exportador
     - CERTIFICADO NO. INDONÉSIA – MOCAMBIQUE ACORDO COMERCIAL PREFERENCIAL CERTIFICADO DE ORIGEM (Declaração
       e Certificado Combinados) Formulário IM Emitido em (Pais) Ver Notas no Verso
     - ''
     - ''
-  - - 2. Nome e Ender n de
-    - eço do Consignatário
+    - ''
+  - - 2. Nome e Endei o n ne E
+    - reço do Consignatário
     - ''
     - ''
     - ''
-  - - 3. Nome e Ender N n e E n r
-    - eço do Produtor
+    - ''
+  - - 3. . Nome e Ender n m n 1 e n el
+    - reço do Produtor
     - ''
     - ''
     - ''
-  - - 4. Meio de Trans Data de Partida Navio / Voo No. Porto de Carregar Porto de Descarre
-    - porte e a rota (caso conheça) nento gamento
-    - 5. Apenas Para Uso Oficial Tratamento Preferencial Concedido sob IM-PTA Tratamento Preferencial
-      Não Concedido (Indique as Reazões) Assinatura do Signatário Autorizado do País de Importação
+    - ''
+  - - 4. Meio de Transporte e a rota (caso conheça) Data de Partida Navio / Voo No. Porto de Carregamento
+      Porto de Descarregamento
+    - ''
+    - 5. Apenas Para Uso Oficial Tratamento Preferencial Concedido sob IM-PTA . Tratamento Preferencial
+      Não Concedido (Indique as Reazões) Assinatura do Signatáro Autorizado do País de Importação
+    - ''
     - ''
     - ''
   - - 6. Número do Item
@@ -646,29 +994,35 @@ tables:
       da Parte importadora em seis dígitos
     - ''
     - 8. Critério de Origem
-    - 9. Peso Bruto, 10. Número e data das Quantidade e facturas valor FOB (caso use critério QVC)
-  - - l
+    - 9. Peso Bruto, Quantidade e valor FOB (caso use critério QVC)
+    - 10. Número e data das facturas
+  - - ''
     - ''
     - ''
     - ''
     - I
+    - ''
   spans:
   - row: 0
     col: 2
     rows: 3
-    cols: 3
+    cols: 4
+  - row: 3
+    col: 0
+    rows: 1
+    cols: 2
   - row: 3
     col: 2
     rows: 1
-    cols: 3
+    cols: 4
   - row: 4
     col: 1
-    rows: 1
+    rows: 2
     cols: 2
   - row: 5
-    col: 0
+    col: 4
     rows: 1
-    cols: 3
+    cols: 2
 - page: 92
   first: 21
   last: 35
@@ -695,7 +1049,7 @@ tables:
   - - 'No'
     - HS Code
     - Description of Goods
-    - MEN
+    - MFN
     - IM-PTA
   - - 236 237 238 239 240 241 242
     - 5205.46.00 5207.10.00 5207.90.00 7601.10.00 7604.10.10 7604.21.20 7605.29.90
@@ -703,6 +1057,23 @@ tables:
       80 metric number but not exceeding 94 metric number per single yarn) - Containing 85 % or more by
       weight of cotton - Other - Aluminium, not alloyed - - Bars and rods - - - Aluminium spacers (hollow
       profiles with one side having light perforations along its whole length) - - - Other'
-    - 8% 8% 8% 0% 5% م 5% 10%
-    - 0% 6% 6% 0% 3% 0%
+    - 8% 8% 8% 0% 5% 5% 10%
+    - 0% 6% 6% 0% 3% 0% 7%
+  spans: []
+- page: 135
+  first: 21
+  last: 34
+  header: 0
+  rows:
+  - - Circumstances of production or manufacture in the first country named in Box 11 of this form
+    - Insert in Box 8
+  - - (a) Goods wholly obtained or produced in the country of exportation satisfying Rule 3
+    - '"W"'
+  - - (b) Goods worked upon but not wholly obtained or produced in the exporting Party satisfying paragraph
+      1 of Rule 4
+    - I The actual Percentage of QVC, example "45%”
+  - - (c) Goods satisfying paragraph 2 of Rule 4 (Product Specific Rules) • Change in Tariff Classification
+      • Qualifying Vaiue Content • Specific Manufacturing or Processing • Combination Criteria
+    - '"PSR (The actual CTC rule, example "CC” or "CTH” or "CTSH")" “PSR (The actual Percentage of QVC,
+      example “45%")” “PSR (SP) "PSR (The actual combination criterion, example “CTSH + 35%")”'
   spans: []

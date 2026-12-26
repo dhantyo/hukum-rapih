@@ -22,32 +22,6 @@ tables:
     - ''
     - ''
   spans: []
-- page: 10
-  first: 3
-  last: 33
-  header: 0
-  rows:
-  - - Sector or Subsector
-    - Limitation on Market Access
-    - Limitation on National Treatment
-    - Additional Commitments
-  - - ''
-    - (b) Executives - persons within the organisation who primarily direct the management of the organisation,
-      exercise wide latitude in decision-making and receive only general supervision or direction from
-      higher-level executives, the board of directors, or stockholders of the business. Executives would
-      not directly perform tasks related to the actual provision of the service or services of the organisation.
-      (c) Specialists - persons within an organisation who possess knowledge at an advanced level of expertise
-      and who possess proprietary knowledge of the organisation's service, research equipment, techniques,
-      or management. (Specialists may include, but are not limited to, members of licensed professions)
-      Entry for these intra-corporate transferees is limited to a three year period that may be extended
-      for up to two additional years for a total term not to exceed five years.
-    - ''
-    - ''
-  spans:
-  - row: 1
-    col: 2
-    rows: 0
-    cols: 2
 - page: 11
   first: 2
   last: 24
@@ -2130,6 +2104,31 @@ tables:
 
       3) None'
     - ''
+  spans: []
+- page: 117
+  first: 2
+  last: 27
+  header: 0
+  rows:
+  - - Sector or Sub-Sector
+    - Limitation on Market Access
+    - Limitation on National Treatment
+    - Additional Commitments
+  - - Computer Reservation System Services (CPC 7523)
+    - '1) (a) Services providers must use public telecommunication network under national telecommunication
+      authorities (b) Radio application service is subject to frequency availability
+
+      2) None
+
+      3) (a) As indicated in 3.3 of the horizontal section (b) Service providers must use public telecommunication
+      network under national telecommunication authorities and have to comply with terms and conditions
+      set out in Thailand’s 7th package of commitment on telecommunication services under AFAS.'
+    - '1) None
+
+      2) None
+
+      3) Unbound'
+    - '1'
   spans: []
 - page: 118
   first: 2
