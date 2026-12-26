@@ -362,11 +362,11 @@ tables:
     - Dinas ESDM Provinsi, Dinas Tenaga Kerja Provinsi, Asosiasi Subsektor Geominerba
   spans:
   - row: 0
-    col: 7
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 8
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -382,11 +382,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 7
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 8
     rows: 2
     cols: 1
 - page: 6
@@ -522,15 +522,11 @@ tables:
     - Kemenaker, Kemenperin, BNSP
   spans:
   - row: 0
-    col: 8
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -538,7 +534,83 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 2
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+- page: 8
+  first: 3
+  last: 28
+  header: 3
+  rows:
+  - - No.
+    - Kegiatan Rincian Output/ Rincian Output
+    - Indikator
+    - Target
+    - ''
+    - ''
+    - Lokasi
+    - Instansi Pelaksana
+    - Instansi Terkait Pemda
+  - - ''
+    - ''
+    - ''
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+    - ''
+  - - '15.'
+    - Gerakan Usaha Kreatif
+    - Jumlah Gerakan Usaha Kreatif (Orang)
+    - '2.000'
+    - '2.000'
+    - '2.000'
+    - 5 DSP, Bali dan Provinsi lainnya sesuai Potensi Daerah
+    - Kemenparekraf /Baparekraf
+    - ''
+  - - '16.'
+    - Tenaga Kerja Mandiri
+    - Jumlah penganggur / setengah penganggur yang dibina menjadi calon wirausaha
+    - '50.000'
+    - '52.000'
+    - '54.000'
+    - 34 Provinsi
+    - Kemenaker
+    - Pemda, Disnaker
+  - - '17.'
+    - Talenta Muda
+    - Jumlah tenaga kerja muda yang diberdayakan menjadi calon Wirausaha
+    - '185'
+    - '194'
+    - '204'
+    - 34 Provinsi
+    - Kemenaker
+    - Pemda, Disnaker
+  - - '18.'
+    - Sertifikasi Wirausaha baru
+    - Jumlah calon wirausaha yang mendapatkan sertifikasi Wirausaha baru
+    - '120'
+    - '150'
+    - '150'
+    - 34 Provinsi
+    - Kemenaker
+    - Pemda, Disnaker
+  spans:
+  - row: 0
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -546,8 +618,24 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
     rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
+    rows: 3
     cols: 1
 - page: 9
   first: 3
@@ -631,7 +719,7 @@ tables:
     rows: 2
     cols: 1
 - page: 11
-  first: 4
+  first: 5
   last: 20
   header: 2
   rows:
@@ -665,23 +753,7 @@ tables:
       Perbankan (BNI), Pemda Kab/Kota (Dinkes)
   spans:
   - row: 0
-    col: 8
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -689,11 +761,168 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
+    rows: 2
+    cols: 1
+- page: 12
+  first: 4
+  last: 24
+  header: 2
+  rows:
+  - - No.
+    - Kegiatan Rincian Output/ Rincian Output
+    - Indikator
+    - Target
+    - ''
+    - ''
+    - Lokasi
+    - Instansi Pelaksana
+    - Instansi Terkait
+  - - ''
+    - ''
+    - ''
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+    - ''
+  - - '2.'
+    - UMKM yang didampingi dalam pemenuhan standar oleh Loka POM I
+    - Jumlah UMKM yang didampingi dalam pemenuhan standar
+    - '106'
+    - '146'
+    - '186'
+    - 34 Provinsi
+    - BPOM
+    - KKP, Kemenkes, Kemendag, Kemenperin, Kemen KUKM, Pemda Provinsi dan Kab/Kota
+  - - '3.'
+    - UMKM yang didampingi dalam pemenuhan standar oleh Loka POM II
+    - Jumlah UMKM yang didampingi dalam pemenuhan standar
+    - '51'
+    - '72'
+    - '93'
+    - 34 Provinsi
+    - BPOM
+    - Kemenko Ekon, Kemen KUKM, Kemenperin, Kemenkes, Kementan, Kemen Investasi/BKPM, Kemendag, Pemda
+      Provinsi dan Kab/Kota
+  spans:
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
+    rows: 2
+    cols: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+- page: 13
+  first: 4
+  last: 27
+  header: 2
+  rows:
+  - - No.
+    - Kegiatan Rincian Output/ Rincian Output
+    - Indikator
+    - Target
+    - ''
+    - ''
+    - Lokasi
+    - Instansi Pelaksana
+    - Instansi Terkait
+  - - ''
+    - ''
+    - ''
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+    - ''
+  - - '4.'
+    - Inkubasi Teknologi Produk-Produk Inovasi Dalam Negeri
+    - Jumlah PPBT
+    - '10'
+    - '10'
+    - '10'
+    - Puspiptek, Serpong
+    - BPPT
+    - BRIN, Kemen KUKM, Kemenparekraf/ Baparekraf, Kemenkominfo, Kementan, BSN, BPOM
+  - - '5.'
+    - Membina Usaha Mikro dan Kecil agar menjadi tangguh dan mandiri
+    - Jumlah Usaha Mikro dan Kecil yang naik kelas (membaik secara bisnis dan ekonomi)
+    - 5% dari jumlah UMK baru Binaan BUMN pada tahun berjalan
+    - 5% dari jumlah UMK baru Binaan BUMN pada tahun berjalan
+    - 5% dari jumlah UMK baru Binaan BUMN pada tahun berjalan
+    - Wilayah BUMN
+    - Kemen BUMN
+    - ''
+  spans:
+  - row: 0
+    col: 8
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
 - page: 14
-  first: 3
+  first: 4
   last: 31
   header: 2
   rows:
@@ -753,23 +982,7 @@ tables:
     - Badan Usaha, Asosiasi, Pemda, Perguruan Tinggi
   spans:
   - row: 0
-    col: 8
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -777,10 +990,26 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
     rows: 2
     cols: 1
-- page: 19
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
+    rows: 2
+    cols: 1
+- page: 21
   first: 3
   last: 28
   header: 2
@@ -803,38 +1032,34 @@ tables:
     - ''
     - ''
     - ''
-  - - '23.'
-    - Pelatihan dan Coaching Bisnis Perkoperasian
-    - Jumlah pengelola dan anggota Koperasi yang mendapatkan coaching bisnis
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Maluku, Bali, dan NTB
+    - ''
+    - ''
+  - - '28.'
+    - Pengembangan SDM Ekraf Mandiri melalui Wirausaha di Destinasi
+    - Jumlah Pengembangan SDM Ekraf Mandiri melalui Wirausaha di Destinasi (Orang)
     - '1.000'
-    - '1.200'
-    - '1.200'
-    - 34 Provinsi
-    - Kemen KUKM
-    - Pemda
-  - - '24.'
-    - UKM/ Start Up yang ditingkatan Kompetensi Bidang Komunikasi dan Informatika
-    - Jumlah UKM/ Start Up yang ditingkatan Kompetensi Bidang Komunikasi dan Informatika
-    - '500'
-    - '580'
-    - '650'
-    - 34 Provinsi
-    - Kemen KUKM
-    - Pemda
-  - - '25.'
-    - Kemitraan Usaha Start Up yang diperluas dan dibentuk
-    - Jumlah Start Up yang diperluas dan dibentuk melalui Kemitraan Usaha
-    - '60'
-    - '65'
-    - '70'
-    - 34 Provinsi
-    - Kemen KUKM
-    - Pemda, DU/DI
+    - '1.000'
+    - '1.000'
+    - 5 DSP, Bali dan Provinsi lainnya sesuai Potensi Daerah
+    - Kemenpa rekraf/ Baparekraf
+    - ''
+  - - '29.'
+    - Tenaga Kerja Mandiri Lanjutan
+    - Jumlah Calon Wirausaha hasil binaan TKM yang diberdayakan melalui inkubasi bisnis/ pendampingan
+    - '3.000'
+    - '3.120'
+    - '3.240'
+    - Pusat
+    - Kemenaker
+    - Pemda, Disnaker
   spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
   - row: 0
     col: 1
     rows: 2
@@ -857,6 +1082,107 @@ tables:
     cols: 1
   - row: 0
     col: 8
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+- page: 22
+  first: 3
+  last: 33
+  header: 2
+  rows:
+  - - No.
+    - Kegiatan Rincian Output/ Rincian Output
+    - Indikator
+    - Target
+    - ''
+    - ''
+    - Lokasi
+    - Instansi Pelaksana
+    - Instansi Terkait
+  - - ''
+    - ''
+    - ''
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+    - ''
+  - - '30.'
+    - Dokumen Kerjasama wirausaha baru dengan Dunia Usaha/Dunia Industri (DU/DI)
+    - Jumlah dokumen kerjasama antara wirausahawan dan DU/DI
+    - '5'
+    - '6'
+    - '7'
+    - 34 Provinsi
+    - Kemenaker
+    - Pemda, Disnaker, Apindo
+  - - '31.'
+    - Pelaku Usaha UMKM yang Mengikuti Pembinaan di Bidang Distribusi Tidak Langsung
+    - Jumlah UMKM yang mendapat fasilitasi dan pembinaan
+    - '200'
+    - '200'
+    - '200'
+    - Provinsi Jawa Barat dan Banten
+    - Kemendag
+    - Dinas Perdagangan Prov/Kab/Kota, Ritel modern
+  - - '32.'
+    - Pelaku Usaha UMKM yang Mengikuti Pembinaan di Bidang Perdagangan Melalui Sistem Elektronik
+    - Jumlah UMKM yang mendapat fasilitasi dan pembinaan
+    - '240'
+    - '240'
+    - '240'
+    - Solo dan Magelang
+    - Kemendag
+    - Dinas Perdagangan Prov/Kab/Kota
+  - - '33.'
+    - Promosi dan Pendampingan Pembiayaan Kredit Usaha Rakyat (KUR) Bagi IKM
+    - Serapan KUR untuk IKM
+    - '1.000'
+    - '1.000'
+    - '1.000'
+    - Pusat
+    - Kemenperin
+    - Pemda
+  - - '34.'
+    - Indonesia Food Inovation
+    - Jumlah IKM Startup Berbasis Teknologi
+    - '20'
+    - '20'
+    - '20'
+    - Pusat
+    - Kemenperin
+    - Asosiasi dan Perguruan Tinggi
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
     rows: 2
     cols: 1
 - page: 24
@@ -1081,6 +1407,86 @@ tables:
     cols: 3
   - row: 0
     col: 6
+    rows: 2
+    cols: 1
+- page: 29
+  first: 4
+  last: 29
+  header: 2
+  rows:
+  - - No.
+    - Kegiatan Rincian Output/ Rincian Output
+    - Indikator
+    - Target
+    - ''
+    - ''
+    - Lokasi
+    - Instansi Pelaksana
+    - Instansi Terkait
+  - - ''
+    - ''
+    - ''
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+    - ''
+  - - '51.'
+    - Digital technopreuner
+    - Jumlah startup aktif yang terbentuk (startup)
+    - '90'
+    - '120'
+    - '150'
+    - Seluruh Indonesia via online
+    - Kemen kominfo
+    - Praktisi, pelaku industri, pemerintah dan venture capital
+  - - '52.'
+    - Fasilitasi Business Matchmaking Startup Digital
+    - Jumlah startup digital yang difasilitasi business matchmaking
+    - '50'
+    - '50'
+    - '50'
+    - Seluruh Indonesia
+    - Kemen kominfo
+    - Praktisi, pelaku industri, pemerintah, dan venture capital
+  - - '53.'
+    - Pelatihan SDM bidang TIK
+    - Jumlah Peserta Pelatihan digital Skill (termasuk kawasan prioritas) untuk menuju ekonomi digital
+      (peserta)
+    - '22.000'
+    - '22.000'
+    - '22.000'
+    - Seluruh Indonesia
+    - Kemen kominfo
+    - Perusahaan TIK Global
+  spans:
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
 - page: 31
@@ -1568,85 +1974,6 @@ tables:
     col: 8
     rows: 2
     cols: 1
-- page: 39
-  first: 3
-  last: 31
-  header: 2
-  rows:
-  - - No.
-    - Kegiatan Rincian Output/ Rincian Output
-    - Indikator
-    - Target
-    - ''
-    - ''
-    - Lokasi
-    - Instansi Pelaksana
-    - Instansi Terkait
-  - - ''
-    - ''
-    - ''
-    - '2022'
-    - '2023'
-    - '2024'
-    - ''
-    - ''
-    - ''
-  - - '25.'
-    - Pengembangan Produk Ekspor, Jasa, dan Ekonomi Kreatif
-    - Jumlah UKM yang menerima Pendampingan Pengembangan produk, Jasa, dan Ekonomi Kreatif
-    - '35'
-    - '40'
-    - '45'
-    - Pusat
-    - Kemendag
-    - Dinas Perdagangan Kab/Kota/Prov, pelaku usaha
-  - - '26.'
-    - Pendidikan dan Pelatihan Ekspor
-    - Jumlah Peserta Pendidikan dan Pelatihan Ekspor
-    - '3.677'
-    - '3.777'
-    - '3.877'
-    - Pusat
-    - Kemendag
-    - Dinas Perdagangan Kab/Kota/Prov, Perbankan, bea cukai, perusahaan logistik, asuransi
-  - - '27.'
-    - Export Coaching Program
-    - Jumlah Pelaku Usaha Peserta Export Coaching Program
-    - '150'
-    - '175'
-    - '200'
-    - Pusat
-    - Kemendag
-    - Dinas Perdagangan Kab/Kota/Prov, Perguruan Tinggi, perbankan, Bea Cukai
-  spans:
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 8
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
 - page: 40
   first: 3
   last: 28
@@ -1849,14 +2176,6 @@ tables:
     - IKMA, Dekon, Pemda
   spans:
   - row: 0
-    col: 8
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -1869,11 +2188,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 8
+    rows: 2
+    cols: 1
+  - row: 0
     col: 3
     rows: 1
     cols: 3
   - row: 0
     col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
     rows: 2
     cols: 1
 - page: 43
@@ -1917,7 +2244,7 @@ tables:
     - '1.000'
     - Pusat
     - Kemenperin
-    - IKMA PBKF, Asosiasi
+    - IMA PBKF, Asosiasi
   - - '38.'
     - IKM Pangan, Barang dari Kayu dan Furnitur yang Mendapatkan Fasilitasi Promosi dan Pameran
     - Promosi dan Pameran dimanfaatkan IKM
@@ -1929,23 +2256,7 @@ tables:
     - IKMA PBKF, Asosiasi
   spans:
   - row: 0
-    col: 8
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -1953,7 +2264,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
     rows: 2
     cols: 1
 - page: 44
@@ -2275,6 +2602,87 @@ tables:
     col: 7
     rows: 2
     cols: 1
+- page: 48
+  first: 4
+  last: 29
+  header: 2
+  rows:
+  - - No.
+    - Kegiatan Rincian Output/ Rincian Output
+    - Indikator
+    - Target
+    - ''
+    - ''
+    - Lokasi
+    - Instansi Pelaksana
+    - Instansi Terkait
+  - - ''
+    - ''
+    - ''
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+    - ''
+  - - '51.'
+    - UMKM KP yang difasilitasi kemitraan usaha dan investasi
+    - Jumlah UMKM KP yang difasilitasi kemitraan usaha dan investasi
+    - '65'
+    - '70'
+    - '75'
+    - Pusat
+    - KKP
+    - BUMN, perusahaan yang memiliki CSR, Pemda
+  - - '52.'
+    - UMKM KP yang difasilitasi akses pembiayaan kredit program
+    - Jumlah UMKM KP yang difasilitasi akses pembiayaan kredit program
+    - '3.945'
+    - '4.895'
+    - '4.995'
+    - Pusat
+    - KKP
+    - lembaga pembiayaan, Pemda
+  - - '53.'
+    - Badan Usaha perikanan dan penyedia layanan jasa logistik yang dibina dalam rangka distribusi dan
+      transportasi hasil perikanan
+    - Jumlah Badan Usaha perikanan dan penyedia layanan jasa logistik yang dibina dalam rangka distribusi
+      dan transportasi hasil perikanan
+    - '15'
+    - '15'
+    - '15'
+    - Koridor Logistik Hasil Perikanan
+    - KKP
+    - Kemenko Marves, Kemenhub, Pemda, PT. Pelindo, PT. Pelni, shipping line swasta, forwarder swasta
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
+    rows: 2
+    cols: 1
 - page: 50
   first: 3
   last: 38
@@ -2328,23 +2736,7 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 8
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -2352,7 +2744,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
     rows: 2
     cols: 1
 - page: 51
@@ -2472,7 +2880,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 7
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -2492,7 +2900,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 7
     rows: 2
     cols: 1
 - page: 54
@@ -2569,7 +2977,7 @@ tables:
 - page: 55
   first: 3
   last: 34
-  header: 4
+  header: 2
   rows:
   - - No.
     - Kegiatan Rincian Output/ Rincian Output
@@ -2579,7 +2987,7 @@ tables:
     - ''
     - Lokasi
     - Instansi Pelaksana
-    - Instansi Terkait Kemendes PDTT, Pemda MUI, LPH, K/L, dan Dinas terkait
+    - Instansi Terkait
   - - ''
     - ''
     - ''
@@ -2597,7 +3005,7 @@ tables:
     - '1.160'
     - 58 PTKIN
     - Kemenag
-    - ''
+    - Kemendes PDTT, Pemda
   - - '19.'
     - Fasilitasi Sertifikasi Halal bagi Pelaku Usaha Mikro Kecil (UMK)
     - Jumlah UMK yang bersertifikat halal
@@ -2606,7 +3014,7 @@ tables:
     - '33.149'
     - 34 Provinsi
     - Kemenag
-    - ''
+    - MUI, LPH, K/L, dan Dinas terkait
   - - '20.'
     - Perusahaan yang melaporkan keadaan perusahaan pada Wajib Lapor Ketenagakerjaan Perusahaan (WLKP)
       Online
@@ -2653,7 +3061,7 @@ tables:
     cols: 1
   - row: 0
     col: 8
-    rows: 4
+    rows: 2
     cols: 1
 - page: 57
   first: 3
@@ -3191,77 +3599,6 @@ tables:
     col: 7
     rows: 2
     cols: 1
-- page: 64
-  first: 3
-  last: 23
-  header: 3
-  rows:
-  - - No.
-    - Kegiatan Rincian Output/ Rincian Output
-    - Indikator
-    - Target
-    - ''
-    - ''
-    - Lokasi
-    - Instansi Pelaksana
-    - Instansi Terkait IKMA LMEAA, Asosiasi, dan Pemda
-  - - ''
-    - ''
-    - ''
-    - '2022'
-    - '2023'
-    - '2024'
-    - ''
-    - ''
-    - ''
-  - - '42.'
-    - Sentra IKM dan UPT Logam, Mesin, Elektronika, dan Alat Angkut Yang Mendapatkan Fasilitasi
-    - Peningkatan daya saing Sentra IKM
-    - '11'
-    - '12'
-    - '13'
-    - Pusat
-    - Kemenperin
-    - ''
-  - - '43.'
-    - Norma, Standar, Prosedur, dan Kriteria Penyusunan Rekomendasi Kebijakan mendukung Pengembangan IKM
-      Ekspor, Kemitraan Usaha, dan Penerapan Making Indonesia 4.0
-    - Rekomendasi Kebijakan (Rekomendasi)
-    - '1'
-    - '1'
-    - '1'
-    - Pusat
-    - Kemenperin
-    - ''
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 8
-    rows: 3
-    cols: 1
 - page: 65
   first: 3
   last: 36
@@ -3316,6 +3653,94 @@ tables:
     - 34 Provinsi
     - Kemenpora
     - Dispora Prov/Kab/Kota
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+- page: 66
+  first: 3
+  last: 28
+  header: 2
+  rows:
+  - - No.
+    - Kegiatan Rincian Output/ Rincian Output
+    - Indikator
+    - Target
+    - ''
+    - ''
+    - Lokasi
+    - Instansi Pelaksana
+    - Instansi Terkait
+  - - ''
+    - ''
+    - ''
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '-'
+    - ekosistem Kewirausahaan Pemuda
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '47.'
+    - Badan Usaha Yang Melaksanakan Tanggung Jawab Sosial dan Lingkungan
+    - Jumlah Badan Usaha yang berpartisipasi dalam penyelenggaraan kesejahteraan sosial
+    - '150'
+    - '150'
+    - '150'
+    - 34 Provinsi
+    - Kemensos
+    - Forum CSR
+  - - '48.'
+    - Desa Pertanian Organik Berbasis Komoditas Perkebunan
+    - Desa Pertanian Organik Berbasis Komoditas Perkebunan (Desa)
+    - '69'
+    - '69'
+    - '69'
+    - 15 Provinsi
+    - Kementan
+    - Dinas Provinsi
+  - - '49.'
+    - Asuransi Usaha Ternak
+    - Unit
+    - '200.000'
+    - '250.000'
+    - '280.000'
+    - 30 Provinsi
+    - Kementan
+    - Dinas Provinsi dan PT. Jasindo
   spans:
   - row: 0
     col: 0
@@ -3548,6 +3973,10 @@ tables:
     - Kemen KUKM, Dinas Prov/Kab/ Kota
   spans:
   - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -3559,10 +3988,6 @@ tables:
     col: 2
     rows: 2
     cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 3
   - row: 0
     col: 6
     rows: 2
@@ -3751,7 +4176,7 @@ tables:
     - ''
     - ''
   - - ''
-    - '-'
+    - ''
     - ''
     - ''
     - ''
@@ -3780,11 +4205,11 @@ tables:
     - Kemen KUKM, Kemendag, Kemenperin, Kemenparekraf/ Baparekraf, Kementan, KKP,
   spans:
   - row: 0
-    col: 8
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 7
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -3796,11 +4221,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 7
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 8
     rows: 2
     cols: 1
   - row: 0
@@ -3812,7 +4237,7 @@ tables:
   last: 31
   header: 2
   rows:
-  - - No V
+  - - No N o
     - Kegiatan Rincian Output/ Rincian Output
     - Indikator
     - Target

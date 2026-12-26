@@ -1250,11 +1250,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 8
+    col: 9
     rows: 2
     cols: 1
   - row: 0
-    col: 9
+    col: 8
     rows: 2
     cols: 1
 - page: 16
@@ -1418,14 +1418,6 @@ tables:
     - K/L, Swasta, Pemda, Perbankan
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -1443,6 +1435,14 @@ tables:
     cols: 1
   - row: 0
     col: 9
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
 - page: 18
@@ -1471,7 +1471,7 @@ tables:
     - ''
     - ''
   - - '5.'
-    - Regulasi/ Kebijakan
+    - Regulasi/Kebijakan
     - ''
     - ''
     - ''
@@ -1812,7 +1812,7 @@ tables:
     - c. Wirausaha Industri Pangan, Furnitur, dan Bahan Bangunan yang Mendapatkan Pelatihan Kewirausahaan
       dan Teknis Produksi serta Fasilitasi Mesin /Peralatan
     - Jumlah Wirausaha industri pangan, furnitur, dan bahan bangunan yang mendapatkan pelatihan Kewirausahaan
-      dan teknis produksi serta fasilitasi mesin/peralatan
+      dan teknis produksi serta fasilitasi mesin /peralatan
     - '1241'
     - '1400'
     - '1400'
@@ -2003,7 +2003,7 @@ tables:
     cols: 1
 - page: 25
   first: 3
-  last: 25
+  last: 19
   header: 2
   rows:
   - - No.
@@ -2050,7 +2050,7 @@ tables:
     - K/L dan Pemda
   - - ''
     - b. IKM Pangan Intermediate yang Mendapatkan Pendampingan/ Fasilitasi Bantuan Mesin /Peralatan
-    - Jumlah IKM pangan intermediate yang mendapatkan pendampingan/ fasilitasi bantuan mesin /peralatan
+    - Jumlah IKM pangan intermediate yang mendapatkan pendampingan/ fasilitasi bantuan mesin/peralatan
     - '-'
     - '30'
     - '30'
@@ -2076,15 +2076,15 @@ tables:
     rows: 1
     cols: 4
   - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
     col: 8
     rows: 2
     cols: 1
   - row: 0
     col: 9
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
     rows: 2
     cols: 1
 - page: 26
@@ -2113,7 +2113,7 @@ tables:
     - ''
     - ''
   - - ''
-    - c. IKM Pangan yang Mendapatkan Fasilitasi dalam rangka Hilirisasi Sagu /Singkong
+    - c. IKM Pangan yang Mendapatkan Fasilitasi dalam rangka Hilirisasi Sagu/Singkong
     - Jumlah IKM pangan yang mendapatkan fasilitasi dalam rangka hilirisasi sagu / singkong
     - '20'
     - '50'
@@ -2306,11 +2306,11 @@ tables:
     - K/L dan Pemda
   spans:
   - row: 0
-    col: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -2645,7 +2645,7 @@ tables:
     - a. IKM yang mendapatkan fasilitasi penguatan Kewirausahaan melalui Inkubator Bisnis Kreatif (Creative
       Business Incubator
     - Jumlah IKM yang mendapatkan fasilitasi penguatan Kewirausahaan melalui inkubator bisnis kreatif
-      (creative business incubator
+      (creative business incubaton
     - '20'
     - '50'
     - '50'
@@ -3004,6 +3004,14 @@ tables:
     - K/L dan Pemda
   spans:
   - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 9
+    rows: 2
+    cols: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -3016,19 +3024,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 1
-    cols: 4
-  - row: 0
     col: 7
     rows: 2
     cols: 1
   - row: 0
     col: 8
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 9
     rows: 2
     cols: 1
 - page: 37
@@ -3164,6 +3164,18 @@ tables:
     - K/L dan Pemda
   spans:
   - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 9
+    rows: 2
+    cols: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -3179,18 +3191,6 @@ tables:
     col: 3
     rows: 1
     cols: 4
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 8
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 9
-    rows: 2
-    cols: 1
 - page: 39
   first: 3
   last: 24
@@ -3661,7 +3661,7 @@ tables:
     - 38 Provinsi
     - K/L dan Pemda
   - - ''
-    - d. IKM Logam, Mesin, Elektronika, dan Alat Angkut yang Mengikuti Program Restrukturisasi Mesin/Peralatan
+    - d. IKM Logam, Mesin, Elektronika, dan Alat Angkut yang Mengikuti Program Restrukturisasi Mesin /Peralatan
     - Jumlah IKM logam, mesin, elektronika, dan alat angkut yang mengikuti program restrukturisasi mesin
       /peralatan
     - '14'
@@ -4918,7 +4918,7 @@ tables:
     - Kemen UMKM, Kemenkop, Pemda
   - - '2.'
     - Akses Pembiayaan dan Permodalan
-    - '- -'
+    - '-'
     - ''
     - ''
     - ''
@@ -5022,10 +5022,6 @@ tables:
     - Pemda, Kemen UMKM, Kemenkop, BI, OJK
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -5047,6 +5043,10 @@ tables:
     cols: 1
   - row: 0
     col: 9
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
     rows: 2
     cols: 1
 - page: 61
@@ -5109,7 +5109,7 @@ tables:
     - Jumlah NSPK Pengembangan usaha dan akses Permodalan
     - '1'
     - '1'
-    - '1'
+    - '- 1'
     - '1'
     - Ekosistem Kewirausahaan
     - DKI Jakarta
@@ -5292,91 +5292,6 @@ tables:
     - '1.400'
     - Wirausaha Pemula/ Wirausaha Mapan
     - 38 Provinsi
-    - Pemda
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 4
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 8
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 9
-    rows: 2
-    cols: 1
-- page: 64
-  first: 3
-  last: 25
-  header: 2
-  rows:
-  - - No.
-    - Jenis Kegiatan/ Nama Kegiatan
-    - Indikator
-    - Target
-    - ''
-    - ''
-    - ''
-    - Sasaran Kegiatan
-    - Lokasi
-    - Instansi Terkait
-  - - ''
-    - ''
-    - ''
-    - '2026'
-    - '2027'
-    - '2028'
-    - '2029'
-    - ''
-    - ''
-    - ''
-  - - ''
-    - c. Wirausaha Kelautan dan Perikanan yang Ditumbuhkan dan/atau Dibina
-    - Jumlah Wirausaha KP yang ditumbuhkan dan/atau dibina
-    - '400'
-    - '450'
-    - '500'
-    - '1.000'
-    - Calon Wirausaha/ Wirausaha Pemula
-    - Kepulauan Riau, Jawa Barat, Jawa Timur, Yogyakarta
-    - Kemen UMKM, Pemda, Akademisi, Perbankan
-  - - '2.'
-    - Inkubasi
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '-'
-    - ''
-  - - ''
-    - UMKM Kelautan Perikanan yang Difasilitasi dalam Inkubasi Bisnis
-    - Jumlah pelaku usaha yang difasilitasi dalam inkubasi bisnis
-    - '100'
-    - '18'
-    - '18'
-    - '18'
-    - Calon Wirausaha dan Wirausaha Pemula
-    - Yogyakarta, Aceh, Bali, Jawa Barat, Jawa Tengah, Jawa Timur, Kalimantan Barat, Kalimantan Tengah,
-      Kalimantan Utara, Kepulauan Riau,
     - Pemda
   spans:
   - row: 0
@@ -6128,14 +6043,6 @@ tables:
     - Kemen UMKM, Lembaga Keuangan dan Lembaga non Keuangan, Private Sector dan Mitra Pembangunan
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -6148,11 +6055,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 8
+    col: 9
     rows: 2
     cols: 1
   - row: 0
-    col: 9
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
     rows: 2
     cols: 1
 - page: 74
@@ -6855,14 +6770,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -6870,6 +6777,14 @@ tables:
     col: 3
     rows: 1
     cols: 4
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
     col: 7
     rows: 2
@@ -6914,7 +6829,7 @@ tables:
     - '25'
     - '25'
     - '25'
-    - Wirausaha Mapan/Ekosistem Kewirausahaan
+    - Wirausaha Mapan /Ekosistem Kewirausahaan
     - Seluruh wilayah Indonesia (Disesuaikan dengan usulan yang diterima)
     - K/L, Pemda, Universitas, Asosiasi
   - - ''
@@ -6959,11 +6874,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 8
+    col: 9
     rows: 2
     cols: 1
   - row: 0
-    col: 9
+    col: 8
     rows: 2
     cols: 1
 - page: 84
@@ -7182,6 +7097,10 @@ tables:
     - Pemda
   spans:
   - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -7193,10 +7112,6 @@ tables:
     col: 2
     rows: 2
     cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 4
   - row: 0
     col: 7
     rows: 2
@@ -7266,21 +7181,9 @@ tables:
     - Pemda
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 4
   - row: 0
     col: 7
     rows: 2
@@ -7289,6 +7192,18 @@ tables:
     col: 8
     rows: 2
     cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 4
   - row: 0
     col: 9
     rows: 2
@@ -7356,11 +7271,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 2
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -7502,21 +7417,9 @@ tables:
     - Kemen UMKM, KKP, Kementerian Pertanian, Kemenperin, Pemda terkait
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 4
   - row: 0
     col: 7
     rows: 2
@@ -7525,6 +7428,18 @@ tables:
     col: 8
     rows: 2
     cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 4
   - row: 0
     col: 9
     rows: 2
@@ -7648,7 +7563,7 @@ tables:
     - '75'
     - '100'
     - '125'
-    - Wirausaha Pemula /Wirausaha Mapan
+    - Wirausaha Pemula/Wirausaha Mapan
     - DKI Jakarta, Banten, Jawa Barat, D.I. Yogyakarta, Jawa Tengah, Jawa Timur, NTB, Riau, Sumsel, Sulsel,
       Kaltim, Kalsel, Sulut, Sultra, Babel, Aceh, Bali
     - Kemen UMKM, KKP, Kementerian Pertanian, Kemenkop, Kemenperin, Pemda terkait
@@ -7825,11 +7740,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 8
+    col: 9
     rows: 2
     cols: 1
   - row: 0
-    col: 9
+    col: 8
     rows: 2
     cols: 1
 - page: 95
@@ -8087,7 +8002,7 @@ tables:
     - '1'
     - Ekosistem Kewirausahaan
     - Seluruh Indonesia (Nasional)
-    - BPJPH, Kementerian Agama, Kementerian Hukum
+    - ВРЈРН, Kementerian Agama, Kementerian Hukum
   spans:
   - row: 0
     col: 0
@@ -8290,7 +8205,7 @@ tables:
     cols: 1
 - page: 100
   first: 3
-  last: 12
+  last: 13
   header: 2
   rows:
   - - No.
@@ -8313,7 +8228,7 @@ tables:
     - ''
     - ''
     - ''
-  - - ''
+  - - '-'
     - b. Penyusunan Peraturan dan Pedoman Wirausaha terkait Persaingan Usaha dan Kemitraan
     - Jumlah pedoman sektor prioritas seperti ritel, pangan, logistik, dan pasar digital
     - '1'
@@ -8470,7 +8385,7 @@ tables:
     - '500'
     - '500'
     - '500'
-    - Wirausaha Pemula /Wirausaha Mapan
+    - Wirausaha Pemula/Wirausaha Mapan
     - Hybrid (daring dan luring) disesuaikan dengan data alokasi belanja untuk UMK-K di Pemda
     - Kemen UMKM, Kemenkop, Pemda, Asosiasi, Swasta
   spans:
@@ -8527,6 +8442,16 @@ tables:
     - ''
     - ''
     - ''
+  - - '3.'
+    - Regulasi/Kebijakan
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
   - - ''
     - Penyusunan Kebijakan Pengadaan Barang/Jasa Desa
     - Tersusunnya kebijakan pengadaan barang/jasa desa
@@ -8560,10 +8485,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 8
+    col: 9
     rows: 2
     cols: 1
   - row: 0
-    col: 9
+    col: 8
     rows: 2
     cols: 1
