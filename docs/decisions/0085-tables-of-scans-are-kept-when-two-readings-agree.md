@@ -13,6 +13,9 @@ their columns run together ("4. Jepang b. Ngurah Rai, Bali" in Perpres 69/2015).
   table. A heading over several columns keeps its span (`tables.Span`).
 - **A slanted page is straightened first**, by the slope of its rulings (`straighten`): the borders of a
   row lie at the height of the next row's across such a page.
+- **A sliver of a ruling at a cell's side is wiped before the cell is read** (`_print_of`). The number
+  check cannot see it: a digit that stands alone is not compared (2026-12-26: "1 320.434.742" for a
+  printed "320.434.742").
 - **Each cell is read apart from the others.** The cells are laid on a white sheet with space between
   them and read by Indra, so no line of print crosses a border. A lone digit or dash the OCR misses is
   looked at again.

@@ -9,7 +9,7 @@ cv2 = pytest.importorskip("cv2", reason="OpenCV comes with the ocr extra")
 import numpy as np
 
 from hukum_rapih.pdf import scan_tables
-from hukum_rapih.pdf.scan_tables import DPI, read_scan
+from hukum_rapih.pdf.scan_tables import DPI, read_scan, rulings
 
 XS, YS = [200, 500, 1200, 1900], [400, 520, 640, 760, 880]
 WIDTH, HEIGHT = 8 * DPI, 11 * DPI
@@ -191,6 +191,18 @@ def test_a_slanted_page_keeps_every_row_and_each_amount_on_its_row():           
     [table] = read_scan(slanted, STORED, 1, _reader(shades))
     assert table.rows == [["KODE", "URAIAN", "JUMLAH"], ["1", "Sekretariat", "2.998.606.225"],
                           ["2", "Pembinaan", "-"], ["3", "Pengawasan", "692.736.585"]]
+
+
+def test_a_sliver_of_the_ruling_is_not_read_as_a_digit_of_the_amount():               # 2026-12-26: Perpres 76/2023
+    gray, shades = _page(CELLS)
+    mask = rulings(gray)
+    cell = scan_tables.Cell(next(box for box in scan_tables.boxes(mask) if box[0] > XS[2] and box[1] > YS[3]),
+                            scan_tables.Slot(0, 0, 1, 1))
+    left, top = cell.box[0] - 8, YS[3] + 40
+    mask[top:top + 30, left:left + 5] = 0                                           # the mask leaves a piece of the ruling out
+    gray[top:top + 30, left:left + 5] = 7
+    scan_tables.read_cells(gray, mask, [cell], _reader({**shades, 7: "1"}))
+    assert cell.text == "692.736.585"
 
 
 def test_rows_whose_borders_are_taken_for_one_are_no_table():
