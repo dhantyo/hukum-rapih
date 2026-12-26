@@ -11,6 +11,8 @@ their columns run together ("4. Jepang b. Ngurah Rai, Bali" in Perpres 69/2015).
 - **The rulings give the cells** (`pdf/scan_tables.py`): long strokes, and dotted lines, are found in
   the page's picture with OpenCV. The boxes they close in must fill a grid once each, else there is no
   table. A heading over several columns keeps its span (`tables.Span`).
+- **A slanted page is straightened first**, by the slope of its rulings (`straighten`): the borders of a
+  row lie at the height of the next row's across such a page.
 - **Each cell is read apart from the others.** The cells are laid on a white sheet with space between
   them and read by Indra, so no line of print crosses a border. A lone digit or dash the OCR misses is
   looked at again.
@@ -19,6 +21,10 @@ their columns run together ("4. Jepang b. Ngurah Rai, Bali" in Perpres 69/2015).
   `WORDS_AGREE` of their words. The page keeps its lines when they differ, when a cell with print
   cannot be read, when a cell holds a mark that is no character (a status circle was read as "0"), or
   when several printed rows stay run together in one.
+- **The check has the last word, on the table as it is stored** (`agrees`), and the amounts of each row
+  must stand together on one printed line: the stored rows, or on a slanted page a fresh reading of
+  the straightened page, as the stored rows of such a page run neighbouring lines together
+  (2026-12-26: 482 stored tables had lost numbers, or showed the amounts of the row above).
 - `read_tables` holds the tables of PDFs with a text layer to the same check, and leaves a page printed
   sideways as lines.
 - `lampiran-tables.yml` reads the files; a law takes its tables at its next reparse.

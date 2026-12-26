@@ -253,3 +253,22 @@ def test_a_span_over_a_place_with_text_never_hides_the_text():
     _, doc = _lampiran(MARK + json.dumps({"header": 0, "rows": [["1", "Kementerian Sosial"], ["2", "Kementerian Kesehatan"]],
                                           "spans": [{"row": 0, "col": 1, "rows": 2, "cols": 1}]}))
     assert "Kementerian Kesehatan" in to_bluebell(doc)
+
+
+@pytest.mark.parametrize(("rows", "kept"), [
+    ([["7", "Kab. Dairi", "430.158", "7.940.963"], ["8", "Kab. Nias", "423.797", "4.371.768"]], True),
+    ([["7", "Kab. Dairi", "430.158", "4.371.768"], ["8", "Kab. Nias", "423.797", "7.940.963"]], False),   # each on the other's row
+    ([["8", "Kab. Nias", "423.797", "4.371.768"]], False),                                                # a row lost
+])
+def test_a_table_is_kept_only_with_every_amount_on_its_printed_line(rows, kept):     # 2026-12-26: Perpres 129/2018
+    from hukum_rapih.pdf.tables import agrees
+
+    lines = ["7 Kab. Dairi 430.158 7.940.963", "8 Kab. Nias 423.797 4.371 .768"]
+    assert agrees(PageTable(page=1, first=0, last=1, header=0, rows=rows), lines, lines) is kept
+
+
+@pytest.mark.parametrize(("stored", "same"), [("1 250.000", True), ("7 250.000", False), ("250.000", False)])
+def test_a_first_digit_set_apart_counts_only_when_it_is_printed(stored, same):
+    from hukum_rapih.pdf.tables import agree
+
+    assert agree("1.250.000", stored) is same

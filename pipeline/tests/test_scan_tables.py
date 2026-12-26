@@ -13,7 +13,6 @@ from hukum_rapih.pdf.scan_tables import DPI, read_scan
 
 XS, YS = [200, 500, 1200, 1900], [400, 520, 640, 760, 880]
 WIDTH, HEIGHT = 8 * DPI, 11 * DPI
-BLUR = 120      # pixels of a shade that an enlarged mark's edge can show by chance; a mark has 240
 
 
 def _page(texts: dict[tuple[int, int], str], over: tuple = ()) -> tuple[np.ndarray, dict]:
@@ -45,8 +44,10 @@ def _reader(shades: dict[int, str]):
     run cut by the caller comes out cut, as a number would."""
     def read(picture):
         for shade, text in shades.items():
-            ys, xs = np.nonzero(picture == shade)
-            if len(xs) > BLUR and text != "-":              # fewer: a blur's edge in an enlarged cell
+            # a mark's inside: an enlarged or turned edge shows any shade, a pixel or two thick
+            inside = cv2.erode((picture == shade).astype(np.uint8), np.ones((3, 3), np.uint8), borderValue=0)
+            ys, xs = np.nonzero(cv2.dilate(inside, np.ones((3, 3), np.uint8)))
+            if len(xs) and text != "-":              # fewer: a blur's edge in an enlarged cell
                 scale = (np.ptp(ys) + 1) / 30
                 yield (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())), text[:round((np.ptp(xs) + 5 * scale) / 12 / scale)]
     return read
@@ -169,18 +170,33 @@ def test_printed_rows_without_rulings_between_them_are_rows():                  
     assert [tuple(s)[:2] for s in looked] == [(1, 0), (0, 2), (1, 2), (2, 2), (3, 2)]
 
 
-def test_two_rows_joined_by_a_gap_in_their_ruling_are_two_rows():                    # 2026-12-25: PP 9/2024
-    def cell(row, col, rowspan, *lines):
-        return scan_tables.Cell((300 * col, 100 * row, 300 * col + 280, 100 * (row + rowspan)),
-                                scan_tables.Slot(row, col, rowspan, 1),
-                                [((300 * col, 100 * (row + k) + 30, 300 * col + 80, 100 * (row + k) + 60), text)
-                                 for k, text in enumerate(lines)])
+def _joined_rows(second_row: str) -> list[list[str]] | None:
+    """The rows of a page whose last column has no ruling between its rows 1 and 2, row 1 printing a
+    dash there and row 2 ``second_row``."""
+    gray, shades = _page({**CELLS, (1, 2): "-", (2, 2): second_row})
+    gray[YS[2] - 2:YS[2] + 6, XS[2] + 6:XS[3] - 2] = 255
+    stored = ["KODE URAIAN JUMLAH", "1 Sekretariat", f"2 Pembinaan {second_row}", "3 Pengawasan 692.736.585"]
+    tables = read_scan(gray, stored, 1, _reader(shades))
+    return tables[0].rows if tables else None
 
-    joined = cell(0, 1, 2, "556.800", "564.600")
-    note = cell(0, 2, 2, "Bandar", "Udara")                           # a cell over both rows, as printed
-    table = scan_tables.page_table(scan_tables.unmerge([cell(0, 0, 1, "7"), cell(1, 0, 1, "8"), joined, note]), 1, 0, 1)
-    assert table.rows == [["7", "556.800", "Bandar Udara"], ["8", "564.600", ""]]
-    assert [s.model_dump() for s in table.spans] == [{"row": 0, "col": 2, "rows": 2, "cols": 1}]
+
+def test_a_number_under_a_gap_in_its_ruling_stays_on_its_own_row():                 # 2026-12-26: Perpres 104/2021
+    assert _joined_rows("787.602")[1:3] == [["1", "Sekretariat", "-"], ["2", "Pembinaan", "787.602"]]
+
+
+def test_a_slanted_page_keeps_every_row_and_each_amount_on_its_row():               # 2026-12-26: Perpres 129/2018
+    gray, shades = _page(CELLS)
+    turn = cv2.getRotationMatrix2D((WIDTH / 2, HEIGHT / 2), -0.6, 1)                # 18 pixels over the table
+    slanted = cv2.warpAffine(gray, turn, (WIDTH, HEIGHT), flags=cv2.INTER_NEAREST, borderValue=255)
+    [table] = read_scan(slanted, STORED, 1, _reader(shades))
+    assert table.rows == [["KODE", "URAIAN", "JUMLAH"], ["1", "Sekretariat", "2.998.606.225"],
+                          ["2", "Pembinaan", "-"], ["3", "Pengawasan", "692.736.585"]]
+
+
+def test_rows_whose_borders_are_taken_for_one_are_no_table():
+    mask = np.zeros((HEIGHT, WIDTH), np.uint8)
+    steps = [(x, 400 + 58 * r + 12 * k, x + 280, 450 + 58 * r + 12 * k) for r in range(4) for k, x in enumerate(range(200, 1500, 300))]
+    assert scan_tables.grid(steps, mask) is None
 
 
 def test_a_lone_digit_that_cannot_be_read_again_leaves_the_table_as_lines():

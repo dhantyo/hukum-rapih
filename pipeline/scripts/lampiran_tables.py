@@ -19,9 +19,9 @@ from pathlib import Path
 import pymupdf
 
 from hukum_rapih.pdf.extract import Page
-from hukum_rapih.pdf.tables import PageTable, Tables, read_tables, tables_path, write_tables
+from hukum_rapih.pdf.tables import PageTable, Tables, read_tables, stored_tables, write_tables
 from hukum_rapih.pictures import lampiran_start
-from hukum_rapih.records import load_record
+from hukum_rapih.records import load_record, save_record
 from hukum_rapih.text_queue import fetch
 from hukum_rapih.textstore import StoredText, stored_pages
 
@@ -30,8 +30,7 @@ DATA = Path(__file__).resolve().parents[2] / "data"
 
 def is_attachment(stored: StoredText) -> bool:
     """The file is joined after the law's own (decision 0023): all of it is Lampiran."""
-    law = "_".join(stored.id.split("_")[:3])
-    record = load_record(DATA / "peraturan" / stored.jenis / stored.tahun / law / f"{law}.yaml")
+    record = load_record(_record_of(stored))
     return any(stored.sha256 in (v.get("extra_pdf_sha256") or []) for v in record.get("versions") or [])
 
 
@@ -65,6 +64,19 @@ def tables_of(meta: Path, pdf: Path) -> Tables:
     return Tables(id=meta.stem, sha256=stored.sha256, tables=sorted(found, key=lambda t: (t.page, t.first)))
 
 
+def flag(stored: StoredText) -> None:
+    """Mark the file's law for the next reparse, which takes the tables into its text."""
+    record = _record_of(stored)
+    law = load_record(record)
+    law["recheck"] = "Lampiran tables read again (rule S44)"
+    save_record(record, law)
+
+
+def _record_of(stored: StoredText) -> Path:
+    law = "_".join(stored.id.split("_")[:3])
+    return DATA / "peraturan" / stored.jenis / stored.tahun / law / f"{law}.yaml"
+
+
 def main(file_ids: list[str]) -> None:
     for file_id in file_ids:
         try:
@@ -83,8 +95,10 @@ def read_file(file_id: str) -> None:
         fetch(stored, pdf, DATA)
         tables = tables_of(meta, pdf)
     root = DATA / "sources" / "tables"
-    if tables.tables or tables_path(root, kind, year, file_id).exists():
+    kept = stored_tables(root, kind, year, file_id, stored.sha256)
+    if tables.tables != kept:
         write_tables(root, kind, year, tables)
+        flag(stored)
     read = {t.page for t in tables.tables}
     print(f"{file_id}: {len(tables.tables)} table(s) on {len(read)} of {stored.pages} page(s)", flush=True)
 
