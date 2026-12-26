@@ -3374,27 +3374,27 @@ tables:
     - Luas
   - - '1'
     - Area kerja Finishing Desain Interior
-    - 4 m² per peserta didik |
+    - 4 m² per peserta didik
     - Kapasitas untuk 12 peserta didik.
     - 48 m²
   - - '2'
     - Area Praktik Mata Pelajaran Pilihan
-    - 4 m² per peserta didik |
+    - 4 m² per peserta didik
     - Kapasitas untuk 12 peserta didik.
     - 48 m²
   - - '3'
     - Area kerja Pembuatan Komponen Interior dan Perakitan
-    - 4 m² per peserta didik |
+    - 4 m² per peserta didik
     - Kapasitas untuk 12 peserta didik.
     - 48 m²
-  - - 4!
+  - - '4'
     - Sub ruang Praktik Pembuatan Furniture
-    - 4 m² per peserta didik |
+    - 4 m² per peserta didik
     - Kapasitas untuk 12 peserta didik.
     - 48 m²
-  - - 5 !
+  - - '5'
     - Sub ruang Gambar dan Desain Nirmana Datar dan Ruang
-    - 4 m² per peserta didik |
+    - 4 m² per peserta didik
     - Kapasitas untuk 12 peserta didik.
     - 48 m²
   spans: []
@@ -3408,7 +3408,7 @@ tables:
     - Rasio
     - Deskripsi
     - Luas
-  - - 6 1
+  - - '6'
     - Sub ruang Instruktur dan Penyimpanan
     - 6 m² per instruktur
     - Kapasitas untuk 5 instruktur.
@@ -3802,59 +3802,6 @@ tables:
     - ukuran cahaya pada suatu permukaan
     - 3 Unit / Ruang Praktik
     - ange intensitas cahaya antara 1 – 100.000 Lux
-  spans: []
-- page: 83
-  first: 3
-  last: 54
-  header: 0
-  rows:
-  - - 'No'
-    - Nama Alat
-    - Fungsi
-    - Rasio
-    - Spesifikasi
-  - - '7'
-    - Digital Colorimeter
-    - Untuk mengukur warna
-    - 2 Unit / Ruang Praktik
-    - 'Measurement Caliber 4mm/98mm/q16mm Alternative Measurement Condition Observer:CIE 10° Standard
-      observer Light source: D50 D65 F11(TL84) Contain light way:SCI SCE Measurement Range L: 0 to 100
-      Repeated Accuracy E<0.05 (take the deviation average after 30 times measuring the whiteboard) Table
-      Difference E<0.2 Measurement Interval 0.5 Sec. Storage Capacity Type sample data : 100 with testing
-      sample data: 200 Language'
-  - - '8'
-    - Electrical Hand Drill
-    - Untuk melubangi benda kerja
-    - 2 Unit / Ruang Praktik
-    - 'Voltage: 220 V/240 V – 50 HZ/60 HZ Power: ± 550W Keyless chuck No load speed: up to 2000rpm Drilling
-      capacity: - steel: ± 12 mm - wood: ± 22 mm'
-  - - '9'
-    - Electrical Hand Planner
-    - Menghaluskan permukaan Kayu
-    - 2 Unit / Ruang Praktik
-    - 'Daya Listrik: 500 Watt sd 750 Watt, 220 V/240V – 50 Hz/60 Hz Kedalaman serut 1 mm sd 1,5 mm'
-  - - '10'
-    - Manual Hand Drill
-    - Mengebor manual
-    - 3 Set / Ruang Praktik
-    - O/ A Length= 255 mm, O/ A Length= 10 inch, Chuck Size= 16 mm, Chuck Size= 5/8 inch, Box/ Ctn= 6/24
-  - - '11'
-    - Manual Hand Planner
-    - Mengetam permukaan kayu
-    - 4 Set / Ruang Praktik
-    - 'Ketam manual: Handle metal Blade 5cm adjustable blade'
-  - - '12'
-    - Pahat Ukir Kayu Set(carving chisel set wood)
-    - Untuk memahat
-    - 6 Set / Ruang Praktik
-    - 17 penguku bentuk kuku 10 penyilat bentuk datar garis 5 kol bentuk cekung huruf U 3 coret bentuk
-      siku huruf V 1 ganden 1 kotak 1 batu asah
-  - - '13'
-    - Portable Belt Sander
-    - Untuk memotong dan membelah balok dan papan kayu
-    - 2 Unit / Ruang Praktik
-    - 'Voltage/Frequency: 220 V – 50 HZ Input power: ± 1300 W No Load speed: ± 4700 rpm Bevel cut: 0 -
-      45° Cutting capacity: 90° @ 65 mm, 45° @ 45 mm'
   spans: []
 - page: 84
   first: 3
@@ -4425,48 +4372,6 @@ tables:
     - Papan Tulis Dorong
     - 2 buah per sub ruang atau praktik
     - Dapat dipindah-pindah, digunakan saat pemberian atau penjelasan materi tulis pada kegiatan praktik.
-  spans: []
-- page: 97
-  first: 7
-  last: 53
-  header: 0
-  rows:
-  - - 'No'
-    - Nama Alat
-    - Fungsi
-    - Rasio
-    - Spesifikasi
-  - - '1'
-    - Bench Lathe Machine 1 Meter
-    - Untuk membubut benda kerja dari logam sesuai dengan yang diinginkan dengan panjang maksimal 1 meter.
-    - 12 Unit/ Ruang Praktik
-    - 'Distance between centers mm 1000, Spindle diameter mm approx. 438, Taper of spindle M.T.5, Standard
-      accessories : Three jaw chuck, Four jaw chuck, Steady rest, Follow rest, Working light, Coolant
-      system, Foot brake, Tools and tool box, Cutting Tools.'
-  - - '2'
-    - CNC Cylindrical Grinder
-    - Untuk membentuk benda kerja menggunakan mesin gerinda yang dikontrol memakai program berbasis komputer.
-    - 3 Unit/ Ruang Praktik
-    - 'Distance between center: up to 250 mm, Grinding dia: up to 150 mm, Wheel dia: approx. 400 mm, Workpiece
-      length: up to 250 mm, Workhead Speed: up to 1000 rpm Memiliki Port USB'
-  - - '3'
-    - CNC Lathe Machine
-    - Untuk membubut benda kerja memakai program komputer (Computer Numerically Control)
-    - 3 Unit/ Ruang Praktik
-    - 'CNC-controlled Flat Bed Lathe Machine. Distance Between Centers : approx. 1000 mm Standard Accessory
-      : 3-Jaw Chuck, Coolant System, Tools and Tool-box. Cutting Tools. Memiliki Port USB'
-  - - '4'
-    - CNC Lathe Trainer
-    - Pelatihan penggunaan mesin bubut CNC sama seperti aslinya, dan hasilnya dapat diaplikasikan secara
-      langsung.
-    - 3 Unit/ Ruang Praktik
-    - 'Distance Between Centers : approx. 320 mm, Axis Motor and Drive Servo Motor with Servo Drives'
-  - - '5'
-    - CNC Milling 5 Axis
-    - Untuk memfrais benda kerja logam dengan 5 axis, memakai program Numeric Control/CNC
-    - 1 Unit/ Ruang Praktik
-    - 'Ukuran Meja : 500 x 400 mm, Jarak Pergerakan Sumbu : X 400mm, Y 330mm, Z 400 mm, A 110° ~ 110°,
-      C 0° ~ 360°; Spindle Capacity : 5.5 HP; Kecepatan Maksimal : 10000 RPM'
   spans: []
 - page: 98
   first: 3
@@ -6310,7 +6215,7 @@ tables:
     - Basic Hydraulic Training System
     - Digunakan untuk pembelajaran mengenai suatu sistem hidrolik, lengkap beserta komponenkomponen hidrolik,
       serta pengaplikasiannya dalam sistem otomasi industri
-    - 2 Set/ I Ruang Praktik
+    - 2 Set/ Ruang Praktik
     - 'Hydraulic power unit:
 
       a) Work power: AC : 380V
@@ -10583,7 +10488,7 @@ tables:
     - 3 Unit/ Ruang Praktik
     - 'Rentang pengukuran: 0.20 ~ 20Kgf Tingkat akurasi: ± 5%, ± 0,05 Kgf Rentang Pengujian Probe: 20
       mm Periode Tes: Manual (per Keterampilan Operator) Waktu Kerja Berkelanjutan:> 24 jam Daya: 110V
-      60Hz 10W atau sesuai kebutuhan Dimensi: 320 * 180 * 110 mm3 Berat: 5KG (111bs)'
+      60Hz 10W atau sesuai kebutuhan ke Dimensi: 320 * 180 * 110 mm3 Berat: 5KG (11lbs)'
   - - '19'
     - Horizontal Band saw
     - Untuk memotong benda kerja yang besar menjadi bagian kecil sebelum dilakukan proses pembubutan

@@ -1885,11 +1885,11 @@ tables:
     - ''
     - ''
     - • Inflow Velocity 0.53±0.025 m/s • Down flow Velocity 0.33±0.025 m/s • HEPA Filter Two, 99.999%
-      efficiency at 0.3µm. • Filter life indicator. • Toughened glass. Anti UV. • Noise EN1249 s 58 dB
-      / NSF49 s 61dB UV Lamp 30W*1 UV timer, UV life indicator, emission of 253.7 nanometers for most
-      efficient decontamination • Illumination 21000Lux • Consumption 500W • Display LCD display • Control
-      System • Microprocessor • Airflow System 70%, air recirculation, 30% air exhaust • Work Surface
-      Height 750mm with optional base stand • Power Supply AC 220 V±10%, 50/60Hz; 110V±10%, 60Hz
+      efficiency at 0.3µm. • Filter life indicator. • Toughened glass. Anti UV. • Noise EN1249 \leq 58
+      dB / NSF49 s 61dB UV Lamp 30W*1 UV timer, UV life indicator, emission of 253.7 nanometers for most
+      efficient decontamination • Illumination \geq1000Lux • Consumption 500W • Display LCD display •
+      Control System • Microprocessor • Airflow System 70%, air recirculation, 30% air exhaust • Work
+      Surface Height 750mm with optional base stand • Power Supply AC 220 V±10%, 50/60Hz; 110V±10%, 60Hz
   - - '3'
     - Chemical dispenser
     - Digunakan untuk mengambil larutan pekat secara otomatis tanpa menuang
@@ -3203,7 +3203,7 @@ tables:
       twist, penggulungan.
     - 2 Unit/ Ruang Praktik
     - 'Spesifikasi: Spindle Gauge: 70mm Mengangkat: 205 180 155mm Jumlah Spindle: 600-1008 Diameter cincin:
-      q38, Ф42, Ф45mm Twist: 300–1600 (T/m) Jumlah benang: 97.2-4.9tex (6-12Ne) Kecepatan Spindle: 15000-22000
+      938, Ф42, Ф45mm Twist: 300–1600 (T/m) Jumlah benang: 97.2-4.9tex (6–12Ne) Kecepatan Spindle: 15000-22000
       (rpm) Draft Rasio: 10-50 Hidrolik Motor: 370 W Jarak antara Spindle dari sisi kiri dan kanan: 70mm
       Motor utama: 380v50Hz Spindle Drive: 4 spindle drive Speed: approx. 18.000 Rpm Spindle gauge mm:
       approx. 70 Bobbin length mm: approx. 190 Number of spindel: approx 100 sp'
@@ -4459,7 +4459,7 @@ tables:
     - 'statically protected by a cut-out set at85°C Feed pumps: inside the reactor, set point within range
       ambient to 55°C, the jacket is thermo 200W heating jacket with PID control from a temperature sensor
       positioned 25mm diameter Bio-balls packing: Temperature for each reactor: control capacity: 5 litres
-      packed volume: 4 litr1 50mm dia x 250mm high Reactor Reactors: Two, indentical -nominal'
+      packed volume: 4 litr150mm dia x 250mm high Reactor Reactors: Two, indentical -nominal'
   - - '4'
     - Boiler
     - Untuk penyedia uap panas
@@ -5203,7 +5203,7 @@ tables:
     - Ukuran memadai untuk mempersiapkan praktik di sub ruang atau area praktik
   - - '6.'
     - Lemari alat
-    - 2 buah per sub ruang atau' area praktik
+    - 2 buah per sub ruang atau area praktik
     - Ukuran memadai untuk menyimpan peralatan dan perkakas praktik
   - - '7.'
     - Lemari Simpan
@@ -12742,7 +12742,7 @@ tables:
     - untuk pengisian dan penyegelan produk cairan atau pasta seperti pasta gigi (odol), lem, obat-obatan,
       dan bahan baku pasta lainnya.
     - 1 Unit/ Ruang Praktik
-    - '·Motor, : 1.100 watt Tekanan udara, : 0.5-0.75 MPa Dimensi mesin, : ±1900x1000x1950 (LxWxH) Tipe
+    - 'Motor, : 1.100 watt Tekanan udara, : 0.5-0.75 MPa Dimensi mesin, : ±1900x1000x1950 (LxWxH) Tipe
       pendorong, : Pneumatik'
   - - '7'
     - Neraca Analitik Digital

@@ -208,7 +208,7 @@ tables:
   rows:
   - - ''
     - ''
-    - D D
+    - D
   - - ''
     - 5 1
     - ''
@@ -217,22 +217,6 @@ tables:
     col: 2
     rows: 2
     cols: 1
-- page: 90
-  first: 2
-  last: 5
-  header: 0
-  rows:
-  - - ''
-    - ''
-    - ''
-    - m 2
-    - ''
-  - - ''
-    - ''
-    - ''
-    - '>'
-    - '5'
-  spans: []
 - page: 101
   first: 1
   last: 3
@@ -251,28 +235,6 @@ tables:
     col: 2
     rows: 1
     cols: 2
-- page: 165
-  first: 2
-  last: 2
-  header: 1
-  rows:
-  - - ''
-    - p a .
-    - ''
-    - ''
-    - ARAT B6
-    - ''
-    - ''
-    - ''
-  spans:
-  - row: 0
-    col: 1
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 4
 - page: 180
   first: 1
   last: 2

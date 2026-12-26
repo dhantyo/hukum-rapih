@@ -1508,6 +1508,82 @@ tables:
       titian, terowongan, dan seluncuran; • Tidak terdapat tepi tajam, sudut runcing, atau bagian-bagian
       retak yang membahayakan anak.
   spans: []
+- page: 84
+  first: 4
+  last: 33
+  header: 0
+  rows:
+  - - No.
+    - Jenis Perabot
+    - Jumlah (buah)
+    - P (cm)
+    - L (cm)
+    - T (cm)
+    - Ket.*)
+  - - '1'
+    - Lemari/rak buku
+    - '1'
+    - '120'
+    - '60'
+    - '180'
+    - Lemari tertutup dan dapat dikunci
+  - - '2'
+    - Meja siswa tunggal
+    - '28'
+    - '60'
+    - '55'
+    - 65-71
+    - Sudut tidak lancip
+  - - '3'
+    - Meja siswa ganda
+    - '14'
+    - '120'
+    - '55'
+    - 65-71
+    - Sudut tidak lancip
+  - - '4'
+    - Meja guru
+    - '1'
+    - '75'
+    - '60'
+    - 71-74
+    - Sudut tidak lancip
+  - - '5'
+    - Kursi siswa
+    - '28'
+    - 40-44
+    - 38-40
+    - 36-39 40-43
+    - Kelas I – III Kelas IV – VI
+  - - '6'
+    - Kursi guru
+    - '1'
+    - '45'
+    - '40'
+    - '45'
+    - ''
+  - - '7'
+    - Papan tulis
+    - '1'
+    - '240'
+    - '120'
+    - ''
+    - ''
+  - - '8'
+    - Rak hasil karya Peserta Didik
+    - '1'
+    - '120'
+    - '60'
+    - '180'
+    - Dapat berupa rak terbuka atau lemari
+  - - '9'
+    - Papan pajang
+    - '1'
+    - '120'
+    - 0,3-0,9
+    - '60'
+    - ''
+  spans: []
 - page: 89
   first: 20
   last: 35
@@ -2552,15 +2628,15 @@ tables:
 
       d. Tabung Reaksi
 
-      e. Penjepit Tabung Reaksi 1
+      e. Penjepit Tabung Reaksi
 
       f. Pipet Tetes
 
-      g. Lumpang Alu 1
+      g. Lumpang Alu
 
       h. Plat Tetes
 
-      i. Sikat Pembersih Tabung Reaksi 1
+      i. Sikat Pembersih Tabung Reaksi
 
       j. Benedict, 500 mL
 
@@ -4118,78 +4194,6 @@ tables:
     col: 1
     rows: 2
     cols: 1
-- page: 278
-  first: 5
-  last: 19
-  header: 2
-  rows:
-  - - Kelengkapan dan luas ruang
-    - ''
-    - Dimensi
-    - ''
-    - ''
-    - ''
-  - - ''
-    - ''
-    - P (m)
-    - L (m)
-    - Vol.
-    - Luas (m2)
-  - - '1'
-    - ruang rawat (dibagi 2 untuk putra dan putri)
-    - 4,4
-    - 2,5
-    - '1'
-    - '11'
-  - - '2'
-    - ruang tunggu
-    - '3'
-    - 2,5
-    - '1'
-    - 7,5
-  - - '3'
-    - ruang dokter jaga & perawat
-    - '3'
-    - 2,5
-    - '1'
-    - 7,5
-  - - '4'
-    - toilet dan area tempat cuci tangan
-    - 1,6
-    - 2,5
-    - '1'
-    - '4'
-  - - '5'
-    - selasar
-    - '6'
-    - '2'
-    - '1'
-    - '12'
-  - - luas bangunan
-    - ''
-    - ''
-    - ''
-    - ''
-    - '42'
-  - - u
-    - 'as yang diperhitungkan: x 5) + ( 0,5 x 6 x 2) ='
-    - ''
-    - ''
-    - ''
-    - '36'
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 2
-    rows: 1
-    cols: 4
-  - row: 7
-    col: 0
-    rows: 1
-    cols: 5
 - page: 309
   first: 19
   last: 34
@@ -6173,8 +6177,8 @@ tables:
   - - '5.'
     - Abacus
     - 6 buah/sekolah
-    - Khusus untuk tunanetra. - Berfungsi sebagai alat bantu berhitung. - Ukuran bervariasi. - Bahan kayu/plastik,
-      manik-manik.
+    - '- Khusus untuk tunanetra. - Berfungsi sebagai alat bantu berhitung. - Ukuran bervariasi. - Bahan
+      kayu/plastik, manik-manik.'
   - - '6.'
     - Magnifier lens set
     - 2 buah/sekolah
