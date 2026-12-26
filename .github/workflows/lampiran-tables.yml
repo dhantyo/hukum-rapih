@@ -56,9 +56,9 @@ jobs:
           for ((k = 0; k < ${#ids[@]}; k += BATCH)); do
             uv run python scripts/lampiran_tables.py "${ids[@]:k:BATCH}" | tee -a "$GITHUB_STEP_SUMMARY"
             [ "$KEEP" = true ] || continue
-            git add ../data/sources/tables
+            git add ../data/sources/tables ../data/peraturan   # the tables, and their laws flagged for a reparse
             git diff --cached --quiet && continue
-            git commit -qm "tables: Lampiran tables of $(git diff --cached --name-only | wc -l) file(s)"
+            git commit -qm "tables: Lampiran tables of $(git diff --cached --name-only -- ../data/sources/tables | wc -l) file(s)"
             for attempt in 1 2 3 4 5 6 7 8; do   # the other parts push too
               git pull -q --no-rebase --no-edit origin "${GITHUB_REF_NAME}" && git push -q && break
               sleep $((attempt * 5 + PART))

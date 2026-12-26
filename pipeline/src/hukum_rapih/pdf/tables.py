@@ -27,6 +27,7 @@ from .extract import Page
 # 2026-12-14: UU 23/2014 rules each column twice; snapped together they are its 5 columns, not 15
 SNAP = 6
 WORDS_AGREE = 0.85      # share of the stored words a table must hold
+ONE_AMOUNT = re.compile(r"\d{1,3}(?:[.,]\d{3})+")
 NUMBER = re.compile(r"\d[\d.,]*")
 LINE_GAP = 3            # words whose baselines are this close (in points) stand on one line
 MARK = "␞TABLE "   # opens the line a table stands on; never printed in a law
@@ -167,33 +168,67 @@ def numbers(text: str) -> Counter[str]:
 def _words(text: str) -> Counter[str]:
     return Counter(re.findall(r"[a-z]{3,}", text.lower()))
 
+def _lone_digits(text: str) -> Counter[str]:
+    return Counter(re.findall(r"(?<!\S)\d(?!\S)", text))
+
+
 def agree(text: str, stored: str) -> bool:
     """Whether ``text`` holds the numbers of ``stored`` and no others, and its words."""
     words = _words(stored)
     kept = sum((words & _words(text)).values()) >= WORDS_AGREE * sum(words.values())
-    return kept and same_numbers(numbers(text), numbers(stored))
+    return kept and same_numbers(numbers(text), numbers(stored), _lone_digits(text), _lone_digits(stored))
 
-def same_numbers(a: Counter[str], b: Counter[str]) -> bool:
+
+NONE: Counter[str] = Counter()
+
+
+def same_numbers(a: Counter[str], b: Counter[str], lone_a: Counter[str] = NONE, lone_b: Counter[str] = NONE) -> bool:
     """Whether the two readings hold the same digits, one number read as several at a space
-    ("1.872 .900") counting as the same."""
+    ("1.872 .900", "1 250.000") counting as the same. ``numbers`` leaves out digits that stand alone:
+    ``lone_a`` and ``lone_b`` are those of each reading, for the pieces."""
     left, right = a - b, b - a
-    for whole, pieces in ((left, right), (right, left)):
+    for whole, pieces, lone in ((left, right, lone_b), (right, left, lone_a)):
         for number in list(whole.elements()):
-            if cut := _cut(number, pieces):
+            if cut := _cut(number, pieces, lone):
                 whole.subtract([number])
-                pieces.subtract(cut)
+                pieces.subtract(piece for piece in cut if len(piece) > 1)
     return not +left and not +right
 
-def _cut(number: str, pieces: Counter[str]) -> list[str]:
-    """``number`` as two or more of ``pieces`` in a row; empty when they do not make it up."""
-    for k in range(2, len(number) - 1):
-        if pieces[number[:k]] > 0:
-            rest = pieces - Counter([number[:k]])
-            if rest[number[k:]] > 0:
-                return [number[:k], number[k:]]
-            if more := _cut(number[k:], rest):
-                return [number[:k], *more]
+
+def _cut(number: str, pieces: Counter[str], lone: Counter[str]) -> list[str]:
+    """``number`` as two or more of ``pieces`` in a row, its first digit perhaps a ``lone`` one; empty
+    when they do not make it up."""
+    for k in range(1, len(number) - 1):
+        head, tail = number[:k], number[k:]
+        if (pieces if k > 1 else lone)[head] > 0:
+            rest = pieces - Counter([head])
+            if rest[tail] > 0:
+                return [head, tail]
+            if more := _cut(tail, rest, NONE):
+                return [head, *more]
     return []
+
+
+def agrees(table: PageTable, stored: list[str], printed: list[str]) -> bool:
+    """The last word on a table as it will be kept: it holds the numbers and words of the ``stored``
+    rows it stands for, and the numbers of each of its rows stand on one ``printed`` line of the page
+    (2026-12-26: rows of Perpres 129/2018 held the amounts of the row above, every number of the page
+    being there). The lines are the stored rows, or a straightened page's read again."""
+    lines = [(numbers(line), _lone_digits(line)) for line in printed]
+    level = all(any(_holds_numbers(line, lone, row) for line, lone in lines) for row in map(_row_numbers, table.rows) if row)
+    return level and agree(" ".join(cell for row in table.rows for cell in row), " ".join(stored))
+
+
+def _holds_numbers(line: Counter[str], lone: Counter[str], row: Counter[str]) -> bool:
+    """``line`` has the numbers of ``row``, one read as several at a space counting too."""
+    rest = line - row
+    return all(_cut(number, rest, lone) for number in (row - line).elements())
+
+
+def _row_numbers(row: list[str]) -> Counter[str]:
+    """The amounts of a row that is one line of print: those of its cells that are one amount."""
+    amounts = [re.sub(r"\D", "", cell) for cell in row if ONE_AMOUNT.fullmatch(cell)]
+    return Counter(amounts if len(amounts) > 1 else [])
 
 
 NEAR = sorted(((a, b) for a in range(-2, 3) for b in range(-2, 3)), key=lambda ab: abs(ab[0]) + abs(ab[1]))
@@ -241,7 +276,9 @@ def read_tables(page: pymupdf.Page, rows: list[str]) -> list[PageTable]:
         header = heading_rows(cells, spans)
         if not any(s.row < header for s in spans):
             cells, header = _one_heading_row(cells, header), min(header, 2)
-        found.append(PageTable(page=page.number + 1, first=at[0], last=at[1], header=header, rows=cells, spans=spans))
+        kept = PageTable(page=page.number + 1, first=at[0], last=at[1], header=header, rows=cells, spans=spans)
+        if agrees(kept, *[rows[at[0]:at[1] + 1]] * 2):
+            found.append(kept)
     return found
 
 

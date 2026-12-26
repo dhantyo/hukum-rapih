@@ -21,10 +21,10 @@ import numpy as np
 
 from .extract import OCR_DPI
 from .tables import (
-    NUMBER,
     PageTable,
     Span,
     agreeing_rows,
+    agrees,
     best_row,
     cell_text,
     heading_rows,
@@ -38,10 +38,13 @@ RULING_THICK = 9         # pixels at DPI a cell's box reaches into the rulings r
 GAP = 70                 # white pixels between cells on the sheet the OCR reads
 INK = 140                # darker than this is print
 MOSTLY = 0.7             # share of the printed rows a column must fill to be told apart by rows
+LONG_RULING = 0.2        # share of the page's width a ruling must run to show the page's slant
+LEVEL = 4                # pixels; the page is turned when its rulings rise by more over its width
 DOT = 8                  # pixels, the widest dot of a dotted line
 DOTTED_LONG = 0.15       # share of the page's width a dotted line runs at least
 SPECK = 15               # joined dark pixels; fewer are a speck of the scan
 SIDE_RULED = 0.8         # share of a cell's side that a ruling must cover
+MIDDLE = 0.12            # of a cell's size, how far from its middle print meant for all of it stands
 DASH_WIDE = 45           # pixels; a wider stroke is what is left of a ruling
 GLYPHS = 5               # copies of a lone character read as a word
 LOOSE_AMOUNT = re.compile(r"(?<!\d)\d{1,3}(?:[.,:;\s]{1,3}\d{3})+(?!\d)")
@@ -92,15 +95,39 @@ def _levels(lines: list[tuple[Box, str]]) -> list[list[tuple[Box, str]]]:
 
 # ---- the rulings ---------------------------------------------------------------------------
 
-def rulings(gray: np.ndarray) -> np.ndarray:
-    """The long horizontal and vertical strokes of a page, as a mask of its size."""
+def _strokes(gray: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+    """The long horizontal and the long vertical strokes of a page, as masks of half its size."""
     small = cv2.resize(gray, None, fx=0.5, fy=0.5, interpolation=cv2.INTER_AREA)
     height, width = small.shape
     dark = cv2.adaptiveThreshold(small, 255, cv2.ADAPTIVE_THRESH_MEAN_C, cv2.THRESH_BINARY_INV, 31, 12)
     across = cv2.morphologyEx(dark, cv2.MORPH_OPEN, np.ones((1, width // 25), np.uint8))
     down = cv2.morphologyEx(dark, cv2.MORPH_OPEN, np.ones((height // 45, 1), np.uint8))
-    mask = cv2.bitwise_or(cv2.dilate(across, np.ones((3, 15), np.uint8)), cv2.dilate(down, np.ones((15, 3), np.uint8)))
-    whole = cv2.resize(mask, (gray.shape[1], gray.shape[0]), interpolation=cv2.INTER_NEAREST)
+    return cv2.dilate(across, np.ones((3, 15), np.uint8)), cv2.dilate(down, np.ones((15, 3), np.uint8))
+
+
+def straighten(gray: np.ndarray) -> np.ndarray:
+    """The page turned so that its horizontal rulings are level: on a slanted scan the borders of
+    one row lie at the height of the next row's, across the page (2026-12-26: Perpres 129/2018 lost
+    16 of a page's 17 rows)."""
+    across, _ = _strokes(gray)
+    _, labels, stats, _ = cv2.connectedComponentsWithStats(across, connectivity=8)
+    slopes = []
+    for label, (x, y, w, h, _) in enumerate(stats[1:], start=1):
+        if w > LONG_RULING * across.shape[1]:
+            piece, end = labels[y:y + h, x:x + w] == label, max(w // 20, 1)
+            left, right = (np.nonzero(part)[0].mean() for part in (piece[:, :end], piece[:, -end:]))
+            slopes.append((right - left) / (w - end))
+    slope = float(np.median(slopes)) if slopes else 0.0
+    height, width = gray.shape
+    if abs(slope) * width < LEVEL:
+        return gray
+    turn = cv2.getRotationMatrix2D((width / 2, height / 2), np.degrees(np.arctan(slope)), 1)
+    return cv2.warpAffine(gray, turn, (width, height), flags=cv2.INTER_CUBIC, borderValue=255)
+
+
+def rulings(gray: np.ndarray) -> np.ndarray:
+    """The long horizontal and vertical strokes of a page, as a mask of its size."""
+    whole = cv2.resize(cv2.bitwise_or(*_strokes(gray)), (gray.shape[1], gray.shape[0]), interpolation=cv2.INTER_NEAREST)
     return cv2.bitwise_or(whole, _dotted(gray))
 
 
@@ -167,6 +194,8 @@ def grid(table: list[Box], mask: np.ndarray) -> list[Cell] | None:
     cells, taken = [], Counter()
     for box in sorted(table, key=lambda b: (b[1], b[0])):
         left, top, right, bottom = (near(columns, box[0]), near(lines, box[1]), near(columns, box[2]), near(lines, box[3]))
+        if bottom <= top or right <= left:              # two borders taken for one
+            return None
         cells.append(Cell(box, Slot(top, left, bottom - top, right - left)))
         taken.update((r, c) for r in range(top, bottom) for c in range(left, right))
     whole = {(r, c) for r in range(len(lines) - 1) for c in range(len(columns) - 1)}
@@ -175,7 +204,7 @@ def grid(table: list[Box], mask: np.ndarray) -> list[Cell] | None:
         if not _ruled_round(box, mask):
             return None
         cells.append(Cell((box[0] + 6, box[1] + 6, box[2] - 6, box[3] - 6), Slot(r, c, 1, 1)))
-    return cells if max(taken.values()) == 1 else None
+    return cells if max(taken.values(), default=0) == 1 else None
 
 
 def _ruled_round(box: Box, mask: np.ndarray) -> bool:
@@ -304,39 +333,68 @@ def zeros(cells: list[Cell]) -> None:
             cell.lines = [(cell.lines[0][0], "0")]
 
 
-def unmerge(cells: list[Cell]) -> list[Cell]:
-    """The cells with each one that reaches over several rows only for a gap in the ruling between
-    them cut at those rows: it holds a number for each, on the level of the row (2026-12-25: PP
-    9/2024 had "556.800 564.600" on one row)."""
+Look = Callable[[Cell], list[tuple[Box, str]] | None]     # a cell's print, None when it cannot be read
+
+
+def unmerge(cells: list[Cell], gray: np.ndarray, mask: np.ndarray, look: Look) -> list[Cell] | None:
+    """The cells with each one of numbers that reaches over several rows only for a gap in the ruling
+    between them cut at those rows (2026-12-25: PP 9/2024 had "556.800 564.600" on one row;
+    2026-12-26: Perpres 104/2021 the next row's "787.602", the dash of its own row unread). A number
+    printed at the middle of the rows it stands over is meant for them all. None when the print of a
+    row cannot be read."""
     tops = {c.slot.row: c.box[1] for c in cells}
     out = []
     for cell in cells:
-        slot, levels = cell.slot, _levels(cell.lines)
-        starts = [tops.get(slot.row + k) for k in range(slot.rowspan)]
-        bands = list(pairwise([*starts, cell.box[3]])) if None not in starts else []
-        apart = len(levels) == slot.rowspan > 1 and len(bands) == slot.rowspan and all(
-            NUMBER.match(line[0][1]) and top <= (line[0][0][1] + line[0][0][3]) / 2 < bottom
-            for line, (top, bottom) in zip(levels, bands, strict=True))
-        out += [Cell((cell.box[0], top, cell.box[2], bottom), slot._replace(row=slot.row + k, rowspan=1), line)
-                for k, (line, (top, bottom)) in enumerate(zip(levels, bands, strict=True))] if apart else [cell]
+        starts = [tops.get(cell.slot.row + k) for k in range(cell.slot.rowspan)]
+        if len(starts) < 2 or None in starts or not only_numbers(cell.text):
+            out.append(cell)
+            continue
+        parts = [Cell((cell.box[0], top, cell.box[2], bottom), cell.slot._replace(row=cell.slot.row + k, rowspan=1),
+                      [ln for ln in cell.lines if top <= (ln[0][1] + ln[0][3]) / 2 < bottom])
+                 for k, (top, bottom) in enumerate(pairwise([*starts, cell.box[3]]))]
+        pieces = _printed(_print_of(gray, mask, cell.box))
+        borders = [part.box[1] - cell.box[1] + RULING_THICK for part in parts[1:]]
+        if _stands_over(pieces, 1, borders, cell.box[3] - cell.box[1]):
+            out.append(cell)
+            continue
+        for part in parts:
+            if not part.lines:
+                part.lines = look(Cell(_within(part.box), part.slot))
+            if part.lines is None:
+                return None
+        out += parts
     return out
+
+
+def only_numbers(text: str) -> bool:
+    return bool(text) and not re.search(r"[A-Za-z]", text.replace("s.d", ""))
+
+
+def _stands_over(pieces: list[tuple[int, int, int, int]], axis: int, borders: list[int], size: int) -> bool:
+    """The print of a cell is one piece of text for all the rows (``axis`` 1) or columns (0) it
+    reaches over: it crosses a border between them, or stands at the cell's middle."""
+    if not pieces:
+        return True
+    start, end = min(p[axis] for p in pieces), max(p[axis] + p[axis + 2] for p in pieces)
+    crosses = any(p[axis] < b - RULING_THICK and p[axis] + p[axis + 2] > b + RULING_THICK for p in pieces for b in borders)
+    alone = sum(start < b < end for b in borders) == 0        # nothing printed on both sides of a border
+    return crosses or (alone and abs((start + end) / 2 - RULING_THICK - size / 2) < MIDDLE * size)
 
 
 def split_columns(cells: list[Cell], gray: np.ndarray, mask: np.ndarray, read: Read) -> list[Cell]:
     """The cells with each one that reaches over several columns only for a gap in the ruling between
-    them cut there and read again: it holds a digit, prints in at least two of the columns, and no
-    print crosses the border the other rows have (2026-12-25: PP 18/2019 had "2 1.560.801 s.d.
-    1.574.500" in one cell)."""
+    them cut there and read again: it holds a digit, prints in at least two of the columns or a
+    number in one, and no print crosses the border the other rows have (2026-12-25: PP 18/2019 had
+    "2 1.560.801 s.d. 1.574.500" in one cell)."""
     lefts = {c.slot.col: c.box[0] for c in cells}
     out = []
     for cell in cells:
         parts = _columns_of(cell, lefts)
         printed = [part for part in parts if _printed(_print_of(gray, mask, part.box))]
-        borders = [part.box[0] - cell.box[0] + RULING_THICK for part in parts[1:]]
-        # what stands on the border itself is what is left of its ruling
-        crossed = any(left < x - 2 * RULING_THICK and left + width > x for x in borders
-                      for left, _, width, _ in _printed(_print_of(gray, mask, cell.box)))
-        if len(printed) < 2 or crossed or not any(ch.isdigit() for ch in cell.text):
+        borders = [part.box[0] - cell.box[0] for part in parts[1:]]
+        one = _stands_over(_printed(_print_of(gray, mask, cell.box)), 0, borders, cell.box[2] - cell.box[0])
+        apart = len(printed) >= 2 or (len(printed) == 1 and only_numbers(cell.text))
+        if one or not apart or not any(ch.isdigit() for ch in cell.text):
             out.append(cell)
             continue
         for part in printed:
@@ -458,7 +516,8 @@ def read_table(gray: np.ndarray, mask: np.ndarray, cells: list[Cell], stored: li
     second = " ".join(stored[found[0]:found[1] + 1])
     for cell in cells:
         cell.lines = [(box, separators(text, second)) for box, text in cell.lines]
-    rows = split_rows(unmerge(cells), lambda c: look(Cell(_within(c.box), c.slot)))
+    apart = unmerge(cells, gray, mask, look)
+    rows = split_rows(apart, lambda c: look(Cell(_within(c.box), c.slot))) if apart else None
     return (found, rows) if rows else None
 
 
@@ -471,13 +530,19 @@ def _within(box: Box) -> Box:
 def read_scan(gray: np.ndarray, stored: list[str], number: int, read: Read) -> list[PageTable]:
     """The ruled tables of the scanned page ``number``, whose picture at ``DPI`` is ``gray``, that
     agree with its ``stored`` rows."""
-    mask, out = rulings(gray), []
+    level = straighten(gray)
+    mask, out = rulings(level), []
+    # on a slanted page the stored rows run pieces of neighbouring lines together
+    printed = stored if level is gray else [" ".join(t for _, t in sorted(line)) for line in _levels(list(read(level)))]
+    gray = level
     for table in _touching(boxes(mask)):
         cells = grid(table, mask)
         got = read_table(gray, mask, cells, stored, read) if cells and stored else None
         if got:
             (first, last), cells = got
-            out.append(page_table(cells, number, first, last))
+            table = page_table(cells, number, first, last)
+            if agrees(table, stored[first:last + 1], printed):
+                out.append(table)
     return sorted(out, key=lambda t: t.first)
 
 
