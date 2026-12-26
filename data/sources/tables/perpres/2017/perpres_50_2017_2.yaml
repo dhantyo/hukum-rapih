@@ -321,7 +321,7 @@ tables:
     - '-'
     - '-'
     - '-'
-  - - Obat/ Kosmetik
+  - - Obat/Kosmetik
     - '6'
     - '-'
     - '-'
@@ -333,13 +333,13 @@ tables:
     - '-'
   spans:
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
     col: 1
     rows: 1
     cols: 4
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
   - row: 1
     col: 1
     rows: 2
@@ -530,7 +530,7 @@ tables:
     - Target Tahun 2019
     - Penanggung Jawab
   - - g
-    - Listrik dan Gas Rumah Tangga
+    - Listrik dan (S) Gas Rumah Tangga
     - 'Listrik
 
       1) 80% pemenuhan tingkat mutu pelayanan (TMP) terhadap 5 indikator (lama ganggungan, jumlah gangguan,
@@ -555,7 +555,7 @@ tables:
     - Kementerian ESDM, PT. PGN, PT. Pertamina
   spans:
   - row: 1
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 1
@@ -563,7 +563,7 @@ tables:
     rows: 2
     cols: 1
   - row: 1
-    col: 0
+    col: 2
     rows: 2
     cols: 1
 - page: 70
