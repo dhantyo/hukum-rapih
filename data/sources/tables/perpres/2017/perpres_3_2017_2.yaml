@@ -824,7 +824,7 @@ tables:
     - TARGET OUTPUT Perpres tentang PSO untuk pengusahaan pelabuhan, pengolahan, penyimpanan dan pemasaran
       di SKPT
     - 2016 X
-    - 2017 x
+    - 2017 X
     - '2018'
     - '2019'
     - PENANGGUNG JAWAB Kemenkeu dan Kemendag
@@ -856,7 +856,7 @@ tables:
     - Pembangunan 1 industri non produk pangan berbahan baku rumput
     - ''
     - ''
-    - x
+    - X
     - ''
     - Kemenperin dan BKPM
     - KKP
@@ -962,7 +962,7 @@ tables:
     - Sertifikat Produk Penggunaan Tanda (SPPT) bagi 20 SNI Produk Perikanan
     - X
     - X
-    - X
+    - x
     - x
     - KKP
     - Kemeperin, Badan Standardisasi Nasional (BSN), Kemenkes
@@ -971,7 +971,7 @@ tables:
     - ''
     - Perluasan SNI produk mutiara dan ikan hias
     - ''
-    - X
+    - x
     - X
     - ''
     - KKP
@@ -981,18 +981,18 @@ tables:
     - ''
     - Penugasan BUMN Perikanan untuk mengembangkan bisnis perikanan di 22 UPT Pelabuhan Perikanan dan
       14 UPT Budidaya Perikanan, dan rintisan bisnis di 20 SKPT
+    - X
     - x
     - X
     - X
-    - x
     - Kemen BUMN
     - KKP
   - - ''
     - ''
     - ''
     - Penugasan BUMN garam untuk pembinaan dan pendampingan kepada Petambak Garam di 40
-    - x
-    - x
+    - X
+    - X
     - X
     - X
     - Kemen BUMN
@@ -1009,6 +1009,95 @@ tables:
   - row: 1
     col: 2
     rows: 4
+    cols: 1
+- page: 21
+  first: 3
+  last: 25
+  header: 0
+  rows:
+  - - 'NO'
+    - PROGRAM
+    - KEGIATAN
+    - TARGET OUTPUT kabupaten penghasil garam rakyat
+    - '2016'
+    - '2017'
+    - '2018'
+    - '2019'
+    - PENANGGUNG JAWAB
+    - INSTANSI TERKAIT
+  - - '4.'
+    - Tata Ruang & Pengembangan Kawasan
+    - Transparansi ijin lokasi & ijin pengelolaan di wilayah pesisir dan pulau-pulau kecil
+    - PP tentang ilin Lokasi dan Ijin Pengelolaan di Wilayah Pesisir dan Pulau-Pulau Kecil
+    - X
+    - X
+    - ''
+    - ''
+    - KKP
+    - Kemenkumham, Kemendagri
+  - - ''
+    - ''
+    - Percepatan tata ruang laut nasional untuk mendukung keberlanjutan industri perikanan
+    - PP tentang Perencanaan Ruang Laut
+    - X
+    - x
+    - ''
+    - ''
+    - KKP
+    - Kemenkomar, Kemendagri
+  - - ''
+    - ''
+    - ''
+    - PP tentang Tata Ruang Laut Nasional
+    - X
+    - X
+    - ''
+    - ''
+    - KKP
+    - Kemenkomar, Kemendagri
+  - - ''
+    - ''
+    - ''
+    - RTRW dan Rencana Zonasi Daerah untuk 17 Provinsi (31 lokasi SKPT) dan 12 Provinsi Sentra Perikanan
+      Budidaya
+    - ''
+    - X
+    - x
+    - ''
+    - Pemerintah Provinsi
+    - Kemendagri, KKP, Kemenkomar, Kemen ATR/BPN
+  - - ''
+    - ''
+    - Penetapan lokasi dan menyiapkan sarana prasarana Sentra Kelautan dan
+    - Permen KP tentang Penetapan Lokasi SKPT
+    - X
+    - X
+    - ''
+    - ''
+    - KKP
+    - Kemenperin, Kemenkop, Pemda
+  - - ''
+    - ''
+    - ''
+    - Data lingkungan laut untuk 31 SKPT
+    - X
+    - X
+    - ''
+    - ''
+    - BIG
+    - Kementerian Perencanaan
+  spans:
+  - row: 1
+    col: 1
+    rows: 6
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 5
+    col: 2
+    rows: 2
     cols: 1
 - page: 22
   first: 3
@@ -1197,13 +1286,13 @@ tables:
   last: 19
   header: 0
   rows:
-  - - 'No'
+  - - 'NO'
     - PROGRAM
     - KEGIATAN Perbaikan data & informasi perikanan melalui Satu Data
     - TARGET OUTPUT Penguatan data dan informasi hulu hilir melalui Sistem Satu Data dan sistem e-marketing/bursa
       ikan
     - 2016 X
-    - 2017 x
+    - 2017 X
     - 2018 x
     - 2019 x
     - PJ KKP
@@ -1213,7 +1302,7 @@ tables:
     - Meningkatkan status kelompok menjadi koperasi
     - Fasilitasi legalitas kelembagaan usaha untuk 3.000 UKM berbadan hukum bidang perikanan & garam
     - X
-    - x
+    - X
     - x
     - x
     - Kemenkop
@@ -1224,8 +1313,8 @@ tables:
     - Pengamanan kawasan industri perikanan di pulau terluar
     - X
     - X
-    - x
-    - x
+    - X
+    - X
     - TNI dan POLRI
     - Kemenko Polhukam, Kemenkomar, Bakamla, Pemda
   spans:
