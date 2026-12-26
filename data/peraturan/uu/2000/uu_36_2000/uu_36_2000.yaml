@@ -20,6 +20,9 @@ relationships:
   amended_by:
   - perppu_1_2007
   - uu_44_2007
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   revokes: []
   revoked_by:
   - uu_39_2009
@@ -108,6 +111,39 @@ history:
     unreadable: []
     not_applied: []
     complete: true
+  - id: uu_36_2000_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 2
+    counts:
+      diubah: 4
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_36_2000_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 3
+    counts:
+      diubah: 4
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+    undoes:
+    - uu_11_2020
   changes:
   - pasal: '2'
     type: diubah
@@ -132,4 +168,52 @@ history:
     by: perppu_1_2007
     instruction: 4
     point: uu_36_2000_2007-06-04
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_36_2000_2020-11-02
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_36_2000_2020-11-02
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_36_2000_2020-11-02
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_36_2000_2020-11-02
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_36_2000_2022-12-30
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_36_2000_2022-12-30
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_36_2000_2022-12-30
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_36_2000_2022-12-30
     wording: read

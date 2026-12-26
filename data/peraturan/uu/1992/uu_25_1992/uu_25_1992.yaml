@@ -15,7 +15,11 @@ source_url: https://peraturan.bpk.go.id/Details/46650/uu-no-25-tahun-1992
 source_pdf_url: https://peraturan.bpk.go.id/Download/35388/UU%20Nomor%2025%20Tahun%201992.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_4_2023
+  - uu_6_2023
   revokes:
   - uu_12_1967
   revoked_by:
@@ -96,3 +100,133 @@ relations:
   - body
   - menimbang
   confidence: clean
+history:
+  points:
+  - id: uu_25_1992_1992-10-21
+    kind: asli
+    date: '1992-10-21'
+    date_basis: tanggal_berlaku
+    text: uu_25_1992_1992-10-21.txt
+  - id: uu_25_1992_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 4
+      disisipkan: 1
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_11_2020
+      instruction: 2
+      header: Penjelasan Pasal 17 diubah sebagaimana tercantum dalam penjelasan.
+      affects_wording: false
+    complete: true
+  - id: uu_25_1992_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 4
+      disisipkan: 1
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: perppu_2_2022
+      instruction: 2
+      header: Penjelasan Pasal 17 diubah sebagaimana tercantum dalam penjelasan.
+      affects_wording: false
+    complete: true
+    undoes:
+    - uu_11_2020
+  - id: uu_25_1992_2023-01-12
+    kind: gabungan
+    date: '2023-01-12'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_4_2023
+    order: 3
+    counts:
+      diubah: 0
+      disisipkan: 1
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '6'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_25_1992_2020-11-02
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_25_1992_2020-11-02
+    wording: read
+  - pasal: '22'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_25_1992_2020-11-02
+    wording: read
+  - pasal: '43'
+    type: diubah
+    by: uu_11_2020
+    instruction: 5
+    point: uu_25_1992_2020-11-02
+    wording: read
+  - pasal: 44A
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 6
+    point: uu_25_1992_2020-11-02
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_25_1992_2022-12-30
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_25_1992_2022-12-30
+    wording: read
+  - pasal: '22'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_25_1992_2022-12-30
+    wording: read
+  - pasal: '43'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_25_1992_2022-12-30
+    wording: read
+  - pasal: 44A
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 6
+    point: uu_25_1992_2022-12-30
+    wording: read
+  - pasal: 44B
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 1
+    point: uu_25_1992_2023-01-12
+    wording: read

@@ -118,6 +118,12 @@ def test_the_second_pasal_of_a_place_may_lack_its_word():             # UU 11/20
     assert read(text) == [("128A", "disisipkan", "Perlakuan tertentu.")]
 
 
+def test_a_pasal_put_in_before_another():                              # UU 28/2007, instruction 57
+    text = law("Sebelum Pasal 44 dalam BAB IX disisipkan 1 (satu) pasal, yakni Pasal 43A yang berbunyi sebagai "
+               "berikut: Pasal 43A Bukti permulaan.")
+    assert read(text) == [("43A", "disisipkan", "Bukti permulaan.")]
+
+
 def test_an_inserted_pasal_ends_in_a_letter_even_when_printed_as_a_digit():  # UU 1/2025, UU 35/2014
     text = law("Beberapa ketentuan diubah sebagai berikut: 1. Di antara Pasal 3L dan Pasal 4 disisipkan 3 (tiga) "
                "pasal, yakni Pasal 3N, Pasal 30, dan Pasal 3P sehingga berbunyi sebagai berikut: Pasal 3N Satu. "

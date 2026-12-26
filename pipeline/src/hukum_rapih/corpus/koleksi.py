@@ -70,7 +70,7 @@ class Collections:
         unnamed = []
         for law in regulations.all:
             relations = law.relationships
-            if law.id in taken or not relations["amended_by"] or relations["amends"]:
+            if law.id in taken or not relations["amended_by"] or relations["amends"] and not law.omnibus:
                 continue
             slug = slugify(law.subject) or slugify(law.id)
             if slug in slugs:
@@ -82,9 +82,11 @@ class Collections:
         self._of: dict[str, Koleksi] = {koleksi.base.id: koleksi for koleksi in self.all}
         for koleksi in self.all:
             for member in self.members(koleksi):
-                # an omnibus law and the law enacting it belong to none of the laws it amends
+                # an omnibus law and the law enacting it belong to none of the laws it amends, nor
+                # does a law that changes this one inside an omnibus law (UU 4/2026, UU 7/1992)
                 omnibus = member.law and regulations.omnibus_of(member.law)
-                if member.role != "pendahulu" and not omnibus:
+                inside = (amends_entry(member.law, koleksi.base.id) or {}).get("at")
+                if member.role != "pendahulu" and not omnibus and not inside:
                     self._of.setdefault(member.id, koleksi)
 
     def _named(self, data_dir: Path) -> list[Koleksi]:

@@ -21,6 +21,7 @@ const collectionVersion = v.object({
   status: v.nullable(v.object({ key: v.string(), label: v.string() })),
   amended: v.number(),
   base: v.object({ label: v.string(), href: internalLink }),
+  textOf: v.optional(v.string()),
   amendments: v.array(citation),
   amendedBy: v.array(citation),
   versions: v.array(

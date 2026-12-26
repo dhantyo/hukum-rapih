@@ -126,6 +126,12 @@ def test_a_misprinted_citation_still_names_the_law(cited):
     assert opens(text, "40", "40 Tahun 2007")
 
 
+def test_a_lead_in_without_its_verb_still_opens_the_list():                # UU 7/2021, UU 8/1983
+    text = CIPTA_KERJA.replace(f"tentang Perseroan Terbatas {LN} diubah sebagai berikut:",
+                               f"tentang Perseroan Terbatas {LN}, sebagai berikut:")
+    assert [p.num for i in instructions(text, "uu_40_2007") for p in i.pasal] == ["2", "41", "1A"]
+
+
 def test_a_repealing_pasal_after_a_block_is_not_part_of_it():              # Perppu 2/2022, Pasal 115 and 116
     text = CIPTA_KERJA.replace("Staatsblad Tahun 1926 Nomor 226 dicabut", "Undang-Undang Nomor 3 Tahun 1982 dicabut")
     assert [p.text for i in instructions(text, "uu_40_2007") for p in i.pasal][-1] == "Perseroan perorangan."
@@ -226,7 +232,7 @@ def test_a_change_inside_a_block_is_one_of_the_law_the_block_changes():
                                     ("5", "dihapus", "")]
     assert changed["uu_40_2007"] == [("41", "dihapus", "")]
     # the omnibus law's own pasal, not Pasal 2 and Pasal 4 of the laws quoted in it
-    own = instructions_for(SECOND, None, CIPTA_KERJA)
+    own = instructions_for(SECOND, {"id": "uu_6_2023"}, {"uu_6_2023": CIPTA_KERJA}.get)
     assert [p.num for i in own for p in i.pasal] == ["41", "41A"]
     # its blocks are shown as printed, so its text is not complete
     assert [i.affects_wording for i in own if not i.pasal] == [True, True]
@@ -238,3 +244,57 @@ def test_the_laws_changed_inside_a_block_are_recorded():
     assert [(r["target"], r["at"], r["confidence"]) for r in found] == [
         ("uu_4_2009", "Pasal I", "clean"), ("uu_40_2007", "Pasal I", "clean")]
     assert relations_through({"id": "uu_4_2026", "year": 2026}, SECOND, _base("Biasa"), records) == []
+
+
+def test_a_law_changed_inside_an_omnibus_law_gets_a_version_from_it(tmp_path):      # UU 4/2026, UU 7/1992
+    data = tmp_path / "data"
+    _save(data, "uu_4_2009", _base("Tambang"), "2009-01-12", tentang="PERTAMBANGAN", status="berlaku")
+    _save(data, "uu_40_2007", _base("Perseroan"), "2007-08-16", tentang="PERSEROAN TERBATAS", status="berlaku")
+    _save(data, "uu_6_2023", CIPTA_KERJA, "2023-03-31", tentang="CIPTA KERJA", status="berlaku")
+    _save(data, "uu_4_2026", SECOND, "2026-06-17", status="berlaku",
+          tentang="PERUBAHAN ATAS UNDANG-UNDANG NOMOR 6 TAHUN 2023 TENTANG CIPTA KERJA")
+    relationships.build(data)
+    history.build(data)
+    laws = Laws(data)
+    export_collections(laws, tmp_path / "out")
+
+    entries = laws.regulations.get("uu_4_2026").relationships["amends"]
+    assert [(a["id"], a.get("at"), a.get("through")) for a in entries] == [
+        ("uu_4_2009", "Pasal I", "uu_6_2023"), ("uu_40_2007", "Pasal I", "uu_6_2023"), ("uu_6_2023", None, None)]
+    latest = json.loads((tmp_path / "out/collections/pertambangan/latest.json").read_text())
+    assert [a["label"] for a in latest["amendments"]] == ["UU 4/2026"]
+    assert {num: [note["kind"] for note in notes] for num, notes in latest["notes"].items()} == {
+        "2": ["diubah", "diubah"], "40": ["diubah"], "2A": ["disisipkan"], "5": ["dihapus"]}
+    # it amends the omnibus law too, so it belongs to that law's collection
+    assert laws.collections.of("uu_4_2026").base.id == "uu_6_2023"
+
+
+def test_a_law_that_only_enacts_a_perppu_is_changed_in_the_perppus_text(tmp_path):     # UU 1/2015, Perppu 1/2014
+    data = tmp_path / "data"
+    _save(data, "perppu_1_2014", _base("Pemilihan"), "2014-10-02", tentang="PEMILIHAN", status="berlaku")
+    _save(data, "uu_1_2015", "BODY\n  ART 1 -\n    Ditetapkan.\n\n  ART 2 -\n    Mulai berlaku.\n", "2015-02-02",
+          tentang="PENETAPAN PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 1 TAHUN 2014 TENTANG PEMILIHAN "
+                  "MENJADI UNDANG-UNDANG", status="berlaku")
+    _save(data, "uu_8_2015", "BODY\n  ART I -\n    Ketentuan Pasal 2 diubah sehingga berbunyi sebagai berikut: Pasal 2 "
+                             "Gubernur dipilih langsung.\n\n  ART II -\n    Mulai berlaku.\n", "2015-03-18",
+          tentang="PERUBAHAN ATAS UNDANG-UNDANG NOMOR 1 TAHUN 2015", status="berlaku")
+    _pasal_count(data, "perppu_1_2014", 206)
+    _pasal_count(data, "uu_1_2015", 2)
+    relationships.build(data)
+    history.build(data)
+    laws = Laws(data)
+    export_collections(laws, tmp_path / "out")
+
+    slug = laws.collections.of("uu_1_2015").slug
+    latest = json.loads((tmp_path / f"out/collections/{slug}/latest.json").read_text())
+    assert (latest["base"]["label"], latest["textOf"], latest["incomplete"]) == ("UU 1/2015", "Perppu 1/2014", False)
+    text = json.dumps(latest["text"])
+    assert "Gubernur dipilih langsung." in text and "Pemilihan." in text and "Pidana." in text
+    assert "Ditetapkan." not in text
+
+
+def _pasal_count(data, law_id: str, count: int) -> None:
+    path = next((data / "peraturan").glob(f"*/*/{law_id}/{law_id}.yaml"))
+    record = yaml.safe_load(path.read_text())
+    record["versions"][0]["pasal_count"] = count
+    path.write_text(yaml.safe_dump(record, allow_unicode=True))

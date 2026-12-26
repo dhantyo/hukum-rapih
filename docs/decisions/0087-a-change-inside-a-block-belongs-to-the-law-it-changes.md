@@ -12,8 +12,8 @@ Follows [0084](0084-an-omnibus-laws-changes-are-merged-law-by-law.md).
   and dozens more showed the wording of other laws. **They now go to the law the block changes**
   (`through` in `pipeline/src/hukum_rapih/omnibus.py`).
 - The list is read by its own numbers (1 to 104): an instruction that prints others ("6a. Di antara Pasal
-  7 dan Pasal 8 …") keeps them. 36 change UU 4/2023 itself; the rest change seven laws.
-- **Those seven laws name UU 4/2026 in their warning** ([0083](0083-say-when-an-omnibus-change-is-not-in-the-text.md)),
+  7 dan Pasal 8 …") keeps them. 36 change UU 4/2023 itself; the rest change eight laws.
+- **Those eight laws name UU 4/2026 in their warning** ([0083](0083-say-when-an-omnibus-change-is-not-in-the-text.md)),
   by a `relations` entry of UU 4/2026 at "Pasal I".
 - UU 4/2023's blocks stay as they were printed, so its merged text is recorded as not complete.
 
@@ -21,4 +21,4 @@ UU 4/2023 is the only one of 185 amended laws that is an omnibus law (2026-12-26
 
 ## What we gave up
 
-- The changes themselves are not merged into the seven laws yet (`docs/open-items.md`).
+- The changes themselves are not merged into the eight laws yet (`docs/open-items.md`).

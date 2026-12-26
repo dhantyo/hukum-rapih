@@ -51,7 +51,7 @@ from pathlib import Path
 
 from . import amendments, omnibus
 from .records import load_record, save_record
-from .relations import _pasal_numbers
+from .relations import _pasal_numbers, text_law
 
 DATE_FIELDS = ("tanggal_berlaku", "tanggal_pengundangan", "tanggal_penetapan")
 
@@ -136,8 +136,12 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
     unreadable: list[str] = []
     # the pasal the text has so far: where an instruction "changes or adds", one it does not have
     # yet is inserted (``amendments.CHANGES_OR_ADDS``)
-    enacted_pasal = _pasal_numbers(rec, folders[rec["id"]]) if original else set()
-    base_text = _text(rec, folders[rec["id"]])
+    source = text_law(rec, recs)
+    enacted_pasal = _pasal_numbers(source, folders[source["id"]]) if original else set()
+
+    def text_of(law: str) -> str:
+        return _text(recs[law], folders[law]) if law in recs else ""
+
     has = set(enacted_pasal)
     blind: set[str] = set()                      # the amending laws whose changes we cannot read
 
@@ -163,7 +167,7 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
         relationships = (amending or {}).get("relationships") or {}
         entry = next((a for a in relationships.get("amends") or [] if a.get("id") == rec["id"]), None)
         text = _text(amending, folders[by]) if amending else ""
-        found = omnibus.instructions_for(text, entry, base_text) if text else []
+        found = omnibus.instructions_for(text, entry or {"id": rec["id"]}, text_of) if text else []
         # A law that makes a Perppu which amended this law a law ("Penetapan Peraturan Pemerintah
         # Pengganti Undang-Undang Nomor 1 Tahun 2016 ... menjadi Undang-Undang") adds no change
         # of its own: the Perppu's are merged at the Perppu's point. It joins that point and

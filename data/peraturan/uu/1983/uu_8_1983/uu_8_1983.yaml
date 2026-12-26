@@ -20,7 +20,10 @@ relationships:
   - uu_11_1994
   - uu_18_2000
   - uu_42_2009
-  - pp_1_2012
+  - uu_11_2020
+  - uu_7_2021
+  - perppu_2_2022
+  - uu_6_2023
   revokes:
   - uu_35_1953
   revoked_by: []
@@ -186,25 +189,59 @@ history:
     unreadable: []
     not_applied: []
     complete: true
-  - id: uu_8_1983_2012-01-04
+  - id: uu_8_1983_2020-11-02
     kind: gabungan
-    date: '2012-01-04'
+    date: '2020-11-02'
     date_basis: tanggal_berlaku
     after:
-    - pp_1_2012
-    order: 3
+    - uu_11_2020
+    order: 4
     counts:
-      diubah: 0
+      diubah: 4
       disisipkan: 0
       dihapus: 0
     missing_before: 0
     unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_8_1983_2021-10-29
+    kind: gabungan
+    date: '2021-10-29'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_7_2021
+    order: 5
+    counts:
+      diubah: 5
+      disisipkan: 2
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
     not_applied:
-    - by: pp_1_2012
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
-    complete: false
+    - by: uu_7_2021
+      instruction: 7
+      header: 'Di antara BAB VA dan BAB VI disisipkan 1 (satu) bab, yakni BAB VB sehingga
+        berbunyi sebagai berikut:'
+      affects_wording: false
+    complete: true
+  - id: uu_8_1983_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 6
+    counts:
+      diubah: 2
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+    undoes:
+    - uu_11_2020
   changes:
   - pasal: '1'
     type: diubah
@@ -559,6 +596,84 @@ history:
     by: uu_42_2009
     instruction: 18
     point: uu_8_1983_2010-04-01
+    wording: read
+  - pasal: 1A
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_8_1983_2020-11-02
+    wording: read
+  - pasal: 4A
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_8_1983_2020-11-02
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_8_1983_2020-11-02
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_8_1983_2020-11-02
+    wording: read
+  - pasal: 4A
+    type: diubah
+    by: uu_7_2021
+    instruction: 1
+    point: uu_8_1983_2021-10-29
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_7_2021
+    instruction: 2
+    point: uu_8_1983_2021-10-29
+    wording: read
+  - pasal: 8A
+    type: diubah
+    by: uu_7_2021
+    instruction: 3
+    point: uu_8_1983_2021-10-29
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_7_2021
+    instruction: 4
+    point: uu_8_1983_2021-10-29
+    wording: read
+  - pasal: 9A
+    type: disisipkan
+    by: uu_7_2021
+    instruction: 5
+    point: uu_8_1983_2021-10-29
+    wording: read
+  - pasal: 16B
+    type: diubah
+    by: uu_7_2021
+    instruction: 6
+    point: uu_8_1983_2021-10-29
+    wording: read
+  - pasal: 16G
+    type: disisipkan
+    by: uu_7_2021
+    instruction: 8
+    point: uu_8_1983_2021-10-29
+    wording: read
+  - pasal: 1A
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_8_1983_2022-12-30
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_8_1983_2022-12-30
     wording: read
 relations:
 - mod: textualMod
