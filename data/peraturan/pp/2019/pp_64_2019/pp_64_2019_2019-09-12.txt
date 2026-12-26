@@ -391,7 +391,7 @@ ATTACHMENT Lampiran
 
       TR
         TC
-          6.’Dokter/Dokter Gigi Warga Negara Asing (WNA)
+          6. `Dokter/Dokter Gigi Warga Negara Asing (WNA)
 
         TC
           per paket
@@ -2002,87 +2002,130 @@ ATTACHMENT Lampiran
 
     pemeriksaan
 
-    TARIF
+    TABLE
+      TR
+        TC
+          JENIS PENERIMAAN NEGARA BUKAN PAJAK
 
-    JENIS PENERIMAAN NEGARA BUKAN PAJAK SATUAN
+        TC
+          SATUAN
 
-    (Rupiah)
+        TC
+          TARIF (Rupiah)
 
-    per orang
+      TR
+        TC
+          10) Trigliserida
 
-    10) Trigliserida 30.000,00
+        TC
+          per orang per pemeriksaan
 
-    per
+        TC
+          30.000,00
 
-    pemeriksaan
+      TR
+        TC
+          11) Asam Urat
 
-    per orang
+        TC
+          per orang per pemeriksaan
 
-    11) Asam Urat 30.000,00
+        TC
+          30.000,00
 
-    per
+      TR
+        TC
+          c. Urine
 
-    pemeriksaan
+        TC
+        TC
+      TR
+        TC
+          1) Urine lengkap
 
-    c. Urine
+        TC
+          per orang per pemeriksaan
 
-    per orang
+        TC
+          20.000,00
 
-    1) Urine lengkap 20.000,00
+      TR
+        TC
+          2) Reduksi urine
 
-    per
+        TC
+          per orang per pemeriksaan
 
-    pemeriksaan
+        TC{rowspan 2}
+          7.500,00
 
-    per orang
+      TR
+        TC
+          6. Pelayanan bagi Siswa dan Mahasiswa Magang/Praktek Kerja
 
-    2) Reduksi urine 7.500,00
+        TC
+      TR
+        TC
+          a. SLTA
 
-    per
+        TC
+          per orang per bulan
 
-    pemeriksaan
+        TC
+          50.000,00
 
-    6. Pelayanan bagi Siswa dan Mahasiswa
+      TR
+        TC
+          b. Diploma 3
 
-    Magang/Praktek Kerja
+        TC
+          per orang per bulan
 
-    per orang
+        TC
+          100.000,00
 
-    a. SLTA 50.000,00
+      TR
+        TC
+          c. Diploma 4 dan Strata 1
 
-    per bulan
+        TC
+          per orang per bulan
 
-    per orang
+        TC
+          150.000,00
 
-    b. Diploma 3 100.000,00
+      TR
+        TC
+          d. Tenaga Kesehatan dan Tenaga Nonkesehatan
 
-    per bulan
+          7. Pelayanan Wisata Kesehatan Tradisional
 
-    per orang
+        TC
+          per orang per minggu
 
-    c. Diploma 4 dan Strata 1 150.000,00
+        TC
+          175.000,00
 
-    per bulan
+      TR
+        TC
+          a. PAUD/TK/SD
 
-    d. Tenaga Kesehatan dan Tenaga per orang
+        TC
+          per orang per hari
 
-    175.000,00
+        TC
+          10.000,00
 
-    Nonkesehatan
+      TR
+        TC
+          b. SMP/SMA
 
-    per minggu
+        TC
+          per orang per hari
 
-    7. Pelayanan Wisata Kesehatan Tradisional
+        TC
+          15.000,00
 
-    per orang
-
-    a. PAUD/TK/SD 10.000,00
-
-    per hari
-
-    per orang
-
-    b. SMP/SMA 15.000,00
 
     per hari
 
@@ -3565,126 +3608,96 @@ ATTACHMENT Lampiran
 
     h. Blood.
 
+    TARIF
+
+    JENIS PENERIMAAN NEGARA BUKAN PAJAK SATUAN
+
+    (Rupiah)
+
+    per
+
+    h. Blood Solution Warmer pemeriksaan 1 216.000,00
+
+    alat
+
+    per
+
+    1. Blood Warmer pemeriksaan 1 216.000,00
+
+    alat
+
+    per
+
+    j. Carbon Dioxide (CO2) Laser Surgery pemeriksaan 1 144.000,00
+
+    alat
+
+    per
+
+    k. Cardiotocograph (CTG) pemeriksaan 1 168.000,00
+
+    alat
+
+    per
+
+    1. Centrifuge pemeriksaan 1 240.000,00
+
+    alat
+
+    per
+
+    m. Centrifuge Refrigerator pemeriksaan 1 420.000,00
+
+    alat
+
+    per
+
+    n. Deep Freezer pemeriksaan 1 384.000,00
+
+    alat
+
+    per
+
+    o. Defibrillator/ DC Shock pemeriksaan 1 156.000,00
+
+    alat
+
+    per
+
+    p. Defibrillator with Electrocardiograph
+
+    pemeriksaan 1 300.000,00
+
+    (ECG)
+
+    alat
+
+    per
+
+    q. Defibrillator with Electrocardiograph
+
+    pemeriksaan 1 400.000,00
+
+    (ECG) with SPO2
+
+    alat
+
+    per
+
+    1. Defibrillator Monitor pemeriksaan 1 300.000,00
+
+    alat
+
     TABLE
       TR
-        TH
+        TC
           JENIS PENERIMAAN NEGARA BUKAN PAJAK
 
-        TH
+        TC
           SATUAN
 
-        TH
+        TC
           TARIF (Rupiah)
-
-      TR
-        TC
-          h. Blood Solution Warmer
-
-        TC
-          per pemeriksaan 1 alat
-
-        TC
-          216.000,00
-
-      TR
-        TC
-          1. Blood Warmer
-
-        TC
-          per pemeriksaan 1 alat
-
-        TC
-          216.000,00
-
-      TR
-        TC
-          j. Carbon Dioxide (CO2) Laser Surgery
-
-        TC
-          per pemeriksaan 1 alat
-
-        TC
-          144.000,00
-
-      TR
-        TC
-          k. Cardiotocograph (CTG)
-
-        TC
-          per pemeriksaan 1 alat
-
-        TC
-          168.000,00
-
-      TR
-        TC
-          1. Centrifuge
-
-        TC
-          per pemeriksaan 1 alat
-
-        TC
-          240.000,00
-
-      TR
-        TC
-          m. Centrifuge Refrigerator
-
-        TC
-          per pemeriksaan 1 alat
-
-        TC
-          420.000,00
-
-      TR
-        TC
-          n. Deep Freezer
-
-        TC
-          per pemeriksaan 1 alat
-
-        TC
-          384.000,00
-
-      TR
-        TC
-          0. Defibrillator| DC Shock
-
-        TC
-          per pemeriksaan 1 alat
-
-        TC
-          156.000,00
-
-      TR
-        TC
-          p. \___ Defibrillator with Electrocardiograph (ECG)
-
-        TC
-          per pemeriksaan 1 alat
-
-        TC
-          300.000,00
-
-      TR
-        TC
-          q. Defibrillator with Electrocardiograph (ECG) with SPO2
-
-        TC
-          per pemeriksaan 1 alat
-
-        TC
-          400.000,00
-
-      TR
-        TC
-          r. Defibrillator Monitor
-
-        TC
-          per pemeriksaan 1 alat
-
-        TC
-          300.000,00
 
       TR
         TC
@@ -6829,8 +6842,10 @@ ATTACHMENT Lampiran
         TC
         TC
       TR
-        TC
+        TC{rowspan 2}
           1) Partus Spontan
+
+          2) Partus Letak Bokong
 
         TC
           per tindakan
@@ -6839,9 +6854,6 @@ ATTACHMENT Lampiran
           450.000,00
 
       TR
-        TC
-          2) Partus Letak Bokong
-
         TC
           per tindakan
 
@@ -9742,102 +9754,156 @@ ATTACHMENT Lampiran
         TC
           7.000,00
 
+      TR
+        TC
+          i. Faeces
 
-    TARIF
+        TC
+          per pemeriksaan
 
-    JENIS PENERIMAAN NEGARA BUKAN PAJAK SATUAN
+        TC
+          25.000,00
 
-    (Rupiah)
+      TR
+        TC
+          j. Glukosa
 
-    per
+        TC
+          per pemeriksaan
 
-    i. Faeces 25.000,00
+        TC
+          30.000,00
 
-    pemeriksaan
+      TR
+        TC
+          k. Bilirubin Total
 
-    per
+        TC
+          per pemeriksaan
 
-    J. Glukosa 30.000,00
+        TC
+          30.000,00
 
-    pemeriksaan
+      TR
+        TC
+          1. Protein Total
 
-    per
+        TC
+          per pemeriksaan
 
-    k. Bilirubin Total 30.000,00
+        TC
+          25.000,00
 
-    pemeriksaan
+      TR
+        TC
+          m. Aspartate Amino Transferase (AST)
 
-    per
+        TC
+          per pemeriksaan
 
-    1. Protein Total 25.000,00
+        TC
+          30.000,00
 
-    pemeriksaan
+      TR
+        TC
+          n. Amino Transferase Alanin (ALT)
 
-    per
+        TC
+          per pemeriksaan
 
-    m. Aspartate Amino Transferase (AST) 30.000,00
+        TC
+          • 30.000,00
 
-    pemeriksaan
+      TR
+        TC
+          o. Kreatinin
 
-    per
+        TC
+          per pemeriksaan
 
-    n. Amino Transferase Alanin (ALT) • 30.000,00
+        TC
+          35.000,00
 
-    pemeriksaan
+      TR
+        TC
+          p. Ureum Darah
 
-    per
+        TC
+          per pemeriksaan
 
-    o. Kreatinin 35.000,00
+        TC
+          35.000,00
 
-    pemeriksaan
+      TR
+        TC
+          q. Widal
 
-    per
+        TC
+          per pemeriksaan
 
-    p. \___ Ureum Darah 35.000,00
+        TC
+          35.000,00
 
-    pemeriksaan
+      TR
+        TC
+          r. Kolesterol
 
-    per
+        TC
+          per pemeriksaan
 
-    q. Widal 35.000,00
+        TC
+          35.000,00
 
-    pemeriksaan
+      TR
+        TC
+          8. Tes Kehamilan (HCG)/ Plano Test
 
-    per
+        TC
+          per pemeriksaan
 
-    r. Kolesterol 35.000,00
+        TC
+          35.000,00
 
-    pemeriksaan
+      TR
+        TC
+          t. Trigliserid
 
-    per
+        TC
+          per pemeriksaan
 
-    s. Tes Kehamilan (HCG)/ Plano Test 35.000,00
+        TC
+          35.000,00
 
-    pemeriksaan
+      TR
+        TC
+          u. Hepatitis B Selubung Anti Gen (HbsAg)
 
-    per
+        TC
+          per pemeriksaan
 
-    t. Trigliserid 35.000,00
+        TC
+          60.000,00
 
-    pemeriksaan
+      TR
+        TC
+          v. Human Immuno Defisiency Virus (HIV)
 
-    per
+        TC
+          per pemeriksaan
 
-    u. Hepatitis B Selubung Anti Gen (HbsAg) 60.000,00
+        TC
+          60.000,00
 
-    pemeriksaan
+      TR
+        TC
+          w. Malaria Device/ Rapid
 
-    per
+        TC
+          per pemeriksaan
 
-    v. Human Immuro Defisiency Virus (HIV) 60.000,00
+        TC
+          70.000,00
 
-    pemeriksaan
-
-    per
-
-    w. Malaria Device/ Rapid 70.000,00
-
-    pemeriksaan
 
     TARIF
 
@@ -10570,77 +10636,166 @@ ATTACHMENT Lampiran
         TC
           50.000,00
 
-
-    TARIF
-
-    JENIS PENERIMAAN NEGARA BUKAN PAJAK SATUAN
-
-    (Rupiah)
-
-    c. Pelayanan Ambulan (di luar Perawat
-
-    dan Supir)
-
-    Di luar Ratatotok dan Buyat per kilometer 4.000,00
-
-    17. Pelayanan Perawatan Jenazah dan Mobil
-
-    Ambulan Kelas VIP
-
-    a. Perawatan Jenazah
-
-    1) Dengan Pengawetan per jenazah 750.000,00
-
-    2) Tanpa Pengawetan per jenazah 350.000,00
-
-    b. Pelayanan Ambulan (di luar Perawat
-
-    dan Supir)
-
-    Di luar Ratatotok dan Buyat per kilometer 5.000,00
-
-    18. Pelayanan Perawatan Jenazah dan Mobil
-
-    Ambulan Kelas I
-
-    a. Perawatan Jenazah
-
-    1) Dengan Pengawetar per jenazah 750.000,00
-
-    2) Tanpa Pengawetan per jenazah 310.000,00
-
-    b. Pelayanan Ambulan (di luar Perawat
-
-    dan Supir)
-
-    Di luar Ratatotok dan Buyat per kilometer 5.000,00
-
-    19. Pelayanan Perawatan Jenazah dan Mobil
-
-    Ambulan Kelas II
-
-    a. Perawatan Jenazah
-
-    1) Dengan Pengawetan per jenazah 750.000,00
-
-    2) Tanpa Pengawetan per jenazah 280.000,00
-
-    b. Pelayanan Ambulan (di luar Perawat
-
-    dan Supir)
-
-    Di luar Ratatotok dan Buyat per kilometer 5.000,00
-
-    TABLE
       TR
-        TH
-          JENIS PENERIMAAN NEGARA BUKAN PAJAK
+        TC
+          c. Pelayanan Ambulan (di luar Perawat dan Supir)
 
-        TH
-          SATUAN
+        TC
+        TC
+      TR
+        TC
+          Di luar Ratatotok dan Buyat
 
-        TH
-          TARIF (Rupiah)
+        TC
+          per kilometer
+
+        TC
+          4.000,00
+
+      TR
+        TC
+          17. Pelayanan Perawatan Jenazah dan Mobil Ambulan Kelas VIP
+
+        TC
+        TC
+      TR
+        TC
+          a. Perawatan Jenazah
+
+        TC
+        TC
+      TR
+        TC
+          1) Dengan Pengawetan
+
+        TC
+          per jenazah
+
+        TC
+          750.000,00
+
+      TR
+        TC
+          2) Tanpa Pengawetan
+
+        TC
+          per jenazah
+
+        TC
+          350.000,00
+
+      TR
+        TC
+          b. Pelayanan Ambulan (di luar Perawat dan Supir)
+
+        TC
+        TC
+      TR
+        TC
+          Di luar Ratatotok dan Buyat
+
+        TC
+          per kilometer
+
+        TC
+          5.000,00
+
+      TR
+        TC
+          18. Pelayanan Perawatan Jenazah dan Mobil Ambulan Kelas I
+
+        TC
+        TC{rowspan 2}
+          -
+
+      TR
+        TC
+          a. Perawatan Jenazah
+
+        TC
+      TR
+        TC
+          1) Dengan Pengawetar
+
+        TC
+          per jenazah
+
+        TC
+          750.000,00
+
+      TR
+        TC
+          2) Tanpa Pengawetan
+
+        TC
+          per jenazah
+
+        TC
+          310.000,00
+
+      TR
+        TC
+          b. Pelayanan Ambulan (di luar Perawat dan Supir)
+
+        TC
+        TC
+      TR
+        TC
+          Di luar Ratatotok dan Buyat
+
+        TC
+          per kilometer
+
+        TC
+          5.000,00
+
+      TR
+        TC
+          19. Pelayanan Perawatan Jenazah dan Mobil Ambulan Kelas II
+
+        TC
+        TC
+      TR
+        TC
+          a. Perawatan Jenazah
+
+        TC
+        TC
+      TR
+        TC
+          1) Dengan Pengawetan
+
+        TC
+          per jenazah
+
+        TC
+          750.000,00
+
+      TR
+        TC
+          2) Tanpa Pengawetan
+
+        TC
+          per jenazah
+
+        TC
+          280.000,00
+
+      TR
+        TC
+          b. Pelayanan Ambulan (di luar Perawat dan Supir)
+
+        TC
+        TC
+      TR
+        TC
+          Di luar Ratatotok dan Buyat
+
+        TC
+          per kilometer
+
+        TC
+          5.000,00
 
       TR
         TC
@@ -15571,8 +15726,10 @@ ATTACHMENT Lampiran
           540.000,00
 
       TR
-        TC
+        TC{rowspan 2}
           17) Crown Porcelan
+
+          18) Full Metal Crown
 
         TC
           per gigi
@@ -15581,9 +15738,6 @@ ATTACHMENT Lampiran
           1.250.000,00
 
       TR
-        TC
-          18) Full Metal Crown
-
         TC
           per tindakan
 
@@ -15641,8 +15795,10 @@ ATTACHMENT Lampiran
           200.000,00
 
       TR
-        TC
+        TC{rowspan 2}
           24) Poles Tambalan
+
+          25) Buka Jahitan
 
         TC
           per tindakan
@@ -15651,9 +15807,6 @@ ATTACHMENT Lampiran
           65.000,00
 
       TR
-        TC
-          25) Buka Jahitan
-
         TC
           per tindakan
 
@@ -17406,8 +17559,10 @@ ATTACHMENT Lampiran
           5.000,00
 
       TR
-        TC
+        TC{rowspan 2}
           8) Zat Terapung
+
+          9) Sludge Volumetric Index (SVI
 
         TC
           per parameter per pemeriksaan
@@ -17416,9 +17571,6 @@ ATTACHMENT Lampiran
           4.000,00
 
       TR
-        TC
-          9) Sludge Volumetric Index (SVI
-
         TC
           per parameter per pemeriksaan
 
@@ -18242,8 +18394,10 @@ ATTACHMENT Lampiran
           42.000,00
 
       TR
-        TC
+        TC{rowspan 2}
           48) Oksigen Terabsorbsi (02)
+
+          49) Oksigen Terlarut (DO)
 
         TC
           per parameter per pemeriksaan
@@ -18252,9 +18406,6 @@ ATTACHMENT Lampiran
           14.000,00
 
       TR
-        TC
-          49) Oksigen Terlarut (DO)
-
         TC
           per parameter per pemeriksaan
 
@@ -18282,8 +18433,10 @@ ATTACHMENT Lampiran
           200.000,00
 
       TR
-        TC
+        TC{rowspan 2}
           52) Fenol
+
+          53) Phosphat (P04)
 
         TC
           per parameter per pemeriksaan
@@ -18292,9 +18445,6 @@ ATTACHMENT Lampiran
           16.000,00
 
       TR
-        TC
-          53) Phosphat (P04)
-
         TC
           per parameter per pemeriksaan
 
@@ -18838,8 +18988,10 @@ ATTACHMENT Lampiran
           70.000,00
 
       TR
-        TC
+        TC{rowspan 2}
           25) Sianida (CN)
+
+          26) Silikat (Si203) Metode Titrasi
 
         TC
           per parameter per pemeriksaan
@@ -18848,9 +19000,6 @@ ATTACHMENT Lampiran
           27.000,00
 
       TR
-        TC
-          26) Silikat (Si203) Metode Titrasi
-
         TC
           per parameter per pemeriksaan
 
@@ -19259,8 +19408,10 @@ ATTACHMENT Lampiran
           225.000,00
 
       TR
-        TC
+        TC{rowspan 2}
           23) Plycyclic Aromatic Hidrocarbon (PAH)
+
+          24) Timbal (Pb)
 
         TC
           per parameter per pemeriksaan
@@ -19270,17 +19421,16 @@ ATTACHMENT Lampiran
 
       TR
         TC
-          24) Timbal (Pb)
-
-        TC
           per parameter per pemeriksaan
 
         TC
           100.000,00
 
       TR
-        TC
+        TC{rowspan 2}
           25) Formaldehid
+
+          26) Carbon Organik
 
         TC
           per parameter per pemeriksaan
@@ -19289,9 +19439,6 @@ ATTACHMENT Lampiran
           70.000,00
 
       TR
-        TC
-          26) Carbon Organik
-
         TC
           per parameter per pemeriksaan
 
@@ -19479,8 +19626,10 @@ ATTACHMENT Lampiran
           85.000,00
 
       TR
-        TC
+        TC{rowspan 2}
           45) Sulfat Indek
+
+          46) Dustfall
 
         TC{rowspan 2}
           per parameter per pemeriksaan per parameter per pemeriksaan
@@ -19489,9 +19638,6 @@ ATTACHMENT Lampiran
           213.000,00
 
       TR
-        TC
-          46) Dustfall
-
         TC
           25.000,00
 
@@ -20498,13 +20644,13 @@ ATTACHMENT Lampiran
 
     TABLE
       TR
-        TC
+        TH
           JENIS PENERIMAAN NEGARA BUKAN PAJAK
 
-        TC
+        TH
           SATUAN
 
-        TC
+        TH
           TARIF (Rupiah)
 
       TR
@@ -20661,66 +20807,144 @@ ATTACHMENT Lampiran
         TC
           120.000,00
 
+      TR
+        TC
+          j. Anti Toxoplasma lg M
 
-    TARIF
+        TC
+        TC
+      TR
+        TC
+          1) Metoda Aglutinasi
 
-    JENIS PENERIMAAN NEGARA BUKAN PAJAK SATUAN
+        TC
+          per pemeriksaan
 
-    (Rupiah)
+        TC
+          74.000,00
 
-    j. Anti Toxoplasma lg M
+      TR
+        TC
+          2) Metoda ELISA
 
-    1) Metoda Aglutinasi per 74.000,00
+        TC
+          per pemeriksaan
 
-    pemeriksaan
+        TC
+          143.000,00
 
-    2) Metoda ELISA per 143.000,00
+      TR
+        TC
+          k. Toxoplasma Metoda FAT
 
-    pemeriksaan
+        TC
+          per pemeriksaan
 
-    k. Toxoplasma Metoda FAT per 450.000,00
+        TC
+          450.000,00
 
-    pemeriksaan
+      TR
+        TC
+          1. Anti HSV I lg G
 
-    1. Anti HSV I lg G
+        TC
+        TC
+      TR
+        TC
+          1) Metoda Aglutinasi
 
-    1) Metoda Aglutinasi per 63.000,00
+        TC
+          per pemeriksaan
 
-    pemeriksaan
+        TC
+          63.000,00
 
-    2) Metoda ELISA per 120.000,00
+      TR
+        TC
+          2) Metoda ELISA
 
-    pemeriksaan
+        TC
+          per pemeriksaan
 
-    m. Anti HSV I Ig M
+        TC
+          120.000,00
 
-    1) Metoda Aglutinasi per 74.000,00
+      TR
+        TC
+          m. Anti HSV I Ig M
 
-    pemeriksaan
+        TC
+        TC
+      TR
+        TC
+          1) Metoda Aglutinasi
 
-    2) Metoda ELISA per 120.000,00
+        TC
+          per pemeriksaan
 
-    pemeriksaan
+        TC
+          74.000,00
 
-    n. Anti HSV II lg G
+      TR
+        TC
+          2) Metoda ELISA
 
-    1) Metoda Aglutinasi per 63.000,00
+        TC
+          per pemeriksaan
 
-    pemeriksaan
+        TC
+          120.000,00
 
-    2) Metoda ELISA per 120.000,00
+      TR
+        TC
+          n. Anti HSV II lg G
 
-    pemeriksaan
+        TC
+        TC
+      TR
+        TC
+          1) Metoda Aglutinasi
 
-    o. Anti HSV II lg M
+        TC
+          per pemeriksaan
 
-    1) Metoda Aglutinasi per 74.000,00
+        TC
+          63.000,00
 
-    pemeriksaan
+      TR
+        TC
+          2) Metoda ELISA
 
-    2) Metoda ELISA per 120.000,00
+        TC
+          per pemeriksaan
 
-    pemeriksaan
+        TC
+          120.000,00
+
+      TR
+        TC{rowspan 3}
+          o. Anti HSV II lg M
+
+          1) Metoda Aglutinasi
+
+          2) Metoda ELISA
+
+        TC
+        TC
+      TR
+        TC
+          per pemeriksaan
+
+        TC
+          74.000,00
+
+      TR
+        TC
+          per pemeriksaan
+
+        TC
+          120.000,00
+
 
     TARIF
 
@@ -22109,69 +22333,163 @@ ATTACHMENT Lampiran
 
     yang Baik (CPAKB)
 
-    TARIF
+    TABLE
+      TR
+        TC
+          JENIS PENERIMAAN NEGARA BUKAN PAJAK
 
-    JENIS PENERIMAAN NEGARA BUKAN PAJAK SATUAN
+        TC
+          SATUAN
 
-    (Rupiah)
+        TC
+          TARIF (Rupiah)
 
-    3. Sertifikasi Cara Pembuatan Perbekalan per sertifikat 3.000.000,00
+      TR
+        TC
+          3. Sertifikasi Cara Pembuatan Perbekalan Kesehatan Rumah Tangga yang Baik (CPPKRTB)
 
-    Kesehatan Rumah Tangga yang Baik
+        TC
+          per sertifikat
 
-    (CPPKRTB)
+        TC
+          3.000.000,00
 
-    4. Izin Penyalur Alat Kesehatan per izin 1.000.000,00
+      TR
+        TC
+          4. Izin Penyalur Alat Kesehatan
 
-    5. Perluasan Izin Penyalur Alat Kesehatan per izin 1.000.000,00
+        TC
+          per izin
 
-    6. Perubahan Izin Penyalur Alat Kesehatan per izin 1.000.000,00
+        TC
+          1.000.000,00
 
-    7. Surat Keterangan Ekspor Alat Kesehatan
+      TR
+        TC
+          5. Perluasan Izin Penyalur Alat Kesehatan
 
-    (Alkes)/Perbekalan Kesehatan Rumah
+        TC
+          per izin
 
-    Tangga (PKRT)
+        TC
+          1.000.000,00
 
-    a. Sertifikat Bebas Jual (Certificate of Free per penerbitan 500.000,00
+      TR
+        TC
+          6. Perubahan Izin Penyalur Alat Kesehatan
 
-    Sales/CFS)
+        TC
+          per izin
 
-    b. Sertifikat Pemberitahuan Ekspor per penerbitan 500.000,00
+        TC
+          1.000.000,00
 
-    (Certificate of Exportation/COE)
+      TR
+        TC
+          7. Surat Keterangan Ekspor Alat Kesehatan (Alkes)/Perbekalan Kesehatan Rumah Tangga (PKRT)
 
-    c. Sertifikat Kesehatan (Health per penerbitan 500.000,00
+        TC
+        TC
+      TR
+        TC
+          a. Sertifikat Bebas Jual (Certificate of Free Sales/CFS)
 
-    Certificate/ HC)
+        TC
+          per penerbitan
 
-    8. Surat Keterangan Lain Alat Kesehatan per penerbitan 250.000,00
+        TC
+          500.000,00
 
-    (Alkes)/Perbekalan Kesehatan Rumah
+      TR
+        TC
+          b. Sertifikat Pemberitahuan Ekspor (Certificate of Exportation/COE)
 
-    Tangga (PKRT)
+        TC
+          per penerbitan
 
-    9. Surat Keterangan Impor Alat Kesehatan
+        TC
+          500.000,00
 
-    (Alkes)/Perbekalan Kesehatan Rumah
+      TR
+        TC
+          c. Sertifikat Kesehatan (Health Certificate/ HC)
 
-    Tangga (PKRT)
+        TC
+          per penerbitan
 
-    a. Surat Keterangan Impor untuk Sampel per penerbitan 500.000,00
+        TC
+          500.000,00
 
-    dalam rangka Izin Edar
+      TR
+        TC
+          8. Surat Keterangan Lain Alat Kesehatan (Alkes)/Perbekalan Kesehatan Rumah Tangga (PKRT)
 
-    b. Surat Keterangan Impor untuk Bahan per penerbitan 500.000,00
+        TC
+          per penerbitan
 
-    Baku
+        TC
+          250.000,00
 
-    c. Surat Keterangan Impor untuk Spare Part per penerbitan 500.000,00
+      TR
+        TC
+          9. Surat Keterangan Impor Alat Kesehatan (Alkes)/Perbekalan Kesehatan Rumah Tangga (PKRT)
 
-    C. IZIN EDAR ALAT KESEHATAN
+        TC
+        TC
+      TR
+        TC
+          a. Surat Keterangan Impor untuk Sampel dalam rangka Izin Edar
 
-    1. Kelas III
+        TC
+          per penerbitan
 
-    a. Izin Edar per izin 5.000.000,00
+        TC
+          500.000,00
+
+      TR
+        TC
+          b. Surat Keterangan Impor untuk Bahan Baku
+
+        TC
+          per penerbitan
+
+        TC
+          500.000,00
+
+      TR
+        TC
+          c. Surat Keterangan Impor untuk Spare Part
+
+        TC
+          per penerbitan
+
+        TC
+          500.000,00
+
+      TR
+        TC
+          C. IZIN EDAR ALAT KESEHATAN
+
+        TC
+        TC
+      TR
+        TC
+          1. Kelas III
+
+        TC
+        TC
+          -
+
+      TR
+        TC
+          a. Izin Edar
+
+        TC
+          per izin
+
+        TC
+          5.000.000,00
+
 
     TARIF
 
@@ -24934,85 +25252,127 @@ ATTACHMENT Lampiran
         TC
           130.000,00
 
-
-    TARIF
-
-    JENIS PENERIMAAN NEGARA BUKAN PAJAK SATUAN
-
-    (Rupiah)
-
-    per pengujian
-
-    2) Bioassay Test (Fogging) 275.000,00
-
-    per spesies
-
-    per pengujian
-
-    3) Bioassay Test (ULV) 275.000,00
-
-    per spesies
-
-    c. Insektisida Rumah Tangga (Laboratorium)
-
-    1) Uji Obat Nyamuk Bakar (Glass per pengujian
-
-    90.000,00
-
-    Camber dan Pit Grady Chamben) per 2 spesies
-
-    2) Uji Obat Nyamuk Aerosol (Glass per pengujian
-
-    90.000,00
-
-    Camber dan Pit Grady Chamben) per 2 spesies
-
-    3) Uji Obat Nyamuk Matsperliquid per pengujian
-
-    130.000,00
-
-    Vaporizer (Lapangan) per 2 spesies
-
-    4) Uji Obat Nyamuk Repellent per pengujian
-
-    125.000,00
-
-    (Laboratorium) per spesies
-
-    d. Pengujian Biolarvasida (Bacillus
-
-    Thuringinensis H-14)
-
-    1) Isolat agar miring per isolat 20.000,00
-
-    2) Isolat cawan petri per isolat 35.000,00
-
-    5. Jasa Pelatihan
-
-    a. Latihan Kerja
-
-    per orang
-
-    1) Diploma 3 dan Strata 1 10.000,00
-
-    per hari
-
-    per orang
-
-    2) Strata 2 dan Strata 3 12.000,00
-
-    per hari
-
-    TABLE
       TR
-        TH
-          JENIS PENERIMAAN NEGARA BUKAN PAJAK
+        TC
+          2) Bioassay Test (Fogging)
 
-        TH
-          SATUAN
+        TC
+          per pengujian per spesies
 
-        TH
-          TARIF (Rupiah)
+        TC
+          275.000,00
+
+      TR
+        TC
+          3) Bioassay Test (ULV)
+
+        TC
+          per pengujian per spesies
+
+        TC
+          275.000,00
+
+      TR
+        TC
+          c. Insektisida Rumah Tangga (Laboratorium)
+
+        TC
+        TC
+      TR
+        TC
+          1) Uji Obat Nyamuk Bakar (Glass Camber dan Pit Grady Chamber
+
+        TC
+          per pengujian per 2 spesies
+
+        TC
+          90.000,00
+
+      TR
+        TC{rowspan 2}
+          2) Uji Obat Nyamuk Aerosol (Glass Camber dan Pit Grady Chamber
+
+          3) Uji Obat Nyamuk Matsperliquid Vaporizer (Lapangan)
+
+        TC
+          per pengujian per 2 spesies
+
+        TC
+          90.000,00
+
+      TR
+        TC
+          per pengujian per 2 spesies
+
+        TC
+          130.000,00
+
+      TR
+        TC
+          4) Uji Obat Nyamuk Repellent (Laboratorium)
+
+        TC
+          per pengujian per spesies
+
+        TC{rowspan 2}
+          125.000,00
+
+      TR
+        TC
+          d. Pengujian Biolarvasida (Bacillus Thuringinensis H-14)
+
+        TC
+      TR
+        TC
+          1) Isolat agar miring
+
+        TC
+          per isolat
+
+        TC
+          20.000,00
+
+      TR
+        TC
+          2) Isolat cawan petri
+
+        TC
+          per isolat
+
+        TC
+          35.000,00
+
+      TR
+        TC
+          5. Jasa Pelatihan
+
+        TC
+        TC
+      TR
+        TC
+          a. Latihan Kerja
+
+        TC
+        TC
+      TR
+        TC
+          1) Diploma 3 dan Strata 1
+
+        TC
+          per orang per hari
+
+        TC
+          10.000,00
+
+      TR
+        TC
+          2) Strata 2 dan Strata 3
+
+        TC
+          per orang per hari
+
+        TC
+          12.000,00
 
       TR
         TC
@@ -25099,8 +25459,10 @@ ATTACHMENT Lampiran
           200.000,00
 
       TR
-        TC
+        TC{rowspan 2}
           2) Standar
+
+          7. Tanaman berinsektisida
 
         TC
           per kamar per hari
@@ -25109,9 +25471,6 @@ ATTACHMENT Lampiran
           40.000,00
 
       TR
-        TC
-          7. Tanaman berinsektisida
-
         TC
           per pot
 
@@ -25157,7 +25516,7 @@ ATTACHMENT Lampiran
 
       TR
         TC
-          12. Pemeriksaan Microscopic Agglutination Test (MAT)
+          12. Pemeriksaan Microscopic Agglutination Test (MA7)
 
         TC
           per sampel
@@ -25167,7 +25526,7 @@ ATTACHMENT Lampiran
 
       TR
         TC
-          13. Pengujian Bioassay Bacillus Thuringinensis/ Ulangan /Spesies/Dosis
+          13. Pengujian Bioassay Bacillus Thuringinensis/ Ulangan /Spesies /Dosis
 
         TC
         TC
@@ -27040,8 +27399,10 @@ ATTACHMENT Lampiran
           2.100.000,00
 
       TR
-        TC
+        TC{rowspan 2}
           6) Program Studi Diploma 3 Gizi
+
+          7) Program Studi Diploma 3 Fisioterapi
 
         TC
           per mahasiswa per semester
@@ -27050,9 +27411,6 @@ ATTACHMENT Lampiran
           2.100.000,00
 
       TR
-        TC
-          7) Program Studi Diploma 3 Fisioterapi
-
         TC
           per mahasiswa per semester
 
@@ -30051,8 +30409,10 @@ ATTACHMENT Lampiran
           300.000,00
 
       TR
-        TC
+        TC{rowspan 2}
           8) Semester Pendek
+
+          9) Uang Makan Mahasiswa di Asrama
 
         TC
           per SKS
@@ -30061,9 +30421,6 @@ ATTACHMENT Lampiran
           300.000,00
 
       TR
-        TC
-          9) Uang Makan Mahasiswa di Asrama
-
         TC
           per mahasiswa per bulan
 
@@ -31002,64 +31359,141 @@ ATTACHMENT Lampiran
         TC
           1.900.000,00
 
+      TR
+        TC
+          2) Dengan Praktek Kerja Lapangan
 
-    TARIF
+        TC
+          per peserta
 
-    JENIS PENERIMAAN NEGARA BUKAN PAJAK SATUAN
+        TC
+          2.600.000,00
 
-    (Rupiah)
+      TR
+        TC
+          d. Pelatihan Manajemen/ Teknis Penunjang Fungsional 6 hari (60 JPL, 1 JPL = 45 menit)
 
-    2) Dengan Praktek Kerja Lapangan per peserta 2.600.000,00
+        TC
+        TC
+      TR
+        TC
+          1) Tanpa Praktek Kerja Lapangan
 
-    d. Pelatihan Manajemen/ Teknis Penunjang
+        TC{rowspan 2}
+          per peserta per peserta
 
-    Fungsional 6 bari (60 JPL, 1 JPL = 45
+        TC
+          2.300.000,00
 
-    menit)
+      TR
+        TC
+          2) Dengan Praktek Kerja Lapangan
 
-    1) Tanpa Praktek Kerja Lapangan per peserta 2.300.000,00
+        TC
+          3.100.000,00
 
-    2) Dengan Praktek Kerja Lapangan per peserta 3.100.000,00
+      TR
+        TC
+          e. Pelatihan Manajemen/ Teknis Penunjang Fungsional 7 hari (70 JPL, 1 JPL = 45 menit)
 
-    e. Pelatihan Manajemen/ Teknis Penunjang
+        TC
+        TC
+          -
 
-    Fungsional 7 hari (70 JPL, 1 JPL = 45
+      TR
+        TC
+          1) Tanpa Praktek Kerja Lapangan
 
-    menit)
+        TC
+          per peserta
 
-    1) Tanpa Praktek Kerja Lapangan per peserta 2.700.000,00
+        TC
+          2.700.000,00
 
-    2) Dengan Praktek Kerja Lapangan per peserta 3.200.000,00
+      TR
+        TC
+          2) Dengan Praktek Kerja Lapangan
 
-    f. Pelatihan Manajemen/Teknis Penunjang
+        TC
+          per peserta
 
-    Fungsional 9 hari (90 JPL, 1 JPL = 45
+        TC
+          3.200.000,00
 
-    menit)
+      TR
+        TC
+          f. Pelatihan Manajemen/Teknis Penunjang Fungsional 9 hari (90 JPL, 1 JPL = 45 menit)
 
-    1) Tanpa Praktek Kerja Lapangan per peserta 2.950.000,00
+        TC
+        TC
+      TR
+        TC
+          1) Tanpa Praktek Kerja Lapangan
 
-    2) Dengan Praktek Kerja Lapangan per peserta 3.500.000,00
+        TC
+          per peserta
 
-    g. Pelatihan Manajemen/Teknis Penunjang
+        TC
+          2.950.000,00
 
-    Fungsional 10 hari (100 JPL, 1 JPL = 45
+      TR
+        TC
+          2) Dengan Praktek Kerja Lapangan
 
-    menit)
+        TC
+          per peserta
 
-    1) Tanpa Praktek Kerja Lapangan per peserta 3.300.000,00
+        TC
+          3.500.000,00
 
-    2) Dengan Praktek Kerja Lapangan per peserta 4.000.000,00
+      TR
+        TC
+          g. Pelatihan Manajemen/Teknis Penunjang Fungsional 10 hari (100 JPL, 1 JPL = 45 menit)
 
-    h. Pelatihan Manajemen/Teknis Penunjang
+        TC
+        TC
+      TR
+        TC
+          1) Tanpa Praktek Kerja Lapangan
 
-    Fungsional 14 hari (140 JPL, 1 JPL = 45
+        TC
+          per peserta
 
-    menit)
+        TC
+          3.300.000,00
 
-    1) Tanpa Praktek Kerja Lapangan per peserta 4.000.000,00
+      TR
+        TC
+          2) Dengan Praktek Kerja Lapangan
 
-    2] Dengan Praktek Kerja Lapangan per peserta 4.800.000,00
+          h. Pelatihan Manajemen/Teknis Penunjang Fungsional 14 hari (140 JPL, 1 JPL = 45 menit)
+
+        TC
+          per peserta
+
+        TC
+          4.000.000,00
+
+      TR
+        TC
+          1) Tanpa Praktek Kerja Lapangan
+
+        TC
+          per peserta
+
+        TC
+          4.000.000,00
+
+      TR
+        TC
+          2) Dengan Praktek Kerja Lapangan
+
+        TC
+          per peserta
+
+        TC
+          4.800.000,00
+
 
     TARIF
 
@@ -31259,8 +31693,10 @@ ATTACHMENT Lampiran
         TC
         TC
       TR
-        TC
+        TC{rowspan 2}
           1) Tanpa Praktek Kerja Lapangan
+
+          2) Dengan Praktek Kerja Lapangan
 
         TC
           per peserta
@@ -31269,9 +31705,6 @@ ATTACHMENT Lampiran
           3.800.000,00
 
       TR
-        TC
-          2) Dengan Praktek Kerja Lapangan
-
         TC
           per peserta
 
@@ -31538,83 +31971,176 @@ ATTACHMENT Lampiran
         TC
           1.900.000,00
 
-
-    TARIF
-
-    JENIS PENERIMAAN NEGARA BUKAN PAJAK SATUAN
-
-    (Rupiah)
-
-    7) Penggunaan Laboratorium Komputer per 8 jam 750.000,00
-
-    8) Penggunaan Laboratorium Perilaku per 8 jam 750.000,00
-
-    9) Penggunaan Laboratorium Simulasi per 8 jam
-
-    750.000,00
-
-    Penggunaan Kesehatan
-
-    10) Penggunaan Laboratorium Bahasa per hari 1.500.000,00
-
-    b. Peserta yang berasal dari Mahasiswa
-
-    1) Penggunaan Asrama per orang
-
-    50.000,00
-
-    Anggrek/ Bugenvile /Cempaka per hari
-
-    2) Penggunaan Ruang Diskusi per 4 jam 100.000,00
-
-    3) Penggunaan Kelas per 8 jam 200.000,00
-
-    4) Penggunaan Auditorium per 4 jam 500.000,00
-
-    5) Kendaraan Roda 6 (tidak termasuk per hari
-
-    1.000.000,00
-
-    BBM, Sopir, dan Tol)
-
-    6) Penggunaan Laboratorium Komputer per hari 500.000,00
-
-    7) Penggunaan Laboratorium Perilaku per hari 500.000,00
-
-    8) Penggunaan Laboratorium Simulasi per hari
-
-    500.000,00
-
-    Pelayanan Kesehatan
-
-    9) Penggunaan Laboratorium Bahasa per hari 500.000,00
-
-    2. Balai Besar Pelatihan Kesehatan Ciloto
-
-    a. Peserta yang berasal dari luar
-
-    Kementerian Kesehatan
-
-    1) Penggunaan Asrama
-
-    a) Asrama Standar per orang 100.000,00
-
-    per hari
-
-    b) Asrama Deluxe per orang 125.000,00
-
-    per hari
-
-    TABLE
       TR
-        TH
-          JENIS PENERIMAAN NEGARA BUKAN PAJAK
+        TC
+          7) Penggunaan Laboratorium Komputer
 
-        TH
-          SATUAN
+        TC
+          per 8 jam
 
-        TH
-          TARIF (Rupiah)
+        TC
+          750.000,00
+
+      TR
+        TC
+          8) Penggunaan Laboratorium Perilaku
+
+        TC
+          per 8 jam
+
+        TC
+          750.000,00
+
+      TR
+        TC
+          9) Penggunaan Laboratorium Simulasi Penggunaan Kesehatan
+
+        TC
+          per 8 jam
+
+        TC
+          750.000,00
+
+      TR
+        TC
+          10) Penggunaan Laboratorium Bahasa
+
+        TC
+          per hari
+
+        TC
+          1.500.000,00
+
+      TR
+        TC
+          b. Peserta yang berasal dari Mahasiswa
+
+        TC
+        TC
+          \P
+
+      TR
+        TC
+          1) Penggunaan Asrama Anggrek/ Bugenvile /Cempaka
+
+        TC
+          per orang per hari
+
+        TC
+          50.000,00
+
+      TR
+        TC
+          2) Penggunaan Ruang Diskusi
+
+        TC
+          per 4 jam
+
+        TC
+          100.000,00
+
+      TR
+        TC{rowspan 2}
+          3) Penggunaan Kelas
+
+          4) Penggunaan Auditorium
+
+        TC
+          per 8 jam
+
+        TC
+          200.000,00
+
+      TR
+        TC
+          per 4 jam
+
+        TC
+          500.000,00
+
+      TR
+        TC
+          5) Kendaraan Roda 6 (tidak termasuk BBM, Sopir, dan Tol)
+
+        TC
+          per hari
+
+        TC
+          1.000.000,00
+
+      TR
+        TC
+          6) Penggunaan Laboratorium Komputer
+
+        TC
+          per hari
+
+        TC
+          500.000,00
+
+      TR
+        TC
+          7) Penggunaan Laboratorium Perilaku
+
+        TC
+          per hari
+
+        TC
+          500.000,00
+
+      TR
+        TC
+          8) Penggunaan Laboratorium Simulasi Pelayanan Kesehatan
+
+        TC
+          per hari
+
+        TC
+          500.000,00
+
+      TR
+        TC
+          9) Penggunaan Laboratorium Bahasa
+
+          2. Balai Besar Pelatihan Kesehatan Ciloto
+
+        TC
+          per hari
+
+        TC
+          500.000,00
+
+      TR
+        TC
+          a. Peserta yang berasal dari luar Kementerian Kesehatan
+
+        TC
+        TC
+      TR
+        TC
+          1) Penggunaan Asrama
+
+        TC
+        TC
+      TR
+        TC
+          a) Asrama Standar
+
+        TC
+          per orang per hari
+
+        TC
+          100.000,00
+
+      TR
+        TC
+          b) Asrama Deluxe
+
+        TC
+          per orang per hari
+
+        TC
+          125.000,00
 
       TR
         TC
@@ -31627,8 +32153,10 @@ ATTACHMENT Lampiran
           200.000,00
 
       TR
-        TC
+        TC{rowspan 2}
           2) Penggunaan Kelas
+
+          3) Auditorium
 
         TC
           per hari
@@ -31637,9 +32165,6 @@ ATTACHMENT Lampiran
           600.000,00
 
       TR
-        TC
-          3) Auditorium
-
         TC
           per hari
 
@@ -31836,10 +32361,12 @@ ATTACHMENT Lampiran
           50.000,00
 
       TR
-        TC{rowspan 2}
+        TC{rowspan 3}
           b) Melati/Asoka/Mawar/Tulip
 
           2) Ruang Diskusi
+
+          3) Penggunaan Kelas
 
         TC
           per orang per hari
@@ -31855,9 +32382,6 @@ ATTACHMENT Lampiran
           75.000,00
 
       TR
-        TC
-          3) Penggunaan Kelas
-
         TC
           per 8 jam
 
@@ -31924,62 +32448,180 @@ ATTACHMENT Lampiran
         TC
           750.000,00
 
+      TR
+        TC
+          b. Peserta yang Berasal dari Mahasiswa
 
-    TARIF
+        TC
+        TC
+          -
 
-    JENIS PENERIMAAN NEGARA BUKAN PAJAK SATUAN
+      TR
+        TC
+          1) Asrama Melati/Asoka/Mawar/Tulip
 
-    (Rupiah)
+        TC
+          per orang per hari
 
-    b. Peserta yang Berasal dari Mahasiswa
+        TC
+          50.000,00
 
-    1) Asrama Melati/Asoka/Mawar/Tulip per orang 50.000,00
+      TR
+        TC
+          2) Ruang Diskusi
 
-    per hari
+        TC
+          per 4 jam
 
-    2) Ruang Diskusi per 4 jam 30.000,00
+        TC
+          30.000,00
 
-    3) Penggunaan Kelas per 8 jam 30.000,00
+      TR
+        TC
+          3) Penggunaan Kelas
 
-    4) Penggunaan Auditorium per 4 jam 200.000,00
+        TC
+          per 8 jam
 
-    5) Penggunaan Kendaraan Roda 6 per 4 jam 200.000,00
+        TC
+          30.000,00
 
-    (tidak termasuk BBM, Sopir, dan Tol)
+      TR
+        TC
+          4) Penggunaan Auditorium
 
-    6) Fenggunaan Alat Peraga per 4 jam 300.000,00
+        TC
+          per 4 jam
 
-    Laboratorium (Primary Health
+        TC
+          200.000,00
 
-    Care/ Lab Skill)
+      TR
+        TC{rowspan 3}
+          5) Penggunaan Kendaraan Roda 6 (tidak termasuk BBM, Sopir, dan Tol)
 
-    7) Penggunaan Laboratorium Perilaku per 4 jam 300.000,00
+          6) Fenggunaan Alat Peraga Laboratorium (Primary Health Care| Lab Skill
 
-    8) Penggunaan Laboratorium Bahasa per 4 jam 300.000,00
+          7) Penggunaan Laboratorium Perilaku
 
-    9) Penggunaan Laboratorium Komputer per hari 300.000,00
+        TC
+          per 4 jam
 
-    4. Balai Pelatihan Kesehatan Cikarang
+        TC
+          200.000,00
 
-    a. Peserta yang Berasal dari Mahasiswa
+      TR
+        TC{rowspan 2}
+          per 4 jam per 4 jam
 
-    1) Asrama (Asrama Anyelir/ Melati) per orang 20.000,00
+        TC
+          300.000,00
 
-    per hari
+      TR
+        TC
+          300.000,00
 
-    2) Ruang Diskusi per 8 jam 20.000,00
+      TR
+        TC
+          8) Penggunaan Laboratorium Bahasa
 
-    3) Penggunaan Kelas per 8 jam 25.000,00
+        TC
+          per 4 jam
 
-    4) Penggunaan Auditorium per 4 jam 75.000,00
+        TC
+          300.000,00
 
-    5) Penggunaan Alat Laboratorium per 8 jam 100.000,00
+      TR
+        TC
+          9) Penggunaan Laboratorium Komputer
 
-    Kesehatan lingkungan
+        TC
+          per hari
 
-    6) Penggunaan Laboratorium Perilaku per hari 300.000,00
+        TC
+          300.000,00
 
-    7) Penggunaan Laboratorium Bahasa per hari 300.000,00
+      TR
+        TC
+          4. Balai Pelatihan Kesehatan Cikarang
+
+        TC
+        TC
+      TR
+        TC
+          a. Peserta yang Berasal dari Mahasiswa
+
+        TC
+        TC
+      TR
+        TC
+          1) Asrama (Asrama Anyelir/ Melati)
+
+        TC
+          per orang per hari
+
+        TC
+          20.000,00
+
+      TR
+        TC
+          2) Ruang Diskusi
+
+        TC
+          per 8 jam
+
+        TC
+          20.000,00
+
+      TR
+        TC{rowspan 2}
+          3) Penggunaan Kelas
+
+          4) Penggunaan Auditorium
+
+        TC
+          per 8 jam ja an n
+
+        TC
+          25.000,00 •
+
+      TR
+        TC
+          per 4 jam
+
+        TC
+          75.000,00
+
+      TR
+        TC
+          5) Penggunaan Alat Laboratorium Kesehatan lingkungan
+
+        TC
+          per 8 jam
+
+        TC
+          100.000,00
+
+      TR
+        TC
+          6) Penggunaan Laboratorium Perilaku
+
+        TC
+          per hari
+
+        TC
+          300.000,00
+
+      TR
+        TC
+          7) Penggunaan Laboratorium Bahasa
+
+        TC
+          per hari
+
+        TC
+          300.000,00
+
 
     TARIF
 
@@ -32303,9 +32945,18 @@ ATTACHMENT Lampiran
           600.000,00
 
       TR
-        TC
+        TC{rowspan 2}
+          JENIS PENERIMAAN NEGARA BUKAN PAJAK
+
           d) > 500 orang
 
+        TC
+          SATUAN
+
+        TC
+          TARIF (Rupiah)
+
+      TR
         TC
           per 4 jam
 
@@ -32324,7 +32975,7 @@ ATTACHMENT Lampiran
 
       TR
         TC
-          6) Penggunaan Alat Peraga Laboratorium (Lab Skill) Ruang Simulasi
+          6) Penggunaan Alat Peraga Laboratorium (Lab Skill Ruang Simulasi
 
         TC
         TC

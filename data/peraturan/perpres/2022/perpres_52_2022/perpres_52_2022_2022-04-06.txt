@@ -868,30 +868,6 @@ ATTACHMENT Lampiran
 
     TANGGAL:.
 
-    Pihak yang Berhak Tanah Musnah
-
-    No.
-
-    Surat Tanda Luas Keterangan
-
-    Urut Pemilik Menguasai NIB Letak Status
-
-    Bukti/Alas Hak (m2)
-
-    1 2 3 4 5 6 8 9
-
-    1. a. Nama a. Nama a. Desa/Kelurahan Hak Milik/Hak sertipikat/
-
-    b. Tanggal lahir b. Tanggal b. Kecamatan Guna Usaha/Hak girik/
-
-    c. Pekerjaan lahir Guna Bangunan/ letter c/
-
-    d. Alamat c. Pekerjaan Tanah dengan Alat akta jual beli/
-
-    e. NIK/No.KTP d. Alamat Bukti Tertulis Hak lainnya
-
-    e. NIK/No.KTP Lama
-
     TABLE
       TR
         TH{rowspan 2}
@@ -911,7 +887,7 @@ ATTACHMENT Lampiran
           Pemilik
 
         TH
-          Menguasai
+          Menguasai:
 
         TH
           NIB
@@ -926,7 +902,7 @@ ATTACHMENT Lampiran
           Surat Tanda Bukti/Alas Hak
 
         TH
-          Luas (m)
+          Luas (m2)
 
       TR
         TH
@@ -956,6 +932,46 @@ ATTACHMENT Lampiran
         TH
           9
 
+      TR
+        TC
+          1.
+
+        TC
+          a. Nama
+
+          b. Tanggal lahir
+
+          c. Pekerjaan
+
+          d. Alamat
+
+          e. NIK/No.KTP
+
+        TC
+          a. Nama
+
+          b. Tanggal lahir
+
+          c. Pekerjaan
+
+          d. Alamat
+
+          e. NIK/No.KTP
+
+        TC
+        TC
+          a. Desa/Kelurahan
+
+          b. Kecamatan
+
+        TC
+          Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/ Tanah dengan Alat Bukti Tertulis Hak Lama
+
+        TC
+          sertipikat/ girik/ letter c/ akta jual beli/ lainnya
+
+        TC
+        TC
       TR
         TC
           2.
@@ -1256,10 +1272,12 @@ ATTACHMENT Lampiran
           e. NIK/No.KTP
 
         TC
-          1
+          1 1 1
 
         TC
-          a. Desa/ Kelurahan I b. Kecamatan
+          a. Desa/ Kelurahan
+
+          b. Kecamatan
 
         TC
           Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Tanah dengan Alat Bukti Tertulis Hak Lama
@@ -1274,42 +1292,54 @@ ATTACHMENT Lampiran
         TC
         TC
         TC
-      TR
-        TC
-          2.
 
-        TC
-          a. Nama Badan Hukum
+    Nama
 
-          b. Jenis kegiatan,
+    Nilai
 
-          c. Alamat,
+    Wajib NJOP Keterang-
 
-          d. Tanggal pendirian,
+    Tanah Musnah NOP NJOP/m2 Kerohim-
 
-          e. Nomor Akta Pendirian
+    No. Pajak BUMI an
 
-          f. Nomor Surat Pengesahan dari Kementerian Hukum dan HAM/ Instansi yang Berwenang
+    Pihak yang Berhak an
 
-        TC
-          I
+    Urut SPPT
 
-        TC
-          : a. Desa/ Kelurahan ! b. Kecamatan
+    Surat Tanda Luas
 
-        TC
-          Hak Milik/Hak Guna Usaha/Hak Guna Bangunan /Tanah dengan Alat Bukti Tertulis Hak Lama
+    NIB Letak Status
 
-        TC
-          sertipikat/ girik/ letter c/ akta jual beli/ lainnya
+    Bukti/Alas Hak (m2)
 
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
+    1 2 3 4 5 6 7 8 9 10 11 12 13
+
+    2. a. Nama Badan a. Desa/ Hak Milik/Hak Guna sertipikat/
+
+    Hukum Kelurahan Usaha/Hak Guna girik/
+
+    b. Jenis kegiatan, b. Kecamatan Bangunan/Tanah letter c/
+
+    c. Alamat, dengan Alat Bukti akta jual beli/
+
+    d. Tanggal pendirian, Tertulis Hak Lama lainnya
+
+    e. Nomor Akta
+
+    Pendirian
+
+    f. Nomor Surat
+
+    Pengesahan dari
+
+    Kementerian
+
+    Hukum dan HAM/
+
+    Instansi yang
+
+    Berwenang
 
     GUBERNUR/BUPATI/WALI KOTA...
 
@@ -1350,7 +1380,7 @@ ATTACHMENT Lampiran
           Nama Pihak Yang Berhak
 
         TH
-          No. Urut Daftar Pihak Yang Berhak Berdasarkan SK Gubernur /Bupati/Wali Kota
+          No. Urut Daftar Pihak Yang Berhak Berdasarkan SK Gubernur/Bupati/Wali Kota
 
         TH
           NIB
@@ -1625,7 +1655,7 @@ ATTACHMENT Lampiran
           b. Kecamatan
 
         TC
-          Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Tanah dengan Alat Bukti Tertulis Hak Lama
+          Hak Milik/Hak Guna Usaha/Hak Guna Bangunan /Tanah dengan Alat Bukti Tertulis Hak Lama
 
         TC
           sertipikat/ girik/ letter c/ akta jual beli/ lainnya
@@ -1647,7 +1677,7 @@ ATTACHMENT Lampiran
 
           e. Nomor Akta Pendirian
 
-          f. I Nomor Surat Pengesahan dari Kementerian Hukum dan HAM/Instansi yang Berwenang
+          f. Nomor Surat Pengesahan dari Kementerian Hukum dan HAM/Instansi yang Berwenang
 
         TC
         TC
@@ -1732,7 +1762,7 @@ ATTACHMENT Lampiran
           Luas (m2)
 
         TH
-          --
+          - -
 
       TR
         TH
@@ -1795,45 +1825,47 @@ ATTACHMENT Lampiran
           b. Kecamatan
 
         TC
-          Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Tanah dengan Alat Bukti Tertulis Hak Lama
+          Hak Milik/Hak Guna Usaha/Hak Guna Bangunan /Tanah dengan Alat Bukti Tertulis Hak Lama
 
         TC
           sertipikat/girik/ letter c/akta jual beli/lainnya
 
         TC
         TC
-      TR
-        TC
-          2.
 
-        TC
-          a. Nama Badan Hukum
+    Pihak yang Berhak Tanah Diidentifikasi Musnah Keterangan
 
-          b. Jenis kegiatan
+    No.
 
-          c. Alamat
+    Surat Tanda Luas
 
-          d. Tanggal pendirian
+    Urut Pemilik Menguasai NIB Letak Status
 
-          e. Nomor Akta Pendirian
+    Bukti/Alas Hak (m2)
 
-          f. Nomor Surat Pengesahan dari Kementerian Hukum dan HAM/Instansi yang Berwenang
+    1 2 3 4 5 6 7 8 9
 
-        TC
-        TC
-        TC
-          a. Desa/Kelurahan
+    2. a. Nama Badan Hukum a. Desa/Kelurahan Hak Milik/Hak Guna sertipikat/girik/
 
-          b. Kecamatan
+    b. Jenis kegiatan b. Kecamatan Usaha/Hak Guna letter c/akta
 
-        TC
-          Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Tanah dengan Alat Bukti Tertulis Hak Lama
+    c. Alamat Bangunan/Tanah jual beli/lainnya
 
-        TC
-          sertipikat/girik/ letter c/akta jual beli/lainnya
+    d. Tanggal pendirian dengan Alat Bukti
 
-        TC
-        TC
+    e. Nomor Akta Tertulis Hak Lama
+
+    Pendirian
+
+    f. Nomor Surat
+
+    Pengesahan dari
+
+    Kementerian Hukum
+
+    dan HAM/Instansi
+
+    yang Berwenang
 
     Penolakan keberatan dilakukan berdasarkan verifikasi, telaah, dan alasan sebagai berikut:
 

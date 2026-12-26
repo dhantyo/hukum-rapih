@@ -37,12 +37,12 @@ versions:
   - c63a68b95ccef50975e9b9d21e9cfd587c62a29b799df530080ea2e6919b1453
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 2
+  ocr_fixed: 1
   ocr_unknown: 11
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9998
+    word_coverage: 0.9999
     ocr_unknown_rate: 0.0002
 tanggal_pengundangan: '2018-12-10'
 lembaran_negara: 'LN.2018/NO.230, TLN NO.6268, LL SETNEG : 11 HLM.'
@@ -88,4 +88,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables read again (rule S44)

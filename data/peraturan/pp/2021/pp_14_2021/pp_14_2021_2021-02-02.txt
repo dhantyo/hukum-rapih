@@ -6592,201 +6592,652 @@ ATTACHMENT Lampiran
 
     3. Kodefikasi Sumber Daya Peralatan Konstruksi
 
+    TABLE
+      TR
+        TH
+          No
+
+        TH
+          Kategori
+
+        TH
+          Kode
+
+        TH
+          Subkategori
+
+        TH
+          Kode
+
+        TH
+          KAPASITAS
+
+      TR
+        TC{rowspan 8}
+          1
+
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Excavator
+
+        TC
+          EXC
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Bulldozer
+
+        TC
+          BDZ
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Motor Grader
+
+        TC
+          MGD
+
+        TC
+          Net Power (HP); Blade Width (m)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Track Loader
+
+        TC
+          TLD
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Padfoot Rollers
+
+        TC
+          PFR
+
+        TC
+          Net Power (HP); Drum Width (m)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Soil Stabilizer
+
+        TC
+          SST
+
+        TC
+          Net Power (HP); Mixer Depth (mm)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Wheel Dozer
+
+        TC
+          WLD
+
+        TC
+          Net Power (HP); Blade Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Wheel Loader
+
+        TC
+          WLL
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC{rowspan 8}
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Wheel Loader
+
+        TC
+          WLL
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Backhoe Loader
+
+        TC
+          BLD
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Wheel Excavator
+
+        TC
+          WEX
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Skid Steer Loader
+
+        TC
+          SSL
+
+        TC
+          Net Power (HP); Bucket Capacity (m3)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Tractor
+
+        TC
+          TRC
+
+        TC
+          Net Power (HP); Pulling Power (ton)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Surface Drill
+
+        TC
+          SFD
+
+        TC
+          Net Power (HP); Max Depth (m)
+
+      TR
+        TC
+          Earth Works
+
+        TC
+          EW
+
+        TC
+          Landfill Compactor
+
+        TC
+          LFC
+
+        TC
+          Net Power (HP); Blade Capacity (m3)
+
+      TR
+        TC
+          Earth Works (Others)
+
+        TC
+          EW
+
+        TC
+          Others
+
+        TC
+          OEW
+
+        TC
+          (silahkan diisi oleh pemilik)
+
+      TR
+        TC{rowspan 6}
+          2
+
+        TC
+          Material Production
+
+        TC
+          MP
+
+        TC
+          Crushing and Screening Plants (portable)
+
+        TC
+          CPP
+
+        TC
+          Capacity (ton/h); Power (kVA)
+
+      TR
+        TC
+          Material Production
+
+        TC
+          MP
+
+        TC
+          Crushing and Screening Plants (stationary)
+
+        TC
+          CPS
+
+        TC
+          Capacity (ton/h); Power (kVA)
+
+      TR
+        TC
+          Material Production
+
+        TC
+          MP
+
+        TC
+          Asphalt Mixing Plants
+
+        TC
+          AMP
+
+        TC
+          Capacity (ton/h); Power (kVA)
+
+      TR
+        TC
+          Material Production
+
+        TC
+          MP
+
+        TC
+          Concrete Mixer
+
+        TC
+          CCM
+
+        TC
+          Net Power (Hp); Kapasitas Drum (liter)
+
+      TR
+        TC
+          Material Production
+
+        TC
+          MP
+
+        TC
+          Batching and Mixing Plants Concrete
+
+        TC
+          CBP
+
+        TC
+          Net Power (kw); Kapasitas Produksi (m3/jam)
+
+      TR
+        TC
+          Material Production (Others)
+
+        TC
+          MP
+
+        TC
+          Others
+
+        TC
+          OMP
+
+        TC
+          (silahkan diisi oleh pemilik)
+
+      TR
+        TC
+          3
+
+        TC
+          Lifting Equipment
+
+        TC
+          LTE
+
+        TC
+          Truck Crane
+
+        TC
+          TKC
+
+        TC
+          Net Power (Hp); Lifting Capacity (Ton)
+
+
     No Kategori Kode Subkategori Kode KAPASITAS
 
-    Net Power (HP); Bucket
+    TABLE
+      TR
+        TC{rowspan 6}
+        TC
+          Lifting Equipment
 
-    Earth Works EW Excavator EXC Capacity (m3)
+        TC
+          LTE
 
-    Net Power (HP); Bucket
+        TC
+          Truck Mounted Crane
 
-    Earth Works EW Bulldozer BDZ Capacity (m3)
+        TC
+          TMC
 
-    Net Power (HP); Blade
+        TC
+          Net Power (Hp); Lifting Capacity (Kg)
 
-    Earth Works EW Motor Grader MGD Width (m)
+      TR
+        TC
+          Lifting Equipment
 
-    Net Power (HP); Bucket
+        TC
+          LTE
 
-    Earth Works EW Track Loader TLD Capacity (m3)
+        TC
+          Tower Crane
 
-    1
+        TC
+          TWC
 
-    Net Power (HP); Drum
+        TC
+          Jib Max (Ton); Panjang Jib (m)
 
-    Earth Works EW Padfoot Rollers PFR Width (m)
+      TR
+        TC
+          Lifting Equipment
 
-    Net Power (HP); Mixer
+        TC
+          LTE
 
-    Earth Works EW Soil Stabilizer SST Depth (mm)
+        TC
+          Telescopic Handler
 
-    Net Power (HP); Blade
+        TC
+          TCH
 
-    Earth Works EW Wheel Dozer WLD Capacity (m3)
+        TC
+          Net Power (Hp); Lifting Capacity (Kg)
 
-    Net Power (HP); Bucket
+      TR
+        TC
+          Lifting Equipment
 
-    Earth Works EW Wheel Loader WLL Capacity (m3)
+        TC
+          LTE
 
-    No Kategori Kode Subkategori Kode KAPASITAS
+        TC
+          All-Terrain Crane
 
-    Net Power (HP); Bucket
+        TC
+          ATC
 
-    Earth Works EW Wheel Loader WLL Capacity (m3)
+        TC
+          Net Power (Hp); Lifting Capacity (Ton)
 
-    Net Power (HP); Bucket
+      TR
+        TC
+          Lifting Equipment
 
-    Earth Works EW Backhoe Loader BLD Capacity (m3)
+        TC
+          LTE
 
-    Net Power (HP); Bucket
+        TC
+          Lattice Boom Crawler Crane
 
-    Earth Works EW Wheel Excavator WEX Capacity (m3)
+        TC
+          LBC
 
-    Net Power (HP); Bucket
+        TC
+          Net Power (Hp); Lifting Capacity (Ton)
 
-    Earth Works EW Skid Steer Loader SSL Capacity (m3)
+      TR
+        TC
+          Lifting Equipment (Others)
 
-    Net Power (HP); Pulling
+        TC
+          LTE
 
-    Earth Works EW Tractor TRC Power (ton)
+        TC
+          Others
 
-    Net Power (HP); Max
+        TC
+          OLT
 
-    Earth Works EW Surface Drill SFD Depth (m)
+        TC
+          (silahkan diisi oleh pemilik)
 
-    Landfill Net Power (HP); Blade
+      TR
+        TC{rowspan 9}
+          4
 
-    Earth Works EW Compactor LFC Capacity (m3)
+        TC
+          Paving Equipment
 
-    Earth Works (silahkan diisi oleh
+        TC
+          PE
 
-    (Others) EW Others OEW pemilik)
+        TC
+          Asphalt Finisher (tracked)
 
-    Crushing and
+        TC
+          AFT
 
-    Capacity (ton/h); Power
+        TC
+          Net Power (kw); Paving Width (m)
 
-    Material Screening Plants
+      TR
+        TC
+          Paving Equipment
 
-    (kVA)
+        TC
+          PE
 
-    Production MP (portable) CPP
+        TC
+          Asphalt Finisher (wheeled)
 
-    Crushing and
+        TC
+          AFW
 
-    Capacity (ton/h); Power
+        TC
+          Net Power (kw); Paving Width (m)
 
-    Material Screening Plants
+      TR
+        TC
+          Paving Equipment
 
-    (kVA)
+        TC
+          PE
 
-    Production MP (stationary) CPS
+        TC
+          Concrete Paver
 
-    Material Asphalt Mixing Capacity (ton/h); Power
+        TC
+          CCP
 
-    Production MP Plants AMP (kVA)
+        TC
+          Net Power (Hp); Paving Width (m)
 
-    2
+      TR
+        TC
+          Paving Equipment
 
-    Material Net Power (Hp);
+        TC
+          PE
 
-    Production MP Concrete Mixer CCM Kapasitas Drum (liter)
+        TC
+          Bridge Finisher
 
-    Batching and Net Power (kw);
+        TC
+          BGF
 
-    Material Mixing Plants Kapasitas Produksi
+        TC
+          Net Power (Hp); Machine Length (m)
 
-    Production MP Concrete CBP (m3/jam)
+      TR
+        TC
+          Paving Equipment
 
-    Material
+        TC
+          PE
 
-    (silahkan diisi oleh
+        TC
+          Compactors
 
-    Production
+        TC
+          COM
 
-    pemilik)
+        TC
+          Net Power (Hp); Berat (Ton)
 
-    (Others) MP Others OMP
+      TR
+        TC
+          Paving Equipment
 
-    Lifting Net Power (Hp); Lifting
+        TC
+          PE
 
-    3
+        TC
+          Pneumatic Tire Roller
 
-    Equipment LTE Truck Crane TKC Capacity (Ton)
+        TC
+          PTR
 
-    No Kategori Kode Subkategori Kode KAPASITAS
+        TC
+          Net Power (Hp); Berat (Ton)
 
-    Lifting Truck Mounted Net Power (Hp); Lifting
+      TR
+        TC
+          Paving Equipment
 
-    Equipment LTE Crane TMC Capacity (Kg)
+        TC
+          PE
 
-    Lifting Jib Max (Ton); Panjang
+        TC
+          Double Drum Compactor
 
-    Equipment LTE Tower Crane TWC Jib (m)
+        TC
+          DDC
 
-    Lifting Telescopic Net Power (Hp); Lifting
+        TC
+          Net Power (Hp); Berat (Ton)
 
-    Equipment LTE Handler TCH Capacity (Kg)
+      TR
+        TC
+          Paving Equipment
 
-    Lifting Net Power (Hp); Lifting
+        TC
+          PE
 
-    Equipment LTE All-Terrain Crane ATC Capacity (Ton)
+        TC
+          Road Milling Machine
 
-    Lifting Lattice Boom Net Power (Hp); Lifting
+        TC
+          RMM
 
-    Equipment LTE Crawler Crane LBC Capacity (Ton)
+        TC
+          Net Power (Hp); Berat (Ton)
 
-    Lifting
+      TR
+        TC
+          Paving Equipment (Others)
 
-    (silahkan diisi oleh
+        TC
+          PE
 
-    Equipment
+        TC
+          Others
 
-    pemilik)
+        TC
+          OPE
 
-    (Others) LTE Others OLT
+        TC
+          (silahkan diisi oleh pemilik)
 
-    Paving Asphalt Finisher Net Power (kw); Paving
-
-    Equipment PE (tracked) AFT Width (m)
-
-    Paving Asphalt Finisher Net Power (kw); Paving
-
-    Equipment PE (wheeled) AFW Width (m)
-
-    Paving Net Power (Hp); Paving
-
-    Equipment PE Concrete Paver CCP Width (m)
-
-    Paving Net Power (Hp);
-
-    Equipment PE Bridge Finisher BGF Machine Length (m)
-
-    Paving Net Power (Hp); Berat
-
-    4 Equipment PE Compactors COM (Ton)
-
-    Paving Pneumatic Tire Net Power (Hp); Berat
-
-    Equipment PE Roller PTR (Ton)
-
-    Paving Double Drum Net Power (Hp); Berat
-
-    Equipment PE Compactor DDC (Ton)
-
-    Paving Road Milling Net Power (Hp); Berat
-
-    Equipment PE Machine RMM (Ton)
-
-    Paving
-
-    (silahkan diisi oleh
-
-    Equipment
-
-    pemilik)
-
-    (Others) PE Others OPE
 
     No Kategori Kode Subkategori Kode KAPASITAS
 
@@ -9109,49 +9560,46 @@ ATTACHMENT Lampiran
 
     Kegiatan PKB (dibagi daring/luring)
 
-    Seminar Internasional (makalah
+    TABLE
+      TR
+        TC
+        TC
+        TC
+          Seminar Internasional (makalah direview): 20 Per Produk
 
-    direview): 20
+        TC
+        TC
+      TR
+        TC
+          6
 
-    Per Produk
+        TC{rowspan 2}
+          Penulisan untuk Majalah dan Jurnal
 
-    6 Penulisan Jurnal Nasional Tidak Terakreditasi:10 a. Cover 1. Tidak Terverifikasi
+        TC
+          Jurnal Nasional Tidak Terakreditasi:10 Jurnal Nasional Terakreditasi: 20 Jurnal Internasional Tidak Terakreditasi: 15 Jurnal Internasional Terakreditasi: 25 Majalah Umum dan Koran: 10 Per Produk
 
-    untuk Majalah b. Daftar Isi (Dapat diverifikasi
+        TC
+          a. Cover
 
-    Jurnal Nasional Terakreditasi: 20
+          b. Daftar Isi Jurnal/Majalah maupun Fotokopi Makalah
 
-    dan Jurnal Jurnal/ Majalah dan validasi
+        TC
+          1. Tidak Terverifikasi (Dapat diverifikasi dan validasi penyelenggaranya atau tidak dapat diverifikasi dan validasi penyelenggaranya); dan
 
-    Jurnal Internasional Tidak maupun Fotokopi penyelenggaranya
+          2. Umum/Khusus.
 
-    Terakreditasi Makalah atau tidak dapat
+      TR
+        TC
+        TC
+          Artikel Daring:5 Per Produk
 
-    15
+        TC
+          Printout artikel
 
-    diverifikasi dan
+        TC
+          1. Tidak Terverifikasi (Dapat diverifikasi dan validasi penyelenggaranya atau tidak dapat
 
-    Jurnal Internasional Terakreditasi: 25 validasi
-
-    penyelenggaranya);
-
-    Majalah Umum dan Koran: 10
-
-    dan
-
-    2. Umum/Khusus.
-
-    Per Produk
-
-    Artikel Daring:5 Printout artikel 1. Tidak Terverifikasi
-
-    (Dapat diverifikasi
-
-    dan validasi
-
-    Per Produk penyelenggaranya
-
-    atau tidak dapat
 
     Unsur Berkas Kelengkapan
 
@@ -9433,179 +9881,55 @@ ATTACHMENT Lampiran
 
     342
 
-    TABLE
-      TR
-        TC
-        TC
-          Penugasan Kerja
+    Penugasan
 
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-      TR
-        TC
-          c.
+    Kerja
 
-        TC
-          Partisipasi Dalam Pertemuan Profesi
+    Partisipasi
 
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-      TR
-        TC
-          1
+    Dalam
 
-        TC
-          Peserta Pertemuan Profesi
+    C.
 
-        TC
-          1,0
+    Pertemuan
 
-        TC
-          0,8
+    Profesi
 
-        TC
-          0,25
+    Peserta
 
-        TC
-          -
+    1 Pertemuan 1,0 0,8 0,25 0,8 1,0 1,0 0,8 1,0 2,0 3,0
 
-        TC
-          0,8
+    Profesi
 
-        TC
-          1,0
+    Partisipasi
 
-        TC
-          1,0
+    2 dalam 1,0 0,8 0,25 0,8 1,0 1,0 0,8 1,0 2,0 3,0
 
-        TC
-          0,8
+    Kepanitiaan
 
-        TC
-          1,0
+    Sayembara/
 
-        TC
-          2,0
+    Kompetisi,
 
-        TC
-          3,0
+    Paparan,
 
-      TR
-        TC
-          2
+    Paten, Hak
 
-        TC
-          Partisipasi dalam Kepanitiaan
+    D. atas
 
-        TC
-          1,0
+    Kekayaan
 
-        TC
-          0,8
+    Intelektual
 
-        TC
-          0,25
+    dan Karya
 
-        TC
-          -
+    Tulis
 
-        TC
-          0,8
+    Sayembara/
 
-        TC
-          1,0
+    1 1,0 0,8 0,25 0,8 1,0 1,0 2,0 3,0
 
-        TC
-          1,0
-
-        TC
-          0,8
-
-        TC
-          1,0
-
-        TC
-          2,0
-
-        TC
-          3,0
-
-      TR
-        TC
-          D.
-
-        TC
-          Sayembara/ Kompetisi, Paparan, Paten, Hak atas Kekayaan Intelektual dan Karya Tulis
-
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-        TC
-      TR
-        TC
-          1
-
-        TC
-          Sayembara/ Kompetisi
-
-        TC
-          1,0
-
-        TC
-          0,8
-
-        TC
-          0,25
-
-        TC
-          -
-
-        TC
-          0,8
-
-        TC
-          1,0
-
-        TC
-          -
-
-        TC
-          -
-
-        TC
-          1,0
-
-        TC
-          2,0
-
-        TC
-          3,0
-
+    Kompetisi
 
     Jenis Sifat VI
 
@@ -11414,93 +11738,248 @@ ATTACHMENT Lampiran
 
     Peralatan 10
 
-    Teknologi 10
+    TABLE
+      TR
+        TH{rowspan 2}
+        TH{colspan 3}
+          Teknologi
 
-    Sumber Daya Manusia 10
+        TH{colspan 2}
+          10
 
-    3 Pemberdayaan kepada anggota
+        TH{rowspan 2}
+        TH{rowspan 2}
+      TR
+        TH{colspan 3}
+          Sumber Daya Manusia
 
-    Laporan pelaksanaan pengembangan usaha atau pengembangan profesi
+        TH{colspan 2}
+          10
 
-    berkelanjutan dalam 2 (dua) tahun terakhir dengan jumlah kegiatan paling sedikit
+      TR
+        TC
+          3
 
-    sebagai berikut:
+        TC{colspan 7}
+          Pemberdayaan kepada anggota
 
-    Jumlah PKB/PUB per
+      TR
+        TC
+        TC{rowspan 7}
+          1
 
-    Kategori
+        TC{colspan 4}
+          Laporan pelaksanaan pengembangan usaha atau pengembangan profesi berkelanjutan dalam 2 (dua) tahun terakhir dengan jumlah kegiatan paling sedikit sebagai berikut:
 
-    Tahun (min.)
+        TC{rowspan 7}
+        TC
+      TR
+        TC
+        TC{colspan 3}
+          Kategori
 
-    1 Asosiasi Badan Usaha 10
+        TC
+          Jumlah PKB/PUB per Tahun (min.)
 
-    Asosiasi Profesi
+        TC{rowspan 6}
+      TR
+        TC
+        TC{colspan 3}
+          Asosiasi Badan Usaha
 
-    1) Asosiasi Profesi Umum 12
+        TC
+          10
 
-    2) Asosiasi Profesi Khusus 6
+      TR
+        TC
+        TC{colspan 4}
+          Asosiasi Profesi
 
-    Asosiasi terkait Rantai Pasok Terkait 1
+      TR
+        TC
+        TC
+          1)
 
-    Program pengembangan usaha atau pengembangan profesi berkelanjutan untuk 5
+        TC{colspan 2}
+          Asosiasi Profesi Umum
 
-    2
+        TC
+          12
 
-    (lima) tahun kedepan
+      TR
+        TC
+        TC
+          2)
 
-    4 Pemilihan pengurus secara demokratis
+        TC{colspan 2}
+          Asosiasi Profesi Khusus
+
+        TC
+          6
+
+      TR
+        TC
+        TC{colspan 3}
+          Asosiasi terkait Rantai Pasok Terkait
+
+        TC
+          1
+
+      TR
+        TC
+        TC
+          2
+
+        TC
+          F Program o of (lima) tal (1 (1 (1 i n)) t
+
+        TC
+          pengembangan usaha atau p hun kedepan h
+
+        TC
+          ngembangan a
+
+        TC
+          1 profesi berkelanjutan untuk 5
+
+        TC
+        TC
+      TR
+        TC
+          4
+
+        TC{colspan 7}
+          Pemilihan pengurus secara demokratis
+
 
     PRE IDEN
 
     REPUBLIK INDONESIA
 
-    musyawarah nasional atau kongres, dan/atau, musyawarah daerah atau sesuai
-
-    1
-
-    dengan Anggaran Dasar/Anggaran Rumah Tangga
-
-    susunan pengurus asosiasi pusat dan/atau daerah, paling sedikit memuat ketua,
-
-    2
-
-    sekretaris/sekjen, bendahara, dan dewan etik
-
-    5 Sarana dan prasarana di tingkat pusat dan daerah yang memiliki cabang
-
-    1 Gedung Kantor (dilengkapi foto)
-
-    2 Sumber Daya Manusia (Karyawan/Pegawai) (dilengkapi dengan Surat Keputusan)
-
-    3 Perlengkapan kantor
-
-    6 Pelaksanaan kewajiban sesuai dengan ketentuan peraturan perundang-undangan
-
-    Akta notaris atas pendirian asosiasi
-
-    Pengesahan Badan Hukum Perkumpulan dari Kementerian Hukum dan Hak Asasi
-
-    2
-
-    Manusia
-
-    3 Anggaran dasar dan anggaran rumah tangga
-
-    Surat keterangan domisili atau keterangan lain yang menunjukkan tempat kantor
-
-    4
-
-    asosiasi berada
-
-    5 Nomor pokok wajib pajak atas nama asosiasi
-
-    Seluruh karyawan asosiasi telah terdaftar sebagai anggota aktif Badan
-
-    6 Penyelenggara Jaminan Sosial Ketenagakerjaan dan Badan Penyelenggara Jaminan
-
-    Sosial Kesehatan
-
     TABLE
+      TR
+        TC{rowspan 2}
+        TC
+          1
+
+        TC
+          musyawarah nasional atau kongres, dan/atau, musyawarah daerah atau sesuai dengan Anggaran Dasar/Anggaran Rumah Tangga
+
+        TC
+        TC
+      TR
+        TC
+          2
+
+        TC
+          susunan pengurus asosiasi pusat dan/atau daerah, paling sedikit memuat ketua, sekretaris/sekjen, bendahara, dan dewan etik
+
+        TC
+        TC
+      TR
+        TC
+          5
+
+        TC{colspan 4}
+          Sarana dan prasarana di tingkat pusat dan daerah yang memiliki cabang
+
+      TR
+        TC
+        TC
+          1
+
+        TC
+          Gedung Kantor (dilengkapi foto)
+
+        TC
+        TC
+      TR
+        TC
+        TC
+          2
+
+        TC
+          Sumber Daya Manusia (Karyawan/Pegawai) (dilengkapi dengan Surat Keputusan)
+
+        TC
+        TC
+      TR
+        TC
+        TC
+          3
+
+        TC
+          Perlengkapan kantor
+
+        TC
+        TC
+      TR
+        TC
+          6
+
+        TC{colspan 4}
+          Pelaksanaan kewajiban sesuai dengan ketentuan peraturan perundang-undangan
+
+      TR
+        TC
+        TC
+          1
+
+        TC
+          Akta notaris atas pendirian asosiasi
+
+        TC
+        TC
+      TR
+        TC
+        TC
+          2
+
+        TC
+          Pengesahan Badan Hukum Perkumpulan dari Kementerian Hukum dan Hak Asasi Manusia
+
+        TC
+        TC
+      TR
+        TC
+        TC
+          3
+
+        TC
+          Anggaran dasar dan anggaran rumah tangga
+
+        TC
+        TC
+      TR
+        TC
+        TC
+          4
+
+        TC
+          Surat keterangan domisili atau keterangan lain yang menunjukkan tempat kantor asosiasi berada
+
+        TC
+        TC
+      TR
+        TC
+        TC
+          5
+
+        TC
+          Nomor pokok wajib pajak atas nama asosiasi
+
+        TC
+        TC
+      TR
+        TC
+        TC
+          6
+
+        TC
+          Seluruh karyawan asosiasi telah terdaftar sebagai anggota aktif Badan Penyelenggara Jaminan Sosial Ketenagakerjaan dan Badan Penyelenggara Jaminan Sosial Kesehatan
+
+        TC
+        TC
       TR
         TC{rowspan 8}
         TC
@@ -12297,32 +12776,11 @@ ATTACHMENT Lampiran
 
     •
 
-    TABLE
-      TR
-        TC
-          3.%
+    3. Kesesuaian Kualitas Hasil Pekerjaan Fisik Terpasang
 
-        TC
-          Kesesuaian Kualitas Hasil Pekeriaan Fisik Terpasang
+    Kesesuaian kualitas hasil pekerjaan fisik terpasang dengan standar mutu dalam 20%
 
-        TC
-        TC
-        TC
-        TC
-      TR
-        TC
-        TC{colspan 2}
-          Kesesuaian kualitas hasil pekerjaan fisik terpasang dengan standar mutu dalam dokumen kontrak
-
-        TC
-          20%
-
-        TC
-          • • •
-
-        TC
-          • • •.
-
+    dokumen kontrak
 
     Bobot Nilai Nilai Kinerja
 

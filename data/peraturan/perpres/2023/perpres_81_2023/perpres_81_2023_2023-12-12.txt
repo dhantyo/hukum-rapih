@@ -17847,41 +17847,362 @@ ATTACHMENT Lampiran IIIB
 
     DAFTAR KOORDINAT ZONA POLA RUANG KSN KAWASAN RAJA AMPAT
 
-    Luasan Lintang Bujur Timur
+    TABLE
+      TR
+        TH{rowspan 2}
+          Kawasan
 
-    Kawasan Zona Kode Lokasi
+        TH{rowspan 2}
+          Zona
 
-    (Ha) Derajat Menit Detik Derajat Menit Detik
+        TH{rowspan 2}
+          Kode
 
-    Pemanfaatan Zona Pariwisata U1 88438,11 Kab. Raja -1 16 56,158 130 11 55,795
+        TH{rowspan 2}
+          Luasan (Ha)
 
-    Umum Ampat -1 26 7,127 130 22 16,663
+        TH{rowspan 2}
+          Lokasi
 
-    -1 31 23,729 130 19 3,413
+        TH{colspan 3}
+          Lintang
 
-    -1 33 27,080 130 17 28,843
+        TH{colspan 3}
+          Bujur Timur
 
-    -1 33 24,144 130 2 48,331
+      TR
+        TH
+          Derajat
 
-    -1 27 12,915 130 1 43,150
+        TH
+          Menit
 
-    -1 16 56,158 130 11 55,795
+        TH
+          Detik
 
-    -0 19 20,900 130 42 16,156
+        TH
+          Derajat
 
-    -0 21 48,447 130 35 22,659
+        TH
+          Menit
 
-    0 2 8,058 130 11 53,699
+        TH
+          Detik
 
-    -0 4 53,392 130 11 53,699
+      TR
+        TC{rowspan 15}
+          Pemanfaatan Umum
 
-    -0 4 52,572 130 9 0,675
+        TC{rowspan 15}
+          Zona Pariwisata
 
-    0 0 36,370 130 6 21,392
+        TC{rowspan 15}
+          U1
 
-    0 2 7,030 130 6 22,706
+        TC
+          88438,11
 
-    0 2 8,058 130 11 53,699
+        TC{rowspan 15}
+          Kab. Raja Ampat
+
+        TC
+          -1
+
+        TC
+          16
+
+        TC
+          56,158
+
+        TC
+          130
+
+        TC
+          11
+
+        TC
+          55,795
+
+      TR
+        TC
+        TC
+          -1
+
+        TC
+          26
+
+        TC
+          7,127
+
+        TC
+          130
+
+        TC
+          22
+
+        TC
+          16,663
+
+      TR
+        TC
+        TC
+          -1
+
+        TC
+          31
+
+        TC
+          23,729
+
+        TC
+          130
+
+        TC
+          19
+
+        TC
+          3,413
+
+      TR
+        TC
+        TC
+          -1
+
+        TC
+          33
+
+        TC
+          27,080
+
+        TC
+          130
+
+        TC
+          17
+
+        TC
+          28,843
+
+      TR
+        TC
+        TC
+          -1
+
+        TC
+          33
+
+        TC
+          24,144
+
+        TC
+          130
+
+        TC
+          2
+
+        TC
+          48,331
+
+      TR
+        TC
+        TC
+          -1
+
+        TC
+          27
+
+        TC
+          12,915
+
+        TC
+          130
+
+        TC
+          1
+
+        TC
+          43,150
+
+      TR
+        TC
+        TC
+          -1
+
+        TC
+          16
+
+        TC
+          56,158
+
+        TC
+          130
+
+        TC
+          11
+
+        TC
+          55,795
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          19
+
+        TC
+          20,900
+
+        TC
+          130
+
+        TC
+          42
+
+        TC
+          16,156
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          21
+
+        TC
+          48,447
+
+        TC
+          130
+
+        TC
+          35
+
+        TC
+          22,659
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          2
+
+        TC
+          8,058
+
+        TC
+          130
+
+        TC
+          11
+
+        TC
+          53,699
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          4
+
+        TC
+          53,392
+
+        TC
+          130
+
+        TC
+          11
+
+        TC
+          53,699
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          4
+
+        TC
+          52,572
+
+        TC
+          130
+
+        TC
+          9
+
+        TC
+          0,675
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          36,370
+
+        TC
+          130
+
+        TC
+          6
+
+        TC
+          21,392
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          2
+
+        TC
+          7,030
+
+        TC
+          130
+
+        TC
+          6
+
+        TC
+          22,706
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          2
+
+        TC
+          8,058
+
+        TC
+          130
+
+        TC
+          11
+
+        TC
+          53,699
+
 
     Luasan Lintang Bujur Timur
 
@@ -17999,50 +18320,6 @@ ATTACHMENT Lampiran IIIB
 
     Konservasi..
 
-    Luasan Lintang Bujur Timur
-
-    Kawasan Zona Kode Lokasi
-
-    (Ha) Derajat Menit Detik Derajat Menit Detik
-
-    Konservasi Taman C1 1658076,56 Kab. Raja -0 18 43,556 130 32 33,389
-
-    Ampat
-
-    -0 18 43,556 130 32 33,389
-
-    -0 18 43,556 130 32 33,389
-
-    -0 18 43,556 130 32 33,387
-
-    -0 18 45,220 130 32 31,473
-
-    -0 18 45,683 130 32 30,941
-
-    -0 22 37,471 130 28 4,456
-
-    -0 24 56,556 130 25 24,597
-
-    -0 24 56,561 130 25 24,592
-
-    -0 24 56,561 130 25 24,592
-
-    -0 24 56,561 130 25 24,591
-
-    -0 24 56,560 130 25 24,590
-
-    -0 24 56,560 130 25 24,590
-
-    -0 24 56,561 130 25 24,589
-
-    -0 24 29,004 130 10 29,012
-
-    -0 24 29,000 130 10 29,000
-
-    -0 20 50,320 130 13 4,352
-
-    -0 20 10,152 130 13 32,890
-
     TABLE
       TR
         TH{rowspan 2}
@@ -18087,10 +18364,340 @@ ATTACHMENT Lampiran IIIB
 
       TR
         TC{rowspan 18}
+          Konservasi
+
         TC{rowspan 18}
+          Taman
+
         TC{rowspan 18}
+          C1
+
+        TC
+          1658076,56
+
         TC{rowspan 18}
-        TC{rowspan 18}
+          Kab. Raja Ampat
+
+        TC
+          0
+
+        TC
+          18
+
+        TC
+          43,556
+
+        TC
+          130
+
+        TC
+          32
+
+        TC
+          33,389
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          18
+
+        TC
+          43,556
+
+        TC
+          130
+
+        TC
+          32
+
+        TC
+          33,389
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          18
+
+        TC
+          43,556
+
+        TC
+          130
+
+        TC
+          32
+
+        TC
+          33,389
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          18
+
+        TC
+          43,556
+
+        TC
+          130
+
+        TC
+          32
+
+        TC
+          33,387
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          18
+
+        TC
+          45,220
+
+        TC
+          130
+
+        TC
+          32
+
+        TC
+          31,473
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          18
+
+        TC
+          45,683
+
+        TC
+          130
+
+        TC
+          32
+
+        TC
+          30,941
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          22
+
+        TC
+          37,471
+
+        TC
+          130
+
+        TC
+          28
+
+        TC
+          4,456
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          24
+
+        TC
+          56,556
+
+        TC
+          130
+
+        TC
+          25
+
+        TC
+          24,597
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          24
+
+        TC
+          56,561
+
+        TC
+          130
+
+        TC
+          25
+
+        TC
+          24,592
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          24
+
+        TC
+          56,561
+
+        TC
+          130
+
+        TC
+          25
+
+        TC
+          24,592
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          24
+
+        TC
+          56,561
+
+        TC
+          130
+
+        TC
+          25
+
+        TC
+          24,591
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          24
+
+        TC
+          56,560
+
+        TC
+          130
+
+        TC
+          25
+
+        TC
+          24,590
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          24
+
+        TC
+          56,560
+
+        TC
+          130
+
+        TC
+          25
+
+        TC
+          24,590
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          24
+
+        TC
+          56,561
+
+        TC
+          130
+
+        TC
+          25
+
+        TC
+          24,589
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          24
+
+        TC
+          29,004
+
+        TC
+          130
+
+        TC
+          10
+
+        TC
+          29,012
+
+      TR
+        TC
+        TC
+          0
+
+        TC
+          24
+
+        TC
+          29,000
+
+        TC
+          130
+
+        TC
+          10
+
+        TC
+          29,000
+
+      TR
+        TC
         TC
           0
 
@@ -18098,7 +18705,7 @@ ATTACHMENT Lampiran IIIB
           20
 
         TC
-          9,435
+          50,320
 
         TC
           130
@@ -18107,9 +18714,34 @@ ATTACHMENT Lampiran IIIB
           13
 
         TC
-          33,400
+          4,352
 
       TR
+        TC
+        TC
+          0 0
+
+        TC
+          20 20
+
+        TC
+          10,152 9,435
+
+        TC
+          130 130
+
+        TC
+          13 13
+
+        TC
+          32,890 33,400
+
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
         TC
           0
 
@@ -18130,6 +18762,11 @@ ATTACHMENT Lampiran IIIB
 
       TR
         TC
+        TC
+        TC
+        TC
+        TC
+        TC
           0
 
         TC
@@ -18148,6 +18785,11 @@ ATTACHMENT Lampiran IIIB
           19,350
 
       TR
+        TC
+        TC
+        TC
+        TC
+        TC
         TC
           0
 
@@ -18168,6 +18810,11 @@ ATTACHMENT Lampiran IIIB
 
       TR
         TC
+        TC
+        TC
+        TC
+        TC
+        TC
           0
 
         TC
@@ -18187,6 +18834,11 @@ ATTACHMENT Lampiran IIIB
 
       TR
         TC
+        TC
+        TC
+        TC
+        TC
+        TC
           0
 
         TC
@@ -18205,6 +18857,11 @@ ATTACHMENT Lampiran IIIB
           15,960
 
       TR
+        TC
+        TC
+        TC
+        TC
+        TC
         TC
           0
 
@@ -18225,6 +18882,11 @@ ATTACHMENT Lampiran IIIB
 
       TR
         TC
+        TC
+        TC
+        TC
+        TC
+        TC
           0
 
         TC
@@ -18243,6 +18905,11 @@ ATTACHMENT Lampiran IIIB
           4,000
 
       TR
+        TC
+        TC
+        TC
+        TC
+        TC
         TC
           0
 
@@ -18263,6 +18930,11 @@ ATTACHMENT Lampiran IIIB
 
       TR
         TC
+        TC
+        TC
+        TC
+        TC
+        TC
           0
 
         TC
@@ -18281,6 +18953,11 @@ ATTACHMENT Lampiran IIIB
           15,960
 
       TR
+        TC
+        TC
+        TC
+        TC
+        TC
         TC
           -1
 
@@ -18301,6 +18978,11 @@ ATTACHMENT Lampiran IIIB
 
       TR
         TC
+        TC
+        TC
+        TC
+        TC
+        TC
           -1
 
         TC
@@ -18319,6 +19001,11 @@ ATTACHMENT Lampiran IIIB
           54,596
 
       TR
+        TC
+        TC
+        TC
+        TC
+        TC
         TC
           -1
 
@@ -18339,6 +19026,11 @@ ATTACHMENT Lampiran IIIB
 
       TR
         TC
+        TC
+        TC
+        TC
+        TC
+        TC
           -2
 
         TC
@@ -18357,6 +19049,11 @@ ATTACHMENT Lampiran IIIB
           5,230
 
       TR
+        TC
+        TC
+        TC
+        TC
+        TC
         TC
           -2
 
@@ -18377,6 +19074,11 @@ ATTACHMENT Lampiran IIIB
 
       TR
         TC
+        TC
+        TC
+        TC
+        TC
+        TC
           -2
 
         TC
@@ -18396,6 +19098,11 @@ ATTACHMENT Lampiran IIIB
 
       TR
         TC
+        TC
+        TC
+        TC
+        TC
+        TC
           -2
 
         TC
@@ -18414,6 +19121,11 @@ ATTACHMENT Lampiran IIIB
           39,375
 
       TR
+        TC
+        TC
+        TC
+        TC
+        TC
         TC
           -2
 
@@ -21522,82 +22234,650 @@ ATTACHMENT Lampiran IIIB
         TC
           13,903
 
+      TR
+        TC{rowspan 15}
+          Kawasan Konservasi
 
-    Luasan Lintang Bujur Timur
+        TC{rowspan 15}
+          Pencadangan/Indikasi Kawasan Konservasi
 
-    Kawasan Zona Kode Lokasi
+        TC{rowspan 15}
+          C4
 
-    (Ha) Derajat Menit Detik Derajat Menit Detik
+        TC
+          308692,92
 
-    Kawasan Pencadangan/Indikasi C4 308692,92 Kab. Raja -1 49 36,510 130 30 4,410
+        TC{rowspan 15}
+          Kab. Raja Ampat
 
-    Konservasi Kawasan Konservasi Ampat
+        TC
+          -1
 
-    -1 49 36,510 130 26 42,940
+        TC
+          49
 
-    -1 49 36,536 130 26 42,563
+        TC
+          36,510
 
-    -1 49 36,523 130 26 35,667
+        TC
+          130
 
-    -2 1 33,743 130 3 22,307
+        TC
+          30
 
-    -2 2 2,309 130 3 22,420
+        TC
+          4,410
 
-    -2 2 4,056 130 3 22,420
+      TR
+        TC
+        TC
+          -1
 
-    -2 3 25,697 130 3 22,420
+        TC
+          49
 
-    -2 3 41,524 130 3 22,424
+        TC
+          36,510
 
-    -2 3 41,524 130 3 22,420
+        TC
+          130
 
-    -2 3 41,529 130 2 49,938
+        TC
+          26
 
-    -2 3 41,580 129 51 25,875
+        TC
+          42,940
 
-    -2 3 41,524 129 36 38,593
+      TR
+        TC
+        TC
+          -1
 
-    -2 0 56,397 129 33 34,394
+        TC
+          49
 
-    -1 54 17,880 129 33 34,500
+        TC
+          36,536
 
-    Luasan Lintang Bujur Timur
+        TC
+          130
 
-    Kawasan Zona Kode Lokasi
+        TC
+          26
 
-    (Ha) Derajat Menit Detik Derajat Menit Detik
+        TC
+          42,563
 
-    -1 34 58,831 129 33 34,394
+      TR
+        TC
+        TC
+          -1
 
-    -1 34 34,564 129 35 1,960
+        TC
+          49
 
-    -1 34 34,664 129 51 30,834
+        TC
+          36,523
 
-    -1 34 34,657 130 2 54,713
+        TC
+          130
 
-    -1 34 34,564 130 16 36,030
+        TC
+          26
 
-    -1 34 33,778 130 25 43,056
+        TC
+          35,667
 
-    -1 34 33,038 130 30 4,410
+      TR
+        TC
+        TC
+          -2
 
-    -1 42 58,972 130 30 4,448
+        TC
+          1
 
-    -1 46 48,564 130 30 4,433
+        TC
+          33,743
 
-    -1 49 36,510 130 30 4,410
+        TC
+          130
 
-    Kawasan Cagar Alam Laut C5 10937,49 Kab. Raja -1 14 51,587 129 49 11,515
+        TC
+          3
 
-    Konservasi Ampat
+        TC
+          22,307
 
-    -1 13 11,955 129 44 59,430
+      TR
+        TC
+        TC
+          -2
 
-    -1 13 11,931 129 45 0,055
+        TC
+          2
 
-    -1 13 11,559 129 44 59,894
+        TC
+          2,309
 
-    -1 17 54,755 129 41 33,792
+        TC
+          130
+
+        TC
+          3
+
+        TC
+          22,420
+
+      TR
+        TC
+        TC
+          -2
+
+        TC
+          2
+
+        TC
+          4,056
+
+        TC
+          130
+
+        TC
+          3
+
+        TC
+          22,420
+
+      TR
+        TC
+        TC
+          -2
+
+        TC
+          3
+
+        TC
+          25,697
+
+        TC
+          130
+
+        TC
+          3
+
+        TC
+          22,420
+
+      TR
+        TC
+        TC
+          -2
+
+        TC
+          3
+
+        TC
+          41,524
+
+        TC
+          130
+
+        TC
+          3
+
+        TC
+          22,424
+
+      TR
+        TC
+        TC
+          -2
+
+        TC
+          3
+
+        TC
+          41,524
+
+        TC
+          130
+
+        TC
+          3
+
+        TC
+          22,420
+
+      TR
+        TC
+        TC
+          -2
+
+        TC
+          3
+
+        TC
+          41,529
+
+        TC
+          130
+
+        TC
+          2
+
+        TC
+          49,938
+
+      TR
+        TC
+        TC
+          -2
+
+        TC
+          3
+
+        TC
+          41,580
+
+        TC
+          129
+
+        TC
+          51
+
+        TC
+          25,875
+
+      TR
+        TC
+        TC
+          -2
+
+        TC
+          3
+
+        TC
+          41,524
+
+        TC
+          129
+
+        TC
+          36
+
+        TC
+          38,593
+
+      TR
+        TC
+        TC
+          -2
+
+        TC
+          0
+
+        TC
+          56,397
+
+        TC
+          129
+
+        TC
+          33
+
+        TC
+          34,394
+
+      TR
+        TC
+        TC
+          -1 -1
+
+        TC
+          54 34
+
+        TC
+          17,880 58,831
+
+        TC
+          129 129
+
+        TC
+          33 33
+
+        TC
+          34,500 34,394
+
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          -1
+
+        TC
+          34
+
+        TC
+          34,564
+
+        TC
+          129
+
+        TC
+          35
+
+        TC
+          1,960
+
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          -1
+
+        TC
+          34
+
+        TC
+          34,664
+
+        TC
+          129
+
+        TC
+          51
+
+        TC
+          30,834
+
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          -1
+
+        TC
+          34
+
+        TC
+          34,657
+
+        TC
+          130
+
+        TC
+          2
+
+        TC
+          54,713
+
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          -1
+
+        TC
+          34
+
+        TC
+          34,564
+
+        TC
+          130
+
+        TC
+          16
+
+        TC
+          36,030
+
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          -1
+
+        TC
+          34
+
+        TC
+          33,778
+
+        TC
+          130
+
+        TC
+          25
+
+        TC
+          43,056
+
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          -1
+
+        TC
+          34
+
+        TC
+          33,038
+
+        TC
+          130
+
+        TC
+          30
+
+        TC
+          4,410
+
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          -1
+
+        TC
+          42
+
+        TC
+          58,972
+
+        TC
+          130
+
+        TC
+          30
+
+        TC
+          4,448
+
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          -1
+
+        TC
+          46
+
+        TC
+          48,564
+
+        TC
+          130
+
+        TC
+          30
+
+        TC
+          4,433
+
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+          -1
+
+        TC
+          49
+
+        TC
+          36,510
+
+        TC
+          130
+
+        TC
+          30
+
+        TC
+          4,410
+
+      TR
+        TC{rowspan 5}
+          Kawasan Konservasi
+
+        TC{rowspan 5}
+          Cagar Alam Laut
+
+        TC{rowspan 5}
+          C5
+
+        TC
+          10937,49
+
+        TC{rowspan 5}
+          Kab. Raja Ampat
+
+        TC
+          -1
+
+        TC
+          14
+
+        TC
+          51,587
+
+        TC
+          129
+
+        TC
+          49
+
+        TC
+          11,515
+
+      TR
+        TC
+        TC
+          -1
+
+        TC
+          13
+
+        TC
+          11,955
+
+        TC
+          129
+
+        TC
+          44
+
+        TC
+          59,430
+
+      TR
+        TC
+        TC
+          -1
+
+        TC
+          13
+
+        TC
+          11,931
+
+        TC
+          129
+
+        TC
+          45
+
+        TC
+          0,055
+
+      TR
+        TC
+        TC
+          -1
+
+        TC
+          13
+
+        TC
+          11,559
+
+        TC
+          129
+
+        TC
+          44
+
+        TC
+          59,894
+
+      TR
+        TC
+        TC
+          -1
+
+        TC
+          17
+
+        TC
+          54,755
+
+        TC
+          129
+
+        TC
+          41
+
+        TC
+          33,792
+
 
     -1.
 

@@ -36,13 +36,13 @@ versions:
   - 69d4d7a8651bc489e85751474368813402b2e6bf97f8c545bb0045a0dd4955c3
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 8
+  ocr_fixed: 7
   ocr_unknown: 24
   checks:
     version: 3
     failed: []
     word_coverage: 0.9999
-    ocr_unknown_rate: 0.0022
+    ocr_unknown_rate: 0.0021
 tanggal_pengundangan: '2023-05-30'
 tanggal_berlaku: '2023-05-30'
 lembaran_negara: 'LN.2023/No.71, jdih.setneg.go.id: 16 hlm.'
@@ -76,4 +76,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables read again (rule S44)
