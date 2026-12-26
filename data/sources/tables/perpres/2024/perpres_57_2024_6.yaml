@@ -165,9 +165,10 @@ tables:
     - Jumlah sanitarian kit bersumber DAK Fisik yang telah dimanfaatkan dibagi jumlah seluruh sanitarian
       kit yang disediakan dikali 100.
     - Masyarakat
-    - Sanitarian kit yang telah dimanfaatkan adalah sanitarian kit yang telah dioperasionalkan oleh sanitarian/tenaga
-      sanitasi lingkungan/tenaga kesehatan lingkungan dengan menyelenggarakan pengukuran kualitas kesehatan
-      lingkungan minimal satu jenis media (kualitas udara /kualitas pangan /kualitas air /kualitas mikrobiologi).
+    - Sanitarian kit yang telah dimanfaatkan adalah sanitarian kit yang telah dioperasionalkan oleh sanitarian
+      /tenaga sanitasi lingkungan/tenaga kesehatan lingkungan dengan menyelenggarakan pengukuran kualitas
+      kesehatan lingkungan minimal satu jenis media (kualitas udara /kualitas pangan/kualitas air /kualitas
+      mikrobiologi).
   - - Penyediaan puskesmas di kecamatan tanpa puskesmas
     - Seluruh rincian menu
     - Persentase puskesmas baru yang siap menyelengg
@@ -639,6 +640,70 @@ tables:
     - 'Mangkok antiseptik: diameter atas 6 - 8 cm atau ukuran 60 – 70 ml'
     - 1 (satu) buah
   spans: []
+- page: 56
+  first: 3
+  last: 40
+  header: 0
+  rows:
+  - - No.
+    - Jenis Peralatan
+    - Jumlah Minimal Peralatan
+  - - '3'
+    - Trocar dan Sleeve Reusable. Trocar size 10-12 mm, consisting of trocar with pyramidal (three edge)
+      tip, with insufflations stopcock, length 90mm -150mm.
+    - 1 (satu) buah
+  - - '4'
+    - Sealing caps for trocar, size 10 mm -12mm
+    - 10 (sepuluh) buah
+  - - '5'
+    - Full HD Operating Laparoscope, Telescope 0° with parallel eyepiece, diameter 10 mm - 11mm.
+    - 1 (satu) set
+  - - '6'
+    - 'Uterine Tenaculum Forceps (Utering Dressing Forceps), length : 220 mm -260 mm.'
+    - 1 (satu) buah
+  - - '7'
+    - Falope Ring Applicator suitable with related operating laparascope.
+    - 1 (satu) set
+  - - '8'
+    - Cleaning Brush, for 5 - 10 mm diameter
+    - 12 (dua belas) buah
+  - - '9'
+    - Lubricant for Instrument
+    - 5 (lima) buah
+  - - '10'
+    - Falope Ring Band loading device
+    - 2 (dua) buah
+  - - '11'
+    - Falope Ring Band Dilator/ Conus piece
+    - 2 (dua) buah
+  - - '12'
+    - Uterine Elevator Uterine Cannula for use with forceps 22 cm - 26 cm
+    - 1 (satu) buah
+  - - '13'
+    - Automatic CO2 Insufflator
+    - 1 (satu) unit
+  - - '14'
+    - 'Accessoris for Insufflator 1 (satu) pc High Pressure CO2 gas connector, terdiri dari:'
+    - ''
+  - - ''
+    - a. silicone Tubing set, Sterilizable;
+    - 1 (satu) buah
+  - - ''
+    - b. Universal Wrench;
+    - 1 (satu) buah
+  - - ''
+    - c. CO2 Bottle, 5 kg;
+    - 2 (dua) buah
+  - - ''
+    - d. CO2 gas filter, dan
+    - 12 (dua belas) buah
+  - - ''
+    - e. Transfer high pressure hose 100 cm – 150 cm.
+    - 1 (satu) buah
+  - - '15'
+    - LED/Xenon Light Source 220 volt
+    - 1 Unit
+  spans: []
 - page: 57
   first: 3
   last: 10
@@ -887,6 +952,31 @@ tables:
     - Balai penyuluhan KB yang melaporkan data melalui aplikasi SIGA yang mendapatkan Pengadaan/reha b/kelengkapan
       Balai penyuluhan KB
   spans: []
+- page: 73
+  first: 21
+  last: 30
+  header: 0
+  rows:
+  - - 'No'
+    - Menu Kegiatan
+    - Rincian Menu Kegiatan
+  - - '1'
+    - Peremajaan, Pemugaran, Relokasi, dan Pembangunan Permukiman Baru
+    - Pembangunan Baru Rumah Swadaya
+  - - ''
+    - ''
+    - Peningkatan Kualitas Rumah Swadaya
+  - - ''
+    - ''
+    - Rehabilitasi dan Rekonstruksi Rumah Swadaya
+  - - ''
+    - ''
+    - Jalan Lingkungan dan Drainase Lingkungan
+  spans:
+  - row: 1
+    col: 1
+    rows: 4
+    cols: 1
 - page: 74
   first: 4
   last: 33
@@ -993,7 +1083,7 @@ tables:
     - 'Jumlah Rumah Tangga yang Menempati Hunian Layak yang Terbangun Hunian Layak yang dimaksud adalah
       memenuhi kriteria berikut: ketahanan bangunan, kecukupan luas, akses air minum, dan akses sanitasi'
     - Target Nasional adalah jumlah dari target wilayah
-    - Target wilayah berdasarkan penyampaian target oleh Pemerintah Daerah saat/ setelah RK ditetapkan
+    - Target wilayah berdasarkan penyampaian target oleh Pemerintah Daerah saat/setelah RK ditetapkan
     - Rumah tangga
     - 'Keterangan: Apabila kriteria ketahanan bangunan, kecukupan luas, akses air minum, dan akses sanitasi
       terpenuhi maka rumah tangga tersebut sudah memenuhi persyaratan'
@@ -1009,7 +1099,15 @@ tables:
     - ''
   spans:
   - row: 1
-    col: 7
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 3
     rows: 2
     cols: 1
   - row: 1
@@ -1025,15 +1123,7 @@ tables:
     rows: 2
     cols: 1
   - row: 1
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 0
+    col: 7
     rows: 2
     cols: 1
 - page: 82
@@ -1071,7 +1161,7 @@ tables:
       pelayanan maka luas kawasan tersebut memenuhi persyaratan
 
       2. Kriteria pelayanan jalan lingkungan dan drainase lingkungan: realisasi jumlah rumah tangga yang
-      terlayani target rumah tangga × target luasan'
+      terlayani + target rumah tangga × target luasan'
     - Masyarakat
   spans:
   - row: 1
@@ -1187,15 +1277,15 @@ tables:
     - ''
   spans:
   - row: 1
-    col: 2
-    rows: 4
-    cols: 1
-  - row: 1
     col: 3
     rows: 4
     cols: 1
   - row: 1
     col: 4
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
     rows: 4
     cols: 1
 - page: 152
@@ -1271,15 +1361,15 @@ tables:
     - ''
   spans:
   - row: 1
+    col: 4
+    rows: 7
+    cols: 1
+  - row: 1
     col: 2
     rows: 7
     cols: 1
   - row: 1
     col: 3
-    rows: 7
-    cols: 1
-  - row: 1
-    col: 4
     rows: 7
     cols: 1
   - row: 8
@@ -1323,7 +1413,7 @@ tables:
       syarat/ layak dan memiliki keabsahan dari instansi yang berwenang
     - '- Total produksi Melon yang dihasilkan per musim tanam di setiap unit screen house yang difasilitasi
       (400 pohon) - Total produksi Anggur yang dihasilkan per tahun di setiap unit screen house yang difasilitasi
-      (30 pohon) - Total produksi Stroberi yang dihasilkan per tahun di setiap unit screen house yang
+      (30 pohon) - Total produksi Stroberi yang dihasilkan per tahun di setiap unit screen - house yang
       difasilitasi (5.000 pohon)'
   - - Pertanian
     - Pembangunan Unit Olahan Pakan Ternak
@@ -1546,7 +1636,7 @@ tables:
       Benih Pokok (BP) di balai benih Provinsi Contoh pada luasan lahan yang diusulkan perbanyakan benih
       sumber kelas BP seluas 5 hektar: 5 ha x 3 ton= 15 ton • 1 UPTD menghasilkan 1 ton/ha/ musim tanam
       produksi benih sumber palawija kelas Benih Dasar (BD) dan Benih Pokok (BP) di balai benih Provinsi
-      (jagung/ kedelai) Contoh pada luasan lahan yang diusulkan perbanyakan benih sumber kelas BP seluas
+      (jagung/kedelai) Contoh pada luasan lahan yang diusulkan perbanyakan benih sumber kelas BP seluas
       5 hektar:'
   spans:
   - row: 2
@@ -1564,7 +1654,7 @@ tables:
     - Sasaran Indikator/ Penerima Manfaat*
     - Cara Perhitungan
   - - ''
-    - f. Jalan Produksi lingkup BBI (Jalan Produksi/jalan usaha tani, jalan lingkungan lingkup BBI)
+    - f. Jalan Produksi lingkup BBI Jalan Produksi/jalan usaha tani, jalan lingkungan lingkup BBI)
     - ''
     - ''
     - 5 ha x 1 ton= 5 ton • 1 UPTD menghasilkan 1000 botol kultur jaringan benih anggrek, kentang dan

@@ -97,7 +97,7 @@ tables:
     - perempuan.
   - - '2.'
     - Minimnya upaya pemenuhan dan perlindungan hak-hak perempuan dalam kegiatan dan peluang usaha, baik
-      oleh badan usaha milik negara/daerah maupun pihak
+      oleh badan usaha milik negara /daerah maupun pihak
     - Meningkatnya upaya pemenuhan dan perlindungan hak-hak perempuan dalam kegiatan dan peluang usaha,
       baik oleh badan usaha milik negara/daerah maupun pihak swasta.
     - 1. Penyusunan kebijakan oleh pelaku usaha yang memuat perlindungan hak ketenagakerjaan perempuan
@@ -149,7 +149,7 @@ tables:
 
       3. Pemerintah Daerah Provinsi.
 
-      4. Pemerintah Daerah Kabupaten /Kota.'
+      4. Pemerintah Daerah Kabupaten/Kota.'
     - '1. Kementerian Perindustrian.
 
       2. Kementerian Ketenagakerjaan.
@@ -171,6 +171,77 @@ tables:
     col: 2
     rows: 2
     cols: 1
+- page: 5
+  first: 3
+  last: 28
+  header: 0
+  rows:
+  - - 'NO'
+    - TANTANGAN STRATEGIS (1)
+    - SASARAN STRATEGIS (2)
+    - AKSI HAM (3)
+    - PENANGGUNG JAWAB (4)
+    - INSTANSI TERKAIT (5)
+    - KRITERIA KEBERHASILAN (6)
+  - - '3.'
+    - Belum optimalnya pemenuhan hak dan layanan bantuan hukum bagi perempuan yang berhadapan dengan hukum.
+    - 'Terpenuhinya hak dan layanan bantuan hukum bagi perempuan yang berhadapan dengan hukum, meliputi:'
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - a. Peningkatan sensitivitas gender aparat penegak hukum, pemerintah daerah, dan masyarakat dalam
+      penanganan perkara perempuan berhadapan
+    - Percepatan, penanganan, dan pencegahan kekerasan terhadap perempuan, termasuk kekerasan seksual.
+    - '1. Kementerian Pemberdayaan Perempuan dan Perlindungan Anak.
+
+      2. Sekretaris Mahkamah Agung.
+
+      3. Kejaksaan RI.
+
+      4. Kepolisian Negara RI.'
+    - '1. Kementerian Hukum dan Hak Asasi Manusia.
+
+      2. Kementerian Dalam Negeri.
+
+      3. Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi.'
+    - Meningkatnya sensitivitas gender aparat penegak hukum, pemerintah daerah, dan masyarakat dalam menjamin
+      dan menangani perempuan berhadapan dengan hukum
+  spans:
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+- page: 6
+  first: 3
+  last: 21
+  header: 0
+  rows:
+  - - 'NO'
+    - TANTANGAN STRATEGIS (1)
+    - SASARAN • STRATEGIS (2)
+    - AKSI HAM (3)
+    - PENANGGUNG JAWAB (4)
+    - INSTANSI TERKAIT (5)
+    - KRITERIA KEBERHASILAN (6)
+  - - ''
+    - ''
+    - dengan hukum.
+    - ''
+    - ''
+    - '4. Kementerian Sosial.
+
+      5. Kementerian Kesehatan.
+
+      6. Kementerian Perencanaan Pembangunan Nasional/ Bappenas.
+
+      7. Komisi Nasional Hak Asasi Manusia.
+
+      8. Komisi Nasional Anti Kekerasan Terhadap Perempuan.'
+    - ''
+  spans: []
 - page: 7
   first: 3
   last: 28
@@ -322,15 +393,15 @@ tables:
     - Peningkatan layanan kesehatan fisik dan psikososial perempuan berhadapan dengan hukum.
   spans:
   - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 1
     col: 0
     rows: 2
     cols: 1
   - row: 1
     col: 1
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 2
     rows: 2
     cols: 1
   - row: 1
@@ -436,6 +507,64 @@ tables:
       4. Pemerintah Daerah Kabupaten/Kota.'
     - Terpenuhinya layanan hak kesehatan bagi perempuan penderita HIV/AIDS.
   spans: []
+- page: 14
+  first: 3
+  last: 28
+  header: 0
+  rows:
+  - - 'NO'
+    - TANTANGAN STRATEGIS (1)
+    - SASARAN STRATEGIS (2)
+    - AKSI HAM (3)
+    - PENANGGUNG JAWAB (4)
+    - INSTANSI TERKAIT (5)
+    - KRITERIA KEBERHASILAN (6)
+  - - ''
+    - ''
+    - '0'
+    - 'c. Panti Asuhan/ Sosial.
+
+      d. Kelompok Masyarakat Adat.
+
+      e. Penghayat kepercayaan.
+
+      f. Anak dengan penyakit tertentu (HIV/AIDS).
+
+      g. Anak yang Berhadapan dengan Hukum.
+
+      h. Anak luar kawin.'
+    - '1. Pemerintah Daerah Provinsi.
+
+      2. Pemerintah Daerah Kabupaten/ Kota.'
+    - '6. Kejaksaan RI.
+
+      7. Badan Pelindungan Pekerja Migran Indonesia.'
+    - Masyarakat Adat, penghayat kepercayaan, Anak dengan penyakit tertentu (HIV/AIDS), Anak yang Berhadapan
+      dengan Hukum, Anak luar kawin, dan Pekerja Migran Indonesia.
+  - - ''
+    - ''
+    - ''
+    - i. Pekerja Migran Indonesia.
+    - Kementerian Luar Negeri.
+    - ''
+    - ''
+  spans:
+  - row: 1
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 6
+    rows: 2
+    cols: 1
 - page: 16
   first: 3
   last: 20
@@ -706,6 +835,58 @@ tables:
       5. Komisi Nasional Hak Asasi Manusia.'
     - Peningkatan layanan kesehatan fisik dan psikososial Anak yang Berhadapan dengan Hukum.
   spans: []
+- page: 27
+  first: 4
+  last: 25
+  header: 0
+  rows:
+  - - 'NO'
+    - TANTANGAN STRATEGIS (1)
+    - SASARAN STRATEGIS (2)
+    - AKSI HAM (3)
+    - PENANGGUNG JAWAB (4)
+    - INSTANSI TERKAIT (5)
+    - KRITERIA KEBERHASILAN (6)
+  - - '1.'
+    - Belum optimalnya perumusan peraturan-peraturan pelaksana Undang-Undang Nomor 8 Tahun 2016 tentang
+      Penyandang Disabilitas.
+    - Penguatan regulasi dan kebijakan yang menjamin hak-hak penyandang disabilitas dalam peraturan pelaksana
+      Undang-Undang Nomor 8 Tahun 2016 tentang Penyandang Disabilitas.
+    - 1. Menindaklanjuti pelaksanaan Undang-Undang Nomor 8 Tahun 2016 tentang Penyandang Disabilitas.
+    - Kementerian Keuangan.
+    - '1. Kementerian Hukum dan Hak Asasi Manusia.
+
+      2. Kementerian Perindustrian.
+
+      3. Kementerian Sosial.
+
+      4. Kementerian Perencanaan Pembangunan Nasional/Bappenas.'
+    - Tersedianya Peraturan Pemerintah tentang Konsesi dan Insentif Dalam Penghormatan, Perlindungan,
+      dan Pemenuhan Hak Penyandang Disabilitas.
+  - - ''
+    - ''
+    - ''
+    - ''
+    - 1. Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi.
+    - ''
+    - Diterbitkannya Peraturan setingkat Menteri atau Pimpinan Lembaga terkait dengan
+  spans:
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 2
+    cols: 1
 - page: 28
   first: 3
   last: 26
@@ -738,7 +919,7 @@ tables:
 
       3. Pemerintah Daerah Provinsi.
 
-      4. Pemerintah Daerah Kabupaten /Kota.'
+      4. Pemerintah Daerah Kabupaten/Kota.'
     - 1. Meningkatnya jumlah peraturan perundang-undangan baru yang memasukkan aspek perlindungan
   spans:
   - row: 1
@@ -778,7 +959,7 @@ tables:
   - - ''
     - ''
     - ''
-    - 3. Melakukan kajian /evaluasi produk hukum daerah yang
+    - 3. Melakukan kajian/evaluasi produk hukum daerah yang
     - '1. Kementerian Dalam Negeri.
 
       2. Kementerian Hukum dan Hak'
@@ -788,15 +969,15 @@ tables:
     - 1. Meningkatnya jumlah produk hukum di daerah yang memasukkan
   spans:
   - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 1
     col: 0
     rows: 2
     cols: 1
   - row: 1
     col: 1
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 2
     rows: 2
     cols: 1
 - page: 30
@@ -816,7 +997,7 @@ tables:
     - ''
     - berkaitan dengan Undang-Undang Nomor 8 Tahun 2016 tentang Penyandang Disabilitas.
     - Asasi Manusia.
-    - 3. Pemerintah Daerah Kabupaten /Kota.
+    - 3. Pemerintah Daerah Kabupaten/Kota.
     - 'aspek perlindungan penyandang disabilitas.
 
       2. Menurunnya jumlah produk hukum daerah yang tidak selaras dengan Undang-Undang Nomor 8 Tahun 2016
@@ -850,7 +1031,7 @@ tables:
 
       3. Pemerintah Daerah Provinsi.
 
-      4. Pemerintah Daerah Kabupaten /Kota.'
+      4. Pemerintah Daerah Kabupaten/Kota.'
     - berkualitas yang dapat diakses oleh penyandang disabilitas.
   - - ''
     - ''
@@ -861,7 +1042,7 @@ tables:
 
       2. Pemerintah Daerah Provinsi.
 
-      3. Pemerintah Daerah Kabupaten/Kota.'
+      3. Pemerintah Daerah Kabupaten /Kota.'
     - '1. Kementerian Sosial.
 
       2. Kementerian Dalam Negeri.'
@@ -914,7 +1095,7 @@ tables:
 
       4. Badan Usaha Milik Daerah.'
     - 1. Meningkatnya jumlah perusahaan yang menyediakan sistem dukungan kerja (akomodasi yang layak)
-      penyandang disabilitas di sektor pemerintahan, badan usaha milik negara /daerah dan swasta sesuai
+      penyandang disabilitas di sektor pemerintahan, badan usaha milik negara/daerah dan swasta sesuai
       dengan ragam disabilitas.
   spans: []
 - page: 35
@@ -935,7 +1116,7 @@ tables:
     - ''
     - ''
     - ''
-    - 2. Tersedianya data jumlah penyandang disabilitas yang bekerja di sektor swasta.
+    - 2.Tersedianya data jumlah penyandang disabilitas yang bekerja di sektor swasta.
   - - ''
     - d. Layanan keuangan ekonomi inklusif bagi penyandang disabilitas.
     - d. Tersedianya layanan keuangan ekonomi inklusif bagi penyandang disabilitas.
@@ -1037,6 +1218,41 @@ tables:
       2. Meningkatnya jumlah penyandang disabilitas yang masuk dalam sistem pendataan nasional secara
       terpilah berdasarkan ragam disabilitas, kebutuhan alat bantu, akomodasi yang layak, dan aksesibilitas.'
   spans: []
+- page: 39
+  first: 3
+  last: 24
+  header: 0
+  rows:
+  - - 'NO'
+    - TANTANGAN STRATEGIS (1)
+    - SASARAN STRATEGIS (2)
+    - AKSI HAM (3)
+    - PENANGGUNG JAWAB (4)
+    - INSTANSI TERKAIT (5)
+    - KRITERIA KEBERHASILAN (6)
+  - - '4.'
+    - 'Belum memadainya akomodasi yang layak dan aksesibilitas penyandang disabilitas di bidang:'
+    - 'Terpenuhinya hak-hak akomodasi yang layak, aksesibilitas, dan sistem informasi bagi penyandang
+      disabilitas di bidang:'
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - a. Transportasi darat, udara, dan laut.
+    - a. Transportasi darat, udara, dan laut.
+    - Membangun sarana dan prasarana transportasi yang aksesibel bagi penyandang disabilitas.
+    - '1. Kementerian Perhubungan.
+
+      2. Pemerintah Daerah Provinsi.
+
+      3. Pemerintah Daerah Kabupaten/Kota.'
+    - '1. Kementerian Sosial.
+
+      2. Kementerian Pekerjaan Umum dan Perumahan Rakyat.'
+    - 1. Meningkatnya aksesibilitas dan akomodasi yang layak bagi penyandang disabilitas di sektor transportasi
+      darat, laut, dan udara.
+  spans: []
 - page: 40
   first: 3
   last: 22
@@ -1064,7 +1280,7 @@ tables:
     - Kementerian Agama.
     - '1. Pemerintah Daerah Provinsi.
 
-      2. Pemerintah Daerah Kabupaten/Kota.'
+      2. Pemerintah Daerah Kabupaten /Kota.'
     - Meningkatnya aksesibilitas, akomodasi yang layak bagi penyandang disabilitas di tempat ibadah.
   spans:
   - row: 1
@@ -1103,6 +1319,49 @@ tables:
     - Meningkatnya sarana dan prasarana, fisik dan non-fisik, di lembaga-lembaga penegak hukum bagi penyandang
       disabilitas.
   spans: []
+- page: 42
+  first: 3
+  last: 13
+  header: 0
+  rows:
+  - - 'NO'
+    - TANTANGAN STRATEGIS (1)
+    - SASARAN STRATEGIS (2)
+    - AKSI HAM (3)
+    - PENANGGUNG JAWAB (4)
+    - INSTANSI TERKAIT (5)
+    - KRITERIA KEBERHASILAN (6)
+  - - '5.'
+    - Belum optimalnya pemenuhan hak dan layanan bantuan hukum bagi penyandang disabilitas yang berhadapan
+      dengan hukum.
+    - 'Terpenuhinya hak dan layanan bantuan hukum bagi_ penyandang disabilitas yang berhadapan dengan
+      hukum, meliputi:'
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - 1. Penyediaan layanan bantuan hukum, kesehatan, dan psikososial yang efektif bagi penyandang disabilitas
+      yang berhadapan dengan hukum.
+    - 1. Optimalisasi Layanan bantuan hukum bagi penyandang disabilitas yang berhadapan dengan hukum.
+    - '1. Kementerian Hukum dan Hak Asasi Manusia.
+
+      2. Kementerian Pemberdayaan Perempuan dan Perlindungan Anak.'
+    - '1. Kementerian Dalam Negeri.
+
+      2. Kementerian Sosial.
+
+      3. Kementerian Kesehatan.
+
+      4. Kementerian Perencanaan Pembangunan Nasional/Bappenas.'
+    - Penyandang disabilitas berhadapan dengan hukum mendapatkan keadilan atas kekerasan yang dialami
+      dalam proses penegakan hukum.
+  spans:
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
 - page: 43
   first: 3
   last: 19
@@ -1170,6 +1429,66 @@ tables:
     - Peningkatan layanan kesehatan fisik dan psikososial penyandang disabilitas yang berhadapan dengan
       hukum.
   spans: []
+- page: 45
+  first: 4
+  last: 28
+  header: 0
+  rows:
+  - - 'NO'
+    - TANTANGAN STRATEGIS (1)
+    - SASARAN STRATEGIS (2)
+    - AKSI HAM (3)
+    - PENANGGUNG JAWAB (4)
+    - INSTANSI TERKAIT (5)
+    - KRITERIA KEBERHASILAN (6)
+  - - '1.'
+    - Belum memadainya perlindungan hukum bagi Kelompok Masyarakat Adat.
+    - Menguatnya jaminan hukum dan kebijakan perlindungan terhadap Kelompok Masyarakat Adat.
+    - 1. Peningkatan perekaman KTP elektronik bagi Kelompok Masyarakat Adat.
+    - Kementerian Dalam Negeri.
+    - '1. Kementerian Lingkungan Hidup dan Kehutanan.
+
+      2. Kementerian Kelautan dan Perikanan.
+
+      3. Kementerian Hukum dan Hak Asasi Manusia.
+
+      4. Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi.
+
+      5. Pemerintah Daerah Provinsi.'
+    - Terpenuhinya perekaman KTP elektronik bagi Kelompok Masyarakat Adat.
+  - - ''
+    - ''
+    - ''
+    - 2. Mendorong Pengakuan dan Perlindungan Kelompok Masyarakat Adat.
+    - Kementerian Dalam Negeri.
+    - ''
+    - Tersedianya jaminan hukum pengakuan dan perlindungan atas hak-hak Kelompok Masyarakat Adat.
+  - - ''
+    - ''
+    - ''
+    - ''
+    - '1. Kementerian Sosial.
+
+      2. Kementerian Pemberdayaan Perempuan dan'
+    - ''
+    - Adanya jaminan hukum dan perlindungan bagi Kelompok Masyarakat Adat dari praktik
+  spans:
+  - row: 1
+    col: 5
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
 - page: 46
   first: 3
   last: 25
@@ -1223,7 +1542,7 @@ tables:
     cols: 1
 - page: 47
   first: 3
-  last: 23
+  last: 22
   header: 0
   rows:
   - - 'NO'
@@ -1287,8 +1606,8 @@ tables:
       4. Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional.'
     - '1. Kementerian Hukum dan Hak Asasi Manusia.
 
-      2. Pemerintah Daerah Kabupaten/Kota.'
-    - Adanya partisipasi Kelompok Masyarakat Adat dalam proses perizinan perusahaan /perkebunan yang potensial
+      2. Pemerintah Daerah Kabupaten /Kota.'
+    - Adanya partisipasi Kelompok Masyarakat Adat dalam proses perizinan perusahaan/perkebunan yang potensial
       berdampak pada hak-hak Kelompok Masyarakat Adat.
   spans: []
 - page: 49
@@ -1400,23 +1719,9 @@ tables:
 
       3. Kementerian Kesehatan.
 
-      4. Kementerian Perencanaan Pembangunan Nasional/Bappenas.
+      4. Kementerian Perencanaan Pembangunan Nasional /Bappenas.
 
       5. Komisi Nasional Hak Asasi Manusia.'
     - Peningkatan layanan kesehatan fisik dan psikososial Kelompok Masyarakat Adat yang berhadapan dengan
       hukum.
-  spans: []
-- page: 52
-  first: 5
-  last: 9
-  header: 0
-  rows:
-  - - AKSI HAM (3)
-    - PENANGGUNG JAWAB (4)
-    - INSTANSI TERKAIT (5)
-    - KRITERIA KEBERHASILAN (6)
-  - - '-'
-    - Daerah Kabupaten/Kota.
-    - 6. Komisi Nasional Anti Kekerasan Terhadap Perempuan.
-    - ''
   spans: []
