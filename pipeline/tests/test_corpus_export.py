@@ -25,6 +25,7 @@ def _steps(monkeypatch, search, collections=lambda laws, stage: "collections lin
     monkeypatch.setattr(export, "export_drafts", lambda data_dir, stage, records: "drafts line")
     monkeypatch.setattr(export, "export_collections", collections)
     monkeypatch.setattr(export, "export_rag_chunks", lambda stage: "rag line")
+    monkeypatch.setattr(export, "export_ask_index", lambda stage: "ask line")
     monkeypatch.setattr(export, "export_topics", lambda laws, stage: "topics line")
     monkeypatch.setattr(export, "export_catalog", lambda laws, data_dir, stage: "catalog line")
 
@@ -55,6 +56,7 @@ def test_the_index_is_written_while_the_collections_are_exported(monkeypatch, tm
         "drafts line",
         "catalog line",
         "search line",
+        "ask line",
     ]
 
 

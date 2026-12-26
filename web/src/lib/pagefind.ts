@@ -1,11 +1,14 @@
 export interface SearchHit {
   url: string;
   excerpt: string;
+  raw_content: string;
+  filters: Record<string, string[] | undefined>;
   meta: { title?: string; label?: string };
 }
 
 export interface PagefindResult {
   id: string;
+  score: number;
   data: () => Promise<SearchHit>;
 }
 
@@ -15,6 +18,8 @@ export interface PagefindOptions {
 
 export interface Pagefind {
   init: () => Promise<void>;
+  options: (options: { basePath: string }) => Promise<void>;
+  filters: () => Promise<Record<string, Record<string, number>>>;
   search: (
     query: string,
     options?: PagefindOptions
@@ -29,18 +34,25 @@ export const pagefindFilters = (selected: Record<string, string>) =>
       .map(([name, value]) => [name, [value]])
   );
 
-const isPagefind = (value: unknown): value is Pagefind =>
+export const isPagefind = (value: unknown): value is Pagefind =>
   typeof value === "object" &&
   value !== null &&
   "init" in value &&
   typeof value.init === "function" &&
+  "options" in value &&
+  typeof value.options === "function" &&
+  "filters" in value &&
+  typeof value.filters === "function" &&
   "search" in value &&
   typeof value.search === "function";
 
-const importPagefind = async (release: string) => {
+/** The folders of the site that hold a Pagefind index: every page's text, and the pasal in force that `/tanya/` quotes. */
+type IndexFolder = "search-index" | "ask-index";
+
+const importPagefind = async (release: string, folder: IndexFolder) => {
   // WARNING: keep the full URL, since dev Vite adds ?import to a root-relative import() and refuses /public files.
   const modulePath = new URL(
-    `/search-index/${release}/pagefind.js`,
+    `/${folder}/${release}/pagefind.js`,
     location.origin
   ).href;
 
@@ -60,18 +72,22 @@ const importPagefind = async (release: string) => {
 
 const loaded = new Map<string, Promise<Pagefind>>();
 
-export const loadPagefind = async (release: string) => {
-  const known = loaded.get(release);
+export const loadPagefind = async (
+  release: string,
+  folder: IndexFolder = "search-index"
+) => {
+  const key = `${folder}/${release}`;
+  const known = loaded.get(key);
 
   if (known !== undefined) {
     return await known;
   }
 
-  const started = importPagefind(release);
-  loaded.set(release, started);
+  const started = importPagefind(release, folder);
+  loaded.set(key, started);
 
   void started.catch(() => {
-    loaded.delete(release);
+    loaded.delete(key);
   });
 
   return await started;

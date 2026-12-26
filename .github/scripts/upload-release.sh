@@ -2,7 +2,7 @@
 # Upload the active release of a local corpus folder to a remote with rclone, then move the remote's
 # active-release pointer. The order is the contract: every file of the release, then its ready
 # marker (release-id), then the pointer. A reader that sees the pointer finds a complete release.
-# The Pagefind index is left out: the browser reads it from the static assets, never from R2.
+# The Pagefind indexes are left out: the browser reads them from the static assets, never from R2.
 # Releases are immutable: re-uploading the same release only fills in what is missing.
 #
 # Usage: upload-release.sh <corpus-dir> <remote>
@@ -25,7 +25,7 @@ if remote_release="$(rclone cat "$prefix/release-id")" &&
    [[ "$remote_release" == "$release" ]]; then
     echo "Release $release already exists. Skipping upload." >&2
 else
-    rclone copy "$corpus/releases/$release" "$prefix" --immutable --checksum --exclude /release-id --exclude "/pagefind/**" --stats 10s --stats-one-line -v >&2
+    rclone copy "$corpus/releases/$release" "$prefix" --immutable --checksum --exclude /release-id --exclude "/pagefind/**" --exclude "/ask/**" --stats 10s --stats-one-line -v >&2
     rclone copyto "$corpus/releases/$release/release-id" "$prefix/release-id" --immutable --checksum >&2
 fi
 

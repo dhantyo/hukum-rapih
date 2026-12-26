@@ -34,6 +34,16 @@ def test_the_catalog_and_the_index_land_at_their_served_paths(stage, tmp_path):
         assert written.read_bytes() == (index / file).read_bytes()
 
 
+def test_the_question_index_lands_beside_the_search_index(stage, tmp_path):
+    (stage / "ask").mkdir()
+    (stage / "ask" / "pagefind.js").write_text("ask")
+    public = tmp_path / "public"
+    (public / "ask-index" / OLD).mkdir(parents=True)
+    write_public(stage, public, NEW)
+    assert (public / "ask-index" / NEW / "pagefind.js").read_text() == "ask"
+    assert not (public / "ask-index" / OLD).exists()
+
+
 def test_older_releases_are_removed_and_other_files_kept(stage, tmp_path):
     public = tmp_path / "public"
     for parent in ("data", "search-index"):

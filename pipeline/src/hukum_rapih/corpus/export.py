@@ -8,6 +8,7 @@ import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from .ask import export_ask_index
 from .catalog import export_catalog
 from .collection_export import export_collections
 from .drafts import export_drafts
@@ -65,6 +66,7 @@ def _export(data_dir: Path, stage: Path) -> list[str]:
         topics_line = export_topics(laws, stage)
         catalog_line = export_catalog(laws, data_dir, stage)
         search_line = indexing.result()
+    ask_line = export_ask_index(stage)
     return [
         laws_line,
         collections_line,
@@ -73,4 +75,5 @@ def _export(data_dir: Path, stage: Path) -> list[str]:
         drafts_line,
         catalog_line,
         search_line,
+        ask_line,
     ]

@@ -17,3 +17,7 @@ Every full-text record carries the Pagefind filters `jenis`, `tahun` and `status
 ## Forms and files
 
 Every search form has `action=PERATURAN_PATH` and field `q` and takes `useSearchSubmit` (`lib/search-form.ts`; the page's own `SearchBox` uses its handler), so a submit goes to `/peraturan/?q=` with no request and no filters; a submit before the scripts load lands there and searches after hydration. A link to a search is `regulationsUrl({ q })`. JavaScript is required (decision 0042): there is no server-rendered search. A search field calls `prefetchSearch` on focus. The catalog and the index are written into `public/data/<release>/` and `public/search-index/<release>/` by `export-corpus --public` (git-ignored; `public/_headers` is committed), so Vite ships them in the build and serves them in dev.
+
+## Questions
+
+`/tanya/` (`routes/ask.tsx`, decision 0088) does not use the search above. `findPasal` (`lib/pasal-answers.ts`) reads a second Pagefind index, `public/ask-index/<release>/`, which holds only pasal in force in their current wording (`corpus/ask.py`); `loadPagefind(release, "ask-index")` opens it. `lib/question.ts` takes the telling words of a question and maps everyday words to the law's (`LEGAL_WORDS`). After a change to either file, run `node scripts/ask-eval.ts public/ask-index/<release>` and compare the counts with decision 0088.

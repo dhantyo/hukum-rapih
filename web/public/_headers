@@ -3,3 +3,6 @@
 
 /search-index/*
   Cache-Control: public, max-age=31536000, immutable
+
+/ask-index/*
+  Cache-Control: public, max-age=31536000, immutable

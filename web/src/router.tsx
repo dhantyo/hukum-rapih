@@ -114,6 +114,10 @@ export const Router = createRouter({
       },
     }),
     {
+      path: "/tanya",
+      component: lazy(async () => await import("./routes/ask.tsx")),
+    },
+    {
       path: "/tentang",
       component: lazy(async () => await import("./routes/about.tsx")),
     },
