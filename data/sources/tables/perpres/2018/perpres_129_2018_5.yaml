@@ -1,6 +1,112 @@
 id: perpres_129_2018_5
 sha256: ce2d9aaf1f2cfd56a468a28f5825f6c0d3e5a38ba762cadcae0b7cc261490335
 tables:
+- page: 1
+  first: 10
+  last: 26
+  header: 3
+  rows:
+  - - KODE
+    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - SD
+    - JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - JUMLAH
+  - - ''
+    - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA MODAL
+    - BELANJA BUNGA DAN PINJAMAN
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+  - - O1
+    - PELAYANAN UMUM
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 275.885.267.880
+    - 275.885.267.880
+  - - '01.05'
+    - PINJAMAN PEMERINTAH
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 275.885.267.880
+    - 275.885.267.880
+  - - 999.01.06
+    - Program Pengelolaan Utang Negara
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 275.885.267.880
+    - 275.885.267.880
+  - - ''
+    - Pengelolaan Pembayaran Kewajiban Utang
+    - RM
+    - '0'
+    - '0'
+    - '0'
+    - 275.885.267.880
+    - 275.885.267.880
+  - - '1'
+    - Pembayaran Bunga Utang Dalam Negeri
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 255.844.881.657
+    - 255.844.881.657
+  - - '2'
+    - Pembayaran Bunga Utang Luar Negeri
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 20.040.386.223
+    - 20.040.386.223
+  - - ''
+    - JUMLAH TOTAL
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 275.885.267.880
+    - 275.885.267.880
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
 - page: 2
   first: 9
   last: 25
@@ -102,7 +208,7 @@ tables:
 - page: 4
   first: 9
   last: 25
-  header: 2
+  header: 3
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -122,7 +228,7 @@ tables:
     - ''
   - - (1)
     - (2)
-    - (3) ___
+    - (3)
     - (4)
     - (5)
     - (6)
@@ -154,13 +260,13 @@ tables:
     - '100.000'
   spans:
   - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 1
     cols: 4
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 1
     rows: 2
@@ -170,12 +276,12 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 7
     rows: 2
     cols: 1
-- page: 6
-  first: 9
-  last: 22
+- page: 5
+  first: 10
+  last: 33
   header: 3
   rows:
   - - KODE
@@ -195,8 +301,90 @@ tables:
     - BELANJA HIBAH
     - ''
   - - (1)
-    - '2'
+    - (2)
     - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+  - - '1'
+    - Rural Empowerment and Agricultural Development Scalling Up Initiative (READ-SI)
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - '100.000'
+    - '100.000'
+  - - '04.04'
+    - PENGAIRAN
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 276.870.000
+    - 276.870.000
+  - - 999.02.07
+    - Program Pengelolaan Hibah Negara
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 276.870.000
+    - 276.870.000
+  - - ''
+    - Pengelolaan Hibah Sumber Daya Air dan Irigasi
+    - PLN
+    - '0'
+    - '0'
+    - '0'
+    - 276.870.000
+    - 276.870.000
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+- page: 6
+  first: 9
+  last: 22
+  header: 2
+  rows:
+  - - KODE
+    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - SD
+    - JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - JUMLAH
+  - - ''
+    - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA BUNGA DAN PINJAMAN
+    - BELANJA HIBAH
+    - ''
+  - - (1)
+    - (2) (3)
+    - '3'
     - (4)
     - (5)
     - (6)
@@ -240,7 +428,7 @@ tables:
     rows: 1
     cols: 4
   - row: 0
-    col: 7
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -252,7 +440,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 7
     rows: 2
     cols: 1
 - page: 7
@@ -293,8 +481,8 @@ tables:
     - '100.000'
     - '100.000'
   - - ''
-    - Pengelolaan Hibah Transportasi
-    - HLN
+    - Pengelolaan Hibah Transportasi HLN
+    - N I
     - '0'
     - '0'
     - '0'
@@ -326,95 +514,9 @@ tables:
     - 500.000.000
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 1
     cols: 4
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-- page: 8
-  first: 9
-  last: 22
-  header: 3
-  rows:
-  - - KODE
-    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
-    - SD
-    - JENIS BELANJA
-    - ''
-    - ''
-    - ''
-    - JUMLAH
-  - - ''
-    - ''
-    - ''
-    - BELANJA PEGAWAI
-    - BELANJA BARANG
-    - BELANJA BUNGA DAN PINJAMAN
-    - BELANJA HIBAH
-    - ''
-  - - (1)
-    - (2)
-    - (3)
-    - (4)
-    - (5)
-    - (6)
-    - (7)
-    - (8)
-  - - '05'
-    - PERLINDUNGAN LINGKUNGAN HIDUP
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 143.910.000
-    - 143.910.000
-  - - '05.02'
-    - MANAJEMEN AIR LIMBAH
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 24.100.000
-    - 24.100.000
-  - - 999.02.07
-    - Program Pengelolaan Hibah Negara
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 24.100.000
-    - 24.100.000
-  - - ''
-    - Pengelolaan Hibah Air Limbah
-    - HLN
-    - '0'
-    - '0'
-    - '0'
-    - 24.100.000
-    - 24.100.000
-  - - '1'
-    - Hibah Air Limbah
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - '100.000'
-    - '100.000'
-  spans:
   - row: 0
     col: 0
     rows: 2
@@ -427,10 +529,6 @@ tables:
     col: 2
     rows: 2
     cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 4
   - row: 0
     col: 7
     rows: 2
@@ -438,7 +536,7 @@ tables:
 - page: 9
   first: 9
   last: 23
-  header: 3
+  header: 2
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -457,8 +555,8 @@ tables:
     - BELANJA HIBAH
     - ''
   - - (1)
-    - (2)
-    - (3)
+    - (2) (3)
+    - '3'
     - (4)
     - (5)
     - (6)
@@ -496,8 +594,8 @@ tables:
     - '0'
     - 100.000.000
     - 100.000.000
-  - - '1'
-    - 1. Hibah Sanitasi
+  - - '1.'
+    - Hibah Sanitasi
     - ''
     - '0'
     - '0'
@@ -506,9 +604,177 @@ tables:
     - 100.000.000
   spans:
   - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
     col: 0
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+- page: 10
+  first: 9
+  last: 28
+  header: 3
+  rows:
+  - - KODE
+    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - SD
+    - JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - JUMLAH
+  - - ''
+    - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA BUNGA DAN PINJAMAN
+    - BELANJA HIBAH
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+  - - ''
+    - Pengelolaan Hibah Sanitasi (Penerusan Hibah)
+    - HLN
+    - '0'
+    - '0'
+    - '0'
+    - '100.000'
+    - '100.000'
+  - - '1'
+    - Hibah Australia-Indonesia Untuk Pembangunan Sanitasi
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - '100.000'
+    - '100.000'
+  - - '05.04'
+    - KONVERSI SUMBER DAYA ALAM
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 19.710.000
+    - 19.710.000
+  - - 999.02.07
+    - Program Pengelolaan Hibah Negara
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 19.710.000
+    - 19.710.000
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+- page: 11
+  first: 9
+  last: 25
+  header: 3
+  rows:
+  - - KODE
+    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - SD
+    - JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - JUMLAH
+  - - ''
+    - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA BUNGA DAN PINJAMAN
+    - BELANJA HIBAH
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+  - - ''
+    - Pengelolaan Hibah Sumber Daya Alam
+    - HLN
+    - '0'
+    - '0'
+    - '0'
+    - 19.710.000
+    - 19.710.000
+  - - '1'
+    - Biodiversity Conservation and Climate Protection in the Gunung Leuser Ecosystem
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 19.710.000
+    - 19.710.000
+  - - '06'
+    - PERUMAHAN DAN FASILITAS UMUM
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 900.100.000
+    - 900.100.000
+  - - '06.03'
+    - PENYEDIAAN AIR MINUM
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 900.100.000
+    - 900.100.000
+  - - 999.02.07
+    - Program Pengelolaan Hibah Negara
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - '100.000'
+    - '100.000'
+  spans:
   - row: 0
     col: 1
     rows: 2
@@ -523,6 +789,10 @@ tables:
     cols: 4
   - row: 0
     col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
     rows: 2
     cols: 1
 - page: 12
@@ -588,7 +858,11 @@ tables:
     - 900.000.000
   spans:
   - row: 0
-    col: 7
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -596,11 +870,7 @@ tables:
     rows: 1
     cols: 4
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
+    col: 7
     rows: 2
     cols: 1
   - row: 0
@@ -654,7 +924,101 @@ tables:
     - 1.940.650.000
   spans:
   - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
     col: 7
+    rows: 2
+    cols: 1
+- page: 14
+  first: 9
+  last: 20
+  header: 3
+  rows:
+  - - KODE
+    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - SD
+    - JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - JUMLAH
+  - - ''
+    - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA MODAL
+    - BELANJA SUBSIDI
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+  - - O1
+    - PELAYANAN UMUM
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 10.797.907.892
+    - 10.797.907.892
+  - - '01.90'
+    - PELAYANAN UMUM PEMERINTAHAN LAINNYA
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 10.797.907.892
+    - 10.797.907.892
+  - - 999.07.11
+    - Program Pengelolaan Subsidi
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 10.797.907.892
+    - 10.797.907.892
+  - - ''
+    - Pengelolaan Subsidi Pajak
+    - RM
+    - '0'
+    - '0'
+    - '0'
+    - 10.797.907.892
+    - 10.797.907.892
+  - - '1'
+    - PPh atas Komoditas Panas Bumi
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 1.942.890.000
+    - 1.942.890.000
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -662,11 +1026,7 @@ tables:
     rows: 1
     cols: 4
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
+    col: 7
     rows: 2
     cols: 1
   - row: 0
@@ -714,13 +1074,13 @@ tables:
     - 8.846.120.000
   spans:
   - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 1
     cols: 4
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 1
     rows: 2
@@ -730,7 +1090,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 7
     rows: 2
     cols: 1
 - page: 16
@@ -782,9 +1142,9 @@ tables:
     - '472.736'
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 4
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 1
     rows: 2
@@ -794,17 +1154,17 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 2
-    cols: 1
+    col: 3
+    rows: 1
+    cols: 4
   - row: 0
-    col: 0
+    col: 7
     rows: 2
     cols: 1
 - page: 18
   first: 9
   last: 26
-  header: 2
+  header: 3
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -823,9 +1183,9 @@ tables:
     - BELANJA SUBSIDI
     - ''
   - - (1)
-    - (2) (3) (4)
-    - '3'
-    - (4) 4
+    - (2)
+    - (3)
+    - (4)
     - (5)
     - (6)
     - (7)
@@ -888,13 +1248,9 @@ tables:
     - 11.979.070.000
   spans:
   - row: 0
-    col: 7
+    col: 0
     rows: 2
     cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 4
   - row: 0
     col: 1
     rows: 2
@@ -904,12 +1260,114 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+- page: 19
+  first: 10
+  last: 35
+  header: 3
+  rows:
+  - - KODE
+    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - SD
+    - JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - JUMLAH
+  - - ''
+    - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA MODAL
+    - BELANJA SUBSIDI
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+  - - 999.07.11
+    - Program Pengelolaan Subsidi
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 634.297.000
+    - 634.297.000
+  - - ''
+    - Pengelolaan Subsidi Bea Masuk
+    - RM
+    - '0'
+    - '0'
+    - '0'
+    - 634.297.000
+    - 634.297.000
+  - - '1'
+    - Fasilitasi Bea Masuk
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 634.297.000
+    - 634.297.000
+  - - ''
+    - a. Subsidi BMDTP Industri Agro
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 34.265.000
+    - 34.265.000
+  - - ''
+    - b. Subsidi BMDTP Industri Logam, Mesin, Alat Transportasi, dan Elektronika
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 289.838.000
+    - 289.838.000
+  - - ''
+    - c. Subsidi BMDTP Industri Kimia, Tekstil, dan Aneka Industri
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 298.194.000
+    - 298.194.000
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
-- page: 22
+- page: 21
   first: 9
-  last: 23
+  last: 34
   header: 3
   rows:
   - - KODE
@@ -937,66 +1395,70 @@ tables:
     - (7)
     - (8)
   - - '1'
-    - PSO kepada PT Pelni
+    - Subsidi Jenis Bahan Bakar Tertentu (JBT) dan LPG Tabung 3 Kg
     - ''
     - '0'
     - '0'
     - '0'
-    - 1.817.909.075
-    - 1.817.909.075
-  - - '04.09'
-    - TELEKOMUNIKASI DAN INFORMATIKA
+    - 100.648.440.000
+    - 100.648.440.000
+  - - '2'
+    - Subsidi Listrik
     - ''
     - '0'
     - '0'
     - '0'
-    - 159.087.000
-    - 159.087.000
+    - 59.323.456.000
+    - 59.323.456.000
+  - - '04.08'
+    - TRANSPORTASI
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 6.603.123.515
+    - 6.603.123.515
   - - 999.07.11
     - Program Pengelolaan Subsidi
     - ''
     - '0'
     - '0'
     - '0'
-    - 159.087.000
-    - 159.087.000
+    - 4.785.214.440
+    - 4.785.214.440
   - - ''
-    - Pengelolaan Subsidi PSO untuk Informasi Publik Bidang Pers
+    - Pengelolaan Subsidi PSO Perkeretaapian
     - RM
     - '0'
     - '0'
     - '0'
-    - 159.087.000
-    - 159.087.000
+    - 4.785.214.440
+    - 4.785.214.440
   - - '1'
-    - PSO kepada Perum LKBN Antara
+    - PSO kepada PT KAI
     - ''
     - '0'
     - '0'
     - '0'
-    - 159.087.000
-    - 159.087.000
-  - - '06'
-    - PERUMAHAN DAN FASILITAS UMUM
+    - 4.785.214.440
+    - 4.785.214.440
+  - - 999.07.11
+    - Program Pengelolaan Subsidi
     - ''
     - '0'
     - '0'
     - '0'
-    - 5.613.543
-    - 5.613.543
-  - - '06.90'
-    - PERUMAHAN DAN FASILITAS UMUM LAINNYA
-    - ''
+    - 1.817.909.075
+    - 1.817.909.075
+  - - ''
+    - Pengelolaan Subsidi PSO Angkutan Laut
+    - RM
     - '0'
     - '0'
     - '0'
-    - 5.613.543
-    - 5.613.543
+    - 1.817.909.075
+    - 1.817.909.075
   spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
   - row: 0
     col: 1
     rows: 2
@@ -1011,6 +1473,10 @@ tables:
     cols: 4
   - row: 0
     col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
     rows: 2
     cols: 1
 - page: 23
@@ -1035,9 +1501,9 @@ tables:
     - BELANJA SUBSIDI
     - ''
   - - (1)
-    - (2)
-    - '3'
-    - (4) 4
+    - • (2)
+    - (3)
+    - (4)
     - (5)
     - (6)
     - (7)
@@ -1108,13 +1574,9 @@ tables:
     - 3.452.654.265
   spans:
   - row: 0
-    col: 7
+    col: 0
     rows: 2
     cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 4
   - row: 0
     col: 1
     rows: 2
@@ -1124,7 +1586,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 7
     rows: 2
     cols: 1
 - page: 24
@@ -1182,15 +1648,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
     col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
     rows: 2
     cols: 1
 - page: 25
@@ -1268,11 +1734,7 @@ tables:
     rows: 1
     cols: 4
   - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -1280,7 +1742,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
     rows: 2
     cols: 1
 - page: 26
@@ -1368,7 +1834,7 @@ tables:
 - page: 27
   first: 9
   last: 24
-  header: 3
+  header: 2
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -1387,7 +1853,7 @@ tables:
     - BELANJA LAIN-LAIN
     - ''
   - - (1)
-    - (2)
+    - '- (2)'
     - (3)
     - (4)
     - (5)
@@ -1436,6 +1902,10 @@ tables:
     - 5.000.000.000
   spans:
   - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -1447,10 +1917,6 @@ tables:
     col: 2
     rows: 2
     cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 4
   - row: 0
     col: 7
     rows: 2
@@ -1534,19 +2000,19 @@ tables:
     - 1.500.000.000
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 4
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
     col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 7
     rows: 2
     cols: 1
   - row: 0
@@ -1556,7 +2022,7 @@ tables:
 - page: 29
   first: 9
   last: 26
-  header: 2
+  header: 3
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -1575,7 +2041,7 @@ tables:
     - BELANJA LAIN-LAIN
     - ''
   - - (1)
-    - (2) __
+    - (2)
     - (3)
     - (4)
     - (5)
@@ -1624,13 +2090,13 @@ tables:
     - 500.000.000
   spans:
   - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 1
     cols: 4
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 1
     rows: 2
@@ -1640,7 +2106,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 7
     rows: 2
     cols: 1
 - page: 30
@@ -1728,7 +2194,7 @@ tables:
 - page: 31
   first: 9
   last: 26
-  header: 3
+  header: 2
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -1748,7 +2214,7 @@ tables:
     - ''
   - - (1)
     - (2)
-    - (3)
+    - (3) )
     - (4)
     - (5)
     - (6)
@@ -1788,10 +2254,6 @@ tables:
     - 33.400.000.000
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -1803,6 +2265,10 @@ tables:
     col: 3
     rows: 1
     cols: 4
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 7
     rows: 2
@@ -1892,7 +2358,7 @@ tables:
 - page: 33
   first: 9
   last: 25
-  header: 2
+  header: 3
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -1911,8 +2377,8 @@ tables:
     - BELANJA LAIN-LAIN
     - ''
   - - (1)
-    - (2) (3)
-    - '3'
+    - (2)
+    - (3)
     - (4)
     - (5)
     - (6)
@@ -1960,13 +2426,13 @@ tables:
     - 7.617.000.180
   spans:
   - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 1
     cols: 4
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 1
     rows: 2
@@ -1976,13 +2442,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 7
     rows: 2
     cols: 1
 - page: 34
   first: 9
   last: 27
-  header: 3
+  header: 2
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -2001,8 +2467,8 @@ tables:
     - BELANJA LAIN-LAIN
     - ''
   - - (1)
-    - (2)
-    - (3)
+    - (2) (3)
+    - '3'
     - (4)
     - (5)
     - (6)
@@ -2058,13 +2524,9 @@ tables:
     - 500.000.000
   spans:
   - row: 0
-    col: 7
+    col: 0
     rows: 2
     cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 4
   - row: 0
     col: 1
     rows: 2
@@ -2074,7 +2536,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 7
     rows: 2
     cols: 1
 - page: 35
@@ -2178,7 +2644,7 @@ tables:
 - page: 38
   first: 9
   last: 26
-  header: 2
+  header: 3
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -2197,8 +2663,8 @@ tables:
     - BELANJA LAIN-LAIN
     - ''
   - - (1)
-    - (2) (3)
-    - '3'
+    - (2)
+    - (3)
     - (4)
     - (5)
     - (6)
@@ -2250,7 +2716,7 @@ tables:
     rows: 1
     cols: 4
   - row: 0
-    col: 7
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -2262,7 +2728,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 7
     rows: 2
     cols: 1
 - page: 40
@@ -2330,19 +2796,11 @@ tables:
     - PERLINDUNGAN SOSIAL
     - ''
     - '0'
-    - '0'
+    - '-'
     - '0'
     - 11.998.006.141
     - 11.998.006.141
   spans:
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 4
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
   - row: 0
     col: 1
     rows: 2
@@ -2352,13 +2810,21 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
 - page: 41
   first: 9
   last: 24
-  header: 3
+  header: 2
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -2377,7 +2843,7 @@ tables:
     - BELANJA LAIN-LAIN
     - ''
   - - (1)
-    - (2)
+    - (2) -
     - (3)
     - (4)
     - (5)
@@ -2426,14 +2892,6 @@ tables:
     - 9.498.006.141
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -2442,64 +2900,6 @@ tables:
     rows: 1
     cols: 4
   - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-- page: 42
-  first: 9
-  last: 20
-  header: 3
-  rows:
-  - - KODE
-    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
-    - SD
-    - JENIS BELANJA
-    - ''
-    - ''
-    - ''
-    - JUMLAH
-  - - ''
-    - ''
-    - ''
-    - BELANJA PEGAWAI
-    - BELANJA BARANG
-    - BELANJA BANTUAN SOSIAL
-    - BELANJA LAIN-LAN
-    - ''
-  - - (1)
-    - (2)
-    - (3)
-    - (4)
-    - (5)
-    - (6)
-    - (7)
-    - (8)
-  - - ''
-    - Pengelolaan Dana Cadangan Program JKN
-    - RM
-    - '0'
-    - '0'
-    - '0'
-    - 9.498.006.141
-    - 9.498.006.141
-  - - '1'
-    - Cadangan Program Jaminan Kesehatan Nasional (JKN)
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 9.498.006.141
-    - 9.498.006.141
-  - - ''
-    - JUMLAH TOTAL
-    - ''
-    - 32.362.945.764
-    - '0'
-    - 5.000.000.000
-    - 113.356.237.077
-    - 150.719.182.841
-  spans:
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -2507,14 +2907,6 @@ tables:
     col: 1
     rows: 2
     cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 4
   - row: 0
     col: 7
     rows: 2
@@ -2522,7 +2914,7 @@ tables:
 - page: 46
   first: 9
   last: 20
-  header: 2
+  header: 3
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -2541,8 +2933,8 @@ tables:
     - BELANJA LAIN-LAIN
     - ''
   - - (1)
-    - (2) (3)
-    - '3'
+    - (2)
+    - (3)
     - (4)
     - (5)
     - (6)
@@ -2567,11 +2959,7 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 4
-  - row: 0
-    col: 7
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -2583,12 +2971,16 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 7
     rows: 2
     cols: 1
-- page: 48
+- page: 47
   first: 9
-  last: 18
+  last: 32
   header: 3
   rows:
   - - KODE
@@ -2614,6 +3006,120 @@ tables:
     - (5)
     - (6)
     - (7)
+    - (8)
+  - - '11'
+    - PERLINDUNGAN SOSIAL
+    - ''
+    - 124.787.694.336
+    - '0'
+    - '0'
+    - '0'
+    - 124.787.694.336
+  - - '11.08'
+    - BANTUAN DAN JAMINAN SOSIAL
+    - ''
+    - 124.787.694.336
+    - '0'
+    - '0'
+    - '0'
+    - 124.787.694.336
+  - - 999.99.13
+    - Program Pengelolaan Transaksi Khusus
+    - ''
+    - 124.787.694.336
+    - '0'
+    - '0'
+    - '0'
+    - 124.787.694.336
+  - - ''
+    - Pengelolaan Transaksi Khusus untuk Kontribusi Sosial
+    - RM
+    - 124.787.694.336
+    - '0'
+    - '0'
+    - '0'
+    - 124.787.694.336
+  - - '1'
+    - Anggaran Manfaat Pensiun
+    - ''
+    - 113.273.828.106
+    - '0'
+    - '0'
+    - '0'
+    - 113.273.828.106
+  - - '2'
+    - Jaminan Pelayanan Kesehatan (BPJS Kesehatan)
+    - ''
+    - 5.576.027.104
+    - '0'
+    - '0'
+    - '0'
+    - 5.576.027.104
+  - - '3'
+    - Cicilan UPSL Program THT
+    - ''
+    - 5.000.000.000
+    - '0'
+    - '0'
+    - '0'
+    - 5.000.000.000
+  - - '4'
+    - Jamkesmen dan Jamkestama
+    - ''
+    - 215.103.600
+    - '0'
+    - '0'
+    - '0'
+    - 215.103.600
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+- page: 48
+  first: 9
+  last: 18
+  header: 2
+  rows:
+  - - KODE
+    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - SD
+    - JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - JUMLAH
+  - - ''
+    - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA MODAL
+    - BELANJA LAIN-LAIN
+    - ''
+  - - (1)
+    - (2) -
+    - (8)
+    - (4)
+    - (5)
+    - (
+    - (6) (7)
     - (8)
   - - '5'
     - 5IWP Program Jaminan Kecelakaan Kerja
