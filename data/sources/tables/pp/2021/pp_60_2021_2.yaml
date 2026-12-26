@@ -140,11 +140,11 @@ tables:
     rows: 2
     cols: 1
 - page: 4
-  first: 3
+  first: 0
   last: 35
   header: 0
   rows:
-  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+  - - I JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
     - TARIF (Rupiah)
   - - b. Mahasiswa dengan Nomor Pokok Mahasiswa mulai tahun 2017 Semester Gasal (Politeknik STIA LAN Bandung)
@@ -260,6 +260,55 @@ tables:
     col: 0
     rows: 2
     cols: 1
+- page: 8
+  first: 3
+  last: 32
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - III.JASA PENILAIAN KOMPETENSI DAN POTENSI SERTA JASA PENILAIAN KOMPETENSI JABATAN FUNGSIONAL DALAM
+      BINAAN LEMBAGA ADMINISTRASI NEGARA
+    - ''
+    - ''
+  - - A. Penilaian Kompetensi
+    - ''
+    - ''
+  - - 1. Penilaian Kompetensi Metode Sederhana
+    - ''
+    - ''
+  - - a. di dalam kantor di lingkungan Lembaga Administrasi Negara
+    - per peserta
+    - 3.500.000,00
+  - - b. di luar kantor di lingkungan Lembaga Administrasi Negara
+    - per peserta
+    - 3.200.000,00
+  - - 2. Penilaian Kompetensi Metode Sedang
+    - ''
+    - ''
+  - - a. di dalam kantor di lingkungan Lembaga Administrasi Negara
+    - per peserta
+    - 5.700.000,00
+  - - b. di luar kantor di lingkungan Lembaga Administrasi Negara
+    - per peserta
+    - 5.300.000,00
+  - - 3. Penilaian Kompetensi Metode Kompleks
+    - ''
+    - '-'
+  - - a. di dalam kantor di lingkungan Lembaga Administrasi Negara
+    - per peserta
+    - 7.500.000,00
+  - - b. di luar kantor di lingkungan Lembaga Administrasi Negara
+    - per peserta
+    - 7.100.000,00
+  - - 4. Seleksi dan Uji Kompetensi Calon Analis Kebijakan
+    - per peserta
+    - 1.600.000,00
+  - - 5. Seleksi dan Uji Kompetensi Calon Widyaiswara
+    - per peserta
+    - 1.300.000,00
+  spans: []
 - page: 9
   first: 3
   last: 31
@@ -368,6 +417,118 @@ tables:
     - per unit per jam
     - 20.000,00
   spans: []
+- page: 12
+  first: 3
+  last: 29
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - C. Politeknik STIA LAN Bandung
+    - ''
+    - ''
+  - - 1. Ruang Auditorium
+    - per 8 jam
+    - 3.500.000,00
+  - - 2. Ruang Kelas (Kapasitas 40 orang)
+    - per kelas per 8 jam
+    - 400.000,00
+  - - 3. Ruang Kelas (Kapasitas 80 orang)
+    - per kelas per 8 jam
+    - 800.000,00
+  - - 4. Pemakaian LCD/Proyektor
+    - per unit per 8 jam
+    - 500.000,00
+  - - 5. Pemakaian LCD/Proyektor
+    - per unit per jam
+    - 100.000,00
+  - - 6. Pemakaian Komputer pada Laboratorium Komputer
+    - per unit per 8 jam
+    - 100.000,00
+  - - 7. Pemakaian Komputer pada Laboratorium Komputer
+    - per unit per jam
+    - 20.000,00
+  - - D. Politeknik STIA LAN Makassar
+    - ''
+    - ''
+  - - 1. Aula Lantai 1
+    - per 8 jam
+    - 2.500.000,00
+  - - '2. Aula Lantai 3
+
+      3. Ruang Kelas (Kapasitas 40 orang)'
+    - per 8 jam
+    - 3.500.000,00
+  - - ''
+    - per kelas per 8 jam
+    - 400.000,00
+  - - '4. Kamar Asrama
+
+      5. Ruang Kelas (Kapasitas 80 orang)'
+    - per kamar per hari
+    - 100.000,00
+  - - ''
+    - per kelas per 8 jam
+    - 800.000,00
+  spans:
+  - row: 11
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 13
+    col: 0
+    rows: 2
+    cols: 1
+- page: 13
+  first: 3
+  last: 31
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - 6. Pemakaian LCD/Proyektor
+    - per unit per 8 jam
+    - 500.000,00
+  - - 7. Pemakaian LCD/Proyektor
+    - per unit per jam
+    - 100.000,00
+  - - 8. Pemakaian Komputer pada Laboratorium Komputer
+    - per unit per 8 jam
+    - 100.000,00
+  - - 9. Pemakaian Komputer pada Laboratorium Komputer
+    - per unit per jam
+    - 20.000,00
+  - - E. Pusat Pelatihan dan Pengembangan dan Pemetaan Kompetensi Aparatur Sipil Negara
+    - ''
+    - ''
+  - - 1. Ruang Auditorium
+    - per 8 jam
+    - 3.000.000,00
+  - - 2. Ruang Kelas (Kapasitas 40 orang)
+    - per kelas per 8 jam
+    - 400.000,00
+  - - 3. Ruang Gedung Serba Guna (Kapasitas 100 orang)
+    - per 8 jam
+    - 4.500.000,00
+  - - 4. Kamar Asrama
+    - per kamar per hari per kamar per hari
+    - 200.000,00
+  - - 5. Suite Room
+    - ''
+    - 300.000,00
+  - - 6. Wisma
+    - I per kopel per hari r
+    - 1.000.000,00
+  - - 7. Ruangan Gedung Assessment Center
+    - per hari per 6 orang
+    - 900.000,00
+  spans:
+  - row: 9
+    col: 1
+    rows: 2
+    cols: 1
 - page: 14
   first: 3
   last: 29
@@ -448,10 +609,12 @@ tables:
   - - 6. Ruang Kelas C
     - per kelas per 8 jam
     - 400.000,00
-  - - 7. Pemakaian LCD/Proyektor
+  - - '7. Pemakaian LCD/Proyektor
+
+      8. Pemakaian LCD/Proyektor'
     - per unit per 8 jam
     - 500.000,00
-  - - 8. Pemakaian LCD/Proyektor
+  - - ''
     - per unit per jam
     - 100.000,00
   - - H. Pusat Pelatihan dan Pengembangan dan Kajian Hukum Administrasi Negara (Puslatbang KHAN)
@@ -463,7 +626,11 @@ tables:
   - - 2. Ruang Mini Teater Iskandar Muda (Kapasitas 96 orang)
     - per 8 jam
     - 1.000.000,00
-  spans: []
+  spans:
+  - row: 8
+    col: 0
+    rows: 2
+    cols: 1
 - page: 16
   first: 3
   last: 18
