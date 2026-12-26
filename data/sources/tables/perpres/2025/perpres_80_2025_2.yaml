@@ -7,7 +7,7 @@ tables:
   header: 2
   rows:
   - - Program/ Kegiatan
-    - Sasaran Program (outcome)/Sasaran Kegiatan (output)/Indikator
+    - Sasaran Program [outcome)/Sasaran Kegiatan (output)/Indikator
     - Lokasi
     - Target
     - ''
@@ -64,13 +64,9 @@ tables:
     - XXX
   spans:
   - row: 0
-    col: 8
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 5
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 1
     rows: 2
@@ -80,10 +76,186 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+    col: 3
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 8
+    rows: 1
+    cols: 5
   - row: 2
+    col: 0
+    rows: 1
+    cols: 2
+- page: 46
+  first: 5
+  last: 18
+  header: 0
+  rows:
+  - - ''
+    - '- Indikator Kinerja Sasaran Strategis'
+    - ''
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- Indikator Kinerja Sasaran Strategis'
+    - ''
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - Sasaran Strategis 2
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - XXX
+  - - ''
+    - '- Indikator Kinerja Sasaran Strategis'
+    - ''
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 'PROGRAM A:'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+  - - ''
+    - Sasaran Program (Outcome) 1
+    - ''
+    - ''
+    - '-'
+    - '-'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- Indikator Kinerja Program'
+    - ''
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- Indikator Kinerja Program'
+    - ''
+    - XXX
+    - XXXI
+    - XXX
+    - XXX
+    - XXX
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - Sasaran Program (Outcome) 2
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- Indikator Kinerja Program'
+    - ''
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 'Kegiatan 1:'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+    - XXX
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 4
+    col: 0
+    rows: 1
+    cols: 2
+  - row: 10
     col: 0
     rows: 1
     cols: 2
@@ -142,7 +314,7 @@ tables:
     - ''
     - XXX
     - ''
-    - '|XXX'
+    - XXX
     - XXX
     - XXX
     - XXX
@@ -249,7 +421,7 @@ tables:
     - XXX
     - XXX
     - XXX
-    - (XXX
+    - XXX
     - XXX
     - ''
     - ''
@@ -317,11 +489,11 @@ tables:
     rows: 1
     cols: 2
   - row: 7
-    col: 2
+    col: 0
     rows: 1
     cols: 2
   - row: 7
-    col: 0
+    col: 2
     rows: 1
     cols: 2
   - row: 8
@@ -381,7 +553,7 @@ tables:
     - '2025'
     - '2026'
     - '2027'
-    - '2028.'
+    - '2028'
     - '2029'
     - '2025'
     - '2026'
@@ -399,18 +571,6 @@ tables:
     rows: 1
     cols: 5
   - row: 0
-    col: 12
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 17
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 2
-    rows: 1
-    cols: 5
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -418,6 +578,18 @@ tables:
     col: 1
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 12
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 17
+    rows: 1
+    cols: 5
 - page: 49
   first: 4
   last: 12
@@ -477,10 +649,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -488,6 +656,10 @@ tables:
     col: 2
     rows: 1
     cols: 2
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 4
     rows: 2
@@ -509,10 +681,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -520,6 +688,10 @@ tables:
     col: 2
     rows: 1
     cols: 2
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 4
     rows: 2

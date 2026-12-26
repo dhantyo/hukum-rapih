@@ -281,18 +281,6 @@ tables:
     - '40.381'
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -308,6 +296,18 @@ tables:
     col: 8
     rows: 1
     cols: 3
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
 - page: 4
   first: 3
   last: 27
@@ -1244,7 +1244,7 @@ tables:
     - ''
     - ''
     - ''
-    - ''
+    - '-'
     - '6'
     - '55'
     - '1.112'
@@ -7124,6 +7124,10 @@ tables:
     - '22.290'
   spans:
   - row: 0
+    col: 8
+    rows: 1
+    cols: 3
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -7145,10 +7149,6 @@ tables:
     cols: 1
   - row: 0
     col: 5
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 8
     rows: 1
     cols: 3
 - page: 30
@@ -7732,10 +7732,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
     col: 4
     rows: 2
     cols: 1
@@ -7747,6 +7743,10 @@ tables:
     col: 8
     rows: 1
     cols: 3
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
 - page: 33
   first: 3
   last: 27
@@ -8618,6 +8618,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 8
+    rows: 1
+    cols: 3
+  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -8635,10 +8639,6 @@ tables:
     cols: 1
   - row: 0
     col: 5
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 8
     rows: 1
     cols: 3
 - page: 36
@@ -9806,13 +9806,9 @@ tables:
     - '35.910'
   spans:
   - row: 0
-    col: 5
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 8
-    rows: 1
-    cols: 3
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 1
     rows: 2
@@ -9830,9 +9826,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+    col: 5
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 8
+    rows: 1
+    cols: 3
 - page: 40
   first: 3
   last: 27
@@ -11572,6 +11572,14 @@ tables:
     - '45.327'
   spans:
   - row: 0
+    col: 5
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 8
+    rows: 1
+    cols: 3
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -11591,14 +11599,6 @@ tables:
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 8
-    rows: 1
-    cols: 3
 - page: 46
   first: 3
   last: 27
@@ -15148,6 +15148,10 @@ tables:
     - '9.054'
   spans:
   - row: 0
+    col: 8
+    rows: 1
+    cols: 3
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -15169,10 +15173,6 @@ tables:
     cols: 1
   - row: 0
     col: 5
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 8
     rows: 1
     cols: 3
 - page: 58
@@ -21116,10 +21116,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -21135,6 +21131,10 @@ tables:
     col: 8
     rows: 1
     cols: 3
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
 - page: 78
   first: 3
   last: 27
@@ -23489,10 +23489,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -23508,6 +23504,10 @@ tables:
     col: 8
     rows: 1
     cols: 3
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
 - page: 87
   first: 3
   last: 27
@@ -23779,6 +23779,14 @@ tables:
     - '52.808'
   spans:
   - row: 0
+    col: 5
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 8
+    rows: 1
+    cols: 3
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -23798,14 +23806,6 @@ tables:
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 8
-    rows: 1
-    cols: 3
 - page: 88
   first: 3
   last: 27
@@ -25297,7 +25297,7 @@ tables:
     - ''
     - Derajat
     - Menit
-    - Detilk
+    - Detik
     - Derajat
     - Menit
     - Detik
@@ -25422,150 +25422,6 @@ tables:
     - '110'
     - '23'
     - '24.550'
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 8
-    rows: 1
-    cols: 3
-- page: 94
-  first: 3
-  last: 13
-  header: 2
-  rows:
-  - - Kawasan
-    - Zona
-    - Kode
-    - Luasan (Ha)
-    - Lokasi
-    - Lintang Selstan
-    - ''
-    - ''
-    - Bujur Timur
-    - ''
-    - ''
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - Derajat
-    - 1. Menit
-    - Detik
-    - Derajat
-    - Menit
-    - Detik
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '6'
-    - '56'
-    - '54.618'
-    - '110'
-    - '23'
-    - '18.784'
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '6'
-    - '56'
-    - '48.350'
-    - '110'
-    - '23'
-    - '25.821'
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '6'
-    - '56'
-    - '45.325'
-    - '110'
-    - '23'
-    - '32.427'
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '6'
-    - '56'
-    - '46.017'
-    - '110'
-    - '23'
-    - '32.709'
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '6'
-    - '56'
-    - '46.018'
-    - '110'
-    - '23'
-    - '32.710'
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '6'
-    - '56'
-    - '54.875'
-    - '110'
-    - '23'
-    - '20.063'
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '6'
-    - '57'
-    - '3.180'
-    - '110'
-    - '23'
-    - '25.863'
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '6'
-    - '57'
-    - '4.265'
-    - '110'
-    - '23'
-    - '23.385'
   spans:
   - row: 0
     col: 0
