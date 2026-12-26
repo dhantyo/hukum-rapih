@@ -94,7 +94,7 @@ tables:
 - page: 5
   first: 9
   last: 23
-  header: 3
+  header: 2
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -113,8 +113,8 @@ tables:
     - BELANJA HIBAH
     - ''
   - - (1)
-    - (2)
-    - (3)
+    - (2) (3)
+    - '3'
     - (4)
     - (5)
     - (6)
@@ -184,7 +184,7 @@ tables:
 - page: 6
   first: 9
   last: 23
-  header: 3
+  header: 2
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -202,9 +202,9 @@ tables:
     - BELANJA MODAL
     - BELANJA HIBAH
     - ''
-  - - (1)
-    - (2)
-    - (3)
+  - - (1) -
+    - (2) (3)
+    - '3'
     - (4)
     - (5)
     - (6)
@@ -278,7 +278,7 @@ tables:
     - ''
   - - (1)
     - (2)
-    - '3'
+    - (3)
     - (4)
     - (5)
     - (6)
@@ -332,120 +332,6 @@ tables:
     - '0'
     - 2.419.842.000
     - 2.419.842.000
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 4
-  - row: 0
-    col: 7
-    rows: 2
-    cols: 1
-- page: 8
-  first: 9
-  last: 24
-  header: 3
-  rows:
-  - - KODE
-    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
-    - SD
-    - JENIS BELANJA
-    - ''
-    - ''
-    - ''
-    - JUMLAH
-  - - ''
-    - ''
-    - ''
-    - BELANJA PEGAWAI
-    - BELANJA BARANG
-    - BELANJA MODAL
-    - BELANJA HIBAH
-    - ''
-  - - (1)
-    - (2)
-    - (3)
-    - (4)
-    - (5)
-    - (6)
-    - (7)
-    - (8)
-  - - ''
-    - Pengelolaan Hibah Transportasi
-    - PLN
-    - '0'
-    - '0'
-    - '0'
-    - 1.919.742.000
-    - 1.919.742.000
-  - - '1'
-    - Mass Rapid Transit (MRT) Project
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 1.919.742.000
-    - 1.919.742.000
-  - - ''
-    - Pengelolaan Hibah Transportasi
-    - RM
-    - '0'
-    - '0'
-    - '0'
-    - 500.000.000
-    - 500.000.000
-  - - '1'
-    - Hibah Jalan Daerah
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 500.000.000
-    - 500.000.000
-  - - ''
-    - Pengelolaan Hibah Transportasi
-    - HLN
-    - '0'
-    - '0'
-    - '0'
-    - '100.000'
-    - '100.000'
-  - - '1'
-    - Provincial Road Improvement and Maintenance (PRIM)
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - '100.000'
-    - '100.000'
-  - - '05'
-    - PERLINDUNGAN LINGKUNGAN HIDUP
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 186.488.002
-    - 186.488.002
-  - - '05.02'
-    - MANAJEMEN AIR LIMBAH
-    - ''
-    - '0'
-    - '0'
-    - '0'
-    - 53.781.000
-    - 53.781.000
   spans:
   - row: 0
     col: 0
@@ -568,7 +454,7 @@ tables:
 - page: 10
   first: 9
   last: 21
-  header: 3
+  header: 2
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -587,8 +473,8 @@ tables:
     - BELANJA HIBAH
     - ''
   - - (1)
-    - (2)
-    - (3)
+    - (2) (3)
+    - '3'
     - (4)
     - (5)
     - (6)
@@ -653,6 +539,202 @@ tables:
     cols: 4
   - row: 0
     col: 7
+    rows: 2
+    cols: 1
+- page: 11
+  first: 9
+  last: 24
+  header: 2
+  rows:
+  - - KODE
+    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - SD
+    - JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - JUMLAH
+  - - ''
+    - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA MODAL
+    - BELANJA HIBAH
+    - ''
+  - - (1)
+    - (2) (3) (4)
+    - '3'
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+  - - '1'
+    - Bio Carbon Fund Initiative for Sustainable Forest Landscape (Bio CF ISFL
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 32.707.002
+    - 32.707.002
+  - - '06'
+    - PERUMAHAN DAN FASILITAS UMUM
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 1.025.000.000
+    - 1.025.000.000
+  - - '06.03'
+    - PENYEDIAAN AIR MINUM
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 1.025.000.000
+    - 1.025.000.000
+  - - 999.02.07
+    - Program Pengelolaan Hibah Negara
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 125.000.000
+    - 125.000.000
+  - - ''
+    - Pengelolaan Hibah Air Minum
+    - PLN
+    - '0'
+    - '0'
+    - '0'
+    - 35.000.000
+    - 35.000.000
+  - - '1'
+    - Hibah Air Minum Berbasis Kinerja (NUWSP)
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 35.000.000
+    - 35.000.000
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+- page: 12
+  first: 9
+  last: 23
+  header: 3
+  rows:
+  - - KODE
+    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - SD
+    - JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - JUMLAH
+  - - ''
+    - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA MODAL
+    - BELANJA HIBAH
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+  - - ''
+    - Pengelolaan Hibah Air Minum
+    - HLN
+    - '0'
+    - '0'
+    - '0'
+    - 90.000.000
+    - 90.000.000
+  - - '1'
+    - Hibah Air Minum Berbasis Kinerja Bantuan Pemerintah Australia
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 90.000.000
+    - 90.000.000
+  - - 999.02.07
+    - Program Pengelolaan Hibah Negara
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 900.000.000
+    - 900.000.000
+  - - ''
+    - Pengelolaan Nationwide Water Hibah Program (NWHP) (Rupiah Murni)
+    - RM
+    - '0'
+    - '0'
+    - '0'
+    - 900.000.000
+    - 900.000.000
+  - - '1'
+    - Nationwide Water Hibah Program
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 900.000.000
+    - 900.000.000
+  - - ''
+    - JUMLAH TOTAL
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 4.824.297.124
+    - 4.824.297.124
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
 - page: 14
@@ -798,9 +880,9 @@ tables:
     - BELANJA SUBSIDI
     - ''
   - - (1)
-    - (2) (3) (4)
-    - '3'
-    - (4) )
+    - (2) -
+    - (9)
+    - (4)
     - (5)
     - (6)
     - (7)
@@ -851,6 +933,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -859,9 +945,119 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+- page: 18
+  first: 10
+  last: 25
+  header: 2
+  rows:
+  - - KODE
+    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - SD
+    - JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - JUMLAH
+  - - ''
+    - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA MODAL
+    - BELANJA SUBSIDI
+    - ''
+  - - (1)
+    - (2)
+    - (3) (4)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+  - - '1'
+    - Imbal Jasa Penjaminan KUR
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 340.427.553
+    - 340.427.553
+  - - '2'
+    - Subsidi Bunga KUR
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 23.100.000.000
+    - 23.100.000.000
+  - - '04.03'
+    - PERTANIAN, KEHUTANAN, PERIKANAN, DAN KELAUTAN
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 25.276.643.699
+    - 25.276.643.699
+  - - 999.07.11
+    - Program Pengelolaan Subsidi
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 25.276.643.699
+    - 25.276.643.699
+  - - ''
+    - Pengelolaan Subsidi Pupuk
+    - RM
+    - '0'
+    - '0'
+    - '0'
+    - 25.276.643.699
+    - 25.276.643.699
+  - - '1'
+    - Subsidi Pupuk
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 25.276.643.699
+    - 25.276.643.699
+  - - '04.05'
+    - BAHAN BAKAR DAN ENERGI
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 134.028.972.552
+    - 134.028.972.552
+  - - 999.07.11
+    - Program Pengelolaan Subsidi
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 134.028.972.552
+    - 134.028.972.552
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
     col: 3
     rows: 1
     cols: 4
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 7
     rows: 2
@@ -951,6 +1147,104 @@ tables:
     - '0'
     - 3.508.414.601
     - 3.508.414.601
+  spans:
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+- page: 21
+  first: 9
+  last: 23
+  header: 3
+  rows:
+  - - KODE
+    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - SD
+    - JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - JUMLAH
+  - - ''
+    - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA MODAL
+    - BELANJA SUBSIDI
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+  - - ''
+    - Pengelolaan Subsidi PSO untuk Informasi Publik Bidang Pers
+    - RM
+    - '0'
+    - '0'
+    - '0'
+    - 168.383.356
+    - 168.383.356
+  - - '1'
+    - PSO kepada Perum LKBN Antara
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 168.383.356
+    - 168.383.356
+  - - '04.90'
+    - EKONOMI LAINNYA
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 231.594.584
+    - 231.594.584
+  - - 999.07.11
+    - Program Pengelolaan Subsidi
+    - RM
+    - '0'
+    - '0'
+    - '0'
+    - 231.594.584
+    - 231.594.584
+  - - ''
+    - Pengelolaan Subsidi Bunga Pinjaman Daerah
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 231.594.584
+    - 231.594.584
+  - - '1'
+    - Subsidi Bunga Pinjaman Daerah
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 231.594.584
+    - 231.594.584
   spans:
   - row: 0
     col: 0
@@ -1324,6 +1618,80 @@ tables:
     col: 7
     rows: 2
     cols: 1
+- page: 26
+  first: 10
+  last: 23
+  header: 3
+  rows:
+  - - KODE
+    - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - SD
+    - JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - JUMLAH
+  - - ''
+    - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA MODAL
+    - BELANJA LAIN-LAIN
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+  - - O1
+    - PELAYANAN UMUM
+    - ''
+    - '0'
+    - 331.327.588
+    - '0'
+    - 94.622.584
+    - 425.950.172
+  - - '01.01'
+    - LEMBAGA EKSEKUTIF DAN LEGISLATIF, KEUANGAN DAN FISKAL, SERTA URUSAN LUAR NEGERI
+    - ''
+    - '0'
+    - 331.327.588
+    - '0'
+    - 94.622.584
+    - 425.950.172
+  - - 999.99.13
+    - Program Pengelolaan Transaksi Khusus
+    - ''
+    - '0'
+    - '0'
+    - '0'
+    - 94.622.584
+    - 94.622.584
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
 - page: 27
   first: 9
   last: 23
@@ -1409,7 +1777,7 @@ tables:
 - page: 28
   first: 8
   last: 23
-  header: 2
+  header: 3
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -1429,7 +1797,7 @@ tables:
     - ''
   - - (1)
     - (2)
-    - (8)
+    - (3)
     - (4)
     - (5)
     - (6)
@@ -1499,7 +1867,7 @@ tables:
 - page: 29
   first: 8
   last: 21
-  header: 3
+  header: 2
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -1518,8 +1886,8 @@ tables:
     - BELANJA LAIN-LAIN
     - ''
   - - (1)
-    - (2)
-    - (3)
+    - (2) (3)
+    - '3'
     - (4)
     - (5)
     - (6)
@@ -1640,7 +2008,7 @@ tables:
 - page: 31
   first: 9
   last: 22
-  header: 3
+  header: 2
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -1659,8 +2027,8 @@ tables:
     - BELANJA LAIN-LAIN
     - ''
   - - (1)
-    - (2)
-    - (3)
+    - (2) (3)
+    - '3'
     - (4)
     - (5)
     - (6)
@@ -1696,6 +2064,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 3
+    rows: 1
+    cols: 4
+  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -1704,17 +2076,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 1
-    cols: 4
-  - row: 0
     col: 7
     rows: 2
     cols: 1
 - page: 32
   first: 9
   last: 21
-  header: 2
+  header: 3
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -1733,8 +2101,8 @@ tables:
     - BELANJA LAIN-LAIN
     - ''
   - - (1)
-    - (2) (3)
-    - '3'
+    - (2)
+    - (3)
     - (4)
     - (5)
     - (6)
@@ -1949,10 +2317,10 @@ tables:
     col: 7
     rows: 2
     cols: 1
-- page: 35
-  first: 9
-  last: 20
-  header: 2
+- page: 36
+  first: 11
+  last: 22
+  header: 3
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -1971,45 +2339,29 @@ tables:
     - BELANJA LAIN-LAIN
     - ''
   - - (1)
-    - (2) (3)
-    - '3'
+    - (2)
+    - (3)
     - (4)
     - (5)
     - (6)
     - (7)
     - (8)
-  - - '3'
-    - Cicilan UPSL Program THT
+  - - '7'
+    - BOP Manfaat Pensiun
     - ''
     - '0'
+    - 895.973.494
     - '0'
     - '0'
-    - '0'
-    - '0'
-  - - '4'
-    - Jamkesmen dan Jamkestama
+    - 895.973.494
+  - - ''
+    - JUMLAH TOTAL
     - ''
-    - 260.928.000
+    - 148.125.030.307
+    - 1.787.112.514
     - '0'
-    - '0'
-    - '0'
-    - 260.928.000
-  - - '5'
-    - 5IWP Program Jaminan Kecelakaan Kerja
-    - ''
-    - 318.421.647
-    - '0'
-    - '0'
-    - '0'
-    - 318.421.647
-  - - '6'
-    - 6IWP Program Jaminan Kematian
-    - ''
-    - 608.003.184
-    - '0'
-    - '0'
-    - '0'
-    - 608.003.184
+    - 94.622.584
+    - 150.006.765.405
   spans:
   - row: 0
     col: 0

@@ -274,6 +274,10 @@ tables:
     rows: 3
     cols: 1
   - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 1
     rows: 3
     cols: 1
@@ -285,13 +289,9 @@ tables:
     col: 3
     rows: 2
     cols: 2
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-- page: 11
+- page: 12
   first: 3
-  last: 27
+  last: 26
   header: 3
   rows:
   - - PROGRAM UTAMA
@@ -325,13 +325,13 @@ tables:
     - (2035-2039)
     - '2040'
   - - ''
-    - '17. Pelabuhan Simenggaris di Kabupaten Nunukan, Provinsi Kalimantan Utara;
+    - '21. Pelabuhan Sesayap di Kabupaten Tana Tidung, Provinsi Kalimantan Utara;
 
-      18. Pelabuhan Sungai Nyamuk/Sebatik di Kabupaten Nunukan, Provinsi Kalimantan Utara;
+      22. Pelabuhan Komaligon di Kabupaten Buol, Provinsi Sulawesi Tengah;
 
-      19. Pelabuhan Bangkudulis di Kota Tarakan, Provinsi Kalimantan Utara;
+      23. Pelabuhan Leok di Kabupaten Buol, Provinsi Sulawesi Tengah;
 
-      20. Pelabuhan Bebatu di Kota Tarakan, Provinsi Kalimantan Utara;'
+      24. Pelabuhan Paleleh di Kabupaten Buol, Provinsi Sulawesi Tengah;'
     - ''
     - ''
     - ''
@@ -422,10 +422,6 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 2
-    rows: 3
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 2
@@ -433,6 +429,10 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
 - page: 14
   first: 3
   last: 26
@@ -564,10 +564,6 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 2
-    rows: 3
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 2
@@ -575,6 +571,10 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
 - page: 17
   first: 3
   last: 25
