@@ -76,7 +76,7 @@ tables:
   - - SMK
     - Revitalisasi SMK
     - Persentase satuan pendidikan SMK yang memenuhi SNP sarana dan prasarana
-    - 1,08% 1
+    - 1,08%
     - Persentase
     - 'Kelengkapan Prasarana : 40% Kondisi Prasarana : 35% Kelengkapan Peralatan : 25%'
     - ''
@@ -622,6 +622,180 @@ tables:
     col: 2
     rows: 1
     cols: 4
+- page: 54
+  first: 3
+  last: 29
+  header: 2
+  rows:
+  - - Provinsi
+    - Kabupaten /Kota
+    - Target SNP Sarana Prasarana 2023
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - PAUD
+    - SD
+    - SMP
+    - SKB
+  - - D.I. Yogyakarta
+    - Kab. Sleman
+    - 0,00%
+    - 10,98%
+    - 60,50%
+    - 0,00%
+  - - D.I. Yogyakarta
+    - Kota Yogyakarta
+    - 0,00%
+    - 35,37%
+    - 44,83%
+    - 0,00%
+  - - D.K.I. Jakarta
+    - Kab. Kepulauan Seribu
+    - 0,00%
+    - 21,43%
+    - 42,86%
+    - 0,00%
+  - - D.K.I. Jakarta
+    - Kota Jakarta Barat
+    - 0,00%
+    - 20,53%
+    - 48,36%
+    - 0,00%
+  - - D.K.I. Jakarta
+    - Kota Jakarta Pusat
+    - 0,00%
+    - 16,19%
+    - 44,64%
+    - 0,00%
+  - - D.K.I. Jakarta
+    - Kota Jakarta Selatan
+    - 0,00%
+    - 12,37%
+    - 43,06%
+    - 0,00%
+  - - D.K.I. Jakarta
+    - Kota Jakarta Timur
+    - 0,00%
+    - 19,06%
+    - 54,58%
+    - 0,00%
+  - - D.K.I. Jakarta
+    - Kota Jakarta Utara
+    - 0,00%
+    - 26,45%
+    - 49,22%
+    - 0,00%
+  - - Gorontalo
+    - Kab. Boalemo
+    - 0,00%
+    - 0,00%
+    - 3,51%
+    - 0,00%
+  - - Gorontalo
+    - Kab. Bone Bolango
+    - 0,00%
+    - 0,00%
+    - 7,32%
+    - 0,00%
+  - - Gorontalo
+    - Kab. Gorontalo
+    - 0,73%
+    - 0,35%
+    - 4,72%
+    - 0,00%
+  - - Gorontalo
+    - Kab. Gorontalo Utara
+    - 0,00%
+    - 0,00%
+    - 6,52%
+    - 0,00%
+  - - Gorontalo
+    - Kab. Pohuwato
+    - 3,85%
+    - 1,57%
+    - 18,18%
+    - 0,00%
+  - - Gorontalo
+    - Kota Gorontalo
+    - 0,92%
+    - 6,36%
+    - 40,91%
+    - 0,00%
+  - - Jambi
+    - Kab. Batang Hari
+    - 3,33%
+    - 0,47%
+    - 21,05%
+    - 0,00%
+  - - Jambi
+    - Kab. Bungo
+    - 1,52%
+    - 1,25%
+    - 11,11%
+    - 0,00%
+  - - Jambi
+    - Kab. Kerinci
+    - 0,00%
+    - 0,00%
+    - 1,85%
+    - 0,00%
+  - - Jambi
+    - Kab. Merangin
+    - 1,04%
+    - 0,00%
+    - 7,95%
+    - 0,00%
+  - - Jambi
+    - Kab. Muaro Jambi
+    - 0,62%
+    - 0,40%
+    - 2,53%
+    - 0,00%
+  - - Jambi
+    - Kab. Sarolangun
+    - 0,49%
+    - 0,00%
+    - 5,41%
+    - 0,00%
+  - - Jambi
+    - Kab. Tanjung Jabung Barat
+    - 0,00%
+    - 1,40%
+    - 9,09%
+    - 0,00%
+  - - Jambi
+    - Kab. Tanjung Jabung Timur
+    - 1,61%
+    - 0,00%
+    - 8,70%
+    - 0,00%
+  - - Jambi
+    - Kab. Tebo
+    - 0,00%
+    - 0,80%
+    - 441%
+    - 0,00%
+  - - Jambi
+    - Kota Jambi
+    - 0,00%
+    - 2,88%
+    - 29,73%
+    - 0,00%
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
 - page: 57
   first: 3
   last: 29
@@ -2068,6 +2242,105 @@ tables:
       j. Garansi 1 Tahun.'
     - '1'
   spans: []
+- page: 93
+  first: 26
+  last: 52
+  header: 2
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jenjang
+    - ''
+    - Jumlal.
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - Umum
+    - Khusus
+  - - '1.'
+    - Kursi peserta didik
+    - 1 buah/ peserta didik
+    - SD
+    - Kel as I-III
+    - '5'
+    - 40-44
+    - 38-40
+    - 36-39
+    - Kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik. Ukuran sesuai dengan kelompok usia
+      peserta didik dan mendukung pembentukan postur tubuh yang baik. Desain dudukan dan sandaran
+    - Sudut tidak lancip
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Kela s IV – VI
+    - ''
+    - ''
+    - ''
+    - 40-43
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 9
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 9
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 10
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
 - page: 95
   first: 3
   last: 50
@@ -2137,13 +2410,13 @@ tables:
     - Ditem-patkan pada posisi yang mudah diraih peserta didik. Dapat berupa papan flanel.
   spans:
   - row: 0
-    col: 5
-    rows: 1
-    cols: 3
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
-    col: 8
-    rows: 1
-    cols: 2
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
     col: 2
     rows: 2
@@ -2157,10 +2430,64 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+    col: 5
+    rows: 1
+    cols: 3
   - row: 0
+    col: 8
+    rows: 1
+    cols: 2
+- page: 112
+  first: 26
+  last: 37
+  header: 1
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi
+    - ''
+  - - '1.'
+    - Ayunan (4-6 tahun)
+    - Jarak tiang ke tali dudukan
+    - ± 75 cm
+  - - ''
+    - ''
+    - Jarak antar tempat dudukan
+    - ± 60 cm
+  - - ''
+    - ''
+    - Lebar tempat duduk yang dibolehkan
+    - ± 30 cm
+  - - ''
+    - ''
+    - Jarak lebar antar gantungan
+    - ± 50 cm
+  - - ''
+    - ''
+    - Tinggi/panjang tali
+    - ± 180 cm
+  - - ''
+    - ''
+    - Jarak aman ke kanan dan kiri
+    - ± 180 cm
+  - - '2.'
+    - Seluncuran/ Perosotan (4-6
+    - Tinggi tiang vertikal
+    - 120 - 150 cm
+  - - ''
+    - ''
+    - Diameter dasar pijakan
+    - ± 58 cm
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 1
+    col: 1
+    rows: 6
+    cols: 1
+  - row: 7
     col: 1
     rows: 2
     cols: 1
@@ -2244,6 +2571,79 @@ tables:
     rows: 1
     cols: 2
   - row: 11
+    col: 2
+    rows: 1
+    cols: 2
+- page: 114
+  first: 3
+  last: 38
+  header: 1
+  rows:
+  - - 'No'
+    - Jenis
+    - Deskripsi
+    - ''
+  - - ''
+    - ''
+    - • Anak tangga umumnya berbent dengan diameter 2.4 cm – 4 cm; • Semua anak tangga harus kokı berputar,
+      tidak licin, tidak goyah; • Jarak antar anak tangga untuk a 4-6 tahun ± 30 cm; • Kaki panjatan ditanam
+      dengan c yang rata (tidak menonjol) permukaan tanah; • Permukaan tanah di bawah dilapisi pasir lembut
+      atau rumpu dengan ketebalan minimal 2 cm; • Kemiringan lereng (slope) ± 50°; • Area aman/bebas dari
+      sebelı sesudah tiang panjatan serta k tiang panjatan sejauh ± 1.8 m.
+    - uk bulat oh, tidak nak usia or beton dengan panjatan it lembut um dan anan-kiri
+  - - '6.'
+    - Alat Gelantungan (Monkey Bar)
+    - Bahan terbuat dari logam atau besi
+    - ''
+  - - ''
+    - ''
+    - Tinggi pijakan
+    - ± 45 cm
+  - - ''
+    - ''
+    - Tinggi panjatan
+    - ± 120 cm
+  - - ''
+    - ''
+    - Panjang panjatan
+    - ± 150 cm
+  - - ''
+    - ''
+    - Lebar panjatan
+    - ± 60 cm
+  - - ''
+    - ''
+    - Jarak pegangan pertama dan akhir
+    - ± 25 cm
+  - - ''
+    - ''
+    - jarak antar pegangan
+    - ± 25 cm
+  - - ''
+    - ''
+    - diameter pegangan
+    - ± 3,12 cm
+  - - '7.'
+    - Jaring Laba-Laba
+    - '• Bahan kombinasi logam/plastik dan tali; • Ukuran: tinggi 150-200 cm, lebar minimal sama dengan
+      tinggi; • Ukuran: lebar anak tangga ±20 cm, jarak tinggi antar anak tangga ± 15 cm; • Diameter tali
+      ± 1 cm, bahan tali kuat dan aman, tali diikat dengan simpul yang kuat; • Kuat, stabil, dan aman
+      untuk digunakan; • Tidak terdapat tepi tajam, sudut runcing,'
+    - ''
+  spans:
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 1
+    rows: 8
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 10
     col: 2
     rows: 1
     cols: 2
@@ -2543,6 +2943,39 @@ tables:
       tematik: ukuran minimal 8 cm x 8 cm. Terdiri atas 110 buah kartu, memuat konsep angka, konsep bilangan,
       konsep urutan (memuat konsep urutan besar- kecil, panjang-pendek, dan tinggi-rendah). Pilihan bahan:
       plywood/plastik; • Kartu huruf dan kartu geometri: ukuran minimal 4 cm x 4 cm. Terdiri dari 52 buah'
+  spans: []
+- page: 127
+  first: 2
+  last: 42
+  header: 0
+  rows:
+  - - 'No'
+    - Produk
+    - Deskripsi Produk
+  - - ''
+    - ''
+    - 'kartu huruf dan 16 kartu geometri. Pilihan bahan: plywood/plastik; • Replika gigi, dilengkapi dengan
+      sikat gigi; • Papan menjahit tematik: terdiri dari 6 objek benda dari berbagai tema pembelajaran
+      yang terdapat lobang-lobang jelujur pada tepiannya, dan dilengkapi dengan tali warna-warni + 100
+      cm. Pilihan bahan: kayu/plastik kuat dan tebal +5 mm, terlaminasi; • DVD video pembelajaran tematik
+      minimal 5 keping memuat 5 tema pembelajaran, dilengkapi buku panduan penggunaan dan video tutorial;
+      • Syarat bahan kayu: tidak berjamur, tidak berlubang jarum, atau titik-titik hitam, tidak bermata
+      dan mudah dipegang. Syarat bahan plywood: tidak berjamur, tidak berlubang jarum atau titik-titik
+      hitam dan tidak bermata, kuat dan tebal 1 mm terlaminasi. Syarat bahan kertas: Ivory 350 gram, laminasi.'
+  - - '26.'
+    - Boneka Gender PAUD
+    - • Bahan plastik/ kain; • Setiap 1 set memuat 1 boneka laki-laki dan 1 perempuan, lengkap dengan
+      pakaian gender masing-masing; • Ukuran minimal 30 cm x 15 cm; • Warna tropis/ warna kulit orang
+      Indonesia.
+  - - '27.'
+    - 27. Maze PAUD
+    - '• Bahan kayu/plastik; • Syarat bahan kayu: tidak berjamur, tidak berlubang jarum atau titik-titik
+      hitam dan tidak bermata; • Ukuran minimal P: 30 cm x L: 25 cm x T: 5 cm; • Papan beralur, dilengkapi
+      pin sesuai tema/warna. Warna papan natural; • Tema gambar dalam maze dapat disesuaikan dengan tema/bentuk
+      geometri.'
+  - - '28.'
+    - Papan Geometri
+    - • Bahan kayu/plastik; • Minimal terdiri dari 5 bentuk geometri;
   spans: []
 - page: 131
   first: 3
@@ -4126,7 +4559,7 @@ tables:
 
       33. sumpit (stick);
 
-      34. penggulung (rollen;
+      34. penggulung (roller;
 
       35. tusuk set;
 
@@ -4472,7 +4905,7 @@ tables:
 
       8. 1 Set 2 Pcs: Bebek 16 mm dan Sport 18 mm
 
-      9. Umum digunakan untuk membuka mur,baut yang susah/macet
+      9. Umum digunakan untuk membuka mur, baut yang susah/macet
 
       10. 1 Set 3 Pcs : Kecil pendek, Sedang,besar'
   spans: []
@@ -4588,7 +5021,7 @@ tables:
 
       4. Umum digunakan untuk membuka magnet/ rotor (bebek, sport, matic).
 
-      5. Umum digunakan untuk menahan driven pulley tipematic dan magnet/Rotor
+      5. Umum digunakan untuk menahan driven pulley tipe matic dan magnet/Rotor
 
       6. Umum digunakan untuk membuka dan memasang mur pengunci kopling
 
@@ -4903,6 +5336,53 @@ tables:
     - '- Kolom'
     - Beton besi bertulang, campuran semen, pasir
   spans: []
+- page: 237
+  first: 3
+  last: 37
+  header: 0
+  rows:
+  - - No.
+    - Komponen Bangunan*
+    - Pekerjaan
+    - Opsi Spesifikasi**
+  - - ''
+    - ''
+    - '- Balok - Pelat'
+    - dan kerikil dan lain-lain (kearifan lokal)
+  - - '3'
+    - Dinding
+    - '- Dinding - Jendela - Kusen'
+    - Pasangan bata ringan atau hebel/bata merah/batako/partisi gipsum-grc (dinding partisi dalam), plester
+      acian, plester halus, pengecatan
+  - - '4'
+    - Lantai
+    - Penutup Lantai
+    - Keramik/plester acian dan lain-lain (kearifan lokal)
+  - - '5'
+    - Plafond
+    - ''
+    - Kayu dan kayu lapis atau GRC/Gipsum dan besi hollow atau kearifan lokal
+  - - '6'
+    - Atap
+    - ''
+    - Genteng metal dengan rangka baja ringan atau Genteng dengan rangka kayu atau kearifan lokal
+  - - '7'
+    - Utilitas
+    - Kelistrikan
+    - Jaringan, titik lampu, titik saklar dan titik stop kontak
+  - - '8'
+    - Finishing
+    - Finishing dinding, plafon, kusen
+    - Cat tembok, cat kayu atau kearifan lokal
+  - - ''
+    - ''
+    - Kusen dan daun pintu/jendela + kaca
+    - Kusen kayu atau alumunium atau kearifan lokal
+  spans:
+  - row: 7
+    col: 1
+    rows: 2
+    cols: 1
 - page: 242
   first: 23
   last: 28
@@ -4928,40 +5408,6 @@ tables:
     - as Yang Diperhitungkan = (9 x 8) + ½ x
     - (9 x 2) x 81 8 8 8 1 4
     - m n 1 2 2
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 2
-    rows: 1
-    cols: 2
-- page: 281
-  first: 5
-  last: 9
-  header: 2
-  rows:
-  - - Desain dan Kelengkapan Ruang
-    - ''
-    - Dimensi
-    - ''
-  - - ''
-    - ''
-    - P(m)
-    - L(m)
-  - - '1'
-    - Ruang Laboratorium Komputer
-    - '9'
-    - '8'
-  - - '2'
-    - Selasar
-    - '9'
-    - '2'
-  - - ''
-    - Luas Yang diperhitungkan =(9x8)+ ½ x(9x2
-    - M 1 I
-    - '2'
   spans:
   - row: 0
     col: 0
@@ -6000,6 +6446,271 @@ tables:
     - Tersedia
     - Utilitas
   spans: []
+- page: 379
+  first: 6
+  last: 34
+  header: 2
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jenjang
+    - ''
+    - Jum lah
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - Umum
+    - Khusus
+  - - '1.'
+    - Kursi peserta didik
+    - 1 buah/ pesert a didik
+    - S D LB
+    - Kelas I – III
+    - '5'
+    - 40-44
+    - 38-40
+    - 36 39
+    - Kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik. Ukuran sesuai dengan kelompok usia
+      peserta didik dan mendukung pembentuk-an postur tubuh yang baik. Desain dudukan dan sandaran membuat
+    - Sudut tidak lancip
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Kelas IV –VI
+    - ''
+    - ''
+    - ''
+    - 40 43
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - SMPLB
+    - ''
+    - '8'
+    - '45'
+    - '40'
+    - '45'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - SMALB
+    - ''
+    - '8'
+    - '45'
+    - '40'
+    - '45'
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 9
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 9
+    rows: 4
+    cols: 1
+  - row: 2
+    col: 10
+    rows: 4
+    cols: 1
+  - row: 4
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 5
+    col: 3
+    rows: 1
+    cols: 2
+- page: 380
+  first: 3
+  last: 47
+  header: 3
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jenjang
+    - Jum lah
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - Umum
+    - Khusus
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - peserta didik nyaman belajar.
+    - ''
+  - - '*untuk meja peserta didik berkursi roda, lebar bersih (bagian dalam) minimal adalah 90 cm'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '2.'
+    - Meja peserta didik
+    - 1 buah/ pesert a didik
+    - SDLB
+    - '5'
+    - '60'
+    - '55'
+    - 65 71
+    - Kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik. Ukuran sesuai dengan kelompok usia
+      peserta didik dan mendukung pembentuk-an postur tubuh yang baik. Desain memungkin kan kaki peserta
+      didik masuk dengan leluasa ke bawah meja.
+    - Sudut tidak lancip
+  - - ''
+    - ''
+    - ''
+    - SMPLB
+    - '8'
+    - '75'
+    - '60'
+    - 71 74
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - SMALB
+    - '8'
+    - '75'
+    - '60'
+    - 71 74
+    - ''
+    - ''
+  - - '3.'
+    - Kursi guru
+    - 1 buah/ guru
+    - SDLB/ SMPLB/ SMALB
+    - '1'
+    - '45'
+    - '40'
+    - '45'
+    - Kuat, stabil, aman, dan mudah dipindahkan Ukuran memadai untuk duduk dengan nyaman.
+    - Sudut tidak lancip
+  spans:
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 8
+    rows: 1
+    cols: 2
+  - row: 3
+    col: 0
+    rows: 1
+    cols: 10
+  - row: 4
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 8
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 9
+    rows: 3
+    cols: 1
 - page: 381
   first: 3
   last: 49
@@ -6059,13 +6770,9 @@ tables:
       ya dengan jelas.
   spans:
   - row: 0
-    col: 5
-    rows: 1
-    cols: 3
-  - row: 0
-    col: 8
-    rows: 1
-    cols: 2
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 1
     rows: 2
@@ -6083,9 +6790,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+    col: 5
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 8
+    rows: 1
+    cols: 2
 - page: 382
   first: 3
   last: 20
@@ -6236,6 +6947,242 @@ tables:
     col: 0
     rows: 2
     cols: 1
+- page: 391
+  first: 3
+  last: 59
+  header: 2
+  rows:
+  - - 'No'
+    - Jenis Perabot
+    - Rasio
+    - Jenjang
+    - ''
+    - Jum lah
+    - Ukuran (cm)
+    - ''
+    - ''
+    - Keterangan
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - P
+    - L
+    - T
+    - Umum
+    - Khusus
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - menjangkau koleksi surat kabar dengan mudah.
+    - ''
+  - - '4.'
+    - Meja baca (peserta didik)
+    - 10 buah/ sekolah
+    - SDLB
+    - ''
+    - '10'
+    - '60'
+    - '55'
+    - 65-71
+    - Kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik. Desain memungkink an kaki peserta
+      didik masuk dengan leluasa ke bawah meja.
+    - Sudut tidak lancip. Tidak ada unsur kaca.
+  - - ''
+    - ''
+    - ''
+    - SMPLB
+    - ''
+    - ''
+    - '75'
+    - '60'
+    - 71-74
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - SMALB
+    - ''
+    - ''
+    - '75'
+    - '60'
+    - 71-74
+    - ''
+    - ''
+  - - '* untuk meja peserta didik berkursi roda, lebar bersih (bagian dalam) minimal adalah 90 cm'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '5.'
+    - Kursi baca (peserta didik)
+    - 10 buah/ sekolah
+    - S D L B
+    - Kela S I – III
+    - '10'
+    - 40-44
+    - 38-40
+    - 36-39
+    - Kuat, stabil, aman, dan mudah dipindahkan oleh peserta didik. Desain dudukan dan sandaran membuat
+      peserta didik nyaman belajar.
+    - Sudut tidak lancip. Tidak ada unsur kaca.
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Kelas IV – VI
+    - ''
+    - ''
+    - ''
+    - 40-43
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - SMPLB
+    - ''
+    - ''
+    - '45'
+    - '40'
+    - '45'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - SMALB
+    - ''
+    - ''
+    - '45'
+    - '40'
+    - '45'
+    - ''
+    - ''
+  - - '6.'
+    - Kursi kerja
+    - 1 buah/ petugas
+    - SDLB/ SMPLB/ SMALB/ SLB
+    - ''
+    - '1'
+    - '45'
+    - '40'
+    - '45'
+    - Kuat, stabil, dan aman. Ukuran memadai untuk bekerja
+    - Sudut tidak lancip. Tidak ada unsur kaca
+  spans:
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 9
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 3
+    col: 9
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 10
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 3
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 5
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 6
+    col: 0
+    rows: 1
+    cols: 11
+  - row: 7
+    col: 9
+    rows: 4
+    cols: 1
+  - row: 7
+    col: 10
+    rows: 4
+    cols: 1
+  - row: 7
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 7
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 7
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 9
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 10
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 11
+    col: 3
+    rows: 1
+    cols: 2
 - page: 392
   first: 3
   last: 64
@@ -6495,6 +7442,57 @@ tables:
     - 1 buah/ruang
     - Ukuran memadai untuk menyimpan peralatan Ruang Bina Pribadi dan Sosial.
   spans: []
+- page: 437
+  first: 4
+  last: 34
+  header: 0
+  rows:
+  - - 'No'
+    - Bilik Ruangan
+    - Jenis Perabot
+    - Rasio
+    - Deskripsi
+  - - '1'
+    - Multisensori Integrasi
+    - Rak penyimpanan (1)
+    - 1 buah/ruang
+    - Rak terbuka untuk penyimpanan alas kaki
+  - - '2'
+    - Individu/Intervensi
+    - Meja belajar khusus autis
+    - 3 buah/ruang
+    - Model sesuai ketentuan
+  - - ''
+    - ''
+    - Kursi belajar khusus autis
+    - 3 buah/ruang
+    - Kuat, stabil, dan aman
+  - - ''
+    - ''
+    - Kursi guru
+    - 1 buah /ruang
+    - Kuat, stabil, dan aman
+  - - ''
+    - ''
+    - Rak penyimpanan (2)
+    - 1 buah/ruang
+    - Rak terbuka untuk menyimpan peralatan harian
+  - - ''
+    - ''
+    - Lemari
+    - 1 buah/ruang
+    - Lemari dapat dikunci. Ukuran memadai untuk menyimpan peralatan Bina Komunikasi Interaksi Sosial
+      dan Perilaku
+  - - '3'
+    - Tenang
+    - '-'
+    - '-'
+    - Tidak dilengkapi perabot
+  spans:
+  - row: 2
+    col: 1
+    rows: 5
+    cols: 1
 - page: 450
   first: 4
   last: 34
@@ -6807,7 +7805,7 @@ tables:
     - Khusus
   - - '1.'
     - Kursi kerja
-    - '- 1 buah/ guru'
+    - 1 buah/ guru
     - '14'
     - '45'
     - '40'
@@ -6825,13 +7823,13 @@ tables:
     - Sudut tidak lancip
   spans:
   - row: 0
-    col: 4
-    rows: 1
-    cols: 3
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
     col: 2
     rows: 2
@@ -6841,13 +7839,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+    col: 4
+    rows: 1
+    cols: 3
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
 - page: 464
   first: 3
   last: 40
@@ -7069,6 +8067,65 @@ tables:
     col: 0
     rows: 1
     cols: 4
+- page: 526
+  first: 2
+  last: 35
+  header: 0
+  rows:
+  - - 'No'
+    - Jenis
+    - Rasio
+    - Deskripsi Umum
+  - - '21.'
+    - Sikat getar
+    - 5 buah/ruang
+    - Alat bantu pembentukan fonem-fonem getar.
+  - - '22.'
+    - Alat latihan pernafasan
+    - 1 set/ruang
+    - Dapat berupa bola pingpong dengan media pipa PVC dibelah, kapas, bulu-bulu, lilin, kertas tipis,
+      pembuluh, dan parfum/aroma.
+  - - '23.'
+    - Alat latihan organ bicara
+    - 1 set/ruang
+    - Terdiri dari berbagai makanan lunak, cair dan keras sebagai perangsang lidah, seperti madu, permen,
+      sirup.
+  - - 24 2 2 4 4
+    - Spatel el I
+    - 3 buah/ruang
+    - '- Digunakan untuk memperbaiki posisi lidah saat pengucapan fonem tertentu. - Dapat diganti dengan
+      sendok es krim untuk penggunaan sekali pakai.'
+  - - 2 ၁
+    - 25. Garpu tala
+    - 1set/ruang
+    - '- 1 set garpu tala dengan 4 frekuensi yang materialnya terbuat dari stainless steel. - Frekuensi
+      minimal 250 Hz.'
+  - - 26 2 6 6.
+    - 26. Gambar organ artikulasi
+    - 1 buah/ruang
+    - Digunakan untuk membantu menyadari posisi organ artikulasi sesuai dengan fonem yang akan dibentuk.
+  - - '27.'
+    - Bagan konsonan dan vokal
+    - 1 buah/ruang
+    - Digunakan untuk membantu menyadarkan dan membentuk fonem sesuai dengan posisi alat ucap.
+  - - '28.'
+    - Kartu identifikasi
+    - 1 set/ruang
+    - Kartu kata berjumlah minimal 15 kartu per fonem untuk mengidentifikasi fonem sesuai dengan posisi
+      awal, tengah dan/atau akhir.
+  - - '29.'
+    - Buku program latihan
+    - 1 buah/peserta didik
+    - Merekam perkembangan latihan peserta didik.
+  - - b2.2
+    - Alat Persepsi Bunyi dan Irama
+    - ''
+    - ''
+  spans:
+  - row: 10
+    col: 1
+    rows: 1
+    cols: 3
 - page: 529
   first: 3
   last: 37
@@ -7123,6 +8180,598 @@ tables:
       mendukung mobilitasnya. Tongkat 1 kaki berat minimal +/- 1.5 kg. Dilengkapi dengan penyangga siku
       tangan.
   spans: []
+- page: 532
+  first: 3
+  last: 40
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - C. Alat Keterampilan
+    - ''
+    - ''
+    - ''
+  - - C1
+    - Alat Keterampilan Tata Boga
+    - ''
+    - ''
+  - - '1'
+    - Kompor Gas
+    - 2 buah/sekolah
+    - Alat pemanas manual yang digunakan untuk memanaskan masakan. Memiliki dua tungku. Dilengkapi dengan
+      regulator, selang gas dan tabung gas.
+  - - '2'
+    - Oven Listrik
+    - 1 buah/sekolah
+    - Oven yang menggunakan sumber panas dari tenaga listrik.
+  - - ''
+    - ''
+    - ''
+    - Digunakan untuk berbagai keperluan seperti membuat kue, memanaskan makanan, dan memanggang daging.
+  - - ''
+    - ''
+    - ''
+    - Kapasitas minimal 18 Liter
+  - - ''
+    - ''
+    - ''
+    - 'Daya : 220 Volt/50 Hz/minimal 250 Watt Temperatur : 100°-250°C dilengkapi dengan pengatur waktu'
+  - - ''
+    - ''
+    - ''
+    - 'Terdapat Wire Rack dan Baking Tray Bahan Material : Stainless Steel'
+  - - '3'
+    - Mixer kue
+    - 2 buah/sekolah
+    - Adalah alat pengaduk/penyampur adonan kue menggunakan sumber tenaga listrik
+  - - ''
+    - ''
+    - ''
+    - Dilengkapi 2 pasang pengaduk -2 Beater & 2 Dough Hook
+  - - '4'
+    - Oven Kompor
+    - buah/sekolah
+    - oven yang menggunakan sumber panas dari kompor
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 3
+  - row: 4
+    col: 0
+    rows: 5
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 5
+    cols: 1
+  - row: 4
+    col: 2
+    rows: 5
+    cols: 1
+  - row: 9
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 9
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 9
+    col: 2
+    rows: 2
+    cols: 1
+- page: 533
+  first: 3
+  last: 40
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - ''
+    - ''
+    - ''
+    - Bahan plat aluminium tahan karat (tipis), rak 3 susun dan terdapat putaran hawa di atas
+  - - '5'
+    - Lemari Es
+    - 1 buah/sekolah
+    - Alat elektronik untuk mendinginkan makanan atau bahan makanan dan membantu proses pengawetan agar
+      tetap segar.
+  - - ''
+    - ''
+    - ''
+    - Alat ini dilengkapi dengan pengatur suhu udara, rak-rak untuk menyimpan bahan makanan
+  - - ''
+    - ''
+    - ''
+    - Kulkas terdiri dari lemari pendingin dan pembeku. Memiliki minimal 2 pintu
+  - - ''
+    - ''
+    - ''
+    - Kapasitas minimal 300 liter
+  - - '6'
+    - Penanak Nasi Elektronik
+    - 1 buah/sekolah
+    - Alat elektronik untuk memasak dan juga menghangatkan makanan
+  - - ''
+    - ''
+    - ''
+    - Dilengkapi dengan lampu indikator serta tombol off/on
+  - - ''
+    - ''
+    - ''
+    - Kapasitas maksimal 2 liter
+  - - '7'
+    - Loyang Kue
+    - 1 set/sekolah
+    - Alat untuk menempatkan bahan makanan yang akan dipanggang dalam oven/ baking pan
+  - - ''
+    - ''
+    - ''
+    - Terdiri dari bermacam bentuk dan ukuran
+  - - ''
+    - ''
+    - ''
+    - Bahan dari aluminium
+  - - '8'
+    - Wajan /Penggorengan
+    - 2 buah/sekolah
+    - Alat untuk menggoreng/memasak bahan masakan
+  spans:
+  - row: 2
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 6
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 6
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 6
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 9
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 9
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 9
+    col: 2
+    rows: 3
+    cols: 1
+- page: 535
+  first: 3
+  last: 35
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - '1.'
+    - Mesin Jahit
+    - 4 buah/sekolah
+    - Mesin jahit pakaian dan linen rumah tangga dengan kecepatan tinggi
+  - - ''
+    - ''
+    - ''
+    - Kepala mesin dan kaki mesin terbuat dari bahan metal, meja terbuat dari kayu atau bahan yang relevan.
+  - - ''
+    - ''
+    - ''
+    - Merupakan mesin jahit bertenaga listrik (kecuali untuk daerah yang belum memiliki listrik)
+  - - ''
+    - ''
+    - ''
+    - Dapat digunakan untuk menjahit lurus maupun zig zag (beberapa 12 pola/jenis jahitan).
+  - - ''
+    - ''
+    - ''
+    - Dapat digunakan untuk membuat lubang kancing
+  - - ''
+    - ''
+    - ''
+    - Ada pengatur panjang jahitan
+  - - ''
+    - ''
+    - ''
+    - Pemakaian listrik sesuai kebutuhan dan ketersediaan
+  - - '2.'
+    - Mesin Obras
+    - 1 buah/sekolah
+    - Alat untuk merapikan tiras kain
+  - - ''
+    - ''
+    - ''
+    - Terbuat dari bahan metal
+  - - ''
+    - ''
+    - ''
+    - Dapat mengobras berbagai jenis bahan
+  - - ''
+    - ''
+    - ''
+    - Dapat difungsikan obras benang 3, obras benang 4 dan obras necci
+  - - ''
+    - ''
+    - ''
+    - Stitch length mampu mencapai minimal 5 mm
+  - - ''
+    - ''
+    - ''
+    - Pemakaian listrik sesuai kebutuhan dan ketersediaan
+  spans:
+  - row: 1
+    col: 0
+    rows: 7
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 7
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 7
+    cols: 1
+  - row: 8
+    col: 2
+    rows: 6
+    cols: 1
+  - row: 8
+    col: 0
+    rows: 6
+    cols: 1
+  - row: 8
+    col: 1
+    rows: 6
+    cols: 1
+- page: 536
+  first: 3
+  last: 42
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - '3.'
+    - Mesin neci
+    - 1 buah/sekolah
+    - Mesin jahit yang dapat digunakan untuk menghias tepi kain/membuat neci
+  - - ''
+    - ''
+    - ''
+    - Menggunakan tenaga listrik (kecuali untuk daerah yang belum memiliki listrik)
+  - - ''
+    - ''
+    - ''
+    - Pemakaian listrik sesuai kebutuhan dan ketersediaan
+  - - '4.'
+    - Mesin Bordir
+    - 1 buah/sekolah
+    - Mesin untuk membuat hiasan pada busana (menyulam dengan mesin)
+  - - ''
+    - ''
+    - ''
+    - Kepala mesin terbuat dari bahan metal
+  - - ''
+    - ''
+    - ''
+    - Menggunakan tenaga listrik (kecuali untuk daerah yang belum memiliki listrik)
+  - - ''
+    - ''
+    - ''
+    - Pemakaian listrik sesuai kebutuhan dan ketersediaan
+  - - '5'
+    - 'Pembuat kancing
+
+      5. bungkus'
+    - 2 buah/sekolah
+    - Alat Bantu pada mesin jahit yang berfungsi untuk mencetak kancing baju yang terdiri dari berbagai
+      ukuran
+  - - '6.'
+    - Jenis-jenis Gunting
+    - 4 buah/sekolah
+    - Alat untuk menggunting pakaian yang terbuat dari bahan metal dengan berbagai ukuran. untuk bahan
+      tebal, untuk bahan sedang, untuk bahan tipis, untuk bahan jeans
+  - - '7.'
+    - Meja pola
+    - 2 buah/sekolah
+    - Meja bahan kayu atau yang relevan digunakan untuk membuat pola dan memotong kain.
+  spans:
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 4
+    col: 2
+    rows: 4
+    cols: 1
+- page: 538
+  first: 3
+  last: 38
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - '1.'
+    - Macam macam Gunting rambut
+    - 4 set/sekolah
+    - Macam-macam gunting rambut yang digunakan potong rambut sesuai dengan kegunaan masing2 jenis potongan
+      rambut
+  - - ''
+    - ''
+    - ''
+    - Bahan terbuat dari metal atau jenis bahan lain yang relevan
+  - - ''
+    - ''
+    - ''
+    - Ukuran dan jenis bervariasi sesuai dengan kebutuhan
+  - - '2.'
+    - Aneka sisir
+    - 4 set/sekolah
+    - Aneka sisir rambut digunakan sebagai alat untuk menyisir rambut dengan berbagai model potongan rambut
+      sesuai kebutuhan
+  - - 3. 3 3.
+    - 3. Clipper listrik/ mesin pemotong rambut
+    - 2 set/sekolah
+    - Mesin potong rambut digunakan sebagai alat pemotong rambut.
+  - - ''
+    - ''
+    - ''
+    - Digerakkan oleh sumber listrik (kecuali untuk daerah yang belum memiliki listrik)
+  - - ''
+    - ''
+    - ''
+    - Jenis dan ukuran sesuai kebutuhan
+  - - ''
+    - ''
+    - ''
+    - Pemakaian listrik sesuai kebutuhan dan ketersediaan
+  - - '4.'
+    - Cabut alis
+    - 4 buah/sekolah
+    - Cabut alis sebagai alat yang digunakan untuk keperluan mencabut dan merapikan alis
+  - - ''
+    - ''
+    - ''
+    - Berbahan stainless steel atau bahan lain yang relevan
+  - - ''
+    - ''
+    - ''
+    - Jenis dan ukuran sesuai dengan kebutuhan
+  spans:
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 5
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 5
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 5
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 9
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 9
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 9
+    col: 2
+    rows: 3
+    cols: 1
+- page: 539
+  first: 3
+  last: 40
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - '5'
+    - 5. Penutup Rambut | Haircap
+    - 4 buah/sekolah
+    - Penutup Rambut / Haircap sebagai alat yang digunakan untuk menutupi rambut pada proses perawatan
+      rambut
+  - - ''
+    - ''
+    - ''
+    - Bahan, Jenis dan Ukuran sesuai kebutuhan
+  - - '6'
+    - 6. Washlap
+    - 4 set/sekolah
+    - Washlap sebagai alat yang digunakan untuk membersihkan kotoran yang ada pada proses perawatan
+  - - ''
+    - ''
+    - ''
+    - Bahan, Jenis dan ukuran sesuai kebutuhan
+  - - '7.'
+    - Kursi Tempat Cuci Rambut
+    - 4 buah/sekolah
+    - Kursi tempat cuci mencuci rambut/ creambath/keramas sehabis potong rambut
+  - - ''
+    - ''
+    - ''
+    - Desain elegan dan nyaman
+  - - ''
+    - ''
+    - ''
+    - Dilengkapi kursi yang nyaman dan penyangga tangan dan atau penyangga kaki
+  - - ''
+    - ''
+    - ''
+    - Dilengkapi dengan wadah yang lebar yang dapat menunjang segala jenis rambut (panjang tebal maupun
+      rambut pendek) dan dilengkapi penyangga kepala
+  - - ''
+    - ''
+    - ''
+    - Dilengkapi keran dan atau selang air untuk mencuci rambut
+  - - ''
+    - ''
+    - ''
+    - Ukuran sesuai kebutuhan
+  - - '8.'
+    - Baskom
+    - 4 buah/sekolah
+    - Baskom sebagai alat yang digunakan untuk menempatkan air/cairan yang digunakan untuk perawatan rambut/wajah
+  spans:
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 5
+    col: 0
+    rows: 6
+    cols: 1
+  - row: 5
+    col: 1
+    rows: 6
+    cols: 1
+  - row: 5
+    col: 2
+    rows: 6
+    cols: 1
+- page: 543
+  first: 3
+  last: 37
+  header: 0
+  rows:
+  - - 'No'
+    - Peralatan
+    - Rasio
+    - Deskripsi Umum
+  - - ''
+    - ''
+    - ''
+    - Jenis dan ukuran sesuai kebutuhan
+  - - ''
+    - ''
+    - ''
+    - Pemakaian listrik sesuai kebutuhan dan ketersediaan
+  - - '21.'
+    - Cabut alis
+    - 4 buah/sekolah
+    - Cabut alis sebagai alat yang digunakan untuk keperluan mencabut dan merapikan alis
+  - - ''
+    - ''
+    - ''
+    - Berbahan stainless steel atau bahan lain yang relevan
+  - - ''
+    - ''
+    - ''
+    - Ukuran sesuai dengan kebutuhan
+  - - C4
+    - Alat keterampilan Desain Grafis
+    - ''
+    - ''
+  - - '1.'
+    - Laptop
+    - 4 unit/sekolah
+    - 'Spesifikasi Minimal: - Processor: 4Core - Memory: 8GB - Hard Drive: 1TB - Networking: Integrated
+      Wi-Fi, Bluetooth, Gigabit Ethernet minimal 10/100/1000 Mbps - Webcam: Integrated Camera - Audio
+      port: Built-in-Mic/ Headset/ Speaker Jack - I/O Ports: USB 3.0, USB 2.0, Card Reader,RJ45 - Video
+      port: HDMI dan VGA - Optical Drive: DVDRW internal/external - Ukuran Layar: LCD 14 inci - Sistem
+      Operasi 64 Bit'
+  spans:
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 0
+    rows: 3
+    cols: 1
 - page: 544
   first: 3
   last: 41
@@ -7143,8 +8792,8 @@ tables:
   - - '2.'
     - Proyektor
     - 1 unit/sekolah
-    - 'Spesifikasi minimal: - Resolusi: XGA (1024x768) - Kecerahan : 3800 Lumens Konektor: HDMI 1.4 x1
-      ; VGA-in x1 ; Composite video ; S-video Rasio Kontras: 26.000:1 - Umur Lampu:15.000 Jam - Garansi
+    - 'Spesifikasi minimal: - Resolusi: XGA (1024x768) - Kecerahan : 3800 Lumens - Konektor: HDMI 1.4
+      x1 ; VGA-in x1 ; Composite video ; S-video Rasio Kontras: 26.000:1 - Umur Lampu:15.000 Jam - Garansi
       Produk: 2 Tahun Perangkat; lampu:12 Bulan - (termasuk tas)'
   - - '3.'
     - Printer Multifungsi

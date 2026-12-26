@@ -153,6 +153,53 @@ tables:
       (bisa lebih dari satu ruas) yang dilaksanakan dengan tujuan untuk mendapatkan kondisi jalan yang
       seragam yaitu jalan mantap dan standar sepanjang segmen. Lingkup penanganan long
   spans: []
+- page: 126
+  first: 2
+  last: 31
+  header: 0
+  rows:
+  - - 'NO'
+    - MENU KEGIATAN
+    - RINCIAN MENU KEGIATAN
+  - - ''
+    - ''
+    - 'segment mencakup: pemeliharaan rutin, pemeliharaan berkala, peningkatan/rekontruksi, sesuai dengan
+      kondisi jalan.'
+  - - ''
+    - ''
+    - b Pembangunan Jalan (Khusus DAK Fisik Bidang Jalan mendukung Tematik) merupakan kegiatan membangun
+      jalan tanah/jalan setapak menjadi standar jalan minimum sesuai dengan tingkat kebutuhan lalu lintas
+      dan sesuai dengan standar/pedoman yang berlaku.
+  - - '2'
+    - Penanganan Jembatan
+    - a. Pemeliharaan Berkala Jembatan merupakan kegiatan penanganan terhadap setiap kerusakan yang diperhitungkan
+      dalam desain agar penurunan kondisi jembatan dapat dikembalikan pada kondisi kemantapan sesuai rencana.
+  - - ''
+    - ''
+    - b. Penggantian Jembatan merupakan pekerjaan mengganti bagian elemen atau struktur yang telah mengalami
+      kerusakan berat dan tidak berfungsi.
+  - - ''
+    - ''
+    - c. Pembangunan Jembatan (Khusus DAK Jalan mendukung Tematik) merupakan pekerjaan yang menghubungkan
+      dua ruas jalan yang terputus akibat adanya rintangan atau pemindahan lokasi jembatan mulai dari
+      pekerjaan pondasi, bangunan bawah, dan bangunan atas.
+  spans:
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 3
+    cols: 1
 - page: 134
   first: 1
   last: 9
@@ -1017,6 +1064,80 @@ tables:
     col: 1
     rows: 1
     cols: 2
+- page: 177
+  first: 2
+  last: 35
+  header: 0
+  rows:
+  - - 'No'
+    - Menu Kegiatan
+    - Rincian Menu Kegiatan
+  - - ''
+    - Pengembangan dan Pembangunan Sistem Pengelolaan Air Limbah Domestik Terpusat (SPALD-T)
+    - Pembangunan IPAL Skala Permukiman kombinasi MCK minimal 50 KK
+  - - ''
+    - ''
+    - Penambahan pipa pengumpul dan SR untuk Kabupaten/Kota yang telah memiliki SPALD-T Skala Perkotaan/
+      Permukiman
+  - - ''
+    - Pembangunan Sistem Pengelolaan Air Limbah Domestik Setempat (SPALD-S)
+    - Pembangunan tangki septik komunal (5-10 KK)
+  - - ''
+    - Penyediaan Sarana dan Prasarana Pengelolaan Sampah
+    - Pembangunan TPS3R
+  - - B
+    - Mendukung Peningkatan Kualitas Sumber Daya Manusia (SDM) - Penurunan Jumlah dan Prevalensi Balita
+      Stunting Tertinggi
+    - ''
+  - - '1'
+    - Pengembangan dan Pembangunan Sistem Pengelolaan Air Limbah Domestik Terpusat (SPALD-T)
+    - Pembangunan IPAL Skala Permukiman minimal 50 KK
+  - - ''
+    - ''
+    - Pembangunan IPAL Skala Permukiman kombinasi MCK minimal 50 KK
+  - - ''
+    - ''
+    - Penambahan pipa pengumpul dan SR untuk Kabupaten/Kota yang telah memiliki SPALD-T Skala Perkotaan/
+      Permukiman
+  - - '2'
+    - Pembangunan Sistem Pengelolaan Air Limbah Domestik Setempat (SPALD-S)
+    - Pembangunan tangki septik komunal (5-10 KK)
+  - - ''
+    - ''
+    - Pembangunan tangki septik skala individual perkotaan minimal 50 KK
+  - - ''
+    - ''
+    - Pembangunan tangki septik skala individual perdesaan minimal 50 KK
+  - - ''
+    - ''
+    - Pengadaan truk tinja
+  - - ''
+    - ''
+    - Pembangunan /Peningkatan /Rehabilit asi IPLT
+  - - '3'
+    - Penyediaan Sarana dan Prasarana Pengelolaan Sampah
+    - Pembangunan TPS3R
+  spans:
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 5
+    col: 1
+    rows: 1
+    cols: 2
+  - row: 6
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 9
+    col: 1
+    rows: 5
+    cols: 1
 - page: 183
   first: 2
   last: 33
@@ -1297,6 +1418,54 @@ tables:
     - Sasaran Indikator/ Penerima Manfaat*
     - Cara Perhitungan
   spans: []
+- page: 191
+  first: 3
+  last: 21
+  header: 0
+  rows:
+  - - Bidang/ Subbidang
+    - Menu/Rincian Kegiatan
+    - Indikator Capaian*
+    - Target
+    - Satuan
+    - Sasaran Indikator/ Penerima Manfaat*
+    - Cara Perhitungan
+  - - ''
+    - ''
+    - Bobot 80 %
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Persentase Realisasi peran serta kelembagaan yang mengelola SPALD-S Bobot 20 %
+    - 100%
+    - Kelompok Msyarakat
+    - Penduduk di lokasi prioritas yang belum terlayani akses sanitasi layak dan aman
+    - '[Realisasi peran serta kelembagaan yang mengelola SPALD-S / target peran serta kelembagaan yang
+      mengelola SPALD-S] x 100%'
+  - - Sanitasi
+    - Penyediaan Sarana dan Prasarana Pengelolaan Sampah
+    - Persentase Realisasi jiwa yang terlayani sesuai standar mutu layanan persampahan Bobot 80 %
+    - 100%
+    - Jiwa
+    - Penduduk di lokasi prioritas yang akses sampah belum terkelola dengan baik
+    - '[Realisasi jiwa terlayani sesuai standar mutu layanan persampahan / target jiwa terlayani sesuai
+      standar mutu persampahan] x 100%'
+  - - ''
+    - ''
+    - Persentase Realisasi peran serta kelembagaan yang mengelola TPS3R Bobot 20 %
+    - 100%
+    - Kelompok Msyarakat
+    - Penduduk di lokasi prioritas yang akses sampah belum terkelola dengan baik
+    - '[Realisasi peran serta kelembagaan yang mengelola TPS3R / target peran serta kelembagaan yang mengelola
+      TPS3R] x 100%'
+  spans:
+  - row: 3
+    col: 0
+    rows: 2
+    cols: 1
 - page: 200
   first: 25
   last: 40
@@ -1418,7 +1587,7 @@ tables:
       dan sesudah untuk memperbandingka n efektivitas dan efisiensi DAK yang bisa terkelola per rincian
       menu kegiatan'
     - 'per unit Bank Sampah Induk: Sampah terkelola per unit Bank Sampah Induk (ton) = Sampah terkelola
-      per hari (ton/ hari) × jumlah hari operasional (hari) *) Catatan: Perhitungan dilakukan dari akumulasi
+      per hari (ton/ hari) x jumlah hari operasional (hari) *) Catatan: Perhitungan dilakukan dari akumulasi
       bulan Januari 2024 sampai Juni 2024 (dilaporkan pada bulan Juni 2024) Jika Bank Sampah Induk yang
       dibangun lebih dari 1 (satu) unit, maka jumlah total sampah terkelola adalah penjumlahan dari seluruh
       unit Bank Sampah Induk yang dibangun melalui DAK TA.2023.'
@@ -1504,7 +1673,7 @@ tables:
 
       d. Jumlah hari operasional dari fasilitas tersebut dari bulan Januari 2024 -Juni 2024. Perhitungan
       Sampah Terkelola per unit fasilitas setelah ditambahkan mesin press hidrolik: Sampah terkelola per
-      unit fasilitas setelah ditambahkan alat (ton) = Sampah terkelola per hari (ton/ hari) × jumlah hari
+      unit fasilitas setelah ditambahkan alat (ton) = Sampah terkelola per hari (ton/ hari) x jumlah hari
       operasional (hari) *) Perhitungan dilakukan dari akumulasi bulan Januari 2024'
   spans: []
 - page: 217
@@ -1894,7 +2063,7 @@ tables:
     - 'kedua (ton) + + berat sampah terangkut ritasi ke-n Total Sampah terkelola/ terangkut (ton) = berat
       sampah terangkut hari pertama (ton) + berat sampah terangkut hari kedua (ton) + + berat sampah terangkut
       hari ke-n Jika tidak ada jembatan timbang Sampah terkelola/ terangkut per hari (ton/ hari) = Jumlah
-      ritasi × volume sampah yang diangkut oleh motor sampah (m3) × densitas (ton/ m3) Total sampah terkelola/
+      ritasi × volume sampah yang diangkut oleh motor sampah (m3) x densitas (ton/ m3) Total sampah terkelola/
       terangkut (ton/ hari) =Sampah terkelola/ terangkut per hari (ton/ hari)x jumlah hari operasional
       (hari) *)Catatan: • Densitas sampah didapatkan dari hasil'
   spans: []
@@ -2390,6 +2559,53 @@ tables:
       b = jumlah desa yang memanfaatkan jembatan gantung c = total jumlah desa di kecamatan lokasi jembatan
       gantung'
   spans: []
+- page: 290
+  first: 3
+  last: 44
+  header: 0
+  rows:
+  - - No.
+    - Rincian Kegiatan
+    - Indikator
+    - Target Output TA 2023
+    - Sasaran Indikator/ Penerima Manfaat
+  - - '1'
+    - Pembangunan Jalan Desa Strategis
+    - Meningkatnya persentase desa dengan jalan antar desa terluas diperkeras hasil DAK Transportasi Perdesaan
+    - 152,9 KM
+    - Masyarakat Desa
+  - - '2'
+    - Peningkatan Jalan Desa Strategis
+    - Meningkatnya persentase desa dengan jalan antar desa terluas aspal/lapen/beton hasil DAK Transportasi
+      Perdesaan
+    - 152,54 KM
+    - Masyarakat Desa
+  - - '3'
+    - Pengadaan sarana transportasi darat dan perairan dibawah 7 GT (gross tonnage) dan/atau maksimal
+      kapasitas 25 penumpang
+    - Meningkatnya persentase desa yang terlayani oleh sarana transportasi publik hasil DAK Transportasi
+      Perdesaan
+    - 'Sarana Transportasi Darat: 105 Unit Sarana Transportasi Perairan: 15 Unit'
+    - Masyarakat Desa dan BUM Desa / BUM Desa Bersama/ Koperasi
+  - - ''
+    - ''
+    - Meningkatnya rata-rata pendapatan BUM Desa/BUM Desa Bersama/Koperasi yang mengelola sarana transportasi
+      hasil DAK Transportasi Perdesaan
+    - ''
+    - ''
+  spans:
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 4
+    rows: 2
+    cols: 1
 - page: 291
   first: 3
   last: 30
@@ -2522,6 +2738,80 @@ tables:
     col: 11
     rows: 1
     cols: 2
+- page: 296
+  first: 4
+  last: 48
+  header: 0
+  rows:
+  - - No.
+    - Menu Kegiatan
+    - Rincian Kegiatan
+    - Komponen
+    - Satuan Output
+    - Detail Komponen (opsional)
+  - - '1.'
+    - Rehabilitasi fasilitas pelabuhan
+    - a. Rehabilitasi fasilitas darat
+    - 1) Rehabilitasi gedung terminal
+    - Paket
+    - '-'
+  - - ''
+    - ''
+    - ''
+    - 2) Rehabilitasi gudang
+    - Paket
+    - '-'
+  - - ''
+    - ''
+    - ''
+    - 3) Rehablitasi lapangan penumpukan
+    - Paket
+    - '-'
+  - - ''
+    - ''
+    - ''
+    - 4) Rehabilitasi jalan lingkungan dan areal parkir
+    - Paket
+    - 'a) Perkerasan jalan lingkungan pelabuhan.
+
+      b) Perkerasan areal parkir siap muat kendaraan.
+
+      c) Rehabilitasi pagar pelabuhan.'
+  - - ''
+    - ''
+    - ''
+    - 5) Pengadaan perlengkapan zonasi di pelabuhan
+    - Paket
+    - '-'
+  - - ''
+    - ''
+    - ''
+    - 6) Pengadaan lampu penerangan di areal pelabuhan
+    - Paket
+    - Pengadaan lampu penerangan di areal pelabuhan
+  - - ''
+    - ''
+    - b. Rehabilitasi fasilitas perairan
+    - 1) Rehabilitasi dermaga
+    - Paket
+    - 'a) Rehabilitasi dermaga (tipe ponton, moveable bridge, plengsengan dan platform).
+
+      b) Rehabilitasi breasting dolphin.
+
+      c) Rehabilitasi mooring dolphin.
+
+      d) Rehabilitasi catwalk dan railing dermaga.
+
+      e) Rehabilitasi talud/ revertment.'
+  spans:
+  - row: 1
+    col: 1
+    rows: 7
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 6
+    cols: 1
 - page: 297
   first: 3
   last: 48
@@ -2593,6 +2883,44 @@ tables:
   - row: 1
     col: 2
     rows: 3
+    cols: 1
+- page: 304
+  first: 9
+  last: 47
+  header: 0
+  rows:
+  - - No.
+    - Kriteria Umum
+    - Kriteria Khusus
+    - Keterangan
+  - - '1.'
+    - Data perencanaan teknis kapal
+    - 'Kesiapan data perencanaan teknis pengadaan sarana (moda) transportasi perairan, berupa:
+
+      a. TOR;
+
+      b. RAB;
+
+      c. Gambar rencana umum;
+
+      d. Spesifikasi teknis;'
+    - '- TOR dan RAB yang ditandatangani oleh Kepala Dinas; - Gambar rencana umum dan spesifikasi teknis
+      yang di tanda tangani oleh konsultan perencana yang disetujui oleh Kepala Dinas.'
+  - - '2.'
+    - Data dukung teknis sub bidang pengadaan sarana (moda) transportasi perairan
+    - a. Surat penyataan bahwa kapal akan di bangun dengan regulasi Klas dan sesuai dengan aturan yang
+      berlaku (konstruksi, permesinan dan perlistrikan, perlengkapan keselamatan, navigasi, dan komunikasi)
+    - '- Ditandatangani oleh Kepala Dinas.'
+  - - ''
+    - ''
+    - b. Kesiapan operator kapal (kelembagaan dalam mengoperasikan kapal)
+    - '- Dioperasikan oleh BUMD, dibuktikan dengan akta perusahaan BUMD, NPWP, izin usaha BUMD (Surat
+      izin usaha Angkutan Penyeberangan /SIUAP), neraca keuangan, memiliki kinerja baik. Atau - Dioperasikan
+      oleh Perusahaan Pelayaran, dibuktikan dengan MOU antara Pemerintah Daerah dan perusahaan pelayaran'
+  spans:
+  - row: 2
+    col: 1
+    rows: 2
     cols: 1
 - page: 306
   first: 3
@@ -2898,10 +3226,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 3
-    rows: 1
-    cols: 3
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -2913,8 +3237,125 @@ tables:
     col: 2
     rows: 2
     cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
   - row: 2
     col: 5
+    rows: 2
+    cols: 1
+- page: 313
+  first: 3
+  last: 72
+  header: 0
+  rows:
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - d
+    - 2024)- (Rata-Rata Unit Kendaraan Januari-Mei 2023))/Rata-Rata Unit Kendaraan Januari-Mei 2023]*100
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pelabuhan laut
+    - Persentase peningkatan jumlah ship call
+    - '3'
+    - Persen
+    - ''
+    - '|| Rata-Rata Jml Ship Call Januari-Mei 2024)- (Rata-Rata Jml Ship Call Januari-Mei 2023))/RataRa
+      ta Jml Ship Call Januari-Mei 2023]*100'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Persentase peningkatan jumlah barang
+    - '3'
+    - Persen
+    - ''
+    - '|((Rata-Rata Jml Barang Januari-Mei 2024)-(RataRata Jml Barang Januari-Mei 2023))/Rata-Rata Jml
+      Barang Januari-Mei 2023]*100'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Persentase peningkatan jumlah penumpang
+    - '3'
+    - Persen
+    - ''
+    - Rata-Rata Jml Penumpang Januari-Mei 2024)- (Rata-Rata Jml Penumpang Januari-Mei 2023))/Rata-Rata
+      Jml Penumpang Januari-Mei 2023]*100
+    - ''
+    - ''
+  - - '2'
+    - Pengadaan Sarana (Moda) Transportas i Perairan
+    - Bus Air & Bus Air Roro
+    - Persentase peningkatan jumlah trip/trayek yang dilayani
+    - '5'
+    - Persen
+    - ''
+    - '|Rata-Rata Trip Januari-Mei 2024)-(Rata-Rata Trip Januari-Mei 2023)/Rata-Rata Trip Januari-Mei
+      2023]*100'
+    - Diisi oleh Pemerintah Daerah dalam pelaksanaan DAK Fisik Bidang Transportasi Perairan
+    - 'Melampirka n data dukung:
+
+      a. Menyertak an data manifes yang disahkan oleh pihak yang berwenang (pemda/op erator); b.Hasil
+      perhitunga n indikator capaian ;'
+  - - ''
+    - ''
+    - ''
+    - Persentase peningkatan jumlah penumpang
+    - '5'
+    - Persen
+    - ''
+    - '|((Rata-Rata Jml Penumpang Januari-Mei 2024)-(Rata-Rata Jml Penumpang Januari-Mei 2023))/Rata-'
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 9
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 8
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 8
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 9
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 2
     rows: 2
     cols: 1
 - page: 332
