@@ -33,7 +33,7 @@ tables:
   - - 5. Dokter Spesialis/Dokter Gigi Spesialis WNI Lulusan Luar Negeri
     - per paket
     - 300.000,00
-  - - 6. ’Dokter/Dokter Gigi Warga Negara Asing (WNA)
+  - - 6. `Dokter/Dokter Gigi Warga Negara Asing (WNA)
     - per paket
     - 500.000,00
   - - 7. Dokter Spesialis/Dokter Gigi Spesialis WNA
@@ -569,6 +569,57 @@ tables:
     - per orang per pemeriksaan
     - 10.000,00
   spans: []
+- page: 16
+  first: 3
+  last: 43
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - 10) Trigliserida
+    - per orang per pemeriksaan
+    - 30.000,00
+  - - 11) Asam Urat
+    - per orang per pemeriksaan
+    - 30.000,00
+  - - c. Urine
+    - ''
+    - ''
+  - - 1) Urine lengkap
+    - per orang per pemeriksaan
+    - 20.000,00
+  - - 2) Reduksi urine
+    - per orang per pemeriksaan
+    - 7.500,00
+  - - 6. Pelayanan bagi Siswa dan Mahasiswa Magang/Praktek Kerja
+    - ''
+    - ''
+  - - a. SLTA
+    - per orang per bulan
+    - 50.000,00
+  - - b. Diploma 3
+    - per orang per bulan
+    - 100.000,00
+  - - c. Diploma 4 dan Strata 1
+    - per orang per bulan
+    - 150.000,00
+  - - 'd. Tenaga Kesehatan dan Tenaga Nonkesehatan
+
+      7. Pelayanan Wisata Kesehatan Tradisional'
+    - per orang per minggu
+    - 175.000,00
+  - - a. PAUD/TK/SD
+    - per orang per hari
+    - 10.000,00
+  - - b. SMP/SMA
+    - per orang per hari
+    - 15.000,00
+  spans:
+  - row: 5
+    col: 2
+    rows: 2
+    cols: 1
 - page: 17
   first: 3
   last: 40
@@ -1061,48 +1112,6 @@ tables:
   - - g. Blood Pressure Monitor (BPM)/ Non Infasive Blood Pressure Monitor (NIBP Monitor)
     - per pemeriksaan 1 alat
     - 162.000,00
-  spans: []
-- page: 30
-  first: 3
-  last: 42
-  header: 0
-  rows:
-  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
-    - SATUAN
-    - TARIF (Rupiah)
-  - - h. Blood Solution Warmer
-    - per pemeriksaan 1 alat
-    - 216.000,00
-  - - 1. Blood Warmer
-    - per pemeriksaan 1 alat
-    - 216.000,00
-  - - j. Carbon Dioxide (CO2) Laser Surgery
-    - per pemeriksaan 1 alat
-    - 144.000,00
-  - - k. Cardiotocograph (CTG)
-    - per pemeriksaan 1 alat
-    - 168.000,00
-  - - 1. Centrifuge
-    - per pemeriksaan 1 alat
-    - 240.000,00
-  - - m. Centrifuge Refrigerator
-    - per pemeriksaan 1 alat
-    - 420.000,00
-  - - n. Deep Freezer
-    - per pemeriksaan 1 alat
-    - 384.000,00
-  - - 0. Defibrillator| DC Shock
-    - per pemeriksaan 1 alat
-    - 156.000,00
-  - - p. ___ Defibrillator with Electrocardiograph (ECG)
-    - per pemeriksaan 1 alat
-    - 300.000,00
-  - - q. Defibrillator with Electrocardiograph (ECG) with SPO2
-    - per pemeriksaan 1 alat
-    - 400.000,00
-  - - r. Defibrillator Monıtor
-    - per pemeriksaan 1 alat
-    - 300.000,00
   spans: []
 - page: 31
   first: 3
@@ -2194,13 +2203,19 @@ tables:
   - - b. Tindakan Dokter Ahli Kebidanan dan Kandungan
     - ''
     - ''
-  - - 1) Partus Spontan
+  - - '1) Partus Spontan
+
+      2) Partus Letak Bokong'
     - per tindakan
     - 450.000,00
-  - - 2) Partus Letak Bokong
+  - - ''
     - per tindakan
     - 550.000,00
-  spans: []
+  spans:
+  - row: 20
+    col: 0
+    rows: 2
+    cols: 1
 - page: 51
   first: 3
   last: 30
@@ -3273,6 +3288,60 @@ tables:
     - per pemeriksaan
     - 7.000,00
   spans: []
+- page: 67
+  first: 3
+  last: 50
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - i. Faeces
+    - per pemeriksaan
+    - 25.000,00
+  - - j. Glukosa
+    - per pemeriksaan
+    - 30.000,00
+  - - k. Bilirubin Total
+    - per pemeriksaan
+    - 30.000,00
+  - - 1. Protein Total
+    - per pemeriksaan
+    - 25.000,00
+  - - m. Aspartate Amino Transferase (AST)
+    - per pemeriksaan
+    - 30.000,00
+  - - n. Amino Transferase Alanin (ALT)
+    - per pemeriksaan
+    - • 30.000,00
+  - - o. Kreatinin
+    - per pemeriksaan
+    - 35.000,00
+  - - p. Ureum Darah
+    - per pemeriksaan
+    - 35.000,00
+  - - q. Widal
+    - per pemeriksaan
+    - 35.000,00
+  - - r. Kolesterol
+    - per pemeriksaan
+    - 35.000,00
+  - - 8. Tes Kehamilan (HCG)/ Plano Test
+    - per pemeriksaan
+    - 35.000,00
+  - - t. Trigliserid
+    - per pemeriksaan
+    - 35.000,00
+  - - u. Hepatitis B Selubung Anti Gen (HbsAg)
+    - per pemeriksaan
+    - 60.000,00
+  - - v. Human Immuno Defisiency Virus (HIV)
+    - per pemeriksaan
+    - 60.000,00
+  - - w. Malaria Device/ Rapid
+    - per pemeriksaan
+    - 70.000,00
+  spans: []
 - page: 69
   first: 3
   last: 49
@@ -3504,6 +3573,79 @@ tables:
     col: 0
     rows: 1
     cols: 2
+- page: 73
+  first: 3
+  last: 32
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - c. Pelayanan Ambulan (di luar Perawat dan Supir)
+    - ''
+    - ''
+  - - Di luar Ratatotok dan Buyat
+    - per kilometer
+    - 4.000,00
+  - - 17. Pelayanan Perawatan Jenazah dan Mobil Ambulan Kelas VIP
+    - ''
+    - ''
+  - - a. Perawatan Jenazah
+    - ''
+    - ''
+  - - 1) Dengan Pengawetan
+    - per jenazah
+    - 750.000,00
+  - - 2) Tanpa Pengawetan
+    - per jenazah
+    - 350.000,00
+  - - b. Pelayanan Ambulan (di luar Perawat dan Supir)
+    - ''
+    - ''
+  - - Di luar Ratatotok dan Buyat
+    - per kilometer
+    - 5.000,00
+  - - 18. Pelayanan Perawatan Jenazah dan Mobil Ambulan Kelas I
+    - ''
+    - '-'
+  - - a. Perawatan Jenazah
+    - ''
+    - ''
+  - - 1) Dengan Pengawetar
+    - per jenazah
+    - 750.000,00
+  - - 2) Tanpa Pengawetan
+    - per jenazah
+    - 310.000,00
+  - - b. Pelayanan Ambulan (di luar Perawat dan Supir)
+    - ''
+    - ''
+  - - Di luar Ratatotok dan Buyat
+    - per kilometer
+    - 5.000,00
+  - - 19. Pelayanan Perawatan Jenazah dan Mobil Ambulan Kelas II
+    - ''
+    - ''
+  - - a. Perawatan Jenazah
+    - ''
+    - ''
+  - - 1) Dengan Pengawetan
+    - per jenazah
+    - 750.000,00
+  - - 2) Tanpa Pengawetan
+    - per jenazah
+    - 280.000,00
+  - - b. Pelayanan Ambulan (di luar Perawat dan Supir)
+    - ''
+    - ''
+  - - Di luar Ratatotok dan Buyat
+    - per kilometer
+    - 5.000,00
+  spans:
+  - row: 9
+    col: 2
+    rows: 2
+    cols: 1
 - page: 74
   first: 3
   last: 30
@@ -5184,10 +5326,12 @@ tables:
   - - 16) Crown Acrylic
     - per gigi
     - 540.000,00
-  - - 17) Crown Porcelan
+  - - '17) Crown Porcelan
+
+      18) Full Metal Crown'
     - per gigi
     - 1.250.000,00
-  - - 18) Full Metal Crown
+  - - ''
     - per tindakan
     - 520.000,00
   - - 19) Odontectomy dengan Anestesi Lokal
@@ -5199,7 +5343,11 @@ tables:
   - - 21) Provisoris
     - per tindakan
     - 110.000,00
-  spans: []
+  spans:
+  - row: 16
+    col: 0
+    rows: 2
+    cols: 1
 - page: 103
   first: 3
   last: 30
@@ -5214,10 +5362,12 @@ tables:
   - - 23) Prothesa Pelepasan Acrylic
     - per gigi
     - 200.000,00
-  - - 24) Poles Tambalan
+  - - '24) Poles Tambalan
+
+      25) Buka Jahitan'
     - per tindakan
     - 65.000,00
-  - - 25) Buka Jahitan
+  - - ''
     - per tindakan
     - 65.000,00
   - - 26) Idendontik Pullpektomi
@@ -5271,7 +5421,11 @@ tables:
   - - h. Heacting 1-5 Jahitan
     - per tindakan
     - 75.000,00
-  spans: []
+  spans:
+  - row: 3
+    col: 0
+    rows: 2
+    cols: 1
 - page: 104
   first: 3
   last: 30
@@ -5810,10 +5964,12 @@ tables:
   - - 7) Zat Terendap
     - per parameter per pemeriksaan
     - 5.000,00
-  - - 8) Zat Terapung
+  - - '8) Zat Terapung
+
+      9) Sludge Volumetric Index (SVI'
     - per parameter per pemeriksaan
     - 4.000,00
-  - - 9) Sludge Volumetric Index (SVI
+  - - ''
     - per parameter per pemeriksaan
     - 35.000,00
   - - 'b. Dalam Zat Cair/Padat
@@ -5831,6 +5987,10 @@ tables:
     - per parameter per pemeriksaan
     - 27 000,00
   spans:
+  - row: 7
+    col: 0
+    rows: 2
+    cols: 1
   - row: 9
     col: 0
     rows: 2
@@ -6130,10 +6290,12 @@ tables:
   - - 47) Nitrogen Organik
     - per parameter per pemeriksaan
     - 42.000,00
-  - - 48) Oksigen Terabsorbsi (02)
+  - - '48) Oksigen Terabsorbsi (02)
+
+      49) Oksigen Terlarut (DO)'
     - per parameter per pemeriksaan
     - 14.000,00
-  - - 49) Oksigen Terlarut (DO)
+  - - ''
     - per parameter per pemeriksaan
     - 13.000,00
   - - 50) Perak (Ag)
@@ -6142,16 +6304,26 @@ tables:
   - - 51) Pestisida
     - per parameter per pemeriksaan
     - 200.000,00
-  - - 52) Fenol
+  - - '52) Fenol
+
+      53) Phosphat (P04)'
     - per parameter per pemeriksaan
     - 16.000,00
-  - - 53) Phosphat (P04)
+  - - ''
     - per parameter per pemeriksaan
     - 17.000,00
   - - 54) Raksa (Hg)
     - per parameter per pemeriksaan
     - 60.000,00
-  spans: []
+  spans:
+  - row: 5
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 9
+    col: 0
+    rows: 2
+    cols: 1
 - page: 124
   first: 3
   last: 38
@@ -6355,10 +6527,12 @@ tables:
   - - 24) Seng (Zn)
     - per parameter per pemeriksaan
     - 70.000,00
-  - - 25) Sianida (CN)
+  - - '25) Sianida (CN)
+
+      26) Silikat (Si203) Metode Titrasi'
     - per parameter per pemeriksaan
     - 27.000,00
-  - - 26) Silikat (Si203) Metode Titrasi
+  - - ''
     - per parameter per pemeriksaan
     - 16.000,00
   - - 27) Silikat (Si203) Metode ICP/AAS
@@ -6367,7 +6541,11 @@ tables:
   - - 28) Sulfida (S)
     - per parameter per pemeriksaan
     - 35.000,00
-  spans: []
+  spans:
+  - row: 8
+    col: 0
+    rows: 2
+    cols: 1
 - page: 130
   first: 3
   last: 38
@@ -6427,16 +6605,20 @@ tables:
   - - 22) Dioxin
     - per parameter per pemeriksaan
     - 225.000,00
-  - - 23) Plycyclic Aromatic Hidrocarbon (PAH)
+  - - '23) Plycyclic Aromatic Hidrocarbon (PAH)
+
+      24) Timbal (Pb)'
     - per parameter per pemeriksaan
     - 425.000,00
-  - - 24) Timbal (Pb)
+  - - ''
     - per parameter per pemeriksaan
     - 100.000,00
-  - - 25) Formaldehid
+  - - '25) Formaldehid
+
+      26) Carbon Organik'
     - per parameter per pemeriksaan
     - 70.000,00
-  - - 26) Carbon Organik
+  - - ''
     - per parameter per pemeriksaan
     - 45.000,00
   - - 27) Opasitas
@@ -6456,6 +6638,14 @@ tables:
     col: 0
     rows: 1
     cols: 2
+  - row: 4
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 6
+    col: 0
+    rows: 2
+    cols: 1
 - page: 134
   first: 3
   last: 38
@@ -6515,10 +6705,12 @@ tables:
   - - 44) Methana (CH4)
     - per parameter per pemeriksaan
     - 85.000,00
-  - - 45) Sulfat Indek
+  - - '45) Sulfat Indek
+
+      46) Dustfall'
     - per parameter per pemeriksaan per parameter per pemeriksaan
     - 213.000,00
-  - - 46) Dustfall
+  - - ''
     - ''
     - 25.000,00
   - - 47) Kobalt (Co)
@@ -6540,6 +6732,10 @@ tables:
     - per parameter per pemeriksaan
     - 100.000,00
   spans:
+  - row: 4
+    col: 0
+    rows: 2
+    cols: 1
   - row: 4
     col: 1
     rows: 2
@@ -6880,6 +7076,71 @@ tables:
     - per pemeriksaan
     - 120.000,00
   spans: []
+- page: 147
+  first: 3
+  last: 32
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - j. Anti Toxoplasma lg M
+    - ''
+    - ''
+  - - 1) Metoda Aglutinasi
+    - per pemeriksaan
+    - 74.000,00
+  - - 2) Metoda ELISA
+    - per pemeriksaan
+    - 143.000,00
+  - - k. Toxoplasma Metoda FAT
+    - per pemeriksaan
+    - 450.000,00
+  - - 1. Anti HSV I lg G
+    - ''
+    - ''
+  - - 1) Metoda Aglutinasi
+    - per pemeriksaan
+    - 63.000,00
+  - - 2) Metoda ELISA
+    - per pemeriksaan
+    - 120.000,00
+  - - m. Anti HSV I Ig M
+    - ''
+    - ''
+  - - 1) Metoda Aglutinasi
+    - per pemeriksaan
+    - 74.000,00
+  - - 2) Metoda ELISA
+    - per pemeriksaan
+    - 120.000,00
+  - - n. Anti HSV II lg G
+    - ''
+    - ''
+  - - 1) Metoda Aglutinasi
+    - per pemeriksaan
+    - 63.000,00
+  - - 2) Metoda ELISA
+    - per pemeriksaan
+    - 120.000,00
+  - - 'o. Anti HSV II lg M
+
+      1) Metoda Aglutinasi
+
+      2) Metoda ELISA'
+    - ''
+    - ''
+  - - ''
+    - per pemeriksaan
+    - 74.000,00
+  - - ''
+    - per pemeriksaan
+    - 120.000,00
+  spans:
+  - row: 14
+    col: 0
+    rows: 3
+    cols: 1
 - page: 150
   first: 3
   last: 39
@@ -7330,6 +7591,63 @@ tables:
     col: 0
     rows: 2
     cols: 1
+- page: 161
+  first: 3
+  last: 34
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - 3. Sertifikasi Cara Pembuatan Perbekalan Kesehatan Rumah Tangga yang Baik (CPPKRTB)
+    - per sertifikat
+    - 3.000.000,00
+  - - 4. Izin Penyalur Alat Kesehatan
+    - per izin
+    - 1.000.000,00
+  - - 5. Perluasan Izin Penyalur Alat Kesehatan
+    - per izin
+    - 1.000.000,00
+  - - 6. Perubahan Izin Penyalur Alat Kesehatan
+    - per izin
+    - 1.000.000,00
+  - - 7. Surat Keterangan Ekspor Alat Kesehatan (Alkes)/Perbekalan Kesehatan Rumah Tangga (PKRT)
+    - ''
+    - ''
+  - - a. Sertifikat Bebas Jual (Certificate of Free Sales/CFS)
+    - per penerbitan
+    - 500.000,00
+  - - b. Sertifikat Pemberitahuan Ekspor (Certificate of Exportation/COE)
+    - per penerbitan
+    - 500.000,00
+  - - c. Sertifikat Kesehatan (Health Certificate/ HC)
+    - per penerbitan
+    - 500.000,00
+  - - 8. Surat Keterangan Lain Alat Kesehatan (Alkes)/Perbekalan Kesehatan Rumah Tangga (PKRT)
+    - per penerbitan
+    - 250.000,00
+  - - 9. Surat Keterangan Impor Alat Kesehatan (Alkes)/Perbekalan Kesehatan Rumah Tangga (PKRT)
+    - ''
+    - ''
+  - - a. Surat Keterangan Impor untuk Sampel dalam rangka Izin Edar
+    - per penerbitan
+    - 500.000,00
+  - - b. Surat Keterangan Impor untuk Bahan Baku
+    - per penerbitan
+    - 500.000,00
+  - - c. Surat Keterangan Impor untuk Spare Part
+    - per penerbitan
+    - 500.000,00
+  - - C. IZIN EDAR ALAT KESEHATAN
+    - ''
+    - ''
+  - - 1. Kelas III
+    - ''
+    - '-'
+  - - a. Izin Edar
+    - per izin
+    - 5.000.000,00
+  spans: []
 - page: 163
   first: 3
   last: 28
@@ -8308,6 +8626,71 @@ tables:
     - per pengujian per spesies
     - 130.000,00
   spans: []
+- page: 181
+  first: 3
+  last: 36
+  header: 1
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK SATUAN
+    - ''
+    - TARIF (Rupiah)
+  - - 2) Bioassay Test (Fogging)
+    - per pengujian per spesies
+    - 275.000,00
+  - - 3) Bioassay Test (ULV)
+    - per pengujian per spesies
+    - 275.000,00
+  - - c. Insektisida Rumah Tangga (Laboratorium)
+    - ''
+    - ''
+  - - 1) Uji Obat Nyamuk Bakar (Glass Camber dan Pit Grady Chamber
+    - per pengujian per 2 spesies
+    - 90.000,00
+  - - '2) Uji Obat Nyamuk Aerosol (Glass Camber dan Pit Grady Chamber
+
+      3) Uji Obat Nyamuk Matsperliquid Vaporizer (Lapangan)'
+    - per pengujian per 2 spesies
+    - 90.000,00
+  - - ''
+    - per pengujian per 2 spesies
+    - 130.000,00
+  - - 4) Uji Obat Nyamuk Repellent (Laboratorium)
+    - per pengujian per spesies
+    - 125.000,00
+  - - d. Pengujian Biolarvasida (Bacillus Thuringinensis H-14)
+    - ''
+    - ''
+  - - 1) Isolat agar miring
+    - per isolat
+    - 20.000,00
+  - - 2) Isolat cawan petri
+    - per isolat
+    - 35.000,00
+  - - 5. Jasa Pelatihan
+    - ''
+    - ''
+  - - a. Latihan Kerja
+    - ''
+    - ''
+  - - 1) Diploma 3 dan Strata 1
+    - per orang per hari
+    - 10.000,00
+  - - 2) Strata 2 dan Strata 3
+    - per orang per hari
+    - 12.000,00
+  spans:
+  - row: 0
+    col: 0
+    rows: 1
+    cols: 2
+  - row: 5
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 7
+    col: 2
+    rows: 2
+    cols: 1
 - page: 182
   first: 3
   last: 41
@@ -8346,10 +8729,12 @@ tables:
   - - 1) VIP
     - per kamar per hari
     - 200.000,00
-  - - 2) Standar
+  - - '2) Standar
+
+      7. Tanaman berinsektisida'
     - per kamar per hari
     - 40.000,00
-  - - 7. Tanaman berinsektisida
+  - - ''
     - per pot
     - 15.000,00
   - - 8. Peneriksaan Polymerase Chain Reaction (PCR)
@@ -8365,6 +8750,10 @@ tables:
     - ''
     - 750.000,00
   spans:
+  - row: 11
+    col: 0
+    rows: 2
+    cols: 1
   - row: 15
     col: 1
     rows: 2
@@ -8377,10 +8766,10 @@ tables:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
     - SATUAN
     - TARIF (Rupiah)
-  - - 12. Pemeriksaan Microscopic Agglutination Test (MAT)
+  - - 12. Pemeriksaan Microscopic Agglutination Test (MA7)
     - per sampel
     - 180.000,00
-  - - 13. Pengujian Bioassay Bacillus Thuringinensis/ Ulangan /Spesies/Dosis
+  - - 13. Pengujian Bioassay Bacillus Thuringinensis/ Ulangan /Spesies /Dosis
     - ''
     - ''
   - - a. Peneliti dan Mahasiswa Strata 2/Strata 3
@@ -9085,10 +9474,12 @@ tables:
   - - 5) Program Studi Diploma 3 Kesehatan Lingkungan
     - per mahasiswa per semester
     - 2.100.000,00
-  - - 6) Program Studi Diploma 3 Gizi
+  - - '6) Program Studi Diploma 3 Gizi
+
+      7) Program Studi Diploma 3 Fisioterapi'
     - per mahasiswa per semester
     - 2.100.000,00
-  - - 7) Program Studi Diploma 3 Fisioterapi
+  - - ''
     - per mahasiswa per semester
     - 2.100.000,00
   - - 8) Program Studi Diploma 3 Keperawatan Gigi
@@ -9106,7 +9497,11 @@ tables:
   - - 12) Program Studi Diploma 3 Teknik Gigi
     - per mahasiswa per semester
     - 2.100.000,00
-  spans: []
+  spans:
+  - row: 6
+    col: 0
+    rows: 2
+    cols: 1
 - page: 197
   first: 3
   last: 35
@@ -10186,10 +10581,12 @@ tables:
   - - 7) Cuti Akademik
     - per mahasiswa per semester
     - 300.000,00
-  - - 8) Semester Pendek
+  - - '8) Semester Pendek
+
+      9) Uang Makan Mahasiswa di Asrama'
     - per SKS
     - 300.000,00
-  - - 9) Uang Makan Mahasiswa di Asrama
+  - - ''
     - per mahasiswa per bulan
     - 600.000,00
   - - 10) Jasa Peminjaman Alat Laboratorium Pihak Luar Politeknik Kesehatan
@@ -10222,7 +10619,11 @@ tables:
   - - 11) Iuran Perpustakaan untuk Umum
     - per orang per tahun
     - 50.000,00
-  spans: []
+  spans:
+  - row: 4
+    col: 0
+    rows: 2
+    cols: 1
 - page: 218
   first: 3
   last: 39
@@ -10550,6 +10951,66 @@ tables:
     - per peserta
     - 1.900.000,00
   spans: []
+- page: 224
+  first: 3
+  last: 31
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - 2) Dengan Praktek Kerja Lapangan
+    - per peserta
+    - 2.600.000,00
+  - - d. Pelatihan Manajemen/ Teknis Penunjang Fungsional 6 hari (60 JPL, 1 JPL = 45 menit)
+    - ''
+    - ''
+  - - 1) Tanpa Praktek Kerja Lapangan
+    - per peserta per peserta
+    - 2.300.000,00
+  - - 2) Dengan Praktek Kerja Lapangan
+    - ''
+    - 3.100.000,00
+  - - e. Pelatihan Manajemen/ Teknis Penunjang Fungsional 7 hari (70 JPL, 1 JPL = 45 menit)
+    - ''
+    - '-'
+  - - 1) Tanpa Praktek Kerja Lapangan
+    - per peserta
+    - 2.700.000,00
+  - - 2) Dengan Praktek Kerja Lapangan
+    - per peserta
+    - 3.200.000,00
+  - - f. Pelatihan Manajemen/Teknis Penunjang Fungsional 9 hari (90 JPL, 1 JPL = 45 menit)
+    - ''
+    - ''
+  - - 1) Tanpa Praktek Kerja Lapangan
+    - per peserta
+    - 2.950.000,00
+  - - 2) Dengan Praktek Kerja Lapangan
+    - per peserta
+    - 3.500.000,00
+  - - g. Pelatihan Manajemen/Teknis Penunjang Fungsional 10 hari (100 JPL, 1 JPL = 45 menit)
+    - ''
+    - ''
+  - - 1) Tanpa Praktek Kerja Lapangan
+    - per peserta
+    - 3.300.000,00
+  - - '2) Dengan Praktek Kerja Lapangan
+
+      h. Pelatihan Manajemen/Teknis Penunjang Fungsional 14 hari (140 JPL, 1 JPL = 45 menit)'
+    - per peserta
+    - 4.000.000,00
+  - - 1) Tanpa Praktek Kerja Lapangan
+    - per peserta
+    - 4.000.000,00
+  - - 2) Dengan Praktek Kerja Lapangan
+    - per peserta
+    - 4.800.000,00
+  spans:
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
 - page: 228
   first: 3
   last: 33
@@ -10561,10 +11022,12 @@ tables:
   - - g. Pelatihan Teknis Upaya Kesehatan 12 hari (120 JPL, 1 JPL = 45 menit)
     - ''
     - ''
-  - - 1) Tanpa Praktek Kerja Lapangan
+  - - '1) Tanpa Praktek Kerja Lapangan
+
+      2) Dengan Praktek Kerja Lapangan'
     - per peserta
     - 3.800.000,00
-  - - 2) Dengan Praktek Kerja Lapangan
+  - - ''
     - per peserta
     - 4.400.000,00
   - - h. Pelatihan Teknis Upaya Kesehatan 14 hari (140 JPL, 1 JPL = 45 menit)
@@ -10616,6 +11079,10 @@ tables:
     - per paket per orang
     - 1.200.000,00
   spans:
+  - row: 2
+    col: 0
+    rows: 2
+    cols: 1
   - row: 5
     col: 1
     rows: 2
@@ -10678,6 +11145,77 @@ tables:
     col: 0
     rows: 2
     cols: 1
+- page: 230
+  first: 3
+  last: 35
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - 7) Penggunaan Laboratorium Komputer
+    - per 8 jam
+    - 750.000,00
+  - - 8) Penggunaan Laboratorium Perilaku
+    - per 8 jam
+    - 750.000,00
+  - - 9) Penggunaan Laboratorium Simulasi Penggunaan Kesehatan
+    - per 8 jam
+    - 750.000,00
+  - - 10) Penggunaan Laboratorium Bahasa
+    - per hari
+    - 1.500.000,00
+  - - b. Peserta yang berasal dari Mahasiswa
+    - ''
+    - P
+  - - 1) Penggunaan Asrama Anggrek/ Bugenvile /Cempaka
+    - per orang per hari
+    - 50.000,00
+  - - 2) Penggunaan Ruang Diskusi
+    - per 4 jam
+    - 100.000,00
+  - - '3) Penggunaan Kelas
+
+      4) Penggunaan Auditorium'
+    - per 8 jam
+    - 200.000,00
+  - - ''
+    - per 4 jam
+    - 500.000,00
+  - - 5) Kendaraan Roda 6 (tidak termasuk BBM, Sopir, dan Tol)
+    - per hari
+    - 1.000.000,00
+  - - 6) Penggunaan Laboratorium Komputer
+    - per hari
+    - 500.000,00
+  - - 7) Penggunaan Laboratorium Perilaku
+    - per hari
+    - 500.000,00
+  - - 8) Penggunaan Laboratorium Simulasi Pelayanan Kesehatan
+    - per hari
+    - 500.000,00
+  - - '9) Penggunaan Laboratorium Bahasa
+
+      2. Balai Besar Pelatihan Kesehatan Ciloto'
+    - per hari
+    - 500.000,00
+  - - a. Peserta yang berasal dari luar Kementerian Kesehatan
+    - ''
+    - ''
+  - - 1) Penggunaan Asrama
+    - ''
+    - ''
+  - - a) Asrama Standar
+    - per orang per hari
+    - 100.000,00
+  - - b) Asrama Deluxe
+    - per orang per hari
+    - 125.000,00
+  spans:
+  - row: 8
+    col: 0
+    rows: 2
+    cols: 1
 - page: 231
   first: 3
   last: 30
@@ -10689,10 +11227,12 @@ tables:
   - - c) Asrama VIP
     - per orang per hari
     - 200.000,00
-  - - 2) Penggunaan Kelas
+  - - '2) Penggunaan Kelas
+
+      3) Auditorium'
     - per hari
     - 600.000,00
-  - - 3) Auditorium
+  - - ''
     - per harı
     - 3.000.000,00
   - - 4) Penggunaan Laboratorium Komputer
@@ -10740,6 +11280,10 @@ tables:
     - per jam
     - 25.000,00
   spans:
+  - row: 2
+    col: 0
+    rows: 2
+    cols: 1
   - row: 13
     col: 0
     rows: 2
@@ -10775,13 +11319,15 @@ tables:
     - 50.000,00
   - - 'b) Melati/Asoka/Mawar/Tulip
 
-      2) Ruang Diskusi'
+      2) Ruang Diskusi
+
+      3) Penggunaan Kelas'
     - per orang per hari
     - 50.000,00
   - - ''
     - per 4 jam
     - 75.000,00
-  - - 3) Penggunaan Kelas
+  - - ''
     - per 8 jam
     - 75.000,00
   - - 4j Penggunaan Auditorium
@@ -10804,6 +11350,90 @@ tables:
     - 750.000,00
   spans:
   - row: 8
+    col: 0
+    rows: 3
+    cols: 1
+- page: 233
+  first: 3
+  last: 30
+  header: 0
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (Rupiah)
+  - - b. Peserta yang Berasal dari Mahasiswa
+    - ''
+    - '-'
+  - - 1) Asrama Melati/Asoka/Mawar/Tulip
+    - per orang per hari
+    - 50.000,00
+  - - 2) Ruang Diskusi
+    - per 4 jam
+    - 30.000,00
+  - - 3) Penggunaan Kelas
+    - per 8 jam
+    - 30.000,00
+  - - 4) Penggunaan Auditorium
+    - per 4 jam
+    - 200.000,00
+  - - '5) Penggunaan Kendaraan Roda 6 (tidak termasuk BBM, Sopir, dan Tol)
+
+      6) Fenggunaan Alat Peraga Laboratorium (Primary Health Care| Lab Skill
+
+      7) Penggunaan Laboratorium Perilaku'
+    - per 4 jam
+    - 200.000,00
+  - - ''
+    - per 4 jam per 4 jam
+    - 300.000,00
+  - - ''
+    - ''
+    - 300.000,00
+  - - 8) Penggunaan Laboratorium Bahasa
+    - per 4 jam
+    - 300.000,00
+  - - 9) Penggunaan Laboratorium Komputer
+    - per hari
+    - 300.000,00
+  - - 4. Balai Pelatihan Kesehatan Cikarang
+    - ''
+    - ''
+  - - a. Peserta yang Berasal dari Mahasiswa
+    - ''
+    - ''
+  - - 1) Asrama (Asrama Anyelir/ Melati)
+    - per orang per hari
+    - 20.000,00
+  - - 2) Ruang Diskusi
+    - per 8 jam
+    - 20.000,00
+  - - '3) Penggunaan Kelas
+
+      4) Penggunaan Auditorium'
+    - per 8 jam ja an n
+    - 25.000,00 •
+  - - ''
+    - per 4 jam
+    - 75.000,00
+  - - 5) Penggunaan Alat Laboratorium Kesehatan lingkungan
+    - per 8 jam
+    - 100.000,00
+  - - 6) Penggunaan Laboratorium Perilaku
+    - per hari
+    - 300.000,00
+  - - 7) Penggunaan Laboratorium Bahasa
+    - per hari
+    - 300.000,00
+  spans:
+  - row: 6
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 7
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 15
     col: 0
     rows: 2
     cols: 1
@@ -10866,16 +11496,18 @@ tables:
   last: 34
   header: 0
   rows:
-  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+  - - 'JENIS PENERIMAAN NEGARA BUKAN PAJAK
+
+      d) > 500 orang'
     - SATUAN
     - TARIF (Rupiah)
-  - - d) > 500 orang
+  - - ''
     - per 4 jam
     - 1.200.000,00
   - - 5) Penggunaan Kendaraan Roda 6 (tidak termasuk BBM, Sopir, dan Tol)
     - per 4 jam
     - 200.000,00
-  - - 6) Penggunaan Alat Peraga Laboratorium (Lab Skill) Ruang Simulasi
+  - - 6) Penggunaan Alat Peraga Laboratorium (Lab Skill Ruang Simulasi
     - ''
     - ''
   - - a) Emergency
@@ -10911,7 +11543,11 @@ tables:
   - - k) Isolasi/Unit Transfusi Darah Rumah Sakit
     - per paket pelatihan
     - 1.000.000,00
-  spans: []
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
 - page: 239
   first: 3
   last: 30
