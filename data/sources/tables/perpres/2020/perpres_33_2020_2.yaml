@@ -450,7 +450,7 @@ tables:
     - OB
     - Rp810.000,00
   - - ''
-    - Nilai pagu dana di atas Rp25 miliar i. s.d. Rp50 miliar
+    - Nilai pagu dana di atas Rp25 miliar 1. s.d. Rp50 miliar
     - OB
     - Rp980.000,00
   - - ''
@@ -464,11 +464,15 @@ tables:
     - OB
     - Rp1.330.000,00
   - - ''
-    - 1. Nilai pagu dana di atas Rp100 miliar s.d. Rp250 miliar
+    - 'Nilai pagu dana di atas Rp100 miliar
+
+      1. s.d. Rp250 miliar'
     - OB
     - Rp1.580.000,00
   - - ''
-    - Nilai pagu dana di atas Rp250 miliar 4 s.d. Rp500 miliar
+    - 'Nilai pagu dana di atas Rp250 miliar
+
+      m. s.d. Rp500 miliar'
     - OB
     - Rp1.840.000,00
   - - ''
@@ -554,7 +558,7 @@ tables:
     - OP
     - Rp4.450.000,00
   - - ''
-    - o. Nilai pagu pengadaan di atas Rp1 triliun
+    - Nilai pagu pengadaan di atas Rp1 o. triliun
     - OP
     - Rp5.010.000,00
   - - ''
@@ -609,7 +613,7 @@ tables:
   - - ''
     - 'Nilai pagu pengadaan jasa
 
-      i. konsultansi/jasa lainnya di atas Rp5 miliar s.d. Rp10 miliar'
+      1. konsultansi/jasa lainnya di atas Rp5 miliar s.d. Rp10 miliar'
     - OP
     - Rp1.270.000,00
   spans: []
@@ -669,9 +673,7 @@ tables:
     - OP
     - Rp3.200.000,00
   - - ''
-    - 'Nilai pagu pengadaan jasa
-
-      r. konsultansi/jasa lainnya di atas Rp750 miliar s.d. Rp1 triliun'
+    - Nilai pagu pengadaan jasa T. konsultansi/jasa lainnya di atas Rp750 miliar s.d. Rp1 triliun
     - OP
     - Rp3.520.000,00
   - - ''
@@ -689,7 +691,7 @@ tables:
     - ''
     - ''
   - - ''
-    - Nilai pagu pengadaan di atas Rp100 a. I miliar s.d. Rp250 miliar
+    - Nilai pagu pengadaan di atas Rp100 a. miliar s.d. Rp250 miliar
     - OP
     - Rp3.580.000,00
   - - ''
@@ -1954,8 +1956,8 @@ tables:
   - - NO.
     - PROVINSI
     - SATUAN
-    - FULLBOARD DI LUAR KOTA
-    - FULLBOARD DI DALAM KOTA
+    - FULLBOARD DI LUAR
+    - FULLBOARD DI DALAM КОТА
     - FULLDAY/ HALFDAY DI DALAM KOTA
     - RESIDENCE DI DALAM KOTA
   - - (1)
