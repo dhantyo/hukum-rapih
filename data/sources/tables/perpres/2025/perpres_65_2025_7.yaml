@@ -21,7 +21,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI/PIHAK
+    - INSTANSI/PIHAK TORAT
     - ''
     - ''
     - ''
@@ -72,9 +72,13 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 4
-    rows: 1
-    cols: 2
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
   - row: 0
     col: 2
     rows: 4
@@ -84,23 +88,19 @@ tables:
     rows: 4
     cols: 1
   - row: 0
+    col: 4
+    rows: 1
+    cols: 2
+  - row: 0
     col: 6
     rows: 2
     cols: 4
-  - row: 0
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 4
-    cols: 1
   - row: 1
-    col: 5
+    col: 4
     rows: 3
     cols: 1
   - row: 1
-    col: 4
+    col: 5
     rows: 3
     cols: 1
 - page: 4
@@ -123,7 +123,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI/PIHAK
+    - INSTANSI/PIHAK TERNAT
     - ''
     - ''
     - ''
@@ -136,7 +136,7 @@ tables:
     - ''
     - I
     - II
-    - III
+    - II
     - IV
   - - ''
     - ''
@@ -174,9 +174,13 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 4
-    rows: 1
-    cols: 2
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
   - row: 0
     col: 2
     rows: 4
@@ -186,23 +190,19 @@ tables:
     rows: 4
     cols: 1
   - row: 0
+    col: 4
+    rows: 1
+    cols: 2
+  - row: 0
     col: 6
     rows: 2
     cols: 4
-  - row: 0
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 4
-    cols: 1
   - row: 1
-    col: 5
+    col: 4
     rows: 3
     cols: 1
   - row: 1
-    col: 4
+    col: 5
     rows: 3
     cols: 1
 - page: 5
@@ -429,7 +429,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI/PIHAK TORIKATT
+    - INSTANSI/PIHAK TORA
     - ''
     - ''
     - ''
@@ -451,7 +451,7 @@ tables:
     - ''
     - ''
     - 2025-
-    - '2030'
+    - 2030-
     - 2035-
     - 2040-
   - - ''
@@ -480,21 +480,17 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 4
+    col: 2
+    rows: 4
+    cols: 1
   - row: 0
     col: 4
     rows: 1
     cols: 2
   - row: 0
-    col: 2
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 4
-    cols: 1
+    col: 6
+    rows: 2
+    cols: 4
   - row: 0
     col: 0
     rows: 4
@@ -503,12 +499,16 @@ tables:
     col: 1
     rows: 4
     cols: 1
-  - row: 1
-    col: 4
-    rows: 3
+  - row: 0
+    col: 3
+    rows: 4
     cols: 1
   - row: 1
     col: 5
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 4
     rows: 3
     cols: 1
 - page: 8
@@ -531,7 +531,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI/PIHAK TORA
+    - INSTANSI/PIHAK ERRATI
     - ''
     - ''
     - ''
@@ -582,27 +582,27 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 4
+    col: 3
+    rows: 4
+    cols: 1
   - row: 0
     col: 4
     rows: 1
     cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 4
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
   - row: 0
     col: 1
     rows: 4
     cols: 1
   - row: 0
     col: 2
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 0
     rows: 4
     cols: 1
   - row: 1
@@ -855,7 +855,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI/PIHAK TERRA
+    - INSTANSI/PIHAK TREA
     - ''
     - ''
     - ''
@@ -914,27 +914,27 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 4
-  - row: 0
     col: 4
     rows: 1
     cols: 2
   - row: 0
-    col: 2
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 4
-    cols: 1
+    col: 6
+    rows: 2
+    cols: 4
   - row: 0
     col: 0
     rows: 4
     cols: 1
   - row: 0
     col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
     rows: 4
     cols: 1
   - row: 1
@@ -965,7 +965,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI/PIHAK
+    - INSTANSI/PIHAK A
     - ''
     - ''
     - ''
@@ -978,7 +978,7 @@ tables:
     - ''
     - I
     - II
-    - II
+    - III
     - IV
   - - ''
     - ''
@@ -1022,27 +1022,27 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 4
-  - row: 0
     col: 4
     rows: 1
     cols: 2
   - row: 0
-    col: 2
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 4
-    cols: 1
+    col: 6
+    rows: 2
+    cols: 4
   - row: 0
     col: 0
     rows: 4
     cols: 1
   - row: 0
     col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
     rows: 4
     cols: 1
   - row: 1
@@ -1073,7 +1073,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI/PIHAK TERRANT
+    - INSTANSI/PIHAK TORA
     - ''
     - ''
     - ''
@@ -1086,7 +1086,7 @@ tables:
     - ''
     - I
     - II
-    - III
+    - II
     - IV
   - - ''
     - ''
@@ -1095,7 +1095,7 @@ tables:
     - ''
     - ''
     - 2025-
-    - 2030-
+    - '2030'
     - 2035-
     - 2040-
   - - ''
@@ -1124,21 +1124,17 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 4
+    col: 2
+    rows: 4
+    cols: 1
   - row: 0
     col: 4
     rows: 1
     cols: 2
   - row: 0
-    col: 2
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 4
-    cols: 1
+    col: 6
+    rows: 2
+    cols: 4
   - row: 0
     col: 0
     rows: 4
@@ -1147,12 +1143,16 @@ tables:
     col: 1
     rows: 4
     cols: 1
-  - row: 1
-    col: 5
-    rows: 3
+  - row: 0
+    col: 3
+    rows: 4
     cols: 1
   - row: 1
     col: 4
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 5
     rows: 3
     cols: 1
 - page: 30
@@ -1188,7 +1188,7 @@ tables:
     - ''
     - I
     - II
-    - III
+    - II
     - IV
   - - ''
     - ''
@@ -1228,35 +1228,35 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 4
-  - row: 0
     col: 4
     rows: 1
     cols: 2
   - row: 0
-    col: 3
-    rows: 4
-    cols: 1
+    col: 6
+    rows: 2
+    cols: 4
   - row: 0
     col: 2
     rows: 4
     cols: 1
   - row: 0
-    col: 1
+    col: 3
     rows: 4
     cols: 1
   - row: 0
     col: 0
     rows: 4
     cols: 1
-  - row: 1
-    col: 4
-    rows: 3
+  - row: 0
+    col: 1
+    rows: 4
     cols: 1
   - row: 1
     col: 5
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 4
     rows: 3
     cols: 1
 - page: 31
@@ -1279,7 +1279,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI/PIHAK TERRATT
+    - INSTANSI/PIHAK TDRATT
     - ''
     - ''
     - ''
@@ -1292,7 +1292,7 @@ tables:
     - ''
     - I
     - II
-    - II
+    - III
     - IV
   - - ''
     - ''
@@ -1330,15 +1330,7 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 4
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 3
+    col: 0
     rows: 4
     cols: 1
   - row: 0
@@ -1350,9 +1342,17 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 3
     rows: 4
     cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 4
   - row: 1
     col: 4
     rows: 3
@@ -1531,7 +1531,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI/PIHAK DRAT
+    - INSTANSI/PIHAK TORA
     - ''
     - ''
     - ''
@@ -1582,19 +1582,7 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 4
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 3
-    rows: 4
-    cols: 1
-  - row: 0
-    col: 2
+    col: 0
     rows: 4
     cols: 1
   - row: 0
@@ -1602,9 +1590,21 @@ tables:
     rows: 4
     cols: 1
   - row: 0
-    col: 0
+    col: 2
     rows: 4
     cols: 1
+  - row: 0
+    col: 3
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 4
   - row: 1
     col: 5
     rows: 3
