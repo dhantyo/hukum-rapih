@@ -36,7 +36,7 @@ tables:
     - ''
   - - '1.'
     - Belum terkendalinya kegiatan pemanfaatan ruang Danau
-    - 1.1.
+    - 1.1. 1
     - Optimalisasi penataan ruang kawasan Danau
     - Penyusunan rencana rinci tata ruang kawasan Danau
     - Tersusun dan terlaksananya rencana rinci tata ruang Danau
@@ -45,23 +45,7 @@ tables:
     - Kementerian Pariwisata dan Ekonomi Kreatif/Badan Pariwisata dan Ekonomi Kreatif (Kementerian Parekraf/
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -72,6 +56,22 @@ tables:
     col: 0
     rows: 2
     cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
   - row: 2
     col: 0
     rows: 1
@@ -107,18 +107,10 @@ tables:
     - ''
     - ''
     - Lingkungan Hidup dan Kehutanan (Kementerian LHK), Kementerian Pekerjaan Umum dan Perumahan Rakyat
-      (Kementerian PUPR), Kementerian Agraria () dan Tata Ruang/ Badan Pertanahan Nasional (Kementerian
-      ATR/BPN), Badan Otorita
+      (Kementerian PUPR), Kementerian Agraria dan Tata Ruang/ Badan Pertanahan Nasional (Kementerian ATR/BPN),
+      Badan Otorita
     - Baparekraf), Pemda Prov. Sumatera Utara
   spans:
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
   - row: 0
     col: 0
     rows: 2
@@ -127,6 +119,14 @@ tables:
     col: 1
     rows: 2
     cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 2
     rows: 2
@@ -183,6 +183,141 @@ tables:
       Prov. Sumatera Utara
   spans:
   - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+- page: 4
+  first: 3
+  last: 6
+  header: 2
+  rows:
+  - - 'No'
+    - Permasalahan
+    - Program
+    - Kegiatan
+    - Sasaran Kegiatan
+    - Target Capaian (2021-2024)
+    - Penanggung jawab
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Utama
+    - Pendukung
+  spans:
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+- page: 5
+  first: 3
+  last: 28
+  header: 2
+  rows:
+  - - 'No'
+    - Permasalahan
+    - Program
+    - ''
+    - Kegiatan
+    - Sasaran Kegiatan
+    - Target Capaian (2021-2024)
+    - Penanggung jawab
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Utama
+    - Pendukung
+  - - Strategi 3. Penyelamatan Ekosistem Perairan, Ekosistem Sempadan dan Ekosistem Daerah Tangkapan Air
+      Danau
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '3.'
+    - Menurunnya kualitas Air Danau
+    - 3.1.
+    - Pengelolaan kualitas Air
+    - Pemantauan kualitas Air
+    - Tersedianya data dan informasi kualitas Air bagi acuan pengelolaan
+    - Dilaksanakannya pemantauan kualitas Air secara berkala
+    - Pemda Prov. Sumatera Utara, Perum Jasa Tirta
+    - Kementerian LHK, Lembaga Imu Pengetahuan Indonesia (LIPI), Universitas
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Penyediaan sarana dan prasarana pemantauan kualitas Air
+    - Tersedianya sarana dan prasarana pemantauan kualitas Air yang baik
+    - Dukungan penyediaan sarana dan prasarana pemantauan kualitas Air
+    - Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi (Kementerian Dikbudristek), Badan Riset
+      dan Inovasi Nasional (BRIN), LIPI, Kementerian PUPR,
+    - Kementerian LHK, Universitas
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
     col: 6
     rows: 2
     cols: 1
@@ -203,21 +338,30 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
-- page: 4
+  - row: 2
+    col: 0
+    rows: 1
+    cols: 9
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 3
+    rows: 2
+    cols: 1
+- page: 6
   first: 3
-  last: 6
+  last: 29
   header: 2
   rows:
   - - 'No'
-    - Permasalahan.
+    - Permasalahan
     - Program
+    - ''
     - Kegiatan
     - Sasaran Kegiatan
     - Target Capaian (2021-2024)
@@ -229,23 +373,49 @@ tables:
     - ''
     - ''
     - ''
+    - ''
     - Utama
     - Pendukung
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Pemda Prov. Sumatera Utara
+    - ''
+  - - ''
+    - ''
+    - 3.2.
+    - Pengendalian pencemaran Air dari kegiatan budi daya_ perikanan dengan keramba jaring apung di Danau
+    - Kajian/peng-hitungan daya tampung dan alokasi beban pencemaran Air Danau
+    - Tersedianya acuan pemanfaatan budi daya perikanan dengan keramba jaring apung di danau
+    - Dilaksanakannya penghitungan daya tampung dan alokasi beban pencemaran Air di Danau
+    - Pemda Prov. Sumatera Utara
+    - Kementerian LHK, LIPI, Universitas
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Penertiban budi daya ikan dengan keramba jaring apung di Danau
+    - Tertibnya budi daya ikan dengan keramba jaring apung di Danau sesuai daya dukung dan daya tampung
+    - Produksi budi daya perikanan dengan keramba jaring apung menjadi 10.000 ton ikan/tahun (daya dukung
+      maksimum]
+    - Kementerian KP, Pemda Prov. Sumatera Utara
+    - Kementerian Koordinator Bidang Kemaritiman dan Investasi (Kemenko Maritim dan Investasi), LIPI,
+      Badan
   spans:
   - row: 0
     col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
     rows: 1
     cols: 2
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -253,11 +423,27 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 4
     rows: 2
     cols: 1
   - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 2
     col: 0
+    rows: 3
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 3
     rows: 2
     cols: 1
 - page: 7
@@ -304,6 +490,18 @@ tables:
     - Kementerian LHK, Kementerian PUPR, Balai Wilayah Sungai, Pemda Prov. Sumatera Utara
   spans:
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
     col: 7
     rows: 1
     cols: 2
@@ -312,23 +510,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
+    col: 5
     rows: 2
     cols: 1
 - page: 8
@@ -337,7 +523,7 @@ tables:
   header: 2
   rows:
   - - 'No'
-    - Permasalahan
+    - Permagalahan
     - Program
     - ''
     - Kegiatan
@@ -362,7 +548,7 @@ tables:
     - Terkelolanya sarana drainase pengolahan Air limbah domestik dan persampahan
     - Terlaksananya sarana drainase pengolahan Air limbah domestik dan persampahan
     - Kementerian PUPR, Pemda Prov. Sumatera Utara
-    - Kementerian LHK, Pemda Prov, Sumatera Utara, Kementerian Energi dan Sumber Daya Mineral (Kementerian
+    - Kementerian LHK, Pemda Prov. Sumatera Utara, Kementerian Energi dan Sumber Daya Mineral (Kementerian
       ESDM), Pelaku Usaha
   - - ''
     - ''
@@ -384,23 +570,15 @@ tables:
     - Pemda Prov. Sumatera Utara, Universitas
   spans:
   - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
   - row: 0
     col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
+    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -410,6 +588,14 @@ tables:
   - row: 0
     col: 2
     rows: 2
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
     cols: 2
 - page: 9
   first: 3
@@ -467,18 +653,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -487,7 +661,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
     rows: 2
     cols: 1
 - page: 10
@@ -543,19 +729,15 @@ tables:
       Provinsi dan Kabupaten (DPRD
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 2
   - row: 0
-    col: 5
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -563,7 +745,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -623,31 +809,31 @@ tables:
     - Kementerian ATR/BPN, Pemda Prov. Sumatera Utara, Pelaku Usaha
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 2
     rows: 2
     cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
   - row: 0
     col: 4
     rows: 2
     cols: 1
   - row: 0
     col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
     rows: 2
     cols: 1
 - page: 12
@@ -686,7 +872,7 @@ tables:
     - ''
     - ''
     - ''
-    - Pembangunan jalan di sekeliling Danau (jalan lingkar Danau/ roadbelt)
+    - Pembangunan jalan di sekeliling Danau jalan lingkar Danau/ roadbelt)
     - Terjaganya batas keliling Danau
     - Terlaksananya pembangunan jalan lingkar Danau (roadbelt)
     - Kementerian PUPR
@@ -702,11 +888,7 @@ tables:
     - Kementerian LHK, Kementerian ESDM, Pelaku Usaha
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -714,7 +896,15 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 5
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -722,11 +912,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
+    col: 5
     rows: 2
     cols: 1
 - page: 13
@@ -775,25 +961,13 @@ tables:
     - Lahan kritis, erosi, banjir dan sedimen
     - 3.10.
     - Rehabilitasi hutan dan lahan (RHL)
-    - RHL vegetatif dengan penanaman tanaman lokal/endemik
-    - Pemulihan lahan kritis dan mempertahan-kan luas hutan minimal 30% Dacrah Tangkapan Air
+    - RHL vegetatif dengan penanaman tanaman lokal /endemik
+    - Pemulihan lahan kritis dan mempertahan-kan luas hutan minimal 30% Darah Tangkapan Air
     - Terlaksananya RHL dengan tanaman lokal/endemik pada lahan kritis
     - Kementerian LHK, Pemda Prov. Sumatera Utara
     - Pelaku Usaha
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -802,88 +976,21 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
+    col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-- page: 14
-  first: 3
-  last: 25
-  header: 2
-  rows:
-  - - 'No'
-    - Permasalahan
-    - Program
-    - ''
-    - Kegiatan
-    - Sasaran Kegiatan
-    - Target Capaian (2021-2024)
-    - Penanggung jawab
-    - ''
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - Utama
-    - Pendukung
-  - - ''
-    - ''
-    - ''
-    - ''
-    - Pembuatan hutan rakyat dan bantuan bibit tanaman hutan kepada masyarakat
-    - Pemulihan lahan kritis dan mempertahan-kan luas hutan minimal 30% Dacrah Tangkapan Air
-    - Terlaksananya pembuatan hutan rakyat dan bantuan bibit tanaman hutan kepada masyarakat
-    - Kementerian LHK, Pemda Prov. Sumatera Utara, Kesatuan Pengelolaan Hutan
-    - Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi (Kementerian DPDTT), Pelaku Usaha
-  - - ''
-    - ''
-    - ''
-    - ''
-    - Pembinaan alih mata pencaharian penambang pertambangan batuan di sekitar Danau
-    - Terwujudnya masyarakat yang memiliki mata pencaharian yang tidak merusak lingkungan
-    - Terlaksananya pemhinaan alih mata pencaharian penambang pertambangan batuan di sekitar Danau
-    - Pemda Prov. Sumatera Utara
-    - Kementerian DPDTT, Pemda Prov. Sumatera Utara, Pelaku Usaha
-  - - ''
-    - ''
-    - ''
-    - ''
-    - RHL sipil teknis melalui pembuatan
-    - Turunnya laju erosi di kawasan Danau
-    - Terlaksananya RHL sipil teknis melalui
-    - Pemda Prov. Sumatera Utara
-    - Universitas, Pelaku Usaha
-  spans:
   - row: 0
     col: 2
     rows: 2
     cols: 2
   - row: 0
-    col: 6
+    col: 5
     rows: 2
     cols: 1
   - row: 0
     col: 7
     rows: 1
     cols: 2
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
   - row: 0
     col: 4
     rows: 2
@@ -964,10 +1071,10 @@ tables:
   - - ''
     - di Daerah Tangkapan Air
     - ''
-    - kegiatan di Dacrah Tangkapan Air
+    - kegiatan di Daerah Tangkapan Air
     - dan penentuan baku mutu Air limbah kegiatan di Daerah Tangkapan Air
     - dari sumbernya di Daerah Tangkapan Air
-    - sungai di DTA dan penentuan baku mutu Air limbah kegiatan di Daerah Tangkapan Air
+    - sungai di DTA dan penentuan baku mutu Air limbah kegiatan di Dacrah Tangkapan Air
     - ''
     - BRIN, LIPI, Kesatuan Pengelolaan Hutan
   - - ''
@@ -976,7 +1083,7 @@ tables:
     - ''
     - Pembangunan sistem pengelolaan Air limbah domestik di sub-sub Daerah Aliran Sungai di Dacrah Tangkapan
       Air
-    - Menurunnya beban pencemaran Air ke sungai/Danau di Daerah Tangkapan Air
+    - Menurunnya beban pencemaran Air ke sungai/Danau di Dacrah Tangkapan Air
     - Terbangunnya sistem pengelolaan Air limbah domestik di sub-sub Daerah Aliran Sungai di Daerah Tangkapan
       Air
     - Kementerian PUPR, Pemda Prov. Sumatera Utara
@@ -988,7 +1095,7 @@ tables:
     - Penyusunan dan implementasi Peraturan Daerah (Perda) tentang Pengelolaan
     - Menurunnya beban pencemaran Air ke sungai/Danau
     - Tersusunnya dan terimplementasi Perda tentang Pengelolaan Limbah Domestik
-    - Pemda Prov. Sumatera Utara
+    - Penda Prov. Sumatera Utara
     - Kementerian LHK, LIPI, Universitas, Kepolisian RI
   spans:
   - row: 0
@@ -1012,13 +1119,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 19
   first: 3
   last: 26
@@ -1139,12 +1246,16 @@ tables:
       ramah lingkungan, pengolahan sampah, ekowisata berbasis masyarakat dan budaya sadar wisata ramah
       sosial dan lingkungan)
     - Meningkatnya peran masyarakat
-    - Terlakeananya pembentukan, pembinaan dan fasilitasi kegiatan kelompok masyarakat
+    - Terlaksananya pembentukan, pembinaan dan fasilitasi kegiatan kelompok masyarakat
     - Pemda Prov. Sumatera Utara
     - Kementerian LHK, Pemda Prov. Sumatera Utara, Universitas, Kementan, Kementerian Parekraf/ Baparekraf
   spans:
   - row: 0
     col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -1155,10 +1266,6 @@ tables:
     col: 2
     rows: 2
     cols: 2
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
   - row: 0
     col: 0
     rows: 2
@@ -1193,7 +1300,7 @@ tables:
     - ''
     - ''
     - Utama
-    - Penduknne
+    - Pendukenne
   - - ''
     - ''
     - ''
@@ -1219,7 +1326,7 @@ tables:
     - Pengembangan pariwisata berbasis ekonomi kreatif masyarakat
     - Meningkatnya peran para pihak dan terciptanya usaha masyarakat
     - Terlaksananya pengembangan pariwisata berbasis ekonomi kreatif masyarakat
-    - Pemda Prov. Sumatera Utara, Badan Otorita Pengelola Kawasan
+    - Pemda Prov, Sumatera Utara, Badan Otorita Pengelola Kawasan
     - Kementerian Parekraf/ Baparekraf
   spans:
   - row: 0
@@ -1227,15 +1334,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
     col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -1243,13 +1342,21 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 1
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
   - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 24
   first: 4
   last: 24
@@ -1274,7 +1381,7 @@ tables:
     - Utama
     - Pendukung
   - - Strategi 1. Pengintegrasian Program dan Kegiatan Penyelamatan Danau Prioritas Nasional ke dalam
-      Penata2n Ruang
+      Penataan Ruang
     - ''
     - ''
     - ''
@@ -1304,6 +1411,18 @@ tables:
     - Pemda Prov. Sumatera Barat
   spans:
   - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -1316,21 +1435,9 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
   - row: 2
     col: 0
     rows: 1
@@ -1368,7 +1475,7 @@ tables:
     - Kementerian PUPR
     - Kementerian LHK, Kementerian KP, Kementerian ATR/BPN, Pemda Prov. Sumatera Barat
   - - Strategi 2. Pengintegrasian Program dan Kegiatan Penyelamatan Danau Prioritas Nasional ke dalam
-      Kebijakan, Pereneanaan dan Penganggaran
+      Kebijakan, Perencanaan dan Penganggaran
     - ''
     - ''
     - ''
@@ -1378,7 +1485,7 @@ tables:
     - ''
     - ''
   - - '2.'
-    - Program kegiatan pengelolaan Danau Prioritas Nasional belum terintegrasi di dalam kebijakan dan
+    - Program_ kegiatan pengelolaan Danau Prioritas Nasional belum terintegrasi di dalam kebijakan dan
       dokumen perencanaan
     - 2.1.
     - Pengintegrasian penyelamatan Danau Prioritas Nasional ke dalam dokumen perencanaan
@@ -1388,14 +1495,6 @@ tables:
     - Pemda Prov. Sumatera Barat
     - Kementerian LHK, Kementerian PUPR, Kementerian ATR/BPN, Kementerian PPN/ Bappenas,
   spans:
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
   - row: 0
     col: 2
     rows: 2
@@ -1409,11 +1508,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
     rows: 2
     cols: 1
   - row: 3
@@ -1452,7 +1559,7 @@ tables:
     - ''
     - ''
     - Pemda Prov. Sumatera Barat
-  - - Strategi 3. penyelamatan Ekosistem Perairan, Ekosistem Sempadan, dan Ekosistem Daerah Tangkapan
+  - - Strategi 3. Penyelamatan Ekosistem Perairan, Ekosistem Sempadan, dan Ekosistem Daerah Tangkapan
       Air Danau
     - ''
     - ''
@@ -1495,19 +1602,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 4
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -1515,7 +1610,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 3
@@ -1528,7 +1635,7 @@ tables:
   header: 2
   rows:
   - - 'No'
-    - Permasalahan
+    - Permakalahan
     - Program
     - ''
     - Kegiatan
@@ -1551,11 +1658,11 @@ tables:
     - Pengendalian pencemaran Air dari perikanan budi daya dengan keramba jaringan apung
     - Penyusunan Peraturan Gubernur (Pergub) tentang Penataan Perikanan Budi Daya dengan keramba jaring
       apung
-    - Tertatanya perikanan budi daya dengan keramba jaring apung sesuai Daya_ Dukung dan Daya Tampung
-      Lingkungan Hidup
+    - Tertatanya perikanan budi daya dengan keramba jaring apung sesuai Daya Dukung dan Daya Tampung Lingkungan
+      Hidup
     - Tersusun dan ditetapkannya Pergub tentang Penataan Perikanan Budi Daya dengan keramba jaring apung
     - Pemda Prov, Sumatera Barat
-    - LIPI, Pemda Prov. Sumatera Barat
+    - LPI, Pemda Prov. Sumatera Barat
   - - ''
     - ''
     - ''
@@ -1564,7 +1671,7 @@ tables:
     - Terwujudnya kolam ikan ramah lingkungan di daratan
     - Terbangunnya 20 kolam ikan ramah lingkungan di Sempadan Danau
     - Pemda Prov. Sumatera Barat
-    - LIPI, Pemda Prov. Sumatera Barat, Universitas
+    - LIPI, Pemda Prov, Sumatera Barat, Universitas
   - - ''
     - ''
     - ''
@@ -1573,7 +1680,7 @@ tables:
     - Terbangunnya percontohan perikanan budi
     - Terbangunnya 5 paket perikanan darat
     - Pemda Prov. Sumatera Barat
-    - LIPI, Penda Prov. Sumatera
+    - LIPI, Pemda Prov, Sumatera
   spans:
   - row: 0
     col: 0
@@ -1588,21 +1695,21 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
     col: 6
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 2
     rows: 2
-    cols: 1
+    cols: 2
   - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 28
   first: 3
   last: 23
@@ -1714,7 +1821,7 @@ tables:
       1 inci
     - Tersusunnya revisi Pergub Nomor 81 Tahun 2017 tentang Penggunaan Alat Tangkap
     - Pemda Prov Sumatera Barat
-    - Kementerian LHK, LIPI, Pemda Prov. Sumatera Barat, Universitas
+    - Kementerian LHK, LIPI, Pemda Prov, Sumatera Barat, Universitas
   - - ''
     - ''
     - ''
@@ -1723,7 +1830,7 @@ tables:
     - Tersedianya sarana penangkapan ikan ramah lingkungan
     - Tersedianya 8 perahu dan 150 buah alat penangkapan ikan ramah lingkungan
     - Pemda Prov. Sumatera Barat
-    - Kementerian KP, LIPI, Pemda Prov. Sumatera Barat, Universitas
+    - Kementerian KP. LIPI, Pemda Prov. Sumatera Barat, Universitas
   - - ''
     - ''
     - ''
@@ -1735,6 +1842,10 @@ tables:
     - Kementerian KP, LIPI, Pemda Prov. Sumatera
   spans:
   - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -1742,10 +1853,6 @@ tables:
     col: 1
     rows: 2
     cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 2
   - row: 0
     col: 6
     rows: 2
@@ -1755,13 +1862,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 30
   first: 3
   last: 23
@@ -1818,11 +1925,11 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 4
+    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -1830,11 +1937,11 @@ tables:
     rows: 1
     cols: 2
   - row: 0
-    col: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -1878,10 +1985,10 @@ tables:
     - Lahan kritis, erosi, banjir, dan sedimen
     - 3.8.
     - Rehabilitasi Hutan dan Lahan
-    - Penyusunan Pergub tentang Penanganan Lahan Kritis ekas Pertambangan Batuan
+    - Penyusunan Pergub tentang Penanganan Lahan Kritis Bekas Pertambangan Batuan
     - Berkurangnya lahan kritis dan longsor
     - Tersusunnya Pergub tentang Penanganan Lahan Kritis Bekas Pertambangan Batuan
-    - Kementerian LHK, Pemda Prov, Sumatera Barat
+    - Kementerian LHK, Pemda Prov. Sumatera Barat
     - Pemda Prov. Sumatera Barat
   - - ''
     - ''
@@ -1898,11 +2005,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
     col: 7
     rows: 1
     cols: 2
   - row: 0
-    col: 1
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -1911,10 +2022,6 @@ tables:
     cols: 2
   - row: 0
     col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -2015,7 +2122,7 @@ tables:
   header: 2
   rows:
   - - 'No'
-    - Permasalahan
+    - Permasalshan
     - Program
     - ''
     - Kegiatan
@@ -2032,7 +2139,7 @@ tables:
     - ''
     - Utama
     - Pendukung
-  - - Strategi 4. Penerapan Hasil Riset, Pemantauan, Evaluasi, dan Pengemhangan Basis Data dan Informasi
+  - - Strategi 4. Penerapan Hasil Riset, Pemantauan, Evaluasi, dan Pengembangan Basis Data dan Informasi
     - ''
     - ''
     - ''
@@ -2057,20 +2164,12 @@ tables:
     - ''
     - Pengembangan sistem informasi dan monitoring dan evaluasi pengelolaan Danau berkelanjutan
     - Terwujudnya sistem informasi dan monitoring dan evaluasi pengelolaan
-    - Terscdianya sistem informasi dan monitoring dan evaluasi pengelolaan
+    - Tersedianya sistem informasi dan monitoring dan evaluasi pengelolaan
     - Kementerian Dikbudristek, BRIN, Kemen-terian PPN /Bappenas, LIPI, Pemda Prov. Sumatera
     - Kementerian PUPR, Kementerian LHK, Universitas
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
     col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -2078,7 +2177,15 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 5
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -2086,7 +2193,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 5
     rows: 2
     cols: 1
   - row: 2
@@ -2147,24 +2254,12 @@ tables:
     - Pemda Prov. Sumatera Barat, Universitas
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
     col: 6
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
+    col: 7
+    rows: 1
     cols: 2
   - row: 0
     col: 0
@@ -2172,6 +2267,18 @@ tables:
     cols: 1
   - row: 0
     col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
     rows: 2
     cols: 1
 - page: 36
@@ -2217,23 +2324,11 @@ tables:
     - Pemda Prov. Sumatera Barat
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 2
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
+    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -2244,11 +2339,163 @@ tables:
     col: 1
     rows: 2
     cols: 1
-- page: 38
-  first: 30
-  last: 37
-  header: 0
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+- page: 37
+  first: 4
+  last: 23
+  header: 2
   rows:
+  - - 'No'
+    - Permasalahan
+    - Program
+    - ''
+    - Kegiatan
+    - Sasaran Kegiatan
+    - Target Capaian (2021-2024)
+    - Penanggung jawab
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Utama
+    - Pendukung
+  - - Strategi 1. Pengintegerasian Program dan Kegiatan Penyelamatan Danau Prioritas Nasional ke dalam
+      Penataan Ruang
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '1.'
+    - Pemanfaatan ruang yang tidak sesuai dengan daya dukung dan daya tampung lingkungan hidup
+    - 1.1.
+    - Penataan Ruang
+    - Penyusunan rencana zonasi/Rencana Rinci Tata Ruang kawasan Danau
+    - Pemanfaatan ruang sesuai dengan Daya Dukung dan Daya Tampung Lingkungan Hidup
+    - Tersusun, ditetapkan, dan diimplementasi-kannya Perda zonasi
+    - Pemerintah Daerah Kabupaten (Pemda Kab.) Agam
+    - Kementerian ATR/BPN, Pemda Kab. Agam
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Penyusunan zonasi badan Air dan Sempadan Danau
+    - Tertatanya perlindungan dan pemanfaatan Danau sesuai fungsi Ekosistem Danau
+    - Tersusun dan ditetapkannya zonasi badan Air dan Sempadan Danau
+    - Kementerian PUPR
+    - Kementerian LHK, Kementerian KP, Kementerian ATR/BPN, Pemda Kab. Agam
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 0
+    rows: 1
+    cols: 9
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 3
+    rows: 2
+    cols: 1
+- page: 38
+  first: 3
+  last: 37
+  header: 2
+  rows:
+  - - 'No'
+    - Permasalahan
+    - Program
+    - ''
+    - Kegiatan
+    - Sasaran Kegiatan
+    - Target Capaian (2021-2024)
+    - Penanggung jawab
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Utama
+    - Pendukung
+  - - Strategi 2. Pengintegrasian Program dan Kegiatan Penyelamatan Danau Prioritas Nasional ke dalam
+      Kebijakan, Perencanaan dan Penganggaran
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '2.'
+    - Program kegiatan pengelolaan Danau Prioritas Nasional belum terintegrasi di dalam kebijakan dan
+      dokumen perencanaan
+    - 2.1.
+    - Pengintegrasian penyelamatan Danau Prioritas Nasional ke dalam dokumen perencanaan
+    - Pengintegrasian penyelamatan Danau ke dalam dokumen perencanaan
+    - Terintegrasinya program kegiatan penyelamatan Danau ke dalam kebijakan dan dokumen perencanaan
+    - Ditetapkannya RPJMD dan RKPD yang telah mengintegrasi-kan upaya penyelamatan Danau Prioritas Nasional
+    - Pemda Kab. Agam
+    - Kementerian LHK, Kementerian PUPR, Kementerian ATR/BPN, Kementerian PPN/ Bappenas, Pemda Kab. Agam
+  - - Strategi 3. Penyelamatan Ekosistem Perairan, Ekosistem Sempadan, dan Ekosistem Daerah Tangkapan
+      Air Danau
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
   - - '3.'
     - Menurunnya kualitas Air Danau
     - 3.1.
@@ -2258,7 +2505,135 @@ tables:
     - Tersedianya sarana prasarana untuk
     - Kementerian LHK, LIPI
     - Kementerian Parekraf/ Baparekraf,
-  spans: []
+  spans:
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 0
+    rows: 1
+    cols: 9
+  - row: 4
+    col: 0
+    rows: 1
+    cols: 9
+- page: 39
+  first: 3
+  last: 34
+  header: 2
+  rows:
+  - - 'No'
+    - Permasalahan
+    - Program
+    - ''
+    - Kegiatan
+    - Sasaran Kegiatan
+    - Target Capaian (2021-2024)
+    - Penanggung jawab
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Utama
+    - Pendukung
+  - - ''
+    - ''
+    - ''
+    - ''
+    - pemulihan kualitas Air Danau
+    - ''
+    - pengelolaan kualitas Air
+    - ''
+    - LIPI, Pemda Kab. Agam
+  - - ''
+    - ''
+    - 3.2.
+    - Pengendalian Pencemaran Air dari perikanan budi daya dengan keramba jaring apung
+    - Penyusunan Peraturan Bupati tentang Perizinan dan Desain Keramba Jaring Apung
+    - Berkurangnya jumlah keramba jaring apung hingga sesuai daya dukung dan daya tampung Danau
+    - Tersusun, ditetapkan, tersosialisasi dan diimplementasi-kannya Peraturan Bupati tentang Perizinan
+      dan Desain Keramba Jaring Apung
+    - Penda Kab. Agam
+    - Kementerian KP, LIPI, Pemda Kab. Agam, Universitas
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Pengurangan jumlah keramba jaring apung
+    - Tertatanya budi daya ikan dengan keramba jaring apung sesuai daya dukung dan
+    - Menurunnya jumlah petak Keramba Jaring Apung dari 17.635 petak keramba jaring
+    - Pemda Kab. Agam
+    - Kementerian KP, LIPI, Pelaku Usaha, Universitas
+  spans:
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
 - page: 40
   first: 3
   last: 36
@@ -2320,11 +2695,7 @@ tables:
     - Kementerian KP, LIPI, Pemda
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -2332,18 +2703,26 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
     col: 2
     rows: 2
     cols: 2
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
+  - row: 4
     col: 0
     rows: 2
     cols: 1
@@ -2357,10 +2736,6 @@ tables:
     cols: 1
   - row: 4
     col: 2
-    rows: 2
-    cols: 1
-  - row: 4
-    col: 0
     rows: 2
     cols: 1
 - page: 41
@@ -2409,7 +2784,7 @@ tables:
     - ''
     - ''
     - Pengadaan alat pembersih, pengolah sampah dan gulma Air
-    - Berkurangnya sampah 1) dan gulma Air di Danau
+    - Berkurangnya sampah dan gulma Air di Danau
     - Tersedianya alat pembersih, pengolah sampah dan gulma Air
     - Kementerian LHK, Kementerian PUPR
     - Pemda Kab. Agam
@@ -2424,13 +2799,21 @@ tables:
     - Pemda Kab. Agam
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
     col: 4
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
   - row: 0
     col: 5
     rows: 2
@@ -2440,17 +2823,9 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
+    col: 7
+    rows: 1
     cols: 2
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
 - page: 42
   first: 3
   last: 26
@@ -2489,7 +2864,7 @@ tables:
     - Pengendalian sedimen
     - Penyedotan sedimen
     - Sedimen di Danau berkurang
-    - Sisa pakan ikan dapat disedot dan terkelola ( pada disposal area
+    - Sisa pakan ikan dapat disedot dan terkelola pada disposal area
     - Kementerian PUPR
     - Pemda Kab. Agam
   - - '7.'
@@ -2500,7 +2875,7 @@ tables:
       asli Danau
     - Berkembangnya populasi ikan asli Danau
     - Tersedia dan terjaganya habitat alami ikan, serta tersedianya benih ikan lokal untuk penebaran kembali
-      (restocking) 3 dan budi daya
+      (restocking) dan budi daya
     - Pemda Kab. Agam, LIPI
     - Kementerian KP, LIPI, Universitas
   spans:
@@ -2513,10 +2888,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
     col: 4
     rows: 2
     cols: 1
@@ -2528,6 +2899,10 @@ tables:
     col: 6
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
   - row: 0
     col: 7
     rows: 1
@@ -2590,7 +2965,7 @@ tables:
     - Penurunan lahan kritis di Daerah Tangkapan Air Danau
     - Terehabilitasinya 1073 hektar lahan sangat kritis, 1308 hektar lahan kritis dan 3020
     - Kementerian LHK, Pemda Kab. Agam
-    - Pemda Kab. Agam
+    - Penda Kab. Agam
   spans:
   - row: 0
     col: 0
@@ -2601,10 +2976,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
     col: 4
     rows: 2
     cols: 1
@@ -2612,6 +2983,10 @@ tables:
     col: 5
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
   - row: 0
     col: 6
     rows: 2
@@ -2768,7 +3143,7 @@ tables:
     - Pengembangan sarana dan prasarana sistem pemantauan dan peringatan dini bencana perairan Danau (arus
       balik / overturn, banjir)
     - Tersedianya data perkiraan dan peringatan bencana perairan Danau
-    - Tersedianya sarana prasarana sistem pe-mantauan dan peringatan dini bencana perairan Danau (arus
+    - Tersedianya sarana prasarana sistem pe-mantauan dan peringatan dini bencana perairan Danau arus
       balik/ overturn banjir)
     - Kementerian Dikbudristek, BRIN, LIPI, Pemda Kab, Agam, BIG, BPS
     - Kementerian PUPR, Kementerian LHK, BNPB, Universitas
@@ -2783,13 +3158,13 @@ tables:
     - Pemda Kab. Agam, Universitas
   spans:
   - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
     col: 4
     rows: 2
@@ -2799,13 +3174,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 6
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 2
     rows: 2
@@ -2937,14 +3312,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -2952,6 +3319,14 @@ tables:
     col: 1
     rows: 2
     cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
 - page: 51
   first: 3
   last: 13
@@ -3014,6 +3389,98 @@ tables:
     col: 1
     rows: 2
     cols: 1
+- page: 52
+  first: 4
+  last: 24
+  header: 2
+  rows:
+  - - 'No'
+    - Permasalahan
+    - Program
+    - ''
+    - Kegiatan
+    - Sasaran Kegiatan
+    - Target Capaian (2021-2024)
+    - Penanggung jawab
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Utama
+    - Pendukung
+  - - Strategi 1. Pengintegrasian Program dan Kegiatan Penyelamatan Danau Prioritas Nasional ke dalam
+      Penataan Ruang
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '1.'
+    - Pemanfaatan ruang yang tidak sesuai dengan daya dukung dan daya tampung lingkungan hidup
+    - 1.1.
+    - Penataan Ruang
+    - Penyusunan Rencana Tata Ruang Kawasan Danau
+    - Terwujudnya Pemanfaatan ruang sesuai dengan daya dukung dan daya tampung lingkungan hidup
+    - Tersusun, ditetapkan, dan diimplementasi-kannya Rencana Tata Ruang Kawasan Danau
+    - Kementerian LHK, Kementerian PUPR, Kementerian ATR/BPN, Pemda Prov. Jambi
+    - Pemda Prov. Jambi
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Penyusunan zonasi badan air dan Sempadan Danau
+    - Tertatanya perlindungan dan pemanfaatan Danau sesuai fungsi Ekosistem Danau
+    - Tersusun dan ditetapkannya zonasi badan Air dan Sempadan Danau
+    - Kementerian PUPR
+    - Kementerian LHK, Kementerian KP, Kementerian ATR/BPN, Pemda Prov. Jambi
+  spans:
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 0
+    rows: 1
+    cols: 9
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 3
+    rows: 2
+    cols: 1
 - page: 53
   first: 3
   last: 26
@@ -3048,7 +3515,7 @@ tables:
     - Pemda Prov. Jambi
     - Pemda Prov. Jambi
   - - Strategi 2. Pengintegrasian Program dan Kegiatan Penyelamatan Danau Prioritas Nasional ke dalam
-      Kebijakan, Pereneanaan dan Penganggaran
+      Kebijakan, Perenanaan dan Penganggaran
     - ''
     - ''
     - ''
@@ -3068,7 +3535,7 @@ tables:
     - Kementerian LHK, Kementerian PUPR, Kementerian ATR/BPN, Kementerian PPN/
   spans:
   - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -3076,11 +3543,7 @@ tables:
     rows: 1
     cols: 2
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
+    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -3088,13 +3551,17 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
   - row: 3
     col: 0
     rows: 1
@@ -3289,7 +3756,7 @@ tables:
   header: 2
   rows:
   - - 'No'
-    - Permacalahan
+    - Permasalahan
     - Program
     - ''
     - Kegiatan
@@ -3332,20 +3799,20 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
   - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
+    col: 7
+    rows: 1
     cols: 2
   - row: 0
     col: 4
@@ -3401,7 +3868,7 @@ tables:
     - ''
     - ''
     - ''
-    - Pengembangan sistem manajemen /tata kelola
+    - Pengembangan sistem manajemen/tata kelola
     - Terkelolanya sampah di sekitar Danau
     - Dikembangkan-nya sistem manajemen/tata
     - Pemda Prov. Jambi
@@ -3411,10 +3878,6 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
   - row: 0
     col: 0
     rows: 2
@@ -3427,6 +3890,10 @@ tables:
     col: 4
     rows: 2
     cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 2
     rows: 2
@@ -3487,15 +3954,11 @@ tables:
     - Pemda Prov. Jambi
   spans:
   - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -3503,9 +3966,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 6
     rows: 2
     cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 4
     rows: 2
@@ -3562,96 +4029,7 @@ tables:
     - Pengembangan potensi PLTA PLTA/mikrohidro
     - Pembangunan PLTA/mikrohidro ramah lingkungan di danau
     - Terwujudnya PLTA/mikrohidro ramah lingkungan
-    - Dilakkanakannya pembangunan PLTA/mikrohidro
-    - Pemda Prov, Jambi
-    - Pemda Prov. Jambi
-  spans:
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-- page: 60
-  first: 3
-  last: 26
-  header: 2
-  rows:
-  - - 'No'
-    - Permasalahan
-    - Program
-    - ''
-    - Kegiatan
-    - Sasaran Kegiatan
-    - Target Capaian (2021-2024)
-    - Penanggung jawab
-    - ''
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - Utama
-    - Pendukung
-  - - ''
-    - Listrik Tenaga Air (PLTA)/ mikrohidro
-    - ''
-    - ramah lingkungan
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - Strategi 4. Penerapan Hasil Riset, Pemantauan, Evaluasi dan Pengembangan Basis Data dan Informasi
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - '11.'
-    - Belum optimalnya monitoring dan evaluasi dalam pengelolaan Danau
-    - 4.1.
-    - Pemantauan dan Evaluasi
-    - Inventarisasi dan pemantauan kondisi Danau
-    - Tersedianya data dan informasi bagi pengelolaan Danau
-    - Tersedianya data dan informasi kondisi danau, antara lain; batimetri, neraca Air, keaneka-ragaman
-      hayati, kondisi Sempa-dan Danau, DTA Danau dan sosial ekonomi
-    - Kementerian Dikbudristek, BRIN, LIPI, Badan Pengkajian dan Penerapan Teknologi (BPPT), BIG dan BPS
-    - Kementerian PUPR, Kementerian LHK, Universitas
-  - - '12.'
-    - Belum dikembangkan-nya potensi
-    - 4.2.
-    - Pengembangan potensi PLTA PLTA/mikrohidro
-    - Pelaksanaan kajian potensi Air danau untuk
-    - Tersusunnya kajian potensi Air danau sebagai acuan pengem-
-    - Dilaksanakannya kajian pemanfaatan Air Danau untuk
+    - Dilaksanakannya pembangunan PLTA/mikrohidro
     - Pemda Prov. Jambi
     - Pemda Prov. Jambi
   spans:
@@ -3668,25 +4046,21 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 6
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
+    col: 4
+    rows: 2
+    cols: 1
   - row: 0
     col: 5
     rows: 2
     cols: 1
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 9
 - page: 61
   first: 3
   last: 24
@@ -3734,7 +4108,7 @@ tables:
     - Pengembangan kelembagaan pengelolaan Danau
     - Pengembangan dan peningkatan kapasitas kelembagaan dan sumber daya manusia
     - Meningkatnya sinergi pengelolaan Danau oleh para pihak
-    - Terlaksananya pengembangan dan peninekatan kapasitas kelembagaan dan SDM
+    - Terlaksananya pengembangan dan peningkatan kapasitas kelembagaan dan SDM
     - Kemendagri, Pemda Prov. Jambi
     - Kementerian LHK, Kementerian PUPR
   - - ''
@@ -3748,15 +4122,11 @@ tables:
     - Pemda Prov. Jambi, Universitas, Pelaku Usaha
   spans:
   - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 0
+    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -3766,6 +4136,10 @@ tables:
   - row: 0
     col: 2
     rows: 2
+    cols: 2
+  - row: 0
+    col: 7
+    rows: 1
     cols: 2
   - row: 0
     col: 4
@@ -3831,6 +4205,10 @@ tables:
     - Pemda Prov. Jambi, Universitas
   spans:
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
     col: 6
     rows: 2
     cols: 1
@@ -3839,15 +4217,7 @@ tables:
     rows: 1
     cols: 2
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
     rows: 2
     cols: 1
   - row: 0
@@ -3858,6 +4228,10 @@ tables:
     col: 2
     rows: 2
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 63
   first: 4
   last: 23
@@ -3892,7 +4266,7 @@ tables:
     - ''
     - ''
   - - '1.'
-    - Belum ditetapkannya DAS Cidanau sebagai Kawasan Strategis Provinsi Banten
+    - Belum ditetapkannya DAS 2) Cidanau sebagai Kawasan Strategis Provinsi Banten
     - 1.1.
     - Penataan Ruang
     - Penyusunan dan implementasi DAS Cidanau sebagai Kawasan Strategis Provinsi Banten dalam Rencana
@@ -3916,11 +4290,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 7
     rows: 1
     cols: 2
   - row: 0
-    col: 4
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -3933,10 +4311,6 @@ tables:
     cols: 1
   - row: 0
     col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
     rows: 2
     cols: 1
   - row: 2
@@ -3996,7 +4370,7 @@ tables:
     - Ditetapkannya RPJMD dan RKPD yang telah mengintegrasikan upaya penyelamatan Danau Prioritas Nasional
     - Pemda Prov. Banten
     - Kementerian LHK, Kementerian PUPR, Kementerian ATR/BPN, Kementerian PPN/ Bappenas, Pemda Prov. Banten
-  - - Strategi 3, Penyelamatan Ekosistem Perairan, Ekosistem Sempadan dan Ekosistem Daerah Tangkapan Air
+  - - Strategi 3. Penyelamatan Ekosistem Perairan, Ekosistem Sempadan dan Ekosistem Daerah Tangkapan Air
       Danau
     - ''
     - ''
@@ -4017,31 +4391,31 @@ tables:
     - Kementerian LHK
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 2
     rows: 2
     cols: 2
   - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
     col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 5
     rows: 2
     cols: 1
   - row: 3
@@ -4105,21 +4479,17 @@ tables:
     - Pemda Prov. Banten
   spans:
   - row: 0
-    col: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 4
+    col: 0
     rows: 2
     cols: 1
   - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 2
   - row: 0
     col: 7
     rows: 1
@@ -4132,6 +4502,10 @@ tables:
     col: 6
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
 - page: 66
   first: 3
   last: 26
@@ -4170,11 +4544,11 @@ tables:
     - Pengendalian pencemaran Air dari berbagai sumber di sekitar Danau
     - Pembangunan sarana drainase pengolahan Air limbah domestik dan persampahan
     - Terkelolanya sarana drainase pengolahan Air limbah domestik dan persampahan
-    - Terlaksananya sarana 7 drainase pengolahan Air limbah domestik dan persampahan
+    - Terlaksananya sarana drainase pengolahan Air limbah domestik dan persampahan
     - Kementerian PUPR, Pemda Prov. Banten
     - Kementerian LHK, Pemda Prov. Banten, Kementerian ESDM, Pelaku usaha
   - - '4.'
-    - Kernsakan dan Perambahan Kawasan (Cagar Alam Rawa Danau)
+    - Kerneskan dan Perambahan Kawasan (Cagar Alam Rawa Danau)
     - 3.5.
     - Peningkatan pengelolaan dan pengamanan kawasan (Cagar Alam Rawa Danau)
     - Penyusunan peraturan tentang pengelolaan daerah aliran sungai terpadu dan jasa lingkungan di Cidanau
@@ -4193,18 +4567,6 @@ tables:
     - Pemda Prov. Banten
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -4220,6 +4582,18 @@ tables:
     col: 2
     rows: 2
     cols: 2
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
 - page: 67
   first: 3
   last: 26
@@ -4249,8 +4623,8 @@ tables:
     - ''
     - mandiri/fungsional dan patroli pengamanan dengan melibatkan masyarakat
     - Alam Rawa Danau
-    - pengamanan paket per tahun), 50 kali patroli pengamanan (10 kali dalam setahun), 40 km pemeliharaan
-      pal batas (8 km per tahun), dan 5 paket - kegiatan Mitra Polhut (1 paket per tahun)
+    - pengamanan (I paket per tahun), 50 kali patroli pengamanan (10 kali dalam setahun), 40 km pemeliharaan
+      pal batas (8 km per tahun), dan 5 paket kegiatan Mitra Polhut (1 paket per tahun)
     - ''
     - ''
   - - ''
@@ -4265,10 +4639,6 @@ tables:
     - Pemda Prov. Banten, Pelaku Usaha
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -4277,15 +4647,19 @@ tables:
     rows: 2
     cols: 2
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
     col: 4
     rows: 2
     cols: 1
   - row: 0
     col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -4330,9 +4704,9 @@ tables:
     - Pengelolaan sampah
     - Penyediaan sarana dan prasarana pengelolaan sampah
     - Terkelolanya sampah di Danau dan sekitarnya.
-    - Tersedianya sarana dan prasarana pengelolaan sampah di 60 desa (12 desa pertahun] di Daerah Tangkapan
+    - Tersedianya sarana dan prasarana pengelolaan sampah di 60 desa (12 desa pertahun) di Daerah Tangkapan
       Air Danau
-    - Pemda Prov. Banten
+    - Penda Prov. Banten
     - Kementerian LHK, Kemenperin
   - - '6.'
     - Pemanfaatan lahan Sempadan Danau yang tidak tertata, dan berdampak mencemari/ merusak Danau
@@ -4345,14 +4719,6 @@ tables:
     - Kementerian LHK, Pemda Prov. Banten
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 2
@@ -4361,15 +4727,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
     col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
     rows: 2
     cols: 1
 - page: 69
@@ -4500,7 +4874,7 @@ tables:
     - ''
     - ''
     - ''
-    - Pemda Prov. Banten, LIPI Pemda Prov. Banten
+    - Pemda Prov. Banten, LIPI
     - ''
   - - ''
     - ''
@@ -4509,7 +4883,7 @@ tables:
     - Pembuatan dan pemeliharaan papan informasi tentang Cagar Alam Rawa Danau
     - Tersedianya media komunikasi mengenai Cagar Alam Rawa Danau yang efektif dan estetika
     - Tersedianya papan informasi (10 papan per tahun)
-    - ''
+    - Pemda Prov. Banten
     - Pemda Prov. Banten
   - - ''
     - ''
@@ -4531,19 +4905,15 @@ tables:
     - Pemda Prov. Banten
   spans:
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
     col: 7
     rows: 1
     cols: 2
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -4551,15 +4921,15 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 5
     rows: 2
     cols: 1
-  - row: 2
-    col: 7
+  - row: 0
+    col: 6
     rows: 2
     cols: 1
 - page: 71
@@ -4614,14 +4984,6 @@ tables:
     - Pemda Prov. Banten
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -4630,17 +4992,25 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 2
     rows: 2
-    cols: 1
+    cols: 2
   - row: 0
     col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 6
     rows: 2
-    cols: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 72
   first: 3
   last: 27
@@ -4691,35 +5061,35 @@ tables:
     - Melakukan review perubahan surat keputusan gubernur tentang forum komunikasi danau
     - Meningkatnya peran para pihak
     - Terbitnya surat keputusan gubernur tentang forum komunikasi danau
-    - Pemda Prov. Banten
+    - Pemda Prov, Banten
     - Pemda Prov. Banten
   spans:
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
   - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 2
     rows: 2
     cols: 2
   - row: 0
-    col: 1
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
     rows: 2
     cols: 1
   - row: 2
@@ -4760,15 +5130,7 @@ tables:
     - Pemda Prov. Banten
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -4776,7 +5138,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -4784,7 +5154,7 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 1
+    col: 6
     rows: 2
     cols: 1
 - page: 74
@@ -4841,14 +5211,6 @@ tables:
     - Kementerian LHK, Kementerian KP,
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
     col: 4
     rows: 2
     cols: 1
@@ -4857,15 +5219,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
+    col: 7
+    rows: 1
     cols: 2
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 6
     rows: 2
     cols: 1
   - row: 2
@@ -4923,28 +5293,12 @@ tables:
     - Terintegrasinya program kegiatan penyelamatan Danau Prioritas Nasional ke dalam kebijakan dan dokumen
       perepcanaan
     - Ditetapkannya RPJMD dan RKPD yang telah mengintegrasi-kan upaya penyelamatan Danau Prioritas Nasional
-    - Pemda Prov, Jawa Tengah
+    - Pemda Prov. Jawa Tengah
     - Kementerian LHK, Kementerian PUPR, Kementerian ATR/BPN, Kementerian PPN/ Bappenas, Pemda Prov. Jawa
       Tengah
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -4952,9 +5306,25 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 2
     rows: 2
     cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
   - row: 3
     col: 0
     rows: 1
@@ -5008,21 +5378,25 @@ tables:
     - Pengurangan jumlah keramba dan beronjong
     - Berkurangnya pencemaran Air dari kegiatan perikanan budi daya, saat ini terdapat 152 unit keramba
       dan 186 unit beronjong
-    - Berkurangnya jumlah keramba dan beronjong secara bertahap setiap tahun hingga tercapai O keramba
+    - Berkurangnya jumlah keramba dan beronjong secara bertahap setiap tahun hingga tercapai 0 keramba
       dan 0 beronjong pada tahun kelima
     - Kementerian KP, Kementerian LHK
     - LIPI, Pemda Prov. Jawa Tengah, Universitas
   spans:
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
     col: 7
     rows: 1
     cols: 2
   - row: 0
-    col: 6
+    col: 2
     rows: 2
-    cols: 1
+    cols: 2
   - row: 0
-    col: 5
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -5030,15 +5404,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 0
+    col: 5
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 6
     rows: 2
     cols: 1
   - row: 3
@@ -5089,7 +5459,7 @@ tables:
     - Pemda Prov. Jawa Tengah, Universitas
   - - ''
     - ''
-    - 3,3.
+    - 3.3.
     - Operasi dan pemeliharaan
     - Penyediaan, operasi dan pemeliharaan
     - Pengembalian fungsi
@@ -5098,11 +5468,7 @@ tables:
     - Pemda Prov. Jawa Tengah
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -5110,7 +5476,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -5118,11 +5484,15 @@ tables:
     rows: 2
     cols: 2
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 6
     rows: 2
     cols: 1
 - page: 78
@@ -5186,15 +5556,7 @@ tables:
     - Kementerian PUPR
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -5202,15 +5564,23 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
+    col: 4
     rows: 2
     cols: 1
   - row: 0
     col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
     rows: 2
     cols: 1
 - page: 79
@@ -5267,9 +5637,17 @@ tables:
     - Kementerian ATR/BPN, Pemda Prov. Jawa Tengah, Universitas
   spans:
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
     col: 5
     rows: 2
@@ -5286,14 +5664,6 @@ tables:
     col: 2
     rows: 2
     cols: 2
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
 - page: 80
   first: 3
   last: 26
@@ -5330,7 +5700,7 @@ tables:
     - ''
     - ''
     - ''
-    - Pemasangan patok dan papan pengimuman batas Sempadan Danau
+    - Pemasangan patok dan papan pengumuman batas Sempadan Danau
     - Pemanfaatan Sempadan Danau sesuai dengan daya dukung dan daya tampung lingkungan hidup, serta memperhatikan
       batas dan fungsinya sebagai kawasan lindung
     - Terpasangnya patok-patok batas dan papan pengumuman di sekeliling Danau dan tidak ada pembangunan
@@ -5348,11 +5718,11 @@ tables:
     - Kementerian LHK, Pemda Prov. Jawa Tengah
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
-    col: 6
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -5364,15 +5734,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 5
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
+    col: 6
     rows: 2
     cols: 1
 - page: 81
@@ -5404,7 +5774,7 @@ tables:
     - ''
     - terpadu dengan tutupan vegetasi di sekeliling Danau (greenbelt)
     - memperhatikan batas dan fungsi ekologisnya, serta terciptanya lingkungan yang nyaman bagi masyarakat
-    - (roadbelf) dan jogging track ramah lingkungan, yang terpadu dengan vegetasi (greenbelf) di sekeliling
+    - (roadbelf) dan jogging track. ramah lingkungan, yang terpadu dengan vegetasi (greenbelf) di sekeliling
       Danau
     - ''
     - ''
@@ -5420,31 +5790,31 @@ tables:
     - Pemda Prov. Jawa Tengah
   spans:
   - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
   - row: 0
     col: 5
     rows: 2
     cols: 1
   - row: 0
     col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
     rows: 2
     cols: 1
 - page: 82
@@ -5492,15 +5862,7 @@ tables:
     - Pemda Prov. Jawa Tengah
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
     col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -5512,11 +5874,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 6
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
     rows: 2
     cols: 1
 - page: 83
@@ -5566,11 +5936,7 @@ tables:
     - Pemda Prov. Jawa Tengah
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -5582,17 +5948,21 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
     col: 2
     rows: 2
     cols: 2
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
 - page: 84
   first: 3
   last: 25
@@ -5641,7 +6011,7 @@ tables:
     - ''
     - ''
     - Konservasi sumber daya alam melalui penanaman tanaman keras
-    - Terkendalinya erosi dan laju aliran permukaan di Daerah Tangkapan Air Danau danau
+    - Terkendalinya erosi dan laju aliran permukaan di Daerah Tangkapan Air Danau_ danau
     - Terlaksananya penanaman tanaman keras
     - Kementerian LHK
     - Pemda Prov. Jawa Tengah
@@ -5651,6 +6021,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -5659,19 +6033,15 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
     col: 4
     rows: 2
     cols: 1
   - row: 0
     col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
     rows: 2
     cols: 1
 - page: 85
@@ -5710,7 +6080,7 @@ tables:
     - ''
     - 3.8.
     - Pengembangan pertanian ramah lingkungan
-    - Fasilitasi pengelolaan lahan usaha tani secara ramah lingkungan
+    - Fasilitasi pengclolaan lahan usaha tani secara ramah lingkungan
     - Terkendalinya erosi dan laju aliran permukaan di Daerah Tangkapan Air Danau serta tetap tersedianya
       peluang usaha bagi masyarakat
     - Terlaksanaanya 5 paket fasilitasi pengelolaan lahan usaha tani ramah lingkungan
@@ -5722,12 +6092,28 @@ tables:
     - ''
     - Penyediaan bantuan usaha tani ramah lingkungan
     - Terkendalinya erosi dan laju aliran permukaan di Daerah Tangkapan Air Danau serta
-    - Terlaksananya pemberian bantuan usaha tani ramah linolaungan berupa 10 paket ternak, 20 paket
+    - Terlaksananya pemberian bantuan usaha tani ramah lingkungan berupa 10 paket ternak, 20 paket
     - Kementan
     - Pemda Prov. Jawa Tengah
   spans:
   - row: 0
     col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
     rows: 2
     cols: 1
   - row: 0
@@ -5738,29 +6124,13 @@ tables:
     col: 7
     rows: 1
     cols: 2
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
 - page: 86
   first: 3
   last: 26
   header: 2
   rows:
   - - 'No'
-    - Permasalahan
+    - Permasslahan
     - Program
     - ''
     - Kegiatan
@@ -5807,9 +6177,9 @@ tables:
     - Kementerian PUPR, Kementerian
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 4
     rows: 2
@@ -5819,13 +6189,9 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 1
     rows: 2
@@ -5834,6 +6200,10 @@ tables:
     col: 2
     rows: 2
     cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
 - page: 87
   first: 3
   last: 23
@@ -5879,19 +6249,11 @@ tables:
     - Pemda Prov. Jawa Tengah
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -5899,13 +6261,21 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 1
+    col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 6
     rows: 2
     cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
 - page: 88
   first: 3
   last: 25
@@ -6049,11 +6419,7 @@ tables:
     rows: 1
     cols: 2
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -6065,7 +6431,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
     rows: 2
     cols: 1
 - page: 90
@@ -6121,11 +6491,7 @@ tables:
     - Pemda Prov. Jawa Tengah
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -6133,7 +6499,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -6141,16 +6511,16 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 0
+    col: 5
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 6
     rows: 2
     cols: 1
 - page: 91
   first: 3
-  last: 17
+  last: 25
   header: 2
   rows:
   - - 'No'
@@ -6188,18 +6558,28 @@ tables:
     - Terlayani dan tercukupinya kebutuhan Air bersih bagi masyarakat di sekitar Danau
     - Terbangun dan terpeliharanya sistem jaringan perpipaan distribusi Air bersih dari Danau
     - Kementerian PUPR
-    - Pemda Prov, Jawa Tengah
+    - Pemda Prov. Jawa Tengah
+  - - Strategi 4. Penerapan Hasil Riset, Pemantauan, Evaluasi, dan Pengembangan Basis Data dan Informasi
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '11.'
+    - Keterbatasan data dan informasi Danau yang terbaru
+    - 4.1.
+    - Pemantauan dan evaluasi
+    - Inventarisasi dan pemantauan kondisi Danau
+    - Tersedianya data dan informasi sebagai acuan pengelolaan
+    - 'Tersedianya data dan informasi kondisi Danau, antara lain: batimetri, neraca air, keanekaragaman'
+    - Kementerian LHK, Kementerian PUPR, Pemda Prov. Jawa Tengah
+    - Pemda Prov. Jawa Tengah
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -6207,17 +6587,29 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 0
+    rows: 1
+    cols: 9
 - page: 92
   first: 3
   last: 26
@@ -6269,7 +6661,7 @@ tables:
     - ''
     - ''
   - - '12.'
-    - Perlu dikembanokan-nya kelembagaan dan
+    - Perlu dikembangkan. nya kelembagaan dan
     - 5.1.
     - Pengembangan destinasi wisata bagi masyarakat
     - Pengembangan kawasan Jembatan Biru
@@ -6279,11 +6671,23 @@ tables:
     - Pemda Prov. Jawa Tengah
   spans:
   - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
     col: 7
     rows: 1
     cols: 2
   - row: 0
-    col: 6
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -6291,19 +6695,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
+    col: 6
     rows: 2
     cols: 1
   - row: 4
@@ -6337,7 +6729,7 @@ tables:
     - ditingkatkannya peran para pihak
     - ''
     - ''
-    - scbagai destinasi wisata
+    - sebagai destinasi wisata
     - sesuai dengan daya dukung dan daya tampung lingkungan, serta terciptanya peluang usaha masyarakat
       yang ramah lingkungan
     - ''
@@ -6355,17 +6747,21 @@ tables:
     - ''
   spans:
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
     col: 7
     rows: 1
     cols: 2
   - row: 0
-    col: 6
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
     rows: 2
-    cols: 1
+    cols: 2
   - row: 0
     col: 4
     rows: 2
@@ -6375,11 +6771,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 1
+    col: 6
     rows: 2
     cols: 1
 - page: 94
@@ -6388,7 +6780,7 @@ tables:
   header: 2
   rows:
   - - 'No'
-    - Permasolohan
+    - Permasalahan
     - Program
     - ''
     - Kegiatan
@@ -6449,19 +6841,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
     col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -6472,8 +6852,20 @@ tables:
     col: 2
     rows: 2
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
 - page: 96
-  first: 3
+  first: 4
   last: 30
   header: 2
   rows:
@@ -6505,7 +6897,7 @@ tables:
     - ''
     - ''
   - - '15.'
-    - Perlu dikembanøkan-nya kelembagaan dan ditingkatkannya peran para pihak
+    - Perlu dikembangkan-nya kelembagaan dan ditingkatkannya peran para pihak
     - 5.4.
     - Peningkatan peran para pihak
     - Bimbingan teknis konservasi Danau bagi masyarakat di sekitar Danau
@@ -6517,18 +6909,30 @@ tables:
     - ''
     - ''
     - ''
-    - Pemhinaan. pendampingan dan fasilitasi kegiatan masyarakat dalam penyelamatan Danau
+    - Pemhinaan, pendampingan dan fasilitasi kegiatan masyarakat dalam penyelamatan Danau
     - Terkendalinya kerusakan Ekosistem Danau dan terciptanya usaha masyarakat
     - Terlaksananya pembinaan, pendampingan dan fasilitasi kegiatan masyarakat dalam penyelamatan
     - Kementerian LHK
-    - Pemda Prov. Jawa Tengah
+    - Pemda Prov, Jawa Tengah
   spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
     col: 7
     rows: 1
     cols: 2
   - row: 0
-    col: 6
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -6536,19 +6940,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 1
+    col: 6
     rows: 2
     cols: 1
 - page: 97
@@ -6598,7 +6990,7 @@ tables:
     - ''
     - Pembinaan kewirausahaan wisata ramah lingkungan bagi masyarakat di sekitar Danau
     - Terkendalinya kerusakan Ekosistem Danau dan terciptanya usaha masyarakat
-    - Terlaksananya pemhinaan kewirausahaan wisata ramah lingkungan di sekitar Danau
+    - Terlaksananya pembinaan kewirausahaan wisata ramah lingkungan di sekitar Danau
     - Pemda Prov. Jawa Tengah
     - Pemda Prov. Jawa Tengah
   - - ''
@@ -6612,15 +7004,7 @@ tables:
     - Pemda Prov. Jawa Tengah
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
     col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -6628,15 +7012,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 2
     rows: 2
     cols: 2
   - row: 0
     col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
     rows: 2
     cols: 1
 - page: 98
@@ -6701,12 +7093,12 @@ tables:
     rows: 2
     cols: 1
 - page: 99
-  first: 4
+  first: 5
   last: 23
   header: 2
   rows:
   - - 'No'
-    - Permasalahan
+    - Permasalshan
     - Program
     - ''
     - Kegiatan
@@ -6753,11 +7145,7 @@ tables:
     - Pemda Kab. Bangli
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 5
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -6769,15 +7157,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
     rows: 2
     cols: 1
   - row: 2
@@ -6915,7 +7307,7 @@ tables:
   - - '3.'
     - Menurunnya kualitas Air Danau
     - '3.1'
-    - Pengelolaan kualitas Air Danau
+    - Pengclolaan kualitas Air Danau
     - Penetapan kelas Air Danau
     - Pemanfaatan Air Danau sesuai dengan peruntukannya
     - Ditetapkan dan diimplementasi-kannya peraturan gubernur tentang kelas air danau
@@ -6948,6 +7340,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 5
     rows: 2
     cols: 1
@@ -6955,10 +7351,6 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
   - row: 3
     col: 0
     rows: 1
@@ -6973,7 +7365,7 @@ tables:
     - Program
     - ''
     - Kegiatan
-    - Sasaran Kegiatan
+    - Sasaran Keglatan
     - Target Capaian (2021-2024)
     - Penanggung jawab
     - ''
@@ -6989,7 +7381,7 @@ tables:
   - - ''
     - ''
     - 3.3.
-    - Pengendalian pencenaran Air dari pertanian
+    - Pengendalian pencemaran Air dari pertanian
     - Pembangunan percontohan pertanian organik terpadu
     - Berkurangnya pencemaran bahan kimia ke perairan Danau
     - Terwujudnya pertanian organik
@@ -7008,7 +7400,7 @@ tables:
     - ''
     - 3.5.
     - Pengendalian pencemaran Air dari berbagai sumber di sekitar Danau
-    - Pembangunan saranadrainase pengolahan Air limbah domestik dan persampahan
+    - Pembangunan sarana drainase pengolahan Air limbah domestik dan persampahan
     - Terkelolanya sarana drainase pengolahan Air limbah domestik dan persampahan
     - Terlaksananya sarana drainase pengolahan Air limbah domestik dan persampahan
     - Kementerian PUPR dan Pemda Kab. Bangli
@@ -7027,6 +7419,10 @@ tables:
     rows: 2
     cols: 2
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 4
     rows: 2
     cols: 1
@@ -7038,10 +7434,6 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 103
   first: 3
   last: 29
@@ -7069,8 +7461,8 @@ tables:
     - ''
     - 3.6.
     - Pemulihan kualitas Air
-    - Penyediaan sarana dan prasarana pemuilihan kualitas Air
-    - Terpuilihkannya kualitas Air Danau
+    - Penyediaan sarana dan prasarana pemmilihan kualitas Air
+    - Terpulihkannva kualitas Air Danau
     - Tersedianya peralatan nano bubble
     - Kementerian LHK, Pemda Kab. Bangli
     - Pemda Kab. Bangli
@@ -7092,14 +7484,14 @@ tables:
     - Tersedianya sarana dan prasarana gerobak motor, perahu dan pengait, unit pencacah, pembuat pupuk
       padat dan pembuat pupuk cair
     - Kementerian LHK
-    - Pemda Kab, Bangli
+    - Pemda Kab. Bangli
   spans:
   - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -7107,11 +7499,7 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -7122,6 +7510,10 @@ tables:
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 104
   first: 3
   last: 24
@@ -7150,7 +7542,7 @@ tables:
     - ''
     - ''
     - Pembangunan pengolahan eceng gondok menjadi biogas
-    - Berkurangnya limbah organik dan sebaran eceng gondok
+    - Berkurangnya limbah • organik dan sebaran eceng gondok
     - Terbangunnya unit biogas
     - Pemda Kab. Bangli
     - Kementerian LHK, Kementerian PUPR
@@ -7171,7 +7563,7 @@ tables:
     - Meningkatnya volume tampung perairan Danau
     - Terlaksananya pengerukan sedimen
     - Kementerian PUPR
-    - Pemda Kab, Bangli
+    - Pemda Kab. Bangli
   - - ''
     - ''
     - ''
@@ -7180,7 +7572,7 @@ tables:
     - Meningkatnya volume tampung perairan Danau
     - Termanfaatkan-nya sedimen
     - Pemda Kab. Bangli
-    - Penda Kab. Bangli
+    - Pemda Kab. Bangli
   spans:
   - row: 0
     col: 0
@@ -7195,21 +7587,21 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
     rows: 2
     cols: 1
   - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
 - page: 105
   first: 3
   last: 29
@@ -7250,7 +7642,7 @@ tables:
     - Lestarinya ikan asli/endemik di Danau
     - Tersebarnya bibit ikan asli/endemik dan tercegahnya introduksi/ penebaran bibit (introduksi) ikan
       asing invasif
-    - Pemda Kab. Bangli
+    - Pemda Kab, Bangli
     - ''
   - - '7.'
     - Pemanfaatan Air yang belum tertata
@@ -7260,7 +7652,7 @@ tables:
     - Terkelolanya pemanfaatan sumber daya Air Danau
     - Terbangunnya sistem distribusi Air terpadu
     - Kementerian PUPR
-    - Pernda Kab. Bangli
+    - Penda Kab. Bangli
   - - ''
     - ''
     - ''
@@ -7269,7 +7661,7 @@ tables:
     - Pengambilan Air yang tertata dan
     - Terlaksananya penataan, pembinaan
     - Kementerian PUPR
-    - Pemda Kab. Bangli
+    - Pemda. Kab. Bangli
   spans:
   - row: 0
     col: 0
@@ -7288,10 +7680,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 6
     rows: 2
     cols: 1
@@ -7299,6 +7687,10 @@ tables:
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 106
   first: 3
   last: 26
@@ -7367,6 +7759,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 5
     rows: 2
     cols: 1
@@ -7374,10 +7770,6 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 107
   first: 3
   last: 26
@@ -7439,7 +7831,7 @@ tables:
     - Pemda Kab. Bangli
   - - ''
     - ''
-    - 3,15.
+    - 3.15.
     - Pembangunan infrastruktur pengendali erosi/sedimen dan drainase
     - Pembangunan bangunan penahan sedimen
     - Penurunan laju crosi, sedimentasi dan dampak banjir di sekitar Danau
@@ -7448,11 +7840,15 @@ tables:
     - Kementerian LHK, Kementerian Dikbudristek, BRIN
   spans:
   - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -7460,9 +7856,9 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 5
     rows: 2
@@ -7471,10 +7867,6 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 108
   first: 3
   last: 29
@@ -7512,7 +7904,7 @@ tables:
     - 3.16.
     - Pengendalian kerusahan lahan akībat pertambangan batuan
     - Penyusunan peraturan gubernur tentang moratorium pertambangan batuan di daerah tangkapan air danau
-    - Peningkatan kualitas sumber daya • lahan di Daerah Tangkapan Air Danau
+    - Peningkatan kualitas sumber daya lahan di Dacrah Tangkapan Air Danau
     - Tersusun dan tersosialisasikan-nya peraturan gubernur
     - Pemda Kab. Bangli
     - Kementerian ESDM, Pemda Kab. Bangli
@@ -7547,16 +7939,16 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
 - page: 110
   first: 3
-  last: 6
+  last: 5
   header: 2
   rows:
   - - 'No'
@@ -7593,10 +7985,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 2
     cols: 1
@@ -7604,6 +7992,10 @@ tables:
     col: 6
     rows: 1
     cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
 - page: 110
   first: 8
   last: 25
@@ -7664,6 +8056,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 6
+    rows: 1
+    cols: 2
+  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -7675,10 +8071,6 @@ tables:
     col: 5
     rows: 2
     cols: 1
-  - row: 0
-    col: 6
-    rows: 1
-    cols: 2
 - page: 112
   first: 3
   last: 14
@@ -7688,7 +8080,7 @@ tables:
     - Permasalahan
     - Program
     - ''
-    - Kegiatan
+    - Keglatan
     - Sasaran Kegiatan
     - Target Capaian (2021-2024)
     - Penanggung jawab
@@ -7718,7 +8110,7 @@ tables:
     - Pelibatan masyarakat dalam pembersihan eceng gondok
     - Berkurangnya sebaran eceng gondok
     - Terlaksananya pembersihan eceng gondok 2 kali dalam setahun
-    - Pemda Kab. Bangli
+    - Pemda Kab, Bangli
     - Kementerian LHK, Kementerian PUPR, dan Pemda Kab. Bangli
   spans:
   - row: 0
@@ -7729,6 +8121,10 @@ tables:
     col: 1
     rows: 2
     cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 2
     rows: 2
@@ -7745,10 +8141,6 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 113
   first: 4
   last: 22
@@ -7799,10 +8191,14 @@ tables:
     - Tertatanya perlindungan dan pemanfaatan Danau sesuai fungsi Ekosistem Danau
     - Tersusun dan ditetapkannya zonasi badan Air dan Sempadan Danau
     - Kementerian PUPR
-    - Kementerian LHK, Kementerian KP, Kementerian ATR/BPN,
+    - Kementerian LHK, Kementerian КР, Kementerian ATR/BPN,
   spans:
   - row: 0
     col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -7810,9 +8206,9 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 2
     rows: 2
@@ -7821,10 +8217,6 @@ tables:
     col: 5
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
   - row: 0
     col: 6
     rows: 2
@@ -7871,6 +8263,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -7879,7 +8275,91 @@ tables:
     rows: 2
     cols: 2
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+- page: 115
+  first: 3
+  last: 29
+  header: 2
+  rows:
+  - - 'No'
+    - Permasalahan
+    - Program
+    - ''
+    - Kegiatan
+    - Sasaran Kegiatan
+    - Target Capaian (2021-2024)
+    - Penanggung jawab
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Utama
+    - Pendukung
+  - - Strategi 3. Penyelamatan Ekosistem Perairan, Sempadan, Daerah Tangkapan Air Danau
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '3.'
+    - Menurunnya kualitas Air Danau
+    - 3.1.
+    - Pengelolaan kualitas Air Danau
+    - Pemantauan kualitas Air
+    - Tersedianya data dan informasi kualitas Air bagi acuan pengelolaan
+    - Dilaksanakannya pemantauan kualitas Air secara berkala
+    - Pemda Kab, Minahasa
+    - Kementerian LHK, LIPI, dan Universitas
+  - - ''
+    - ''
+    - 3.2.
+    - Pengendalian pencemaran Air dari limbah rumah tangga
+    - Revitalisasi dan pembangunan baru sistem septic tank komunal sistem
+    - Meningkatnya kualitas Air Danau
+    - Terlaksananya revitalisasi septic tank komunal di 1 desa dan pembangunan septic tank komunal
+    - Pemda Kab. Minahasa
+    - Kementerian PUPR
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Pembangunan pengolahan limbah rumah tangga menjadi biogas
+    - Meningkatnya kualitas Air Danau
+    - Terlaksananya pembangunan sarana dan prasa-rana pengolahan limbah menjadi biogas
+    - Pemda Kab. Minahasa
+    - Kementerian LHK
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -7887,13 +8367,17 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
+    col: 4
+    rows: 2
+    cols: 1
   - row: 0
     col: 5
     rows: 2
     cols: 1
+  - row: 2
+    col: 0
+    rows: 1
+    cols: 9
 - page: 116
   first: 3
   last: 23
@@ -7920,7 +8404,7 @@ tables:
   - - ''
     - ''
     - 3.3.
-    - Pengendalian pencemaran Air dari kegiatan pertanian
+    - Pengendalian pencemaran Air dari 3 kegiatan pertanian
     - Pengembangan dan pembinaan pertanian ramah lingkungan
     - Meningkatnya kualitas Air Danau
     - Terlaksananya pengembangan dan pembinaan pertanian ramah lingkungan
@@ -7933,8 +8417,8 @@ tables:
     - Pembatasan jumlah dan area perikanan budi daya, serta pengembangan, sosialisasi dan implementasi
       desain 3 keramba jaring apung ramah lingkungan
     - Meningkatnya kualitas Air
-    - Terlaksananya pembatasan jumlah dan area perikanan - budi daya, serta pengembangan, sosialisasi
-      dan implementasi desain keramba jaring apung ramah lingkungan dan penurunan
+    - Terlaksananya pembatasan jumlah dan area perikanan budi daya, serta pengembangan, sosialisasi dan
+      implementasi desain keramba jaring apung ramah lingkungan dan penurunan
     - Pemda Kab. Minahasa
     - Pemda Kab. Minahasa, Kementerian KP, LIPI, Universitas
   spans:
@@ -7943,7 +8427,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -7955,24 +8439,24 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 6
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 117
   first: 3
   last: 25
   header: 2
   rows:
   - - 'No'
-    - Permakalahan
+    - Permasalahan
     - Program
     - ''
     - Kegiatan
@@ -8031,10 +8515,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 2
@@ -8043,17 +8523,21 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 6
+    col: 5
     rows: 2
     cols: 1
   - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
 - page: 118
   first: 3
   last: 22
@@ -8108,11 +8592,11 @@ tables:
     - Kementerian PUPR, Pemda Kab. Minahasa
   spans:
   - row: 0
-    col: 1
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -8124,6 +8608,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 5
     rows: 2
     cols: 1
@@ -8131,17 +8619,13 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 119
   first: 3
   last: 24
   header: 2
   rows:
   - - 'No'
-    - Permusalahan
+    - Permasalahan
     - Program
     - ''
     - Kegiatan
@@ -8166,7 +8650,7 @@ tables:
     - Terkendalinya sedimentasi Danau
     - Bertambah luas badan Air Danau dan kedalaman rata-rata Danau menjadi lebih dalam
     - Pemda Kab. Minahasa
-    - Kementerian PUPR, Pemda Kab, Minahasa
+    - Kementerian PUPR, Pemda Kab. Minahasa
   - - ''
     - ''
     - ''
@@ -8175,7 +8659,7 @@ tables:
     - Terkendalinya sedimentasi Danau
     - Terlaksananya pembangunan cek dan pengendali sedimen
     - Pemda Kab. Minahasa
-    - Kementerian PUPR, Pemda Kab. Minahasa
+    - Kementerian PUPR, Penda Kab. Minahasa
   - - '7.'
     - Lahan Sempadan Danau yang tidak tertata
     - 3.9.
@@ -8385,7 +8869,7 @@ tables:
     cols: 1
 - page: 122
   first: 3
-  last: 27
+  last: 16
   header: 2
   rows:
   - - 'No'
@@ -8424,25 +8908,6 @@ tables:
     - Penanaman vegetasi pengendali erosi hingga mencapai minimal 30% luas Daerah Tangkapan Air Danau
     - Kementerian LHK
     - Pemda Kab. Minahasa
-  - - Strategi 4. Penerapan Hasil, Pemantauan, Evaluasi, dan Pengembangan Basis Data dan Informasi -
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - '10.'
-    - Keterbatasan data dan informasi Danau yang terbaharui
-    - 4.1.
-    - Pengembangan sistem informasi Danau
-    - Inventarisasi dan pemantauan kondisi Danau
-    - Tersedianya data dan informasi sebagai acuan pengelolaan
-    - 'Tersedianya data dan informasi kondisi Danau, antara lain: batimetri, neraca Air, keanekaragaman
-      hayati, kondisi sempadan'
-    - Kementerian Dikbudristek, BRIN, LIPI, BPPT, BIG dan BPS
-    - Pemda Kab. Minahasa
   spans:
   - row: 0
     col: 0
@@ -8457,25 +8922,21 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
     rows: 2
     cols: 1
   - row: 0
     col: 7
     rows: 1
     cols: 2
-  - row: 4
-    col: 0
-    rows: 1
-    cols: 9
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 124
   first: 3
   last: 18
@@ -8958,15 +9419,15 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 2
     cols: 1
   - row: 0
     col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -9116,10 +9577,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 2
     cols: 1
@@ -9129,6 +9586,10 @@ tables:
     cols: 2
   - row: 0
     col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
     rows: 2
     cols: 1
 - page: 132
@@ -9162,14 +9623,14 @@ tables:
     - Pemanfaatan gulma air untuk kegiatan ekonomi masyarakat
     - Terlaksananya sosialisasi dan pelatihan pemanfaatan gulma air untuk pakan ternak, pakan ikan dan
       pupuk kompos
-    - Pemda Prov, Kalimantan Timur
-    - Kementerian PUPR, Kementerian LHK, Pemda Prov, Kalimantan Timur
+    - Pemda Prov. Kalimantan Timur
+    - Kementerian PUPR, Kementerian LHK, Pemda Prov. Kalimantan Timur
   - - '8.'
     - Meningkatnya pendangkalan/ sedimentasi Danau dan menyempitnya alur sungai
     - 3.10.
     - Pengendalian sedimentasi
     - Pengerukan sedimen pada muara sungai yang mengarah ke Danau
-    - Berkurangnya pendangkalan/ penyempitan Danau dan sungai
+    - Berkurangnya pendangkalan / penyempitan Danau dan sungai
     - Dilaksanakan-nya pengerukan sedimen
     - Kementerian PUPR, Kementerian LHK, Pemda Prov. Kalimantan Timur
     - Pemda Prov. Kalimantan Timur
@@ -9188,15 +9649,15 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 0
     col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -9252,29 +9713,29 @@ tables:
     - Terpulihkannya kedalaman 50% reservat, saat ini seluruh reservat mengalami pendangkalan sehingga
       tidak mampu mendukung kehidupan dan pemijahan ikan
     - Pemda Prov. Kalimantan Timur
-    - Kementerian КР, LIPI, Pemda Prov, Kalimantan Timur, Universitas
+    - Kementerian КР, LIPI, Pemda Prov. Kalimantan Timur, Universitas
   - - ''
     - ''
     - ''
     - ''
     - Pengaturan penangkapan ikan dan pembinaan pengalihan usaha kelompok masyarakat ke
-    - Terwujudnya perikanan, budi daya maupun tangkan. yang ramah lingkungan
+    - Terwujudnya perikanan, budi daya maupun tangkap, yang ramah lingkungan
     - Berkurangnya illegal fishing sampai 80% dari kondisi sekarang (saat ini banyak ditemukan illegal
     - Pemda Prov. Kalimantan Timur
-    - Kementerian КР. LIPI, Pemda Prov. Kalimantan Timur Universitas
+    - Kementerian KP, LIPI, Pemda Prov. Kalimantan Timur Universitas
   spans:
   - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
     col: 1
     rows: 2
     cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 5
     rows: 2
@@ -9356,15 +9817,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 2
   - row: 0
     col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -9489,7 +9950,7 @@ tables:
     - di kawasan Danau
     - ''
     - ''
-    - Prov, Kalimantan Timur
+    - Prov. Kalimantan Timur
   - - ''
     - ''
     - ''
@@ -9535,13 +9996,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
   - row: 0
     col: 6
     rows: 2
@@ -9673,7 +10134,7 @@ tables:
     - ''
     - Pembuatan saluran pembuang air di sawah/rawa terutama di Tubuhan dan Kahala
     - Berkurangnya beban pencemaran
-    - Terbangunnya saluran pembuang di sawah/rawa terutama di Tubuhan dan Kahala
+    - Terbangunnya saluran pembuang di sawah /rawa terutama di Tubuhan dan Kahala
     - Pemda Prov. Kalimantan Timur
     - Pemda Prov. Kalimantan Timur
   - - ''
@@ -9691,19 +10152,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 2
   - row: 0
-    col: 6
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -9711,11 +10164,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 5
     rows: 2
     cols: 1
 - page: 140
-  first: 3
+  first: 4
   last: 12
   header: 2
   rows:
@@ -9745,26 +10206,14 @@ tables:
     - Berkurangnya beban pencemaran
     - Terkelolanya limbah pertanian
     - Pemda Prov. Kalimantan Timur
-    - Pemda Prov. Kalimantan Timur
+    - Pemda Prov, Kalimantan Timur
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -9772,12 +10221,24 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 1
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
     rows: 2
     cols: 1
 - page: 141
-  first: 3
-  last: 29
+  first: 4
+  last: 39
   header: 2
   rows:
   - - 'No'
@@ -9805,7 +10266,7 @@ tables:
     - Pengembangan sistem informasi dan monitoring dan evaluasi pengelolaan Danau berkelanjutan
     - Terwujudnya sistem informasi dan monitoring dan evaluasi pengelolaan Danau berkelanjutan
     - Tersedianya sistem informasi dan monitoring dan evaluasi pengelolaan Danau berkelanjutan
-    - Kementerian Dikbudristek, BRIN, LIPI, PPT, BIG, Kementerian PPN/Bappenas, BPS
+    - Kementerian Dikbudristek, BRIN, LIPI, BPPT, BIG, Kementerian PPN/Bappenas, BPS
     - Kementerian PUPR, Kementerian LHK, Universitas
   - - '14.'
     - Belum optimalnya monitoring dan evaluasi dalam pengelolaan Danau
@@ -9816,40 +10277,15 @@ tables:
     - Tersedianya data hasil monitoring dan evaluasi
     - Pemda Prov. Kalimantan Timur
     - Pemda Prov. Kalimantan Timur
-  spans:
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-- page: 141
-  first: 31
-  last: 39
-  header: 0
-  rows:
+  - - Strategi 5. Pengembangan Sosial Ekonomi, Penguatan Kelembagaan dan Peningkatan Peran Pemangku Kepentingan
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
   - - '15.'
     - Perlu ditingkatkannya peran serta para pihak
     - 5.1.
@@ -9859,7 +10295,39 @@ tables:
     - Terlaksananya kegiatan konservasi Danau berbasis masyarakat
     - Kementerian LHK, Pemda Prov. Kalimantan Timur
     - Pemda Prov. Kalimantan Timur
-  spans: []
+  spans:
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 0
+    rows: 1
+    cols: 9
 - page: 142
   first: 3
   last: 24
@@ -9898,7 +10366,7 @@ tables:
     - ''
     - Penyuluhan dan pembuatan percontohan ekowisata dan pembangkitan budaya lokal dengan memanfaatkan
       tanggung jawab sosial perusahaan
-    - Meninekatnya peran serta masyarakat
+    - Meningkatnya peran serta masyarakat
     - Terlaksananya penyuluhan dan pembuatan percontohan ekowisata dan pembangkitan budaya lokal dan terlaksananya
       program/ kegiatan ekowisata
     - Kementerian LHK, Penda Prov, Kalimantan Timur
@@ -9918,12 +10386,16 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
+    col: 7
+    rows: 1
     cols: 2
   - row: 0
     col: 4
@@ -9933,10 +10405,6 @@ tables:
     col: 5
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
   - row: 0
     col: 6
     rows: 2
@@ -10000,10 +10468,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 6
     rows: 2
     cols: 1
@@ -10011,6 +10475,10 @@ tables:
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 144
   first: 4
   last: 24
@@ -10051,7 +10519,7 @@ tables:
     - Revisi Rencana Tata Ruang Kawasan Danau
     - Pemanfaatan ruang sesuai dengan daya dukung dan daya tampung lingkungan hidup
     - Tersusunnya Rencana Tata Ruang Kawasan Danau terkait lokasi wisata, kawasan gambut, dan zona khusus
-    - Kementerian LHK, Pemda Kab. Kapuas Hulu
+    - Kementerian LHK, Pemda Kab, Kapuas Hulu
     - Pemda Kab. Kapuas Hulu
   - - '2.'
     - Belum optimalnya penataan kawasan di sekitar Danau
@@ -10073,12 +10541,20 @@ tables:
     - Kementerian LHK, Kementerian
   spans:
   - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 6
     rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
     cols: 2
   - row: 0
     col: 1
@@ -10092,14 +10568,6 @@ tables:
     col: 5
     rows: 2
     cols: 1
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
   - row: 2
     col: 0
     rows: 1
@@ -10135,9 +10603,9 @@ tables:
     - Danau sesuai fungsi Ekosistem Danau
     - dan Sempadan Danau
     - ''
-    - KP, Kementerian ATR/BPN, Pemda Kab. Kapuas Hulu
+    - KP, Kementerian ATR/BPN, Pemda Kab, Kapuas Hulu
   - - Strategi 2. Pengintegrasian Program dan Kegiatan Penyelamatan Danau Prioritas Nasional ke dalam
-      Kebiiakan. Perencanaan dan Penganggaran •
+      Kebijakan, Perencanaan dan Penganggaran
     - ''
     - ''
     - ''
@@ -10147,7 +10615,7 @@ tables:
     - ''
     - ''
   - - '3.'
-    - Program kegiatan pengelolaan Danau Prioritas Nasional belum terintegrasi di dalam kebijakan dan
+    - Program kegiatan pengelolaan Danau Prioritas Nasional belum terintegrasi di dalam kebijakan dan_
       dokumen perancanaan
     - 2.1.
     - Pengintegrasian Penyelamatan Danau Prioritas Nasional ke dalam dokumen perencanaan
@@ -10168,6 +10636,14 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 2
     rows: 2
     cols: 2
@@ -10176,17 +10652,9 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
   - row: 3
     col: 0
     rows: 1
@@ -10269,17 +10737,17 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 6
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
+    col: 4
+    rows: 2
+    cols: 1
   - row: 2
     col: 0
     rows: 1
@@ -10331,7 +10799,7 @@ tables:
     - ''
     - Pengelolaan perikanan tangkap berbasis budaya (culture based fishery)
     - Terwujudnya perikanan tangkap ramah lingkungan
-    - Dikembangkan-nya perikanan tangkap berbasis budaya pada lokasi perikanan tangkan
+    - Dikembangkan-nya perikanan tangkap berbasis budaya pada lokasi perikanan tangkap
     - Kementerian KP, Pemda Kab. Kapuas Hulu
     - Kementerian LHK, LIPI, Pemda Kab. Kapuas Hulu, Universitas
   spans:
@@ -10356,13 +10824,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
 - page: 148
   first: 3
   last: 24
@@ -10427,6 +10895,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 2
     rows: 2
     cols: 2
@@ -10435,9 +10907,86 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+- page: 149
+  first: 3
+  last: 27
+  header: 2
+  rows:
+  - - 'No'
+    - Permasalahan
+    - Program
+    - ''
+    - Kegiatan
+    - Sasaran Kegiatan
+    - Target Capaian (2021-2024)
+    - Penanggung jawab
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Utama
+    - Pendukung
+  - - '9.'
+    - Kerusakan dan kebakaran hutan dan lahan
+    - 3.7.
+    - Pengendalian kebakaran hutan dan lahan
+    - Patroli perlindungan, pengamanan dan pencegahan kebakaran hutan
+    - Menurunnya 20% hotspot dan 10% luas kebakaran di 6 resort Taman Nasional Danau Sentarum dan lokasi
+      rawan kebakaran
+    - Terlaksananya patroli kebakaran hutan dan lahan di Taman Nasional Danau Sentarum dan lokasi rawan
+      kebakaran
+    - Kementerian LHK
+    - Pemda Kab. Kapuas Hulu
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Pembentukan dan pembinaan Masyarakat Peduli Api dalam pengendalian kebakaran hutan
+    - Terkendalinya kerusakan dan kebakaran hutan dan lahan
+    - Terbentuknya kelompok Masyarakat Peduli Api dan terlaksananya kegiatan pembinaan
+    - Kementerian LHK
+    - Pemda Kab. Kapuas Hulu
+  - - '0'
+    - 10. Penebangan dan perburuan liar
+    - 3.8.
+    - Pengendalian penebangan dan perburuan liar
+    - Patroli perlindungan dan pengamanan
+    - Terkendalinya penebangan dan perburuan liar
+    - Terlaksananya patroli penebangan liar selama 5 tahun
+    - Kementerian LHK
+    - Pemda Kab. Kapuas Hulu
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
   - row: 0
     col: 6
     rows: 2
@@ -10481,7 +11030,7 @@ tables:
     - Pembangunan tempat pengelolaan sampah Reduce, Reuse, dan Recycle (3R)
     - Terkelolanya sampah di Danau dan sekitarnya
     - Terbangunnya tempat pengelolaan sampah Reduce, Reuse, dan Recycle (3R)
-    - Kementerian LHK, Pemda Kab. Kapuas Hulu
+    - Kementerian LHK, Pemda Kab, Kapuas Hulu
     - Pemda Kab. Kapuas Hulu
   - - ''
     - ''
@@ -10494,6 +11043,10 @@ tables:
     - Pemda Kab. Kapuas Hulu
   spans:
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
     col: 2
     rows: 2
     cols: 2
@@ -10502,21 +11055,17 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
     rows: 2
     cols: 1
   - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
   - row: 0
     col: 6
     rows: 2
@@ -10548,7 +11097,7 @@ tables:
     - Rendahnya sanitasi di sekitar Danau
     - 3.11.
     - Peningkatan sanitasi
-    - Sosialisasi sanitasi dan lingkungan schat
+    - Sosialisasi sanitasi dan lingkungan sehat
     - Meningkatnya sanitasi di sekitar Danau
     - Terlaksananya sosialisasi sanitasi per tahun
     - Pemda Kab. Kapuas Hulu
@@ -10561,7 +11110,7 @@ tables:
     - Meningkatnya sanitasi di sekitar Danau
     - Tersedianya jamban keluarga
     - Pemda Kab. Kapuas Hulu
-    - Pemda Kab. Kapuas Hulu
+    - Pemda Kab, Kapuas Hulu
   - - ''
     - ''
     - 3.12.
@@ -10586,21 +11135,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 4
     rows: 2
     cols: 1
   - row: 0
     col: 2
     rows: 2
     cols: 2
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
   - row: 0
     col: 6
     rows: 2
@@ -10609,6 +11150,14 @@ tables:
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 153
   first: 3
   last: 25
@@ -10706,9 +11255,9 @@ tables:
 - page: 154
   first: 3
   last: 25
-  header: 3
+  header: 2
   rows:
-  - - No 17.
+  - - 'No'
     - Permasalahan
     - Program
     - ''
@@ -10726,7 +11275,7 @@ tables:
     - ''
     - Utama
     - Pendukung
-  - - ''
+  - - '17.'
     - Penurunan produksi perikanan secara umum
     - 4.3.
     - Pengembangan perikanan tangkap ramah lingkungan
@@ -10747,19 +11296,15 @@ tables:
     - Pemda Kab. Kapuas Hulu
   spans:
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 2
   - row: 0
-    col: 4
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -10767,11 +11312,15 @@ tables:
     rows: 1
     cols: 2
   - row: 0
-    col: 5
+    col: 4
     rows: 2
     cols: 1
   - row: 0
     col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
     rows: 2
     cols: 1
 - page: 155
@@ -10819,7 +11368,7 @@ tables:
     - Belum optimalnya peran para Pemangku Kepentingan
     - 5.1.
     - Peningkatan peran para pihak
-    - Koordinasi dan fasilitasiforum Danau setempat
+    - Koordinasi dan fasilitasi forum Danau setempat
     - Meningkatnya peran para pihak
     - Terlaksananya koordinasi para Pemangku Kepentingan dalam pengelolaan Danau
     - Kementerian LHK
@@ -10832,7 +11381,7 @@ tables:
     - Terwujudnya pengelolaan danau yang tertata dan terkoordinasi
     - Tersusun, ditetapkan, tersosialisasi dan diimplementasi-kannya peraturan
     - Kementerian LHK, Pemda Kab. Kapuas Hulu
-    - Penda Kab. Kapuas Hulu
+    - Pemda Kab. Kapuas Hulu
   spans:
   - row: 0
     col: 2
@@ -10847,9 +11396,9 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 5
     rows: 2
@@ -10859,13 +11408,101 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
+    col: 4
+    rows: 2
+    cols: 1
   - row: 3
     col: 0
     rows: 1
     cols: 9
+- page: 156
+  first: 3
+  last: 26
+  header: 2
+  rows:
+  - - 'No'
+    - Permasalahan
+    - Program
+    - ''
+    - Kegiatan
+    - Sasaran Kegiatan
+    - Target Capaian (2021-2024)
+    - Penanggung jawab
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Utama
+    - Pendukung
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - tentang perlindungan, pengelolaan dan pemulihan Ekosistem Danau
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Monitoring dan evaluasi terpadu para Pemangku Kepentingan
+    - Terwujudnya pengelolaan danau yang tertata dan terkoordinasi
+    - Terlaksananya monitoring dan evaluasi terpadu minimal 2 kali dalam setahun
+    - Pemda Kab. Kapuas Hulu
+    - Pemda Kab. Kapuas Hulu
+  - - '22.'
+    - Belum optimalnya kapasitas dan peran serta masyarakat di sekitar Danau
+    - 5.3.
+    - Peningkatan kapasitas dan kesejahteraan masyarakat
+    - Pengadaan Pembangunan Listrik Tenaga Surya untuk masyarakat perdesaan
+    - Meningkatnya kapasitas masyarakat
+    - Tersedianya listrik dan penerangan
+    - Pemda Kab. Kapuas Hulu
+    - Kementerian LHK, Pemda Kab. Kapuas Hulu
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Pengembangan agroforestri, budi daya lebah madu dan Hasil Hutan
+    - Meningkatnya kapasitas masyarakat dalam
+    - Terlaksananya pengembangan agroforestri, budi
+    - Kementerian LHK
+    - Pemda Kab. Kapuas Hulu
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
 - page: 157
   first: 3
   last: 24
@@ -10922,13 +11559,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
     col: 4
     rows: 2
@@ -10974,7 +11611,7 @@ tables:
     - ''
     - Pembentukan dan pengembangan kelompok masyarakat pengolah produk perikanan
     - Meningkatnya kapasitas masyarakat dalam mengolah produk perikanan
-    - Pembentukan kelompok baru/pemula, kelompok mikro, dan kelompok kelas usaha
+    - Pembentukan kelompok baru /pemula, kelompok mikro, dan kelompok kelas usaha
     - Pemda Kab. Kapuas Hulu
     - Pemda Kab. Kapuas Hulu
   - - ''
@@ -11001,6 +11638,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -11014,10 +11655,6 @@ tables:
     cols: 1
   - row: 0
     col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -11054,7 +11691,7 @@ tables:
     - penunjang pariwisata Danau, pondok wisata dan pusat informasi wisata
     - dasar kawasan Danau
     - bersih desa, dermaga, pondok wisata dan pusat informasi wisata
-    - Pemda Kab. Kapuas Hulu
+    - Pemda Kab, Kapuas Hulu
     - ''
   spans:
   - row: 0
@@ -11070,6 +11707,10 @@ tables:
     rows: 2
     cols: 2
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 4
     rows: 2
     cols: 1
@@ -11077,10 +11718,6 @@ tables:
     col: 5
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
   - row: 0
     col: 6
     rows: 2
@@ -11119,7 +11756,7 @@ tables:
     - ''
     - ''
   - - '1.'
-    - Pemanfaatan ruang yang tidak sesuai dengan daya dukung dan daya tampung lingkungan hidup
+    - Pamanfaatan ruang yang tidak sesuai dengan daya dukung dan daya tampung lingkungan hidup
     - 1.1.
     - Penataan Ruang
     - Penyusunan Rencana Tata Ruang Kawasan Danau
@@ -11146,6 +11783,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 2
     rows: 2
     cols: 2
@@ -11161,10 +11802,6 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
   - row: 2
     col: 0
     rows: 1
@@ -11212,7 +11849,8 @@ tables:
       perencanaan
     - Ditetapkannya RPJMD dan RKPD yang telah mengintegrasi-kan upaya penyelamatan Danau Prioritas Nasional
     - Pemda Prov. Gorontalo
-    - Kementerian LHK, Kementerian PUPR, Kementerian ATR/BPN, Kementerian PPN/ Bappenas, Pemda Prov. Gorontalo
+    - Kementerian LHK, Kementerian PUPR, Kementerian ATR/BPN, Kementerian PPN/ Bappenas, Pemda 3 Prov.
+      Gorontalo
   - - Strategi 3. Penyelamatan Ekosistem Perairan, Ekosistem Sempadan, Ekosistem Daerah Tangkapan Air
       Danau
     - ''
@@ -11269,86 +11907,6 @@ tables:
     col: 0
     rows: 1
     cols: 9
-- page: 163
-  first: 3
-  last: 23
-  header: 2
-  rows:
-  - - 'No'
-    - Permasalahan
-    - Program
-    - ''
-    - Kegiatan
-    - Sasaran Kegiatan
-    - Target Capaian (2021-2024)
-    - Penanggung jawab
-    - ''
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - Utama
-    - Pendukung
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - daya tampung lingkungan
-    - peraturan tentang Kelas Air
-    - ''
-    - ''
-  - - ''
-    - ''
-    - ''
-    - ''
-    - Penyusunan Perda Penetapan daya dukung dan daya tampung beban pencemaran Air
-    - Pemanfaatan Danau sesuai dengan peruntukan dan daya dukung daya tampung lingkungan
-    - Tersusun dan ditetankannva Perda tentang Daya Tampung Beban Pencemaran Air (DTBPA) Danau
-    - Kementerian LHK
-    - Kementerian PUPR, Pemda Prov, Gorontalo
-  - - ''
-    - ''
-    - ''
-    - ''
-    - Pemantauan kualiltas Air
-    - Pemanfaatan Danau (c) sesuai dengan per-untukan dan daya dukung daya tampung lingkungan
-    - Terlaksananya pemantauan kualitas Air secara lengkap, detail dan berkala, serta tersedianya data
-      kualitas Air
-    - Pemda Prov. Gorontalo
-    - Kementerian PUPR, Pemda Prov. Gorontalo
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 164
   first: 3
   last: 25
@@ -11379,7 +11937,7 @@ tables:
     - Patroli bersama terhadap kegiatan-kegiatan di Danau
     - Terkendalinya kegiatan yang tidak sesuai peruntukan ruang/perairan Danau (budi daya ikan dengan
       keramba jaring apung)
-    - Terlaksananya kegiatan pengamanan Danau secara terpadu
+    - Terlaksananya kegiatan penpamanan Danau secara terpadu
     - Pemda Prov. Gorontalo
     - Kepolisian RI
   - - ''
@@ -11399,10 +11957,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 4
     rows: 2
     cols: 1
@@ -11411,17 +11965,21 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 5
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 6
+    col: 5
     rows: 2
     cols: 1
   - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
 - page: 165
   first: 3
   last: 25
@@ -11453,7 +12011,7 @@ tables:
     - Berkurangnya beban pencemaran Air dari keramba jaring apung
     - Tersedianya keramba jaring apung ramah lingkungan
     - Pemda Prov. Gorontalo
-    - Kementerian KP, LIPI, Pemda Prov. Gorontalo Universitas
+    - Kementerian KP. LIPI, Pemda Prov. Gorontalo Universitas
   - - ''
     - ''
     - '3.4'
@@ -11503,13 +12061,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 166
   first: 3
   last: 25
@@ -11567,19 +12125,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 2
   - row: 0
-    col: 4
+    col: 5
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -11628,7 +12186,7 @@ tables:
     - ''
     - Pembangunan greenbelt di sekeliling Danau
     - Pemanfaatan Sempadan Danau mem-perhatikan batas dan fungsinya sebagai kawasan lindung sesuai PP
-      No 26 Tahun 2008 tentang RTRWN
+      No 3 26 Tahun 2008 tentang RTRWN
     - Terlaksananya pembangunan greenbelt sebagai batas vegetatif agar tidak terjadi penyempitan luasan
       Ekosistem Danau
     - Pemda Prov. Gorontalo
@@ -11637,7 +12195,7 @@ tables:
     - ''
     - ''
     - ''
-    - Pembangunan sarpras jalan di sekeliling Danau (roadbelt)
+    - Pembangunan sarpras jalan di sekeliling Danau (roadbelf)
     - Pemanfaatan Sempadan Danau memperhatikan batas dan fungsinya
     - Terlaksananya pembangunan sarana dan pra-sarana jalan (road-belf) sebagai infra-
     - Pemda Prov. Gorontalo
@@ -11660,6 +12218,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 5
     rows: 2
     cols: 1
@@ -11667,10 +12229,6 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 168
   first: 3
   last: 24
@@ -11719,7 +12277,7 @@ tables:
     - Pembangunan sarana dan prasarana sanitasi di sekitar Danau dan Daerah Tangkapan Air Danau
     - Menurunnya beban pencemaran dari limbah rumah tangga dan industri di Daerah
     - Terbangunnya septic tank di wilayah pemukiman di dekat Danau
-    - Pemda Prov. Gorontalo
+    - Pemda Prov, Gorontalo
     - Pemda Prov. Gorontalo
   spans:
   - row: 0
@@ -11739,10 +12297,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 6
     rows: 2
     cols: 1
@@ -11750,13 +12304,17 @@ tables:
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 169
   first: 3
   last: 23
   header: 2
   rows:
   - - 'No'
-    - Permasalahan
+    - Permmasalahan
     - Program
     - ''
     - Kegiatan
@@ -11827,6 +12385,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 5
     rows: 2
     cols: 1
@@ -11834,10 +12396,6 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 170
   first: 3
   last: 23
@@ -11886,7 +12444,7 @@ tables:
     - Pengembalian kapasitas dan fungsi sungai yang mengarah ke Danau
     - Berkurangnya sedimentasi di Danau
     - Terlaksananya kegiatan pengembalian kapasitas dan fungsi sungai yang bermuara ke Danau
-    - Kementerian LHK, Kementerian PUPR dan Pemda Prov. Gorontalo
+    - Kementerian LHK, Kementerian PUPR dan Pemda Prov, Gorontalo
     - Pemda Prov. Gorontalo
   spans:
   - row: 0
@@ -11906,6 +12464,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 5
     rows: 2
     cols: 1
@@ -11913,10 +12475,6 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 172
   first: 3
   last: 21
@@ -11957,7 +12515,7 @@ tables:
     - Terwujudnya wisata ramah lingkungan
     - Terbangunnya kawasan wisata Danau ramah lingkungan
     - Kementerian PUPR, Kementerian LHK, Pemda Prov. Gorontalo
-    - Pemda Prov. Gorontalo, Universitas
+    - Pemda 5 Prov. Gorontalo, Universitas
   - - ''
     - ''
     - 5.4.
@@ -11969,8 +12527,12 @@ tables:
     - Pemda Prov. Gorontalo
   spans:
   - row: 0
-    col: 2
+    col: 4
     rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
     cols: 2
   - row: 0
     col: 0
@@ -11981,9 +12543,9 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
+    col: 2
     rows: 2
-    cols: 1
+    cols: 2
   - row: 0
     col: 5
     rows: 2
@@ -11992,10 +12554,6 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 173
   first: 3
   last: 11
@@ -12034,10 +12592,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 2
@@ -12046,17 +12600,21 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 6
+    col: 5
     rows: 2
     cols: 1
   - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
 - page: 174
   first: 4
   last: 22
@@ -12094,8 +12652,8 @@ tables:
     - Pemanfaatan ruang yang tidak sesuai dengan daya dukung dan daya tampung lingkungan hidup
     - 1.1.
     - Optimalisasi Penataan Ruang Kawasan Danau
-    - Penyusunan dan penetapan Rencana Tata Ruang Kawasan Danau dengan menerapkan Kajian Lingkungan Hidup
-      Strategis
+    - Penyusunan dan penetapan Rencana Tata Ruang Kawasan Danau ( dengan menerapkan Kajian Lingkungan
+      Hidup Strategis
     - Pemanfaatan ruang sesuai dengan Daya Dukung dan Daya Tampung Lingkungan Hidup
     - Tersusun, disosialisasikan dan diimplementasi-kannya Rencana Tata Ruang Kawasan Danau
     - Pemda Prov. Sulawesi Tengah
@@ -12123,19 +12681,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
     col: 7
     rows: 1
     cols: 2
   - row: 0
-    col: 5
+    col: 4
     rows: 2
     cols: 1
   - row: 0
     col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
     rows: 2
     cols: 1
   - row: 2
@@ -12147,7 +12705,7 @@ tables:
   last: 23
   header: 2
   rows:
-  - - 'No'
+  - - '|No'
     - Permasalahan
     - Program
     - ''
@@ -12175,7 +12733,7 @@ tables:
     - ''
     - Pemda Prov. Sulawesi Tengah
   - - Strategi 2. Pengintegrasian Program dan Kegiatan Penyelamatan Danau Prioritas Nasional ke dalam
-      Kebijakan, Perennan=an dan Penganggaran
+      Kebijakan, Perencanaan dan Penganggaran
     - ''
     - ''
     - ''
@@ -12185,7 +12743,7 @@ tables:
     - ''
     - ''
   - - '2.'
-    - Program kegiatan pengelolaan Danau Prioritas Nasional belum terintegrasi di dalam kebijakan dan
+    - Program kegiatan pengelolaan Danau Prioritas Nasional belum terintegrasi di dalam kebijakan dan_
       dokumen perencanaan
     - 2.1.
     - Pengintegrasian Penyelamatan Danau Prioritas Nasional ke dalam dokumen perencanaan
@@ -12199,10 +12757,6 @@ tables:
   spans:
   - row: 0
     col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -12221,6 +12775,10 @@ tables:
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
     col: 6
     rows: 2
@@ -12260,8 +12818,8 @@ tables:
       Ekosistem, dan studi penyediaan Air baku) dan terintegrasi dalam dokumen perencanaan daerah
     - Tertatanya pemanfaatan Air
     - Tersusun dan disosialisasikan-nya masterplan penataan pemanfaatan Air Danau
-    - Kementerian PUPR, Kementerian ESDM, Penda Prov. Sulawesi Tengah
-    - Kementerian LHK, Kementerian Dikbudristek, BRIN, LIPI, Pelaku Usaha
+    - Kementerian PUPR, Kementerian ESDM, Pemda Prov. Sulawesi Tengah
+    - Kementerian LHK. Kementerian Dikbudristek, BRIN, LIPI, Pelaku Usaha
   - - Strategi 3. Penyelamatan Ekosistem Perairan, Ekosistem Sempadan, dan Ekosistem Daerah Tangkapan
       Air Danau
     - ''
@@ -12283,10 +12841,6 @@ tables:
     - Kementerian LHK, LIPI
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -12295,19 +12849,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 2
     rows: 2
     cols: 2
   - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
     rows: 2
     cols: 1
   - row: 3
@@ -12370,7 +12928,7 @@ tables:
     - Pengendalian pencemaran Air dari berbagai sumber di sekitar Danau
     - Pembangunan sarana drainase pengolahan Air limbah domestik dan persampahan
     - Terkelolanya sarana drainase pengolahan Air limbah domestik dan persampahan
-    - Terlaksananya sarana drainase pengolahan () air limbah domestik dan persampahan
+    - Terlaksananya sarana drainase pengolahan air limbah domestik dan persampahan
     - Kementerian PUPR, Pemda Prov, Sulawesi Tengah
     - Kementerian LHK, Kementerian ESDM, Pemda Prov. Sulawesi
   spans:
@@ -12387,6 +12945,10 @@ tables:
     rows: 2
     cols: 2
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 4
     rows: 2
     cols: 1
@@ -12398,10 +12960,6 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 178
   first: 3
   last: 28
@@ -12411,7 +12969,7 @@ tables:
     - Permasalahan
     - Program
     - ''
-    - Keglatan
+    - Kegiatan
     - Sasaran Kegiatan
     - Target Capaian (2021-2024)
     - Penanggung jawab
@@ -12450,7 +13008,7 @@ tables:
     - Pemanfaatan sedimen yang ramah lingkungan
     - Meningkatnya volume tampung perairan danau
     - Termanfaatkan-nya sedimen dengan baik
-    - Kementerian PUPR, Pemda Prov, Sulawesi Tengah
+    - Kementerian PUPR, Pemda Prov. Sulawesi Tengah
     - Kementerian LHK, Pemda Prov. Sulawesi Tengah
   - - '6.'
     - Penurunan keanekaragaman hayati
@@ -12460,10 +13018,14 @@ tables:
     - Meningkatnya kelestarian ikan asli/endemik
     - Terwujudnya instrumen penertiban penangkapan ikan yang tidak ramah lingkungan
     - Pemda Prov. Sulawesi Tengah
-    - Kementerian KP, LIPI, Pemda Prov, Sulawesi Tengah, Universitas
+    - Kementerian КР, LIPI, Pemda Prov. Sulawesi Tengah, Universitas
   spans:
   - row: 0
     col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -12475,21 +13037,17 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
     rows: 2
     cols: 1
   - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
 - page: 179
   first: 3
   last: 25
@@ -12527,9 +13085,9 @@ tables:
     - ''
     - ''
     - Pelarangan penebaran benih ikan/ikan (introduksi) spesies asing invasif
-    - Meninekatnya ikan asli/endemik dan berkurangnya ikan spesies asing
+    - Meningkatnya ikan asli/endemik dan berkurangnya ikan spesies asing
     - Dilaksanakannya pelarangan penebaran benih ikan/ikan (introduksi) spesies asing invasif
-    - LIPI, Pemda Prov, Sulawesi Tengah
+    - LIPI, Pemda Prov. Sulawesi Tengah
     - Kementerian КР, Kementerian LHK, LIPI, Universitas
   - - '7.'
     - Pemanfaatan lahan Sempadan Danau yang tidak tertata, dan berpotensi mencemari/ merusak danau
@@ -12546,25 +13104,25 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 2
   - row: 0
-    col: 4
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 4
     rows: 2
     cols: 1
   - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
   - row: 0
     col: 6
     rows: 2
@@ -12777,7 +13335,7 @@ tables:
     - Pemantauan Air Danau
     - Inventarisasi dan pemantauan kondisi Danau.
     - Tersedianya data dan informasi sebagai acuan pengelolaan
-    - Tersedianya data dan informasi kondisi Danau antara lain batimetri, neraca Air, kualitas Air, keanekaraeaman
+    - Tersedianya data dan informasi kondisi Danau antara lain batimetri, neraca Air, kualitas Air, keanekarasaman
       hayati, kondisi Sempadan Da-nau dan Daerah Tangkapan Air Danau, serta sosial ekonomi.
     - Pemda Prov. Sulawesi Tengah
     - Kementerian LHK, Kementerian PUPR, LIPI, Pemda Prov. Sulawesi Tengah
@@ -12809,6 +13367,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 2
     rows: 2
     cols: 2
@@ -12824,10 +13386,6 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
   - row: 2
     col: 0
     rows: 1
@@ -12878,7 +13436,7 @@ tables:
     - ''
     - ''
     - Penyusunan status mutu Air Danau Mengacu pada Peraturan Pemerintah Nomor 82 Tahun 2001
-    - Kualitas Air Danau sesuai peruntukan dan daya dukung daya_ tampung lingkungan
+    - Kualitas Air Danau sesuai peruntukan dan daya dukung daya tampung lingkungan
     - Tersusunnya status mutu Air Danau
     - Pemda Prov. Sulawesi Tengah, LIPI dan Kementerian LHK
     - Pemda Prov. Sulawesi Tengah
@@ -12887,6 +13445,10 @@ tables:
     col: 0
     rows: 2
     cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 1
     rows: 2
@@ -12907,10 +13469,6 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 184
   first: 3
   last: 28
@@ -12967,6 +13525,94 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+- page: 185
+  first: 3
+  last: 30
+  header: 2
+  rows:
+  - - 'No'
+    - Permasalahan
+    - Program
+    - ''
+    - Kegiatan
+    - Sasaran Kegiatan
+    - Target Capaian (2021-2024)
+    - Penanggung jawab
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Utama
+    - Pendukung
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Penyelamatan Danau
+    - ''
+    - ''
+    - Sulawesi Tengah
+  - - Strategi 5. Pengembangan Sosial Ekonomi, Penguatan Kelembagaan dan Peningkatan Peran Pemangku Kepentingan
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '10.'
+    - Perlu dikembangkan-nya kelembagaan pengelolaan Danau dan ditingkatkannya peran para pihak
+    - 5.1.
+    - Pengembangan kelembagaan Penyelamatan Danau
+    - Pembentukan kelembagaan yang efektif
+    - Meningkatnya sinergi dan koordinasi penyelamatan Danau
+    - Terbentuknya kelembagaan dan koordinasi penyelamatan Danau yang efektif
+    - Kemendagri, Kementerian LHK, Kementerian PUPR, Pemda Prov. Sulawesi Tengah
+    - Kementan, Kementerian Parekraf/ Baparekraf, Kementerian ESDM, Kementerian KP, Universitas
+  - - '-'
+    - ''
+    - 5.2.
+    - Peningkatan peran serta masyarakat
+    - Pembentukan, sosialisasi dan pembinaan kelom-pok masyarakat
+    - Meningkatnya peran serta masyarakat da-lam penyelamat-an Danau
+    - Terbentuknya kelompok masyarakat yang mendukung
+    - Pemda Prov. Sulawesi Tengah
+    - Pemda Prov. Sulawesi Tengah, Universitas
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -12979,6 +13625,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 5
     rows: 2
     cols: 1
@@ -12986,10 +13636,10 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
+  - row: 3
+    col: 0
     rows: 1
-    cols: 2
+    cols: 9
 - page: 186
   first: 3
   last: 26
@@ -13059,6 +13709,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 5
     rows: 2
     cols: 1
@@ -13066,18 +13720,15 @@ tables:
     col: 6
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 188
   first: 4
-  last: 7
+  last: 33
   header: 2
   rows:
   - - 'No'
     - Permasalahan
     - Program
+    - ''
     - Kegiatan
     - Sasaran Kegiatan
     - Target Capaian (2021-2024)
@@ -13089,9 +13740,46 @@ tables:
     - ''
     - ''
     - ''
+    - ''
     - Utama
     - Pendukung
+  - - Strategi 1. Pengintegerasian Penyelamatan Danau Prioritas Nasional ke dalam Penataan Ruang
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '1.'
+    - Pemanfaatan ruang yang tidak sesuai dengan daya dukung dan daya tampung lingkungan hidup dan terjadinya
+      konflik pemanfaatan ruang
+    - 1.1.
+    - Penataan Ruang
+    - Penyusunan Rencana Tata Ruang Kawasan Danau
+    - Pemanfaatan ruang sesuai dengan daya dukung dan daya tampung Lingkungan Hidup
+    - Tersusun, ditetapkan, disosialisasikan dan diimplementasi-kannya Rencana Tata Ruang Kawasan Danau
+    - Pemda Prov. Sulawesi Selatan
+    - Pemda Prov. Sulawesi Selatan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Penyusunan zonasi pemanfaatan Ekosistem
+    - Pemanfaatan ruang sesuai dengan daya dukung dan daya
+    - Tersusun, ditetapkan, disosialisasikan dan
+    - Pemda Prov. Sulawesi Selatan
+    - LIPI. Pemda Prov. Sulawesi
   spans:
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
   - row: 0
     col: 0
     rows: 2
@@ -13101,25 +13789,21 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 6
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 5
     rows: 2
     cols: 1
-  - row: 0
-    col: 6
+  - row: 2
+    col: 0
     rows: 1
-    cols: 2
+    cols: 9
 - page: 189
   first: 3
   last: 20
@@ -13160,18 +13844,18 @@ tables:
     - Tertatanya perlindungan dan pemanfaatan Danau sesuai fungsi Ekosistem Danau
     - Tersusun dan ditetapkannya zonasi badan Air dan Sempadan Danau
     - Kementerian PUPR
-    - Kementerian LHK, Kementerian KP, Kementerian ATR/BPN, Penda Prov. Sulawesi Selatan
+    - Kementerian LHK, Kementerian KP, Kementerian ATR/BPN, Pemda Prov. Sulawesi Selatan
   spans:
   - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 6
     rows: 2
     cols: 1
   - row: 0
-    col: 6
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -13229,10 +13913,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 2
     cols: 1
@@ -13240,6 +13920,10 @@ tables:
     col: 6
     rows: 1
     cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
 - page: 190
   first: 9
   last: 27
@@ -13346,15 +14030,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
     col: 2
     rows: 2
     cols: 2
   - row: 0
     col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -13395,13 +14079,13 @@ tables:
     - ''
   - - '4.'
     - Sedimentasi Danau
-    - 3.3. T
+    - 3.3.
     - Pengendalian sedimentasi
     - Pengerukan sedimen Danau yang memperhatikan Ekosistem
-    - Berkurangnya sedimentasi di Danau dan meningkatnya volume tampung Air Danau
+    - Berkurangnya sedimentasidi Danau dan meningkatnya volume tampung Air Danau
     - Terlaksananya pengerukan Danau
     - Kementerian PUPR
-    - LIPI, Pemda Prov. Sulawesi Selatan
+    - LIPI, Pemda Prov, Sulawesi Selatan
   - - '5.'
     - Penurunan keanekaragam-an hayati
     - 3.4.
@@ -13410,11 +14094,15 @@ tables:
     - Lestarinya spesies asli/endemik
     - Tersusun dan diimplementasi-kannya regulasi alat penangkapan ikan dan alat bantu penangkapan ikan
       yang sesuai
-    - Pemda Prov, Sulawesi Selatan
+    - Pemda Prov. Sulawesi Selatan
     - Kementerian KP, LIPI, Universitas, Pemda Prov. Sulawesi Selatan
   spans:
   - row: 0
     col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -13426,14 +14114,6 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 6
     rows: 2
     cols: 1
@@ -13441,6 +14121,10 @@ tables:
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 193
   first: 3
   last: 26
@@ -13481,14 +14165,14 @@ tables:
     - Lestarinya spesies asli/endemik
     - Terlaksananya restocking ikan asli/endemik
     - Pemda Prov. Sulawesi Selatan
-    - Kementerian КР, LIPI, Universitas
+    - Kementerian KP, LIPI, Universitas
   - - ''
     - ''
     - ''
     - ''
     - Pelarangan penebaran benih ikan/ikan (introduksi) spesies asing invasif
     - Lestarinya spesies asli/endemik
-    - Terlaksananya pelarangan penebaran benih ikan /ikan (introduksi] spesies asing invasif
+    - Terlaksananya pelarangan penebaran benih ikan /ikan (introduksi) spesies asing invasif
     - Pemda Prov. Sulawesi Selatan
     - Kementerian KP, LIPI, Universitas
   - - '6.'
@@ -13506,6 +14190,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -13513,10 +14201,6 @@ tables:
     col: 2
     rows: 2
     cols: 2
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
   - row: 0
     col: 5
     rows: 2
@@ -13556,7 +14240,7 @@ tables:
     - ''
     - ''
     - ''
-    - pemanfaatan Air untuk PDAM, irigasi dan lainnya) yang memperhatikan Ekosistem
+    - pemanfaatan Air juntuk PDAM, irigasi dan lainnya) yang memperhatikan Ekosistem
     - ''
     - peraturan pemanfaatan Air Danau
     - ''
@@ -13581,10 +14265,6 @@ tables:
     - Kementerian ATR/BPN, Pemda Prov, Sulawesi Selatan
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -13593,15 +14273,19 @@ tables:
     rows: 2
     cols: 2
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
     col: 4
     rows: 2
     cols: 1
   - row: 0
     col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -13661,6 +14345,10 @@ tables:
     - Pemda Prov. Sulawesi Selatan
   spans:
   - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -13669,21 +14357,17 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
     col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
     rows: 2
     cols: 1
   - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
   - row: 0
     col: 5
     rows: 2
@@ -13744,13 +14428,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
     col: 4
     rows: 2
@@ -13760,13 +14444,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 198
   first: 3
   last: 27
@@ -13839,16 +14523,109 @@ tables:
     col: 7
     rows: 1
     cols: 2
-- page: 200
+- page: 199
   first: 3
-  last: 25
+  last: 26
   header: 2
   rows:
   - - 'No'
     - Permasalahan
     - Program
     - ''
-    - Keglatan
+    - Kegiatan
+    - Sasaran Kegiatan
+    - Target Capaian (2021-2024)
+    - Penanggung jawab
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Utama
+    - Pendukung
+  - - ''
+    - ''
+    - ''
+    - ''
+    - pembuatan embung, sumur resapan dan lubang biopori
+    - ''
+    - resapan dan lubang biopori
+    - ''
+    - ''
+  - - '11.'
+    - Pencemaran dan kerusakan lahan akibat kegiatan pertanian yang tidak ramah lingkungan
+    - 3.10.
+    - Pengembangan pertanian ramah lingkungan
+    - Penerapan pertanian yang menerapkan prinsip Konservasi Tanah dan Air antara lain dengan pola terasering
+      dan menggunakan pupuk organik
+    - Berkurangnya erosi dan aliran permukaan, serta berkurangnya buangan bahan kimia ke perairan
+    - Terlaksananya pertanian ramah lingkungan di sekitar Danau
+    - Pemda Prov. Sulawesi Selatan
+    - Pemda Prov. Sulawesi Selatan
+  - - Strategi 4. Penerapan Hasil Riset, Pemantauan, Evaluasi, dan Pengembangan Basis Data dan Informasi
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '12.'
+    - Keterbatasan data dan informasi Danau yang terbaharui
+    - 4.1.
+    - Pengembangan sistem informasi Danau
+    - Inventarisasi dan pemantauan kondisi Danau
+    - Tersedianya data dan informasi sebagai acuan pengelolaan
+    - Tersedianya data dan informasi kondisi danau antara lain batimetri, neraca
+    - Pemda Prov. Sulawesi Selatan
+    - Kementerian LHK, Kementerian PUPR, LIPI, Pemda Prov.
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 4
+    col: 0
+    rows: 1
+    cols: 9
+- page: 200
+  first: 3
+  last: 25
+  header: 2
+  rows:
+  - - 'No'
+    - Pormasalahan
+    - Program
+    - ''
+    - Kegiatan
     - Sasaran Kegiatan
     - Target Capaian (2021-2024)
     - Penanggung jawab
@@ -13888,23 +14665,11 @@ tables:
     - Pengembangan sarana dan prasarana sistem pemantauan dan peringatan dini bencana banjir
     - Tersedianya data perkiraan dan peringatan bencana banjir
     - Tersedianya sarana prasarana sistem pemantauan dan peringatan dini bencana banjir
-    - Kementerian Dikbudristek, BRIN, LIPI, BPPT, BIG, BPS
+    - Kementerian Dikbudristek, BRIN, LPI, BPPT, BIG, BPS
     - Kementerian PUPR, Kementerian LHK, BNPB, Universitas
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -13912,13 +14677,25 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 0
     rows: 2
     cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
   - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 201
   first: 3
   last: 24
@@ -13955,9 +14732,9 @@ tables:
     - Perlu dikembangkan-nya kelembagaan dan ditingkatkannya koordinasi dan peran para pihak
     - 5.1.
     - Pengembangan koordinasi antar pihak dalam pengelolaan Danau
-    - 'Penetapan komitmen dan pelaksanaan koordinasi pengelolaan Danau (antar Kabupaten di Kawasan Danau
+    - 'Penetapan komitmen dan -pelaksanaan koordinasi pengelolaan Danau (antar Kabupaten di Kawasan Danau
       Tempe: Wajo, Sidrap dan Soppeng)'
-    - Meningkatnya koordinasi para pihak dalam pengelolaan Danau
+    - Meningkatnya - koordinasi para pihak dalam pengelolaan Danau
     - Terwujudnya komitmen para pihak dan koordinasi pelaksanaan pengelolaan Danau
     - Pemda Prov. Sulawesi Selatan
     - Pemda Prov. Sulawesi Selatan
@@ -13969,10 +14746,14 @@ tables:
     - Meningkatnya pemahaman para pihak
     - Terlaksananya kegiatan sosialisasi setiap tahun
     - Kementerian LHK, Kementerian PUPR, Pemda Prov. Sulawesi Selatan
-    - Pemda Prov. Sulawesi Selatan, Universitas
+    - Pemda Prov. Sulawesi Sclatan, Universitas
   spans:
   - row: 0
     col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -13984,6 +14765,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 2
     rows: 2
     cols: 2
@@ -13991,14 +14776,6 @@ tables:
     col: 5
     rows: 2
     cols: 1
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
   - row: 2
     col: 0
     rows: 1
@@ -14034,7 +14811,7 @@ tables:
       tahunan Festival Danau
     - Lestarinya Ekosistem Danau dan terciptanya usaha bagi kesejahteraan sosial ekonomi masyarakat
     - Terwujudnya wisata yang ramah lingkungan, mengangkat kearifan lokal dan kesejahteraan masyarakat
-    - Kementerian PUPR, Kementerian Parekraf/ Baparekraf, Kementerian LHK, Pemda Prov. Sulawesi Selatan
+    - Kementerian PUPR, Kementerian Parekraf/ Baparekraf, Kementerian LHK, Penda Prov. Sulawesi Selatan
     - Pemda Prov, Sulawesi Selatan, Universitas
   - - ''
     - ''
@@ -14043,7 +14820,7 @@ tables:
     - Pemanfaatan eceng gondok
     - Berkurangnya tutupan eceng gondok dan terciptanya usaha masyarakat
     - Terbangunnya usaha masyarakat pengolah eceng gondok
-    - Penda Prov. Sulawesi Selatan
+    - Pemda Prov. Sulawesi Selatan
     - Pemda Prov. Sulawesi Selatan
   - - ''
     - ''
@@ -14064,25 +14841,25 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 6
     rows: 2
-    cols: 2
+    cols: 1
   - row: 0
     col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 6
+    col: 2
     rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
+    cols: 2
   - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 203
   first: 3
   last: 26
@@ -14146,6 +14923,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -14154,17 +14935,13 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 6
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 5
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 204
   first: 3
   last: 25
@@ -14212,16 +14989,12 @@ tables:
     - ''
     - Pelaksanaan kegiatan lingkungan dari kegiatan usaha dan satuan pendidikan
     - Meningkatnya peran para pihak
-    - Terlaksananya kegiatan lingkungan dari kediatan usaha dan satuan pendidikan
+    - Terlaksananya kegiatan lingkungan dari kegiatan usaha dan satuan pendidikan
     - Kementerian LHK, Pemda Prov. Sulawesi Selatan, Universitas
     - Kementerian Dikbudristek, BRIN
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -14229,19 +15002,23 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 0
+    col: 6
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 4
     rows: 2
     cols: 1
   - row: 0
     col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
     rows: 2
     cols: 1
 - page: 205
@@ -14272,7 +15049,7 @@ tables:
     - ''
     - ''
     - Pengembangan pariwisata berbasis ekonomi kreatif masyarakat
-    - Meninekatnya peran para pihak dan terciptanya usaha masyarakat
+    - Meninakatnya peran para pihak dan terciptanya usaha masyarakat
     - Terlaksananya pengembangan pariwisata berbasis ekonomi kreatif masyarakat
     - Pemda Prov. Sulawesi Selatan, Badan Otorita Danau Tempe
     - Kementerian Parekraf/ Baparekraf
@@ -14338,7 +15115,7 @@ tables:
     - ''
     - Utama
     - Pendukung
-  - - Strategi 1. Pengintegrasian Program dan Kegiatan Penyelamatan Danau Prioritas Nasiona! ke dalam
+  - - Strategi 1. Pengintegrasian Program dan Kegiatan Penyelamatan Danau Prioritas Nasional ke dalam
       Penataan Ruang
     - ''
     - ''
@@ -14356,15 +15133,15 @@ tables:
     - Pemanfaatan ruang sesuai dengan daya dukung dan daya tampung Lingkungan Hidup
     - Tersusunnya Perda Rencana Tata Ruang Kawasan Danau
     - Kementerian LHK, Kementerian PUPR, Pemda Kab. Luwu Timur
-    - Pemda Kab. Luwu Timur
+    - Pemda Kab Luwu Timur
   - - ''
     - ''
     - ''
     - ''
     - Penyusunan zonasi pemanfaatan Ekosistem perairan danau (untuk perlindungan maupun pemanfaatan)
     - Pemanfaatan ruang sesuai dengan daya dukung dan daya tampung Lingkungan Hidup
-    - Tersusun, ditetapkan, disosialisasikan dan diimplementasi-kannya 2 zonasi perairan Danau
-    - Kementerian LHK, Kementerian PUPR, Pemda Kab. Luwu Timur
+    - Tersusun, ditetapkan, disosialisasikan dan diimplementasi-kannya zonasi perairan Danau
+    - Kementerian LHK, Kementerian PUPR, Penda Kab, Lu u Timur
     - Pemda Kab. Luwu Timur
   spans:
   - row: 0
@@ -14380,15 +15157,15 @@ tables:
     rows: 2
     cols: 2
   - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
     col: 4
     rows: 2
     cols: 1
   - row: 0
     col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -14453,13 +15230,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 208
   first: 3
   last: 25
@@ -14482,16 +15259,7 @@ tables:
     - ''
     - ''
     - Utama
-    - Pendukung
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - Pemda Kab. Luwu Timur
+    - Pendukung Pemda Kab. Luwu Timur
   - - Strategi 3. Penyelamatan Ekosistem Perairan, Ekosistem Sempadan dan Ekosistem Daerah Tangkapan Air
       Danau
     - ''
@@ -14511,7 +15279,7 @@ tables:
       lingkungan
     - Ditetapkan dan diimplementasi-kannya baku mutu dan status trofik Air sebagai acuan pengelolaan Danau
     - Pemda Kab. Luwu Timur
-    - Kementerian LHK, Pemda Kab. Luwu Timur
+    - Kementerian LHK, Pemda Kab Luwu Timur
   - - ''
     - ''
     - '3.2'
@@ -14520,7 +15288,7 @@ tables:
     - Tertib dan berkurangnya jumlah keramba jaring apung hingga sesuai daya dukung dan
     - Tersosialisasi dan diimplementasi-kannya peraturan tentang perizinan dan desain
     - Pemda Kab. Luwu Timur
-    - Kementerian KP, LPI, Pemda Kab. Luwu Timur, Universitas
+    - Kementerian KP, LIPI, Pemda Kab. Luwu Timur, Universitas
   spans:
   - row: 0
     col: 0
@@ -14550,7 +15318,7 @@ tables:
     col: 7
     rows: 1
     cols: 2
-  - row: 3
+  - row: 2
     col: 0
     rows: 1
     cols: 9
@@ -14599,11 +15367,11 @@ tables:
     - ''
     - ''
     - ''
-    - Pembangunan sarana drainase pengolahan ( air limbah domestik dan persampahan
+    - Pembangunan sarana drainase pengolahan air limbah domestik dan persampahan
     - Terkelolanya sarana drainase pengolahan air limbah domestik dan persampahan
     - Terlaksananya sarana drainase pengolahan air limbah domestik dan persampahan
     - Kementerian PUPR, Pemda Kab. Luwu Timur
-    - Kementerian LHK, Kementerian ESDM, Pemda Kab, Luwu Timur, Pelaku Usaha
+    - Kementerian LHK, Kementerian ESDM, Pemda Kab. Luwu Timur, Pelaku Usaha
   - - ''
     - ''
     - ''
@@ -14623,15 +15391,15 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 4
     rows: 2
     cols: 1
   - row: 0
     col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -14689,7 +15457,7 @@ tables:
     - ''
     - Penerapan pertanian ramah lingkungan
     - Terkendalinya limpasan sisa-sisa pupuk kimia dan penggunaan pupuk kimia
-    - Terwujudnya penerapan pertanian terasering - dan pengembangan pemanfaatan pupuk organik
+    - Terwujudnya penerapan pertanian terasering dan pengembangan pemanfaatan pupuk organik
     - Pemda Kab. Luwu Timur
     - Kementan, Kementerian LHK
   - - '5.'
@@ -14700,12 +15468,20 @@ tables:
     - Terwujudnya pelestarian spesies endemik perairan Danau
     - Jumlah spesies endemik yang meningkat
     - Pemda Kab. Luwu Timur
-    - Kementerian КР, Kementerian LHK, LIPI, Universitas
+    - Kementerian КР, Kementerian LHK, LPI, Universitas
   spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 6
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
   - row: 0
     col: 7
     rows: 1
@@ -14718,14 +15494,6 @@ tables:
     col: 5
     rows: 2
     cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 2
   - row: 0
     col: 1
     rows: 2
@@ -14768,7 +15536,7 @@ tables:
     - ''
     - Penebaran ikan (restocking) ikan asli/endemik Danau dan pelarangan penebaran ikan (introduksi) spesies
       asing invasif
-    - Terwujudnya kelestarian spesies asli/endemik dan pelarangan penebaran 3 ikan (introduksi) spesies
+    - Terwujudnya kelestarian spesies asli/endemik dan pelarangan penebaran ikan (introduksi) spesies
       asing invasif di Danau
     - Tersedianya benih ikan lokal/endemik untuk penebaran kembali (restocking) dan budi daya
     - Pemda Kab. Luwu Timur
@@ -14784,19 +15552,15 @@ tables:
     - Kementerian KP, LIPI, Kementerian LHK, Universitas,
   spans:
   - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -14804,16 +15568,20 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 4
+    col: 5
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
     rows: 2
     cols: 1
 - page: 212
   first: 3
-  last: 28
+  last: 27
   header: 2
   rows:
   - - 'No'
@@ -14859,8 +15627,8 @@ tables:
     - Penetapan nilai standar jasa lingkungan pe-manfaatan Danau /Air Danau
     - Terwujudnya standar tata kelola dan penetapan jasa lingkungan atas pemanfaataan Air Danau
     - Terwujudnya kontribusi jasa lingkungan da-lam rangka men-dukung pengelo-laan Danau
-    - Penda Kab. Luwu Timur
-    - Pemda Kab. Lawu Timur
+    - Pemda Kab. Luwu Timur
+    - Pemda Kab. Luwu Timur
   - - '7.'
     - Pemanfaatan lahan Sempadan Danau yang tidak tertata, dan berpotensi
     - 3.6.
@@ -14872,23 +15640,19 @@ tables:
     - Kementerian ATR/BPN, Pemda Kab. Luwu Timur, Pelaku Usaha
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 6
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -14896,7 +15660,11 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 1
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
     rows: 2
     cols: 1
 - page: 213
@@ -14939,7 +15707,7 @@ tables:
     - Terjaganya kawasan Danau
     - Terlaksananya pembangunan greenbelt
     - Pemda Kab. Luwu Timur
-    - Kementerian LHK, Kementerian PUPR, Pemda Kab. Luwu Timur
+    - Kementerian LHK, Kementcrian PUPR, Pemda Kab. Luwu Timur
   - - '8.'
     - Pencemaran dari sumber-sumber limbah di sekitar Danau
     - 3.7.
@@ -14960,15 +15728,15 @@ tables:
     - Kementerian LHK, Pemda Kab. Luwu Timur
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -14980,16 +15748,16 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
-    col: 1
+    col: 5
     rows: 2
     cols: 1
-- page: 216
+- page: 214
   first: 3
-  last: 25
+  last: 33
   header: 2
   rows:
   - - 'No'
@@ -15010,62 +15778,45 @@ tables:
     - ''
     - Utama
     - Pendukung
-  - - ''
+  - - '-'
     - ''
     - ''
     - ''
-    - menggunakan pupuk organik
+    - Limbah terpadu di sekitar Danau
+    - ''
+    - Limbah terpadu di sekitar Danau
     - ''
     - ''
-    - ''
-    - ''
-  - - Strategi 4. Penerapan Hasil Riset, Pemantauan, Evaluasi, dan Pengembangan Basis Data dan Informasi
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - '13.'
-    - Belum optimalnya pemantauan, evaluasi serta pengembangan data dan informasi
-    - 4.1.
-    - Pemantauan dan evaluasi
-    - Monitoring dan evaluasi implementasi pengelolaan Danau
-    - Terlaksananya program penyelamatan Danau secara efektif dan efisien
-    - Tersedianya data hasil monitoring dan evaluasi
+  - - '9.'
+    - Banyaknya sampah di sekitar Danau
+    - 3.8.
+    - Pengelolaan sampah
+    - Penyediaan sarana prasarana pengelolaan sampah
+    - Terkelolanya sampah
+    - Terbangunnya unit pengolahan sampah plastik
     - Pemda Kab. Luwu Timur
-    - Kementerian LHK, Kementerian PUPR
+    - Kementerian LHK, Kemenperin, Kementerian PUPR
+  - - '10.'
+    - Lahan kritis, erosi, banjir dan sedimentasi
+    - 3.9.
+    - Rehabilitasi Hutan dan Lahan (RHL)
+    - Pelaksanaan Rehabilitasi Hutan dan Lahan vegetatif atau reboisasi
+    - Pemulihan lahan kritis akibat pembalakan dan pemanfaatan untuk pertanian/ perkebunan
+    - Terlaksananya reboisasi di lahan kritis di Daerah Tangkapan Air Danau
+    - Kementerian LHK, Pemda Kab. Luwu Timur
+    - Pemda Kab. Luwu Timur
   - - ''
     - ''
     - ''
     - ''
-    - Pemantauan kualitas Air
-    - Tersedianya data dan informasi kualitas Air bagi acuan pengelola-an
-    - Dilaksanakannya pemantauan kualitas Air secara berkala
-    - Pemda Kab. Luwu Timur, Perum Jasa Tirta
-    - Kementerian LHK, LIPI, Universitas
-  - - ''
-    - ''
-    - ''
-    - ''
-    - Penyediaan sarana dan prasarana
-    - Tersedianya sarana dan prasarana pe-
-    - Dukungan penyediaan sarana dan pra-sarana
-    - Kementerian Dikbudristek, BRIN, LIPI, Kementerian
-    - Kementerian LHK, Universitas
+    - Pelaksanaan Rehabilitasi Hutan dan Lahan sipil teknis dengan pembuatan dam
+    - Berkurangnya erosi dan aliran permukaan
+    - Terlaksananya pembuatan dam penahan, gully plug, embung, sumur resapan
+    - Kementerian LHK, Pemda Kab. Luwu Timur
+    - Pemda Kab. Luwu Timur
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 6
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -15077,17 +15828,21 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 5
     rows: 2
     cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 9
 - page: 218
   first: 3
   last: 24
@@ -15235,6 +15990,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 2
     rows: 2
     cols: 2
@@ -15242,10 +16001,6 @@ tables:
     col: 5
     rows: 2
     cols: 1
-  - row: 0
-    col: 7
-    rows: 1
-    cols: 2
 - page: 220
   first: 4
   last: 24
@@ -15300,15 +16055,11 @@ tables:
     - Kementerian LHK, Kementerian KP, Kementerian ATR/BPN,
   spans:
   - row: 0
-    col: 6
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -15316,13 +16067,17 @@ tables:
     rows: 2
     cols: 2
   - row: 0
-    col: 1
+    col: 6
     rows: 2
     cols: 1
   - row: 0
     col: 4
     rows: 2
     cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 5
     rows: 2
@@ -15364,7 +16119,7 @@ tables:
     - ''
     - Pemda Prov. Papua
   - - Strategi 2. Pengintegrasian Program dan Kegiatan Penyelamatan Danau Prioritas Nasional ke dalam
-      Kebijakan, Perencana2n dan Penganggaran
+      Kebijakan, Perenana2n dan Penganggaran
     - ''
     - ''
     - ''
@@ -15402,21 +16157,21 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
     col: 2
     rows: 2
     cols: 2
   - row: 0
-    col: 5
+    col: 1
     rows: 2
     cols: 1
   - row: 0
     col: 7
     rows: 1
     cols: 2
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
   - row: 0
     col: 4
     rows: 2
@@ -15427,7 +16182,7 @@ tables:
     cols: 9
 - page: 222
   first: 3
-  last: 10
+  last: 28
   header: 2
   rows:
   - - 'No'
@@ -15457,7 +16212,40 @@ tables:
     - Penyehatan Lingkungan Permukiman
     - ''
     - ''
+  - - Strategi 3. Penyelamatan Ekosistem Perairan, Ekosistem Sempadan, dan Ekosistem Daerah Tangkapan
+      Air Danau
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '3.'
+    - Menurunnya kualitas Air Danau
+    - 3.1.
+    - Pengelolaan kualitas Air Danau
+    - Pemantauan kualitas Air
+    - Tersedianya data dan informasi kualitas Air bagi acuan pengelola-an
+    - Dilaksanakannya pemantauan kualitas Air secara berkala
+    - Pemda Prov. Papua
+    - Kementerian LHK, LIPI, Universitas
+  - - ''
+    - ''
+    - 3.2.
+    - Pengendalian pencemaran Air
+    - Pengendalian kegiatan di perairan Danau melalui proses perizinan, pengawasan dan penertiban
+    - Dipertahankan-nya kualitas Air yang baik (cemar ringan) dan pemanfaatan Danau sesuai dengan daya
+      dukung daya
+    - Pengendalian perizinan, pengawasan dan penertiban
+    - Pemda Prov. Papua
+    - Pemda Prov. Papua
   spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 7
     rows: 1
@@ -15467,7 +16255,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -15475,17 +16263,17 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 2
   - row: 0
-    col: 1
+    col: 5
     rows: 2
     cols: 1
+  - row: 3
+    col: 0
+    rows: 1
+    cols: 9
 - page: 223
   first: 3
   last: 25
@@ -15544,14 +16332,14 @@ tables:
     - Lestarinya ikan endemik
     - Terlaksananya penangkaran dan penyebaran ikan endemik
     - Pemda Prov. Papua
-    - Kementerian КР, LIPI, Pemda Prov. Papua, Universitas
+    - Kementerian KP, LIPI, Pemda Prov. Papua, Universitas
   - - '5.'
     - Pemanfaatan lahan Sempadan Danau yang
     - 3.5.
     - Penataan kawasan
-    - Penetapan zonasi lahan Sempadan Danau dan
+    - Penctapan zonasi lahan Sempadan Danau dan
     - Pemanfaatan Sempadan Danau sesuai
-    - Ditctapkannya zonasi lahan Sempadan
+    - Ditetapkannya zonasi lahan Sempadan
     - Kementerian PUPR
     - Kementerian ATR/BPN,
   spans:
@@ -15560,13 +16348,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
     col: 1
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
   - row: 0
     col: 4
     rows: 2
@@ -15576,13 +16364,13 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 224
   first: 3
   last: 24
@@ -15615,7 +16403,7 @@ tables:
       kawasan lindung
     - Danau dan penentuan garis Sempadan Danau
     - ''
-    - Pemda Prov. Papua
+    - Pemda Prov, Papua
   - - ''
     - ''
     - ''
@@ -15694,7 +16482,7 @@ tables:
     - Pembersihan sampah
     - Bersihnya kawasan sekitar Danau dari sampah
     - Terlaksananya paket pembersihan sampah di sekitar Danau
-    - Pemda Prov. Papua
+    - Pemda Prov. Рариa
     - Pemda Prov. Papua
   - - ''
     - ''
@@ -15719,15 +16507,15 @@ tables:
     rows: 2
     cols: 2
   - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
     col: 4
     rows: 2
     cols: 1
   - row: 0
     col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
     rows: 2
     cols: 1
   - row: 0
@@ -15772,7 +16560,7 @@ tables:
     - Rehabilitasi Hutan dan Lahan di Daerah Tangkapan Air Danau dan mempertahan-kan luas hutan minimal
       30% DAS/DTA
     - Pelaksanaan RHL vegetatif atau reboisasi
-    - Berkurangnya laju crosi dan terpulihkannya lahan (saat ini sekitar 90 ton atau + 5 m/thn sedimen
+    - Berkurangnya laju erosi dan terpulihkannya lahan (saat ini sekitar 90 ton atau + 5 m/thn sedimen
       masuk ke Danau)
     - Berkurangnya lahan kritis
     - Pemda Prov. Papua
@@ -15788,23 +16576,15 @@ tables:
     - Pemda Prov. Papua
   spans:
   - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 0
     col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 2
-  - row: 0
-    col: 5
     rows: 2
     cols: 1
   - row: 0
@@ -15815,6 +16595,14 @@ tables:
     col: 7
     rows: 1
     cols: 2
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 227
   first: 3
   last: 25
@@ -15864,7 +16652,7 @@ tables:
     - Tersedianya data dan informasi sebagai acuan pengelolaan
     - 'Tersedianya data dan informasi kondisi Danau, meliputi antara lain: batimetri, neraca Air, keanekaragaman
       hayati, kondisi Sempadan Danau, Daerah Tangkapan Air Danau dan sosial ekonomi'
-    - Kementerian LHK, Kementerian PUPR, Penda Prov. Papua
+    - Kementerian LHK, Kementerian PUPR, Pemda Prov. Papua
     - Pemda Prov. Papua
   - - ''
     - ''
@@ -15877,15 +16665,15 @@ tables:
     - LIPI, Universitas
   spans:
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
     col: 6
     rows: 2
     cols: 1
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
-    col: 4
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -15893,15 +16681,15 @@ tables:
     rows: 2
     cols: 2
   - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 2
+  - row: 0
     col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
     rows: 2
     cols: 1
   - row: 3
@@ -16006,10 +16794,10 @@ tables:
   header: 2
   rows:
   - - 'No'
-    - Permapalahan
+    - Permasalahan
     - Program
     - ''
-    - Kegiatan
+    - Keglatan
     - Sasaran Kegiatan
     - Target Capaian (2021-2024)
     - Penanggung jawab
@@ -16043,10 +16831,6 @@ tables:
     - Pemda Prov. Papua
   spans:
   - row: 0
-    col: 7
-    rows: 1
-    cols: 2
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -16055,13 +16839,9 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
+    col: 7
+    rows: 1
+    cols: 2
   - row: 0
     col: 1
     rows: 2
@@ -16070,3 +16850,11 @@ tables:
     col: 2
     rows: 2
     cols: 2
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1

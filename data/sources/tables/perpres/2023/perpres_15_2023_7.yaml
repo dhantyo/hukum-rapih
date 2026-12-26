@@ -1,6 +1,111 @@
 id: perpres_15_2023_7
 sha256: 24b29cc359c7d10daa69950aba24b50bb11b7caaa631de419eb227b9bb0f7026
 tables:
+- page: 17
+  first: 23
+  last: 36
+  header: 0
+  rows:
+  - - 'No'
+    - Usulan Menu/Kegiatan DAK
+    - Rincian Menu Kegiatan
+    - Metode Pengadaan
+  - - Provinsi
+    - ''
+    - ''
+    - ''
+  - - '1'
+    - Renovasi UPTD/Balai Perbenihan Tanaman Pangan dan Hortikultura serta sarana pendukungnya
+    - a.Renovasi Balai Benih Tanaman Pangan dan Hortikultura
+    - Penyedia
+  - - ''
+    - ''
+    - b. Pembangunan sumber-sumber air
+    - Penyedia
+  - - ''
+    - ''
+    - c. Renovasi lantai jemur / UV dryer/ Box Dryer
+    - Penyedia
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 1
+    rows: 3
+    cols: 1
+- page: 18
+  first: 3
+  last: 45
+  header: 0
+  rows:
+  - - 'No'
+    - Usulan Menu/Kegiatan DAK
+    - Rincian Menu Kegiatan
+    - Metode Pengadaan
+  - - ''
+    - ''
+    - d. Sarana alat mesin produksi dan processing/pengema san benih/pengangkut
+    - Penyedia
+  - - ''
+    - ''
+    - e. Penyediaan kelengkapan laboratorium kultur jaringan Balai Benih
+    - Penyedia
+  - - ''
+    - ''
+    - f. Jalan produksi lingkup BBI
+    - Penyedia
+  - - '2'
+    - Pembangunan/renovas i PTD/balai Pengawasan sertifikasi benih tanaman dan hortikultura (BPSB-TPH)
+      dan sarana pendukungnya
+    - a. Ruang penilaian varietas
+    - Penyedia
+  - - ''
+    - ''
+    - b. Ruang sertifikasi benih
+    - Penyedia
+  - - ''
+    - ''
+    - c. Ruang pengawasan pemasaran
+    - Penyedia
+  - - ''
+    - ''
+    - d. Ruang laboratorium benih
+    - Penyedia
+  - - ''
+    - ''
+    - e. Green house
+    - Penyedia
+  - - ''
+    - ''
+    - f. Ruang penyimpanan sampel
+    - Penyedia
+  - - ''
+    - ''
+    - g. Penyediaan sarana pengairan
+    - Penyedia
+  - - ''
+    - ''
+    - h. penyediaan peralatan laboratorium
+    - Penyedia
+  - - '3'
+    - Pembangunan/Renova si UPTD/Balai Proteksi/Perlindungan Tanaman Pangan,
+    - a. Pembangunan Laboratorium Pengamatan Hama dan
+    - Penyedia
+  spans:
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 8
+    cols: 1
 - page: 19
   first: 3
   last: 38
@@ -16,7 +121,7 @@ tables:
     - ''
   - - ''
     - ''
-    - Renovasi Laboratorium Pengamatan Hama dan Penyakit /Laboratori um Agens Hayati (LPHP/LAH)
+    - Renovasi Laboratorium Pengamatan Hama dan Penyakit/Laboratori um Agens Hayati (LPHP/LAH)
     - Penyedia
   - - ''
     - ''
@@ -48,13 +153,87 @@ tables:
     - Penyedia
   spans:
   - row: 1
-    col: 1
-    rows: 9
-    cols: 1
-  - row: 1
     col: 0
     rows: 9
     cols: 1
+  - row: 1
+    col: 1
+    rows: 9
+    cols: 1
+- page: 20
+  first: 3
+  last: 36
+  header: 0
+  rows:
+  - - 'No'
+    - Usulan Menu/Kegiatan DAK
+    - Rincian Menu Kegiatan
+    - Metode Pengadaan
+  - - ''
+    - ''
+    - h. Renovasi balai proteksi perkebunan
+    - Penyedia
+  - - ''
+    - ''
+    - i. Peralatan pengendali OPT pada Brigade Proteksi Tanaman Perkebunan
+    - Penyedia
+  - - ''
+    - ''
+    - j. Penyediaan sarana laboratorium perkebunan
+    - Penyedia
+  - - '4'
+    - Renovasi UPTD/Balai dan instalasi perbibitan dan Hijauan Pakan Ternak serta sarana pendukungnya
+    - a. Ruang penyimpanan pakan dan tempat pengolah pakan
+    - Penyedia
+  - - ''
+    - ''
+    - b. Ruang bibit/benih
+    - Penyedia
+  - - ''
+    - ''
+    - c. Peralatan recording
+    - Penyedia
+  - - ''
+    - ''
+    - d. Peralatan perah
+    - Penyedia
+  - - ''
+    - ''
+    - e. Peralatan IB
+    - Penyedia
+  - - ''
+    - ''
+    - f. Peralatan kesehatan hewan
+    - Penyedia
+  - - ''
+    - ''
+    - g. Sarana pendukung untuk khusus Balai Inseminasi Buatan
+    - Penyedia
+  - - Kabupaten/Kota
+    - ''
+    - ''
+    - ''
+  - - '1'
+    - Pembangunan sumber-sumber air dan
+    - a. Rehabilitasi Jaringan Irigasi Tersier (RJIT)
+    - Penyedia
+  spans:
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 7
+    cols: 1
+  - row: 11
+    col: 0
+    rows: 1
+    cols: 2
 - page: 21
   first: 3
   last: 46
@@ -98,12 +277,398 @@ tables:
     - Swakelola
   spans:
   - row: 1
-    col: 1
+    col: 0
     rows: 8
     cols: 1
   - row: 1
-    col: 0
+    col: 1
     rows: 8
+    cols: 1
+- page: 22
+  first: 3
+  last: 38
+  header: 0
+  rows:
+  - - 'No'
+    - Usulan Menu/Kegiatan DAK
+    - Rincian Menu Kegiatan
+    - Metode Pengadaan
+  - - ''
+    - ''
+    - j. Pembangunan embung sektor perkebunan
+    - Swakelola
+  - - ''
+    - ''
+    - k. Pembangunan embung sektor peternakan
+    - Swakelola
+  - - ''
+    - ''
+    - 1. Pembangunan embung sektor tanaman pangan
+    - Swakelola
+  - - ''
+    - ''
+    - m. Pembangunan embung sektor hortikultura
+    - Swakelola
+  - - '2'
+    - Pembangunan Jalan Pertanian
+    - a. Pembangunan Jalan Usaha Tani Sektor Tanaman Pangan
+    - Swakelola
+  - - ''
+    - ''
+    - b. Pembangunan Jalan Usaha Tani Sektor Hortikultura
+    - Swakelola
+  - - ''
+    - ''
+    - c. Pembangunan Jalan Produksi sektor Perkebunan
+    - Swakelola
+  - - ''
+    - ''
+    - d. Pembangunan Jalan Produksi sektor Peternakan
+    - Swakelola
+  - - '3'
+    - Renovasi Balai Penyuluhan Pertanian dan Sarana Pendukungnya
+    - a. Ruang data dan sistem informasi
+    - Penyedia
+  - - ''
+    - ''
+    - b. b. Ruang multifungsi (perpustakaan, pameran, peraga dan promosi)
+    - Penyedia
+  spans:
+  - row: 1
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 5
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 9
+    col: 1
+    rows: 2
+    cols: 1
+- page: 23
+  first: 3
+  last: 43
+  header: 0
+  rows:
+  - - 'No'
+    - Usulan Menu/Kegiatan DAK
+    - Rincian Menu Kegiatan
+    - Metode Pengadaan
+  - - ''
+    - ''
+    - c. Ruang klinik agribisnis
+    - Penyedia
+  - - ''
+    - ''
+    - d. Laboratorium Mini
+    - Penyedia
+  - - ''
+    - ''
+    - e. Green House/percontohan
+    - Penyedia
+  - - ''
+    - ''
+    - f. Sarana keinformasian
+    - Penyedia
+  - - ''
+    - ''
+    - g. Alat bantu penyuluhan pertanian
+    - Penyedia
+  - - '4'
+    - Renovasi Puskeswan dan Penyediaan Sarana pendukungnya
+    - a. Bangunan Laboratorium
+    - Penyedia
+  - - ''
+    - ''
+    - b. Peralatan Laboratorium
+    - Penyedia
+  - - ''
+    - ''
+    - c. Peralatan Nekropsi, pengambil dan pengemasan contoh uji
+    - Penyedia
+  - - ''
+    - ''
+    - d. Peralatan klinik
+    - Penyedia
+  - - ''
+    - ''
+    - e. peralatan bedah
+    - Penyedia
+  - - ''
+    - ''
+    - f. Peralatan reproduksi dan kebidanan
+    - Penyedia
+  - - ''
+    - ''
+    - g. Peralatan produksi ternak
+    - Penyedia
+  - - ''
+    - ''
+    - h. Peralatan pemeriksaan kesehatan bergerak (mobile) USG
+    - Penyedia
+  spans:
+  - row: 1
+    col: 0
+    rows: 5
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 5
+    cols: 1
+  - row: 6
+    col: 1
+    rows: 8
+    cols: 1
+- page: 24
+  first: 3
+  last: 38
+  header: 0
+  rows:
+  - - 'No'
+    - Usulan Menu/Kegiatan DAK
+    - Rincian Menu Kegiatan
+    - Metode Pengadaan
+  - - '5'
+    - Pembangunan Olahan Pakan Ternak
+    - a. Pengembangan unit pengolahan pakan konsentrat unggas
+    - ''
+  - - ''
+    - ''
+    - '- Mesin Mixer'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Hammer Mill/ Disk Mill'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Pelletizer'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Timbangan'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Mesin Jahit Karung'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Kendaraan Roda Tiga'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Karung'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Pembangunan Gudang'
+    - Penyedia
+  - - ''
+    - ''
+    - b. Pengembangan unit pengolahan pakan konsentrat ruminansia
+    - ''
+  - - ''
+    - ''
+    - '- Mesin Mixer'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Hammer Mill/ Disk Mill'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Pelletizer'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Timbangan'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Mesin Jahit Karung'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Kendaraan Roda Tiga'
+    - Penyedia
+  spans:
+  - row: 1
+    col: 1
+    rows: 16
+    cols: 1
+- page: 25
+  first: 3
+  last: 38
+  header: 0
+  rows:
+  - - 'No'
+    - Usulan Menu/Kegiatan DAK
+    - Rincian Menu Kegiatan
+    - Metode Pengadaan
+  - - ''
+    - ''
+    - '- Karung'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Pembangunan Gudang'
+    - Penyedia
+  - - ''
+    - ''
+    - c. Pengembangan unit pengolahan pakan silase
+    - ''
+  - - ''
+    - ''
+    - '- Mesin Chopper'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Mesin Press/ Vaccum'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Mesin Sprayer'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Timbangan'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Kendaraan Roda Tiga'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Tong Silase/plastik dan karung silase'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Pembangunan Gudang'
+    - Penyedia
+  - - '6'
+    - Sarana dan Prasarana Pertanian
+    - a. Unit pengolahan hasil komoditas pertanian
+    - ''
+  - - ''
+    - ''
+    - 1. Bangunan UPH
+    - Swakelola
+  - - ''
+    - ''
+    - 2. Mesin Pengolahan Hasil
+    - Penyedia
+  - - ''
+    - ''
+    - b. Bangunan Rice Milling Unit (RMU)
+    - Swakelola
+  - - ''
+    - ''
+    - c. Bangunan Vertical Dryer padi Kapasitas 10 ton
+    - Swakelola
+  spans:
+  - row: 1
+    col: 0
+    rows: 10
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 10
+    cols: 1
+  - row: 11
+    col: 1
+    rows: 5
+    cols: 1
+- page: 26
+  first: 3
+  last: 33
+  header: 0
+  rows:
+  - - 'No'
+    - Usulan Menu/Kegiatan DAK
+    - Rincian Menu Kegiatan
+    - Metode Pengadaan
+  - - ''
+    - ''
+    - d. Sarana pra panen
+    - ''
+  - - ''
+    - ''
+    - '- Cultivator'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Pompa air 3 inc'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Transplanter'
+    - Penyedia
+  - - ''
+    - ''
+    - e. Sarana pascapanen
+    - ''
+  - - ''
+    - ''
+    - '- Rice Milling Unit (RMU)'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Vertical Dryer Padi kapasitas 10 ton'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Colour Sorter'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Corn Sheller'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Corn Sheller mobile'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Power Thresher multiguna'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Power Thresher multiguna mobile'
+    - Penyedia
+  - - ''
+    - ''
+    - '- Combine Harvester'
+    - Penyedia
+  - - ''
+    - ''
+    - '- APPO Mobile'
+    - Penyedia
+  - - '7'
+    - Pertanian presisi dan regeneratif
+    - a. sarana dan prasarana pertanian presisi
+    - Penyedia/Swakelola
+  - - ''
+    - ''
+    - '- Pembangunan green house untuk pengembangan hortikultura di luar musim (off season)'
+    - Penyedia /Swakelola
+  spans:
+  - row: 1
+    col: 0
+    rows: 14
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 14
+    cols: 1
+  - row: 15
+    col: 1
+    rows: 2
     cols: 1
 - page: 27
   first: 3
@@ -136,11 +701,11 @@ tables:
     - Penyedia
   spans:
   - row: 1
-    col: 1
+    col: 0
     rows: 5
     cols: 1
   - row: 1
-    col: 0
+    col: 1
     rows: 5
     cols: 1
 - page: 28
@@ -233,6 +798,301 @@ tables:
     col: 2
     rows: 9
     cols: 1
+- page: 29
+  first: 3
+  last: 57
+  header: 0
+  rows:
+  - - Bidang I Subbid ang
+    - Menu/Rincian Kegiatan
+    - Indikator Capaian
+    - Target
+    - Satuan
+    - Sasaran Indikator/ Penerima Manfaat*
+    - Cara Perhitungan
+  - - ''
+    - i. Pembangunan irigasi air tanah dalam sektor peternakan
+    - ''
+    - '1'
+    - Ha/unit
+    - ''
+    - ''
+  - - ''
+    - j. Pembangunan embung sektor perkebunan
+    - ''
+    - '3'
+    - Ha/unit
+    - ''
+    - ''
+  - - ''
+    - k. Pembangunan embung sektor peternakan
+    - ''
+    - '3'
+    - Ha/unit
+    - ''
+    - ''
+  - - ''
+    - 1. Pembangunan embung sektor tanaman pangan
+    - ''
+    - '20'
+    - Ha/unit
+    - ''
+    - ''
+  - - ''
+    - m. Pembangunan embung sektor hortikultura
+    - ''
+    - '3'
+    - Ha/unit
+    - ''
+    - ''
+  - - Pertani an/ Food Estate
+    - Pembangunan Jalan Pertanian
+    - Peningkatan luasan lahan pertanian yang difasilitasi jalan pertanian
+    - ''
+    - ''
+    - Kelompok Tani/Kelompok Wanita Tani
+    - 'Perhitungan: Luasan lahan pertanian yang terfasilitasi = Jumlah lahan pertanian yang difasilitasi
+      jalan pertanian dari jumlah unit yang dilaksanakan'
+  - - ''
+    - a. Pembangunan Jalan Usaha Tani Sektor Tanaman Pangan
+    - ''
+    - '30'
+    - Ha/unit
+    - ''
+    - ''
+  - - ''
+    - b. Pembangunan Jalan Usaha Tani Sektor Hortikultura
+    - ''
+    - '30'
+    - Ha/unit
+    - ''
+    - ''
+  - - ''
+    - c. Pembangunan Jalan Produksi sektor Perkebunan
+    - ''
+    - '30'
+    - Ha/unit
+    - ''
+    - ''
+  - - ''
+    - d. Pembangunan Jalan Produksi sektor Peternakan
+    - ''
+    - '30'
+    - Ha/unit
+    - ''
+    - ''
+  - - Pertani an/ Food Estate
+    - Renovasi Balai Penyuluhan Pertanian dan Sarana Pendukungnya
+    - Jumlah layanan BPP terhadap Petani/ Masyarakat
+    - '4'
+    - Layanan /Bulan
+    - Lembaga penyelenggara penyuluhan pertanian di kecamatan/Bal ai Penyuluhan Pertanian (BPP)
+    - 'Perhitungan: Rata-rata layanan per bulan selama bulan Januari sampai mei (T+1).'
+  - - ''
+    - a. Ruang data dan sistem informasi
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans:
+  - row: 1
+    col: 6
+    rows: 5
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 5
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 5
+    cols: 1
+  - row: 6
+    col: 5
+    rows: 5
+    cols: 1
+  - row: 6
+    col: 6
+    rows: 5
+    cols: 1
+  - row: 6
+    col: 2
+    rows: 5
+    cols: 1
+  - row: 11
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 11
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 11
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 11
+    col: 6
+    rows: 2
+    cols: 1
+- page: 30
+  first: 3
+  last: 56
+  header: 0
+  rows:
+  - - Bidang I Subbid ang
+    - Menu/Rincian Kegiatan
+    - Indikator Capaian
+    - Target
+    - Satuan
+    - Sasaran Indikator/ Penerima Manfaat*
+    - Cara Perhitungan
+  - - ''
+    - b. Ruang multifungsi (perpustakaan, pameran, peraga dan promosi)
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - c. Ruang klinik agribisnis
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - d. Laboratorium Mini
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - e. Green House percontohan
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - f. Sarana keinformasian
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - g. Alat bantu penyuluhan pertanian
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - Pertani an/ Food Estate
+    - Renovasi Puskeswan dan Penyediaan Sarana pendukungnya
+    - Jumlah layanan kesehatan hewan
+    - '75'
+    - Layanan /unit
+    - Dinas yang melaksanakan/ membidangi fungsi Peternakan dan Kesehatan Hewan di Kabupaten /Kot a
+    - 'Perhitungan: Jumlah pengobatan yang dilakukan dan dilaporkan di aplikasi iSIKHNAS Root 694. Keterangan:
+      10 ekor pengobatan setara dengan 1 layanan, pengobatan jenis ternak lainnya dapat dikonversi dengan
+      standar Satuan Ternak Catatan: perhitungan dilakukan dari akumulasi bulan Januari sampai Mei (T+1)
+      dan dilaporkan pada bulan Juni (T+1)'
+  - - ''
+    - a. Bangunan Laboratorium
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - b. Peralatan Laboratorium
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - c. Peralatan Nekropsi, pengambil dan pengemasan contoh uji
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - d. Peralatan klinik
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - e. Peralatan bedah
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - f. Peralatan reproduksi dan kebidanan
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - g. Peralatan produksi ternak
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - h. Peralatan pemeriksaan
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans:
+  - row: 1
+    col: 6
+    rows: 6
+    cols: 1
+  - row: 1
+    col: 4
+    rows: 6
+    cols: 1
+  - row: 1
+    col: 5
+    rows: 6
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 6
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 6
+    cols: 1
+  - row: 7
+    col: 4
+    rows: 9
+    cols: 1
+  - row: 7
+    col: 5
+    rows: 9
+    cols: 1
+  - row: 7
+    col: 6
+    rows: 9
+    cols: 1
+  - row: 7
+    col: 2
+    rows: 9
+    cols: 1
 - page: 31
   first: 3
   last: 60
@@ -289,6 +1149,97 @@ tables:
   - row: 2
     col: 5
     rows: 4
+    cols: 1
+- page: 32
+  first: 3
+  last: 59
+  header: 0
+  rows:
+  - - Bidang I Subbid ang
+    - Menu/Rincian Kegiatan
+    - Indikator Capaian
+    - Target
+    - Satuan
+    - Sasaran Indikator/ Penerima Manfaat*
+    - Cara Perhitungan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - sebagai penerima manfaat
+  - - Pertani an Food Estate
+    - Sarana dan Prasarana Pertanian
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - a. Unit pengolahan hasil komoditas pertanian
+    - Peningkatan hasil produksi olahan
+    - '5'
+    - Persen/ produksi
+    - Kelompok Tani/Gapoktan
+    - 'Perhitungan: (Hasil produksi sesudah mendapatkan UPH-hasil produksi sebelum mendapatkan UPH)/hasil
+      produksi sebelum mendapatkan UPH X 100% Catatan: perhitungan dilakukan dari akumulasi bulan Januari
+      sampai Mei (T+1) dan dilaporkan pada bulan Juni (T+1)'
+  - - ''
+    - 1. Bangunan UPH
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - 2. Mesin Pengolahan Hasil
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- UPH Jagung, hasil olahan antara lain: tepung, beras jagung, emping, minyak jagung, pakan ternak,
+      marning, dan lain-lain yang berbahan baku jagung.'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- UPH Kedelai, hasil olahan antara lain: tempe, tahu, tepung, kecap, sari kedelai, keripik/chips,
+      dan lain-lain yang berbahan baku kedelai.'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- UPH Tanaman Pangan Lainnya (Kacang-kacangan, Umbi-umbian, dan tanaman serealia), hasil olahan
+      antara lain: tepung, keripik, beras, rengginang, ganepo, opak, dan lain-lain yang berbahan baku
+      komoditi tanaman pangan lainnya.'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans:
+  - row: 3
+    col: 5
+    rows: 6
+    cols: 1
+  - row: 3
+    col: 6
+    rows: 6
+    cols: 1
+  - row: 3
+    col: 2
+    rows: 6
+    cols: 1
+  - row: 3
+    col: 4
+    rows: 6
     cols: 1
 - page: 33
   first: 3
@@ -660,22 +1611,22 @@ tables:
     - Hortikultura dan Perkebunan Provinsi
     - ''
   - - ''
-    - a.Pembangunan /Re novasi Laboratorium Pengamatan Hama dan Penyakit/Laboratori um Agens Hayati (LPHP/LAH)
+    - a.Pembangunan /Re novasi Laboratorium Pengamatan Hama dan Penyakit /Laboratori um Agens Hayati (LPHP/LAH)
     - Jumlah pelayanan LPHP/LAH
     - '20'
     - Layanan /bulan
     - ''
-    - 'Pemerintah daerah menyiapkan data dukung: •Data penerima manfaat (nama poktan/gapoktan /gap oktan
+    - 'Pemerintah daerah menyiapkan data dukung: •Data penerima manfaat (nama poktan /gapoktan /gap oktan
       bersama, nama ketua, titik koordinat) •Foto open camera kegiatan pelayanan Laporan kegiatan layanan
       Cara Penghitungan :Jumlah data dan laporan kegiatan yang disusun pada bulan berjalan. Perhitungan
       dilakukan sejak awal hingga akhir bulan berjalan dan dilaporkan pada bulan berikutnya'
   - - ''
-    - b.Pembangunan/Re novasi Laboratorium Pestisida
+    - b.Pembangunan /Re novasi Laboratorium Pestisida
     - Jumlah pelayanan uji sample
     - '7'
     - LHP/ bulan
     - ''
-    - 'Pemerintah daerah menyiapkan data dukung: •Data penerima manfaat (pribadi /perusahaan) •Foto open
+    - 'Pemerintah daerah menyiapkan data dukung: •Data penerima manfaat (pribadi/perusahaan) •Foto open
       camera kegiatan pelayanan Laporan hasil pengujian (LHP) Cara Penghitungan :Jumlah laporan kegiatan
       hasil pengujian (LHP) yang di susun setiap bulan. Perhitungan dilakukan sejak awal hingga akhir
       bulan berjalan'
@@ -763,7 +1714,7 @@ tables:
     - '7'
     - LHP/ bulan
     - ''
-    - 'Pemerintah daerah menyiapkan data dukung: •Data penerima manfaat (pribadi /perusahaan) •Foto open
+    - 'Pemerintah daerah menyiapkan data dukung: •Data penerima manfaat (pribadi/perusahaan) •Foto open
       camera kegiatan pelayanan Laporan hasil pengujian (LHP) Cara Penghitungan :Jumlah laporan kegiatan
       hasil pengujian (LHP) yang di susun setiap bulan. Perhitungan dilakukan sejak awal hingga akhir
       bulan berjalan'
@@ -771,6 +1722,87 @@ tables:
   - row: 1
     col: 5
     rows: 3
+    cols: 1
+- page: 43
+  first: 3
+  last: 60
+  header: 0
+  rows:
+  - - Bidang I Subbid ang
+    - Menu/Rincian Kegiatan
+    - Indikator Capaian
+    - Target
+    - Satuan
+    - Sasaran Indikator/ Penerima Manfaat*
+    - Cara Perhitungan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - dan dilaporkan pada bulan berikutnya
+  - - ''
+    - g. Renovasi balai proteksi perkebunan
+    - Jumlah produksi Agens pengendali Hayati (APH) yang diperbanyak
+    - '250'
+    - kg
+    - ''
+    - '• Jenis APH : Trichoderma sp. atau Metarhizium sp. atau Beauveria bassiana • Produksi APH (dalam
+      media perbanyakan) 50 kg per bulan. Sehingga kebutuhan untuk 5 bulan = 50 kgx5 bln= 250kg • Kebutuhan
+      Trichoderma sp. Atau Metarhizium sp. Atau Beauveria bassiana sebagai Agens Pengendali OPT = (Luas
+      areal serangan OPT yang dikendalikan x produksi APH) • Masing-masing UPTD dapat memproduksi minimal
+      salah satu jenis APH (tidak harus ketiganya)'
+  - - ''
+    - h. Penyediaan sarana laboratorium perkebunan
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - i. Peralatan pengendali OPT pada Brigade Proteksi Tanaman Perkebunan
+    - Jumlah layanan pembinaan/pen gendalian OPT
+    - '5'
+    - layanan
+    - ''
+    - Layanan pembinaan /pengendali an OPT 1x per bulan, jadi jumlah layanan selama 5 bulan 5 layanan
+  - - Pertani an/Ka wasan Sentra Produk si Pangan
+    - Renovasi UPTD/Balai dan instalasi perbibitan dan Hijauan Pakan Ternak serta sarana pendukungnya
+    - ''
+    - ''
+    - ''
+    - UPTD/Balai dan instalasi perbibitan dan Hijauan Pakan Ternak Provinsi
+    - ''
+  - - ''
+    - 'a. Ruang penyimpanan pakan dan tempat pengolah pakan
+
+      b. Ruang bibit/benih'
+    - Pemanfaatan sarana dan prasarana UPTD/Balai dan instalasi Perbibitan dan
+    - '100'
+    - '%'
+    - ''
+    - 'Perhitungan: Membandingkan antara pemanfaatan sarana dan prasarana yang difasilitasi'
+  spans:
+  - row: 1
+    col: 5
+    rows: 4
+    cols: 1
+  - row: 2
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 5
+    col: 5
+    rows: 2
     cols: 1
 - page: 44
   first: 3
@@ -1136,6 +2168,92 @@ tables:
   - row: 14
     col: 3
     rows: 2
+    cols: 1
+- page: 183
+  first: 5
+  last: 29
+  header: 0
+  rows:
+  - - No.
+    - PARAMETER
+    - URAIAN
+    - KETERANGAN
+  - - A
+    - Mesin
+    - ''
+    - ''
+  - - '1'
+    - Daya
+    - sampai dengan 35 (HP)
+    - ''
+  - - '2'
+    - Tipe
+    - 4 langkah 1 silinder
+    - ''
+  - - '3'
+    - Bahan bakar
+    - diesel fuel (solar)
+    - ''
+  - - '4'
+    - Sistem pendinging
+    - air (tipe hopper)
+    - ''
+  - - '5'
+    - Sistem penyalaan
+    - manual (engkol)
+    - ''
+  - - B
+    - Komponen kelengkapan
+    - ''
+    - ''
+  - - '1'
+    - As + pipa pelindung As
+    - Panjang 200-400 cm dan bahan stainless steel
+    - Disesuaikan dengan mesin
+  - - '2'
+    - Propeller
+    - jumlah daun 3, bahan aluminium
+    - ''
+  - - '3'
+    - Dudukan
+    - bahan besi galvanis
+    - ''
+  - - '4'
+    - Adaptor
+    - flange (baja) + flexible joint (karet)
+    - ''
+  - - '5'
+    - Saluran air pendingin mesin
+    - selang air berserat
+    - ''
+  - - ''
+    - ''
+    - pipa inlet air laut bahan stainless steel
+    - ''
+  - - ''
+    - ''
+    - klem selang ke pipa dan ke in/out hopper bahan stainless steel
+    - ''
+  - - ''
+    - ''
+    - saluran in/out hopper bahan stainless steel
+    - ''
+  spans:
+  - row: 1
+    col: 1
+    rows: 1
+    cols: 3
+  - row: 7
+    col: 1
+    rows: 1
+    cols: 3
+  - row: 8
+    col: 3
+    rows: 7
+    cols: 1
+  - row: 12
+    col: 1
+    rows: 4
     cols: 1
 - page: 186
   first: 4
