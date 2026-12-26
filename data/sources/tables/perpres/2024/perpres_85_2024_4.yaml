@@ -179,27 +179,27 @@ tables:
     - '15.604'
   spans:
   - row: 0
-    col: 6
-    rows: 1
-    cols: 3
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 3
     rows: 1
     cols: 3
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+    col: 6
+    rows: 1
+    cols: 3
   - row: 2
-    col: 2
+    col: 0
     rows: 17
     cols: 1
   - row: 2
@@ -207,7 +207,7 @@ tables:
     rows: 17
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 17
     cols: 1
 - page: 3
@@ -388,27 +388,27 @@ tables:
     - '8.88'
   spans:
   - row: 0
-    col: 6
-    rows: 1
-    cols: 3
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 3
     rows: 1
     cols: 3
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+    col: 6
+    rows: 1
+    cols: 3
   - row: 2
-    col: 2
+    col: 0
     rows: 12
     cols: 1
   - row: 2
@@ -416,11 +416,11 @@ tables:
     rows: 12
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 12
     cols: 1
   - row: 14
-    col: 2
+    col: 0
     rows: 5
     cols: 1
   - row: 14
@@ -428,7 +428,7 @@ tables:
     rows: 5
     cols: 1
   - row: 14
-    col: 0
+    col: 2
     rows: 5
     cols: 1
 - page: 4
@@ -573,9 +573,9 @@ tables:
     - '19.679'
   spans:
   - row: 0
-    col: 6
-    rows: 1
-    cols: 3
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
     col: 2
     rows: 2
@@ -585,9 +585,9 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
+    col: 6
+    rows: 1
+    cols: 3
   - row: 0
     col: 0
     rows: 2
@@ -597,11 +597,11 @@ tables:
     rows: 13
     cols: 1
   - row: 2
-    col: 1
+    col: 0
     rows: 13
     cols: 1
   - row: 2
-    col: 0
+    col: 1
     rows: 13
     cols: 1
 - page: 5
@@ -746,15 +746,15 @@ tables:
     - '47.838'
   spans:
   - row: 0
-    col: 6
-    rows: 1
-    cols: 3
-  - row: 0
     col: 3
     rows: 1
     cols: 3
   - row: 0
-    col: 2
+    col: 6
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -762,11 +762,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 2
-    col: 2
+    col: 0
     rows: 13
     cols: 1
   - row: 2
@@ -774,7 +774,7 @@ tables:
     rows: 13
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 13
     cols: 1
 - page: 6
@@ -931,11 +931,11 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 1
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 2
@@ -1092,6 +1092,10 @@ tables:
     - '12.413'
   spans:
   - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
     col: 3
     rows: 1
     cols: 3
@@ -1100,23 +1104,19 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
     rows: 2
     cols: 1
-  - row: 2
-    col: 2
-    rows: 13
+  - row: 0
+    col: 1
+    rows: 2
     cols: 1
   - row: 2
     col: 1
+    rows: 13
+    cols: 1
+  - row: 2
+    col: 2
     rows: 13
     cols: 1
   - row: 2
@@ -1265,10 +1265,6 @@ tables:
     - '20.604'
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -1284,16 +1280,20 @@ tables:
     col: 6
     rows: 1
     cols: 3
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 13
+    cols: 1
   - row: 2
     col: 0
     rows: 13
     cols: 1
   - row: 2
     col: 1
-    rows: 13
-    cols: 1
-  - row: 2
-    col: 2
     rows: 13
     cols: 1
 - page: 9
@@ -1611,6 +1611,14 @@ tables:
     - '54.74'
   spans:
   - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -1618,6 +1626,163 @@ tables:
     col: 1
     rows: 2
     cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 1
+    rows: 13
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 13
+    cols: 1
+  - row: 2
+    col: 0
+    rows: 13
+    cols: 1
+- page: 11
+  first: 3
+  last: 18
+  header: 2
+  rows:
+  - - Struktur Ruang
+    - Jenis
+    - Lokasi
+    - Lintang Selatan
+    - ''
+    - ''
+    - Bujur Timur
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Derajat
+    - Menit
+    - Detik
+    - Derajat
+    - Menit
+    - Detik
+  - - ''
+    - ''
+    - ''
+    - '3'
+    - '56'
+    - '8.754'
+    - '114'
+    - '29'
+    - '58.171'
+  - - ''
+    - ''
+    - ''
+    - '3'
+    - '56'
+    - '3.783'
+    - '114'
+    - '30'
+    - '4.847'
+  - - ''
+    - ''
+    - ''
+    - '3'
+    - '56'
+    - '3.783'
+    - '114'
+    - '30'
+    - '4.847'
+  - - ''
+    - ''
+    - ''
+    - '3'
+    - '55'
+    - '59.556'
+    - '114'
+    - '30'
+    - '10.523'
+  - - ''
+    - ''
+    - ''
+    - '3'
+    - '55'
+    - '48.81'
+    - '114'
+    - '30'
+    - '34.679'
+  - - ''
+    - ''
+    - ''
+    - '3'
+    - '55'
+    - '43.9'
+    - '114'
+    - '30'
+    - '41.871'
+  - - ''
+    - ''
+    - ''
+    - '3'
+    - '56'
+    - '3.783'
+    - '114'
+    - '30'
+    - '4.847'
+  - - ''
+    - ''
+    - ''
+    - '3'
+    - '55'
+    - '59.556'
+    - '114'
+    - '30'
+    - '10.524'
+  - - ''
+    - ''
+    - ''
+    - '3'
+    - '55'
+    - '48.81'
+    - '114'
+    - '30'
+    - '34.68'
+  - - ''
+    - ''
+    - ''
+    - '3'
+    - '55'
+    - '43.9'
+    - '114'
+    - '30'
+    - '41.871'
+  - - ''
+    - ''
+    - ''
+    - '3'
+    - '55'
+    - '43.9'
+    - '114'
+    - '30'
+    - '41.871'
+  - - ''
+    - ''
+    - ''
+    - '3'
+    - '55'
+    - '33.66'
+    - '114'
+    - '30'
+    - '56.868'
+  - - ''
+    - ''
+    - ''
+    - '3'
+    - '53'
+    - '52.854'
+    - '114'
+    - '33'
+    - '46.458'
+  spans:
   - row: 0
     col: 2
     rows: 2
@@ -1630,6 +1795,14 @@ tables:
     col: 6
     rows: 1
     cols: 3
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
   - row: 2
     col: 0
     rows: 13
@@ -1784,27 +1957,27 @@ tables:
     - '54.383'
   spans:
   - row: 0
-    col: 6
-    rows: 1
-    cols: 3
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 3
     rows: 1
     cols: 3
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
+    col: 6
+    rows: 1
+    cols: 3
   - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 2
-    col: 2
+    col: 0
     rows: 13
     cols: 1
   - row: 2
@@ -1812,7 +1985,7 @@ tables:
     rows: 13
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 13
     cols: 1
 - page: 13
@@ -2303,14 +2476,6 @@ tables:
     - '37.475'
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -2322,9 +2487,13 @@ tables:
     col: 6
     rows: 1
     cols: 3
-  - row: 2
+  - row: 0
     col: 0
-    rows: 13
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
     cols: 1
   - row: 2
     col: 1
@@ -2332,6 +2501,10 @@ tables:
     cols: 1
   - row: 2
     col: 2
+    rows: 13
+    cols: 1
+  - row: 2
+    col: 0
     rows: 13
     cols: 1
 - page: 16
@@ -2649,6 +2822,10 @@ tables:
     - '17.387'
   spans:
   - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -2660,24 +2837,20 @@ tables:
     col: 2
     rows: 2
     cols: 1
-  - row: 0
-    col: 3
-    rows: 1
-    cols: 3
   - row: 0
     col: 6
     rows: 1
     cols: 3
   - row: 2
-    col: 0
-    rows: 13
-    cols: 1
-  - row: 2
     col: 1
     rows: 13
     cols: 1
   - row: 2
     col: 2
+    rows: 13
+    cols: 1
+  - row: 2
+    col: 0
     rows: 13
     cols: 1
 - page: 18
@@ -2822,14 +2995,6 @@ tables:
     - '30.72'
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -2841,9 +3006,13 @@ tables:
     col: 6
     rows: 1
     cols: 3
-  - row: 2
+  - row: 0
     col: 0
-    rows: 13
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
     cols: 1
   - row: 2
     col: 1
@@ -2851,6 +3020,10 @@ tables:
     cols: 1
   - row: 2
     col: 2
+    rows: 13
+    cols: 1
+  - row: 2
+    col: 0
     rows: 13
     cols: 1
 - page: 19
@@ -2995,27 +3168,27 @@ tables:
     - '1.98'
   spans:
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
     col: 6
     rows: 1
     cols: 3
   - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
     col: 3
     rows: 1
     cols: 3
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
   - row: 2
-    col: 2
+    col: 0
     rows: 13
     cols: 1
   - row: 2
@@ -3023,7 +3196,7 @@ tables:
     rows: 13
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 13
     cols: 1
 - page: 20
@@ -3176,7 +3349,7 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -3184,8 +3357,12 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
     rows: 2
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 13
     cols: 1
   - row: 2
     col: 2
@@ -3193,10 +3370,6 @@ tables:
     cols: 1
   - row: 2
     col: 0
-    rows: 13
-    cols: 1
-  - row: 2
-    col: 1
     rows: 13
     cols: 1
 - page: 21
@@ -3341,27 +3514,27 @@ tables:
     - '25.56'
   spans:
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
     col: 6
     rows: 1
     cols: 3
   - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
     col: 3
     rows: 1
     cols: 3
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
   - row: 2
-    col: 2
+    col: 0
     rows: 13
     cols: 1
   - row: 2
@@ -3369,7 +3542,7 @@ tables:
     rows: 13
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 13
     cols: 1
 - page: 22
@@ -3456,7 +3629,7 @@ tables:
     - '52'
     - '37.26'
     - '114'
-    - • 33
+    - '33'
     - '58.26'
   - - ''
     - ''
@@ -3514,35 +3687,35 @@ tables:
     - '37.5'
   spans:
   - row: 0
-    col: 6
-    rows: 1
-    cols: 3
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 3
     rows: 1
     cols: 3
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 2
-    col: 2
-    rows: 13
-    cols: 1
+    col: 6
+    rows: 1
+    cols: 3
   - row: 2
     col: 0
     rows: 13
     cols: 1
   - row: 2
     col: 1
+    rows: 13
+    cols: 1
+  - row: 2
+    col: 2
     rows: 13
     cols: 1
 - page: 23
@@ -3687,35 +3860,35 @@ tables:
     - '9.72'
   spans:
   - row: 0
-    col: 6
-    rows: 1
-    cols: 3
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 3
     rows: 1
     cols: 3
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+    col: 6
+    rows: 1
+    cols: 3
   - row: 2
     col: 2
     rows: 13
     cols: 1
   - row: 2
-    col: 1
+    col: 0
     rows: 13
     cols: 1
   - row: 2
-    col: 0
+    col: 1
     rows: 13
     cols: 1
 - page: 24
@@ -3864,23 +4037,23 @@ tables:
     rows: 1
     cols: 3
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
     col: 3
     rows: 1
     cols: 3
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
   - row: 2
-    col: 2
+    col: 0
     rows: 13
     cols: 1
   - row: 2
@@ -3888,7 +4061,7 @@ tables:
     rows: 13
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 13
     cols: 1
 - page: 25
@@ -4033,27 +4206,27 @@ tables:
     - '29.52'
   spans:
   - row: 0
-    col: 6
-    rows: 1
-    cols: 3
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 3
     rows: 1
     cols: 3
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+    col: 6
+    rows: 1
+    cols: 3
   - row: 2
-    col: 2
+    col: 0
     rows: 13
     cols: 1
   - row: 2
@@ -4061,7 +4234,7 @@ tables:
     rows: 13
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 13
     cols: 1
 - page: 26
@@ -4206,15 +4379,15 @@ tables:
     - '30.96'
   spans:
   - row: 0
-    col: 6
-    rows: 1
-    cols: 3
-  - row: 0
     col: 3
     rows: 1
     cols: 3
   - row: 0
-    col: 2
+    col: 6
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -4222,11 +4395,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 2
-    col: 2
+    col: 0
     rows: 13
     cols: 1
   - row: 2
@@ -4234,7 +4407,7 @@ tables:
     rows: 13
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 13
     cols: 1
 - page: 27
@@ -4399,15 +4572,15 @@ tables:
     rows: 1
     cols: 3
   - row: 2
-    col: 0
-    rows: 13
-    cols: 1
-  - row: 2
     col: 1
     rows: 13
     cols: 1
   - row: 2
     col: 2
+    rows: 13
+    cols: 1
+  - row: 2
+    col: 0
     rows: 13
     cols: 1
 - page: 28
@@ -4572,15 +4745,15 @@ tables:
     rows: 1
     cols: 3
   - row: 2
-    col: 0
-    rows: 13
-    cols: 1
-  - row: 2
     col: 1
     rows: 13
     cols: 1
   - row: 2
     col: 2
+    rows: 13
+    cols: 1
+  - row: 2
+    col: 0
     rows: 13
     cols: 1
 - page: 29
@@ -4725,9 +4898,186 @@ tables:
     - '37.38'
   spans:
   - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
     col: 6
     rows: 1
     cols: 3
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 0
+    rows: 13
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 13
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 13
+    cols: 1
+- page: 30
+  first: 3
+  last: 18
+  header: 2
+  rows:
+  - - Struktur Ruang
+    - Jenis
+    - Lokasi
+    - Lintang Selatan
+    - ''
+    - ''
+    - Bujur Timur
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Derajat
+    - Menit
+    - Detik
+    - Derajat
+    - Menit
+    - Detik
+  - - '4'
+    - ''
+    - ''
+    - '4'
+    - '6'
+    - '49.74'
+    - '114'
+    - '26'
+    - '45.06'
+  - - ''
+    - ''
+    - ''
+    - '4'
+    - '6'
+    - '58.38'
+    - '114'
+    - '26'
+    - '53.04'
+  - - ''
+    - ''
+    - ''
+    - '4'
+    - '6'
+    - '59.7'
+    - '114'
+    - '26'
+    - '54.3'
+  - - ''
+    - ''
+    - ''
+    - '4'
+    - '7'
+    - '3.78'
+    - '114'
+    - '26'
+    - '58.02'
+  - - ''
+    - ''
+    - ''
+    - '4'
+    - '7'
+    - '9.521'
+    - '114'
+    - '27'
+    - '6.691'
+  - - ''
+    - ''
+    - ''
+    - '4'
+    - '7'
+    - '9.521'
+    - '114'
+    - '27'
+    - '6.692'
+  - - ''
+    - ''
+    - ''
+    - '4'
+    - '7'
+    - '9.54'
+    - '114'
+    - '27'
+    - '6.72'
+  - - ''
+    - ''
+    - ''
+    - '4'
+    - '7'
+    - '15.66'
+    - '11'
+    - '27'
+    - '15.84'
+  - - ''
+    - ''
+    - ''
+    - '4'
+    - '7'
+    - '19.44'
+    - '114'
+    - '27'
+    - '19.44'
+  - - ''
+    - ''
+    - ''
+    - '4'
+    - '7'
+    - '19.5'
+    - '114'
+    - '27'
+    - '19.44'
+  - - ''
+    - ''
+    - ''
+    - '4'
+    - '7'
+    - '29.46'
+    - '114'
+    - '27'
+    - '28.86'
+  - - ''
+    - ''
+    - ''
+    - '4'
+    - '7'
+    - '41.82'
+    - '114'
+    - '27'
+    - '33.84'
+  - - ''
+    - ''
+    - ''
+    - '4'
+    - '8'
+    - '32.1'
+    - '114'
+    - '27'
+    - '44.1'
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
     col: 2
     rows: 2
@@ -4737,13 +5087,9 @@ tables:
     rows: 1
     cols: 3
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+    col: 6
+    rows: 1
+    cols: 3
   - row: 2
     col: 1
     rows: 13
@@ -4898,10 +5244,6 @@ tables:
     - '0.108'
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -4913,6 +5255,10 @@ tables:
     col: 3
     rows: 1
     cols: 3
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
     col: 6
     rows: 1
@@ -5149,10 +5495,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -5164,15 +5506,19 @@ tables:
     col: 6
     rows: 1
     cols: 3
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
   - row: 2
     col: 0
     rows: 2
     cols: 1
   - row: 2
     col: 1
-    rows: 2
-    cols: 1
-  - row: 2
-    col: 2
     rows: 2
     cols: 1
