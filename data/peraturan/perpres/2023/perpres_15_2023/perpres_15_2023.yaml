@@ -42,7 +42,7 @@ versions:
   - 6aa5b765ea2982eab962d66440dae6de23f53dc5870c7d7cbc1d05f1b0abc475
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 156
+  ocr_fixed: 155
   ocr_unknown: 4
   checks:
     version: 3
@@ -134,4 +134,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables taken out, to be read again (2026-12-26)

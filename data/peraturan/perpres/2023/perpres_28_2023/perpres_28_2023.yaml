@@ -42,7 +42,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 0.9999
-    ocr_unknown_rate: 0.0021
+    ocr_unknown_rate: 0.0022
 tanggal_pengundangan: '2023-05-30'
 tanggal_berlaku: '2023-05-30'
 lembaran_negara: 'LN.2023/No.71, jdih.setneg.go.id: 16 hlm.'
@@ -76,4 +76,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables taken out, to be read again (2026-12-26)

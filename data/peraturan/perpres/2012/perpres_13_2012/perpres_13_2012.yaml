@@ -48,7 +48,7 @@ versions:
   - 2fa1d716dfd0b8a03aad4682eb90a3dcd4617530276acc094c919a3e85f362ec
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 130
+  ocr_fixed: 125
   ocr_unknown: 0
   checks:
     version: 3
@@ -213,4 +213,3 @@ bpk:
       reason: read with too many unknown words
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables taken out, to be read again (2026-12-26)

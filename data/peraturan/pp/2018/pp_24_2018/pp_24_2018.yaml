@@ -42,7 +42,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 0.9999
-    ocr_unknown_rate: 0.0019
+    ocr_unknown_rate: 0.002
 tanggal_pengundangan: '2018-06-21'
 tanggal_berlaku: '2018-06-21'
 lembaran_negara: 'LN.2018/NO.90, TLN NO.6215, LL SETKAB : 59 HLM.'
@@ -80,4 +80,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables taken out, to be read again (2026-12-26)
