@@ -1,19 +1,109 @@
 id: perpres_22_2017_2
 sha256: a7d069fb08d1948780be016b94657cad4c85466166471bc53a792d3ef03cacbc
 tables:
-- page: 72
-  first: 26
-  last: 46
-  header: 0
+- page: 79
+  first: 14
+  last: 45
+  header: 1
   rows:
-  - - 1 Sumatera Selatan 2 Kalimantan Timur 3 Kalimantan Selatan 4 Kalimantan Tengah 5 Jambi 6 Riau 7
-      Sumatera Barat 8 Kalimantan Barat 9 Aceh 10 Sulawesi Selatan 11 Bengkulu 12 Papua Barat 13 Lampung
-      14 Sumatera Utara 15 Banten 16 Papua 17 Maluku Utara 18 Sulawesi Tengah 19 Jawa Tengah 20 Jawa Timur
-    - 50.226,3 48.180,2 16.477,0 3.426,6 2.224,9 1.800,1 795,5 491,5 450,6 231,1 192,1 126,5 107,9 27.2
-      18,8 9,3 8,2 2.0 0,8 0.1
-    - 9.944,8 2.053,5 11.998,3 11.918,5 3.188,4 15.106,8 1.169,9 2.475,3 3.645,3 234,3 440,5 674,8 17,8
-      76,5 94.3 54.5 633,3 687,8 158,4 158,4 0.1 0.1 0,1 19.0 19.0
+  - - Potensi No. Provinsi I Boven
+    - ''
+    - ''
+  - - 1 Jawa Barat
+    - 1.225 934 2.159
+    - 1.687 543 1,535 3.765
+  - - 2 Sumatera Utara
+    - 300 134 434
+    - 1.996 320 2.316
+  - - 3 Lampung
+    - 600 643 1.243
+    - 1.319 20 1.339
+  - - 4 Sumatera Selatan
+    - 273 645 918
+    - 964 964
+  - - 5 Jawa Tengah
+    - 130 387 517
+    - 949 115 280 1.344
+  - - 6 Sumatera Barat
+    - 532 269 801
+    - 1.035 1.035
+  - - 7 Nusa Tenggara Timur
+    - 226 403 629
+    - 748 15 763
+  - - 8 Jawa Timur
+    - 105 257 362
+    - 1.012 1.012
+  - - 9 Bengkulu
+    - 357 223 580
+    - 780 780
+  - - 10 Aceh
+    - 640 340 980
+    - 332 332
+  - - 11 Jambi
+    - 348 74 422
+    - 566 15 40 621
+  - - 12 Sulawesi Utara
+    - 55 73 128
+    - 540 150 78 768
+  - - 13 Maluku Utara
+    - 190 7 197
+    - 580 580
+  - - 14 Sulawesi Tengah
+    - 349 36 385
+    - 368 368
+  - - 15 Maluku
+    - 370 84 454
+    - 220 220
+  - - 16 Banten
+    - 100 161 261
+    - 365 365
+  - - 17 Sulawesi Barat
+    - 316 53 369
+    - 162 162
+  - - 18 Sulawesi Selatan
+    - 172 120 292
+    - 163 163
+  - - 19 Bali
+    - 70 22 92
+    - 262 262
+  - - 20 Sulawesi Tenggara
+    - 200 25 225
+    - 98 98
+  - - 21 Gorontalo
+    - 129 11 140
+    - 110 110
+  - - 22 Nusa Tenggara Barat
+    - 6 6
+    - 169 169
+  - - 23 Bangka Belitung
+    - 100 6 106
+    - '- - -'
+  - - 24 Papua Barat
+    - 75 75
+    - '- - - -'
+  - - 25 Kalimantan Barat
+    - 65 65
+    - '- - - -'
+  - - 26 Kalimantan Selatan
+    - 50 50
+    - '- - - -'
+  - - 27 Kalimantan Utara
+    - 20 30 50
+    - '- - - -'
+  - - 28 Riau
+    - 41 41
+    - '- - - -'
+  - - 29 Kalimantan Timur
+    - 18 18
+    - '- - - -'
+  - - 30 Yogyakarta
+    - '- - -'
+    - 10 10
   - - Total
-    - 124.796,7
-    - 23.339,9 9.044,8 32.384,7
-  spans: []
+    - 7.055 4.943 11.998
+    - 14.435 823 2.288 17.546
+  spans:
+  - row: 0
+    col: 0
+    rows: 1
+    cols: 3
