@@ -58,6 +58,137 @@ tables:
     col: 0
     rows: 5
     cols: 1
+- page: 29
+  first: 4
+  last: 14
+  header: 5
+  rows:
+  - - 'LAPORAN KEMAJUAN PELAKSANAAN KEGIATAN DANA ALOKASI KHUSUS (DAK) FISIK PENUGASAN SUBBIDANG PERPUSTAKAAN
+      TAHUN ANGGARAN . Provinsi : [Diisi Dengan Nama Provinsi] Kabupaten : [Diisi Dengan Nama Kabupaten/Kota,
+      untuk Pemerintah Provinsi agar dikosongkan] Triwulan : [Diisi Dengan angka triwulan]'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 'NO'
+    - RINCIAN MENU KEGIATAN
+    - PAGU (Rupiah dalam ribuan)
+    - MEKANISME PELAKSANAAN
+    - ''
+    - ''
+    - ''
+    - ''
+    - REALISASI
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - KETERANGAN
+  - - ''
+    - ''
+    - ''
+    - Swakelola
+    - ''
+    - Kontraktual
+    - ''
+    - Tanggal Akhir Kontrak
+    - Keuangan
+    - ''
+    - Fisik
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Volume
+    - (Rupiah dalam ribuan)
+    - Volume
+    - (Rupiah dalam ribuan)
+    - ''
+    - (Rupiah dalam ribuan)
+    - (%)
+    - Volume
+    - (%)
+    - Angka Deviasi
+    - Plus/Minus
+    - ''
+  - - '1'
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - '10'
+    - '11'
+    - '12'
+    - '13'
+    - '14'
+    - '15'
+  spans:
+  - row: 0
+    col: 0
+    rows: 1
+    cols: 15
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 5
+  - row: 1
+    col: 8
+    rows: 1
+    cols: 6
+  - row: 1
+    col: 14
+    rows: 3
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 5
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 8
+    rows: 1
+    cols: 2
+  - row: 2
+    col: 10
+    rows: 1
+    cols: 4
 - page: 31
   first: 5
   last: 20
@@ -152,6 +283,32 @@ tables:
     col: 0
     rows: 1
     cols: 2
+- page: 32
+  first: 20
+  last: 30
+  header: 0
+  rows:
+  - - Subbidang
+    - Menu Kegiatan/Rincian Menu Kegiatan
+    - Hasil Jangka Pendek
+    - Kendala
+  - - Perpustakaan Daerah
+    - Pengembangan Layanan Perpustakaan Daerah
+    - '%'
+    - • • • • • • •
+  - - ''
+    - Pembangunan Gedung Fasilitas Layanan Perpustakaan Umum Provinsi dan/atau Kabupaten /Kota
+    - ''
+    - ''
+  - - ''
+    - Perluasan Gedung Fasilitas Layanan Perpustakaan Umum Provinsi dan/atau Kabupaten /Kota
+    - ''
+    - ''
+  spans:
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
 - page: 33
   first: 3
   last: 22
@@ -737,8 +894,8 @@ tables:
     - ''
     - menggunakan Hb meter dapat dilakukan secara mobile dalam bentuk penjaringan.
     - ''
-  - - d
-    - d. Pembangu nan rumah sakit pratama
+  - - d.
+    - Pembangu nan rumah sakit pratama
     - '1) Sarana
 
       2) Prasarana
@@ -1201,6 +1358,42 @@ tables:
   - - '13'
     - Automatic CO2 Insufflator
     - 1 (satu) unit
+  spans: []
+- page: 161
+  first: 2
+  last: 18
+  header: 0
+  rows:
+  - - No.
+    - Jenis Peralatan
+    - Jumlah Minimal Peralatan
+  - - '14'
+    - 'Accessoris for Insufflator 1 (satu) pc High Pressure CO2 gas connector, terdiri dari:'
+    - ''
+  - - ''
+    - a. silicone Tubing set, Sterilizable;
+    - 1 (satu) buah
+  - - ''
+    - b. Universal Wrench;
+    - 1 (satu) buah
+  - - ''
+    - c. CO2 Bottle, 5 kg;
+    - 2 (dua) buah
+  - - ''
+    - d. CO2 gas filter, dan
+    - 12 (dua belas) buah
+  - - ''
+    - e. Transfer high pressure hose 100 cm – 150 cm.
+    - 1 (satu) buah
+  - - '15'
+    - LED/ Xenon Light Source 220 volt
+    - 1 Unit
+  - - '16'
+    - Full HD Fiber Optic Cable With Connector, Length \geq180 cm
+    - 1 (satu) buah
+  - - '17'
+    - Sterilization Tray Set for Laparoscopy instruments (minimum L. 500 mm, W. 250 mm, H. 135 mm)
+    - 1 (satu) set
   spans: []
 - page: 162
   first: 29
