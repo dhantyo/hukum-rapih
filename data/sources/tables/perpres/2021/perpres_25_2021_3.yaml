@@ -112,6 +112,117 @@ tables:
     col: 1
     rows: 1
     cols: 12
+- page: 5
+  first: 3
+  last: 24
+  header: 3
+  rows:
+  - - 'NO'
+    - INDIKATOR
+    - RENCANA AKSI
+    - UKURAN
+    - SATUAN
+    - DATA DASAR (2019)
+    - TARGET
+    - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - PROGRAM
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+    - (12)
+    - (13)
+  - - '2.'
+    - Penguatan kelembagaan KLA
+    - Fasilitasi penguatan kapasitas Gugus Tugas (GT) KLA
+    - Jumlah GT KLA aktif
+    - Pusat Provinsi
+    - 1 34
+    - 1 34
+    - 1 34
+    - 1 34
+    - 1 34
+    - 1 34
+    - Kementerian Pemberdayaan Perempuan dan Perlindungan Anak
+    - Program Kesetaraan Gender Perlindungan Perempuan dan Perlindungan Anak (KGPPA)
+  - - ''
+    - ''
+    - Fasilitasi penyusunan Rencana Aksi Daerah (RAD) KLA
+    - Jumlah daerah yang memiliki RAD KLA yang terintegrasi dengan dokumen perencanaan pembangunan daerah
+    - Provinsi
+    - '34'
+    - '34'
+    - '34'
+    - '34'
+    - '34'
+    - '34'
+    - Kementerian Pemberdayaan Perempuan dan Perlindungan Anak
+    - Program Kesetaraan Gender Perlindungan Perempuan dan Perlindungan Anak (KGPPA)
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
 - page: 6
   first: 3
   last: 23
@@ -775,6 +886,122 @@ tables:
     cols: 1
   - row: 3
     col: 1
+    rows: 2
+    cols: 1
+- page: 11
+  first: 3
+  last: 24
+  header: 3
+  rows:
+  - - 'NO'
+    - INDIKATOR
+    - RENCANA AKSI
+    - UKURAN
+    - SATUAN
+    - DATA DASAR (2019)
+    - TARGET
+    - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - PROGRAM
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+    - (12)
+    - (13)
+  - - '3.'
+    - Peran lembaga masyarakat, media massa, dan dunia usaha dalam pemenuhan hak Anak dan perlindungan
+      khusus Anak
+    - Fasilitasi pembentukan Asosiasi Perusahaan Sahabat Anak Indonesia (APSAI) pusat dan daerah
+    - Jumlah APSAI aktif
+    - Pusat Provinsi Kabupaten / Kota
+    - '12'
+    - '14'
+    - '17'
+    - '20'
+    - '22'
+    - '24'
+    - Kementerian Pemberdayaan Perempuan dan Perlindungan Anak
+    - Program Kesetaraan Gender Perlindungan Perempuan dan Perlindungan Anak (KGPPA)
+  - - ''
+    - ''
+    - Fasilitasi penguatan pelembagaan PUHA bagi forum lembaga profesi
+    - Jumlah SDM dan lembaga profesi yang mendapat penguatan pelembagaan PUG dan PUHA
+    - SDM Lembaga
+    - '12'
+    - '2'
+    - '3'
+    - '3'
+    - '2'
+    - '2'
+    - Kementerian Pemberdayaan Perempuan dan Perlindungan Anak
+    - ''
+  spans:
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 12
     rows: 2
     cols: 1
 - page: 12
@@ -1451,6 +1678,292 @@ tables:
     col: 1
     rows: 2
     cols: 1
+- page: 18
+  first: 3
+  last: 31
+  header: 3
+  rows:
+  - - 'NO'
+    - INDIKATOR
+    - RENCANA AKSI
+    - UKURAN
+    - SATUAN
+    - DATA DASAR (2019)
+    - TARGET
+    - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - PROGRAM
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+    - (12)
+    - (13)
+  - - II.
+    - KLASTER HAK SIPIL DAN KEBEBASAN
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '4.'
+    - Anak yang memiliki Kutipan Akta Kelahiran
+    - Peningkatan cakupan kepemilikan akta kelahiran bagi penduduk 0-17 tahun
+    - Persentase cakupan kepemilikan akta kelahiran pada penduduk 0-17 tahun
+    - '%'
+    - '85'
+    - '92'
+    - '95'
+    - '97'
+    - '98'
+    - '100'
+    - Kementerian Dalam Negeri
+    - Program Penataan Tata Kelola Kependudukan
+  - - ''
+    - ''
+    - Pelayanan Kartu Identitas Anak (KIA)
+    - Jumlah kabupaten /kota yang menerapkan KIA
+    - Kabupaten /Kota
+    - '350'
+    - '514'
+    - '514'
+    - '514'
+    - '514'
+    - '514'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Sosialisasi dan advokasi kebijakan pemenuhan hak sipil Anak melalui kepemilikan akta kelahiran
+    - Jumlah kabupaten /kota yang tersosialisasi-kan kebijakan pemenuhan hak Anak untuk memperoleh Akta
+      Kelahiran secara gratis
+    - Kabupaten /Kota
+    - '96'
+    - '136'
+    - '156'
+    - '176'
+    - '196'
+    - '216'
+    - Kementerian Pemberdayaan Perempuan dan Perlindungan Anak
+    - Program Kesetaraan Gender Perlindungan Perempuan dan Perlindungan Anak (KGPPA)
+  spans:
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 1
+    cols: 12
+  - row: 4
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 3
+    cols: 1
+- page: 19
+  first: 3
+  last: 27
+  header: 3
+  rows:
+  - - 'NO'
+    - INDIKATOR
+    - RENCANA AKSI
+    - UKURAN
+    - SATUAN
+    - DATA DASAR (2019)
+    - TARGET
+    - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - PROGRAM
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+    - (12)
+    - (13)
+  - - '5.'
+    - Ketersediaan Fasilitas Informasi Layak Anak (ILA)
+    - Penyelenggara-an sistem elektronik yang aman, handal, dan bertanggung jawab
+    - Persentase Konten internet bermuatan negatif yang ditangani
+    - '%'
+    - '100'
+    - '100'
+    - '100'
+    - '100'
+    - '100'
+    - '100'
+    - Kementerian Komunikasi dan Informatika
+    - Program Pemanfaatan Teknologi Informasi dan Komunikasi
+  - - ''
+    - ''
+    - Penyebaran Infomasi Layak Anak
+    - Jumlah Konten Informasi Layak Anak yang tersebar melalui Forum Anak
+    - Eksemplar (Produk Konten cetak, digital)
+    - '-'
+    - '3000'
+    - '4000'
+    - '5000'
+    - '6000'
+    - '7000'
+    - Kementerian Komunikasi dan Informatika
+    - Program Pengelolaan dan Penyediaan Informasi Publik
+  - - ''
+    - ''
+    - ''
+    - Jumlah daerah yang terpapar informasi Layak Anak melalui media above the line dan through the line
+    - Provinsi
+    - '-'
+    - '34'
+    - '34'
+    - '34'
+    - '34'
+    - '34'
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 2
+    rows: 2
+    cols: 1
 - page: 20
   first: 3
   last: 23
@@ -1824,6 +2337,151 @@ tables:
     cols: 1
   - row: 3
     col: 12
+    rows: 3
+    cols: 1
+- page: 23
+  first: 3
+  last: 25
+  header: 3
+  rows:
+  - - 'NO'
+    - INDIKATOR
+    - RENCANA AKSI
+    - UKURAN
+    - SATUAN
+    - DATA DASAR (2019)
+    - TARGET
+    - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - PROGRAM
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+    - (12)
+    - (13)
+  - - ''
+    - ''
+    - ''
+    - Jumlah Pojok Baca Digital area publik di Provinsi/Kabu-paten /Kota
+    - Pojok Baca Digital
+    - '-'
+    - '90'
+    - '160'
+    - '192'
+    - '211'
+    - '232'
+    - ''
+    - ''
+  - - '6.'
+    - Pelembagaan Partisipasi Anak
+    - Fasilitasi dan penguatan kapasitas Forum Anak (FA)
+    - Jumlah daerah yang memiliki FA aktif
+    - Provinsi Kabupaten /Kota
+    - 34 430
+    - 34 440
+    - 34 450
+    - 34 460
+    - 34 470
+    - 34 480
+    - Kementerian Pemberdayaan Perempuan dan Perlindungan Anak
+    - Program Kesetaraan Gender Perlindungan Perempuan dan Perlindungan Anak (KGPPA)
+  - - ''
+    - ''
+    - Pelatihan bagi FA sebagai Pelopor dan Pelapor (2P)
+    - Jumlah daerah yang memiliki FA sebagai 2P
+    - Provinsi Kabupaten /Kota
+    - 34 20
+    - 34 25
+    - 34 30
+    - 34 35
+    - 34 40
+    - 34 45
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pelatihan Partisipasi Anak dalam
+    - Jumlah daerah yang menerapkan
+    - Provinsi Kabupaten /Kota
+    - 34 20
+    - 34 25
+    - 34 30
+    - 34 35
+    - 34 40
+    - 34 45
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 12
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 11
     rows: 3
     cols: 1
 - page: 24
@@ -2510,6 +3168,129 @@ tables:
     cols: 1
   - row: 3
     col: 2
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 12
+    rows: 2
+    cols: 1
+- page: 30
+  first: 3
+  last: 24
+  header: 3
+  rows:
+  - - 'NO'
+    - INDIKATOR
+    - RENCANA AKSI
+    - UKURAN
+    - SATUAN
+    - DATA DASAR (2019)
+    - TARGET
+    - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - PROGRAM
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+    - (12)
+    - (13)
+  - - '8.'
+    - Penguatan Kapasitas Lembaga Konsultasi Penyedia Layanan Pengasuhan Anak bagi Orang Tua/ Keluarga
+    - Pembinaan dan/atau bimbingan bagi keluarga
+    - Jumlah keluarga yang menerima bimbingan dan layanan pusaka Sakinah
+    - Pasangan (dalam ribuan)
+    - '18'
+    - 37,8
+    - 55,8
+    - 73,8
+    - 91,8
+    - 109,8
+    - Kementerian Agama
+    - Program Kerukunan Umat dan Layanan Kehidupan Beragama
+  - - ''
+    - ''
+    - ''
+    - Jumlah daerah yang difasilitasi dalam penguatan dan pengembangan pusat pembelajaran keluarga (PUSPAGA)
+    - Provinsi/ Kabupaten / Kota
+    - '-'
+    - '24'
+    - '20'
+    - '20'
+    - '20'
+    - '20'
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 11
     rows: 2
     cols: 1
   - row: 3
@@ -3228,11 +4009,19 @@ tables:
     - Program Pendidikan Anak Usia Dini, Pendidikan Dasar, dan Pendidikan Menengah
   spans:
   - row: 0
-    col: 11
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 12
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -3248,19 +4037,11 @@ tables:
     rows: 1
     cols: 5
   - row: 0
-    col: 0
+    col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
+    col: 12
     rows: 2
     cols: 1
 - page: 37
@@ -3523,7 +4304,7 @@ tables:
 
       1. RAN PAUD HI 2020 2024;
 
-      2. Pedoman Pelaksanaan RAN PAUD HI 2020 2024'
+      2. Pedoman Pelaksanaan RAN PAUD HI 2020 -2024'
     - '1. Dokumen RAN PAUD HI 2020-2024;
 
       2. Dokumen Pedoman Pelaksanaan RAN PAUD HI 2020-2024'
@@ -3551,6 +4332,14 @@ tables:
     - Program PAUD HI
   spans:
   - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
     col: 4
     rows: 2
     cols: 1
@@ -3567,7 +4356,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 12
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -3575,15 +4364,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
+    col: 12
     rows: 2
     cols: 1
   - row: 3
@@ -4054,6 +4835,134 @@ tables:
     col: 2
     rows: 2
     cols: 1
+- page: 44
+  first: 3
+  last: 24
+  header: 3
+  rows:
+  - - 'NO'
+    - INDIKATOR
+    - RENCANA AKSI
+    - UKURAN
+    - SATUAN
+    - DATA DASAR (2019)
+    - TARGET
+    - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - PROGRAM
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+    - (12)
+    - (13)
+  - - '11.'
+    - Ketersediaan Infrastruktur Ramah Anak di Ruang Publik
+    - Fasilitasi penyediaan infrastruktur ramah Anak
+    - Jumlah daerah yang difasilitasi dalam pemenuhan hak Anak atas lingkungan Ramah Anak
+    - Provinsi/ Kabupaten /Kota
+    - '5'
+    - '2'
+    - '10'
+    - '10'
+    - '10'
+    - '10'
+    - Kementerian Pemberdayaan Perempuan dan Perlindungan Anak
+    - Program Kesetaraan Gender Perlindungan Perempuan dan Perlindungan Anak (KGPPA)
+  - - ''
+    - ''
+    - ''
+    - Pekan Nasional Keselamatan Jalan
+    - Provinsi/ Kabupaten /Kota
+    - '-'
+    - '11'
+    - '34'
+    - '34'
+    - '34'
+    - '34'
+    - Kementerian Perhubungan
+    - Program Infrastrutur Konektivitas
+  - - ''
+    - ''
+    - Fasilitasi pengembangan transportasi angkutan umum massal ramah Anak
+    - Jumlah daerah yang difasilitasi transportasi angkutan umum massal ramah Anak
+    - Kabupaten /Kota
+    - '3'
+    - '5'
+    - '4'
+    - '3'
+    - '3'
+    - '5'
+    - Kementerian Perhubungan
+    - Program Infrastruktur Konektivitas
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 2
+    rows: 2
+    cols: 1
 - page: 45
   first: 3
   last: 20
@@ -4190,6 +5099,560 @@ tables:
     col: 1
     rows: 3
     cols: 1
+- page: 46
+  first: 3
+  last: 27
+  header: 3
+  rows:
+  - - 'NO'
+    - INDIKATOR
+    - RENCANA AKSI
+    - UKURAN
+    - SATUAN
+    - DATA DASAR (2019)
+    - TARGET
+    - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - PROGRAM
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+    - (12)
+    - (13)
+  - - IV.
+    - KLASTER KESEHATAN DASAR DAN KESEJAHTERAAN
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '12.'
+    - Persalinan di Fasilitas Kesehatan
+    - Peningkatan kesehatan ibu dan Anak
+    - Persentase persalinan di fasilitas pelayanan kesehatan
+    - '%'
+    - 79,3
+    - 87,0
+    - '89.0'
+    - 91,0
+    - 93,0
+    - 95,0
+    - Kementerian Kesehatan
+    - Program Kesehatan Masyarakat
+  - - ''
+    - ''
+    - ''
+    - Persentase kunjungan neonatal
+    - '%'
+    - 84,1
+    - 86,0
+    - 88,0
+    - 90,0
+    - 92,0
+    - 95,0
+    - Kementerian Kesehatan
+    - Program Kesehatan Masyarakat
+  - - ''
+    - ''
+    - Skrining deteksi dini pra persalinan
+    - Cakupan ibu hamil diskrining HIV dan Sifilis
+    - '%'
+    - 'HIV: 45,09 Sif: 8,05'
+    - '80'
+    - '90'
+    - '100'
+    - '100'
+    - '100'
+    - Kementerian Kesehatan
+    - Program Eliminasi Penularan HIV dan Sifilis dari Ibu ke Anak
+  - - ''
+    - ''
+    - ''
+    - Cakupan Ibu Hamil diskrining hepatitis B
+    - '%'
+    - 48,95
+    - '80'
+    - '90'
+    - '100'
+    - '100'
+    - '100'
+    - Kementerian Kesehatan
+    - Program Eliminasi Penularan Hepatitis B dari Ibu ke Anak
+  spans:
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 1
+    cols: 12
+  - row: 4
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 4
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 6
+    col: 2
+    rows: 2
+    cols: 1
+- page: 47
+  first: 3
+  last: 24
+  header: 3
+  rows:
+  - - 'NO'
+    - INDIKATOR
+    - RENCANA AKSI
+    - UKURAN
+    - SATUAN
+    - DATA DASAR (2019)
+    - TARGET
+    - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - PROGRAM
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+    - (12)
+    - (13)
+  - - '13.'
+    - Status Gizi Balita
+    - Suplementasi vitamin A pada Balita
+    - Persentase Balitas Usia 6-59 Bulan mendapatkan vitamin A
+    - '%'
+    - 53,5
+    - '86'
+    - '87'
+    - '88'
+    - '89'
+    - '90'
+    - Kementerian Kesehatan
+    - Program Kesehatan Masyarakat
+  - - ''
+    - ''
+    - Pemantauan tumbuh kembang balita
+    - Persentase balita yang dipantau pertumbuhan dan perkembangan-nya
+    - '%'
+    - '-'
+    - '60'
+    - 70,0
+    - 75,0
+    - 80,0
+    - 85,0
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pelatihan bagi FA sebagai 2P dalam Gizi
+    - Jumlah daerah yang memiliki FA 2P Gizi
+    - Provinsi
+    - '34'
+    - '34'
+    - '34'
+    - '34'
+    - '34'
+    - '34'
+    - Kementerian Pemberdayaan Perempuan dan
+    - Program Kesetaraan Gender Perlindungan
+  spans:
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 3
+    cols: 1
+- page: 48
+  first: 3
+  last: 24
+  header: 3
+  rows:
+  - - 'NO'
+    - INDIKATOR
+    - RENCANA AKSI
+    - UKURAN
+    - SATUAN
+    - DATA DASAR (2019)
+    - TARGET
+    - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - PROGRAM
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+    - (12)
+    - (13)
+  - - ''
+    - ''
+    - Pelatihan bagi Forum Keluarga dalam 2P Gizi
+    - Jumlah daerah yang memiliki FK 2P Gizi
+    - Provinsi
+    - '34'
+    - '34'
+    - '34'
+    - '34'
+    - '34'
+    - '34'
+    - Perlindungan Anak
+    - Perempuan dan Perlindungan Anak (KGPPA)
+  - - '14.'
+    - Pemberian Makan pada Bayi dan Anak (PMBA) Usia di Bawah 2 Tahun
+    - Peningkatan gizi Anak di bawah usia dua tahun
+    - Persentase bayi usia kurang dari 6 bulan yang mendapat ASI eksklusif
+    - '%'
+    - '38'
+    - '40'
+    - '45'
+    - '50'
+    - '55'
+    - '60'
+    - Kementerian Kesehatan
+    - Program Kesehatan Masyarakat
+  - - ''
+    - ''
+    - Fasilitasi peningkatan ASI Eksklusif dan gizi Anak
+    - Jumlah daerah yang difasilitasi dalam penanganan stunting melalui Kampung Anak Sejahtera (KAS)
+    - Kabupaten /Kota
+    - '8'
+    - '12'
+    - '16'
+    - '21'
+    - '26'
+    - '32'
+    - Kementerian Pemberdayaan Perempuan dan Perlindungan Anak
+    - Program Kesetaraan Gender Perlindungan Perempuan dan Perlindungan Anak (KGPPA)
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 2
+    cols: 1
+- page: 49
+  first: 3
+  last: 23
+  header: 3
+  rows:
+  - - 'NO'
+    - INDIKATOR
+    - RENCANA AKSI
+    - UKURAN
+    - SATUAN
+    - DATA DASAR (2019)
+    - TARGET
+    - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - PROGRAM
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+    - (12)
+    - (13)
+  - - '15.'
+    - Fasilitas Kesehatan dengan Pelayanan Ramah Anak
+    - Fasilitasi pelayanan ramah Anak di fasilitas kesehatan
+    - Persentase fasilitas kesehatan tingkat pertama sesuai standar
+    - '%'
+    - '45'
+    - '46'
+    - '60'
+    - '75'
+    - '90'
+    - '100'
+    - Kementerian Kesehatan
+    - Program Pelayanan Kesehatan
+  - - ''
+    - ''
+    - ''
+    - Persentase rumah sakit terakreditasi
+    - '%'
+    - '70'
+    - '80'
+    - '85'
+    - '90'
+    - '95'
+    - '100'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - Pelayanan kesehatan Anak
+    - Jumlah kabupaten /kota yang mencapai 80% imunisasi dasar lengkap Anak usia 0-11 bulan
+    - Jumlah (angka absolut)
+    - '378'
+    - '401'
+    - '431'
+    - '452'
+    - '471'
+    - '488'
+    - Kementerian Kesehatan
+    - Program Pencegahan dan Pengendalian Penyakit
+  spans:
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 2
+    rows: 2
+    cols: 1
 - page: 50
   first: 3
   last: 28
@@ -4238,7 +5701,7 @@ tables:
     - ''
     - Pelayanan Kesehatan Bayi/Anak dari Ibu terinfeksi HIV, dan Sifilis
     - Persentase Kabupaten/ Kota Mampu Profilaksis
-    - '% %'
+    - '%'
     - 19,26
     - '40'
     - '60'
@@ -4250,8 +5713,8 @@ tables:
   - - ''
     - ''
     - Pemutusan penularan Hepatitis B dari Ibu ke Anak
-    - Persentase bayi lahir dari Ibu dengan HBsAg reaktif diberi HB0 dan HBlig kurang dari <24 jam setelah
-      kelahiran
+    - Persentase bayi lahir dari Ibu dengan HBsAg reaktif diberi HBO dan HBlig kurang dari \leq24 jam
+      setelah kelahiran
     - '%'
     - '95'
     - '96'
@@ -4276,15 +5739,15 @@ tables:
     - Program Eliminasi tuberculosis
   spans:
   - row: 0
-    col: 6
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 11
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 12
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -4300,15 +5763,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
+    col: 12
     rows: 2
     cols: 1
   - row: 3
@@ -4404,11 +5867,15 @@ tables:
     - Program Kesehatan Masyarakat
   spans:
   - row: 0
-    col: 11
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 12
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -4424,15 +5891,11 @@ tables:
     rows: 1
     cols: 5
   - row: 0
-    col: 1
+    col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
+    col: 12
     rows: 2
     cols: 1
   - row: 0
@@ -4519,15 +5982,11 @@ tables:
     - Program Pencegahan dan Pengendalian Masalah Kesehatan Jiwa dan Napza
   spans:
   - row: 0
-    col: 6
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 11
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 12
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -4547,11 +6006,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 12
     rows: 2
     cols: 1
   - row: 3
@@ -5269,6 +6732,10 @@ tables:
     - Program Pencegahan dan Pengendalian
   spans:
   - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -5289,10 +6756,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 12
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -5301,7 +6764,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
     rows: 2
     cols: 1
   - row: 3
@@ -5310,14 +6781,6 @@ tables:
     cols: 1
   - row: 3
     col: 12
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 1
     rows: 2
     cols: 1
 - page: 61
@@ -5900,17 +7363,9 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 12
+    col: 1
     rows: 2
     cols: 1
-  - row: 0
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 1
-    cols: 5
   - row: 0
     col: 2
     rows: 2
@@ -5924,7 +7379,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
     rows: 2
     cols: 1
   - row: 0
@@ -5932,15 +7391,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 3
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 3
     col: 1
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 12
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 11
     rows: 2
     cols: 1
   - row: 3
@@ -5948,11 +7411,11 @@ tables:
     rows: 2
     cols: 1
   - row: 3
-    col: 0
+    col: 11
     rows: 2
     cols: 1
   - row: 3
-    col: 1
+    col: 12
     rows: 2
     cols: 1
 - page: 66
@@ -6235,6 +7698,151 @@ tables:
     col: 12
     rows: 2
     cols: 1
+- page: 68
+  first: 3
+  last: 25
+  header: 3
+  rows:
+  - - 'NO'
+    - INDIKATOR
+    - RENCANA AKSI
+    - UKURAN
+    - SATUAN
+    - DATA DASAR (2019)
+    - TARGET
+    - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - PROGRAM
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+    - (12)
+    - (13)
+  - - ''
+    - ''
+    - ''
+    - Persentase peningkatan siswa pada MA/Ulya/SMTK /SMAK/Utama Widya Pasraman
+    - '%'
+    - 20,33
+    - 20,50
+    - 20,58
+    - 20,67
+    - 20,75
+    - 20,83
+    - ''
+    - ''
+  - - '19.'
+    - Sekolah Ramah Anak (SRA)
+    - Fasilitasi pelaksanaan Kebijakan SRA di setiap jenjang pendidikan
+    - Persentase Madrasah yang Ramah Anak
+    - '%'
+    - 37,00
+    - 40,00
+    - 50,00
+    - 60,00
+    - 70,00
+    - 80,00
+    - Kementerian Agama
+    - Program Kualitas Pengajaran dan Pembelajaran
+  - - ''
+    - ''
+    - ''
+    - Persentase SMPTK/SMTK/ SMAK yang Ramah Anak
+    - '%'
+    - 45,00
+    - 45,00
+    - 45,00
+    - 45,00
+    - 45,00
+    - 45,00
+    - Kementerian Agama
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Persentase SMAK yang Ramah Anak
+    - '%'
+    - 50,00
+    - 60,00
+    - 70,00
+    - 80,00
+    - 90,00
+    - '100'
+    - Kementerian Agama
+    - ''
+  spans:
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 12
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 3
+    cols: 1
 - page: 69
   first: 3
   last: 23
@@ -6283,7 +7891,7 @@ tables:
     - ''
     - ''
     - Persentase Madyama Widya Pasraman/Uta ma Widya Pasraman yang Ramah Anak
-    - • %
+    - '%'
     - 50,00
     - 50,00
     - 75,00
@@ -6321,11 +7929,15 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 11
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 12
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -6341,32 +7953,32 @@ tables:
     rows: 1
     cols: 5
   - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 3
     col: 1
-    rows: 2
+    rows: 3
     cols: 1
-  - row: 0
+  - row: 3
     col: 2
-    rows: 2
+    rows: 3
     cols: 1
-  - row: 0
+  - row: 4
     col: 3
     rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 3
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 3
-    col: 2
-    rows: 3
     cols: 1
   - row: 4
     col: 11
@@ -6374,10 +7986,6 @@ tables:
     cols: 1
   - row: 4
     col: 12
-    rows: 2
-    cols: 1
-  - row: 4
-    col: 3
     rows: 2
     cols: 1
 - page: 71
@@ -6702,27 +8310,7 @@ tables:
     - Program pengawasan kantin sekolah
   spans:
   - row: 0
-    col: 12
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -6734,15 +8322,35 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 3
     col: 0
     rows: 2
     cols: 1
   - row: 3
     col: 1
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 0
     rows: 2
     cols: 1
 - page: 74
@@ -6817,6 +8425,18 @@ tables:
     - Program Gerakan Peduli dan Berbudaya Lingkungan Hidup di Sekolah
   spans:
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
     col: 4
     rows: 2
     cols: 1
@@ -6833,23 +8453,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 12
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
+    col: 12
     rows: 2
     cols: 1
   - row: 3
@@ -6946,11 +8554,15 @@ tables:
     - Program Kepemudaan
   spans:
   - row: 0
-    col: 11
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 12
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -6970,15 +8582,11 @@ tables:
     rows: 1
     cols: 5
   - row: 0
-    col: 0
+    col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
+    col: 12
     rows: 2
     cols: 1
   - row: 3
@@ -7074,23 +8682,11 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 11
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 12
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -7102,16 +8698,24 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 5
     rows: 2
     cols: 1
-  - row: 3
-    col: 2
-    rows: 3
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
     cols: 1
   - row: 3
     col: 0
@@ -7119,6 +8723,10 @@ tables:
     cols: 1
   - row: 3
     col: 1
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 2
     rows: 3
     cols: 1
   - row: 4
@@ -7201,23 +8809,7 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 12
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -7233,15 +8825,27 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 4
     rows: 2
     cols: 1
-  - row: 3
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
     col: 11
     rows: 2
     cols: 1
-  - row: 3
+  - row: 0
     col: 12
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 0
     rows: 2
     cols: 1
   - row: 3
@@ -7253,7 +8857,11 @@ tables:
     rows: 2
     cols: 1
   - row: 3
-    col: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 12
     rows: 2
     cols: 1
 - page: 78
@@ -7329,15 +8937,11 @@ tables:
     - Program Perpustakaan sebagai Sarana dan Kegiatan Rekreasi Edukatif untuk Anak
   spans:
   - row: 0
-    col: 12
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 6
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 11
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -7357,11 +8961,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 12
     rows: 2
     cols: 1
   - row: 3
@@ -7457,15 +9065,15 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 11
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 12
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -7481,16 +9089,28 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 3
     col: 0
-    rows: 2
+    rows: 3
     cols: 1
-  - row: 0
+  - row: 3
     col: 1
-    rows: 2
+    rows: 3
     cols: 1
-  - row: 0
+  - row: 3
     col: 2
-    rows: 2
+    rows: 3
     cols: 1
   - row: 3
     col: 11
@@ -7498,18 +9118,6 @@ tables:
     cols: 1
   - row: 3
     col: 12
-    rows: 3
-    cols: 1
-  - row: 3
-    col: 2
-    rows: 3
-    cols: 1
-  - row: 3
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 3
-    col: 1
     rows: 3
     cols: 1
 - page: 85
@@ -7572,17 +9180,17 @@ tables:
     - Program Pengembangan SDM Pariwisata
   spans:
   - row: 0
-    col: 12
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 11
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 6
-    rows: 1
-    cols: 5
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 3
     rows: 2
@@ -7596,15 +9204,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
+    col: 12
     rows: 2
     cols: 1
 - page: 86
@@ -7679,15 +9287,11 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 1
-    cols: 5
-  - row: 0
     col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 12
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -7711,15 +9315,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 3
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
     col: 12
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 11
     rows: 2
     cols: 1
   - row: 3
@@ -7728,6 +9328,14 @@ tables:
     cols: 1
   - row: 3
     col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 12
     rows: 2
     cols: 1
   - row: 3
@@ -7934,18 +9542,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 6
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 12
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -7954,11 +9550,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 3
     rows: 2
     cols: 1
   - row: 0
-    col: 3
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -7969,9 +9573,9 @@ tables:
     col: 5
     rows: 2
     cols: 1
-  - row: 3
+  - row: 0
     col: 12
-    rows: 3
+    rows: 2
     cols: 1
   - row: 3
     col: 0
@@ -7983,6 +9587,10 @@ tables:
     cols: 1
   - row: 3
     col: 2
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 12
     rows: 3
     cols: 1
 - page: 89
@@ -8070,23 +9678,11 @@ tables:
     - Program Kesetaraan Gender Perlindungan Perempuan dan Perlindungan Anak (KGPPA)
   spans:
   - row: 0
-    col: 12
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 6
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -8098,28 +9694,36 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 5
     rows: 2
     cols: 1
-  - row: 3
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
     col: 12
     rows: 2
     cols: 1
   - row: 3
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 3
     col: 0
     rows: 3
     cols: 1
   - row: 3
     col: 1
     rows: 3
+    cols: 1
+  - row: 3
+    col: 2
+    rows: 2
     cols: 1
 - page: 90
   first: 3
@@ -8193,17 +9797,17 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 11
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 12
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 6
-    rows: 1
-    cols: 5
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 3
     rows: 2
@@ -8217,22 +9821,22 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 3
     col: 12
     rows: 2
     cols: 1
   - row: 3
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 3
     col: 1
     rows: 2
     cols: 1
@@ -8241,7 +9845,7 @@ tables:
     rows: 2
     cols: 1
   - row: 3
-    col: 0
+    col: 12
     rows: 2
     cols: 1
 - page: 92
@@ -8330,23 +9934,11 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 12
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -8358,15 +9950,31 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
     rows: 2
     cols: 1
   - row: 3
-    col: 12
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 3
+    col: 1
     rows: 3
     cols: 1
   - row: 3
@@ -8374,11 +9982,7 @@ tables:
     rows: 3
     cols: 1
   - row: 3
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 3
-    col: 0
+    col: 12
     rows: 3
     cols: 1
 - page: 93
@@ -8453,15 +10057,15 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 12
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 6
-    rows: 1
-    cols: 5
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
-    col: 11
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -8477,19 +10081,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
+    col: 12
     rows: 2
     cols: 1
   - row: 3
-    col: 12
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
     rows: 2
     cols: 1
   - row: 3
@@ -8497,11 +10105,7 @@ tables:
     rows: 2
     cols: 1
   - row: 3
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 1
+    col: 12
     rows: 2
     cols: 1
 - page: 95
@@ -8577,6 +10181,22 @@ tables:
     - Program Kesetaraan Gender Perlindungan Perempuan dan Perlindungan Anak (KGPPA)
   spans:
   - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
     col: 6
     rows: 1
     cols: 5
@@ -8589,7 +10209,123 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 0
+    rows: 2
+    cols: 1
+- page: 96
+  first: 3
+  last: 23
+  header: 3
+  rows:
+  - - 'NO'
+    - INDIKATOR
+    - RENCANA AKSI
+    - UKURAN
+    - SATUAN
+    - DATA DASAR (2019)
+    - TARGET
+    - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - PROGRAM
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+    - (12)
+    - (13)
+  - - ''
+    - ''
+    - Fasilitasi Pengembangan Kota Tanggap Ancaman Narkoba
+    - Jumlah Kabupaten/ Kota berkategori “Tanggap Ancaman Narkoba”
+    - Kabupaten /Kota
+    - '-'
+    - '30'
+    - '60'
+    - '90'
+    - '120'
+    - '150'
+    - Badan Narkotika Nasional
+    - Program Pencegahan dan Pemberantasan Penyalahgunaan dan Peredaran Gelap Narkoba
+  - - '22.'
+    - b. Pelayanan bagi Anak Korban Bencana dan Konflik
+    - Fasilitas penanganan korban dan pengungsi
+    - Jumlah kegiatan penanganan korban dan pengungsi
+    - Kegiatan
+    - '9'
+    - '10'
+    - '10'
+    - '10'
+    - '10'
+    - '10'
+    - Badan Nasional Penanggulangan Bencana
+    - Program Ketahanan Bencana
+  - - ''
+    - ''
+    - Fasilitasi desa tangguh bencana
+    - Jumlah desa tangguh bencana yang dikembangkan
+    - Desa
+    - '136'
+    - '120'
+    - '200'
+    - '250'
+    - '300'
+    - '350'
+    - Badan Nasional Penanggulangan Bencana
+    - Program Ketahanan Bencana
+  spans:
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -8605,6 +10341,98 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 2
+    cols: 1
+- page: 97
+  first: 3
+  last: 29
+  header: 3
+  rows:
+  - - 'NO'
+    - INDIKATOR
+    - RENCANA AKSI
+    - UKURAN
+    - SATUAN
+    - DATA DASAR (2019)
+    - TARGET
+    - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - PROGRAM
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+    - (12)
+    - (13)
+  - - ''
+    - ''
+    - Perlindungan sosial bagi Anak korban bencana alam
+    - Jumlah Anak sekolah yang mendapatkan edukasi bencana
+    - Anak
+    - 1 30. 000
+    - 130. 000 )
+    - '125.048'
+    - •150.000
+    - '155.000'
+    - • 1160.000
+    - Kementerian Sosial
+    - Prozram Per indungan Sosial Korban Bencana Alam
+  - - ''
+    - ''
+    - Penanganan Anak korban bencana dan konflik
+    - Jumlah kegiatan bagi Anak korban bencana yang diberikan dukungan psikososial
+    - Daerah
+    - '3'
+    - '1'
+    - '2'
+    - '4'
+    - '5'
+    - '6'
+    - Kementerian Pemberdayaan Perempuan dan Perlindungan Anak
+    - Program Kesetaraan Gender Perlindungan Perempuan dan Perlindungan Anak (KGPPA)
+  - - ''
+    - ''
+    - ''
+    - Jumlah orang yang difasilitasi pemberian bantuan spesifik Anak tentang perlindungan Anak dari bencana
+    - Orang
+    - '300'
+    - '200'
+    - '350'
+    - '350'
+    - '350'
+    - '350'
+    - ''
+    - ''
+  spans:
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -8612,12 +10440,52 @@ tables:
     col: 1
     rows: 2
     cols: 1
-  - row: 3
-    col: 0
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
     rows: 2
     cols: 1
   - row: 3
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 3
     col: 1
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 4
+    col: 12
     rows: 2
     cols: 1
 - page: 98
@@ -8692,15 +10560,15 @@ tables:
     - Program Kesetaraan Gender Perlindungan Perempuan dan Perlindungan Anak (KGPPA)
   spans:
   - row: 0
-    col: 12
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 6
-    rows: 1
-    cols: 5
+    col: 1
+    rows: 2
+    cols: 1
   - row: 0
-    col: 11
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -8716,23 +10584,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 12
     rows: 2
     cols: 1
-  - row: 0
+  - row: 3
     col: 0
     rows: 2
     cols: 1
   - row: 3
     col: 1
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 0
     rows: 2
     cols: 1
 - page: 99
@@ -8808,6 +10676,14 @@ tables:
     - ''
   spans:
   - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
     col: 11
     rows: 2
     cols: 1
@@ -8816,11 +10692,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 6
-    rows: 1
-    cols: 5
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
-    col: 5
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -8831,16 +10711,16 @@ tables:
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
+  - row: 3
     col: 0
     rows: 2
     cols: 1
-  - row: 0
+  - row: 3
     col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 2
     rows: 2
     cols: 1
   - row: 3
@@ -8849,18 +10729,6 @@ tables:
     cols: 1
   - row: 3
     col: 12
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 0
     rows: 2
     cols: 1
 - page: 101
@@ -9030,19 +10898,15 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 12
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 11
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 6
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 5
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -9054,19 +10918,31 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 5
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
     rows: 2
     cols: 1
   - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 3
     col: 0
     rows: 2
     cols: 1
   - row: 3
-    col: 12
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 2
     rows: 2
     cols: 1
   - row: 3
@@ -9074,15 +10950,7 @@ tables:
     rows: 2
     cols: 1
   - row: 3
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 0
+    col: 12
     rows: 2
     cols: 1
 - page: 104
@@ -9130,7 +10998,7 @@ tables:
     - (12)
     - (13)
   - - ''
-    - ''
+    - '-'
     - ''
     - Jumlah media KIE melalui media publik tentang Perlindungan Anak Berkebutuhan Khusus, terutama bagi
       Anak PSM
@@ -9144,7 +11012,7 @@ tables:
     - ''
     - ''
   - - '24'
-    - a. Penyelesai-an Kasus Anak yang Berhada-an dengan Hukum (ABH) melalui Diversi (khusus pelaku)
+    - a. Penyelesa1-an Kasus Anak yang Berhada-an dengan Hukum (ABH) melalui Diversi (khusus pelaku)
     - Fasilitasi penanganan ABH
     - Jumlah Lembaga Pembinaan Khusus Anak (LPKA) yang ramah Anak dengan sarana dan prasarana yang memadai
     - LPKA
@@ -9158,19 +11026,7 @@ tables:
     - Program Pembinaan dan Penyelenggaraan Pemasyarakatan
   spans:
   - row: 0
-    col: 12
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -9190,7 +11046,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
     rows: 2
     cols: 1
 - page: 105
@@ -9655,115 +11523,9 @@ tables:
     - 1 8
     - 1 12
     - 2 9
-    - 3 Q
+    - 3 9
     - 3 10
     - 3 10
-    - ''
-    - ''
-  spans:
-  - row: 0
-    col: 12
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 6
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 12
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 0
-    rows: 2
-    cols: 1
-- page: 109
-  first: 3
-  last: 16
-  header: 3
-  rows:
-  - - 'NO'
-    - INDIKATOR
-    - RENCANA AKSI
-    - UKURAN
-    - SATUAN
-    - DATA DASAR (2019)
-    - TARGET
-    - ''
-    - ''
-    - ''
-    - ''
-    - INSTANSI PENANGGUNG JAWAB
-    - PROGRAM
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '2020'
-    - '2021'
-    - '2022'
-    - '2023'
-    - '2024'
-    - ''
-    - ''
-  - - (1)
-    - (2)
-    - (3)
-    - (4)
-    - (5)
-    - (6)
-    - (7)
-    - (8)
-    - (9)
-    - (10)
-    - (11)
-    - (12)
-    - (13)
-  - - ''
-    - Pelabelan terkait dengan Kondisi Orang Tuanya
-    - ''
-    - Jumlah daerah yang di fasilitasi dalam Pencegahan agar anak tidak menjadi korban Jaringan Terorisme
-    - Provinsi
-    - '12'
-    - '12'
-    - '13'
-    - '14'
-    - '14'
-    - '15'
     - ''
     - ''
   spans:
@@ -9800,6 +11562,18 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 3
     col: 12
     rows: 2
     cols: 1

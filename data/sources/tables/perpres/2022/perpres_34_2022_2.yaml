@@ -103,7 +103,7 @@ tables:
     - '3'
   - - 4.10. Pengembangan sistem konektivitas transportasi laut nasional
     - '22'
-  - - 4.15. Pengembangan dan pembangunan infrastruktur pelabuhan laut
+  - - 4.15. Pengembangan dan pembangunaninfrastruktur pelabuhan laut
     - '20'
   - - 4.16. Pembangunan prasarana dan sarana yang dibutuhkan dalam mengembangkan usaha bagi nelayan, pembudi
       daya ikan, dan petambak garam
@@ -177,7 +177,7 @@ tables:
   - - Pilar KKI
     - IKU*
     - Nilai Dasar (Tahun Dasar)
-    - Target 2021-
+    - Target 2021
     - Target 2024
   - - Pengelolaan Sumber Daya Kelautan dan Pengembangan Sumber Daya Manusia
     - 1. Indeks Inovasi Maritim
@@ -337,6 +337,18 @@ tables:
     - APBN (AP1), APBD, dan/atau Sumber lain yang sah
   spans:
   - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -357,19 +369,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
     col: 10
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 12
     rows: 2
     cols: 1
   - row: 2
@@ -477,7 +477,7 @@ tables:
   last: 27
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
     - KEGIATAN
     - SASARAN
@@ -545,6 +545,14 @@ tables:
     - APBN (AP1)
   spans:
   - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -560,14 +568,6 @@ tables:
     col: 3
     rows: 2
     cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
   - row: 0
     col: 10
     rows: 2
@@ -596,7 +596,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -790,7 +790,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -800,7 +800,7 @@ tables:
     - ''
     - INSTANSI PENANGGUNG JAWAB
     - INSTANSI TERKAIT
-    - SUMBER PEMBLAYAAN*
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -977,15 +977,19 @@ tables:
     - APBN (AP1)
   spans:
   - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 0
     col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -996,10 +1000,6 @@ tables:
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
   - row: 0
     col: 10
     rows: 2
@@ -1023,7 +1023,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGIATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -1033,7 +1033,7 @@ tables:
     - ''
     - INSTANSI PENANGGUNG JAWAB
     - INSTANSI TERKAIT
-    - SUMBER PEMBIAYAAN*
+    - SUMBER PEMBLAYAAN*
   - - ''
     - ''
     - ''
@@ -1071,7 +1071,7 @@ tables:
     - 66%
     - 68%
     - 70%
-    - BPM
+    - BPOM
     - KKP
     - APBN (AP1)
   - - '22'
@@ -1089,10 +1089,6 @@ tables:
     - KKP
     - APBN (AP1)
   spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
   - row: 0
     col: 1
     rows: 2
@@ -1114,11 +1110,15 @@ tables:
     rows: 1
     cols: 5
   - row: 0
-    col: 10
+    col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 11
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 10
     rows: 2
     cols: 1
   - row: 0
@@ -1132,7 +1132,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -1141,7 +1141,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -1169,7 +1169,7 @@ tables:
     - 1.050 (Produk Dalam Negeri dan Impor)
     - 1.050 (Produk Dalam Negeri dan Impor)
     - 1.050 (Produk Dalam Negeri dan Impor)
-    - BPM
+    - BPOM
     - KKP
     - APBN (AP1)
   - - '24'
@@ -1238,9 +1238,9 @@ tables:
   last: 34
   header: 2
   rows:
-  - - No.
+  - - NO.
     - PROGRAM
-    - KEGIATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -1302,10 +1302,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -1329,6 +1325,10 @@ tables:
     col: 12
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
 - page: 34
   first: 3
   last: 34
@@ -1336,7 +1336,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGIATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -1345,7 +1345,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERRATT
+    - INSTANSI TERKAT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -1380,7 +1380,7 @@ tables:
     - Terbangunnya industri kitin, kitosan dan glukosamin berbahan baku hasil samping industri pengolahan
       perikanan dengan kapasitas produksi sebesar 1 ton/bulan
     - 1 unit pilot project miniplant industri kitin, kitosan dan glukosamin berbahan baku hasil samping
-      industri pengolahan perikanan dengan kapasitas produksi sebesar 1 ton/bulan
+      industri pengolahan perikanan dengan kapasitas produksi sebesar 1 ton/ bulan
     - ''
     - 1 Unit
     - '-'
@@ -1564,7 +1564,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TERNAT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -1612,7 +1612,7 @@ tables:
     - 1.2. Peningkatan pengolahan, pemasaran, nilai tambah, serta standar dan keselamatan produk
     - Pengendalian sistem pengarantina-an ikan dan sistem jaminan mutu
     - Terselenggara-nya layanan pengendalian dan pengawasan sistem pengarantina-an ikan, mutu, dan keamanan
-    - Layanan dan pengawasan di exit/ entry point perbatasan (lokasi)
+    - Layanan dan pengawasan di exit/entry point perbatasan (lokasi)
     - 42 Lokasi
     - 43 Lokasi
     - 44 Lokasi
@@ -1622,18 +1622,6 @@ tables:
     - Kemendag dan KemenkopUKM
     - APBN (AP1)
   spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
   - row: 0
     col: 3
     rows: 2
@@ -1646,6 +1634,18 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 10
     rows: 2
@@ -1665,7 +1665,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -1674,7 +1674,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -1715,7 +1715,7 @@ tables:
     - 88 Lokasi
     - 90 Lokasi
     - KKP
-    - ''
+    - '-'
     - APBN (AP1)
   - - '33'
     - 1.2. Peningkatan pengolahan, pemasaran, nilai tambah, serta standar dan keselamatan produk kelautandan
@@ -1784,7 +1784,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TERKATT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -1817,7 +1817,7 @@ tables:
     - 1.2. Peningkatan pengolahan, pemasaran, nilai tambah, serta standar dan keselamatan produk kelautan
       dan perikanan
     - Penerapan sistem ketertelusuran pada unit Penanganan dan/atau pengolahan Ikan
-    - Penambahan jumlah unit penanganan dan/atau pengolahan ikan (UPI) yang menerapkan sistem ketertelusuran
+    - Penambahan jumlah unit penanganan dan/atau pengolahan ikan (UPl) yang menerapkan sistem ketertelusuran
     - Jumlah unit penanganan dan/atau pengolahan ikan (UPI) yang menerapkan sistem ketertelusuran
     - 200 Unit (2021) 80 Unit (2020)
     - 120 Unit
@@ -1828,6 +1828,14 @@ tables:
     - Kemenperin
     - APBN (AP1)
   spans:
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
   - row: 0
     col: 0
     rows: 2
@@ -1849,15 +1857,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
     col: 10
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 11
     rows: 2
     cols: 1
   - row: 0
@@ -1880,7 +1880,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TERKART
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -1919,7 +1919,7 @@ tables:
     - '- (2021) 1 Dokumen (2020)'
     - '-'
     - '-'
-    - '-'
+    - ''
     - '-'
     - Kemenko Marves
     - BRIN, Kemenparekraf, Kemenhub, Perguruan Tinggi, KKP, dan BIG
@@ -1996,7 +1996,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERRAIT
+    - INSTANSI TERRA
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -2027,14 +2027,6 @@ tables:
     - APBN (AP6), APBD, dan/atau Sumber lain yang sah
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -2060,6 +2052,14 @@ tables:
     cols: 1
   - row: 0
     col: 12
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
     rows: 2
     cols: 1
 - page: 41
@@ -2120,7 +2120,7 @@ tables:
     - 5 Konvensi/ kerjasama
     - 5 Konvensi/ kerjasama
     - 5 Konvensi/ kerjasama
-    - KKP
+    - KP
     - KLHK, Kemenparekraf, Kemenhub, Pemda, Perguruan Tinggi, dan Swasta
     - APBN (AP6), APBD, dan/atau Sumber lain yang sah
   spans:
@@ -2177,7 +2177,7 @@ tables:
     - ''
     - INSTANSI PENANGGUNG JAWAB
     - INSTANSI TERKAIT
-    - SUMBER PEMBLAYAAN*
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -2223,23 +2223,11 @@ tables:
     - APBN (AP6), APBD, dan/atau Sumber lain yang sah
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -2255,6 +2243,18 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 12
     rows: 2
     cols: 1
@@ -2265,7 +2265,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -2274,7 +2274,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TORIKATT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -2371,7 +2371,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TERKAT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -2410,6 +2410,18 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -2422,19 +2434,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
     col: 10
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 11
     rows: 2
     cols: 1
   - row: 0
@@ -2448,7 +2448,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -2457,7 +2457,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TERNAT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -2496,16 +2496,16 @@ tables:
     - '1. Kegiatan exsitu: penelitian teknologi konservasi biota laut skala laboratorium, dan pengembang-an
       eduwisata konservasi wilayah pesisir. 2.Konservasi insitu: restocking jenis biota laut komersial,
       transplantasi koral dan lamun, replantasi/ reforestasi mangrove,'
-    - '1. Kegiatan exsitu: penelitian teknologi konservasi biota laut skala laboratorium, dan pengembanga
+    - '1.Kegiatan exsitu: penelitian teknologi konservasi biota laut skala laboratorium, dan pengembanga
       n eduwisata konservasi wilayah pesisir. 2.Konservasi insitu: restocking jenis biota laut komersial,
       transplantasi koral dan lamun, replantasi/ reforestasi'
-    - '1.Kegiatan exsitu: penelitian teknologi konservasi biota laut skala laboratorium, dan pengembangan
+    - '1. Kegiatan exsitu: penelitian teknologi konservasi biota laut skala laboratorium, dan pengembangan
       eduwisata konservasi wilayah pesisir. 2.Konservasi insitu: restocking jenis biota laut komersial,
       transplantasi koral dan lamun, replantasi /refor es tasi mangrove, serta metode-metode lain'
-    - '1. Kegiatan exsitu: penelitian teknologi konservasi biota laut skala laboratorium, dan pengembangan
+    - '1.Kegiatan exsitu: penelitian teknologi konservasi biota laut skala laboratorium, dan pengembangan
       eduwisata konservasi wilayah pesisir. 2.Konservasi insitu: restocking jenis biota laut komersial,
-      transplantasi koral dan lamun, replantasi/ reforestasi mangrove, serta metode-metode lain'
-    - '1. Kegiatan exsitu: penelitian teknologi konservasi biota laut skala laboratorium, dan pengembangan
+      transplantasi koral dan lamun, •replantasi/ reforestasi mangrove, serta metode-metode lain'
+    - '1.Kegiatan exsitu: penelitian teknologi konservasi biota laut skala laboratorium, dan pengembangan
       eduwisata konservasi wilayah pesisir. 2.Konservasi insitu: restocking jenis biota laut komersial,
       transplantasi koral dan lamun, replantasi/ reforestasi mangrove, serta metode-metode lain'
     - BRIN
@@ -2564,8 +2564,8 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
-    - SUMBER PEMBLAYAAN*
+    - INSTANSI TERKAIT
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -2585,9 +2585,9 @@ tables:
     - ''
     - ''
     - serta metode-metode lain yang sesuai. 3.Studi populasi dan/atau eksploitasi serta penanda genetik
-      (DNA marker) biota lautterancam punah
+      (DNA marken biota lautterancam punah
     - mangrove, serta metode-metode lain yang sesuai. 3.Studi populasi dan/atau eksploitasi serta penanda
-      genetik (DNA marker biota lautterancam punah
+      genetik (DNA marker) biota lautterancam punah
     - yang sesuai. 3.Studi populasi dan/atau eksploitasi serta penanda genetik (DNA marker) biota lautterancam
       punah
     - yang sesuai. 3.Studi populasi dan/atau eksploitasi serta penanda genetik (DNA marker) biota lautterancam
@@ -2655,7 +2655,7 @@ tables:
   rows:
   - - NO.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -2664,7 +2664,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TERRANT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -2715,7 +2715,7 @@ tables:
     - Tersedianya data riset kandungan mineral pada produk kemaritiman dan olahannya di daerah kasus stunting
       dengan teknik analisis aktivasi
     - Rekomendasi Kebijakan untuk Produk Kemaritiman dan Olahannya di Daerah Kasus Stunting
-    - 1 Dokumen [2021) 1 Dokumen (2020)
+    - 1 Dokumen (2021) 1 Dokumen [2020)
     - 1 Dokumen
     - 1 Dokumen
     - 1 Dokumen
@@ -2833,7 +2833,9 @@ tables:
       2. Pemenuh-an sarana SAR laut berupa Rescue Boat Kelas 2
 
       3. Pemenuh-an Sarana SAR laut berupa Rigid Inflatable Boat (RIB)'
-    - '1: 1 2: 6 3: 12 4: 8'
+    - '1: 1
+
+      2. 6 3: 12 4: 8'
     - '1: -2: 6 (berlanjut) 3: 6 4: 4'
     - '1: -2: 6 (selesai) 3: 15 4: 15'
     - '1: -2: 6 3: 15 4: 15'
@@ -3089,9 +3091,9 @@ tables:
   last: 36
   header: 2
   rows:
-  - - No.
+  - - NO.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -3100,7 +3102,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAT
+    - INSTANSI TERRAT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -3137,7 +3139,7 @@ tables:
     - '-'
     - '-'
     - 1 Dokumen
-    - ''
+    - '-'
     - 1 Dokumen
     - Kemenparekraf
     - Kemenko Marves, KKP, Kemenhub, KemenPUPR, KLHK, BRIN, dan Swasta
@@ -3208,8 +3210,8 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TDRKAIT
-    - SUMBER PEMBLAYAAN*
+    - INSTANSI TERKAIT
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -3253,14 +3255,6 @@ tables:
     - APBN (AP1), APBD, dan/atau Sumber lain yang sah
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -3269,19 +3263,27 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 5
   - row: 0
-    col: 10
+    col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 11
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 10
     rows: 2
     cols: 1
   - row: 0
@@ -3632,8 +3634,8 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
-    - SUMBER PEMBLAYAAN*
+    - INSTANSI TRKAT
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -3652,8 +3654,8 @@ tables:
     - sistem data dan
     - informasi kelau
     - 'tan, inventarisa:'
-    - si, dan evaluasi n
-    - sumber daya k y
+    - si, dan evaluasi
+    - sumber daya k
     - elautan
     - ''
     - ''
@@ -3674,12 +3676,12 @@ tables:
     - BPS dan Kemenkominfo
     - APBN (AP1)
   - - ''
-    - 1.11. Pengembs
+    - 1.11. Pengembs 1
     - ingan standar kc
     - mpetensi sumbi
-    - er daya manusia
-    - di bidang kelau
-    - tan a
+    - :r daya manusia
+    - di bidang kelau d u
+    - t t a n n
     - ''
     - ''
     - ''
@@ -3874,7 +3876,7 @@ tables:
   last: 36
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
     - KEGIATAN
     - SASARAN
@@ -3922,7 +3924,7 @@ tables:
       dan ekosistem laut.
     - 30 Ahli Bidang Sekuestrasi Karbon pada Lamun (Internasional/ Regional Training); 50 Ahli Bidang
       Monitoring terumbu karang dan ekosistem laut (Nasional Training)
-    - 30 Ahli Bidang Sekuestrasi Karbon pada Lamun (Internasiona 1/Regional Training); 50 Ahli Bidang
+    - 30 Ahli Bidang Sekuestrasi Karbon pada Lamun (Internasiona 1/ Regional Training); 50 Ahli Bidang
       Monitoring terumbu karang dan ekosistem laut (Nasional Training)
     - 30 Ahli Bidang Sekuestrasi Karbon pada Lamun (Internasional/ Regional Training); 50 Ahli Bidang
       Monitoring terumbu karang dan ekosistem laut (Nasional Training)
@@ -3988,7 +3990,7 @@ tables:
   last: 33
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
     - KEGIATAN
     - SASARAN
@@ -3999,7 +4001,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TERKAT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -4062,7 +4064,7 @@ tables:
     - Terlaksananya penguatan Satuan Pendidikan Aman Bencana (SPAB)
     - Jumlah Satuan Pendidikan yang menerapkan SPAB
     - 2 Satuan Pendidikan (2021) 2 Satuan Pendidikan (2020)
-    - 2 Satuan Pendidikan
+    - 2 Satuan Pendidikan |
     - 2 Satuan Pendidikan
     - 2 Satuan Pendidikan
     - '-'
@@ -4070,6 +4072,10 @@ tables:
     - Pemda
     - APBN (AP6) dan/atau APBD
   spans:
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
   - row: 0
     col: 0
     rows: 2
@@ -4090,10 +4096,6 @@ tables:
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
   - row: 0
     col: 10
     rows: 2
@@ -4214,7 +4216,7 @@ tables:
   last: 37
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
     - KEGIATAN
     - SASARAN
@@ -4225,7 +4227,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -4244,21 +4246,21 @@ tables:
     - ''
     - ''
     - ''
-    - ''
+    - '1'
     - '4. PLTD Hybrid Desa Arwala, P. Wetar, Kab. Maluku Barat Daya, Prov. Maluku;
 
       5. PLTD Hybrid Desa Ilwaki, P. Wetar, Kab. Maluku Barat Daya, Prov. Maluku;
 
-      5. PLTD Hybrid ! Desa Ilmamau/ Eray, P. Wetar, Kab. Maluku Barat Daya, Prov. Maluku;
+      6. PLTD Hybrid ! Desa Ilmamau/ Eray, P. Wetar, Kab. Maluku Barat Daya, Prov. Maluku;
 
-      7. PLTD Hybrid | Desa Latalola Besar, P. Masela,'
+      7. PLTD Hybrid Desa Latalola Besar, P. Masela,'
     - 'Kab. Maluku Barat Daya, Prov. Maluku;
 
       4. PLTS Hybrid 170 kWp Desa Arwala, P. Wetar, Kab. Maluku Barat Daya, Prov. Maluku;
 
       5. PLTS Hybrid 200 kWp Desa Eray, P. Wetar, Kab. Maluku Barat Daya, Prov. Maluku;
 
-      6. Extend Grid, Desa Kawio, P. Kawio, Kab. Sangihe,'
+      5. Extend Grid, Desa Kawio, P. Kawio, Kab. Sangihe,'
     - Maluku.
     - ''
     - ''
@@ -4365,18 +4367,6 @@ tables:
     - APBN (AP1)
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -4388,6 +4378,18 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 10
     rows: 2
@@ -4405,9 +4407,9 @@ tables:
   last: 35
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -4502,7 +4504,7 @@ tables:
   last: 36
   header: 2
   rows:
-  - - No.
+  - - NO.
     - PROGRAM
     - KEGIATAN
     - SASARAN
@@ -4544,6 +4546,115 @@ tables:
     - ''
     - ''
     - ''
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 10
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+- page: 69
+  first: 3
+  last: 35
+  header: 2
+  rows:
+  - - No.
+    - PROGRAM
+    - KEGIATAN
+    - SASARAN
+    - OUTPUT
+    - TARGET
+    - ''
+    - ''
+    - ''
+    - ''
+    - INSTANSI PENANGGUNG JAWAB
+    - INSTANSI TERKAIT
+    - SUMBER PEMBIAYAAN*
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - '2025'
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 'masyarakat: 3 teknologi (dari 55 prototipe, 3 diantaranya terkait pengolahan perikanan)'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '84'
+    - 1.12. Peningkatan dan penguatan peranan ilmu pengetahuan dan teknologi, riset, dan pengembangan
+      sistem informasi kelautan
+    - Penelitian dan pengembangan iptek kelautan dan perikanan
+    - Tersedianya teknologi hasil riset kelautan dan perikanan
+    - Jumlah teknologi hasil riset kelautan dan perikanan
+    - 25 Produk (2021) 29 Produk (2020)
+    - '-'
+    - '-'
+    - '-'
+    - ''
+    - KKP
+    - KKP
+    - APBN (AP3)
+  - - '85'
+    - 1.12. Peningkatan dan penguatan peranan ilmu pengetahuan dan teknologi, riset, dan pengembangan
+      sistem informasi
+    - Utilitas dan Pemetaan Kebutuhan Bahan Baku UPI
+    - Meningkatnya utilitas Unit Pengolah Ikan (UPI) dalam rangka bina mutu produk perikanan
+    - Presentase Utilitas UPI (persen)
+    - 66%
+    - 67% 1
+    - 68%
+    - 70%
+    - 70%
+    - KKP
+    - Kemenperin
+    - APBN (AP1)
   spans:
   - row: 0
     col: 0
@@ -4708,7 +4819,7 @@ tables:
     - ''
     - INSTANSI PENANGGUNG JAWAB
     - INSTANSI TERKATT
-    - SUMBER PEMBLAYAAN*
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -4742,7 +4853,7 @@ tables:
     - Diseminasi teknologi Penerbangan dan Antariksa untuk pemanfaatan potensi daerah
     - Meningkat-nya kemampu-an Pemda dalam pemanfaat-an data pengindera-an jauh
     - Jumlah Pemda yang mengikuti bimtek pengolahan data citra satelit penginderaan jauh
-    - ''
+    - '-'
     - 3 Pemda
     - 3 Pemda
     - 3 Pemda
@@ -4773,6 +4884,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -4784,10 +4899,6 @@ tables:
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
   - row: 0
     col: 10
     rows: 2
@@ -4807,7 +4918,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KOGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -4816,8 +4927,8 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERRATT
-    - SUMBER PEMBLAYAAN*
+    - INSTANSI TERKAIT
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -4906,7 +5017,7 @@ tables:
   last: 47
   header: 2
   rows:
-  - - No.
+  - - NO.
     - PROGRAM
     - KEGIATAN
     - SASARAN
@@ -4918,7 +5029,7 @@ tables:
     - ''
     - INSTANSI PENANGGUNG JAWAB
     - INSTANSI TERKAIT
-    - SUMBER PEMBLAYAAN*
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -4937,18 +5048,18 @@ tables:
       sistem informasi kelautan
     - Pengembangan dan Penguatan Indonesia Tsunami Early Warning System (Ina-TEWS)
     - Penguatan sistem peringatan dini bencana (PN 6)
-    - Jumlah InaBuoy (13) Jumlah InaCBT (7) Jumlah InaCAT (3) Jumlah InaTOC 1
+    - Jumlah InaBuoy (13) Jumlah InaCBT (7) Jumlah InaCAT (3) Jumlah InaTOC 1 1
     - '1. Pemasangan dan Operasional InaBuoy di 11 lokasi
 
       2. Pembuatan 4 Set InaBuoy (sebagai cadangan)
 
-      3. Penggelaran dan Operasional InaCBT di 2 lokasi; Labuan Bajo dan Rokatenda.
+      3. Penggelaran dan Operasional InaCBT di 2 lokasi; Labuan Bajo: dan Rokatenda.
 
       4. Peningkatan kapasitas operasional InaCAT di Perairan Utara Bali
 
       5. Revisi DED InaCBT Selat Makasar
 
-      5. Operasional'
+      6. Operasional'
     - '1. Pemasang-an InaBuoy di 2 lokasi
 
       2. Operasi-onal InaBuoy di 13 lokasi
@@ -4976,32 +5087,20 @@ tables:
     - 1. Operasional dan Perawatan InaBuoy di 13 lokasi 2.Operasional dan perawatanIn aCBT di 3 lokasi
       3.Operasional dan perawatan InaCAT di 3 lokasi (PerairanBal i, Palu, Selat Sunda) 4.Penggelaran
       InaCBT Banda Naira 5.Pra penggelaran InaCBT Sipora 6.DED Advanced CBT (Krui, Pelabuhan
-    - 1. Operasional dan Perawatan InaBuoy di 13 lokasi 2.Operasional dan perawatan InaCBT di 4 lokasi
+    - 1.Operasional dan Perawatan InaBuoy di 13 lokasi 2.Operasional dan perawatan InaCBT di 4 lokasi
       3.Operasionalda n perawatan InaCAT di 3 lokasi (Perairan Bali, Palu, Selat Sunda) 4.Penggelaran
-      InaCBT Sipora 5.Proposal Pendanaan Internasion-al DED Advanced CBT (Krui Pelabuhan Ratu Cilacap)
+      InaCBT Sipora 5.Proposal Pendanaan Internasion-al DED Advanced CBT |Krui Pelabuhan Ratu Cilacap)
       -Bluebook Bappenas
     - BRIN
     - KemenPPN/ Bappenas, KKP, Kemenhub, KLHK, BMKG, BIG, TNI, BNPB, Bakamla, BUMN, dan Pemda
     - APBN (AP6) dan/atau Sumber lain yang sah
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
     col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -5013,11 +5112,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 11
+    col: 12
     rows: 2
     cols: 1
   - row: 0
-    col: 12
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 11
     rows: 2
     cols: 1
 - page: 74
@@ -5135,7 +5246,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -5144,7 +5255,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TERKATT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -5187,9 +5298,9 @@ tables:
     - '-'
     - APBN (AP3)
   - - ''
-    - 1.13. Peningkat
-    - :an gizi masyara a
-    - kat kelautan
+    - 1.13. Peningkat P
+    - :an gizi masyara a g
+    - kat kelautan k
     - ''
     - ''
     - ''
@@ -5207,15 +5318,15 @@ tables:
       Pulau-Pulau
     - '1. Persentase ibu hamil Kurang Energi Kronis (KEK);
 
-      2. Persentase kabupaten/ kota dengan ketersediaan'
+      2. Persentase kabupaten / kota dengan ketersediaan'
     - '1: Penanggu-langan KEK pada ibu hamil hingga prevalensi turun menjadi 14,5% 2: Persentase kabupaten/
       kota dengan'
     - '1: Penanggu-langan KEK pada ibu hamil hingga prevalensi turun menjadi 13,0% 2: Persentase kabupaten
       /'
     - '1: Penanggu-langan KEK pada ibu hamil hingga prevalensi turun menjadi 11,5% 2: Persentase kabupaten/
       kota dengan'
-    - '1: Penanggu-langan KEK pada ibu hamil hingga prevalensi turun menjadi 10,0% 2: Persentase kabupaten/
-      kota dengan'
+    - '1: Penanggu-langan KEK pada ibu hamil hingga prevalensi turun menjadi 10,0% 2: Persentase kabupaten
+      / kota dengan'
     - '1: Penanggu-langan KEK pada ibu hamil hingga prevalensi turun menjadi 8,5% 2: Persentase kabupaten/
       kota dengan'
     - Kemenkes
@@ -5265,7 +5376,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -5274,7 +5385,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERRATT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -5358,8 +5469,8 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - IUNSTANSI TERRATT
-    - SUMBER PEMBLAYAAN*
+    - INSTANSI TERKAIT
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -5388,7 +5499,7 @@ tables:
     - ''
     - ''
   - - ''
-    - 1.14. Peningkatan pelindungan ketenagakerjaan
+    - 1.14. Peningkatan pelindungan setenagakerjaan
     - ''
     - ''
     - ''
@@ -5423,10 +5534,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -5443,11 +5550,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 11
+    col: 12
     rows: 2
     cols: 1
   - row: 0
-    col: 12
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 11
     rows: 2
     cols: 1
   - row: 3
@@ -5459,7 +5570,7 @@ tables:
   last: 35
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
     - KEGLATAN
     - SASARAN
@@ -5470,8 +5581,8 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
-    - SUMBER PEMBLAYAAN*
+    - INSTANSI TERKATT
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -5533,13 +5644,13 @@ tables:
     - Inovasi Teknologi Alat Angkut Maritim
     - Infrastruk-tur Kelautan (AP 3)
     - '1. 3 (tiga) Produk Inovasi Teknologi Industri Perkapalan (Wahana Angkut Maritim): Inovasi teknologi
-      Harbour Tug, Inovasi Teknologi Kapal Mini'
+      Harbour Tug; Inovasi Teknologi Kapal Mini'
     - 'L1: Tersertifikasi DED Wahana ALPO (2021) L2: Kinerja hidrodina-mika Kapal Angkut LNG, Kapal Dual
       Fuel Harbour Tug, Wahana Angkut ALPO; L2: Approval'
     - 'L1: Tersertifikasi DED Harbour Tug dual fuel'
     - 'L0: Inovasi Converter Kit Harbour Tug Dula Fuellnovasi Tanki Kapal Mini LNGL1: Tersertifikasi DED
       Kapal Mini LNG'
-    - ''
+    - '-'
     - '-'
     - BRIN
     - KemenESDM, Kemenhub, Kemenperin, BUMN, Perguruan Tinggi, dan Swasta
@@ -5596,7 +5707,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -5695,7 +5806,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGIATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -5727,7 +5838,7 @@ tables:
     - Kumpulan Studi Kasus Kebijakan Kelautan
     - '-'
     - 1 Dokumen
-    - ''
+    - '-'
     - 1 Dokumen
     - '-'
     - LAN
@@ -5743,22 +5854,14 @@ tables:
     - 1 Laporan
     - '-'
     - 1 Laporan
-    - '-'
+    - ''
     - '-'
     - LAN
-    - Kemenko Marves, KemenESDM, KKP, Kemenhub, Kemenparekraf, KemenPUPR, KLHK, dan Keminvest/ BPM
+    - Kemenko Marves, KemenESDM, KKP, Kemenhub, Kemenparekraf, KemenPUPR, KLHK, dan Keminvest/ BKPM
     - APBN (AP1)
   spans:
   - row: 0
     col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -5774,11 +5877,19 @@ tables:
     rows: 1
     cols: 5
   - row: 0
-    col: 10
+    col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 11
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 10
     rows: 2
     cols: 1
   - row: 0
@@ -5887,7 +5998,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - REGATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -5896,7 +6007,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUN G JAWAB
-    - INSTANSI TBRIKATT
+    - INSTANSI TERATI
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -5911,7 +6022,7 @@ tables:
     - ''
     - ''
     - ''
-  - - '1'
+  - - I
     - 2.2. Peningkatan kemampuan dan kinerja pertahanan dan keamanan secara terpadu di seluruh wilayah
       perairan dan wilayah yurisdiksi, serta di luar wilayah yurisdiksi sesuai hukum internasional
     - ''
@@ -5940,10 +6051,10 @@ tables:
 
       3. Angka Kasus Pelanggaran Hukum dan Gangguan Keamanan di Laut'
     - '1: 90 2: 6 3: 265 (2021) 1: 16 2: 5 3: 285 (2020)'
-    - '1: 90 2: 6 3: 246'
-    - '1. 90
+    - '1: 90
 
-      2. 6 3: 224'
+      2. 6 3: 246'
+    - '1: 90 2: 6 3: 224'
     - '1: 90 2: 6 3: 202'
     - '-'
     - Bakamla
@@ -5992,7 +6103,7 @@ tables:
     cols: 12
 - page: 85
   first: 3
-  last: 38
+  last: 36
   header: 2
   rows:
   - - No.
@@ -6197,8 +6308,8 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUN G JAWAB
-    - INSTANSI TERKAT
-    - SUMBER PEMBLAYAAN*
+    - INSTANSI TERKAIT
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -6293,7 +6404,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUN G JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TERKATT
     - SUMBER PEMBLAYAAN*
   - - ''
     - ''
@@ -6326,19 +6437,7 @@ tables:
     - APBN (AP7)
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -6361,6 +6460,18 @@ tables:
     col: 12
     rows: 2
     cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
 - page: 90
   first: 3
   last: 36
@@ -6377,7 +6488,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUN G JAWAB
-    - INSTANSI TBIRKAIT
+    - INSTANSI TERRATT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -6425,10 +6536,10 @@ tables:
     - Penegasan Batas Wilayah Negara Untuk Menegakkan Kedaulatan NKRI
     - Jumlah Peta Batas Negara yang dihasilkan
     - '410.000 Km² (Luas Pulau Kecil: 2033 Km2; Luas Landas Kontinen 407,967 Km2)'
-    - '3.800 Km2 (Luas Pulau Kecil: 1400 Km2; Luas Landas Kontinen 2400 Km2)'
+    - '3.800 Km? (Luas Pulau Kecil: 1400 Km2; Luas Landas Kontinen 2400 Km2)'
     - '3.700 Km² (Luas Pulau Kecil: 500 Km2; Luas Landas Kontinen 500 Km2)'
-    - '3.800 Km² (Luas Pulau Kecil: 1000 Km2 Luas Landas Kontinen 1000 Km2)'
-    - 100.000 Km?
+    - '3.800 Km? (Luas Pulau Kecil: 1000 Km? Luas Landas Kontinen 1000 Km2)'
+    - 100.000 Km2
     - BIG
     - Kemhan, Kemlu, BNPP, dan TNI
     - APBN (AP7)
@@ -6478,7 +6589,7 @@ tables:
   last: 34
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
     - KEGIATAN
     - SASARAN
@@ -6489,7 +6600,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUN G JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -6514,8 +6625,8 @@ tables:
     - P. Kawio, Kab. Kep Sangihe, Sulut; P.Marampit, Kab. Kep Talaud, Sulut; P. Jiew, Kab. Halteng, prov.
       Malut
     - P. Simelucut, Kab. Simeuleu, Aceh; P. Selaut Besar, Kab. Simeuleu, Aceh; P. Rusa, Kab. Aceh Besar,
-      Aceh
-    - P. Fani, Kab. Raja Ampat, Рapua Barat; P. Budd, Kab. Raja Ampat, Papua Ampat; P.Batu Kecil, Kab.
+      Aceh I I
+    - P. Fani, Kab. Raja Ampat, Papua Barat; P. Budd, Kab. Raja Ampat, Papua Ampat; P.Batu Kecil, Kab.
       Pesisir barat, Lampung
     - '-'
     - BNPP
@@ -6549,19 +6660,7 @@ tables:
     - APBN (AP7)
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -6581,6 +6680,18 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
     col: 12
     rows: 2
     cols: 1
@@ -6595,7 +6706,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGIATAN
+    - KEGATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -6604,7 +6715,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUN G JAWAB
-    - INSTANSI TERRATT
+    - INSTANSI TERKAT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -6660,10 +6771,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -6676,15 +6783,19 @@ tables:
     rows: 1
     cols: 5
   - row: 0
-    col: 10
-    rows: 2
-    cols: 1
-  - row: 0
     col: 11
     rows: 2
     cols: 1
   - row: 0
     col: 12
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 10
     rows: 2
     cols: 1
 - page: 93
@@ -6694,7 +6805,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KCGIATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -6703,7 +6814,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUN G JAWAB
-    - INSTANSI TERNAT
+    - INSTANSI TERRATT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -6769,10 +6880,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -6785,15 +6892,19 @@ tables:
     rows: 1
     cols: 5
   - row: 0
-    col: 10
-    rows: 2
-    cols: 1
-  - row: 0
     col: 11
     rows: 2
     cols: 1
   - row: 0
     col: 12
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 10
     rows: 2
     cols: 1
   - row: 3
@@ -6805,9 +6916,9 @@ tables:
   last: 35
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
-    - KEGATAN
+    - KSGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -6816,7 +6927,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUN G JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TERKA T
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -6927,7 +7038,7 @@ tables:
   rows:
   - - NO.
     - PROGRAM
-    - REGIATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -6936,7 +7047,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUN G JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -6982,18 +7093,6 @@ tables:
     - APBN (AP7) dan/atau APBD
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -7011,6 +7110,18 @@ tables:
     cols: 1
   - row: 0
     col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -7136,7 +7247,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -7145,7 +7256,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUN G JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -7185,9 +7296,7 @@ tables:
     - '1: 100 % 2: 6 % 3: 48 %'
     - '1: 100 % 2: 6 % 3: 64 %'
     - '1: 100 % 2: 8 % 3: 100 %'
-    - '1: 100 %
-
-      2. 9 % 3: 21 %'
+    - '1: 100 % 2: 9 % 3: 21 %'
     - Kemhan
     - TNI, Kemenhub, dan BIG
     - APBN (AP7)
@@ -7201,6 +7310,10 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -7212,10 +7325,6 @@ tables:
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
   - row: 0
     col: 10
     rows: 2
@@ -7233,9 +7342,9 @@ tables:
   last: 39
   header: 2
   rows:
-  - - No.
+  - - NO.
     - PROGRAM
-    - KBGIATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -7263,9 +7372,7 @@ tables:
     - ''
     - ''
     - ''
-    - 'oseano-grafi
-
-      3. Persentase luas wilayah perairan Indonesia yang diperbarui selama interval lima tahun.'
+    - oseano-grafi 3.Persentase luas wilayah perairan Indonesia yang diperbarui selama interval lima tahun.
     - ''
     - ''
     - ''
@@ -7295,12 +7402,16 @@ tables:
     - Laporan hasil monitoring implementasi TSS (2021) Laporan hasil penetapan TSS
     - '-'
     - '-'
-    - ''
+    - '-'
     - '-'
     - Kemenhub
     - Kemenko Marves, KKP, Kemenkeu, Kemenkumham, Kementan, KLHK, Kemhan,
     - APBN (AP7)
   spans:
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
   - row: 0
     col: 0
     rows: 2
@@ -7322,10 +7433,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
     col: 10
     rows: 2
     cols: 1
@@ -7344,7 +7451,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGIATAN
+    - REGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -7397,7 +7504,7 @@ tables:
   - - '28'
     - 2.8. Meningkatkan keamanan dan keselamatan pelayaran
     - Pendalaman alur pelabuhan sesuai standar internasional
-    - Menurunnya kepadatan jumlah kapal yang melintas di 28 Pelabuhan Utama
+    - Menurunnya kepadatan jumlah kapal yang melintas I di 28 Pelabuhan Utama
     - Persentase pencapaian standar kinerja pelayanan pelabuhan
     - 82%
     - 83%
@@ -7464,7 +7571,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -7473,7 +7580,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUN G JAWAB
-    - INSTANSI TERKAIT
+    - UNSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -7528,20 +7635,16 @@ tables:
       2. Pendalaman alur laut yang ada, pembuatan alur laut baru sampai kedalaman 22m Low Water Spring
       (LWS), area manuver dan area lego'
     - 1. 2. 3.
+    - '1. ✓ 2.
+
+      3. ✓'
     - '1. √ 2.
 
       3. ✓'
-    - '1. ✓
+    - 1. 2. 3.
+    - '1. V 2.
 
-      2. 1
-
-      3. ✓'
-    - '1. 시 2.
-
-      3. ✓ -'
-    - '1. √
-
-      2. N 3.'
+      3. 1'
     - Kemenhub
     - Kemenko Marves, Kemenhub, KKP, Kemenkeu, Kemenkumham, Kementan, KLHK, Kemhan, TNI, Polri, BMKG,
       Bakamla, Pemda, dan BUMN
@@ -7590,7 +7693,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGIATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -7617,7 +7720,7 @@ tables:
   - - ''
     - ''
     - traffic separation scheme (TSS) berdasarkan regulasi International Maritime Organization (IMO)
-    - 'komoditidari dalam negeri dan dari manca-negara dapat. tersebar dengan aman dan lancar
+    - 'komoditidari dalam negeri dan dari manca-negara dapat . tersebar dengan aman dan lancar
 
       3. Menata keselamatan bernavigasi di Selat Malaka sampai ke utara Selat Bangka dan sebaliknya
 
@@ -7630,14 +7733,12 @@ tables:
 
       4. Membuat pelabuhan baru di seputar titik belok di Selat Phillips di Pulau Karimun'
     - 4. 5.
-    - '4. 1
-
-      5. ᄉ ᅵ'
+    - 4. 4 5.
+    - 4. 5.
+    - 4. √ 5.
     - '4. √
 
       5. v'
-    - 4. √ᅵ 5.
-    - 4. ✓ 5.
     - ''
     - ''
     - ''
@@ -7685,7 +7786,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -7850,7 +7951,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGIATAN
+    - REGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -7859,7 +7960,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUN G JAWAB
-    - INSTANSI TERNAT
+    - INSTANSI TBIRAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -7875,9 +7976,9 @@ tables:
     - ''
     - ''
   - - ''
-    - 3.1. Penataan si 3
-    - 'istem hukum na:'
-    - sional di bidang i
+    - 3.1. Penataan si s s
+    - 'stem hukum na:'
+    - sional di bidang
     - kelautan e
     - ''
     - ''
@@ -7907,7 +8008,7 @@ tables:
     - Jumlah dokumen data OSS Usaha Mikro Kecil Bidang Kelautan dan Perikanan (dokumen)
     - 1 Dokumen (Sistem OSS dapat memberikan data terkait UMKM bidang kelautan dan perikanan)
     - 1 Dokumen (Sistem OSS dapat memberikan data terkait UMKM bidang kelautan dan perikanan)
-    - 1 Dokumen |Sistem OSS dapat nemberikan lata terkait JMKM bidang kelautan dan perikanan)
+    - 1 Dokumen ‘Sistem OSS dapat memberikan data terkait UMKM bidang kelautan dan perikanan)
     - 1 Dokumen (Sistem OSS dapat memberikan data terkait UMKM bidang kelautan dan perikanan)
     - 1 Dokumen (Sistem OSS dapat memberikan data terkait UMKM bidang kelautan dan perikanan)
     - Keminvest/ BKPM
@@ -8053,113 +8154,6 @@ tables:
     col: 1
     rows: 1
     cols: 12
-- page: 110
-  first: 3
-  last: 35
-  header: 2
-  rows:
-  - - No.
-    - PROGRAM
-    - KEGLATAN
-    - SASARAN
-    - OUTPUT
-    - TARGET
-    - ''
-    - ''
-    - ''
-    - ''
-    - INSTANSI PENANGGUN G JAWAB
-    - INSTANSI TERIKATT
-    - SUMBER PEMBLAYAAN*
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '2021'
-    - '2022'
-    - '2023'
-    - '2024'
-    - '2025'
-    - ''
-    - ''
-    - ''
-  - - '10'
-    - 3.3. Pembangunan sistem tata kelola kelautan nasional yang baik, transparan, dan bertanggung jawab
-    - Pembinaan Perencanaan Tata Ruang Daerah
-    - Tersedianya rencana tata ruang daerah yang berkualitas
-    - Jumlah materi teknis dan rancangan peraturan daerah RRTR/RDTR Kabupaten/ Kota (Tahunan)
-    - 400 Matek dan Raperda RDTR Kab/Kota
-    - 400 Matek dan Raperda RDTR Kab/Kota
-    - 400 Matek dan Raperda RDTR Kab/Kota
-    - 400 Matek dan Raperda RDTR Kab/Kota
-    - 400 Matek dan Raperda RDTR Kab/Kota
-    - KemenATR/ BPN
-    - Pemda, KKP, dan Swasta
-    - APBN (AP2), APBD, dan/atau Sumber lain yang sah
-  - - '11'
-    - 3.3. Pembangunan sistem tata kelola kelautan nasional yang baik, transparan, dan bertanggung jawab
-    - Penyusunan RPP Industri Maritim
-    - Tersusunnya RPP Industri Maritim
-    - RPP Industri Maritim
-    - ''
-    - V
-    - '-'
-    - '-'
-    - '-'
-    - Kemenperin
-    - Kemenko Marves, Kemenhub, KKP, Kemenkeu, KLHK, Kemenkumham, Kemensetneg, BRIN, dan BUMN
-    - APBN (AP1)
-  - - '12'
-    - 3.3. Pembangunan sistem tata kelola kelautan nasional yang baik, transparan,
-    - Penyusunan Peraturan Menteri Perindustrian tentang Klasifikasi Galangan Kapal
-    - Terstandarisasi nya klasifikasi galangan kapal dalam rangka peningkatan daya saing
-    - Tersusunnya Peraturan Menteri Perindustrian tentang Klasifikasi Galangan Kapal
-    - '-'
-    - V
-    - '-'
-    - '-'
-    - '-'
-    - Kemenperin
-    - Kemenko Marves, Kemenhub, KKP, Kemenkumham, dan BRIN
-    - APBN (AP1)
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 10
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 12
-    rows: 2
-    cols: 1
 - page: 112
   first: 4
   last: 35
@@ -8273,9 +8267,9 @@ tables:
   last: 37
   header: 2
   rows:
-  - - No.
+  - - NO.
     - PROGRAM
-    - KBGIATAN
+    - KEGATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -8284,7 +8278,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERNAT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -8329,6 +8323,26 @@ tables:
     - APBN (AP1)
   spans:
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 5
     rows: 1
     cols: 5
@@ -8342,26 +8356,6 @@ tables:
     cols: 1
   - row: 0
     col: 12
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
     rows: 2
     cols: 1
 - page: 116
@@ -9107,7 +9101,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -9116,8 +9110,8 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TBIRKAIT
-    - SUMBER PEMBIAYAAN*
+    - INSTANSI TERKAIT
+    - SUMBER PEMBLAYAAN*
   - - ''
     - ''
     - ''
@@ -9164,7 +9158,7 @@ tables:
     - Pembangunan Jembatan Sumsel -Bangka (Potensi)
     - Terbangunnya jalan untuk mendukung 10 Destinasi Pariwisata Prioritas
     - Jembatan yang dibangun (lokasi)
-    - '-'
+    - ''
     - '-'
     - '-'
     - 1 Lokasi
@@ -10432,10 +10426,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 5
@@ -10449,6 +10439,10 @@ tables:
     cols: 1
   - row: 0
     col: 12
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
     rows: 2
     cols: 1
 - page: 138
@@ -10766,7 +10760,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGIATAN
+    - KOGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -10775,7 +10769,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERRATT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -10826,14 +10820,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -10845,6 +10831,14 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 10
     rows: 2
@@ -11197,9 +11191,9 @@ tables:
   last: 31
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
-    - KEGIATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -11238,10 +11232,10 @@ tables:
     - Pemda
     - ''
   - - ''
-    - 4.10. Pengembi • e e e
+    - 4.10. Pengembi
     - angan sistem kc
-    - »nektivitas tran
-    - sportasi laut na s
+    - ynektivitas tran
+    - sportasi laut na
     - isional
     - ''
     - ''
@@ -11266,22 +11260,6 @@ tables:
     - APBN (AP5)
   spans:
   - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 10
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 12
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -11301,12 +11279,28 @@ tables:
     col: 4
     rows: 2
     cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 10
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
 - page: 148
   first: 3
   last: 40
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
     - KEGIATAN
     - SASARAN
@@ -11317,7 +11311,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAT
+    - INSTANSI TRAT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -11338,7 +11332,7 @@ tables:
       (Dukungan KPBU)
     - Terbangunnya Inland Waterways di wilayah Jawa Barat, DKI Jakarta dan Banten
     - Jumlah prasarana transportasi Jabodetabek yang dikembangkan (paket)
-    - ''
+    - '-'
     - '-'
     - '-'
     - Pembebasan Lahan Pembangunan Terminal Cikarang Bekasi Laut (CBL)
@@ -11474,7 +11468,7 @@ tables:
     - Platform Kolaborasi NLE
     - 1.Terlaksana-nya piloting SSm Pengangkutan mulai dari warta kapal Terlaksananya sistem pembayaran
       tunggal dan transparan oleh semua operator Terminal Peti Kemas
-    - Terlaksana-nya piloting Sm Pengangkut-an mulai dari penunjukan keagenan kapal
+    - Terlaksana-nya piloting SSm Pengangkut-an mulai dari penunjukan keagenan kapal
     - Penerapan SSm pengangkutan laut secara nasional
     - Terlaksana-nya penataan atau zonasi Terminal Peti. Kemas
     - '-'
@@ -11535,8 +11529,8 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
-    - SUMBER PEMBLAYAAN*
+    - INSTANSI TERAT
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -11838,7 +11832,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -11847,7 +11841,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI DORI A
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -11903,10 +11897,6 @@ tables:
     - APBN (AP5) dan/atau APBD
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -11915,19 +11905,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 5
   - row: 0
     col: 10
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -11954,7 +11948,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TERKATT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -11989,7 +11983,7 @@ tables:
     - Panjang jalan yang dibangun (Km)
     - '-'
     - '-'
-    - ''
+    - '-'
     - 1 Km
     - '-'
     - KemenPUPR
@@ -12001,7 +11995,7 @@ tables:
     - Terbangunnya jalan dalam rangka mendukung pengembangan 9 Kawasan Industri di Luar Jawa dan 31 Smelter
     - Panjang jalan yang dibangun (Km)
     - '-'
-    - '-'
+    - ''
     - '-'
     - 6 Km
     - '-'
@@ -12009,10 +12003,6 @@ tables:
     - KemenATR/ BPN dan Pemda
     - APBN (AP5) dan/atau APBD
   spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
   - row: 0
     col: 1
     rows: 2
@@ -12045,6 +12035,10 @@ tables:
     col: 12
     rows: 2
     cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
 - page: 156
   first: 3
   last: 34
@@ -12061,7 +12055,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TERRATT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -12098,7 +12092,7 @@ tables:
     - '-'
     - '-'
     - 10 Km
-    - ''
+    - '-'
     - KemenPUPR
     - KemenATR/ BPN dan Pemda
     - APBN (AP5) dan/atau APBD
@@ -12111,11 +12105,15 @@ tables:
     - 4 Km
     - 4,3 Km
     - '-'
-    - '-'
+    - ''
     - KemenPUPR
     - KemenATR/ BPN dan Pemda
     - APBN (AP5) dan/atau APBD
   spans:
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
   - row: 0
     col: 0
     rows: 2
@@ -12136,10 +12134,6 @@ tables:
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
   - row: 0
     col: 10
     rows: 2
@@ -12446,7 +12440,7 @@ tables:
     cols: 1
 - page: 160
   first: 3
-  last: 34
+  last: 35
   header: 2
   rows:
   - - No.
@@ -12460,7 +12454,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERRANT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -12486,7 +12480,7 @@ tables:
       NTB -Pengoperasian Terminal Penumpang (2020)
     - Terminal Gilimas, Provinsi NTB -Pengoperasian Terminal Petikemas
     - '-'
-    - '-'
+    - ''
     - Peningkatan kinerja Terminal Petikemas dengan penambahan alat Bongkar Muat
     - KemenBUMN
     - Kemenhub, Pemda, dan BUMN
@@ -12494,7 +12488,7 @@ tables:
   - - '85'
     - 4.15. Pengembangan dan pembangunan infrastruktur pelabuhan laut
     - Terminal Manyar di Provinsi Jawa Timur
-    - Meningkatnya fasilitas pelabuhan guna mendukung aksesibilitas ke Kawasan Industri Java Integrated
+    - Meningkatnya fasilitas pelabuhan guna mendukung aksesibilitas ke Kawasan Industri Java Inteqrated
     - Terselenggara-nya standardisasi dan pengelolaan pelabuhan (lokasi)
     - '-'
     - Terminal Manyar di Provinsi Jawa Timur - Proses Pembangunan Dermaga
@@ -12505,6 +12499,22 @@ tables:
     - Kemenhub, Pemda, dan BUMN
     - APBN (AP1), APBD, dan/atau Sumber lain yang sah
   spans:
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 10
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
   - row: 0
     col: 0
     rows: 2
@@ -12525,22 +12535,6 @@ tables:
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 10
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 12
-    rows: 2
-    cols: 1
 - page: 161
   first: 3
   last: 37
@@ -12557,7 +12551,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -12614,22 +12608,14 @@ tables:
     - Pembangunan area pendukung
     - KemenBUMN
     - Kemenhub, Pemda, dan BUMN
-    - APBN (AP1), APBD, dan /atau
+    - APBN (AP1), APBD, dan/atau
   spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
   - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
     col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -12641,11 +12627,19 @@ tables:
     rows: 1
     cols: 5
   - row: 0
-    col: 10
+    col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 11
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 10
     rows: 2
     cols: 1
   - row: 0
@@ -12657,7 +12651,7 @@ tables:
   last: 41
   header: 2
   rows:
-  - - No.
+  - - NO.
     - PROGRAM
     - KEGIATAN
     - SASARAN
@@ -12668,7 +12662,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -12689,7 +12683,7 @@ tables:
     - guna mendukung aksesibilitas ke Jaringan Pelabuhan UtamaTerpadu
     - dan pengelolaan pelabuhan (lokasi)
     - Provinsi Nusa Tenggara Timur Mulai Beroperasi (2021) Terminal Multipurpose Labuan Bajo di Provinsi
-      Nusa Tenggara Timur – Proses Pembangunan (2020)
+      Nusa Tenggara Timur -Proses Pembangunan (2020)
     - ''
     - ''
     - ''
@@ -12705,8 +12699,8 @@ tables:
     - Terselenggara-nya standarisasi dan pengelolaan pelabuhan (lokasi)
     - '(1) Pelabuhan Makassar (MNP Lanjutan Pembangunan Tahap 1B dan 1C Pelabuhan Bitung: Lanjuta Pengadaan
       Alat Bongkar Muat, Elektrifikasi ala bongkar muat, lanjutan'
-    - '(1) Pelabuhan • Makassar (MNP): Lanjutan Pembangunan Tahap 1B dan 1C dan Pengadaan Alat Bongkar
-      Muat Pelabuhan · Sorong: Lanjutan pemasangan'
+    - '(1) Pelabuhan Makassar (MNP): Lanjutan Pembangunan Tahap 1B dan 1C dan Pengadaan Alat Bongkar Muat
+      Pelabuhan Sorong: Lanjutan pemasangan'
     - '(1) Pelabuhan Makassar (MNP): Lanjutan Pengadaan Alat Bongkar Muat Pelabuhan Bitung: Pembangunan
       Dermaga Pelabuhan Sorong: Pengadaan'
     - '(1) Pelabuhan Makassar (MNP): Elektrifikasi alat bongkar muat Pelabuhan Bitung: Lanjutan Pembangunan
@@ -12769,8 +12763,8 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERRANT
-    - SUMBER PEMBIAYAAN*
+    - INSTANSI TERKAIT
+    - SUMBER PEMBLAYAAN*
   - - ''
     - ''
     - ''
@@ -12790,7 +12784,7 @@ tables:
     - ''
     - ''
     - 'penambahan jalur FO Pelabuhan Sorong: Lanjutan Perkerasan CY, lanjutan Pengadaan Alat Bongkar Muat,
-      pemasangan instalasi ME di C (2021)'
+      pemasangan instalasi ME di CY (2021)'
     - instalasi ME di CY
     - Alat Bongkar Muat
     - 'Sorong: Pembebasan lahan dan pembangunan fasilitas penunjang'
@@ -12816,7 +12810,7 @@ tables:
     - 4.15. Pengembangan dan
     - Rekonstruksi Pelabuhan Teluk Palu di
     - Mengembalikan fungsi pelayanan
-    - .Pelabuhan yang di rehabilitasi
+    - . Pelabuhan yang di rehabilitasi
     - Diselesaikan-nya seluruh studi
     - Dimulainya pekerjaan konstruksi 3
     - Diselesaikan-nya Terminal Pantoloan,
@@ -12855,11 +12849,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 11
+    col: 12
     rows: 2
     cols: 1
   - row: 0
-    col: 12
+    col: 11
     rows: 2
     cols: 1
 - page: 164
@@ -12993,7 +12987,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TRATT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -13016,7 +13010,7 @@ tables:
       Prov. NTB.'
     - Meningkatnya pelabuhan guna mendukung aksesibilitas ke destinasi pariwisata Wakatobi, Manado-Likupang,
       Labuan Bajo, Lombok Mandalika
-    - Terlaksananya pengembangan/ pembangunan pelabuhan (lokasi)
+    - Terlaksananya pengembangan / pembangunan pelabuhan (lokasi)
     - '1. Pelabuhan Labuan Bajo: 1 (Selesai)
 
       2. Pelabuhan Gili Trawanga n: 1 (selesai)
@@ -13027,7 +13021,7 @@ tables:
       2. Pelabuhan Wanci: 1 (selesai)
 
       3. Pelabuhan Likupang: 1 (selesai)'
-    - ''
+    - '-'
     - ''
     - '-'
     - Kemenhub
@@ -13176,7 +13170,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KSGIATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -13223,14 +13217,14 @@ tables:
     - 1 Lokasi (berlanjut)
     - 1 Lokasi (berlanjut)
     - 1 Lokasi (selesai)
-    - ''
+    - '-'
     - '-'
     - Kemenhub
     - Pemda, BUMN, dan Swasta
     - APBN (AP1), APBD, dan/atau Sumber lain yang sah
   - - '96'
     - 4.15. Pengembangan dan pembangunan infrastruktur pelabuhan laut
-    - Pengerukan alur pelayaran / kolam pelabuhan
+    - Pengerukan alur pelayaran/ kolam pelabuhan
     - Terlaksananya pengerukan alur pelayaran sesuai dengan kedalaman dalam peren-canaan peng-gunaan alur
     - 32 lokasi pengerukan alur
     - 5 Lokasi
@@ -13248,10 +13242,6 @@ tables:
     cols: 1
   - row: 0
     col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -13278,14 +13268,18 @@ tables:
     col: 12
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
 - page: 169
   first: 3
   last: 34
   header: 2
   rows:
-  - - No.
-    - PROGRAM
-    - KEGIATAN
+  - - NO.
+    - PROGIRAM
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -13294,7 +13288,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TORA
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -13354,7 +13348,7 @@ tables:
     - 4.16. Pembangunan prasarana dan sarana yang dibutuhkan dalam
     - Penyediaan Paket Converter Kit untuk Nelayan
     - Tersedianya paket Converter Kit untuk Nelayan (unit)
-    - Jumlah paket Converter Kit untuk Nelayan (unit)
+    - Jumlah paket • Converter Kit untuk Nelayan (unit)
     - 28.000 Unit
     - 40.000 Unit
     - 15.000 Unit
@@ -13411,7 +13405,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGIATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -13420,7 +13414,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TERKATT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -13508,7 +13502,7 @@ tables:
   rows:
   - - NO.
     - PROGRAM
-    - REGLATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -13533,7 +13527,7 @@ tables:
     - ''
     - ''
   - - '105'
-    - 4.16. Pembangunan prasarana dan sarana yang dibutuhkan dalam mengembang-kan usaha bagí nelayan,
+    - 4.16. Pembangunan prasarana dan sarana yang dibutuhkan dalam mengembang-kan usaha bagi nelayan,
       pembudi daya ikan, dan petambak garam
     - Fasilitasi Sarana Rantai Dingin dan Pengolahan kepada UMKM
     - Meningkatnya volume produk olahan hasil kelautan dan perikanan
@@ -13605,7 +13599,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -13614,7 +13608,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERRAT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -13647,8 +13641,8 @@ tables:
   - - '108'
     - 4.16. Pembangunan prasarana dan sarana yang dibutuhkan dalam mengembang-kan usaha bagi nelayan,
       pembudi daya ikan, dan petambak garam
-    - Pendayagunaan pesisir dan pulau-pulau kecil/terluar
-    - '| Pesisir dan pulau-pulau kecil/terluar yang terbangun sarana prasarana dan/atau dimanfaatkan (pulau)'
+    - Pendayagunaar pesisir dan pulau-pulau kecil/terluar
+    - Pesisir dan pulau-pulau kecil/terluar yang terbangun sarana prasarana dan/atau dimanfaatkan (pulau)
     - Pesisir dan Pulau-Pulau kecil/terluar yang terbangun sarana prasarana dan/atau dimanfaatkan (kawasan)
     - 10 Kawasan
     - 11 Kawasan
@@ -13661,7 +13655,7 @@ tables:
   - - '109'
     - 4.16. Pembangunan prasarana dan
     - Pembangunan /rehabilitasi Sarana dan
-    - Terlaksananya pembangunan / rehabilitasi
+    - Terlaksananya pembangunan/ rehabilitasi
     - Jumlah pembangunan /rehabilitasi
     - 41 Unit (2021)
     - 45 Unit
@@ -13810,7 +13804,7 @@ tables:
   last: 36
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
     - KEGIATAN
     - SASARAN
@@ -13821,8 +13815,8 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAT
-    - SUMBER PEMBLAYAAN*
+    - INSTANSI TERKAIT
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -13853,18 +13847,19 @@ tables:
     - Pemda
     - APBN (AP5) dan/atau APBD
   - - ''
-    - '4.18. Penyedia 4 y ikan, dan peta:'
-    - an kemudahan nbak garam
-    - akses terhadap
-    - ilmu pengetahi 3
-    - ıan, teknologi, i o
-    - informasi, lahar
-    - 1, dan pembiaya la a b
-    - 'ian untuk kepe:'
-    - itingan pengem
-    - bangan usaha bi n
-    - agi nelayan, pe i n n
-    - mbudi daya
+    - 4.18. Penyediaan kemudahan akses terhadap ilmu pengetahuan, teknologi, informasi, lahan, dan pembiayaan
+      untuk kepentingan pengembangan usaha bagi nelayan, pembudi daya ikan, dan petambak garam
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
   - - '112'
     - 4.18. Penyediaan kemudahan akses terhadap ilmu pengetahuan, teknologi, informasi, lahan, dan
     - Penyediaan Informasi Peluang Pasar Ekspor
@@ -13915,12 +13910,16 @@ tables:
     col: 12
     rows: 2
     cols: 1
+  - row: 3
+    col: 1
+    rows: 1
+    cols: 12
 - page: 176
   first: 3
   last: 36
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
     - KEGIATAN
     - SASARAN
@@ -14027,7 +14026,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -14056,7 +14055,7 @@ tables:
     - KKP
     - Pemda, BUMN, dan Swasta
     - APBN (AP1), APBD, dan/atau Sumber lain yang sah
-  - - ''
+  - - '1'
     - 4.19. Perluasan kesempatan kerja dan berusaha bagi masyarakat di bidang kelautan, khususnya pada
       sektor perikanan, energi, dan pariwisata bahari
     - ''
@@ -14085,18 +14084,6 @@ tables:
     - APBN (AP2)
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -14108,6 +14095,18 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 10
     rows: 2
@@ -14291,6 +14290,10 @@ tables:
     - yang sah
   spans:
   - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -14310,10 +14313,6 @@ tables:
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
   - row: 0
     col: 10
     rows: 2
@@ -14429,7 +14428,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGATAN
+    - KSGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -14438,7 +14437,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERKAT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -14482,19 +14481,7 @@ tables:
     - APBN (AP1), APBD, dan/atau Sumber lain yang sah
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -14506,11 +14493,23 @@ tables:
     rows: 1
     cols: 5
   - row: 0
-    col: 10
+    col: 11
     rows: 2
     cols: 1
   - row: 0
-    col: 11
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 10
     rows: 2
     cols: 1
   - row: 0
@@ -14524,7 +14523,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -14567,7 +14566,7 @@ tables:
     - Terselenggara-nya pemetaan garis pantai
     - Km Garis Pantai
     - '-'
-    - 6.000 Km?
+    - 6.000 Km²
     - 9.000 Km2
     - 18.000 Km²
     - 8.000 Km²
@@ -14622,7 +14621,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - REGIATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -14631,7 +14630,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -14651,9 +14650,9 @@ tables:
     - Data Batimetri Prioritas
     - Terselenggara-nya pengadaan data batimetri
     - Luas Kilometer (Km²) data batimetri
-    - 1.250 Km2
+    - 1.250 Km²
     - 2.500 Km²
-    - 2.500 Km?
+    - 2.500 Km²
     - 2.500 Km2
     - 2.500 Km²
     - BIG
@@ -14663,7 +14662,7 @@ tables:
     - 5.4. Percepatan penyelesaian rencana tata ruang dan/atau rencana zonasi
     - Pemutakhiran peta Negara Kesatuan Republik Indonesia
     - Termutakhirnya peta Negara Kesatuan Republik Indonesia
-    - Peta Negara Kesatuan Republik Indonesia dimutakhirkan
+    - i Peta Negara Kesatuan Republik Indonesia dimutakhirkan
     - 1 Peta Wilayah NKRI
     - 1 Peta Wilayah NKRI
     - 1 Peta Wilayah NKRI
@@ -14725,7 +14724,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAT
+    - INSTANSI TORIKAT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -14747,107 +14746,12 @@ tables:
     - 1 Peraturan Pemerintah (PP)
     - PP Nomor 21 Tahun 2021 tentang Penyelenggara-an Penataan Ruang
     - '-'
-    - ''
     - '-'
-    - '-'
-    - KemenATR/ BPN
-    - KKP, Kemensetneg, Kemenkumham, Setkab, dan Pemda
-    - APBN (AP6) dan/atau APBD
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 10
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 12
-    rows: 2
-    cols: 1
-- page: 185
-  first: 3
-  last: 36
-  header: 2
-  rows:
-  - - No.
-    - PROGRAM
-    - KEGLATAN
-    - SASARAN
-    - OUTPUT
-    - TARGET
-    - ''
-    - ''
-    - ''
-    - ''
-    - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
-    - SUMBER PEMBIAYAAN*
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '2021'
-    - '2022'
-    - '2023'
-    - '2024'
-    - '2025'
-    - ''
-    - ''
-    - ''
-  - - '5'
-    - 5.4. Percepatan penyelesaian rencana tata ruang dan/atau rencana zonasi
-    - Penyelenggara-an Penataan Ruang
-    - Tersedianya Peraturan Pemerintah (PP) tentang Rencana Tata Ruang Wilayah Nasional
-    - 1 Peraturan Pemerintah (PP)
-    - '-'
-    - ''
-    - V
     - '-'
     - '-'
     - KemenATR/ BPN
     - KKP, Kemensetneg, Kemenkumham, Setkab, dan Pemda
     - APBN (AP6) dan/atau APBD
-  - - '6'
-    - 5.4. Percepatan penyelesaian rencana tata ruang dan/atau rencana zonasi
-    - Perencanaan Ruang Laut
-    - Tersedianya I dokumen Rencana Zonasi Kawasan Antar | Wilayah, dan Rencana Zonasi Kawasan Antar Wilayah
-    - Rancangan Peraturan Presiden tentang Rencana Zonasi Kawasan Antar Wilayah
-    - 3 RPerpres
-    - 4 RPerpres
-    - 3 RPerpres
-    - 2 RPerpres
-    - '-'
-    - KKP
-    - Kemenko Marves, Kemenko Ekon, KemenPPN/ Bappenas, KemenATR/ BPN, Kemenhub, Kemenparekraf, KemenESDM,
-      Kemhan, Kemenkumham, Kemlu, Kemensetneg, Setkab, TNI, Polri, BIG, BNPP, dan Pemda
-    - APBN (AP6) dan/atau Pemda
   spans:
   - row: 0
     col: 0
@@ -14890,7 +14794,7 @@ tables:
   last: 25
   header: 2
   rows:
-  - - No.
+  - - NO.
     - PROGRAM
     - KEGLATAN
     - SASARAN
@@ -14901,8 +14805,8 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
-    - SUMBER PEMBLAYAAN*
+    - INSTANSI TERNAT
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -14929,7 +14833,7 @@ tables:
     - KemenATR/B PN
     - Kemenko Marves Kemenko Ekon, KemenPPN/ Bappenas, KemenATR/BPN, Kemenhub, Kemenparekraf, KemenESDM,
       Kemhan, Kemenkumham, Kemlu, Kemensetneg, Setkab, TNI, Polri, BIG, BNPP, dan Pemda
-    - • APBN (AP6) dan/atau Pemda
+    - '| APBN (AP6) dan/atau Pemda'
   spans:
   - row: 0
     col: 0
@@ -14972,7 +14876,7 @@ tables:
   last: 24
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
     - KEGIATAN
     - SASARAN
@@ -14983,7 +14887,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
+    - INSTANSI TBRKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -15017,12 +14921,12 @@ tables:
       kebijakan satu peta untuk penyusunan tata ruang laut
     - Batimetri Nasional
     - Terselenggara-nya pengelolaan data batimetri nasional
-    - Luas Kilometer (Km²) data batimetri
+    - Luas Kilometer (Km2) data batimetri
     - 46.000 Km2
     - 1.250 Km2
-    - 42.000 Km2
+    - 42.000 Km²
+    - 2.000 Km²
     - 2.000 Km2
-    - 2.000 Km?
     - BIG
     - Kemenko Marves, KemenESDM, Kemenhub, TNI, dan BRIN
     - APBN (AP1)
@@ -15072,7 +14976,7 @@ tables:
   last: 31
   header: 2
   rows:
-  - - No.
+  - - NO.
     - PROGRAM
     - KEGLATAN
     - SASARAN
@@ -15083,7 +14987,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -15180,7 +15084,7 @@ tables:
     - ''
     - INSTANSI PENANGGUNG JAWAB
     - INSTANSI TERKATT
-    - SUMBER PEMBIAYAAN*
+    - SUMBER PEMBIAYAAN.
   - - ''
     - ''
     - ''
@@ -15266,7 +15170,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -15364,7 +15268,7 @@ tables:
   rows:
   - - NO.
     - PROGRAM
-    - KEGIATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -15373,7 +15277,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERRATT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -15429,7 +15333,7 @@ tables:
     - APBN (AP5)
   - - '15'
     - 5.6. Penyederhanaa n perizinan pengelolaan ruang laut
-    - Pengendalian • Pemanfaatan Ruang Laut
+    - Pengendalian Pemanfaatan Ruang Laut
     - Terkendalinya pemanfaatan ruang laut
     - Jumlah lokasi yang dilakukan pengendalian pemanfaatan ruang laut di pusat dan daerah
     - 7 Lokasi (2021) 7 Lokasi (2020)
@@ -15497,7 +15401,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERNAT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -15556,6 +15460,22 @@ tables:
     - APBN (AP5), APBD dan/atau Sumber lain yang sah
   spans:
   - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 10
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -15568,27 +15488,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
     col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 10
-    rows: 2
-    cols: 1
-  - row: 0
     col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 12
     rows: 2
     cols: 1
   - row: 2
@@ -15611,7 +15515,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -15650,7 +15554,7 @@ tables:
     - 15 Km
     - 15 Km
     - 18 Km
-    - '-'
+    - ''
     - KemenPUPR
     - KLHK dan Pemda
     - APBN (AP5) dan/atau APBD
@@ -15663,7 +15567,7 @@ tables:
     - 10 Km
     - 11 Km
     - 4 Km
-    - '-'
+    - ''
     - KemenPUPR
     - KLHK dan Pemda
     - APBN (AP5) dan/atau APBD
@@ -15720,7 +15624,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -15750,7 +15654,7 @@ tables:
     - ''
   - - '22'
     - 5.7. Penguatan pengelolaan wilayah Daerah Aliran Sungai (DAS), pesisir, laut, dan pulau-pulau kecil
-      melalui manajemen terpadu dan berkelaniutan
+      melalui manajemen terpadu dan berkelanjutan
     - Sistem Pengelolaan Persampahan Skala Kota
     - Pemulihan Empat Daerah Aliran Sungai Kritis
     - Jumlah TPA yang dibangun (unit)
@@ -15792,15 +15696,19 @@ tables:
     - APBN (AP5)
   spans:
   - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 0
     col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -15811,10 +15719,6 @@ tables:
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
   - row: 0
     col: 10
     rows: 2
@@ -15834,7 +15738,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -15843,7 +15747,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERNAT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -15863,7 +15767,7 @@ tables:
       melalui manajemen terpadu dan berkelanjutan
     - Pemetaan potensi land subsidence kota-kota besar, kawasan strategis nasional dan kawasan industri
     - Tersedianya informasi kondisi 4 DAS dalam rangka Pemulihan Empat Daerah Aliran Sungai Kritis
-    - 'Jumlah infomasi kondisi 4 DAS Prioritas: Citarum Jawa Barat) Cisadane (Banten, Jawa Barat) Ciliwung
+    - 'Jumlah infomasi kondisi 4 DAS Prioritas: Citarum (Jawa Barat) Cisadane (Banten, Jawa Barat) Ciliwung
       (DKI Jakarta, Jawa Barat) Serayu (Jawa Tengah)'
     - 4 Unit (informasi)
     - 4 Unit (informasi)
@@ -15902,19 +15806,7 @@ tables:
     - APBN (AP6) dan/atau Sumber lain yang sah
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -15925,6 +15817,18 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
   - row: 0
     col: 10
     rows: 2
@@ -16002,14 +15906,6 @@ tables:
     - APBN (AP5) dan/atau APBD
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 2
     rows: 2
     cols: 1
@@ -16018,13 +15914,21 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
   - row: 0
     col: 10
     rows: 2
@@ -16053,7 +15957,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -16106,10 +16010,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -16121,6 +16021,10 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 10
     rows: 2
@@ -16150,7 +16054,7 @@ tables:
     - ''
     - INSTANSI PENANGGUNG JAWAB
     - INSTANSI TERKAIT
-    - SUMBER PEMBIAYAAN*
+    - SUMBER PEMBLAYAAN*
   - - ''
     - ''
     - ''
@@ -16250,7 +16154,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KOGIATAN
+    - KEGATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -16259,7 +16163,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERAT
+    - INSTANSI TERNAT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -16367,7 +16271,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERRATT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -16463,7 +16367,7 @@ tables:
   last: 32
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
     - KEGLATAN
     - SASARAN
@@ -16474,7 +16378,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERRAT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -16668,7 +16572,7 @@ tables:
     - ''
     - INSTANSI PENANGGUNG JAWAB
     - INSTANSI TERKAIT
-    - SUMBER PEMBLAYAAN*
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -16716,7 +16620,7 @@ tables:
       Pesisir Perkotaan Pantura Jawa
     - Panjang tanggul laut, breakwater, dan bangunan pengaman pantai lainnya yang dibangun atau ditingkatkan
       di Kawasan Pesisir Utara Pulau Jawa (Km)
-    - 14,1 Km (2021) • 12,8 Km (2020)
+    - 14,1 Km (2021) 12,8 Km (2020)
     - 14,5 Km
     - 15,3 Km
     - 15,2 Km
@@ -16827,16 +16731,16 @@ tables:
       4. Pra Penggelaran Selat Makassar.'
     - '1. Operasioal dan Perawatan InaBuoy di 13 lokasi
 
-      2. Operasional : 2 InaCBT Labuhan Bajo dan Rokatenda
+      2. Operasional . 2 InaCBT Labuhan Bajo dan Rokatenda
 
-      3. Penggelaran. InaCBT Selat Makassar
+      3. Penggelaran . InaCBT Selat Makassar
 
       4. Operasional'
     - '1. Operasional dan Perawatan InaBuoy di 13 lokasi
 
       2. Operasional dan perawatan InaCBT di 3 lokasi
 
-      3. Operasional dan perawatan InaCAT di 3 lokasi'
+      3. Operasional. dan perawatan InaCAT di 3 lokasi'
     - '1. Operasional dan Perawatan InaBuoy di 13 lokasi
 
       2. Operasional dan perawatan InaCBT di 4 lokasi
@@ -16889,7 +16793,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGIATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -16918,11 +16822,11 @@ tables:
     - ''
     - ''
     - ''
-    - Labuan Bajo dan Rokatenda. Peningkatan ! kapasitas operasional InaCAT di Perairan Utara Bali Revisi
-      DED InaCBT Selat Makasar Operasional InaTOC
+    - 'Labuan Bajo dan Rokatenda. Peningkatan: kapasitas operasional InaCAT di Perairan Utara Bali Revisi
+      DED InaCBT Selat Makasar Operasional InaTOC'
     - 'FS, DTS, DEDInaCBT Banda Naira
 
-      5. Operasional ! InaCAT di Perairan Palu
+      5. Operasional : InaCAT di Perairan Palu
 
       5. Operasional InaTOCFS Advanced CBT (Krui-Pelabuhan Ratu-Cilacap)'
     - 'InaCAT di Perairan Selat Sunda
@@ -16931,7 +16835,7 @@ tables:
       (Krui-Pelabuhan Ratu-Cilacap)'
     - '(Perairan Bali, Palu, Selat Sunda)
 
-      4. Penggelaran InaCBT Banda Naira
+      4. Penggelaran. InaCBT Banda Naira
 
       5. Pra penggelaran InaCBT SiporaDED Advanced CBT (Krui-Pelabuhan Ratu-Cilacap)'
     - '(Perairan Bali, Palu, Selat Sunda)
@@ -16986,7 +16890,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -16995,8 +16899,8 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAIT
-    - SUMBER PEMBIAYAAN
+    - INSTANSI TERKAT
+    - SUMBER PEMBLAYAAN
   - - ''
     - ''
     - ''
@@ -17057,15 +16961,19 @@ tables:
     - APBN (AP4) dan/atau APBD
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
     col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -17076,10 +16984,6 @@ tables:
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
   - row: 0
     col: 10
     rows: 2
@@ -17103,7 +17007,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -17161,7 +17065,7 @@ tables:
     - Sekolah Pelayaran dan Perikanan yang
     - SMK yang Dikembangka n Menjadi Pusat
     - Terbentuknya Pusat Keunggulan (Center Of
-    - 3 SMK(2021) 3 SMK(2020)
+    - 3 SMK(2021) 3 SMK (2020)
     - 3 SMK
     - 3 SMK
     - 3 SMK
@@ -17199,11 +17103,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 11
+    col: 12
     rows: 2
     cols: 1
   - row: 0
-    col: 12
+    col: 11
     rows: 2
     cols: 1
 - page: 214
@@ -17213,7 +17117,7 @@ tables:
   rows:
   - - NO.
     - PROGRAM
-    - KEGIATAN
+    - KECGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -17222,7 +17126,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TBIRKAIT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN
   - - ''
     - ''
@@ -17250,7 +17154,7 @@ tables:
     - ''
     - Tinggi
     - ''
-  - - I
+  - - '1'
     - 6.2. Mengidentifikasi dan menginventarisasi nilai budaya dan sistem sosial kelautan di wilayah Negara
       Kesatuan Republik Indonesia sebagai bagian dari sistem kebudayaan nasional
     - ''
@@ -17281,18 +17185,6 @@ tables:
     - APBN (AP1) dan/atau APBD
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -17304,6 +17196,18 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 10
     rows: 2
@@ -17320,126 +17224,6 @@ tables:
     col: 1
     rows: 1
     cols: 12
-- page: 215
-  first: 3
-  last: 34
-  header: 2
-  rows:
-  - - No.
-    - PROGRAM
-    - KEGIATAN
-    - SASARAN
-    - OUTPUT
-    - TARGET
-    - ''
-    - ''
-    - ''
-    - ''
-    - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TER AT
-    - SUMBER PEMBIAYAAN *
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '2021'
-    - '2022'
-    - '2023'
-    - '2024'
-    - '2025'
-    - ''
-    - ''
-    - ''
-  - - ''
-    - 6.3. Membangki 6 gl
-    - itkan pemahama
-    - n wawasan dan !
-    - əudaya bahari d
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - '6'
-    - 6.3. Membangkit-kan pemahaman wawasan dan budaya bahari
-    - Pelayanan arsip sebagai memori kolektif dan jati diri bangsa
-    - Meningkat-nya pengguna pelayanan arsip sebagai memori kolektif dan jati diri bangsa
-    - Jumlah pengguna pelayanan arsip sebagai memori kolektif dan jati diri bangsa
-    - 5.000 (2021) 5.000 (2020)
-    - '5.000'
-    - '5.000'
-    - '5.000'
-    - '5.000'
-    - ANRI
-    - Pemda
-    - APBN (AP4) dan/atau APBD
-  - - '7'
-    - 6.3. Membangkit-kan pemahaman wawasan dan budaya bahari
-    - Arsip yang dimanfaatkan sebagai memori kolektif dan jati diri bangsa
-    - Meningkatnya Sistem dan Jaringan Informasi Sistem Kearsipan
-    - Jumlah arsip yang dimanfaatkan sebagai memori kolektif dan jati diri bangsa
-    - 25 (2021) 25 (2020)
-    - '25'
-    - '25'
-    - '25'
-    - '25'
-    - ANRI
-    - Seluruh Kementerian/ Lembaga dan Pemda
-    - APBN (AP4) dan/atau APBD
-  - - '8'
-    - 6.3. Membangkit-kan pemahaman wawasan dan budaya bahari
-    - Fasilitasi penerapan pariwisata berkelanjutan
-    - Meningkatkan kualitas destinasi wisata bahari dengan penerapan standar
-    - Lokasi destinasi pariwisata bahari
-    - 3 Lokasi (2021) 3 Lokasi (2020)
-    - 3 Lokasi
-    - 3 Lokasi
-    - 3 Lokasi
-    - 3 Lokasi
-    - Kemenparekraf
-    - Kemenko Marves, KLHK, KKP, Kemendagri, Badan Otorita Pariwisata,
-    - APBN (AP1) dan/atau APBD
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 10
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 12
-    rows: 2
-    cols: 1
 - page: 216
   first: 3
   last: 37
@@ -17447,7 +17231,7 @@ tables:
   rows:
   - - NO.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -17554,7 +17338,7 @@ tables:
   last: 36
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
     - KEGIATAN
     - SASARAN
@@ -17610,13 +17394,13 @@ tables:
   - - ''
     - 6.4. Melakukan
     - 'harmonisasi da:'
-    - n pengembangan P
-    - '1 unsur kearifan :'
-    - lokal ke dalam s • -
-    - istem pengelola e
-    - an dan pemanfa
+    - 2 pengembangar e
+    - 1 unsur kearifan r
+    - lokal ke dalam s I s
+    - istem pengelola
+    - 'an dan pemanfa:'
     - atan sumber day
-    - a kelautan yang a
+    - a kelautan yang
     - lestari
     - ''
     - ''
@@ -17758,7 +17542,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGIATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -17768,7 +17552,7 @@ tables:
     - ''
     - INSTANSI PENANGGUNG JAWAB
     - INSTANSI TERKAIT
-    - SUMBER PEMBLAYAAN*
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -17818,6 +17602,14 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 1
     rows: 2
     cols: 1
@@ -17826,17 +17618,9 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
   - row: 0
     col: 10
     rows: 2
@@ -17856,7 +17640,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGIATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -17866,7 +17650,7 @@ tables:
     - ''
     - INSTANSI PENANGGUNG JAWAB
     - INSTANSI TERKAIT
-    - SUMBER PEMBLAYAAN*
+    - SUMBER PEMBIAYAAN*
   - - ''
     - ''
     - ''
@@ -17900,8 +17684,8 @@ tables:
     - Indonesia menjadi anggota Dewan Kategori C International Maritime Organization (IMO)
     - Terpilihnya Indonesia menjadi anggota Dewan Kategori C International Maritime Organization (IMO)
     - ✓ (untuk periode 2022-2023)
-    - ''
-    - ✓ (untuk periode 2024-2027)
+    - '-'
+    - V (untuk periode 2024-2027)
     - '-'
     - '-'
     - Kemenhub
@@ -18081,8 +17865,8 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAT
-    - SUMBER PEMBIAYAAN*
+    - INSTANSI TERKAIT
+    - SUMBER PEMBLAYAAN*
   - - ''
     - ''
     - ''
@@ -18131,7 +17915,7 @@ tables:
     - '- (2021) 1 Kegiatan (2020)'
     - 1 Kegiatan
     - 1 Kegiatan
-    - ''
+    - '-'
     - '-'
     - Kemlu
     - Kemenko Marves
@@ -18335,19 +18119,11 @@ tables:
     - APBN (AP7)
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
     col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -18370,6 +18146,14 @@ tables:
     col: 12
     rows: 2
     cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
 - page: 228
   first: 3
   last: 35
@@ -18377,7 +18161,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -18386,7 +18170,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERAT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -18432,123 +18216,6 @@ tables:
     - Kemenko Marves
     - Kemenko Polhukam, Kemlu, Kemenhub, Kemenkumham, Kemenhan, KKP, Bakamla, Basarnas, Kejaksaan, TNI,
       dan Polri
-    - APBN (AP7)
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 10
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 11
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 12
-    rows: 2
-    cols: 1
-- page: 229
-  first: 3
-  last: 35
-  header: 2
-  rows:
-  - - No.
-    - PROGRAM
-    - KEGIATAN
-    - SASARAN
-    - OUTPUT
-    - TARGET
-    - ''
-    - ''
-    - ''
-    - ''
-    - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKART
-    - SUMBER PEMBIAYAAN*
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '2021'
-    - '2022'
-    - '2023'
-    - '2024'
-    - '2025'
-    - ''
-    - ''
-    - ''
-  - - '18'
-    - 7.1. Peningkatan kepemimpinan di dalam berbagai kerjasama di bidang kelautan pada tingkat bilateral,
-      regional, dan multilateral
-    - Peran dan partisipasi aktif Indonesia dalam kerjasama bilateral dan multilateral keamanan dan keselamatan
-      laut
-    - Optimalisasi diplomasi maritim melalui berbagai kerja sama di bidang kelautan pada tingkat bilateral
-      dan multilateral
-    - Terlaksananya kegiatan diplomasi maritim melalui kerjasama bilateral dan multilateral keamanan dan
-      keselamatan laut
-    - 3 Kegiatan
-    - 3 Kegiatan
-    - 3 Kegiatan
-    - 3 Kegiatan
-    - 3 Kegiatan
-    - Kemenko Marves
-    - Kemenko Polhukam, Kemlu, Kemenhub, Kemenkumham, Kemenhan, KKP, Bakamla, Basarnas, Kejaksaan, TNI
-      dan Polri
-    - APBN (AP7)
-  - - '19'
-    - 7.1. Peningkatan kepemimpinan di dalam berbagai kerjasama di bidang kelautan pada tingkat bilateral,
-      regional, dan multilateral
-    - Terlibat dalam kegiatan forum pertemuan Kepala Staf AL ASEAN dan forum strategis kawasan lainnya
-      seperti IONS dan WPNS
-    - Terlaksananya dukungan terhadap kebijakan negara terhadap sentralitas ASEAN melalui peran danpartisipasi
-      aktif TNI AL dalam kegiatan kerja sama pertahanan
-    - 1.Rata-rata jumlah tanggapan / rekomen dasi terhadap konsep/inisi atif yang diterima dalam pembahasan
-      di forum ASEAN
-    - '1. 2
-
-      2. 50%
-
-      3. 1:1'
-    - '1. 2
-
-      2. 100%
-
-      3. 1:1'
-    - '1. 2 2.
-
-      3. 1:1'
-    - '1. 2 2.
-
-      3. 1:1'
-    - '1. 2 2.
-
-      3. 1.1'
-    - Kemhan
-    - Kemlu dan TNI
     - APBN (AP7)
   spans:
   - row: 0
@@ -18713,7 +18380,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -18722,7 +18389,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERNAT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -18741,7 +18408,7 @@ tables:
     - ''
     - ''
     - ''
-    - 3. Jumlah pengesahan dokumen perjanjian kerja sama (MoU, ToR, IA, dll.) dengan Angkatan Laut Non-ASEAN
+    - 3. Jumlah pengesahan dokumen perjanjian kerja sama (MoU, ToR, IA, dl.) dengan Angkatan Laut Non-ASEAN
     - ''
     - ''
     - ''
@@ -18821,7 +18488,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGIATAN
+    - KEGATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -18831,7 +18498,7 @@ tables:
     - ''
     - INSTANSI PENANGGUNG JAWAB
     - INSTANSI TERKAIT
-    - SUMBER PEMBIAYAAN*
+    - SUMBER PEMBLAYAAN*
   - - ''
     - ''
     - ''
@@ -18927,7 +18594,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -19003,7 +18670,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGLATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -19046,19 +18713,11 @@ tables:
     - APBN (AP7)
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
     col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -19069,6 +18728,14 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
   - row: 0
     col: 10
     rows: 2
@@ -19088,7 +18755,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGILATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -19097,7 +18764,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKAT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -19132,6 +18799,14 @@ tables:
     - APBN (AP7)
   spans:
   - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 0
     rows: 2
     cols: 1
@@ -19147,14 +18822,6 @@ tables:
     col: 3
     rows: 2
     cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
   - row: 0
     col: 10
     rows: 2
@@ -19174,7 +18841,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGATAN
+    - KEGLATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -19183,7 +18850,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI DRA
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -19446,7 +19113,7 @@ tables:
   last: 26
   header: 2
   rows:
-  - - NO.
+  - - No.
     - PROGRAM
     - KEGIATAN
     - SASARAN
@@ -19457,7 +19124,7 @@ tables:
     - ''
     - ''
     - INSTANSI PENANGGUNG JAWAB
-    - INSTANSI TERKATT
+    - INSTANSI TERKAIT
     - SUMBER PEMBIAYAAN*
   - - ''
     - ''
@@ -19526,10 +19193,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
     col: 4
     rows: 2
     cols: 1
@@ -19543,6 +19206,10 @@ tables:
     cols: 1
   - row: 0
     col: 11
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -19593,7 +19260,7 @@ tables:
     - Submisi Segmen Utara Papua
     - Submisi Segmen Barat Daya Sumatera
     - Submisi Segmen Selatan Jawa -Nusa Tenggara
-    - '-'
+    - ''
     - Kemlu
     - Kemenko Marves dan BIG
     - APBN (AP7)
@@ -19628,19 +19295,11 @@ tables:
     - APBN (AP7)
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 2
     cols: 1
   - row: 0
     col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -19651,6 +19310,14 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
   - row: 0
     col: 10
     rows: 2
@@ -19674,7 +19341,7 @@ tables:
   rows:
   - - No.
     - PROGRAM
-    - KEGATAN
+    - KEGIATAN
     - SASARAN
     - OUTPUT
     - TARGET
@@ -19684,7 +19351,7 @@ tables:
     - ''
     - INSTANSI PENANGGUNG JAWAB
     - INSTANSI TERKAIT
-    - SUMBER PEMBIAYAAN*
+    - SUMBER PEMBLAYAAN*
   - - ''
     - ''
     - ''
@@ -19699,8 +19366,8 @@ tables:
     - ''
     - ''
   - - ''
-    - 7.7. Pembakuan nama pulau
-    - ''
+    - 7.7. Pembakuar ar
+    - 1 nama pulau
     - ''
     - ''
     - ''
@@ -19774,10 +19441,6 @@ tables:
     col: 12
     rows: 2
     cols: 1
-  - row: 2
-    col: 1
-    rows: 1
-    cols: 12
 - page: 245
   first: 4
   last: 19
@@ -19868,7 +19531,7 @@ tables:
     - Kemhan
     - Kementerian Pertahanan
   - - '25.'
-    - Keminvest/BKPM
+    - Keminvest/ BKPM
     - Kementerian Investasi/Badan Koordinasi Penanaman Modal
   - - '26.'
     - Kemlu
@@ -19945,4 +19608,19 @@ tables:
   - - '47.'
     - BUMN
     - Badan Usaha Milik Negara
+  spans: []
+- page: 248
+  first: 3
+  last: 5
+  header: 0
+  rows:
+  - - No.
+    - Singkatan/Akronim
+    - Keterangan
+  - - '48.'
+    - Pemda
+    - Pemerintah Daerah
+  - - '49.'
+    - Swasta
+    - Pihak nonpemerintah
   spans: []
