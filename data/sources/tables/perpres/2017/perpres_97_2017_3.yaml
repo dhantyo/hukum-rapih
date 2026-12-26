@@ -60,11 +60,11 @@ tables:
       Nasional (BSN), pemerintah daerah provinsi (pemprov), dan pemerintah daerah
   spans:
   - row: 0
-    col: 14
+    col: 3
     rows: 2
     cols: 1
   - row: 0
-    col: 15
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -72,15 +72,11 @@ tables:
     rows: 1
     cols: 9
   - row: 0
-    col: 4
+    col: 14
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -88,7 +84,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
     rows: 2
     cols: 1
 - page: 2
@@ -166,19 +166,15 @@ tables:
       dan pemkab/kota
   spans:
   - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 15
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 9
   - row: 0
-    col: 4
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -186,19 +182,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 15
     rows: 2
     cols: 1
   - row: 0
     col: 0
     rows: 2
     cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
   - row: 2
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 2
@@ -206,7 +206,7 @@ tables:
     rows: 2
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 2
     cols: 1
 - page: 3
@@ -298,19 +298,23 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 15
-    rows: 2
-    cols: 1
+    col: 5
+    rows: 1
+    cols: 9
   - row: 0
     col: 14
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 9
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
-    col: 4
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -318,19 +322,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
+    col: 15
     rows: 2
     cols: 1
   - row: 2
-    col: 2
+    col: 0
     rows: 3
     cols: 1
   - row: 2
@@ -338,12 +338,12 @@ tables:
     rows: 3
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 3
     cols: 1
 - page: 4
   first: 3
-  last: 48
+  last: 33
   header: 2
   rows:
   - - NO.
@@ -414,7 +414,15 @@ tables:
     - Kementerian PUPR, Kemenperind, Kemendag, Kemendagri, BPPT, BSN, BEKRAF, pemprov, dan pemkab/kota
   spans:
   - row: 0
-    col: 15
+    col: 5
+    rows: 1
+    cols: 9
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -422,19 +430,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 9
-  - row: 0
-    col: 4
+    col: 15
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -442,11 +442,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 2
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 2
@@ -454,7 +454,7 @@ tables:
     rows: 2
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 2
     cols: 1
 - page: 5
@@ -531,6 +531,18 @@ tables:
     - Kementerian PUPR, Kemenperind, Kemendag, Kemendagri, pemprov, dan pemkab/kota
   spans:
   - row: 0
+    col: 5
+    rows: 1
+    cols: 9
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 14
     rows: 2
     cols: 1
@@ -539,35 +551,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 9
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
     rows: 2
     cols: 1
-  - row: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
     col: 2
     rows: 2
     cols: 1
   - row: 2
     col: 1
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 2
     rows: 2
     cols: 1
   - row: 2
@@ -661,6 +661,10 @@ tables:
     - ''
   spans:
   - row: 0
+    col: 5
+    rows: 1
+    cols: 9
+  - row: 0
     col: 14
     rows: 2
     cols: 1
@@ -669,11 +673,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 9
+    col: 0
+    rows: 2
+    cols: 1
   - row: 0
-    col: 4
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -681,28 +689,20 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 2
-    col: 2
-    rows: 2
+    col: 0
+    rows: 3
     cols: 1
   - row: 2
     col: 1
     rows: 3
     cols: 1
   - row: 2
-    col: 0
-    rows: 3
+    col: 2
+    rows: 2
     cols: 1
 - page: 7
   first: 3
@@ -762,6 +762,22 @@ tables:
       (Kemenristek Dikti),
   spans:
   - row: 0
+    col: 5
+    rows: 1
+    cols: 9
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 14
     rows: 2
     cols: 1
@@ -770,27 +786,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 9
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 0
     col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
     rows: 2
     cols: 1
 - page: 8
@@ -867,15 +867,11 @@ tables:
       kota
   spans:
   - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 9
   - row: 0
-    col: 15
+    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -883,11 +879,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
+    col: 14
     rows: 2
     cols: 1
   - row: 0
@@ -895,11 +887,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 2
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 2
@@ -907,7 +907,7 @@ tables:
     rows: 2
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 3
@@ -996,7 +996,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 15
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -1008,15 +1016,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
+    col: 15
     rows: 2
     cols: 1
   - row: 2
@@ -1082,11 +1082,7 @@ tables:
       Daerah Tertinggal dan Transmigrasi (Kemendes PDTT)
   spans:
   - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 15
+    col: 4
     rows: 2
     cols: 1
   - row: 0
@@ -1094,15 +1090,11 @@ tables:
     rows: 1
     cols: 9
   - row: 0
-    col: 4
+    col: 14
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -1110,7 +1102,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
     rows: 2
     cols: 1
 - page: 11
@@ -1190,15 +1190,15 @@ tables:
     rows: 1
     cols: 9
   - row: 0
-    col: 14
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 15
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 4
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -1206,27 +1206,27 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 14
     rows: 2
     cols: 1
   - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 2
     col: 0
     rows: 2
     cols: 1
   - row: 2
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 2
     col: 1
     rows: 2
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 2
     cols: 1
 - page: 12
@@ -1286,6 +1286,10 @@ tables:
     - ''
   spans:
   - row: 0
+    col: 5
+    rows: 1
+    cols: 9
+  - row: 0
     col: 14
     rows: 2
     cols: 1
@@ -1294,15 +1298,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 9
-  - row: 0
-    col: 4
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 3
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -1310,11 +1310,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 3
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 4
     rows: 2
     cols: 1
 - page: 13
@@ -1394,15 +1394,15 @@ tables:
     rows: 1
     cols: 9
   - row: 0
-    col: 14
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 15
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 4
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -1410,27 +1410,27 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 14
     rows: 2
     cols: 1
   - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 2
     col: 0
     rows: 2
     cols: 1
   - row: 2
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 2
     col: 1
     rows: 2
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 2
     cols: 1
 - page: 14
@@ -1506,6 +1506,18 @@ tables:
       dan pemkab/ kota
   spans:
   - row: 0
+    col: 5
+    rows: 1
+    cols: 9
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 14
     rows: 2
     cols: 1
@@ -1514,35 +1526,23 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 9
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
     rows: 2
     cols: 1
-  - row: 2
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
     col: 2
     rows: 2
     cols: 1
   - row: 2
     col: 1
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 2
     rows: 2
     cols: 1
   - row: 2
@@ -1590,7 +1590,7 @@ tables:
     - ''
     - ''
     - 3) Pembentukan bank sampah induk di kabupaten /kota
-    - Kabupa-ten /kota
+    - Kabupa-ten/kota
     - '8'
     - '8'
     - '8'
@@ -1628,6 +1628,18 @@ tables:
     rows: 1
     cols: 9
   - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 14
     rows: 2
     cols: 1
@@ -1636,31 +1648,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 0
+  - row: 2
     col: 0
     rows: 2
     cols: 1
   - row: 2
     col: 1
-    rows: 2
-    cols: 1
-  - row: 2
-    col: 0
     rows: 2
     cols: 1
 - page: 16
@@ -1736,15 +1736,11 @@ tables:
       dan pemkab/kota
   spans:
   - row: 0
-    col: 15
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 9
   - row: 0
-    col: 14
+    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -1752,11 +1748,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 3
+    col: 14
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -1764,7 +1760,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
     rows: 2
     cols: 1
   - row: 2
@@ -1772,11 +1772,11 @@ tables:
     rows: 2
     cols: 1
   - row: 2
-    col: 1
+    col: 0
     rows: 2
     cols: 1
   - row: 2
-    col: 0
+    col: 1
     rows: 2
     cols: 1
 - page: 17
@@ -1852,15 +1852,23 @@ tables:
       dan pemkab/ kota
   spans:
   - row: 0
-    col: 15
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 9
   - row: 0
     col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -1872,19 +1880,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
+    col: 15
     rows: 2
     cols: 1
   - row: 2
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 2
@@ -1892,7 +1892,7 @@ tables:
     rows: 2
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 2
     cols: 1
 - page: 18
@@ -1937,7 +1937,7 @@ tables:
     - f. Penguatan keterlibatan masyarakat melalui komunikasi, informasi, dan edukasi (KIE)
     - 1) Peningkatan pengurangan Sampah Rumah Tangga dan Sampah Sejenis Sampah Rumah Tangga melalui KIE
       secara formal dan informal
-    - Kabupa-ten/kota
+    - Kabupa-ten /kota
     - '27'
     - '28'
     - '38'
@@ -1953,17 +1953,17 @@ tables:
       Kementerian Sosial (Kemensos), pemprov, dan pemkab/ kota
   spans:
   - row: 0
-    col: 14
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 15
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 9
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 3
     rows: 2
@@ -1973,15 +1973,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 5
+    rows: 1
+    cols: 9
+  - row: 0
+    col: 14
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
+    col: 15
     rows: 2
     cols: 1
 - page: 19
@@ -2044,7 +2044,7 @@ tables:
     - ''
     - 3) Pengembangan kegiatan pendauran ulang dan pemanfaatan kembali Sampah Rumah Tangga dan Sampah
       Sejenis Sampah Rumah Tangga skala rumah tangga dan skala permukiman berbasis kawasan
-    - Kabupa-ten /kota
+    - Kabupa-ten/kota
     - '25'
     - '30'
     - '35'
@@ -2059,19 +2059,19 @@ tables:
       Kemenper-ind, Kementerian PUPR,
   spans:
   - row: 0
-    col: 15
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 9
   - row: 0
-    col: 14
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 4
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -2079,27 +2079,27 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 14
     rows: 2
     cols: 1
   - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 2
     col: 0
     rows: 2
     cols: 1
   - row: 2
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 2
     col: 1
     rows: 2
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 2
     cols: 1
 - page: 20
@@ -2183,15 +2183,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 15
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -2203,7 +2195,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
     rows: 2
     cols: 1
   - row: 2
@@ -2308,7 +2308,19 @@ tables:
     - Kemenperind, Kementerian PPN/Bap-penas, Kemenkeu, Kemendag, pemprov, dan pemkab/kota
   spans:
   - row: 0
-    col: 15
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -2320,24 +2332,16 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 0
     col: 4
     rows: 2
     cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
+  - row: 2
     col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
+    rows: 3
     cols: 1
   - row: 2
     col: 1
@@ -2345,10 +2349,6 @@ tables:
     cols: 1
   - row: 2
     col: 2
-    rows: 3
-    cols: 1
-  - row: 2
-    col: 0
     rows: 3
     cols: 1
 - page: 22
@@ -2408,17 +2408,9 @@ tables:
     - Kemenperind, Kementerian PPN/Bap-penas, Kemenkeu, Kemendag, pemprov, dan pemkab/kota
   spans:
   - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 9
-  - row: 0
-    col: 15
-    rows: 2
-    cols: 1
   - row: 0
     col: 3
     rows: 2
@@ -2428,7 +2420,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 14
     rows: 2
     cols: 1
   - row: 0
@@ -2437,6 +2429,14 @@ tables:
     cols: 1
   - row: 0
     col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
     rows: 2
     cols: 1
 - page: 23
@@ -2481,7 +2481,7 @@ tables:
     - ''
     - 5) Penerapan sistem disinsentif bagi kabupaten/kota yang tidak melakukan pengurangan Sampah Rumah
       Tangga dan Sampah Sejenis Sampah Rumah Tangga berbasis masyarakat
-    - Kabupa-ten /kota /tahun
+    - Kabupa-ten/kota /tahun
     - '-'
     - '-'
     - '22'
@@ -2513,6 +2513,26 @@ tables:
     - Kemenperind, Kementerian PPN/ Bappenas, Kemenkeu, Kemendag, pemprov, dan pemkab/kota
   spans:
   - row: 0
+    col: 5
+    rows: 1
+    cols: 9
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 14
     rows: 2
     cols: 1
@@ -2521,31 +2541,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 9
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 2
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 2
@@ -2553,7 +2553,7 @@ tables:
     rows: 2
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 2
     cols: 1
 - page: 24
@@ -2615,27 +2615,15 @@ tables:
     - Kemendag, Kemendagri, pemprov, pemkab/ kota, dan pelaku usaha
   spans:
   - row: 0
-    col: 5
-    rows: 1
-    cols: 9
-  - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 15
-    rows: 2
-    cols: 1
-  - row: 0
     col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 2
-    cols: 1
+    col: 5
+    rows: 1
+    cols: 9
   - row: 0
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -2643,7 +2631,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
     rows: 2
     cols: 1
 - page: 25
@@ -2744,11 +2744,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 15
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 4
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -2756,7 +2760,107 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 2
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 2
     col: 2
+    rows: 3
+    cols: 1
+- page: 26
+  first: 3
+  last: 32
+  header: 2
+  rows:
+  - - NO.
+    - KEBIJAKAN
+    - STRATEGI
+    - PROGRAM
+    - SATUAN
+    - TAHUN
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - SEKTOR UTAMA
+    - SEKTOR PENDUKUNG
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2017'
+    - '2018'
+    - '2019'
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - '2025'
+    - ''
+    - ''
+  - - '2.'
+    - Peningkatan kinerja penanganan Sampah Rumah Tangga dan Sampah Sejenis Sampah Rumah Tangga
+    - a. Penyusunan NSPK
+    - 1) Penyusunan peraturan perundang-undangan mengenai pendanaan dan kompensasi pengelolaan Sampah
+      Rumah Tangga dan Sampah Sejenis Sampah Rumah Tangga (tipping fee)
+    - Dokumen
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - Kemen-dagri
+    - Kementerian PPN/Bap-penas, KLHK, Kementerian PUPR, dan Kemenkeu
+  - - ''
+    - ''
+    - ''
+    - 2) Penyusunan dan kaji ulang standar biaya penanganan Sampah Rumah Tangga dan Sampah Sejenis Sampah
+      Rumah Tangga, meliputi pemilahan, pengumpulan, pengangkutan, pengolahan, dan pemrosesan akhir
+    - Dokumen
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - Kementeri-an PUPR
+    - KLHK, Kemenkeu, Kementerian PPN/Bap-penas, Kemendagri, pemprov, dan pemkab/kota
+  spans:
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 9
+  - row: 0
+    col: 14
     rows: 2
     cols: 1
   - row: 0
@@ -2767,17 +2871,25 @@ tables:
     col: 1
     rows: 2
     cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
   - row: 2
     col: 1
-    rows: 3
+    rows: 2
     cols: 1
   - row: 2
     col: 2
-    rows: 3
-    cols: 1
-  - row: 2
-    col: 0
-    rows: 3
+    rows: 2
     cols: 1
 - page: 27
   first: 3
@@ -2857,11 +2969,11 @@ tables:
     rows: 1
     cols: 9
   - row: 0
-    col: 14
+    col: 1
     rows: 2
     cols: 1
   - row: 0
-    col: 15
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -2873,27 +2985,27 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
     rows: 2
     cols: 1
   - row: 0
     col: 0
     rows: 2
     cols: 1
-  - row: 0
+  - row: 2
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 2
     col: 1
     rows: 2
     cols: 1
   - row: 2
     col: 2
-    rows: 2
-    cols: 1
-  - row: 2
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 2
-    col: 0
     rows: 2
     cols: 1
 - page: 28
@@ -2969,19 +3081,23 @@ tables:
       (Polri), dan Kejaksaan Republik Indonesia (Kejaksaan)
   spans:
   - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 15
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 9
   - row: 0
-    col: 4
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -2989,19 +3105,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 2
-    col: 2
+    col: 15
     rows: 2
     cols: 1
   - row: 2
@@ -3010,6 +3118,10 @@ tables:
     cols: 1
   - row: 2
     col: 1
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 2
     rows: 2
     cols: 1
 - page: 29
@@ -3090,6 +3202,14 @@ tables:
     rows: 1
     cols: 9
   - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 14
     rows: 2
     cols: 1
@@ -3098,7 +3218,121 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 2
+    cols: 1
+- page: 30
+  first: 3
+  last: 28
+  header: 2
+  rows:
+  - - NO.
+    - KEBIJAKAN
+    - STRATEGI
+    - PROGRAM
+    - SATUAN
+    - TAHUN
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - SEKTOR UTAMA
+    - SEKTOR PENDUKUNG
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2017'
+    - '2018'
+    - '2019'
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - '2025'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - c) Pengangkutan Sampah Rumah Tangga dan Sampah Sejenis Sampah Rumah Tangga
+    - Dokumen
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - Kementeri-an PUPR dan KLHK
+    - Kemendagri, Kemenhub, BPPT, BSN, pemprov, dan pemkab/kota
+  - - ''
+    - ''
+    - ''
+    - d) Pengolahan Sampah Rumah Tangga dan Sampah Sejenis Sampah Rumah Tangga
+    - Dokumen
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - KLHK dan Kementeri-an PUPR
+    - Kemendagri, BPPT, BSN, pemprov, dan pemkab/kota
+  - - ''
+    - ''
+    - ''
+    - e) Pemrosesan akhir Sampah Rumah Tangga dan Sampah Sejenis Sampah Rumah Tangga
+    - Dokumen
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - Kementeri-an PUPR dan KLHK
+    - Kemendagri, BPPT, BSN, pemprov, dan pemkab/kota
+  spans:
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 9
+  - row: 0
+    col: 14
     rows: 2
     cols: 1
   - row: 0
@@ -3106,11 +3340,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
     rows: 2
     cols: 1
   - row: 0
     col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -3119,19 +3361,19 @@ tables:
     cols: 1
   - row: 2
     col: 2
-    rows: 2
+    rows: 3
     cols: 1
   - row: 2
     col: 0
-    rows: 2
+    rows: 3
     cols: 1
   - row: 2
     col: 1
-    rows: 2
+    rows: 3
     cols: 1
 - page: 31
   first: 3
-  last: 39
+  last: 28
   header: 2
   rows:
   - - NO.
@@ -3203,6 +3445,18 @@ tables:
     - Kemendagri, BPPT, BSN, pemprov, dan pemkab/kota
   spans:
   - row: 0
+    col: 5
+    rows: 1
+    cols: 9
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 14
     rows: 2
     cols: 1
@@ -3211,23 +3465,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 5
-    rows: 1
-    cols: 9
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
+    col: 1
     rows: 2
     cols: 1
   - row: 0
     col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -3239,7 +3481,254 @@ tables:
     rows: 2
     cols: 1
   - row: 2
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 2
     col: 1
+    rows: 2
+    cols: 1
+- page: 32
+  first: 3
+  last: 29
+  header: 2
+  rows:
+  - - NO.
+    - KEBIJAKAN
+    - STRATEGI
+    - PROGRAM
+    - SATUAN
+    - TAHUN
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - SEKTOR UTAMA
+    - SEKTOR PENDUKUNG
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2017'
+    - '2018'
+    - '2019'
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - '2025'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - c) Pengangkutan Sampah Rumah Tangga dan Sampah Sejenis Sampah Rumah Tangga
+    - Dokumen
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - Kementeri-an PUPR dan KLHK
+    - Kemendagri, Kemenhub, BPPT, BSN, pemprov, dan pemkab/kota
+  - - ''
+    - ''
+    - ''
+    - d) Pengolahan Sampah Rumah Tangga dan Sampah Sejenis Sampah Rumah Tangga
+    - Dokumen
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - KLHK dan Kementeri-an PUPR
+    - Kemendagri, BPPT, BSN, pemprov, dan pemkab/kota
+  - - ''
+    - ''
+    - ''
+    - e) Pemrosesan akhir Sampah Rumah Tangga dan Sampah Sejenis Sampah Rumah Tangga
+    - Dokumen
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - Kementeri-an PUPR dan KLHK
+    - Kemendagri, BPPT, BSN, pemprov, dan pemkab/kota
+  spans:
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 9
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 2
+    col: 0
+    rows: 3
+    cols: 1
+- page: 33
+  first: 3
+  last: 26
+  header: 2
+  rows:
+  - - NO.
+    - KEBIJAKAN
+    - STRATEGI
+    - PROGRAM
+    - SATUAN
+    - TAHUN
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - SEKTOR UTAMA
+    - SEKTOR PENDUKUNG
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '2017'
+    - '2018'
+    - '2019'
+    - '2020'
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+    - '2025'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - '8) Penyusunan dan kaji ulang standar kompetensi pelaksana kegiatan penanganan Sampah Rumah Tangga
+      dan Sampah Sejenis Sampah Rumah Tangga, meliputi:
+
+      a) Pemilahan Sampah Rumah Tangga dan Sampah Sejenis Sampah Rumah Tangga'
+    - Dokumen
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - KLHK
+    - Kemendagri, Kementerian PUPR, BPPT, BSN, pemprov, dan pemkab/ kota
+  - - ''
+    - ''
+    - ''
+    - b) Pengumpulan Sampah Rumah Tangga dan Sampah Sejenis Sampah Rumah Tangga
+    - Dokumen
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - KLHK
+    - Kemendagri, Kementerian PUPR, BPPT, BSN, pemprov, dan pemkab/ kota
+  spans:
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 9
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 2
     rows: 2
     cols: 1
   - row: 2
@@ -3341,7 +3830,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 15
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -3353,16 +3850,12 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 15
     rows: 2
     cols: 1
-  - row: 0
+  - row: 2
     col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
+    rows: 3
     cols: 1
   - row: 2
     col: 1
@@ -3370,10 +3863,6 @@ tables:
     cols: 1
   - row: 2
     col: 2
-    rows: 3
-    cols: 1
-  - row: 2
-    col: 0
     rows: 3
     cols: 1
 - page: 35
@@ -3450,19 +3939,23 @@ tables:
     - Kemendagri, Kementerian PUPR, BPPT, BSN, pemprov, dan pemkab/ kota
   spans:
   - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 15
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 9
   - row: 0
-    col: 4
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -3470,19 +3963,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 2
-    col: 2
+    col: 15
     rows: 2
     cols: 1
   - row: 2
@@ -3491,6 +3976,10 @@ tables:
     cols: 1
   - row: 2
     col: 1
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 2
     rows: 2
     cols: 1
 - page: 36
@@ -3580,6 +4069,14 @@ tables:
     - Kemendagri, Kementerian PUPR, Kemenhub, BPPT, BSN, pemprov, dan pemkab/ kota
   spans:
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
     col: 5
     rows: 1
     cols: 9
@@ -3588,7 +4085,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 15
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -3600,15 +4097,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
+    col: 15
     rows: 2
     cols: 1
   - row: 2
@@ -3810,14 +4299,6 @@ tables:
     rows: 1
     cols: 9
   - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 15
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -3826,7 +4307,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 14
     rows: 2
     cols: 1
   - row: 0
@@ -3834,11 +4315,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
   - row: 2
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 2
@@ -3846,7 +4335,7 @@ tables:
     rows: 2
     cols: 1
   - row: 2
-    col: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 3
@@ -3926,7 +4415,7 @@ tables:
   - - ''
     - ''
     - ''
-    - 3) Pembangunan TPA regional antarkabupaten / kota
+    - 3) Pembangunan TPA regional antarkabupaten/ kota
     - Unit
     - '1'
     - '2'
@@ -3942,14 +4431,6 @@ tables:
       Kementerian ESDM,
   spans:
   - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 15
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 9
@@ -3962,7 +4443,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -3970,7 +4455,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
     rows: 2
     cols: 1
   - row: 2
@@ -4084,11 +4573,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 15
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 4
+    col: 1
     rows: 2
     cols: 1
   - row: 0
@@ -4100,11 +4589,11 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 15
     rows: 2
     cols: 1
   - row: 2
@@ -4182,11 +4671,7 @@ tables:
     rows: 1
     cols: 9
   - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 15
+    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -4194,11 +4679,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
+    col: 14
     rows: 2
     cols: 1
   - row: 0
@@ -4207,6 +4688,14 @@ tables:
     cols: 1
   - row: 0
     col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
     rows: 2
     cols: 1
 - page: 43
@@ -4427,18 +4916,6 @@ tables:
     - Kemendagri, Kemen-perind, Kemendag, Kemendes PDTT, pemprov, dan pemkab/ kota
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -4452,6 +4929,18 @@ tables:
     cols: 9
   - row: 0
     col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -4655,15 +5144,11 @@ tables:
       dan pemkab/ kota
   spans:
   - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 9
   - row: 0
-    col: 15
+    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -4671,7 +5156,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 3
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 0
     rows: 2
     cols: 1
   - row: 0
@@ -4682,20 +5175,16 @@ tables:
     col: 2
     rows: 2
     cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 2
-    col: 2
-    rows: 2
-    cols: 1
   - row: 2
     col: 0
     rows: 2
     cols: 1
   - row: 2
     col: 1
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 2
     rows: 2
     cols: 1
 - page: 47
@@ -4771,6 +5260,10 @@ tables:
       dan pemkab/ kota
   spans:
   - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 5
     rows: 1
     cols: 9
@@ -4779,11 +5272,15 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 15
+    col: 0
     rows: 2
     cols: 1
   - row: 0
-    col: 4
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 0
@@ -4791,19 +5288,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 2
-    col: 2
+    col: 15
     rows: 2
     cols: 1
   - row: 2
@@ -4812,6 +5297,10 @@ tables:
     cols: 1
   - row: 2
     col: 1
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 2
     rows: 2
     cols: 1
 - page: 48
@@ -4866,7 +5355,7 @@ tables:
     - '20'
     - '20'
     - KLHK
-    - Kemenkeu, Kementerian PPN /Bap-penas, Kemen-perind, Kementerian PUPR, Kementerian Kominfo, pemprov,
+    - Kemenkeu, Kementerian PPN/Bap-penas, Kemen-perind, Kementerian PUPR, Kementerian Kominfo, pemprov,
       dan pemkab/ kota
   - - ''
     - ''
@@ -4888,17 +5377,21 @@ tables:
       dan pemkab/ kota
   spans:
   - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 15
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 9
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
   - row: 0
     col: 3
     rows: 2
@@ -4908,23 +5401,19 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 2
+    col: 14
     rows: 2
     cols: 1
   - row: 0
-    col: 1
+    col: 15
     rows: 2
     cols: 1
-  - row: 0
+  - row: 2
     col: 0
     rows: 2
     cols: 1
   - row: 2
     col: 1
-    rows: 2
-    cols: 1
-  - row: 2
-    col: 0
     rows: 2
     cols: 1
 - page: 49
@@ -5408,6 +5897,14 @@ tables:
     - Kemendagri, Kemenkeu, Kementerian BUMN, Kemensos, Kemenperind, dan Kementerian PUPR
   spans:
   - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
     col: 5
     rows: 1
     cols: 9
@@ -5416,39 +5913,31 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
     col: 15
     rows: 2
     cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 2
-    col: 2
-    rows: 2
-    cols: 1
   - row: 2
     col: 0
     rows: 2
     cols: 1
   - row: 2
     col: 1
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 2
     rows: 2
     cols: 1
 - page: 54
@@ -5631,10 +6120,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 9
@@ -5644,6 +6129,10 @@ tables:
     cols: 1
   - row: 0
     col: 15
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
     rows: 2
     cols: 1
   - row: 2
@@ -5732,11 +6221,7 @@ tables:
     rows: 1
     cols: 9
   - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 15
+    col: 3
     rows: 2
     cols: 1
   - row: 0
@@ -5744,11 +6229,7 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
+    col: 14
     rows: 2
     cols: 1
   - row: 0
@@ -5757,6 +6238,14 @@ tables:
     cols: 1
   - row: 0
     col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
     rows: 2
     cols: 1
 - page: 57
@@ -5813,7 +6302,7 @@ tables:
     - '3'
     - '3'
     - BPPT, KLHK, dan Kementeri-an PUPR
-    - Kemendik-bud, Kemenristek Dikti,_ LIPI, pemprov, dan pemkab/ kota
+    - Kemendik-bud, Kemenristek Dikti, LIPI, pemprov, dan pemkab/ kota
   - - ''
     - ''
     - ''
@@ -5945,14 +6434,6 @@ tables:
     rows: 2
     cols: 1
   - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 4
-    rows: 2
-    cols: 1
-  - row: 0
     col: 5
     rows: 1
     cols: 9
@@ -5962,6 +6443,14 @@ tables:
     cols: 1
   - row: 0
     col: 15
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
     rows: 2
     cols: 1
 - page: 59
@@ -6037,7 +6526,7 @@ tables:
     - ''
     - ''
     - c) Pemanfaatan sampah menjadi bahan bakar substitusi untuk industri semen atau RDF
-    - Kabupa-ten/kota
+    - Kabupa-ten /kota
     - '2'
     - '1'
     - '1'
@@ -6251,7 +6740,7 @@ tables:
     - ''
     - 2) Pembentukan dan penerapan sistem insentif untuk penanganan Sampah Rumah Tangga dan Sampah Sejenis
       Sampah Rumah Tangga berbasis masyarakat
-    - Kabupa-ten/kota
+    - Kabupa-ten /kota
     - '-'
     - '-'
     - '35'
@@ -6484,6 +6973,14 @@ tables:
     rows: 2
     cols: 1
   - row: 0
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 15
+    rows: 2
+    cols: 1
+  - row: 0
     col: 3
     rows: 2
     cols: 1
@@ -6495,11 +6992,3 @@ tables:
     col: 5
     rows: 1
     cols: 9
-  - row: 0
-    col: 14
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 15
-    rows: 2
-    cols: 1
