@@ -1,16 +1,111 @@
 id: perpres_49_2021_3
 sha256: 0fccda0cfa9c1202037fb878d209f3100c91a547d90a23b39364cf12c033ad2b
 tables:
-- page: 3
+- page: 2
   first: 3
-  last: 31
+  last: 27
   header: 0
   rows:
   - - No.
     - BIDANG USAHA
     - KBLI
     - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
-    - KOMIIRAAN
+    - KEMITRAAN
+    - SEKTOR
+  - - ''
+    - '- Shellac, gaharu, gula aren, kemenyan, kulit kayu masohi, kulit kayu lawang, kayu manis, getah-getahan
+      lainya, sarang burung walet di alam dan perlebahan lain-lain'
+    - 02309
+    - V
+    - ''
+    - Kehutanan
+  - - ''
+    - '- Rotan'
+    - '02302'
+    - V
+    - ''
+    - Kehutanan
+  - - ''
+    - '- Daun kayu putih'
+    - '02304'
+    - V
+    - ''
+    - Kehutanan
+  - - ''
+    - '- Damar'
+    - '02306'
+    - V
+    - ''
+    - Kehutanan
+  - - ''
+    - '- Madu'
+    - '02307'
+    - V
+    - ''
+    - Kehutanan
+  - - ''
+    - '- Kokon/kepompong ulat sutra (persutraan alam)'
+    - '02305'
+    - V
+    - ''
+    - Kehutanan
+  - - '3.'
+    - Industri pemindangan ikan
+    - '10214'
+    - V
+    - ''
+    - Industri/Perikanan dan Kelautan
+  - - '4.'
+    - 'Industri pengolahan kedelai:'
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- Industri tempe kedelai'
+    - '10391'
+    - V
+    - ''
+    - Industri
+  - - ''
+    - '- Industri tahu kedelai'
+    - '10392'
+    - V
+    - ''
+    - Industri
+  - - '5.'
+    - Industri gula merah
+    - '10722'
+    - V
+    - ''
+    - Industri
+  - - '6.'
+    - 'Industri makanan dan masakan olahan: - Rendang'
+    - '10750'
+    - V
+    - ''
+    - Industri
+  - - '7.'
+    - 'Industri pengolahan garam yang sudah mendapatkan indikasi geografis: - Garam Amed Bali'
+    - '10774'
+    - V
+    - ''
+    - Industri/Kelautan dan Perikanan
+  spans:
+  - row: 1
+    col: 0
+    rows: 6
+    cols: 1
+- page: 3
+  first: 0
+  last: 31
+  header: 0
+  rows:
+  - - No.
+    - BIDANG USAHA
+    - KBLI
+    - DLALOKASIKAN UNTUK KOPERASI DAN UMKM
+    - KEMITRAAN
     - SEKTOR
   - - ''
     - '- Garam Gunung Krayan - Garam Kusamba Bali'
@@ -91,6 +186,56 @@ tables:
     - ''
     - Industri
   spans: []
+- page: 6
+  first: 3
+  last: 33
+  header: 0
+  rows:
+  - - No.
+    - BIDANG USAHA
+    - KBLI
+    - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
+    - KEMITRAAN
+    - SEKTOR
+  - - ''
+    - '- Kujang - Badik - Tombak - Senjata tradisional lainnya'
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '23.'
+    - 'Industri alat musik tradisional antara lain: - Angklung dari Jawa Barat - Gordang Sembilan dari
+      Sumatera Utara - Dambus dari Bangka Belitung - Kolintang dari Minahasa - Gendang Beleq dari NTB
+      - Sasando dari NTT - Tifa dari Papua'
+    - '32201'
+    - V
+    - ''
+    - Industri
+  - - '24.'
+    - Penyediaan tenaga listrik untuk pembangkit listrik < 1 MW
+    - '35111'
+    - V
+    - ''
+    - Energi Sumber Daya Mineral
+  - - '25.'
+    - 'Konstruksi gedung yang menggunakan teknologi sederhana dan madya: - gedung tempat tinggal'
+    - '41011'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  - - ''
+    - gedung perbelanjaan meliputi toserba, toko, rumah toko (ruko) dan warung
+    - '41014'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  - - ''
+    - '- gedung kesehatan meliputi puskesmas, balai pengobatan dan gedung pelayanan kesehatan'
+    - '41015'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  spans: []
 - page: 7
   first: 3
   last: 42
@@ -157,15 +302,15 @@ tables:
     rows: 5
     cols: 1
 - page: 8
-  first: 3
-  last: 35
+  first: 0
+  last: 34
   header: 0
   rows:
   - - No.
     - BIDANG USAHA
     - KBLI
-    - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
-    - KEMITRAAN
+    - DLALOKASIKAN UNTUK KOPERASI DAN UMKM
+    - KEMIITRAAN
     - SEKTOR
   - - ''
     - '- Konstruksi bangunan pengolahan, penyaluran dan penampungan drainase yang menggunakan teknologi
@@ -215,6 +360,215 @@ tables:
     - V
     - ''
     - Pekerjaan Umum dan Perumahan Rakyat
+  spans: []
+- page: 9
+  first: 3
+  last: 27
+  header: 0
+  rows:
+  - - No.
+    - BIDANG USAHA
+    - KBLI
+    - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
+    - KEMITRAAN
+    - SEKTOR
+  - - ''
+    - '- Konstruksi bangunan sipil lainnya YTDL yang menggunakan teknologi sederhana dan madya - Konstruksi
+      jaringan elektrikal dan telekomunikasi lainnya yang menggunakan teknologi sederhana dan madya'
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '34.'
+    - Pemasangan bangunan prafabrikasi untuk konstruksi jaringan saluran irigasi, komunikasi dan limbah
+      yang menggunakan teknologi sederhana dan madya
+    - '42209'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  - - '35.'
+    - 'Konstruksi bangunan yang menggunakan teknologi sederhana dan madya:'
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- sumber daya air'
+    - '42911'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  - - ''
+    - pelabuhan bukan perikanan
+    - '42912'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  - - ''
+    - '- pelabuhan perikanan'
+    - '42913'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  - - '36.'
+    - Pemasangan bangunan prafabrikasi untuk konstruksi bangunan sipil lainnya yang menggunakan teknologi
+      sederhana dan madya
+    - '42919'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  spans: []
+- page: 10
+  first: 3
+  last: 35
+  header: 0
+  rows:
+  - - No.
+    - BIDANG USAHA
+    - KBLI
+    - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
+    - KEMITRAAN
+    - SEKTOR
+  - - '37.'
+    - Pembongkaran yang menggunakan teknologi sederhana dan madya
+    - '43110'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  - - '38.'
+    - Penyiapan lahan yang menggunakan teknologi sederhana dan madya
+    - '43120'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  - - '39.'
+    - 'Pembangunan dan pemasangan instalasi tenaga listrik atas instalasi penyediaan tenaga listrik: -
+      Tegangan rendah/menengah'
+    - '43211'
+    - V
+    - ''
+    - Energi Sumber Daya Mineral
+  - - '40.'
+    - 'Instalasi yang menggunakan teknologi sederhana dan madya:'
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- telekomunikasi'
+    - '43212'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  - - ''
+    - '- sinyal dan telekomunikasi kereta api'
+    - '43215'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  - - ''
+    - '- sinyal dan rambu-rambu jalan raya'
+    - '43216'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  - - ''
+    - '- elektronika'
+    - '43213'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  - - ''
+    - '- saluran air (plambing)'
+    - '43221'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  - - ''
+    - '- pemanas dan geotermal'
+    - '43222'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  spans: []
+- page: 13
+  first: 3
+  last: 27
+  header: 0
+  rows:
+  - - No.
+    - BIDANG USAHA
+    - KBLI
+    - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
+    - KBMITRAAN
+    - SEKTOR
+  - - '45.'
+    - Industri jasa pemeliharaan dan perbaikan sepeda motor kecuali yang terintegrasi dengan bidang usaha
+      penjualan sepeda motor
+    - '45407'
+    - V
+    - ''
+    - Industri
+  - - '46.'
+    - 'Perdagangan eceran:'
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- Minimarket'
+    - '47111'
+    - V
+    - ''
+    - Perdagangan
+  - - ''
+    - '- Bukan di toserba atau departement store'
+    - '47192'
+    - V
+    - ''
+    - Perdagangan
+  - - ''
+    - '- Minuman tidak beralkohol'
+    - '47222'
+    - V
+    - ''
+    - Perdagangan
+  - - ''
+    - '- Barang dan obat farmasi untuk manusia di apotik'
+    - '47721'
+    - V
+    - ''
+    - Kesehatan
+  - - ''
+    - '- Beras'
+    - '47241'
+    - V
+    - ''
+    - Perdagangan
+  - - ''
+    - '- Roti, kue kering, serta kue basah dan sejenisnya'
+    - '47242'
+    - V
+    - ''
+    - Perdagangan
+  - - ''
+    - '- Kopi, gula pasir dan gula merah'
+    - '47243'
+    - V
+    - ''
+    - Perdagangan
+  - - ''
+    - '- Tahu, tempe, tauco dan oncom'
+    - '47244'
+    - V
+    - ''
+    - Perdagangan
+  - - ''
+    - '- Daging dan ikan olahan'
+    - '47245'
+    - V
+    - ''
+    - Perdagangan
   spans: []
 - page: 15
   first: 3
@@ -287,6 +641,193 @@ tables:
     col: 0
     rows: 4
     cols: 1
+- page: 16
+  first: 3
+  last: 31
+  header: 0
+  rows:
+  - - No.
+    - BIDANG USAHA
+    - KBLI
+    - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
+    - KEMITRAAN
+    - SEKTOR
+  - - '54.'
+    - Jasa inspeksi teknik instalasi yang menggunakan teknologi sederhana dan madya
+    - '71204'
+    - V
+    - ''
+    - Pekerjaan Umum dan Perumahan Rakyat
+  - - '55.'
+    - Aktivitas agen perjalanan wisata
+    - '79111'
+    - V
+    - ''
+    - Pariwisata
+  - - '56.'
+    - Jasa pramuwisata
+    - '79921'
+    - V
+    - ''
+    - Pariwisata
+  - - '57.'
+    - Aktivitas jasa
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- Foto kopi, penyiapan dokumen dan jasa khusus penunjang kantor lainnya'
+    - '82190'
+    - V
+    - ''
+    - Perdagangan
+  - - ''
+    - Penatu
+    - '96200'
+    - V
+    - ''
+    - Perdagangan
+  - - ''
+    - '- Pangkas rambut/ barber shop'
+    - '96111'
+    - V
+    - ''
+    - Perdagangan
+  - - ''
+    - '- Salon kecantikan'
+    - '96112'
+    - V
+    - ''
+    - Perdagangan
+  - - ''
+    - '- Vermak pakaian'
+    - '95291'
+    - V
+    - ''
+    - Perdagangan
+  - - '58.'
+    - 'Klinik Pratama: rumah bersalin swasta, clinic general medical, klinik pengobatan umum, jasa kesehatan
+      pemukiman (residential health services) dan sarana pelayanan kesehatan dasar'
+    - '86103'
+    - V
+    - ''
+    - Kesehatan
+  - - '59.'
+    - 'Reparasi peralatan: Peralatan rumah tangga dan Peralatan rumah dan kebun'
+    - '95220'
+    - V
+    - ''
+    - Industri
+  - - '60.'
+    - Industri reparasi barang rumah tangga dan pribadi lainnya
+    - '95299'
+    - V
+    - ''
+    - Industri
+  spans: []
+- page: 17
+  first: 3
+  last: 29
+  header: 0
+  rows:
+  - - No.
+    - BIDANG USAHA
+    - KBLI
+    - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
+    - KEMITRAAN
+    - SEKTOR
+  - - '61.'
+    - Budidaya ayam ras pedaging (FS)
+    - '01461'
+    - ''
+    - V
+    - Pertanian
+  - - '62.'
+    - 'Pembenihan:'
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- Ikan laut'
+    - '03212'
+    - ''
+    - V
+    - Perikanan dan Kelautan
+  - - ''
+    - '- Ikan air payau'
+    - '03252'
+    - ''
+    - V
+    - Perikanan dan Kelautan
+  - - ''
+    - '- Ikan air tawar'
+    - '03226'
+    - ''
+    - V
+    - Perikanan dan Kelautan
+  - - '63.'
+    - 'Pembesaran:'
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- Ikan laut'
+    - '03211'
+    - ''
+    - V
+    - Perikanan dan Kelautan
+  - - ''
+    - '- Ikan air payau'
+    - '03251'
+    - ''
+    - V
+    - Perikanan dan Kelautan
+  - - ''
+    - '- Ikan air tawar'
+    - '03221'
+    - ''
+    - V
+    - Perikanan dan Kelautan
+  - - '64.'
+    - Usaha produksi/ekstraksi garam
+    - 08930
+    - ''
+    - V
+    - Perikanan dan Kelautan
+  - - '65.'
+    - 'Usaha pengolahan hasil perikanan (UPI):'
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- Penggaraman/pengeringan ikan dan biota perairan lainnya'
+    - '10211'
+    - ''
+    - V
+    - Perikanan dan Kelautan
+  - - ''
+    - '- Pengasapan ikan dan biota perairan lainnya'
+    - '10212'
+    - ''
+    - V
+    - Perikanan dan Kelautan
+  - - ''
+    - '- Peragian/fermentasi ikan dan produk masak lainnya (untuk usaha ekstraksi dan jelly ikan)'
+    - '10215'
+    - ''
+    - V
+    - Perikanan dan Kelautan
+  - - ''
+    - '- Industri berbasis daging lumatan dan surimi'
+    - '10216'
+    - ''
+    - V
+    - Industri/Perikanan dan Kelautan
+  spans: []
 - page: 19
   first: 3
   last: 31
@@ -352,4 +893,88 @@ tables:
     - ''
     - V
     - Industri
+  spans: []
+- page: 20
+  first: 3
+  last: 30
+  header: 0
+  rows:
+  - - No.
+    - BIDANG USAHA
+    - KBLI
+    - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
+    - KEMITRAAN
+    - SEKTOR
+  - - '90.'
+    - Industri peralatan dan perlengkapan kapal kayu untuk wisata bahari dan penangkapan ikan
+    - '30113'
+    - ''
+    - V
+    - Industri
+  - - '91.'
+    - Industri barang perhiasan berharga untuk keperluan pribadi dari logam mulia
+    - '32112'
+    - ''
+    - V
+    - Industri
+  - - '92.'
+    - Industri barang perhiasan berharga bukan untuk keperluan pribadi dari logam mulia
+    - '32113'
+    - ''
+    - V
+    - Industri
+  - - '93.'
+    - Industri perhiasan imitasi dan barang sejenis
+    - '32120'
+    - ''
+    - V
+    - Industri
+  - - '94.'
+    - Industri permata
+    - '32111'
+    - ''
+    - V
+    - Industri
+  - - '95.'
+    - Industri kerajinan yang tidak diklasifikasikan di tempat lain
+    - '32903'
+    - ''
+    - V
+    - Industri
+  - - '96.'
+    - Jasa reparasi kapal, perahu dan bangunan terapung
+    - '33151'
+    - ''
+    - V
+    - Industri
+  - - '97.'
+    - Jasa reparasi alat angkutan lainnya, bukan kendaraan bermotor
+    - '33159'
+    - ''
+    - V
+    - Industri
+  - - '98.'
+    - Industri daur ulang barang-barang bukan logam
+    - '38302'
+    - ''
+    - V
+    - Industri
+  - - '99.'
+    - 'Konstruksi gedung:'
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- gedung perkantoran'
+    - '41012'
+    - ''
+    - V
+    - Pekerjaan Umum dan Perumahan Rakyat
+  - - ''
+    - '- gedung industri'
+    - '41013'
+    - ''
+    - V
+    - Pekerjaan Umum dan Perumahan Rakyat
   spans: []
