@@ -1,6 +1,310 @@
 id: perpres_105_2021_2
 sha256: 72b616459dca6acd4485ad329f23b5a3f06ebb74cdef864367c13d9f8c0a0dba
 tables:
+- page: 10
+  first: 5
+  last: 13
+  header: 0
+  rows:
+  - - No.
+    - Klaster
+    - Kelas
+    - '2021'
+    - '2022'
+    - '2023'
+    - '2024'
+  - - '1'
+    - 25 DT Potensi Entas (Peringkat 1-25)
+    - Kelas 1 (1-9)
+    - '9'
+    - '9'
+    - '9'
+    - '-'
+  - - ''
+    - ''
+    - Kelas 2 (10-17)
+    - '8'
+    - '-'
+    - '8'
+    - '8'
+  - - ''
+    - ''
+    - Kelas 3 (18-25)
+    - '-'
+    - '8'
+    - '8'
+    - '8'
+  - - '2'
+    - 28 DT Indeks Ketertinggalan sedang (peringkat 26-53)
+    - Kelas 1 (26-43)
+    - '18'
+    - '18'
+    - '-'
+    - '-'
+  - - ''
+    - ''
+    - Kelas 2 (44-53)
+    - '-'
+    - '-'
+    - '10'
+    - '10'
+  - - '3'
+    - 9 DT Indeks Ketertinggalan Parah (peringkat 54-62)
+    - ''
+    - '-'
+    - '9'
+    - '9'
+    - '9'
+  - - Total Kabupaten
+    - ''
+    - ''
+    - '35'
+    - '44'
+    - '44'
+    - '35'
+  spans:
+  - row: 1
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 7
+    col: 0
+    rows: 1
+    cols: 2
+- page: 11
+  first: 5
+  last: 21
+  header: 0
+  rows:
+  - - Sasaran
+    - Tahun Dasar
+    - Target
+    - Indikator Sasaran Antara
+    - Tahun Dasar
+    - Target
+    - Indikator Sasaran Langsung
+    - Tahun Dasar
+    - Target
+  - - ''
+    - '2019'
+    - '2024'
+    - ''
+    - '2018'
+    - '2024'
+    - ''
+    - '2018'
+    - '2024'
+  - - Meningkatnya IPM di daerah tertinggal (Indeks)
+    - 58,91
+    - 62,2-62,7
+    - Angka Harapan Hidup (Tahun) 1
+    - 64,24
+    - 65,51
+    - Persentase desa yang mempunyai sarana kesehatan (%)
+    - 41,50
+    - 42,45
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Persentase desa yang ada dokter (%)
+    - 8,88
+    - 11,48
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Persentase desa yang mudah mencapai fasilitas kesehatan (%)
+    - 75,41
+    - 78,54
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Persentase anak 0-4 tahun yang diberikan imunisasi lengkap (%)
+    - 35,33
+    - 42,87
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Persentase penolong kelahiran dengan tenaga medis (%)
+    - 60,70
+    - 74,76
+  - - ''
+    - ''
+    - ''
+    - Harapan Lama Sekolah (Tahun)
+    - 11,22
+    - 12,29
+    - Persentase desa yang ada SD (%)
+    - 70,85
+    - 72,42
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 0
+    rows: 6
+    cols: 1
+  - row: 2
+    col: 3
+    rows: 5
+    cols: 1
+- page: 12
+  first: 3
+  last: 21
+  header: 0
+  rows:
+  - - Sasaran
+    - Tahun Dasar
+    - Target
+    - Indikator Sasaran Antara
+    - Tahun Dasar
+    - Target
+    - Indikator Sasaran Langsung
+    - Tahun Dasar
+    - Target
+  - - ''
+    - '2019'
+    - '2024'
+    - ''
+    - '2018'
+    - '2024'
+    - ''
+    - '2018'
+    - '2024'
+  - - ''
+    - ''
+    - ''
+    - Rata-Rata Lama Sekolah (Tahun)
+    - 6,20
+    - 6,88
+    - Persentase desa yang ada SMP (%)
+    - 31,95
+    - 35,65
+  - - ''
+    - ''
+    - ''
+    - Pengeluaran Per Kapita (Rp Ribu/Tahun)
+    - '6639'
+    - '7391'
+    - Persentase desa yang mudah mencapai SMP (% desa)
+    - 67,23
+    - 80,82
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Angka Partisipasi Sekolah SMP (%)
+    - 87,62
+    - 89,47
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Angka Partisipasi Sekolah SMA (%)
+    - 68,22
+    - 70,58
+  - - Menurunnya Persentase Penduduk Miskin (%)
+    - 25,85
+    - 23,5-24
+    - PDRB/Kapita (Rp Juta/Tahun)
+    - 24,60
+    - 25,36
+    - Persentase desa yang mempunyai kelompok pertokoan/pasar bangunan permanen/semi I permanen (%)
+    - 13,04
+    - 13,93
+  - - ''
+    - ''
+    - ''
+    - Pengangguran (%)
+    - 29,66
+    - 31,38
+    - Persentase rumah tangga pengguna listrik (%)
+    - 73,14
+    - 90,58
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Persentase rumah tangga pengguna telepon (HP) (%)
+    - 67,09
+    - 78,04
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Persentase pengguna internet (%)
+    - 14,09
+    - 31,53
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 2
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 2
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 3
+    col: 3
+    rows: 3
+    cols: 1
+  - row: 6
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 7
+    col: 3
+    rows: 3
+    cols: 1
 - page: 18
   first: 30
   last: 39
@@ -217,7 +521,7 @@ tables:
     - 72,07
     - 25,17
     - 24,81
-    - 22,64
+    - '22.64'
   - - Mee Pago
     - Paniai
     - 55,83
@@ -466,14 +770,6 @@ tables:
     - 23,75
   spans:
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 0
     col: 2
     rows: 1
     cols: 3
@@ -481,6 +777,14 @@ tables:
     col: 5
     rows: 1
     cols: 3
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
   - row: 1
     col: 2
     rows: 1
@@ -930,6 +1234,10 @@ tables:
     - 23,75
   spans:
   - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
     col: 0
     rows: 3
     cols: 1
@@ -937,16 +1245,12 @@ tables:
     col: 1
     rows: 1
     cols: 3
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 3
   - row: 1
-    col: 1
+    col: 4
     rows: 1
     cols: 2
   - row: 1
-    col: 4
+    col: 1
     rows: 1
     cols: 2
 - page: 59
@@ -1076,7 +1380,7 @@ tables:
   - - '4'
     - Sumatera Utara
     - Nias Barat
-  - - '5'
+  - - ၁
     - Sumatera Barat
     - Kepulauan Mentawai
   - - '6'
@@ -1202,12 +1506,8 @@ tables:
     - 62,45
     - 26,12
     - 25,85
-    - '23.75'
+    - 23,75
   spans:
-  - row: 0
-    col: 0
-    rows: 3
-    cols: 1
   - row: 0
     col: 1
     rows: 1
@@ -1216,6 +1516,10 @@ tables:
     col: 4
     rows: 1
     cols: 3
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
   - row: 1
     col: 1
     rows: 1
@@ -1230,7 +1534,7 @@ tables:
   header: 0
   rows:
   - - No.
-    - Program-Kegiatan Kementerian /Lembaga
+    - Program-Kegiatan Kementerian/Lembaga
     - Uraian Program-Kegiatan Kementerian /Lembaga
   - - '1'
     - Kementerian Agama
@@ -1283,12 +1587,12 @@ tables:
     rows: 1
     cols: 2
   - row: 2
-    col: 0
-    rows: 10
-    cols: 1
-  - row: 2
     col: 1
     rows: 4
+    cols: 1
+  - row: 2
+    col: 0
+    rows: 10
     cols: 1
   - row: 12
     col: 1
@@ -1298,87 +1602,6 @@ tables:
     col: 0
     rows: 3
     cols: 1
-- page: 82
-  first: 3
-  last: 47
-  header: 0
-  rows:
-  - - No.
-    - Program-Kegiatan Kementerian /Lembaga
-    - Uraian Program-Kegiatan Kementerian /Lembaga
-  - - ''
-    - Pelatihan Aparat Pemerintahan Desa dan Pengurus Lembaga Kemasyarakatan Desa Lingkup Regional
-    - Pelatihan aparat pemerintah desa dan pengurus kelembagaan masyarakat desa
-  - - ''
-    - Pemberian bantuan sarana-prasarana pemerintahan di perbatasan negara dan pulau-pulau kecil terluar
-    - Pemberian bantuan sarana-prasarana pemerintahan di perbatasan negara dan pulau-pulau kecil terluar
-  - - ''
-    - Pemberian layanan pencatatan sipil di wilayah 3T (fasilitasi penerapan Gerakan Indonesia Sadar Administrasi
-      Kependudukan/GISA di wilayah 3T)
-    - Pemberian layanan pencatatan sipil di wilayah 3T (fasilitasi penerapan Gerakan Indonesia Sadar Administrasi
-      Kependudukan/GISA di wilayah 3T)
-  - - ''
-    - Penerapan inovasi daerah yang bersifat tematik yang mendukung iklim investasi terutama di wilayah
-      3T
-    - Penerapan inovasi daerah yang bersifat tematik yang mendukung iklim investasi terutama di wilayah
-      3T
-  - - ''
-    - Penguatan kelembagaan pemerintah desa (peningkatan kompetensi pemerintah dan pengurus kelembagaan
-      desa)
-    - Penguatan kelembagaan pemerintah desa
-  - - '3'
-    - Kementerian Desa, Pembangunan Daerah Tertinggal dan Transmigrasi
-    - ''
-  - - ''
-    - Bantuan Peningkatan Nilai Tambah Prukades di daerah tertinggal
-    - Bantuan Peningkatan Nilai Tambah Prukades di daerah tertinggal
-  - - ''
-    - BUM Desa yang dikembangkan untuk memenuhi kebutuhan desa
-    - BUM Desa yang dikembangkan untuk memenuhi kebutuhan desa
-  - - ''
-    - Fasilitasi pembangunan peningkatan jalan desa strategis
-    - Fasilitasi pembangunan peningkatan jalan desa strategis
-  - - ''
-    - Pembangunan embung dan bangunan air lainnya di daerah tertinggal dan rawan pangan
-    - Pembangunan embung dan bangunan air lainnya di daerah tertinggal dan rawan pangan
-  - - ''
-    - Pengembangan desa wisata di daerah tertinggal
-    - Pengembangan desa wisata di daerah tertinggal
-  - - ''
-    - Penyediaan elektrifikasi di desa lokasi prioritas perbatasan dan daerah tertinggal
-    - Penyediaan elektrifikasi di desa lokasi prioritas perbatasan dan daerah tertinggal
-  - - ''
-    - Pembangunan embung dan bangunan air lainnya di daerah tertinggal perbatasan
-    - Pembangunan embung dan bangunan air lainnya di daerah tertinggal perbatasan
-  - - ''
-    - Smart Farming 4.0 (Penciptaan ekosistem) dan duta petani muda
-    - Smart Farming 4.0 (Penciptaan ekosistem) dan duta petani muda
-  - - ''
-    - Bantuan pengolahan pascapanen produk unggulan daerah perbatasan
-    - Bantuan pengolahan pascapanen produk unggulan daerah perbatasan
-  - - '4'
-    - Kementerian Energi dan Sumber Daya Mineral
-    - ''
-  - - ''
-    - Pendistribusian Jenis BBM Tertentu dan BBM Khusus
-    - Pendistribusian Jenis BBM Tertentu dan BBM Khusus
-  spans:
-  - row: 1
-    col: 0
-    rows: 5
-    cols: 1
-  - row: 6
-    col: 1
-    rows: 1
-    cols: 2
-  - row: 7
-    col: 0
-    rows: 9
-    cols: 1
-  - row: 16
-    col: 1
-    rows: 1
-    cols: 2
 - page: 83
   first: 3
   last: 46
@@ -1492,14 +1715,14 @@ tables:
   header: 0
   rows:
   - - No.
-    - Program-Kegiatan Kementerian /Lembaga
+    - Program-Kegiatan Kementerian/Lembaga
     - Uraian Program-Kegiatan Kementerian /Lembaga
   - - '14'
     - Kementerian Perhubungan
     - ''
   - - ''
     - Infrastruktur konektivitas transportasi darat
-    - Pembangunan /rehabilitasi/ pengembangan fasilitas transportasi darat
+    - Pembangunan/rehabilitasi/ pengembangan fasilitas transportasi darat
   - - ''
     - Infrastruktur konektivitas transportasi laut
     - Prasarana bidang konektivitas laut
@@ -1604,6 +1827,133 @@ tables:
   - row: 19
     col: 1
     rows: 4
+    cols: 1
+- page: 87
+  first: 3
+  last: 45
+  header: 0
+  rows:
+  - - No.
+    - Program-Kegiatan Kementerian /Lembaga
+    - Uraian Program-Kegiatan Kementerian /Lembaga
+  - - ''
+    - ''
+    - Bantuan stimulan perumahan swadaya
+  - - ''
+    - ''
+    - Pembangunan dan rehabilitasi prasarana pendidikan
+  - - ''
+    - ''
+    - Penyelenggaraan permukiman dan bangunan gedung
+  - - ''
+    - ''
+    - Penyelenggaraan air minum yang layak
+  - - ''
+    - ''
+    - Penyelenggaraan sanitasi yang layak
+  - - '18'
+    - Badan Riset Inovasi Nasional (BRIN)
+    - ''
+  - - ''
+    - Pengembangan Sistem Inovasi
+    - Fasilitas dan pembinaan pemerintah desa/desa berinovasi
+  - - ''
+    - ''
+    - Fasilitas dan pembinaan pemerintah desa/desa inovasi berketahanan sosial
+  - - '19'
+    - Kementerian Sosial
+    - ''
+  - - ''
+    - Penyelenggaraan Program Sembako
+    - Bantuan keluarga (keluarga yang memperoleh bantuan sosial pangan sembako)
+  - - '20'
+    - Badan Nasional Pencarian dan Pertolongan (BASARNAS)
+    - ''
+  - - ''
+    - Pencarian dan Pertolongan pada Kecelakaan dan Bencana - Pembinaan Potensi SAR
+    - Fasilitasi dan Pembinaan Masyarakat/ Pelatihan teknis potensi SAR
+  - - '21'
+    - Badan Kependudukan dan Keluarga Berencana Nasional (BKKBN)
+    - ''
+  - - ''
+    - Program Bangga Kencana | Pelayanan KB di wilayah khusus
+    - ''
+  - - '22'
+    - Badan Nasional Penanggulangan Bencana (BNPB)
+    - ''
+  - - ''
+    - Bantuan peralatan kebencanaan
+    - Bantuan peralatan untuk penanganan bencana yang efektif
+  - - ''
+    - Budaya Sadar Bencana
+    - Penyelenggaraan kegiatan mewujudkan masyarakat sadar bencana
+  - - ''
+    - Inventarisasi, verifikasi, dan pendampingan analisis kebutuhan rehabilitasi dan rekonstruksi pascabencana
+    - Pemulihan sarana-prasaranasosial, ekonomi, dan produktivitas sumber daya alam pada daerah terdampak
+      pascabencana
+  - - ''
+    - Penanganan bencana melalui program tanggap darurat jika terjadi bencana di Daerah Tertinggal
+    - Penanganan bencana melalui program tanggap darurat jika terjadi bencana di daerah tertinggal
+  - - ''
+    - Pengadaan sarana-prasarana jaringan komunikasi Pusdalops
+    - Penyelenggaraan layanan bidang data, informasi dan komunikasi penanggulangan bencana
+  - - '23'
+    - Badan Nasional Pengelola Perbatasan (BNPP)
+    - ''
+  - - ''
+    - Akses Pos Lintas Batas Negara
+    - Akses Pos Lintas Batas Negara
+  - - ''
+    - Pembangunan Jalan Perbatasan
+    - Pembangunan Jalan Perbatasan
+  spans:
+  - row: 1
+    col: 0
+    rows: 5
+    cols: 1
+  - row: 6
+    col: 1
+    rows: 1
+    cols: 2
+  - row: 7
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 7
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 9
+    col: 1
+    rows: 1
+    cols: 2
+  - row: 11
+    col: 1
+    rows: 1
+    cols: 2
+  - row: 13
+    col: 1
+    rows: 1
+    cols: 2
+  - row: 14
+    col: 1
+    rows: 1
+    cols: 2
+  - row: 15
+    col: 1
+    rows: 1
+    cols: 2
+  - row: 16
+    col: 0
+    rows: 5
+    cols: 1
+  - row: 21
+    col: 1
+    rows: 1
+    cols: 2
+  - row: 22
+    col: 0
+    rows: 2
     cols: 1
 - page: 88
   first: 5
@@ -2276,7 +2626,7 @@ tables:
     - Ketersediaan Akses dan konsumsi Pangan Berkualitas
     - Fasilitas sarana produksi budi daya tumpangsari padi dengan jagung
     - '25'
-    - Ha
+    - На
     - Kab. Teluk Bintuni
     - '2021'
     - Kementerian Pertanian
@@ -2383,7 +2733,7 @@ tables:
     - Kab. Teluk Bintuni
     - '2023'
     - Kementerian Perdagangan
-  - - ''
+  - - '1'
     - Penyelenggaraan program sembako
     - Bantuan keluarga (keluarga yang memperoleh bantuan sosial pangan sembako)
     - Penyelenggaraan Bantuan Tunai Bersyarat bagi keluarga miskin
@@ -2393,10 +2743,6 @@ tables:
     - 2020-2024
     - Kementerian Sosial
   spans:
-  - row: 1
-    col: 0
-    rows: 6
-    cols: 1
   - row: 1
     col: 1
     rows: 2
@@ -2690,7 +3036,7 @@ tables:
     - Lokasi
     - Tahun-Anggaran
     - Penanggung Jawab
-  - - ''
+  - - I
     - Kemampuan Keuangan Daerah
     - ''
     - ''
@@ -2752,16 +3098,16 @@ tables:
     - Km
     - Kab. Teluk Bintuni
     - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakvat
+    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
   spans:
-  - row: 1
-    col: 0
-    rows: 7
-    cols: 1
   - row: 1
     col: 1
     rows: 1
     cols: 8
+  - row: 1
+    col: 0
+    rows: 7
+    cols: 1
   - row: 4
     col: 1
     rows: 1
@@ -3307,7 +3653,7 @@ tables:
     - Riset dan Inovasi IPTEK
     - Fasilitasi Smart Farming dalam rangka peningkatan produktivitas komoditi unggulan dan implementasi
       pertanian presisi di daerah tertinggal (Drone sprayer, drone surveillance, soil and weather sensor,
-      early warring system dan lainnya)
+      early warning system dan lainnya)
     - '5'
     - Kegiatan
     - Kab. Sorong Selatan
@@ -4231,12 +4577,12 @@ tables:
     - Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi
   spans:
   - row: 1
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 1
     col: 0
     rows: 6
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
     cols: 1
   - row: 1
     col: 1
@@ -4356,7 +4702,7 @@ tables:
     - Kementerian Komunikasi dan Informatika
   - - ''
     - ''
-    - Sarana Pengembangan Kawasan/BTS/ Lastmile
+    - Sarana Pengembangan Kawasan /BTS/Lastmile
     - Penyediaan BTS 4G (4.0) di daerah yang blankspot di daerah tertinggal
     - '174'
     - Paket
@@ -4511,16 +4857,16 @@ tables:
     - Kementerian Dalam Negeri
   spans:
   - row: 1
+    col: 0
+    rows: 8
+    cols: 1
+  - row: 1
     col: 1
     rows: 3
     cols: 1
   - row: 1
     col: 2
     rows: 2
-    cols: 1
-  - row: 1
-    col: 0
-    rows: 8
     cols: 1
   - row: 5
     col: 1
@@ -4825,18 +5171,18 @@ tables:
     - M
     - Kab. Sorong
     - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakvat
+    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
   spans:
+  - row: 1
+    col: 2
+    rows: 6
+    cols: 1
   - row: 1
     col: 0
     rows: 6
     cols: 1
   - row: 1
     col: 1
-    rows: 6
-    cols: 1
-  - row: 1
-    col: 2
     rows: 6
     cols: 1
 - page: 130
@@ -5155,16 +5501,16 @@ tables:
     - Kementerian Desa PDTT
   spans:
   - row: 1
-    col: 0
-    rows: 6
-    cols: 1
-  - row: 1
     col: 1
     rows: 2
     cols: 1
   - row: 1
     col: 2
     rows: 2
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 6
     cols: 1
   - row: 5
     col: 1
@@ -5847,84 +6193,6 @@ tables:
     col: 2
     rows: 5
     cols: 1
-- page: 143
-  first: 3
-  last: 30
-  header: 0
-  rows:
-  - - Provinsi/ Kabupaten
-    - Program-Kegiatan
-    - Uraian Program-Kegiatan
-    - Indikasi Kebutuhan PPDT
-    - Volume
-    - Satuan
-    - Lokasi
-    - Tahun-Anggaran
-    - Penanggung Jawab
-  - - ''
-    - ''
-    - ''
-    - Preservasi Jalan Snopy - Kebar -Prafi (Snopy - G. Pasir) (2021) (Preservasi Rutin Jembatan)
-    - '495'
-    - M
-    - Kab. Tambrauw
-    - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
-  - - ''
-    - Karakteristik Daerah a nne
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - Bantuan pengolahan pascapanen produk unggulan daerah perbatasan
-    - Bantuan pengolahan pascapanen produk unggulan daerah perbatasan
-    - Penyediaan sarana peralatan produksi dan pascapanen di daerah tertinggal rawan pangan (alat pascapanen
-      pengolah gabah)
-    - '1'
-    - Kabupaten
-    - Daerah Rawan Pangan Dan Daerah Perbatasan
-    - 2021-2024
-    - Kementerian Desa PDTT
-  - - ''
-    - Ketersediaan Akses dan konsumsi Pangan Berkualitas
-    - Ketersediaan Akses dan konsumsi Pangan Berkualitas
-    - Pembangunan Gudang Pangan Lokal dan Lantai Jemur/ pembangunan lumbung pangan lokal
-    - '1'
-    - Kabupaten
-    - Daerah Rawan Pangan
-    - '2021'
-    - Kementerian Pertanian
-  - - ''
-    - ''
-    - ''
-    - Penyediaan sarana peralatan produksi dan pascapanen di daerah tertinggal rawan pangan (alat pascapanen
-      pengolah gabah)
-    - '1'
-    - Kabupaten
-    - Rawan Pangan Dan Daerah Perbatasan
-    - '2021'
-    - Kementerian Pertanian
-  spans:
-  - row: 1
-    col: 0
-    rows: 5
-    cols: 1
-  - row: 2
-    col: 1
-    rows: 1
-    cols: 8
-  - row: 4
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 4
-    col: 1
-    rows: 2
-    cols: 1
 - page: 144
   first: 3
   last: 28
@@ -6166,7 +6434,7 @@ tables:
     - '5'
     - Kegiatan
     - Distrik Ayamaru Selatan dan Distrik Aitinyo
-    - 2021-2024
+    - 1 2021-2024
     - Kementerian Desa PDTT
   - - ''
     - ''
@@ -6204,7 +6472,7 @@ tables:
     - Lokasi
     - Tahun-Anggaran
     - Penanggung Jawab
-  - - ''
+  - - I
     - Sumber Daya Manusia
     - ''
     - ''
@@ -6296,7 +6564,7 @@ tables:
     - Penanggung Jawab
   - - ''
     - Penyediaan dan Pengelolaan Infrastruktur Telekomunikasi dan Informasi
-    - Sarana Pengembangan Kawasan/BTS/ Lastmile
+    - Sarana Pengembangan Kawasan/BTS/Lastmile
     - Penyediaan BTS 4G (4.0) di daerah yang blankspot di daerah tertinggal
     - '204'
     - Paket
@@ -6329,7 +6597,7 @@ tables:
     - ''
     - Selatan, Distrik Ayamaru Selatan Jaya, Distrik Ayamaru Tengah, Distrik Ayamaru Timur, Distrik Ayamaru
       Timur Selatan, Distrik Ayamaru Utara, Distrik Ayamaru Utara Timur, Distrik Mare, dan Distrik Mare
-      Selatan.
+      Selatan,
     - ''
     - ''
   - - ''
@@ -6360,9 +6628,9 @@ tables:
     - 2021-2024
     - Kementerian Dalam Negeri
   spans:
-  - row: 1
+  - row: 0
     col: 0
-    rows: 4
+    rows: 5
     cols: 1
   - row: 3
     col: 1
@@ -6607,88 +6875,6 @@ tables:
   - row: 5
     col: 2
     rows: 2
-    cols: 1
-- page: 153
-  first: 3
-  last: 27
-  header: 0
-  rows:
-  - - Provinsi/ Kabupaten
-    - Program-Kegiatan
-    - Uraian Program-Kegiatan
-    - Indikasi Kebutuhan PPDT
-    - Volume
-    - Satuan
-    - Lokasi
-    - Tahun-Anggaran
-    - Penanggung Jawab
-  - - ''
-    - Fasilitasi dan Pembinaan Industri
-    - Fasilitasi dan Pembinaan Industri
-    - Wirausaha industri pangan, barang dari kayu, dan furnitur yang telah mendapatkan pelatihan kewirausahaan
-      dan teknis produksi, bantuan start up capital
-    - '10'
-    - IKM
-    - Kab. Manokwari Selatan
-    - '2023'
-    - Kementerian Perindustrian
-  - - ''
-    - Ketersediaan Akses dan konsumsi Pangan Berkualitas
-    - Ketersediaan Akses dan konsumsi Pangan Berkualitas
-    - Pembangunan kebun entres tanaman kakao
-    - '249'
-    - Ha
-    - 3 Lokasi (Distrik Ransiki)
-    - '2021'
-    - Kementerian Pertanian
-  - - ''
-    - ''
-    - ''
-    - Pengadaan sarana produksi pertanian
-    - '4'
-    - Kegiatan
-    - Kab. Manokwari Selatan
-    - '2021'
-    - Kementerian Pertanian
-  - - ''
-    - ''
-    - ''
-    - Pengembangan komoditas kopi (Saprodi)
-    - '100'
-    - Ha
-    - Distrik Ransiki dan Distrik Neney
-    - '2021'
-    - Kementerian Pertanian
-  - - ''
-    - ''
-    - ''
-    - Pengembangan komoditas unggulan coklat (Saprodi)
-    - '4'
-    - Kegiatan
-    - Distrik Ransiki, Distrik Momi Waren, Distrik Tahota, dan Distrik Dataran Isim
-    - '2021'
-    - Kementerian Pertanian
-  - - ''
-    - ''
-    - ''
-    - Transformasi Ekonomi Kampung Terpadu (TEKAD)
-    - '4'
-    - Kegiatan
-    - Kab. Manokwari Selatan
-    - '2021'
-    - Kementerian Pertanian
-  spans:
-  - row: 1
-    col: 0
-    rows: 6
-    cols: 1
-  - row: 2
-    col: 1
-    rows: 5
-    cols: 1
-  - row: 2
-    col: 2
-    rows: 5
     cols: 1
 - page: 154
   first: 3
@@ -7329,15 +7515,15 @@ tables:
     - Kementerian Pertanian
   spans:
   - row: 1
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 1
     col: 0
     rows: 5
     cols: 1
   - row: 1
     col: 1
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 2
     rows: 2
     cols: 1
   - row: 3
@@ -7508,7 +7694,7 @@ tables:
     - Volume
     - Satuan
     - Lokasi
-    - Tahun-Anggaran
+    - Tabun-Anggaran
     - Penanggung Jawab
   - - ''
     - ''
@@ -7551,7 +7737,7 @@ tables:
     - Kesehatan Masyarakat
     - Pembinaan Gizi Masyarakat
     - Konvergensi pencegahan stunting di desa
-    - '1'
+    - l
     - Kabupaten
     - Kab. Pegunungan Arfak
     - 2020-2024
@@ -7576,16 +7762,16 @@ tables:
     - Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi
   spans:
   - row: 1
+    col: 0
+    rows: 7
+    cols: 1
+  - row: 1
     col: 1
     rows: 3
     cols: 1
   - row: 1
     col: 2
     rows: 3
-    cols: 1
-  - row: 1
-    col: 0
-    rows: 7
     cols: 1
   - row: 4
     col: 1
@@ -7853,7 +8039,7 @@ tables:
     - Volume
     - Satuan
     - Lokasi
-    - Tabun-Anggaran
+    - Tahun-Anggaran
     - Penanggung Jawab
   - - ''
     - Fasilitasi dan Pembinaan Industri
@@ -7915,7 +8101,7 @@ tables:
   rows:
   - - Provinsi/ Kabupaten
     - Program-Kegiatan
-    - Uraían Program-Kegiatan
+    - Uraian Program-Kegiatan
     - Indikasi Kebutuhan PPDT
     - Volume
     - Satuan
@@ -8165,14 +8351,14 @@ tables:
     - Pemberian Beasiswa Afirmasi untuk menempuh pendidikan menengah (ADEM)
     - '5'
     - Kegiatan
-    - Kab. Jayawljaya
+    - Kab. Jayawijaya
     - '2021'
     - Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi
   - - ''
     - Program Bangga Kencana
     - Pelayanan KB di Wilayah Khusus
     - Pelayanan KB di Wilayah Khusus
-    - '4.61'
+    - 4,61
     - Persen
     - Kab. Jayawijaya
     - 2020-2024
@@ -8300,7 +8486,7 @@ tables:
     - Km
     - Kab. Jayawijaya
     - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
+    - Kementerian Pekerjaan Umum dan Perumahan Rakvat
   - - ''
     - Program Perumahan dan Kawasan Permukiman
     - Pembangunan Rumah Khusus
@@ -8704,13 +8890,13 @@ tables:
     - Kementerian Pertanian
   spans:
   - row: 1
-    col: 1
-    rows: 1
-    cols: 8
-  - row: 1
     col: 0
     rows: 8
     cols: 1
+  - row: 1
+    col: 1
+    rows: 1
+    cols: 8
   - row: 2
     col: 1
     rows: 2
@@ -8720,11 +8906,11 @@ tables:
     rows: 2
     cols: 1
   - row: 5
-    col: 2
+    col: 1
     rows: 4
     cols: 1
   - row: 5
-    col: 1
+    col: 2
     rows: 4
     cols: 1
 - page: 180
@@ -9428,11 +9614,11 @@ tables:
     - Kementerian Pekerjaan Umum dan Perumahan Rakyat
   spans:
   - row: 1
-    col: 0
+    col: 1
     rows: 6
     cols: 1
   - row: 1
-    col: 1
+    col: 0
     rows: 6
     cols: 1
   - row: 1
@@ -9634,7 +9820,7 @@ tables:
     - Kementerian Pertanian
   - - ''
     - Pengembangan Literasi Digital bagi masyarakat
-    - Fasilitasi dan Pembinaan Masyarakat/Literasi Digital
+    - Fasilitasi dan Pembinaan Masyarakat /Literasi Digital
     - Pelatihan dan pengembangan pemasaran produk ekonomi lokal berbasis ekonomi digital
     - '100'
     - Kegiatan
@@ -9652,10 +9838,6 @@ tables:
     - Kementerian Koperasi dan UKM
   spans:
   - row: 1
-    col: 0
-    rows: 5
-    cols: 1
-  - row: 1
     col: 1
     rows: 3
     cols: 1
@@ -9666,6 +9848,10 @@ tables:
   - row: 1
     col: 8
     rows: 2
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 5
     cols: 1
 - page: 192
   first: 3
@@ -9720,9 +9906,9 @@ tables:
     - '2021'
     - Kementerian Pertanian
   spans:
-  - row: 1
+  - row: 0
     col: 0
-    rows: 4
+    rows: 5
     cols: 1
   - row: 2
     col: 1
@@ -10364,7 +10550,7 @@ tables:
   - - ''
     - Penguatan Kapasitas Usaha
     - BDG/Usaha Mikro yang Difasilitasi Perluasan Jangkauan Pemasaran Melalui E-Commerce/ Online
-    - Perluasan Jangkauan Pemasaran Usaha Mikro Melalui E-Commerce/ Online
+    - Perluasan Jangkauan 1 Pemasaran Usaha Mikro Melalui E-Commerce/ Online
     - '10'
     - UMKM
     - Kab. Puncak Jaya
@@ -11700,7 +11886,7 @@ tables:
     - Pengolahan Sagu di Papua dengan pembangunan pabrik
     - '1'
     - Unit
-    - 3 Lokasi (Distrik Minyamur, Distrik Obaa, dan Distrik Mambioman Bapail
+    - 3 Lokasi (Distrik Minyamur, Distrik Obaa, dan Distrik Mambioman Bapai)
     - '2021'
     - Kementerian Pertanian
   - - ''
@@ -12098,7 +12284,7 @@ tables:
     - 2021-2024
     - Kementerian Dalam Negeri
   - - ''
-    - Fasilitasi penerapan belanja APBD yang berorientasi pada SPM pelayanan dasar
+    - Fasilitasi penerapan belanja APBD yang berorientasi pada SPM pelavanan dasar
     - Fasilitasi penerapan belanja APBD yang berorientasi pada SPM pelayanan dasar
     - Pemberian bantuan sarana-prasarana pemerintahan di perbatasan negara dan pulau-pulau kecil terluar
     - '1'
@@ -12268,13 +12454,13 @@ tables:
     - Kementerian Desa PDTT
   spans:
   - row: 2
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 2
     col: 1
     rows: 1
     cols: 8
+  - row: 2
+    col: 0
+    rows: 3
+    cols: 1
   - row: 3
     col: 1
     rows: 2
@@ -12417,7 +12603,7 @@ tables:
     - Program Penyediaan dan Pengembangan Sarana Pertanian
     - '200'
     - Ekor
-    - Kec. Sawa Erma, Kec.Unir Sirau, Kec.Suator, Kec. Ayip, Kec.Kopay, dan Kec.Joutu
+    - Kec. Sawa Erma, Kec.Unir Sirau, Kec.Suator, Kec.Ayip, Kec.Kopay, dan Kec.Joutu
     - '2021'
     - Kementerian Pertanian
   - - ''
@@ -12426,7 +12612,7 @@ tables:
     - Program Penyediaan dan Pengembangan Prasarana Pertanian (Lahan)
     - '80'
     - Ha
-    - Kec. Awyu (60 Ha), Kec. Safan, Kec.Jetsy, Kec. Betebau (20 Ha)
+    - Kec. Awyu (60 Ha), Kec. Safan, Kec.Jetsy, Kec. Betebamu (20 Ha)
     - '2021'
     - Kementerian Pertanian
   - - ''
@@ -12434,7 +12620,7 @@ tables:
     - Pengembangan desa wisata di daerah tertinggal
     - Pengembangan wisata alam (taman nasional, rawa, pantai), wisata budaya (desa wisata, museum, Pesta
       Budaya Asmat, Suku Asmat), dan wisata sosial
-    - '1'
+    - I
     - Lokasi
     - Distrik Agats
     - 2021-2024
@@ -12498,7 +12684,7 @@ tables:
     - Riset dan Inovasi IPTEK
     - Fasilitasi Smart Farming dalam rangka peningkatan produktivitas komoditi unggulan dan implementasi
       pertanian presisi di daerah tertinggal (Drone sprayer, drone surveillance, soil and weather sensor,
-      early warning system dan lainnya)
+      early waming system dan lainnya)
     - '5'
     - Kegiatan
     - Distrik Agats, Distrik Comoro, Desa Per, Desa Sagare, dan Distrik Atsj
@@ -12556,7 +12742,7 @@ tables:
     - Kementerian Agama
   - - ''
     - Kesehatan Masyarakat
-    - Pembinaan Gizi Masyarakat
+    - Pembinaan Gizi Masvarakat
     - Konvergensi pencegahan stunting di desa
     - '1'
     - Kabupaten
@@ -12582,7 +12768,7 @@ tables:
     - '2021'
     - Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi
   - - ''
-    - Pembayaran Tunjangan Profesi Guru PAI PNS pada Sekolah Umum
+    - Pembayaran Tunjangan Profesi Guru PAl PNS pada Sekolah Umum
     - Pembayaran Tunjangan Profesi Guru PAI PNS pada Sekolah Umum
     - Pembayaran Tunjangan Profesi Guru PAI PNS pada Sekolah Umum
     - '5'
@@ -13766,11 +13952,11 @@ tables:
     - Lokasi
     - Tahun-Anggaran
     - Penanggung Jawab
-  - - ''
+  - - '1'
     - Fasilitasi dan Pembinaan Industri
     - Fasilitasi dan Pembinaan Industri
     - Penyediaan Alat Pascapanen Produk Unggulan di wilayah 3T dan perbatasan (gudang kopi, lantai jemur,
-      mesin pengupas basah) (lantai jenur kopi) (mesin pengupas kopi basah)
+      mesin pengupas basah) (lantai jemur kopi) (mesin pengupas kopi basah)
     - '18'
     - Unit
     - Distrik Okbab, Distrik Oklip, Distrik Okbab, Distrik Pepera, Distrik Kiwirok, dan Distrik Serambakon
@@ -13778,7 +13964,7 @@ tables:
     - Kementerian Perindustrian
   - - ''
     - Ketersediaan Akses dan konsumsi Pangan Berkualitas
-    - Ketersediaan Akses dan konsumsi Pangan Berkualitas
+    - '''Ketersediaan Akses dan konsumsi Pangan Berkualitas'
     - Pengembangan kawasan pertanian kakao
     - '1'
     - Kabupaten
@@ -14019,7 +14205,7 @@ tables:
     - Pembangunan Embung dan Bangunan Air Lainnya di daerah tertinggal perbatasan
     - Pembangunan Embung dan Bangunan Air Lainnya di daerah tertinggal perbatasan
     - Pembangunan Embung dan Bangunan Air Lainnya di daerah tertinggal perbatasan
-    - '4'
+    - I I
     - Unit
     - Kab. Pegunungan Bintang (di Lokasi Prioritas Perbatasan)
     - 2021-2024
@@ -14785,7 +14971,7 @@ tables:
     - Kementerian Desa PDTT
   - - ''
     - ''
-    - ''
+    - '1'
     - Pengadaan mesin pengolahan pascapanen Kopi Bio, tempat pengeringan dan gudang penyimpanan, bibit
       kopi
     - '1'
@@ -14836,10 +15022,6 @@ tables:
     cols: 1
   - row: 1
     col: 1
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 2
     rows: 2
     cols: 1
   - row: 3
@@ -15175,7 +15357,7 @@ tables:
     - Pembinaan Pelayanan Kesehatan
     - Pelayanan Kesehatan Bergerak
     - Penyediaan digital healthy system, drone pengiriman darah, AMMDes Pengumpan Ambulan, rumah tunggu
-      ibu hamil, lavanan kesehatan mobile)
+      ibu hamil, layanan kesehatan mobile)
     - '1'
     - Kabupaten
     - Kab. Tolikara
@@ -15245,7 +15427,7 @@ tables:
     - Pengukuhan dan Penatagunaan Kawasan Hutan
     - Pelepasan Kawasan Hutan untuk TORA
     - '916'
-    - На
+    - Ha
     - Kab. Tolikara
     - 2020-2024
     - Kementerian Lingkungan Hidup dan Kehutanan
@@ -15502,11 +15684,11 @@ tables:
     rows: 7
     cols: 1
   - row: 1
-    col: 1
+    col: 2
     rows: 2
     cols: 1
   - row: 1
-    col: 2
+    col: 1
     rows: 2
     cols: 1
   - row: 4
@@ -16134,9 +16316,9 @@ tables:
     - Preservasi Jalan Yetti - Ubrub -Yambra - Towe Hitam (Preservasi Jembatan)
     - '201'
     - M
-    - Kab. Keerom
+    - '- Kab. Keerom'
     - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakvat
+    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
   spans:
   - row: 1
     col: 0
@@ -16487,7 +16669,7 @@ tables:
     - Lokasi
     - Tahun-Anggaran
     - Penanggung Jawab
-  - - ''
+  - - I
     - ''
     - ''
     - sensor, early warning system dan lainnya)
@@ -16833,7 +17015,7 @@ tables:
     - Pengukuhan dan Penatagunaan Kawasan Hutan
     - Pelepasan Kawasan Hutan untuk TORA
     - '692'
-    - Ha
+    - На
     - Kab. Waropen
     - 2020-2024
     - Kementerian Lingkungan Hidup dan Kehutanan
@@ -17019,7 +17201,7 @@ tables:
   - - ''
     - ''
     - ''
-    - Peralatan pengolahan hasil sagu (sensor, penghacur, penepung, pompa air, dan perlengkapan lainnva)
+    - Peralatan pengolahan hasil sagu (sensor, penghacur, penepung, pompa air, dan perlengkapan lainnya)
     - '1'
     - Kabupaten
     - Kab. Supiori
@@ -17091,7 +17273,7 @@ tables:
     - Kementerian Koperasi dan UKM
   - - ''
     - Penyelenggaraan Program Sembako
-    - Bantuan keluarga (keluarga yang memperoleh bantuan sosial pangan sembako]
+    - Bantuan keluarga (keluarga yang memperoleh bantuan sosial pangan sembako)
     - Penyelenggaraan Bantuan Tunai Bersyarat bagi keluarga miskin
     - '1.528'
     - KPM
@@ -17113,11 +17295,11 @@ tables:
     rows: 5
     cols: 1
   - row: 1
-    col: 1
+    col: 2
     rows: 2
     cols: 1
   - row: 1
-    col: 2
+    col: 1
     rows: 2
     cols: 1
 - page: 294
@@ -17266,12 +17448,12 @@ tables:
     - BKKBN
   spans:
   - row: 1
-    col: 0
-    rows: 7
-    cols: 1
-  - row: 1
     col: 1
     rows: 2
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 7
     cols: 1
   - row: 1
     col: 2
@@ -17637,7 +17819,7 @@ tables:
   - - ''
     - ''
     - ''
-    - Sosialisasi kepada masyarakat terkait penggunaan aplikasi berbasis loT' mendukung sektor pertanian,
+    - Sosialisasi kepada masyarakat terkait penggunaan aplikasi berbasis loT mendukung sektor pertanian,
       perikanan, perdagangan dan investasi, kesehatan, dan pendidikan.
     - '100'
     - Kegiatan
@@ -17738,7 +17920,7 @@ tables:
     - Kementerian Kesehatan
   - - ''
     - ''
-    - Sarana Bidang Kesehatan Fasilitasi dan Pembinaan Kelompok Masvarakat
+    - Sarana Bidang Kesehatan Fasilitasi dan Pembinaan Kelompok Masyarakat
     - Usaha kesehatan berbasis masyarakat
     - '1'
     - Kabupaten
@@ -17851,7 +18033,7 @@ tables:
     - Penanggung Jawab
   - - ''
     - ''
-    - Sarana Pengembangan Kawasan /BTS/ Lastmile
+    - Sarana Pengembangan Kawasan/BTS/Lastmile
     - Penyediaan BTS 4G (4.0) di daerah yang blankspot di daerah tertinggal
     - '47'
     - Paket
@@ -18384,66 +18566,6 @@ tables:
     col: 1
     rows: 1
     cols: 8
-- page: 312
-  first: 3
-  last: 28
-  header: 0
-  rows:
-  - - Provinsi/ Kabupaten
-    - Program-Kegiatan
-    - Uraian Program-Kegiatan
-    - Indikasi Kebutuhan PPDT
-    - Volume
-    - Satuan
-    - Lokasi
-    - Tahun-Anggaran
-    - Penanggung Jawab
-  - - ''
-    - Pendistribusian jenis BBM Tertentu dan BBM Khusus
-    - Pendistribusian jenis BBM Tertentu dan BBM Khusus
-    - Pendistribusian jenis BBM Tertentu dan BBM Khusus
-    - '1'
-    - Kabupaten
-    - Kab. Nduga
-    - 2020-2024
-    - Kementerian Energi dan Sumber Daya Mineral
-  - - ''
-    - Pengembangan Manajemen Koperasi
-    - QDF/Koperasi yang difasilitasi sistem digitalisasi
-    - Penerapan Manajemen Koperasi Modern
-    - '5'
-    - Koperasi
-    - Kab. Nduga
-    - 2023-2024
-    - Kementerian Koperasi dan UKM
-  - - ''
-    - Penyediaan dan Pengelolaan Infrastruktur Telekomunikasi dan Informasi
-    - Sarana Pengembangan Kawasan/Akses Internet
-    - Layanan Akses Internet
-    - '1'
-    - Kabupaten
-    - Kab. Nduga
-    - 2020-2024
-    - Kementerian Komunikasi dan Informatika
-  - - ''
-    - ''
-    - Sarana Pengembangan Kawasan /BTS/ Lastmile
-    - Penyediaan BTS 4G (4.0) di daerah yang blankspot di daerah tertinggal
-    - '243'
-    - Paket
-    - Distrik Alama, Distrik Dal, Distrik Embetpen, Distrik Gearek, Distrik Geselma, Distrik Inikgal,
-      Distrik Iniye, Distrik Kegayem, Distrik Kenyam, Distrik Kilmid, Distrik Kora, Distrik Koroptak,
-    - '2022'
-    - Kementerian Komunikasi dan Informatika
-  spans:
-  - row: 1
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 3
-    col: 1
-    rows: 2
-    cols: 1
 - page: 314
   first: 3
   last: 25
@@ -19494,13 +19616,13 @@ tables:
     - Kementerian Agama
   spans:
   - row: 1
-    col: 1
-    rows: 1
-    cols: 8
-  - row: 1
     col: 0
     rows: 7
     cols: 1
+  - row: 1
+    col: 1
+    rows: 1
+    cols: 8
   - row: 2
     col: 1
     rows: 2
@@ -19702,7 +19824,7 @@ tables:
     - Kementerian Dalam Negeri
   - - ''
     - Penguatan kelembagaan pemerintah desa (peningkatan kompetensi pemerintah dan pengurus kelembagaan
-      desal
+      desa]
     - Penguatan kelembagaan pemerintah desa
     - Penguatan kelembagaan pemerintah desa
     - '1'
@@ -19809,25 +19931,25 @@ tables:
     - Kementerian Perindustrian
   spans:
   - row: 1
-    col: 1
-    rows: 1
-    cols: 8
-  - row: 1
     col: 0
     rows: 3
     cols: 1
+  - row: 1
+    col: 1
+    rows: 1
+    cols: 8
   - row: 2
     col: 1
     rows: 2
     cols: 1
   - row: 4
-    col: 1
-    rows: 1
-    cols: 8
-  - row: 4
     col: 0
     rows: 3
     cols: 1
+  - row: 4
+    col: 1
+    rows: 1
+    cols: 8
 - page: 332
   first: 3
   last: 26
@@ -20304,12 +20426,12 @@ tables:
     - Kementerian Lingkungan Hidup dan Kehutanan
   spans:
   - row: 1
-    col: 0
-    rows: 7
-    cols: 1
-  - row: 1
     col: 1
     rows: 2
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 7
     cols: 1
   - row: 4
     col: 1
@@ -20493,7 +20615,7 @@ tables:
   - - ''
     - ''
     - ''
-    - Sosialisasi kepada masyarakat terkait penggunaan aplikasi berbasis loT mendukung sektor pertanian,
+    - Sosialisasi kepada masyarakat terkait penggunaan aplikasi berbasis IoT mendukung sektor pertanian,
       perikanan, perdagangan dan investasi, kesehatan, dan pendidikan.
     - '100'
     - Kegiatan
@@ -20506,19 +20628,19 @@ tables:
     rows: 6
     cols: 1
   - row: 2
-    col: 1
+    col: 2
     rows: 3
     cols: 1
   - row: 2
-    col: 2
+    col: 1
     rows: 3
     cols: 1
   - row: 5
-    col: 1
+    col: 2
     rows: 2
     cols: 1
   - row: 5
-    col: 2
+    col: 1
     rows: 2
     cols: 1
 - page: 340
@@ -20538,7 +20660,7 @@ tables:
   - - ''
     - Penguatan Kapasitas Usaha
     - BDG/Usaha Mikro yang Difasilitasi Perluasan Jangkauan Pemasaran Melalui E-Commerce/ Online
-    - Perluasan Jangkauan Pemasaran Usaha Mikro Melalui E-Commerce/Online
+    - Perluasan Jangkauan Pemasaran Usaha Mikro Melalui E-Commerce/ Online
     - '10'
     - UMKM
     - Kab. Puncak
@@ -20595,165 +20717,6 @@ tables:
     col: 2
     rows: 2
     cols: 1
-- page: 341
-  first: 3
-  last: 25
-  header: 0
-  rows:
-  - - Provinsi/ Kabupaten
-    - Program-Kegiatan
-    - Uraían Program-Kegiatan
-    - Indikasi Kebutuhan PPDT
-    - Volume
-    - Satuan
-    - Lokasi
-    - Tahun-Anggaran
-    - Penanggung Jawab
-  - - ''
-    - ''
-    - ''
-    - Peningkatan produksi, pengolahan, dan pemasaran komoditi ubi
-    - '5'
-    - Kegiatan
-    - Kab. Puncak
-    - 2021-2024
-    - Kementerian Desa PDTT
-  - - ''
-    - Sumber Daya Manusia
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - Insentif dan Tunjangan Profesi Guru PAK
-    - Insentif Guru PAK Non-PNS
-    - Insentif Guru PAK Non-PNS
-    - '13'
-    - Orang
-    - Kab. Puncak
-    - 2020-2021
-    - Kementerian Agama
-  - - ''
-    - Kesehatan Masyarakat
-    - Pelatihan Bidang Pendidikan tentang pertumbuhan bayi dan anak serta pembinaan gizi masyarakat
-    - Penanganan stunting
-    - '1'
-    - Kabupaten
-    - Kab. Puncak
-    - 2020-2024
-    - Kementerian Kesehatan
-  - - ''
-    - ''
-    - Sarana Bidang Kesehatan Fasilitasi dan Pembinaan Kelompok Masyarakat
-    - Usaha kesehatan berbasis masyarakat
-    - '1'
-    - Kabupaten
-    - Kab. Puncak
-    - 2020-2024
-    - Kementerian Kesehatan
-  - - ''
-    - Peningkatan Kualitas SDM
-    - DAA/UKM yang ditingkatkan kompetensinya melalui penguatan kapasitas yang terstandar
-    - Pelatihan Vocational
-    - '30'
-    - Orang
-    - Kab. Puncak
-    - 2023-2024
-    - Kementerian Koperasi dan UKM
-  spans:
-  - row: 1
-    col: 0
-    rows: 6
-    cols: 1
-  - row: 2
-    col: 1
-    rows: 1
-    cols: 8
-  - row: 4
-    col: 1
-    rows: 2
-    cols: 1
-- page: 343
-  first: 3
-  last: 28
-  header: 0
-  rows:
-  - - Provinsi/ Kabupaten
-    - Program-Kegiatan
-    - Uraian Program-Kegiatan
-    - Indikasi Kebutuhan PPDT
-    - Volume
-    - Satuan
-    - Lokasi
-    - Tahun-Anggaran
-    - Penanggung Jawab
-  - - ''
-    - Pengaturan, Penetapan, dan Pengawasan pada Penyediaan dan Pendistribusian BBM dan Kegiatan Usaha
-      Pengangkutan Gas Bumi Melalui Pipa
-    - Supervisi Progres Pembangunan Penyalur BBM Satu Harga
-    - Supervisi Progres Pembangunan Penyalur BBM Satu Harga
-    - '2'
-    - Lembaga Penyalur
-    - Kab. Puncak
-    - 2022-2023
-    - Kementerian Energi dan Sumber Daya Mineral
-  - - ''
-    - Kemampuan Keuangan Daerah
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - Bimtek dan pembinaan pengelolaan aset desa
-    - Bimtek dan pembinaan pengelolaan aset desa
-    - Bimtek dan pembinaan pengelolaan aset desa
-    - '1'
-    - Kabupaten
-    - Kab. Puncak
-    - 2021-2024
-    - Kementerian Dalam Negeri
-  - - ''
-    - Fasilitasi penerapan belanja APBD yang berorientasi pada SPM pelayanan dasar
-    - Fasilitasi penerapan belanja APBD yang berorientasi pada SPM pelayanan dasar
-    - Fasilitasi penerapan belanja APBD yang berorientasi pada SPM pelayanan dasar
-    - '1'
-    - Kabupaten
-    - Kab. Puncak
-    - 2021-2024
-    - Kementerian Dalam Negeri
-  - - ''
-    - Fasilitasi peningkatan pajak daerah dan retribusi daerah
-    - Evaluasi rancangan peraturan daerah mengenai pajak dan retribusi
-    - Fasilitasi peningkatan pajak daerah dan retribusi daerah
-    - '1'
-    - Kabupaten
-    - Kab. Puncak
-    - 2021-2024
-    - Kementerian Dalam Negeri
-  - - ''
-    - Pelatihan Aparat Pemerintahan Desa dan Pengurus Lembaga Kemasyarakatan Desa Lingkup Regional
-    - Pelatihan aparat pemerintah desa dan pengurus kelembagaan masyarakat desa
-    - Pelatihan Aparat Pemerintahan Desa dan Pengurus Lembaga Kemasyarakatan Desa Lingkup Regional
-    - '1'
-    - Kegiatan
-    - Kab. Puncak
-    - 2021-2024
-    - Kementerian Dalam Negeri
-  spans:
-  - row: 1
-    col: 0
-    rows: 6
-    cols: 1
-  - row: 2
-    col: 1
-    rows: 1
-    cols: 8
 - page: 344
   first: 3
   last: 24
@@ -20994,11 +20957,11 @@ tables:
     rows: 6
     cols: 1
   - row: 1
-    col: 1
+    col: 2
     rows: 2
     cols: 1
   - row: 1
-    col: 2
+    col: 1
     rows: 2
     cols: 1
 - page: 347
@@ -21488,87 +21451,6 @@ tables:
     col: 1
     rows: 1
     cols: 8
-- page: 353
-  first: 3
-  last: 25
-  header: 0
-  rows:
-  - - Provinsi/ Kabupaten
-    - Program-Kegiatan
-    - Uraian Program-Kegiatan
-    - Indikasi Kebutuhan PPDT
-    - Volume
-    - Satuan
-    - Lokasi
-    - Tahun-Anggaran
-    - Penanggung Jawab
-  - - ''
-    - Ketersediaan Akses dan konsumsi Pangan Berkualitas
-    - Ketersediaan Akses dan konsumsi Pangan Berkualitas
-    - Pengadaan alat pengolahan garam
-    - '1'
-    - Lokasi
-    - Distrik Wandai
-    - '2021'
-    - Kementerian Pertanian
-  - - ''
-    - ''
-    - ''
-    - Pengadaan alat pengolahan kopi
-    - '1'
-    - Lokasi
-    - Distrik Wandai dan Distrik Homeyo
-    - '2021'
-    - Kementerian Pertanian
-  - - ''
-    - ''
-    - ''
-    - Pengembangan kawasan kopi
-    - '5'
-    - Lokasi
-    - Kampung Sabisa (514 Ha) dan Distrik Wandai (514,35 Ha)
-    - '2021'
-    - Kementerian Pertanian
-  - - ''
-    - ''
-    - ''
-    - Pengembangan Kawasan Kopi di Kampung Sabisa (514 hektare), Distrik Wandai (514,35 hektare)
-    - '1'
-    - Kabupaten
-    - Distrik Wandai dan Desa Sabisa
-    - '2021'
-    - Kementerian Pertanian
-  - - ''
-    - ''
-    - ''
-    - Peningkatan produksi, pengolahan, dan pemasaran komoditi buah merah
-    - '5'
-    - Kegiatan
-    - Kab. Intan Jaya
-    - '2021'
-    - Kementerian Pertanian
-  - - ''
-    - Pengembangan Literasi Digital bagi masyarakat
-    - Fasilitasi dan Pembinaan Masyarakat/Literasi Digital
-    - Pelatihan dan pengembangan pemasaran produk ekonomi lokal berbasis ekonomi digital
-    - '100'
-    - Kegiatan
-    - Kab. Intan Jaya
-    - 2020-2024
-    - Kementerian Komunikasi dan Informatika
-  spans:
-  - row: 1
-    col: 0
-    rows: 6
-    cols: 1
-  - row: 1
-    col: 1
-    rows: 5
-    cols: 1
-  - row: 1
-    col: 2
-    rows: 5
-    cols: 1
 - page: 354
   first: 3
   last: 28
@@ -21784,7 +21666,7 @@ tables:
     - Kementerian Koperasi dan UKM
   - - ''
     - Penyediaan dan Pengelolaan Infrastruktur Telekomunikasi dan Informasi
-    - Sarana Pengembangan Kawasan /Akses Internet
+    - Sarana Pengembangan Kawasan/Akses Internet
     - Layanan Akses Internet
     - '1'
     - Kabupaten
@@ -21793,7 +21675,7 @@ tables:
     - Kementerian Komunikasi dan Informatika
   - - ''
     - ''
-    - Sarana Pengembangan Kawasan/BTS/Lastmile
+    - Sarana Pengembangan Kawasan/BTS/ Lastmile
     - Penyediaan BTS 4G (4.0) di daerah yang blankspot di daerah tertinggal
     - '97'
     - Paket
@@ -22623,7 +22505,7 @@ tables:
     - Volume
     - Satuan
     - Lokasi
-    - Tahun. Anggaran
+    - Tahun-Anggaran
     - Penanggung Jawab
   - - ''
     - Program Perumahan dan Kawasan Permukiman
@@ -22891,7 +22773,7 @@ tables:
     - Riset dan Inovasi IPTEK
     - Riset dan Inovasi IPTEK
     - Fasilitasi Smart Farming dalam rangka peningkatan produktivitas komoditi unggulan dan implementasi
-      pertanian presisi di dacrah tertinggal (Drone sprayer, drone surveillance, soil and weather sensor,
+      pertanian presisi di daerah tertinggal (Drone sprayer, drone surveillance, soil and weather sensor,
       early warning system dan lainnya)
     - '5'
     - Kegiatan
@@ -23089,7 +22971,7 @@ tables:
     - Kabupaten
     - Kab. Kepulauan Tanimbar
     - 2020-2024
-    - Kementerian Kesehatan
+    - Kementerian Kesehatan Kementerian Kesehatan
   - - ''
     - ''
     - ''
@@ -23098,7 +22980,7 @@ tables:
     - Kabupaten
     - Kab. Kepulauan Tanimbar
     - 2020-2024
-    - Kementerian Kesehatan
+    - ''
   - - ''
     - Pembangunan Embung dan Bangunan Air Lainnya di daerah tertinggal perbatasan
     - Pembangunan Embung dan Bangunan Air Lainnya di daerah tertinggal perbatasan
@@ -23127,11 +23009,15 @@ tables:
     rows: 1
     cols: 8
   - row: 4
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 4
     col: 1
     rows: 2
     cols: 1
   - row: 4
-    col: 2
+    col: 8
     rows: 2
     cols: 1
 - page: 373
@@ -23179,7 +23065,7 @@ tables:
     - ''
     - Pengembangan Perikanan Tangkap dan Budi Daya
     - Sarana dan Prasarana Perikanan Budi Daya
-    - '1'
+    - l
     - Kabupaten
     - Kab. Kepulauan Tanimbar
     - 2021-2024
@@ -24055,7 +23941,7 @@ tables:
     - Indikasi Kebutuhan PPDT
     - Volume
     - Satuan
-    - Lokasí
+    - Lokasi
     - Tahun-Anggaran
     - Penanggung Jawab
   - - ''
@@ -24076,7 +23962,7 @@ tables:
     - ''
     - ''
     - ''
-  - - ''
+  - - '1'
     - Ketersediaan Akses dan konsumsi Pangan Berkualitas
     - Ketersediaan Akses dan konsumsi Pangan Berkualitas
     - Peningkatan kapasitas berbasis keterampilan dan kewirausahaan dalam mendukung diversifikasi pangan
@@ -24106,10 +23992,6 @@ tables:
     - 2021-2024
     - Kementerian Desa PDTT
   spans:
-  - row: 1
-    col: 0
-    rows: 5
-    cols: 1
   - row: 2
     col: 1
     rows: 1
@@ -24509,14 +24391,14 @@ tables:
     - Kesehatan Masyarakat
     - Pelatihan Bidang Pendidikan tentang pertumbuhan bayi dan anak serta pembinaan gizi masyarakat
     - Penanganan stunting
-    - '1'
+    - 1 1
     - Kabupaten
     - Kab. Seram Bagian Barat
     - 2020-2024
     - Kementerian Kesehatan
   - - ''
     - ''
-    - Sarana Bidang Kesehatan Fasilitasi dan Pembinaan Kelompok Masvarakat
+    - Sarana Bidang Kesehatan Fasilitasi dan Pembinaan Kelompok Masyarakat
     - Usaha kesehatan berbasis masyarakat
     - '1'
     - Kabupaten
@@ -24709,16 +24591,16 @@ tables:
     - Kementerian Dalam Negeri
   spans:
   - row: 1
-    col: 0
-    rows: 7
-    cols: 1
-  - row: 1
     col: 1
     rows: 2
     cols: 1
   - row: 1
     col: 2
     rows: 2
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 7
     cols: 1
   - row: 3
     col: 1
@@ -24761,7 +24643,7 @@ tables:
     - Fasilitasi peningkatan pajak daerah dan retribusi daerah
     - '1'
     - Kabupaten
-    - Kab. Seram Bagian Barat
+    - Kab. Seran Bagian Barat
     - 2021-2024
     - Kementerian Dalam Negeri
   - - ''
@@ -24878,7 +24760,7 @@ tables:
     - Km
     - Kab. Seram Bagian Barat
     - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakvat
+    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
   spans:
   - row: 1
     col: 0
@@ -24953,7 +24835,7 @@ tables:
     - Km
     - Kab. Seram Bagian Barat
     - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakvat
+    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
   spans:
   - row: 1
     col: 0
@@ -24989,7 +24871,7 @@ tables:
     - M
     - Kab. Seram Bagian Barat
     - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
+    - Kementerian Pekerjaan Umum dan Perumahan Rakvat
   - - ''
     - ''
     - ''
@@ -25236,7 +25118,7 @@ tables:
   - - ''
     - Penguatan Kapasitas Usaha
     - BDG/Usaha Mikro yang Difasilitasi Perluasan Jangkauan Pemasaran Melalui E-Commerce/ Online
-    - Perluasan Jangkauan Pemasaran Usaha Mikro Melalui E-Commerce/Online
+    - Perluasan Jangkauan Pemasaran Usaha Mikro Melalui E-Commerce/ Online
     - '10'
     - UMKM
     - Kec. Bula
@@ -25321,7 +25203,7 @@ tables:
     - Pembangunan Tempat Pelelangan Ikan
     - '3'
     - Lokasi
-    - Kec. Bula, Kec. Seram Timur, dan Kec. Pulau Panjang
+    - Kec. Bula, Kec. Seram Timur, dan Kec. Pulau Paniang
     - 2022-2023
     - Kementerian Desa PDTT
   - - ''
@@ -25472,7 +25354,7 @@ tables:
     - '5'
     - Lokasi
     - Kec. Sumber Agung (1 Km), Kec. Waiketambaru (300 M), Kec. Jembatan Basah (1 K M), Kec. Jakarta Baru
-      (300 M), dan Kec. Waisamet (200 M
+      (300 M), dan Kec. Waisamet (200 M)
     - '2021'
     - Kementerian Pertanian
   spans:
@@ -25527,7 +25409,7 @@ tables:
     - Kementerian Komunikasi dan Informatika
   - - ''
     - ''
-    - Sarana Pengembangan Kawasan/BTS/ Lastmile
+    - Sarana Pengembangan Kawasan /BTS/Lastmile
     - Penyediaan BTS 4G (4.0) di daerah yang blankspot di daerah tertinggal
     - '148'
     - Paket
@@ -25644,16 +25526,16 @@ tables:
     - Kementerian Dalam Negeri
   spans:
   - row: 1
-    col: 0
-    rows: 6
-    cols: 1
-  - row: 1
     col: 1
     rows: 2
     cols: 1
   - row: 1
     col: 2
     rows: 2
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 6
     cols: 1
   - row: 3
     col: 1
@@ -25673,7 +25555,7 @@ tables:
     - Lokasi
     - Tahun-Anggaran
     - Penanggung Jawab
-  - - ''
+  - - I
     - Pelatihan Aparat Pemerintahan Desa dan Pengurus Lembaga Kemasyarakatan Desa Lingkup Regional
     - Pelatihan aparat pemerintah desa dan pengurus kelembagaan masyarakat desa
     - Pelatihan Aparat Pemerintahan Desa dan Pengurus Lembaga Kemasyarakatan Desa Lingkup Regional
@@ -25890,12 +25772,12 @@ tables:
     - Kementerian Pertanian
   spans:
   - row: 1
-    col: 0
-    rows: 6
-    cols: 1
-  - row: 1
     col: 1
     rows: 3
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 6
     cols: 1
   - row: 1
     col: 2
@@ -25939,7 +25821,7 @@ tables:
     - Kementerian Lingkungan Hidup dan Kehutanan
   - - ''
     - Pencarian dan Pertolongan pada Kecelakaan dan Bencana - Pembinaan Potensi SAR
-    - Fasilitasi dan pembinaan masyarakat /pelatihan teknis potensi SAR
+    - Fasilitasi dan pembinaan masyarakat/pelatihan teknis potensi SAR
     - Fasilitasi dan pembinaan masyarakat/pelatihan teknis potensi SAR
     - '50'
     - Orang
@@ -26035,12 +25917,12 @@ tables:
     - Kementerian Pertanian
   spans:
   - row: 1
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 1
     col: 1
     rows: 2
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 4
     cols: 1
   - row: 1
     col: 2
@@ -26326,79 +26208,6 @@ tables:
     col: 2
     rows: 3
     cols: 1
-- page: 415
-  first: 3
-  last: 29
-  header: 0
-  rows:
-  - - Provinsi/ Kabupaten
-    - Program-Kegiatan
-    - Uraian Program-Kegiatan
-    - Indikasi Kebutuhan PPDT
-    - Volume
-    - Satuan
-    - Lokasi
-    - Tahun-Anggaran
-    - Penanggung Jawab
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - Kec. Marsela, Kec. Mdona Hyera, Kec. Dawelor Dawera, dan Kec. Pulau-Pulau Babar
-    - ''
-    - ''
-  - - ''
-    - ''
-    - ''
-    - Bantuan Peningkatan Nilai Tambah Prukades di daerah tertinggal
-    - '5'
-    - Kegiatan
-    - Kec. Dawelor-Dawera, Kec. Pulau-Pulau Terselatan, Kec. Kepulauan Romang, Kec. Masela, Kec. Mdona
-      Hyera
-    - 2020-2024
-    - Kementerian Desa PDTT
-  - - ''
-    - ''
-    - ''
-    - Fasilitasi dan promosi Produk Unggulan Desa
-    - '117'
-    - Desa
-    - Kab. Maluku Barat Daya
-    - 2020-2024
-    - Kementerian Desa PDTT
-  - - ''
-    - ''
-    - ''
-    - Pengembangan TTG pengolahan pangan lokal di desa
-    - '117'
-    - Desa
-    - Kab. Maluku Barat Daya
-    - 2020-2024
-    - Kementerian Desa PDTT
-  - - ''
-    - ''
-    - ''
-    - Sarana produksi prapanen (traktor roda 4)
-    - '5'
-    - Unit
-    - Kec. Pulau-Pulau Terselatan, Wetar Timur, Wetar Barat, Babar Timur, Pulau-Pulau Babar
-    - 2021-2024
-    - Kementerian Desa PDTT
-  spans:
-  - row: 1
-    col: 0
-    rows: 5
-    cols: 1
-  - row: 1
-    col: 1
-    rows: 5
-    cols: 1
-  - row: 1
-    col: 2
-    rows: 5
-    cols: 1
 - page: 416
   first: 3
   last: 28
@@ -26577,7 +26386,7 @@ tables:
     - Unit
     - Kab. Maluku Barat Daya
     - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakvat
+    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
   - - ''
     - Kemampuan Keuangan Daerah
     - ''
@@ -27098,7 +26907,7 @@ tables:
   - - ''
     - Penguatan Kapasitas Usaha
     - BDG/Usaha Mikro yang Difasilitasi Perluasan Jangkauan Pemasaran Melalui E-Commerce/ Online
-    - Perluasan Jangkauan Pemasaran Usaha Mikro Melalui E-Commerce/ Online
+    - Perluasan Jangkauan Pemasaran Usaha Mikro Melalui E-Commerce/Online
     - '10'
     - UMKM
     - Kec. Namrolet, Kec. Ambalau, Kec. Waesama, Kec. Leksula, Kec. Fena Fafan, dan Kec. Kepala Madan
@@ -27134,7 +26943,7 @@ tables:
   - - ''
     - ''
     - Pengembangan Perikanan Tangkap dan Budi Daya
-    - Bantuan Alat Penangkapan Ikan
+    - Bantuan Alat Penangkapan Ikan I
     - '1'
     - Kabupaten
     - Kab. Buru Selatan
@@ -27353,11 +27162,11 @@ tables:
     rows: 6
     cols: 1
   - row: 1
-    col: 1
+    col: 2
     rows: 4
     cols: 1
   - row: 1
-    col: 2
+    col: 1
     rows: 4
     cols: 1
 - page: 427
@@ -27709,15 +27518,15 @@ tables:
     - Kementerian Pertanian
   spans:
   - row: 1
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 1
     col: 1
     rows: 4
     cols: 1
   - row: 1
     col: 2
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 0
     rows: 4
     cols: 1
 - page: 431
@@ -28019,13 +27828,13 @@ tables:
     - Kementerian Pekerjaan Umum dan Perumahan Rakyat
   spans:
   - row: 1
-    col: 0
-    rows: 7
-    cols: 1
-  - row: 1
     col: 1
     rows: 1
     cols: 8
+  - row: 1
+    col: 0
+    rows: 7
+    cols: 1
   - row: 4
     col: 1
     rows: 2
@@ -28519,7 +28328,7 @@ tables:
   - - ''
     - Program Pendidikan dan Pelatihan Vokasi
     - Pendidikan dan pelatihan vokasi (penyuluhan kepada masyarakat)
-    - Penyuluh /Pelatihan Kelompok Pelaku Utama
+    - Penyuluh/Pelatihan Kelompok Pelaku Utama
     - '1'
     - Kabupaten
     - Kab. Pulau Taliabu
@@ -28595,12 +28404,12 @@ tables:
   - - ''
     - Penyediaan dan Pengelolaan Infrastruktur Telekomunikasi dan Informasi
     - Sarana Pengembangan Kawasan/Akses Internet
-    - Pembangunan /Peningkatan Akses Sinyal Telepon dan Internet
+    - Pembangunan /Peningkatan | Akses Sinyal Telepon dan Internet
     - '1'
     - Kabupaten
     - Kab. Pulau Taliabu
     - 2020-2024
-    - Kementerian Komunikasi dan Informatika
+    - Kementerian Komunikasi dan Insormatika
   - - ''
     - Program Pengelolaan Perikanan dan Kelautan
     - Logistik Hasil Kelautan dan Perikanan
@@ -28919,7 +28728,7 @@ tables:
     - Kabupaten
     - Kab. Daerah Tertinggal
     - 2021-2024
-    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
+    - Kementerian Pekerjaan Umum dan Perumahan Rakvat
   - - ''
     - Aksesibilitas
     - ''
@@ -29099,11 +28908,11 @@ tables:
     - Kementerian Pertanian
   spans:
   - row: 1
-    col: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 1
-    col: 1
+    col: 0
     rows: 3
     cols: 1
   - row: 1
@@ -29457,19 +29266,19 @@ tables:
     rows: 1
     cols: 8
   - row: 3
-    col: 1
+    col: 2
     rows: 2
     cols: 1
   - row: 3
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 5
     col: 1
     rows: 2
     cols: 1
   - row: 5
     col: 2
+    rows: 2
+    cols: 1
+  - row: 5
+    col: 1
     rows: 2
     cols: 1
 - page: 453
@@ -29494,7 +29303,7 @@ tables:
     - Unit
     - Kab. Lombok Utara
     - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
+    - Kementerian Pekerjaan Umum dan Perumahan Rakvat
   - - ''
     - ''
     - ''
@@ -30044,12 +29853,12 @@ tables:
     - Indikasi Kebutuhan PPDT
     - Volume
     - Satuan
-    - Lokasi
+    - Lokasí
     - Tahun-Anggaran
     - Penanggung Jawab
   - - ''
     - Smart Farming 4.0 (Penciptaan ekosistem) dan duta petani muda
-    - Smart Farming 4.0 (Penciptaan ekosistem] dan duta petani muda
+    - Smart Farming 4.0 (Penciptaan ekosistem) dan duta petani muda
     - Fasilitasi Smart Farming dalam rangka peningkatan produktivitas komoditi unggulan dan implementasi
       pertanian presisi di daerah tertinggal (Drone sprayer, drone surveillance, soil and weather sensor,
       early warning system dan lainnya)
@@ -30059,7 +29868,7 @@ tables:
     - 2021-2024
     - Kementerian Desa PDTT
   - - ''
-    - Bantuan Peningkatan Nilai Tambah Prukades di dacrah tertinggal
+    - Bantuan Peningkatan Nilai Tambah Prukades di daerah tertinggal
     - Bantuan Peningkatan Nilai Tambah Prukades di daerah tertinggal
     - Bantuan Peningkatan Nilai Tambah Prukades di daerah tertinggal
     - '3'
@@ -30156,7 +29965,7 @@ tables:
   - - ''
     - Program Pendidikan dan Pelatihan Vokasi
     - Pendidikan dan pelatihan vokasi (penyuluhan kepada masyarakat)
-    - Penyuluh /Pelatihan Kelompok Pelaku Utama
+    - Penyuluh/Pelatihan Kelompok Pelaku Utama
     - '1'
     - Kabupaten
     - Kab. Sumba Barat
@@ -30247,7 +30056,7 @@ tables:
     - Program Pengelolaan Perikanan dan Kelautan
     - Logistik Hasil Kelautan dan Perikanan
     - Pembangunan Sarana dan Prasarana KP
-    - I
+    - '1'
     - Kabupaten
     - Kab. Sumba Barat
     - 2021-2024
@@ -30506,7 +30315,7 @@ tables:
     - ''
     - Pemeliharaan kebun induk tanaman kelapa tahun
     - '5'
-    - На
+    - Ha
     - Kab. Sumba Timur
     - '2021'
     - Kementerian Pertanian
@@ -30626,61 +30435,6 @@ tables:
     col: 2
     rows: 2
     cols: 1
-- page: 470
-  first: 3
-  last: 27
-  header: 0
-  rows:
-  - - Provinsi/ Kabupaten
-    - Program-Kegiatan
-    - Uraian Program-Kegiatan
-    - Indikasi Kebutuhan PPDT
-    - Volume
-    - Satuan
-    - Lokasi
-    - Tahun-Anggaran
-    - Penanggung Jawab
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - Mahu, dan Kec. Kota Waingapu), dan 500 Ha kedelai dengan padi di 7 Kecamatan (Kec. Lewa, Kec. Lewa
-      Tidahu, Kec. Pandawai, Kec. Nggaha Ori Angu, Kec. Kambera, Kec. Umalulu, dan Kec. Katala Hamu Lingu)
-    - ''
-    - ''
-  - - ''
-    - ''
-    - ''
-    - Pengembangan Komoditas Unggulan Padi (Lewa) dan Tebu (Melolo)
-    - '1'
-    - Lokasi
-    - Kec. Lewa dan Kec. Melolo (Umalulu)
-    - '2021'
-    - Kementerian Pertanian
-  - - ''
-    - Pengembangan Literasi Digital bagi masyarakat
-    - Fasilitasi dan Pembinaan Masyarakat/Literasi Digital
-    - Literasi digital pemasaran Produk Unggulan Daerah Tertinggal
-    - '100'
-    - Kegiatan
-    - Kab. Sumba Timur
-    - 2020-2024
-    - Kementerian Komunikasi dan Informatika
-  spans:
-  - row: 1
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 1
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 2
-    rows: 2
-    cols: 1
 - page: 471
   first: 3
   last: 29
@@ -30717,7 +30471,7 @@ tables:
     - Program Pengelolaan Perikanan dan Kelautan
     - Pengelolaan Perbenihan Ikan
     - Bantuan benih ikan air laut, air payau, air tawar
-    - '1'
+    - l
     - Kabupaten
     - Kab. Sumba Timur
     - 2021-2024
@@ -30943,12 +30697,12 @@ tables:
     - Kementerian Koperasi dan UKM
   spans:
   - row: 1
-    col: 0
-    rows: 8
-    cols: 1
-  - row: 1
     col: 1
     rows: 2
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 8
     cols: 1
   - row: 1
     col: 2
@@ -31439,7 +31193,7 @@ tables:
     - ''
     - ''
     - ''
-    - Kec. Takari, dan Kec. Sulanu
+    - Kec. Takari, dan Kec. Sulamu
     - ''
     - ''
   - - ''
@@ -31518,7 +31272,7 @@ tables:
     - Penanggung Jawab
   - - ''
     - Pengelolaan Konten dan Diseminasi Informasi Publik
-    - Komunikasi Publik/Diseminasi Informasi melalui media Kominfo (GPR TV, Komik Komunika]
+    - Komunikasi Publik/Diseminasi Informasi melalui media Kominfo (GPR TV, Komik Komunika)
     - Komunikasi Publik/Diseminasi Informasi melalui media Kominfo (GPR TV, Komik Komunika)
     - '1'
     - Paket
@@ -31712,83 +31466,6 @@ tables:
     col: 2
     rows: 2
     cols: 1
-- page: 484
-  first: 3
-  last: 28
-  header: 0
-  rows:
-  - - Provinsi/ Kabupaten
-    - Program-Kegiatan
-    - Uraian Program-Kegiatan
-    - Indikasi Kebutuhan PPDT
-    - Volume
-    - Satuan
-    - Lokasi
-    - Tahun-Anggaran
-    - Penanggung Jawab
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - Kec. Amfoang Selatan, Kec. Amfoang Tengah, Kec. Takari, dan Kec. Sulamu
-    - ''
-    - ''
-  - - ''
-    - Sumber Daya Manusia
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - Kesehatan Masyarakat
-    - Pelatihan Bidang Pendidikan tentang pertumbuhan bayi dan anak serta pembinaan gizi masyarakat
-    - Penanganan stunting
-    - '1'
-    - Kabupaten
-    - Kab. Kupang
-    - 2020-2024
-    - Kementerian Kesehatan
-  - - ''
-    - Pendidikan dan Pelatihan Vokasi
-    - Pengembangan standardisasi kompetensi kerja dan pelatihan kerja binalattas
-    - Pelatihan Bidang Industri/PBK
-    - '1'
-    - Kegiatan
-    - Kab. Kupang
-    - 2021-2022
-    - Kementerian Ketenagakerjaan
-  - - ''
-    - Pengelolaan Konten dan Diseminasi Informasi Publik
-    - Komunikasi Publik/Diseminasi Informasi mengenai stunting
-    - Komunikasi Publik/Diseminasi Informasi mengenai stunting
-    - '1'
-    - Paket
-    - Kab. Kupang
-    - '2022'
-    - Kementerian Komunikasi dan Informatika
-  - - ''
-    - Program Bangga Kencana
-    - Pelayanan KB di Wilayah Khusus
-    - Pelayanan KB di Wilayah Khusus
-    - 37,50
-    - Persen
-    - Kab. Kupang
-    - 2020-2024
-    - BKKBN
-  spans:
-  - row: 1
-    col: 0
-    rows: 6
-    cols: 1
-  - row: 2
-    col: 1
-    rows: 1
-    cols: 8
 - page: 485
   first: 3
   last: 27
@@ -32215,7 +31892,7 @@ tables:
   - - ''
     - ''
     - ''
-    - Preservasi Jalan Dalam Kota Kupang - Bolok - Tenau (Preservasi Pemeliharaan Rutin Jalan)
+    - Preservasi Jalan Dalam Kota Kupang - Bolok - Tenau (Preservasi Pemeliharaan Rutin Jalan
     - '62'
     - Km
     - Kab. Kupang
@@ -32242,78 +31919,6 @@ tables:
   - row: 1
     col: 2
     rows: 6
-    cols: 1
-- page: 491
-  first: 3
-  last: 25
-  header: 0
-  rows:
-  - - Provinsi/ Kabupaten
-    - Program-Kegiatan
-    - Uraian Program-Kegiatan
-    - Indikasi Kebutuhan PPDT
-    - Volume
-    - Satuan
-    - Lokasi
-    - Tahun-Anggaran
-    - Penanggung Jawab
-  - - ''
-    - ''
-    - ''
-    - Preservasi Jalan Oesapa-Batas Kota Soe (Preservasi Pemeliharaan Rutin Jalan)
-    - '101'
-    - Km
-    - Kab. Kupang
-    - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
-  - - ''
-    - ''
-    - ''
-    - Preservasi Jalan Oesapa-Batas Kota Soe (Preservasi Rutin Jembatan)
-    - '915'
-    - M
-    - Kab. Kupang
-    - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
-  - - ''
-    - ''
-    - ''
-    - Preservasi Jalan Papela-Pantebaru-Baa (Preservasi Jembatan)
-    - '20'
-    - M
-    - Kab. Kupang
-    - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
-  - - ''
-    - ''
-    - ''
-    - Preservasi Jalan Papela-Pantebaru-Baa (Preservasi Pemeliharaan Rutin Jalan)
-    - '54'
-    - Km
-    - Kab. Kupang
-    - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
-  - - ''
-    - ''
-    - ''
-    - Preservasi Jalan Papela-Pantebaru-Baa (Preservasi Rutin Jembatan)
-    - '246'
-    - M
-    - Kab. Kupang
-    - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
-  spans:
-  - row: 1
-    col: 0
-    rows: 5
-    cols: 1
-  - row: 1
-    col: 1
-    rows: 5
-    cols: 1
-  - row: 1
-    col: 2
-    rows: 5
     cols: 1
 - page: 493
   first: 3
@@ -32454,7 +32059,7 @@ tables:
   - - ''
     - ''
     - ''
-    - Pembangunan /rehabilitasi Balai Penyuluh Pertanian
+    - Pembangunan/rehabilitasi Balai Penyuluh Pertanian
     - '28'
     - Paket
     - Kab. Timor Tengah Selatan
@@ -32518,6 +32123,69 @@ tables:
   - row: 1
     col: 2
     rows: 6
+    cols: 1
+- page: 496
+  first: 3
+  last: 26
+  header: 0
+  rows:
+  - - Provinsi/ Kabupaten
+    - Program-Kegiatan
+    - Uraian Program-Kegiatan
+    - Indikasi Kebutuhan PPDT
+    - Volume
+    - Satuan
+    - Lokasi
+    - Tahun-Anggaran
+    - Penanggung Jawab
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Kie, Desa Fatuulan Kec. Kie, Desa Bu'at Kec. Mollo Selatan, dan Desa Oehala Kec. Mollo Tengah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Festival Desa Wisata (Festival (Peragaan, pameran, workshop, seminar dan lomba))
+    - '5'
+    - Paket
+    - Kec. Kualin, Kec. Kie, Kec. Fatumnasi, Kec. Mollo Selatan, dan Kec. Mollo Tengah
+    - 2021-2024
+    - Kementerian Desa PDTT
+  - - ''
+    - Pengembangan Literasi Digital bagi masyarakat
+    - Fasilitasi dan Pembinaan Masyarakat/Literasi Digital
+    - Literasi digital pemasaran Produk Unggulan Daerah Tertinggal
+    - '100'
+    - Kegiatan
+    - Kab. Timor Tengah Selatan
+    - 2020-2024
+    - Kementerian Komunikasi dan Informatika
+  - - ''
+    - Peningkatan Penggunaan dan Pemasaran Produk Dalam Negeri
+    - Fasilitasi dan pembinaan UMKM
+    - Literasi digital pemasaran Produk Unggulan Daerah Tertinggal (UMKM)
+    - '1'
+    - Kabupaten
+    - Kab. Timor Tengah Selatan
+    - '2021'
+    - Kementerian Perdagangan
+  spans:
+  - row: 1
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
     cols: 1
 - page: 497
   first: 3
@@ -33098,7 +32766,7 @@ tables:
     - Kementerian Desa PDTT
   - - ''
     - Pengembangan Literasi Digital bagi masyarakat
-    - Fasilitasi dan Pembinaan Masyarakat /Literasi Digital
+    - Fasilitasi dan Pembinaan Masyarakat/Literasi Digital
     - Nelayan Go Online
     - '100'
     - Kegiatan
@@ -33126,7 +32794,7 @@ tables:
   - - ''
     - Penguatan Kapasitas Usaha
     - BDG/Usaha Mikro yang Difasilitasi Perluasan Jangkauan Pemasaran Melalui E-Commerce/ Online
-    - Perluasan Jangkauan Pemasaran Usaha Mikro Melalui E-Commerce/Online
+    - Perluasan Jangkauan Pemasaran Usaha Mikro Melalui E-Commerce/ Online
     - '10'
     - UMKM
     - Kab. Belu
@@ -33261,7 +32929,7 @@ tables:
     - ''
     - ''
     - Pelatihan Penanganan penyakit ternak, teknologi produki dan pembuatan pakan ternak
-    - '1'
+    - I •
     - Lokasi
     - Kec. Raimanuk, Kec. Tasifeto Timur, Kec. Tasifeto Barat, dan Kec. Kakuluk Mesak
     - '2021'
@@ -33272,11 +32940,11 @@ tables:
     rows: 3
     cols: 1
   - row: 2
-    col: 1
+    col: 2
     rows: 2
     cols: 1
   - row: 2
-    col: 2
+    col: 1
     rows: 2
     cols: 1
 - page: 508
@@ -33492,7 +33160,7 @@ tables:
     - Pengembangan Jaringan Air Tanah dan Air Baku
     - Pembangunan jaringan irigasi Air Tanah Perpipaan Sprinkler Kabupaten Belu
     - '14'
-    - Km
+    - Km i
     - Kab. Belu
     - '2021'
     - Kementerian Pekerjaan Umum dan Perumahan Rakyat
@@ -33637,7 +33305,7 @@ tables:
     - '2021'
     - Kementerian Pekerjaan Umum dan Perumahan Rakyat
   - - ''
-    - '- -Karakteristik Daerah'
+    - Karakteristik Daerah
     - ''
     - ''
     - ''
@@ -33658,13 +33326,13 @@ tables:
     - Badan Nasional Penanggulangan Bencana
   spans:
   - row: 1
-    col: 0
-    rows: 6
-    cols: 1
-  - row: 1
     col: 1
     rows: 1
     cols: 8
+  - row: 1
+    col: 0
+    rows: 6
+    cols: 1
   - row: 2
     col: 1
     rows: 3
@@ -34119,92 +33787,6 @@ tables:
     col: 1
     rows: 2
     cols: 1
-- page: 519
-  first: 3
-  last: 27
-  header: 0
-  rows:
-  - - Provinsi/ Kabupaten
-    - Program-Kegiatan
-    - Uraian Program-Kegiatan
-    - Indikasi Kebutuhan PPDT
-    - Volume
-    - Satuan
-    - Lokasi
-    - Tahun-Anggaran
-    - Penanggung Jawab
-  - - ''
-    - Sarana dan Prasarana
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - Pembangunan Embung dan Bangunan Air Lainnya di daerah tertinggal perbatasan
-    - Pembangunan Embung dan Bangunan Air Lainnya di daerah tertinggal perbatasan
-    - Pembangunan Embung dan Bangunan Air Lainnya di daerah tertinggal perbatasan
-    - '4'
-    - Unit
-    - Kab. Alor (di Lokasi Prioritas Perbatasan)
-    - 2021-2024
-    - Kementerian Desa PDTT
-  - - ''
-    - Pendistribusian jenis BBM Tertentu dan BBM Khusus
-    - Pendistribusian jenis BBM Tertentu dan BBM Khusus
-    - Pendistribusian jenis BBM Tertentu dan BBM Khusus
-    - '1'
-    - Kabupaten
-    - Kab. Alor
-    - 2020-2024
-    - Kementerian Energi dan Sumber Daya Mineral
-  - - ''
-    - Pengembangan Manajemen Koperasi
-    - QDF/Koperasi yang difasilitasi sistem digitalisasi
-    - Penerapan Manajemen Koperasi Modern
-    - '5'
-    - Koperasi
-    - Kab. Alor
-    - 2023-2024
-    - Kementerian Koperasi dan UKM
-  - - ''
-    - Penyediaan dan Pengelolaan Infrastruktur Telekomunikasi dan Informasi
-    - Sarana Pengembangan Kawasan/Akses Internet
-    - Pembangunan /Peningkatan Akses Sinyal Telepon dan Internet
-    - '1'
-    - Kabupaten
-    - Kab. Alor
-    - 2020-2024
-    - Kementerian Komunikasi dan Informatika
-  - - ''
-    - Program Ketahanan Sumber Daya Air
-    - Pengembangan Jaringan Air Tanah dan Air Baku
-    - Pembangunan /Peningkatan Sarana dan Prasarana Air Tanah untuk Air Baku di Alor
-    - '2'
-    - Lokasi
-    - Kab. Alor
-    - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
-  - - ''
-    - Program Pengelolaan Perikanan dan Kelautan
-    - Logistik Hasil Kelautan dan Perikanan
-    - Pembangunan Sarana dan Prasarana KP
-    - '1'
-    - Kabupaten
-    - Kab. Alor
-    - 2021-2024
-    - Kementerian Kelautan dan Perikanan
-  spans:
-  - row: 1
-    col: 1
-    rows: 1
-    cols: 8
-  - row: 1
-    col: 0
-    rows: 7
-    cols: 1
 - page: 520
   first: 3
   last: 28
@@ -34416,11 +33998,11 @@ tables:
     - Kementerian Pekerjaan Umum dan Perumahan Rakyat
   spans:
   - row: 1
-    col: 0
+    col: 1
     rows: 5
     cols: 1
   - row: 1
-    col: 1
+    col: 0
     rows: 5
     cols: 1
   - row: 1
@@ -34637,7 +34219,7 @@ tables:
   - - ''
     - Ketersediaan Akses dan konsumsi Pangan Berkualitas
     - Ketersediaan Akses dan konsumsi Pangan Berkualitas
-    - Pembangunan Rumah Pengolahan /Produksi Unggulan Lokal di daerah tertinggal (kelapa)
+    - Pembangunan Rumah Pengolahan/Produksi Unggulan Lokal di daerah tertinggal (kelapa)
     - '5'
     - Kegiatan
     - Kab. Lembata
@@ -35167,7 +34749,7 @@ tables:
     - ''
     - ''
     - Penyediaan Alat Pascapanen Produk Unggulan di wilayah 3T dan perbatasan (3 unit Rice Milling Unit,
-      6 unit Power Threshen
+      6 unit Power Thresher)
     - '3'
     - Lokasi
     - Kec. Lobalain, Kec. Rote Barat Daya, dan Kec. Pantai Baru
@@ -35247,7 +34829,7 @@ tables:
       outbond, dan taman bermain anak)
     - '3'
     - Lokasi
-    - Kec. Rote Barat Laut (Desa Tualima), Kec. Rote Timur Desa Mukekuku), dan Kec. Rote Selatan (Desa
+    - Kec. Rote Barat Laut (Desa Tualima), Kec. Rote Timur (Desa Mukekuku), dan Kec. Rote Selatan (Desa
       Pilasue dan Desa Tebole)
     - '2021'
     - Kementerian Pertanian
@@ -35264,11 +34846,11 @@ tables:
     - Kementerian Pertanian
   spans:
   - row: 1
-    col: 0
+    col: 1
     rows: 6
     cols: 1
   - row: 1
-    col: 1
+    col: 0
     rows: 6
     cols: 1
   - row: 1
@@ -35573,7 +35155,7 @@ tables:
     - Indikasi Kebutuhan PPDT
     - Volume
     - Satuan
-    - Lokasi
+    - Lokasí
     - Tahun-Anggaran
     - Penanggung Jawab
   - - ''
@@ -35589,59 +35171,11 @@ tables:
   - - ''
     - ''
     - ''
-    - Promosi desa wisata (pelatihan manajemen kegiatan) (media cetak, media elektronik, dan influencen)
+    - Promosi desa wisata (pelatihan manajemen kegiatan) (media cetak, media elektronik, dan influencer
     - '10'
     - Paket
     - Kec. Rote Barat Kecamatan Landuleko, Kec. Rote Selatan, Kec. Lobalain, Kec. Rote Barat Daya Kec.
       Rote Barat Laut Kec. Rote Tengah, Kec. Rote Timur, Kec. Pantai Baru, Kec. Ndao Nuse
-    - 2021-2024
-    - Kementerian Desa PDTT
-  spans:
-  - row: 1
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 2
-    rows: 2
-    cols: 1
-- page: 543
-  first: 3
-  last: 29
-  header: 0
-  rows:
-  - - Provinsi/ Kabupaten
-    - Program-Kegiatan
-    - Uraian Program-Kegiatan
-    - Indikasi Kebutuhan PPDT
-    - Volume
-    - Satuan
-    - Lokasi
-    - Tahun-Anggaran
-    - Penanggung Jawab
-  - - ''
-    - ''
-    - ''
-    - Promosi desa wisata (pelatihan manajemen kegiatan)
-    - '10'
-    - Kegiatan
-    - Kec. Rote Barat, Kec. Landuleko, Kec. Rote Selatan, Kec. Lobalain, Kec. Rote Barat Daya, Kec. Rote
-      Barat Laut, Kec. Rote Tengah, Kec. Rote Timur, Kec. Pantai Baru, Kec. Ndao Nuse
-    - 2021-2024
-    - Kementerian Desa PDTT
-  - - ''
-    - ''
-    - ''
-    - Festival desa wisata (pelatihan manajemen kegiatan (festival (peragaan, pameran, workshop, seminar
-      dan lomba)
-    - '10'
-    - Paket
-    - Kec. Rote Barat (Desa Nemberala, Desa Boa, Oenggaut, Sedeoen, Oelolot Dan Mbueain), Kec. Landu Leko
-      (Desa Daiama, Desa Pukuafu, Desa Sotimori Dan Desa Tenalai), Kec.
     - 2021-2024
     - Kementerian Desa PDTT
   spans:
@@ -35902,7 +35436,7 @@ tables:
     - ''
   - - ''
     - Pembangunan Embung dan Bangunan Air Lainnya di daerah tertinggal perbatasan
-    - Pembangunan Embung dan Bangunan Air Lainnya di daerah tertinggal perbatasan
+    - 1 Pembangunan Embung dan Bangunan Air Lainnya di daerah tertinggal perbatasan
     - Pembangunan Embung dan Bangunan Air Lainnya di daerah tertinggal perbatasan
     - '4'
     - Unit
@@ -36556,7 +36090,7 @@ tables:
     - ''
     - Pengembangan kawasan tanaman substitusi impor (sorgum)
     - '1.000'
-    - На
+    - Ha
     - Kec. Umbu Ratu Nggay dan Kec. Mamboro
     - '2021'
     - Kementerian Pertanian
@@ -36594,7 +36128,7 @@ tables:
     - '3'
     - Paket
     - Desa Makata Keri (Event Purung Takadonga Ratu), Desa Umbu Pabal Selatan (Event Purung Taliang Marapu),
-      dan Desa Wendewa Selatan (Event Taunatau Usumanu)
+      dan Desa Wendewa Selatan (Event Taunatau Usumanu
     - 2022-2023
     - Kementerian Desa PDTT
   spans:
@@ -36800,87 +36334,6 @@ tables:
     col: 2
     rows: 4
     cols: 1
-- page: 562
-  first: 3
-  last: 26
-  header: 0
-  rows:
-  - - Provinsi/ Kabupaten
-    - Program-Kegiatan
-    - Uraian Program-Kegiatan
-    - Indikasi Kebutuhan PPDT
-    - Volume
-    - Satuan
-    - Lokasi
-    - Tahun-Anggaran
-    - Penanggung Jawab
-  - - ''
-    - ''
-    - ''
-    - Pengadaan alat produksi pascapanen (kopi)
-    - '5'
-    - Paket
-    - Desa Okawacu, Desa Wairasa, Desa Dewa Jara, Desa Umbu Pabal Dan Desa Mbilur Pangadu
-    - '2022'
-    - Kementerian Desa PDTT
-  - - ''
-    - Sumber Daya Manusia
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - Program Bangga Kencana
-    - Pelayanan KB di Wilayah Khusus
-    - Pelayanan KB di Wilayah Khusus
-    - '36.62'
-    - Persen
-    - Kab. Sumba Tengah
-    - 2020-2024
-    - BKKBN
-  - - ''
-    - Program Pendidikan dan Pelatihan Vokasi
-    - Pendidikan dan pelatihan vokasi (penyuluhan kepada masyarakat)
-    - Penyuluh/Pelatihan Kelompok Pelaku Utama
-    - '1'
-    - Kabupaten
-    - Kab. Sumba Tengah
-    - 2021-2024
-    - Kementerian Kelautan dan Perikanan
-  - - ''
-    - Sarana dan Prasarana
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - Ketersediaan Akses dan konsumsi Pangan Berkualitas
-    - Ketersediaan Akses dan konsumsi Pangan Berkualitas
-    - Pembangunan Embung dan Penampung Air Lainnya
-    - '12'
-    - Unit
-    - Kec. Katiku Tana, Kec. Katiku Tana Selatan, Kec. Umbu Ratu Nggay, Kec. Umbu Ratu
-    - '2021'
-    - Kementerian Pertanian
-  spans:
-  - row: 1
-    col: 0
-    rows: 6
-    cols: 1
-  - row: 2
-    col: 1
-    rows: 1
-    cols: 8
-  - row: 5
-    col: 1
-    rows: 1
-    cols: 8
 - page: 563
   first: 3
   last: 26
@@ -36892,7 +36345,7 @@ tables:
     - Indikasi Kebutuhan PPDT
     - Volume
     - Satuan
-    - Lokasi
+    - Lokasí
     - Tahun-Anggaran
     - Penanggung Jawab
   - - ''
@@ -37121,7 +36574,7 @@ tables:
     - Pembangunan dan peningkatan jalan desa strategis
     - '250'
     - Km
-    - Kec. Umbu Ratu Nggay, Kec. Umbu Ratu Nggay Barat, Kec. Umbu Ratu Nggay Tengah, dan Kec. Mamboro
+    - Kec. Umbu Ratu Nggay, Kec. Umbu Ratu Nggay Barat, Kec. Umbu Ratu Nggay Tengah, dan Kec. Manboro
     - 2020-2023
     - Kementerian Desa PDTT
   - - ''
@@ -37173,7 +36626,7 @@ tables:
     - Lokasi
     - Tahun-Anggaran
     - Penanggung Jawab
-  - - ''
+  - - '1'
     - Karakteristik Daerah
     - ''
     - ''
@@ -37323,7 +36776,7 @@ tables:
     - ''
     - ''
     - pelatihan peningkatan kapasitas BUM Desa (Kopi Aroma Sumba) (Proses pemetikan kopi, pengolahan,
-      barista, packaging )
+      barista, packaging)
     - ''
     - ''
     - ''
@@ -38751,11 +38204,11 @@ tables:
     rows: 2
     cols: 1
   - row: 1
-    col: 2
+    col: 0
     rows: 2
     cols: 1
   - row: 1
-    col: 0
+    col: 2
     rows: 2
     cols: 1
   - row: 3
@@ -39337,7 +38790,7 @@ tables:
   - - ''
     - ''
     - ''
-    - Pengembangan ekonomi terintegrasi dengan kawasan transmigrasi (jagung, garam, sayur/kultivator)
+    - Pengembangan ekonomi terintegrasi dengan kawasan transmigrasi (jagung, garam, sayur /kultivator)
     - '1'
     - Unit
     - Kab. Malaka
@@ -40451,7 +39904,7 @@ tables:
     - Kementerian Komunikasi dan Informatika
   - - ''
     - ''
-    - Sarana Pengembangan Kawasan /BTS/Lastmile
+    - Sarana Pengembangan Kawasan /BTS/ Lastmile
     - Penyediaan BTS 4G (4.0) di daerah yang blankspot di daerah tertinggal
     - '45'
     - Paket
@@ -40663,7 +40116,7 @@ tables:
     - M
     - Kab. Donggala
     - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
+    - Kementerian Pekerjaan Umum dan Perumahan Rakvat
   - - ''
     - ''
     - ''
@@ -40748,7 +40201,7 @@ tables:
   - - ''
     - Budaya Sadar Bencana
     - Penyelenggaraan kegiatan mewujudkan masyarakat sadar bencana
-    - Pelatihan ketahanan bencana dan peningkatan kapasitas kelembagaan daerah tangguh bencana
+    - Pelatihan ketahanan bencana dan peningkatan kapasitas kelembagaan dacrah tangguh bencana
     - '1'
     - Kabupaten
     - Kab. Donggala
@@ -40912,15 +40365,15 @@ tables:
     - Kementerian Pertanian
   spans:
   - row: 1
-    col: 0
-    rows: 8
-    cols: 1
-  - row: 1
     col: 1
     rows: 8
     cols: 1
   - row: 1
     col: 2
+    rows: 8
+    cols: 1
+  - row: 1
+    col: 0
     rows: 8
     cols: 1
 - page: 619
@@ -41430,11 +40883,11 @@ tables:
     - Kementerian Pekerjaan Umum dan Perumahan Rakyat
   spans:
   - row: 1
-    col: 0
+    col: 1
     rows: 6
     cols: 1
   - row: 1
-    col: 1
+    col: 0
     rows: 6
     cols: 1
   - row: 1
@@ -41544,7 +40997,7 @@ tables:
     - Penanggung Jawab
   - - ''
     - Pencarian dan Pertolongan pada Kecelakaan dan Bencana - Pembinaan Potensi SAR
-    - Fasilitasi dan pembinaan masyarakat/ pelatihan teknis potensi SAR
+    - Fasilitasi dan pembinaan masyarakat/pelatihan teknis potensi SAR
     - Fasilitasi dan pembinaan masyarakat/pelatihan teknis potensi SAR
     - '50'
     - Orang
@@ -41607,19 +41060,19 @@ tables:
     rows: 1
     cols: 8
   - row: 3
-    col: 1
+    col: 2
     rows: 2
     cols: 1
   - row: 3
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 5
     col: 1
     rows: 2
     cols: 1
   - row: 5
     col: 2
+    rows: 2
+    cols: 1
+  - row: 5
+    col: 1
     rows: 2
     cols: 1
 - page: 627
@@ -41723,7 +41176,7 @@ tables:
   - - ''
     - Pengelolaan Konten dan Diseminasi Informasi Publik
     - Komunikasi Publik/Diseminasi Informasi melalui media Kominfo (GPR TV, Komik Komunika)
-    - Komunikasi Publik/Diseminasi Informasi melalui media Kominfo (GPR TV, Komik Komunika)
+    - Komunikasi Publik/Diseminasi Informasi melalui media Kominfo (GPR TV, Komik Komunika]
     - '1'
     - Paket
     - Kab. Sigi
@@ -41806,7 +41259,7 @@ tables:
     - Riset dan Inovasi IPTEK
     - Fasilitasi Smart Farming dalam rangka peningkatan produktivitas komoditi unggulan dan implementasi
       pertanian presisi di daerah tertinggal (Drone sprayer, drone surveillance, soil and weather sensor,
-      early waming system dan lainnya)
+      early waning system dan lainnya)
     - '5'
     - Kegiatan
     - Kab. Sigi
@@ -41899,12 +41352,12 @@ tables:
     - Kementerian Desa PDTT
   spans:
   - row: 1
-    col: 0
-    rows: 6
-    cols: 1
-  - row: 1
     col: 1
     rows: 3
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 6
     cols: 1
   - row: 1
     col: 2
@@ -44040,7 +43493,7 @@ tables:
     - Program-Kegiatan
     - Uraian Program-Kegiatan
     - Indikasi Kebutuhan PPDT
-    - Volume
+    - Vohume
     - Satuan
     - Lokasi
     - Tahun-Anggaran
@@ -44077,7 +43530,7 @@ tables:
     - Fasilitasi dan pembinaan masyarakat/pelatihan teknis potensi SAR
     - Fasilitasi dan pembinaan masyarakat/pelatihan teknis potensi SAR
     - '50'
-    - Orang
+    - Orang 1
     - Pantai Baloho
     - '2022'
     - Badan Nasional Pencarian dan Pertolongan (Basarnas)
@@ -44244,70 +43697,6 @@ tables:
     col: 2
     rows: 3
     cols: 1
-- page: 663
-  first: 3
-  last: 27
-  header: 0
-  rows:
-  - - Provinsi/ Kabupaten
-    - Program-Kegiatan
-    - Uraian Program-Kegiatan
-    - Indikasi Kebutuhan PPDT
-    - Volume
-    - Satuan
-    - Lokasi
-    - Tahun-Anggaran
-    - Penanggung Jawab
-  - - ''
-    - ''
-    - ''
-    - sensor, early warning system dan lainnya)
-    - ''
-    - ''
-    - Desa Desa Hiliduruwa Kec. Sawo, Desa Lauru Fadoro Kec. Afulu, Desa Hiligawoni Kec. Alasa
-    - ''
-    - ''
-  - - ''
-    - ''
-    - ''
-    - Pengembangan kawasan pertanian (kopra putih)
-    - '1'
-    - Kabupaten
-    - Kec. Lahewa (Desa Siheniasi, Desa Hiligawoloj; Kec. Afulu (Desa Ombolata Afulu)
-    - '2021'
-    - Kementerian Pertanian
-  - - ''
-    - Pelatihan Bidang Pariwisata
-    - SDM Pariwisata yang difasilitasi pelatihan dan pembinaan masyarakat
-    - Pelatihan Sumber Daya Manusia pariwisata Kabupaten Nias Utara (pramuwisata, pembuatan suvenir/cendera
-      mata, dan receptionist pariwisata)
-    - '50'
-    - Orang
-    - Desa Balefadoro Tuho Kec. Lahewa, Desa Lauru Fadoro Kec. Afulu
-    - '2023'
-    - Kementerian Pariwisata dan Ekonomi Kreatif
-  - - ''
-    - Pengembangan Literasi Digital bagi masyarakat
-    - Fasilitasi dan Pembinaan Masyarakat/Literasi Digital
-    - Literasi digital pemasaran Produk Unggulan Daerah Tertinggal
-    - '100'
-    - Kegiatan
-    - Kab. Nias Utara
-    - 2020-2024
-    - Kementerian Komunikasi dan Informatika
-  spans:
-  - row: 1
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 1
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 2
-    rows: 2
-    cols: 1
 - page: 664
   first: 3
   last: 28
@@ -44397,54 +43786,6 @@ tables:
     col: 2
     rows: 2
     cols: 1
-- page: 667
-  first: 3
-  last: 26
-  header: 0
-  rows:
-  - - Provinsi/ Kabupaten
-    - Program-Kegiatan
-    - Uraian Program-Kegiatan
-    - Indikasi Kebutuhan PPDT
-    - Volume
-    - Satuan
-    - Lokasi
-    - Tahun-Anggaran
-    - Penanggung Jawab
-  - - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - Desa Dahana Hiligodu Kec. Namohalu Esiwa; Desa Laowowaga Kec. Lahewa Timur; Desa Banuagea Kec. Tuhemberua;
-      Desa Baho Kec. Lotu
-    - ''
-    - ''
-  - - ''
-    - ''
-    - ''
-    - Peningkatan nilai tambah dan pemasaran kepada masyarakat melalui pembekalan materi kewirausahaan,
-      sistem logistik serta rantai pasok, literasi digital, dan kerjasama pemasaran (online dan offline)
-      terkait hasil produksi pascapanen beras, pisang dan jagung
-    - '1'
-    - Kabupaten
-    - Daerah Rawan Pangan, Daerah Rawan Bencana
-    - 2021-2024
-    - Kementerian Desa PDTT
-  spans:
-  - row: 1
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 2
-    rows: 2
-    cols: 1
 - page: 668
   first: 3
   last: 28
@@ -44479,7 +43820,7 @@ tables:
     - Kementerian Kesehatan
   - - ''
     - Peningkatan Kualitas SDM
-    - DAA/UKM yang ditingkatkan kompetensinya melalui penguatan kapasitas vang terstandar
+    - DAA/UKM yang ditingkatkan kompetensinya melalui penguatan kapasitas yang terstandar
     - Pelatihan Vocational
     - '30'
     - Orang
@@ -44936,7 +44277,7 @@ tables:
     - ''
     - Pengembangan Kelapa
     - '950'
-    - Ha
+    - На
     - Kec. Sirombu, Kec. Mandrehe Barat, Kec. Moro'o
     - '2021'
     - Kementerian Pertanian
@@ -44995,7 +44336,7 @@ tables:
     - Pengembangan kawasan pertanian kopra hitam
     - '1'
     - Kabupaten
-    - Kec. Sirombu, Kec. Mandrehe Barat, Kec. Moroo, Kec. Mandrehe
+    - Kec. Sirombu, Kec. Mandrehe Barat, Kec. Moro’o, Kec. Mandrehe
     - '2021'
     - Kementerian Pertanian
   - - ''
@@ -45415,7 +44756,7 @@ tables:
     - ''
   - - ''
     - Infrastruktur Konektivitas Transportasi Darat
-    - Pembangunan / Rehabilit asi/Pengembangan Fasilitas Transportasi Darat
+    - Pembangunan /Rehabilit asi/ Pengembangan Fasilitas Transportasi Darat
     - CAC-Sarana Bidang Konektivitas Darat
     - '2'
     - Unit
@@ -45775,7 +45116,7 @@ tables:
     - Penanggung Jawab
   - - ''
     - Penyelenggaraan Program Sembako
-    - Bantuan keluarga (keluarga yang memperoleh bantuan sosial pangan sembako)
+    - Bantuan keluarga (keluarga yang memperoleh bantuan sosial pangan sembako]
     - Penyelenggaraan Bantuan Tunai Bersyarat bagi keluarga miskin
     - '2.038'
     - KPM
@@ -45834,12 +45175,12 @@ tables:
     rows: 6
     cols: 1
   - row: 3
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 3
     col: 2
     rows: 2
+    cols: 1
+  - row: 3
+    col: 1
+    rows: 3
     cols: 1
 - page: 687
   first: 3
@@ -46138,12 +45479,12 @@ tables:
     - Kementerian Energi dan Sumber Daya Mineral
   spans:
   - row: 1
-    col: 0
-    rows: 5
-    cols: 1
-  - row: 1
     col: 1
     rows: 2
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 5
     cols: 1
   - row: 1
     col: 2
@@ -46213,7 +45554,7 @@ tables:
     - Pemberian layanan pencatatan sipil di wilayah 3T (Fasilitasi Penerapan Gerakan Indonesia Sadar Administrasi
       Kependudukan/GISA di wilayah 3T)
     - Pemberian layanan pencatatan sipil di wilayah 3T (Fasilitasi Penerapan Gerakan Indonesia Sadar Administrasi
-      Kependudukan/GISA di wilayah 3T)
+      Kependudukan/GISA di wilayah 3)
     - '1'
     - Kabupaten
     - Kab. Kepulauan Mentawai
@@ -46457,7 +45798,7 @@ tables:
     - Lokasi
     - Tahun-Anggaran
     - Penanggung Jawab
-  - - Sumatera Selatan
+  - - Sumatera Seiatan
     - ''
     - ''
     - ''
@@ -46487,7 +45828,7 @@ tables:
   - - ''
     - Fasilitasi dan Pembinaan Industri
     - Fasilitasi dan Pembinaan Industri
-    - Bantuan alat pengolahan pascapanen karet
+    - Bantuan alat pengolahan • pascapanen karet
     - '7'
     - Lokasi
     - Kec. Nibung, Kec. Rawas Ulu, Kec. Karang Jaya, Kec. Rawas Ilir
@@ -47123,7 +46464,7 @@ tables:
     - ''
     - Peningkatan produksi dan produktivitas komoditi padi
     - '15.000'
-    - Ha
+    - На
     - Kec. Karya Penggawa, Pesisir Selatan
     - '2021'
     - Kementerian Pertanian
@@ -47473,7 +46814,7 @@ tables:
   - - ''
     - Pelayanan Kesehatan dan JKN
     - Pembinaan Fasilitas Pelayanan Kesehatan
-    - Peningkatan /Pembangunan Sarana dan Prasarana Rumah Sakit Pratama/Klinik Kesehatan
+    - Peningkatan/Pembangunan Sarana dan Prasarana Rumah Sakit Pratama/Klinik Kesehatan
     - '1'
     - Kabupaten
     - Kab. Pesisir Barat
@@ -47795,7 +47136,7 @@ tables:
     - Kabupaten
     - Kab. Pesisir Barat
     - '2021'
-    - Kementerian Pekerjaan Umum dan Perumahan Rakvat
+    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
   spans:
   - row: 1
     col: 0
@@ -47921,7 +47262,7 @@ tables:
   - - ''
     - ''
     - Fasilitas dan pembinaan pemerintah desa/desa inovasi berketahanan sosial
-    - Fasilitas dan pembinaan pemerintah desa/desa inovasi berketahanan sosial
+    - 1 Fasilitas dan pembinaan pemerintah desa/desa inovasi berketahanan sosial
     - '18'
     - Kegiatan
     - Kab. Daerah Tertinggal
