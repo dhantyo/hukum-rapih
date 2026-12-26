@@ -565,6 +565,10 @@ tables:
     rows: 3
     cols: 1
   - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 2
     rows: 3
     cols: 1
@@ -576,10 +580,6 @@ tables:
     col: 4
     rows: 3
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
 - page: 45
   first: 3
   last: 28
@@ -1545,6 +1545,10 @@ tables:
     rows: 3
     cols: 1
   - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 2
     rows: 3
     cols: 1
@@ -1556,7 +1560,3 @@ tables:
     col: 4
     rows: 3
     cols: 1
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
