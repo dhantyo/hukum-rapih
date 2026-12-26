@@ -3191,8 +3191,8 @@ tables:
     - Kemenperin Kemendagri Kemenag Kemenpora Kemenparekraf Kemendikbud BSSN BNPT
   - - VI
     - 'Fokus 6: Pencegahar g'
-    - 1 terhadap radikalisme da
-    - n tindak pidana Teror
+    - terhadap radikalisme da
+    - n tindak pidana Tero1
     - isme bagi kelompok ana
     - k (kesiapsiagaan)
     - ''
@@ -6433,6 +6433,51 @@ tables:
     col: 1
     rows: 2
     cols: 1
+- page: 100
+  first: 4
+  last: 21
+  header: 2
+  rows:
+  - - KELUARAN
+    - HASIL
+    - WAKTU
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - I
+    - II
+    - III
+    - IV
+    - v
+  - - ''
+    - 'Terhadap Misi Diplomatik;
+
+      3. Konvensi Internasional Melawan Penyanderaan;
+
+      4. Konvensi Internasional Pemberantasan Tindak Pidana Keamanan Pelayaran; dan
+
+      5. Konvensi Internasional Bahan Peledak Plastik.'
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 5
 - page: 101
   first: 3
   last: 25

@@ -3496,6 +3496,98 @@ tables:
     col: 1
     rows: 2
     cols: 1
+- page: 54
+  first: 7
+  last: 21
+  header: 2
+  rows:
+  - - 'No'
+    - Nama Daerah
+    - Pendidikan
+    - ''
+    - ''
+    - Kesehatan dan Keluarga Berencana
+    - ''
+  - - ''
+    - ''
+    - SLB
+    - Perpustakaan Daerah
+    - Subtotal Pendidikan
+    - Penguatan Penurunan Angka Kematian Ibu dan Bayi
+    - Penguatan Percepatan Penurunan Stunting
+  - - (1)
+    - (2)
+    - (9)
+    - (10)
+    - (11)
+    - (12)
+    - (13)
+  - - '29'
+    - Kab. Karo
+    - '-'
+    - '-'
+    - 10.887.928
+    - 3.439.139
+    - 1.461.841
+  - - '30'
+    - Kab. Labuhanbatu
+    - '-'
+    - '-'
+    - 21.884.999
+    - '575.608'
+    - '-'
+  - - '31'
+    - Kab. Langkat
+    - '-'
+    - '283.192'
+    - 13.253.486
+    - 12.469.328
+    - '-'
+  - - '32'
+    - Kab. Mandailing Natal
+    - '-'
+    - '142.356'
+    - 28.157.342
+    - '-'
+    - '637.166'
+  - - '33'
+    - Kab. Nias
+    - '-'
+    - '-'
+    - 17.771.168
+    - '902.139'
+    - '-'
+  - - '34'
+    - Kab. Simalungun
+    - '-'
+    - '-'
+    - 67.169.073
+    - 11.380.225
+    - '-'
+  - - '35'
+    - Kab. Tapanuli Selatan
+    - '-'
+    - '-'
+    - 9.834.588
+    - 2.858.175
+    - '153.702'
+  spans:
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
 - page: 55
   first: 7
   last: 20
@@ -3600,7 +3692,7 @@ tables:
     - (2)
     - (19)
     - (20)
-    - • (21)
+    - (21)
     - (22)
     - (23)
   - - '29'
@@ -5476,7 +5568,7 @@ tables:
   - - '110'
     - Kab. Ogan Komering Ulu
     - 9.845.109
-    - 9.084.986 1
+    - 9.084.986
     - 2.761.136
     - '-'
     - 53.509.807
@@ -5997,7 +6089,7 @@ tables:
   last: 24
   header: 2
   rows:
-  - - No Nama Dacrah
+  - - No Nama Daerah
     - ''
     - Pertanian
     - Irigasi
@@ -8516,6 +8608,54 @@ tables:
     col: 2
     rows: 1
     cols: 5
+- page: 713
+  first: 7
+  last: 14
+  header: 0
+  rows:
+  - - 'No'
+    - Nama Daerah
+    - Jalan
+    - Air Minum
+    - Sanitasi
+    - Perumahan dan Permukiman
+    - TOTAL DAK FISIK REGULER
+  - - (1)
+    - (2)
+    - (19) -
+    - (20)
+    - (21)
+    - (22)
+    - (23)
+  - - '540'
+    - Kab. Nunukan
+    - 6.421.332
+    - 6.393.530
+    - '-'
+    - 6.746.250
+    - 54.897.167
+  - - '541'
+    - Kota Tarakan
+    - 5.387.546
+    - 4.032.760
+    - 2.700.000
+    - '-'
+    - 46.342.761
+  - - '542'
+    - Kab. Tana Tidung
+    - 6.233.177
+    - 2.053.202
+    - 2.919.609
+    - 1.992.341
+    - 20.549.811
+  - - ''
+    - JUMLAH NASIONAL
+    - 7.298.810.091
+    - 3.000.000.000
+    - 2.000.000.000
+    - 1.000.000.000
+    - 47.421.623.025
+  spans: []
 - page: 714
   first: 7
   last: 21

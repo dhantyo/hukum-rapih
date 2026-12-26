@@ -2905,9 +2905,9 @@ tables:
     - ''
     - ''
     - ''
-  - - 15 1
+  - - '15'
     - Dokumen kepemilikan lahan yang sah (alas titel)
-    - Badan pertanahan di pusat (BPN) atau di i provinsi/kabupaten
+    - Badan pertanahan di pusat (BPN) atau di provinsi/kabupaten
     - '3'
   - - '16'
     - Peta lokasi lahan milik
@@ -2951,11 +2951,11 @@ tables:
     - Rencana Kerja IPK/ILS
     - Dinas kabupaten yang membidangi kehutanan
     - '3'
-  - - 22 1
+  - - '22'
     - Data inventarisasi tegakan pada areal konversi (bagian dari rencana kerja IPK/ILS)
     - Dinas kabupaten yang membidangi kehutanan
     - '3'
-  - - 23 1
+  - - '23'
     - Laporan Hasil Produksi (LHP)
     - Dinas kabupaten yang membidangi kehutanan
     - '3'
@@ -3003,19 +3003,19 @@ tables:
   last: 13
   header: 0
   rows:
-  - - 31 |
-    - 1 untuk Industri Primer Hasil Hutan (IPHH)
-    - Rencana Pemenuhan Bahan Baku Industri (RPBBI) iUntuk industri primer dan terintegrasi yang 1 berkapasitas
-      di atas 6.000 m3 terdapat pada Kementerian Kehutanan (BUK), kapasitas di bawah 6.000 m3 terdapat
-      pada dinas propinsi yang membidangi kehutanan, kapasitas di bawah 2.000 m3 terdapat pada dinas kabupaten
-      yang membidangi kehutanan; Salinan terdapat pada dinas provinsi dan kabupaten yang membidangi kehutanan
+  - - '31'
+    - Rencana Pemenuhan Bahan Baku Industri (RPBBI) untuk Industri Primer Hasil Hutan (IPHH)
+    - Untuk industri primer dan terintegrasi yang berkapasitas di atas 6.000 m3 terdapat pada Kementerian
+      Kehutanan (BUK), kapasitas di bawah 6.000 m3 terdapat pada dinas propinsi yang membidangi kehutanan,
+      kapasitas di bawah 2.000 m3 terdapat pada dinas kabupaten yang membidangi kehutanan; Salinan terdapat
+      pada dinas provinsi dan kabupaten yang membidangi kehutanan
     - '3'
   - - '32'
-    - 1. Eksportir Terdaftar Produk Industri Kehutanan (ETPIK)
+    - Eksportir Terdaftar Produk Industri Kehutanan (ETPIK) Kementerian Perdagangan
     - Kementerian Perdagangan
     - '3'
   - - '33'
-    - Dokumen pengangkutan (SKSKB, FAKB, SKAU dan/atau FAKO) 1
+    - Dokumen pengangkutan (SKSKB, FAKB, SKAU dan/atau FAKO)
     - Kepala desa (SKAU); Salinan terdapat pada dinas kabupaten yang membidangi kehutanan (SKSKB-KR, SKAU),
       dan dinas propinsi yang membidangi kehutanan (FAKO)
     - '3'
@@ -5571,7 +5571,7 @@ tables:
     - Local investment office or investment coordinating agency (BKPMD) and Ministry of Trade
     - '3'
   - - '29'
-    - Environmental Impact Assessment (EIA) (UKL/UPL | and SPPL)
+    - Environmental Impact Assessment (EIA) (UKL/UPL and SPPL)
     - Provincial and district environmental offices (BAPEDALDA or BLH); copies in local trade office or
       investment coordinating agency (BKPMD)
     - '3'
@@ -5598,9 +5598,8 @@ tables:
     - Ministry of Trade
     - '3'
   - - '33'
-    - Transport documents (SKSKB, FAKB, SKAU and/or' FAKO)
-    - Village head (SKAU); copies in district forestry offices (SKSKB-KR, SKAU), copies of FAKO at provincial
-      forestry offices
+    - FAKO)
+    - (SKSKB-KR, SKAU), copies of FAKO at provincial forestry offices
     - '3'
   spans: []
 - page: 380
@@ -5609,7 +5608,7 @@ tables:
   header: 0
   rows:
   - - '34'
-    - Documents reporting changes in round log stocks| (LMKB/LMKBK)
+    - Documents reporting changes in round log stocks (LMKB/LMKBK)
     - District forestry offices
     - '3'
   - - '35'
@@ -5634,7 +5633,7 @@ tables:
     - Ministry of Forestry, provincial or district forestry offices
     - '3'
   - - '39'
-    - '(1) Verification and Licensing information:'
+    - 'Verification and Licensing information:'
     - ''
     - ''
   spans:
