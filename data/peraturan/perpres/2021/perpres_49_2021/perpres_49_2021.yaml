@@ -39,13 +39,13 @@ versions:
   - d5574e58bb4beb298203faa7188fca8c645517a3aaef8ce39988d9f0627eff95
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 1
+  ocr_fixed: 0
   ocr_unknown: 11
   checks:
     version: 3
     failed: []
     word_coverage: 1.0
-    ocr_unknown_rate: 0.0008
+    ocr_unknown_rate: 0.0007
 tanggal_pengundangan: '2021-05-25'
 tanggal_berlaku: '2021-05-25'
 lembaran_negara: 'LN.2021/No.128, jdih.setkab.go.id : 6 hlm.'
@@ -101,4 +101,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables read again (rule S44)

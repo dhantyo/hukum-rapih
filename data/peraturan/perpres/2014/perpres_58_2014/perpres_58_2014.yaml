@@ -42,7 +42,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 0.9997
-    ocr_unknown_rate: 0.0227
+    ocr_unknown_rate: 0.023
 tanggal_pengundangan: '2014-06-20'
 tanggal_berlaku: '2014-06-20'
 lembaran_negara: 'LN.2014/NO.101, LL SETKAB : 38 HLM.'
@@ -94,4 +94,3 @@ bpk:
       reason: read with too many unknown words
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables read again (rule S44)

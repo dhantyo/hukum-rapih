@@ -42,7 +42,7 @@ versions:
     version: 3
     failed: []
     word_coverage: 0.999
-    ocr_unknown_rate: 0.0018
+    ocr_unknown_rate: 0.0017
 tanggal_pengundangan: '2017-01-13'
 tanggal_berlaku: '2017-01-13'
 lembaran_negara: 'LN. 2017/ No. 12 , LL : 5 HLM'
@@ -74,4 +74,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables read again (rule S44)

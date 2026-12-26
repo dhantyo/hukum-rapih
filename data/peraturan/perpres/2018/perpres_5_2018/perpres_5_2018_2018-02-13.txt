@@ -11665,67 +11665,391 @@ ATTACHMENT Lampiran II
 
     A. SUB BIDANG: [Diisi Nama Subbidang DAK Fisik]
 
-    OUTPUT
+    TABLE
+      TR
+        TH{rowspan 2}
+          NO.
 
-    METODE KEBUTUHAN DANA
+        TH{rowspan 2}
+          MENU KEGIATAN
 
-    RINCIAN PAKET JENIS LOKASI
+        TH{rowspan 2}
+          No.
 
-    NO. MENU KEGIATAN No. PENGADAAN KEGIATAN
+        TH{rowspan 2}
+          RINCIAN PAKET PEKERJAAN
 
-    PEKERJAAN PEKERJAAN KEGIATAN
+        TH{rowspan 2}
+          JENIS PEKERJAAN
 
-    BARANG/JASA VOLUME SATUAN DAK FISIK APBD
+        TH{rowspan 2}
+          METODE PENGADAAN BARANG/JASA
 
-    (1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11)
+        TH{rowspan 2}
+          LOKASI KEGIATAN
 
-    1. 1.
+        TH{colspan 2}
+          OUTPUT KEGIATAN
 
-    2.
+        TH{colspan 2}
+          KEBUTUHAN DANA
 
-    3.
+      TR
+        TH
+          VOLUME
 
-    2. 1.
+        TH
+          SATUAN
 
-    2.
+        TH
+          DAK FISIK
 
-    3.
+        TH
+          APBD
 
-    3. 1.
+      TR
+        TH
+          (1)
 
-    2.
+        TH
+          (2)
 
-    3.
+        TH
+          (3)
 
-    TOTAL KEBUTUHAN DANA Rp - Rp
+        TH
+          (4)
+
+        TH
+          (5)
+
+        TH
+          (6)
+
+        TH
+          (7)
+
+        TH
+          (8)
+
+        TH
+          (9)
+
+        TH
+          (10)
+
+        TH
+          (11)
+
+      TR
+        TC
+          1.
+
+        TC{rowspan 3}
+        TC
+          1.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          2.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          3.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          2.
+
+        TC{rowspan 3}
+        TC
+          1.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          2.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          3.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          3.
+
+        TC{rowspan 3}
+        TC
+          1.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          2.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          3.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC{colspan 9}
+          TOTAL KEBUTUHAN DANA
+
+        TC
+          Rp
+
+        TC
+          Rp
+
 
     B. SUB BIDANG: [Diisi Nama Subbidang DAK Fisik]
 
-    METODE OUTPUT
+    TABLE
+      TR
+        TH{rowspan 2}
+          NO.
 
-    RINCIAN PAKET JENIS LOKASI KEBUTUHAN DANA
+        TH{rowspan 2}
+          MENU KEGIATAN
 
-    NO. MENU KEGIATAN No. PENGADAAN KEGIATAN
+        TH{rowspan 2}
+          NO.
 
-    PEKERJAAN PEKERJAAN KEGIATAN
+        TH{rowspan 2}
+          RINCIAN PAKET PEKERJAAN
 
-    BARANG/JASA VOLUME SATUAN DAK FISIK APBD
+        TH{rowspan 2}
+          JENIS PEKERJAAN
 
-    (1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11)
+        TH{rowspan 2}
+          METODE PENGADAAN BARANG/JASA
 
-    1. 1.
+        TH{rowspan 2}
+          LOKASI KEGIATAN
 
-    2.
+        TH{colspan 2}
+          OUTPUT KEGIATAN
 
-    3.
+        TH{colspan 2}
+          KEBUTUHAN DANA
 
-    2. 1.
+      TR
+        TH
+          VOLUME
 
-    2.
+        TH
+          SATUAN
 
-    3.
+        TH
+          DAK FISIK
 
-    TOTAL KEBUTUHAN DANA Rp - Rp -
+        TH
+          APBD
+
+      TR
+        TH
+          (1)
+
+        TH
+          (2)
+
+        TH
+          (3)
+
+        TH
+          (4)
+
+        TH
+          (5)
+
+        TH
+          (6)
+
+        TH
+          (7)
+
+        TH
+          (8)
+
+        TH
+          (9)
+
+        TH
+          (10)
+
+        TH
+          (11)
+
+      TR
+        TC
+          1.
+
+        TC{rowspan 3}
+        TC
+          1.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          2.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          3.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+          2.
+
+        TC{rowspan 3}
+        TC
+          1.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          2.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          3.
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC{colspan 9}
+          TOTAL KEBUTUHAN DANA
+
+        TC
+          Rp -
+
+        TC
+          Rp
+
 
     Persetujuan dari Kementerian... dalam dokumen rencana kegiatan ini meliputi data atas: Menu Kegiatan, Rincian Paket Pekerjaan, Lokasi Kegiatan,
 
@@ -11857,7 +12181,7 @@ ATTACHMENT Lampiran III
       TR
         TC
         TC
-          b. Menu Kegiatan..
+          b. Menu Kegiatan...
 
         TC
         TC
@@ -11895,7 +12219,7 @@ ATTACHMENT Lampiran III
       TR
         TC
         TC
-          2) Rincian Kegiatan..
+          2) Rincian Kegiatan...
 
         TC
         TC

@@ -40,7 +40,7 @@ versions:
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9995
+    word_coverage: 0.9994
     ocr_unknown_rate: 0.0009
 tanggal_pengundangan: '2018-09-21'
 tanggal_berlaku: '2018-09-21'
@@ -74,4 +74,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables read again (rule S44)

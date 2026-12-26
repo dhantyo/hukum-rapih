@@ -6301,13 +6301,7 @@ ATTACHMENT Lampiran
 
     I-183 -2-25
 
-    TABLE
-      TR
-        TH
-        TH{colspan 8}
-          LAUT BANDA
-
-        TH
+    LAUT BANDA
 
     111340 120 1260
 
@@ -6661,14 +6655,7 @@ ATTACHMENT Lampiran
 
     16
 
-    TABLE
-      TR
-        TH{colspan 2}
-        TH{colspan 3}
-          LAUT BANDA
-
-        TH
-        TH
+    LAUT BANDA
 
     450 40
 
@@ -7182,19 +7169,7 @@ ATTACHMENT Lampiran
 
     I-195 - 4 -01
 
-    TABLE
-      TR
-        TH{rowspan 2|colspan 2}
-        TH{rowspan 2|colspan 3}
-          LAU BAND
-
-        TH
-        TH
-      TR
-        TH
-          A
-
-        TH
+    LA U T B A N D A
 
     1420 4
 
@@ -9004,6 +8979,12 @@ ATTACHMENT Lampiran II
 
     LAUT BANDA
 
+    TABLE
+      TR
+        TH{colspan 5}
+          AUT ANDA
+
+
     I-170-2-11
 
     LAUT BANDA
@@ -9372,9 +9353,11 @@ ATTACHMENT Lampiran II
 
     I-171-4-15
 
-    Al
+    TABLE
+      TR
+        TH{colspan 6}
+          A LAUT TIMOR
 
-    LAUT TIMOR
 
     1 - 171 - 4 - 24
 
@@ -9472,7 +9455,11 @@ ATTACHMENT Lampiran II
 
     LAUT BANDA
 
-    A
+    TABLE
+      TR
+        TH{colspan 7}
+          III.
+
 
     I-183-2-11
 
@@ -9494,7 +9481,11 @@ ATTACHMENT Lampiran II
 
     LAUT BANDA
 
-    A1
+    TABLE
+      TR
+        TH{colspan 6}
+          AUT BANDA
+
 
     I-183-2-20
 
@@ -9502,7 +9493,11 @@ ATTACHMENT Lampiran II
 
     II-183-2-25
 
-    LA UT BANDA
+    TABLE
+      TR
+        TH{colspan 8}
+          AUT BANDA
+
 
     I-183-4-05
 
@@ -9530,7 +9525,12 @@ ATTACHMENT Lampiran II
 
     LAUT BANDA
 
-    Al
+    TABLE
+      TR
+        TH{colspan 3}
+          LAU ‘BAND A1
+
+        TH
 
     I-184-1-09
 
@@ -9628,7 +9628,19 @@ ATTACHMENT Lampiran II
 
     I-184-2-15
 
-    A1
+    TABLE
+      TR
+        TC
+        TC
+          A1 ARA
+
+        TC
+          F U R A
+
+        TC
+          A2
+
+        TC
 
     LAUT ARAFURA
 
@@ -9648,7 +9660,11 @@ ATTACHMENT Lampiran II
 
     Al
 
-    LAUT ARAFURA
+    TABLE
+      TR
+        TH{colspan 8}
+          LAUT ARAFURA
+
 
     I-184-3-01
 
@@ -9788,7 +9804,13 @@ ATTACHMENT Lampiran II
 
     LAUT BAN DA
 
-    As
+    TABLE
+      TR
+        TC
+        TC
+          AUT AND.
+
+        TC
 
     I-184-4-20
 
@@ -9904,7 +9926,12 @@ ATTACHMENT Lampiran II
 
     Gugus Kepulauan Babar
 
-    Al
+    TABLE
+      TR
+        TH{colspan 2}
+        TH{colspan 3}
+          Gugus Kepulauan Babai A1 AUT BANDA
+
 
     LAUT BANDA
 
@@ -10080,7 +10107,11 @@ ATTACHMENT Lampiran II
 
     LAUT BANDA
 
-    Al
+    TABLE
+      TR
+        TH{colspan 5}
+          AU IAND.
+
 
     I-195-1-17
 
@@ -10166,7 +10197,11 @@ ATTACHMENT Lampiran II
 
     I - 195 - 3 - 15
 
-    ÉAUT BANDA
+    TABLE
+      TR
+        TH{colspan 7}
+          ÍAUT BANDA
+
 
     II-195-3-20
 
@@ -10208,7 +10243,12 @@ ATTACHMENT Lampiran II
 
     I-195-4-07
 
-    LAUT BANDA
+    TABLE
+      TR
+        TH{colspan 3}
+          LAUT BANDA Gugus Kepulauan
+
+        TH
 
     Gugus Kepulauan Aru
 
@@ -10556,19 +10596,7 @@ ATTACHMENT Lampiran II
 
     Selat Wetar
 
-    TABLE
-      TR
-        TH{rowspan 2|colspan 2}
-          leiat Wetar A2
-
-        TH{colspan 3}
-        TH{rowspan 2|colspan 2}
-          A2
-
-      TR
-        TH{colspan 3}
-          mum ue STE
-
+    A2
 
     NEGARATIMOR LESTE
 

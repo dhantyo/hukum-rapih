@@ -1557,45 +1557,112 @@ ATTACHMENT Lampiran
 
     Table: Categorization of Nuclear Material
 
-    Material Form Category
+    TABLE
+      TR
+        TH{rowspan 2|colspan 2}
+          Material I Form
 
-    II III
+        TH{colspan 3}
+          Category
 
-    1. Plutonium* Unirradiated 2 kg or Less than 2 kg but more 500 g or less but
+      TR
+        TH
+          I
 
-    more than 500 g more than 15 g
+        TH
+          II
 
-    2. Uranium-235 Unirradiatedm
+        TH
+          III
 
-    - uranium enriched S kg or Less than 5 kg but more I kg or less but
+      TR
+        TC
+          1. Plutonium*
 
-    to 20% 233U or more than I kg more than 15 g
+        TC
+          Unirradiated”
 
-    more
+        TC
+          2 kg or more
 
-    - uranium enriched 10 kg or more Less than 10 kg
+        TC
+          Less than 2 kg but more than 500 g
 
-    to 10% 233U but but more than I
+        TC
+          500 g or less but more than 15 g
 
-    less than 20% kg
+      TR
+        TC
+          2. Uranium-235
 
-    - uranium enriched 10 kg or more
+        TC
+          Unirradiated”
 
-    above natural, but
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+          - uranium enriched to 20% 233U or more
 
-    less than 10% 223U
+        TC
+          5 kg or more
 
-    3. Uranium-233 Unirradiated 2 kg or Less than 2 kg but more 500 g or less but
+        TC
+          Less than 5 kg but more than 1 kg
 
-    more than 500 g more than 15 g
+        TC
+          I kg or less but more than 15 g
 
-    4. Irradiated fuel Depleted or natural
+      TR
+        TC
+        TC
+          - uranium enriched to 10% 23U but less than 20%
 
-    uranium, thorium or low-
+        TC
+        TC
+          10 kg or more
 
-    enriched fuel (less than
+        TC
+          Less than 10 kg but more than I kg
 
-    10% fossil content)4
+      TR
+        TC
+        TC
+          - uranium enriched above natural, but less than 10%233U
+
+        TC
+        TC
+        TC
+          10 kg or more
+
+      TR
+        TC
+          3. Uranium-233
+
+        TC
+          Unirradiated”
+
+        TC
+          2 kg or more
+
+        TC
+          Less than 2 kg but more than 500 g
+
+        TC
+          500 g or less but more than 15 g
+
+      TR
+        TC
+          4. Irradiated fuel
+
+        TC
+        TC
+        TC
+          Depleted or natural uranium, thorium or low-enriched fuel (less than 10% fossil content)6e
+
+        TC
 
     \* All plutonium except that with isotopic concentration exceeding 80% in plutonium-
 
