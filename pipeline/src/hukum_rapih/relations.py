@@ -226,6 +226,11 @@ def build(data_dir: Path) -> dict[str, int]:
             pasal[i] = _pasal_numbers(recs[i], paths[i].parent) if i in recs else set()
         return pasal[i]
 
+    def text_of(i: str) -> str:
+        named = [v["text"] for v in (recs.get(i) or {}).get("versions") or [] if v.get("text")]
+        path = paths[i].parent / named[-1] if named else None
+        return path.read_text() if path and path.exists() else ""
+
     stated: dict[str, list[dict]] = {}          # what each UU and Perppu's own text says
     for k, rec in recs.items():
         found = from_title(rec.get("tentang") or "")
@@ -256,7 +261,11 @@ def build(data_dir: Path) -> dict[str, int]:
         if found["amends"]:
             from . import amendments
 
-            changes = (amendments.changes(text)
+            amended = found["amends"][0]["id"]
+            base = text_of(amended) if len(found["amends"]) == 1 else ""
+            if text and base:
+                stated[k] = [*stated.get(k, []), *omnibus.relations_through(rec, text, base, recs)]
+            changes = (amendments.changes_of(omnibus.instructions_for(text, None, base))
                        or changes_in_text(text)) if text else {}
             for entry in found["amends"]:
                 # with one target, all instructions belong to it; with several we cannot tell

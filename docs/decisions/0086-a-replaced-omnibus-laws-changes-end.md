@@ -1,4 +1,4 @@
-# 0085 A replaced omnibus law's changes end where the new one changes the law
+# 0086 A replaced omnibus law's changes end where the new one changes the law
 
 Date: 2026-12-25 · Decided by the owner (Pasal 89A of UU 18/2012 leaves the current text); change by Claude
 

@@ -22,53 +22,15 @@ relationships:
     changes:
       diubah:
       - '1'
-      - '2'
-      - '4'
-      - '5'
-      - '6'
-      - '7'
-      - '9'
-      - '11'
-      - '12'
-      - '13'
-      - '17'
-      - '18'
-      - '20'
-      - '25'
-      - '26'
-      - '27'
-      - '28'
-      - '29'
-      - '30'
-      - '31'
-      - '35'
-      - '36'
-      - '37'
-      - '39'
-      - '41'
-      - '42'
-      - '43'
-      - '48'
-      - '49'
-      - '53'
-      - '60'
-      - '63'
-      - '65'
-      - '67'
-      - '69'
-      - '71'
-      - '74'
+      - '51'
       - '79'
       - '81'
       - '83'
       - '84'
-      - '86'
-      - '87'
       - '90'
       - '91'
       - '93'
       - '98'
-      - '101'
       - '103'
       - '213'
       - '215'
@@ -76,27 +38,11 @@ relationships:
       - '247'
       - '250'
       - '251'
-      - '276'
       disisipkan:
-      - 7A
-      - 8B
-      - 8C
       - 9A
-      - 17B
-      - 20A
-      - 21A
-      - 22A
-      - 24A
-      - 28B
-      - 35E
-      - 37B
       - 39A
-      - 47A
       - 50A
       - 52A
-      - 57A
-      - 60A
-      - 86A
       - 90A
       - 90B
       - 90C
@@ -104,7 +50,6 @@ relationships:
       - 90E
       - 90F
       - 91A
-      - 100E
       - 101A
       - 101B
       - 101C
@@ -132,13 +77,6 @@ relationships:
       - 278N
       - 278O
       - 304A
-      dihapus:
-      - '14'
-      - '15'
-      - '22'
-      - '50'
-      - '51'
-      - '52'
   amended_by: []
   revokes: []
   revoked_by: []
@@ -191,3 +129,68 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/240203/uu-no-4-tahun-2023
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: substitution
+  target: uu_9_2016
+  citation: Undang-Undang Nomor 9 Tahun 2016
+  at: Pasal I
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: substitution
+  target: uu_24_2004
+  citation: Undang-Undang Nomor 24 Tahun 2004
+  at: Pasal I
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: substitution
+  target: uu_21_2011
+  citation: Undang-Undang Nomor 21 Tahun 2011
+  at: Pasal I
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: substitution
+  target: uu_23_1999
+  citation: Undang-Undang Nomor 23 Tahun 1999
+  at: Pasal I
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: substitution
+  target: uu_7_1992
+  citation: Undang-Undang Nomor 7 Tahun 1992
+  at: Pasal I
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: substitution
+  target: uu_21_2008
+  citation: Undang-Undang Nomor 21 Tahun 2008
+  at: Pasal I
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: substitution
+  target: uu_8_1995
+  citation: Undang-Undang Nomor 8 Tahun 1995
+  at: Pasal I
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: substitution
+  target: uu_40_2014
+  citation: Undang-Undang Nomor 40 Tahun 2014
+  at: Pasal I
+  evidence:
+  - body
+  confidence: clean
