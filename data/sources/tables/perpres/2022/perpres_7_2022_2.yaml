@@ -15,7 +15,7 @@ tables:
   - - ''
     - c. Ketepatan laporan realisasi fisik dan keuangan dapat dipertanggungjawabkan
   - - 2. Kesesuaian hasil pelaksanaan dengan petunjuk teknis/petunjuk operasional
-    - a. Kesesuaian dokumen kontrak perencanaan dengan petunjuk teknis/ operasional
+    - a. Kesesuaian dokumen kontrak perencanaan dengan petunjuk teknis/operasional
   - - ''
     - b. Kesesuaian hasil pekerjaan sesuai dengan kontrak
   - - 3. Pencapaian target capaian keluaran
@@ -45,7 +45,7 @@ tables:
     - a. Kepatuhan dan ketertiban provinsi/kabupaten/kota dalam penyampaian laporan sesuai jadwal yang
       ditetapkan
   - - ''
-    - b. Kesesuaian laporan provinsi/kabupaten/kota dengan rencana kegiatan
+    - b. Kesesuaian laporan provinsi/kabupaten /kota dengan rencana kegiatan
   spans:
   - row: 1
     col: 0
@@ -54,6 +54,135 @@ tables:
   - row: 3
     col: 0
     rows: 2
+    cols: 1
+- page: 122
+  first: 3
+  last: 29
+  header: 0
+  rows:
+  - - '5'
+    - Sarana dan Prasarana Pascapanen dan Pengolahan Perkebunan
+    - Termanfaatkannya sarana dan prasarana pasca panen dan pengolahan perkebunan di lokasi Food Estate
+      dan sentra produksi pertanian
+  - - '6'
+    - Pembangunan/Renovasi RPH dan Sarana Pendukungnya
+    - Jumlah pemotongan ternak di RPH
+  - - ''
+    - RPH Ruminansia
+    - Jumlah pemotongan ternak Ruminansi
+  - - ''
+    - RPH Unggas
+    - Jumlah pemotongan Ternak Unggas
+  - - ''
+    - RPH Babi
+    - Jumlah pemotongan ternak Babi
+  - - '7'
+    - Pembangunan/Renovasi Balai Penyuluhan Pertanian (BPP) dan sarana pendukungnya
+    - Peningkatan layanan penyuluhan pertanian di BPP
+  - - '8'
+    - Pembangunan /Renovasi Puskeswan dan sarana pendukungnya
+    - Jumlah layanan kesehatan hewan
+  - - '9'
+    - Sarana dan Prasarana Pertanian Presisi
+    - Termanfaatkannya sarana dan prasarana pertanian presisi di lokasi Food Estate dan sentra produksi
+      pertanian
+  - - '10'
+    - Pembangunan Olahan Pakan Ternak
+    - Jumlah produksi pakan ternak olahan
+  - - ''
+    - ''
+    - Jumlah Produksi pakan ternak silase
+  - - ''
+    - ''
+    - Jumlah Produksi pakan ternak konsentrat
+  spans:
+  - row: 8
+    col: 1
+    rows: 3
+    cols: 1
+- page: 173
+  first: 6
+  last: 52
+  header: 0
+  rows:
+  - - 'No'
+    - Menu Kegiatan
+    - Sub Menu Kegiatan
+    - Rincian Menu Kegiatan
+    - Target 2022
+    - Satuan Output
+    - Komponen (opsional)
+    - Nilai Usulan Min (Rp)
+  - - 1 F F
+    - Rehabilitası fasilitas Pelabuhan
+    - Rehab fasilitas Darat
+    - Rehabilitasi Gedung Terminal Rehabilitasi Gudang
+    - ''
+    - Paket
+    - '-'
+    - Rp. 250 Jt
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Paket
+    - ''
+    - Rp. 250 Jt
+  - - ''
+    - ''
+    - ''
+    - Rehablitasi Lapangan Penumpukan
+    - ''
+    - Paket
+    - '-'
+    - Rp. 500 Jt
+  - - ''
+    - ''
+    - ''
+    - Rehabilitasi Gedung Kantor
+    - ''
+    - Paket
+    - ''
+    - Rp. 250 Jt
+  - - ''
+    - ''
+    - ''
+    - Rehabilitasi Jalan Lingkungan dan Areal Parkir
+    - ''
+    - Paket
+    - 1.Perkerasan Jalan Lingkungan Pelabuhan; 2.Perkerasan Areal Parkir Siap Muat Kendaraan; Pengadaan
+      rambu; 3.Pengadaan lampu penerangan di areal Pelabuhan; 4.Rehab Pagar pelabuhan.
+    - Rp. 1 Milyar
+  - - ''
+    - ''
+    - Rehabilitasi Fasilitas Perairan
+    - Rehabilitasi Dermaga
+    - ''
+    - Paket
+    - 1.Rehab Dermaga (tipe Ponton, Moveable Bridge, Plensengan dan platform). 2.Rehab Breasting Dolphin.
+      3.Rehab Mooring Dolphin. 4.Rehab catwalk dan railing dermaga.
+    - Rp. 2,5 Milyar
+  spans:
+  - row: 1
+    col: 0
+    rows: 6
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 6
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 5
+    cols: 1
+  - row: 1
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 4
+    rows: 6
     cols: 1
 - page: 180
   first: 19
@@ -97,9 +226,9 @@ tables:
     - ''
   - - ''
     - ''
-    - b. Kesiapan operator (kelembagaan dalam mengoperasikan kapal)
-    - 'kapal i iv.Dioperasikan oleh BUMD, dibuktikan dengan: akta perusahaan BUMD, NPWP, izin usaha BUMD
-      (Surat izin usaha Angkutan Penyeberangan /SIUAP), neraca keuangan, memiliki kinerja baik. Atau
+    - b. Kesiapan operator kapal i iv.Dioperasikan (kelembagaan dalam mengoperasikan kapal)
+    - 'oleh BUMD, dibuktikan dengan: akta perusahaan BUMD, NPWP, izin usaha BUMD (Surat izin usaha Angkutan
+      Penyeberangan /SIUAP), neraca keuangan, memiliki kinerja baik. Atau
 
       v. Dioperasikan oleh Perusahaan Pelayaran, dibuktikan dengan MOU (perjanjian kerjasama pengelolaan
       dan operasional kapal sebagai sarana angkutan umum antara Pemerintah Daerah dan perusahaan pelayaran
@@ -123,7 +252,7 @@ tables:
   - - ''
     - ''
     - ''
-    - moda/sarana transportasi perairan, dibuktikan dengan Peraturan Gubernur atau Peraturan Bupati/ Walikota
+    - moda/sarana transportasi perairan, dibuktikan dengan Peraturan Gubernur atau Peraturan Bupati/Walikota
       terkait Pembentukan UPTD.
   - - ''
     - ''
@@ -132,8 +261,8 @@ tables:
       kapal.
   - - ''
     - ''
-    - d. Kesiapan anggaran untuk operasional dan perawatan moda/ sarana
-    - viii. Dibuktikan dengan Surat Pernyataan Kesanggupan Pengelolaan Aset dan Pengalokasian Anggaran
+    - d. Kesiapan anggaran untuk' operasional dan perawatan moda/ sarana
+    - viii.Dibuktikan dengan Surat Pernyataan Kesanggupan Pengelolaan Aset dan Pengalokasian Anggaran
       Dalam APBD Setiap Tahun untuk Operasional dan Perawatan Moda/ Sarana. (ditandatangani diatas materai
       oleh Kepala Daerah)
   - - ''
@@ -162,7 +291,7 @@ tables:
     - Indikator 2
     - Indikator 3
   - - Indikator Target
-    - Tingkat kepuasan dan kenyamanan pedagang dan pembeli/ pengunjung di pasar
+    - Tingkat kepuasan dan kenyamanan pedagang dan pembeli/pengunjung di pasar
     - Rata-rata jumlah pengunjung ke pasar rakyat tematik wisata
     - Rata-rata pengeluaran belanja warga dan wisatawan di pasar rakyat tematik wisata
   - - ''
