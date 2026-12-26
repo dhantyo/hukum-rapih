@@ -208,10 +208,6 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 0
     col: 2
     rows: 3
     cols: 1
@@ -223,6 +219,10 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
 - page: 6
   first: 3
   last: 25
@@ -284,10 +284,6 @@ tables:
     rows: 3
     cols: 1
   - row: 0
-    col: 2
-    rows: 3
-    cols: 1
-  - row: 0
     col: 3
     rows: 2
     cols: 2
@@ -295,6 +291,10 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
 - page: 7
   first: 3
   last: 29
@@ -358,6 +358,10 @@ tables:
     rows: 3
     cols: 1
   - row: 0
+    col: 5
+    rows: 1
+    cols: 5
+  - row: 0
     col: 2
     rows: 3
     cols: 1
@@ -365,10 +369,6 @@ tables:
     col: 3
     rows: 2
     cols: 2
-  - row: 0
-    col: 5
-    rows: 1
-    cols: 5
 - page: 8
   first: 3
   last: 29
@@ -794,10 +794,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
     col: 2
     rows: 3
     cols: 1
@@ -806,13 +802,17 @@ tables:
     rows: 2
     cols: 2
   - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
     col: 1
     rows: 3
     cols: 1
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
+    col: 5
+    rows: 1
+    cols: 5
 - page: 19
   first: 3
   last: 28
@@ -1141,7 +1141,7 @@ tables:
     - (2035-2039)
     - '2040'
   - - ''
-    - 'Tarumanegara, dan Terminal Marunda Center (Pelabuhan Tegar Indonesia)di Kota Jakarta Utara, Provinsi
+    - 'Tarumanegara, dan Terminal Marunda Center (Pelabuhan Tegar Indonesia) di Kota Jakarta Utara, Provinsi
       Daerah Khusus Ibukota Jakarta;
 
       20. Pelabuhan Muara Angke di Kota Jakarta Utara, Provinsi Daerah Khusus Ibukota Jakarta;
@@ -1372,7 +1372,7 @@ tables:
 
       36. Pelabuhan Tanjung Emas di Kota Semarang Provinsi Jawa Tengah;
 
-      37. Pelabuhan Tegal di Kota Tegal, - Provinsi Jawa Tengah;'
+      37. Pelabuhan Tegal di Kota Tegal, Provinsi Jawa Tengah;'
     - ''
     - ''
     - ''
@@ -2047,14 +2047,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 5
-    rows: 1
-    cols: 5
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 2
-  - row: 0
     col: 1
     rows: 3
     cols: 1
@@ -2062,6 +2054,14 @@ tables:
     col: 2
     rows: 3
     cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 1
+    cols: 5
   - row: 0
     col: 0
     rows: 3
@@ -2121,10 +2121,6 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 0
     col: 1
     rows: 3
     cols: 1
@@ -2140,6 +2136,10 @@ tables:
     col: 5
     rows: 1
     cols: 5
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
 - page: 39
   first: 3
   last: 28
