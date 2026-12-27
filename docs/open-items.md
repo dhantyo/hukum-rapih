@@ -56,4 +56,5 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - BPK's modern spelling in retyped old laws (`docs/sources.md`).
 - Era sample check: two UU per decade, rendered PDF pages compared with the parsed text by eye.
 - Lampiran tables of scans (decision 0085): not read yet are tables printed sideways (a quarter of the sampled pages with a text layer), without rulings, or with shaded cells that mean something (a timeline).
+- Lines of slanted scans (`pdf/slant.py`, 2026-12-27): files read before it can hold an amount beside its neighbour's name. About 8,600 scanned pages in 195 files print rows of amounts and have no table; 4 of 68 sampled change. Read again so far: none.
 - Merged texts that are not complete (decision 0089 says so on the page). Most can be fixed: a whole BAB or Bagian that is deleted ("BAB XI dihapus.") is not applied, so its pasal still stand in UU 1/2015, 38/2004, 30/2004, 10/2009, 15/1997, 5/1990 and 8/2019; the UUD 1945 lacks its first two amendments, whose text we do not have.

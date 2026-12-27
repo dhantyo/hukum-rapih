@@ -55,6 +55,11 @@ Date: 2026-12-10 · Decided by: the operator; change by Claude
   `OCR_CACHE_VERSION` change, or when it was read by the fallback OCR engine; a failed file only
   when asked (`retry_failed`) or when `EXTRACT_VERSION` changes.
 
+- The lines of a slanted scan follow its slant (`pdf/slant.py`, found from where the pieces of print
+  stand). `EXTRACT_VERSION` was not bumped for it (2026-12-27): it changes few pages, so their files
+  are read again by name (`text-store --only`). A file with Lampiran tables then needs
+  `lampiran-tables.yml` as well: its tables name the rows they stand for.
+
 ## Why
 
 The PDFs are not kept (decision 0014), and the raw OCR is kept only in GitHub's Actions cache,
