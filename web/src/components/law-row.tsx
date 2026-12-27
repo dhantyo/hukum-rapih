@@ -50,6 +50,10 @@ const styles = stylex.create({
     textDecoration: { default: "none", ":hover": "underline" },
     color: color.text,
     fontWeight: 600,
+    scrollMarginBlockStart: {
+      default: size.header,
+      [media.tablet]: `calc(${size.header} + 11rem)`,
+    },
     "::after": { inset: 0, content: '""', position: "absolute" },
   },
   meta: {

@@ -25,7 +25,7 @@ const styles = stylex.create({
     alignItems: "center",
     display: "flex",
     flexWrap: "wrap",
-    marginBlockStart: space.s6,
+    marginBlockStart: space.s4,
   },
   step: {
     borderColor: {

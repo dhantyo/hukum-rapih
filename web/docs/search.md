@@ -10,6 +10,8 @@ Browsing, filtering and searching regulations on `/peraturan/`. Source paths (`r
 
 `RegulationFilters` (decision 0094) links each jenis (`REGULATION_JENIS`, in the order shown) and has a picker for tahun and status. `countByJenis` in `lib/regulations.ts` counts each jenis under the other two; the page passes no counts while the catalog loads or during a search. `RegulationRows` splits the page's laws with `groupByYear` unless there is a query.
 
+On a window of `media.roomy` the rows scroll in a box (`components/list-scroll.tsx`, decision 0095); `lib/list-place.ts` keeps how far in the history entry, for a return by back. The filters are sticky from `media.tall`.
+
 ## Matching
 
 `rankRegulations` matches uFuzzy over `${cite} ${short} ${title}` (one typo per word, any word order, "uu 4 2009" for UU 4/2009), best first; then the laws in force come before those that are not, and a law with every word as typed before one found through a typo, unless the query is a citation, whose law comes first whatever its status (`isCited`, decisions 0088 and 0089). A query uFuzzy cannot use leaves the items as they are. A number and a year belong to a UU and to a Perppu alike (123 pairs in 2026-12), so `parseCite` (`lib/search-query.ts`) reads the citation word that opens a citation ("uu", "perppu" or the full name, from the `JENIS` table) and `shortcutMatches` goes only to that jenis; with no word it goes to every jenis that has the number and year. The status filter equals the index's: `matchesStatus` reads the catalog status key alone (decision 0044).

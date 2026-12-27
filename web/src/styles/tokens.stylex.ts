@@ -80,6 +80,8 @@ export const media = stylex.defineConsts({
   tablet: "@media (max-width: 960px)",
   phone: "@media (max-width: 640px)",
   narrow: "@media (max-width: 359px)",
+  tall: "@media (min-height: 600px)",
+  roomy: "@media (min-width: 961px) and (min-height: 700px)",
   shell: "@media (min-width: 1344px)",
   wide: "@media (min-width: 1920px)",
   ultrawide: "@media (min-width: 2560px)",

@@ -5,7 +5,7 @@ import { groupByYear } from "../lib/regulations.ts";
 import type { SiteJenis } from "../lib/schemas.ts";
 import { isPresent } from "../lib/text.ts";
 import { css } from "../styles/css.ts";
-import { size, space } from "../styles/tokens.stylex.ts";
+import { color, size, space } from "../styles/tokens.stylex.ts";
 import { lawFacts, LawRowFlag, LawRowItem, LawRowList } from "./law-row.tsx";
 import { MatchedText } from "./marked-text.tsx";
 import { StatusLabel } from "./status-label.tsx";
@@ -28,10 +28,16 @@ export interface RegulationRowItem {
 
 const styles = stylex.create({
   year: {
+    margin: 0,
+    paddingBlock: `${space.s3} ${space.s2}`,
+    backgroundColor: color.background,
+    boxShadow: `0 1px ${color.lineStrong}`,
     fontSize: size.lg,
-    marginBlockEnd: space.s2,
-    marginBlockStart: space.s5,
+    position: "sticky",
+    zIndex: 1,
+    top: 0,
   },
+  group: { paddingBlockEnd: space.s3 },
 });
 
 const isDraft = (item: RegulationRowItem) => item.jenis === "ruu";
@@ -91,7 +97,7 @@ export const RegulationRows = (props: {
   >
     <For each={groupByYear(props.items)}>
       {(group) => (
-        <section>
+        <section class={css(styles.group)}>
           <h2 class={css(styles.year)}>{group.year || "Tanpa tahun"}</h2>
           <Rows items={group.items} query="" />
         </section>

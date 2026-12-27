@@ -18,6 +18,7 @@ import Check from "~icons/ph/check";
 
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
+import { motion } from "../styles/motion.stylex.ts";
 import { select } from "../styles/select.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
@@ -29,7 +30,23 @@ export interface FilterOption {
 
 const ALL = "all";
 
+const HEADER_AWAY = stylex.when.ancestor(":has(header[data-hidden])");
+
 const styles = stylex.create({
+  sticky: {
+    transition: {
+      default: `top ${motion.collapseDuration} ${motion.collapseEasing}`,
+      [motion.reduced]: "none",
+    },
+    backgroundColor: color.background,
+    borderBlockEndColor: color.line,
+    borderBlockEndStyle: { default: "none", [media.tablet]: "solid" },
+    borderBlockEndWidth: 1,
+    paddingBlockEnd: space.s3,
+    position: { default: "static", [media.tall]: "sticky" },
+    zIndex: 5,
+    top: { [HEADER_AWAY]: 0, default: size.header },
+  },
   kinds: {
     borderBlockEndColor: color.line,
     borderBlockEndStyle: "solid",
@@ -241,7 +258,7 @@ export const RegulationFilters = (
     props.jenis !== "" || props.tahun !== "" || props.status !== "";
 
   return (
-    <section aria-label="Filter peraturan">
+    <section class={css(styles.sticky)} aria-label="Filter peraturan">
       <JenisLinks
         options={props.jenisOptions}
         selected={props.jenis}

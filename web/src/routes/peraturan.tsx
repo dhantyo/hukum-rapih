@@ -13,6 +13,7 @@ import * as v from "valibot";
 
 import { Breadcrumbs } from "../components/breadcrumbs.tsx";
 import { FullTextSearch } from "../components/full-text-search.tsx";
+import { ListScroll } from "../components/list-scroll.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { RegulationFilters } from "../components/regulation-filters.tsx";
 import { RegulationPagination } from "../components/regulation-pagination.tsx";
@@ -92,10 +93,17 @@ const countText = ({ total, start, end, pageCount }: Shown) => {
 const RegulationList = (props: {
   shown: Shown;
   query: string;
+  isComplete: boolean;
   getHref: (page: number) => string;
 }) => (
   <>
-    <RegulationRows items={props.shown.items} query={props.query} />
+    <ListScroll
+      label="Daftar peraturan"
+      address={props.getHref(props.shown.page)}
+      isComplete={props.isComplete}
+    >
+      <RegulationRows items={props.shown.items} query={props.query} />
+    </ListScroll>
     <RegulationPagination
       page={props.shown.page}
       pageCount={props.shown.pageCount}
@@ -298,6 +306,7 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
             <RegulationList
               shown={shown()}
               query=""
+              isComplete={catalog() !== undefined}
               getHref={(next) => regulationsUrl({ ...search(), halaman: next })}
             />
           </Show>
@@ -324,6 +333,7 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
               <RegulationList
                 shown={shown()}
                 query={query()}
+                isComplete
                 getHref={(next) =>
                   regulationsUrl({ ...search(), q: query(), halaman: next })
                 }

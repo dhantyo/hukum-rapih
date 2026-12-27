@@ -143,6 +143,9 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
 - **Peraturan list** (decision 0094): the kinds of law in a row of links, each with its count under the other
   filters (no counts during a search); then Tahun and Status, "Hapus filter" while any is set, and the count with the order at the
   right end. The laws stand under a heading for each year, newest first; search results are ranked, so they have none.
+  The list scrolls in a box as high as the window leaves, so the filters, the laws and the page links are in view together, and
+  the year stays at the top of the box (decision 0095). On a tablet, a phone or a low window the page scrolls instead. The
+  filters stay under the header at every width, unless the window is too low for them.
 - **Breadcrumbs** (`web/src/components/breadcrumbs.tsx`, decision 0093): first on every page but the home page and the
   error pages, always from "Beranda" down to the page itself. The pages above are muted links; the page itself is text in
   the text colour. `›` separates them and stays at the end of a line that wraps.
