@@ -295,15 +295,17 @@ describe(lawView, () => {
       href: "/perppu/2/2022/#pasal-109",
     };
 
-    expect(lawView({ ...law, unread: [change] }).warning).toStrictEqual({
-      kind: "unread-changes",
-      text: "Teks ini belum memuat perubahan oleh Perppu 2/2022 tentang Cipta Kerja (ditetapkan dengan UU 6/2023).",
-      links: [{ href: change.href, label: "Lihat Pasal 109 Perppu 2/2022" }],
-    });
-    expect(lawView(law).warning).toBeUndefined();
+    expect(lawView({ ...law, unread: [change] }).warnings).toMatchObject([
+      {
+        kind: "unread-changes",
+        text: "Teks ini belum memuat perubahan oleh Perppu 2/2022 tentang Cipta Kerja (ditetapkan dengan UU 6/2023).",
+        links: [{ href: change.href, label: "Lihat Pasal 109 Perppu 2/2022" }],
+      },
+    ]);
+    expect(lawView(law).warnings).toStrictEqual([]);
     expect(
-      lawView({ ...law, text: null, unread: [change] }).warning
-    ).toBeUndefined();
+      lawView({ ...law, text: null, unread: [change] }).warnings
+    ).toStrictEqual([]);
   });
 
   it("names the amending law on each point of the strip, and the original by its own label", () => {

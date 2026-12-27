@@ -252,7 +252,8 @@ def numbered_list(part: str) -> list[Instruction]:
         if n and n > expected:                 # expected .. n - 1 were not recognised
             lost = _number_at(part, expected, done, start)
             text = part[done if lost is None else lost: start].strip()[:160]
-            out.append(Instruction(len(out) + 1, text or f"nomor {expected} tidak ditemukan dalam teks"))
+            out.append(Instruction(len(out) + 1, text or f"nomor {expected} tidak ditemukan dalam teks",
+                                   affects_wording=not PENJELASAN_ONLY.search(text)))
         stop = cuts[k + 1][0] if k + 1 < len(cuts) else len(part)
         if n and after and after > n + 1 and (lost := _number_at(part, n + 1, at, stop)) is not None:
             stop = lost

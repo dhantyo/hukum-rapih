@@ -35,7 +35,9 @@ const styles = stylex.create({
 });
 
 const warns = (notice: NoticeView) =>
-  notice.kind === "older-version" || notice.kind === "unread-changes";
+  notice.kind === "older-version" ||
+  notice.kind === "unread-changes" ||
+  notice.kind === "incomplete";
 
 const noteOf = (notice: NoticeView) =>
   "note" in notice ? notice.note : undefined;
@@ -43,7 +45,7 @@ const noteOf = (notice: NoticeView) =>
 /**
  * Above a law's text, one inset line (decision 0060): which text this is and links to move to
  * another, then a muted note on how it was made. A merged text that is not the newest, and a text
- * that lacks an omnibus law's changes, have a darker rule and a warning icon; the original and an amending law's page are neutral. The words are page
+ * that lacks some of the changes made to it, have a darker rule and a warning icon; the original and an amending law's page are neutral. The words are page
  * chrome; the law's text is never changed.
  */
 export const NoticeBar = (props: { notice: NoticeView }) => (

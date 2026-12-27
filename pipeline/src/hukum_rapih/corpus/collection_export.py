@@ -12,11 +12,12 @@ from pathlib import Path
 from typing import Any
 
 from ..akn.build import to_akn_tree
+from ..history import undone_by
 from .koleksi import Koleksi
 from .laws import Laws
 from .merge import Merged, merged_doc
 from .reader_text import Document, read_document, reader_text_of, resolve_text_links
-from .regulations import cite_id
+from .regulations import Regulation, cite_id
 from .timeline import status_of, timeline_record
 from .version_comparison import write_comparisons
 from .version_history import compare_data
@@ -37,6 +38,18 @@ def _amending(laws: Laws, koleksi: Koleksi) -> list[dict[str, Any]]:
     """The amending laws of the base, oldest first, each as the strip names it."""
     return [_citation(laws, member.id, koleksi.base.id) for member in laws.collections.members(koleksi)
             if member.role == "perubahan"]
+
+
+def _unapplied(laws: Laws, base: Regulation, point: dict) -> list[dict[str, Any]]:
+    """The amending laws up to ``point`` with an instruction the merged text lacks, each once, oldest
+    first; ``whole`` when none of its changes is in the text. Those undone by then do not count."""
+    points = base.history["points"]
+    so_far = points[1:points.index(point) + 1]
+    applied = {change["by"] for change in base.history["changes"]}
+    lacking = dict.fromkeys(entry["by"] for p in so_far for entry in p.get("not_applied") or []
+                            if entry["affects_wording"])
+    return [{**_citation(laws, by, base.id), "whole": by not in applied}
+            for by in lacking if by not in undone_by(so_far)]
 
 
 def _version_row(row: VersionRow) -> dict[str, Any]:
@@ -64,11 +77,7 @@ def _merged_record(laws: Laws, koleksi: Koleksi, merged: Merged,
         "incomplete": point.get("complete") is False or bool(merged.unreadable),
         "missing": point.get("missing_before") or 0,
         "unreadable": list(merged.unreadable),
-        "unapplied": [
-            {"header": entry.get("header", UNDEFINED),
-             "instruction": entry.get("instruction", UNDEFINED),
-             "by": _citation(laws, entry["by"], base.id)}
-            for entry in point.get("not_applied") or [] if entry.get("affects_wording")],
+        "unapplied": _unapplied(laws, base, point),
         "notes": js_object(merged.notes.items()),
         "unread": laws.unread_changes(
             base, None if point is base.history["points"][-1] else point["date"]) or UNDEFINED,

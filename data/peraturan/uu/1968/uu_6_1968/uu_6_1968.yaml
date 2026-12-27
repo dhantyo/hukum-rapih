@@ -128,7 +128,11 @@ history:
       dihapus: 2
     missing_before: 0
     unreadable: []
-    not_applied: []
+    not_applied:
+    - by: uu_12_1970
+      instruction: null
+      header: teks perubahan belum dapat dibaca
+      affects_wording: true
     complete: false
   changes:
   - pasal: '11'

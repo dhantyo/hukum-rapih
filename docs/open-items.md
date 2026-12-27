@@ -56,4 +56,4 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - BPK's modern spelling in retyped old laws (`docs/sources.md`).
 - Era sample check: two UU per decade, rendered PDF pages compared with the parsed text by eye.
 - Lampiran tables of scans (decision 0085): not read yet are tables printed sideways (a quarter of the sampled pages with a text layer), without rulings, or with shaded cells that mean something (a timeline).
-- A merged text that is not complete does not say so: 48 laws (2026-12-26), among them UU 6/1983 and UU 12/2011. The data has the reasons (`unapplied`, `unreadable`, `missing` in the collection record); only the comparison shows a "Belum lengkap" note (decision 0049).
+- Merged texts that are not complete (decision 0089 says so on the page). Most can be fixed: a whole BAB or Bagian that is deleted ("BAB XI dihapus.") is not applied, so its pasal still stand in UU 1/2015, 38/2004, 30/2004, 10/2009, 15/1997, 5/1990 and 8/2019; the UUD 1945 lacks its first two amendments, whose text we do not have.

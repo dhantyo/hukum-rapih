@@ -169,9 +169,7 @@ def test_a_missing_amendment_and_an_unapplied_instruction_leave_the_collection_i
     assert [(v["label"], v["sub"], v["missing"]) for v in record["versions"]][1] == (
         "Perubahan pertama", "belum tersedia di sini", True)
     assert [v["ids"] for v in record["versions"]] == [["uu_4_2009"], [], ["uu_3_2020"]]
-    assert record["unapplied"] == [{
-        "header": "Ketentuan huruf d diubah.", "instruction": 4,
-        "by": {"label": "UU 3/2020", "href": "/uu/3/2020/"}}]
+    assert record["unapplied"] == [{"label": "UU 3/2020", "href": "/uu/3/2020/", "whole": False}]
     assert _read(folder, "perubahan")["versions"][1]["gap"] == 1
 
 
@@ -430,3 +428,16 @@ def test_a_law_whose_subject_is_only_dashes_has_a_collection_named_by_its_number
     path.write_text(yaml.safe_dump({**yaml.safe_load(path.read_text()), "tentang": "----------------------"}))
     koleksi = Laws(data).collections.of("uu_4_2009")
     assert (koleksi.slug, koleksi.name) == ("uu-4-2009", "Undang-Undang Nomor 4 Tahun 2009")
+
+
+def test_a_later_version_still_lacks_what_an_earlier_amendment_did_not_give(tmp_path):     # UUD 1945
+    data = tmp_path / "data"
+    _law(data, "uu_4_2009", BASE_TEXT, tentang="PERTAMBANGAN", tanggal_penetapan="2009-01-12",
+         relationships={"amended_by": ["uu_5_2015", "uu_3_2020"]})
+    _law(data, "uu_5_2015", None, tentang="PERUBAHAN PERTAMA", tanggal_penetapan="2015-05-02",
+         relationships={"amends": [{"id": "uu_4_2009", "order": 1}]})
+    _law(data, "uu_3_2020", AMENDING, tentang="PERUBAHAN KEDUA", tanggal_penetapan="2020-06-10",
+         relationships={"amends": [{"id": "uu_4_2009", "order": 2, "changes": CHANGES}]})
+    record = _read(_export(data, tmp_path / "out") / "pertambangan", "latest")
+    assert record["incomplete"] is True
+    assert record["unapplied"] == [{"label": "UU 5/2015", "href": "/uu/5/2015/", "whole": True}]

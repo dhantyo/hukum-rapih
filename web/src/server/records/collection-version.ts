@@ -38,13 +38,7 @@ const collectionVersion = v.object({
   incomplete: v.boolean(),
   missing: v.number(),
   unreadable: v.array(v.string()),
-  unapplied: v.array(
-    v.object({
-      header: v.string(),
-      instruction: v.nullable(v.number()),
-      by: citation,
-    })
-  ),
+  unapplied: v.array(v.object({ ...citation.entries, whole: v.boolean() })),
   notes: v.record(
     v.string(),
     v.array(
