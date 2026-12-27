@@ -28,7 +28,19 @@ versions:
   date: '1999-03-05'
   date_basis: tanggal_penetapan
   text: uu_5_1999_1999-03-05.txt
-  pasal_count: 1
+  pasal_count: 53
+  parser_version: 43
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c1a49b50b60a1493178600920f6a468a939f27b9eb673ed686ef526d730d49ed
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 35
+  ocr_unknown: 81
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+    ocr_unknown_rate: 0.0106
 pdf_sha256: c1a49b50b60a1493178600920f6a468a939f27b9eb673ed686ef526d730d49ed
 tanggal_pengundangan: '1999-03-05'
 tanggal_berlaku: '2000-03-05'
@@ -108,5 +120,3 @@ uji_materi:
     alat bukti sebagai bahan pemeriksaan”; 2. Menolak permohonan Pemohon untuk selain
     dan selebihnya; 3. Memerintahkan pemuatan putusan ini dalam Berita Negara Republik
     Indonesia sebagaimana mestinya.'
-reparse_error: 'v42: new Penjelasan has 0 words, stored 2549'
-recheck: 'page no. 2; closing: no date of signing'
