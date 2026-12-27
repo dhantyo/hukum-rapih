@@ -8,7 +8,15 @@ import { lawText } from "../styles/law-text.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { Fold, FoldChevron } from "./law-fold.tsx";
 
+const CLOSED = ":not([open])";
+
 const styles = stylex.create({
+  chapterFold: {
+    marginBlockEnd: {
+      [CLOSED]: `calc(${space.s4} - ${space.s7})`,
+      default: 0,
+    },
+  },
   hitChapter: {
     paddingBlockEnd: space.s1,
     paddingBlockStart: space.s4,
@@ -61,6 +69,7 @@ export const HeadingSection = (props: {
     <Fold
       id={props.id}
       top={props.top}
+      class={props.node.tag === "chapter" ? css(styles.chapterFold) : undefined}
       head={
         <h2
           class={css(
