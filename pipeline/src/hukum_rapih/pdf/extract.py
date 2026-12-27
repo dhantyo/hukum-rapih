@@ -16,6 +16,7 @@ from pathlib import Path
 from .edges import Row, detect_layout, edge_rows
 from .ocr_cache import OcrCache, file_sha256
 from .ocr_fix import broken_text_layers, fix_lines
+from .slant import slope_of
 
 # Signature boxes printed on every page of DPR "draft final" documents.
 HEADER_TOKENS = {
@@ -75,7 +76,8 @@ OCR_DPI = 300
 OCR_ENGINES = ("indra", "tesseract")
 # What ``read_pages`` returns for a PDF: bump when it changes (how words become rows, edges.py,
 # which pages count as scans), so the stored texts are read again (textstore.py, decision 0033).
-# OCR calls have their own number, OCR_CACHE_VERSION.
+# OCR calls have their own number, OCR_CACHE_VERSION. Not bumped for slant.py (2026-12-27): it changes
+# only slanted scans, and their files are read again by name (``text-store --only``).
 EXTRACT_VERSION = 1
 
 
@@ -179,7 +181,8 @@ def read_pages(pdf: Path, stats: dict | None = None, ocr: bool = True) -> list[P
                 stats["ocr_missing"] = "; ".join(errors)
         # Header and footer of scanned pages are found by position (edges.py), only in a layout
         # the document's own pages show.
-        boxes = {n: (row_boxes(words), doc[n].rect.width, doc[n].rect.height) for n, words in read.items()}
+        boxes = {n: (row_boxes(words, slope_of(words, doc[n].rect.width)), doc[n].rect.width, doc[n].rect.height)
+                 for n, words in read.items()}
         layout = detect_layout([b for n, b in boxes.items() if n > 0])
         out = []
         for p in doc:
@@ -335,9 +338,11 @@ def rows(words: list[tuple]) -> list[str]:
     return [r.text for r in row_boxes(words)]
 
 
-def row_boxes(words: list[tuple]) -> list[Row]:
-    """``rows`` with each printed line's box."""
-    items = sorted(((w[1] + w[3]) / 2, w[0], max(w[3] - w[1], 1.0), w) for w in words if w[4].strip())
+def row_boxes(words: list[tuple], slope: float = 0.0) -> list[Row]:
+    """``rows`` with each printed line's box; ``slope``: how the lines of a slanted scan rise
+    (``slant.py``)."""
+    items = sorted(((w[1] + w[3]) / 2 - slope * (w[0] + w[2]) / 2, w[0], max(w[3] - w[1], 1.0), w)
+                   for w in words if w[4].strip())
     lines: list[list] = []                       # [centre, height, [word, ...]]
     for cy, _, h, w in items:
         if lines and abs(cy - lines[-1][0]) <= 0.5 * min(h, lines[-1][1]):

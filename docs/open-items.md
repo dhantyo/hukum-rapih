@@ -56,4 +56,5 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - BPK's modern spelling in retyped old laws (`docs/sources.md`).
 - Era sample check: two UU per decade, rendered PDF pages compared with the parsed text by eye.
 - Lampiran tables of scans (decision 0085): not read yet are tables printed sideways (a quarter of the sampled pages with a text layer), without rulings, or with shaded cells that mean something (a timeline).
+- Lines of slanted scans (`pdf/slant.py`, 2026-12-27): files read before it can hold an amount beside its neighbour's name. About 8,600 scanned pages in 195 files print rows of amounts and have no table; 4 of 68 sampled change. Read again so far: none.
 - A merged text that is not complete does not say so: 48 laws (2026-12-26), among them UU 6/1983 and UU 12/2011. The data has the reasons (`unapplied`, `unreadable`, `missing` in the collection record); only the comparison shows a "Belum lengkap" note (decision 0049).
