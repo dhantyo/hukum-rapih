@@ -502,6 +502,17 @@ def test_a_second_run_reads_only_what_changed_since(tmp_path, monkeypatch):
     assert len(fetched) == 1
 
 
+def test_a_file_named_is_read_again_though_it_is_stored_well(tmp_path, monkeypatch):    # 2026-12-27: PP 18/2026's slanted pages
+    root = tmp_path / "data/sources/text"
+    fetched = archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW),
+                                    "pp_6_2020": pdf_of(tmp_path / "b.pdf", LAW)})
+    list(textstore.run(root, ("pp",)))
+    fetched.clear()
+
+    out = list(textstore.run(root, ("pp",), only={"pp_5_2020"}))
+    assert len(fetched) == 1 and [line.split()[1] for line in out if line.startswith("ok ")] == ["pp_5_2020"]
+
+
 def test_a_failed_file_is_read_again_only_when_asked(tmp_path, monkeypatch):
     root = tmp_path / "data/sources/text"
     fetched = archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW)})
