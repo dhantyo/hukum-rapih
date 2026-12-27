@@ -619,7 +619,7 @@ tables:
     cols: 1
 - page: 6
   first: 7
-  last: 42
+  last: 27
   header: 4
   rows:
   - - No.
@@ -927,7 +927,7 @@ tables:
     cols: 2
 - page: 8
   first: 7
-  last: 43
+  last: 27
   header: 4
   rows:
   - - No.
@@ -1081,7 +1081,7 @@ tables:
     cols: 1
 - page: 9
   first: 7
-  last: 44
+  last: 27
   header: 5
   rows:
   - - No.
@@ -1235,7 +1235,7 @@ tables:
     cols: 1
 - page: 10
   first: 7
-  last: 44
+  last: 27
   header: 4
   rows:
   - - No.
@@ -1389,7 +1389,7 @@ tables:
     cols: 1
 - page: 11
   first: 7
-  last: 40
+  last: 27
   header: 4
   rows:
   - - No.
@@ -1543,7 +1543,7 @@ tables:
     cols: 2
 - page: 12
   first: 7
-  last: 28
+  last: 27
   header: 4
   rows:
   - - No.
@@ -1697,7 +1697,7 @@ tables:
     cols: 1
 - page: 13
   first: 7
-  last: 43
+  last: 27
   header: 5
   rows:
   - - No.
@@ -1851,7 +1851,7 @@ tables:
     cols: 1
 - page: 14
   first: 7
-  last: 43
+  last: 27
   header: 4
   rows:
   - - No.
@@ -2005,7 +2005,7 @@ tables:
     cols: 1
 - page: 15
   first: 7
-  last: 45
+  last: 27
   header: 4
   rows:
   - - No.
@@ -2159,7 +2159,7 @@ tables:
     cols: 2
 - page: 16
   first: 7
-  last: 43
+  last: 27
   header: 4
   rows:
   - - No.
@@ -2311,9 +2311,163 @@ tables:
     col: 3
     rows: 2
     cols: 1
+- page: 17
+  first: 7
+  last: 27
+  header: 5
+  rows:
+  - - No.
+    - Nama Daerah
+    - Bagi Rata
+    - Bagian Daerah
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sektor
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Perkebunan
+    - Perhutanan
+    - Pertambangan
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Minyak Bumi dan Gas Bumi
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6)
+  - - '2'
+    - Kab. Agam
+    - 3.753.163
+    - 2.676.266
+    - '-'
+    - 1.795.264
+  - - '3'
+    - Kab. Kepulauan Mentawai
+    - 3.753.163
+    - '-'
+    - 2.314.473
+    - 2.195.906
+  - - '4'
+    - Kab. Padang Pariaman
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.579.935
+  - - '5'
+    - Kab. Pasaman
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.720.413
+  - - '6'
+    - Kab. Pesisir Selatan
+    - 3.753.163
+    - 6.281.433
+    - '-'
+    - 2.585.889
+  - - '7'
+    - Kab. Sijunjung
+    - 3.753.163
+    - '476.409'
+    - '338.620'
+    - 1.967.990
+  - - '8'
+    - Kab. Solok
+    - 3.753.163
+    - '196.192'
+    - '-'
+    - 1.862.831
+  - - '9'
+    - Kab. Tanah Datar
+    - 3.753.163
+    - '82.414'
+    - '-'
+    - 1.367.320
+  - - '10'
+    - Kota Bukit Tinggi
+    - 3.753.163
+    - '-'
+    - '-'
+    - '558.208'
+  - - '11'
+    - Kota Padang Panjang
+    - 3.753.163
+    - '-'
+    - '-'
+    - '700.780'
+  - - '12'
+    - Kota Padang
+    - 3.753.163
+    - '290.989'
+    - '-'
+    - 2.178.852
+  - - '13'
+    - Kota Payakumbuh
+    - 3.753.163
+    - '-'
+    - '-'
+    - '637.873'
+  - - '14'
+    - Kota Sawahlunto
+    - 3.753.163
+    - '-'
+    - '-'
+    - '711.419'
+  - - '15'
+    - Kota Solok
+    - 3.753.163
+    - '-'
+    - '-'
+    - '801.479'
+  - - '16'
+    - Kota Pariaman
+    - 3.753.163
+    - '-'
+    - '-'
+    - 1.088.317
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 1
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 4
+    rows: 2
+    cols: 1
 - page: 18
   first: 7
-  last: 44
+  last: 27
   header: 4
   rows:
   - - No.
@@ -2467,7 +2621,7 @@ tables:
     cols: 1
 - page: 20
   first: 7
-  last: 44
+  last: 27
   header: 4
   rows:
   - - No.
@@ -2929,7 +3083,7 @@ tables:
     cols: 1
 - page: 23
   first: 7
-  last: 44
+  last: 27
   header: 4
   rows:
   - - No.
@@ -3545,7 +3699,7 @@ tables:
     cols: 1
 - page: 27
   first: 7
-  last: 45
+  last: 27
   header: 4
   rows:
   - - No.
@@ -3699,7 +3853,7 @@ tables:
     cols: 2
 - page: 28
   first: 7
-  last: 43
+  last: 27
   header: 4
   rows:
   - - No.
@@ -4007,7 +4161,7 @@ tables:
     cols: 1
 - page: 30
   first: 7
-  last: 44
+  last: 27
   header: 4
   rows:
   - - No.
@@ -4315,7 +4469,7 @@ tables:
     cols: 2
 - page: 32
   first: 7
-  last: 44
+  last: 27
   header: 4
   rows:
   - - No.
@@ -4469,7 +4623,7 @@ tables:
     cols: 1
 - page: 33
   first: 7
-  last: 43
+  last: 27
   header: 5
   rows:
   - - No.
@@ -4623,7 +4777,7 @@ tables:
     cols: 1
 - page: 34
   first: 7
-  last: 43
+  last: 27
   header: 4
   rows:
   - - No.
@@ -4777,7 +4931,7 @@ tables:
     cols: 1
 - page: 35
   first: 7
-  last: 43
+  last: 27
   header: 4
   rows:
   - - No.
@@ -5239,7 +5393,7 @@ tables:
     cols: 1
 - page: 38
   first: 7
-  last: 43
+  last: 27
   header: 4
   rows:
   - - No.
@@ -5393,7 +5547,7 @@ tables:
     cols: 1
 - page: 39
   first: 7
-  last: 42
+  last: 27
   header: 4
   rows:
   - - No.
@@ -5547,7 +5701,7 @@ tables:
     cols: 2
 - page: 41
   first: 7
-  last: 44
+  last: 27
   header: 5
   rows:
   - - No.
@@ -5855,7 +6009,7 @@ tables:
     cols: 1
 - page: 43
   first: 7
-  last: 43
+  last: 27
   header: 4
   rows:
   - - No.
@@ -6009,7 +6163,7 @@ tables:
     cols: 2
 - page: 44
   first: 7
-  last: 43
+  last: 27
   header: 4
   rows:
   - - No.
@@ -6779,7 +6933,7 @@ tables:
     cols: 1
 - page: 49
   first: 7
-  last: 39
+  last: 27
   header: 5
   rows:
   - - No.
@@ -8165,7 +8319,7 @@ tables:
     cols: 1
 - page: 59
   first: 7
-  last: 29
+  last: 27
   header: 4
   rows:
   - - No.
@@ -8781,7 +8935,7 @@ tables:
     cols: 2
 - page: 64
   first: 7
-  last: 38
+  last: 27
   header: 4
   rows:
   - - No.
@@ -9397,7 +9551,7 @@ tables:
     cols: 1
 - page: 69
   first: 7
-  last: 39
+  last: 27
   header: 4
   rows:
   - - No.
@@ -10167,7 +10321,7 @@ tables:
     cols: 1
 - page: 74
   first: 7
-  last: 31
+  last: 27
   header: 4
   rows:
   - - No.
@@ -10629,7 +10783,7 @@ tables:
     cols: 1
 - page: 77
   first: 7
-  last: 44
+  last: 27
   header: 4
   rows:
   - - No.
@@ -10783,7 +10937,7 @@ tables:
     cols: 1
 - page: 78
   first: 7
-  last: 28
+  last: 27
   header: 4
   rows:
   - - No.
@@ -10937,7 +11091,7 @@ tables:
     cols: 1
 - page: 79
   first: 7
-  last: 29
+  last: 27
   header: 4
   rows:
   - - No.
@@ -11399,7 +11553,7 @@ tables:
     cols: 1
 - page: 82
   first: 7
-  last: 37
+  last: 27
   header: 4
   rows:
   - - No.
@@ -12477,7 +12631,7 @@ tables:
     cols: 1
 - page: 89
   first: 7
-  last: 36
+  last: 27
   header: 5
   rows:
   - - No.
@@ -12631,7 +12785,7 @@ tables:
     cols: 1
 - page: 90
   first: 7
-  last: 29
+  last: 27
   header: 4
   rows:
   - - No.
@@ -13093,7 +13247,7 @@ tables:
     cols: 1
 - page: 93
   first: 7
-  last: 44
+  last: 27
   header: 5
   rows:
   - - No.
@@ -13555,7 +13709,7 @@ tables:
     cols: 2
 - page: 96
   first: 7
-  last: 28
+  last: 27
   header: 4
   rows:
   - - No.
@@ -13863,7 +14017,7 @@ tables:
     cols: 1
 - page: 98
   first: 7
-  last: 28
+  last: 27
   header: 4
   rows:
   - - No.
@@ -14787,7 +14941,7 @@ tables:
     cols: 2
 - page: 104
   first: 7
-  last: 43
+  last: 27
   header: 4
   rows:
   - - No.
@@ -15557,7 +15711,7 @@ tables:
     cols: 1
 - page: 109
   first: 7
-  last: 33
+  last: 27
   header: 5
   rows:
   - - No.
@@ -16001,7 +16155,7 @@ tables:
     cols: 1
 - page: 114
   first: 7
-  last: 38
+  last: 24
   header: 4
   rows:
   - - No.
@@ -17487,7 +17641,7 @@ tables:
     cols: 2
 - page: 124
   first: 7
-  last: 42
+  last: 27
   header: 4
   rows:
   - - No.
@@ -18103,7 +18257,7 @@ tables:
     cols: 1
 - page: 130
   first: 7
-  last: 28
+  last: 27
   header: 4
   rows:
   - - No.
@@ -18719,7 +18873,7 @@ tables:
     cols: 1
 - page: 136
   first: 7
-  last: 43
+  last: 27
   header: 4
   rows:
   - - No.
@@ -19027,7 +19181,7 @@ tables:
     cols: 1
 - page: 140
   first: 7
-  last: 44
+  last: 27
   header: 4
   rows:
   - - No.
@@ -19335,7 +19489,7 @@ tables:
     cols: 1
 - page: 143
   first: 7
-  last: 28
+  last: 27
   header: 4
   rows:
   - - No.
@@ -19489,7 +19643,7 @@ tables:
     cols: 2
 - page: 144
   first: 7
-  last: 28
+  last: 27
   header: 4
   rows:
   - - No.
@@ -19643,7 +19797,7 @@ tables:
     cols: 1
 - page: 145
   first: 7
-  last: 25
+  last: 18
   header: 5
   rows:
   - - No.
@@ -19743,7 +19897,7 @@ tables:
     cols: 1
 - page: 146
   first: 7
-  last: 19
+  last: 18
   header: 4
   rows:
   - - No.
