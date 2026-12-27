@@ -16,7 +16,10 @@ source_url: https://peraturan.bpk.go.id/Details/45280/uu-no-5-tahun-1999
 source_pdf_url: https://peraturan.bpk.go.id/Download/396341/UU%20Nomor%205%20Tahun%201999.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
   revokes: []
   revoked_by: []
   enacts: []
@@ -120,3 +123,110 @@ uji_materi:
     alat bukti sebagai bahan pemeriksaan”; 2. Menolak permohonan Pemohon untuk selain
     dan selebihnya; 3. Memerintahkan pemuatan putusan ini dalam Berita Negara Republik
     Indonesia sebagaimana mestinya.'
+history:
+  points:
+  - id: uu_5_1999_1999-03-05
+    kind: asli
+    date: '2000-03-05'
+    date_basis: tanggal_berlaku
+    text: uu_5_1999_1999-03-05.txt
+  - id: uu_5_1999_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 4
+      disisipkan: 0
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_5_1999_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 5
+      disisipkan: 0
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+    undoes:
+    - uu_11_2020
+  changes:
+  - pasal: '44'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_5_1999_2020-11-02
+    wording: read
+  - pasal: '45'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_5_1999_2020-11-02
+    wording: read
+  - pasal: '47'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_5_1999_2020-11-02
+    wording: read
+  - pasal: '48'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_5_1999_2020-11-02
+    wording: read
+  - pasal: '49'
+    type: dihapus
+    by: uu_11_2020
+    instruction: 5
+    point: uu_5_1999_2020-11-02
+    wording: none
+  - pasal: '44'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_5_1999_2022-12-30
+    wording: read
+  - pasal: '45'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_5_1999_2022-12-30
+    wording: read
+  - pasal: '46'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_5_1999_2022-12-30
+    wording: read
+  - pasal: '47'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_5_1999_2022-12-30
+    wording: read
+  - pasal: '48'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_5_1999_2022-12-30
+    wording: read
+  - pasal: '49'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 6
+    point: uu_5_1999_2022-12-30
+    wording: none
