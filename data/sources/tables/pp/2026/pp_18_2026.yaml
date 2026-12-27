@@ -1371,7 +1371,7 @@ tables:
     cols: 1
 - page: 38
   first: 3
-  last: 38
+  last: 33
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -3572,7 +3572,7 @@ tables:
     cols: 5
 - page: 92
   first: 3
-  last: 35
+  last: 33
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -4482,6 +4482,234 @@ tables:
     col: 2
     rows: 1
     cols: 5
+- page: 106
+  first: 3
+  last: 33
+  header: 2
+  rows:
+  - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
+    - SATUAN
+    - TARIF (RUPIAH)
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - I
+    - II
+    - III
+    - IV
+    - V
+  - - f. E K G
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 1) Kelas Super VIP/VIP
+    - Per tindakan
+    - '66.000'
+    - '62.700'
+    - '59.565'
+    - '56.587'
+    - '53.757'
+  - - 2) Kelas I/II
+    - Per tindakan
+    - '60.000'
+    - '57.000'
+    - '54.150'
+    - '51.443'
+    - '48.870'
+  - - 3) Kelas III
+    - Per tindakan
+    - '54.000'
+    - '51.300'
+    - '48.735'
+    - '46.298'
+    - '43.983'
+  - - g. TTT
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 1) Kelas Super VIP/VIP
+    - Per tindakan
+    - 1.056.000
+    - 1.003.200
+    - '953.040'
+    - '905.388'
+    - '860.119'
+  - - 2) KelasI
+    - Per tindakan
+    - '990.000'
+    - '940.500'
+    - '893.475'
+    - '848.801'
+    - '806.361'
+  - - 3) Kelas II
+    - Per tindakan
+    - '924.000'
+    - '877.800'
+    - '833.910'
+    - '792.215'
+    - '752.604'
+  - - 4) Kelas III
+    - Per tindakan
+    - '888.000'
+    - '843.600'
+    - '801.420'
+    - '761.349'
+    - '723.282'
+  - - M. OBSTETRI DAN GYNECOLOGY
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 1. TINDAKAN PEMERIKSAAN
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - a. Periksa Hamil
+    - Per tindakan
+    - '200.000'
+    - '182.500'
+    - '165.000'
+    - '147.500'
+    - '130.000'
+  - - b. Periksa Gunecoloqy
+    - Per tindakan
+    - '225.000'
+    - '205.000'
+    - '185.000'
+    - '165.000'
+    - '145.000'
+  - - c. Pemeriksaan Kolposkopi
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 1) Kelas VIP
+    - Per tindakan
+    - '425.000'
+    - '385.000'
+    - '345.000'
+    - '305.000'
+    - '265.000'
+  - - 2) Kelas I
+    - Per tindakan
+    - '400.000'
+    - '362.500'
+    - '325.000'
+    - '287.500'
+    - '250.000'
+  - - 3) Kelas II
+    - Per tindakan
+    - '365.000'
+    - '331.000'
+    - '297.000'
+    - '263.000'
+    - '229.000'
+  - - 4) Kelas III
+    - Per tindakan
+    - '345.000'
+    - '313.000'
+    - '281.000'
+    - '249.000'
+    - '217.000'
+  - - d. Secret/ Papsmear
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 1) Kelas VIP
+    - Per tindakan
+    - '255.000'
+    - '232.000'
+    - '209.000'
+    - '186.000'
+    - '163.000'
+  - - 2) Kelas I
+    - Per tindakan
+    - '245.000'
+    - '223.000'
+    - '201.000'
+    - '179.000'
+    - '157.000'
+  - - 3) Kelas II
+    - Per tindakan
+    - '225.000'
+    - '205.000'
+    - '185.000'
+    - '165.000'
+    - '145.000'
+  - - 4) Kelas III
+    - Per tindakan
+    - '200.000'
+    - '182.500'
+    - '165.000'
+    - '147.500'
+    - '130.000'
+  - - e. Micro curette
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 1) Kelas VIP
+    - Per tindakan
+    - '475.000'
+    - '430.000'
+    - '385.000'
+    - '340.000'
+    - '295.000'
+  - - 2) Kelas I
+    - Per tindakan
+    - '450.000'
+    - '407.500'
+    - '365.000'
+    - '322.500'
+    - '280.000'
+  - - 3) Kelas II
+    - Per tindakan
+    - '425.000'
+    - '385.000'
+    - '345.000'
+    - '305.000'
+    - '265.000'
+  - - 4) Kelas III
+    - Per tindakan
+    - '400.000'
+    - '362.500'
+    - '325.000'
+    - '287.500'
+    - '250.000'
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 5
 - page: 115
   first: 3
   last: 33
@@ -4933,7 +5161,7 @@ tables:
     cols: 5
 - page: 133
   first: 3
-  last: 59
+  last: 33
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -5161,7 +5389,7 @@ tables:
     cols: 1
 - page: 134
   first: 3
-  last: 52
+  last: 33
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -5389,7 +5617,7 @@ tables:
     cols: 5
 - page: 135
   first: 3
-  last: 52
+  last: 33
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -5617,7 +5845,7 @@ tables:
     cols: 5
 - page: 136
   first: 3
-  last: 51
+  last: 33
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -6301,7 +6529,7 @@ tables:
     cols: 5
 - page: 141
   first: 3
-  last: 35
+  last: 33
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -6529,7 +6757,7 @@ tables:
     cols: 5
 - page: 142
   first: 3
-  last: 35
+  last: 33
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -6757,7 +6985,7 @@ tables:
     cols: 1
 - page: 143
   first: 3
-  last: 48
+  last: 33
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -8118,7 +8346,7 @@ tables:
     cols: 5
 - page: 160
   first: 3
-  last: 44
+  last: 33
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -8346,7 +8574,7 @@ tables:
     cols: 1
 - page: 166
   first: 3
-  last: 35
+  last: 33
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -8574,7 +8802,7 @@ tables:
     cols: 5
 - page: 177
   first: 3
-  last: 33
+  last: 29
   header: 0
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -8657,7 +8885,7 @@ tables:
   spans: []
 - page: 178
   first: 3
-  last: 34
+  last: 28
   header: 0
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -8912,7 +9140,7 @@ tables:
   spans: []
 - page: 182
   first: 3
-  last: 46
+  last: 29
   header: 0
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -8999,7 +9227,7 @@ tables:
   spans: []
 - page: 183
   first: 3
-  last: 48
+  last: 28
   header: 0
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -9083,7 +9311,7 @@ tables:
   spans: []
 - page: 184
   first: 3
-  last: 29
+  last: 26
   header: 0
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -9239,7 +9467,7 @@ tables:
   spans: []
 - page: 186
   first: 3
-  last: 37
+  last: 26
   header: 0
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -9479,7 +9707,7 @@ tables:
   spans: []
 - page: 189
   first: 3
-  last: 25
+  last: 23
   header: 0
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -9547,8 +9775,8 @@ tables:
     - '750.000'
   spans: []
 - page: 190
-  first: 3
-  last: 35
+  first: 4
+  last: 32
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -9768,8 +9996,8 @@ tables:
     rows: 2
     cols: 1
 - page: 191
-  first: 3
-  last: 37
+  first: 4
+  last: 32
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -9989,8 +10217,8 @@ tables:
     rows: 1
     cols: 5
 - page: 194
-  first: 3
-  last: 32
+  first: 4
+  last: 33
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -10424,8 +10652,8 @@ tables:
     rows: 1
     cols: 5
 - page: 196
-  first: 3
-  last: 31
+  first: 4
+  last: 32
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -10645,8 +10873,8 @@ tables:
     rows: 1
     cols: 5
 - page: 197
-  first: 3
-  last: 31
+  first: 4
+  last: 32
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -11309,7 +11537,7 @@ tables:
     cols: 5
 - page: 201
   first: 3
-  last: 53
+  last: 32
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
@@ -11971,7 +12199,7 @@ tables:
     rows: 1
     cols: 5
 - page: 204
-  first: 3
+  first: 4
   last: 32
   header: 2
   rows:
@@ -13518,8 +13746,8 @@ tables:
     rows: 1
     cols: 5
 - page: 211
-  first: 3
-  last: 15
+  first: 4
+  last: 16
   header: 2
   rows:
   - - JENIS PENERIMAAN NEGARA BUKAN PAJAK
