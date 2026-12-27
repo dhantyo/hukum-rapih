@@ -26,5 +26,6 @@ Date: 2026-12-26 · Decided by the owner (continue with the laws left out of [00
 
 - UU 7/1983 keeps its warning: the tariff tables of UU 7/2021 (Pasal 11, 11A, 17) are read with their
   columns mixed.
-- UU 5/1999 keeps its warning until its scan is read again: its text layer is unreadable, and it is now
-  in `broken-text-layers.yaml`.
+- UU 5/1999 keeps its warning until its reparse. Its stored text came from an unreadable text layer; the
+  text store has read the scan with our OCR since, but "Pasal !" for its first heading kept the body in
+  the preamble (rule L2, parser v43).
