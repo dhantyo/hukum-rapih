@@ -4,7 +4,7 @@ import type {
   LawRow,
 } from "../server/records/listings.ts";
 import type { Catalog, LawCatalogEntry } from "./catalog-record.ts";
-import { JENIS, stageLabel } from "./labels.ts";
+import { isGone, JENIS, stageLabel } from "./labels.ts";
 import { isLawHref, jenisOf } from "./paths.ts";
 import { SITE_JENIS } from "./schemas.ts";
 import type { RegulationsSearch, SiteJenis } from "./schemas.ts";
@@ -52,6 +52,7 @@ const STATUS_LABELS = new Map([
 ]);
 
 const DRAFT_STATUS_KEY = "ruu";
+const BILL_CITE = "RUU";
 const DRAFT_STATUS_LABEL = "Sedang dibahas";
 const YEAR = /(?<!\d)\d{4}(?!\d)/u;
 const CITE_NUMBER_YEAR = /(?<number>\S+)\/(?<year>\d{4})$/u;
@@ -95,7 +96,7 @@ const toDraftItem = (draft: DraftListing) =>
     jenis: "ruu",
     title: draft.name,
     short: null,
-    cite: "RUU",
+    cite: BILL_CITE,
     year: yearOf(draft.last?.date),
     number: "",
     statusKey: DRAFT_STATUS_KEY,
@@ -184,6 +185,32 @@ export const buildCatalogItems = (
   return [...laws, ...drafts.map(toDraftItem)].toSorted(compareItems);
 };
 
+/** Every law page and bill of the catalog, for a search that has only the catalog to read. */
+export const buildSearchItems = (catalog: Catalog) => [
+  ...buildCatalogItems(catalog, []),
+  ...catalog.laws
+    .filter((law) => law.c === BILL_CITE)
+    .map(
+      (bill) =>
+        ({
+          u: bill.u,
+          jenis: "ruu",
+          title: bill.t,
+          short: bill.s,
+          cite: bill.c,
+          year: bill.y,
+          number: bill.n,
+          statusKey: DRAFT_STATUS_KEY,
+          statusLabel: DRAFT_STATUS_LABEL,
+          date: null,
+          stageText: null,
+          changed: bill.k,
+          amends: [],
+          hasText: true,
+        }) satisfies RegulationItem
+    ),
+];
+
 const matchesStatus = (item: RegulationItem, status: string) => {
   switch (status) {
     case "berlaku": {
@@ -191,7 +218,7 @@ const matchesStatus = (item: RegulationItem, status: string) => {
     }
 
     case "tidak_berlaku": {
-      return item.statusKey === "tidak_berlaku" || item.statusKey === "dicabut";
+      return isGone(item.statusKey);
     }
 
     case "ruu": {

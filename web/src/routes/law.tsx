@@ -53,6 +53,7 @@ const MergedText = (props: {
           mergedView(record, {
             at: "text",
             comparable: props.comparable,
+            dated: props.version === LATEST ? undefined : props.version,
             lampiran: props.lampiran,
             topics: props.topics,
           })

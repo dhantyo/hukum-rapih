@@ -2,15 +2,12 @@ import * as stylex from "@stylexjs/stylex";
 import { For, Show } from "solid-js";
 import type { ParentProps } from "solid-js";
 
-import type {
-  SearchArticle,
-  SearchCollection,
-  SearchLaw,
-} from "../lib/search-matches.ts";
+import type { SearchArticle, SearchLaw } from "../lib/search-matches.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { Badge } from "./badge.tsx";
+import { MatchedText } from "./marked-text.tsx";
 
 export const searchStyles = stylex.create({
   results: { maxInlineSize: "52rem" },
@@ -36,7 +33,6 @@ export const searchStyles = stylex.create({
     borderBlockEndWidth: 1,
   },
   name: { fontSize: size.base, fontWeight: 600 },
-  nameLarge: { fontSize: size.lg },
   meta: {
     gap: `${space.s1} ${space.s3}`,
     alignItems: "center",
@@ -53,28 +49,6 @@ export const searchStyles = stylex.create({
     letterSpacing: "0.06em",
     textTransform: "uppercase",
   },
-  children: {
-    margin: 0,
-    listStyle: "none",
-    paddingBlock: 0,
-    borderInlineStartColor: color.line,
-    borderInlineStartStyle: "solid",
-    borderInlineStartWidth: 2,
-    fontSize: size.sm,
-    marginBlockStart: space.s2,
-    paddingInlineEnd: 0,
-    paddingInlineStart: space.s4,
-  },
-  child: { paddingBlock: space.hairline },
-  role: {
-    color: color.textMuted,
-    display: "inline-block",
-    fontSize: size.xs,
-    letterSpacing: "0.04em",
-    minInlineSize: "8.5rem",
-    textTransform: "uppercase",
-  },
-  muted: { color: color.textMuted },
   more: {
     font: "inherit",
     borderColor: color.lineStrong,
@@ -132,78 +106,50 @@ const LawBadges = (props: { status: SearchLaw["status"]; changed: number }) => (
   </>
 );
 
-const LawItem = (props: { law: SearchLaw; href?: string; name?: string }) => (
+const LawItem = (props: {
+  law: SearchLaw;
+  query: string;
+  href?: string;
+  name?: string;
+}) => (
   <li class={css(searchStyles.item)}>
     <a
       class={css(searchStyles.name, linkStyles.base)}
       href={props.href ?? props.law.url}
     >
-      {props.name ?? props.law.name}
+      <MatchedText text={props.name ?? props.law.name} query={props.query} />
     </a>
     <div class={css(searchStyles.meta)}>
-      <span>{props.law.cite}</span>
+      <span>
+        <MatchedText text={props.law.cite} query={props.query} />
+      </span>
       <Show when={props.law.title} keyed>
-        {(title) => <span>{title}</span>}
+        {(title) => (
+          <span>
+            <MatchedText text={title} query={props.query} />
+          </span>
+        )}
       </Show>
       <LawBadges status={props.law.status} changed={props.law.changed} />
     </div>
   </li>
 );
 
-export const ArticleResults = (props: { articles: SearchArticle[] }) => (
+export const ArticleResults = (props: {
+  articles: SearchArticle[];
+  query: string;
+}) => (
   <SearchGroup title="Pasal">
     <ul class={css(searchStyles.list)}>
       <For each={props.articles}>
         {(article) => (
-          <LawItem law={article.law} href={article.url} name={article.label} />
+          <LawItem
+            law={article.law}
+            query={props.query}
+            href={article.url}
+            name={article.label}
+          />
         )}
-      </For>
-    </ul>
-  </SearchGroup>
-);
-
-const CollectionItem = (props: { collection: SearchCollection }) => (
-  <li class={css(searchStyles.item)}>
-    <a
-      class={css(searchStyles.name, searchStyles.nameLarge, linkStyles.base)}
-      href={props.collection.url}
-    >
-      {props.collection.name}
-    </a>
-    <div class={css(searchStyles.meta)}>
-      <Show when={props.collection.subject} keyed>
-        {(subject) => <span>{subject}</span>}
-      </Show>
-    </div>
-    <ul class={css(searchStyles.children)}>
-      <For each={props.collection.members}>
-        {(member) => (
-          <li class={css(searchStyles.child)}>
-            <span class={css(searchStyles.role)}>{member.role}</span>{" "}
-            <Show when={member.url} fallback={member.cite} keyed>
-              {(url) => (
-                <a class={css(linkStyles.base)} href={url}>
-                  {member.cite}
-                </a>
-              )}
-            </Show>
-            <Show when={member.title} keyed>
-              {(title) => <span class={css(searchStyles.muted)}> {title}</span>}
-            </Show>
-          </li>
-        )}
-      </For>
-    </ul>
-  </li>
-);
-
-export const CollectionResults = (props: {
-  collections: SearchCollection[];
-}) => (
-  <SearchGroup title="Dikenal sebagai">
-    <ul class={css(searchStyles.list)}>
-      <For each={props.collections}>
-        {(collection) => <CollectionItem collection={collection} />}
       </For>
     </ul>
   </SearchGroup>

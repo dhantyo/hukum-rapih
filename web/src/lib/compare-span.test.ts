@@ -393,6 +393,42 @@ describe(draftSpanEntries, () => {
     expect(order(entries)).toStrictEqual(["#BAB I", "=1", "#BAB II", "=2,3"]);
   });
 
+  it("heads each BAB as the newer document prints it, once that text is read", () => {
+    const rows = [
+      billRow("1", "mod", { chapter: "BAB I" }),
+      billRow("2", "mod", { chapter: "BAB II" }),
+    ];
+
+    const text = {
+      ...textOf(),
+      body: [
+        {
+          tag: "chapter",
+          eId: "chp_I",
+          num: "I",
+          heading: "KETENTUAN UMUM",
+          children: [article("1")],
+        },
+        { tag: "chapter", eId: "chp_II", num: "II", children: [article("2")] },
+      ],
+    } satisfies ReaderText;
+
+    const headings = (entries: ReturnType<typeof billEntries>) =>
+      entries.flatMap((entry) =>
+        entry.kind === "chapter" ? [entry.heading] : []
+      );
+
+    expect(headings(billEntries(rows, text))).toStrictEqual([
+      "KETENTUAN UMUM",
+      undefined,
+    ]);
+
+    expect(headings(billEntries(rows, undefined))).toStrictEqual([
+      undefined,
+      undefined,
+    ]);
+  });
+
   it("lists only the rows that are drawn until a text is read", () => {
     const entries = billEntries(
       [billRow("1", "same"), billRow("2", "mod")],

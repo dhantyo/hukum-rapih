@@ -14,11 +14,8 @@ const totalsOf = (rows: Comparison["rows"]) => {
   const renumbered = rows.filter((row) => row.renumbered === true).length;
 
   return [
-    `${countOf(rows, "mod")} pasal berubah`,
-    `${countOf(rows, "ins")} baru`,
-    `${countOf(rows, "del")} dihapus`,
-    `${countOf(rows, "same")} tidak berubah`,
-    ...(renumbered > 0 ? [`${renumbered} berganti nomor`] : []),
+    `${countOf(rows, "same")} pasal tidak berubah`,
+    ...(renumbered > 0 ? [`${renumbered} pasal berganti nomor`] : []),
   ].join(" · ");
 };
 

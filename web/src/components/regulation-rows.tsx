@@ -6,6 +6,8 @@ import { isPresent } from "../lib/text.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
+import { MatchedText } from "./marked-text.tsx";
+import { StatusLabel } from "./status-label.tsx";
 
 export interface RegulationRowItem {
   u: string;
@@ -66,24 +68,25 @@ const DraftMeta = (props: { item: RegulationRowItem }) => (
   </>
 );
 
-const LawMeta = (props: { item: RegulationRowItem }) => (
+const LawMeta = (props: { item: RegulationRowItem; query: string }) => (
   <>
     <Show when={isPresent(props.item.short)}>
-      <strong>{props.item.short}</strong>
+      <strong>
+        <MatchedText text={props.item.short ?? ""} query={props.query} />
+      </strong>
       {" · "}
     </Show>
-    {props.item.cite}
+    <MatchedText text={props.item.cite} query={props.query} />
     <Show when={isPresent(props.item.date)}>
       {" · ditetapkan "}
       {props.item.date}
     </Show>
-    <Show
-      when={
-        props.item.statusKey !== "berlaku" && isPresent(props.item.statusLabel)
-      }
-    >
+    <Show when={isPresent(props.item.statusLabel)}>
       {" · "}
-      <span class={css(styles.flag)}>{props.item.statusLabel}</span>
+      <StatusLabel
+        statusKey={props.item.statusKey ?? ""}
+        label={props.item.statusLabel ?? ""}
+      />
     </Show>
     <Show when={props.item.amends.length > 0}>
       {" · mengubah "}
@@ -93,21 +96,22 @@ const LawMeta = (props: { item: RegulationRowItem }) => (
   </>
 );
 
-/** Laws and draft bills as rows, not cards: the title as printed, then one line of meta. */
+/** Laws and draft bills as rows, not cards: the title as printed, then one line of meta, with the matches of `query` marked. */
 export const RegulationRows = (props: {
   items: readonly RegulationRowItem[];
+  query: string;
 }) => (
   <ul class={css(styles.list)}>
     <For each={props.items}>
       {(item) => (
         <li class={css(styles.row)}>
           <a class={css(linkStyles.base, styles.title)} href={item.u}>
-            {item.title}
+            <MatchedText text={item.title} query={props.query} />
           </a>
           <div class={css(styles.meta)}>
             <Show
               when={item.jenis === "ruu"}
-              fallback={<LawMeta item={item} />}
+              fallback={<LawMeta item={item} query={props.query} />}
             >
               <DraftMeta item={item} />
             </Show>

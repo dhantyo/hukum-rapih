@@ -6,7 +6,7 @@ import type {
   StatusView,
   StripVersion,
 } from "../lib/document-view.ts";
-import { tanggalSingkat, textLabel } from "../lib/labels.ts";
+import { isGone, tanggalSingkat, textLabel } from "../lib/labels.ts";
 import { createPageNav } from "../lib/page-nav.ts";
 import {
   createReadingPlace,
@@ -15,6 +15,7 @@ import {
 import { isPresent } from "../lib/text.ts";
 import { DocLayout } from "./doc-layout.tsx";
 import { DocumentBody } from "./document-body.tsx";
+import { GoneBanner } from "./gone-banner.tsx";
 import { Toc } from "./law-toc.tsx";
 import { NoticeBar } from "./notice-bar.tsx";
 import { Provenance } from "./provenance.tsx";
@@ -27,11 +28,7 @@ const Status = (props: { status: StatusView }) => (
   <Switch>
     <Match when={ofKind(props.status, "status")}>
       {(status) => (
-        <StatusRow
-          status={status().state}
-          label={status().label}
-          revokedBy={status().revokedBy}
-        >
+        <StatusRow label={status().label}>
           <For each={status().notes} keyed={false}>
             {(note) => (
               <>
@@ -67,6 +64,12 @@ const readingNow = (versions: StripVersion[]) => {
       ]
         .filter(isPresent)
         .join(" · ");
+};
+
+const goneStatus = (view: DocumentView) => {
+  const status = ofKind(view.status, "status");
+
+  return status !== undefined && isGone(status.state) ? status : undefined;
 };
 
 // WARNING: Toc rebuilds its rows whenever a prop is written, and a view is built again for any change on the page, so each prop it gets comes from a memo of `createPageNav`.
@@ -110,9 +113,16 @@ export const DocumentPage = (props: { view: DocumentView }) => {
         title={props.view.title}
         subtitle={props.view.subtitle}
         topics={props.view.topics}
+        banner={
+          <Show when={goneStatus(props.view)}>
+            {(status) => <GoneBanner status={status()} />}
+          </Show>
+        }
         headMeta={
           <>
-            <Status status={props.view.status} />
+            <Show when={goneStatus(props.view) === undefined}>
+              <Status status={props.view.status} />
+            </Show>
             <Show when={props.view.versions}>
               {(strip) => {
                 const shown = () => (

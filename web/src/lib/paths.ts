@@ -48,6 +48,9 @@ export const lawCite = (href: string) => {
     : citeLaw(v.parse(siteJenis, found.jenis), found.number, found.year);
 };
 
+/** The address of the law a link leads into, whatever page or pasal of it: "/uu/3/2011/asli/#pasal-5" -> "/uu/3/2011/". */
+export const lawOf = (href: string) => LAW_URL.exec(href)?.[0];
+
 /** The kind of a law from its address (`/uu/11/2008/`), which `lawPath` has checked. */
 export const jenisOf = (path: string) => v.parse(siteJenis, path.split("/")[1]);
 

@@ -32,6 +32,7 @@ export const createPageNav = (view: () => DocumentView) => {
 
   const rows = createMemo(() => changes()?.rows);
   const chapters = createMemo(() => changes()?.chapters);
+  const newer = createMemo(() => changes()?.text);
   const draft = createMemo(() => changes()?.draft === true);
 
   const entries = createMemo(() => {
@@ -42,7 +43,7 @@ export const createPageNav = (view: () => DocumentView) => {
     }
 
     return draft()
-      ? draftSpanEntries(changed, undefined)
+      ? draftSpanEntries(changed, newer())
       : spanEntries(changed, undefined, chapters());
   });
 

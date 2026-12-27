@@ -24,6 +24,7 @@ import { linkStyles } from "../styles/link.ts";
 import { drawerSheet, rail } from "../styles/markers.stylex.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
+import { Breadcrumbs } from "./breadcrumbs.tsx";
 
 const MOTION = "@media (prefers-reduced-motion: no-preference)";
 
@@ -38,24 +39,6 @@ const BAR_SHOWN = ":is([data-visible])";
 const PANEL_HEIGHT = `calc(100vh - ${space.s6} - ${size.header})`;
 
 const styles = stylex.create({
-  crumbs: {
-    margin: `${space.s5} 0 0`,
-    gap: `0 ${space.s2}`,
-    color: color.textMuted,
-    display: "flex",
-    flexWrap: "wrap",
-    fontSize: size.sm,
-  },
-  crumbsFlush: { marginBlockStart: 0 },
-  crumb: {
-    color: color.textMuted,
-    position: "relative",
-    "::after": {
-      inset: `calc((${size.tap} - 100%) / -2) calc(${space.s1} * -1)`,
-      content: '""',
-      position: "absolute",
-    },
-  },
   full: { gridRow: 1, gridColumnEnd: "-1", gridColumnStart: "1" },
   head: {
     gridRow: 2,
@@ -263,28 +246,6 @@ const styles = stylex.create({
   },
 });
 
-export const Breadcrumbs = (props: { crumbs: Crumb[]; flush?: boolean }) => (
-  <nav
-    class={css(styles.crumbs, props.flush === true && styles.crumbsFlush)}
-    aria-label="Lokasi"
-  >
-    <For each={props.crumbs} keyed={false}>
-      {(crumb, index) => (
-        <>
-          {index > 0 && <span aria-hidden="true">›</span>}
-          {crumb().href === undefined ? (
-            <span>{crumb().label}</span>
-          ) : (
-            <a class={css(linkStyles.base, styles.crumb)} href={crumb().href}>
-              {crumb().label}
-            </a>
-          )}
-        </>
-      )}
-    </For>
-  </nav>
-);
-
 const PanelScroll = (props: {
   label: string;
   class?: string;
@@ -365,14 +326,14 @@ const PanelDrawer = (props: {
  */
 export const DocLayout = (props: {
   crumbs: Crumb[];
-  /** No space above the breadcrumbs. */
-  flushCrumbs?: boolean;
   /** The line above the title; not shown when it says the same (the UUD's printed title is both). */
   eyebrow: string;
   title: string;
   subtitle?: string;
   /** The topics the document is in, as links under the title. */
   topics?: TopicLink[];
+  /** What the reader must know before the text, last in the title block: the law is no longer in force. */
+  banner?: JSX.Element;
   headMeta: JSX.Element;
   panelLabel: string;
   /** What the panel holds; absent when the page has nothing to move through, which then has no panel and no drawer. */
@@ -396,7 +357,7 @@ export const DocLayout = (props: {
       )}
     >
       <div class={css(styles.full)}>
-        <Breadcrumbs crumbs={props.crumbs} flush={props.flushCrumbs} />
+        <Breadcrumbs crumbs={props.crumbs} />
       </div>
       <header class={css(styles.head, !wide() && styles.headBeforeText)}>
         <Show when={props.eyebrow !== props.title}>
@@ -418,7 +379,7 @@ export const DocLayout = (props: {
                 <>
                   {index() > 0 && " · "}
                   <a
-                    class={css(linkStyles.base, styles.crumb)}
+                    class={css(linkStyles.base, linkStyles.quiet)}
                     href={topic.href}
                   >
                     {topic.name}
@@ -428,6 +389,7 @@ export const DocLayout = (props: {
             </For>
           </p>
         </Show>
+        {props.banner}
       </header>
       <div
         class={css(wide() ? styles.meta : [styles.rail, rail])}

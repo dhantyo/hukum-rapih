@@ -1,6 +1,7 @@
 import { Meta } from "@solidjs/meta";
 import { useNavigate } from "@solidjs/router";
 import type { RouteProps } from "@solidjs/router";
+import * as stylex from "@stylexjs/stylex";
 import {
   createEffect,
   createMemo,
@@ -10,15 +11,14 @@ import {
 } from "solid-js";
 import * as v from "valibot";
 
+import { Breadcrumbs } from "../components/breadcrumbs.tsx";
 import { FullTextSearch } from "../components/full-text-search.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { RegulationFilters } from "../components/regulation-filters.tsx";
 import { RegulationPagination } from "../components/regulation-pagination.tsx";
 import { RegulationRows } from "../components/regulation-rows.tsx";
-import { SearchBox } from "../components/search-box.tsx";
 import {
   ArticleResults,
-  CollectionResults,
   SearchGroup,
   searchStyles,
 } from "../components/search-results.tsx";
@@ -26,7 +26,7 @@ import { useHydrated } from "../lib/after-hydration.ts";
 import type { Catalog } from "../lib/catalog-record.ts";
 import { queryOf } from "../lib/paths.ts";
 import { draftBillsQuery, overviewQuery } from "../lib/queries.ts";
-import { rankRegulations } from "../lib/regulation-search.ts";
+import { rankRegulations, withNamedFirst } from "../lib/regulation-search.ts";
 import {
   availableYears,
   buildCatalogItems,
@@ -38,12 +38,13 @@ import {
   REGULATION_STATUSES,
   regulationsUrl,
 } from "../lib/regulations.ts";
-import { regulationsSearch, searchText } from "../lib/schemas.ts";
+import { focusResults } from "../lib/results-focus.ts";
+import { regulationsSearch } from "../lib/schemas.ts";
 import { corpusRelease, loadCatalog } from "../lib/search-data.ts";
 import { shortcutMatches } from "../lib/search-matches.ts";
 import { css } from "../styles/css.ts";
-
-const URL_PAUSE_MS = 200;
+import { linkStyles } from "../styles/link.ts";
+import { color, media, size, space } from "../styles/tokens.stylex.ts";
 
 const NO_FILTER = v.parse(regulationsSearch, {});
 
@@ -54,16 +55,50 @@ const yearOption = (year: number) => ({
 
 type Shown = ReturnType<typeof paginateRegulations>;
 
+const styles = stylex.create({
+  heading: { outline: "none", overflowWrap: "anywhere" },
+  results: {
+    fontSize: { default: size.xxl, [media.phone]: size.xl },
+    marginBlockEnd: 0,
+  },
+  clear: {
+    alignItems: "center",
+    display: "inline-flex",
+    fontSize: size.sm,
+    marginBlockEnd: space.s2,
+    minBlockSize: size.tap,
+  },
+  count: {
+    marginBlock: `${space.s3} ${space.s2}`,
+    color: color.textMuted,
+    fontSize: size.sm,
+    minBlockSize: "1.6em",
+  },
+});
+
+const countText = ({ total, start, end, pageCount }: Shown) => {
+  const all = total.toLocaleString("id-ID");
+
+  if (total === 0) {
+    return "Tidak ada peraturan yang cocok dengan filter ini.";
+  }
+
+  return pageCount === 1
+    ? `${all} peraturan`
+    : `${start.toLocaleString("id-ID")}–${end.toLocaleString("id-ID")} dari ${all} peraturan`;
+};
+
 const RegulationList = (props: {
   shown: Shown;
-  noMatch?: string;
+  query: string;
+  hasEveryLaw: boolean;
   getHref: (page: number) => string;
 }) => (
   <>
-    <Show when={props.shown.total === 0 && props.noMatch}>
-      {(message) => <p aria-live="polite">{message()}</p>}
-    </Show>
-    <RegulationRows items={props.shown.items} />
+    <p class={css(styles.count)} aria-live="polite">
+      <Show when={props.hasEveryLaw}>{countText(props.shown)}</Show>
+    </p>
+    <RegulationRows items={props.shown.items} query={props.query} />
     <RegulationPagination
       page={props.shown.page}
       pageCount={props.shown.pageCount}
@@ -79,10 +114,7 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
   const drafts = createMemo(async () => await draftBillsQuery());
   const [catalog, setCatalog] = createSignal<Catalog | undefined>(undefined);
   const [failed, setFailed] = createSignal(false);
-  const [typed, setTyped] = createSignal<string | undefined>(undefined);
-  const [applied, setApplied] = createSignal<string | undefined>(undefined);
-  let pause: ReturnType<typeof setTimeout> | undefined;
-  let written: string | undefined;
+  let heading: HTMLElement | undefined;
 
   // WARNING: prerendered pages have no query string, so the text and filters apply only after hydration.
   const search = () =>
@@ -90,9 +122,7 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
       ? v.parse(regulationsSearch, queryOf(props.location.search))
       : NO_FILTER;
 
-  const addressed = () => search().q;
-  const text = () => typed() ?? addressed();
-  const query = () => v.parse(searchText, applied() ?? addressed());
+  const query = createMemo(() => search().q);
   const jenis = createMemo(() => search().jenis);
   const tahun = createMemo(() => search().tahun);
   const status = createMemo(() => search().status);
@@ -105,18 +135,6 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
       : buildCatalogItems(loaded, drafts(), overview().recent);
   });
 
-  const matching = createMemo(() => {
-    const narrowed = filterRegulations(items(), search());
-
-    return query() === "" ? narrowed : rankRegulations(narrowed, query());
-  });
-
-  const pageOfQuery = () => (query() === addressed() ? search().halaman : 1);
-
-  const shown = createMemo(() =>
-    paginateRegulations(matching(), pageOfQuery())
-  );
-
   const shortcuts = createMemo(() => {
     const loaded = catalog();
 
@@ -125,36 +143,53 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
       : shortcutMatches(query(), loaded);
   });
 
+  const matching = createMemo(() => {
+    const narrowed = filterRegulations(items(), search());
+
+    return query() === ""
+      ? narrowed
+      : withNamedFirst(
+          rankRegulations(narrowed, query()),
+          narrowed,
+          shortcuts()?.named ?? []
+        );
+  });
+
+  const shown = createMemo(() =>
+    paginateRegulations(matching(), search().halaman)
+  );
+
   const othersEmpty = () => {
     const found = shortcuts();
 
     return (
       found !== undefined &&
       found.articles.length === 0 &&
-      found.collections.length === 0 &&
       matching().length === 0
     );
   };
 
+  const statuses = createMemo(
+    () =>
+      new Map(
+        items().flatMap(({ u, statusKey: key, statusLabel: label }) =>
+          key !== null && label !== null ? [[u, { key, label }] as const] : []
+        )
+      )
+  );
+
+  const title = () =>
+    query() === "" ? "Peraturan" : `Hasil untuk "${query()}"`;
+
+  const crumbs = () =>
+    query() === ""
+      ? [{ label: "Peraturan" }]
+      : [{ href: PERATURAN_PATH, label: "Peraturan" }, { label: "Pencarian" }];
+
   const yearOptions = () => availableYears(items()).map(yearOption);
 
-  const writeAddress = (next: string) => {
-    clearTimeout(pause);
-    written = next;
-    setApplied(next);
-
-    navigate(regulationsUrl({ ...search(), q: next, halaman: 1 }), {
-      replace: true,
-      scroll: false,
-    });
-  };
-
-  createEffect(addressed, (next) => {
-    if (next !== written) {
-      written = next;
-      setTyped(undefined);
-      setApplied(undefined);
-    }
+  createEffect(query, () => {
+    focusResults(heading);
   });
 
   onSettled(() => {
@@ -166,35 +201,33 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
         setFailed(true);
       }
     })();
-
-    return () => {
-      clearTimeout(pause);
-    };
   });
 
   return (
     <main>
-      <PageTitle>Peraturan</PageTitle>
+      <PageTitle>{title()}</PageTitle>
       <Meta
         name="description"
         content="Undang-undang Republik Indonesia dan rancangan yang sedang dibahas: cari dan saring menurut jenis, tahun dan status."
       />
-      <h1>Peraturan</h1>
-      <SearchBox
-        query={text()}
-        onQuery={(value) => {
-          setTyped(value);
-          clearTimeout(pause);
-
-          pause = setTimeout(() => {
-            writeAddress(v.parse(searchText, value));
-          }, URL_PAUSE_MS);
+      <Breadcrumbs crumbs={crumbs()} />
+      <h1
+        class={css(styles.heading, query() !== "" && styles.results)}
+        tabindex="-1"
+        ref={(element: HTMLElement) => {
+          heading = element;
         }}
-        onSubmit={(value) => {
-          setTyped(value);
-          writeAddress(value);
-        }}
-      />
+      >
+        {title()}
+      </h1>
+      <Show when={query() !== ""}>
+        <a
+          class={css(linkStyles.base, styles.clear)}
+          href={regulationsUrl({ ...search(), q: "", halaman: 1 })}
+        >
+          Hapus pencarian
+        </a>
+      </Show>
       <RegulationFilters
         jenisOptions={REGULATION_JENIS}
         yearOptions={yearOptions()}
@@ -204,9 +237,6 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
         status={status()}
         resetHref={PERATURAN_PATH}
         onChange={(next) => {
-          clearTimeout(pause);
-          written = query();
-
           navigate(
             regulationsUrl(v.parse(regulationsSearch, { ...next, q: query() })),
             { scroll: false }
@@ -218,6 +248,8 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
         fallback={
           <RegulationList
             shown={shown()}
+            query=""
+            hasEveryLaw={catalog() !== undefined}
             getHref={(next) => regulationsUrl({ ...search(), halaman: next })}
           />
         }
@@ -230,19 +262,17 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
             {(found) => (
               <>
                 <Show when={found.articles.length > 0}>
-                  <ArticleResults articles={found.articles} />
-                </Show>
-                <Show when={found.collections.length > 0}>
-                  <CollectionResults collections={found.collections} />
+                  <ArticleResults articles={found.articles} query={query()} />
                 </Show>
               </>
             )}
           </Show>
-          <Show when={catalog() !== undefined}>
+          <Show when={catalog() !== undefined && shown().total > 0}>
             <SearchGroup title="Peraturan">
               <RegulationList
                 shown={shown()}
-                noMatch="Tidak ada peraturan yang cocok."
+                query={query()}
+                hasEveryLaw
                 getHref={(next) =>
                   regulationsUrl({ ...search(), q: query(), halaman: next })
                 }
@@ -256,6 +286,7 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
             tahun={tahun()}
             status={status()}
             othersEmpty={othersEmpty()}
+            statuses={statuses()}
           />
         </div>
       </Show>

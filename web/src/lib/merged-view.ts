@@ -1,3 +1,4 @@
+import { lawCitation } from "./citation.ts";
 import type { Collection, CollectionComparisonView } from "./collections.ts";
 import { chaptersOfText } from "./compare-span.ts";
 import { cited, lawJenis, namedIn, relationFacts } from "./document-view.ts";
@@ -11,6 +12,7 @@ import type {
   StripVersion,
   VersionStripView,
 } from "./document-view.ts";
+import { isGone, tanggal } from "./labels.ts";
 import { regulationsUrl } from "./regulations.ts";
 import { unreadNotice } from "./unread-notice.ts";
 import { stripNotice } from "./version-notice.ts";
@@ -34,6 +36,8 @@ export type MergedPage =
   | {
       at: "text";
       comparable: boolean;
+      /** The date of the version in the address (`/uu/11/2008/2016-11-25/`); none at the law's own address. */
+      dated?: string;
       lampiran?: LawLampiran;
       topics?: TopicLink[];
     }
@@ -81,13 +85,14 @@ const panelOf = (collection: Collection, page: MergedPage) => {
 const bodyOf = (
   collection: Collection,
   page: MergedPage,
-  points: StripVersion[],
+  strip: VersionStripView,
   note: string | undefined
 ) => {
   if (page.at === "text") {
     return {
       kind: "merged-text",
       collection,
+      cite: lawCitation(collection.merged.base.label, strip.base, strip),
       lampiran: page.lampiran,
       note,
     } satisfies DocumentBody;
@@ -98,9 +103,17 @@ const bodyOf = (
         kind: "merged-compare",
         collection,
         comparison: page.comparison,
-        options: columnOptions(points, page.comparison.versions),
+        options: columnOptions(strip.versions, page.comparison.versions),
       } satisfies DocumentBody)
     : ({ kind: "compare-pending" } satisfies DocumentBody);
+};
+
+const pageBelow = (page: MergedPage) => {
+  if (page.at === "comparison") {
+    return "Bandingkan";
+  }
+
+  return page.dated === undefined ? undefined : `Versi ${tanggal(page.dated)}`;
 };
 
 /** A merged version of a collection on its base law's address (decision 0038), or the comparison of its versions at that address's `bandingkan/` (decision 0055). */
@@ -110,6 +123,7 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
   const year = version.base.href.split("/").at(-2) ?? "";
   const reading = page.at === "text";
 
+  const below = pageBelow(page);
   const points = pointsOf(collection, reading);
 
   const explanation = version.text.explanation
@@ -123,7 +137,9 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
     chosen: chosenPair(page.at === "comparison" ? page.comparison : undefined),
   } satisfies VersionStripView;
 
-  const notice = reading ? stripNotice(strip, page.comparable) : undefined;
+  const notice = reading
+    ? stripNotice(strip, page.comparable, isGone(version.status?.key))
+    : undefined;
 
   const noted = notice !== undefined && "note" in notice ? notice : undefined;
 
@@ -135,12 +151,14 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
   return {
     jenis,
     crumbs: [
-      jenis.root,
+      ...jenis.trail,
       { href: regulationsUrl({ tahun: year }), label: year },
-      reading
-        ? { label: version.base.label }
-        : { href: version.base.href, label: version.base.label },
-      ...(reading ? [] : [{ label: "Bandingkan" }]),
+      ...(below === undefined
+        ? [{ label: version.base.label }]
+        : [
+            { href: version.base.href, label: version.base.label },
+            { label: below },
+          ]),
     ],
     eyebrow: version.baseTitle,
     title: version.title,
@@ -160,7 +178,7 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
     body: bodyOf(
       collection,
       page,
-      points,
+      strip,
       noted === undefined ? explanation : undefined
     ),
     notice: shown,

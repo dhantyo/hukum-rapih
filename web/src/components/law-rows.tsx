@@ -37,11 +37,14 @@ const styles = stylex.create({
     marginBlockStart: space.s1,
   },
   short: { color: color.text, fontWeight: 600 },
+  effect: { color: color.text, fontWeight: 600 },
   flag: { color: color.accent },
 });
 
-/** Laws as rows: the title, then its citation, date and only a status that is not "in force". */
-export const LawRows = (props: { laws: LawRow[] }) => (
+/** Laws as rows: the title, then its citation, date, only a status that is not "in force", and what it changes and, when the row says, repeals. */
+export const LawRows = (props: {
+  laws: (LawRow & { revokes?: readonly string[] })[];
+}) => (
   <ul class={css(styles.list)}>
     <For each={props.laws}>
       {(law) => (
@@ -56,7 +59,7 @@ export const LawRows = (props: { laws: LawRow[] }) => (
             </Show>
             {law.cite}
             <Show when={isPresent(law.date)}>
-              {" · "}
+              {" · ditetapkan "}
               {law.date}
             </Show>
             <Show when={law.status?.key !== IN_FORCE && law.status} keyed>
@@ -68,8 +71,20 @@ export const LawRows = (props: { laws: LawRow[] }) => (
               )}
             </Show>
             <Show when={law.amends.length > 0}>
-              {" · mengubah "}
-              {law.amends.join(", ")}
+              {" · "}
+              <strong class={css(styles.effect)}>
+                mengubah {law.amends.join(", ")}
+              </strong>
+            </Show>
+            <Show when={law.revokes?.join(", ")}>
+              {(revoked) => (
+                <>
+                  {" · "}
+                  <strong class={css(styles.effect)}>
+                    mencabut {revoked()}
+                  </strong>
+                </>
+              )}
             </Show>
             <Show when={!law.hasText}>{" · belum ada teks"}</Show>
           </div>

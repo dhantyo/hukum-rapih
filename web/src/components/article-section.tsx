@@ -12,6 +12,7 @@ import { color, font, size, space } from "../styles/tokens.stylex.ts";
 import { ArticleNotes } from "./article-notes.tsx";
 import type { PasalNote } from "./article-notes.tsx";
 import { Fold, FoldChevron } from "./law-fold.tsx";
+import { PasalCopyButton } from "./pasal-copy.tsx";
 
 const CLOSED = ":not([open])";
 
@@ -33,10 +34,10 @@ const styles = stylex.create({
     textTransform: "none",
     whiteSpace: "nowrap",
   },
-  hitArticle: { paddingBlock: space.s1 },
-  firstArticle: {
-    marginBlockStart: space.s2,
-  },
+  frame: { marginBlockStart: space.s5, position: "relative" },
+  firstFrame: { marginBlockStart: space.s2 },
+  hitArticle: { paddingBlock: space.s1, marginBlockStart: 0 },
+  besideCopy: { paddingInlineEnd: space.s8 },
 });
 
 /** The first words of a fold's text, shown beside its heading while it is closed. */
@@ -64,48 +65,58 @@ export const ArticleSection = (props: {
       ? props.node.heading
       : `Pasal ${props.node.num ?? ""}`.trim();
 
+  const copyable = () => isPresent(props.alias) && isPresent(props.node.num);
+
   return (
-    <Fold
-      id={props.id}
-      top={props.top}
-      num={props.node.num}
-      class={css(styles.article)}
-      head={
-        <>
-          {isPresent(props.alias) && (
-            <span id={props.alias} class={css(styles.alias)} />
-          )}
-          <h3
-            id={isPresent(props.id) ? `${props.id}-h` : undefined}
-            class={css(
-              lawText.articleHeading,
-              styles.hitArticle,
-              props.first && styles.firstArticle
-            )}
-          >
-            <FoldChevron />
-            {heading()}
-          </h3>
-          <FoldPreview node={props.node} />
-        </>
-      }
-    >
-      <Show when={props.notes}>
-        {(notes) => (
-          <ArticleNotes
-            notes={notes()}
-            num={props.node.num ?? ""}
-            law={props.law}
-          />
-        )}
+    <div class={css(styles.frame, props.first && styles.firstFrame)}>
+      <Show when={copyable()}>
+        <PasalCopyButton
+          num={props.node.num ?? ""}
+          anchor={props.alias ?? ""}
+        />
       </Show>
-      <div
-        id={isPresent(props.id) ? `${props.id}-c` : undefined}
-        class={css(lawText.measure)}
+      <Fold
+        id={props.id}
+        top={props.top}
+        num={props.node.num}
+        class={css(styles.article)}
+        head={
+          <>
+            {isPresent(props.alias) && (
+              <span id={props.alias} class={css(styles.alias)} />
+            )}
+            <h3
+              id={isPresent(props.id) ? `${props.id}-h` : undefined}
+              class={css(
+                lawText.articleHeading,
+                styles.hitArticle,
+                copyable() && styles.besideCopy
+              )}
+            >
+              <FoldChevron />
+              {heading()}
+            </h3>
+            <FoldPreview node={props.node} />
+          </>
+        }
       >
-        {props.children}
-        {props.explanation}
-      </div>
-    </Fold>
+        <Show when={props.notes}>
+          {(notes) => (
+            <ArticleNotes
+              notes={notes()}
+              num={props.node.num ?? ""}
+              law={props.law}
+            />
+          )}
+        </Show>
+        <div
+          id={isPresent(props.id) ? `${props.id}-c` : undefined}
+          class={css(lawText.measure)}
+        >
+          {props.children}
+          {props.explanation}
+        </div>
+      </Fold>
+    </div>
   );
 };

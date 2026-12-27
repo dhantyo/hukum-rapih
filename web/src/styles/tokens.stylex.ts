@@ -2,7 +2,7 @@ import * as stylex from "@stylexjs/stylex";
 
 /**
  * Monochrome greys; the one colour is `accent`, for links and focus, and the comparison marks keep
- * their tints (decision 0061). Each colour is `light-dark(light, dark)`: the page's `color-scheme` picks one. `document.tsx`
+ * their tints (decision 0061), as does the banner of a law no longer in force (`gone*`, decision 0088). Each colour is `light-dark(light, dark)`: the page's `color-scheme` picks one. `document.tsx`
  * sets it from the reader's theme on `<html>` (`colorScheme` in `lib/reading-preferences.ts`),
  * and with no choice it is `light dark`, which follows the system.
  */
@@ -24,6 +24,9 @@ export const color = stylex.defineVars({
   delText: "light-dark(#6b2e24, #efc6bb)",
   modBackground: "light-dark(#f1e8d2, #3a3020)",
   modText: "light-dark(#5a4314, #ecd9a8)",
+  goneBackground: "light-dark(#fbeceb, #3a1f1d)",
+  goneText: "light-dark(#7d1a15, #f6c4bf)",
+  goneLine: "light-dark(#b3261e, #e5847b)",
   scrim: "light-dark(rgb(0 0 0 / 0.4), rgb(0 0 0 / 0.6))",
 });
 
@@ -66,7 +69,7 @@ export const size = stylex.defineVars({
   hang: "2.4rem",
   hangSm: "1.9rem",
   radius: "0",
-  header: { default: "4rem", "@media (max-width: 960px)": "7rem" },
+  header: { default: "4rem", "@media (max-width: 640px)": "7rem" },
   search: "20rem",
   drawer: "22rem",
   tab: "1.25rem",
@@ -76,6 +79,7 @@ export const size = stylex.defineVars({
 export const media = stylex.defineConsts({
   tablet: "@media (max-width: 960px)",
   phone: "@media (max-width: 640px)",
+  narrow: "@media (max-width: 359px)",
   shell: "@media (min-width: 1344px)",
   wide: "@media (min-width: 1920px)",
   ultrawide: "@media (min-width: 2560px)",

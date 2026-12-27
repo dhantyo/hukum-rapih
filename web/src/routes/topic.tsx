@@ -3,7 +3,7 @@ import { dynamic } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { createMemo, Show } from "solid-js";
 
-import { Breadcrumbs } from "../components/doc-layout.tsx";
+import { Breadcrumbs } from "../components/breadcrumbs.tsx";
 import { LineageChart } from "../components/lineage-chart.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { TopicList } from "../components/topic-list.tsx";
@@ -16,7 +16,7 @@ import { color, size, space } from "../styles/tokens.stylex.ts";
 import NotFound from "./not-found.tsx";
 
 const styles = stylex.create({
-  title: { marginBlockEnd: space.s2, marginBlockStart: space.s4 },
+  title: { marginBlockEnd: space.s2, marginBlockStart: space.s2 },
   source: { margin: 0, color: color.textMuted, fontSize: size.sm },
   section: { marginBlockStart: space.s6 },
 });
@@ -41,6 +41,7 @@ const TopicPage = (props: RouteProps<"/topik/:slug">) => {
                 href: above.href,
                 label: above.name,
               })),
+              { label: record.name },
             ]}
           />
           <h1 class={css(styles.title)}>{record.name}</h1>

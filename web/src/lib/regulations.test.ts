@@ -80,7 +80,8 @@ const item = (overrides: Partial<RegulationItem>) =>
 const catalogOf = (laws: LawCatalogEntry[]) =>
   ({ laws, koleksi: [] }) satisfies Catalog;
 
-const overviewOf = (recent: LawRow[]) => ({ recent }) satisfies LawOverview;
+const overviewOf = (recent: LawRow[]) =>
+  ({ recent, latest: [] }) satisfies LawOverview;
 
 describe("the /peraturan/ search params", () => {
   it("defaults every field when the query is empty", () => {

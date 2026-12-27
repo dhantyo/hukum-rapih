@@ -1,7 +1,7 @@
 import * as stylex from "@stylexjs/stylex";
 
 import { css } from "./css.ts";
-import { color, size } from "./tokens.stylex.ts";
+import { color, size, space } from "./tokens.stylex.ts";
 
 /** Links read in the accent ink with a hairline underline; the pointer thickens the line. */
 export const linkStyles = stylex.create({
@@ -14,6 +14,15 @@ export const linkStyles = stylex.create({
     outlineWidth: { default: null, ":focus-visible": 3 },
     textDecorationThickness: { default: 1, ":hover": 2 },
     textUnderlineOffset: "0.18em",
+  },
+  quiet: {
+    color: color.textMuted,
+    position: "relative",
+    "::after": {
+      inset: `calc((${size.tap} - 100%) / -2) calc(${space.s1} * -1)`,
+      content: '""',
+      position: "absolute",
+    },
   },
 });
 

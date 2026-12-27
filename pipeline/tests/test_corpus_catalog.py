@@ -122,6 +122,24 @@ def test_the_overview_lists_the_newest_laws_with_status_label_and_partial_date(s
     assert rows[2]["date"] == "17 Mei 1950"
 
 
+def test_the_latest_laws_go_by_date_not_by_number_and_say_what_they_repeal(tmp_path):
+    # 2026-12-27: UU 27/2026 (28 October) was missing from the home page under Perpres 100/2026
+    data, stage = tmp_path / "data", tmp_path / "stage"
+    _law(data, "perpres_100_2026", tentang="BADAN", tanggal_penetapan="2026-09-30")
+    _law(data, "uu_27_2026", tentang="KETENAGAKERJAAN", tanggal_penetapan="2026-10-28",
+         relationships={"revokes": ["uu_13_2003"]})
+    _law(data, "uu_28_2026", tentang="TANPA TANGGAL", tanggal_penetapan=None)
+    for path in ("perpres/100/2026", "uu/27/2026", "uu/28/2026"):
+        (stage / "laws" / path).mkdir(parents=True)
+        (stage / "laws" / path / "index.json").write_text("{}")
+
+    export_catalog(Laws(data), data, stage)
+
+    rows = _read(stage, "listings/overview.json")["latest"]
+    assert [(row["cite"], row["revokes"]) for row in rows] == [
+        ("UU 27/2026", ["UU 13/2003"]), ("Perpres 100/2026", [])]
+
+
 def test_the_drafts_listing_gives_the_last_stage_and_the_versions_to_compare(stage):
     assert _read(stage, "listings/drafts.json") == [{
         "slug": "contoh", "name": "RUU Contoh", "title": "RUU tentang Contoh", "versions": 2,

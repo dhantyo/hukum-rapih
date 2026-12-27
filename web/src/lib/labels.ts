@@ -55,6 +55,12 @@ export const citeLaw = (
     : `${JENIS[jenis].cite} ${number ?? ""}/${year}`;
 };
 
+const GONE = new Set(["dicabut", "tidak_berlaku"]);
+
+/** Whether a law's status key says that it is no longer in force. */
+export const isGone = (status: string | null | undefined) =>
+  GONE.has(status ?? "");
+
 /** The citation of each kind of law in lower case ("uu"): the word that opens "UU 4/2009" and is on nearly every record of its kind. */
 export const CITE_WORDS = new Set(
   SITE_JENIS.map((jenis) => JENIS[jenis].cite.toLowerCase())
@@ -159,7 +165,7 @@ export const TAGS = {
 
 export const STATUS = {
   same: "Tidak berubah",
-  mod: "Berubah",
+  mod: "Diubah",
   ins: "Baru",
   del: "Dihapus",
 } as const satisfies Record<Change, string>;

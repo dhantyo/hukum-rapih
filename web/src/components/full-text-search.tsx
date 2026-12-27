@@ -2,20 +2,34 @@ import * as stylex from "@stylexjs/stylex";
 import { createEffect, createMemo, createSignal, For, Show } from "solid-js";
 import * as v from "valibot";
 
-import { loadPagefind, pagefindFilters } from "../lib/pagefind.ts";
-import type { PagefindResult, SearchHit } from "../lib/pagefind.ts";
+import {
+  currentFirst,
+  loadPagefind,
+  mergeByWeight,
+  pagefindFilters,
+} from "../lib/pagefind.ts";
+import type {
+  Pagefind,
+  PagefindOptions,
+  PagefindResult,
+  SearchHit,
+} from "../lib/pagefind.ts";
+import { lawOf } from "../lib/paths.ts";
 import { searchHitLink } from "../lib/schemas.ts";
 import {
   excerptParts,
   hitTitle,
   isRelated,
   searchWords,
+  tellingWords,
   withoutHeading,
 } from "../lib/search-excerpt.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
+import { MarkedText } from "./marked-text.tsx";
 import { SearchGroup, SearchMore, searchStyles } from "./search-results.tsx";
+import { StatusLabel } from "./status-label.tsx";
 
 interface SearchPage {
   url: string;
@@ -27,14 +41,22 @@ interface Found {
   results: PagefindResult[];
   phrases: number;
   words: string[];
+  hasOnlySomeWords: boolean;
 }
 
 const PAGE_LIMIT = 10;
 const BATCH_SIZE = 10;
 const HIT_LIMIT = 500;
 const HITS_PER_PAGE = 3;
+const STATUS_LIMIT = 5000;
 
 const styles = stylex.create({
+  searching: {
+    color: color.textMuted,
+    display: "block",
+    fontSize: size.sm,
+    marginBlockStart: space.s6,
+  },
   count: {
     margin: `0 0 ${space.s2}`,
     color: color.textMuted,
@@ -57,10 +79,6 @@ const styles = stylex.create({
     margin: `${space.s1} 0 0`,
     color: color.textMuted,
     fontSize: size.sm,
-  },
-  mark: {
-    backgroundColor: color.line,
-    color: color.text,
   },
   rest: { margin: 0, color: color.textMuted, fontSize: size.sm },
 });
@@ -89,6 +107,44 @@ const groupByPage = (hits: SearchHit[]) => {
   return [...pages.values()];
 };
 
+const IN_FORCE = "berlaku";
+
+const searchWithStatus = async (
+  pagefind: Pagefind,
+  query: string,
+  options: PagefindOptions
+) => {
+  const { results } = await pagefind.search(query, options);
+
+  // WARNING: telling the status takes a second search, seconds long for a word on tens of thousands of records, so such results keep Pagefind's order.
+  if ("status" in options.filters || results.length > STATUS_LIMIT) {
+    return { results, current: new Set(results.map(({ id }) => id)) };
+  }
+
+  const inForce = await pagefind.search(query, {
+    filters: { ...options.filters, status: [IN_FORCE] },
+  });
+
+  return { results, current: new Set(inForce.results.map(({ id }) => id)) };
+};
+
+const findSomeWords = async (
+  pagefind: Pagefind,
+  words: readonly string[],
+  options: PagefindOptions
+) => {
+  const searches = await Promise.all(
+    tellingWords(words).map(
+      async (word) => await searchWithStatus(pagefind, word, options)
+    )
+  );
+
+  return mergeByWeight(
+    searches.map(({ results }) => results),
+    new Set(searches.flatMap(({ current }) => [...current]))
+  );
+};
+
 const findResults = async (
   release: string,
   query: string,
@@ -100,25 +156,39 @@ const findResults = async (
   const isLoose = words.length > 1 && !query.includes('"');
 
   const [phrase, loose] = await Promise.all([
-    pagefind.search(isLoose ? `"${query.trim()}"` : query, options),
+    searchWithStatus(pagefind, isLoose ? `"${query.trim()}"` : query, options),
     isLoose
-      ? pagefind.search(words.join(" "), options)
-      : Promise.resolve({ results: [] }),
+      ? searchWithStatus(pagefind, words.join(" "), options)
+      : Promise.resolve({ results: [], current: new Set<string>() }),
   ]);
 
   const seen = new Set(phrase.results.map((result) => result.id));
 
+  const results = [
+    ...currentFirst(phrase.results, phrase.current),
+    ...currentFirst(
+      loose.results.filter((result) => !seen.has(result.id)),
+      loose.current
+    ),
+  ];
+
+  const hasOnlySomeWords = isLoose && results.length === 0;
+
   return {
-    results: [
-      ...phrase.results,
-      ...loose.results.filter((result) => !seen.has(result.id)),
-    ],
+    results: hasOnlySomeWords
+      ? await findSomeWords(pagefind, words, options)
+      : results,
     phrases: phrase.results.length,
     words,
+    hasOnlySomeWords,
   };
 };
 
 const countText = (found: Found) => {
+  if (found.hasOnlySomeWords) {
+    return "Tidak ada bagian yang memuat semua kata ini. Yang berikut memuat sebagian.";
+  }
+
   const total = found.results.length;
 
   if (found.phrases === total || found.phrases === 0) {
@@ -164,21 +234,25 @@ const loadHits = async (
 
 const Excerpt = (props: { html: string }) => (
   <p class={css(styles.excerpt)}>
-    <For each={excerptParts(props.html)}>
-      {(part) => (
-        <Show when={part.marked} fallback={part.text}>
-          <mark class={css(styles.mark)}>{part.text}</mark>
-        </Show>
-      )}
-    </For>
+    <MarkedText parts={excerptParts(props.html)} />
   </p>
 );
 
-const SearchResult = (props: { page: SearchPage }) => (
+const SearchResult = (props: {
+  page: SearchPage;
+  status?: { key: string; label: string };
+}) => (
   <li class={css(searchStyles.item)}>
     <a class={css(searchStyles.name, linkStyles.base)} href={props.page.url}>
       {props.page.title}
     </a>
+    <Show when={props.status}>
+      {(status) => (
+        <div class={css(searchStyles.meta)}>
+          <StatusLabel statusKey={status().key} label={status().label} />
+        </div>
+      )}
+    </Show>
     <ul class={css(styles.subs)}>
       <For each={props.page.hits.slice(0, HITS_PER_PAGE)}>
         {(hit) => (
@@ -213,6 +287,8 @@ export const FullTextSearch = (props: {
   tahun: string;
   status: string;
   othersEmpty: boolean;
+  /** The status of each law by its address, shown under a result's title. */
+  statuses: ReadonlyMap<string, { key: string; label: string }>;
 }) => {
   const [hits, setHits] = createSignal<SearchHit[]>([]);
   const [found, setFound] = createSignal<Found | undefined>(undefined);
@@ -354,6 +430,9 @@ export const FullTextSearch = (props: {
           </p>
         </output>
       </Show>
+      <Show when={state() === "loading" && pages().length === 0}>
+        <output class={css(styles.searching)}>Mencari di teks lengkap…</output>
+      </Show>
       <Show when={pages().length > 0}>
         <SearchGroup title="Teks lengkap" busy={state() === "loading"}>
           <Show when={found()} keyed>
@@ -363,7 +442,12 @@ export const FullTextSearch = (props: {
           </Show>
           <ul class={css(searchStyles.list)}>
             <For each={pages().slice(0, shown())}>
-              {(page) => <SearchResult page={page} />}
+              {(page) => (
+                <SearchResult
+                  page={page}
+                  status={props.statuses.get(lawOf(page.url) ?? "")}
+                />
+              )}
             </For>
           </ul>
           <Show when={hasMore()}>

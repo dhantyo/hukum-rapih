@@ -2,6 +2,7 @@ import { Meta } from "@solidjs/meta";
 import * as stylex from "@stylexjs/stylex";
 import { createMemo } from "solid-js";
 
+import { Breadcrumbs } from "../components/breadcrumbs.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { TopicList } from "../components/topic-list.tsx";
 import { topicsQuery } from "../lib/queries.ts";
@@ -24,6 +25,7 @@ const Topics = () => {
         name="description"
         content="Undang-undang Indonesia menurut topik."
       />
+      <Breadcrumbs crumbs={[{ label: "Topik" }]} />
       <h1>Topik</h1>
       <p class={css(styles.lead)}>
         Topik utama adalah subjek yang diberikan{" "}
