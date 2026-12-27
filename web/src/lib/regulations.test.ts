@@ -11,7 +11,9 @@ import {
   availableYears,
   buildCatalogItems,
   buildInitialItems,
+  countByJenis,
   filterRegulations,
+  groupByYear,
   paginateRegulations,
   regulationsUrl,
 } from "./regulations.ts";
@@ -585,5 +587,37 @@ describe(regulationsUrl, () => {
       "/peraturan/?q=uu+11%2F2020&jenis=uu"
     );
     expect(regulationsUrl({ q: "" })).toBe("/peraturan/");
+  });
+});
+
+describe(countByJenis, () => {
+  it("counts each jenis under the other filters, ignoring the chosen jenis", () => {
+    const items = [
+      item({ jenis: "uu", year: 2020 }),
+      item({ jenis: "uu", year: 2020, statusKey: "dicabut" }),
+      item({ jenis: "uu", year: 2019 }),
+      item({ jenis: "pp", year: 2020 }),
+    ];
+
+    const counts = countByJenis(items, {
+      jenis: "pp",
+      tahun: "2020",
+      status: "berlaku",
+    });
+
+    expect(Object.fromEntries(counts)).toStrictEqual({ "": 2, uu: 1, pp: 1 });
+  });
+});
+
+describe(groupByYear, () => {
+  it("starts a group where the year changes and keeps the order", () => {
+    const newest = item({ year: 2021, cite: "UU 2/2021" });
+    const next = item({ year: 2021, cite: "UU 1/2021" });
+    const undated = item({ year: 0 });
+
+    expect(groupByYear([newest, next, undated])).toStrictEqual([
+      { year: 2021, items: [newest, next] },
+      { year: 0, items: [undated] },
+    ]);
   });
 });

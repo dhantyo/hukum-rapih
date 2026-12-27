@@ -1,11 +1,12 @@
 import * as stylex from "@stylexjs/stylex";
 import { For, Show } from "solid-js";
 
+import { groupByYear } from "../lib/regulations.ts";
 import type { SiteJenis } from "../lib/schemas.ts";
 import { isPresent } from "../lib/text.ts";
 import { css } from "../styles/css.ts";
-import { linkStyles } from "../styles/link.ts";
-import { color, size, space } from "../styles/tokens.stylex.ts";
+import { size, space } from "../styles/tokens.stylex.ts";
+import { lawFacts, LawRowFlag, LawRowItem, LawRowList } from "./law-row.tsx";
 import { MatchedText } from "./marked-text.tsx";
 import { StatusLabel } from "./status-label.tsx";
 
@@ -26,98 +27,75 @@ export interface RegulationRowItem {
 }
 
 const styles = stylex.create({
-  list: {
-    margin: 0,
-    padding: 0,
-    listStyle: "none",
-    borderBlockStartColor: color.lineStrong,
-    borderBlockStartStyle: "solid",
-    borderBlockStartWidth: 1,
+  year: {
+    fontSize: size.lg,
+    marginBlockEnd: space.s2,
+    marginBlockStart: space.s5,
   },
-  row: {
-    paddingBlock: space.s3,
-    borderBlockEndColor: color.line,
-    borderBlockEndStyle: "solid",
-    borderBlockEndWidth: 1,
-  },
-  title: {
-    textDecoration: { default: "none", ":hover": "underline" },
-    fontWeight: 600,
-  },
-  meta: {
-    color: color.textMuted,
-    fontSize: size.sm,
-    marginBlockStart: space.s1,
-  },
-  flag: { color: color.text, fontWeight: 600 },
 });
 
-const DraftMeta = (props: { item: RegulationRowItem }) => (
-  <>
-    RUU
-    <Show when={isPresent(props.item.stageText)}>
-      {" · "}
-      {props.item.stageText}
-    </Show>
-    <Show when={isPresent(props.item.date)}>
-      {" · "}
-      {props.item.date}
-    </Show>
-    {" · "}
-    <span class={css(styles.flag)}>Sedang dibahas</span>
-  </>
+const isDraft = (item: RegulationRowItem) => item.jenis === "ruu";
+
+const factsOf = (item: RegulationRowItem) =>
+  isDraft(item)
+    ? [item.stageText, item.date].filter(isPresent)
+    : lawFacts(item);
+
+const Status = (props: { item: RegulationRowItem }) => (
+  <Show when={props.item.statusLabel} keyed>
+    {(label) => (
+      <Show
+        when={isDraft(props.item)}
+        fallback={
+          <StatusLabel statusKey={props.item.statusKey ?? ""} label={label} />
+        }
+      >
+        <LawRowFlag>{label}</LawRowFlag>
+      </Show>
+    )}
+  </Show>
 );
 
-const LawMeta = (props: { item: RegulationRowItem; query: string }) => (
-  <>
-    <Show when={isPresent(props.item.short)}>
-      <strong>
-        <MatchedText text={props.item.short ?? ""} query={props.query} />
-      </strong>
-      {" · "}
-    </Show>
-    <MatchedText text={props.item.cite} query={props.query} />
-    <Show when={isPresent(props.item.date)}>
-      {" · ditetapkan "}
-      {props.item.date}
-    </Show>
-    <Show when={isPresent(props.item.statusLabel)}>
-      {" · "}
-      <StatusLabel
-        statusKey={props.item.statusKey ?? ""}
-        label={props.item.statusLabel ?? ""}
-      />
-    </Show>
-    <Show when={props.item.amends.length > 0}>
-      {" · mengubah "}
-      {props.item.amends.join(", ")}
-    </Show>
-    <Show when={!props.item.hasText}>{" · belum ada teks"}</Show>
-  </>
+const Rows = (props: {
+  items: readonly RegulationRowItem[];
+  query: string;
+}) => (
+  <LawRowList>
+    <For each={props.items}>
+      {(item) => (
+        <LawRowItem
+          href={item.u}
+          cite={<MatchedText text={item.cite} query={props.query} />}
+          title={<MatchedText text={item.title} query={props.query} />}
+          status={<Status item={item} />}
+          short={
+            isPresent(item.short) ? (
+              <MatchedText text={item.short} query={props.query} />
+            ) : null
+          }
+          facts={factsOf(item)}
+        />
+      )}
+    </For>
+  </LawRowList>
 );
 
-/** Laws and draft bills as rows, not cards: the title as printed, then one line of meta, with the matches of `query` marked. */
+/** Laws and draft bills, newest first, under a heading for each year; the results of a search are ranked, so they stand in one list with the matches of `query` marked. */
 export const RegulationRows = (props: {
   items: readonly RegulationRowItem[];
   query: string;
 }) => (
-  <ul class={css(styles.list)}>
-    <For each={props.items}>
-      {(item) => (
-        <li class={css(styles.row)}>
-          <a class={css(linkStyles.base, styles.title)} href={item.u}>
-            <MatchedText text={item.title} query={props.query} />
-          </a>
-          <div class={css(styles.meta)}>
-            <Show
-              when={item.jenis === "ruu"}
-              fallback={<LawMeta item={item} query={props.query} />}
-            >
-              <DraftMeta item={item} />
-            </Show>
-          </div>
-        </li>
+  <Show
+    when={props.query === ""}
+    fallback={<Rows items={props.items} query={props.query} />}
+  >
+    <For each={groupByYear(props.items)}>
+      {(group) => (
+        <section>
+          <h2 class={css(styles.year)}>{group.year || "Tanpa tahun"}</h2>
+          <Rows items={group.items} query="" />
+        </section>
       )}
     </For>
-  </ul>
+  </Show>
 );

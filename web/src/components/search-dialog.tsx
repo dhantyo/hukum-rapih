@@ -78,7 +78,8 @@ const styles = stylex.create({
     whiteSpace: "nowrap",
   },
   current: { color: color.text },
-  wide: { display: { default: "inline", [media.narrow]: "none" } },
+  pasal: { display: { default: "inline", [media.narrow]: "none" } },
+  words: { display: { default: "inline", [media.phone]: "none" } },
   keys: {
     borderColor: color.line,
     borderStyle: "solid",
@@ -142,8 +143,9 @@ const styles = stylex.create({
     backgroundColor: "transparent",
     color: color.text,
     flexGrow: 1,
-    fontSize: size.lg,
+    fontSize: { default: size.lg, [media.phone]: size.base },
     minInlineSize: 0,
+    textOverflow: "ellipsis",
     "::placeholder": { color: color.textMuted },
   },
   close: {
@@ -421,7 +423,7 @@ const Panel = (props: {
         <CommandInput
           class={css(styles.input)}
           aria-label="Cari peraturan"
-          placeholder="Cari undang-undang, pasal, kata…"
+          placeholder="Cari UU, pasal, atau kata kunci…"
           maxlength={200}
           autocomplete="off"
           enterkeyhint="search"
@@ -436,10 +438,15 @@ const Panel = (props: {
           fallback={
             <Group title="Contoh pencarian">
               <For each={SEARCH_EXAMPLES}>
-                {(example) => (
-                  <SearchRow href={regulationsUrl({ q: example })}>
-                    {example}
-                  </SearchRow>
+                {({ kind, query: example }) => (
+                  <Row href={regulationsUrl({ q: example })}>
+                    <MagnifyingGlass
+                      class={css(styles.icon)}
+                      aria-hidden="true"
+                    />
+                    <span class={css(styles.itemText)}>{example}</span>
+                    <span class={css(styles.status)}>{kind}</span>
+                  </Row>
                 )}
               </For>
             </Group>
@@ -536,7 +543,8 @@ export const SearchDialog = () => {
               when={shown().q !== ""}
               fallback={
                 <>
-                  Cari<span class={css(styles.wide)}> peraturan</span>…
+                  Cari UU<span class={css(styles.pasal)}>, pasal</span>
+                  <span class={css(styles.words)}>, atau kata kunci</span>…
                 </>
               }
             >

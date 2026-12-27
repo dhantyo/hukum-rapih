@@ -11,7 +11,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@ui-sdk/solid/select";
-import { For, Show } from "solid-js";
+import { createEffect, For, Show } from "solid-js";
 import type { ParentProps } from "solid-js";
 import CaretDown from "~icons/ph/caret-down";
 import Check from "~icons/ph/check";
@@ -20,6 +20,7 @@ import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { select } from "../styles/select.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
+import { accessibility } from "../styles/visually-hidden.ts";
 
 export interface FilterOption {
   value: string;
@@ -29,26 +30,52 @@ export interface FilterOption {
 const ALL = "all";
 
 const styles = stylex.create({
-  bar: {
-    gap: space.s3,
-    alignItems: "flex-end",
+  kinds: {
     borderBlockEndColor: color.line,
     borderBlockEndStyle: "solid",
     borderBlockEndWidth: 1,
+    columnGap: space.s5,
+    display: "flex",
+    position: "relative",
+    scrollbarWidth: "thin",
+    overflowX: "auto",
+  },
+  kind: {
+    paddingBlock: space.s2,
+    textDecoration: "none",
+    alignItems: "baseline",
+    borderBlockEndColor: { default: "transparent", ":hover": color.lineStrong },
+    borderBlockEndStyle: "solid",
+    borderBlockEndWidth: 2,
+    boxSizing: "border-box",
+    color: color.text,
+    columnGap: space.s2,
+    display: "inline-flex",
+    flexShrink: 0,
+    minBlockSize: size.tap,
+    outlineOffset: { default: null, ":focus-visible": -3 },
+    whiteSpace: "nowrap",
+  },
+  kindCurrent: {
+    borderBlockEndColor: color.text,
+    fontWeight: 600,
+  },
+  kindCount: {
+    color: color.textMuted,
+    fontSize: size.xs,
+    fontWeight: 400,
+  },
+  bar: {
+    gap: space.s3,
+    alignItems: "center",
     display: "flex",
     flexWrap: "wrap",
     marginBlockStart: space.s4,
-    paddingBlockEnd: space.s3,
   },
-  field: {
-    gap: space.s1,
-    display: "flex",
-    flexDirection: "column",
-  },
-  label: {
-    color: color.textMuted,
-    fontSize: size.xs,
-    fontWeight: 600,
+  field: { flexGrow: { default: 0, [media.phone]: 1 } },
+  trigger: {
+    inlineSize: { default: "10.5rem", [media.phone]: "100%" },
+    minInlineSize: 0,
   },
   search: {
     font: "inherit",
@@ -76,8 +103,8 @@ const styles = stylex.create({
     fontSize: size.sm,
   },
   reset: {
-    paddingInline: space.s1,
     alignItems: "center",
+    color: color.text,
     display: "inline-flex",
     fontSize: size.sm,
     minBlockSize: { default: space.s6, [media.phone]: size.tap },
@@ -108,8 +135,10 @@ const FilterSelect = (
           }
         }}
       >
-        <SelectLabel class={css(styles.label)}>{props.label}</SelectLabel>
-        <SelectTrigger class={css(select.trigger)}>
+        <SelectLabel class={css(accessibility.visuallyHidden)}>
+          {props.label}
+        </SelectLabel>
+        <SelectTrigger class={css(select.trigger, styles.trigger)}>
           <SelectValue />
           <CaretDown width="14" height="14" aria-hidden="true" />
         </SelectTrigger>
@@ -133,65 +162,125 @@ const FilterSelect = (
   );
 };
 
-/**
- * The filters of the Peraturan list: jenis, tahun and status. The values are controlled: "" means
- * no filter, and each change reports all three through `onChange`. "Atur ulang" shows while any
- * filter is set.
- */
-export const RegulationFilters = (props: {
-  jenisOptions: readonly FilterOption[];
-  yearOptions: readonly FilterOption[];
-  statusOptions: readonly FilterOption[];
-  jenis: string;
-  tahun: string;
-  status: string;
-  resetHref: string;
-  onChange: (next: { jenis: string; tahun: string; status: string }) => void;
+const JenisLinks = (props: {
+  options: readonly FilterOption[];
+  selected: string;
+  counts: ReadonlyMap<string, number> | undefined;
+  getHref: (jenis: string) => string;
 }) => {
+  let row!: HTMLElement;
+
+  createEffect(
+    // WARNING: the counts widen the links when they arrive, so the row must find the chosen one again.
+    () => ({ selected: props.selected, counts: props.counts }),
+    () => {
+      const current = row.querySelector<HTMLElement>("[aria-current]");
+
+      if (current !== null) {
+        row.scrollLeft =
+          current.offsetLeft - (row.clientWidth - current.offsetWidth) / 2;
+      }
+    }
+  );
+
+  return (
+    <nav
+      class={css(styles.kinds)}
+      aria-label="Jenis peraturan"
+      ref={(element: HTMLElement) => {
+        row = element;
+      }}
+    >
+      <For each={[{ value: "", label: "Semua" }, ...props.options]}>
+        {(option) => (
+          <a
+            class={css(
+              linkStyles.base,
+              styles.kind,
+              option.value === props.selected && styles.kindCurrent
+            )}
+            href={props.getHref(option.value)}
+            aria-current={option.value === props.selected ? "true" : undefined}
+          >
+            {option.label}
+            <Show when={props.counts}>
+              {(counts) => (
+                <span class={css(styles.kindCount)}>
+                  {(counts().get(option.value) ?? 0).toLocaleString("id-ID")}
+                </span>
+              )}
+            </Show>
+          </a>
+        )}
+      </For>
+    </nav>
+  );
+};
+
+/**
+ * The filters of the Peraturan list: the kinds of law in a row of links, then tahun and status.
+ * "" means no filter. `children` stands at the end of the second line: how many laws are listed.
+ * "Hapus filter" shows while any filter is set, and keeps the words of a search.
+ */
+export const RegulationFilters = (
+  props: ParentProps<{
+    jenisOptions: readonly FilterOption[];
+    yearOptions: readonly FilterOption[];
+    statusOptions: readonly FilterOption[];
+    /** Left out while the catalog loads and during a search, whose full-text results they would not count. */
+    jenisCounts: ReadonlyMap<string, number> | undefined;
+    jenis: string;
+    tahun: string;
+    status: string;
+    resetHref: string;
+    getJenisHref: (jenis: string) => string;
+    onChange: (next: { tahun: string; status: string }) => void;
+  }>
+) => {
   const hasFilter = () =>
     props.jenis !== "" || props.tahun !== "" || props.status !== "";
 
   return (
-    <section class={css(styles.bar)} aria-label="Filter peraturan">
-      <FilterSelect
-        label="Jenis"
-        allLabel="Semua jenis"
+    <section aria-label="Filter peraturan">
+      <JenisLinks
         options={props.jenisOptions}
-        value={props.jenis}
-        onPick={(jenis) => {
-          props.onChange({ jenis, tahun: props.tahun, status: props.status });
-        }}
+        selected={props.jenis}
+        counts={props.jenisCounts}
+        getHref={props.getJenisHref}
       />
-      <FilterSelect
-        label="Tahun"
-        allLabel="Semua tahun"
-        options={props.yearOptions}
-        value={props.tahun}
-        onPick={(tahun) => {
-          props.onChange({ jenis: props.jenis, tahun, status: props.status });
-        }}
-      >
-        <SelectInput
-          class={css(styles.search)}
-          aria-label="Cari tahun"
-          placeholder="Cari tahun…"
+      <div class={css(styles.bar)}>
+        <FilterSelect
+          label="Tahun"
+          allLabel="Semua tahun"
+          options={props.yearOptions}
+          value={props.tahun}
+          onPick={(tahun) => {
+            props.onChange({ tahun, status: props.status });
+          }}
+        >
+          <SelectInput
+            class={css(styles.search)}
+            aria-label="Cari tahun"
+            placeholder="Cari tahun…"
+          />
+          <SelectEmpty class={css(styles.empty)}>Tidak ada tahun.</SelectEmpty>
+        </FilterSelect>
+        <FilterSelect
+          label="Status"
+          allLabel="Semua status"
+          options={props.statusOptions}
+          value={props.status}
+          onPick={(status) => {
+            props.onChange({ tahun: props.tahun, status });
+          }}
         />
-        <SelectEmpty class={css(styles.empty)}>Tidak ada tahun.</SelectEmpty>
-      </FilterSelect>
-      <FilterSelect
-        label="Status"
-        allLabel="Semua status"
-        options={props.statusOptions}
-        value={props.status}
-        onPick={(status) => {
-          props.onChange({ jenis: props.jenis, tahun: props.tahun, status });
-        }}
-      />
-      <Show when={hasFilter()}>
-        <a class={css(linkStyles.base, styles.reset)} href={props.resetHref}>
-          Atur ulang
-        </a>
-      </Show>
+        <Show when={hasFilter()}>
+          <a class={css(linkStyles.base, styles.reset)} href={props.resetHref}>
+            Hapus filter
+          </a>
+        </Show>
+        {props.children}
+      </div>
     </section>
   );
 };

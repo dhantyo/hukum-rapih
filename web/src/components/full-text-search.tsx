@@ -74,7 +74,13 @@ const styles = stylex.create({
     paddingInlineStart: space.s4,
   },
   sub: { marginBlockEnd: space.s2 },
-  subLink: { fontSize: size.sm, fontWeight: 600 },
+  subLink: {
+    textDecoration: { default: "none", ":hover": "underline" },
+    color: color.text,
+    fontSize: size.sm,
+    fontWeight: 600,
+  },
+  unfiltered: { color: color.text },
   excerpt: {
     margin: `${space.s1} 0 0`,
     color: color.textMuted,
@@ -243,7 +249,7 @@ const SearchResult = (props: {
   status?: { key: string; label: string };
 }) => (
   <li class={css(searchStyles.item)}>
-    <a class={css(searchStyles.name, linkStyles.base)} href={props.page.url}>
+    <a class={css(linkStyles.base, searchStyles.name)} href={props.page.url}>
       {props.page.title}
     </a>
     <Show when={props.status}>
@@ -257,7 +263,7 @@ const SearchResult = (props: {
       <For each={props.page.hits.slice(0, HITS_PER_PAGE)}>
         {(hit) => (
           <li class={css(styles.sub)}>
-            <a class={css(styles.subLink, linkStyles.base)} href={hit.url}>
+            <a class={css(linkStyles.base, styles.subLink)} href={hit.url}>
               {hit.label}
             </a>
             <Excerpt html={hit.excerpt} />
@@ -287,6 +293,8 @@ export const FullTextSearch = (props: {
   tahun: string;
   status: string;
   othersEmpty: boolean;
+  /** The same search without the filters. */
+  unfilteredHref: string;
   /** The status of each law by its address, shown under a result's title. */
   statuses: ReadonlyMap<string, { key: string; label: string }>;
 }) => {
@@ -301,6 +309,9 @@ export const FullTextSearch = (props: {
 
   const key = () =>
     JSON.stringify([props.query, props.jenis, props.tahun, props.status]);
+
+  const hasFilter = () =>
+    props.jenis !== "" || props.tahun !== "" || props.status !== "";
 
   const state = () => {
     if (failed() === key()) {
@@ -424,10 +435,25 @@ export const FullTextSearch = (props: {
         when={state() === "done" && pages().length === 0 && props.othersEmpty}
       >
         <output class={css(searchStyles.results)}>
-          <p>
-            Tidak ada hasil untuk &quot;{props.query}&quot;. Periksa ejaannya,
-            coba kata lain, atau cari dengan nomor (mis. 4/2009).
-          </p>
+          <Show
+            when={hasFilter()}
+            fallback={
+              <p>
+                Tidak ada hasil untuk &quot;{props.query}&quot;. Periksa
+                ejaannya, coba kata lain, atau cari dengan nomor (mis. 4/2009).
+              </p>
+            }
+          >
+            <p>
+              Tidak ada hasil untuk &quot;{props.query}&quot; dengan filter ini.{" "}
+              <a
+                class={css(linkStyles.base, styles.unfiltered)}
+                href={props.unfilteredHref}
+              >
+                Cari tanpa filter
+              </a>
+            </p>
+          </Show>
         </output>
       </Show>
       <Show when={state() === "loading" && pages().length === 0}>

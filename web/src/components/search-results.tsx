@@ -32,7 +32,12 @@ export const searchStyles = stylex.create({
     borderBlockEndStyle: "solid",
     borderBlockEndWidth: 1,
   },
-  name: { fontSize: size.base, fontWeight: 600 },
+  name: {
+    textDecoration: { default: "none", ":hover": "underline" },
+    color: color.text,
+    fontSize: size.base,
+    fontWeight: 600,
+  },
   meta: {
     gap: `${space.s1} ${space.s3}`,
     alignItems: "center",
@@ -114,7 +119,7 @@ const LawItem = (props: {
 }) => (
   <li class={css(searchStyles.item)}>
     <a
-      class={css(searchStyles.name, linkStyles.base)}
+      class={css(linkStyles.base, searchStyles.name)}
       href={props.href ?? props.law.url}
     >
       <MatchedText text={props.name ?? props.law.name} query={props.query} />

@@ -6,7 +6,6 @@ import type {
 import type { Catalog, LawCatalogEntry } from "./catalog-record.ts";
 import { isGone, JENIS, stageLabel } from "./labels.ts";
 import { isLawHref, jenisOf } from "./paths.ts";
-import { SITE_JENIS } from "./schemas.ts";
 import type { RegulationsSearch, SiteJenis } from "./schemas.ts";
 import { isPresent } from "./text.ts";
 
@@ -14,10 +13,16 @@ export const PAGE_SIZE = 50;
 export const PERATURAN_PATH = "/peraturan/";
 export const BILLS_URL = "/peraturan/?jenis=ruu";
 
+/** The kinds of law the list can show, in the order shown; Perppu and the UUD go by their citation word. */
 export const REGULATION_JENIS = [
-  ...SITE_JENIS.map((value) => ({ value, label: JENIS[value].label })),
-  { value: "ruu", label: "RUU (Sedang dibahas)" },
-] as const;
+  { value: "uu", label: JENIS.uu.label },
+  { value: "pp", label: JENIS.pp.label },
+  { value: "perpres", label: JENIS.perpres.label },
+  { value: "perppu", label: JENIS.perppu.cite },
+  { value: "uud", label: JENIS.uud.cite },
+  { value: "uud-perubahan", label: JENIS["uud-perubahan"].cite },
+  { value: "ruu", label: "RUU" },
+] as const satisfies readonly { value: SiteJenis | "ruu"; label: string }[];
 
 export const REGULATION_STATUSES = [
   { value: "berlaku", label: "Berlaku" },
@@ -247,6 +252,40 @@ export const availableYears = (items: readonly RegulationItem[]) =>
   [...new Set(items.map((item) => item.year))]
     .filter((year) => year > 0)
     .toSorted((a, b) => b - a);
+
+/** How many items each jenis has under the other filters, so a kind of law tells what choosing it gives; "" is every kind. */
+export const countByJenis = (
+  items: readonly RegulationItem[],
+  filters: RegulationFilters
+) => {
+  const narrowed = filterRegulations(items, { ...filters, jenis: "" });
+  const counts = new Map<string, number>([["", narrowed.length]]);
+
+  for (const { jenis } of narrowed) {
+    counts.set(jenis, (counts.get(jenis) ?? 0) + 1);
+  }
+
+  return counts;
+};
+
+/** Sorted items split where the year changes; year 0 is an item without one. */
+export const groupByYear = <Item extends { year: number }>(
+  items: readonly Item[]
+) => {
+  const groups: { year: number; items: Item[] }[] = [];
+
+  for (const item of items) {
+    const last = groups.at(-1);
+
+    if (last?.year === item.year) {
+      last.items.push(item);
+    } else {
+      groups.push({ year: item.year, items: [item] });
+    }
+  }
+
+  return groups;
+};
 
 export const paginateRegulations = (
   items: readonly RegulationItem[],

@@ -25,6 +25,7 @@ const styles = stylex.create({
     alignItems: "center",
     display: "flex",
     flexWrap: "wrap",
+    marginBlockStart: space.s6,
   },
   step: {
     borderColor: {
@@ -40,7 +41,7 @@ const styles = stylex.create({
     textDecoration: "none",
     alignItems: "center",
     color: {
-      default: color.accent,
+      default: color.text,
       ":is([data-disabled])": color.textMuted,
     },
     cursor: { default: "pointer", ":is([data-disabled])": "default" },

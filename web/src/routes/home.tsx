@@ -1,6 +1,8 @@
 import { Meta } from "@solidjs/meta";
+import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import { createMemo, For } from "solid-js";
+import { createMemo, For, Show } from "solid-js";
+import ArrowRight from "~icons/ph/arrow-right";
 import Briefcase from "~icons/ph/briefcase";
 import CarProfile from "~icons/ph/car-profile";
 import Fingerprint from "~icons/ph/fingerprint";
@@ -10,19 +12,19 @@ import ShieldCheck from "~icons/ph/shield-check";
 import ShoppingBag from "~icons/ph/shopping-bag";
 import UsersThree from "~icons/ph/users-three";
 
-import { DraftRows, LawRows } from "../components/law-rows.tsx";
+import { DraftCards, LawCards } from "../components/law-cards.tsx";
 import { slashed } from "../lib/paths.ts";
 import { draftBillsQuery, overviewQuery } from "../lib/queries.ts";
-import { SEARCH_EXAMPLES } from "../lib/quick-search.ts";
-import { BILLS_URL, regulationsUrl } from "../lib/regulations.ts";
+import { regulationsUrl } from "../lib/regulations.ts";
 import { Router } from "../router.tsx";
+import { card } from "../styles/card.ts";
 import { css } from "../styles/css.ts";
-import { linkClass, linkStyles } from "../styles/link.ts";
-import { color, media, size, space } from "../styles/tokens.stylex.ts";
+import { linkStyles } from "../styles/link.ts";
+import { color, size, space } from "../styles/tokens.stylex.ts";
 
 const styles = stylex.create({
   hero: {
-    paddingBlock: `${space.s5} ${space.s6}`,
+    paddingBlockEnd: space.s6,
     maxWidth: "46rem",
   },
   title: {
@@ -30,53 +32,29 @@ const styles = stylex.create({
     marginBlockEnd: space.s2,
   },
   lead: { margin: 0, color: color.textMuted, fontSize: size.lg },
-  examples: {
-    margin: `${space.s4} 0 0`,
-    color: color.textMuted,
+  section: { paddingBlockEnd: `calc(${space.s6} + ${space.s5})` },
+  head: {
+    alignItems: "center",
     columnGap: space.s4,
     display: "flex",
     flexWrap: "wrap",
-    fontSize: size.sm,
+    justifyContent: "space-between",
+    marginBlockEnd: space.s3,
   },
-  example: { paddingBlock: space.s2 },
-  problems: { paddingBlockEnd: space.s7 },
-  heading: { marginBlock: `0 ${space.s4}` },
-  grid: {
-    margin: 0,
-    padding: 0,
-    gap: space.s3,
-    listStyle: "none",
-    display: "grid",
-    gridTemplateColumns: {
-      [media.phone]: "1fr",
-      [media.tablet]: "1fr 1fr",
-      default: "repeat(4, 1fr)",
-    },
-  },
-  problem: {
-    padding: space.s4,
-    borderColor: { default: color.line, ":hover": color.text },
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    gap: space.s3,
-    textDecoration: "none",
+  heading: { margin: 0 },
+  all: {
+    marginBlock: `calc((${size.tap} - 1.5em) / -2)`,
+    textDecoration: { default: "none", ":hover": "underline" },
     alignItems: "center",
-    blockSize: "100%",
-    boxSizing: "border-box",
     color: color.text,
-    display: "flex",
-    fontWeight: 600,
+    columnGap: space.s2,
+    display: "inline-flex",
+    fontSize: size.sm,
     minBlockSize: size.tap,
   },
-  icon: { flexShrink: 0 },
-  columns: {
-    gap: space.s7,
-    display: "grid",
-    gridTemplateColumns: { [media.tablet]: "1fr", default: "2fr 1fr" },
-  },
-  small: { fontSize: size.sm },
 });
+
+const NEWEST_LAWS = 4;
 
 const PROBLEMS = [
   {
@@ -113,6 +91,27 @@ const PROBLEMS = [
   },
 ];
 
+const Section = (props: {
+  title: string;
+  all?: { href: string; label: string };
+  children: JSX.Element;
+}) => (
+  <section class={css(styles.section)}>
+    <div class={css(styles.head)}>
+      <h2 class={css(styles.heading)}>{props.title}</h2>
+      <Show when={props.all}>
+        {(all) => (
+          <a class={css(linkStyles.base, styles.all)} href={all().href}>
+            {all().label}
+            <ArrowRight width="16" height="16" aria-hidden="true" />
+          </a>
+        )}
+      </Show>
+    </div>
+    {props.children}
+  </section>
+);
+
 const Home = () => {
   const overview = createMemo(async () => await overviewQuery());
   const drafts = createMemo(async () => await draftBillsQuery());
@@ -126,22 +125,29 @@ const Home = () => {
       <section class={css(styles.hero)}>
         <h1 class={css(styles.title)}>Hukum Indonesia, mudah dibaca.</h1>
         <p class={css(styles.lead)}>
-          Pilih masalah Anda di bawah, atau ketik di “Cari peraturan” di atas.
+          Pilih masalah Anda di bawah, atau ketik di kolom pencarian di atas.
         </p>
       </section>
 
-      <section class={css(styles.problems)}>
-        <h2 class={css(styles.heading)}>Cari menurut masalah</h2>
-        <ul class={css(styles.grid)}>
+      <Show when={drafts().length > 0}>
+        <Section title="Sedang dibahas">
+          <DraftCards drafts={drafts()} />
+        </Section>
+      </Show>
+      <Section
+        title="Masalah sehari-hari"
+        all={{ href: slashed(Router.paths.topik), label: "Semua topik" }}
+      >
+        <ul class={css(card.grid)}>
           <For each={PROBLEMS}>
             {({ label, query, icon: Icon }) => (
               <li>
                 <a
-                  class={css(linkStyles.base, styles.problem)}
+                  class={css(linkStyles.base, card.base)}
                   href={regulationsUrl({ q: query, status: "berlaku" })}
                 >
                   <Icon
-                    class={css(styles.icon)}
+                    class={css(card.icon)}
                     width="24"
                     height="24"
                     aria-hidden="true"
@@ -152,41 +158,16 @@ const Home = () => {
             )}
           </For>
         </ul>
-        <p class={css(styles.examples)}>
-          <span class={css(styles.example)}>Contoh pencarian:</span>
-          <For each={SEARCH_EXAMPLES}>
-            {(example) => (
-              <a
-                class={css(linkStyles.base, styles.example)}
-                href={regulationsUrl({ q: example })}
-              >
-                {example}
-              </a>
-            )}
-          </For>
-        </p>
-      </section>
-
-      <div class={css(styles.columns)}>
-        <section>
-          <h2>Peraturan terbaru</h2>
-          <LawRows laws={overview().latest} />
-          <p class={css(styles.small)}>
-            <a class={linkClass} href={slashed(Router.paths.peraturan)}>
-              Semua peraturan
-            </a>
-          </p>
-        </section>
-        <section>
-          <h2>Sedang dibahas</h2>
-          <DraftRows drafts={drafts()} />
-          <p class={css(styles.small)}>
-            <a class={linkClass} href={BILLS_URL}>
-              Semua yang sedang dibahas
-            </a>
-          </p>
-        </section>
-      </div>
+      </Section>
+      <Section
+        title="Peraturan terbaru"
+        all={{
+          href: slashed(Router.paths.peraturan),
+          label: "Semua peraturan",
+        }}
+      >
+        <LawCards laws={overview().latest.slice(0, NEWEST_LAWS)} />
+      </Section>
     </main>
   );
 };

@@ -31,6 +31,7 @@ import {
   availableYears,
   buildCatalogItems,
   buildInitialItems,
+  countByJenis,
   filterRegulations,
   paginateRegulations,
   PERATURAN_PATH,
@@ -63,25 +64,25 @@ const styles = stylex.create({
   },
   clear: {
     alignItems: "center",
+    color: color.text,
     display: "inline-flex",
     fontSize: size.sm,
     marginBlockEnd: space.s2,
     minBlockSize: size.tap,
   },
   count: {
-    marginBlock: `${space.s3} ${space.s2}`,
+    margin: 0,
     color: color.textMuted,
     fontSize: size.sm,
     minBlockSize: "1.6em",
   },
+  atEnd: { marginInlineStart: { default: "auto", [media.phone]: 0 } },
+  above: { marginBlockEnd: space.s2 },
+  empty: { marginBlockStart: space.s6 },
 });
 
 const countText = ({ total, start, end, pageCount }: Shown) => {
   const all = total.toLocaleString("id-ID");
-
-  if (total === 0) {
-    return "Tidak ada peraturan yang cocok dengan filter ini.";
-  }
 
   return pageCount === 1
     ? `${all} peraturan`
@@ -91,13 +92,9 @@ const countText = ({ total, start, end, pageCount }: Shown) => {
 const RegulationList = (props: {
   shown: Shown;
   query: string;
-  hasEveryLaw: boolean;
   getHref: (page: number) => string;
 }) => (
   <>
-    <p class={css(styles.count)} aria-live="polite">
-      <Show when={props.hasEveryLaw}>{countText(props.shown)}</Show>
-    </p>
     <RegulationRows items={props.shown.items} query={props.query} />
     <RegulationPagination
       page={props.shown.page}
@@ -186,7 +183,30 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
       ? [{ label: "Peraturan" }]
       : [{ href: PERATURAN_PATH, label: "Peraturan" }, { label: "Pencarian" }];
 
-  const yearOptions = () => availableYears(items()).map(yearOption);
+  const filledYears = createMemo(
+    () =>
+      availableYears(filterRegulations(items(), { ...search(), tahun: "" })),
+    { equals: (a, b) => a.join(",") === b.join(",") }
+  );
+
+  const filledYearOptions = createMemo(() => filledYears().map(yearOption));
+
+  // WARNING: the chosen year can hold no law under the other filters; without its option the picker shows no value.
+  const yearOptions = () => {
+    const chosen = Number(tahun());
+
+    return chosen === 0 || filledYears().includes(chosen)
+      ? filledYearOptions()
+      : [yearOption(chosen), ...filledYearOptions()];
+  };
+
+  const jenisCounts = createMemo(() =>
+    catalog() === undefined || query() !== ""
+      ? undefined
+      : countByJenis(items(), search())
+  );
+
+  const unfilteredHref = () => regulationsUrl({ q: query() });
 
   createEffect(query, () => {
     focusResults(heading);
@@ -235,23 +255,52 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
         jenis={jenis()}
         tahun={tahun()}
         status={status()}
-        resetHref={PERATURAN_PATH}
+        jenisCounts={jenisCounts()}
+        resetHref={unfilteredHref()}
+        getJenisHref={(next) =>
+          regulationsUrl(
+            v.parse(regulationsSearch, {
+              ...search(),
+              jenis: next,
+              halaman: 1,
+            })
+          )
+        }
         onChange={(next) => {
           navigate(
-            regulationsUrl(v.parse(regulationsSearch, { ...next, q: query() })),
+            regulationsUrl(
+              v.parse(regulationsSearch, { ...search(), ...next, halaman: 1 })
+            ),
             { scroll: false }
           );
         }}
-      />
+      >
+        <Show when={query() === ""}>
+          <p class={css(styles.count, styles.atEnd)} aria-live="polite">
+            <Show when={catalog() !== undefined}>
+              {countText(shown())}
+              <Show when={shown().total > 1}>, terbaru dulu</Show>
+            </Show>
+          </p>
+        </Show>
+      </RegulationFilters>
       <Show
         when={query() !== ""}
         fallback={
-          <RegulationList
-            shown={shown()}
-            query=""
-            hasEveryLaw={catalog() !== undefined}
-            getHref={(next) => regulationsUrl({ ...search(), halaman: next })}
-          />
+          <Show
+            when={catalog() === undefined || shown().total > 0}
+            fallback={
+              <p class={css(styles.empty)}>
+                Tidak ada peraturan yang cocok dengan semua filter ini.
+              </p>
+            }
+          >
+            <RegulationList
+              shown={shown()}
+              query=""
+              getHref={(next) => regulationsUrl({ ...search(), halaman: next })}
+            />
+          </Show>
         }
       >
         <div class={css(searchStyles.results)}>
@@ -269,10 +318,12 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
           </Show>
           <Show when={catalog() !== undefined && shown().total > 0}>
             <SearchGroup title="Peraturan">
+              <p class={css(styles.count, styles.above)} aria-live="polite">
+                {countText(shown())}
+              </p>
               <RegulationList
                 shown={shown()}
                 query={query()}
-                hasEveryLaw
                 getHref={(next) =>
                   regulationsUrl({ ...search(), q: query(), halaman: next })
                 }
@@ -286,6 +337,7 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
             tahun={tahun()}
             status={status()}
             othersEmpty={othersEmpty()}
+            unfilteredHref={unfilteredHref()}
             statuses={statuses()}
           />
         </div>
