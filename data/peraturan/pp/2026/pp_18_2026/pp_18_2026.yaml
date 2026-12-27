@@ -36,7 +36,7 @@ versions:
   ocr: true
   ocr_engine: indra
   ocr_fixed: 1
-  ocr_unknown: 1270
+  ocr_unknown: 1271
   checks:
     version: 3
     failed: []
@@ -72,4 +72,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/5391/pp-no-57-tahun-2013
       note: null
 uji_materi: null
-recheck: Lampiran tables read again (rule S44)
