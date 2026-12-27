@@ -48,6 +48,7 @@ def _version_row(row: VersionRow) -> dict[str, Any]:
 def _merged_record(laws: Laws, koleksi: Koleksi, merged: Merged,
                    rows: list[VersionRow]) -> dict[str, Any]:
     base, point = koleksi.base, merged.point
+    source = laws.regulations.text_law(base)
     return {
         "date": point.get("date", UNDEFINED),
         "title": koleksi.name if koleksi.named else base.subject or base.title,
@@ -55,6 +56,8 @@ def _merged_record(laws: Laws, koleksi: Koleksi, merged: Merged,
         "status": status_of(base.status),
         "amended": laws.regulations.amendment_count(base),
         "base": {"label": cite_id(base.id), "href": f"/{base.path}"},
+        # whose Penjelasan stands under the text, when the base only enacts a Perppu
+        "textOf": UNDEFINED if source.id == base.id else cite_id(source.id),
         "amendments": [_citation(laws, i, base.id) for i in point.get("after") or []],
         "amendedBy": _amending(laws, koleksi),
         "versions": [_version_row(row) for row in rows],
@@ -122,8 +125,8 @@ def export_collections(laws: Laws, stage: Path) -> str:
     for koleksi in collections:
         if not _SLUG.fullmatch(koleksi.slug):
             raise ValueError(f"Invalid collection slug: {koleksi.slug}")
-    jobs = [(k.base.folder / k.base.text_version["text"], k.base.akn)
-            for k in collections if k.base.has_text]
+    sources = [laws.regulations.text_law(k.base) for k in collections if k.base.has_text]
+    jobs = [(source.folder / source.text_version["text"], source.akn) for source in sources]
     with ProcessPoolExecutor() as pool:
         originals = pool.map(_read_original, jobs)                 # in the order of ``collections``
         for koleksi in collections:

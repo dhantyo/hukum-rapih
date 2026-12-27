@@ -14,7 +14,12 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/337869/uu-no-1-tahun-2026
 source_pdf_url: https://peraturan.bpk.go.id/Download/400929/UU%20Nomor%201%20Tahun%202026.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_23_2014
+    at: Pasal VI
+    changes:
+      diubah:
+      - '238'
   amended_by: []
   revokes: []
   revoked_by: []

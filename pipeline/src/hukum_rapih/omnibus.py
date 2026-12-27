@@ -13,6 +13,7 @@ states the changes.
 from __future__ import annotations
 
 import re
+from collections.abc import Callable
 from dataclasses import asdict, dataclass
 from functools import lru_cache
 from pathlib import Path
@@ -41,21 +42,23 @@ MISCITED = re.compile(r"\b(beberapa\s+ketentuan)\s+(?:dalam\s+)?Undang(?:-Undang
                       r"(?=\d+\s+Tahun\s+\d{4}\s+tentang\b)", re.IGNORECASE)
 # What the lead-in says is done, after the citation, its title, publication data and chain; its colon
 # may be missing before the list (UU 11/2020, UU 36/2009).
-CHANGED = re.compile(r"\b(?:diubah|dihapus|disisipkan)\b(?:(?!\s1\.\s)[^:]){0,120}(?::|(?=\s1\.\s))",
-                     re.IGNORECASE)
+# Or only "…, sebagai berikut:" before the list, the verb left out (UU 7/2021, UU 8/1983).
+CHANGED = re.compile(r"\b(?:diubah|dihapus|disisipkan)\b(?:(?!\s1\.\s)[^:]){0,120}(?::|(?=\s1\.\s))"
+                     r"|\),\s+sebagai\s+berikut:(?=\s+1\.\s)", re.IGNORECASE)
 # The laws whose changes are merged, by year: ``scripts/compare_omnibus.py`` found the same changes in
 # two PDFs, Perppu 2/2022 and the Lampiran of UU 6/2023, which prints it again (decision 0084).
 MERGED = frozenset({
-    "uu_2_1981", "uu_5_1997", "uu_10_1997", "uu_36_1999", "uu_41_1999", "uu_29_2000", "uu_22_2001",
-    "uu_2_2002", "uu_28_2002", "uu_32_2002", "uu_13_2003", "uu_19_2003", "uu_31_2004", "uu_38_2004",
+    "uu_2_1981", "uu_6_1983", "uu_8_1983", "uu_7_1992", "uu_25_1992", "uu_5_1997", "uu_10_1997",
+    "uu_36_1999", "uu_41_1999", "uu_29_2000", "uu_36_2000", "uu_37_2000", "uu_22_2001", "uu_2_2002",
+    "uu_28_2002", "uu_32_2002", "uu_13_2003", "uu_19_2003", "uu_31_2004", "uu_38_2004", "uu_40_2004",
     "uu_23_2007", "uu_25_2007", "uu_26_2007", "uu_27_2007", "uu_40_2007", "uu_17_2008", "uu_20_2008",
-    "uu_1_2009", "uu_4_2009", "uu_10_2009", "uu_18_2009", "uu_22_2009", "uu_30_2009", "uu_32_2009",
-    "uu_33_2009", "uu_35_2009", "uu_36_2009", "uu_38_2009", "uu_39_2009", "uu_41_2009", "uu_44_2009",
-    "uu_13_2010", "uu_1_2011", "uu_4_2011", "uu_6_2011", "uu_20_2011", "uu_24_2011", "uu_2_2012",
-    "uu_16_2012", "uu_18_2012", "uu_18_2013", "uu_19_2013", "uu_3_2014", "uu_6_2014", "uu_7_2014",
-    "uu_21_2014", "uu_30_2014", "uu_32_2014", "uu_33_2014", "uu_39_2014", "uu_7_2016", "uu_13_2016",
-    "uu_20_2016", "uu_2_2017", "uu_6_2017", "uu_18_2017", "uu_8_2019", "uu_11_2019", "uu_17_2019",
-    "uu_22_2019",
+    "uu_21_2008", "uu_1_2009", "uu_4_2009", "uu_10_2009", "uu_18_2009", "uu_22_2009", "uu_30_2009",
+    "uu_32_2009", "uu_33_2009", "uu_35_2009", "uu_36_2009", "uu_38_2009", "uu_39_2009", "uu_41_2009",
+    "uu_44_2009", "uu_13_2010", "uu_1_2011", "uu_4_2011", "uu_6_2011", "uu_20_2011", "uu_24_2011",
+    "uu_2_2012", "uu_16_2012", "uu_18_2012", "uu_18_2013", "uu_19_2013", "uu_3_2014", "uu_6_2014",
+    "uu_7_2014", "uu_21_2014", "uu_23_2014", "uu_30_2014", "uu_32_2014", "uu_33_2014", "uu_39_2014",
+    "uu_7_2016", "uu_13_2016", "uu_20_2016", "uu_2_2017", "uu_6_2017", "uu_18_2017", "uu_8_2019",
+    "uu_11_2019", "uu_17_2019", "uu_22_2019",
 })
 HEADING_LINES = 7    # a pasal's heading, its ayat label and the lead-in
 REACH = 6000         # a chain of eight amending laws, each with title and publication data
@@ -157,7 +160,7 @@ INSIDE = re.compile(r"\s*(?:pada\s+angka\s+\d+[a-z]?|(?<=[Aa]ntara)\s+angka\s+\d
                     r"\s+dalam\s+Pasal\s+(\d+[A-Z]?)\b,?")
 _STARTS = r"(?=(?:Ketentuan|Di\s?antara|Judul|Setelah|Pasal\s+\d+[A-Z]*\s+(?:pada\s+angka|di\s?hapus))\b)"
 # An instruction put into a block, under its new number: "6a. Di antara Pasal 7 dan Pasal 8 disisipkan ...".
-PUT_IN = re.compile(r"(?<!\S)\d+[a-z]\.\s+" + _STARTS)
+PUT_IN = re.compile(r"(?<!\S)\d+[a-z]\.\s*" + _STARTS)          # "47a.Ketentuan" too
 
 
 def _steps(bluebell: str) -> list[str]:
@@ -196,15 +199,17 @@ def through(bluebell: str, omnibus: str) -> dict[str, list[Instruction]]:
     return out
 
 
-def instructions_for(bluebell: str, entry: dict | None, base: str = "") -> list[Instruction]:
+def instructions_for(bluebell: str, entry: dict, text_of: Callable[[str], str]) -> list[Instruction]:
     """The instructions of an amending law for the law its ``amends`` entry names, from its text:
-    those of its own Pasal I, or the block of an omnibus law. ``base`` is the text of the law it
-    amends: when that is an omnibus law, only the changes to its own pasal count."""
-    if entry and entry.get("at"):
+    those of its own Pasal I, the block of an omnibus law, or those inside the omnibus law it
+    amends. Of a law that amends an omnibus law, only the changes to its own pasal count for that
+    one. ``text_of`` gives the stored text of a law."""
+    if entry.get("through"):
+        return through(bluebell, text_of(entry["through"])).get(entry["id"], [])
+    if entry.get("at"):
         return instructions(bluebell, entry["id"])
-    if base and blocks(base):
-        return through(bluebell, base).get("", [])
-    return ordinary_instructions(bluebell)
+    amended = text_of(entry["id"])
+    return through(bluebell, amended).get("", []) if blocks(amended) else ordinary_instructions(bluebell)
 
 
 def _entry(amending: dict | None, target: str) -> dict:
@@ -222,25 +227,27 @@ def replaced_by(amending: dict | None, amended_by: list[str], target: str, recor
     return [law for law in amended_by if law in repealed and _entry(records.get(law), target).get("at")]
 
 
-def split_for(rec: dict, folder: Path, target: str, base: str = "") -> dict | None:
+def split_for(rec: dict, folder: Path, target: str, text_of: Callable[[str], str]) -> dict | None:
     """What ``rec`` says about ``target``, pasal by pasal, as ``amendments.split`` gives it; None when
-    it does not amend that law or no instruction was found. ``base``: the text of ``target``."""
+    it does not amend that law or no instruction was found."""
     entry = _entry(rec, target)
     if not entry:
         return None
-    if not entry.get("at") and not (base and blocks(base)):
+    if not entry.get("at") and not blocks(text_of(target)):
         return split(rec, folder)
     texts = [v["text"] for v in rec.get("versions") or [] if v.get("text")]
-    found = instructions_for((folder / texts[-1]).read_text(), entry, base) if texts else []
+    found = instructions_for((folder / texts[-1]).read_text(), entry, text_of) if texts else []
     return {"id": rec["id"], "amends": target, "instructions": [asdict(i) for i in found]} if found else None
 
 
-def amends(stated: list[dict], bluebell: str) -> list[dict]:
+def amends(stated: list[dict], bluebell: str, text_of: Callable[[str], str], omnibus: str = "") -> list[dict]:
     """The ``amends`` entries of an omnibus law for the targets whose changes are merged, from its
-    ``relations``, each with the pasal it changes."""
-    return [{"id": r["target"], "at": r["at"], "changes": changes_of(instructions(bluebell, r["target"]))}
-            for r in stated if r["type"] == "substitution" and r["confidence"] == "clean"
-            and r["target"] in MERGED]
+    ``relations``, each with the pasal it changes; with ``omnibus``, of a law that changes them
+    inside that omnibus law."""
+    entries = [{"id": r["target"], "at": r["at"], **({"through": omnibus} if omnibus else {})}
+               for r in stated if r["type"] == "substitution" and r["confidence"] == "clean"
+               and r["target"] in MERGED]
+    return [{**entry, "changes": changes_of(instructions_for(bluebell, entry, text_of))} for entry in entries]
 
 
 def opens(bluebell: str, pasal: str, cite: str) -> bool:

@@ -113,7 +113,7 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
   const points = pointsOf(collection, reading);
 
   const explanation = version.text.explanation
-    ? `Penjelasan menurut teks asli ${version.base.label}.`
+    ? `Penjelasan menurut teks asli ${version.textOf ?? version.base.label}.`
     : undefined;
 
   const strip = {

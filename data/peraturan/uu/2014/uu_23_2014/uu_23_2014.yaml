@@ -19,6 +19,10 @@ relationships:
   - perppu_2_2014
   - uu_2_2015
   - uu_9_2015
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_6_2023
+  - uu_1_2026
   revokes:
   - uu_5_1962
   - uu_32_2004
@@ -692,6 +696,54 @@ history:
     unreadable: []
     not_applied: []
     complete: true
+  - id: uu_23_2014_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 3
+    counts:
+      diubah: 8
+      disisipkan: 2
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_23_2014_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 4
+    counts:
+      diubah: 7
+      disisipkan: 2
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+    undoes:
+    - uu_11_2020
+  - id: uu_23_2014_2026-01-02
+    kind: gabungan
+    date: '2026-01-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_1_2026
+    order: 5
+    counts:
+      diubah: 1
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
   changes:
   - pasal: '101'
     type: diubah
@@ -740,6 +792,132 @@ history:
     by: uu_9_2015
     instruction: 6
     point: uu_23_2014_2015-03-18
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_23_2014_2020-11-02
+    wording: read
+  - pasal: '250'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_23_2014_2020-11-02
+    wording: read
+  - pasal: '251'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_23_2014_2020-11-02
+    wording: read
+  - pasal: '252'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_23_2014_2020-11-02
+    wording: read
+  - pasal: '260'
+    type: diubah
+    by: uu_11_2020
+    instruction: 5
+    point: uu_23_2014_2020-11-02
+    wording: read
+  - pasal: 292A
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 6
+    point: uu_23_2014_2020-11-02
+    wording: read
+  - pasal: '300'
+    type: diubah
+    by: uu_11_2020
+    instruction: 7
+    point: uu_23_2014_2020-11-02
+    wording: read
+  - pasal: '349'
+    type: diubah
+    by: uu_11_2020
+    instruction: 8
+    point: uu_23_2014_2020-11-02
+    wording: read
+  - pasal: '350'
+    type: diubah
+    by: uu_11_2020
+    instruction: 9
+    point: uu_23_2014_2020-11-02
+    wording: read
+  - pasal: 402A
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 10
+    point: uu_23_2014_2020-11-02
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_23_2014_2022-12-30
+    wording: read
+  - pasal: '250'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_23_2014_2022-12-30
+    wording: read
+  - pasal: '251'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_23_2014_2022-12-30
+    wording: read
+  - pasal: '252'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_23_2014_2022-12-30
+    wording: read
+  - pasal: '260'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_23_2014_2022-12-30
+    wording: read
+  - pasal: 292A
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 6
+    point: uu_23_2014_2022-12-30
+    wording: read
+  - pasal: '300'
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 7
+    point: uu_23_2014_2022-12-30
+    wording: none
+  - pasal: '349'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 8
+    point: uu_23_2014_2022-12-30
+    wording: read
+  - pasal: '350'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 9
+    point: uu_23_2014_2022-12-30
+    wording: read
+  - pasal: 402A
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 10
+    point: uu_23_2014_2022-12-30
+    wording: read
+  - pasal: '238'
+    type: diubah
+    by: uu_1_2026
+    instruction: 1
+    point: uu_23_2014_2026-01-02
     wording: read
 relations:
 - mod: textualMod

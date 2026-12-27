@@ -21,6 +21,10 @@ relationships:
   - uu_28_2007
   - perppu_5_2008
   - uu_16_2009
+  - uu_11_2020
+  - uu_7_2021
+  - perppu_2_2022
+  - uu_6_2023
   revokes:
   - uu_8_1967
   - uu_10_1970
@@ -195,18 +199,12 @@ history:
     order: 3
     counts:
       diubah: 47
-      disisipkan: 13
+      disisipkan: 14
       dihapus: 1
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uu_28_2007
-      instruction: 57
-      header: '57. Sebelum Pasal 44 dalam BAB IX disisipkan 1 (satu) pasal, yakni
-        Pasal 43A yang berbunyi sebagai berikut: Pasal 43A (1) Direktur Jenderal Pajak
-        berdasarkan in'
-      affects_wording: true
-    complete: false
+    not_applied: []
+    complete: true
   - id: uu_6_1983_2009-01-01
     kind: gabungan
     date: '2009-01-01'
@@ -222,7 +220,60 @@ history:
     missing_before: 0
     unreadable: []
     not_applied: []
-    complete: false
+    complete: true
+  - id: uu_6_1983_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 5
+    counts:
+      diubah: 10
+      disisipkan: 1
+      dihapus: 2
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_6_1983_2021-10-29
+    kind: gabungan
+    date: '2021-10-29'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_7_2021
+    order: 6
+    counts:
+      diubah: 13
+      disisipkan: 6
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_7_2021
+      instruction: 18
+      header: 'Di antara BAB IX dan BAB X disisipkan 1 (satu) bab, yakni BAB IXA sehingga
+        berbunyi sebagai berikut:'
+      affects_wording: false
+    complete: true
+  - id: uu_6_1983_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 7
+    counts:
+      diubah: 6
+      disisipkan: 1
+      dihapus: 2
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+    undoes:
+    - uu_11_2020
   changes:
   - pasal: '1'
     type: diubah
@@ -1070,6 +1121,12 @@ history:
     instruction: 56
     point: uu_6_1983_2008-01-01
     wording: read
+  - pasal: 43A
+    type: disisipkan
+    by: uu_28_2007
+    instruction: 57
+    point: uu_6_1983_2008-01-01
+    wording: read
   - pasal: '44'
     type: diubah
     by: uu_28_2007
@@ -1087,6 +1144,252 @@ history:
     by: perppu_5_2008
     instruction: 1
     point: uu_6_1983_2009-01-01
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_6_1983_2020-11-02
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_11_2020
+    instruction: 2
+    point: uu_6_1983_2020-11-02
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_11_2020
+    instruction: 3
+    point: uu_6_1983_2020-11-02
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_11_2020
+    instruction: 4
+    point: uu_6_1983_2020-11-02
+    wording: read
+  - pasal: 13A
+    type: dihapus
+    by: uu_11_2020
+    instruction: 5
+    point: uu_6_1983_2020-11-02
+    wording: none
+  - pasal: '14'
+    type: diubah
+    by: uu_11_2020
+    instruction: 6
+    point: uu_6_1983_2020-11-02
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: uu_11_2020
+    instruction: 7
+    point: uu_6_1983_2020-11-02
+    wording: read
+  - pasal: 17B
+    type: diubah
+    by: uu_11_2020
+    instruction: 8
+    point: uu_6_1983_2020-11-02
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_11_2020
+    instruction: 9
+    point: uu_6_1983_2020-11-02
+    wording: read
+  - pasal: 27A
+    type: dihapus
+    by: uu_11_2020
+    instruction: 10
+    point: uu_6_1983_2020-11-02
+    wording: none
+  - pasal: 27B
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 11
+    point: uu_6_1983_2020-11-02
+    wording: read
+  - pasal: '38'
+    type: diubah
+    by: uu_11_2020
+    instruction: 12
+    point: uu_6_1983_2020-11-02
+    wording: read
+  - pasal: 44B
+    type: diubah
+    by: uu_11_2020
+    instruction: 13
+    point: uu_6_1983_2020-11-02
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_7_2021
+    instruction: 1
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_7_2021
+    instruction: 2
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_7_2021
+    instruction: 3
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_7_2021
+    instruction: 4
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: 20A
+    type: disisipkan
+    by: uu_7_2021
+    instruction: 5
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: '25'
+    type: diubah
+    by: uu_7_2021
+    instruction: 6
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: uu_7_2021
+    instruction: 7
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: 27C
+    type: disisipkan
+    by: uu_7_2021
+    instruction: 8
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_7_2021
+    instruction: 9
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: 32A
+    type: disisipkan
+    by: uu_7_2021
+    instruction: 10
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: uu_7_2021
+    instruction: 11
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: '40'
+    type: diubah
+    by: uu_7_2021
+    instruction: 12
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: 43A
+    type: diubah
+    by: uu_7_2021
+    instruction: 13
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: '44'
+    type: diubah
+    by: uu_7_2021
+    instruction: 14
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: 44A
+    type: diubah
+    by: uu_7_2021
+    instruction: 15
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: 44B
+    type: diubah
+    by: uu_7_2021
+    instruction: 16
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: 44C
+    type: disisipkan
+    by: uu_7_2021
+    instruction: 17
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: 44D
+    type: disisipkan
+    by: uu_7_2021
+    instruction: 17
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: 44E
+    type: disisipkan
+    by: uu_7_2021
+    instruction: 19
+    point: uu_6_1983_2021-10-29
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_6_1983_2022-12-30
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_6_1983_2022-12-30
+    wording: read
+  - pasal: 13A
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 3
+    point: uu_6_1983_2022-12-30
+    wording: none
+  - pasal: '15'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 4
+    point: uu_6_1983_2022-12-30
+    wording: read
+  - pasal: 17B
+    type: diubah
+    by: perppu_2_2022
+    instruction: 5
+    point: uu_6_1983_2022-12-30
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 6
+    point: uu_6_1983_2022-12-30
+    wording: read
+  - pasal: 27A
+    type: dihapus
+    by: perppu_2_2022
+    instruction: 7
+    point: uu_6_1983_2022-12-30
+    wording: none
+  - pasal: 27B
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 8
+    point: uu_6_1983_2022-12-30
+    wording: read
+  - pasal: '38'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 9
+    point: uu_6_1983_2022-12-30
     wording: read
 relations:
 - mod: textualMod
