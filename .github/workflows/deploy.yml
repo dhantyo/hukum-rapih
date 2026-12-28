@@ -45,6 +45,27 @@ jobs:
         working-directory: pipeline
         run: uv run hukum-rapih export-corpus --publish "$RUNNER_TEMP/corpus" --public ../web/public
 
+      - name: Install rclone
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash
+          rclone version
+
+      # Sends the release's files while the pages build. The live site does not change: "Publish the
+      # corpus" waits for this, sends anything it missed, and only then moves the pointer.
+      - name: Start uploading the corpus
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          RCLONE_CONFIG_PREVIEW_TYPE: s3
+          RCLONE_CONFIG_PREVIEW_PROVIDER: Cloudflare
+          RCLONE_CONFIG_PREVIEW_REGION: auto
+          RCLONE_CONFIG_PREVIEW_NO_CHECK_BUCKET: "true"
+          RCLONE_CONFIG_PREVIEW_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          RCLONE_CONFIG_PREVIEW_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          export RCLONE_CONFIG_PREVIEW_ENDPOINT="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          nohup bash ../.github/scripts/upload-release.sh --files-only "$RUNNER_TEMP/corpus" preview:hukum-bersih-corpus > "$RUNNER_TEMP/upload.log" 2>&1 &
+          echo "$!" > "$RUNNER_TEMP/upload.pid"
+
       # The build renders every public page from that corpus (prerender-crawler) into dist/client,
       # which the Worker serves as static assets; the Worker itself only answers search, the
       # citation lookup, the JSON endpoints and /data/<release>/.
@@ -72,11 +93,6 @@ jobs:
           done
           printf 'Prerendered %s pages.\n' "$pages" >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Install rclone
-        run: |
-          curl -fsSL https://rclone.org/install.sh | sudo bash
-          rclone version
-
       - name: Publish the corpus to preview R2
         id: corpus
         env:
@@ -95,6 +111,10 @@ jobs:
           : "${RCLONE_CONFIG_PREVIEW_SECRET_ACCESS_KEY:?Preview R2 secret key is required}"
 
           export RCLONE_CONFIG_PREVIEW_ENDPOINT="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
+
+          echo "Waiting for the upload started before the build..."
+          tail --pid="$(cat "$RUNNER_TEMP/upload.pid")" -f /dev/null
+          tail -n 5 "$RUNNER_TEMP/upload.log"
 
           echo "Checking R2 connectivity..."
           rclone lsf preview:hukum-bersih-corpus --max-depth 1
