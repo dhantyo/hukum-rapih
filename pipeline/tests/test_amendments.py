@@ -1,6 +1,14 @@
 import pytest
 
-from hukum_rapih.amendments import Line, changes, instructions, lines, merged_lines, pasal_order
+from hukum_rapih.amendments import (
+    Line,
+    changes,
+    delete_units,
+    instructions,
+    lines,
+    merged_lines,
+    pasal_order,
+)
 
 AMENDING = """PREFACE
   UNDANG-UNDANG NOMOR 3 TAHUN 2020
@@ -391,6 +399,77 @@ def test_a_skipped_instruction_on_the_penjelasan_only_leaves_the_text_complete()
     text = law("Beberapa ketentuan diubah sebagai berikut: 1. Pasal 3 dihapus. 2. Pasal 4 tetap dengan perubahan "
                "penjelasan Pasal 4 ayat (2) sehingga penjelasan Pasal 4 menjadi lain. 3. Pasal 5 dihapus.")
     assert [(i.n, i.affects_wording) for i in instructions(text)] == [(1, True), (2, False), (3, True)]
+
+
+BASE_WITH_UNITS = """BODY
+
+  CHAPTER I - UMUM
+
+    ART 1 -
+      Satu.
+
+  CHAPTER II - TARIF
+
+    PART Kesatu - Umum
+
+      ART 2 -
+        Dua.
+
+    PART Kedua - Denda
+
+      ART 3 -
+        Tiga.
+
+      SUBPART 1 - Bunga
+
+        ART 4 -
+          Empat.
+
+  CHAPTER III - PIDANA
+
+    PART Kedua - Penyidikan
+
+      ART 5 -
+        Lima.
+
+  CHAPTER IV - PENUTUP
+
+    ART 6 -
+      Enam.
+
+ATTACHMENT
+  HEADING PENJELASAN
+
+  ART 5 -
+    Cukup jelas.
+"""
+
+
+@pytest.mark.parametrize("list_of_changes, expected", [
+    ("1. Pasal 1 dihapus. 2. BAB II dihapus. 3. Pasal 6 dihapus.", ["2", "3", "4"]),                  # UU 18/2025
+    ("1. Pasal 1 dihapus. 2. Bagian Kedua BAB II dihapus. 3. Pasal 6 dihapus.", ["3", "4"]),         # UU 18/2025
+    ("1. Pasal 1 dihapus. 2. Bagian Kedua Bab III dihapus. 3. Pasal 6 dihapus.", ["5"]),
+    ("1. Pasal 4 dihapus. 2. Ketentuan Bagian Kedua dihapus. 3. Pasal 6 dihapus.", ["5"]),            # UU 39/2007
+    ("1. Pasal 1 dihapus. 2. BAB II dihapus. 3. Pasal 3 dihapus.", ["2", "4"]),
+    ("1. Pasal 1 dihapus. 2. Judul Bagian Kedua Bab II dihapus. 3. Pasal 6 dihapus.", []),           # UU 18/2025
+])
+def test_a_unit_deleted_whole_deletes_its_pasal(list_of_changes, expected):
+    found = delete_units(instructions(law(f"Beberapa ketentuan diubah sebagai berikut: {list_of_changes}")),
+                         BASE_WITH_UNITS)
+    assert [(p.num, p.kind) for p in found[1].pasal] == [(num, "dihapus") for num in expected]
+    assert found[1].affects_wording is bool(expected)
+
+
+@pytest.mark.parametrize("list_of_changes, unread", [
+    ("1. Pasal 1 dihapus. 2. BAB III dihapus. 3. Pasal 5 dihapus.", False),      # UU 14/2025: only the heading is left
+    ("1. BAB IX dihapus. 2. Pasal 5 dihapus.", False),                           # UU 8/2015: a heading not in the text
+    ("1. BAB IX dihapus. 2. BAB III dihapus.", True),                            # nothing says what it held
+])
+def test_a_deleted_unit_without_pasal_of_its_own(list_of_changes, unread):
+    found = delete_units(instructions(law(f"Beberapa ketentuan diubah sebagai berikut: {list_of_changes}")),
+                         BASE_WITH_UNITS)
+    first = next(i for i in found if "BAB" in i.header)
+    assert (first.pasal, first.affects_wording) == ([], unread)
 
 
 def test_pasal_go_from_z_to_aa():                                        # UU 1/2025, UU 19/2003

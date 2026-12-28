@@ -139,7 +139,7 @@ history:
     counts:
       diubah: 26
       disisipkan: 57
-      dihapus: 7
+      dihapus: 12
     missing_before: 0
     unreadable: []
     not_applied:
@@ -164,17 +164,9 @@ history:
       header: 'Judul Bab VII diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_18_2025
-      instruction: 33
-      header: Bagian Ketiga BAB VII dihapus.
-      affects_wording: true
-    - by: uu_18_2025
       instruction: 34
       header: 'Judul BAB VIII diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
-    - by: uu_18_2025
-      instruction: 38
-      header: BAB XI dihapus.
-      affects_wording: true
     - by: uu_18_2025
       instruction: 39
       header: 'Judul Bab XII diubah sehingga berbunyi sebagai berikut:'
@@ -192,14 +184,10 @@ history:
       header: Judul Bagian Ketiga BAB XII dihapus.
       affects_wording: false
     - by: uu_18_2025
-      instruction: 55
-      header: BAB XIV dihapus.
-      affects_wording: true
-    - by: uu_18_2025
       instruction: 56
       header: Judul BAB XV dihapus.
       affects_wording: false
-    complete: false
+    complete: true
   changes:
   - pasal: '14'
     type: diubah
@@ -729,6 +717,12 @@ history:
     instruction: 32
     point: uu_10_2009_2025-10-29
     wording: read
+  - pasal: '27'
+    type: dihapus
+    by: uu_18_2025
+    instruction: 33
+    point: uu_10_2009_2025-10-29
+    wording: none
   - pasal: '28'
     type: diubah
     by: uu_18_2025
@@ -759,6 +753,18 @@ history:
     instruction: 37
     point: uu_10_2009_2025-10-29
     wording: read
+  - pasal: '50'
+    type: dihapus
+    by: uu_18_2025
+    instruction: 38
+    point: uu_10_2009_2025-10-29
+    wording: none
+  - pasal: '51'
+    type: dihapus
+    by: uu_18_2025
+    instruction: 38
+    point: uu_10_2009_2025-10-29
+    wording: none
   - pasal: '52'
     type: diubah
     by: uu_18_2025
@@ -837,6 +843,18 @@ history:
     instruction: 54
     point: uu_10_2009_2025-10-29
     wording: read
+  - pasal: '62'
+    type: dihapus
+    by: uu_18_2025
+    instruction: 55
+    point: uu_10_2009_2025-10-29
+    wording: none
+  - pasal: '63'
+    type: dihapus
+    by: uu_18_2025
+    instruction: 55
+    point: uu_10_2009_2025-10-29
+    wording: none
   - pasal: '66'
     type: dihapus
     by: uu_18_2025

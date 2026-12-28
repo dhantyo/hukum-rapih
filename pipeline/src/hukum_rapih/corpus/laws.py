@@ -61,7 +61,7 @@ class Amendment:
     date: str | None
     order: int
     gap: int                        # amendments before this one that we do not have
-    data: dict                      # its instructions, as ``amendments.split`` returns them
+    data: dict                      # its instructions, as ``omnibus.split_for`` returns them
 
 
 class Laws:
