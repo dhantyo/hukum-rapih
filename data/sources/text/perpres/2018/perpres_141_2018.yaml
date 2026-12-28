@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/90608/Perpres%20Nomor%20141%20Tahu
 sha256: f6d8592ad503f2d08cbf665881816cf36cbc75e0fd76bc1fefd9f84a113070d5
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 214
 ocr:
   engine: indra
@@ -27,6 +27,7 @@ quality:
   words: 41672
   known: 0.988
   low_pages: []
+  doubtful_pages: []
   blank_pages: []
   maps: []
   languages: {}
