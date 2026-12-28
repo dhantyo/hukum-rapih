@@ -432,18 +432,18 @@ history:
     - by: uu_8_2015
       instruction: 18
       header: BAB V dihapus.
-      affects_wording: true
+      affects_wording: false
     - by: uu_8_2015
       instruction: 20
       header: BAB VI dihapus.
-      affects_wording: true
+      affects_wording: false
     - by: uu_8_2015
       instruction: 49
       header: Ketentuan Pasal 71 tetap, dengan perubahan penjelasan Pasal 71 ayat
         (2), sehingga penjelasan Pasal 71 menjadi sebagaimana ditetapkan dalam penjelasan
         pasal demi
       affects_wording: false
-    complete: false
+    complete: true
   - id: uu_1_2015_2016-07-01
     kind: gabungan
     date: '2016-07-01'
@@ -464,7 +464,7 @@ history:
         c, sehingga penjelasan Pasal 20 huruf c menjadi sebagaimana ditetapkan dalam
         penjelasan pas
       affects_wording: false
-    complete: false
+    complete: true
   - id: uu_1_2015_2020-05-04
     kind: gabungan
     date: '2020-05-04'
@@ -480,7 +480,7 @@ history:
     missing_before: 0
     unreadable: []
     not_applied: []
-    complete: false
+    complete: true
   changes:
   - pasal: '1'
     type: diubah

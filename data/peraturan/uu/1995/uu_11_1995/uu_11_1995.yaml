@@ -185,7 +185,7 @@ history:
     counts:
       diubah: 39
       disisipkan: 19
-      dihapus: 4
+      dihapus: 9
     missing_before: 0
     unreadable: []
     not_applied:
@@ -233,11 +233,7 @@ history:
       header: 'Judul Bagian Pertama diubah sehingga Bagian Pertama berbunyi sebagai
         berikut:'
       affects_wording: false
-    - by: uu_39_2007
-      instruction: 46
-      header: Ketentuan Bagian Kedua dihapus.
-      affects_wording: true
-    complete: false
+    complete: true
   changes:
   - pasal: '1'
     type: diubah
@@ -477,6 +473,36 @@ history:
     type: dihapus
     by: uu_39_2007
     instruction: 45
+    point: uu_11_1995_2007-08-15
+    wording: none
+  - pasal: '45'
+    type: dihapus
+    by: uu_39_2007
+    instruction: 46
+    point: uu_11_1995_2007-08-15
+    wording: none
+  - pasal: '46'
+    type: dihapus
+    by: uu_39_2007
+    instruction: 46
+    point: uu_11_1995_2007-08-15
+    wording: none
+  - pasal: '47'
+    type: dihapus
+    by: uu_39_2007
+    instruction: 46
+    point: uu_11_1995_2007-08-15
+    wording: none
+  - pasal: '48'
+    type: dihapus
+    by: uu_39_2007
+    instruction: 46
+    point: uu_11_1995_2007-08-15
+    wording: none
+  - pasal: '49'
+    type: dihapus
+    by: uu_39_2007
+    instruction: 46
     point: uu_11_1995_2007-08-15
     wording: none
   - pasal: '50'
