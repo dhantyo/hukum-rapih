@@ -79,6 +79,32 @@ tables:
     col: 0
     rows: 2
     cols: 1
+- page: 17
+  first: 22
+  last: 29
+  header: 0
+  rows:
+  - - Akun
+    - Uraian Akun
+    - 31 Desember 2022 (Audited)
+    - 31 Desember 2021 (Audited)
+  - - '311211'
+    - SILPA
+    - 9.457.907.426.911
+    - (674.722.326.273)
+  - - '311212'
+    - Koreksi Pendapatan Tahun Anggaran Yang lalu
+    - (26.247.050.225)
+    - (500.835.220.463)
+  - - Jumlah
+    - ''
+    - 9.431.660.376.686
+    - (1.175.557.546.736)
+  spans:
+  - row: 3
+    col: 0
+    rows: 1
+    cols: 2
 - page: 21
   first: 21
   last: 26
