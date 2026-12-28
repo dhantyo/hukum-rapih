@@ -484,7 +484,7 @@ def test_the_mpr_names_what_it_changes_then_prints_only_that():     # UUD 1945, 
         ("22C", "diubah", ["(1)", "(2)"]), ("23D", "diubah", [])]
     assert lead.pasal[2].text == "Presiden dapat diberhentikan."         # the BAB heading is not its text
     assert lead.pasal[4].text == "Negara memiliki suatu bank sentral."
-    assert [(bab.num, bab.first) for bab in lead.bab] == [("VIIA", "22C")]
+    assert [(h.level, h.num, h.first) for h in lead.headings] == [("bab", "VIIA", "22C")]
 
 
 def test_the_first_two_amendments_of_the_uud_word_their_lead_in_their_own_way():     # Perubahan Pertama, Kedua

@@ -201,7 +201,7 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
         blind_here = False                       # this amendment changes pasal we could not apply
         if found:
             for ins in found:
-                if not ins.pasal:
+                if not ins.pasal and not ins.headings:
                     point["not_applied"].append({"by": by, "instruction": ins.n,
                                                  "header": ins.header[:160],
                                                  "affects_wording": ins.affects_wording})

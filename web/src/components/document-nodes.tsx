@@ -112,15 +112,10 @@ const noteOf = (
     ? notes[node.num]
     : undefined;
 
-const headingNotes = (node: AknNode, notes: DocumentNodesProps["notes"]) => {
-  const name = isPresent(node.num) ? `BAB ${node.num}` : (node.heading ?? "");
-
-  return node.tag === "chapter" &&
-    notes !== undefined &&
-    Object.hasOwn(notes, name)
-    ? notes[name]
+const headingNotes = (node: AknNode, notes: DocumentNodesProps["notes"]) =>
+  isPresent(node.eId) && notes !== undefined && Object.hasOwn(notes, node.eId)
+    ? notes[node.eId]
     : undefined;
-};
 
 const TableCell = (props: { cell: AknNode }) => (
   <Show

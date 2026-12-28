@@ -92,15 +92,11 @@ history:
     order: 1
     counts:
       diubah: 11
-      disisipkan: 23
+      disisipkan: 26
       dihapus: 7
     missing_before: 0
     unreadable: []
     not_applied:
-    - by: uu_5_2018
-      instruction: 18
-      header: 'Judul BAB VI diubah sehingga berbunyi sebagai berikut:'
-      affects_wording: false
     - by: uu_5_2018
       instruction: 28
       header: Ketentuan Pasal 43 tetap, penjelasan Pasal 43 diubah sebagaimana tercantum
@@ -330,7 +326,25 @@ history:
     instruction: 29
     point: uu_15_2003_2018-06-22
     wording: read
-  - pasal: '431'
+  - pasal: 43I
+    type: disisipkan
+    by: uu_5_2018
+    instruction: 29
+    point: uu_15_2003_2018-06-22
+    wording: read
+  - pasal: 43J
+    type: disisipkan
+    by: uu_5_2018
+    instruction: 29
+    point: uu_15_2003_2018-06-22
+    wording: read
+  - pasal: 43K
+    type: disisipkan
+    by: uu_5_2018
+    instruction: 29
+    point: uu_15_2003_2018-06-22
+    wording: read
+  - pasal: 43L
     type: disisipkan
     by: uu_5_2018
     instruction: 29
