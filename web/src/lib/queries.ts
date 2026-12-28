@@ -18,7 +18,9 @@ import {
   getDraftText,
   listDraftBills,
 } from "./drafts";
+import { getLawFirms } from "./law-firms.ts";
 import { getLampiran, getLaw, getLawOverview, getLawText } from "./laws";
+import { getLegalAidIndex, getProvinceLegalAid } from "./legal-aid.ts";
 import { getTopic, listTopics } from "./topics.ts";
 
 export const lawQuery = query(getLaw, "law");
@@ -27,6 +29,15 @@ export const lampiranQuery = query(getLampiran, "lampiran");
 export const overviewQuery = query(getLawOverview, "overview");
 export const topicsQuery = query(listTopics, "topics");
 export const topicQuery = query(getTopic, "topic");
+export const legalAidIndexQuery = query(getLegalAidIndex, "legal-aid");
+
+export const provinceLegalAidQuery = query(
+  getProvinceLegalAid,
+  "province-legal-aid"
+);
+
+export const lawFirmsQuery = query(getLawFirms, "law-firms");
+
 export const collectionQuery = query(getCollection, "collection");
 export const collectionTextQuery = query(getCollectionText, "collection-text");
 

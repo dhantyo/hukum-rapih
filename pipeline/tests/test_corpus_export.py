@@ -24,7 +24,10 @@ def _steps(monkeypatch, search, collections=lambda laws, stage: "collections lin
     monkeypatch.setattr(export, "export_laws", lambda laws, stage, records: "laws line")
     monkeypatch.setattr(export, "export_drafts", lambda data_dir, stage, records: "drafts line")
     monkeypatch.setattr(export, "export_collections", collections)
+    monkeypatch.setattr(export, "export_rag_chunks", lambda stage: "rag line")
     monkeypatch.setattr(export, "export_topics", lambda laws, stage: "topics line")
+    monkeypatch.setattr(export, "export_legal_aid", lambda data_dir, stage: "legal aid line")
+    monkeypatch.setattr(export, "export_law_firms", lambda data_dir, stage: "law firms line")
     monkeypatch.setattr(export, "export_catalog", lambda laws, data_dir, stage: "catalog line")
 
 
@@ -46,7 +49,17 @@ def test_the_index_is_written_while_the_collections_are_exported(monkeypatch, tm
 
     lines = export._export(tmp_path, tmp_path / "stage")
 
-    assert lines == ["laws line", "collections line", "topics line", "drafts line", "catalog line", "search line"]
+    assert lines == [
+        "laws line",
+        "collections line",
+        "rag line",
+        "topics line",
+        "legal aid line",
+        "law firms line",
+        "drafts line",
+        "catalog line",
+        "search line",
+    ]
 
 
 def test_a_failing_index_fails_the_export(monkeypatch, tmp_path):

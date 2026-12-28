@@ -10,12 +10,16 @@ import {
   draftBillsQuery,
   draftTextQuery,
   lampiranQuery,
+  lawFirmsQuery,
+  legalAidIndexQuery,
   overviewQuery,
+  provinceLegalAidQuery,
   topicQuery,
   topicsQuery,
 } from "./lib/queries.ts";
 import {
   compareSearch,
+  lawFirmsSearch,
   lawRouteFilters,
   pasalRouteFilters,
   regulationsSearch,
@@ -56,6 +60,30 @@ export const Router = createRouter({
       component: lazy(async () => await import("./routes/topic.tsx")),
       preload: ({ params }) => {
         void topicQuery(params.slug);
+      },
+    }),
+    {
+      path: "/kantor-hukum",
+      search: lawFirmsSearch,
+      component: lazy(async () => await import("./routes/law-firms.tsx")),
+      preload: () => {
+        void lawFirmsQuery();
+      },
+    },
+    {
+      path: "/bantuan-hukum",
+      component: lazy(async () => await import("./routes/legal-aid.tsx")),
+      preload: () => {
+        void legalAidIndexQuery();
+      },
+    },
+    defineRoute({
+      path: "/bantuan-hukum/:provinsi",
+      component: lazy(
+        async () => await import("./routes/legal-aid-province.tsx")
+      ),
+      preload: ({ params }) => {
+        void provinceLegalAidQuery(params.provinsi);
       },
     }),
     defineRoute({
@@ -126,6 +154,10 @@ export const Router = createRouter({
     {
       path: "/tentang",
       component: lazy(async () => await import("./routes/about.tsx")),
+    },
+    {
+      path: "/tanya",
+      component: lazy(async () => await import("./routes/tanya.tsx")),
     },
     {
       path: "*404",

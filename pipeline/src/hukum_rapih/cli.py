@@ -8,6 +8,7 @@
     export-corpus    write the web corpus (JSON the website reads) from data/ into a folder
     release          publish a corpus folder as a release the website reads, or switch the live one
     import-pdf       record and convert hand-downloaded PDFs (uploads.py)
+    import-obh       record BPHN's list of legal aid organisations from saved pages (sources/bphn_obh.py)
     manifest         print a manifest entry for a local file
     reparse-bpk      re-convert texts from the PDFs on archive.org (read only)
     typed-pdfs       peraturan.go.id's typed PDF for laws whose text was read with OCR (proxies)
@@ -29,6 +30,7 @@ import os
 import sys
 import time
 from collections.abc import Callable, Iterable
+from datetime import date
 from pathlib import Path
 
 from . import __version__
@@ -199,6 +201,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--source", default="peraturan.bpk.go.id", help="host the PDFs came from")
     p.add_argument("--source-url", default="", help="where they can be found again "
                    "(default: https://<source>/)")
+
+    p = sub.add_parser("import-obh", help="record BPHN's list of accredited legal aid organisations")
+    p.add_argument("pages", nargs="+", type=Path, help="every page of the list, saved as text")
+    p.add_argument("--retrieved", required=True, type=date.fromisoformat,
+                   help="the day the pages were saved (YYYY-MM-DD)")
 
     p = sub.add_parser("manifest", help="print a manifest entry for a local file")
     p.add_argument("path", type=Path)
@@ -449,6 +456,12 @@ def main(argv: list[str] | None = None) -> int:
         url = args.source_url or f"https://{args.source}/"
         return _each([str(p) for p in args.pdfs], lambda p: import_pdf(
             Path(p), args.data_dir, args.source, url))
+
+    if args.command == "import-obh":
+        from .sources.bphn_obh import import_list
+
+        print(import_list(args.pages, args.data_dir, args.retrieved))
+        return 0
 
     if args.command == "relations":
         from .history import build as build_history

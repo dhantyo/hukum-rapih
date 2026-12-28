@@ -12,6 +12,9 @@ __pycache__/
 # Node
 node_modules/
 
+# Phone numbers and emails of legal aid organisations (decision 0106)
+data/bantuan-hukum/kontak.yaml
+
 # Local pipeline state
 pipeline/cache/
 .env

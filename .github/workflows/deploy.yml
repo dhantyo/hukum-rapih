@@ -37,6 +37,27 @@ jobs:
         working-directory: pipeline
         run: uv sync
 
+      - name: Install rclone
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash
+          rclone version
+
+      # The phone numbers and emails of legal aid organisations are not in the public repository
+      # (decision 0106). Without them the site would lose them silently, so a missing file stops here.
+      - name: Fetch the private legal aid contacts
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          RCLONE_CONFIG_R2_TYPE: s3
+          RCLONE_CONFIG_R2_PROVIDER: Cloudflare
+          RCLONE_CONFIG_R2_REGION: auto
+          RCLONE_CONFIG_R2_NO_CHECK_BUCKET: "true"
+          RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          export RCLONE_CONFIG_R2_ENDPOINT="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          rclone copyto r2:hukum-bersih-corpus/private/bantuan-hukum/kontak.yaml ../data/bantuan-hukum/kontak.yaml
+          test -s ../data/bantuan-hukum/kontak.yaml
+
       # The pipeline reads data/ and writes the corpus: laws, collections, drafts, the catalog and the
       # Pagefind index. `--publish` stores it as releases/<id>/ and points active-release at it;
       # `--public` writes the active release's catalog and index into web/public, which the build

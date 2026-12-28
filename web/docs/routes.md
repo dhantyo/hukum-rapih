@@ -22,6 +22,14 @@ A bill (`/ruu/:slug/`) shows the text of its newest document with text, as a law
 
 `/topik/` lists the top topics and `/topik/:slug/` shows one (decision 0064; `routes/topics.tsx`, `routes/topic.tsx`), with the timeline of its laws (decision 0065; `components/lineage-chart.tsx`). A topic's slug is checked against `slug` (`lib/schemas.ts`) in `getTopic` and `getTopicLawsView` before its record is read; its list of laws is a server component (`lib/topic-laws-view.tsx`, decision 0081), so `getTopic` gives the record without them. A law's own tag has no topic address: its entry under a topic carries the law's address, as the record gives it. `staticPagePath` lets both prerender; the crawler starts at `/topik/` and finds every topic from its links.
 
+## The legal aid pages
+
+`/bantuan-hukum/` lists the provinces and `/bantuan-hukum/:provinsi/` one province's organisations (decision 0106; `routes/legal-aid.tsx`, `routes/legal-aid-province.tsx`). Build a province's link with `legalAidUrl` (`lib/paths.ts`). Both this list and the law firms show contacts with `components/contact-list.tsx`: a button to call or write, and one that copies; on a computer (`pointer: fine`, after hydration) an email opens Gmail instead of `mailto:`. Both prerender like the topics; the crawler starts at `/bantuan-hukum/`. The header has no room for them on a phone, so they stand under its "Tanya" with the law firms: `helpSections` (`lib/site-sections.ts`) lists the three, `HelpNav` shows them as tabs on each of their pages, and "Tanya" is marked on all of them. The footer links the three too. The chat links both lists (`components/help-links.tsx`) before the first question and in `components/legal-help-card.tsx` under the newest answer.
+
+## The law firms page
+
+`/kantor-hukum/` (decision 0107; `routes/law-firms.tsx`) prerenders every firm, below the problems in everyday words (`components/topic-grid.tsx`), which go once one is chosen; `?topik=` and `?provinsi=` (`lawFirmsSearch`) apply after hydration. Build the link with `lawFirmsUrl` (`lib/paths.ts`). The chat's topic is the `topic` of its answer (`lib/law-chat-schema.ts`). A new topic goes in `lib/lawyer-topics.ts`, with its everyday words, and in the firms' `topics` in `data/kantor-hukum/firma.yaml`.
+
 ## Search params
 
 Declare a valibot schema in `lib/schemas.ts`, set it as the route's `search`, and parse `queryOf(props.location.search)` (`lib/paths.ts`) with `v.parse(schema, ...)` in the page and in its preload. Not `location.query`: the router makes a memo for each key it is first asked for, under its own owner, which Solid warns of (`RUN_WITH_ANCESTOR_OWNER`). A schema never throws: use `v.fallback` for a value the page can ignore. Example: `regulationsSearch`, the text, filters and page of `/peraturan/`.

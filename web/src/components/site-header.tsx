@@ -3,7 +3,7 @@ import * as stylex from "@stylexjs/stylex";
 import { createMemo, createSignal, For, onSettled } from "solid-js";
 
 import { followHeader } from "../lib/header-follow.ts";
-import { slashed } from "../lib/paths.ts";
+import { isWithin, siteSections } from "../lib/site-sections.ts";
 import { Router } from "../router.tsx";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
@@ -127,25 +127,18 @@ const styles = stylex.create({
   },
 });
 
-const TRAILING_SLASH = /\/$/u;
-
-const sections = [
-  { href: slashed(Router.paths.peraturan), label: "Peraturan" },
-  { href: slashed(Router.paths.topik), label: "Topik" },
-  { href: slashed(Router.paths.tentang), label: "Tentang" },
-];
-
-const SectionLink = (props: { href: string; label: string }) => {
+const SectionLink = (props: {
+  href: string;
+  label: string;
+  covers?: readonly string[];
+}) => {
   const location = useLocation();
 
-  const active = createMemo(() => {
-    const section = props.href.replace(TRAILING_SLASH, "");
-
-    return (
-      location.pathname === section ||
-      location.pathname.startsWith(`${section}/`)
-    );
-  });
+  const active = createMemo(() =>
+    (props.covers ?? [props.href]).some((href) =>
+      isWithin(location.pathname, href)
+    )
+  );
 
   return (
     <a
@@ -183,9 +176,13 @@ export const SiteHeader = () => {
           </div>
           <div class={css(styles.end)}>
             <nav class={css(styles.nav)} aria-label="Utama">
-              <For each={sections}>
+              <For each={siteSections}>
                 {(section) => (
-                  <SectionLink href={section.href} label={section.label} />
+                  <SectionLink
+                    href={section.href}
+                    label={section.label}
+                    covers={section.covers}
+                  />
                 )}
               </For>
             </nav>

@@ -26,7 +26,8 @@ from .tables import join as join_tables
 from .tables import table_of
 from .vocabulary import CLOSING_LINES, PEMBUKAAN_HEADS
 
-PARSER_VERSION = 50  # 50: "M enimbang", a font's gap after the M (rule L37; 2026-12-28: Perda Kab. Tegal 16/2006 had its Pembukaan in the title)
+PARSER_VERSION = 51  # 51: a fraction printed over two lines is one line with a slash (rule P33; 2026-12-28: PP 35/2021 Pasal 16)
+# 50: "M enimbang", a font's gap after the M (rule L37; 2026-12-28: Perda Kab. Tegal 16/2006 had its Pembukaan in the title)
 # 49: a place and a date alone after the last pasal are the signing (rules L36, S59; 2026-12-28: Perda Prov. Jawa Tengah 7/1990 "Semarang, 24 Maret 1990"), and a law whose Pasal 1 lost its heading opens at Pasal 2 (S58)
 # 48: a misread heading the headings around it confirm ("Pasa 42", "1 Pasal 39") is restored, and the pasal after a lost heading are read when they go on in order (rules L35, S57; 2026-12-28: Perda Kab. Kutai Kertanegara 4/2019, Perda Kab. Sintang 3/2009)
 # 47: in a Penjelasan "Pasal 8 : Cukup jelas." and "Pasal 12 ayat (2) : …" open the pasal, their text under it (rule S60; 2026-12-28: Perda Kota Surabaya 9/2010 had no pasal in its Penjelasan)

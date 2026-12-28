@@ -25,9 +25,12 @@ const styles = stylex.create({
     margin: 0,
     backgroundColor: color.background,
     color: color.text,
+    display: "flex",
+    flexDirection: "column",
     fontFamily: font.ui,
     fontSize: size.base,
     lineHeight: 1.6,
+    minBlockSize: "100svh",
   },
 });
 

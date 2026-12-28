@@ -11,8 +11,11 @@ from pathlib import Path
 from .catalog import export_catalog
 from .collection_export import export_collections
 from .drafts import export_drafts
+from .law_firms import export_law_firms
 from .laws import Laws, export_laws
+from .legal_aid import export_legal_aid
 from .public import write_public
+from .rag import export_rag_chunks
 from .release import publish
 from .search import SearchRecords
 from .topic_export import export_topics
@@ -51,10 +54,7 @@ def _export_and_publish(
 
 
 def _export(data_dir: Path, stage: Path) -> list[str]:
-    """The catalog lists what the other areas wrote; the search index holds the texts of the laws
-    and drafts. Collections, topics and the catalog add no search records, so the index is written (by
-    the ``pagefind`` subprocess, which a thread waits for) while they are exported. The report
-    keeps one order: laws, collections, topics, drafts, catalog, search."""
+    """Export the records, then write the RAG passages from the finished law records."""
     stage.mkdir(parents=True, exist_ok=True)
     laws = Laws(data_dir)
     search = SearchRecords()
@@ -63,7 +63,20 @@ def _export(data_dir: Path, stage: Path) -> list[str]:
     with ThreadPoolExecutor(max_workers=1) as indexer:
         indexing = indexer.submit(search.write, stage)
         collections_line = export_collections(laws, stage)
+        rag_line = export_rag_chunks(stage)
         topics_line = export_topics(laws, stage)
+        legal_aid_line = export_legal_aid(data_dir, stage)
+        law_firms_line = export_law_firms(data_dir, stage)
         catalog_line = export_catalog(laws, data_dir, stage)
         search_line = indexing.result()
-    return [laws_line, collections_line, topics_line, drafts_line, catalog_line, search_line]
+    return [
+        laws_line,
+        collections_line,
+        rag_line,
+        topics_line,
+        legal_aid_line,
+        law_firms_line,
+        drafts_line,
+        catalog_line,
+        search_line,
+    ]

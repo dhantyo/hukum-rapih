@@ -14,6 +14,7 @@ import { media, size, space } from "../styles/tokens.stylex.ts";
 const SHOWN = ":is([data-shown])";
 const ICON = "1.25rem";
 const LABEL = "Ke atas";
+const ABOVE_LAUNCHER = `calc(${space.s5} + ${size.launcher} + ${space.s3})`;
 
 const styles = stylex.create({
   root: {
@@ -25,7 +26,7 @@ const styles = stylex.create({
     blockSize: size.tap,
     display: { default: "none", [media.tablet]: "inline-flex" },
     inlineSize: size.tap,
-    insetBlockEnd: space.s5,
+    insetBlockEnd: ABOVE_LAUNCHER,
     insetInlineEnd: space.s4,
     opacity: { [SHOWN]: 1, default: 0 },
     pointerEvents: { [SHOWN]: "auto", default: "none" },

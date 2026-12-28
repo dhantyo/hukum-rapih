@@ -1,5 +1,7 @@
 import * as v from "valibot";
 
+import { lawyerTopic } from "./lawyer-topics.ts";
+
 /**
  * The kinds of law the site has pages for, in their order on `/peraturan/` (decision 0046), highest
  * first (UU 12/2011 Pasal 7). A law's address is `/<jenis>/<nomor>/<tahun>/`, or `/<jenis>/<tahun>/` for one with no number (`NUMBERLESS_JENIS`), so adding a kind here (and
@@ -161,9 +163,14 @@ export const publicDocumentPath = v.union([
 
 export const staticPagePath = v.union([
   publicDocumentPath,
-  matching("/(?:tentang/|peraturan/|topik/)?"),
-  matching(`/(?:ruu|topik)/${SLUG}/`),
+  matching(
+    "/(?:tentang/|tanya/|peraturan/|topik/|bantuan-hukum/|kantor-hukum/)?"
+  ),
+  matching(`/(?:ruu|topik|bantuan-hukum)/${SLUG}/`),
 ]);
+
+/** A phone number a phone can dial. */
+export const telLink = matching(String.raw`tel:\+?\d+`);
 
 export const searchText = v.fallback(
   v.pipe(
@@ -200,5 +207,13 @@ export const regulationsSearch = v.object({
     1
   ),
 });
+
+/** The problem and the province of `/kantor-hukum/` (decision 0107); a value that does not parse means all. */
+export const lawFirmsSearch = v.object({
+  topik: v.fallback(v.picklist(["", ...lawyerTopic.options]), ""),
+  provinsi: v.fallback(slug, ""),
+});
+
+export type LawFirmsSearch = v.InferOutput<typeof lawFirmsSearch>;
 
 export type RegulationsSearch = v.InferOutput<typeof regulationsSearch>;

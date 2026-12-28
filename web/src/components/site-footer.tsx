@@ -6,6 +6,7 @@ import ArrowSquareOut from "~icons/ph/arrow-square-out";
 import { JENIS } from "../lib/labels.ts";
 import { slashed } from "../lib/paths.ts";
 import { BILLS_URL, regulationsUrl } from "../lib/regulations.ts";
+import { helpSections } from "../lib/site-sections.ts";
 import { Router } from "../router.tsx";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
@@ -34,7 +35,7 @@ const styles = stylex.create({
     columnGap: { default: space.s7, [media.tablet]: space.s5 },
     display: "grid",
     gridTemplateColumns: {
-      default: "minmax(0, 1fr) auto auto",
+      default: "minmax(0, 1fr) auto auto auto",
       [media.tablet]: "repeat(2, minmax(0, 1fr))",
     },
     rowGap: space.s6,
@@ -97,7 +98,7 @@ const LinkGroup = (props: { heading: string; children: JSX.Element }) => (
   </nav>
 );
 
-/** What the text is worth, the main kinds of law, and where to report an error in the text (decision 0105). */
+/** What the text is worth, the main kinds of law, the ways to get help, and where to report an error in the text (decision 0105). */
 export const SiteFooter = () => (
   <footer class={css(styles.footer)}>
     <div class={css(styles.inner, page.width)}>
@@ -119,6 +120,20 @@ export const SiteFooter = () => (
               <li>
                 <a class={css(linkStyles.base, styles.link)} href={kind.href}>
                   {kind.label}
+                </a>
+              </li>
+            )}
+          </For>
+        </LinkGroup>
+        <LinkGroup heading="Butuh bantuan?">
+          <For each={helpSections}>
+            {(section) => (
+              <li>
+                <a
+                  class={css(linkStyles.base, styles.link)}
+                  href={section.href}
+                >
+                  {section.label}
                 </a>
               </li>
             )}

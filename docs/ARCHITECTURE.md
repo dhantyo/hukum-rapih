@@ -9,10 +9,10 @@ Git is the source of truth; everything else is generated from it.
                    └─► parse ──► data/**/<id>.txt (Bluebell text) + YAML records
                                           │  git push
                                           ▼
-              pipeline export-corpus ──► corpus release (JSON + Pagefind index)
+              pipeline export-corpus ──► corpus release (JSON + Pagefind + RAG passages)
                                           │
                                           ▼
-              web/ (Solid 2) ──► Cloudflare Worker + R2, prerendered pages, Pagefind search
+              web/ (Solid 2) ──► Cloudflare Worker + R2, Vectorize + Workers AI, Pagefind search
 ```
 
 ## Repository
@@ -35,6 +35,8 @@ data/
   ruu/<slug>/
     ruu.yaml                               stages, every known document with provenance
     versions/<doc id>.txt                  draft texts (Bluebell)
+  bantuan-hukum/obh.yaml                   BPHN's list of accredited legal aid organisations, as printed, without contacts (decision 0106)
+  kantor-hukum/firma.yaml                  law firms, each from its own website (decision 0107)
   sources/manifests/<host>.jsonl           one line per fetched file
   sources/text/<jenis>/<tahun>/<id>.txt    every printed line of an archived PDF, as read (decision 0033)
   sources/text/<jenis>/<tahun>/<id>.yaml   where it came from, how it was read, how good it looks
@@ -51,6 +53,7 @@ Names follow [NAMING.md](NAMING.md).
 |---|---|
 | `sources/` | One module per upstream site (`http.py` shared: User-Agent, retries; `wayback.py`). `peraturan_bpk.py` (main source since 2026-11-21) with `bpk_session.py` (Cloudflare: Scrapling browser once, then curl_cffi) and `dharmasastra.py` (archive.org copies of BPK's PDFs, tried first, [decision 0029](decisions/0029-bpk-pdfs-from-the-dharmasastra-archive.md)); `peraturan_go_id.py` (earlier imports; `convert_pdf` is shared) |
 | `uploads.py` | Hand-downloaded PDFs (from a GitHub release) → manifest line (sha256) + text |
+| `sources/bphn_obh.py` | BPHN's list of legal aid organisations, from pages a person saved as text → `data/bantuan-hukum/obh.yaml`, and their contacts → `kontak.yaml`, which git ignores (`import-obh`, [decision 0106](decisions/0106-legal-aid-from-bphns-list.md)); `corpus/legal_aid.py` exports it by province. `corpus/law_firms.py` exports `data/kantor-hukum/firma.yaml` ([decision 0107](decisions/0107-law-firms-by-problem.md)); `corpus/phones.py` makes the numbers of both dialable |
 | `sources/proxies.py` | Free Indonesian proxies for peraturan.go.id (ProxyScrape's list, tested in parallel, rotated fastest first, the run stopped after refusals in a row), used by `typed-pdfs` and `scripts/probe_peraturan_go_id.py` ([decision 0030](decisions/0030-typed-pdfs-through-indonesian-proxies.md)) |
 | `manifest.py` | Source manifest records (sha256 per downloaded file; `archive_url` only on lines from before 2026-11-24) |
 | `naming.py` | Id validation (NAMING.md) |
@@ -79,7 +82,9 @@ Names follow [NAMING.md](NAMING.md).
 | `textstore.py` | The text store ([decision 0033](decisions/0033-text-store.md)): reads each PDF the dharmasastra archive maps for UU, Perppu, PP and Perpres, and for Perda when asked, in their own repository ([decision 0085](decisions/0085-perda-texts-in-their-own-repository.md)) (a child process per file, with a time limit), writes `data/sources/text/`, judges each file `ok` / `poor` / `bad` / `map` / `failed` by its known words (map sheets and other languages: [decision 0035](decisions/0035-maps-other-scripts-and-broken-text-layers.md)), and gives `parse_pdf` a stored text of the same bytes as `page_lines` would give it (`stored_lines`; `$HUKUM_RAPIH_TEXT_STORE`, `off` for none). `textstore_report.py`: the progress page (the `text-store` issue) and each type's `INDEX.md` |
 | `text_queue.py` | The text-page queue of the agent routine ([decision 0034](decisions/0034-a-model-reads-the-pages-ocr-could-not.md)): writes `queue/text-pages/` (each poorly read page's rows and picture, worst texts first) on the `queue` branch, turns a model's page transcripts of Perda into answers ([decision 0085](decisions/0085-perda-texts-in-their-own-repository.md)), checks the answers and stores them in the text store under `checked` |
 | `file_order.py` | The file-order queue of the agent routine (decisions 0022, 0023): writes `queue/file-order/` on the `queue` branch, checks the answers and moves them onto `bpk.file_order`; `files_to_read` in `sources/peraturan_bpk.py` joins the files in that order |
-| `cli.py` | `hukum-rapih parse / build-akn (writes XML to check it; the site reads the corpus, not XML) / import-bpk / import-peraturan / reparse-bpk / typed-pdfs / import-pdf / relations / manifest / ruling-pdfs / mk-rulings / collect-queue / apply-answers / text-store / text-queue` |
+| `corpus/rag.py` | Writes `rag/chunks.jsonl` from the existing reader passages: latest consolidated texts for amended laws and separate standalone laws, including amendment acts |
+| `scripts/index_rag.py` | Embeds with Workers AI the passages whose text or metadata changed since the last run, each under its law and pasal, upserts them, deletes removed ids and waits for Vectorize to process the last mutation. `.github/scripts/index-rag.sh` runs it on the active release and keeps its state and the indexed-release marker in R2 |
+| `cli.py` | `hukum-rapih parse / build-akn (writes XML to check it; the site reads the corpus, not XML) / import-bpk / import-peraturan / import-obh / reparse-bpk / typed-pdfs / import-pdf / relations / manifest / ruling-pdfs / mk-rulings / collect-queue / apply-answers / text-store / text-queue` |
 
 ## Workflows (.github/workflows)
 
@@ -87,6 +92,7 @@ Names follow [NAMING.md](NAMING.md).
 |---|---|---|
 | `ci.yml` | every push | pipeline lint + tests; build AKN into a temporary folder and validate it against the OASIS schema; `web/` check, types, tests and build (when it changed); actionlint; no PDFs in git |
 | `deploy.yml` | push to default branch + manual | export the corpus, build `web/`, upload the release to R2, deploy the Worker preview ([web/README.md](../web/README.md)). The Astro `deploy.yml` (Cloudflare Pages) was removed in PR 2, and its Pages project was deleted on 2026-11-27 |
+| `rag-index.yml` | after every `deploy.yml` run on `main` + manual | read the active release's passages from R2 and send only the changed ones to Cloudflare Vectorize; the chat is off from the deploy until it ends |
 | `import-bpk.yml` | manual (schedule paused 2026-11-21 until the parser is fixed; normally every 6 h) | `mode: import`: BPK metadata, every PDF's sha256 recorded (the dharmasastra archive's archive.org copy first when its hash matches, Hugging Face mirror if BPK's download fails; nothing is uploaded to archive.org since 2026-11-24), text from BPK's PDF with the current parser, never replacing a text with one that has fewer pasal. `mode: reparse`: texts re-converted from the text store when it holds all of a law's files, else from our archive.org copies (hash-checked; dark since 2026-12-10, `docs/sources.md`), no BPK. `only`, `no_text` for samples |
 | `parser-regression.yml` | push touching the parser + manual | the regression set (`pipeline/tests/regression.yaml`, fails on any law off) |
 | `import-peraturan.yml` | manual (schedule removed 2026-11-21) | import from peraturan.go.id (answers only Indonesian IPs; the Indonesian VPN action was removed 2026-11-24, so it works only when the site lets other IPs in). Every workflow that writes `data/` shares the concurrency group `import-peraturan` with `queue: max`: the default keeps one waiting run and cancels it when a newer one comes |
@@ -142,6 +148,9 @@ Indonesian proxies (decision 0030) or while it lets other IPs in. See [sources.m
 | Search | Pagefind | |
 | Search index in `web/` (replaced 2026-11-25) | Pagefind Node API (`createIndex`, `addCustomRecord`, `writeFiles`, `maxFragments`) in `scripts/index-corpus.ts`, deleted when the pipeline took over the corpus export | the same records and bytes as the row below, which replaced it. Records were built from the exported JSON, one per pasal at the anchor the reader renders, so the UI carries no `data-pagefind-*` attributes and the export needs no build or server. Before that: the Pagefind CLI over pages rendered by the built server (any markup change moved the index, and indexing needed a full build) |
 | Search index of the corpus export in `pipeline/` | Pagefind's official Python package (`pagefind[bin]` 1.6.0: `PagefindIndex`, `add_custom_record`, `max_fragments`), in `corpus/pagefind_index.py` and `corpus/search.py` | the same bytes as the Node API on the same records in the same order. The package's reader sleeps 0.1 s per reply, so one private loop is overridden and the version is pinned |
+| Semantic retrieval passages for legal questions | Existing `text_records()` reader-aligned segments in `corpus/search.py`; BGE-M3 embeddings and Vectorize are provided by Cloudflare | no crawler, parser, or second passage format: amended laws use their latest consolidated text, while amending acts remain separate records. The index workflow, run after each deploy, keeps the vectors aligned with a corpus release |
+| Floating law chat in `web/` | ui-sdk Popover and Textarea | ui-sdk ships no chat component, so the message list (`components/law-chat.tsx`) and the reader of law citations in a question (`lib/cited-laws.ts`, names from the `JENIS` table) are ours |
+| Legal aid list in `web/` (decision 0106) | ui-sdk Select for the province in the chat; the word filter over one province's list (`lib/legal-aid-search.ts`) is ours | Pagefind is not used: a province has at most 91 entries, all on the page already |
 | Reading YAML in `pipeline/` | PyYAML's `CSafeLoader` (libyaml, shipped in its wheels) through `load_yaml` in `yamlio.py` | measured 2026-11-25 over the YAML files in `data/`: the same values, about eight times faster than `safe_load`. Writing stays on `safe_dump`: `CSafeDumper` matched every file in `data/` but wrapped some double-quoted strings at other places in a random test, and a record written differently would show up as a diff in `data/` |
 | JSON of the corpus export in `pipeline/` | `orjson` (a prebuilt wheel) in `corpus/write.py`, after `_plain` | measured 2026-11-25: the same bytes as `json.dumps` for every JSON file of a full release. It raises, where `json.dumps` did not, on a lone surrogate, an integer past 64 bits and a non-string key |
 | Release id, ready marker and active pointer of the corpus in `pipeline/` | the standard library (`hashlib`, `shutil`, `os.replace`) in `corpus/release.py`; rclone for the copy to R2 (`.github/scripts/upload-release.sh`) and for pruning all but the new and previous release (`.github/scripts/prune-releases.sh`) | the id is the SHA-256 of one line per file (path and file hash), the same id the TypeScript `corpus-release.ts` gave (checked on the full corpus and pinned on a fixture in `tests/test_corpus_release.py`), so an unchanged corpus keeps its id and a second publish does nothing. Upload order: the release files, then its marker, then the `active-release` pointer. A port of the TypeScript tool to the standard library; no release-publishing package was evaluated, and the layout is fixed by what `web/src/server/corpus.ts` reads |

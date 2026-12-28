@@ -1,17 +1,17 @@
 import { handleRequest } from "./dist/server/server.js";
 import { isPresent } from "./src/lib/text.ts";
-import type { CorpusBucket } from "./src/server/corpus.ts";
 import { overflowShard } from "./src/server/overflow.ts";
 import { pasalPage } from "./src/server/pasal-shell.ts";
+import { answerLegalQuestion } from "./src/server/rag.ts";
+import type { RagEnvironment } from "./src/server/rag.ts";
 
 interface Fetcher {
   fetch: (request: Request) => Promise<Response>;
 }
 
-interface Env {
+interface Env extends RagEnvironment {
   /** The site's own static files, for the page a pasal's address is served from (decision 0093). */
   ASSETS?: Fetcher;
-  CORPUS: CorpusBucket;
   CF_VERSION_METADATA?: { id: string };
   /** The overflow Workers (decision 0076); absent outside a deploy, which keeps every file. */
   OVERFLOW_0?: Fetcher;
@@ -42,15 +42,18 @@ interface WorkerContext {
 
 export default {
   async fetch(request: Request, env: Env, context?: WorkerContext) {
+    const url = new URL(request.url);
+
+    if (url.pathname === "/api/rag") {
+      return await answerLegalQuestion(request, env);
+    }
+
     const { ASSETS: assets } = env;
 
     const pasal =
       assets === undefined
         ? null
-        : await pasalPage(
-            new URL(request.url),
-            async (asset) => await assets.fetch(asset)
-          );
+        : await pasalPage(url, async (asset) => await assets.fetch(asset));
 
     if (pasal !== null) {
       return pasal;

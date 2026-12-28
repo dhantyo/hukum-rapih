@@ -105,8 +105,11 @@ export default defineConfig({
       pages: [
         "/",
         "/tentang/",
+        "/tanya/",
         "/peraturan/",
         "/topik/",
+        "/bantuan-hukum/",
+        "/kantor-hukum/",
         PASAL_SHELL,
         ...listedPages(),
       ],
