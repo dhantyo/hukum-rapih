@@ -185,10 +185,6 @@ history:
     unreadable: []
     not_applied:
     - by: uu_8_2011
-      instruction: 4
-      header: 'Judul Bagian Ketiga Bab II diubah sehingga berbunyi sebagai berikut:'
-      affects_wording: false
-    - by: uu_8_2011
       instruction: 8
       header: 'Penjelasan Pasal 10 diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
@@ -207,11 +203,7 @@ history:
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: perppu_1_2013
-      instruction: 6
-      header: 'Judul Bab IVA diubah sehingga berbunyi sebagai berikut:'
-      affects_wording: false
+    not_applied: []
     complete: true
   - id: uu_24_2003_2014-02-13
     kind: putusan
@@ -239,15 +231,7 @@ history:
       dihapus: 3
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uu_7_2020
-      instruction: 5
-      header: Judul Bagian Kedua Bab IV dihapus.
-      affects_wording: false
-    - by: uu_7_2020
-      instruction: 7
-      header: 'Judul Bagian Ketiga Bab IV diubah sehingga berbunyi sebagai berikut:'
-      affects_wording: false
+    not_applied: []
     complete: true
   changes:
   - pasal: '1'

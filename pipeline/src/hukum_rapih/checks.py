@@ -23,8 +23,8 @@ from .akn.quotes import drop_quotes
 from .closing import conclusions, parse
 from .pdf.vocabulary import NOTE_FOLLOWS, NOTE_OPENS, alternatives
 
-CHECKS_VERSION = 4   # raise it when a check changes, so results of older checks show as stale
-#                      2: front_matter; 3: copy_notes; 4: the UUD's amendments
+CHECKS_VERSION = 5   # raise it when a check changes, so results of older checks show as stale
+#                      2: front_matter; 3: copy_notes; 4: the UUD's amendments; 5: glued_items
 
 # Lowest share of the PDF's words a text must keep to pass. 2026-11-28: the regression set
 # (tests/regression.yaml) on CI ran from 0.9798 (UU 3/2019) to 0.9997, every law with its
@@ -52,6 +52,7 @@ ART = re.compile(r"^ *ART (?:([0-9]+[A-Z]?|[IVXLC]+) )?-", re.MULTILINE)
 # "… Cukup jelas. Pasal 5: Cukup jelas." (UU 147/2024), "… perundang-undangan. ' Pasal 8 Pada"
 GLUED = re.compile(r"[.;:]\W{0,3}\s+Pasal \d+[A-Z]?\s*[:.]?\s+(?:Cukup jelas|[A-Z(])")
 AYAT_OR_ART = re.compile(r"^ *(?:ART (?:(?P<pasal>\S+) )?-(?P<heading>.*)|PARA \((?P<ayat>\d+)\)$)", re.MULTILINE)
+INSERTED_LABEL = re.compile(r"(?<=[.;:]) (?:(?:dan|atau|dan/atau) )?(\(\d{1,2}[a-z]\)|\d{1,3}[a-z]\.|[a-z]\d\.)(?= \S)")
 LETTER = re.compile(r"(?:POINT|ITEM) ([a-z])\.")
 # Bluebell headings that stand for a printed word ("ART 5 -" is "Pasal 5" in the PDF)
 PRINTED = {"ART": "Pasal", "CHAPTER": "BAB", "PART": "Bagian", "SUBPART": "Paragraf"}
@@ -244,6 +245,13 @@ def _list_order(t: Text) -> str | None:
     return ", ".join(wrong[:3]) or None
 
 
+def _glued_items(t: Text) -> str | None:
+    """Ayat and items an amendment put in ("(1a)", "13a.", "f1.") left in the text of the one before
+    them (rules S55, S56; 2026-12-28: about 940 in the stored texts, none had been read as one)."""
+    found = INSERTED_LABEL.findall(t.body)
+    return f"{len(found)}: {', '.join(found[:3])}" if found else None
+
+
 def _word_coverage(t: Text) -> str | None:
     return None if t.word_coverage >= WORD_COVERAGE_MIN else f"{t.word_coverage} < {WORD_COVERAGE_MIN}"
 
@@ -271,6 +279,7 @@ CHECKS = (
     CheckSpec("no_closing_date", "text", _no_closing_date),
     CheckSpec("ayat_order", "text", _ayat_order),
     CheckSpec("list_order", "text", _list_order),
+    CheckSpec("glued_items", "text", _glued_items),
     CheckSpec("word_coverage", "pdf", _word_coverage),
     CheckSpec("ocr_unknown", "ocr", _ocr_unknown),
 )

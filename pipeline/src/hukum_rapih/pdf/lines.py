@@ -40,6 +40,8 @@ class Kind(StrEnum):
     PASAL = "pasal"
     AYAT = "ayat"
     LIST_ITEM = "list_item"
+    INSERTED_AYAT = "inserted_ayat"
+    INSERTED_ITEM = "inserted_item"
     PREAMBLE = "preamble"
     OPENING = "opening"
     CREST_CAPTION = "crest_caption"
@@ -213,6 +215,11 @@ RULES = (
     Rule(Kind.LIST_ITEM, ("L12",), "all", "test_structure::test_hyphen_join_and_nesting",
          _first(_regex(r"^([a-z])\.\s*(.*)$", lambda m: ("letter", m[1], m[2])),
                 _regex(r"^(\d{1,3})\.\s*(.*)$", lambda m: ("number", m[1], m[2])))),
+    # put in by an amendment between two others, whose numbers stay: "(1a)", "13a.", "f1."
+    Rule(Kind.INSERTED_AYAT, ("L32",), "2026-12-28: UU 19/2016, UU 2/2025", "test_inserted::test_an_inserted_ayat_is_one_of_its_own",
+         _regex(r"^\((\d+)([a-z])\)\s*(.*)$")),
+    Rule(Kind.INSERTED_ITEM, ("L33",), "2026-12-28: UU 3/2020 Pasal 1 angka 6a", "test_inserted::test_an_inserted_item_is_one_of_its_own",
+         _first(_regex(r"^(\d{1,3})([a-z])\.\s*(.*)$"), _regex(r"^([a-z])(\d)\.\s*(.*)$"))),
     # the head's colon read as a full stop or a "1" ("Menimbang. a. bahwa", "Menimbang 1 a. bahwa",
     # "Menimbang: . a. bahwa") goes with the colon, so the first point opens the list
     Rule(Kind.PREAMBLE, ("L13",), "all; a misread colon 2026-12-20: UU 62/2024, UU 9/2023",
@@ -244,8 +251,8 @@ RULES = (
     Rule(Kind.PENJELASAN_LABEL, ("L20",), "all; Perppu 2/2022 (v21)",
          "test_penjelasan::test_penjelasan_labels_for_ayat_huruf_and_angka",
          _first(_regex(r"^Ayat\s+\((\d+[a-z]?)\)\s*(.*)$", lambda m: (f"Ayat ({m[1]})", m[2])),
-                _regex(r"^Huruf\s+([a-z]|1(?=\s|$))\s*(.*)$", lambda m: (f"Huruf {m[1]}", m[2])),
-                _regex(r"^Angka\s+(\d+)\s*(.*)$", lambda m: (f"Angka {m[1]}", m[2])))),
+                _regex(r"^Huruf\s+([a-z]\d?|1(?=\s|$))\s*(.*)$", lambda m: (f"Huruf {m[1]}", m[2])),
+                _regex(r"^Angka\s+(\d+(?:[a-z](?![a-z]))?)\s*(.*)$", lambda m: (f"Angka {m[1]}", m[2])))),
     # old spelling (Ejaan Lama) and OCR: "Djakarta, tanggal 23 Nopember 1945", "Disjahkan di"
     Rule(Kind.CLOSING, ("L21", "L22"), "UU 4/2009, 25/1956, 1/1945 (v3, v5); old spelling, OCR",
          "test_closing::test_closing_kept_line_by_line, test_closing_variants_end_the_last_pasal",
