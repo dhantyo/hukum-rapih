@@ -252,7 +252,7 @@ RULES = (
          "test_penjelasan::test_penjelasan_labels_for_ayat_huruf_and_angka",
          _first(_regex(r"^Ayat\s+\((\d+[a-z]?)\)\s*(.*)$", lambda m: (f"Ayat ({m[1]})", m[2])),
                 _regex(r"^Huruf\s+([a-z]\d?|1(?=\s|$))\s*(.*)$", lambda m: (f"Huruf {m[1]}", m[2])),
-                _regex(r"^Angka\s+(\d+[a-z]?)(?=\s|$)\s*(.*)$", lambda m: (f"Angka {m[1]}", m[2])))),
+                _regex(r"^Angka\s+(\d+(?:[a-z](?![a-z]))?)\s*(.*)$", lambda m: (f"Angka {m[1]}", m[2])))),
     # old spelling (Ejaan Lama) and OCR: "Djakarta, tanggal 23 Nopember 1945", "Disjahkan di"
     Rule(Kind.CLOSING, ("L21", "L22"), "UU 4/2009, 25/1956, 1/1945 (v3, v5); old spelling, OCR",
          "test_closing::test_closing_kept_line_by_line, test_closing_variants_end_the_last_pasal",
