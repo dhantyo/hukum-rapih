@@ -92,7 +92,8 @@ the panel ends before the panel does: its scrollbar sits in the gutter. The text
 the grid of its pasal share one left edge. Up to 960px (and, on a page that compares versions,
 up to 1343px) the panel is a
 drawer from the left over the text (`--scrim` behind it), opened from a chevron tab on the
-left edge (`size.tab` wide, 44px touch target; the page's start edge clears it): tap it, or pull it right and the drawer follows the
+left edge (`size.tab` wide, inside the page's side padding, so the text keeps the header's edges; its touch
+target is 24px wide and 88px high, because a wider one takes the taps on the start of a heading): tap it, or pull it right and the drawer follows the
 finger; push the drawer left to close. Past a third of its width or a flick it opens / closes,
 otherwise it goes back. Escape, the scrim or a link also close it; the page behind is inert.
 

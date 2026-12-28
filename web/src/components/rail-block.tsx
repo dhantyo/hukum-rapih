@@ -78,6 +78,12 @@ const styles = stylex.create({
       [media.shell]: { [IN_RAIL]: "visible", default: null },
     },
   },
+  body: {
+    paddingBlockEnd: {
+      default: space.s4,
+      [media.shell]: { [IN_RAIL]: 0, default: space.s4 },
+    },
+  },
 });
 
 /**
@@ -110,7 +116,7 @@ export const RailBlock = (props: {
       />
     </CollapsibleTrigger>
     <CollapsiblePanel hiddenUntilFound class={css(styles.content)}>
-      {props.children}
+      <div class={css(styles.body)}>{props.children}</div>
     </CollapsiblePanel>
   </Collapsible>
 );

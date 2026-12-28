@@ -69,7 +69,7 @@ export const size = stylex.defineVars({
   header: { default: "4rem", "@media (max-width: 960px)": "7rem" },
   search: "20rem",
   drawer: "22rem",
-  tab: "1.25rem",
+  tab: "0.75rem",
   tableReserve: "60vh",
 });
 
