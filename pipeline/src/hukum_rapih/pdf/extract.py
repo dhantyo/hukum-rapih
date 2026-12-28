@@ -17,7 +17,7 @@ from .edges import Row, detect_layout, edge_rows
 from .ocr_cache import OcrCache, file_sha256
 from .ocr_fix import broken_text_layers, fix_lines
 from .slant import slope_of
-from .spreads import NUMBER_RE, booklet_order, gaps, halves
+from .spreads import HALF_WORDS, NUMBER_RE, booklet_order, gaps, halves, hold_pages
 
 # Signature boxes printed on every page of DPR "draft final" documents.
 HEADER_TOKENS = {
@@ -207,14 +207,18 @@ def read_pages(pdf: Path, stats: dict | None = None, ocr: bool = True) -> list[P
         # Header and footer of scanned pages are found by position (edges.py), only in a layout
         # the document's own pages show.
         words = {p.number: read[p.number] if p.number in read else upright(p, visible(p, p.get_text("words"))) for p in doc}
-        sheets = gaps({p.number: (words[p.number], p.rect.width, p.rect.height) for p in doc})
+        sheets = {n: _two_pages(words[n], gap, ocr=n in read)
+                  for n, gap in gaps({p.number: (words[p.number], p.rect.width, p.rect.height) for p in doc}).items()}
+        if not hold_pages([(s.rows[:s.second], s.rows[s.second:]) for s in sheets.values()],
+                          sum(len(found) >= HALF_WORDS for found in words.values())):
+            sheets = {}
         boxes = {n: (row_boxes(found, slope_of(found, doc[n].rect.width)), doc[n].rect.width, doc[n].rect.height)
                  for n, found in read.items() if n not in sheets}
         layout = detect_layout([b for n, b in boxes.items() if n > 0])
         out = []
         for p in doc:
             if p.number in sheets:
-                out.append(_two_pages(words[p.number], sheets[p.number], ocr=p.number in read))
+                out.append(sheets[p.number])
                 continue
             if p.number not in read:
                 out.append(Page(tuple(rows(words[p.number]))))

@@ -211,6 +211,12 @@ def test_a_gap_after_the_m_does_not_hide_a_pembukaan_head():
     assert [b.label for b in kinds(doc, "preamble")] == ["Menimbang", "Mengingat", "MEMUTUSKAN", "Menetapkan"]
 
 
+def test_a_misread_roman_pasal_opens_an_amending_law():                 # Perda Kab. Kendal 7/2005
+    doc = parse_lines(["Menimbang : a. bahwa x;", "Pasai I", "Beberapa ketentuan diubah sebagai berikut:", "Pasai II",
+                       "Peraturan ini berlaku."])
+    assert [b.label for b in kinds(doc, "pasal")] == ["Pasal I", "Pasal II"]
+
+
 def test_bab_numbered_in_words():                                     # 1950s: "Bab Pertama"
     doc = parse_lines(["Menimbang : a. bahwa x;", "Bab Pertama", "Ketentuan Umum", "Pasal 1", "x.",
                        "Bab Kedua", "Pajak", "Pasal 2", "y."])

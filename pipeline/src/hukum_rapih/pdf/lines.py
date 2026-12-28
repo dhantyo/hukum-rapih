@@ -124,7 +124,7 @@ SPECKS_RE = re.compile(r"^[^\w\s(]{0,2}\s*((?:PASAL|Pasal)\s*[0-9IVXLC]+[A-Z]?)(
 HEAD_DOT_RE = re.compile(r"^((?:BAB|Bab|BAGIAN|Bagian|PARAGRAF|Paragraf|Pasal|PASAL)\s+\S+?)\s*\.$")
 # the misreadings the text store holds on a line of their own with a number (82 lines, 2026-12-24);
 # "Fasal" stands only in scans of 2019 to 2021 there, so it is no old spelling
-MISREAD_PASAL_RE = re.compile(r"^(?:Pasa[i1!|t]|Fasal|Psal|Pasl|Pnsal|Pasel)\s+(\d+[A-Z]?\.?)$")
+MISREAD_PASAL_RE = re.compile(r"^(?:Pasa[i1!|t]|Fasal|Psal|Pasl|Pnsal|Pasel)\s+(\d+[A-Z]?\.?|[IVX]+)$")
 # a font whose M is followed by a gap: "M enimbang", "M EM UTUSKAN"
 SPLIT_M_RE = re.compile(r"^(?:M enimbang|M engingat|M enetapkan|M emutuskan|M emperhatikan|M endengar|M ?EM ?UTUSKAN)\b")
 CLEAN_PASAL_RE = re.compile(r"^Pasal (\d+)$")
