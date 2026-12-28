@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_7_2024_2024-01-26.txt
   pasal_count: 2
-  parser_version: 36
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b40a4e0166f180d60d7e26a72256d0a7e844b45f6a818d3d99107f556965abae
   ocr: true
@@ -39,7 +39,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 12
   checks:
-    version: 3
+    version: 4
     failed: []
     word_coverage: 1.0
     ocr_unknown_rate: 0.0062

@@ -65,3 +65,7 @@ export const openingSummary = (preamble: readonly AknNode[]) =>
 
     return [count > 0 ? `${node.heading} (${count})` : node.heading];
   });
+
+/** Whether the text itself has a part headed "PEMBUKAAN", as the UUD 1945 does: prose to read, not a list of grounds. */
+export const hasPrintedOpening = (preamble: readonly AknNode[]) =>
+  preamble[0]?.text === "PEMBUKAAN";

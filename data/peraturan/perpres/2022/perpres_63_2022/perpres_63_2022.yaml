@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_63_2022_2022-04-18.txt
   pasal_count: 5
-  parser_version: 38
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 933c557f8a9fd6abfe3278baaada058bde83d1e6a35d1adea79d474bb3c6ffc5
   ocr: true
@@ -37,7 +37,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 6
   checks:
-    version: 3
+    version: 4
     failed: []
     word_coverage: 0.9993
     ocr_unknown_rate: 0.0039

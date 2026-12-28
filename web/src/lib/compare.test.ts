@@ -287,6 +287,24 @@ describe(compareColumns, () => {
 });
 
 describe(byNumber, () => {
+  it("puts the Aturan of the UUD after its pasal, one part after the other", () => {
+    expect(
+      [
+        "I (Aturan Tambahan)",
+        "II (Aturan Peralihan)",
+        "37",
+        "I (Aturan Peralihan)",
+        "5A",
+      ].toSorted(byNumber)
+    ).toStrictEqual([
+      "5A",
+      "37",
+      "I (Aturan Peralihan)",
+      "II (Aturan Peralihan)",
+      "I (Aturan Tambahan)",
+    ]);
+  });
+
   it("puts 3AA after 3Z", () => {
     expect(["4", "3B", "3AA", "3", "3Z"].toSorted(byNumber)).toStrictEqual([
       "3",

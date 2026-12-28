@@ -544,7 +544,7 @@ tables:
 - page: 11
   first: 9
   last: 24
-  header: 2
+  header: 3
   rows:
   - - KODE
     - FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -563,7 +563,7 @@ tables:
     - BELANJA HIBAH
     - ''
   - - (1)
-    - (2) (3) (4)
+    - (2)
     - '3'
     - (4)
     - (5)
@@ -1025,7 +1025,7 @@ tables:
     - '0'
     - 25.276.643.699
     - 25.276.643.699
-  - - '04.05'
+  - - 04.05.
     - BAHAN BAKAR DAN ENERGI
     - ''
     - '0'
@@ -2318,8 +2318,8 @@ tables:
     rows: 2
     cols: 1
 - page: 36
-  first: 11
-  last: 22
+  first: 10
+  last: 18
   header: 3
   rows:
   - - KODE

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_108_2022_2022-08-31.txt
   pasal_count: 9
-  parser_version: 42
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 59e8a8d1d1af112e0723d5ba40d9709a8820c3b5e3fa4dfb17e71793d7ed8dd6
   extra_pdf_sha256:
@@ -41,7 +41,7 @@ versions:
   ocr_fixed: 34
   ocr_unknown: 4
   checks:
-    version: 3
+    version: 4
     failed: []
     word_coverage: 1.0
     ocr_unknown_rate: 0.0

@@ -9,7 +9,7 @@ from __future__ import annotations
 from functools import reduce
 from typing import Any
 
-from ..amendments import Line, merged_lines, pasal_order
+from ..amendments import Line, in_part, merged_lines, pasal_order
 from .laws import Amendment, Laws
 from .pasal import collect_pasal
 from .reader_text import Document
@@ -29,7 +29,9 @@ def _amended(state: dict[str, Slot], amendment: Amendment) -> dict[str, Slot]:
     """How each pasal reads once ``amendment`` is applied to ``state``."""
     state = dict(state)
     for p in _touched(amendment):
-        if p["kind"] == "dihapus":
+        if p["kind"] == "dinomori":
+            _renumber(state, p)
+        elif p["kind"] == "dihapus":
             state[p["num"]] = "d"
         elif p["text"]:
             new = [Line(line["num"], line["text"], line["indent"]) for line in p["lines"]]
@@ -40,6 +42,19 @@ def _amended(state: dict[str, Slot], amendment: Amendment) -> dict[str, Slot]:
         else:
             state[p["num"]] = "u"
     return state
+
+
+def _renumber(state: dict[str, Slot], p: dict) -> None:
+    slot = state.get(p["num"])
+    if p["num"] in p["renumbered"]:
+        state[p["renumbered"][p["num"]]] = state.pop(p["num"], "u")
+    elif isinstance(slot, list):
+        state[p["num"]] = [_line(p["renumbered"].get(num, num), text, indent) for num, text, indent in slot]
+
+
+def _numbers(p: dict) -> list[str]:
+    """The pasal a change touches: its own number, and the new one it gets."""
+    return [p["num"], *(p["renumbered"].values() if p["num"] in p["renumbered"] else [])]
 
 
 def _touched(amendment: Amendment) -> list[dict]:
@@ -53,12 +68,12 @@ def compare_data(laws: Laws, base: Regulation, original: Document) -> dict[str, 
     versions = [{"id": base.id, "label": f"Teks asli ({base.year})", "cite": cite_id(base.id),
                  "date": base.tanggal_penetapan, "gap": 0}]
     states: list[dict[str, Slot]] = [
-        {p.num: [_line(line.num, line.text, line.indent) for line in p.lines]
+        {in_part(p.num, p.chapter): [_line(line.num, line.text, line.indent) for line in p.lines]
          for p in collect_pasal(original.body)}]
     changed_in: dict[str, list[int]] = {}
 
     def add(version: dict[str, Any], state: dict[str, Slot], touched: list[dict]) -> None:
-        for num in dict.fromkeys(p["num"] for p in touched):
+        for num in dict.fromkeys(num for p in touched for num in _numbers(p)):
             changed_in.setdefault(num, []).append(len(versions))
         versions.append(version)
         states.append(state)

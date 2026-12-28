@@ -191,7 +191,7 @@ describe(lawView, () => {
     ).toStrictEqual(["Keterangan", "Sumber"]);
   });
 
-  it("keeps 'Undang-undang pokok' on an amending law's page and leaves out the 'Mengubah' line that names the same law", () => {
+  it("keeps 'Naskah pokok' on an amending law's page and leaves out the 'Mengubah' line that names the same law", () => {
     const view = lawView({
       ...law,
       path: "/uu/1/2024/",
@@ -211,7 +211,7 @@ describe(lawView, () => {
       title: "Hubungan",
       facts: [
         {
-          label: "Undang-undang pokok",
+          label: "Naskah pokok",
           value: "UU 11/2008",
           href: "/uu/11/2008/",
         },
@@ -219,7 +219,7 @@ describe(lawView, () => {
     });
   });
 
-  it("drops 'Undang-undang pokok' when it points at the page being read", () => {
+  it("drops 'Naskah pokok' when it points at the page being read", () => {
     const view = lawView({
       ...law,
       family: {
@@ -702,7 +702,7 @@ const amending = (ids: [string | undefined, string | undefined]) =>
   }) satisfies OutlinedLaw;
 
 const MERGED_NOTE =
-  "Teks tiap versi disusun otomatis dari undang-undang yang mengubahnya.";
+  "Teks tiap versi disusun otomatis dari naskah perubahannya.";
 
 describe("the notice bar", () => {
   it("tells an older merged text from the newest, and offers the newest and a comparison against it", () => {
@@ -822,7 +822,7 @@ describe("the notice bar", () => {
 
       expect(view.notice).toStrictEqual({
         kind: "amending-law",
-        text: "Undang-undang pengubah UU 11/2008",
+        text: "Perubahan atas UU 11/2008",
         links: [
           {
             href: "/uu/11/2008/2024-01-02/",

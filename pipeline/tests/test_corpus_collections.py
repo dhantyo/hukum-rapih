@@ -441,3 +441,143 @@ def test_a_later_version_still_lacks_what_an_earlier_amendment_did_not_give(tmp_
     record = _read(_export(data, tmp_path / "out") / "pertambangan", "latest")
     assert record["incomplete"] is True
     assert record["unapplied"] == [{"label": "UU 5/2015", "href": "/uu/5/2015/", "whole": True}]
+
+
+UUD_BASE = """PREFACE
+  UNDANG-UNDANG DASAR NEGARA REPUBLIK INDONESIA TAHUN 1945
+
+BODY
+  ART 3 -
+    PARA (1)
+      Satu.
+
+    PARA (3)
+      Tiga.
+
+    PARA (4)
+      Empat.
+
+  ART 25 -
+    Hakim.
+
+  ART 25E -
+    Wilayah negara.
+
+  ART 37 -
+    Perubahan.
+
+  CHAPTER - ATURAN PERALIHAN
+
+    ART I -
+      Panitia mengatur.
+
+    ART II -
+      Komite nasional.
+
+  CHAPTER - ATURAN TAMBAHAN
+
+    (1) Dalam enam bulan.
+"""
+UUD_AMENDING = """PREAMBLE
+  P. (c) Pengubahan penomoran Pasal 3 ayat (3) dan ayat (4) menjadi Pasal 3 ayat (2) dan ayat (3); Pasal 25E menjadi Pasal 25A. (e) Pengubahan dan/atau penambahan Aturan Peralihan Pasal I; Aturan Tambahan Pasal I Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 sehingga selengkapnya berbunyi sebagai berikut.
+
+BODY
+  CHAPTER - ATURAN PERALIHAN
+
+    ART I -
+      Peraturan yang ada berlaku.
+
+  CHAPTER - ATURAN TAMBAHAN
+
+    ART I -
+      Majelis meninjau.
+"""
+
+
+def test_the_last_amendment_of_the_uud_renumbers_and_replaces_its_aturan(tmp_path):       # Perubahan Keempat
+    data = tmp_path / "data"
+    _law(data, "uu_4_1945", UUD_BASE, tentang="DASAR", tanggal_penetapan="1945-08-18",
+         relationships={"amended_by": ["uu_4_2002"]})
+    _law(data, "uu_4_2002", UUD_AMENDING, tentang="PERUBAHAN", tanggal_penetapan="2002-08-10",
+         relationships={"amends": [{"id": "uu_4_1945", "order": 1}]})
+    folder = _export(data, tmp_path / "out") / "dasar"
+    record = _read(folder, "latest")
+    articles = [(n["num"], n["children"]) for n in record["text"]["body"] if n["tag"] == "article"]
+    assert [num for num, _ in articles] == ["3", "25", "25A", "37"]
+    assert [ayat["num"] for ayat in articles[0][1]] == ["(1)", "(2)", "(3)"]
+    parts = {n["heading"]: [(a["num"], [p["text"] for p in a["children"]]) for a in n["children"]]
+             for n in record["text"]["body"] if n["tag"] == "chapter"}
+    assert parts == {"ATURAN PERALIHAN": [("I", ["Peraturan yang ada berlaku."]), ("II", [])],
+                     "ATURAN TAMBAHAN": [("I", ["Majelis meninjau."])]}
+    assert {num: [note["kind"] for note in notes] for num, notes in record["notes"].items()} == {
+        "3": ["dinomori"], "25A": ["dinomori"], "II": ["dihapus"],
+        "ATURAN PERALIHAN": ["diubah"], "ATURAN TAMBAHAN": ["diubah"]}
+    assert record["incomplete"] is False
+    [comparison] = [p for p in (folder / "comparisons").glob("*...*.json")]
+    rows = {r["num"]: (r["before"], r["after"]) for r in json.loads(comparison.read_text())["pasal"]}
+    assert rows == {"3": ("text", "text"), "25A": ("absent", "text"), "25E": ("text", "absent"),
+                    "I (Aturan Peralihan)": ("text", "text"), "II (Aturan Peralihan)": ("text", "deleted"),
+                    "I (Aturan Tambahan)": ("absent", "text")}
+
+
+BAB_BASE = """PREFACE
+  UNDANG-UNDANG DASAR NEGARA REPUBLIK INDONESIA TAHUN 1945
+
+BODY
+  CHAPTER III - KEKUASAAN
+
+    ART 15 -
+      Gelar.
+
+  CHAPTER IV - DEWAN PERTIMBANGAN AGUNG
+
+    ART 16 -
+      Susunan dewan.
+
+  CHAPTER X - WARGA NEGARA
+
+    ART 27 -
+      Kedudukan.
+
+    ART 28 -
+      Berserikat.
+"""
+BAB_AMENDING = """PREAMBLE
+  P. (d) Penghapusan judul Bab IV tentang Dewan Pertimbangan Agung; (e) Pengubahan dan/atau penambahan Pasal 16; Bab X, Pasal 27; Bab XA, Pasal 28A, Pasal 28B Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 sehingga selengkapnya berbunyi sebagai berikut.
+
+BODY
+  ART 16 -
+    Presiden membentuk suatu dewan.
+
+  CHAPTER IV - DEWAN PERTIMBANGAN AGUNG
+
+    Dihapus.
+
+  CHAPTER X - WARGA NEGARA DAN PENDUDUK
+
+    ART 27 -
+      Bela negara.
+
+  CHAPTER XA - HAK ASASI MANUSIA
+
+    ART 28A -
+      Hak untuk hidup.
+
+    ART 28B -
+      Hak membentuk keluarga.
+"""
+
+
+def test_the_bab_headings_of_an_amendment_of_the_uud(tmp_path):            # Perubahan Kedua and Keempat
+    data = tmp_path / "data"
+    _law(data, "uu_4_1945", BAB_BASE, tentang="DASAR", tanggal_penetapan="1945-08-18",
+         relationships={"amended_by": ["uu_4_2002"]})
+    _law(data, "uu_4_2002", BAB_AMENDING, tentang="PERUBAHAN", tanggal_penetapan="2002-08-10",
+         relationships={"amends": [{"id": "uu_4_1945", "order": 1}]})
+    record = _read(_export(data, tmp_path / "out") / "dasar", "latest")
+    assert [(n["num"], n["heading"], [a["num"] for a in n["children"]]) for n in record["text"]["body"]] == [
+        ("III", "KEKUASAAN", ["15", "16"]), ("IV", "DEWAN PERTIMBANGAN AGUNG", []),
+        ("X", "WARGA NEGARA DAN PENDUDUK", ["27", "28"]), ("XA", "HAK ASASI MANUSIA", ["28A", "28B"])]
+    assert {name: [note["kind"] for note in notes] for name, notes in record["notes"].items() if "BAB" in name} == {
+        "BAB IV": ["dihapus"], "BAB X": ["diubah"], "BAB XA": ["disisipkan"]}
+    assert record["incomplete"] is False

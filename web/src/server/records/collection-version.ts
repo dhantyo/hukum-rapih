@@ -43,10 +43,16 @@ const collectionVersion = v.object({
     v.string(),
     v.array(
       v.object({
-        kind: v.picklist(["diubah", "disisipkan", "dihapus", "unreadable"]),
+        kind: v.picklist([
+          "diubah",
+          "disisipkan",
+          "dihapus",
+          "dinomori",
+          "unreadable",
+        ]),
         label: v.string(),
         href: v.optional(amendingLawLink),
-        by: v.string(),
+        by: v.optional(v.string()),
       })
     )
   ),

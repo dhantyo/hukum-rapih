@@ -23,6 +23,7 @@ from .amendments import (
     Instruction,
     changes_of,
     delete_units,
+    end_replaced_parts,
     flatten,
     instruction,
     numbered_list,
@@ -211,7 +212,7 @@ def instructions_for(bluebell: str, entry: dict, text_of: Callable[[str], str]) 
         found = instructions(bluebell, entry["id"])
     else:
         found = through(bluebell, amended).get("", []) if blocks(amended) else ordinary_instructions(bluebell)
-    return delete_units(found, amended)
+    return end_replaced_parts(delete_units(found, amended), amended)
 
 
 def _entry(amending: dict | None, target: str) -> dict:

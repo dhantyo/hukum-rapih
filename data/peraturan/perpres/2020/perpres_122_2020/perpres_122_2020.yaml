@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_122_2020_2020-12-29.txt
   pasal_count: 4
-  parser_version: 38
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8bb552584519f505f3e43326a51b7a56efb840d1203479fdc5866f322f4dfc74
   ocr: true
@@ -37,7 +37,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 6
   checks:
-    version: 3
+    version: 4
     failed: []
     word_coverage: 1.0
     ocr_unknown_rate: 0.0076

@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_60_2024_2024-09-30.txt
   pasal_count: 13
-  parser_version: 41
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bf94074be46de6490523865b8c8e8dc75ea93a4f6decfd4916bac2ff82124f5f
   extra_pdf_sha256:
@@ -46,7 +46,7 @@ versions:
   ocr_fixed: 147
   ocr_unknown: 18
   checks:
-    version: 3
+    version: 4
     failed: []
     word_coverage: 1.0
     ocr_unknown_rate: 0.0

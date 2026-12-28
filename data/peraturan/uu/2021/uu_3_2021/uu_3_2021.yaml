@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_2021_2021-10-06.txt
   pasal_count: 13
-  parser_version: 41
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2955946e934e34bbf04e69054fdc1d209a41a2aad603626c44579798f9d8069e
   extra_pdf_sha256:
@@ -42,7 +42,7 @@ versions:
   ocr_fixed: 2918
   ocr_unknown: 14
   checks:
-    version: 3
+    version: 4
     failed: []
     word_coverage: 1.0
     ocr_unknown_rate: 0.0
