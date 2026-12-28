@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/375627/Perpres%20Nomor%2012%20Tahu
 sha256: 13df6932d2eae0a61cc9409d6613720f7163a3078c6bfc256a57cc6969b22bfc
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 911
 ocr:
   engine: indra
@@ -62,6 +62,7 @@ quality:
   words: 95997
   known: 0.985
   low_pages: []
+  doubtful_pages: [641, 647, 659, 660, 661, 662, 663, 664, 665, 669, 670, 679, 697, 699, 701, 702]
   blank_pages: []
   maps: []
   languages: {}
