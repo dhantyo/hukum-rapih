@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/393007/2.%20Salinan%20Lampiran%20U
 sha256: ad473b006834c58620d97ac9fd772fbc3c85fe0be6fa791ef582121935ef96ff
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 419
 ocr:
   engine: indra
@@ -256,7 +256,7 @@ ocr:
     202: [0, 1, 2, 48]
     203: [0, 1, 2, 50]
     204: [0, 1, 2, 50]
-    205: [0, 1, 2, 45]
+    205: [0, 1, 2, 46]
     206: [0, 1, 2, 55]
     207: [0, 1, 2, 33]
     208: [0, 1, 2, 48]
@@ -297,7 +297,7 @@ ocr:
     243: [0, 1, 2, 48]
     244: [0, 1, 2, 46]
     245: [0, 1, 2, 41]
-    246: [0, 1, 2, 54]
+    246: [0, 1, 2, 55]
     247: [0, 1, 2, 41]
     248: [0, 1, 2, 48]
     249: [0, 1, 2, 48]
@@ -475,6 +475,7 @@ quality:
   words: 92376
   known: 0.987
   low_pages: []
+  doubtful_pages: [190, 250, 252]
   blank_pages: []
   maps: []
   languages: {}
