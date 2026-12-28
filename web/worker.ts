@@ -1,14 +1,14 @@
 import { handleRequest } from "./dist/server/server.js";
 import { isPresent } from "./src/lib/text.ts";
-import type { CorpusBucket } from "./src/server/corpus.ts";
 import { overflowShard } from "./src/server/overflow.ts";
+import { answerLegalQuestion } from "./src/server/rag.ts";
+import type { RagEnvironment } from "./src/server/rag.ts";
 
 interface Fetcher {
   fetch: (request: Request) => Promise<Response>;
 }
 
-interface Env {
-  CORPUS: CorpusBucket;
+interface Env extends RagEnvironment {
   CF_VERSION_METADATA?: { id: string };
   /** The overflow Workers (decision 0076); absent outside a deploy, which keeps every file. */
   OVERFLOW_0?: Fetcher;
@@ -39,6 +39,10 @@ interface WorkerContext {
 
 export default {
   async fetch(request: Request, env: Env, context?: WorkerContext) {
+    if (new URL(request.url).pathname === "/api/rag") {
+      return await answerLegalQuestion(request, env);
+    }
+
     const overflowed = await fromOverflow(request, env);
 
     if (overflowed !== null) {

@@ -25,4 +25,18 @@
       "bucket_name": "hukum-bersih-corpus",
     },
   ],
+  "ai": { "binding": "AI" },
+  "vectorize": [
+    {
+      "binding": "LAW_RAG",
+      "index_name": "hukum-rapih-law-rag",
+    },
+  ],
+  "ratelimits": [
+    {
+      "name": "RAG_LIMITER",
+      "namespace_id": "872018",
+      "simple": { "limit": 5, "period": 60 },
+    },
+  ],
 }
