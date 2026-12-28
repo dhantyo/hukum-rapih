@@ -26,10 +26,10 @@ from .tables import join as join_tables
 from .tables import table_of
 from .vocabulary import CLOSING_LINES, PEMBUKAAN_HEADS
 
-PARSER_VERSION = 48  # 48: "M enimbang", a font's gap after the M (rule L35; 2026-12-28: Perda Kab. Tegal 16/2006 had its Pembukaan in the title)
-# 47: a place and a date alone after the last pasal are the signing (rules L34, S57; 2026-12-28: Perda Prov. Jawa Tengah 7/1990 "Semarang, 24 Maret 1990"), and a law whose Pasal 1 lost its heading opens at Pasal 2 (S56)
-# 46: a misread heading the headings around it confirm ("Pasa 42", "1 Pasal 39") is restored, and the pasal after a lost heading are read when they go on in order (rules L33, S55; 2026-12-28: Perda Kab. Kutai Kertanegara 4/2019, Perda Kab. Sintang 3/2009)
-# 45: in a Penjelasan "Pasal 8 : Cukup jelas." and "Pasal 12 ayat (2) : …" open the pasal, their text under it (rule S54; 2026-12-28: Perda Kota Surabaya 9/2010 had no pasal in its Penjelasan)
+PARSER_VERSION = 49  # 49: "M enimbang", a font's gap after the M (rule L35; 2026-12-28: Perda Kab. Tegal 16/2006 had its Pembukaan in the title)
+# 48: a place and a date alone after the last pasal are the signing (rules L34, S57; 2026-12-28: Perda Prov. Jawa Tengah 7/1990 "Semarang, 24 Maret 1990"), and a law whose Pasal 1 lost its heading opens at Pasal 2 (S56)
+# 47: a misread heading the headings around it confirm ("Pasa 42", "1 Pasal 39") is restored, and the pasal after a lost heading are read when they go on in order (rules L33, S55; 2026-12-28: Perda Kab. Kutai Kertanegara 4/2019, Perda Kab. Sintang 3/2009)
+# 46: in a Penjelasan "Pasal 8 : Cukup jelas." and "Pasal 12 ayat (2) : …" open the pasal, their text under it (rule S58; 2026-12-28: Perda Kota Surabaya 9/2010 had no pasal in its Penjelasan)
 # 44: the MPR's amendments of the UUD print only the pasal they change (rule S53; 2026-12-28: the first two opened with Pasal 5 and Pasal 18 and gave no text)
 # 42: a later page of a table loses only a heading it repeats, a row that runs on under a tall cell joins that cell, and a repeated heading counts as left out (rule S44; 2026-12-25: UU 23/2014 lost 5 rows, Perpres 59/2017 a third of its words)
 # 41: in a Lampiran, "LAMPIRAN IIA" over the law's own name and number is the law's next Lampiran, and that heading printed where the other pages have their number is not cut as a page header (rules S51, S52, P28; 2026-12-25: Perpres 60/2022, PP 9/2024), and printed again on each page it is text (Perpres 129/2018)
@@ -997,7 +997,7 @@ def take_fatsal(ctx: Context, line: Line, view: View) -> int:
 
 def run_in_pasal_follows(ctx: Context, line: Line, view: View) -> bool:
     """'Pasal 8 : Cukup jelas.': the next pasal, or a later one of the law after a sentence end, as
-    in S19 (S54)."""
+    in S19 (S58)."""
     n, last = pasal_number(line.get(Kind.PASAL_RUN_IN)[0]), ctx.p_last_pasal
     return n == last + 1 or (last < n <= ctx.last_pasal and after_sentence(view))
 
@@ -1009,7 +1009,7 @@ def take_run_in_pasal(ctx: Context, line: Line, view: View) -> int:
 
 
 def run_in_pasal_again(ctx: Context, line: Line, view: View) -> bool:
-    """'Pasal 12 ayat (2) : …' under Pasal 12: the pasal is printed again before each of its ayat (S54)."""
+    """'Pasal 12 ayat (2) : …' under Pasal 12: the pasal is printed again before each of its ayat (S58)."""
     num, ayat, huruf, _ = line.get(Kind.PASAL_RUN_IN)
     return bool(ayat or huruf) and pasal_number(num) == ctx.p_last_pasal
 
@@ -1414,8 +1414,8 @@ P_PASAL_I = Cell("p_pasal_i", ("S21",), Kind.PASAL, pasal_i_of_penjelasan, take_
 P_PASAL = Cell("p_pasal", ("S19", "S20"), Kind.PASAL, p_pasal_follows, take_p_pasal, p_part)
 FATSAL = Cell("fatsal", ("S40",), Kind.FATSAL, fatsal_follows, take_fatsal, State.PENJELASAN_PASAL)
 P_RUN_IN = (
-    Cell("run_in_pasal", ("S54",), Kind.PASAL_RUN_IN, run_in_pasal_follows, take_run_in_pasal, State.PENJELASAN_PASAL),
-    Cell("run_in_pasal_again", ("S54",), Kind.PASAL_RUN_IN, run_in_pasal_again, take_run_in),
+    Cell("run_in_pasal", ("S58",), Kind.PASAL_RUN_IN, run_in_pasal_follows, take_run_in_pasal, State.PENJELASAN_PASAL),
+    Cell("run_in_pasal_again", ("S58",), Kind.PASAL_RUN_IN, run_in_pasal_again, take_run_in),
 )
 P_LABEL = Cell("p_label", ("S33",), Kind.PENJELASAN_LABEL, always, take_p_label)
 P_AYAT = Cell("p_ayat", ("S35",), Kind.AYAT, p_ayat_follows, take_p_ayat)

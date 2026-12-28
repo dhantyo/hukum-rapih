@@ -313,7 +313,7 @@ RULES = (
          "test_closing::test_closing_kept_line_by_line, test_closing_variants_end_the_last_pasal",
          _regex(rf"^(?:{alternatives(CLOSING_LINES)})")),
     # the signing of a regional regulation until the 1990s: a place and a date alone on the line
-    Rule(Kind.PLACE_AND_DATE, ("L34",), "2026-12-28: Perda Prov. Jawa Tengah 7/1990 'Semarang, 24 Maret 1990' (v47)",
+    Rule(Kind.PLACE_AND_DATE, ("L34",), "2026-12-28: Perda Prov. Jawa Tengah 7/1990 'Semarang, 24 Maret 1990' (v48)",
          "test_closing::test_a_place_and_date_after_the_last_pasal_is_the_signing",
          _regex(r"^[A-Z][A-Za-z -]{2,30},\s*(?:tanggal\s+)?\d{1,2}\s+(?i:d?januari|[fp]ebruari|maret|april|mei|d?juni"
                 r"|d?juli|agustus|september|oktober|[nv]o[pv]ember|desember)\s+\d{4}\W{0,2}$")),
@@ -334,7 +334,7 @@ RULES = (
     # a Penjelasan's pasal with its explanation on the same line: "Pasal 8 : Cukup jelas.", "Pasal 9 Cukup
     # Jelas.", "Pasal 12 ayat (2) : Cukup jelas.", "Pasal 30 : Ayat (1) : …"; "Pasal 5 ayat (1)" alone or
     # before other words is a reference. Fields: the pasal, ayat ("" when none), huruf ("") and text
-    Rule(Kind.PASAL_RUN_IN, ("L32",), "2026-12-28: Perda Kota Surabaya 9/2010, Perda Kab. Kolaka Timur 5/2022 (v45)",
+    Rule(Kind.PASAL_RUN_IN, ("L32",), "2026-12-28: Perda Kota Surabaya 9/2010, Perda Kab. Kolaka Timur 5/2022 (v46)",
          "test_penjelasan::test_an_explanation_on_the_line_of_its_pasal_is_read_under_it",
          _first(_regex(r"^Pasal\s*(\d+[A-Z]?)\s*:\s*[Aa]yat\s*\((\d+)\)$", lambda m: (m[1], m[2], "", "")),
                 _regex(r"^Pasal\s*(\d+[A-Z]?)(?:\s*:)?(?:\s*[Aa]yat\s*\((\d+)\))?(?:\s*[Hh]uruf\s+([a-z]))?"
