@@ -222,3 +222,9 @@ def test_an_amendment_of_the_uud_prints_only_the_ayat_it_changes(ayat, fails):  
     body = "  ART 6A -\n" + "".join(f"    PARA {a}\n      Teks.\n\n" for a in ayat)
     amendment = run_checks({**REC, "type": "uud-perubahan"}, law(body, front=front)).failed
     assert ("ayat_order" in amendment, "missed_heading" in amendment) == (fails, False)
+
+
+def test_a_restored_heading_is_not_a_word_the_text_lost():
+    """2026-12-28: Perpres 113/2017's "Pasal 1 1" is read as Pasal 11; its "1 1" counted as lost words."""
+    lines = ["Pasal 1", "Satu.", "Pasa 2", "Dua.", "Pasal 3", "Tiga."]
+    assert read_words(lines, []) == words("Pasal 1 Satu. Pasal 2 Dua. Pasal 3 Tiga.")

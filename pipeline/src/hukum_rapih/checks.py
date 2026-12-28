@@ -73,12 +73,14 @@ def words(text: str) -> Counter[str]:
 
 
 def read_words(lines: list[str], left_out: list[str]) -> Counter[str]:
-    """The words of the lines the parser read (``printed`` as the PDF shows them), less those of
+    """The words of the lines the parser read (``printed`` as the PDF shows them, a heading as
+    ``normalise`` restores it: "Pasal 1 1" is "Pasal 11", Perpres 113/2017), less those of
     the lines it leaves out on purpose (``Document.left_out``: a copy's certification, S25),
     which a short regulation's text would otherwise seem to lose (2026-12-23: PP 104/2012's 18
     words of "Salinan sesuai dengan aslinya …" were 3% of it)."""
+    from .pdf.lines import normalise
     from .pdf.tables import printed
-    return words("\n".join(map(printed, lines))) - words("\n".join(left_out))
+    return words("\n".join(map(printed, normalise(lines)))) - words("\n".join(left_out))
 
 
 def word_coverage(text: str, pdf_words: Counter[str]) -> float:
