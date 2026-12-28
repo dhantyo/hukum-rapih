@@ -12,7 +12,7 @@ import ShieldCheck from "~icons/ph/shield-check";
 import ShoppingBag from "~icons/ph/shopping-bag";
 import UsersThree from "~icons/ph/users-three";
 
-import { DraftCards, LawCards } from "../components/law-cards.tsx";
+import { BillBanners, LawCards } from "../components/law-cards.tsx";
 import { slashed } from "../lib/paths.ts";
 import { draftBillsQuery, overviewQuery } from "../lib/queries.ts";
 import { regulationsUrl } from "../lib/regulations.ts";
@@ -25,7 +25,7 @@ import { color, size, space } from "../styles/tokens.stylex.ts";
 const styles = stylex.create({
   hero: {
     paddingBlockEnd: space.s6,
-    maxWidth: "46rem",
+    maxWidth: "60rem",
   },
   title: {
     fontSize: `clamp(${size.xl}, 5vw, ${size.xxl})`,
@@ -125,14 +125,15 @@ const Home = () => {
       <section class={css(styles.hero)}>
         <h1 class={css(styles.title)}>Hukum Indonesia, mudah dibaca.</h1>
         <p class={css(styles.lead)}>
-          Pilih masalah Anda di bawah, atau ketik di kolom pencarian di atas.
+          Cari peraturan dari masalah sehari-hari, atau temukan UU dan pasal
+          yang Anda butuhkan.
         </p>
       </section>
 
       <Show when={drafts().length > 0}>
-        <Section title="Sedang dibahas">
-          <DraftCards drafts={drafts()} />
-        </Section>
+        <section class={css(styles.section)} aria-label="Sedang panas dibahas">
+          <BillBanners bills={drafts()} />
+        </section>
       </Show>
       <Section
         title="Masalah sehari-hari"

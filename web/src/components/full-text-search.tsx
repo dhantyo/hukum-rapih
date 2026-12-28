@@ -62,6 +62,15 @@ const styles = stylex.create({
     color: color.textMuted,
     fontSize: size.sm,
   },
+  head: {
+    alignItems: "baseline",
+    columnGap: space.s4,
+    display: "flex",
+    flexWrap: "wrap",
+    justifyContent: "space-between",
+  },
+  title: { maxInlineSize: "60rem" },
+  status: { color: color.textMuted, fontSize: size.sm },
   subs: {
     margin: 0,
     listStyle: "none",
@@ -70,6 +79,7 @@ const styles = stylex.create({
     borderInlineStartStyle: "solid",
     borderInlineStartWidth: 2,
     marginBlockStart: space.s2,
+    maxInlineSize: "60rem",
     paddingInlineEnd: 0,
     paddingInlineStart: space.s4,
   },
@@ -249,16 +259,21 @@ const SearchResult = (props: {
   status?: { key: string; label: string };
 }) => (
   <li class={css(searchStyles.item)}>
-    <a class={css(linkStyles.base, searchStyles.name)} href={props.page.url}>
-      {props.page.title}
-    </a>
-    <Show when={props.status}>
-      {(status) => (
-        <div class={css(searchStyles.meta)}>
-          <StatusLabel statusKey={status().key} label={status().label} />
-        </div>
-      )}
-    </Show>
+    <div class={css(styles.head)}>
+      <a
+        class={css(linkStyles.base, searchStyles.name, styles.title)}
+        href={props.page.url}
+      >
+        {props.page.title}
+      </a>
+      <Show when={props.status}>
+        {(status) => (
+          <span class={css(styles.status)}>
+            <StatusLabel statusKey={status().key} label={status().label} />
+          </span>
+        )}
+      </Show>
+    </div>
     <ul class={css(styles.subs)}>
       <For each={props.page.hits.slice(0, HITS_PER_PAGE)}>
         {(hit) => (
@@ -434,7 +449,7 @@ export const FullTextSearch = (props: {
       <Show
         when={state() === "done" && pages().length === 0 && props.othersEmpty}
       >
-        <output class={css(searchStyles.results)}>
+        <output>
           <Show
             when={hasFilter()}
             fallback={

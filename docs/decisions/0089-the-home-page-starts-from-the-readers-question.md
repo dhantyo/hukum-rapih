@@ -9,20 +9,20 @@ Date: 2026-12-27 · Decided by: the operator; change by Claude
   `web/src/lib/search-query.ts`). "pasal 27 ayat (3) uu ite" finds the pasal.
 - **Status on every result.** A full-text result says whether its law is in force, as a row of the
   Peraturan list does, and laws in force come first (extends decision 0088).
-- **Examples and problems.** The home page offers eight everyday problems. The example searches stand in the
-  search dialog, under the field they explain (2026-12-27: on the home page they were a screen away from it).
+- **Examples and problems.** The home page offers eight everyday problems. They stand
+  nowhere else, and there are no example searches to click (decision 0097).
   A problem is only a search with "Berlaku" chosen: the site does not say which law applies to a case.
 - **Newest by date.** "Peraturan terbaru" lists the laws last enacted (`latest` in
   `listings/overview.json`), with what each amends or repeals. `recent`, by year and number, still
   opens the Peraturan list.
-- **One kind of box.** Problems, newest laws and bills are the same outlined boxes, each one link
-  (2026-12-27; laws and bills were rows of blue titles beside each other). A very long title is cut after four
-  lines there.
+- **One kind of box.** Problems and newest laws are the same outlined boxes, each one link (2026-12-27; laws were rows of
+  blue titles). A very long title is cut after four lines there.
 - **Three sections in one window.** The home page shows four of the eight `latest` laws, in one row, so that the
   problems, the newest laws and the bills stand together in a laptop's window without scrolling (2026-12-27).
-- **Bills first.** "Sedang dibahas" stands above the problems, in one highlighted box over the whole width: a bill
-  can still change, and there are few of them (2026-12-27, asked by the operator). Its cost: the problems, which most
-  readers come for, start about 150px lower, more on a phone.
+- **Bills first, as a banner.** A bill stands above the problems over the whole width, inverted, and says "Sedang panas
+  dibahas"; its status is "Sedang dibahas" everywhere else. A bill can still change, and there are few of them (2026-12-27,
+  a banner since 2026-12-28, asked by the operator, who also tried the bill and the laws in one row). Its cost: the
+  problems, which most readers come for, start lower, more on a phone.
 
 ## Why
 

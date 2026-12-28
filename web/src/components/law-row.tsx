@@ -26,8 +26,15 @@ const styles = stylex.create({
       [media.phone]: '"cite status" "main main"',
     },
     paddingBlock: space.s3,
+    paddingInline: { default: space.s3, [media.phone]: 0 },
     alignItems: "baseline",
-    backgroundColor: { default: null, ":hover": color.backgroundSubtle },
+    backgroundColor: {
+      default: null,
+      ":hover": {
+        default: color.backgroundSubtle,
+        [media.phone]: "transparent",
+      },
+    },
     borderBlockEndColor: color.line,
     borderBlockEndStyle: "solid",
     borderBlockEndWidth: 1,
@@ -47,12 +54,12 @@ const styles = stylex.create({
   },
   main: { gridArea: "main", maxInlineSize: "60rem" },
   title: {
-    textDecoration: { default: "none", ":hover": "underline" },
+    textDecoration: "none",
     color: color.text,
     fontWeight: 600,
     scrollMarginBlockStart: {
       default: size.header,
-      [media.tablet]: `calc(${size.header} + 11rem)`,
+      [media.tablet]: `calc(${size.header} + 7rem)`,
     },
     "::after": { inset: 0, content: '""', position: "absolute" },
   },

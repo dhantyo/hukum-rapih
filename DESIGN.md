@@ -62,7 +62,7 @@ The palette is one set of tokens, `color` in `web/src/styles/tokens.stylex.ts`, 
 | `--fs-law` | 17.5px / 1.65 | legal text (serif), measure ≤ 70ch |
 | `--fs-md` | 17.5px | sub-headings in law text (Bagian, Penjelasan's "Umum") |
 | `--fs-lg` | 20px / 1.4 | section headings (h2) |
-| `--fs-xl` | 26px / 1.25 | page titles on small screens |
+| `--fs-xl` | 26px / 1.25 | page titles on small screens, a bill's name in its banner |
 | `--fs-2xl` | 32px / 1.2 | page titles (h1) |
 
 Weights: 400 text, 600 headings, labels and `<strong>`, 500 only for the main navigation,
@@ -110,7 +110,7 @@ after a jump within the page. Sticky things below it (side panel, comparison bar
 
 ## Shape and depth
 
-Square corners (`size.radius` and `size.radiusMd` are 0). No shadows and no filled cards:
+Square corners (`size.radius` and `size.radiusMd` are 0). No shadows and no filled cards but a bill's banner on the home page:
 borders and space do the separating; floating things (popovers, tooltips, the phone drawer) are
 a paper surface with a `lineStrong` edge. A notice is one line with a thin rule on its start edge.
 
@@ -121,15 +121,18 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   document page of three columns that puts its left edge on the text's. One row down to 641px; on a phone the name
   and the search, then the sections and the gear. The search
   is the header's only outlined control. It is a button ("Cari UU, pasal, atau kata kunci…", shorter on a phone, with ⌘K or Ctrl+K) that opens the search
-  dialog (decision 0091) in its own place and at its own width, dimmed behind; the dialog fills a phone's screen. Until the reader types, it lists four example
-  searches right under the field, each with a grey word for its kind; examples stand nowhere else. It is
-  the only search field of the site, in the same place on every page. On a results page it shows the words searched
+  dialog (decision 0091) in its own place and at its own width, dimmed behind; the dialog fills a phone's screen. Until the reader types (decision 0097), it lists the last five
+  things opened from it (decision 0096), each with a clock and, at the right, an icon that opens it in a new tab; then
+  "Semua peraturan" and "Semua topik", each with an arrow. With no history an empty state stands in its place: a clock,
+  "Belum ada pencarian", and one sentence on what to type. It is
+  the one search of the whole site (the Peraturan list has its own column filters), in the same place on every page. On a results page it shows the words searched
   for, and opening it lets the reader change them.
-- **Home page** (`web/src/routes/home.tsx`, decision 0089): one line that points to the header's search, then three
+- **Home page** (`web/src/routes/home.tsx`, decision 0089): one line that says what the reader can find, then three
   sections, low enough to show together in a laptop's window (about 1440 by 790px):
-  - "Sedang dibahas", the bills in progress, highlighted: a box over the whole width (two bills share it) on
-    `backgroundSubtle` with a `lineStrong` edge, the bill's name at `--fs-lg`, its last stage in bold. Left out when there
-    is no bill. It is the only filled box of the page.
+  - The bills in progress, each a banner over the whole width with the page's colours turned round (the ink as its ground,
+    `textMutedOnInk` for its facts): a flame, "Sedang panas dibahas", the bill's name at `--fs-xl` and its title, its last
+    stage at the right end. It has no heading, because the banner says what it is. Left out when there is no bill.
+    It is the only filled box of the site.
   - "Masalah sehari-hari", eight everyday problems, each a search among the laws in force ("Cari" is only for the
     search field).
   - "Peraturan terbaru", the four laws last enacted by date, with what each amends or repeals.
@@ -137,18 +140,24 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   the ink, facts in grey under it, the whole box one link. A title longer than four lines ends in "…"; the law's page has
   it in full. A
   section that shows only a part has a link with an arrow at the right end of its heading ("Semua topik", "Semua
-  peraturan"); the bills have none, since every bill is on the page. No box has an arrow.
+  peraturan"). No box has an arrow.
 - **Results page** (`web/src/routes/peraturan.tsx`): the heading names the search (`Hasil untuk "…"`), with
-  "Hapus pencarian" under it, which keeps the filters. Without a search the page is the Peraturan list.
+  "Hapus pencarian" after it, which keeps the filters. Without a search the page is the Peraturan list.
 - **Peraturan list** (decision 0094): the kinds of law in a row of links, each with its count under the other
-  filters (no counts during a search); then Tahun and Status, "Hapus filter" while any is set, and the count with the order at the
-  right end. The laws stand under a heading for each year, newest first; search results are ranked, so they have none.
-  The list scrolls in a box as high as the window leaves, so the filters, the laws and the page links are in view together, and
-  the year stays at the top of the box (decision 0095). On a tablet, a phone or a low window the page scrolls instead. The
-  filters stay under the header at every width, unless the window is too low for them.
+  filters (no counts during a search). Above them, on the title's line, stand the count with the order and, at the right
+  end, "Hapus filter" while any is set and Tahun. Over the columns stand their names and a search for each (decision 0098): "Cari nomor…", "Cari judul…" and the
+  status picker, their text in line with the rows'. On a phone the title's field has its own line. A search by words has no
+  such fields, and Status stands beside Tahun. The laws stand newest first, with no headings for the years; search results are ranked. Search results
+  have the width and the columns of the list; only the lines of text in _Teks lengkap_ stop at 60rem.
+  The list scrolls in a box as high as the window leaves, so the filters, the laws and the page links, centred under them, are in view together
+  (decision 0095). On a tablet, a phone or a low window the page scrolls instead. The
+  kinds of law stay under the header at every width, unless the window is too low for them.
 - **Breadcrumbs** (`web/src/components/breadcrumbs.tsx`, decision 0093): first on every page but the home page and the
   error pages, always from "Beranda" down to the page itself. The pages above are muted links; the page itself is text in
   the text colour. `›` separates them and stays at the end of a line that wraps.
+- **Footer** (`web/src/components/site-footer.tsx`, decision 0099): what the site is, with "PDF resminya yang berlaku. Ini
+  bukan nasihat hukum." on its own line in the ink; the main kinds of law; the project, with "Laporkan kesalahan teks".
+  Its links are muted, and a link to another site has the new-tab icon. Below 960px the text stands over the two lists.
 - **Status badge**: small square tag, colored text and border, no fill (berlaku/diubah/dicabut;
   Resmi/Arsip/Media/Belum ditemukan).
 - **Status row** (`web/src/components/status-row.tsx`, every document page, under the title): one line in plain words: "Berlaku", "Berlaku · diubah 2016, 2024", "Dibahas di DPR", "Disahkan". A merged text adds a small "disusun otomatis" tag. "belum lengkap" is one short note naming what is missing.
@@ -247,7 +256,8 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
     columns have the room.
   - Motion: none. "Tukar kolom" swaps the two columns at once (the glide was removed 2026-12-15, decision 0043).
 - **Buttons**: one style (`styles/button.ts`): hairline edge, ink text, the edge darkens to the ink on hover. Focus: 3px accent outline with 2px offset, always visible on keyboard focus.
-- **Lists of laws** (`web/src/components/law-row.tsx`, the Peraturan list and the topic pages): rows in fixed columns: number/year, title in the ink with one line of facts under it, status at the end. The whole row is the link. On a phone number and status share the first line.
+- **Topic list** (`web/src/routes/topics.tsx`, decision 0097): a row of the letters in use, then the topics under each letter, as printed, with their number of laws. The letter stands left of its topics, above them on a phone. A row is one link in the ink, like a row of laws. The page has no field of its own: the header's search finds topics.
+- **Lists of laws** (`web/src/components/law-row.tsx`, the Peraturan list and the topic pages): rows in fixed columns: number/year, title in the ink with one line of facts under it, status at the end. The whole row is the link and turns grey under the pointer, with 0.75rem between its text and its edges; headings above the rows stay on the page's edge. On a phone the text has the full width, and number and status share the first line.
 
 ## Imagery and icons
 

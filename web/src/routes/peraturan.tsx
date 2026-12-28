@@ -12,19 +12,20 @@ import {
 import * as v from "valibot";
 
 import { Breadcrumbs } from "../components/breadcrumbs.tsx";
+import { ColumnSearch } from "../components/column-search.tsx";
 import { FullTextSearch } from "../components/full-text-search.tsx";
 import { ListScroll } from "../components/list-scroll.tsx";
 import { PageTitle } from "../components/page-title.tsx";
-import { RegulationFilters } from "../components/regulation-filters.tsx";
+import {
+  JenisLinks,
+  RegulationFilters,
+} from "../components/regulation-filters.tsx";
 import { RegulationPagination } from "../components/regulation-pagination.tsx";
 import { RegulationRows } from "../components/regulation-rows.tsx";
-import {
-  ArticleResults,
-  SearchGroup,
-  searchStyles,
-} from "../components/search-results.tsx";
+import { ArticleResults, SearchGroup } from "../components/search-results.tsx";
 import { useHydrated } from "../lib/after-hydration.ts";
 import type { Catalog } from "../lib/catalog-record.ts";
+import { matchColumns } from "../lib/column-search.ts";
 import { queryOf } from "../lib/paths.ts";
 import { draftBillsQuery, overviewQuery } from "../lib/queries.ts";
 import { rankRegulations, withNamedFirst } from "../lib/regulation-search.ts";
@@ -42,6 +43,7 @@ import {
 } from "../lib/regulations.ts";
 import { focusResults } from "../lib/results-focus.ts";
 import { regulationsSearch } from "../lib/schemas.ts";
+import type { RegulationsSearch } from "../lib/schemas.ts";
 import { corpusRelease, loadCatalog } from "../lib/search-data.ts";
 import { shortcutMatches } from "../lib/search-matches.ts";
 import { css } from "../styles/css.ts";
@@ -58,17 +60,32 @@ const yearOption = (year: number) => ({
 type Shown = ReturnType<typeof paginateRegulations>;
 
 const styles = stylex.create({
-  heading: { outline: "none", overflowWrap: "anywhere" },
-  results: {
-    fontSize: { default: size.xxl, [media.phone]: size.xl },
-    marginBlockEnd: 0,
+  head: {
+    alignItems: "end",
+    columnGap: space.s5,
+    display: "flex",
+    flexWrap: "wrap",
+    justifyContent: "space-between",
+    marginBlockEnd: space.s3,
+    marginBlockStart: space.s2,
+    rowGap: space.s3,
   },
+  titleLine: {
+    alignItems: "baseline",
+    columnGap: space.s4,
+    display: "flex",
+    flexBasis: "18rem",
+    flexGrow: 1,
+    flexWrap: "wrap",
+    minInlineSize: 0,
+  },
+  heading: { margin: 0, outline: "none", overflowWrap: "anywhere" },
+  results: { fontSize: { default: size.xxl, [media.phone]: size.xl } },
   clear: {
     alignItems: "center",
     color: color.text,
     display: "inline-flex",
     fontSize: size.sm,
-    marginBlockEnd: space.s2,
     minBlockSize: size.tap,
   },
   count: {
@@ -77,7 +94,6 @@ const styles = stylex.create({
     fontSize: size.sm,
     minBlockSize: "1.6em",
   },
-  atEnd: { marginInlineStart: { default: "auto", [media.phone]: 0 } },
   above: { marginBlockEnd: space.s2 },
   empty: { marginBlockStart: space.s6 },
 });
@@ -92,7 +108,8 @@ const countText = ({ total, start, end, pageCount }: Shown) => {
 
 const RegulationList = (props: {
   shown: Shown;
-  query: string;
+  marks: { cite: string; title: string };
+  hasHeads: boolean;
   isComplete: boolean;
   getHref: (page: number) => string;
 }) => (
@@ -100,9 +117,10 @@ const RegulationList = (props: {
     <ListScroll
       label="Daftar peraturan"
       address={props.getHref(props.shown.page)}
+      hasHeads={props.hasHeads}
       isComplete={props.isComplete}
     >
-      <RegulationRows items={props.shown.items} query={props.query} />
+      <RegulationRows items={props.shown.items} marks={props.marks} />
     </ListScroll>
     <RegulationPagination
       page={props.shown.page}
@@ -132,13 +150,21 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
   const tahun = createMemo(() => search().tahun);
   const status = createMemo(() => search().status);
 
-  const items = createMemo(() => {
+  // WARNING: a search by words has no column fields, so what the address says of them must not narrow it.
+  const nomor = createMemo(() => (query() === "" ? search().nomor : ""));
+  const judul = createMemo(() => (query() === "" ? search().judul : ""));
+
+  const allItems = createMemo(() => {
     const loaded = catalog();
 
     return loaded === undefined
       ? buildInitialItems(overview(), drafts())
       : buildCatalogItems(loaded, drafts(), overview().recent);
   });
+
+  const items = createMemo(() =>
+    matchColumns(allItems(), { nomor: nomor(), judul: judul() })
+  );
 
   const shortcuts = createMemo(() => {
     const loaded = catalog();
@@ -177,7 +203,7 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
   const statuses = createMemo(
     () =>
       new Map(
-        items().flatMap(({ u, statusKey: key, statusLabel: label }) =>
+        allItems().flatMap(({ u, statusKey: key, statusLabel: label }) =>
           key !== null && label !== null ? [[u, { key, label }] as const] : []
         )
       )
@@ -214,6 +240,18 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
       : countByJenis(items(), search())
   );
 
+  const hasFilter = () =>
+    [jenis(), tahun(), status(), nomor(), judul()].some((text) => text !== "");
+
+  const narrow = (next: Partial<Record<keyof RegulationsSearch, string>>) => {
+    navigate(
+      regulationsUrl(
+        v.parse(regulationsSearch, { ...search(), ...next, halaman: "1" })
+      ),
+      { scroll: false, replace: "nomor" in next || "judul" in next }
+    );
+  };
+
   const unfilteredHref = () => regulationsUrl({ q: query() });
 
   createEffect(query, () => {
@@ -239,33 +277,51 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
         content="Undang-undang Republik Indonesia dan rancangan yang sedang dibahas: cari dan saring menurut jenis, tahun dan status."
       />
       <Breadcrumbs crumbs={crumbs()} />
-      <h1
-        class={css(styles.heading, query() !== "" && styles.results)}
-        tabindex="-1"
-        ref={(element: HTMLElement) => {
-          heading = element;
-        }}
-      >
-        {title()}
-      </h1>
-      <Show when={query() !== ""}>
-        <a
-          class={css(linkStyles.base, styles.clear)}
-          href={regulationsUrl({ ...search(), q: "", halaman: 1 })}
-        >
-          Hapus pencarian
-        </a>
-      </Show>
-      <RegulationFilters
-        jenisOptions={REGULATION_JENIS}
-        yearOptions={yearOptions()}
-        statusOptions={REGULATION_STATUSES}
-        jenis={jenis()}
-        tahun={tahun()}
-        status={status()}
-        jenisCounts={jenisCounts()}
-        resetHref={unfilteredHref()}
-        getJenisHref={(next) =>
+      <div class={css(styles.head)}>
+        <div class={css(styles.titleLine)}>
+          <h1
+            class={css(styles.heading, query() !== "" && styles.results)}
+            tabindex="-1"
+            ref={(element: HTMLElement) => {
+              heading = element;
+            }}
+          >
+            {title()}
+          </h1>
+          <Show
+            when={query() !== ""}
+            fallback={
+              <p class={css(styles.count)} aria-live="polite">
+                <Show when={catalog() !== undefined}>
+                  {countText(shown())}
+                  <Show when={shown().total > 1}>, terbaru dulu</Show>
+                </Show>
+              </p>
+            }
+          >
+            <a
+              class={css(linkStyles.base, styles.clear)}
+              href={regulationsUrl({ ...search(), q: "", halaman: 1 })}
+            >
+              Hapus pencarian
+            </a>
+          </Show>
+        </div>
+        <RegulationFilters
+          yearOptions={yearOptions()}
+          statusOptions={query() === "" ? undefined : REGULATION_STATUSES}
+          hasFilter={hasFilter()}
+          tahun={tahun()}
+          status={status()}
+          resetHref={unfilteredHref()}
+          onChange={narrow}
+        />
+      </div>
+      <JenisLinks
+        options={REGULATION_JENIS}
+        selected={jenis()}
+        counts={jenisCounts()}
+        getHref={(next) =>
           regulationsUrl(
             v.parse(regulationsSearch, {
               ...search(),
@@ -274,45 +330,40 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
             })
           )
         }
-        onChange={(next) => {
-          navigate(
-            regulationsUrl(
-              v.parse(regulationsSearch, { ...search(), ...next, halaman: 1 })
-            ),
-            { scroll: false }
-          );
-        }}
-      >
-        <Show when={query() === ""}>
-          <p class={css(styles.count, styles.atEnd)} aria-live="polite">
-            <Show when={catalog() !== undefined}>
-              {countText(shown())}
-              <Show when={shown().total > 1}>, terbaru dulu</Show>
-            </Show>
-          </p>
-        </Show>
-      </RegulationFilters>
+      />
       <Show
         when={query() !== ""}
         fallback={
-          <Show
-            when={catalog() === undefined || shown().total > 0}
-            fallback={
-              <p class={css(styles.empty)}>
-                Tidak ada peraturan yang cocok dengan semua filter ini.
-              </p>
-            }
-          >
-            <RegulationList
-              shown={shown()}
-              query=""
-              isComplete={catalog() !== undefined}
-              getHref={(next) => regulationsUrl({ ...search(), halaman: next })}
+          <>
+            <ColumnSearch
+              nomor={nomor()}
+              judul={judul()}
+              status={status()}
+              statusOptions={REGULATION_STATUSES}
+              onChange={narrow}
             />
-          </Show>
+            <Show
+              when={catalog() === undefined || shown().total > 0}
+              fallback={
+                <p class={css(styles.empty)}>
+                  Tidak ada peraturan yang cocok dengan semua filter ini.
+                </p>
+              }
+            >
+              <RegulationList
+                shown={shown()}
+                marks={{ cite: nomor(), title: judul() }}
+                hasHeads
+                isComplete={catalog() !== undefined}
+                getHref={(next) =>
+                  regulationsUrl({ ...search(), halaman: next })
+                }
+              />
+            </Show>
+          </>
         }
       >
-        <div class={css(searchStyles.results)}>
+        <div>
           <Show when={failed()}>
             <output>Katalog peraturan gagal dimuat. Muat ulang halaman.</output>
           </Show>
@@ -332,7 +383,8 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
               </p>
               <RegulationList
                 shown={shown()}
-                query={query()}
+                marks={{ cite: query(), title: query() }}
+                hasHeads={false}
                 isComplete
                 getHref={(next) =>
                   regulationsUrl({ ...search(), q: query(), halaman: next })

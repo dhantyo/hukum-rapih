@@ -142,7 +142,8 @@ const toCatalogItem = (
   } satisfies RegulationItem;
 };
 
-const leadingInteger = (number: string) => {
+/** The number a law's number opens with ("16" of "16a"), or `NaN`. */
+export const leadingInteger = (number: string) => {
   const digits = LEADING_INTEGER.exec(number);
 
   return digits === null ? Number.NaN : Number(digits[0]);
@@ -268,25 +269,6 @@ export const countByJenis = (
   return counts;
 };
 
-/** Sorted items split where the year changes; year 0 is an item without one. */
-export const groupByYear = <Item extends { year: number }>(
-  items: readonly Item[]
-) => {
-  const groups: { year: number; items: Item[] }[] = [];
-
-  for (const item of items) {
-    const last = groups.at(-1);
-
-    if (last?.year === item.year) {
-      last.items.push(item);
-    } else {
-      groups.push({ year: item.year, items: [item] });
-    }
-  }
-
-  return groups;
-};
-
 export const paginateRegulations = (
   items: readonly RegulationItem[],
   page: number,
@@ -319,6 +301,14 @@ export const regulationsUrl = (filters: Partial<RegulationsSearch>) => {
 
   if (isPresent(filters.q)) {
     params.set("q", filters.q);
+  }
+
+  if (isPresent(filters.nomor)) {
+    params.set("nomor", filters.nomor);
+  }
+
+  if (isPresent(filters.judul)) {
+    params.set("judul", filters.judul);
   }
 
   if (isPresent(filters.jenis)) {

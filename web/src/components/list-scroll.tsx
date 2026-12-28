@@ -13,15 +13,30 @@ import { keepListPlace, keptListTop } from "../lib/list-place.ts";
 import { css } from "../styles/css.ts";
 import { color, media, size } from "../styles/tokens.stylex.ts";
 
-const ABOVE_AND_BELOW = "24rem";
+const ABOVE_AND_BELOW = "20.5rem";
+const COLUMN_HEADS = "4.75rem";
 const BAR_WIDTH = "0.6rem";
 
 const styles = stylex.create({
-  root: { position: "relative" },
+  root: {
+    position: "relative",
+    "::after": {
+      insetInline: 0,
+      backgroundColor: color.line,
+      blockSize: 1,
+      content: '""',
+      display: { default: "none", [media.roomy]: "block" },
+      position: "absolute",
+      bottom: 0,
+    },
+  },
+  under: {
+    maxBlockSize: {
+      default: null,
+      [media.roomy]: `calc(100dvh - ${ABOVE_AND_BELOW} - ${COLUMN_HEADS})`,
+    },
+  },
   viewport: {
-    borderBlockEndColor: color.line,
-    borderBlockEndStyle: { default: "none", [media.roomy]: "solid" },
-    borderBlockEndWidth: 1,
     maxBlockSize: {
       default: null,
       [media.roomy]: `calc(100dvh - ${ABOVE_AND_BELOW})`,
@@ -57,6 +72,8 @@ const styles = stylex.create({
 export const ListScroll = (props: {
   label: string;
   address: string;
+  /** Whether the heads of the columns (`ColumnSearch`) stand above the box and take their height from it. */
+  hasHeads: boolean;
   /** False while the list still lacks rows, when a kept place cannot be reached yet. */
   isComplete: boolean;
   children: JSX.Element;
@@ -87,7 +104,7 @@ export const ListScroll = (props: {
         }}
         render={(attributes) => <section {...attributes} />}
         aria-label={props.label}
-        class={css(styles.viewport)}
+        class={css(styles.viewport, props.hasHeads && styles.under)}
       >
         <ScrollAreaContent>{props.children}</ScrollAreaContent>
       </ScrollAreaViewport>

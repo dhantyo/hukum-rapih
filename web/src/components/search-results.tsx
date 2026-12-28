@@ -4,13 +4,12 @@ import type { ParentProps } from "solid-js";
 
 import type { SearchArticle, SearchLaw } from "../lib/search-matches.ts";
 import { css } from "../styles/css.ts";
-import { linkStyles } from "../styles/link.ts";
-import { color, size, space } from "../styles/tokens.stylex.ts";
-import { Badge } from "./badge.tsx";
+import { color, media, size, space } from "../styles/tokens.stylex.ts";
+import { LawRowItem } from "./law-row.tsx";
 import { MatchedText } from "./marked-text.tsx";
+import { StatusLabel } from "./status-label.tsx";
 
 export const searchStyles = stylex.create({
-  results: { maxInlineSize: "52rem" },
   group: { transition: "opacity 0.15s ease", marginBlockStart: space.s6 },
   stale: { opacity: 0.6 },
   heading: {
@@ -28,6 +27,7 @@ export const searchStyles = stylex.create({
   list: { margin: 0, padding: 0, listStyle: "none" },
   item: {
     paddingBlock: space.s3,
+    paddingInline: { default: space.s3, [media.phone]: 0 },
     borderBlockEndColor: color.line,
     borderBlockEndStyle: "solid",
     borderBlockEndWidth: 1,
@@ -37,22 +37,6 @@ export const searchStyles = stylex.create({
     color: color.text,
     fontSize: size.base,
     fontWeight: 600,
-  },
-  meta: {
-    gap: `${space.s1} ${space.s3}`,
-    alignItems: "center",
-    color: color.textMuted,
-    display: "flex",
-    flexWrap: "wrap",
-    fontSize: size.sm,
-    marginBlockStart: space.s1,
-  },
-  tag: {
-    color: color.text,
-    fontSize: size.xs,
-    fontWeight: 600,
-    letterSpacing: "0.06em",
-    textTransform: "uppercase",
   },
   more: {
     font: "inherit",
@@ -100,46 +84,16 @@ export const SearchMore = (props: { onClick: () => void }) => (
   </button>
 );
 
-const LawBadges = (props: { status: SearchLaw["status"]; changed: number }) => (
-  <>
-    <Show when={props.status} keyed>
-      {(status) => <Badge tone={status.key}>{status.label}</Badge>}
-    </Show>
-    <Show when={props.changed > 0}>
-      <Badge tone="diubah">diubah {props.changed}×</Badge>
-    </Show>
-  </>
-);
+const factsOf = (law: SearchLaw) => {
+  const title = law.title ?? law.name;
 
-const LawItem = (props: {
-  law: SearchLaw;
-  query: string;
-  href?: string;
-  name?: string;
-}) => (
-  <li class={css(searchStyles.item)}>
-    <a
-      class={css(linkStyles.base, searchStyles.name)}
-      href={props.href ?? props.law.url}
-    >
-      <MatchedText text={props.name ?? props.law.name} query={props.query} />
-    </a>
-    <div class={css(searchStyles.meta)}>
-      <span>
-        <MatchedText text={props.law.cite} query={props.query} />
-      </span>
-      <Show when={props.law.title} keyed>
-        {(title) => (
-          <span>
-            <MatchedText text={title} query={props.query} />
-          </span>
-        )}
-      </Show>
-      <LawBadges status={props.law.status} changed={props.law.changed} />
-    </div>
-  </li>
-);
+  return [
+    ...(title === law.cite ? [] : [title]),
+    ...(law.changed > 0 ? [`diubah ${law.changed}×`] : []),
+  ];
+};
 
+/** The pasal a query names, in the rows of the Peraturan list. */
 export const ArticleResults = (props: {
   articles: SearchArticle[];
   query: string;
@@ -147,12 +101,20 @@ export const ArticleResults = (props: {
   <SearchGroup title="Pasal">
     <ul class={css(searchStyles.list)}>
       <For each={props.articles}>
-        {(article) => (
-          <LawItem
-            law={article.law}
-            query={props.query}
-            href={article.url}
-            name={article.label}
+        {({ label, url, law }) => (
+          <LawRowItem
+            href={url}
+            cite={<MatchedText text={law.cite} query={props.query} />}
+            title={<MatchedText text={label} query={props.query} />}
+            short={null}
+            facts={factsOf(law)}
+            status={
+              <Show when={law.status} keyed>
+                {(status) => (
+                  <StatusLabel statusKey={status.key} label={status.label} />
+                )}
+              </Show>
+            }
           />
         )}
       </For>

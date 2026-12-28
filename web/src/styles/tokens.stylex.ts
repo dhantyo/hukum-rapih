@@ -12,6 +12,7 @@ export const color = stylex.defineVars({
   surface: "light-dark(#ffffff, #1c1c1c)",
   text: "light-dark(#262626, #e8e8e8)",
   textMuted: "light-dark(#5c5c5c, #a6a6a6)",
+  textMutedOnInk: "light-dark(#a6a6a6, #5c5c5c)",
   line: "light-dark(#e0e0e0, #2f2f2f)",
   lineStrong: "light-dark(#858585, #7a7a7a)",
   accent: "light-dark(#1d70b8, #7fb2ea)",

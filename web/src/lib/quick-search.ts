@@ -10,14 +10,6 @@ import { isCited, norm, parseCite } from "./search-query.ts";
 
 const LAW_LIMIT = 6;
 
-/** One search of each kind the search understands. */
-export const SEARCH_EXAMPLES = [
-  { kind: "Nama singkat", query: "UU ITE" },
-  { kind: "Pasal", query: "pasal 27 UU ITE" },
-  { kind: "Nomor dan tahun", query: "PP 35 tahun 2021" },
-  { kind: "Kata kunci", query: "cuti melahirkan" },
-];
-
 const lawMatches = (
   query: string,
   items: readonly RegulationItem[],

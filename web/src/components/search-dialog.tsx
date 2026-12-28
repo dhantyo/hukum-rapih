@@ -28,6 +28,9 @@ import {
   untrack,
 } from "solid-js";
 import * as v from "valibot";
+import ArrowRight from "~icons/ph/arrow-right";
+import ArrowSquareOut from "~icons/ph/arrow-square-out";
+import ClockCounterClockwise from "~icons/ph/clock-counter-clockwise";
 import MagnifyingGlass from "~icons/ph/magnifying-glass";
 import X from "~icons/ph/x";
 
@@ -35,7 +38,8 @@ import { useHydrated } from "../lib/after-hydration.ts";
 import type { Catalog } from "../lib/catalog-record.ts";
 import { placeOver } from "../lib/dialog-place.ts";
 import { queryOf, slashed } from "../lib/paths.ts";
-import { quickMatches, SEARCH_EXAMPLES } from "../lib/quick-search.ts";
+import { topicsQuery } from "../lib/queries.ts";
+import { quickMatches } from "../lib/quick-search.ts";
 import {
   buildSearchItems,
   PERATURAN_PATH,
@@ -46,7 +50,15 @@ import { focusNextResults } from "../lib/results-focus.ts";
 import { regulationsSearch } from "../lib/schemas.ts";
 import type { RegulationsSearch } from "../lib/schemas.ts";
 import { loadCatalog, prefetchSearch } from "../lib/search-data.ts";
+import {
+  forgetSearches,
+  readSearches,
+  rememberSearch,
+} from "../lib/search-history.ts";
+import type { PastSearch } from "../lib/search-history.ts";
 import type { SearchArticle } from "../lib/search-matches.ts";
+import { matchTopics } from "../lib/topic-index.ts";
+import type { TopicEntry } from "../server/records/topik.ts";
 import { css } from "../styles/css.ts";
 import { field } from "../styles/field.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
@@ -56,6 +68,8 @@ import { StatusLabel } from "./status-label.tsx";
 
 const SEARCH_SHORTCUT = "mod+k";
 const ICON = "1.25rem";
+const TOPIC_LIMIT = 2;
+const TOPICS_PATH = "/topik/";
 
 // WARNING: keep in step with `media.phone` in `src/styles/tokens.stylex.ts`.
 const PHONE = "(max-width: 640px)";
@@ -113,7 +127,7 @@ const styles = stylex.create({
     },
     insetBlockEnd: "auto",
     insetBlockStart: { default: "12vh", [media.phone]: 0 },
-    maxBlockSize: { default: "76vh", [media.phone]: "none" },
+    maxBlockSize: { default: "84vh", [media.phone]: "none" },
     maxInlineSize: "none",
     position: "fixed",
   },
@@ -196,6 +210,78 @@ const styles = stylex.create({
     display: "flex",
     minBlockSize: size.tap,
   },
+  empty: {
+    gap: space.s3,
+    paddingBlock: space.s5,
+    paddingInline: space.s4,
+    alignItems: "center",
+    borderBlockEndColor: color.line,
+    borderBlockEndStyle: "solid",
+    borderBlockEndWidth: 1,
+    color: color.textMuted,
+    display: "flex",
+    flexDirection: "column",
+    fontSize: size.sm,
+    textAlign: "center",
+  },
+  emptyIcon: { blockSize: "2rem", inlineSize: "2rem" },
+  emptyTitle: {
+    margin: 0,
+    color: color.text,
+    fontSize: size.base,
+    fontWeight: 600,
+  },
+  emptyHelp: { margin: 0, maxInlineSize: "26rem", textWrap: "balance" },
+  browse: {
+    display: "grid",
+    gridTemplateColumns: {
+      default: "repeat(2, minmax(0, 1fr))",
+      [media.phone]: "1fr",
+    },
+  },
+  past: { position: "relative" },
+  pastItem: { paddingInlineEnd: `calc(${size.tap} + ${space.s4})` },
+  pastText: {
+    overflow: "hidden",
+    flexGrow: 1,
+    minInlineSize: 0,
+    textOverflow: "ellipsis",
+    whiteSpace: "nowrap",
+  },
+  newTab: {
+    placeItems: "center",
+    blockSize: size.tap,
+    color: { default: color.textMuted, ":hover": color.text },
+    display: "grid",
+    inlineSize: size.tap,
+    insetBlockStart: 0,
+    insetInlineEnd: space.s2,
+    outlineColor: color.accent,
+    outlineOffset: { default: null, ":focus-visible": -3 },
+    outlineStyle: { default: null, ":focus-visible": "solid" },
+    outlineWidth: { default: null, ":focus-visible": 3 },
+    position: "absolute",
+  },
+  pastHead: {
+    alignItems: "baseline",
+    display: "flex",
+    justifyContent: "space-between",
+  },
+  forget: {
+    font: "inherit",
+    borderStyle: "none",
+    paddingInline: space.s4,
+    textDecoration: "underline",
+    backgroundColor: "transparent",
+    color: { default: color.textMuted, ":hover": color.text },
+    cursor: "pointer",
+    fontSize: size.xs,
+    minBlockSize: size.tap,
+    outlineColor: color.accent,
+    outlineOffset: { default: null, ":focus-visible": -3 },
+    outlineStyle: { default: null, ":focus-visible": "solid" },
+    outlineWidth: { default: null, ":focus-visible": 3 },
+  },
   itemText: { flexGrow: 1, minInlineSize: 0, overflowWrap: "anywhere" },
   name: { fontWeight: 600 },
   detail: {
@@ -242,9 +328,13 @@ const isFiltered = ({ jenis, tahun, status }: RegulationsSearch) =>
 const announce = (change: ListAnnouncement) =>
   change.type === "results" ? `${change.count} pilihan` : null;
 
-const Row = (props: { href: string; children: JSX.Element }) => (
+const Row = (props: {
+  href: string;
+  isPast?: boolean;
+  children: JSX.Element;
+}) => (
   <CommandItem
-    class={css(styles.item)}
+    class={css(styles.item, props.isPast === true && styles.pastItem)}
     value={props.href}
     render={(attributes) => (
       <a {...attributes} href={props.href}>
@@ -320,25 +410,146 @@ const SearchRow = (props: { href: string; children: JSX.Element }) => (
   </Row>
 );
 
+const PastSearches = (props: {
+  searches: readonly PastSearch[];
+  onForget: () => void;
+}) => (
+  <CommandGroup>
+    <div class={css(styles.pastHead)}>
+      <CommandGroupLabel class={css(styles.groupLabel)}>
+        Pencarian terakhir
+      </CommandGroupLabel>
+      <button
+        class={css(styles.forget)}
+        type="button"
+        onClick={() => {
+          props.onForget();
+        }}
+      >
+        Hapus riwayat
+      </button>
+    </div>
+    <For each={props.searches}>
+      {({ label, href }) => (
+        <div class={css(styles.past)}>
+          <Row href={href} isPast>
+            <ClockCounterClockwise
+              class={css(styles.icon)}
+              aria-hidden="true"
+            />
+            <span class={css(styles.pastText)}>{label}</span>
+          </Row>
+          <a
+            class={css(styles.newTab)}
+            href={href}
+            target="_blank"
+            rel="noopener"
+            title="Buka di tab baru"
+            aria-label={`Buka ${label} di tab baru`}
+          >
+            <ArrowSquareOut class={css(styles.icon)} aria-hidden="true" />
+          </a>
+        </div>
+      )}
+    </For>
+  </CommandGroup>
+);
+
+type Matches = ReturnType<typeof quickMatches>;
+
+const NO_MATCH: Matches = { articles: [], laws: [], direct: false };
+
+const nameOf = (
+  href: string,
+  { articles, laws }: Matches,
+  topics: readonly TopicEntry[]
+) => {
+  const law = laws.find(({ u }) => u === href);
+
+  if (law !== undefined) {
+    return Object.values(lawWords(law)).join(" · ");
+  }
+
+  return (
+    articles.find(({ url }) => url === href)?.label ??
+    topics.find((topic) => topic.href === href)?.name ??
+    v.parse(regulationsSearch, queryOf(new URL(href, location.origin).search)).q
+  );
+};
+
+const NoSearches = () => (
+  <div class={css(styles.empty)}>
+    <ClockCounterClockwise class={css(styles.emptyIcon)} aria-hidden="true" />
+    <p class={css(styles.emptyTitle)}>Belum ada pencarian</p>
+    <p class={css(styles.emptyHelp)}>
+      Ketik kata kunci, nomor peraturan, atau pasal, misalnya “pasal 27 UU ITE”.
+      Pencarian terakhir Anda akan muncul di sini.
+    </p>
+  </div>
+);
+
+const BROWSE = [
+  {
+    href: PERATURAN_PATH,
+    label: "Semua peraturan",
+    detail: "Menurut jenis, tahun, status",
+  },
+  { href: TOPICS_PATH, label: "Semua topik", detail: "Dari A sampai Z" },
+];
+
+// WARNING: these rows are always listed, so the history leaves them out: the same link twice breaks the list.
+const isAlwaysListed = (href: string) =>
+  BROWSE.some((link) => link.href === href);
+
+const Browse = () => (
+  <Group title="Telusuri">
+    <div class={css(styles.browse)}>
+      <For each={BROWSE}>
+        {({ href, label, detail }) => (
+          <Row href={href}>
+            <span class={css(styles.itemText)}>
+              <span class={css(styles.name)}>{label}</span>
+              <span class={css(styles.detail)}>{detail}</span>
+            </span>
+            <ArrowRight class={css(styles.icon)} aria-hidden="true" />
+          </Row>
+        )}
+      </For>
+    </div>
+  </Group>
+);
+
+const TopicRows = (props: { topics: readonly TopicEntry[]; query: string }) => (
+  <Group title="Topik">
+    <For each={props.topics}>
+      {({ href, name, count }) => (
+        <Row href={href}>
+          <span class={css(styles.itemText, styles.name)}>
+            <MatchedText text={name} query={props.query} />
+          </span>
+          <span class={css(styles.status)}>{count} peraturan</span>
+        </Row>
+      )}
+    </For>
+  </Group>
+);
+
 const Results = (props: {
   query: string;
   shown: RegulationsSearch;
-  catalog: Catalog | undefined;
+  found: Matches;
+  topics: readonly TopicEntry[];
 }) => {
-  const items = createMemo(() =>
-    props.catalog === undefined ? [] : buildSearchItems(props.catalog)
-  );
-
-  const found = createMemo(() =>
-    props.catalog === undefined
-      ? { articles: [], laws: [], direct: false }
-      : quickMatches(props.query, props.catalog, items())
-  );
-
   const FullText = () => (
     <Group title="Teks lengkap">
       <SearchRow
-        href={regulationsUrl({ ...props.shown, q: props.query, halaman: 1 })}
+        href={regulationsUrl({
+          ...props.shown,
+          q: props.query,
+          nomor: "",
+          judul: "",
+          halaman: 1,
+        })}
       >
         Cari <strong>{props.query}</strong>{" "}
         {isFiltered(props.shown)
@@ -350,24 +561,27 @@ const Results = (props: {
 
   return (
     <>
-      <Show when={!found().direct}>
+      <Show when={!props.found.direct}>
         <FullText />
+        <Show when={props.topics.length > 0}>
+          <TopicRows topics={props.topics} query={props.query} />
+        </Show>
       </Show>
-      <Show when={found().articles.length > 0}>
+      <Show when={props.found.articles.length > 0}>
         <Group title="Pasal">
-          <For each={found().articles}>
+          <For each={props.found.articles}>
             {(article) => <ArticleRow article={article} query={props.query} />}
           </For>
         </Group>
       </Show>
-      <Show when={found().laws.length > 0}>
+      <Show when={props.found.laws.length > 0}>
         <Group title="Peraturan">
-          <For each={found().laws}>
+          <For each={props.found.laws}>
             {(law) => <LawRow law={law} query={props.query} />}
           </For>
         </Group>
       </Show>
-      <Show when={found().direct}>
+      <Show when={props.found.direct}>
         <FullText />
       </Show>
     </>
@@ -381,7 +595,31 @@ const Panel = (props: {
   const [text, setText] = createSignal(untrack(() => props.shown.q));
   let head: HTMLElement | undefined;
   const [catalog, setCatalog] = createSignal<Catalog | undefined>(undefined);
+  const [topics, setTopics] = createSignal<readonly TopicEntry[]>([]);
+  const [searches, setSearches] = createSignal(readSearches());
   const query = () => text().trim();
+
+  const items = createMemo(() => {
+    const loaded = catalog();
+
+    return loaded === undefined ? [] : buildSearchItems(loaded);
+  });
+
+  const found = createMemo(() => {
+    const loaded = catalog();
+
+    return loaded === undefined
+      ? NO_MATCH
+      : quickMatches(query(), loaded, items());
+  });
+
+  const foundTopics = createMemo(
+    () => matchTopics(topics(), query()).slice(0, TOPIC_LIMIT),
+    {
+      equals: (a, b) =>
+        a.length === b.length && a.every((topic, at) => topic === b[at]),
+    }
+  );
 
   onSettled(() => {
     head?.querySelector("input")?.select();
@@ -391,6 +629,15 @@ const Panel = (props: {
         setCatalog(await loadCatalog());
       } catch (error) {
         console.error("Law catalog failed to load", error);
+      }
+    })();
+
+    void (async () => {
+      try {
+        const index = await topicsQuery();
+        setTopics(index.topics);
+      } catch (error) {
+        console.error("Topics failed to load", error);
       }
     })();
   });
@@ -409,6 +656,15 @@ const Panel = (props: {
         }
       }}
       onAction={(href) => {
+        if (!isAlwaysListed(href)) {
+          rememberSearch(
+            searches().find((past) => past.href === href) ?? {
+              label: nameOf(href, found(), foundTopics()),
+              href,
+            }
+          );
+        }
+
         props.onDone(href);
       }}
       announcement={announce}
@@ -436,23 +692,27 @@ const Panel = (props: {
         <Show
           when={query() !== ""}
           fallback={
-            <Group title="Contoh pencarian">
-              <For each={SEARCH_EXAMPLES}>
-                {({ kind, query: example }) => (
-                  <Row href={regulationsUrl({ q: example })}>
-                    <MagnifyingGlass
-                      class={css(styles.icon)}
-                      aria-hidden="true"
-                    />
-                    <span class={css(styles.itemText)}>{example}</span>
-                    <span class={css(styles.status)}>{kind}</span>
-                  </Row>
-                )}
-              </For>
-            </Group>
+            <>
+              <Show when={searches().length > 0} fallback={<NoSearches />}>
+                <PastSearches
+                  searches={searches()}
+                  onForget={() => {
+                    forgetSearches();
+                    setSearches([]);
+                    head?.querySelector("input")?.focus();
+                  }}
+                />
+              </Show>
+              <Browse />
+            </>
           }
         >
-          <Results query={query()} shown={props.shown} catalog={catalog()} />
+          <Results
+            query={query()}
+            shown={props.shown}
+            found={found()}
+            topics={foundTopics()}
+          />
         </Show>
       </CommandList>
       <div class={css(styles.help)} aria-hidden="true">

@@ -4,13 +4,15 @@ Browsing, filtering and searching regulations on `/peraturan/`. Source paths (`r
 
 ## One page
 
-`/peraturan/` is prerendered as the list and searches in the browser (decisions 0020 and 0044): `routes/peraturan.tsx` loads the catalog (`lib/search-data.ts`, schema in `lib/catalog-record.ts`) and reads `?q=&jenis=&tahun=&status=&halaman=` (`regulationsSearch`) only after hydration (`useHydrated`), because the shell is the same HTML for every query. Without `q` it is the list. With `q` it shows, under the same filters: the pasal of a named law (`shortcutMatches` in `lib/search-matches.ts`; the filters do not narrow it), _Peraturan_ (the laws and bills ranked by `rankRegulations` in `lib/regulation-search.ts`, narrowed by `filterRegulations`, 50 per page, with a law that a common name or alias points to first: `withNamedFirst`; not shown when it is empty) and _Teks lengkap_ (`components/full-text-search.tsx`, which streams Pagefind pages in, narrowed by the same filters; the hits of the search before stay, dimmed, until the first new ones are read: decision 0078). The page has no field of its own (decision 0092): the heading names the search, "Hapus pencarian" drops `q` and keeps the filters, and new words come from the header's dialog.
+`/peraturan/` is prerendered as the list and searches in the browser (decisions 0020 and 0044): `routes/peraturan.tsx` loads the catalog (`lib/search-data.ts`, schema in `lib/catalog-record.ts`) and reads `?q=&nomor=&judul=&jenis=&tahun=&status=&halaman=` (`regulationsSearch`) only after hydration (`useHydrated`), because the shell is the same HTML for every query. Without `q` it is the list. With `q` it shows, under the same filters: the pasal of a named law (`shortcutMatches` in `lib/search-matches.ts`; the filters do not narrow it), _Peraturan_ (the laws and bills ranked by `rankRegulations` in `lib/regulation-search.ts`, narrowed by `filterRegulations`, 50 per page, with a law that a common name or alias points to first: `withNamedFirst`; not shown when it is empty) and _Teks lengkap_ (`components/full-text-search.tsx`, which streams Pagefind pages in, narrowed by the same filters; the hits of the search before stay, dimmed, until the first new ones are read: decision 0078). The page has no field of its own (decision 0092): the heading names the search, "Hapus pencarian" drops `q` and keeps the filters, and new words come from the header's dialog.
 
 ## Filters
 
-`RegulationFilters` (decision 0094) links each jenis (`REGULATION_JENIS`, in the order shown) and has a picker for tahun and status. `countByJenis` in `lib/regulations.ts` counts each jenis under the other two; the page passes no counts while the catalog loads or during a search. `RegulationRows` splits the page's laws with `groupByYear` unless there is a query.
+`JenisLinks` (decision 0094) links each jenis (`REGULATION_JENIS`, in the order shown); `RegulationFilters`, on the title's line, has the pickers. `countByJenis` in `lib/regulations.ts` counts each jenis under the other two; the page passes no counts while the catalog loads or during a search.
 
-On a window of `media.roomy` the rows scroll in a box (`components/list-scroll.tsx`, decision 0095); `lib/list-place.ts` keeps how far in the history entry, for a return by back. The filters are sticky from `media.tall`.
+Without a query, `ColumnSearch` (decision 0098) stands over the columns of the rows: a text field for the number, one for the title, and the status picker, which stands beside the year during a search instead. `matchColumns` (`lib/column-search.ts`) narrows the items by `?nomor=` and `?judul=` before the filters and their counts see them. The address follows the typing after a short pause and replaces the history entry. A search by words ignores both, and a search from the dialog drops them.
+
+On a window of `media.roomy` the rows scroll in a box (`components/list-scroll.tsx`, decision 0095); `lib/list-place.ts` keeps how far in the history entry, for a return by back. The links are sticky from `media.tall`.
 
 ## Matching
 
@@ -28,7 +30,9 @@ Every full-text record carries the Pagefind filters `jenis`, `tahun` and `status
 
 `components/search-dialog.tsx` (decision 0091) is in the header of every page and opens with ⌘K or Ctrl+K. It is a ui-sdk `Dialog` around a `Command` with its own filter off: `quickMatches` (`lib/quick-search.ts`) gives the pasal a query names, or up to `LAW_LIMIT` laws and bills from the catalog alone (`buildSearchItems`), each a link. When the query names one law or a pasal (`direct`), that comes first and Enter opens it; for any other words the link to `/peraturan/?q=` comes first. The dialog never runs Pagefind. It opens over the header's button (`placeOver`, `lib/dialog-place.ts`).
 
-It is the only search field of the site. On `/peraturan/` the button shows the words in `?q=`, the dialog opens with them selected, and the full-text link keeps the chosen filters. After a search from the dialog the focus goes to the results heading (`lib/results-focus.ts`), since the page may not change.
+While nothing is typed (decision 0097) it lists what the reader last opened from it (`lib/search-history.ts`, decision 0096), kept in this browser alone, or `NoSearches`, a line of help, while there is none; then the links to `/peraturan/` and `/topik/`, which the history leaves out because they are always listed. While the reader types words that name no single law or pasal, `matchTopics` (`lib/topic-index.ts`) adds up to `TOPIC_LIMIT` topics from the index `/topik/` shows (`topicsQuery`).
+
+It is the one search of the whole site; the fields of `ColumnSearch` only narrow the list in view. On `/peraturan/` the button shows the words in `?q=`, the dialog opens with them selected, and the full-text link keeps the chosen filters. After a search from the dialog the focus goes to the results heading (`lib/results-focus.ts`), since the page may not change.
 
 ## Links and files
 
