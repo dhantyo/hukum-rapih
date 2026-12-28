@@ -23,8 +23,8 @@ from .akn.quotes import drop_quotes
 from .closing import conclusions, parse
 from .pdf.vocabulary import NOTE_FOLLOWS, NOTE_OPENS, alternatives
 
-CHECKS_VERSION = 3   # raise it when a check changes, so results of older checks show as stale
-#                      2: front_matter; 3: copy_notes
+CHECKS_VERSION = 4   # raise it when a check changes, so results of older checks show as stale
+#                      2: front_matter; 3: copy_notes; 4: the UUD's amendments
 
 # Lowest share of the PDF's words a text must keep to pass. 2026-11-28: the regression set
 # (tests/regression.yaml) on CI ran from 0.9798 (UU 3/2019) to 0.9997, every law with its
@@ -114,6 +114,12 @@ class Text:
         return bool(self.arts) and bool(re.fullmatch(r"[IVXLC]+", self.arts[0]))
 
 
+    @property
+    def uud_amendment(self) -> bool:
+        """An amendment of the UUD 1945 prints only the pasal and ayat it changes (rule S53)."""
+        return self.rec.get("type") == "uud-perubahan"
+
+
 def _front_matter(t: Text) -> str | None:
     """The text opens with the law's title, then its opening ("DENGAN RAHMAT …", Menimbang);
     the UUD 1945 prints its Pembukaan in the title. Files joined in the wrong order (decision
@@ -163,7 +169,9 @@ def _glued(part: str) -> int:
 def _missed_heading(t: Text) -> str | None:
     if t.amending:
         return None
-    found = [f"{where} {n}" for part, where in ((t.body, "body"), (t.penjelasan, "penjelasan"))
+    # the lead-in of an amendment of the UUD names pasal after a semicolon ("; Pasal 25E Perubahan Kedua …")
+    body = t.body.partition("\nBODY\n")[2] if t.uud_amendment else t.body
+    found = [f"{where} {n}" for part, where in ((body, "body"), (t.penjelasan, "penjelasan"))
              if (n := _glued(part))]
     return ", ".join(found) or None
 
@@ -185,7 +193,8 @@ def _no_closing_date(t: Text) -> str | None:
 
 
 def _ayat_order(t: Text) -> str | None:
-    """Ayat (1), (2), (3) … in each body pasal; an inserted (1a) is not counted."""
+    """Ayat (1), (2), (3) … in each body pasal; an inserted (1a) is not counted. In an amendment of
+    the UUD they only rise."""
     if t.amending:
         return None
     wrong, pasal, last = [], "", 0
@@ -194,7 +203,7 @@ def _ayat_order(t: Text) -> str | None:
             pasal, last = m["pasal"] or m["heading"].strip(), 0
             continue
         n = int(m["ayat"])
-        if n != last + 1:
+        if n != last + 1 and not (t.uud_amendment and n > last):
             wrong.append(f"Pasal {pasal} " + (f"({last})->({n})" if last else f"starts ({n})"))
         last = n
     return ", ".join(wrong[:3]) or None
