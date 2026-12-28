@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/288246/Perpres%20Nomor%20130%20Tah
 sha256: 30b972f4b70304bc58fa41b743df3867705bce165bf8221463c9c04b87f1f89e
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 1592
 ocr:
   engine: indra
@@ -101,6 +101,8 @@ quality:
   words: 112161
   known: 0.978
   low_pages: []
+  doubtful_pages: [23, 88, 89, 171, 172, 272, 302, 303, 329, 370, 371, 614, 669, 670, 672, 1136, 1383,
+    1533, 1534, 1535, 1536, 1582]
   blank_pages: []
   maps: []
   languages: {}
