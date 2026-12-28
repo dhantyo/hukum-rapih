@@ -54,8 +54,7 @@ const styles = stylex.create({
   },
   main: { gridArea: "main", maxInlineSize: "60rem" },
   title: {
-    textDecoration: "none",
-    color: color.text,
+    textDecoration: { default: "none", ":hover": "underline" },
     fontWeight: 600,
     scrollMarginBlockStart: {
       default: size.header,

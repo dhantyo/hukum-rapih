@@ -85,7 +85,8 @@ const Card = (props: {
     <a class={css(linkStyles.base, card.base, card.tall)} href={props.href}>
       {props.icon}
       <span class={css(styles.words)}>
-        <span class={css(styles.title)}>{props.title}</span> {props.children}
+        <span class={css(linkStyles.words, styles.title)}>{props.title}</span>{" "}
+        {props.children}
       </span>
     </a>
   </li>

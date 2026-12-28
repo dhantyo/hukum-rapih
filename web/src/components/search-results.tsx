@@ -33,8 +33,6 @@ export const searchStyles = stylex.create({
     borderBlockEndWidth: 1,
   },
   name: {
-    textDecoration: { default: "none", ":hover": "underline" },
-    color: color.text,
     fontSize: size.base,
     fontWeight: 600,
   },
@@ -105,7 +103,7 @@ export const ArticleResults = (props: {
           <LawRowItem
             href={url}
             cite={<MatchedText text={law.cite} query={props.query} />}
-            title={<MatchedText text={label} query={props.query} />}
+            title={<MatchedText text={label} query={props.query} inLink />}
             short={null}
             facts={factsOf(law)}
             status={

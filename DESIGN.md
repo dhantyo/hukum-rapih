@@ -24,7 +24,8 @@ The palette is one set of tokens, `color` in `web/src/styles/tokens.stylex.ts`, 
 - **Blue only for links** (`accent`): link text, and the focus ring of anything that takes focus.
   The current place (navigation, the BAB being read, the version on screen, a chosen setting) is
   marked in the ink with a rule, a filled dot or weight, never in blue: blue always means "you can
-  follow this".
+  follow this". The other way round too: a link in a text or a list is blue; only what looks like a
+  button (a border or a fill), the header, the tabs of the kinds of law and the breadcrumbs are not.
 - **Rules are hairlines.** `line` for separators, `lineStrong` for the edge of a control (3:1
   against the ground, WCAG 1.4.11). Nothing is boxed, filled or shadowed to separate it.
 - **Any other status is a word, in grey.** `ok`, `warn` and `gone` are greys (`gone` the muted one); the
@@ -34,7 +35,7 @@ The palette is one set of tokens, `color` in `web/src/styles/tokens.stylex.ts`, 
   text must be told apart at a glance; their text stays above 7:1 on its tint. Deleted also means
   struck through, so the meaning never rests on colour alone. Nothing else uses these tints.
 - **A law no longer in force** has a muted red (`goneBackground`, `goneText`, `goneLine`): its
-  banner, and its badge in a list, always with an icon and the word (decision 0088). Nothing else
+  banner, and its badge in a list, always with the word (decision 0088). Nothing else
   uses it.
 - **Never:** saturated fills, gradients, a second accent. A new colour is a token with a role here
   first; a component never writes a colour.
@@ -137,7 +138,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
     search field).
   - "Peraturan terbaru", the four laws last enacted by date, with what each amends or repeals.
   Problems and laws are the same outlined boxes on the same four columns (`web/src/styles/card.ts`): an icon and a name in
-  the ink, facts in grey under it, the whole box one link. A title longer than four lines ends in "…"; the law's page has
+  the ink, facts in grey under it, the whole box one link; a law's title in its box is a blue, underlined link. A title longer than four lines ends in "…"; the law's page has
   it in full. A
   section that shows only a part has a link with an arrow at the right end of its heading ("Semua topik", "Semua
   peraturan"). No box has an arrow.
@@ -157,11 +158,11 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   the text colour. `›` separates them and stays at the end of a line that wraps.
 - **Footer** (`web/src/components/site-footer.tsx`, decision 0099): what the site is, with "PDF resminya yang berlaku. Ini
   bukan nasihat hukum." on its own line in the ink; the main kinds of law; the project, with "Laporkan kesalahan teks".
-  Its links are muted, and a link to another site has the new-tab icon. Below 960px the text stands over the two lists.
+  Its links are blue and underlined, and a link to another site has the new-tab icon. Below 960px the text stands over the two lists.
 - **Status badge**: small square tag, colored text and border, no fill (berlaku/diubah/dicabut;
   Resmi/Arsip/Media/Belum ditemukan).
 - **Status row** (`web/src/components/status-row.tsx`, every document page, under the title): one line in plain words: "Berlaku", "Berlaku · diubah 2016, 2024", "Dibahas di DPR", "Disahkan". A merged text adds a small "disusun otomatis" tag. "belum lengkap" is one short note naming what is missing.
-- **Banner of a law no longer in force** (`web/src/components/gone-banner.tsx`, decision 0088): last in the title block, in place of the status row: an icon, "Tidak berlaku · dicabut oleh UU 27/2026" (or "dibatalkan oleh Putusan MK …", decision 0079) and a button to each law that repealed it. The only banner box.
+- **Banner of a law no longer in force** (`web/src/components/gone-banner.tsx`, decision 0088): last in the title block, in place of the status row: one line, "Tidak berlaku · dicabut oleh UU 27/2026" (or "dibatalkan oleh Putusan MK …", decision 0079), each law and ruling a link, on the muted red. No icon and no button. The only banner box.
 - **Version strip** (`web/src/components/version-strip.tsx`, decision 0038): the only place "versi" appears. Dated dots on one time axis: a law's asli text and each amendment, a bill's drafts. The dot on screen is filled in the ink with a ring; a hollow dot has no text here (a known amendment or draft we lack); one "Bandingkan" button compares the version being read with the original (none on the original; decision 0057). In a comparison the strip only marks the two compared versions and links nowhere; the pair is chosen in the column headers. Data: each record's `history` (decision 0010).
 - **A bill's page** (decision 0046): `/ruu/<slug>/` shows the text of the bill's newest document, as a
   law's address shows its latest text. The stages ("Perjalanan") and the documents with where each came

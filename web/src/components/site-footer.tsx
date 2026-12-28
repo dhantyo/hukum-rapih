@@ -62,12 +62,9 @@ const styles = stylex.create({
     paddingBlock: space.s1,
     alignItems: "center",
     boxSizing: "border-box",
-    color: { default: color.textMuted, ":hover": color.text },
     columnGap: space.s2,
     display: "inline-flex",
     minBlockSize: { default: space.s6, [media.tablet]: size.tap },
-    textDecorationLine: { default: "none", ":hover": "underline" },
-    textDecorationThickness: 1,
   },
   icon: { blockSize: "1rem", flexShrink: 0, inlineSize: "1rem" },
   licence: {

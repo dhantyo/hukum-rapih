@@ -9,7 +9,7 @@ Date: 2026-12-28 · Decided by: the operator (asked to refine the footer); chang
 - The kinds of law lead into the Peraturan list with that filter. "Peraturan" and "Topik" are not repeated: the header has them.
 - "Laporkan kesalahan teks" opens the issues of the repository. It and "Kode dan data di GitHub" open a new tab and have
   the icon that says so.
-- Links are grey, without the accent, and get the ink and an underline under the pointer. The licences stand last.
+- Links are blue and underlined, as in the text (grey until later on 2026-12-28, when the operator asked for links to look like links). The licences stand last.
 
 ## Why
 

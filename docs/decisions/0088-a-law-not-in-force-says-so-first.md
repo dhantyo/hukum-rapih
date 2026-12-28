@@ -6,8 +6,8 @@ Amends [0061](0061-monochrome-with-blue-links.md) (one exception to the palette)
 
 ## What
 
-- A law whose status is `dicabut` or `tidak_berlaku` (`isGone`, `lib/labels.ts`) has a banner at the end of its title block (`GoneBanner`): the state, what ended it, and a button to each law that repealed it. It takes the place of the status line, on the reading page and on the comparison.
-- The banner is a muted red (`goneBackground`, `goneText`, `goneLine`), with an icon and the words, so the meaning does not rest on colour. The status badge of such a law in a list takes the same ink. Nothing else uses these colours.
+- A law whose status is `dicabut` or `tidak_berlaku` (`isGone`, `lib/labels.ts`) has a banner at the end of its title block (`GoneBanner`): the state, what ended it, each law that repealed it a link. It takes the place of the status line, on the reading page and on the comparison.
+- The banner is a muted red (`goneBackground`, `goneText`, `goneLine`), with the words, so the meaning does not rest on colour. (Until 2026-12-28 it had an icon and a button to each repealing law; the operator asked for the plain line with its links.) The status badge of such a law in a list takes the same ink. Nothing else uses these colours.
 - The newest text of such a law is its "Teks terakhir", never "Teks terbaru".
 - In a search, laws in force come before those that are not. A law with every word as typed comes before one found through a typo. A citation ("uu 13/2003") names one law, so it is not reordered.
 - The "Dikenal sebagai" group is gone. A law found by its common name or alias leads the list of laws, under the page's filters.

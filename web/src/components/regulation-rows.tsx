@@ -55,7 +55,9 @@ export const RegulationRows = (props: {
         <LawRowItem
           href={item.u}
           cite={<MatchedText text={item.cite} query={props.marks.cite} />}
-          title={<MatchedText text={item.title} query={props.marks.title} />}
+          title={
+            <MatchedText text={item.title} query={props.marks.title} inLink />
+          }
           status={<Status item={item} />}
           short={
             isPresent(item.short) ? (

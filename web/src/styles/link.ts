@@ -15,6 +15,13 @@ export const linkStyles = stylex.create({
     textDecorationThickness: { default: 1, ":hover": 2 },
     textUnderlineOffset: "0.18em",
   },
+  /** The words that look like the link inside a row or box that is one link as a whole. */
+  words: {
+    color: color.accent,
+    textDecorationLine: "underline",
+    textDecorationThickness: 1,
+    textUnderlineOffset: "0.18em",
+  },
   quiet: {
     color: color.textMuted,
     position: "relative",

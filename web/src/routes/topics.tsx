@@ -24,8 +24,6 @@ const styles = stylex.create({
   },
   letter: {
     placeItems: "center",
-    textDecoration: { default: "none", ":hover": "underline" },
-    color: color.text,
     display: "grid",
     fontWeight: 600,
     minBlockSize: size.tap,

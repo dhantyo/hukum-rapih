@@ -16,7 +16,7 @@ Date: 2026-12-27 · Decided by: the operator; change by Claude
   `listings/overview.json`), with what each amends or repeals. `recent`, by year and number, still
   opens the Peraturan list.
 - **One kind of box.** Problems and newest laws are the same outlined boxes, each one link (2026-12-27; laws were rows of
-  blue titles). A very long title is cut after four lines there.
+  blue titles; since 2026-12-28 the title in a law's box is a blue, underlined link again). A very long title is cut after four lines there.
 - **Three sections in one window.** The home page shows four of the eight `latest` laws, in one row, so that the
   problems, the newest laws and the bills stand together in a laptop's window without scrolling (2026-12-27).
 - **Bills first, as a banner.** A bill stands above the problems over the whole width, inverted, and says "Sedang panas

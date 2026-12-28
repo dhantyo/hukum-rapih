@@ -83,7 +83,6 @@ const styles = stylex.create({
   results: { fontSize: { default: size.xxl, [media.phone]: size.xl } },
   clear: {
     alignItems: "center",
-    color: color.text,
     display: "inline-flex",
     fontSize: size.sm,
     minBlockSize: size.tap,

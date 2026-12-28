@@ -12,8 +12,9 @@ Date: 2026-12-27 · Decided by: the operator (asked for better usability of the 
 - **"Hapus filter" keeps the words of a search.** "Atur ulang" went to the bare list and lost them.
 - **Rows have columns**: number, title with its facts, status. The whole row opens the law. (Until
   2026-12-28 the laws stood under a heading for each year; the number says the year already, decision 0098.)
-- **Titles are in the ink, not the accent**, here, in the search results and on the topic pages, which use the same
-  rows (`web/src/components/law-row.tsx`).
+- **Titles are links in the accent**, here, in the search results and on the topic pages, which use the same
+  rows (`web/src/components/law-row.tsx`). (In the ink until 2026-12-28: the operator found that they no longer read as
+  something to open.)
 - **A search with no result under a filter says so** and offers the same search without the filters.
 
 ## Why

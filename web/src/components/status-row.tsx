@@ -17,17 +17,14 @@ const styles = stylex.create({
   state: { color: color.text, fontWeight: 600 },
 });
 
-/** Laws named in a line: "UU 1/2024", "UU 1/2024 dan UU 2/2025", each a link when it has one, in `class` when given. */
-export const Names = (props: {
-  items: { label: string; href?: string }[];
-  class?: string;
-}) => (
+/** Laws named in a line: "UU 1/2024", "UU 1/2024 dan UU 2/2025", each a link when it has one. */
+export const Names = (props: { items: { label: string; href?: string }[] }) => (
   <For each={props.items}>
     {(item, index) => (
       <>
         {index() > 0 && (index() === props.items.length - 1 ? " dan " : ", ")}
         {isPresent(item.href) ? (
-          <a class={props.class ?? linkClass} href={item.href}>
+          <a class={linkClass} href={item.href}>
             {item.label}
           </a>
         ) : (

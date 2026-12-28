@@ -44,9 +44,7 @@ const styles = stylex.create({
   heading: { margin: 0 },
   all: {
     marginBlock: `calc((${size.tap} - 1.5em) / -2)`,
-    textDecoration: { default: "none", ":hover": "underline" },
     alignItems: "center",
-    color: color.text,
     columnGap: space.s2,
     display: "inline-flex",
     fontSize: size.sm,

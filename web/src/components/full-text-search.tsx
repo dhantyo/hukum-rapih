@@ -84,13 +84,7 @@ const styles = stylex.create({
     paddingInlineStart: space.s4,
   },
   sub: { marginBlockEnd: space.s2 },
-  subLink: {
-    textDecoration: { default: "none", ":hover": "underline" },
-    color: color.text,
-    fontSize: size.sm,
-    fontWeight: 600,
-  },
-  unfiltered: { color: color.text },
+  subLink: { fontSize: size.sm, fontWeight: 600 },
   excerpt: {
     margin: `${space.s1} 0 0`,
     color: color.textMuted,
@@ -461,10 +455,7 @@ export const FullTextSearch = (props: {
           >
             <p>
               Tidak ada hasil untuk &quot;{props.query}&quot; dengan filter ini.{" "}
-              <a
-                class={css(linkStyles.base, styles.unfiltered)}
-                href={props.unfilteredHref}
-              >
+              <a class={css(linkStyles.base)} href={props.unfilteredHref}>
                 Cari tanpa filter
               </a>
             </p>

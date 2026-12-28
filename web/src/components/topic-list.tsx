@@ -41,7 +41,10 @@ const styles = stylex.create({
     justifyContent: "space-between",
     minBlockSize: size.tap,
   },
-  name: { minInlineSize: 0, overflowWrap: "anywhere" },
+  name: {
+    minInlineSize: 0,
+    overflowWrap: "anywhere",
+  },
   count: {
     color: color.textMuted,
     flexShrink: 0,
@@ -57,7 +60,7 @@ export const TopicList = (props: { topics: TopicEntry[] }) => (
       {(topic) => (
         <li class={css(styles.item)}>
           <a class={css(linkStyles.base, styles.link)} href={topic.href}>
-            <span class={css(styles.name)}>{topic.name}</span>
+            <span class={css(linkStyles.words, styles.name)}>{topic.name}</span>
             <span class={css(styles.count)}>{topic.count} peraturan</span>
           </a>
         </li>
