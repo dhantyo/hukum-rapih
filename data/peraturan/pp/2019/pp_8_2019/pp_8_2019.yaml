@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_8_2019_2019-02-22.txt
   pasal_count: 11
-  parser_version: 36
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 26df6c4a709023303362826b3eae06b005b70263bfc260716ad3a646b3ed7698
   ocr: true
@@ -38,7 +38,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 186
   checks:
-    version: 3
+    version: 4
     failed:
     - name: missed_heading
       detail: body 1
@@ -75,4 +75,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/5159/pp-no-29-tahun-2011
       note: null
 uji_materi: null
-recheck: lines of slanted scans read again (pdf/slant.py, 2026-12-28)

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_22_2021_2021-02-02.txt
   pasal_count: 530
-  parser_version: 40
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 21bb92fb7f58b1e63164f4eddbc19de1b7f63203fd97a5b2965d0ca20162c34d
   ocr: true
@@ -37,7 +37,7 @@ versions:
   ocr_fixed: 533
   ocr_unknown: 956
   checks:
-    version: 3
+    version: 4
     failed:
     - name: pasal_gap
       detail: 109->111 310->312 460->463
@@ -103,4 +103,3 @@ bpk:
         berlaku
 uji_materi: null
 parser_version_tried: 37
-recheck: lines of slanted scans read again (pdf/slant.py, 2026-12-28)

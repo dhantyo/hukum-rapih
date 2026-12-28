@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_8_1977_1977-03-01.txt
   pasal_count: 6
-  parser_version: 42
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 240004d5e845f03cc16673bc2a9ca790215dd944879132a479f9d88065e1af5c
   extra_pdf_sha256:
@@ -39,7 +39,7 @@ versions:
   ocr_fixed: 5
   ocr_unknown: 0
   checks:
-    version: 3
+    version: 4
     failed: []
     word_coverage: 0.9996
     ocr_unknown_rate: 0.0
@@ -75,4 +75,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: lines of slanted scans read again (pdf/slant.py, 2026-12-28)
