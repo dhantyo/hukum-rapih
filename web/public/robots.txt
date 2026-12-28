@@ -1,0 +1,13 @@
+# The page of one pasal is empty until its scripts run; the whole law's page has the text.
+# The first group makes link previews, which need only the page's title.
+User-agent: facebookexternalhit
+User-agent: WhatsApp
+User-agent: Twitterbot
+User-agent: TelegramBot
+User-agent: LinkedInBot
+User-agent: Slackbot
+User-agent: Discordbot
+Disallow:
+
+User-agent: *
+Disallow: /*/pasal/

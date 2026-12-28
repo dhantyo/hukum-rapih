@@ -3,7 +3,9 @@ import type * as v from "valibot";
 
 import { preloadCollection } from "./collection-page.ts";
 import { comparisonRequest } from "./compare.ts";
+import { tanggal } from "./labels.ts";
 import type { OutlinedLaw } from "./laws.ts";
+import type { MergedPage } from "./merged-view.ts";
 import { LATEST, ORIGINAL_TEXT } from "./paths.ts";
 import { collectionComparisonQuery, lawQuery } from "./queries.ts";
 import type { compareSearch } from "./schemas.ts";
@@ -18,6 +20,26 @@ export const pageTitle = (law: OutlinedLaw) => {
 
   return isPresent(law.subject) ? `${name} tentang ${law.subject}` : name;
 };
+
+/** The title of the page of one of a law's texts: `latest`, `asli` or a date. */
+export const versionTitle = (law: OutlinedLaw, version: string) => {
+  if (version === LATEST) {
+    return pageTitle(law);
+  }
+
+  return version === ORIGINAL_TEXT
+    ? `${pageTitle(law)} (teks asli)`
+    : `${pageTitle(law)} (versi ${tanggal(version)})`;
+};
+
+/** What a merged text's page takes from the record of the law it belongs to. */
+export const mergedPage = (law: OutlinedLaw) =>
+  ({
+    at: "text",
+    comparable: law.family?.comparable === true,
+    lampiran: { law: law.path, names: law.lampiran ?? [] },
+    topics: law.topik,
+  }) satisfies MergedPage;
 
 /** The collection whose merged text a law's address shows: its own, when the law is the base of a collection with a merged text (decision 0038). */
 export const mergedSlug = (law: OutlinedLaw) =>

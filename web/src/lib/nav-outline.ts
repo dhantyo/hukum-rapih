@@ -2,6 +2,8 @@ import type { AknNode } from "../server/records/reader-text.ts";
 import type { SpanEntry } from "./compare-span.ts";
 import { markOf } from "./compared-pasal.ts";
 import type { Mark } from "./compared-pasal.ts";
+import type { PasalStop } from "./pasal-sequence.ts";
+import { pasalUrl } from "./paths.ts";
 import type { TextOutline } from "./text-outline.ts";
 import { isPresent } from "./text.ts";
 
@@ -13,9 +15,10 @@ export interface NavCell {
   mark?: Mark;
 }
 
-/** A BAB in the contents: `id` is the element its link leads to. */
+/** A BAB in the contents: `id` is the element its link leads to, unless `href` names a page. */
 export interface NavChapter {
   id: string;
+  href?: string;
   label: string;
   heading?: string;
   cells: NavCell[];
@@ -74,6 +77,39 @@ export const outlineOfText = (text: TextOutline) => {
         ? cellsOf(text.body.flatMap(articlesIn), text.anchors)
         : [],
   } satisfies NavOutline;
+};
+
+const PASAL_WORD = /^Pasal (?=\d|[IVXL]+$)/u;
+
+/** The contents of the reader: each BAB leads to its first pasal, each pasal to its own address. */
+export const outlineOfStops = (stops: readonly PasalStop[], text: string) => {
+  const outline: NavOutline = { chapters: [], loose: [] };
+
+  for (const stop of stops) {
+    const cell = {
+      num: stop.label.replace(PASAL_WORD, ""),
+      href: pasalUrl(text, stop.key),
+    };
+
+    const chapter = stop.under.find((node) => node.tag === "chapter");
+    const last = outline.chapters.at(-1);
+
+    if (chapter === undefined) {
+      outline.loose.push(cell);
+    } else if (last !== undefined && last.id === chapter.eId) {
+      last.cells.push(cell);
+    } else {
+      outline.chapters.push({
+        id: chapter.eId ?? "",
+        label: isPresent(chapter.num) ? `BAB ${chapter.num}` : "",
+        heading: chapter.heading,
+        href: cell.href,
+        cells: [cell],
+      });
+    }
+  }
+
+  return outline;
 };
 
 const PART_NAME = / \(.+\)$/u;

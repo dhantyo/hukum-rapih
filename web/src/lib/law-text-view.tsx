@@ -10,5 +10,5 @@ export const getLawTextView = prerendered(async (path: string) => {
 
   const law = await getLawText(path);
 
-  return () => law && <LawBody text={law.text} notes={law.notes} />;
+  return () => law && <LawBody text={law.text} notes={law.notes} paged />;
 });

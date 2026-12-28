@@ -3,6 +3,8 @@ import { For, Match, Show, Switch } from "solid-js";
 
 import { aliasOf, elementId } from "../lib/anchors.ts";
 import { pasalKey } from "../lib/display.ts";
+import { pasalKeyOf } from "../lib/pasal-sequence.ts";
+import { pasalUrl } from "../lib/paths.ts";
 import { linkedParts } from "../lib/text-links.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
@@ -76,7 +78,8 @@ const styles = stylex.create({
   },
 });
 
-const headingLabels = new Map([
+/** The word printed before the number of each kind of heading. */
+export const headingLabels = new Map([
   ["article", "Pasal"],
   ["chapter", "BAB"],
   ["part", "Bagian"],
@@ -93,6 +96,8 @@ interface DocumentNodesProps {
   /** The path of the law the text belongs to, which the notes link a comparison under. */
   law?: string;
   explanations?: ReadonlyMap<string, AknNode>;
+  /** Each pasal has a page of its own under the text's address, which its heading links to (decision 0093). */
+  paged?: boolean;
 }
 
 const noteOf = (
@@ -171,6 +176,11 @@ const DocumentNode = (
   const alias = () => aliasOf(id(), props.anchors);
   const label = () => headingLabels.get(props.node.tag);
 
+  const pageHref = () =>
+    props.paged === true && isPresent(props.node.eId)
+      ? pasalUrl("", pasalKeyOf(props.node.eId, props.anchors ?? {}))
+      : undefined;
+
   const pasalExplanation = () =>
     !explanation() && alias() !== undefined && isPresent(props.node.num)
       ? props.explanations?.get(pasalKey(props.node.num))
@@ -185,6 +195,7 @@ const DocumentNode = (
       notes={props.notes}
       law={props.law}
       explanations={props.explanations}
+      paged={props.paged}
     />
   );
 
@@ -255,6 +266,7 @@ const DocumentNode = (
           id={id()}
           alias={alias()}
           top={props.top === true}
+          href={pageHref()}
           notes={noteOf(alias(), props.node, props.notes)}
           law={props.law}
           explanation={
@@ -313,6 +325,7 @@ export const DocumentNodes = (props: DocumentNodesProps) => (
         notes={props.notes}
         law={props.law}
         explanations={props.explanations}
+        paged={props.paged}
       />
     )}
   </For>

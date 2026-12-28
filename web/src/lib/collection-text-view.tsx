@@ -13,6 +13,8 @@ export const getCollectionTextView = prerendered(
     const full = await getCollectionText(collectionSlug, version);
 
     return () =>
-      full && <LawBody law={full.law} text={full.text} notes={full.notes} />;
+      full && (
+        <LawBody law={full.law} text={full.text} notes={full.notes} paged />
+      );
   }
 );

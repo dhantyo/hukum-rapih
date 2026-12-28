@@ -5,6 +5,8 @@
   "compatibility_date": "2026-11-01",
   "compatibility_flags": ["nodejs_compat"],
   "assets": {
+    // `worker.ts` reads the page of a pasal's address from it (decision 0093).
+    "binding": "ASSETS",
     "directory": "./dist/client",
     "not_found_handling": "none",
     "run_worker_first": false,
