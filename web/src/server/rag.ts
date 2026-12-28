@@ -13,6 +13,7 @@ import type {
   ChatRequest,
   ChatTurn,
 } from "../lib/law-chat-schema.ts";
+import { LAWYER_TOPICS, lawyerTopic } from "../lib/lawyer-topics.ts";
 import { releaseId } from "../lib/schemas.ts";
 import { isPresent } from "../lib/text.ts";
 import type { CorpusBucket } from "./corpus.ts";
@@ -27,9 +28,12 @@ const MIN_REFERRALS = 3;
 const MAX_REFERRED = 3;
 const SOURCE_MARK = /\[\d+\]/gu;
 const PASAL_REFERENCE = /\bPasal \d+[A-Z]*\b/gu;
+const TOPIC_LINE = /^TOPIK:\s*/u;
 const LIST_MARK = /^\s*(?:\d+[.)]|[-*•])\s*/u;
 
 const CITED_TOP_K = 6;
+
+const NEWER_TOP_K = 3;
 
 const SEARCH_TOP_K = 24;
 
@@ -381,13 +385,41 @@ Aturan:
 - Kueri pertama hanya istilah pokok aturan umumnya, 2 sampai 5 kata. Kueri kedua mencari hak atau kewajiban yang ditanyakan. Kueri ketiga mencari keadaan khusus yang diceritakan.
 - Bila pesan terakhir beralih ke topik lain, tulis kueri tentang topik baru itu saja. Untuk pertanyaan lanjutan, cari keadaan yang baru disebut, bukan pokok sebelumnya: istilah hukum keadaan itu, berakhirnya atau akibat hukum keadaan itu, lalu uang, ganti rugi atau hak yang khusus baginya. Misalnya, sesudah membahas perceraian, "kalau nikahnya belum dicatat?" menjadi "pencatatan perkawinan", "akibat perkawinan yang tidak dicatat" dan "hak istri dan anak dari perkawinan yang tidak dicatat".
 - Bila pesan terakhir menjawab pertanyaan asisten, gabungkan jawaban itu dengan cerita sebelumnya: kueri pertama tetap tentang pokok ceritanya, kueri lain tentang keadaan yang baru dijawab.
-- Jangan menyebut nomor atau nama peraturan yang tidak disebut pengguna. Jangan menjawab pertanyaannya.`;
+- Jangan menyebut nomor atau nama peraturan yang tidak disebut pengguna. Jangan menjawab pertanyaannya.
+- Sesudah kueri, tulis satu baris "TOPIK: " diikuti satu kode yang paling cocok dengan masalah pengguna, atau "lainnya" bila tidak ada yang cocok. Kodenya: ${Object.entries(
+  LAWYER_TOPICS
+)
+  .map(([code, name]) => `${code} (${name})`)
+  .join(", ")}.`;
 
 const LEGAL_TERMS = [
   {
     everyday: /\b(?:karyawan|pekerja|pegawai|buruh) kontrak\b|\bPKWT\b/iu,
     legal: "uang kompensasi perjanjian kerja waktu tertentu",
   },
+  {
+    everyday:
+      /\b(?:menjelek-?jelekkan|(?:men|di)jelekkan|(?:mem|di)?fitnah|(?:meng|di)hina|pencemaran|nama baik)\b/iu,
+    legal:
+      "menyerang kehormatan atau nama baik orang lain melalui Sistem Elektronik dipidana",
+  },
+];
+
+const KEPT_UNDER_NEWER_LAW = [
+  {
+    regulation: "/pp/35/2021/",
+    law: "/uu/27/2026/",
+    note: "Hanya berlaku sepanjang tidak bertentangan dengan UU 27/2026 (Pasal 310). Bila UU 27/2026 mengatur keadaan yang sama, pakai besaran UU 27/2026.",
+  },
+];
+
+const lawOf = ({ href }: { href: string }) => href.split("#")[0];
+
+const newerLaw = (source: { href: string }) =>
+  KEPT_UNDER_NEWER_LAW.find(({ regulation }) => regulation === lawOf(source));
+
+const newerLawsOf = (sources: Source[]) => [
+  ...new Set(sources.flatMap((source) => newerLaw(source)?.law ?? [])),
 ];
 
 const knownTerms = (question: string) =>
@@ -412,9 +444,16 @@ const queryRequest = ({ question, history }: ChatRequest) => {
     : `Pesan sebelumnya. Abaikan bila pesan terakhir beralih ke topik lain:\n${earlier.join("\n")}${askedBack}\n\nPesan terakhir: ${question}\n\nKueri tentang pesan terakhir, dimulai dengan istilah hukumnya:`;
 };
 
-const legalQueries = async (chat: ChatRequest, ai: AiBinding) => {
+const topicIn = (lines: string[]) => {
+  const named = lines.findLast((line) => TOPIC_LINE.test(line));
+  const topic = v.safeParse(lawyerTopic, named?.replace(TOPIC_LINE, ""));
+
+  return topic.success ? topic.output : undefined;
+};
+
+const readQuestion = async (chat: ChatRequest, ai: AiBinding) => {
   try {
-    const lines = await askModel(
+    const reply = await askModel(
       [
         { role: "system", content: QUERY_PROMPT },
         { role: "user", content: queryRequest(chat) },
@@ -423,18 +462,24 @@ const legalQueries = async (chat: ChatRequest, ai: AiBinding) => {
       ai
     );
 
-    return lines
+    const lines = reply
       .split("\n")
       .map((line) =>
         line.replace(LIST_MARK, "").replaceAll(SOURCE_MARK, "").trim()
       )
-      .filter(isPresent)
-      .slice(0, MAX_QUERIES);
+      .filter(isPresent);
+
+    return {
+      queries: lines
+        .filter((line) => !TOPIC_LINE.test(line))
+        .slice(0, MAX_QUERIES),
+      topic: topicIn(lines),
+    };
   } catch (error) {
     if (error instanceof Error) {
       console.error("RAG query rewriting failed; searching as asked", error);
 
-      return [];
+      return { queries: [], topic: undefined };
     }
 
     throw error;
@@ -450,7 +495,6 @@ const takeTurns = (rankings: Source[][]) => {
 };
 
 const referredFirst = (sources: Source[]) => {
-  const lawOf = ({ href }: Source) => href.split("#")[0];
   const referrals = new Map<string, Set<string>>();
 
   for (const source of sources) {
@@ -477,6 +521,7 @@ const referredFirst = (sources: Source[]) => {
 
 const retrieveSources = async (
   chat: ChatRequest,
+  queries: string[],
   origin: string,
   env: RagEnvironment
 ) => {
@@ -499,8 +544,6 @@ const retrieveSources = async (
   };
 
   try {
-    const queries = await legalQueries(chat, env.AI);
-
     const searchTexts = [
       chat.question,
       ...knownTerms(chat.question),
@@ -517,7 +560,18 @@ const retrieveSources = async (
       ...vectors.map(async (vector) => await search(vector, SEARCH_TOP_K)),
     ]);
 
-    const inTurn = takeTurns(found.map(inForceFirst));
+    const newerLaws = newerLawsOf(found.flat());
+
+    const newer = await Promise.all(
+      newerLaws.length === 0
+        ? []
+        : vectors.map(
+            async (vector) =>
+              await search(vector, NEWER_TOP_K, { law: { $in: newerLaws } })
+          )
+    );
+
+    const inTurn = takeTurns([...newer, ...found.map(inForceFirst)]);
     const ranked = chat.history.length > 0 ? inTurn : referredFirst(inTurn);
 
     const sources = new Map(
@@ -545,7 +599,10 @@ Aturan:
 - Tulis nomor kutipan dalam kurung siku setelah setiap pernyataan, misalnya [1] atau [2][3]. Pakai hanya kutipan yang benar-benar mendukung pernyataan itu. Bila jawabannya tidak ditemukan, jangan menulis nomor kutipan.
 - Untuk kasus: mulai dari aturan umum yang berlaku bagi semua orang dalam keadaan itu, beserta besaran atau syaratnya. Baru sesudahnya sebutkan pengecualian atau keadaan khusus, dan katakan jelas kapan keadaan khusus itu berlaku. Jangan menyimpulkan bahwa pengecualian berlaku bagi pengguna bila pengguna tidak menceritakan faktanya, dan jangan menarik kesimpulan "jika tidak" yang tidak tertulis dalam kutipan.
 - Sebelum memakai kutipan, periksa siapa dan hal apa yang diaturnya. Kutipan untuk kelompok, jenis perjanjian atau urusan lain bukan jawaban: jangan memakainya, kecuali untuk menjelaskan keadaan khusus dengan menyebut jelas untuk siapa aturan itu. Jangan mengatakan suatu aturan berlaku bagi semua orang atau semua jenis perjanjian bila kutipannya tidak menyatakannya.
-- Bila undang-undang dan peraturan pelaksananya mengatur hal yang sama, utamakan undang-undang yang lebih baru.
+- Bila undang-undang dan peraturan pelaksananya mengatur hal yang sama, utamakan undang-undang yang lebih baru. Bila kutipan punya "note", ikuti batas yang ditulis di situ.
+- Sebelum menulis besaran, cocokkan keadaannya dengan keadaan pengguna, lalu salin setiap angka bersama batasnya, misalnya jam ke berapa. Bila besarannya berbeda menurut keadaan yang belum diceritakan, seperti 5 atau 6 hari kerja, sebutkan besaran untuk tiap keadaan.
+- Tanda "/" dalam rumus berarti dibagi: "masa kerja/12 x 1 bulan Upah" berarti masa kerja dalam bulan dibagi 12, dikali upah sebulan.
+- Bila suatu perbuatan dapat dipidana menurut lebih dari satu undang-undang, sebutkan ancaman pidana dari setiap undang-undang dalam kutipan yang cocok dengan ceritanya, termasuk aturan khusus untuk perbuatan lewat internet.
 - Sebutkan paling banyak tiga keadaan khusus, yang paling dekat dengan cerita pengguna. Tulis syaratnya persis seperti dalam kutipan, termasuk siapa yang meminta atau memulai. Jangan memperluasnya dengan contoh sendiri, dan jangan membalik suatu keadaan khusus menjadi aturan untuk keadaan lain.
 - Sebutkan dengan tepat pihak mana yang wajib dan pihak mana yang berhak, seperti dalam kutipan. Jangan membalik pihaknya.
 - Jangan mengatakan seseorang tidak berhak atas sesuatu, atau suatu hak tidak ada, kecuali kutipan menyatakannya.
@@ -556,6 +613,7 @@ Aturan:
 - Bila status kutipan "tidak_berlaku", katakan bahwa peraturan itu sudah tidak berlaku dan utamakan kutipan yang masih berlaku. Bila "incomplete" bernilai true, katakan bahwa teks gabungannya belum lengkap.
 - Bila kutipan tidak cukup menjawab, katakan jawabannya tidak ditemukan dan minta rincian yang membantu.
 - Bila urusannya biasanya juga diatur pemerintah daerah, seperti parkir, pajak dan retribusi daerah, sampah, ketertiban umum, berjualan di jalan, izin bangunan atau upah minimum setempat, tambahkan satu kalimat sesudah jawabannya: "Aturan ini bisa berbeda di setiap daerah, dan Hukum Rapih belum memuat Perda (peraturan daerah)." Kalimat ini tidak perlu nomor kutipan dan juga ditulis bila jawabannya tidak ditemukan. Jangan menyebut nama, nomor atau isi suatu Perda yang tidak ada dalam kutipan. Jangan menulis kalimat ini untuk urusan yang aturannya sama di seluruh Indonesia, seperti pidana, perkawinan atau PHK.
+- Bila pengguna meminta pengacara, kantor hukum atau bantuan hukum, tulis satu kalimat: "Daftar kantor hukum dan bantuan hukum gratis ada di bawah jawaban ini." Jangan menyebut nama kantor atau pengacara, dan jangan menulis baris TANYA. Kalimat ini tidak perlu nomor kutipan.
 - Jangan menyatakan jawaban sebagai nasihat hukum.
 - Tulis dalam bahasa pertanyaan, teks biasa tanpa Markdown dan tanpa tabel.
 
@@ -608,6 +666,7 @@ const answerMessages = (
           incomplete: source.incomplete,
           effectiveDate: source.effectiveDate,
           status: source.status,
+          note: newerLaw(source)?.note,
         })),
       }),
     },
@@ -646,7 +705,14 @@ const answerFromSources = async (
   chat: ChatRequest,
   env: RagEnvironment
 ) => {
-  const sources = await retrieveSources(chat, new URL(request.url).origin, env);
+  const { queries, topic } = await readQuestion(chat, env.AI);
+
+  const sources = await retrieveSources(
+    chat,
+    queries,
+    new URL(request.url).origin,
+    env
+  );
 
   if (sources instanceof Response) {
     return sources;
@@ -657,6 +723,7 @@ const answerFromSources = async (
       answer:
         "Saya belum menemukan bagian peraturan yang cukup relevan untuk menjawab.",
       citations: [],
+      topic,
     });
   }
 
@@ -665,7 +732,7 @@ const answerFromSources = async (
 
   return answer instanceof Response
     ? answer
-    : json(citedAnswer(answer, citations));
+    : json({ ...citedAnswer(answer, citations), topic });
 };
 
 export const answerLegalQuestion = async (

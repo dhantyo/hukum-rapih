@@ -41,6 +41,7 @@ const setUp = (options: {
   indexed?: string;
   allowed?: boolean;
   answer?: string;
+  rewrite?: string;
   rewriteFails?: boolean;
   allowanceUsedUp?: boolean;
 }) => {
@@ -73,7 +74,8 @@ const setUp = (options: {
         }
 
         const content = isRewrite
-          ? "1. pemutusan hubungan kerja [1]\n- uang pesangon"
+          ? (options.rewrite ??
+            "1. pemutusan hubungan kerja [1]\n- uang pesangon")
           : (options.answer ?? " Jawaban [1][2]. ");
 
         return await Promise.resolve({ choices: [{ message: { content } }] });
@@ -317,6 +319,65 @@ describe(answerLegalQuestion, () => {
         "Saya karyawan kontrak, apa hak saya?",
         "uang kompensasi perjanjian kerja waktu tertentu",
       ],
+    });
+  });
+
+  it("also searches the penalty for defamation online", async () => {
+    const { ask, requests } = setUp({
+      found: [passage("a", "/uu/11/2008/")],
+      rewriteFails: true,
+    });
+
+    await ask({ question: "Saya difitnah di Facebook, apa hukumannya?" });
+
+    expect(requests[1]).toHaveProperty(
+      "text.1",
+      "menyerang kehormatan atau nama baik orang lain melalui Sistem Elektronik dipidana"
+    );
+  });
+
+  it("reads the newer law before a regulation it keeps only in part", async () => {
+    const { ask, queries, requests } = setUp({
+      found: [passage("old", "/pp/35/2021/")],
+      cited: [passage("new", "/uu/27/2026/")],
+    });
+
+    const { body } = await ask({ question: "Saya di-PHK setelah SP3." });
+
+    expect(queries).toContainEqual(
+      expect.objectContaining({ filter: { law: { $in: ["/uu/27/2026/"] } } })
+    );
+    expect(body).toMatchObject({
+      citations: [
+        { href: "/uu/27/2026/#pasal-1" },
+        { href: "/pp/35/2021/#pasal-1" },
+      ],
+    });
+    expect(JSON.stringify(requests[2])).toContain(
+      "sepanjang tidak bertentangan dengan UU 27/2026"
+    );
+  });
+
+  it.each([
+    ["TOPIK: ketenagakerjaan", "ketenagakerjaan"],
+    ["TOPIK: lainnya", undefined],
+  ])("reads %o as the topic %o and does not search it", async (line, topic) => {
+    const { ask, requests } = setUp({
+      found: [passage("a", "/uu/27/2026/")],
+      rewrite: `uang pesangon\n${line}`,
+      answer: "Jawaban [1].",
+    });
+
+    const { body } = await ask({ question: "Saya di-PHK" });
+
+    expect(body).toStrictEqual({
+      answer: "Jawaban [1].",
+      citations: [expect.objectContaining({ href: "/uu/27/2026/#pasal-1" })],
+      ...(topic !== undefined && { topic }),
+    });
+
+    expect(requests[1]).toStrictEqual({
+      text: ["Saya di-PHK", "uang pesangon"],
     });
   });
 

@@ -13,10 +13,12 @@ import type {
   ChatRequest,
   ChatTurn,
 } from "./law-chat-schema.ts";
+import type { LawyerTopic } from "./lawyer-topics.ts";
 
 export interface ChatMessage extends ChatTurn {
   citations: ChatCitation[];
   followUp?: ChatFollowUp;
+  topic?: LawyerTopic;
 }
 
 const readAnswer = async (response: Response) => {
@@ -97,14 +99,14 @@ export const createLawChat = () => {
     setPending(true);
 
     try {
-      const { answer, citations, followUp } = await askLaws(
+      const { answer, citations, followUp, topic } = await askLaws(
         { question, history: historyOf(earlier) },
         signal
       );
 
       setMessages((asked) => [
         ...asked,
-        { role: "assistant", content: answer, citations, followUp },
+        { role: "assistant", content: answer, citations, followUp, topic },
       ]);
     } catch (error_) {
       if (!(error_ instanceof Error)) {

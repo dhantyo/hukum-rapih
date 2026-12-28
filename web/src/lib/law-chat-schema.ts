@@ -1,5 +1,7 @@
 import * as v from "valibot";
 
+import { lawyerTopic } from "./lawyer-topics.ts";
+
 export const QUESTION_MIN_CHARS = 2;
 export const QUESTION_MAX_CHARS = 1000;
 
@@ -56,6 +58,7 @@ export const chatAnswer = v.object({
   answer: v.string(),
   citations: v.array(chatCitation),
   followUp: v.optional(chatFollowUp),
+  topic: v.optional(lawyerTopic),
 });
 
 export type ChatAnswer = v.InferOutput<typeof chatAnswer>;
