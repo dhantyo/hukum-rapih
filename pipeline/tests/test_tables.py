@@ -274,3 +274,17 @@ def test_a_first_digit_set_apart_counts_only_when_it_is_printed(stored, same):
     from hukum_rapih.pdf.tables import agree
 
     assert agree("1.250.000", stored) is same
+
+
+@pytest.mark.parametrize(("cell", "several"), [
+    ("1.402.400 1.446.500", True),                              # 2026-12-28: PP 34/2014, a column in one cell
+    ("(230.218.568.242.000) (86.419.000.000.000)", True),
+    ("1,028,401 s/d 1,040,700", False),
+    ("7.364 - 7.399", False),
+    ("1,028,401 s/d 1,040,700 1,040,701 s/d 1,052,900", True),
+    ("Paling sedikit 1.000.000 paling banyak 2.000.000", False),
+])
+def test_a_cell_with_the_amounts_of_several_rows_is_told_from_a_range(cell, several):
+    from hukum_rapih.pdf.tables import rows_run_together
+
+    assert rows_run_together(cell) is several

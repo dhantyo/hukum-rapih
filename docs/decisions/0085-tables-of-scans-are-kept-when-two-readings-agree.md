@@ -11,11 +11,21 @@ their columns run together ("4. Jepang b. Ngurah Rai, Bali" in Perpres 69/2015).
 - **The rulings give the cells** (`pdf/scan_tables.py`): long strokes, and dotted lines, are found in
   the page's picture with OpenCV. The boxes they close in must fill a grid once each, else there is no
   table. A heading over several columns keeps its span (`tables.Span`).
+- **A cell holds the amounts of one row** (`rows_run_together`, for typed PDFs too): a table whose rows no
+  ruling parts, and which could not be told apart, stays as lines (2026-12-28: 93 stored tables had a
+  whole column in one cell, most of them the salary tables of PP 34/2003 and PP 34 to 36/2014).
 - **A slanted page is straightened first**, by the slope of its rulings (`straighten`): the borders of a
   row lie at the height of the next row's across such a page.
 - **A sliver of a ruling at a cell's side is wiped before the cell is read** (`_print_of`). The number
   check cannot see it: a digit that stands alone is not compared (2026-12-26: "1 320.434.742" for a
   printed "320.434.742").
+- **A page that gives no table is looked at again with a keener eye** (`KEEN`): paler rulings, narrower
+  columns, lower rows. The check is the same for both.
+- **A few cells may be open at a gap in a ruling** (`OPEN`): they stand where the other rows and columns
+  have their borders, unless print is near those (2026-12-28: a gap at the edge of a page of UU 3/2021
+  had left 43 rows as lines).
+- **Dashes too small for the OCR are known by their shape**, and those as small as a speck only where
+  three or more stand under each other in a column.
 - **Each cell is read apart from the others.** The cells are laid on a white sheet with space between
   them and read by Indra, so no line of print crosses a border. A lone digit or dash the OCR misses is
   looked at again.
