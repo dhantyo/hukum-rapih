@@ -95,6 +95,7 @@ class Regulation:
     subjek: tuple[str, ...]         # BPK's subjects, as printed: ("APBN",); the top topics
     status: str | None
     tanggal_penetapan: str | None
+    tanggal_pengundangan: str | None
     tempat_penetapan: str | None
     pejabat_penetapan: str | None
     pemrakarsa: str | None
@@ -222,7 +223,8 @@ def _from_record(rec: dict, folder: Path, archived: dict[str, str]) -> Regulatio
         subject=_subject(rec["tentang"]),
         subjek=_subjects(rec.get("subjek")),
         status=STRUCK if struck else _status(rec["status"]),
-        tanggal_penetapan=rec["tanggal_penetapan"], tempat_penetapan=rec["tempat_penetapan"],
+        tanggal_penetapan=rec["tanggal_penetapan"],
+        tanggal_pengundangan=rec.get("tanggal_pengundangan"), tempat_penetapan=rec["tempat_penetapan"],
         pejabat_penetapan=judul(rec["pejabat_penetapan"]) if rec["pejabat_penetapan"] else None,
         pemrakarsa=judul(rec["pemrakarsa"]) if rec["pemrakarsa"] else None,
         source_url=rec["source_url"], source_pdf_url=rec["source_pdf_url"],

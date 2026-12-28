@@ -44,17 +44,24 @@ export interface CompareLink {
   label: string;
 }
 
-/** One line of a block of facts beside the text; a fact with no value is left out. */
-export interface Fact {
-  label: string;
-  value?: string | null;
-  href?: string | null;
-}
-
 /** A named law or document, a link when it has an address. */
 export interface Name {
   label: string;
   href?: string;
+}
+
+/** One line of what is known of a document, with one value or a list of `links`; a fact with neither is left out. */
+export interface Fact {
+  label: string;
+  value?: string | null;
+  links?: Name[];
+}
+
+/** A button to where a text comes from: its PDF, or a page on another site. */
+export interface SourceLink {
+  label: string;
+  href: string;
+  leads: "download" | "visit";
 }
 
 /**
@@ -98,7 +105,7 @@ export type StatusView =
       label: string | null | undefined;
       /** The laws that repealed it, for the reason after the state ("dicabut oleh UU 8/2012"). */
       revokedBy?: Name[];
-      /** A bill's last stage after its state: "Pembicaraan Tingkat I, 5 Mei 2026". A law has none. */
+      /** What follows the state: a law's date ("Diundangkan 28 Oktober 2026") and MK ruling, a bill's last stage. */
       notes: { text: string; names?: Name[] }[];
     }
   | {
@@ -134,7 +141,14 @@ export interface NoticeLink {
  */
 export type NoticeView =
   | { kind: "older-version"; text: string; links: NoticeLink[]; note: string }
-  | { kind: "latest-version"; text: string; links: NoticeLink[]; note: string }
+  | {
+      kind: "latest-version";
+      text: string;
+      /** The change that made it and its date, for a page without the version strip, which says both. */
+      made: string;
+      links: NoticeLink[];
+      note: string;
+    }
   | { kind: "amending-law"; text: string; links: NoticeLink[] }
   | { kind: "original-text"; text: string; links: NoticeLink[] }
   | { kind: "unread-changes"; text: string; links: NoticeLink[] }
@@ -146,38 +160,30 @@ export interface LawLampiran {
   names: readonly string[];
 }
 
-/** What the side panel holds: only ways to move through the text. */
-export type PanelSection =
-  | {
-      kind: "toc";
-      text: TextOutline;
-      lampiran?: LawLampiran;
-    }
-  | {
-      kind: "changes";
-      rows: ComparedPasal[];
-      /** A law's BAB, for the divider each opens; a bill's rows carry their own. */
-      chapters?: LawChapter[];
-      /** The rows are a bill's pair, which lists every pasal and keeps the file's order. */
-      draft?: boolean;
-      /** The newer document of a bill's pair, which names its BAB; absent until it is read. */
-      text?: ReaderText;
-    };
+/** What a comparison's side panel lists: the pasal that changed. */
+export interface ComparedChanges {
+  rows: ComparedPasal[];
+  /** A law's BAB, for the divider each opens; a bill's rows carry their own. */
+  chapters?: LawChapter[];
+  /** The rows are a bill's pair, which lists every pasal and keeps the file's order. */
+  draft?: boolean;
+  /** The newer document of a bill's pair, which names its BAB; absent until it is read. */
+  text?: ReaderText;
+}
 
 /**
- * What surrounds the text (decision 0050): facts, a bill's stages and its documents. They sit in
- * the right rail under the version strip, and under it in the head where there is no rail.
+ * What is known of the whole document (decision 0050). The facts and the way to its sources stand in
+ * the title block; a bill's stages and its documents open from one line above the text (decision 0107).
  */
 export type RelatedSection =
+  | { kind: "facts"; facts: Fact[] }
+  | { kind: "sources"; links: SourceLink[] }
   | {
-      kind: "facts";
-      title: string;
-      facts: Fact[];
-      /** Links under the facts, each to a comparison. */
-      links?: CompareLink[];
-    }
-  | { kind: "stages"; stages: DraftBill["stages"] }
-  | { kind: "documents"; slug: string; documents: DraftBill["documents"] };
+      kind: "journey";
+      slug: string;
+      stages: DraftBill["stages"];
+      documents: DraftBill["documents"];
+    };
 
 /**
  * What the page holds under the head, by kind: `missing` (a law whose text is not in the corpus:
@@ -237,23 +243,21 @@ export interface DocumentView {
   eyebrow: string;
   title: string;
   subtitle?: string;
-  /** The narrowest topics the law is in (decision 0064), under the title; none on a comparison. */
-  topics?: TopicLink[];
   status: StatusView;
   /** Absent when the document has no other version to show. */
   versions?: VersionStripView;
-  /** The text on the page: the settings in the header offer its parts. */
+  /** The text on the page: the reading filter and the settings in the header offer its parts. */
   text?: TextOutline;
-  /** The side panel: the text's contents, or what changed. No section: no panel. */
-  panel: { label: string; sections: PanelSection[] };
-  /** What surrounds the text, in the right rail under the version strip. */
+  /** What changed, for a comparison's side panel; no other page has one. */
+  changes?: ComparedChanges;
+  /** What is known of the whole document, in reading order. */
   related: RelatedSection[];
   body: DocumentBody;
   /** Which text this is and where else to go; none when the page needs no explaining, and none on a comparison. */
   notice?: NoticeView;
   /** What the text on the page lacks, above the notice. */
   warnings?: NoticeView[];
-  /** The page is a comparison's: the text spans the rail's column, and the panel moves into the drawer below 1344px. */
+  /** The page is a comparison's: the panel moves into the drawer below 1344px. */
   comparing: boolean;
 }
 
@@ -272,26 +276,26 @@ interface LinkedLaw {
   href?: string | null;
 }
 
-const factOf = (label: string, law: LinkedLaw) => {
-  const { label: value, href } = cited(law);
-
-  return { label, value, href } satisfies Fact;
-};
-
 /**
- * What a law says under "Hubungan": what it did to other laws ("Mengubah", "Mencabut", with the
- * verb as the record gives it), then the laws that revoked it ("Dicabut oleh"). That a law
- * amended or revoked another is stated in the record.
+ * What a law says of others: what it did to other laws ("Mengubah", "Mencabut", with the
+ * verb as the record gives it), then the laws that revoked it ("Dicabut oleh"), each verb once with
+ * all its laws. That a law amended or revoked another is stated in the record.
  */
 export const relationFacts = (law: {
   relations: readonly (LinkedLaw & { verb: string })[];
   revokedBy: readonly LinkedLaw[];
-}) => [
-  ...law.relations.map((relation) =>
-    factOf(upperFirst(relation.verb), relation)
-  ),
-  ...law.revokedBy.map((revoker) => factOf("Dicabut oleh", revoker)),
-];
+}) => {
+  const byVerb = Map.groupBy(law.relations, ({ verb }) => upperFirst(verb));
+
+  return [
+    ...byVerb
+      .entries()
+      .map(([label, laws]) => ({ label, links: laws.map(cited) })),
+    ...(law.revokedBy.length === 0
+      ? []
+      : [{ label: "Dicabut oleh", links: law.revokedBy.map(cited) }]),
+  ] satisfies Fact[];
+};
 
 /** The laws of `laws` that `label` names ("Setelah UU 1/2020 dan UU 2/2020"), in the order it names them; none when it names no law that has a link. */
 export const namedIn = (label: string, laws: readonly Name[]) => {
@@ -304,7 +308,7 @@ export const namedIn = (label: string, laws: readonly Name[]) => {
   return named.length === 0 ? undefined : named;
 };
 
-/** Whether a view part (a status, a panel section, a body) is of the `kind` asked for. */
+/** Whether a view part (a status, a related section, a body) is of the `kind` asked for. */
 export const isKind = <T extends { kind: string }, K extends T["kind"]>(
   value: T,
   kind: K

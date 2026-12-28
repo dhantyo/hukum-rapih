@@ -7,8 +7,6 @@ import { splitExplanations } from "./explanations.ts";
 import { mergedPage, mergedSlug, versionTitle } from "./law-page.ts";
 import { lawView } from "./law-view.ts";
 import { mergedView } from "./merged-view.ts";
-import { outlineOfStops } from "./nav-outline.ts";
-import type { NavOutline } from "./nav-outline.ts";
 import { pasalSequence } from "./pasal-sequence.ts";
 import type { PasalStop } from "./pasal-sequence.ts";
 import { LATEST, lawTextUrl, ORIGINAL_TEXT } from "./paths.ts";
@@ -31,7 +29,6 @@ export interface PasalText {
   /** The law whose comparison page the notes link to. */
   law?: string;
   stops: PasalStop[];
-  outline: NavOutline;
   articles: ReadonlyMap<string, AknNode>;
   explanations: ReadonlyMap<string, AknNode>;
   notes: Record<string, PasalNote[]>;
@@ -66,7 +63,6 @@ const textPage = (
     ...page,
     view,
     stops,
-    outline: outlineOfStops(stops, page.href),
     articles: articlesById(full.text.body),
     explanations: splitExplanations(full.text).byPasal,
     notes: full.notes,

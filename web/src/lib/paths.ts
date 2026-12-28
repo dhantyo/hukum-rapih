@@ -111,6 +111,10 @@ export const lawTextUrl = (path: string, version: string) =>
 export const pasalUrl = (text: string, key: string) =>
   `${text}${PASAL_SEGMENT}/${key}/`;
 
+/** The address of the text at `text` read one BAB at a time, at the element `id` of it. */
+export const chapterUrl = (text: string, id?: string) =>
+  `${text}?baca=bab${id === undefined ? "" : `#${id}`}`;
+
 /** A pasal's address taken apart: the text it is in, that text's law and the pasal's key; none for any other address. */
 export const pasalAddress = (pathname: string) => {
   const found = PASAL_ADDRESS.exec(slashed(pathname))?.groups;

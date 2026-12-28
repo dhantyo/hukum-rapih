@@ -1,3 +1,4 @@
+import { useLocation } from "@solidjs/router";
 import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import {
@@ -15,13 +16,15 @@ import {
   ScrollAreaThumb,
   ScrollAreaViewport,
 } from "@ui-sdk/solid/scroll-area";
-import { createSignal, For, Show } from "solid-js";
-import CaretRight from "~icons/ph/caret-right";
+import { createEffect, createSignal, Show } from "solid-js";
+import List from "~icons/ph/list";
 
-import type { Crumb, TopicLink } from "../lib/document-view.ts";
+import type { Crumb } from "../lib/document-view.ts";
+import { mirrorHeader } from "../lib/header-away.ts";
+import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
-import { linkStyles } from "../styles/link.ts";
-import { drawerSheet, rail } from "../styles/markers.stylex.ts";
+import { drawerSheet } from "../styles/markers.stylex.ts";
+import { motion } from "../styles/motion.stylex.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
 import { Breadcrumbs } from "./breadcrumbs.tsx";
@@ -31,78 +34,68 @@ const MOTION = "@media (prefers-reduced-motion: no-preference)";
 const BELOW_SHELL = "@media (min-width: 961px) and (max-width: 1343px)";
 
 const DRAGGED = ":is([data-dragging])";
-const TAB_BORDER = "1px";
 
 const BAR_SHOWN = ":is([data-visible])";
 const PANEL_HEIGHT = `calc(100vh - ${space.s6} - ${size.header})`;
 
 const styles = stylex.create({
-  full: { gridRow: 1, gridColumnEnd: "-1", gridColumnStart: "1" },
+  full: { gridColumnEnd: "-1", gridColumnStart: "1" },
   head: {
-    gridRow: 2,
     gridColumnEnd: "-1",
     gridColumnStart: "1",
-    marginBlockEnd: 0,
     marginBlockStart: space.s4,
   },
-  headBeforeText: {
-    marginBlockEnd: { default: 0, [media.shell]: space.s6 },
+  headAlone: {
+    marginBlockEnd: { default: space.s4, [media.shell]: space.s5 },
   },
   eyebrow: { margin: 0, color: color.textMuted, fontSize: size.sm },
   title: {
     fontSize: { default: size.xxl, [media.phone]: size.xl },
     marginBlockEnd: space.s2,
   },
-  topics: {
-    color: color.textMuted,
-    fontSize: size.sm,
-    marginBlockEnd: 0,
-    marginBlockStart: space.s2,
-  },
   subtitle: {
     margin: 0,
     color: color.textMuted,
     fontSize: { default: size.lg, [media.phone]: size.base },
   },
-  shell: {
+  column: { marginInline: "auto", maxInlineSize: size.measure },
+  comparing: {
     alignItems: "start",
     display: "grid",
-    gridTemplateColumns: {
-      default: `${size.panel} ${size.gutter} minmax(0, 1fr)`,
-      [media.tablet]: "minmax(0, 1fr)",
-      [media.shell]: `${size.panel} ${size.gutter} minmax(0, 1fr) ${size.gutter} ${size.rail}`,
-    },
-  },
-  shellComparing: {
     gridTemplateColumns: {
       [BELOW_SHELL]: "minmax(0, 1fr)",
       default: `${size.panel} ${size.gutter} minmax(0, 1fr)`,
       [media.tablet]: "minmax(0, 1fr)",
-      [media.shell]: `${size.panel} ${size.gutter} minmax(0, 1fr) ${size.gutter} ${size.rail}`,
     },
   },
-  meta: {
-    gridRow: 3,
+  about: {
     gridColumnEnd: "-1",
     gridColumnStart: "1",
-    marginBlockEnd: space.s6,
+    marginBlockEnd: { default: space.s4, [media.shell]: space.s5 },
   },
-  rail: {
-    gridColumn: { default: "1 / -1", [media.shell]: 5 },
-    gridRow: { default: 3, [media.shell]: 4 },
-    fontSize: size.sm,
-    marginBlockEnd: { default: space.s2, [media.shell]: 0 },
-    marginBlockStart: { default: 0, [media.shell]: `calc(${space.s2} * -1)` },
-    position: { default: "static", [media.shell]: "sticky" },
-    top: {
-      default: "auto",
-      [media.shell]: `calc(${space.s4} + ${size.header})`,
+  tools: {
+    gap: { default: space.s4, [media.phone]: `${space.s1} ${space.s3}` },
+    paddingBlock: space.s2,
+    transition: {
+      default: `top ${motion.collapseDuration} ${motion.collapseEasing}`,
+      [motion.reduced]: "none",
     },
+    alignItems: "center",
+    backgroundColor: color.background,
+    borderBlockEndColor: color.line,
+    borderBlockEndStyle: "solid",
+    borderBlockEndWidth: 1,
+    display: "flex",
+    flexWrap: "wrap",
+    justifyContent: "flex-end",
+    marginBlockEnd: space.s5,
+    position: { default: "static", [media.tall]: "sticky" },
+    zIndex: 5,
+    top: { default: size.header, ":is([data-header-away])": 0 },
   },
   panel: {
-    gridColumn: 1,
-    gridRow: 4,
     display: {
+      [BELOW_SHELL]: "none",
       default: null,
       [media.tablet]: "none",
     },
@@ -110,22 +103,11 @@ const styles = stylex.create({
     position: "sticky",
     top: `calc(${space.s4} + ${size.header})`,
   },
-  panelComparing: {
-    display: {
-      [BELOW_SHELL]: "none",
-      default: null,
-      [media.tablet]: "none",
-    },
-  },
   viewport: {
     blockSize: "100%",
     paddingBlockEnd: space.s6,
   },
   viewportFixed: { maxBlockSize: PANEL_HEIGHT },
-  viewportRail: {
-    maxBlockSize: { default: "none", [media.shell]: PANEL_HEIGHT },
-    paddingBlockEnd: { default: 0, [media.shell]: space.s6 },
-  },
   bar: {
     borderRadius: size.radius,
     transition: { [MOTION]: "opacity 0.15s ease", default: null },
@@ -138,55 +120,31 @@ const styles = stylex.create({
     backgroundColor: { [DRAGGED]: color.text, default: color.lineStrong },
     inlineSize: "100%",
   },
-  text: {
-    gridColumn: { default: 3, [media.tablet]: 1 },
-    gridRow: 4,
-    minInlineSize: 0,
-  },
-  textComparing: {
+  compared: {
     gridColumn: {
       [BELOW_SHELL]: 1,
-      default: "3 / -1",
+      default: 3,
       [media.tablet]: 1,
     },
+    minInlineSize: 0,
   },
-  // WARNING: the tab is fixed over the page's side padding (`space.s4`); wider than that it covers the text, whose edge is the header's.
-  tab: {
-    font: "inherit",
-    padding: 0,
-    borderColor: color.line,
-    borderStyle: "solid",
-    borderWidth: TAB_BORDER,
-    placeItems: "center",
-    backgroundColor: color.background,
-    blockSize: "5.5rem",
-    borderEndEndRadius: size.radius,
-    borderInlineStartWidth: 0,
-    borderStartEndRadius: size.radius,
-    color: {
-      default: color.textMuted,
-      ":focus-visible": color.text,
-      ":hover": color.text,
-    },
-    cursor: "pointer",
-    display: { default: "none", [media.tablet]: "grid" },
-    inlineSize: size.tab,
-    // WARNING: anchored at the bottom; from the top, a phone's address bar sliding away moves the tab.
-    insetBlockEnd: "50lvh",
-    insetInlineStart: 0,
-    position: "fixed",
-    transform: "translateY(50%)",
+  // WARNING: anchored at the bottom; from the top, a phone's address bar sliding away moves it.
+  opener: {
+    gap: space.s2,
     visibility: { default: null, ":is([data-open])": "hidden" },
-    zIndex: 20,
-    "::before": {
-      inset: `0 calc(${size.tab} - ${space.s5} - ${TAB_BORDER}) 0 0`,
-      content: '""',
-      position: "absolute",
+  },
+  openerComparing: {
+    display: {
+      [BELOW_SHELL]: "inline-flex",
+      default: "none",
+      [media.tablet]: "inline-flex",
     },
+    insetBlockEnd: space.s5,
+    insetInlineStart: space.s4,
+    position: "fixed",
+    zIndex: 10,
   },
-  tabComparing: {
-    display: { [BELOW_SHELL]: "grid", default: "none", [media.tablet]: "grid" },
-  },
+  place: { color: color.textMuted, fontWeight: 400 },
   backdrop: { inset: 0, backgroundColor: color.scrim, position: "fixed" },
   sheet: {
     paddingBlock: space.s4,
@@ -239,18 +197,13 @@ const PanelScroll = (props: {
   label: string;
   class?: string;
   fixed?: boolean;
-  rail?: boolean;
   children: JSX.Element;
 }) => (
   <ScrollArea class={props.class}>
     <ScrollAreaViewport
       render={(viewport) => <aside {...viewport} />}
       aria-label={props.label}
-      class={css(
-        styles.viewport,
-        props.fixed === true && styles.viewportFixed,
-        props.rail === true && styles.viewportRail
-      )}
+      class={css(styles.viewport, props.fixed === true && styles.viewportFixed)}
     >
       <ScrollAreaContent>{props.children}</ScrollAreaContent>
     </ScrollAreaViewport>
@@ -262,6 +215,7 @@ const PanelScroll = (props: {
 
 const PanelDrawer = (props: {
   label: string;
+  place?: string;
   comparing: boolean;
   open: boolean;
   onOpenChange: (open: boolean) => void;
@@ -275,10 +229,17 @@ const PanelDrawer = (props: {
     }}
   >
     <DrawerTrigger
-      class={css(styles.tab, props.comparing && styles.tabComparing)}
-      aria-label={`Buka ${props.label.toLowerCase()}`}
+      class={css(
+        button.base,
+        styles.opener,
+        props.comparing && styles.openerComparing
+      )}
     >
-      <CaretRight width="11" height="11" aria-hidden="true" />
+      <List width="18" height="18" aria-hidden="true" />
+      {props.label}
+      <Show when={props.place}>
+        {(place) => <span class={css(styles.place)}>{place()}</span>}
+      </Show>
     </DrawerTrigger>
     <DrawerBackdrop class={css(styles.backdrop)} />
     <DrawerContent
@@ -309,9 +270,11 @@ const PanelDrawer = (props: {
 );
 
 /**
- * A document page: breadcrumbs, the title block, then a side panel beside the text
- * (DESIGN.md "Spacing and layout"). The panel is a fixed column; below the widths CSS names (`media.tablet`, and `BELOW_SHELL` when comparing) the column is hidden and
- * the drawer's tab and sheet take its place. No script chooses between them.
+ * A document page in one column, read from top to bottom: breadcrumbs, the title block with what is
+ * known of the document, `about`, the bar of ways to read (`tools`, and the button of the contents'
+ * drawer), then the text (DESIGN.md "Spacing and layout"). A comparison (`comparing`) is wide instead,
+ * with `panel` in a column beside it; below `media.shell` that column is hidden and the drawer takes
+ * its place. No script chooses between them.
  */
 export const DocLayout = (props: {
   crumbs: Crumb[];
@@ -319,30 +282,56 @@ export const DocLayout = (props: {
   eyebrow: string;
   title: string;
   subtitle?: string;
-  /** The topics the document is in, as links under the title. */
-  topics?: TopicLink[];
-  /** What the reader must know before the text, last in the title block: the law is no longer in force. */
-  banner?: JSX.Element;
-  headMeta: JSX.Element;
-  panelLabel: string;
+  /** Where the document stands and what is known of it, last in the title block. */
+  status?: JSX.Element;
+  /** The versions and a bill's journey, between the title block and the text. */
+  about?: JSX.Element;
+  /** The page has something to show in `about`. Set with it. */
+  hasAbout?: boolean;
+  /** The ways to read the text, in the bar that stays under the header. */
+  tools?: JSX.Element;
+  /** The page has something to show in `tools`. Set with it. */
+  hasTools?: boolean;
+  panelLabel?: string;
+  /** The BAB being read, on the button that opens the drawer. */
+  panelPlace?: string;
   /** What the panel holds; absent when the page has nothing to move through, which then has no panel and no drawer. */
   panel?: JSX.Element;
-  /** The panel is present: its column and its drawer. Set with `panel`. */
+  /** The panel is present. Set with `panel`. */
   hasPanel?: boolean;
-  /** The page is a comparison's: the text spans the rail's column too, and below `media.shell` the panel is in the drawer. */
+  /** The page is a comparison's. */
   comparing?: boolean;
   children: JSX.Element;
 }) => {
   const wide = () => props.comparing === true;
-  const hasPanel = () => props.hasPanel !== false;
+  const hasPanel = () => props.hasPanel === true;
   const [drawerOpen, setDrawerOpen] = createSignal(false);
+  const [bar, setBar] = createSignal<HTMLElement | undefined>();
+  const location = useLocation();
+
+  createEffect(bar, (element) => {
+    const header = document.querySelector("header");
+
+    return element === undefined || header === null
+      ? undefined
+      : mirrorHeader(header, element);
+  });
+
+  createEffect(
+    () => `${location.pathname}${location.search}${location.hash}`,
+    () => {
+      setDrawerOpen(false);
+    }
+  );
 
   return (
-    <main class={css(styles.shell, wide() && styles.shellComparing)}>
+    <main class={css(wide() ? styles.comparing : styles.column)}>
       <div class={css(styles.full)}>
         <Breadcrumbs crumbs={props.crumbs} />
       </div>
-      <header class={css(styles.head, !wide() && styles.headBeforeText)}>
+      <header
+        class={css(styles.head, props.hasAbout !== true && styles.headAlone)}
+      >
         <Show when={props.eyebrow !== props.title}>
           <p class={css(styles.eyebrow)}>{props.eyebrow}</p>
         </Show>
@@ -350,62 +339,44 @@ export const DocLayout = (props: {
         <Show when={!wide() && props.subtitle}>
           {(subtitle) => <p class={css(styles.subtitle)}>{subtitle()}</p>}
         </Show>
-        <Show
-          when={
-            !wide() && props.topics !== undefined && props.topics.length > 0
-          }
-        >
-          <p class={css(styles.topics)}>
-            {"Topik: "}
-            <For each={props.topics}>
-              {(topic, index) => (
-                <>
-                  {index() > 0 && " · "}
-                  <a
-                    class={css(linkStyles.base, linkStyles.quiet)}
-                    href={topic.href}
-                  >
-                    {topic.name}
-                  </a>
-                </>
-              )}
-            </For>
-          </p>
-        </Show>
-        {props.banner}
+        {props.status}
       </header>
-      <div
-        class={css(wide() ? styles.meta : [styles.rail, rail])}
-        data-rail={wide() ? undefined : ""}
-      >
-        <Show when={!wide()} fallback={props.headMeta}>
-          <PanelScroll label="Keterangan dan versi" rail>
-            {props.headMeta}
-          </PanelScroll>
-        </Show>
-      </div>
-      <Show when={hasPanel()}>
-        <PanelDrawer
-          label={props.panelLabel}
-          comparing={wide()}
-          open={drawerOpen()}
-          onOpenChange={(next) => {
-            setDrawerOpen(next);
+      <Show when={props.hasAbout}>
+        <div class={css(styles.about)}>{props.about}</div>
+      </Show>
+      <Show when={hasPanel() || props.hasTools}>
+        <div
+          class={css(wide() ? styles.full : styles.tools)}
+          ref={(element: HTMLElement) => {
+            setBar(element);
           }}
         >
-          {props.panel}
-        </PanelDrawer>
+          {props.tools}
+          <Show when={hasPanel()}>
+            <PanelDrawer
+              label={props.panelLabel ?? ""}
+              place={props.panelPlace}
+              comparing={wide()}
+              open={drawerOpen()}
+              onOpenChange={(next) => {
+                setDrawerOpen(next);
+              }}
+            >
+              {props.panel}
+            </PanelDrawer>
+          </Show>
+        </div>
       </Show>
-      <div class={css(styles.panel, wide() && styles.panelComparing)}>
-        <Show when={hasPanel()}>
-          <PanelScroll label={props.panelLabel} fixed>
-            {props.panel}
-          </PanelScroll>
-        </Show>
-      </div>
-      <div class={css(styles.text, wide() && styles.textComparing)}>
-        {props.children}
-      </div>
+      <Show when={wide()} fallback={props.children}>
+        <div class={css(styles.panel)}>
+          <Show when={hasPanel()}>
+            <PanelScroll label={props.panelLabel ?? ""} fixed>
+              {props.panel}
+            </PanelScroll>
+          </Show>
+        </div>
+        <div class={css(styles.compared)}>{props.children}</div>
+      </Show>
     </main>
   );
 };

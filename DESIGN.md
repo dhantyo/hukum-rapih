@@ -12,7 +12,8 @@ Tokens live in `web/src/styles/tokens.stylex.ts` as literal StyleX tokens; compo
 
 ## Color
 
-Monochrome, with one colour for links ([decision 0061](docs/decisions/0061-monochrome-with-blue-links.md)).
+Monochrome, with one colour for links ([decision 0061](docs/decisions/0061-monochrome-with-blue-links.md)),
+except on a document page, where a link has the ink of the text around it and a thin line under it (decision 0107).
 The palette is one set of tokens, `color` in `web/src/styles/tokens.stylex.ts`, each a
 `light-dark()` pair; that file holds every value, this section holds the rules.
 
@@ -25,7 +26,8 @@ The palette is one set of tokens, `color` in `web/src/styles/tokens.stylex.ts`, 
   The current place (navigation, the BAB being read, the version on screen, a chosen setting) is
   marked in the ink with a rule, a filled dot or weight, never in blue: blue always means "you can
   follow this". The other way round too: a link in a text or a list is blue; only what looks like a
-  button (a border or a fill), the header, the tabs of the kinds of law and the breadcrumbs are not.
+  button (a border or a fill), the header, the tabs of the kinds of law, the breadcrumbs and the
+  links of a document page are not.
 - **Rules are hairlines.** `line` for separators, `lineStrong` for the edge of a control (3:1
   against the ground, WCAG 1.4.11). Nothing is boxed, filled or shadowed to separate it.
 - **Any other status is a word, in grey.** `ok`, `warn` and `gone` are greys (`gone` the muted one); the
@@ -78,27 +80,15 @@ anchored on the text (see "Law text").
 
 4px base: `--s-1` 4, `--s-2` 8, `--s-3` 12, `--s-4` 16, `--s-5` 24, `--s-6` 32, `--s-7` 48,
 `--s-8` 64; `--s-0` 2 only for the vertical padding of pills. `--tap` 44px: minimum size of
-anything tapped: buttons, text fields and the gear are all `--tap` high (`styles/button.ts`, `styles/field.ts`), and a quiet link beside them gets its 44px hit area from padding that a negative margin takes back, so nothing moves. Rows of a dense reader (the pasal cells and rows of the contents, the fold headings of the text) are exempt (decided 2026-12-15), because a taller row would change the text's spacing; the breadcrumbs, which sit alone in their row, get their 44px from a pseudo-element. The header, the page and the footer share one width on every page (`page.width` in `web/src/styles/page.ts`): `--page`, 84rem, from 1344px (`media.shell`), 64rem (`--reading`) below it. A document page is three columns on that width: side panel 17rem, gutter 3rem, text 42rem, gutter 3rem, right rail 17rem (`--rail`), so the header's controls, the title block, the panel, the text and the rail end on the same two edges and the text sits in the middle of the window (2026-12-15: the earlier 64rem document page next to a 100rem comparison moved the brand 360px at 2560px when a comparison opened; one 100rem page leaned left with a third of the window empty). The same width holds a comparison: the panel and the text's left edge stay, and the two columns spread over the text and the rail (about 29rem each, the minimum is `pairColumns`). From 1920px the root font size is 112.5% and from 2560px 125% (`media.wide`, `media.ultrawide`), so every rem size, the page and the columns grow together as one design. Reading column 42rem (about 70 characters of the 17.5px law text, the upper end of the readable 60 to 75; never widened, the extra width goes to the rail and the margins); the gutter between panel and text is 3rem (`--gutter`, the only space between them); hanging numbers 2.4rem (`--hang`, 1.9rem `--hang-sm` on phones). Phone gutter 16px.
+anything tapped: buttons, text fields and the gear are all `--tap` high (`styles/button.ts`, `styles/field.ts`), and a quiet link beside them gets its 44px hit area from padding that a negative margin takes back, so nothing moves. Rows of a dense reader (the pasal cells and rows of the contents, the fold headings of the text) are exempt (decided 2026-12-15), because a taller row would change the text's spacing; the breadcrumbs, which sit alone in their row, get their 44px from a pseudo-element. The header, the page and the footer share one width on every page (`page.width` in `web/src/styles/page.ts`): `--page`, 84rem, from 1344px (`media.shell`), 64rem (`--reading`) below it. A document page is one centred column of 44rem, head and text on the same left edge. A comparison takes the whole width: panel 20rem (17rem below 1344px), gutter 3rem, then its two columns (about 28rem each, the minimum is `pairColumns`). From 1920px the root font size is 112.5% and from 2560px 125% (`media.wide`, `media.ultrawide`), so every rem size, the page and the columns grow together as one design. Reading column 44rem (about 85 characters of the 17.5px law text at most, fewer in a list; not to be widened further); the gutter between a comparison's panel and its text is 3rem (`--gutter`, the only space between them); hanging numbers 2.4rem (`--hang`, 1.9rem `--hang-sm` on phones). Phone gutter 16px.
 
 Document pages (decision 0046): one page (`web/src/components/document-page.tsx`) for a law's own
-text, a merged text, a bill and a bill's document: breadcrumbs, title block, then two columns: side
-panel (the table of contents, or what changed in a comparison; sticky) and the text
-(`web/src/components/doc-layout.tsx`). On wide screens the
-panel is a fixed 17rem column that is always shown (not resizable, not hideable), so the text
-sits in the same place for everyone. The title block spans the whole page width. The status line and the
-version strip with its "Bandingkan" button live in the right rail (`--rail`, from 1344px, on a page that
-shows a document to read): sticky under the header like the panel, level with the panel's first line, the
-strip running down it one version to a line (each 44px high), then what surrounds the text
-(decision 0050): the facts, and for a bill its stages and documents. The rail sticks only while it fits the
-window, else it scrolls with the page. On a comparison and below 1344px they sit above the text instead,
-the strip across, and each block is one closed line that opens it. Nothing in
-the panel ends before the panel does: its scrollbar sits in the gutter. The text of a contents row and
-the grid of its pasal share one left edge. Up to 960px (and, on a page that compares versions,
-up to 1343px) the panel is a
-drawer from the left over the text (`--scrim` behind it), opened from a chevron tab on the
-left edge (`size.tab` wide, inside the page's side padding, so the text keeps the header's edges; its touch
-target is 24px wide and 88px high, because a wider one takes the taps on the start of a heading): tap it, or pull it right and the drawer follows the
-finger; push the drawer left to close. Past a third of its width or a flick it opens / closes,
+text, a merged text, a bill and a bill's document: one column (`web/src/components/doc-layout.tsx`, decision 0107), read from top to bottom: breadcrumbs;
+the title block with the status line, the facts and the buttons to the sources; the version strip; the reading filter
+(BAB › pasal); the text. The filter stays under the header, and moves up into its place on a phone while the header is away.
+A comparison keeps a sticky side panel (what changed) from 1344px. The text of a row of that panel and
+the grid of its pasal share one left edge. Below 1344px it is a
+drawer from the left over the text (`--scrim` behind it), opened from a button at the bottom left of the window; push the drawer left to close. Past a third of its width or a flick it opens / closes,
 otherwise it goes back. Escape, the scrim or a link also close it; the page behind is inert.
 
 The site header follows the scroll. At the top of the page it sits in its place and scrolls away
@@ -163,12 +153,12 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   Its links are blue and underlined, and a link to another site has the new-tab icon. Below 960px the text stands over the two lists.
 - **Status badge**: small square tag, colored text and border, no fill (berlaku/diubah/dicabut;
   Resmi/Arsip/Media/Belum ditemukan).
-- **Status row** (`web/src/components/status-row.tsx`, every document page, under the title): one line in plain words: "Berlaku", "Berlaku · diubah 2016, 2024", "Dibahas di DPR", "Disahkan". A merged text adds a small "disusun otomatis" tag. "belum lengkap" is one short note naming what is missing.
+- **Status row** (`web/src/components/status-row.tsx`, every document page, under the title): one line in plain words: "Berlaku · Diundangkan 28 Oktober 2026", "Dibahas di DPR · Pembicaraan Tingkat II (Rapat Paripurna), 19 November 2026". A merged text adds a small "disusun otomatis" tag. "belum lengkap" is one short note naming what is missing.
 - **Banner of a law no longer in force** (`web/src/components/gone-banner.tsx`, decision 0094): last in the title block, in place of the status row: one line, "Tidak berlaku · dicabut oleh UU 27/2026" (or "dibatalkan oleh Putusan MK …", decision 0079), each law and ruling a link, on the muted red. No icon and no button. The only banner box.
 - **Version strip** (`web/src/components/version-strip.tsx`, decision 0038): the only place "versi" appears. Dated dots on one time axis: a law's asli text and each amendment, a bill's drafts. The dot on screen is filled in the ink with a ring; a hollow dot has no text here (a known amendment or draft we lack); one "Bandingkan" button compares the version being read with the original (none on the original; decision 0057). In a comparison the strip only marks the two compared versions and links nowhere; the pair is chosen in the column headers. Data: each record's `history` (decision 0010).
 - **A bill's page** (decision 0046): `/ruu/<slug>/` shows the text of the bill's newest document, as a
   law's address shows its latest text. The stages ("Perjalanan") and the documents with where each came
-  from ("Dokumen dan versi") are in the right rail, under the strip, with the facts;
+  from ("Dokumen dan versi") are behind "Perjalanan dan dokumen", under the strip;
   `/ruu/<slug>/<document>/` is the page of one document, its provenance under the title. A bill with no
   document text lists its stages and documents in the page.
 - **One address per law** (decision 0038): `/<jenis>/<nomor>/<tahun>/` (only `uu` has pages so far) opens the merged current text of a law that has amendments, `/asli/` the text as enacted, `/<date>/` a dated version. There is no Koleksi section. The merged text is the same reading view as any law page, built automatically and never an official consolidation; under each changed pasal "Diubah oleh / Disisipkan oleh / Dihapus oleh UU n/yyyy", and a change whose wording could not be read keeps the previous text and says so (`backgroundSubtle` tint).
@@ -176,23 +166,21 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   seconds (it marks where you landed; it is not a selection).
 - **One pasal** (`web/src/components/pasal-reader.tsx`, decision 0093): the title is the pasal ("Pasal 27"), with the law
   above it and the BAB and Bagian it stands under below it; then its text and its Penjelasan. The bar with the pasal
-  before and after (`pasal-pager.tsx`) stays at the bottom of the window whatever the length of the pasal, so the
+  before and after (`step-pager.tsx`) stays at the bottom of the window whatever the length of the pasal, so the
   buttons do not move while a reader steps through; each names the pasal it opens, with "6 dari 236" between them. At
   either end the button is disabled, not gone. Left and right arrow keys do the same. No swipe: on a phone it is the
-  browser's "back", and wide tables scroll sideways. On the whole text each pasal's heading is a blue link to its page;
+  browser's "back", and wide tables scroll sideways. On the whole text each pasal's heading is a link to its page;
   the rest of the row folds.
-- **Fact list** (right rail, under the version strip; decision 0050): label above value, `--fs-sm`; a
-  block is a muted heading over its content, and where there is no rail one quiet full-width button with its chevron at the right end
-  that opens it. An amending law is named once: on the strip its name is a link to the law, and the
-  list leaves it out.
-- **Table of contents** (decision 0049): one dense row per BAB: its label and pasal range on a line, its
+- **Facts and sources** (`web/src/components/fact-list.tsx`, in the title block under the status; decisions 0050 and 0107):
+  short facts beside each other, a muted label and its value in the ink, `--fs-sm`; a law or a topic is an ink link. Under
+  them one button to a source: the PDF (download icon), a page on another site (arrow icon). No fold and no heading. An
+  amending law is named once: on the strip its name is a link to the law, and the facts leave it out.
+- **List of what changed**, beside a comparison (decision 0049): one dense row per BAB: its label and its counts on a line, its
   heading under it (two lines at most, whole when it is the BAB being read); the BAB being read is marked
-  with an ink left border and semibold text and opens to a grid of its pasal numbers (no pasal is marked: decision 0053); laws without BAB show the grid of all pasal. Above the rows a strip of one tick per
-  BAB, as wide as its pasal are many, shows the law's shape and where the reader is (a link to each BAB,
-  out of the tab order, hidden from screen readers; the rows are the accessible list). The list follows the
+  with an ink left border and semibold text and opens to a grid of its pasal numbers (no pasal is marked: decision 0053); laws without BAB show the grid of the changed pasal. Nothing but the "Ke pasal" box stands above the rows. The list follows the
   reader down the page (`lib/reading-place.ts`). A "Ke pasal" box lists the pasal whose number starts with
-  what is typed; picking one jumps to `#pasal-<n>`. Where the panel is in the drawer (below 960px, and
-  below 1344px when comparing) a line above the text names the BAB being read and opens the drawer.
+  what is typed; picking one jumps to `#pasal-<n>`. Below 1344px the list is in the
+  drawer, whose button names the BAB being read.
 - **Law text**: hanging numbers for ayat/huruf/angka; one look
   ([decision 0048](docs/decisions/0048-one-reading-look.md)): headings left-aligned in the
   interface font, one token step per level, anchored on the text (17.5px; phones one step smaller):
@@ -208,7 +196,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   pasal than to the text before it,
   a thin rule above each BAB, no boxes. Pembukaan folded to one line with what it contains
   ("Menimbang (7) · Mengingat"); the closing under "Pengesahan dan pengundangan".
-  - BAB, Bagian, Paragraf and Pasal headings, and the Pembukaan, Batang tubuh and Penutup rows, are
+  - BAB, Bagian, Paragraf and Pasal headings, and the Pembukaan and Penutup rows, are
     buttons that fold their content. Every heading starts on the text's left edge; its arrow sits at
     the right end of the row, all arrows on one edge, pointing down while closed and up while open
     (decision 0062). A folded pasal shows its
@@ -223,8 +211,11 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
     (removed 2026-12-18: readers did not know what it was for); the heading itself links to the pasal's own page (decision 0093).
   - Long laws use `content-visibility: auto` per chapter.
 - **Settings (gear in the header, 1.5rem, no outline, with the tooltip "Pengaturan")**: one popover, each option its own labelled group divided by a hairline. Every page: Tema, "Terang", "Gelap" and "Ikuti sistem", each with its icon, stored in the browser and applied before first paint. Pages with a law or draft text add, under "Teks peraturan": Huruf, Ukuran, Penjelasan (Di akhir / Per pasal / Sembunyi, and "Tampilkan Cukup jelas") and Bagian yang ditampilkan. The font and size are reader-only. Built from ui-sdk controls; the chosen one takes an ink border.
-- **Table of contents**: "Tutup semua · Buka semua" as quiet links beside its title; closing
-  everything turns the text into an outline of BAB and Pasal.
+- **Reading filter** (`web/src/components/reading-filter.tsx`, decision 0107): two pickers in the order a law is built, with an
+  arrow between them: "Semua BAB › Semua pasal". A chosen level has an ink border and names itself ("BAB II"). The BAB list has
+  the heading and the range of pasal of each; the pasal list has only those of the chosen BAB. Both lists open with a search
+  field on top, not focused on a touch screen, where the keyboard would cover the list. At the end of the bar "Tutup semua" (only
+  its icon on a phone) turns the text into an outline. One BAB has the same bar at the bottom of the window as one pasal.
 - **A bill's comparison** (decision 0045; replaces the synopsis of decision 0006): the same
   bar, two columns and marks as "Comparing versions in place" below, on the bill's own address
   (`/ruu/<slug>/?v=a,b`), listed in the page's text area. One row per pasal pair, in the order of
@@ -258,11 +249,11 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
     `del*` struck, reworded `mod*` (struck on the older side), "Dihapus." in `gone`
     italic, "tidak ada di versi ini" grey italic on `backgroundSubtle`. A hairline runs between the columns.
   - Contents: "Yang berubah" lists only the BAB and pasal that changed, with the count of each kind
-    for the BAB under a line that says what the counts are, without the strip of ticks, and follows the reader; a link lands on a row of the list, whether "Yang berubah saja" is
+    for the BAB under a line that says what the counts are, and follows the reader; a link lands on a row of the list, whether "Yang berubah saja" is
     on or off. A law's own text in place keeps its whole contents, its pasal cells tinted `ins*`,
     `del*` (struck) or `mod*`. Marks are inline SVGs (`MARKS` in `components/compare-block.tsx`: a bold pencil, plus and
     minus without a box), the same in the chips, the contents and the rows, never font glyphs.
-  - Width: the page is the same width as everywhere (`--page`) and opening a comparison moves neither the header, the panel nor the text's left edge; the columns spread over the text and the rail's columns, and unchanged text stays at `--measure`. From 1344px the side panel stays; below it the panel is in the drawer (as up to 960px), so the
+  - Width: the page is the same width as everywhere (`--page`) and opening a comparison does not move the header; the text goes from one centred column to that width, and the columns spread over all the width beside the panel, and unchanged text stays at `--measure`. From 1344px the side panel stays; below it the panel is in the drawer (as up to 960px), so the
     columns have the room.
   - Motion: none. "Tukar kolom" swaps the two columns at once (the glide was removed 2026-12-15, decision 0043).
 - **Buttons**: one style (`styles/button.ts`): hairline edge, ink text, the edge darkens to the ink on hover. Focus: 3px accent outline with 2px offset, always visible on keyboard focus.

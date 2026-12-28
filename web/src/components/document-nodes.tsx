@@ -9,7 +9,7 @@ import { linkedParts } from "../lib/text-links.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
-import { linkClass } from "../styles/link.ts";
+import { inkLinkClass } from "../styles/link.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 import type { PasalNote } from "./article-notes.tsx";
 import { ArticleNotes } from "./article-notes.tsx";
@@ -224,7 +224,7 @@ const DocumentNode = (
               part.href === undefined ? (
                 part.text
               ) : (
-                <a class={linkClass} href={part.href}>
+                <a class={inkLinkClass} href={part.href}>
                   {part.text}
                 </a>
               )

@@ -28,6 +28,7 @@ const styles = stylex.create({
       [CLOSED]: "visible",
       default: "auto",
     },
+    scrollMarginBlockStart: size.readingBar,
   },
   summary: {
     borderRadius: size.radius,
@@ -92,6 +93,8 @@ export const LeadChevron = () => (
 export const Fold = (props: {
   id?: string;
   top?: boolean;
+  /** The fold is a BAB, which a reader can have alone on the page (`LawText`). */
+  chapter?: boolean;
   num?: string;
   class?: string;
   head: JSX.Element;
@@ -102,6 +105,7 @@ export const Fold = (props: {
     id={props.id}
     data-fold
     {...(props.top === true ? { [SKIPPED_BOX]: "" } : {})}
+    data-chapter={props.chapter === true ? "" : undefined}
     data-num={props.num}
     class={[css(fold, props.top === true && styles.top), props.class]}
   >
@@ -141,6 +145,13 @@ const revealTarget = (target: Element) => {
   holdHash(target, revealTarget);
 };
 
+/** Opens the folds around the target of a hash and holds it in view, once it is in the page. Returns what ends the wait. */
+export const landOnHash = (hash: string) => {
+  const id = decodeURIComponent(hash.slice(1));
+
+  return id === "" ? undefined : whenInPage(id, revealTarget);
+};
+
 const landAgain = (event: MouseEvent) => {
   const link =
     event.target instanceof Element ? event.target.closest("a[href]") : null;
@@ -170,11 +181,7 @@ export const useFolds = (
 
   createEffect(
     () => router.hash,
-    (hash) => {
-      const id = decodeURIComponent(hash.slice(1));
-
-      return id === "" ? undefined : whenInPage(id, revealTarget);
-    }
+    (hash) => landOnHash(hash)
   );
 
   onSettled(() => {

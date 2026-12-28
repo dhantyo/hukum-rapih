@@ -6,7 +6,7 @@ import {
   ScrollAreaThumb,
   ScrollAreaViewport,
 } from "@ui-sdk/solid/scroll-area";
-import { For, Show } from "solid-js";
+import { For, onSettled, Show } from "solid-js";
 
 import type { CompareLink, StripVersion } from "../lib/document-view.ts";
 import { tanggalSingkat, textLabel } from "../lib/labels.ts";
@@ -16,8 +16,8 @@ import type { Pair } from "../lib/version-pair.ts";
 import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
-import { rail, scrollsSideways } from "../styles/markers.stylex.ts";
-import { color, media, size, space } from "../styles/tokens.stylex.ts";
+import { scrollsSideways } from "../styles/markers.stylex.ts";
+import { color, size, space } from "../styles/tokens.stylex.ts";
 
 const DOT = "0.75rem";
 const BAR = "0.4rem";
@@ -25,29 +25,13 @@ const VISIBLE = ":is([data-visible])";
 const DRAGGING = ":is([data-dragging])";
 const OVERFLOWS = ":is([data-overflow-x])";
 
-const IN_RAIL = stylex.when.ancestor(":is([data-rail])", rail);
-
 const styles = stylex.create({
   strip: {
     gap: space.s4,
-    alignItems: {
-      default: "center",
-      [media.shell]: { [IN_RAIL]: "start", default: "center" },
-    },
+    alignItems: "center",
     display: "flex",
-    flexDirection: {
-      default: "row",
-      [media.shell]: { [IN_RAIL]: "column", default: "row" },
-    },
-    flexWrap: { default: "nowrap", [media.tablet]: "wrap" },
-    marginBlockStart: space.s4,
-  },
-  compare: {
-    marginInlineStart: {
-      default: "auto",
-      [media.tablet]: 0,
-      [media.shell]: { [IN_RAIL]: 0, default: "auto" },
-    },
+    flexWrap: "wrap",
+    marginBlockStart: space.s5,
   },
   area: { maxInlineSize: "100%", minInlineSize: 0, position: "relative" },
   viewport: { scrollbarWidth: "none" },
@@ -56,10 +40,6 @@ const styles = stylex.create({
     padding: 0,
     listStyle: "none",
     display: "flex",
-    flexDirection: {
-      default: "row",
-      [media.shell]: { [IN_RAIL]: "column", default: "row" },
-    },
   },
   rail: {
     blockSize: {
@@ -83,76 +63,28 @@ const styles = stylex.create({
   },
   point: {
     flexShrink: 0,
-    paddingInlineEnd: {
-      default: space.s6,
-      [media.shell]: { [IN_RAIL]: 0, default: space.s6 },
-    },
+    paddingInlineEnd: space.s6,
     position: "relative",
     "::before": {
       backgroundColor: color.lineStrong,
-      blockSize: {
-        default: 1,
-        [media.shell]: { [IN_RAIL]: "auto", default: 1 },
-      },
+      blockSize: 1,
       content: '""',
-      inlineSize: {
-        default: "auto",
-        [media.shell]: { [IN_RAIL]: 1, default: "auto" },
-      },
-      insetBlockEnd: {
-        default: "auto",
-        [media.shell]: { [IN_RAIL]: "-50%", default: "auto" },
-      },
-      insetBlockStart: {
-        default: `calc(${DOT} / 2)`,
-        [media.shell]: { [IN_RAIL]: "50%", default: `calc(${DOT} / 2)` },
-      },
-      insetInlineEnd: {
-        default: 0,
-        [media.shell]: { [IN_RAIL]: "auto", default: 0 },
-      },
-      insetInlineStart: {
-        default: 0,
-        [media.shell]: { [IN_RAIL]: `calc(${DOT} / 2)`, default: 0 },
-      },
+      inlineSize: "auto",
+      insetBlockStart: `calc(${DOT} / 2)`,
+      insetInlineEnd: 0,
+      insetInlineStart: 0,
       position: "absolute",
     },
   },
   last: {
-    "::before": {
-      blockSize: { default: 1, [media.shell]: { [IN_RAIL]: 0, default: 1 } },
-      insetBlockEnd: "auto",
-      insetInlineEnd: "auto",
-    },
+    paddingInlineEnd: 0,
+    "::before": { insetInlineEnd: "auto" },
   },
   entry: {
-    paddingBlock: {
-      default: 0,
-      [media.shell]: { [IN_RAIL]: space.s3, default: 0 },
-    },
     textDecoration: "none",
-    alignItems: {
-      default: "normal",
-      [media.shell]: { [IN_RAIL]: "center", default: "normal" },
-    },
     color: color.text,
-    columnGap: {
-      default: 0,
-      [media.shell]: { [IN_RAIL]: space.s2, default: 0 },
-    },
     display: "grid",
-    gridTemplateColumns: {
-      default: "none",
-      [media.shell]: { [IN_RAIL]: `${DOT} 1fr`, default: "none" },
-    },
-    minBlockSize: {
-      default: "auto",
-      [media.shell]: { [IN_RAIL]: size.tap, default: "auto" },
-    },
-    rowGap: {
-      default: space.s1,
-      [media.shell]: { [IN_RAIL]: 0, default: space.s1 },
-    },
+    rowGap: space.s1,
   },
   dot: {
     borderColor: color.lineStrong,
@@ -174,20 +106,14 @@ const styles = stylex.create({
     color: color.text,
     fontSize: size.sm,
     fontVariantNumeric: "tabular-nums",
-    whiteSpace: {
-      default: "nowrap",
-      [media.shell]: { [IN_RAIL]: "normal", default: "nowrap" },
-    },
+    whiteSpace: "nowrap",
   },
   text: { display: "flex", flexDirection: "column", minInlineSize: 0 },
   detail: {
     color: color.textMuted,
     fontSize: size.xs,
     fontVariantNumeric: "tabular-nums",
-    whiteSpace: {
-      default: "nowrap",
-      [media.shell]: { [IN_RAIL]: "normal", default: "nowrap" },
-    },
+    whiteSpace: "nowrap",
   },
   here: { fontWeight: 600 },
   covered: { position: "relative" },
@@ -213,7 +139,7 @@ const Point = (props: {
         <>
           {dated || index > 0 ? " · " : ""}
           <a
-            class={css(linkStyles.base, styles.by)}
+            class={css(linkStyles.base, linkStyles.ink, styles.by)}
             href={law().href}
             title={`Buka ${law().label} (undang-undang pengubah)`}
           >
@@ -308,7 +234,8 @@ const isChosen = (version: StripVersion, chosen: Pair | undefined) =>
  * known but not here, the one with a ring and a semibold label is on screen. On a reading page the points link
  * to the law's one address (`lawAddress`) and `compare` adds the one button that compares the version
  * being read with the original. In a comparison (`chosen`) the strip is read-only: it marks the two
- * versions shown and links nowhere (decision 0057).
+ * versions shown and links nowhere (decision 0057). Where the axis is wider than its box, it starts at
+ * the version on screen.
  */
 export const VersionStrip = (props: {
   versions: StripVersion[];
@@ -316,11 +243,27 @@ export const VersionStrip = (props: {
   merged: boolean;
   compare?: CompareLink;
   chosen?: Pair;
-}) => (
-  <>
+}) => {
+  let box: HTMLElement | undefined;
+
+  onSettled(() => {
+    const here = box?.querySelector<HTMLElement>("[aria-current]");
+
+    if (here && box) {
+      box.scrollLeft +=
+        here.getBoundingClientRect().right - box.getBoundingClientRect().right;
+    }
+  });
+
+  return (
     <nav class={css(styles.strip)} aria-label="Versi">
       <ScrollArea type="auto" class={css(styles.area, scrollsSideways)}>
-        <ScrollAreaViewport class={css(styles.viewport)}>
+        <ScrollAreaViewport
+          ref={(element: HTMLElement) => {
+            box = element;
+          }}
+          class={css(styles.viewport)}
+        >
           <ScrollAreaContent>
             <ol class={css(styles.axis)}>
               <For each={props.versions} keyed={false}>
@@ -348,11 +291,11 @@ export const VersionStrip = (props: {
       </ScrollArea>
       <Show when={props.chosen === undefined && props.compare}>
         {(link) => (
-          <a class={css(button.base, styles.compare)} href={link().href}>
+          <a class={css(button.base)} href={link().href}>
             {link().label}
           </a>
         )}
       </Show>
     </nav>
-  </>
-);
+  );
+};

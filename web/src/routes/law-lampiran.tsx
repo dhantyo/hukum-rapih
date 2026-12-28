@@ -13,7 +13,7 @@ import { regulationsUrl } from "../lib/regulations.ts";
 import { lawHeading } from "../lib/titles.ts";
 import type { LampiranRecord } from "../server/records/lampiran.ts";
 import { css } from "../styles/css.ts";
-import { linkClass } from "../styles/link.ts";
+import { inkLinkClass } from "../styles/link.ts";
 import { panel } from "../styles/panel.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import NotFound from "./not-found.tsx";
@@ -75,7 +75,7 @@ const PageLinks = (props: { lampiran: LampiranRecord }) => (
                 }
               >
                 <a
-                  class={linkClass}
+                  class={inkLinkClass}
                   href={lampiranUrl(
                     props.lampiran.path,
                     props.lampiran.number,
@@ -104,7 +104,7 @@ const Panel = (props: { lampiran: LampiranRecord }) => (
       />
     </ol>
     <p class={css(styles.back)}>
-      <a class={linkClass} href={props.lampiran.path}>
+      <a class={inkLinkClass} href={props.lampiran.path}>
         Kembali ke {props.lampiran.cite}
       </a>
     </p>
@@ -117,7 +117,7 @@ const Missing = (props: { pdf: string | undefined }) => (
     teks yang kami baca.{" "}
     <Show when={props.pdf}>
       {(pdf) => (
-        <a class={linkClass} href={pdf()}>
+        <a class={inkLinkClass} href={pdf()}>
           Baca lampirannya di PDF resmi.
         </a>
       )}
@@ -180,7 +180,7 @@ const LampiranPage = (
               title: lampiran.cite,
             })}
             title={`${nameOf(lampiran)} ${lampiran.cite}`}
-            headMeta={
+            status={
               <Show when={!lampiran.missing}>
                 <p class={css(styles.muted)}>
                   Teks ini diambil otomatis dari PDF resmi dan bisa memuat
@@ -189,6 +189,7 @@ const LampiranPage = (
               </Show>
             }
             panelLabel="Lampiran"
+            hasPanel
             panel={<Panel lampiran={lampiran} />}
           >
             <Show

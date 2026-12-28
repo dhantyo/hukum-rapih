@@ -8,7 +8,7 @@ import type { AknNode } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { foldEnd } from "../styles/fold-end.ts";
 import { lawText } from "../styles/law-text.ts";
-import { linkClass } from "../styles/link.ts";
+import { inkLinkClass } from "../styles/link.ts";
 import { fold } from "../styles/markers.stylex.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
 import { ArticleNotes } from "./article-notes.tsx";
@@ -19,8 +19,8 @@ import { PasalCopyButton } from "./pasal-copy.tsx";
 const CLOSED = ":not([open])";
 
 const styles = stylex.create({
-  alias: { display: "block", scrollMarginBlockStart: space.s4 },
-  article: { scrollMarginBlockStart: space.s4 },
+  alias: { display: "block", scrollMarginBlockStart: size.readingBar },
+  article: { scrollMarginBlockStart: size.readingBar },
   preview: {
     overflow: "hidden",
     color: color.textMuted,
@@ -96,7 +96,7 @@ export const ArticleSection = (props: {
             <FoldChevron />
             <Show when={props.href} fallback={heading()}>
               {(href) => (
-                <a class={linkClass} href={href()}>
+                <a class={inkLinkClass} href={href()}>
                   {heading()}
                 </a>
               )}

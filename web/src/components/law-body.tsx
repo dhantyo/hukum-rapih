@@ -42,6 +42,7 @@ const styles = stylex.create({
   },
   summaryTitle: { fontWeight: 600 },
   summaryMeta: { color: color.textMuted, fontSize: size.sm },
+  main: { marginBlockEnd: space.s7 },
   conclusions: {
     fontFamily: font.ui,
     fontSize: size.sm,
@@ -50,7 +51,7 @@ const styles = stylex.create({
 });
 
 const PartFold = (props: {
-  part: "pembukaan" | "pembukaan-uud" | "batang" | "penutup";
+  part: "pembukaan" | "pembukaan-uud" | "penutup";
   title: string;
   meta?: string;
   base?: Parameters<typeof css>[0];
@@ -72,7 +73,7 @@ const PartFold = (props: {
   </details>
 );
 
-/** The parts of a law in reading order: preface, Pembukaan, Batang tubuh, Penutup and Penjelasan. */
+/** The parts of a law in reading order: preface, Pembukaan, the BAB and pasal (with no heading of their own, decision 0107), Penutup and Penjelasan. */
 export const LawBody = (props: {
   text: ReaderText;
   notes?: Record<string, PasalNote[]>;
@@ -110,7 +111,7 @@ export const LawBody = (props: {
           <DocumentNodes nodes={props.text.preamble} />
         </PartFold>
       </Show>
-      <PartFold part="batang" title="Batang tubuh" base={foldEnd.main}>
+      <div data-part="batang" class={css(styles.main)}>
         <DocumentNodes
           nodes={props.text.body}
           top
@@ -120,7 +121,7 @@ export const LawBody = (props: {
           paged={props.paged}
           explanations={explanations().byPasal}
         />
-      </PartFold>
+      </div>
       <Show when={props.text.conclusions.length > 0}>
         <PartFold
           part="penutup"

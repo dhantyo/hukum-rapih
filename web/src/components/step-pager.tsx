@@ -9,7 +9,6 @@ import { useShortcut } from "@ui-sdk/solid/shortcuts";
 import CaretLeft from "~icons/ph/caret-left";
 import CaretRight from "~icons/ph/caret-right";
 
-import type { PasalStop } from "../lib/pasal-sequence.ts";
 import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
@@ -67,20 +66,22 @@ const styles = stylex.create({
 });
 
 /**
- * The way from one pasal to the ones beside it: a bar that stays at the bottom of the window, so
- * the buttons are under the same thumb whatever the length of the pasal, and the left and right
+ * The way from the pasal or BAB on the page to the ones beside it: a bar that stays at the bottom of the window, so
+ * the buttons are under the same thumb whatever the length of the text, and the left and right
  * arrow keys. At either end the button stays, disabled, so the focus a reader has on it is kept.
  */
-export const PasalPager = (props: {
-  stops: readonly PasalStop[];
+export const StepPager = <Stop extends { label: string }>(props: {
+  stops: readonly Stop[];
   index: number;
-  hrefOf: (stop: PasalStop) => string;
+  hrefOf: (stop: Stop) => string;
+  /** What a step is: "Pasal", "BAB". */
+  unit: string;
 }) => {
   const navigate = useNavigate();
   const previous = () => props.stops[props.index - 1];
   const following = () => props.stops[props.index + 1];
 
-  const goTo = (stop: PasalStop | undefined) => {
+  const goTo = (stop: Stop | undefined) => {
     if (stop !== undefined) {
       navigate(props.hrefOf(stop));
     }
@@ -97,7 +98,7 @@ export const PasalPager = (props: {
   return (
     <Pagination
       class={css(styles.bar)}
-      aria-label="Pasal sebelum dan sesudah"
+      aria-label={`${props.unit} sebelum dan sesudah`}
       page={props.index + 1}
       pageCount={props.stops.length}
       getHref={(page) => props.hrefOf(props.stops[page - 1])}

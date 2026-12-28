@@ -1,33 +1,34 @@
-import { For, Match, Show, Switch } from "solid-js";
+import { useLocation } from "@solidjs/router";
+import { createMemo, For, Match, Show, Switch } from "solid-js";
 
+import { createChapterReading } from "../lib/chapter-reading.ts";
 import { ofKind } from "../lib/document-view.ts";
 import type {
   DocumentView,
   StatusView,
-  StripVersion,
+  VersionStripView,
 } from "../lib/document-view.ts";
-import { isGone, tanggalSingkat, textLabel } from "../lib/labels.ts";
+import { isGone } from "../lib/labels.ts";
 import { createPageNav } from "../lib/page-nav.ts";
+import { chapterUrl, slashed } from "../lib/paths.ts";
 import {
   createReadingPlace,
   ReadingPlaceContext,
 } from "../lib/reading-place.ts";
-import type { TextOutline } from "../lib/text-outline.ts";
-import { isPresent } from "../lib/text.ts";
+import { BillJourney } from "./bill-journey.tsx";
 import { DocLayout } from "./doc-layout.tsx";
 import { DocumentBody } from "./document-body.tsx";
+import { FactList, SourceButtons } from "./fact-list.tsx";
 import { GoneBanner } from "./gone-banner.tsx";
 import { Toc } from "./law-toc.tsx";
 import { NoticeBar } from "./notice-bar.tsx";
 import { Provenance } from "./provenance.tsx";
-import { RailBlock } from "./rail-block.tsx";
-import { ReadByPasal } from "./read-by-pasal.tsx";
-import { Related } from "./related.tsx";
+import { ReadingFilter } from "./reading-filter.tsx";
 import { Names, StatusRow } from "./status-row.tsx";
+import { StepPager } from "./step-pager.tsx";
 import { VersionStrip } from "./version-strip.tsx";
 
-/** The line under a title that says where the document stands, or where its text came from. */
-export const Status = (props: { status: StatusView }) => (
+const Status = (props: { status: StatusView }) => (
   <Switch>
     <Match when={ofKind(props.status, "status")}>
       {(status) => (
@@ -56,60 +57,67 @@ export const Status = (props: { status: StatusView }) => (
   </Switch>
 );
 
-const readingNow = (versions: StripVersion[]) => {
-  const here = versions.find((version) => version.here);
-
-  return here === undefined
-    ? undefined
-    : [
-        textLabel(here.label),
-        isPresent(here.date) ? tanggalSingkat(here.date) : undefined,
-      ]
-        .filter(isPresent)
-        .join(" · ");
-};
-
-/** The status of a law no longer in force, which has the banner instead of the status line. */
-export const goneStatus = (view: DocumentView) => {
+const goneStatus = (view: DocumentView) => {
   const status = ofKind(view.status, "status");
 
   return status !== undefined && isGone(status.state) ? status : undefined;
 };
 
-const lawTextOf = (view: DocumentView) =>
-  view.body.kind === "law-text" || view.body.kind === "merged-text"
-    ? view.text
-    : undefined;
+/** Where the document stands, last in the title block: the banner of a law no longer in force, else the status line. */
+export const HeadStatus = (props: { view: DocumentView }) => (
+  <Show
+    when={goneStatus(props.view)}
+    fallback={<Status status={props.view.status} />}
+  >
+    {(status) => <GoneBanner status={status()} />}
+  </Show>
+);
 
-// WARNING: Toc rebuilds its rows whenever a prop is written, and a view is built again for any change on the page, so each prop it gets comes from a memo of `createPageNav`.
-const PanelSections = (props: {
-  sections: DocumentView["panel"]["sections"];
-  text: TextOutline | undefined;
-  nav: ReturnType<typeof createPageNav>;
-}) => (
-  <For each={props.sections} keyed={false}>
+const Versions = (props: { strip: VersionStripView }) => (
+  <VersionStrip
+    versions={props.strip.versions}
+    base={props.strip.base}
+    merged={props.strip.merged}
+    compare={props.strip.compare}
+    chosen={props.strip.chosen}
+  />
+);
+
+const Known = (props: { view: DocumentView }) => (
+  <For each={props.view.related} keyed={false}>
     {(section) => (
       <Switch>
-        <Match when={ofKind(section(), "toc") ?? ofKind(section(), "changes")}>
-          <Show when={props.nav.outline()}>
-            {(outline) => (
-              <Toc
-                outline={outline()}
-                changes={props.nav.changes()}
-                explanation={props.nav.explanation()}
-                lampiran={props.nav.lampiran()}
-                reader={
-                  <Show when={props.text}>
-                    {(text) => <ReadByPasal text={text()} inPanel />}
-                  </Show>
-                }
-              />
-            )}
-          </Show>
+        <Match when={ofKind(section(), "facts")}>
+          {(block) => <FactList facts={block().facts} />}
+        </Match>
+        <Match when={ofKind(section(), "sources")}>
+          {(block) => <SourceButtons links={block().links} />}
         </Match>
       </Switch>
     )}
   </For>
+);
+
+const journeyOf = (view: DocumentView) =>
+  view.comparing
+    ? undefined
+    : view.related.flatMap((section) => ofKind(section, "journey") ?? [])[0];
+
+const About = (props: { view: DocumentView }) => (
+  <>
+    <Show when={props.view.versions}>
+      {(strip) => <Versions strip={strip()} />}
+    </Show>
+    <Show when={journeyOf(props.view)}>
+      {(journey) => (
+        <BillJourney
+          slug={journey().slug}
+          stages={journey().stages}
+          documents={journey().documents}
+        />
+      )}
+    </Show>
+  </>
 );
 
 /**
@@ -120,6 +128,15 @@ export const DocumentPage = (props: { view: DocumentView }) => {
   const nav = createPageNav(() => props.view);
   const reading = createReadingPlace(nav.chapterIds);
 
+  const location = useLocation();
+  const href = () => slashed(location.pathname);
+  const chapter = createChapterReading(() => props.view.text);
+
+  const chapterHere = createMemo(
+    () =>
+      nav.outline()?.chapters.find(({ id }) => id === reading.place())?.label
+  );
+
   return (
     <ReadingPlaceContext value={reading}>
       <DocLayout
@@ -127,55 +144,39 @@ export const DocumentPage = (props: { view: DocumentView }) => {
         eyebrow={props.view.eyebrow}
         title={props.view.title}
         subtitle={props.view.subtitle}
-        topics={props.view.topics}
-        banner={
-          <Show when={goneStatus(props.view)}>
-            {(status) => <GoneBanner status={status()} />}
-          </Show>
-        }
-        headMeta={
+        status={
           <>
-            <Show when={goneStatus(props.view) === undefined}>
-              <Status status={props.view.status} />
+            <HeadStatus view={props.view} />
+            <Show when={!props.view.comparing}>
+              <Known view={props.view} />
             </Show>
-            <Show when={props.view.versions}>
-              {(strip) => {
-                const shown = () => (
-                  <VersionStrip
-                    versions={strip().versions}
-                    base={strip().base}
-                    merged={strip().merged}
-                    compare={strip().compare}
-                    chosen={strip().chosen}
-                  />
-                );
-
-                return (
-                  <Show when={readingNow(strip().versions)} fallback={shown()}>
-                    {(summary) => (
-                      <RailBlock
-                        title="Versi"
-                        summary={summary()}
-                        headed={false}
-                      >
-                        {shown()}
-                      </RailBlock>
-                    )}
-                  </Show>
-                );
-              }}
-            </Show>
-            <Related sections={props.view.related} />
           </>
         }
-        panelLabel={props.view.panel.label}
-        hasPanel={props.view.panel.sections.length > 0}
+        hasAbout={
+          props.view.versions !== undefined ||
+          journeyOf(props.view) !== undefined
+        }
+        about={<About view={props.view} />}
+        hasTools={!props.view.comparing && props.view.text !== undefined}
+        tools={
+          <Show when={!props.view.comparing && props.view.text}>
+            {(text) => (
+              <ReadingFilter
+                text={text()}
+                href={href()}
+                chapter={chapter.shown()?.id}
+                paged={props.view.body.kind !== "draft-text"}
+              />
+            )}
+          </Show>
+        }
+        panelLabel="Yang berubah"
+        panelPlace={chapterHere()}
+        hasPanel={props.view.changes !== undefined}
         panel={
-          <PanelSections
-            sections={props.view.panel.sections}
-            text={lawTextOf(props.view)}
-            nav={nav}
-          />
+          <Show when={nav.outline()}>
+            {(outline) => <Toc outline={outline()} />}
+          </Show>
         }
         comparing={props.view.comparing}
       >
@@ -185,10 +186,15 @@ export const DocumentPage = (props: { view: DocumentView }) => {
         <Show when={props.view.notice}>
           {(notice) => <NoticeBar notice={notice()} />}
         </Show>
-        <Show when={lawTextOf(props.view)}>
-          {(text) => <ReadByPasal text={text()} />}
+        <DocumentBody body={props.view.body} chapter={chapter.shown()?.id} />
+        <Show when={chapter.shown()}>
+          <StepPager
+            unit="BAB"
+            stops={chapter.stops()}
+            index={chapter.index() ?? 0}
+            hrefOf={(stop) => chapterUrl(href(), stop.id)}
+          />
         </Show>
-        <DocumentBody body={props.view.body} />
       </DocLayout>
     </ReadingPlaceContext>
   );

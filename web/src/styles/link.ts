@@ -22,6 +22,14 @@ export const linkStyles = stylex.create({
     textDecorationThickness: 1,
     textUnderlineOffset: "0.18em",
   },
+  /** A link on a document page, in the ink of the text around it: the line under it says it is a link. */
+  ink: {
+    color: "inherit",
+    textDecorationColor: {
+      default: color.lineStrong,
+      ":hover": "currentColor",
+    },
+  },
   quiet: {
     color: color.textMuted,
     position: "relative",
@@ -34,3 +42,6 @@ export const linkStyles = stylex.create({
 });
 
 export const linkClass = css(linkStyles.base);
+
+/** The links of a document page (decision 0107). */
+export const inkLinkClass = css(linkStyles.base, linkStyles.ink);

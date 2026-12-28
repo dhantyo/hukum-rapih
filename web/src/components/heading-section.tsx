@@ -61,6 +61,7 @@ export const HeadingSection = (props: {
     <Fold
       id={props.id}
       top={props.top}
+      chapter={isChapter()}
       class={css(isChapter() ? foldEnd.chapter : foldEnd.part)}
       head={
         <h2

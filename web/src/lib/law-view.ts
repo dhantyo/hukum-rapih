@@ -1,16 +1,15 @@
 import type { Family } from "../server/records/law.ts";
 import { lawCitation } from "./citation.ts";
-import { cited, lawJenis, namedIn, relationFacts } from "./document-view.ts";
+import { cited, lawJenis, namedIn } from "./document-view.ts";
 import type {
   DocumentView,
   Fact,
   LawLampiran,
   NoticeView,
-  PanelSection,
-  RelatedSection,
   VersionStripView,
 } from "./document-view.ts";
-import { isGone, tanggal } from "./labels.ts";
+import { isGone } from "./labels.ts";
+import { dateNotes, lawSections } from "./law-facts.ts";
 import type { OutlinedLaw } from "./laws.ts";
 import { hasMergedVersion, lawAddress, lawCompareUrl } from "./paths.ts";
 import { regulationsUrl } from "./regulations.ts";
@@ -83,76 +82,32 @@ const baseFact = (law: OutlinedLaw, family: Family | undefined) => {
   return isPresent(step?.href) && step.href !== law.path
     ? ({
         label: "Naskah pokok",
-        value: step.label,
-        href: step.href,
+        links: [{ label: step.label, href: step.href }],
       } satisfies Fact)
     : undefined;
 };
 
-const relationsOf = (law: OutlinedLaw) => {
+const relatedOf = (law: OutlinedLaw) => {
   const base = baseFact(law, law.family);
 
-  const facts = [
-    ...(base ? [base] : []),
-    ...relationFacts({
+  return lawSections({
+    origin: law,
+    first: base ? [base] : [],
+    relations: {
       ...law,
       relations: law.relations.filter(
         (relation) =>
-          relation.verb !== "mengubah" || relation.href !== base?.href
+          relation.verb !== "mengubah" || relation.href !== base?.links[0].href
       ),
-    }),
-  ];
-
-  return facts.length === 0
-    ? []
-    : ([
-        { kind: "facts", title: "Hubungan", facts },
-      ] satisfies RelatedSection[]);
+    },
+    topics: law.topik,
+    merged: false,
+    gone: isGone(law.status),
+  });
 };
-
-const relatedOf = (law: OutlinedLaw) =>
-  [
-    {
-      kind: "facts",
-      title: "Keterangan",
-      facts: [
-        {
-          label: "Ditetapkan",
-          value: isPresent(law.date)
-            ? `${tanggal(law.date)}${isPresent(law.place) ? `, ${law.place}` : ""}`
-            : null,
-        },
-        { label: "Oleh", value: law.official },
-        { label: "Pemrakarsa", value: law.initiator },
-      ],
-    },
-    ...relationsOf(law),
-    {
-      kind: "facts",
-      title: "Sumber",
-      facts: [
-        { label: "Halaman resmi", value: law.sourceName, href: law.source },
-        {
-          label: "PDF resmi",
-          value: isPresent(law.pdf) ? "Unduh PDF" : null,
-          href: law.pdf,
-        },
-        {
-          label: "Salinan arsip",
-          value: isPresent(law.archive) ? "archive.org" : null,
-          href: law.archive,
-        },
-      ],
-    },
-  ] satisfies RelatedSection[];
 
 const lampiranOf = (law: OutlinedLaw) =>
   ({ law: law.path, names: law.lampiran ?? [] }) satisfies LawLampiran;
-
-const tocOf = (law: OutlinedLaw) =>
-  (law.text
-    ? [{ kind: "toc", text: law.text, lampiran: lampiranOf(law) }]
-    : []) satisfies PanelSection[];
 
 const noticeOf = (family: Family, strip: VersionStripView, gone: boolean) =>
   family.isBase
@@ -196,20 +151,15 @@ export const lawView = (law: OutlinedLaw) => {
     ],
     eyebrow: law.title,
     title: lawHeading(law),
-    topics: law.topik,
     status: {
       kind: "status",
       state: law.status,
       label: law.statusLabel ?? law.status,
       revokedBy: law.revokedBy.map(cited),
-      notes: rulingNotes(law),
+      notes: [...dateNotes(law), ...rulingNotes(law)],
     },
     versions: strip,
     text: law.text ?? undefined,
-    panel: {
-      label: "Daftar isi",
-      sections: tocOf(law),
-    },
     related: relatedOf(law),
     body: law.text
       ? {

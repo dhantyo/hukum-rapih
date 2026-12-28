@@ -9,6 +9,7 @@ import type { CollectionVersion } from "../server/records/collection-version.ts"
 import { readCollectionVersion } from "../server/records/collection-version.ts";
 import { readLaw } from "../server/records/law.ts";
 import type { CompareRequest } from "./compare.ts";
+import { originOf } from "./law-facts.ts";
 import { collectionVersion, slug } from "./schemas.ts";
 import { outlineOf } from "./text-outline.ts";
 import type { TextOutline } from "./text-outline.ts";
@@ -59,6 +60,7 @@ export const getCollection = prerendered(
       comparedIds: compared?.map((entry) => entry.id) ?? [],
       relations: base?.relations ?? [],
       revokedBy: base?.revokedBy ?? [],
+      origin: base === null ? undefined : originOf(base),
       merged: {
         ...page,
         text: outlineOf(text),

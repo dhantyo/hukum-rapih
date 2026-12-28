@@ -4,6 +4,7 @@ import { createSignal, onSettled, Show } from "solid-js";
 import ArrowUp from "~icons/ph/arrow-up";
 
 import { useHydrated } from "../lib/after-hydration.ts";
+import { asksForChapter } from "../lib/chapter-reading.ts";
 import { pasalAddress } from "../lib/paths.ts";
 import { scrollToTop, watchScrollTop } from "../lib/scroll-top.ts";
 import { button } from "../styles/button.ts";
@@ -55,7 +56,9 @@ const Button = () => {
       class={css(
         button.base,
         styles.root,
-        pasalAddress(location.pathname) !== undefined && styles.abovePager
+        (pasalAddress(location.pathname) !== undefined ||
+          asksForChapter(location.search)) &&
+          styles.abovePager
       )}
       aria-label={LABEL}
       title={LABEL}
@@ -68,7 +71,7 @@ const Button = () => {
   );
 };
 
-/** A floating "Ke atas" button, once the page has been scrolled past a viewport. It renders nothing until the page has hydrated, so the prerendered HTML is the same with or without it. On the page of one pasal it stands above the bar with the next one. */
+/** A floating "Ke atas" button, once the page has been scrolled past a viewport. It renders nothing until the page has hydrated, so the prerendered HTML is the same with or without it. Where one pasal or BAB is shown it stands above the bar with the next one. */
 export const ScrollTopButton = () => {
   const ready = useHydrated();
 

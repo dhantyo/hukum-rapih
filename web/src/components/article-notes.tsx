@@ -5,7 +5,7 @@ import { pasalKey } from "../lib/display.ts";
 import { lawCompareUrl } from "../lib/paths.ts";
 import { isPresent } from "../lib/text.ts";
 import { css } from "../styles/css.ts";
-import { linkClass } from "../styles/link.ts";
+import { inkLinkClass } from "../styles/link.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
 
 const styles = stylex.create({
@@ -80,7 +80,7 @@ export const ArticleNotes = (props: {
             <>
               {joiner(index(), list.length)}
               {isPresent(note.href) ? (
-                <a class={linkClass} href={note.href}>
+                <a class={inkLinkClass} href={note.href}>
                   {note.label}
                 </a>
               ) : (
@@ -90,7 +90,7 @@ export const ArticleNotes = (props: {
                 <>
                   {" ("}
                   <a
-                    class={linkClass}
+                    class={inkLinkClass}
                     href={`${lawCompareUrl(props.law, [note.by])}#pasal-${pasalKey(props.num)}`}
                   >
                     bandingkan

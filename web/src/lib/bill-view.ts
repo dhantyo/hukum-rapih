@@ -7,6 +7,7 @@ import { BILL_JENIS } from "./document-view.ts";
 import type {
   DocumentBody,
   DocumentView,
+  Fact,
   RelatedSection,
   StripVersion,
 } from "./document-view.ts";
@@ -48,37 +49,35 @@ export type BillPage =
   | BillComparison
   | { at: "document"; shown: OutlinedDraftText };
 
-const billFacts = (bill: DraftBill) => [
-  { label: "Pengusul", value: bill.initiator },
-  { label: "Judul sebelumnya", value: bill.former_titles?.join("; ") },
-  { label: "Disahkan sebagai", value: bill.enacted_as },
-  {
-    label: "Versi teks",
-    value: `${bill.documents.filter((document) => document.hasText).length} dari ${bill.documents.length} dokumen yang diketahui`,
-  },
-  {
-    label: "Halaman DPR",
-    value: isPresent(bill.dpr_page) ? "dpr.go.id" : null,
-    href: bill.dpr_page,
-  },
-];
+const visit = (label: string, href: string | null | undefined) =>
+  isPresent(href) ? [{ label, href, leads: "visit" as const }] : [];
 
-const documentFacts = (document: DraftDocument) => [
-  { label: "Keterangan", value: document.label },
-  { label: "Catatan", value: document.note },
-  { label: "Diperoleh dari", value: document.obtained_by },
-  {
-    label: "Sumber",
-    value: isPresent(document.source_url)
-      ? new URL(document.source_url).hostname
-      : null,
-    href: document.source_url,
-  },
-  {
-    label: "Salinan arsip",
-    value: isPresent(document.archive_url) ? "PDF di archive.org" : null,
-    href: document.archive_url,
-  },
+const billFacts = (bill: DraftBill) =>
+  [
+    { label: "Pengusul", value: bill.initiator },
+    { label: "Judul sebelumnya", value: bill.former_titles?.join("; ") },
+    { label: "Disahkan sebagai", value: bill.enacted_as },
+    {
+      label: "Versi teks",
+      value: `${bill.documents.filter((document) => document.hasText).length} dari ${bill.documents.length} dokumen yang diketahui`,
+    },
+  ] satisfies Fact[];
+
+const documentFacts = (document: DraftDocument) =>
+  [
+    { label: "Keterangan", value: document.label },
+    { label: "Catatan", value: document.note },
+    { label: "Diperoleh dari", value: document.obtained_by },
+  ] satisfies Fact[];
+
+const documentSources = (document: DraftDocument) => [
+  ...(isPresent(document.source_url)
+    ? visit(
+        `Buka di ${new URL(document.source_url).hostname}`,
+        document.source_url
+      )
+    : []),
+  ...visit("Buka PDF arsip", document.archive_url),
 ];
 
 interface Dated {
@@ -95,7 +94,7 @@ const chronological = (self: Dated, other: Dated) =>
 const compareLinks = (slug: string, record: OutlinedDraftText) =>
   record.comparable.map((other) => ({
     href: draftCompareUrl(slug, chronological(record.document, other)),
-    label: `Bandingkan dengan ${docTypeLabel(other.type)} (${tanggal(other.date)})`,
+    label: `${docTypeLabel(other.type)} (${tanggal(other.date)})`,
   }));
 
 const draftBody = (slug: string, name: string, document: DraftDocument) =>
@@ -122,32 +121,34 @@ const documentView = (slug: string, shown: OutlinedDraftText) =>
       provenance: provenanceKey(shown.document.provenance),
     },
     text: shown.text,
-    panel: {
-      label: "Daftar isi",
-      sections: [{ kind: "toc", text: shown.text }],
-    },
     related: [
       {
         kind: "facts",
-        title: "Dokumen",
-        facts: documentFacts(shown.document),
-        links: compareLinks(slug, shown),
+        facts: [
+          ...documentFacts(shown.document),
+          { label: "Bandingkan dengan", links: compareLinks(slug, shown) },
+        ],
       },
+      { kind: "sources", links: documentSources(shown.document) },
     ],
     body: draftBody(slug, shown.name, shown.document),
     comparing: false,
   }) satisfies DocumentView;
 
-const journeyOf = (slug: string, bill: DraftBill) =>
-  [
-    { kind: "stages", stages: bill.stages },
-    { kind: "documents", slug, documents: bill.documents },
-  ] satisfies RelatedSection[];
-
 const relatedSections = (slug: string, bill: DraftBill, hasText: boolean) =>
   [
-    { kind: "facts", title: "Keterangan", facts: billFacts(bill) },
-    ...(hasText ? journeyOf(slug, bill) : []),
+    { kind: "facts", facts: billFacts(bill) },
+    { kind: "sources", links: visit("Buka di dpr.go.id", bill.dpr_page) },
+    ...(hasText
+      ? [
+          {
+            kind: "journey" as const,
+            slug,
+            stages: bill.stages,
+            documents: bill.documents,
+          },
+        ]
+      : []),
   ] satisfies RelatedSection[];
 
 const billBody = (slug: string, page: BillAddress) =>
@@ -212,10 +213,6 @@ const billAddressView = (slug: string, page: BillAddress) => {
       compare: originalLink(points, (pair) => draftCompareUrl(slug, pair)),
     },
     text: newest?.text,
-    panel: {
-      label: "Daftar isi",
-      sections: newest ? [{ kind: "toc", text: newest.text }] : [],
-    },
     related: relatedSections(slug, bill, newest !== undefined),
     body: billBody(slug, page),
     comparing: false,
@@ -239,16 +236,10 @@ const billComparisonView = (slug: string, page: BillComparison) => {
       base: "",
       merged: false,
     },
-    panel: {
-      label: "Yang berubah",
-      sections: [
-        {
-          kind: "changes",
-          rows: comparison?.rows ?? [],
-          draft: true,
-          text: page.unchanged,
-        },
-      ],
+    changes: {
+      rows: comparison?.rows ?? [],
+      draft: true,
+      text: page.unchanged,
     },
     related: relatedSections(slug, bill, true),
     body: comparison

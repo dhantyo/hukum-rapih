@@ -1,11 +1,7 @@
-import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import { Toggle, ToggleIcon } from "@ui-sdk/solid/toggle";
-import { createEffect, createSignal, For, Show, useContext } from "solid-js";
-import ArrowsInLineVertical from "~icons/ph/arrows-in-line-vertical";
-import ArrowsOutLineVertical from "~icons/ph/arrows-out-line-vertical";
+import { createEffect, For, Show, useContext } from "solid-js";
 
-import { countsOf, rangeOf } from "../lib/nav-outline.ts";
+import { countsOf } from "../lib/nav-outline.ts";
 import type { NavCell, NavChapter, NavOutline } from "../lib/nav-outline.ts";
 import { lampiranUrl } from "../lib/paths.ts";
 import { ReadingPlaceContext } from "../lib/reading-place.ts";
@@ -17,12 +13,13 @@ import { drawerSheet, fold } from "../styles/markers.stylex.ts";
 import { panel } from "../styles/panel.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { MarkIcon } from "./compare-block.tsx";
-import { setAllFolds } from "./law-fold.tsx";
 import { PasalJump } from "./pasal-jump.tsx";
 
 const CLOSED = ":not([open])";
 
 const current = ":is([aria-current])";
+
+const PANEL_BELOW_WINDOW = "18rem";
 
 const IN_DRAWER = stylex.when.ancestor(
   ':is([data-slot="drawer-content"])',
@@ -31,69 +28,8 @@ const IN_DRAWER = stylex.when.ancestor(
 
 const styles = stylex.create({
   head: {
-    gap: space.s2,
-    alignItems: "center",
-    display: "flex",
-    justifyContent: "space-between",
     marginBlockEnd: space.s3,
     paddingInlineEnd: { [IN_DRAWER]: size.tap, default: null },
-  },
-  foldToggle: {
-    padding: 0,
-    borderColor: {
-      default: "transparent",
-      ":is([data-pressed])": color.line,
-      ":hover": color.line,
-    },
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    placeItems: "center",
-    backgroundColor: {
-      default: "transparent",
-      ":is([data-pressed])": color.backgroundSubtle,
-      ":hover": color.backgroundSubtle,
-    },
-    blockSize: size.tap,
-    color: {
-      default: color.textMuted,
-      ":is([data-pressed])": color.text,
-      ":hover": color.text,
-    },
-    cursor: "pointer",
-    display: "grid",
-    inlineSize: size.tap,
-    marginBlockEnd: { [IN_DRAWER]: 0, default: `calc(-1 * ${space.s2})` },
-    outlineColor: color.accent,
-    outlineOffset: { default: null, ":focus-visible": -2 },
-    outlineStyle: { default: null, ":focus-visible": "solid" },
-    outlineWidth: { default: null, ":focus-visible": 2 },
-  },
-  foldIcon: {
-    placeItems: "center",
-    display: "grid",
-  },
-  ticks: {
-    margin: 0,
-    padding: 0,
-    gap: space.hairline,
-    listStyle: "none",
-    marginBlock: `${space.s1} ${space.s3}`,
-    display: "flex",
-  },
-  tick: {
-    flexBasis: 0,
-    flexShrink: 1,
-    minInlineSize: space.hairline,
-  },
-  tickMark: {
-    backgroundColor: {
-      [current]: color.text,
-      default: color.lineStrong,
-      ":hover": color.textMuted,
-    },
-    blockSize: space.s3,
-    display: "block",
   },
   list: {
     margin: 0,
@@ -124,6 +60,7 @@ const styles = stylex.create({
     lineHeight: 1.35,
     paddingInlineEnd: space.s3,
     paddingInlineStart: `calc(${space.s3} - ${space.hairline})`,
+    scrollMarginBlockEnd: PANEL_BELOW_WINDOW,
   },
   label: {
     color: color.textMuted,
@@ -234,15 +171,7 @@ const styles = stylex.create({
   },
 });
 
-const targetOf = (href: string) => (href.startsWith("#") ? "_self" : undefined);
-
-const chapterHref = (chapter: NavChapter) => chapter.href ?? `#${chapter.id}`;
-
-const PasalGrid = (props: {
-  cells: NavCell[];
-  label: string;
-  current?: string;
-}) => (
+const PasalGrid = (props: { cells: NavCell[]; label: string }) => (
   <ol class={css(styles.grid)} aria-label={props.label}>
     <For each={props.cells}>
       {(cell) => (
@@ -250,8 +179,7 @@ const PasalGrid = (props: {
           <a
             class={css(linkStyles.base, styles.cell)}
             href={cell.href}
-            target={targetOf(cell.href)}
-            aria-current={cell.href === props.current ? "page" : undefined}
+            target="_self"
             data-mk={cell.mark}
           >
             {cell.num}
@@ -281,21 +209,15 @@ const nameOf = (chapter: NavChapter) =>
 const shortNameOf = (chapter: NavChapter) =>
   isPresent(chapter.label) ? chapter.label : nameOf(chapter);
 
-const Chapter = (props: {
-  chapter: NavChapter;
-  here: Here;
-  changes: boolean;
-  current?: string;
-}) => {
-  const counted = () => countsOf(props.chapter.cells).length > 0;
+const Chapter = (props: { chapter: NavChapter; here: Here }) => {
   const reading = () => props.here[props.chapter.id] === true;
 
   return (
     <li data-ch={props.chapter.id} class={css(styles.chapter)}>
       {/* oxlint-disable-next-line jsx-a11y/control-has-associated-label */}
       <a
-        href={chapterHref(props.chapter)}
-        target={targetOf(chapterHref(props.chapter))}
+        href={`#${props.chapter.id}`}
+        target="_self"
         class={css(linkStyles.base, styles.chapterLink)}
         data-nav={props.chapter.id}
         aria-current={reading() ? "true" : undefined}
@@ -303,12 +225,7 @@ const Chapter = (props: {
       >
         <span class={css(styles.meta)}>
           <span>{props.chapter.label}</span>
-          <Show
-            when={counted()}
-            fallback={<span>{rangeOf(props.chapter.cells)}</span>}
-          >
-            <Counts cells={props.chapter.cells} />
-          </Show>
+          <Counts cells={props.chapter.cells} />
         </span>
         <Show when={isPresent(props.chapter.heading)}>
           <span class={css(styles.block, !reading() && styles.clamped)}>
@@ -324,7 +241,6 @@ const Chapter = (props: {
           />
           <PasalGrid
             cells={props.chapter.cells}
-            current={props.current}
             label={`Pasal dalam ${shortNameOf(props.chapter)}`}
           />
         </details>
@@ -332,29 +248,6 @@ const Chapter = (props: {
     </li>
   );
 };
-
-const Minimap = (props: { chapters: NavChapter[]; here: Here }) => (
-  <ol class={css(styles.ticks)} aria-hidden="true">
-    <For each={props.chapters}>
-      {(chapter) => (
-        <li
-          class={css(styles.tick)}
-          style={{ "flex-grow": Math.max(1, chapter.cells.length) }}
-        >
-          {/* oxlint-disable-next-line jsx-a11y/control-has-associated-label */}
-          <a
-            class={css(styles.tickMark)}
-            href={chapterHref(chapter)}
-            target={targetOf(chapterHref(chapter))}
-            tabindex="-1"
-            aria-current={props.here[chapter.id] === true ? "true" : undefined}
-            title={nameOf(chapter)}
-          />
-        </li>
-      )}
-    </For>
-  </ol>
-);
 
 /** A link to each of a law's Lampiran pages, as items of a contents list; `here` is the
  * number (from 1) of the Lampiran the page shows. */
@@ -379,30 +272,12 @@ export const LampiranLinks = (props: {
 );
 
 /**
- * The contents beside the text. Reading a law or a draft it lists every BAB, one to a short row
- * with its pasal range, over a strip of ticks that shows the law's shape; the BAB being read
- * opens to the grid of its pasal. Comparing (`changes`) it lists only the BAB and pasal that
- * changed, with a count of each kind of change. Either way it follows the reader (`place`, the BAB
- * being read) and every link leads to an element the page has.
+ * The list beside a comparison: the BAB and pasal that changed, with a count of each kind of change.
+ * It follows the reader (`place`, the BAB being read), whose BAB opens to the grid of its pasal, and
+ * every link leads to an element the page has.
  */
-export const Toc = (props: {
-  outline: NavOutline;
-  /** The list holds what a comparison changed, not the whole text. */
-  changes?: boolean;
-  /** The text has a Penjelasan to link to. */
-  explanation?: boolean;
-  /** A law's path and the names of its Lampiran, each on a page of its own */
-  lampiran?: { law: string; names: readonly string[] };
-  /** The address of the pasal the page shows, where each is a page of its own (decision 0093). */
-  current?: string;
-  /** The way from the whole text to its pasal one at a time. */
-  reader?: JSX.Element;
-}) => {
+export const Toc = (props: { outline: NavOutline }) => {
   const { place, here } = useContext(ReadingPlaceContext);
-
-  const [collapsed, setCollapsed] = createSignal(
-    () => props.outline.chapters.length < 0
-  );
 
   let root: HTMLElement | undefined;
 
@@ -424,94 +299,28 @@ export const Toc = (props: {
 
   return (
     <nav
-      aria-label={props.changes === true ? "Yang berubah" : "Daftar isi"}
+      aria-label="Yang berubah"
       ref={(element) => {
         root = element;
       }}
     >
-      <div class={css(styles.head)}>
-        <h2 class={css(panel.title)}>
-          {props.changes === true ? "Yang berubah" : "Daftar isi"}
-        </h2>
-        <Show when={props.changes !== true && props.current === undefined}>
-          <Toggle
-            class={css(styles.foldToggle)}
-            pressed={collapsed()}
-            aria-label="Tutup semua"
-            title={collapsed() ? "Buka semua" : "Tutup semua"}
-            onPressedChange={(next) => {
-              setCollapsed(next);
-              setAllFolds(!next);
-            }}
-          >
-            <ToggleIcon class={css(styles.foldIcon)}>
-              <Show
-                when={collapsed()}
-                fallback={
-                  <ArrowsInLineVertical
-                    width="16"
-                    height="16"
-                    aria-hidden="true"
-                  />
-                }
-              >
-                <ArrowsOutLineVertical
-                  width="16"
-                  height="16"
-                  aria-hidden="true"
-                />
-              </Show>
-            </ToggleIcon>
-          </Toggle>
-        </Show>
-      </div>
-      {props.reader}
+      <h2 class={css(panel.title, styles.head)}>Yang berubah</h2>
       <Show when={targets().length > 0}>
         <PasalJump
           targets={targets().map(({ num, href }) => ({ num, href }))}
         />
       </Show>
-      <Show when={props.changes !== true && props.outline.chapters.length > 1}>
-        <Minimap chapters={props.outline.chapters} here={here} />
-      </Show>
-      <Show when={props.changes === true && props.outline.chapters.length > 0}>
+      <Show when={props.outline.chapters.length > 0}>
         <p class={css(styles.hint)}>Jumlah pasal yang berubah di tiap bab</p>
       </Show>
       <ol class={css(styles.list)}>
         <For each={props.outline.chapters}>
-          {(chapter) => (
-            <Chapter
-              chapter={chapter}
-              here={here}
-              current={props.current}
-              changes={props.changes === true}
-            />
-          )}
+          {(chapter) => <Chapter chapter={chapter} here={here} />}
         </For>
         <Show when={props.outline.loose.length > 0}>
           <li>
-            <PasalGrid
-              cells={props.outline.loose}
-              current={props.current}
-              label="Pasal"
-            />
+            <PasalGrid cells={props.outline.loose} label="Pasal" />
           </li>
-        </Show>
-        <Show when={props.explanation}>
-          <li>
-            <a
-              href="#penjelasan"
-              target="_self"
-              class={css(linkStyles.base, styles.chapterLink)}
-            >
-              <span class={css(styles.label)}>Penjelasan</span>
-            </a>
-          </li>
-        </Show>
-        <Show when={props.lampiran}>
-          {(lampiran) => (
-            <LampiranLinks law={lampiran().law} names={lampiran().names} />
-          )}
         </Show>
       </ol>
     </nav>

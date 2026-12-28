@@ -67,7 +67,8 @@ def exported(tmp_path):
     data, out = tmp_path / "data", tmp_path / "stage"
     changes = {"diubah": ["10", "4"], "disisipkan": ["27A", "27B"], "dihapus": ["7"]}
     _law(data, "uu_4_2009", BASE_TEXT, tentang="PERTAMBANGAN MINERAL DAN BATUBARA",
-         status="diubah", tanggal_penetapan="2009-01-12", tempat_penetapan="Djakarta",
+         status="diubah", tanggal_penetapan="2009-01-12", tanggal_pengundangan="2009-01-13",
+         tempat_penetapan="Djakarta",
          pejabat_penetapan="PRESIDEN REPUBLIK INDONESIA",
          source_url="https://peraturan.bpk.go.id/Details/38578/uu-no-4-tahun-2009",
          relationships=_relations(amended_by=["uu_3_2020"]))
@@ -112,8 +113,8 @@ def test_an_amended_law_lists_what_changed_it_and_where(stage):
 
     assert (law["title"], law["subject"], law["statusLabel"]) == (
         "Undang-Undang Nomor 4 Tahun 2009", "Pertambangan Mineral dan Batubara", "Diubah")
-    assert (law["cite"], law["date"], law["place"], law["sourceName"]) == (
-        "UU 4/2009", "2009-01-12", "Djakarta", "JDIH BPK")
+    assert (law["cite"], law["date"], law["promulgated"], law["place"], law["sourceName"]) == (
+        "UU 4/2009", "2009-01-12", "2009-01-13", "Djakarta", "JDIH BPK")
     assert law["amendmentCount"] == 1 and law["pasalCount"] == 4
     assert law["family"]["name"] == "Pertambangan Mineral dan Batubara"
     assert [v["label"] for v in law["family"]["versions"]] == ["Teks asli", "Setelah UU 3/2020"]

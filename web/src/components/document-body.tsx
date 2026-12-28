@@ -32,12 +32,14 @@ const styles = stylex.create({
     paddingInlineStart: space.s4,
   },
   draftNotice: {
+    margin: 0,
     paddingBlock: space.s1,
     borderInlineStartColor: color.lineStrong,
     borderInlineStartStyle: "solid",
     borderInlineStartWidth: 2,
     boxSizing: "border-box",
     fontSize: size.sm,
+    marginBlockEnd: space.s4,
     maxInlineSize: size.measure,
     paddingInlineStart: space.s4,
   },
@@ -63,12 +65,15 @@ const missingReason = {
   pending: "PDF resminya belum diproses.",
 } as const;
 
-const OwnText = (props: { body: Extract<Body, { kind: "law-text" }> }) => {
+const OwnText = (props: {
+  body: Extract<Body, { kind: "law-text" }>;
+  chapter?: string;
+}) => {
   const Served = dynamic(async () => await getLawTextView(props.body.path));
 
   return (
     <>
-      <LawText served={Served} cite={props.body.cite} />
+      <LawText served={Served} cite={props.body.cite} chapter={props.chapter} />
       <LampiranHeads lampiran={props.body.lampiran} />
     </>
   );
@@ -92,6 +97,7 @@ const Missing = (props: { body: Extract<Body, { kind: "missing" }> }) => (
 
 const MergedBody = (props: {
   body: Extract<Body, { kind: "merged-text" }>;
+  chapter?: string;
 }) => {
   const Served = dynamic(
     async () =>
@@ -106,7 +112,7 @@ const MergedBody = (props: {
       <Show when={props.body.note}>
         {(note) => <MergedNotes note={note()} />}
       </Show>
-      <LawText served={Served} cite={props.body.cite} />
+      <LawText served={Served} cite={props.body.cite} chapter={props.chapter} />
       <Show when={props.body.lampiran}>
         {(lampiran) => <LampiranHeads lampiran={lampiran()} />}
       </Show>
@@ -147,6 +153,7 @@ const LoadingNote = (props: { loading: boolean; reserve?: boolean }) => (
 
 const DraftTextBody = (props: {
   body: Extract<Body, { kind: "draft-text" }>;
+  chapter?: string;
 }) => {
   const Served = dynamic(
     async () => await getDraftTextView(props.body.slug, props.body.id)
@@ -158,7 +165,7 @@ const DraftTextBody = (props: {
         Teks diambil otomatis dari PDF dan bisa memuat kesalahan baca; PDF-nya
         yang berlaku.
       </p>
-      <LawText served={Served} cite={props.body.cite} />
+      <LawText served={Served} cite={props.body.cite} chapter={props.chapter} />
     </>
   );
 };
@@ -175,19 +182,23 @@ const DraftIndexBody = (props: {
 );
 
 /** What a document page holds under its head: draws the kind of `body` the view names. */
-export const DocumentBody = (props: { body: Body }) => (
+export const DocumentBody = (props: {
+  body: Body;
+  /** The one BAB to show of the text it holds, by id; none shows all of it. */
+  chapter?: string;
+}) => (
   <Switch>
     <Match when={ofKind(props.body, "missing")}>
       {(body) => <Missing body={body()} />}
     </Match>
     <Match when={ofKind(props.body, "law-text")}>
-      {(body) => <OwnText body={body()} />}
+      {(body) => <OwnText body={body()} chapter={props.chapter} />}
     </Match>
     <Match when={ofKind(props.body, "merged-text")}>
-      {(body) => <MergedBody body={body()} />}
+      {(body) => <MergedBody body={body()} chapter={props.chapter} />}
     </Match>
     <Match when={ofKind(props.body, "draft-text")}>
-      {(body) => <DraftTextBody body={body()} />}
+      {(body) => <DraftTextBody body={body()} chapter={props.chapter} />}
     </Match>
     <Match when={ofKind(props.body, "draft-index")}>
       {(body) => <DraftIndexBody body={body()} />}

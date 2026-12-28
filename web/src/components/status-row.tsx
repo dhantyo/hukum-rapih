@@ -4,7 +4,7 @@ import { For } from "solid-js";
 
 import { isPresent } from "../lib/text.ts";
 import { css } from "../styles/css.ts";
-import { linkClass } from "../styles/link.ts";
+import { inkLinkClass } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 
 const styles = stylex.create({
@@ -24,7 +24,7 @@ export const Names = (props: { items: { label: string; href?: string }[] }) => (
       <>
         {index() > 0 && (index() === props.items.length - 1 ? " dan " : ", ")}
         {isPresent(item.href) ? (
-          <a class={linkClass} href={item.href}>
+          <a class={inkLinkClass} href={item.href}>
             {item.label}
           </a>
         ) : (

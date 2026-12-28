@@ -4,7 +4,7 @@ import Warning from "~icons/ph/warning";
 
 import type { NoticeView } from "../lib/document-view.ts";
 import { css } from "../styles/css.ts";
-import { linkClass } from "../styles/link.ts";
+import { inkLinkClass } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 
 const styles = stylex.create({
@@ -39,6 +39,9 @@ const warns = (notice: NoticeView) =>
   notice.kind === "unread-changes" ||
   notice.kind === "incomplete";
 
+const madeOf = (notice: NoticeView) =>
+  "made" in notice ? notice.made : undefined;
+
 const noteOf = (notice: NoticeView) =>
   "note" in notice ? notice.note : undefined;
 
@@ -48,18 +51,27 @@ const noteOf = (notice: NoticeView) =>
  * that lacks some of the changes made to it, have a darker rule and a warning icon; the original and an amending law's page are neutral. The words are page
  * chrome; the law's text is never changed.
  */
-export const NoticeBar = (props: { notice: NoticeView }) => (
+export const NoticeBar = (props: {
+  notice: NoticeView;
+  /** The page has no version strip, so the bar says itself what made the newest text. */
+  withoutStrip?: boolean;
+}) => (
   <div role="note" class={css(styles.bar, warns(props.notice) && styles.older)}>
     <p class={css(styles.message)}>
       <Show when={warns(props.notice)}>
         <Warning class={css(styles.icon)} aria-hidden="true" />
       </Show>
-      <span class={css(styles.which)}>{props.notice.text}</span>
+      <span class={css(styles.which)}>
+        {props.notice.text}
+        <Show when={props.withoutStrip === true && madeOf(props.notice)}>
+          {(made) => `, ${made()}`}
+        </Show>
+      </span>
       <For each={props.notice.links} keyed={false}>
         {(link) => (
           <>
             {" · "}
-            <a class={linkClass} href={link().href}>
+            <a class={inkLinkClass} href={link().href}>
               {link().label}
             </a>
           </>

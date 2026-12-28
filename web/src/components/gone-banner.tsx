@@ -16,7 +16,7 @@ const styles = stylex.create({
     borderInlineStartWidth: 4,
     color: color.goneText,
     fontSize: size.base,
-    marginBlockEnd: 0,
+    marginBlockEnd: space.s3,
     marginBlockStart: { default: space.s5, [media.phone]: space.s4 },
   },
   state: { fontWeight: 700 },

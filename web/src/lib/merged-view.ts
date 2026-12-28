@@ -1,33 +1,23 @@
 import { lawCitation } from "./citation.ts";
 import type { Collection, CollectionComparisonView } from "./collections.ts";
 import { chaptersOfText } from "./compare-span.ts";
-import { cited, lawJenis, namedIn, relationFacts } from "./document-view.ts";
+import { cited, lawJenis, namedIn } from "./document-view.ts";
 import type {
   TopicLink,
   DocumentBody,
   DocumentView,
   LawLampiran,
-  PanelSection,
-  RelatedSection,
+  ComparedChanges,
   StripVersion,
   VersionStripView,
 } from "./document-view.ts";
 import { incompleteNotice } from "./incomplete-notice.ts";
 import { isGone, tanggal } from "./labels.ts";
+import { dateNotes, lawSections } from "./law-facts.ts";
 import { regulationsUrl } from "./regulations.ts";
 import { unreadNotice } from "./unread-notice.ts";
 import { stripNotice } from "./version-notice.ts";
 import { chosenPair, columnOptions } from "./version-pair.ts";
-
-const relatedOf = (collection: Collection) => {
-  const facts = relationFacts(collection);
-
-  return facts.length === 0
-    ? []
-    : ([
-        { kind: "facts", title: "Hubungan", facts },
-      ] satisfies RelatedSection[]);
-};
 
 /**
  * What a merged text's addresses read: the text itself (with whether it can be compared and the
@@ -61,27 +51,13 @@ const pointsOf = (collection: Collection, reading: boolean) => {
   );
 };
 
-const panelOf = (collection: Collection, page: MergedPage) => {
-  const { text } = collection.merged;
-
-  return page.at === "comparison"
-    ? {
-        label: "Yang berubah",
-        sections: [
-          {
-            kind: "changes",
-            rows: page.comparison?.rows ?? [],
-            chapters: chaptersOfText(text),
-          } satisfies PanelSection,
-        ],
-      }
-    : {
-        label: "Daftar isi",
-        sections: [
-          { kind: "toc", text, lampiran: page.lampiran } satisfies PanelSection,
-        ],
-      };
-};
+const changesOf = (collection: Collection, page: MergedPage) =>
+  page.at === "comparison"
+    ? ({
+        rows: page.comparison?.rows ?? [],
+        chapters: chaptersOfText(collection.merged.text),
+      } satisfies ComparedChanges)
+    : undefined;
 
 const bodyOf = (
   collection: Collection,
@@ -164,18 +140,23 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
     eyebrow: version.baseTitle,
     title: version.title,
     subtitle: collection.named ? collection.title : undefined,
-    topics: page.at === "text" ? page.topics : undefined,
     status: {
       kind: "status",
       state: version.status?.key,
       label: version.status?.label,
       revokedBy: collection.revokedBy.map(cited),
-      notes: [],
+      notes: collection.origin ? dateNotes(collection.origin) : [],
     },
     versions: strip,
     text: version.text,
-    panel: panelOf(collection, page),
-    related: relatedOf(collection),
+    changes: changesOf(collection, page),
+    related: lawSections({
+      origin: collection.origin,
+      relations: collection,
+      topics: page.at === "text" ? page.topics : undefined,
+      merged: true,
+      gone: isGone(version.status?.key),
+    }),
     body: bodyOf(
       collection,
       page,

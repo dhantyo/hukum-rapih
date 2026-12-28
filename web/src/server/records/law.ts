@@ -72,6 +72,7 @@ const law = v.object({
   status: v.nullish(v.string()),
   statusLabel: v.nullish(v.string()),
   date: v.nullable(v.string()),
+  promulgated: maybeText,
   place: v.nullable(v.string()),
   official: v.nullable(v.string()),
   initiator: v.nullable(v.string()),

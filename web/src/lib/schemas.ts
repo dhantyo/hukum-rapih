@@ -202,3 +202,8 @@ export const regulationsSearch = v.object({
 });
 
 export type RegulationsSearch = v.InferOutput<typeof regulationsSearch>;
+
+/** How a text's address asks to be read: one BAB at a time (`?baca=bab`), else whole. */
+export const readingSearch = v.object({
+  baca: v.fallback(v.optional(v.picklist(["bab"])), undefined),
+});

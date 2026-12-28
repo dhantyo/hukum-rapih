@@ -23,11 +23,10 @@ const styles = stylex.create({
     alignItems: "center",
     color: color.textMuted,
     display: "flex",
-    flexWrap: "wrap",
     fontSize: size.xs,
     marginBlockEnd: space.s3,
   },
-  input: { inlineSize: "5rem" },
+  input: { flexGrow: 1, inlineSize: "5rem" },
   content: {
     padding: space.s1,
     borderColor: color.lineStrong,

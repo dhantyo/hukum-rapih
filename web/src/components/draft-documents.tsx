@@ -12,7 +12,7 @@ import { isPresent } from "../lib/text.ts";
 import { Router } from "../router.tsx";
 import type { DraftBill, DraftDocument } from "../server/records/draft.ts";
 import { css } from "../styles/css.ts";
-import { linkClass } from "../styles/link.ts";
+import { inkLinkClass } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { Badge } from "./badge.tsx";
 
@@ -74,7 +74,7 @@ const DocumentRow = (props: { slug: string; document: DraftDocument }) => {
     <li class={css(styles.row)} id={props.document.id}>
       <div class={css(styles.title)}>
         {props.document.hasText ? (
-          <a class={linkClass} href={href()}>
+          <a class={inkLinkClass} href={href()}>
             {title()}
           </a>
         ) : (
@@ -96,12 +96,12 @@ const DocumentRow = (props: { slug: string; document: DraftDocument }) => {
       {hasLinks() && (
         <div class={css(styles.meta, styles.links)}>
           {props.document.hasText && (
-            <a class={linkClass} href={href()}>
+            <a class={inkLinkClass} href={href()}>
               Baca teks
             </a>
           )}
           {isPresent(props.document.source_url) && (
-            <a class={linkClass} href={props.document.source_url}>
+            <a class={inkLinkClass} href={props.document.source_url}>
               Sumber
               {isPresent(props.document.obtained_by)
                 ? ` (${props.document.obtained_by})`
@@ -109,7 +109,7 @@ const DocumentRow = (props: { slug: string; document: DraftDocument }) => {
             </a>
           )}
           {isPresent(props.document.archive_url) && (
-            <a class={linkClass} href={props.document.archive_url}>
+            <a class={inkLinkClass} href={props.document.archive_url}>
               PDF arsip
             </a>
           )}

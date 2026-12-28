@@ -47,9 +47,8 @@ const noticeBetween = (
 
     return {
       kind: "latest-version",
-      text: [`Teks ${last}, ${afterLabel(here.label)}`, dated(here)]
-        .filter(isPresent)
-        .join(" · "),
+      text: `Teks ${last}`,
+      made: [afterLabel(here.label), dated(here)].filter(isPresent).join(" · "),
       links: original
         ? [{ href: original.href, label: "Bandingkan dengan teks asli" }]
         : [],

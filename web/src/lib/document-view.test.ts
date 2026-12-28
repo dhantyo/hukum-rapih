@@ -5,7 +5,9 @@ import { billView } from "./bill-view.ts";
 import type { Collection, CollectionComparisonView } from "./collections.ts";
 import type { PublishedComparison } from "./compare.ts";
 import { namedIn, ofKind } from "./document-view.ts";
+import type { DocumentView } from "./document-view.ts";
 import type { OutlinedDraftText } from "./drafts.ts";
+import { originOf } from "./law-facts.ts";
 import { lawView } from "./law-view.ts";
 import type { OutlinedLaw } from "./laws.ts";
 import { mergedView } from "./merged-view.ts";
@@ -75,6 +77,15 @@ const law: OutlinedLaw = {
   family,
 };
 
+const factsOf = (view: DocumentView) =>
+  view.related.flatMap((section) => ofKind(section, "facts")?.facts ?? []);
+
+const factOf = (view: DocumentView, label: string) =>
+  factsOf(view).find((fact) => fact.label === label);
+
+const sourcesOf = (view: DocumentView) =>
+  view.related.flatMap((section) => ofKind(section, "sources")?.links ?? []);
+
 const link = (cite: string, verb: string) => ({
   label: `${cite} tentang X`,
   href: `/uu/${cite.slice(3)}/`,
@@ -127,7 +138,10 @@ describe(lawView, () => {
       },
     ];
 
-    expect(lawView({ ...law, topik }).topics).toStrictEqual(topik);
+    expect(factOf(lawView({ ...law, topik }), "Topik")).toStrictEqual({
+      label: "Topik",
+      links: [{ label: topik[0].name, href: topik[0].href }],
+    });
   });
 
   it("names the kind of a Perppu from its path, as the table does", () => {
@@ -155,7 +169,7 @@ describe(lawView, () => {
     expect(view.status).toMatchObject({
       kind: "status",
       state: "berlaku",
-      notes: [],
+      notes: [{ text: "Ditetapkan 21 April 2008" }],
     });
     expect(view.status).not.toHaveProperty("changed");
     expect(view.status).not.toHaveProperty("generated");
@@ -168,7 +182,7 @@ describe(lawView, () => {
     );
   });
 
-  it("lists the laws it revoked and the laws that revoked it under Hubungan, each a link, and drops the block when there are none", () => {
+  it("lists the laws it revoked and the laws that revoked it, each a link", () => {
     const view = lawView({
       ...law,
       relations: [link("UU 5/2008", "mencabut"), link("UU 3/2003", "mencabut")],
@@ -177,18 +191,20 @@ describe(lawView, () => {
       ],
     });
 
-    expect(view.related[1]).toStrictEqual({
-      kind: "facts",
-      title: "Hubungan",
-      facts: [
-        { label: "Mencabut", value: "UU 5/2008", href: "/uu/5/2008/" },
-        { label: "Mencabut", value: "UU 3/2003", href: "/uu/3/2003/" },
-        { label: "Dicabut oleh", value: "UU 8/2031", href: "/uu/8/2031/" },
-      ],
-    });
-    expect(
-      lawView(law).related.map((section) => ofKind(section, "facts")?.title)
-    ).toStrictEqual(["Keterangan", "Sumber"]);
+    expect(factOf(view, "Mencabut")?.links).toStrictEqual([
+      { label: "UU 5/2008", href: "/uu/5/2008/" },
+      { label: "UU 3/2003", href: "/uu/3/2003/" },
+    ]);
+    expect(factOf(view, "Dicabut oleh")?.links).toStrictEqual([
+      { label: "UU 8/2031", href: "/uu/8/2031/" },
+    ]);
+  });
+
+  it("offers the official PDF first, then the official page, and leaves out a copy it does not have", () => {
+    expect(sourcesOf(lawView({ ...law, archive: undefined }))).toStrictEqual([
+      { label: "Unduh PDF resmi", href: law.pdf, leads: "download" },
+      { label: `Buka di ${law.sourceName}`, href: law.source, leads: "visit" },
+    ]);
   });
 
   it("keeps 'Naskah pokok' on an amending law's page and leaves out the 'Mengubah' line that names the same law", () => {
@@ -206,17 +222,10 @@ describe(lawView, () => {
       },
     });
 
-    expect(view.related[1]).toStrictEqual({
-      kind: "facts",
-      title: "Hubungan",
-      facts: [
-        {
-          label: "Naskah pokok",
-          value: "UU 11/2008",
-          href: "/uu/11/2008/",
-        },
-      ],
-    });
+    expect(factOf(view, "Naskah pokok")?.links).toStrictEqual([
+      { label: "UU 11/2008", href: "/uu/11/2008/" },
+    ]);
+    expect(factOf(view, "Mengubah")).toBeUndefined();
   });
 
   it("drops 'Naskah pokok' when it points at the page being read", () => {
@@ -228,13 +237,10 @@ describe(lawView, () => {
       },
     });
 
-    expect(view.related.map((s) => ofKind(s, "facts")?.title)).toStrictEqual([
-      "Keterangan",
-      "Sumber",
-    ]);
+    expect(factOf(view, "Naskah pokok")).toBeUndefined();
   });
 
-  it("names the law that repealed it as the reason in the status, not as a note", () => {
+  it("names the law that repealed it in the status alone, not as a note or under Hubungan", () => {
     const view = lawView({
       ...law,
       status: "tidak_berlaku",
@@ -254,6 +260,7 @@ describe(lawView, () => {
       revokedBy: [{ label: "UU 8/2012", href: "/uu/8/2012/" }],
       notes: [],
     });
+    expect(factOf(view, "Dicabut oleh")).toBeUndefined();
   });
 
   it("names the MK ruling that struck the whole law, and the one a revived law applies again by", () => {
@@ -282,7 +289,10 @@ describe(lawView, () => {
     });
     expect(lawView({ ...law, revived: ruling }).status).toMatchObject({
       label: "Berlaku",
-      notes: [{ text: "berlaku kembali menurut", names: [name] }],
+      notes: [
+        { text: "Ditetapkan 21 April 2008" },
+        { text: "berlaku kembali menurut", names: [name] },
+      ],
     });
   });
 
@@ -325,19 +335,13 @@ describe(lawView, () => {
     ]);
   });
 
-  it("puts the contents in the panel, the facts beside the text, and the text in the body", () => {
+  it("puts the facts above the text and the text in the body", () => {
     const view = lawView({
       ...law,
       relations: [link("UU 5/2008", "mencabut")],
     });
 
-    expect(view.panel.label).toBe("Daftar isi");
-    expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
-      "toc",
-    ]);
-    expect(
-      view.related.map((section) => ofKind(section, "facts")?.title)
-    ).toStrictEqual(["Keterangan", "Hubungan", "Sumber"]);
+    expect(factOf(view, "Mencabut")).toBeDefined();
     expect(view.body).toStrictEqual({
       kind: "law-text",
       path: "/uu/11/2008/",
@@ -347,7 +351,7 @@ describe(lawView, () => {
     expect(view.comparing).toBeFalsy();
   });
 
-  it("says why a law without text has none, and leaves the contents out", () => {
+  it("says why a law without text has none", () => {
     const view = lawView({
       ...law,
       text: null,
@@ -361,8 +365,7 @@ describe(lawView, () => {
       reason: "ocr",
       pdf: "https://example.org/uu-11-2008.pdf",
     });
-    expect(view.panel.sections).toStrictEqual([]);
-    expect(view.related).toHaveLength(3);
+    expect(factOf(view, "Mencabut")).toBeDefined();
     expect(view.text).toBeUndefined();
     expect(view.versions).toBeUndefined();
   });
@@ -378,6 +381,7 @@ const collection: Collection = {
   comparedIds: ["uu_11_2008", "uu_1_2024"],
   relations: [],
   revokedBy: [],
+  origin: originOf(law),
   merged: {
     date: "2024-01-02",
     title: "UU ITE",
@@ -441,7 +445,54 @@ const comparison: CollectionComparisonView = {
 
 const reading = { at: "text", comparable: true } as const;
 
+const notesOf = (dates: Partial<OutlinedLaw>) => {
+  const status = ofKind(lawView({ ...law, ...dates }).status, "status");
+
+  return status?.notes.map((note) => note.text);
+};
+
+describe("the date beside the status", () => {
+  it.each([
+    [
+      "the promulgation before the enactment",
+      { promulgated: "2008-04-28" },
+      ["Diundangkan 28 April 2008"],
+    ],
+    [
+      "the enactment of a law with no promulgation",
+      {},
+      ["Ditetapkan 21 April 2008"],
+    ],
+    [
+      "the enactment when the promulgation is of another year than the law",
+      { promulgated: "2108-04-28" },
+      ["Ditetapkan 21 April 2008"],
+    ],
+    ["none when no date is of the law's year", { date: "2010-04-21" }, []],
+    ["none for a law no longer in force", { status: "dicabut" }, []],
+  ])("shows %s", (_name, dates, notes) => {
+    expect(notesOf(dates)).toStrictEqual(notes);
+  });
+
+  it("keeps a promulgation it does not show among the facts", () => {
+    const gone = { ...law, promulgated: "2008-04-28" };
+
+    expect(factOf(lawView(gone), "Diundangkan")).toBeUndefined();
+    expect(
+      factOf(lawView({ ...gone, status: "dicabut" }), "Diundangkan")?.value
+    ).toBe("28 April 2008");
+  });
+});
+
 describe(mergedView, () => {
+  it("names the official PDF of a merged text as the original's", () => {
+    expect(sourcesOf(mergedView(collection, reading)).at(0)).toStrictEqual({
+      label: "Unduh PDF resmi teks asli",
+      href: law.pdf,
+      leads: "download",
+    });
+  });
+
   it("shows a merged text on its base law's address, generated and dated", () => {
     const view = mergedView(collection, {
       at: "text",
@@ -475,7 +526,7 @@ describe(mergedView, () => {
       state: "berlaku",
       label: "Berlaku",
       revokedBy: [],
-      notes: [],
+      notes: [{ text: "Ditetapkan 21 April 2008" }],
     });
     expect(view.versions?.versions.map((entry) => entry.here)).toStrictEqual([
       false,
@@ -499,17 +550,13 @@ describe(mergedView, () => {
     expect(view.status).toMatchObject({
       revokedBy: [{ label: "UU 8/2012", href: "/uu/8/2012/" }],
     });
-    expect(ofKind(view.related[0], "facts")?.facts).toStrictEqual([
-      { label: "Dicabut oleh", value: "UU 8/2012", href: "/uu/8/2012/" },
+    expect(factOf(view, "Dicabut oleh")?.links).toStrictEqual([
+      { label: "UU 8/2012", href: "/uu/8/2012/" },
     ]);
   });
 
-  it("keeps the contents in the panel", () => {
-    const view = mergedView(collection, reading);
-
-    expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
-      "toc",
-    ]);
+  it("lists no changes beside a text to read", () => {
+    expect(mergedView(collection, reading).changes).toBeUndefined();
   });
 
   it("links an amending law on the strip's point that names it", () => {
@@ -521,23 +568,17 @@ describe(mergedView, () => {
     ]);
   });
 
-  it("says under Hubungan which laws the base law revoked, and shows no block when there are none", () => {
-    expect(mergedView(collection, reading).related).toStrictEqual([]);
+  it("says which laws the base law revoked, and nothing when there are none", () => {
+    expect(factOf(mergedView(collection, reading), "Mencabut")).toBeUndefined();
     expect(
-      mergedView(
-        {
-          ...collection,
-          relations: [link("UU 4/1999", "mencabut")],
-        },
-        reading
-      ).related
-    ).toStrictEqual([
-      {
-        kind: "facts",
-        title: "Hubungan",
-        facts: [{ label: "Mencabut", value: "UU 4/1999", href: "/uu/4/1999/" }],
-      },
-    ]);
+      factOf(
+        mergedView(
+          { ...collection, relations: [link("UU 4/1999", "mencabut")] },
+          reading
+        ),
+        "Mencabut"
+      )?.links
+    ).toStrictEqual([{ label: "UU 4/1999", href: "/uu/4/1999/" }]);
   });
 
   it("puts the comparison against the original in the notice bar, not on the strip", () => {
@@ -582,7 +623,7 @@ describe(mergedView, () => {
     ]);
     expect(view).toMatchObject({
       comparing: true,
-      panel: { label: "Yang berubah" },
+      changes: { rows: comparison.rows },
       body: { kind: "merged-compare" },
     });
     expect(view.versions).toMatchObject({
@@ -600,19 +641,19 @@ describe(mergedView, () => {
   it("keeps its law's topics on the text and drops them from a comparison", () => {
     const topics = [{ name: "BUMN", href: "/topik/bumn/" }];
 
-    expect(mergedView(collection, { ...reading, topics }).topics).toStrictEqual(
-      topics
-    );
-    expect(mergedView(collection, { at: "comparison" }).topics).toBeUndefined();
+    expect(
+      factOf(mergedView(collection, { ...reading, topics }), "Topik")?.links
+    ).toStrictEqual([{ label: "BUMN", href: "/topik/bumn/" }]);
+    expect(
+      factOf(mergedView(collection, { at: "comparison" }), "Topik")?.links
+    ).toStrictEqual([]);
   });
 
   it("makes the same page while the comparison is fetched: the layout and the panel are there, the body waits", () => {
     const view = mergedView(collection, { at: "comparison" });
 
     expect(view.comparing).toBeTruthy();
-    expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
-      "changes",
-    ]);
+    expect(view.changes?.rows).toStrictEqual([]);
     expect(view.body.kind).toBe("compare-pending");
     expect(view.versions?.chosen).toBeUndefined();
   });
@@ -746,7 +787,8 @@ describe("the notice bar", () => {
   it("says which is the newest merged text, with the comparison against the original", () => {
     expect(mergedView(merged("/koleksi/ite/"), reading).notice).toStrictEqual({
       kind: "latest-version",
-      text: "Teks terbaru, setelah UU 3/2030 · 6 Mei 2030",
+      text: "Teks terbaru",
+      made: "setelah UU 3/2030 · 6 Mei 2030",
       links: [
         {
           href: "/uu/11/2008/bandingkan/?v=uu_11_2008,uu_3_2030",
@@ -905,21 +947,17 @@ describe(billView, () => {
     });
   });
 
-  it("keeps a bill's facts, stages and documents beside the text and the contents in the panel", () => {
+  it("keeps a bill's facts, stages and documents above the text", () => {
     const view = billView("perampasan-aset", {
       at: "bill",
       bill,
       newest: drafted("newer"),
     });
 
-    expect(view.panel.label).toBe("Daftar isi");
-    expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
-      "toc",
-    ]);
     expect(view.related.map((section) => section.kind)).toStrictEqual([
       "facts",
-      "stages",
-      "documents",
+      "sources",
+      "journey",
     ]);
     expect(view.status).toMatchObject({
       state: "ruu",
@@ -974,9 +1012,9 @@ describe(billView, () => {
     });
 
     expect(view.body.kind).toBe("draft-index");
-    expect(view.panel.sections).toStrictEqual([]);
     expect(view.related.map((section) => section.kind)).toStrictEqual([
       "facts",
+      "sources",
     ]);
     expect(view.text).toBeUndefined();
     expect(view.versions?.compare).toBeUndefined();
@@ -993,7 +1031,7 @@ describe(billView, () => {
     expect(view.body).toMatchObject({ kind: "draft-compare", loading: true });
     expect(view.comparing).toBeTruthy();
     expect(view.crumbs.at(-1)).toStrictEqual({ label: "Bandingkan" });
-    expect(view.panel.label).toBe("Yang berubah");
+    expect(view.changes).toMatchObject({ draft: true });
     expect(view.versions?.versions.some((entry) => entry.here)).toBeFalsy();
   });
 
@@ -1046,15 +1084,11 @@ describe(billView, () => {
       },
     });
 
-    expect(view.related[0]).toMatchObject({
-      kind: "facts",
-      title: "Dokumen",
-      links: [
-        {
-          href: "/ruu/perampasan-aset/bandingkan/?v=older,newer",
-          label: "Bandingkan dengan Draf RUU (Mei 2023)",
-        },
-      ],
-    });
+    expect(factOf(view, "Bandingkan dengan")?.links).toStrictEqual([
+      {
+        href: "/ruu/perampasan-aset/bandingkan/?v=older,newer",
+        label: "Draf RUU (Mei 2023)",
+      },
+    ]);
   });
 });

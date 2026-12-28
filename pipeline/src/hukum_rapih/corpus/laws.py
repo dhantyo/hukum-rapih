@@ -312,6 +312,7 @@ class Laws:
             "year": law.year, "status": law.status,
             "statusLabel": STATUS_LABEL.get(law.status or "", law.status),
             "date": law.tanggal_penetapan, "place": law.tempat_penetapan,
+            "promulgated": _undefined_if_none(law.tanggal_pengundangan),
             "official": law.pejabat_penetapan, "initiator": law.pemrakarsa,
             "pasalCount": next((v["pasal_count"] for v in law.versions
                                 if (v.get("pasal_count") or 0) > 0), UNDEFINED),
