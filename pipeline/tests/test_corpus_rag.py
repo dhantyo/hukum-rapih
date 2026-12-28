@@ -91,6 +91,8 @@ def test_rag_export_uses_current_merged_text_and_keeps_standalone_amendments(
     assert {passage["citation"] for passage in passages} == {"UU 11/2008", "UU 19/2016"}
     merged = next(passage for passage in passages if passage["citation"] == "UU 11/2008")
     assert merged["text"] == "Pasal 1. Wording in the latest consolidated law."
+    assert merged["title"] == "Undang-Undang Nomor 11 Tahun 2008 (UU ITE)"
+    assert merged["law"] == "/uu/11/2008/"
     assert merged["href"] == "/uu/11/2008/#pasal-1"
     assert merged["effective_date"] == "2024-01-02"
 

@@ -39,11 +39,16 @@ def _page(path: str) -> str:
     return f"{path.rstrip('/')}/"
 
 
+def _law_name(title: str, subject: str | None) -> str:
+    """The law's full name with what it is about, when the record gives that."""
+    return title if not subject or subject == title else f"{title} ({subject})"
+
+
 def _passages(
     *,
     page: str,
     text: dict[str, Any],
-    title: str,
+    subject: str | None,
     citation: str,
     law_title: str,
     effective_date: str | None,
@@ -52,14 +57,15 @@ def _passages(
 ) -> list[dict[str, Any]]:
     passages = []
 
-    for record in text_records(page, title, text, {}):
+    for record in text_records(page, law_title, text, {}):
         for position, content in enumerate(_chunks(record.content)):
             identity = "\0".join((record.url, record.label, str(position), content))
             passage: dict[str, Any] = {
                 "id": hashlib.sha256(identity.encode("utf-8")).hexdigest(),
                 "text": content,
+                "law": page,
                 "href": record.url,
-                "title": law_title,
+                "title": _law_name(law_title, subject),
                 "label": record.label,
                 "citation": citation,
                 "incomplete": incomplete,
@@ -103,7 +109,7 @@ def export_rag_chunks(stage: Path) -> str:
                 _passages(
                     page=page,
                     text=law["text"],
-                    title=law["subject"] or law["title"],
+                    subject=law["subject"],
                     citation=law["cite"],
                     law_title=law["title"],
                     effective_date=law["date"],
@@ -120,7 +126,7 @@ def export_rag_chunks(stage: Path) -> str:
                 _passages(
                     page=_page(record["base"]["href"]),
                     text=record["text"],
-                    title=record["title"],
+                    subject=record["title"],
                     citation=record["base"]["label"],
                     law_title=record["baseTitle"],
                     effective_date=record.get("date"),
