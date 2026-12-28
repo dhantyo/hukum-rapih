@@ -6,6 +6,7 @@ import { preview } from "../lib/display.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
+import { foldEnd } from "../styles/fold-end.ts";
 import { lawText } from "../styles/law-text.ts";
 import { fold } from "../styles/markers.stylex.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
@@ -34,9 +35,6 @@ const styles = stylex.create({
     whiteSpace: "nowrap",
   },
   hitArticle: { paddingBlock: space.s1 },
-  firstArticle: {
-    marginBlockStart: space.s2,
-  },
 });
 
 /** The first words of a fold's text, shown beside its heading while it is closed. */
@@ -54,7 +52,6 @@ export const ArticleSection = (props: {
   notes?: PasalNote[];
   /** The path of the law the text belongs to, which its notes link a comparison under. */
   law?: string;
-  first: boolean;
   top: boolean;
   explanation?: JSX.Element;
   children: JSX.Element;
@@ -69,7 +66,10 @@ export const ArticleSection = (props: {
       id={props.id}
       top={props.top}
       num={props.node.num}
-      class={css(styles.article)}
+      class={css(
+        styles.article,
+        props.top ? foldEnd.topArticle : foldEnd.article
+      )}
       head={
         <>
           {isPresent(props.alias) && (
@@ -77,11 +77,7 @@ export const ArticleSection = (props: {
           )}
           <h3
             id={isPresent(props.id) ? `${props.id}-h` : undefined}
-            class={css(
-              lawText.articleHeading,
-              styles.hitArticle,
-              props.first && styles.firstArticle
-            )}
+            class={css(lawText.articleHeading, styles.hitArticle)}
           >
             <FoldChevron />
             {heading()}

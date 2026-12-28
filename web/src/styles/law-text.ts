@@ -6,7 +6,7 @@ import { color, font, media, size, space } from "./tokens.stylex.ts";
 export const lawText = stylex.create({
   measure: { maxInlineSize: size.measure },
   chapter: {
-    marginBlock: `${space.s7} ${space.s3}`,
+    marginBlock: `0 ${space.s3}`,
     borderBlockStartColor: color.line,
     borderBlockStartStyle: "solid",
     borderBlockStartWidth: 1,
@@ -19,8 +19,14 @@ export const lawText = stylex.create({
     lineHeight: 1.3,
     paddingBlockStart: space.s4,
   },
+  /** On a chapter heading in a `<summary>`: its rule runs under the arrow, to the text's end edge. */
+  chapterFoldHead: {
+    marginInlineEnd: `calc(-1 * ${space.s6})`,
+    paddingBlockEnd: space.s1,
+    paddingInlineEnd: space.s6,
+  },
   part: {
-    marginBlock: `${space.s6} ${space.s2}`,
+    marginBlock: `${space.s3} ${space.s2}`,
     borderBlockStartStyle: "none",
     fontSize: {
       default: size.lg,
@@ -32,7 +38,7 @@ export const lawText = stylex.create({
     display: "inline",
   },
   articleHeading: {
-    marginBlock: `${space.s5} ${space.s2}`,
+    marginBlock: `${space.s3} ${space.s2}`,
     fontFamily: font.ui,
     fontSize: {
       default: size.md,
