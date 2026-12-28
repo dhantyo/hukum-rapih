@@ -171,7 +171,7 @@ REPAIRS = (
            "test_headings::test_headings_with_a_full_stop_and_old_numbering", _head_dot),
     Repair(("L5",), "UU 18/2025 (v7), OCR: 'PasalI', 'PASAL 3', 'Pasal12'",
            "test_headings::test_ocr_glued_or_capital_pasal_heading_is_read_as_pasal_n", _glued_pasal),
-    Repair(("L35",), "2026-12-28: Perda Kab. Tegal 16/2006 'M enimbang'",
+    Repair(("L37",), "2026-12-28: Perda Kab. Tegal 16/2006 'M enimbang'",
            "test_headings::test_a_gap_after_the_m_does_not_hide_a_pembukaan_head", _split_m),
 )
 
@@ -195,7 +195,7 @@ LIKE_PASAL = 0.75        # least likeness of a misread word to "pasal": "Pasaal"
 
 
 # a misread heading that only the headings around it give away
-RESTORE_PASAL = Repair(("L33",), "2026-12-28: UU 8/2016 'Pasal 12 8', Perda Kab. Kutai Kertanegara 4/2019 'Pasa 42'",
+RESTORE_PASAL = Repair(("L35",), "2026-12-28: UU 8/2016 'Pasal 12 8', Perda Kab. Kutai Kertanegara 4/2019 'Pasa 42'",
                        "test_headings::test_a_misread_heading_is_restored_between_the_headings_around_it",
                        lambda number: f"Pasal {number}")
 
@@ -216,7 +216,7 @@ def _reads_as_pasal(line: str, number: int) -> bool:
 
 def _restore_misread(lines: list[str]) -> list[str]:
     """Headings too misread for ``REPAIRS``, restored where the clean headings before and after them
-    leave out just their numbers (L33): "Pasal 41" … "Pasa 42" … "Pasal 43"."""
+    leave out just their numbers (L35): "Pasal 41" … "Pasa 42" … "Pasal 43"."""
     out = list(lines)
     clean = [(at, int(m[1])) for at, line in enumerate(lines) if (m := CLEAN_PASAL_RE.match(line))]
     last_at, last = -1, 0
@@ -313,7 +313,7 @@ RULES = (
          "test_closing::test_closing_kept_line_by_line, test_closing_variants_end_the_last_pasal",
          _regex(rf"^(?:{alternatives(CLOSING_LINES)})")),
     # the signing of a regional regulation until the 1990s: a place and a date alone on the line
-    Rule(Kind.PLACE_AND_DATE, ("L34",), "2026-12-28: Perda Prov. Jawa Tengah 7/1990 'Semarang, 24 Maret 1990' (v48)",
+    Rule(Kind.PLACE_AND_DATE, ("L36",), "2026-12-28: Perda Prov. Jawa Tengah 7/1990 'Semarang, 24 Maret 1990' (v49)",
          "test_closing::test_a_place_and_date_after_the_last_pasal_is_the_signing",
          _regex(r"^[A-Z][A-Za-z -]{2,30},\s*(?:tanggal\s+)?\d{1,2}\s+(?i:d?januari|[fp]ebruari|maret|april|mei|d?juni"
                 r"|d?juli|agustus|september|oktober|[nv]o[pv]ember|desember)\s+\d{4}\W{0,2}$")),
@@ -334,7 +334,7 @@ RULES = (
     # a Penjelasan's pasal with its explanation on the same line: "Pasal 8 : Cukup jelas.", "Pasal 9 Cukup
     # Jelas.", "Pasal 12 ayat (2) : Cukup jelas.", "Pasal 30 : Ayat (1) : …"; "Pasal 5 ayat (1)" alone or
     # before other words is a reference. Fields: the pasal, ayat ("" when none), huruf ("") and text
-    Rule(Kind.PASAL_RUN_IN, ("L32",), "2026-12-28: Perda Kota Surabaya 9/2010, Perda Kab. Kolaka Timur 5/2022 (v46)",
+    Rule(Kind.PASAL_RUN_IN, ("L34",), "2026-12-28: Perda Kota Surabaya 9/2010, Perda Kab. Kolaka Timur 5/2022 (v47)",
          "test_penjelasan::test_an_explanation_on_the_line_of_its_pasal_is_read_under_it",
          _first(_regex(r"^Pasal\s*(\d+[A-Z]?)\s*:\s*[Aa]yat\s*\((\d+)\)$", lambda m: (m[1], m[2], "", "")),
                 _regex(r"^Pasal\s*(\d+[A-Z]?)(?:\s*:)?(?:\s*[Aa]yat\s*\((\d+)\))?(?:\s*[Hh]uruf\s+([a-z]))?"

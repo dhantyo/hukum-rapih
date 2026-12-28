@@ -26,10 +26,10 @@ from .tables import join as join_tables
 from .tables import table_of
 from .vocabulary import CLOSING_LINES, PEMBUKAAN_HEADS
 
-PARSER_VERSION = 49  # 49: "M enimbang", a font's gap after the M (rule L35; 2026-12-28: Perda Kab. Tegal 16/2006 had its Pembukaan in the title)
-# 48: a place and a date alone after the last pasal are the signing (rules L34, S57; 2026-12-28: Perda Prov. Jawa Tengah 7/1990 "Semarang, 24 Maret 1990"), and a law whose Pasal 1 lost its heading opens at Pasal 2 (S56)
-# 47: a misread heading the headings around it confirm ("Pasa 42", "1 Pasal 39") is restored, and the pasal after a lost heading are read when they go on in order (rules L33, S55; 2026-12-28: Perda Kab. Kutai Kertanegara 4/2019, Perda Kab. Sintang 3/2009)
-# 46: in a Penjelasan "Pasal 8 : Cukup jelas." and "Pasal 12 ayat (2) : …" open the pasal, their text under it (rule S58; 2026-12-28: Perda Kota Surabaya 9/2010 had no pasal in its Penjelasan)
+PARSER_VERSION = 50  # 50: "M enimbang", a font's gap after the M (rule L37; 2026-12-28: Perda Kab. Tegal 16/2006 had its Pembukaan in the title)
+# 49: a place and a date alone after the last pasal are the signing (rules L36, S59; 2026-12-28: Perda Prov. Jawa Tengah 7/1990 "Semarang, 24 Maret 1990"), and a law whose Pasal 1 lost its heading opens at Pasal 2 (S58)
+# 48: a misread heading the headings around it confirm ("Pasa 42", "1 Pasal 39") is restored, and the pasal after a lost heading are read when they go on in order (rules L35, S57; 2026-12-28: Perda Kab. Kutai Kertanegara 4/2019, Perda Kab. Sintang 3/2009)
+# 47: in a Penjelasan "Pasal 8 : Cukup jelas." and "Pasal 12 ayat (2) : …" open the pasal, their text under it (rule S60; 2026-12-28: Perda Kota Surabaya 9/2010 had no pasal in its Penjelasan)
 # 45: the Aturan Peralihan and Tambahan of the UUD 1945 and its Pembukaan are parts of their own (rules S53, S54; 2026-12-28: they ran into its Pasal 37 and its title)
 # 44: the MPR's amendments of the UUD print only the pasal they change (rule S53; 2026-12-28: the first two opened with Pasal 5 and Pasal 18 and gave no text)
 # 42: a later page of a table loses only a heading it repeats, a row that runs on under a tall cell joins that cell, and a repeated heading counts as left out (rule S44; 2026-12-25: UU 23/2014 lost 5 rows, Perpres 59/2017 a third of its words)
@@ -722,7 +722,7 @@ def pasal_follows_or_misprinted(ctx: Context, line: Line, view: View) -> bool:
 
 def pasal_after_a_lost_one(ctx: Context, line: Line, view: View) -> bool:
     """A later pasal whose own next heading goes on from it, after one or more whose heading the copy
-    lost (S55): Pasal 47, then "Pasal 49", "Pasal 50" …. A reference on its own line goes on in small
+    lost (S57): Pasal 47, then "Pasal 49", "Pasal 50" …. A reference on its own line goes on in small
     letters. The lost heading may not come
     later (pages scanned out of order), and what an amending law prints is another law's wording."""
     num, nxt = line.get(Kind.PASAL)[0], next(iter(view.ahead(1)), None)
@@ -748,14 +748,14 @@ def goes_on(ctx: Context, view: View, n: int) -> bool:
 
 def pasal_2_opens_the_body(ctx: Context, line: Line, view: View) -> bool:
     """"Pasal 2" before "Pasal 3", with no Pasal 1 or Pasal II to come: the copy lost the heading of
-    Pasal 1, whose text stays in the Pembukaan (S56)."""
+    Pasal 1, whose text stays in the Pembukaan (S58)."""
     return (line.get(Kind.PASAL)[0] == "2" and next_heading(view) == 3
             and (after_sentence(view) or after_title(ctx))
             and not pasal_to_come(view, "1") and not pasal_to_come(view, "II"))
 
 
 def signs_the_law(ctx: Context, line: Line, view: View) -> bool:
-    """"Semarang, 24 Maret 1990" after the last pasal's sentence (S57)."""
+    """"Semarang, 24 Maret 1990" after the last pasal's sentence (S59)."""
     return after_sentence(view) and next_heading(view) is None and ctx.last_pasal > 0
 
 
@@ -1024,7 +1024,7 @@ def take_fatsal(ctx: Context, line: Line, view: View) -> int:
 
 def run_in_pasal_follows(ctx: Context, line: Line, view: View) -> bool:
     """'Pasal 8 : Cukup jelas.': the next pasal, or a later one of the law after a sentence end, as
-    in S19 (S58)."""
+    in S19 (S60)."""
     n, last = pasal_number(line.get(Kind.PASAL_RUN_IN)[0]), ctx.p_last_pasal
     return n == last + 1 or (last < n <= ctx.last_pasal and after_sentence(view))
 
@@ -1036,7 +1036,7 @@ def take_run_in_pasal(ctx: Context, line: Line, view: View) -> int:
 
 
 def run_in_pasal_again(ctx: Context, line: Line, view: View) -> bool:
-    """'Pasal 12 ayat (2) : …' under Pasal 12: the pasal is printed again before each of its ayat (S58)."""
+    """'Pasal 12 ayat (2) : …' under Pasal 12: the pasal is printed again before each of its ayat (S60)."""
     num, ayat, huruf, _ = line.get(Kind.PASAL_RUN_IN)
     return bool(ayat or huruf) and pasal_number(num) == ctx.p_last_pasal
 
@@ -1441,8 +1441,8 @@ P_PASAL_I = Cell("p_pasal_i", ("S21",), Kind.PASAL, pasal_i_of_penjelasan, take_
 P_PASAL = Cell("p_pasal", ("S19", "S20"), Kind.PASAL, p_pasal_follows, take_p_pasal, p_part)
 FATSAL = Cell("fatsal", ("S40",), Kind.FATSAL, fatsal_follows, take_fatsal, State.PENJELASAN_PASAL)
 P_RUN_IN = (
-    Cell("run_in_pasal", ("S58",), Kind.PASAL_RUN_IN, run_in_pasal_follows, take_run_in_pasal, State.PENJELASAN_PASAL),
-    Cell("run_in_pasal_again", ("S58",), Kind.PASAL_RUN_IN, run_in_pasal_again, take_run_in),
+    Cell("run_in_pasal", ("S60",), Kind.PASAL_RUN_IN, run_in_pasal_follows, take_run_in_pasal, State.PENJELASAN_PASAL),
+    Cell("run_in_pasal_again", ("S60",), Kind.PASAL_RUN_IN, run_in_pasal_again, take_run_in),
 )
 P_LABEL = Cell("p_label", ("S33",), Kind.PENJELASAN_LABEL, always, take_p_label)
 P_AYAT = Cell("p_ayat", ("S35",), Kind.AYAT, p_ayat_follows, take_p_ayat)
@@ -1453,7 +1453,7 @@ ATTESTATION_OPENS = Cell("attestation_opens", ("S38",), Kind.ATTESTATION, always
                          State.CLOSING)
 # after the first pasal, before a state's own cells: what ends or interrupts a part
 CLOSING_OPENS = Cell("closing_opens", ("S16",), Kind.CLOSING, always, take_closing_line, State.CLOSING)
-SIGNED_AT = Cell("place_and_date", ("S57",), Kind.PLACE_AND_DATE, signs_the_law, take_closing_line, State.CLOSING)
+SIGNED_AT = Cell("place_and_date", ("S59",), Kind.PLACE_AND_DATE, signs_the_law, take_closing_line, State.CLOSING)
 LAMPIRAN_OPENS = Cell("lampiran_opens", ("S23",), Kind.LAMPIRAN, always, take_lampiran, State.LAMPIRAN)
 SALINAN_OPENS = Cell("salinan_opens", ("S24",), Kind.SALINAN, always, take_salinan, State.SALINAN)
 # the rule above "CATATAN" is left out; the note opens on the line under it
@@ -1485,7 +1485,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         BAB_BEFORE_PASAL, BAGIAN, PARAGRAF,
         Cell("pasal_1_read_as_i_in_bab", ("S30",), Kind.PASAL, pasal_1_read_as_i_in_bab, take_pasal_1_as_i, State.BODY),
         *PASAL_FIRST,
-        Cell("pasal_2_first", ("S56",), Kind.PASAL, pasal_2_opens_the_body, take_pasal_after_a_lost_one, State.BODY),
+        Cell("pasal_2_first", ("S58",), Kind.PASAL, pasal_2_opens_the_body, take_pasal_after_a_lost_one, State.BODY),
         Cell("only_pasal", ("S49",), Kind.NAMED_PASAL, names_the_only_pasal, take_named_pasal, State.BODY),
         Cell("diktum_first", ("S50",), Kind.DIKTUM, diktum_opens, take_diktum, State.DIKTUM),
         OPENING, PREAMBLE_LABEL,
@@ -1499,7 +1499,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         Cell("uud_aturan_open", ("S53",), None, uud_aturan_open, take_uud_aturan, State.UUD_CHANGES),
         Cell("bab", ("S5", "S6"), Kind.BAB, bab_follows, take_bab), BAGIAN, PARAGRAF, PASAL_I,
         Cell("pasal", ("S1", "S2", "S3", "S4", "G7"), Kind.PASAL, pasal_follows_or_misprinted, take_pasal),
-        Cell("pasal_after_a_lost_one", ("S55",), Kind.PASAL, pasal_after_a_lost_one, take_pasal_after_a_lost_one),
+        Cell("pasal_after_a_lost_one", ("S57",), Kind.PASAL, pasal_after_a_lost_one, take_pasal_after_a_lost_one),
         NAMED_PASAL, SUB_ITEM, AYAT, LIST_ITEM, TEXT,
     ),
     State.DIKTUM: (
