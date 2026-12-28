@@ -57,5 +57,5 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - BPK's modern spelling in retyped old laws (`docs/sources.md`).
 - Era sample check: two UU per decade, rendered PDF pages compared with the parsed text by eye.
 - Lampiran tables of scans (decision 0085): not read yet are tables printed sideways (a quarter of the sampled pages with a text layer), without rulings, or with shaded cells that mean something (a timeline).
-- Lines of slanted scans (`pdf/slant.py`, 2026-12-27): files read before it can hold an amount beside its neighbour's name. About 8,600 scanned pages in 195 files print rows of amounts and have no table; 4 of 68 sampled change. Read again so far: none.
+- Lines of slanted scans (`pdf/slant.py`, 2026-12-27): the 195 files with scanned rows of amounts outside a table were read again (2026-12-28). Other scanned files were not: in 50 sampled pages without such rows 2 changed. They are read by name (`text-store --only`).
 - Merged texts that are not complete (decision 0089 says so on the page). They lack an instruction or a wording that could not be read; `not_applied` and `unreadable` in each record's `history` say which.
