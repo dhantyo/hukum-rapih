@@ -27,6 +27,7 @@ from .extract import Page
 # 2026-12-14: UU 23/2014 rules each column twice; snapped together they are its 5 columns, not 15
 SNAP = 6
 WORDS_AGREE = 0.85      # share of the stored words a table must hold
+RANGE = ("s.d.", "s.d", "s/d", "sd", "")       # between two amounts; a dash alone is stripped to ""
 ONE_AMOUNT = re.compile(r"\d{1,3}(?:[.,]\d{3})+")
 NUMBER = re.compile(r"\d[\d.,]*")
 LINE_GAP = 3            # words whose baselines are this close (in points) stand on one line
@@ -214,11 +215,23 @@ def _cut(number: str, pieces: Counter[str], parted: Counter[str]) -> list[str]:
     return []
 
 
+def rows_run_together(text: str) -> bool:
+    """A cell of nothing but amounts holds more than one, or than one range ("1.028.401 s/d
+    1.040.700"): the amounts of several rows (2026-12-28: PP 34/2014 had a salary column in a cell)."""
+    words = [word.strip("()-–") for word in text.split()]
+    amounts = sum(bool(ONE_AMOUNT.fullmatch(word)) for word in words)
+    ranges = sum(word.lower() in RANGE for word in words)
+    others = [word for word in words if not ONE_AMOUNT.fullmatch(word) and word.lower() not in RANGE and not word.isdigit()]
+    return amounts > ranges + 1 and not others
+
+
 def agrees(table: PageTable, stored: list[str], printed: list[str]) -> bool:
     """The last word on a table as it will be kept: it holds the numbers and words of the ``stored``
     rows it stands for, and the numbers of each of its rows stand on one ``printed`` line of the page
     (2026-12-26: rows of Perpres 129/2018 held the amounts of the row above, every number of the page
     being there). The lines are the stored rows, or a straightened page's read again."""
+    if any(rows_run_together(cell) for row in table.rows for cell in row):
+        return False
     lines = [(numbers(line), _parted(line)) for line in printed]
     level = all(any(_holds_numbers(line, parted, row) for line, parted in lines) for row in map(_row_numbers, table.rows) if row)
     return level and agree(" ".join(cell for row in table.rows for cell in row), " ".join(stored))
