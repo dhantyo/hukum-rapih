@@ -239,6 +239,8 @@ def test_the_amount_under_a_heading_is_on_its_own_row():                        
     ["(230.218.568.242.000)", "(86.419.000.000.000)"],               # one under the other, negative
     ["TA 2022 (Audited)", "(21.460.809.305)"],                       # a heading and the amount under it
     ["998.213.803.714.799 696.676.588.239.336"],                     # two columns side by side
+    ["31 Desember 2022", "(Audited)", "(1.028.102.350.599)", "(150.549.516)"],
+    ["Nilai", "129.523.754,28", "355.340.803,50"],
 ])
 def test_rows_that_no_ruling_parts_are_run_together(texts):                       # 2026-12-28: UU 18/2023's coloured tables
     lines = [((0, 50 * k, 300, 50 * k + 30), text) for k, text in enumerate(texts)]
@@ -246,10 +248,20 @@ def test_rows_that_no_ruling_parts_are_run_together(texts):                     
     assert scan_tables.split_rows([cell], lambda c: []) is None
 
 
-def test_a_range_of_amounts_is_one_row():                                          # PP 18/2019
-    lines = [((0, 0, 90, 30), "1.560.801"), ((100, 0, 130, 30), "s.d."), ((140, 0, 230, 30), "1.574.300")]
+@pytest.mark.parametrize("words", [["1.560.801", "s.d.", "1.574.300"], ["Rp", "75.000,00"]])     # PP 18/2019, PP 54/2021
+def test_what_stands_on_one_printed_line_is_one_row(words):
+    lines = [((100 * k, 0, 100 * k + 90, 30), word) for k, word in enumerate(words)]
     cell = scan_tables.Cell((0, 0, 300, 40), scan_tables.Slot(0, 0, 1, 1), lines)
     assert scan_tables.split_rows([cell], lambda c: [])
+
+
+@pytest.mark.parametrize(("shade", "names"), [(215, ["Sekretariat", "Pembinaan"]), (255, ["Sekretariat Pembinaan", ""])])
+def test_a_faint_ruling_parts_two_names_that_a_merged_cell_holds_together(shade, names):    # 2026-12-28: UU 18/2023
+    gray, shades = _page({**CELLS, (2, 2): "787.602"})
+    gray[YS[2]:YS[2] + 4, XS[1] + 6:XS[2] - 2] = shade
+    stored = ["KODE URAIAN JUMLAH", "1 Sekretariat 2.998.606.225", "2 Pembinaan 787.602", "3 Pengawasan 692.736.585"]
+    [table] = read_scan(gray, stored, 1, _reader(shades))
+    assert [row[1] for row in table.rows[1:3]] == names
 
 
 def test_marks_as_small_as_specks_are_dashes_only_where_they_stand_under_each_other():   # 2026-12-28: UU 18/2023

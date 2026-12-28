@@ -215,13 +215,18 @@ def _cut(number: str, pieces: Counter[str], parted: Counter[str]) -> list[str]:
     return []
 
 
+def is_amount(text: str) -> bool:
+    """One amount, perhaps in brackets (negative) or with decimals."""
+    return bool(re.fullmatch(ONE_AMOUNT.pattern + r"(?:[.,]\d{2})?", text.strip("()-– ")))
+
+
 def rows_run_together(text: str) -> bool:
     """A cell of nothing but amounts holds more than one, or than one range ("1.028.401 s/d
     1.040.700"): the amounts of several rows (2026-12-28: PP 34/2014 had a salary column in a cell)."""
     words = [word.strip("()-–") for word in text.split()]
-    amounts = sum(bool(ONE_AMOUNT.fullmatch(word)) for word in words)
+    amounts = sum(map(is_amount, words))
     ranges = sum(word.lower() in RANGE for word in words)
-    others = [word for word in words if not ONE_AMOUNT.fullmatch(word) and word.lower() not in RANGE and not word.isdigit()]
+    others = [word for word in words if not is_amount(word) and word.lower() not in RANGE and not word.isdigit()]
     return amounts > ranges + 1 and not others
 
 
