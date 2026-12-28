@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/201963/Perpres%20Nomor%2074%20Tahu
 sha256: 089223d902241626d3c304b90ae9f8a3d16b79c72d2ec8685beee7091268db05
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 217
 ocr:
   engine: indra
@@ -27,6 +27,7 @@ quality:
   words: 41077
   known: 0.979
   low_pages: []
+  doubtful_pages: [90, 143, 154, 206, 207]
   blank_pages: []
   maps: []
   languages: {}

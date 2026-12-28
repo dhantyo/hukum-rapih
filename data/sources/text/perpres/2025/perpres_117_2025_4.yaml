@@ -8,7 +8,7 @@ bpk_sha256: 8f91b663db24709bdfe7d15a831e1546f41f0f3bd55ffd096d99b83bc3e413a6
 original: missing
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 184
 ocr:
   engine: indra
@@ -28,6 +28,7 @@ quality:
   words: 21308
   known: 0.986
   low_pages: []
+  doubtful_pages: []
   blank_pages: []
   maps: []
   languages: {}
