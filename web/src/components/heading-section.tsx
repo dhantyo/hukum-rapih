@@ -17,6 +17,12 @@ const styles = stylex.create({
       default: 0,
     },
   },
+  topChapterFold: {
+    marginBlockEnd: {
+      [CLOSED]: `calc(-1 * ${space.s7})`,
+      default: 0,
+    },
+  },
   hitChapter: {
     paddingBlockEnd: space.s1,
     paddingBlockStart: space.s4,
@@ -69,7 +75,11 @@ export const HeadingSection = (props: {
     <Fold
       id={props.id}
       top={props.top}
-      class={props.node.tag === "chapter" ? css(styles.chapterFold) : undefined}
+      class={
+        props.node.tag === "chapter"
+          ? css(styles.chapterFold, props.top && styles.topChapterFold)
+          : undefined
+      }
       head={
         <h2
           class={css(
