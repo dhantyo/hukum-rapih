@@ -17,7 +17,9 @@ from __future__ import annotations
 import re
 from collections.abc import Callable, Mapping
 from dataclasses import dataclass
+from difflib import SequenceMatcher
 from enum import StrEnum
+from itertools import pairwise
 
 from .tables import MARK
 from .vocabulary import (
@@ -122,6 +124,8 @@ HEAD_DOT_RE = re.compile(r"^((?:BAB|Bab|BAGIAN|Bagian|PARAGRAF|Paragraf|Pasal|PA
 # the misreadings the text store holds on a line of their own with a number (82 lines, 2026-12-24);
 # "Fasal" stands only in scans of 2019 to 2021 there, so it is no old spelling
 MISREAD_PASAL_RE = re.compile(r"^(?:Pasa[i1!|t]|Fasal|Psal|Pasl|Pnsal|Pasel)\s+(\d+[A-Z]?\.?)$")
+CLEAN_PASAL_RE = re.compile(r"^Pasal (\d+)$")
+ROMAN_PASAL_RE = re.compile(r"^Pasal [IVXLC]+$")
 GLUED_PASAL_RE = re.compile(r"^(?:PASAL|Pasal)\s*(\d+[A-Z]?|[IVXLC]+)$")
 
 
@@ -174,9 +178,53 @@ def _lone_l(lines: list[str], at: int) -> str:
     return "Pasal 1" if NEXT_PASAL_2_RE.match(nxt) else lines[at]
 
 
+# a number's digits as OCR misreads them: "Pasa19" is 9, "PasalS" is 5 or 8, "Pasal li" is 11
+MISREAD_DIGITS = {"0": "0OoQ", "1": "1lIi|!", "2": "2Zz", "5": "5S", "6": "6G", "8": "8SB", "9": "9g"}
+LOST_HEADINGS = 3        # misread headings in a row that the clean ones around them still confirm
+LIKE_PASAL = 0.75        # least likeness of a misread word to "pasal": "Pasaal" and "asal" pass, "dalam" does not
+
+
+# a misread heading that only the headings around it give away
+RESTORE_PASAL = Repair(("L33",), "2026-12-28: UU 8/2016 'Pasal 12 8', Perda Kab. Kutai Kertanegara 4/2019 'Pasa 42'",
+                       "test_headings::test_a_misread_heading_is_restored_between_the_headings_around_it",
+                       lambda number: f"Pasal {number}")
+
+
+def _reads_as_pasal(line: str, number: int) -> bool:
+    """``line`` is a misread "Pasal ``number``": a speck, a margin number or a letter may stand before
+    it and a small letter or a few marks after it. Not a heading that reads as it stands ("Pasal 4",
+    an amending law's "Pasal I"), an inserted one ("Pasal 16 B") nor a reference ("dalam Pasal 53",
+    "Pasal 53, …")."""
+    if CLEAN_PASAL_RE.match(line) or ROMAN_PASAL_RE.match(line):
+        return False
+    digits = r"\s?".join(f"[{re.escape(MISREAD_DIGITS.get(d, d))}]" for d in str(number))
+    word = r"([^\W\d_]\w{2,5}?)(?!(?<=asa)l)"       # the l of "Pasal" is not the 1 of "Pasal 14"
+    m = re.match(rf"^(?:[^\w\s(]{{1,3}}\s*|\w{{1,3}}[.,]?\s+)?{word}\s*[.,:]?\s*{digits}"
+                 r"(?:\s+[c-z][.,]?|(?:\s*[^\w\s(),;]){1,3})?$", line)
+    return bool(m) and not m[1].startswith("p") and SequenceMatcher(None, m[1].lower(), "pasal").ratio() >= LIKE_PASAL
+
+
+def _restore_misread(lines: list[str]) -> list[str]:
+    """Headings too misread for ``REPAIRS``, restored where the clean headings before and after them
+    leave out just their numbers (L33): "Pasal 41" … "Pasa 42" … "Pasal 43"."""
+    out = list(lines)
+    clean = [(at, int(m[1])) for at, line in enumerate(lines) if (m := CLEAN_PASAL_RE.match(line))]
+    last_at, last = -1, 0
+    for (at, number), (_, after) in pairwise([*clean, (len(lines), 0)]):
+        wanted = last + 1
+        for k in range(last_at + 1, at) if 0 < number - wanted <= LOST_HEADINGS else ():
+            if read := next((n for n in range(wanted, number) if _reads_as_pasal(lines[k], n)), None):
+                out[k], wanted = RESTORE_PASAL.fix(str(read)), read + 1
+        # any other number is a reference on its own line, unless the headings go on from it
+        if number in (1, wanted) or last < number == after - 1:
+            last_at, last = at, number
+    return out
+
+
 def normalise(lines: list[str]) -> list[str]:
     """Read headings the same whatever their printing: ``JOIN_PASAL``, then ``REPAIRS`` on
-    every line not joined. Only heading lines change."""
+    every line not joined, then ``RESTORE_PASAL``. Only heading
+    lines change."""
     lines = [_lone_l(lines, k) if LONE_L_RE.match(ln) else ln for k, ln in enumerate(lines)]
     out: list[str] = []
     for line in lines:
@@ -186,7 +234,7 @@ def normalise(lines: list[str]) -> list[str]:
         for repair in REPAIRS:
             line = repair.fix(line)
         out.append(line)
-    return out
+    return _restore_misread(out)
 
 
 # --------------------------------------------------------------------------- classes (L6-L27)

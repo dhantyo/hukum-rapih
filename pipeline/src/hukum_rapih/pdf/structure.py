@@ -26,7 +26,8 @@ from .tables import join as join_tables
 from .tables import table_of
 from .vocabulary import CLOSING_LINES, PEMBUKAAN_HEADS
 
-PARSER_VERSION = 45  # 45: in a Penjelasan "Pasal 8 : Cukup jelas." and "Pasal 12 ayat (2) : …" open the pasal, their text under it (rule S54; 2026-12-28: Perda Kota Surabaya 9/2010 had no pasal in its Penjelasan)
+PARSER_VERSION = 46  # 46: a misread heading the headings around it confirm ("Pasa 42", "1 Pasal 39") is restored, and the pasal after a lost heading are read when they go on in order (rules L33, S55; 2026-12-28: Perda Kab. Kutai Kertanegara 4/2019, Perda Kab. Sintang 3/2009)
+# 45: in a Penjelasan "Pasal 8 : Cukup jelas." and "Pasal 12 ayat (2) : …" open the pasal, their text under it (rule S54; 2026-12-28: Perda Kota Surabaya 9/2010 had no pasal in its Penjelasan)
 # 44: the MPR's amendments of the UUD print only the pasal they change (rule S53; 2026-12-28: the first two opened with Pasal 5 and Pasal 18 and gave no text)
 # 42: a later page of a table loses only a heading it repeats, a row that runs on under a tall cell joins that cell, and a repeated heading counts as left out (rule S44; 2026-12-25: UU 23/2014 lost 5 rows, Perpres 59/2017 a third of its words)
 # 41: in a Lampiran, "LAMPIRAN IIA" over the law's own name and number is the law's next Lampiran, and that heading printed where the other pages have their number is not cut as a page header (rules S51, S52, P28; 2026-12-25: Perpres 60/2022, PP 9/2024), and printed again on each page it is text (Perpres 129/2018)
@@ -688,6 +689,35 @@ def pasal_i_misprinted(ctx: Context, line: Line, view: View) -> bool:
 def pasal_follows_or_misprinted(ctx: Context, line: Line, view: View) -> bool:
     return pasal_follows(ctx, line, view) or misprinted(view, pasal_number(line.get(Kind.PASAL)[0]),
                                                         ctx.last_pasal)
+
+
+def pasal_after_a_lost_one(ctx: Context, line: Line, view: View) -> bool:
+    """A later pasal whose own next heading goes on from it, after one or more whose heading the copy
+    lost (S55): Pasal 47, then "Pasal 49", "Pasal 50" …. It stands after a sentence or a title and
+    opens a pasal: a reference on its own line goes on in small letters. The lost heading may not come
+    later (pages scanned out of order), and what an amending law prints is another law's wording."""
+    num, nxt = line.get(Kind.PASAL)[0], next(iter(view.ahead(1)), None)
+    return (num.isdigit() and int(num) > ctx.last_pasal > 0 and next_heading(view) == int(num) + 1
+            and (after_sentence(view) or after_title(ctx)) and not quote_follows(view)
+            and nxt is not None and not nxt.text[:1].islower()
+            and not amends_so_far(ctx.doc) and not pasal_to_come(view, ctx.last_pasal + 1))
+
+
+def pasal_to_come(view: View, n: int) -> bool:
+    """Pasal ``n`` stands as a heading further on, before the law's closing or Penjelasan."""
+    rest = takewhile(lambda ln: Kind.PENJELASAN not in ln and Kind.CLOSING not in ln, view.ahead(len(view.lines)))
+    return any(ln.get(Kind.PASAL) == (str(n),) for ln in rest)
+
+
+def after_title(ctx: Context) -> bool:
+    return ctx.cur is not None and ctx.cur.kind in {"bab", "bagian", "paragraf"}
+
+
+def take_pasal_after_a_lost_one(ctx: Context, line: Line, view: View) -> int:
+    num = line.get(Kind.PASAL)[0]
+    ctx.doc.warnings.append(f"no heading read between Pasal {ctx.last_pasal} and Pasal {num}")
+    ctx.last_pasal = int(num) - 1
+    return take_pasal(ctx, line, view)
 
 
 def ayat_follows(ctx: Context, line: Line, view: View) -> bool:
@@ -1414,6 +1444,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         *OPENERS,
         Cell("bab", ("S5", "S6"), Kind.BAB, bab_follows, take_bab), BAGIAN, PARAGRAF, PASAL_I,
         Cell("pasal", ("S1", "S2", "S3", "S4", "G7"), Kind.PASAL, pasal_follows_or_misprinted, take_pasal),
+        Cell("pasal_after_a_lost_one", ("S55",), Kind.PASAL, pasal_after_a_lost_one, take_pasal_after_a_lost_one),
         NAMED_PASAL, SUB_ITEM, AYAT, LIST_ITEM, TEXT,
     ),
     State.DIKTUM: (

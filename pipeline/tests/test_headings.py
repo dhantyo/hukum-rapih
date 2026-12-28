@@ -2,6 +2,7 @@
 
 import pytest
 
+from hukum_rapih.pdf.lines import normalise
 from hukum_rapih.pdf.structure import parse_lines
 
 
@@ -130,6 +131,55 @@ def test_a_misread_pasal_heading_does_not_swallow_the_pasal_after_it():
     doc = parse_lines(["Menimbang : a. bahwa x;", "Pasal 1", "Satu.", "Pasai 2", "Dua.", "Pasal 3", "Tiga.",
                        "Fasal 4", "Empat.", "Pasal 5", "Lima."])
     assert [b.label for b in kinds(doc, "pasal")] == [f"Pasal {n}" for n in range(1, 6)]
+
+
+@pytest.mark.parametrize(("printed", "number"), [
+    ("Pasal 12 8", 128),                     # UU 8/2016
+    ("Pasa 42", 42),                         # Perda Kab. Kutai Kertanegara 4/2019
+    ("1 Pasal 39", 39),                      # Perda Kota Sibolga 5/2014: a margin number
+    ("Pasa19", 9),                           # Perda Kab. Bengkayang 8/2018: the l read as a 1
+    ("PasalS", 5),                           # Perda Prov. Sumatera Selatan 16/2010
+    ("Pasal, 23", 23),
+    ("asal 3", 3),
+])
+def test_a_misread_heading_is_restored_between_the_headings_around_it(printed, number):
+    lines = [f"Pasal {number - 2}", f"Pasal {number - 1}", "Isi.", printed, "Isi.", f"Pasal {number + 1}"]
+    assert normalise(lines)[3] == f"Pasal {number}"
+
+
+@pytest.mark.parametrize("printed", [
+    "Pasal 4",                               # reads as it stands: the l of "Pasal" is no 1
+    "Pasal I",                               # an amending law's own pasal
+    "Pasal 2 A",                             # inserted
+    "dalam Pasal 2", "Pasal 2,", "Pasal 2 ayat (1)", "pasal 2",       # references
+])
+def test_a_line_that_is_no_misread_heading_stays_as_printed(printed):
+    assert normalise(["Pasal 1", printed, "Pasal 3", "Pasal 4"])[1] == printed
+
+
+def test_of_two_lost_headings_the_legible_one_is_restored():
+    assert normalise(["Pasal 1", "Pxx 2", "Pasa 3", "Pasal 4", "Pasal 5"]) == [
+        "Pasal 1", "Pxx 2", "Pasal 3", "Pasal 4", "Pasal 5"]
+
+
+def test_the_pasal_after_a_lost_heading_are_read():
+    """2026-12-28: Perda Kab. Sintang 3/2009 lost the heading of Pasal 48, and all later pasal became
+    text of Pasal 47."""
+    lines = ["Menimbang : a. bahwa x;", "BAB I", "UMUM", "Pasal 1", "Satu.", "Bagian Kedua", "Perubahan Status",
+             "Pasal 3", "(1) Tiga.", "Pasal 4", "Empat."]
+    doc = parse_lines(lines)
+    assert [b.label for b in kinds(doc, "pasal")] == ["Pasal 1", "Pasal 3", "Pasal 4"]
+    assert "no heading read between Pasal 1 and Pasal 3" in doc.warnings
+
+
+@pytest.mark.parametrize("lines", [
+    ["Pasal 1", "Lihat.", "Pasal 7", "dan pasal lain.", "Pasal 8", "Isi."],                 # a reference goes on
+    ["Pasal 1", "Lihat.", "Pasal 7", "Isi.", "Pasal 8", "Isi.", "Pasal 2", "Isi."],         # Pasal 2 is still to come
+    ["Pasal 1", "Ketentuan ini diubah.", "Pasal 7", "Isi.", "Pasal 8", "Isi."],             # another law's wording
+])
+def test_a_later_pasal_that_does_not_follow_a_lost_heading_is_text(lines):
+    doc = parse_lines(["Menimbang : a. bahwa x;", *lines])
+    assert "Pasal 7" not in [b.label for b in kinds(doc, "pasal")]
 
 
 def test_bab_numbered_in_words():                                     # 1950s: "Bab Pertama"
