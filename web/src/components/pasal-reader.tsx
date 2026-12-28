@@ -18,8 +18,9 @@ import { size, space } from "../styles/tokens.stylex.ts";
 import { ArticleNotes } from "./article-notes.tsx";
 import { DocLayout } from "./doc-layout.tsx";
 import { DocumentNodes, headingLabels } from "./document-nodes.tsx";
-import { Status } from "./document-page.tsx";
+import { goneStatus, Status } from "./document-page.tsx";
 import { ExplanationEntry } from "./explanation-sections.tsx";
+import { GoneBanner } from "./gone-banner.tsx";
 import { Toc } from "./law-toc.tsx";
 import { NoticeBar } from "./notice-bar.tsx";
 import { PageTitle } from "./page-title.tsx";
@@ -135,7 +136,16 @@ export const PasalReader = (props: { text: PasalText; pasal: string }) => {
         eyebrow={props.text.view.title}
         title={label()}
         subtitle={place()}
-        headMeta={<Status status={props.text.view.status} />}
+        banner={
+          <Show when={goneStatus(props.text.view)}>
+            {(status) => <GoneBanner status={status()} />}
+          </Show>
+        }
+        headMeta={
+          <Show when={goneStatus(props.text.view) === undefined}>
+            <Status status={props.text.view.status} />
+          </Show>
+        }
         panelLabel="Daftar isi"
         panel={<Toc outline={props.text.outline} current={address()} />}
       >

@@ -108,7 +108,9 @@ def confusions() -> tuple[tuple[str, str], ...]:
 @cache
 def broken_text_layers() -> frozenset[str]:
     """sha256 of the PDFs whose text layer is cut apart, so every page is OCR'd."""
-    return frozenset(r["sha256"] for r in load_yaml((RULES / "broken-text-layers.yaml").read_text()))
+    perda = (line.split()[0] for line in (RULES / "broken-text-layers-perda.txt").read_text().splitlines()
+             if not line.startswith("#"))
+    return frozenset([*(r["sha256"] for r in load_yaml((RULES / "broken-text-layers.yaml").read_text())), *perda])
 
 
 @cache

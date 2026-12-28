@@ -1,5 +1,6 @@
 import type { DraftBill } from "../server/records/draft.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
+import type { Citation } from "./citation.ts";
 import type { CollectionComparisonView, Collection } from "./collections.ts";
 import type { LawChapter } from "./compare-span.ts";
 import type { Comparison } from "./compare.ts";
@@ -17,6 +18,7 @@ export interface TopicLink {
   href: string;
 }
 
+/** One step of the breadcrumbs; the page itself, last, has no address. */
 export interface Crumb {
   href?: string;
   label: string;
@@ -62,11 +64,13 @@ export interface Name {
 export interface Jenis {
   /** The kind's name in full: "Rancangan Undang-Undang". */
   label: string;
-  /** The first crumb: where the kind is listed. */
-  root: Crumb;
+  /** The first crumbs: where the kind is listed. */
+  trail: Crumb[];
   /** The path its documents live under: "/uu", "/ruu". */
   prefix: string;
 }
+
+const PERATURAN_CRUMB: Crumb = { href: PERATURAN_PATH, label: "Peraturan" };
 
 /** The kind of a law from its path (`/uu/11/2008/`), which `lawPath` has checked. */
 export const lawJenis = (path: string) => {
@@ -74,14 +78,14 @@ export const lawJenis = (path: string) => {
 
   return {
     label: JENIS[jenis].label,
-    root: { href: PERATURAN_PATH, label: "Peraturan" },
+    trail: [PERATURAN_CRUMB],
     prefix: `/${jenis}`,
   } satisfies Jenis;
 };
 
 export const BILL_JENIS: Jenis = {
   label: "Rancangan Undang-Undang",
-  root: { href: BILLS_URL, label: "Sedang dibahas" },
+  trail: [PERATURAN_CRUMB, { href: BILLS_URL, label: "Sedang dibahas" }],
   prefix: DRAFT_PREFIX,
 };
 
@@ -156,6 +160,8 @@ export type PanelSection =
       chapters?: LawChapter[];
       /** The rows are a bill's pair, which lists every pasal and keeps the file's order. */
       draft?: boolean;
+      /** The newer document of a bill's pair, which names its BAB; absent until it is read. */
+      text?: ReaderText;
     };
 
 /**
@@ -188,15 +194,16 @@ export type DocumentBody =
       reason: "ocr" | "unparsed" | "pending";
       pdf: string | null;
     }
-  | { kind: "law-text"; path: string; lampiran: LawLampiran }
+  | { kind: "law-text"; path: string; lampiran: LawLampiran; cite: Citation }
   | {
       kind: "merged-text";
       collection: Collection;
+      cite: Citation;
       lampiran?: LawLampiran;
       /** Where its Penjelasan comes from, above the text, when no notice holds the line. */
       note?: string;
     }
-  | { kind: "draft-text"; slug: string; id: string }
+  | { kind: "draft-text"; slug: string; id: string; cite: Citation }
   | {
       kind: "draft-index";
       slug: string;

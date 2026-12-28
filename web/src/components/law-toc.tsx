@@ -101,6 +101,12 @@ const styles = stylex.create({
     listStyle: "none",
     marginBlockEnd: space.s6,
   },
+  hint: {
+    margin: 0,
+    color: color.textMuted,
+    fontSize: size.xs,
+    marginBlockEnd: space.s2,
+  },
   chapterLink: {
     paddingBlock: {
       default: space.s1,
@@ -465,8 +471,11 @@ export const Toc = (props: {
           targets={targets().map(({ num, href }) => ({ num, href }))}
         />
       </Show>
-      <Show when={props.outline.chapters.length > 1}>
+      <Show when={props.changes !== true && props.outline.chapters.length > 1}>
         <Minimap chapters={props.outline.chapters} here={here} />
+      </Show>
+      <Show when={props.changes === true && props.outline.chapters.length > 0}>
+        <p class={css(styles.hint)}>Jumlah pasal yang berubah di tiap bab</p>
       </Show>
       <ol class={css(styles.list)}>
         <For each={props.outline.chapters}>

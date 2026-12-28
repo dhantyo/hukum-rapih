@@ -121,7 +121,7 @@ def reparse(law: str, out: Path) -> dict:
     from compare_reparse import pdfs_for, record_path
 
     from hukum_rapih.akn.bluebell import to_bluebell
-    from hukum_rapih.checks import run_checks, words
+    from hukum_rapih.checks import read_words, run_checks
     from hukum_rapih.pdf.extract import clean_lines, page_lines
     from hukum_rapih.pdf.structure import parse_files
     from hukum_rapih.records import load_record
@@ -132,7 +132,7 @@ def reparse(law: str, out: Path) -> dict:
         files = [clean_lines(page_lines(path, ocr=False)) for path in (pdf, *extra)]
     except (SystemExit, Exception) as e:  # noqa: BLE001 - not in the mirror, or a PDF that does not open
         return {"law": law, "skipped": f"{type(e).__name__}: {str(e)[:100]}"}
-    pdf_words = sum((words(" ".join(lines)) for lines in files), Counter())
+    pdf_words = sum((read_words(lines, []) for lines in files), Counter())
     result = {"law": law}
     for name, parse in (("base", BASE.parse_files), ("new", parse_files)):
         try:

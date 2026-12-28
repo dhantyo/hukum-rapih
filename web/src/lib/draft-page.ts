@@ -4,7 +4,6 @@ import type * as v from "valibot";
 
 import type { DraftBill } from "../server/records/draft.ts";
 import { noteShown } from "./browser-comparison.ts";
-import { hasUnchanged } from "./compare-span.ts";
 import { comparisonRequest, draftVersions } from "./compare.ts";
 import type { Comparison } from "./compare.ts";
 import {
@@ -77,7 +76,7 @@ const newestChosen = (comparison: Comparison) =>
   )?.id;
 
 /** The text of the newer of the two compared documents, which holds the pasal the comparison
- * leaves unchanged; read only when there are some, and undefined until it is. */
+ * leaves unchanged and names its BAB; undefined until it is read. */
 export const useDraftUnchangedText = (
   slug: () => string,
   comparison: () => Comparison | null | undefined
@@ -87,7 +86,7 @@ export const useDraftUnchangedText = (
     const id = compared ? newestChosen(compared) : undefined;
 
     const record =
-      compared && id !== undefined && hasUnchanged(compared.rows)
+      compared && id !== undefined
         ? await draftReaderTextQuery(slug(), id)
         : null;
 

@@ -42,6 +42,8 @@ const styles = stylex.create({
     borderBlockEndWidth: 1,
     contentVisibility: "auto",
   },
+  column: { gap: space.s1, display: "grid", minInlineSize: 0 },
+  age: { color: color.textMuted, fontWeight: 600 },
   title: { marginBlock: `0 ${space.s2}`, fontSize: size.base },
 });
 
@@ -94,6 +96,18 @@ const gridEntry = (entry: SpanEntry, skipSame: () => boolean) => {
   );
 };
 
+const countsOf = (rows: readonly ComparedPasal[]) => {
+  const counts = { mod: 0, ins: 0, del: 0 };
+
+  for (const { status } of rows) {
+    if (status !== "same") {
+      counts[status] += 1;
+    }
+  }
+
+  return counts;
+};
+
 const Grid = (props: {
   comparison: Comparison;
   options: readonly ColumnOption[];
@@ -108,6 +122,17 @@ const Grid = (props: {
 
   const chosen = () => props.comparison.chosen;
 
+  const place = (side: 0 | 1) =>
+    props.comparison.versions.findIndex(
+      (version) => version.id === chosen()[side]
+    );
+
+  const ageOf = (side: 0 | 1) => {
+    const other = side === 0 ? 1 : 0;
+
+    return place(side) < place(other) ? "Versi lama" : "Versi baru";
+  };
+
   return (
     <>
       <Show when={props.comparison.gap > 0}>
@@ -119,22 +144,28 @@ const Grid = (props: {
         minWidth={pairColumns.width}
         head={() => (
           <div class={css(styles.head)}>
-            <ColumnSelect
-              label="Versi di kolom kiri"
-              options={props.options}
-              value={chosen()[0] ?? ""}
-              onPick={(id) => {
-                props.onPick(0, id);
-              }}
-            />
-            <ColumnSelect
-              label="Versi di kolom kanan"
-              options={props.options}
-              value={chosen()[1] ?? ""}
-              onPick={(id) => {
-                props.onPick(1, id);
-              }}
-            />
+            <div class={css(styles.column)}>
+              <span class={css(styles.age)}>{ageOf(0)}</span>
+              <ColumnSelect
+                label={`${ageOf(0)}, kolom kiri`}
+                options={props.options}
+                value={chosen()[0] ?? ""}
+                onPick={(id) => {
+                  props.onPick(0, id);
+                }}
+              />
+            </div>
+            <div class={css(styles.column)}>
+              <span class={css(styles.age)}>{ageOf(1)}</span>
+              <ColumnSelect
+                label={`${ageOf(1)}, kolom kanan`}
+                options={props.options}
+                value={chosen()[1] ?? ""}
+                onPick={(id) => {
+                  props.onPick(1, id);
+                }}
+              />
+            </div>
           </div>
         )}
       >
@@ -191,6 +222,9 @@ export const ComparisonList = (props: {
       <CompareBar
         ids={[...(pair() ?? [])]}
         href={columnsHref}
+        counts={
+          pair() === undefined ? undefined : countsOf(props.comparison.rows)
+        }
         summary={pair() === undefined ? "" : props.summary(props.entries)}
         onlyChanged={onlyChangedOn()}
         onOnlyChanged={

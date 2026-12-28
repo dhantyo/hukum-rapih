@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from hukum_rapih.pdf.lines import JOIN_PASAL, REPAIRS, RULES, Kind, classify
+from hukum_rapih.pdf.lines import JOIN_PASAL, REPAIRS, RESTORE_PASAL, RULES, Kind, classify
 from hukum_rapih.pdf.tables import MARK
 
 CASES = [
@@ -63,6 +63,7 @@ CASES = [
     ("old spelling", "Dikeluarkan di Jakarta", Kind.CLOSING, ()),
     ("OCR", "Disahkah di Jakarta", Kind.CLOSING, ()),
     ("old spelling", "Disjahkan di Djakarta", Kind.CLOSING, ()),
+    ("Perda Prov. Jawa Tengah 7/1990", "Semarang, 24 Maret 1990", Kind.PLACE_AND_DATE, ()),
     ("UU 14/2013", "LAMPIRAN", Kind.LAMPIRAN, ()),
     ("UU 14/2013", "LAMPIRAN I", Kind.LAMPIRAN, ()),
     ("UU 14/2013", "Salinan sesuai dengan aslinya", Kind.SALINAN, ()),
@@ -70,6 +71,14 @@ CASES = [
     ("Perppu 1/1963", "Mengetahui: Menteri/Pejabat Sekretaris Negara", Kind.ATTESTATION, ()),
     ("UU 1/1945", "Fatsal pertama. Komite Nasional Daerah diadakan", Kind.FATSAL,
      ("pertama", "Komite Nasional Daerah diadakan")),
+    ("Perda Kota Surabaya 9/2010", "Pasal 8 : Cukup jelas.", Kind.PASAL_RUN_IN, ("8", "", "", "Cukup jelas.")),
+    ("Perda Kab. Kolaka Timur 5/2022", "Pasal 9 Cukup Jelas.", Kind.PASAL_RUN_IN, ("9", "", "", "Cukup Jelas.")),
+    ("Perda", "Pasal 12 ayat (2) : Cukup jelas .", Kind.PASAL_RUN_IN, ("12", "2", "", "Cukup jelas .")),
+    ("Perda", "Pasal 3 huruf a : Cukup jelas", Kind.PASAL_RUN_IN, ("3", "", "a", "Cukup jelas")),
+    ("Perda", "Pasal 30 : Ayat (1) : Cukup jelas.", Kind.PASAL_RUN_IN, ("30", "1", "", "Cukup jelas.")),
+    ("Perda", "Pasal 27 : Ayat (1)", Kind.PASAL_RUN_IN, ("27", "1", "", "")),
+    ("UU 12/1969", "I. UMUM:", Kind.PENJELASAN_PART, ("umum",)),
+    ("PP 22/1967", "PENJELASAN PASAL DEMI PASAL:", Kind.PENJELASAN_PART, ("pasal_demi_pasal",)),
     ("UU 9/1949", "Satu-satunya pasal.", Kind.NAMED_PASAL, ("Satu-satunya pasal.",)),
     ("PP 8/1946", "Pasal satu-satunya", Kind.NAMED_PASAL, ("Pasal satu-satunya",)),
     ("PP 13/1958", "Pertama:", Kind.DIKTUM, ("Pertama", "")),
@@ -100,10 +109,14 @@ def test_a_line_is_of_its_class_with_its_fields(law, line, kind, fields):
     ("PRESIDEN", Kind.OPENING),                            # the crest caption
     ("Penjelasan pasal ini", Kind.PENJELASAN),
     ("Disahkan oleh", Kind.CLOSING),
+    ("Semarang, 24 Maret 1990 Nomor 5", Kind.PLACE_AND_DATE),
     ("LAMPIRAN UNDANG-UNDANG", Kind.LAMPIRAN),
     ("Huruf 12 dan huruf 13", Kind.PENJELASAN_LABEL),
     ("Mengetahui bahwa hal itu", Kind.ATTESTATION),
     ("Fatsal 2 dimaksudkan untuk memberi tempat", Kind.FATSAL),       # UU 1/1945: a reference
+    ("Pasal 5 ayat (1)", Kind.PASAL_RUN_IN),                          # references
+    ("Pasal 5 ayat (1) Undang-Undang ini", Kind.PASAL_RUN_IN),
+    ("Pasal 19 s/d 20 : Cukup jelas.", Kind.PASAL_RUN_IN),            # several pasal
     ("Fatsal ke-tiga.", Kind.FATSAL),                                 # no explanation run in
     ("Pasal penutup ini berlaku", Kind.NAMED_PASAL),                  # a sentence, not a heading
     ("pertama: bahwa", Kind.DIKTUM),                                  # a word in small letters
@@ -128,13 +141,13 @@ def test_every_line_class_has_a_case():
 
 
 def test_every_rule_of_the_inventory_is_in_the_registry_once():
-    ids = [i for entry in (JOIN_PASAL, *REPAIRS, *RULES) for i in entry.ids]
-    assert sorted(ids, key=lambda i: int(i[1:])) == [f"L{n}" for n in range(1, 34)]
+    ids = [i for entry in (JOIN_PASAL, RESTORE_PASAL, *REPAIRS, *RULES) for i in entry.ids]
+    assert sorted(ids, key=lambda i: int(i[1:])) == [f"L{n}" for n in range(1, 38)]
 
 
 def test_every_registry_entry_names_a_test_that_exists():
     tests = Path(__file__).parent
-    for entry in (JOIN_PASAL, *REPAIRS, *RULES):
+    for entry in (JOIN_PASAL, RESTORE_PASAL, *REPAIRS, *RULES):
         module, _, functions = entry.test.partition("::")
         source = (tests / f"{module}.py").read_text(encoding="utf-8")
         for name in functions.split(", "):

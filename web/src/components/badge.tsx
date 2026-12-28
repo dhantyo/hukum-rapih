@@ -25,13 +25,14 @@ const styles = stylex.create({
   ok: { color: color.ok },
   warn: { color: color.warn },
   gone: { color: color.gone },
+  revoked: { color: color.goneText },
 });
 
 const tones = new Map([
   ["berlaku", styles.ok],
   ["diubah", styles.warn],
-  ["dicabut", styles.gone],
-  ["tidak_berlaku", styles.gone],
+  ["dicabut", styles.revoked],
+  ["tidak_berlaku", styles.revoked],
   ["official", styles.ok],
   ["archive", styles.warn],
   ["media", styles.warn],

@@ -11,6 +11,7 @@ import {
   availableYears,
   buildCatalogItems,
   buildInitialItems,
+  countByJenis,
   filterRegulations,
   paginateRegulations,
   regulationsUrl,
@@ -80,12 +81,15 @@ const item = (overrides: Partial<RegulationItem>) =>
 const catalogOf = (laws: LawCatalogEntry[]) =>
   ({ laws, koleksi: [] }) satisfies Catalog;
 
-const overviewOf = (recent: LawRow[]) => ({ recent }) satisfies LawOverview;
+const overviewOf = (recent: LawRow[]) =>
+  ({ recent, latest: [] }) satisfies LawOverview;
 
 describe("the /peraturan/ search params", () => {
   it("defaults every field when the query is empty", () => {
     expect(v.parse(regulationsSearch, {})).toStrictEqual({
       q: "",
+      nomor: "",
+      judul: "",
       jenis: "",
       tahun: "",
       status: "",
@@ -97,6 +101,8 @@ describe("the /peraturan/ search params", () => {
     expect(
       v.parse(regulationsSearch, {
         q: "  minerba ",
+        nomor: " 27/2026",
+        judul: "cipta kerja ",
         jenis: "ruu",
         tahun: "2026",
         status: "tidak_berlaku",
@@ -104,6 +110,8 @@ describe("the /peraturan/ search params", () => {
       })
     ).toStrictEqual({
       q: "minerba",
+      nomor: "27/2026",
+      judul: "cipta kerja",
       jenis: "ruu",
       tahun: "2026",
       status: "tidak_berlaku",
@@ -119,7 +127,7 @@ describe("the /peraturan/ search params", () => {
         status: "invalid",
         halaman: "abc",
       })
-    ).toStrictEqual({ q: "", jenis: "", tahun: "", status: "", halaman: 1 });
+    ).toStrictEqual(v.parse(regulationsSearch, {}));
   });
 
   it("has no diubah status to filter by", () => {
@@ -579,10 +587,35 @@ describe(regulationsUrl, () => {
     expect(regulationsUrl({ jenis: "ruu" })).toBe("/peraturan/?jenis=ruu");
   });
 
+  it("carries what is looked for in a column", () => {
+    expect(
+      regulationsUrl({ judul: "cipta kerja", nomor: "6/2023", jenis: "uu" })
+    ).toBe("/peraturan/?nomor=6%2F2023&judul=cipta+kerja&jenis=uu");
+  });
+
   it("carries the search text first, encoded", () => {
     expect(regulationsUrl({ q: "uu 11/2020", jenis: "uu" })).toBe(
       "/peraturan/?q=uu+11%2F2020&jenis=uu"
     );
     expect(regulationsUrl({ q: "" })).toBe("/peraturan/");
+  });
+});
+
+describe(countByJenis, () => {
+  it("counts each jenis under the other filters, ignoring the chosen jenis", () => {
+    const items = [
+      item({ jenis: "uu", year: 2020 }),
+      item({ jenis: "uu", year: 2020, statusKey: "dicabut" }),
+      item({ jenis: "uu", year: 2019 }),
+      item({ jenis: "pp", year: 2020 }),
+    ];
+
+    const counts = countByJenis(items, {
+      jenis: "pp",
+      tahun: "2020",
+      status: "berlaku",
+    });
+
+    expect(Object.fromEntries(counts)).toStrictEqual({ "": 2, uu: 1, pp: 1 });
   });
 });

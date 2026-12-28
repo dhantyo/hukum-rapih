@@ -1,5 +1,6 @@
 import type { DraftBill, DraftDocument } from "../server/records/draft.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
+import { draftCitation } from "./citation.ts";
 import { draftVersions } from "./compare.ts";
 import type { Comparison } from "./compare.ts";
 import { BILL_JENIS } from "./document-view.ts";
@@ -97,12 +98,19 @@ const compareLinks = (slug: string, record: OutlinedDraftText) =>
     label: `Bandingkan dengan ${docTypeLabel(other.type)} (${tanggal(other.date)})`,
   }));
 
+const draftBody = (slug: string, name: string, document: DraftDocument) =>
+  ({
+    kind: "draft-text",
+    slug,
+    id: document.id,
+    cite: draftCitation(name, draftVersionName(document), slug, document.id),
+  }) satisfies DocumentBody;
+
 const documentView = (slug: string, shown: OutlinedDraftText) =>
   ({
     jenis: BILL_JENIS,
     crumbs: [
-      // WARNING: "RUU" here and "Sedang dibahas" on the bill's own page name the same list; unifying them changes a page's text.
-      { href: BILL_JENIS.root.href, label: "RUU" },
+      ...BILL_JENIS.trail,
       { href: draftUrl(slug), label: shown.name },
       { label: draftVersionName(shown.document) },
     ],
@@ -126,7 +134,7 @@ const documentView = (slug: string, shown: OutlinedDraftText) =>
         links: compareLinks(slug, shown),
       },
     ],
-    body: { kind: "draft-text", slug, id: shown.document.id },
+    body: draftBody(slug, shown.name, shown.document),
     comparing: false,
   }) satisfies DocumentView;
 
@@ -144,11 +152,7 @@ const relatedSections = (slug: string, bill: DraftBill, hasText: boolean) =>
 
 const billBody = (slug: string, page: BillAddress) =>
   page.newest
-    ? ({
-        kind: "draft-text",
-        slug,
-        id: page.newest.document.id,
-      } satisfies DocumentBody)
+    ? draftBody(slug, page.bill.name, page.newest.document)
     : ({
         kind: "draft-index",
         slug,
@@ -200,7 +204,7 @@ const billAddressView = (slug: string, page: BillAddress) => {
 
   return {
     ...billHead(bill),
-    crumbs: [BILL_JENIS.root, { label: bill.name }],
+    crumbs: [...BILL_JENIS.trail, { label: bill.name }],
     versions: {
       versions: points,
       base: "",
@@ -225,7 +229,7 @@ const billComparisonView = (slug: string, page: BillComparison) => {
   return {
     ...billHead(bill),
     crumbs: [
-      BILL_JENIS.root,
+      ...BILL_JENIS.trail,
       { href: draftUrl(slug), label: bill.name },
       { label: "Bandingkan" },
     ],
@@ -238,7 +242,12 @@ const billComparisonView = (slug: string, page: BillComparison) => {
     panel: {
       label: "Yang berubah",
       sections: [
-        { kind: "changes", rows: comparison?.rows ?? [], draft: true },
+        {
+          kind: "changes",
+          rows: comparison?.rows ?? [],
+          draft: true,
+          text: page.unchanged,
+        },
       ],
     },
     related: relatedSections(slug, bill, true),

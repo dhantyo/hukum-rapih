@@ -44,6 +44,17 @@ const pageTitle = (lampiran: LampiranRecord) =>
     ? `${nameOf(lampiran)} ${lampiran.cite}, halaman ${lampiran.page}`
     : `${nameOf(lampiran)} ${lampiran.cite}`;
 
+const crumbsHere = (lampiran: LampiranRecord) =>
+  lampiran.page > 1
+    ? [
+        {
+          href: lampiranUrl(lampiran.path, lampiran.number),
+          label: nameOf(lampiran),
+        },
+        { label: `Halaman ${lampiran.page}` },
+      ]
+    : [{ label: nameOf(lampiran) }];
+
 const pageNumbers = (lampiran: LampiranRecord) =>
   Array.from({ length: lampiran.pages }, (_, index) => index + 1);
 
@@ -156,13 +167,13 @@ const LampiranPage = (
           <PageTitle>{pageTitle(lampiran)}</PageTitle>
           <DocLayout
             crumbs={[
-              lawJenis(lampiran.path).root,
+              ...lawJenis(lampiran.path).trail,
               {
                 href: regulationsUrl({ tahun: String(lampiran.year) }),
                 label: String(lampiran.year),
               },
               { href: lampiran.path, label: lampiran.cite },
-              { label: nameOf(lampiran) },
+              ...crumbsHere(lampiran),
             ]}
             eyebrow={lawHeading({
               subject: lampiran.subject,

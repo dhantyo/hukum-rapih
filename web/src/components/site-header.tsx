@@ -1,21 +1,20 @@
 import { useLocation } from "@solidjs/router";
 import * as stylex from "@stylexjs/stylex";
-import { createMemo, createSignal, For, onSettled, Show } from "solid-js";
+import { createMemo, createSignal, For, onSettled } from "solid-js";
 
 import { followHeader } from "../lib/header-follow.ts";
 import { slashed } from "../lib/paths.ts";
-import { PERATURAN_PATH } from "../lib/regulations.ts";
-import { prefetchSearch } from "../lib/search-data.ts";
-import { useSearchSubmit } from "../lib/search-form.ts";
 import { Router } from "../router.tsx";
 import { css } from "../styles/css.ts";
-import { field } from "../styles/field.ts";
 import { linkStyles } from "../styles/link.ts";
 import { motion } from "../styles/motion.stylex.ts";
 import { page } from "../styles/page.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
-import { accessibility } from "../styles/visually-hidden.ts";
 import { ReadingSettings } from "./reading-settings.tsx";
+import { SearchDialog } from "./search-dialog.tsx";
+
+// WARNING: keep in step with `MIN_WIDTH` in `src/lib/dialog-place.ts`, so the dialog opens at the size of the field.
+const SEARCH_WIDTH = "34rem";
 
 const HIDDEN = ":is([data-hidden])";
 
@@ -53,30 +52,52 @@ const styles = stylex.create({
     top: 0,
   },
   bar: {
+    gap: `${space.s2} ${space.s3}`,
     marginInline: "auto",
     paddingInline: space.s4,
     alignContent: "center",
     alignItems: "center",
     blockSize: "100%",
-    columnGap: space.s3,
-    display: "flex",
-    flexWrap: "wrap",
-    rowGap: space.s2,
+    boxSizing: "border-box",
+    columnGap: {
+      default: space.s5,
+      [media.phone]: space.s3,
+    },
+    display: "grid",
+    gridTemplateColumns: {
+      default: "auto minmax(0, 1fr) auto",
+      [media.phone]: "auto minmax(0, 1fr)",
+    },
+    gridTemplateRows: {
+      default: null,
+      [media.phone]: `repeat(2, ${size.tap})`,
+    },
   },
   brand: {
     textDecoration: "none",
     color: color.text,
     fontSize: size.lg,
     fontWeight: 700,
+    justifySelf: "start",
     letterSpacing: "-0.01em",
   },
-  nav: {
-    columnGap: { default: space.s4, [media.phone]: space.s2 },
-    display: "flex",
-    flexBasis: { default: "auto", [media.tablet]: "100%" },
-    marginInlineEnd: { default: space.s3, [media.tablet]: 0 },
-    order: { default: 0, [media.tablet]: 1 },
+  search: {
+    gridColumnStart: 2,
+    gridRowStart: 1,
+    inlineSize: "100%",
+    justifySelf: "center",
+    maxInlineSize: SEARCH_WIDTH,
+    minWidth: 0,
   },
+  end: {
+    alignItems: "center",
+    columnGap: space.s3,
+    display: "flex",
+    gridColumnEnd: "-1",
+    gridColumnStart: { default: 3, [media.phone]: 1 },
+    justifyContent: "space-between",
+  },
+  nav: { columnGap: space.s4, display: "flex" },
   link: {
     paddingBlock: space.s1,
     textDecoration: "none",
@@ -86,24 +107,24 @@ const styles = stylex.create({
     },
     borderBlockEndStyle: "solid",
     borderBlockEndWidth: 2,
+    borderBlockStartColor: "transparent",
+    borderBlockStartStyle: "solid",
+    borderBlockStartWidth: 2,
     color: color.text,
     fontWeight: 500,
+    position: "relative",
     whiteSpace: "nowrap",
+    "::before": {
+      insetBlock: `calc(-1 * ${space.s2})`,
+      insetInline: 0,
+      content: '""',
+      position: "absolute",
+    },
   },
   linkActive: {
     borderBlockEndColor: color.text,
     color: color.text,
   },
-  search: {
-    flexBasis: { default: size.search, [media.phone]: 0 },
-    flexGrow: { default: 0, [media.phone]: 1 },
-    flexShrink: 1,
-    marginInlineStart: "auto",
-    minWidth: 0,
-  },
-  settingsEnd: { marginInlineStart: "auto" },
-  field: { inlineSize: "100%" },
-  form: { margin: 0 },
 });
 
 const TRAILING_SLASH = /\/$/u;
@@ -137,16 +158,11 @@ const SectionLink = (props: { href: string; label: string }) => {
   );
 };
 
-/** The home page and the Peraturan page have their own search field, so the header drops its own. */
+/**
+ * The site's name, search, sections and settings, on the columns of a document page: the search
+ * stands over the text and the sections over the rail. It is the site's only search, the same on
+ * every page (decision 0098). */
 export const SiteHeader = () => {
-  const location = useLocation();
-  const submitSearch = useSearchSubmit();
-
-  const hasSearch = () =>
-    location.pathname !== Router.paths() &&
-    location.pathname.replace(TRAILING_SLASH, "") !==
-      Router.paths.peraturan.toString();
-
   const [settingsOpen, setSettingsOpen] = createSignal(false);
   let header!: HTMLElement;
 
@@ -162,37 +178,17 @@ export const SiteHeader = () => {
           <a class={css(linkStyles.base, styles.brand)} href={Router.paths()}>
             Hukum Rapih
           </a>
-          <nav class={css(styles.nav)} aria-label="Utama">
-            <For each={sections}>
-              {(section) => (
-                <SectionLink href={section.href} label={section.label} />
-              )}
-            </For>
-          </nav>
-          <Show when={hasSearch()}>
-            <search class={css(styles.search)} aria-label="Cari cepat">
-              <form
-                class={css(styles.form)}
-                action={PERATURAN_PATH}
-                method="get"
-                onSubmit={submitSearch}
-              >
-                <label class={css(accessibility.visuallyHidden)} for="q">
-                  Cari peraturan
-                </label>
-                <input
-                  class={css(field.base, styles.field)}
-                  id="q"
-                  name="q"
-                  type="search"
-                  placeholder="Cari undang-undang, pasal, kata…"
-                  autocomplete="off"
-                  onFocus={prefetchSearch}
-                />
-              </form>
-            </search>
-          </Show>
-          <div class={css(!hasSearch() && styles.settingsEnd)}>
+          <div class={css(styles.search)}>
+            <SearchDialog />
+          </div>
+          <div class={css(styles.end)}>
+            <nav class={css(styles.nav)} aria-label="Utama">
+              <For each={sections}>
+                {(section) => (
+                  <SectionLink href={section.href} label={section.label} />
+                )}
+              </For>
+            </nav>
             <ReadingSettings
               onOpenChange={(open) => {
                 setSettingsOpen(open);

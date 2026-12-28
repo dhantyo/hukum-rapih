@@ -2,6 +2,7 @@ import { Meta } from "@solidjs/meta";
 import * as stylex from "@stylexjs/stylex";
 
 import { Badge } from "../components/badge.tsx";
+import { Breadcrumbs } from "../components/breadcrumbs.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
@@ -20,6 +21,7 @@ const About = () => (
       name="description"
       content="Tentang Hukum Rapih: sumber data, cara kerja, dan batasannya."
     />
+    <Breadcrumbs crumbs={[{ label: "Tentang" }]} />
     <h1>Tentang Hukum Rapih</h1>
     <p class={css(styles.lead)}>
       Hukum Rapih adalah layanan publik yang terbuka: teks peraturan Indonesia

@@ -630,3 +630,18 @@ def test_a_records_file_the_archive_lacks_is_read_from_the_mirror(tmp_path, monk
     s = stored(root, "pp_6_2020")
     assert (s.original, s.archive_url, s.pages, fetched) == ("mirror", None, 2, ["pp_5_2020"])
 
+
+def test_a_sheet_with_two_pages_is_stored_whole_and_read_back_as_two(tmp_path, monkeypatch):
+    """2026-12-28: Perda Kab. Tegal 16/2009; the store keeps the PDF's own pages (rule P31)."""
+    from test_spreads import TEXT, sheets
+
+    pdf = sheets(tmp_path / "a.pdf", [(["- 1 -", "Pasal 1", *TEXT], ["- 2 -", "Pasal 2", *TEXT]),
+                                      (["- 3 -", "Pasal 3", *TEXT], ["- 4 -", "Pasal 4", *TEXT])])
+    root = tmp_path / "data/sources/text"
+    archive(monkeypatch, {"pp_5_2020": pdf})
+    list(textstore.run(root, ("pp",)))
+
+    meta = root / "pp/2020/pp_5_2020.yaml"
+    stored, pages = textstore.stored_pages(meta)
+    assert stored.pages == len(pages) == 2 and stored.sheets == {1: len(TEXT) + 2, 2: len(TEXT) + 2}
+    assert [lines[1] for lines in textstore.lines_of(meta, {})] == [f"Pasal {n}" for n in range(1, 5)]
