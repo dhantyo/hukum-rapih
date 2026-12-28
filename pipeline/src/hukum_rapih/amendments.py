@@ -135,9 +135,9 @@ CHANGES_OR_ADDS = re.compile(r"dan/atau\s+(?:menambah|penambahan)|diubah\s+dan\s
 
 # The MPR's amendments of the UUD 1945 (2026-11-28: Perubahan Ketiga and Keempat).
 MPR_LEAD = re.compile(
-    r"(?:mengubah\s+dan/atau\s+menambah|[Pp]engubahan\s+dan/atau\s+penambahan)\s+(.+?)\s+"
-    r"Undang-Undang\s+Dasar\s+Negara\s+Republik\s+Indonesia\s+Tahun\s+1945\s+sehingga\s+selengkapnya"
-    r"\s+(?:menjadi\s+)?berbunyi\s+sebagai\s+berikut\s*[:.]")
+    r"(?:mengubah(?:\s+dan/atau\s+menambah)?|[Pp]engubahan\s+dan/atau\s+penambahan)\s+(.+?)\s+"
+    r"Undang-Undang\s+Dasar\s+Negara\s+Republik\s+Indonesia\s+(?:Tahun\s+)?1945\s+sehingga\s+selengkapnya"
+    r"\s+(?:menjadi\s+)?berbunyi\s+sebagai\s+berikut\s*[:.]?")
 MPR_END = re.compile(r"\bATURAN\s+(?:PERALIHAN|TAMBAHAN)\b|Naskah\s+perubahan\s+ini\b"
                      r"|Perubahan\s+tersebut\s+diputuskan\b")
 # Decisions besides the lead-in that change the text but are not pasal wording we can apply:
@@ -690,13 +690,14 @@ def _mpr(text: str) -> list[Instruction]:
     content = text[lead.end(): end.start() if end else len(text)]
     named: dict[str, list[str]] = {}
     others: list[str] = []
-    for item in re.split(r";|,\s*(?=(?:dan\s+)?(?:Pasal|Bab|BAB|Aturan)\b)", lead[1]):
+    for item in re.split(r";|,\s*(?=(?:dan\s+)?(?:[Pp]asal\s*\d|(?:Bab|BAB|Aturan)\b))", lead[1]):
         item = re.sub(r"^\s*(?:dan\s+)?", "", item).strip()
-        if m := re.fullmatch(r"Pasal\s+(\d+)\s?([A-Z]?)\b(.*)", item):          # "Pasal 23 D"
+        if m := re.fullmatch(r"[Pp]asal\s*(\d+)\s?([A-Z]?)\b(.*)", item):       # "Pasal 23 D", "Pasal19", "pasal 28G"
             named[m[1] + m[2]] = [f"({x})" for x in re.findall(r"\((\d+[a-z]?)\)", m[3])]
         elif item:
             others.append(item)
-    targets = list(dict.fromkeys([*_headings(content), *named]))
+    misread = {x for x in _headings(content) if x not in named and any(re.fullmatch(_ocr(n), x) for n in named)}
+    targets = [x for x in dict.fromkeys([*_headings(content), *named]) if x not in misread]       # "Pasal 281" is 28I
     found = _split_pasal(content, [(x, "diubah") for x in targets])
     for p in found:
         _narrow(p, named[p.num] if named.get(p.num) else [] if p.num in named

@@ -484,3 +484,13 @@ def test_the_mpr_names_what_it_changes_then_prints_only_that():     # UUD 1945, 
     assert lead.pasal[2].text == "Presiden dapat diberhentikan."         # the BAB heading is not its text
     assert lead.pasal[4].text == "Negara memiliki suatu bank sentral."
     assert (chapter.header, chapter.pasal, chapter.affects_wording) == ("Bab VIIA", [], False)
+
+
+def test_the_first_two_amendments_of_the_uud_word_their_lead_in_their_own_way():     # Perubahan Pertama, Kedua
+    text = ("PREAMBLE\n  P. Majelis Permusyawaratan Rakyat mengubah Pasal 5 Ayat (1), Pasal19, pasal 28I, dan Pasal 30 "
+            "Undang-Undang Dasar Negara Republik Indonesia 1945 sehingga selengkapnya berbunyi sebagai berikut:\n\n"
+            "BODY\n  ART 5 -\n    PARA (1)\n      Presiden berhak mengajukan.\n\n  ART 19 -\n    Anggota dipilih.\n\n"
+            "  ART 281 -\n    Hak untuk hidup.\n\n  ART 30 -\n    Usaha pertahanan.\n")
+    assert [(p.num, p.ayat, p.text) for p in instructions(text)[0].pasal] == [
+        ("5", ["(1)"], "(1) Presiden berhak mengajukan."), ("19", [], "Anggota dipilih."),
+        ("28I", [], "Hak untuk hidup."), ("30", [], "Usaha pertahanan.")]
