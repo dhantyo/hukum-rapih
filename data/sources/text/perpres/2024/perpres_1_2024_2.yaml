@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/334078/Perpres%20Nomor%201%20Tahun
 sha256: a4761460b971e04500265a9ecc0c26db0fe87ad147d81c7960b6a121c016a1d0
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 207
 ocr:
   engine: indra
@@ -242,6 +242,7 @@ quality:
   words: 38643
   known: 0.968
   low_pages: []
+  doubtful_pages: [4, 115, 119, 185, 187]
   blank_pages: []
   maps: []
   languages: {}

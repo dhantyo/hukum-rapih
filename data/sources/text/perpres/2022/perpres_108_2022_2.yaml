@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/218298/Perpres%20Nomor%20108%20Tah
 sha256: 4110022bcfc66f1c3852cb73e55bed2a92df3b93a26fc3cc2c993e431ccc1926
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 273
 ocr:
   engine: indra
@@ -30,6 +30,7 @@ quality:
   words: 86932
   known: 0.971
   low_pages: []
+  doubtful_pages: [113, 114, 115, 127, 153, 155, 215, 216, 252]
   blank_pages: []
   maps: []
   languages: {}
