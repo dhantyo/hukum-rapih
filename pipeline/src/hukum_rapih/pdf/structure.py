@@ -26,7 +26,8 @@ from .tables import join as join_tables
 from .tables import table_of
 from .vocabulary import CLOSING_LINES, PEMBUKAAN_HEADS
 
-PARSER_VERSION = 44  # 44: the MPR's amendments of the UUD print only the pasal they change (rule S53; 2026-12-28: the first two opened with Pasal 5 and Pasal 18 and gave no text)
+PARSER_VERSION = 45  # 45: in a Penjelasan "Pasal 8 : Cukup jelas." and "Pasal 12 ayat (2) : …" open the pasal, their text under it (rule S54; 2026-12-28: Perda Kota Surabaya 9/2010 had no pasal in its Penjelasan)
+# 44: the MPR's amendments of the UUD print only the pasal they change (rule S53; 2026-12-28: the first two opened with Pasal 5 and Pasal 18 and gave no text)
 # 42: a later page of a table loses only a heading it repeats, a row that runs on under a tall cell joins that cell, and a repeated heading counts as left out (rule S44; 2026-12-25: UU 23/2014 lost 5 rows, Perpres 59/2017 a third of its words)
 # 41: in a Lampiran, "LAMPIRAN IIA" over the law's own name and number is the law's next Lampiran, and that heading printed where the other pages have their number is not cut as a page header (rules S51, S52, P28; 2026-12-25: Perpres 60/2022, PP 9/2024), and printed again on each page it is text (Perpres 129/2018)
 # 40: a misread heading word, "Pasai 385" (rule L31; 2026-12-24: PP 22/2021)
@@ -941,6 +942,37 @@ def take_fatsal(ctx: Context, line: Line, view: View) -> int:
     return 1
 
 
+def run_in_pasal_follows(ctx: Context, line: Line, view: View) -> bool:
+    """'Pasal 8 : Cukup jelas.': the next pasal, or a later one of the law after a sentence end, as
+    in S19 (S54)."""
+    n, last = pasal_number(line.get(Kind.PASAL_RUN_IN)[0]), ctx.p_last_pasal
+    return n == last + 1 or (last < n <= ctx.last_pasal and after_sentence(view))
+
+
+def take_run_in_pasal(ctx: Context, line: Line, view: View) -> int:
+    num = line.get(Kind.PASAL_RUN_IN)[0]
+    open_p_pasal(ctx, pasal_number(num), f"Pasal {num}")
+    return take_run_in(ctx, line, view)
+
+
+def run_in_pasal_again(ctx: Context, line: Line, view: View) -> bool:
+    """'Pasal 12 ayat (2) : …' under Pasal 12: the pasal is printed again before each of its ayat (S54)."""
+    num, ayat, huruf, _ = line.get(Kind.PASAL_RUN_IN)
+    return bool(ayat or huruf) and pasal_number(num) == ctx.p_last_pasal
+
+
+def take_run_in(ctx: Context, line: Line, view: View) -> int:
+    """The ayat and huruf named on the line as labels, unless that ayat is open; then the text."""
+    _, ayat, huruf, text = line.get(Kind.PASAL_RUN_IN)
+    opens_ayat = ayat and int(ayat) != ctx.p_last_ayat
+    labels = (f"Ayat ({ayat})" if opens_ayat else "", f"Huruf {huruf}" if huruf else "")
+    for label in filter(None, labels):
+        emit(ctx, Block("p_label", label=label))
+    ctx.p_last_ayat, ctx.lists = int(ayat or ctx.p_last_ayat), ()
+    append(ctx, text)
+    return 1
+
+
 def p_part(ctx: Context) -> State:
     """A Penjelasan pasal heading ends the Umum part, unless it was numbered 0 (``Pasal 0A``)."""
     return State.PENJELASAN_PASAL if ctx.p_last_pasal else State.PENJELASAN_UMUM
@@ -1328,6 +1360,10 @@ P_PASAL_I = Cell("p_pasal_i", ("S21",), Kind.PASAL, pasal_i_of_penjelasan, take_
                  State.PENJELASAN_PASAL_I)
 P_PASAL = Cell("p_pasal", ("S19", "S20"), Kind.PASAL, p_pasal_follows, take_p_pasal, p_part)
 FATSAL = Cell("fatsal", ("S40",), Kind.FATSAL, fatsal_follows, take_fatsal, State.PENJELASAN_PASAL)
+P_RUN_IN = (
+    Cell("run_in_pasal", ("S54",), Kind.PASAL_RUN_IN, run_in_pasal_follows, take_run_in_pasal, State.PENJELASAN_PASAL),
+    Cell("run_in_pasal_again", ("S54",), Kind.PASAL_RUN_IN, run_in_pasal_again, take_run_in),
+)
 P_LABEL = Cell("p_label", ("S33",), Kind.PENJELASAN_LABEL, always, take_p_label)
 P_AYAT = Cell("p_ayat", ("S35",), Kind.AYAT, p_ayat_follows, take_p_ayat)
 P_ITEM = Cell("p_item", ("S36",), Kind.LIST_ITEM, p_item_follows, take_item)
@@ -1444,7 +1480,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         FILE_OPENS_LAMPIRAN, CLOSING_OPENS, ATTESTATION_OPENS, LAMPIRAN_OPENS, SALINAN_OPENS, *NOTE_OPENS,
         Cell("part_numeral", ("S32",), Kind.PENJELASAN_PART, numeral_alone, skip),
         Cell("part", ("S32",), Kind.PENJELASAN_PART, always, take_part),
-        P_PASAL_I, P_PASAL, FATSAL,
+        P_PASAL_I, P_PASAL, FATSAL, *P_RUN_IN,
         Cell("implicit_pasal_i", ("S37",), Kind.PENJELASAN_LABEL, implicit_pasal_i, take_implicit_pasal_i,
              State.PENJELASAN_PASAL_I),
         P_ITEM, PARAGRAPH,
@@ -1452,7 +1488,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
     ),
     State.PENJELASAN_PASAL: (
         FILE_OPENS_LAMPIRAN, CLOSING_OPENS, ATTESTATION_OPENS, LAMPIRAN_OPENS, SALINAN_OPENS, *NOTE_OPENS,
-        P_PASAL_I, P_PASAL, FATSAL, P_LABEL, P_AYAT, P_ITEM, PARAGRAPH, TEXT,
+        P_PASAL_I, P_PASAL, FATSAL, *P_RUN_IN, P_LABEL, P_AYAT, P_ITEM, PARAGRAPH, TEXT,
     ),
     State.PENJELASAN_PASAL_I: (
         FILE_OPENS_LAMPIRAN, CLOSING_OPENS, ATTESTATION_OPENS, LAMPIRAN_OPENS, SALINAN_OPENS, *NOTE_OPENS,

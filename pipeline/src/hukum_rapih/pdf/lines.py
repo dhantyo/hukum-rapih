@@ -52,6 +52,7 @@ class Kind(StrEnum):
     SALINAN = "salinan"
     ATTESTATION = "attestation"
     FATSAL = "fatsal"
+    PASAL_RUN_IN = "pasal_run_in"
     NAMED_PASAL = "named_pasal"
     DIKTUM = "diktum"
     NOTE = "note"
@@ -237,8 +238,8 @@ RULES = (
          "test_penjelasan::test_penjelasan_with_lettered_sections, "
          "test_penjelasan_sections_with_the_numeral_on_its_own_line",
          _first(_regex(r"^(?:I|II)\.$", lambda m: ("",)),
-                _regex(r"^(?:[I1l]\.\s*|A\.\s*)?(?:PEND?JELASAN\s+)?UMUM\.?$", lambda m: ("umum",)),
-                _regex(r"^(?:II\.\s*|B\.\s*)?(?:PEND?JELASAN\s+)?PASAL DEMI PASAL\.?$",
+                _regex(r"^(?:[I1l]\.\s*|A\.\s*)?(?:PEND?JELASAN\s+)?UMUM(?:\.|\s*:)?$", lambda m: ("umum",)),
+                _regex(r"^(?:II\.\s*|B\.\s*)?(?:PEND?JELASAN\s+)?PASAL DEMI PASAL(?:\.|\s*:)?$",
                        lambda m: ("pasal_demi_pasal",)))),
     # an inserted "Ayat (2a)"; "Huruf 1" printed for "Huruf l" (2026-11-28: Perppu 2/2022, UU 4/2026)
     Rule(Kind.PENJELASAN_LABEL, ("L20",), "all; Perppu 2/2022 (v21)",
@@ -264,6 +265,15 @@ RULES = (
     # Nasional Daerah diadakan …"; "Fatsal 2 dimaksudkan …" is a reference (2026-11-28: UU 1/1945)
     Rule(Kind.FATSAL, ("L26",), "UU 1/1945 (v21)", "test_headings::test_fatsal_run_into_its_text_is_a_pasal",
          _regex(rf"^Fatsal\s+(\d+|{ORDINAL_WORDS})\.\s+(.+)$")),
+    # a Penjelasan's pasal with its explanation on the same line: "Pasal 8 : Cukup jelas.", "Pasal 9 Cukup
+    # Jelas.", "Pasal 12 ayat (2) : Cukup jelas.", "Pasal 30 : Ayat (1) : …"; "Pasal 5 ayat (1)" alone or
+    # before other words is a reference. Fields: the pasal, ayat ("" when none), huruf ("") and text
+    Rule(Kind.PASAL_RUN_IN, ("L32",), "2026-12-28: Perda Kota Surabaya 9/2010, Perda Kab. Kolaka Timur 5/2022 (v45)",
+         "test_penjelasan::test_an_explanation_on_the_line_of_its_pasal_is_read_under_it",
+         _first(_regex(r"^Pasal\s*(\d+[A-Z]?)\s*:\s*[Aa]yat\s*\((\d+)\)$", lambda m: (m[1], m[2], "", "")),
+                _regex(r"^Pasal\s*(\d+[A-Z]?)(?:\s*:)?(?:\s*[Aa]yat\s*\((\d+)\))?(?:\s*[Hh]uruf\s+([a-z]))?"
+                       r"\s*(?::\s*|(?=[Cc]ukup\s+[Jj]elas\b))(\S.*)$",
+                       lambda m: (m[1], m[2] or "", m[3] or "", m[4])))),
     # a pasal named by words, not a number: "Pasal tunggal.", "Satu-satunya pasal.", "Pasal penutup"
     # (2026-12-24: UU 9/1949, PP 8/1946); its field is the heading as printed
     Rule(Kind.NAMED_PASAL, ("L29",), "2026-12-24: UU 9/1949, PP 8/1946 (v37)",

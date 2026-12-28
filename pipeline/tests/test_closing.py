@@ -130,3 +130,22 @@ def test_old_closing_formula():                                   # UU 25/1956
                        "Disahkan di Jakarta"])
     assert [b.text for b in kinds(doc, "closing")][:2] == [
         "Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan.", "Disahkan di Jakarta"]
+
+
+@pytest.mark.parametrize(("place", "line", "date"), [
+    ("Ditetapkan di: Muara Sabak", "pada tanggal: 25 November 2013", "25 November 2013"),   # Perda Tanjung Jabung Timur 6/2013
+    ("Ditetapkan di Sengkang", "pada tanggal, 30 Desember 2020", "30 Desember 2020"),       # Perda Wajo 11/2020
+    ("Ditetapkan di: BUOL", "pada tanggal:.39..A4M5.. 2017", None),                         # misread: Perda Buol 5/2017
+    ("Ditetapkan di Kudus", "pada tanggal", None),                                          # left blank: Perda Kudus 13/2008
+    ("Ditetapkan di: Jambi", "pada tanggal: November 2008", None),                          # no day: Perda Jambi 13/2008
+])
+def test_a_marked_date_is_taken_only_when_it_reads_as_one(place, line, date):
+    signed = parse([place, line, "BUPATI X,", "ttd", "NAMA"])["signed"]
+    assert signed.get("date") == date
+    assert signed["place"] == place.removeprefix("Ditetapkan di").removeprefix(":").strip()
+    assert signed["name"] == "NAMA"                                    # not the blank date line
+
+
+def test_a_promulgation_with_a_marked_place_and_date():
+    c = parse(["Diundangkan di: Bungku", "pada tanggal: 11 Juni 2012"])
+    assert c["promulgated"] == {"place": "Bungku", "date": "11 Juni 2012"}
