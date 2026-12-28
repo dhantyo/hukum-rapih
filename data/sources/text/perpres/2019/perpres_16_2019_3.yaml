@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/94056/Perpres%20Nomor%2016%20Tahun
 sha256: 3d26a910abf849679f4d6051594a3306d9fa64fd336ae51e4eae260c95fe435f
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 2
 ocr:
   engine: indra
@@ -17,7 +17,7 @@ ocr:
     1: [0, 1, 2, 42]
     2: [0, 1, 2, 27]
 quality:
-  words: 99
+  words: 101
   known: 0.98
   low_pages: []
   blank_pages: []
