@@ -17,7 +17,9 @@ from __future__ import annotations
 import re
 from collections.abc import Callable, Mapping
 from dataclasses import dataclass
+from difflib import SequenceMatcher
 from enum import StrEnum
+from itertools import pairwise
 
 from .tables import MARK
 from .vocabulary import (
@@ -50,10 +52,12 @@ class Kind(StrEnum):
     PENJELASAN_PART = "penjelasan_part"
     PENJELASAN_LABEL = "penjelasan_label"
     CLOSING = "closing"
+    PLACE_AND_DATE = "place_and_date"
     LAMPIRAN = "lampiran"
     SALINAN = "salinan"
     ATTESTATION = "attestation"
     FATSAL = "fatsal"
+    PASAL_RUN_IN = "pasal_run_in"
     NAMED_PASAL = "named_pasal"
     DIKTUM = "diktum"
     NOTE = "note"
@@ -122,7 +126,12 @@ SPECKS_RE = re.compile(r"^[^\w\s(]{0,2}\s*((?:PASAL|Pasal)\s*[0-9IVXLC]+[A-Z]?)(
 HEAD_DOT_RE = re.compile(r"^((?:BAB|Bab|BAGIAN|Bagian|PARAGRAF|Paragraf|Pasal|PASAL)\s+\S+?)\s*\.$")
 # the misreadings the text store holds on a line of their own with a number (82 lines, 2026-12-24);
 # "Fasal" stands only in scans of 2019 to 2021 there, so it is no old spelling
-MISREAD_PASAL_RE = re.compile(r"^(?:Pasa[i1!|t]|Fasal|Psal|Pasl|Pnsal|Pasel)\s+(\d+[A-Z]?\.?)$")
+MISREAD_PASAL_RE = re.compile(r"^(?:Pasa[i1!|t]|Fasal|Psal|Pasl|Pnsal|Pasel)\s+(\d+[A-Z]?\.?|[IVX]+)$")
+# a font whose M is followed by a gap: "M enimbang", "M EM UTUSKAN"
+SPLIT_M_RE = re.compile(r"^(?:M enimbang|M engingat|M enetapkan|M emutuskan|M emperhatikan|M endengar|M ?EM ?UTUSKAN)\b")
+CLEAN_PASAL_RE = re.compile(r"^Pasal (\d+)$")
+BARE_PASAL_RE = re.compile(r"^(?:Pasal|PASAL)(?:\W{0,2}| ⟦\?⟧)$")
+ROMAN_PASAL_RE = re.compile(r"^Pasal [IVXLC]+$")
 GLUED_PASAL_RE = re.compile(r"^(?:PASAL|Pasal)\s*(\d+[A-Z]?|[IVXLC]+)$")
 
 
@@ -143,6 +152,10 @@ def _misread_pasal(line: str) -> str:
     return f"Pasal {m[1]}" if (m := MISREAD_PASAL_RE.match(line)) else line
 
 
+def _split_m(line: str) -> str:
+    return SPLIT_M_RE.sub(lambda m: m[0].replace(" ", ""), line)
+
+
 def _glued_pasal(line: str) -> str:
     return f"Pasal {m[1]}" if (m := GLUED_PASAL_RE.match(line)) else line
 
@@ -160,6 +173,8 @@ REPAIRS = (
            "test_headings::test_headings_with_a_full_stop_and_old_numbering", _head_dot),
     Repair(("L5",), "UU 18/2025 (v7), OCR: 'PasalI', 'PASAL 3', 'Pasal12'",
            "test_headings::test_ocr_glued_or_capital_pasal_heading_is_read_as_pasal_n", _glued_pasal),
+    Repair(("L37",), "2026-12-28: Perda Kab. Tegal 16/2006 'M enimbang'",
+           "test_headings::test_a_gap_after_the_m_does_not_hide_a_pembukaan_head", _split_m),
 )
 
 
@@ -175,9 +190,56 @@ def _lone_l(lines: list[str], at: int) -> str:
     return "Pasal 1" if NEXT_PASAL_2_RE.match(nxt) else lines[at]
 
 
+# a number's digits as OCR misreads them: "Pasa19" is 9, "PasalS" is 5 or 8, "Pasal li" is 11
+MISREAD_DIGITS = {"0": "0OoQ", "1": "1lIi|!", "2": "2Zz", "5": "5S", "6": "6G", "8": "8SB", "9": "9g"}
+LOST_HEADINGS = 3        # misread headings in a row that the clean ones around them still confirm
+LIKE_PASAL = 0.75        # least likeness of a misread word to "pasal": "Pasaal" and "asal" pass, "dalam" does not
+
+
+# a misread heading that only the headings around it give away
+RESTORE_PASAL = Repair(("L35",), "2026-12-28: UU 8/2016 'Pasal 12 8', Perda Kab. Kutai Kertanegara 4/2019 'Pasa 42'",
+                       "test_headings::test_a_misread_heading_is_restored_between_the_headings_around_it",
+                       lambda number: f"Pasal {number}")
+
+
+def _reads_as_pasal(line: str, number: int) -> bool:
+    """``line`` is a misread "Pasal ``number``": a speck, a margin number or a letter may stand before
+    it and a small letter, a border read as "I" or "1", or a few marks after it. Not a heading that reads as it stands ("Pasal 4",
+    an amending law's "Pasal I"), an inserted one ("Pasal 16 B") nor a reference ("dalam Pasal 53",
+    "Pasal 53, …")."""
+    if CLEAN_PASAL_RE.match(line) or ROMAN_PASAL_RE.match(line):
+        return False
+    digits = r"\s?".join(f"[{re.escape(MISREAD_DIGITS.get(d, d))}]" for d in str(number))
+    word = r"([^\W\d_]\w{2,5}?)(?!(?<=asa)l)"       # the l of "Pasal" is not the 1 of "Pasal 14"
+    m = re.match(rf"^(?:[^\w\s(]{{1,3}}\s*|\w{{1,3}}[.,]?\s+)?{word}\s*[.,:]?\s*{digits}"
+                 r"(?:\s+(?:[c-z][.,]?|[I1])|(?:\s*[^\w\s(),;]){1,3})?$", line)
+    return bool(m) and not m[1].startswith("p") and SequenceMatcher(None, m[1].lower(), "pasal").ratio() >= LIKE_PASAL
+
+
+def _restore_misread(lines: list[str]) -> list[str]:
+    """Headings too misread for ``REPAIRS``, restored where the clean headings before and after them
+    leave out just their numbers (L35): "Pasal 41" … "Pasa 42" … "Pasal 43"."""
+    out = list(lines)
+    clean = [(at, int(m[1])) for at, line in enumerate(lines) if (m := CLEAN_PASAL_RE.match(line))]
+    last_at, last = -1, 0
+    for (at, number), (_, after) in pairwise([*clean, (len(lines), 0)]):
+        wanted = last + 1
+        for k in range(last_at + 1, at) if 0 < number - wanted <= LOST_HEADINGS else ():
+            if read := next((n for n in range(wanted, number) if _reads_as_pasal(lines[k], n)), None):
+                out[k], wanted = RESTORE_PASAL.fix(str(read)), read + 1
+        bare = [k for k in range(last_at + 1, at) if BARE_PASAL_RE.match(lines[k])]
+        if number - wanted == 1 and len(bare) == 1:      # its number not printed, or illegible
+            out[bare[0]], wanted = RESTORE_PASAL.fix(str(wanted)), number
+        # any other number is a reference on its own line, unless the headings go on from it
+        if number in (1, wanted) or last < number == after - 1:
+            last_at, last = at, number
+    return out
+
+
 def normalise(lines: list[str]) -> list[str]:
     """Read headings the same whatever their printing: ``JOIN_PASAL``, then ``REPAIRS`` on
-    every line not joined. Only heading lines change."""
+    every line not joined, then ``RESTORE_PASAL``. Only heading
+    lines change."""
     lines = [_lone_l(lines, k) if LONE_L_RE.match(ln) else ln for k, ln in enumerate(lines)]
     out: list[str] = []
     for line in lines:
@@ -187,7 +249,7 @@ def normalise(lines: list[str]) -> list[str]:
         for repair in REPAIRS:
             line = repair.fix(line)
         out.append(line)
-    return out
+    return _restore_misread(out)
 
 
 # --------------------------------------------------------------------------- classes (L6-L27)
@@ -244,8 +306,8 @@ RULES = (
          "test_penjelasan::test_penjelasan_with_lettered_sections, "
          "test_penjelasan_sections_with_the_numeral_on_its_own_line",
          _first(_regex(r"^(?:I|II)\.$", lambda m: ("",)),
-                _regex(r"^(?:[I1l]\.\s*|A\.\s*)?(?:PEND?JELASAN\s+)?UMUM\.?$", lambda m: ("umum",)),
-                _regex(r"^(?:II\.\s*|B\.\s*)?(?:PEND?JELASAN\s+)?PASAL DEMI PASAL\.?$",
+                _regex(r"^(?:[I1l]\.\s*|A\.\s*)?(?:PEND?JELASAN\s+)?UMUM(?:\.|\s*:)?$", lambda m: ("umum",)),
+                _regex(r"^(?:II\.\s*|B\.\s*)?(?:PEND?JELASAN\s+)?PASAL DEMI PASAL(?:\.|\s*:)?$",
                        lambda m: ("pasal_demi_pasal",)))),
     # an inserted "Ayat (2a)"; "Huruf 1" printed for "Huruf l" (2026-11-28: Perppu 2/2022, UU 4/2026)
     Rule(Kind.PENJELASAN_LABEL, ("L20",), "all; Perppu 2/2022 (v21)",
@@ -257,6 +319,11 @@ RULES = (
     Rule(Kind.CLOSING, ("L21", "L22"), "UU 4/2009, 25/1956, 1/1945 (v3, v5); old spelling, OCR",
          "test_closing::test_closing_kept_line_by_line, test_closing_variants_end_the_last_pasal",
          _regex(rf"^(?:{alternatives(CLOSING_LINES)})")),
+    # the signing of a regional regulation until the 1990s: a place and a date alone on the line
+    Rule(Kind.PLACE_AND_DATE, ("L36",), "2026-12-28: Perda Prov. Jawa Tengah 7/1990 'Semarang, 24 Maret 1990' (v49)",
+         "test_closing::test_a_place_and_date_after_the_last_pasal_is_the_signing",
+         _regex(r"^[A-Z][A-Za-z -]{2,30},\s*(?:tanggal\s+)?\d{1,2}\s+(?i:d?januari|[fp]ebruari|maret|april|mei|d?juni"
+                r"|d?juli|agustus|september|oktober|[nv]o[pv]ember|desember)\s+\d{4}\W{0,2}$")),
     Rule(Kind.LAMPIRAN, ("L23",), "UU 14/2013 (v7)", "test_penjelasan::test_lampiran_after_the_penjelasan",
          _regex(r"^LAMPIRAN(?:\s+[IVXLC]+)?$")),
     Rule(Kind.SALINAN, ("L24",), "UU 14/2013, 2/2025 (v7)",
@@ -271,6 +338,15 @@ RULES = (
     # Nasional Daerah diadakan …"; "Fatsal 2 dimaksudkan …" is a reference (2026-11-28: UU 1/1945)
     Rule(Kind.FATSAL, ("L26",), "UU 1/1945 (v21)", "test_headings::test_fatsal_run_into_its_text_is_a_pasal",
          _regex(rf"^Fatsal\s+(\d+|{ORDINAL_WORDS})\.\s+(.+)$")),
+    # a Penjelasan's pasal with its explanation on the same line: "Pasal 8 : Cukup jelas.", "Pasal 9 Cukup
+    # Jelas.", "Pasal 12 ayat (2) : Cukup jelas.", "Pasal 30 : Ayat (1) : …"; "Pasal 5 ayat (1)" alone or
+    # before other words is a reference. Fields: the pasal, ayat ("" when none), huruf ("") and text
+    Rule(Kind.PASAL_RUN_IN, ("L34",), "2026-12-28: Perda Kota Surabaya 9/2010, Perda Kab. Kolaka Timur 5/2022 (v47)",
+         "test_penjelasan::test_an_explanation_on_the_line_of_its_pasal_is_read_under_it",
+         _first(_regex(r"^Pasal\s*(\d+[A-Z]?)\s*:\s*[Aa]yat\s*\((\d+)\)$", lambda m: (m[1], m[2], "", "")),
+                _regex(r"^Pasal\s*(\d+[A-Z]?)(?:\s*:)?(?:\s*[Aa]yat\s*\((\d+)\))?(?:\s*[Hh]uruf\s+([a-z]))?"
+                       r"\s*(?::\s*|(?=[Cc]ukup\s+[Jj]elas\b))(\S.*)$",
+                       lambda m: (m[1], m[2] or "", m[3] or "", m[4])))),
     # a pasal named by words, not a number: "Pasal tunggal.", "Satu-satunya pasal.", "Pasal penutup"
     # (2026-12-24: UU 9/1949, PP 8/1946); its field is the heading as printed
     Rule(Kind.NAMED_PASAL, ("L29",), "2026-12-24: UU 9/1949, PP 8/1946 (v37)",

@@ -80,6 +80,15 @@ def test_page_furniture_in_the_text():
     assert failed(law(body))["page_furniture"] == "page no. 1, watermark 1"
 
 
+@pytest.mark.parametrize("line", [
+    "pada tanggal 6 - 2 - 2012",                            # Perda Kab. Kediri 2/2012
+    "Golongan IV - - - 53 - 53",                            # a row of a table
+    "LEMBARAN DAERAH KOTA SIBOLGA TAHUN 2010 NOMOR...",     # a number left to fill in
+])
+def test_dates_tables_and_blanks_are_no_page_furniture(line):
+    assert "page_furniture" not in failed(law(SOUND_BODY.replace("Cukup.", f"Cukup.\n\n      {line}\n")))
+
+
 def test_copy_notes_left_in_the_penjelasan_fail_and_pass_in_their_attachment():    # UU 5/1968
     note = "CATATAN Di dalam dokumen ini terdapat lampiran dalam format gambar. Kutipan: LEMBARAN NEGARA"
     penjelasan = "ATTACHMENT Penjelasan\n  PART II - PASAL DEMI PASAL\n    ART 1 -\n      Cukup jelas.{}\n"
@@ -213,3 +222,9 @@ def test_an_amendment_of_the_uud_prints_only_the_ayat_it_changes(ayat, fails):  
     body = "  ART 6A -\n" + "".join(f"    PARA {a}\n      Teks.\n\n" for a in ayat)
     amendment = run_checks({**REC, "type": "uud-perubahan"}, law(body, front=front)).failed
     assert ("ayat_order" in amendment, "missed_heading" in amendment) == (fails, False)
+
+
+def test_a_restored_heading_is_not_a_word_the_text_lost():
+    """2026-12-28: Perpres 113/2017's "Pasal 1 1" is read as Pasal 11; its "1 1" counted as lost words."""
+    lines = ["Pasal 1", "Satu.", "Pasa 2", "Dua.", "Pasal 3", "Tiga."]
+    assert read_words(lines, []) == words("Pasal 1 Satu. Pasal 2 Dua. Pasal 3 Tiga.")

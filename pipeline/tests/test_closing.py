@@ -130,3 +130,57 @@ def test_old_closing_formula():                                   # UU 25/1956
                        "Disahkan di Jakarta"])
     assert [b.text for b in kinds(doc, "closing")][:2] == [
         "Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan.", "Disahkan di Jakarta"]
+
+
+@pytest.mark.parametrize(("place", "line", "date"), [
+    ("Ditetapkan di: Muara Sabak", "pada tanggal: 25 November 2013", "25 November 2013"),   # Perda Tanjung Jabung Timur 6/2013
+    ("Ditetapkan di Sengkang", "pada tanggal, 30 Desember 2020", "30 Desember 2020"),       # Perda Wajo 11/2020
+    ("Ditetapkan di: BUOL", "pada tanggal:.39..A4M5.. 2017", None),                         # misread: Perda Buol 5/2017
+    ("Ditetapkan di Kudus", "pada tanggal", None),                                          # left blank: Perda Kudus 13/2008
+    ("Ditetapkan di: Jambi", "pada tanggal: November 2008", None),                          # no day: Perda Jambi 13/2008
+])
+def test_a_marked_date_is_taken_only_when_it_reads_as_one(place, line, date):
+    signed = parse([place, line, "BUPATI X,", "ttd", "NAMA"])["signed"]
+    assert signed.get("date") == date
+    assert signed["place"] == place.removeprefix("Ditetapkan di").removeprefix(":").strip()
+    assert signed["name"] == "NAMA"                                    # not the blank date line
+
+
+def test_a_promulgation_with_a_marked_place_and_date():
+    c = parse(["Diundangkan di: Bungku", "pada tanggal: 11 Juni 2012"])
+    assert c["promulgated"] == {"place": "Bungku", "date": "11 Juni 2012"}
+
+
+@pytest.mark.parametrize(("lines", "place", "date"), [
+    (["Semarang, 24 Maret 1990"], "Semarang", "24 Maret 1990"),                              # Perda Prov. Jawa Tengah 7/1990
+    (["Ditetapkan di: Unaaha", "Pada tanggal: 10 - 7 - 2014"], "Unaaha", "10 - 7 - 2014"),   # Perda Kab. Konawe 1/2014
+    (["Ditetapkan di Batam pada tanggal 20 November 2017"], "Batam", "20 November 2017"),    # Perda Kota Batam 7/2017
+    (["Ditetapkan di Sukadana", "PARAF KOORDINASI pada tanggal 18 November 2011"],
+     "Sukadana", "18 November 2011"),                                                        # Perda Kab. Lampung Timur 11/2011
+    (["Ditetapkan di Natar", "BUPATI X,", "ttd", "NAMA", "TAHUN 2005 NOMOR 27 TANGGAL 05-01-2005"], "Natar", None),
+    (["Ditetapkan di Buol", "pada tanggal: 39 - 14 - 2017"], "Buol", None),
+])
+def test_the_dates_of_regional_regulations(lines, place, date):
+    signed = parse(["Agar setiap orang mengetahuinya, memerintahkan pengundangan.", *lines])["signed"]
+    assert (signed["place"], signed.get("date")) == (place, date)
+
+
+def test_the_date_of_the_approval_letter_is_not_the_signing():
+    c = parse(["Ditetapkan di Kebumen", "Disahkan oleh Gubernur dengan Surat Keputusan tanggal 23 Desember 1986"])
+    assert "date" not in c["signed"]
+
+
+def test_a_place_and_date_after_the_last_pasal_is_the_signing():
+    law = ["Menimbang : a. bahwa x;", "Pasal 1", "Rapat diadakan di", "Jakarta, 12 Desember 2003.", "Pasal 2",
+           "Peraturan Daerah ini berlaku.", "Semarang, 24 Maret 1990", "GUBERNUR,", "ttd"]
+    doc = parse_lines(law)
+    assert [b.text for b in kinds(doc, "closing")] == ["Semarang, 24 Maret 1990", "GUBERNUR,", "ttd"]
+    assert "Jakarta, 12 Desember 2003." in " ".join(b.text for b in kinds(doc, "text"))      # inside a pasal
+
+
+def test_the_first_date_of_the_signing_stays():
+    """2026-12-28: UU 14/1957 took the date of its promulgation, Perda Prov. Jawa Tengah 7/1990 its gazette's."""
+    c = parse(["Semarang, 24 Maret 1990", "GUBERNUR,", "Tanggal 19 Pebruari 1991 Nomor 21 Tahun 1991"])
+    assert c["signed"]["date"] == "24 Maret 1990"
+    c = parse(["Ditetapkan di Jakarta", "pada tanggal 11", "pada tanggal 11 November 2003"])
+    assert c["signed"]["date"] == "11 November 2003"

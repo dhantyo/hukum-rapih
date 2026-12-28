@@ -10,13 +10,14 @@ handles the running "PRESIDEN REPUBLIK INDONESIA" header and its OCR variants, p
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 from .edges import Row, detect_layout, edge_rows
 from .ocr_cache import OcrCache, file_sha256
 from .ocr_fix import broken_text_layers, fix_lines
 from .slant import slope_of
+from .spreads import HALF_WORDS, NUMBER_RE, booklet_order, gaps, halves, hold_pages
 
 # Signature boxes printed on every page of DPR "draft final" documents.
 HEADER_TOKENS = {
@@ -32,6 +33,9 @@ NOISE_RE = re.compile(
 # 2011 PP print it: "depkumham.go.id"), BPHN's (11 UU of 1958) and a ministry's JDIH stamp
 # ("jdih.lkpp.go.id", OCR "jdih.Ikpp.go.id"); 2026-12-23: PP 10/2011 kept 40.
 SITE = r"(?:www\.)?(?:(?:djpp\.)?(?:dep|kemen)kumham|bphn|jdih\.[a-z]+)\.go\.id"
+# a region's JDIH stamp, as OCR reads it too: "http://jdih.pemalangkab.go.id/" twice on each page, "jdih.
+# pemalangkab.go.id! 8" (2026-12-28: Perda Kab. Pemalang 1/2012, 5/2022)
+REGION_SITE = r"(?:https?\s?:\s?/+)?(?:www\.)?jdih\.\s?[a-z-]+\.\s?go[., ]\s?id[\w!/]{0,2}"
 # Lines that are never content, wherever they appear on a page (after Pasal.id).
 NEVER_CONTENT_RE = re.compile(
     r"^(?:"
@@ -43,6 +47,7 @@ NEVER_CONTENT_RE = re.compile(
     r"|(?:www\.)?dpr\.go\.id"
     # the ministry's site, alone or with its name on the same line (2026-11-28: UU 9/1976, UU 8/1981)
     rf"|{SITE}(?:\s+{SITE})*(?:\s+ditjen\s+Peraturan\s+Perundang-undangan)?\.?"
+    rf"|{REGION_SITE}(?:\s+{REGION_SITE})*(?:\s+\d{{1,3}})?"
     r"|ditjen\s+Peraturan\s+Perundang-undangan"
     r"|file:///\S+"
     # a web page printed from a browser (BPK's UU 19/2003): header "4/3/24, 9:34 AM <page title>",
@@ -77,7 +82,7 @@ OCR_ENGINES = ("indra", "tesseract")
 # What ``read_pages`` returns for a PDF: bump when it changes (how words become rows, edges.py,
 # which pages count as scans), so the stored texts are read again (textstore.py, decision 0033).
 # OCR calls have their own number, OCR_CACHE_VERSION. Not bumped for slant.py (2026-12-27): it changes
-# only slanted scans, and their files are read again by name (``text-store --only``).
+# only slanted scans, and their files are read again by name (``text-store --only``); nor for spreads.py (2026-12-28), as they are.
 EXTRACT_VERSION = 1
 
 
@@ -100,6 +105,7 @@ class Page:
     gone: frozenset[int] = frozenset()   # indices of header and footer rows
     ocr: bool = False                    # read with our OCR (a scanned page)
     head_cut: bool = False               # edges.py took off its header
+    second: int = 0                      # row the sheet's second page starts at (spreads.py); 0: one page
 
     @property
     def cut(self) -> frozenset[int]:
@@ -119,10 +125,29 @@ def page_lines(pdf: Path, stats: dict | None = None, ocr: bool = True) -> list[l
     return note_pages(read_pages(pdf, stats, ocr), stats)
 
 
-def note_pages(pages: list[Page], stats: dict) -> list[list[str]]:
-    """The lines of ``pages`` for ``clean_lines``, and in ``stats`` what it and the parser's
+def printed_pages(sheets: list[Page]) -> list[Page]:
+    """The pages of a law as it numbers them: a sheet with two pages is two of them, and those of a
+    booklet are put in order (P31)."""
+    if not any(s.second for s in sheets):
+        return sheets
+    halves_of = [(replace(s, rows=s.rows[:s.second], second=0), replace(s, rows=s.rows[s.second:], second=0))
+                 if s.second else (s,) for s in sheets]
+    numbers = [tuple(_own_number(half) for half in both) if len(both) == 2 else (None, None) for both in halves_of]
+    if order := booklet_order(numbers):
+        return [halves_of[n][half] for n, half in order if half < len(halves_of[n])]
+    return [half for both in halves_of for half in both]
+
+
+def _own_number(page: Page) -> int | None:
+    m = NUMBER_RE.match(page.rows[0]) if page.rows else None
+    return int(m[1]) if m else None
+
+
+def note_pages(sheets: list[Page], stats: dict) -> list[list[str]]:
+    """The lines of each page of ``sheets`` for ``clean_lines``, and in ``stats`` what it and the parser's
     warnings read from them: ``ocr_scanned`` and ``edge_head`` (pages, this file only),
     ``edge_lines`` and ``edge_at`` (the removed lines, added to those of earlier files)."""
+    pages = printed_pages(sheets)
     stats.setdefault("edge_lines", [])
     stats.setdefault("edge_at", [])                  # the same lines with their page: (page, text)
     stats["ocr_scanned"] = [n for n, p in enumerate(pages) if p.ocr]   # for clean_lines: pages to spell-fix
@@ -181,19 +206,34 @@ def read_pages(pdf: Path, stats: dict | None = None, ocr: bool = True) -> list[P
                 stats["ocr_missing"] = "; ".join(errors)
         # Header and footer of scanned pages are found by position (edges.py), only in a layout
         # the document's own pages show.
-        boxes = {n: (row_boxes(words, slope_of(words, doc[n].rect.width)), doc[n].rect.width, doc[n].rect.height)
-                 for n, words in read.items()}
+        words = {p.number: read[p.number] if p.number in read else upright(p, visible(p, p.get_text("words"))) for p in doc}
+        sheets = {n: _two_pages(words[n], gap, ocr=n in read)
+                  for n, gap in gaps({p.number: (words[p.number], p.rect.width, p.rect.height) for p in doc}).items()}
+        if not hold_pages([(s.rows[:s.second], s.rows[s.second:]) for s in sheets.values()],
+                          sum(len(found) >= HALF_WORDS for found in words.values())):
+            sheets = {}
+        boxes = {n: (row_boxes(found, slope_of(found, doc[n].rect.width)), doc[n].rect.width, doc[n].rect.height)
+                 for n, found in read.items() if n not in sheets}
         layout = detect_layout([b for n, b in boxes.items() if n > 0])
         out = []
         for p in doc:
+            if p.number in sheets:
+                out.append(sheets[p.number])
+                continue
             if p.number not in read:
-                out.append(Page(tuple(rows(visible(p, p.get_text("words"))))))
+                out.append(Page(tuple(rows(words[p.number]))))
                 continue
             page_rows, width, height = boxes[p.number]
             edges = edge_rows(page_rows, width, height, layout, first=p.number == 0)
             out.append(Page(tuple(r.text for r in page_rows), frozenset(edges.gone), ocr=True,
                             head_cut=bool(edges.head)))
         return out
+
+
+def _two_pages(words: list[tuple], gap: float, ocr: bool) -> Page:
+    """A sheet with two pages: the left one's lines, then the right one's (P31)."""
+    left, right = (rows(half) for half in halves(words, gap))
+    return Page((*left, *right), ocr=ocr, second=len(left))
 
 
 def ocr_pages(pdf: Path, numbers: list[int], engine: str = "tesseract") -> dict[int, list]:
@@ -307,6 +347,17 @@ def visible(page, words: list[tuple]) -> list[tuple]:
     return out
 
 
+def upright(page, words: list[tuple]) -> list[tuple]:
+    """The words where a reader sees them. PyMuPDF gives their boxes on the page before the PDF turns it
+    (``/Rotate``), so the lines of a turned page were read across the print (P32)."""
+    if not page.rotation:
+        return words
+    import pymupdf
+
+    turned = page.rotation_matrix
+    return [(*(pymupdf.Rect(w[:4]) * turned), *w[4:]) for w in words]
+
+
 def tessdata() -> str | None:
     """Tesseract's language data: $TESSDATA_PREFIX, else the usual Debian/Ubuntu place."""
     import glob
@@ -402,7 +453,7 @@ def _clean_page(raw: list[str], first_page: bool, header_cut: bool = False) -> l
     while out and (PAGE_NO_RE.match(out[-1]) or out[-1] == "-"):
         out.pop()
     for k in range(len(out) - 1, max(len(out) - 1 - CATCHWORD_ZONE, -1), -1):
-        if is_page_turn(out[k]):
+        if is_page_turn(out[k]) or SLASH_TURN_RE.match(out[k]):
             del out[k]
     return [ln for ln in out if not NEVER_CONTENT_RE.match(ln)]
 
@@ -426,6 +477,11 @@ def is_page_turn(line: str) -> bool:
     # ending in dots is text with a page-turn on the same line, handled by _cut_page_turn_tail
     return tail in PAGE_TURN_ENDINGS and not head.endswith(".") and len(head.split()) <= 4
 
+
+# a page-turn printed after a slash: "/b. bahwa…………", "/Pasal 1……………" (2026-12-28: Perda Kab. Tabalong 18/2010)
+SLASH_TURN_RE = re.compile(r"^/\s?\S.{0,40}[.…]{2,}$")
+# a heading announced with a longer run of dots: "BAB XIII………………", "Paragraf 6…….", "Pasal 11.........."
+HEADING_TURN_RE = re.compile(r"^(?:BAB\s+[IVXLC]+|Bagian\s+\w+|Paragraf\s+\d+|Pasal\s+\d+[A-Z]?)\s*[.…]{2,}$")
 
 CATCHWORD_ZONE = 2  # only the last lines of a page
 
@@ -453,7 +509,7 @@ def clean_lines(pages: list[list[str]], stats: dict | None = None) -> list[str]:
     kept = []
     for i, ln in enumerate(out):
         near = out[max(0, i - 3):i] + out[i + 1:i + 4]
-        if is_page_turn(ln) and any(_announces(ln, o) for o in near):
+        if (is_page_turn(ln) or HEADING_TURN_RE.match(ln)) and any(_announces(ln, o) for o in near):
             continue
         kept.append(_cut_page_turn_tail(ln, near))
     return [CONTROL_CHAR_RE.sub("\ufffd", ln) for ln in kept]

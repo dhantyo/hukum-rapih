@@ -305,3 +305,20 @@ def test_a_runaway_copy_certification_skip_is_capped():
     doc = parse_lines(lines)
     assert "baris 39" in " ".join(b.text for b in doc.blocks)
     assert any("no end found" in w for w in doc.warnings)
+
+
+def test_an_explanation_on_the_line_of_its_pasal_is_read_under_it():
+    doc = parse_lines(["Menimbang : a. bahwa x;", "Pasal 1", "isi.", "Pasal 2", "isi.", "Pasal 3", "isi.",
+                       "PENJELASAN", "I. UMUM :", "Teks umum.", "II. PENJELASAN PASAL DEMI PASAL :",
+                       "Pasal 1 : Cukup jelas.", "Pasal 2 ayat (1) : Cukup jelas.",
+                       "Pasal 2 ayat (2) huruf a : Yang dimaksud dengan izin adalah izin menurut",
+                       "Pasal 3 ayat (1) Peraturan Daerah ini.", "Pasal 2 ayat (2) huruf b : Cukup jelas.",
+                       "Pasal 3 Cukup jelas."])
+    start = next(i for i, b in enumerate(doc.blocks) if b.kind == "pasal_demi_pasal")
+    assert [(b.kind, b.label, b.text) for b in doc.blocks[start + 1:]] == [
+        ("p_pasal", "Pasal 1", ""), ("text", "", "Cukup jelas."),
+        ("p_pasal", "Pasal 2", ""), ("p_label", "Ayat (1)", "Cukup jelas."),
+        ("p_label", "Ayat (2)", ""),                                  # printed twice, one label
+        ("p_label", "Huruf a", "Yang dimaksud dengan izin adalah izin menurut Pasal 3 ayat (1) Peraturan Daerah ini."),
+        ("p_label", "Huruf b", "Cukup jelas."),
+        ("p_pasal", "Pasal 3", ""), ("text", "", "Cukup jelas.")]

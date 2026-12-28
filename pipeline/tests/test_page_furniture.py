@@ -141,3 +141,26 @@ def test_a_lampiran_heading_in_the_page_numbers_place_is_kept():         # 2026-
     first = extract.Page(("PRESIDEN", "REPUBLIK INDONESIA", "LAMPIRAN IIA", "DAFTAR A-I"), frozenset({0, 1, 2}), ocr=True)
     second = extract.Page(("PRESIDEN", "REPUBLIK INDONESIA", "- 2 -", "1.560.800"), frozenset({0, 1, 2}), ocr=True)
     assert extract.note_pages([first, second], {}) == [["LAMPIRAN IIA", "DAFTAR A-I"], ["1.560.800"]]
+
+
+@pytest.mark.parametrize("stamp", [
+    "http://jdih.pemalangkab.go.id/ http://jdih.pemalangkab.go.id/",       # Perda Kab. Pemalang 1/2012
+    "jdih.pemalangkab.go.id! 8",                                           # OCR: Perda Kab. Pemalang 5/2022
+    "jdih. metrokota.go.id",                                               # Perda Kota Metro 7/2021
+])
+def test_the_jdih_stamp_of_a_region_is_dropped(stamp):
+    assert _clean_page(["Pasal 2", stamp, "Isi pasal."], first_page=False) == ["Pasal 2", "Isi pasal."]
+
+
+def test_a_sentence_that_names_a_jdih_site_stays():
+    line = "Peraturan Daerah dimuat di jdih.pemalangkab.go.id."
+    assert _clean_page(["Pasal 2", line, "Isi."], first_page=False) == ["Pasal 2", line, "Isi."]
+
+
+def test_a_heading_announced_with_a_long_run_of_dots_is_a_page_turn():      # Perda Kab. Batanghari 18/2013
+    from hukum_rapih.pdf.extract import clean_lines
+
+    assert clean_lines([["Isi.", "BAB XIII………………"], ["BAB XIII", "KETENTUAN PENUTUP"]]) == [
+        "Isi.", "BAB XIII", "KETENTUAN PENUTUP"]
+    assert clean_lines([["Isi.", "/Pasal 1……………"], ["Pasal 1"]]) == ["Isi.", "Pasal 1"]     # Perda Kab. Tabalong 18/2010
+    assert clean_lines([["Isi.", "Pasal 9 ........", "Lain."]]) == ["Isi.", "Pasal 9 ........", "Lain."]

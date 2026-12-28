@@ -148,6 +148,8 @@ class StoredText(BaseModel):
     judge_version: int = 1                          # JUDGE_VERSION of the verdict
     read_on: str
     pages: int = 0
+    # page of the PDF that holds two printed side by side -> row, from 0, the second starts at
+    sheets: dict[int, int] | None = None
     ocr: Ocr | None = None
     quality: Quality | None = None
     checked: Checked | None = None
@@ -322,7 +324,8 @@ def stored_pages(meta: Path) -> tuple[StoredText, list[Page]]:
         if n in read:
             return Page(tuple(rows), frozenset(checked.edge_rows.get(n, ())), ocr=False)
         return Page(tuple(rows), frozenset(ocr.edge_rows.get(n, ())) if ocr else frozenset(),
-                    ocr=bool(ocr) and n in ocr.pages, head_cut=bool(ocr) and n in ocr.head_cut)
+                    ocr=bool(ocr) and n in ocr.pages, head_cut=bool(ocr) and n in ocr.head_cut,
+                    second=(stored.sheets or {}).get(n, 0))
 
     rows = parse(meta.with_suffix(".txt").read_text())
     return stored, [page(n, r) for n, r in enumerate(rows, 1)]
@@ -448,7 +451,7 @@ def _child(pdf: str, out: str) -> None:
         pictures = [p.number for p in doc if p.get_images()]
     stats = {k: v for k, v in stats.items() if k in ("ocr_engine", "ocr_missing", "ocr_fallback")}
     Path(out).write_text(Read(pages=[{"rows": p.rows, "gone": sorted(p.gone), "ocr": p.ocr,
-                                      "head_cut": p.head_cut} for p in pages],
+                                      "head_cut": p.head_cut, "second": p.second} for p in pages],
                               pictures=pictures, stats=stats).model_dump_json())
 
 
@@ -559,7 +562,7 @@ def _failed(base: dict, error: Exception) -> StoredText:
 def _judged(base: dict, read: Read, before: tuple[StoredText, list[Page]] | None) -> tuple[StoredText, str | None]:
     """The record of a file that was read, and its text; failed when the text cannot be stored.
     ``before``: the text stored for the file until now, whose checked pages are kept (``_carry``)."""
-    pages = [Page(tuple(p["rows"]), frozenset(p["gone"]), p["ocr"], p["head_cut"]) for p in read.pages]
+    pages = [Page(tuple(p["rows"]), frozenset(p["gone"]), p["ocr"], p["head_cut"], p.get("second", 0)) for p in read.pages]
     pages, checked = _carry(before, base["sha256"], pages)
     try:
         text = dump(pages)
@@ -569,7 +572,7 @@ def _judged(base: dict, read: Read, before: tuple[StoredText, list[Page]] | None
     ocr = _ocr(pages, read.stats.get("ocr_engine", ""))
     if ocr and (fallback := read.stats.get("ocr_fallback")):
         problems.append(f"read with {ocr.engine}: {fallback}")
-    return StoredText(**base, pages=len(pages), ocr=ocr, quality=quality, checked=checked,
+    return StoredText(**base, pages=len(pages), sheets={n: p.second for n, p in enumerate(pages, 1) if p.second} or None, ocr=ocr, quality=quality, checked=checked,
                       verdict=verdict, problems=problems), text
 
 

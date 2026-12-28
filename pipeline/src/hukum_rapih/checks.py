@@ -23,8 +23,9 @@ from .akn.quotes import drop_quotes
 from .closing import conclusions, parse
 from .pdf.vocabulary import NOTE_FOLLOWS, NOTE_OPENS, alternatives
 
-CHECKS_VERSION = 5   # raise it when a check changes, so results of older checks show as stale
-#                      2: front_matter; 3: copy_notes; 4: the UUD's amendments; 5: glued_items
+CHECKS_VERSION = 6   # raise it when a check changes, so results of older checks show as stale
+#                      2: front_matter; 3: copy_notes; 4: the UUD's amendments; 5: glued_items; 6: page_furniture
+#                      leaves out dates ("6 - 2 - 2012"), rows of a table and blanks to fill in
 
 # Lowest share of the PDF's words a text must keep to pass. 2026-11-28: the regression set
 # (tests/regression.yaml) on CI ran from 0.9798 (UU 3/2019) to 0.9997, every law with its
@@ -37,8 +38,9 @@ WORD_COVERAGE_MIN = 0.97
 OCR_UNKNOWN_MAX = 0.05
 
 LEAKS = {
-    "page-turn": re.compile(r"[^.\s]\s*(?:…|\.\s?\.\s?\.)\.?\s*$", re.MULTILINE),
-    "page no.": re.compile(r"(?:^|\s)-\s*\d{1,3}\s*-(?:\s|$)", re.MULTILINE),
+    # not a number or date left to fill in: "… TAHUN 2017 NOMOR...", "pada tanggal ………"
+    "page-turn": re.compile(r"^(?!.*(?:NOMOR|NO|TAHUN|SERI|[Tt]anggal)\W*$).*[^.\s]\s*(?:…|\.\s?\.\s?\.)\.?\s*$", re.MULTILINE),
+    "page no.": re.compile(r"(?:^|(?<![\d-])\s)-\s*\d{1,3}\s*-(?:$|\s(?!\s*[\d-]))", re.MULTILINE),
     "watermark": re.compile(r"depkumham|peraturan\.go\.id|jdih\.", re.IGNORECASE),
     "SK No": re.compile(r"\bSK\s*No\b"),
     "browser": re.compile(r"\d{1,2}:\d{2}\s*[AP]M\b|https?://"),
@@ -72,12 +74,14 @@ def words(text: str) -> Counter[str]:
 
 
 def read_words(lines: list[str], left_out: list[str]) -> Counter[str]:
-    """The words of the lines the parser read (``printed`` as the PDF shows them), less those of
+    """The words of the lines the parser read (``printed`` as the PDF shows them, a heading as
+    ``normalise`` restores it: "Pasal 1 1" is "Pasal 11", Perpres 113/2017), less those of
     the lines it leaves out on purpose (``Document.left_out``: a copy's certification, S25),
     which a short regulation's text would otherwise seem to lose (2026-12-23: PP 104/2012's 18
     words of "Salinan sesuai dengan aslinya …" were 3% of it)."""
+    from .pdf.lines import normalise
     from .pdf.tables import printed
-    return words("\n".join(map(printed, lines))) - words("\n".join(left_out))
+    return words("\n".join(map(printed, normalise(lines)))) - words("\n".join(left_out))
 
 
 def word_coverage(text: str, pdf_words: Counter[str]) -> float:
