@@ -121,7 +121,11 @@ history:
       dihapus: 1
     missing_before: 0
     unreadable: []
-    not_applied: []
+    not_applied:
+    - by: uu_4_1975
+      instruction: null
+      header: teks perubahan belum dapat dibaca
+      affects_wording: true
     complete: false
   - id: uu_15_1969_1980-03-20
     kind: gabungan

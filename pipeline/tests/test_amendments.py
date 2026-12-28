@@ -387,6 +387,12 @@ def test_pasal_named_after_the_bab_they_come_with_are_inserted():               
     assert read(text) == [("52A", "disisipkan", "Satu."), ("52B", "disisipkan", "Dua.")]
 
 
+def test_a_skipped_instruction_on_the_penjelasan_only_leaves_the_text_complete():    # UU 39/2007, instruction 4
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Pasal 3 dihapus. 2. Pasal 4 tetap dengan perubahan "
+               "penjelasan Pasal 4 ayat (2) sehingga penjelasan Pasal 4 menjadi lain. 3. Pasal 5 dihapus.")
+    assert [(i.n, i.affects_wording) for i in instructions(text)] == [(1, True), (2, False), (3, True)]
+
+
 def test_pasal_go_from_z_to_aa():                                        # UU 1/2025, UU 19/2003
     assert sorted(["4", "3B", "3AA", "3", "3Z", "3A"], key=pasal_order) == ["3", "3A", "3B", "3Z", "3AA", "4"]
 

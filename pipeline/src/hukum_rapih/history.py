@@ -228,11 +228,10 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
                     point["counts"][kind] += 1
                     if kind != "dihapus" and num not in unreadable:
                         unreadable.append(num)
-            if not (entry or {}).get("changes"):
-                blind.add(by)
-                point["not_applied"].append({"by": by, "instruction": None,
-                                             "header": "teks perubahan belum dapat dibaca",
-                                             "affects_wording": True})
+            blind.add(by)
+            point["not_applied"].append({"by": by, "instruction": None,
+                                         "header": "teks perubahan belum dapat dibaca",
+                                         "affects_wording": True})
         point["missing_before"] = missing
         point["unreadable"] = sorted(unreadable, key=amendments.pasal_order)
         if blind_here or not (found or enacts):
