@@ -713,6 +713,9 @@ def run(root: Path, jenis: tuple[str, ...] = JENIS, limit: int = 0, only: set[st
             if isinstance(read, Read) and read.stats.get("ocr_missing"):
                 yield f"STOP no OCR on this runner: {read.stats['ocr_missing']}"
                 return
+            if only and isinstance(read, Exception) and paths(root, m.jenis, m.tahun, m.id)[0].exists():
+                yield f"skip {m.id}: not read again, its stored text is kept: {type(read).__name__}: {str(read)[:120]}"
+                continue
             s = store(root, m, read, source)
             q = f" {s.pages} pages, {s.quality.known:.3f} known" if s.quality else ""
             yield f"{'FAIL' if s.verdict == 'failed' else 'ok'} {m.id} {s.verdict}{q}" + \
