@@ -32,6 +32,9 @@ NOISE_RE = re.compile(
 # 2011 PP print it: "depkumham.go.id"), BPHN's (11 UU of 1958) and a ministry's JDIH stamp
 # ("jdih.lkpp.go.id", OCR "jdih.Ikpp.go.id"); 2026-12-23: PP 10/2011 kept 40.
 SITE = r"(?:www\.)?(?:(?:djpp\.)?(?:dep|kemen)kumham|bphn|jdih\.[a-z]+)\.go\.id"
+# a region's JDIH stamp, as OCR reads it too: "http://jdih.pemalangkab.go.id/" twice on each page, "jdih.
+# pemalangkab.go.id! 8" (2026-12-28: Perda Kab. Pemalang 1/2012, 5/2022)
+REGION_SITE = r"(?:https?\s?:\s?/+)?(?:www\.)?jdih\.\s?[a-z-]+\.\s?go[., ]\s?id[\w!/]{0,2}"
 # Lines that are never content, wherever they appear on a page (after Pasal.id).
 NEVER_CONTENT_RE = re.compile(
     r"^(?:"
@@ -43,6 +46,7 @@ NEVER_CONTENT_RE = re.compile(
     r"|(?:www\.)?dpr\.go\.id"
     # the ministry's site, alone or with its name on the same line (2026-11-28: UU 9/1976, UU 8/1981)
     rf"|{SITE}(?:\s+{SITE})*(?:\s+ditjen\s+Peraturan\s+Perundang-undangan)?\.?"
+    rf"|{REGION_SITE}(?:\s+{REGION_SITE})*(?:\s+\d{{1,3}})?"
     r"|ditjen\s+Peraturan\s+Perundang-undangan"
     r"|file:///\S+"
     # a web page printed from a browser (BPK's UU 19/2003): header "4/3/24, 9:34 AM <page title>",
@@ -427,6 +431,9 @@ def is_page_turn(line: str) -> bool:
     return tail in PAGE_TURN_ENDINGS and not head.endswith(".") and len(head.split()) <= 4
 
 
+# a heading announced with a longer run of dots: "BAB XIII………………", "Paragraf 6…….", "Pasal 11.........."
+HEADING_TURN_RE = re.compile(r"^(?:BAB\s+[IVXLC]+|Bagian\s+\w+|Paragraf\s+\d+|Pasal\s+\d+[A-Z]?)\s*[.…]{2,}$")
+
 CATCHWORD_ZONE = 2  # only the last lines of a page
 
 
@@ -453,7 +460,7 @@ def clean_lines(pages: list[list[str]], stats: dict | None = None) -> list[str]:
     kept = []
     for i, ln in enumerate(out):
         near = out[max(0, i - 3):i] + out[i + 1:i + 4]
-        if is_page_turn(ln) and any(_announces(ln, o) for o in near):
+        if (is_page_turn(ln) or HEADING_TURN_RE.match(ln)) and any(_announces(ln, o) for o in near):
             continue
         kept.append(_cut_page_turn_tail(ln, near))
     return [CONTROL_CHAR_RE.sub("\ufffd", ln) for ln in kept]

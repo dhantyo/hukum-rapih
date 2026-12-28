@@ -61,6 +61,7 @@ CASES = [
     ("old spelling", "Dikeluarkan di Jakarta", Kind.CLOSING, ()),
     ("OCR", "Disahkah di Jakarta", Kind.CLOSING, ()),
     ("old spelling", "Disjahkan di Djakarta", Kind.CLOSING, ()),
+    ("Perda Prov. Jawa Tengah 7/1990", "Semarang, 24 Maret 1990", Kind.PLACE_AND_DATE, ()),
     ("UU 14/2013", "LAMPIRAN", Kind.LAMPIRAN, ()),
     ("UU 14/2013", "LAMPIRAN I", Kind.LAMPIRAN, ()),
     ("UU 14/2013", "Salinan sesuai dengan aslinya", Kind.SALINAN, ()),
@@ -106,6 +107,7 @@ def test_a_line_is_of_its_class_with_its_fields(law, line, kind, fields):
     ("PRESIDEN", Kind.OPENING),                            # the crest caption
     ("Penjelasan pasal ini", Kind.PENJELASAN),
     ("Disahkan oleh", Kind.CLOSING),
+    ("Semarang, 24 Maret 1990 Nomor 5", Kind.PLACE_AND_DATE),
     ("LAMPIRAN UNDANG-UNDANG", Kind.LAMPIRAN),
     ("Huruf 12 dan huruf 13", Kind.PENJELASAN_LABEL),
     ("Mengetahui bahwa hal itu", Kind.ATTESTATION),
@@ -138,7 +140,7 @@ def test_every_line_class_has_a_case():
 
 def test_every_rule_of_the_inventory_is_in_the_registry_once():
     ids = [i for entry in (JOIN_PASAL, RESTORE_PASAL, *REPAIRS, *RULES) for i in entry.ids]
-    assert sorted(ids, key=lambda i: int(i[1:])) == [f"L{n}" for n in range(1, 34)]
+    assert sorted(ids, key=lambda i: int(i[1:])) == [f"L{n}" for n in range(1, 35)]
 
 
 def test_every_registry_entry_names_a_test_that_exists():

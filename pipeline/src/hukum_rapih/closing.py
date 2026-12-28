@@ -21,15 +21,20 @@ import re
 
 ORDER_RE = re.compile(r"^Agar (?:supaya )?setiap orang", re.IGNORECASE)
 # "Disahkan di Jakarta", "Disahkan di Jakarta pada" (date on the next line), "Disahkan di" (place blank)
-SIGNED_RE = re.compile(r"^(Disahkan|Disahkah|Disjahkan|Ditetapkan|Dikeluarkan)(?: di(?:\s*:)?(?: (?P<place>.+?))?)?(?: pada)?[.,]?$", re.IGNORECASE)
+SIGNED_RE = re.compile(r"^(Disahkan|Disahkah|Disjahkan|Ditetapkan|Dikeluarkan)(?: di(?:\s*:)?(?: (?P<place>.+?))?)?(?: pada(?: tanggal (?P<date>.+?))?)?[.,]?$", re.IGNORECASE)
 PROMULGATED_RE = re.compile(r"^(Diundangkan|Diumumkan)(?: di(?:\s*:)?(?: (?P<place>.+?))?)?(?: pada(?: tanggal (?P<date>.+?))?)?[.,]?$", re.IGNORECASE)
 DATE_RE = re.compile(r"^(?:pada )?tanggal (?P<date>[^\s:,.;].*?)\.?$", re.IGNORECASE)
 # regional regulations print a mark after the word ("pada tanggal : 25 November 2013", "pada tanggal,
 # 30 Desember 2020"), often with the day left blank or written in by hand (C13)
 MARKED_DATE_RE = re.compile(r"^(?:pada )?tanggal\s*(?:[:,.;]\s*(?P<date>.*?)\.?)?$", re.IGNORECASE)
-READABLE_DATE_RE = re.compile(
-    r"^(?:0?[1-9]|[12]\d|3[01])\s*(?:D?januari|[FP]ebruari|Maret|April|Mei|D?juni|D?juli|Agustus|September"
-    r"|Oktober|[NV]o[pv]ember|Desember)\s*(?:19|20)\d\d\b", re.IGNORECASE)
+READABLE_DATE = (r"(?:0?[1-9]|[12]\d|3[01])\s*(?:(?:D?januari|[FP]ebruari|Maret|April|Mei|D?juni|D?juli|Agustus"
+                 r"|September|Oktober|[NV]o[pv]ember|Desember)\s*|[-–/.]\s*(?:0?[1-9]|1[0-2])\s*[-–/.]\s*)(?:19|20)\d\d")
+READABLE_DATE_RE = re.compile(rf"^{READABLE_DATE}\b", re.IGNORECASE)
+# a date line with an initial's stamp or a misread "pada" before it ("Kasubbag Kumdang pada tanggal, 19
+# Januari 2012"), not a letter's date ("Surat Keputusan tanggal 23 Desember 1986") (C14)
+STAMPED_DATE_RE = re.compile(rf"^(?!.*\bKeputusan\b).{{1,50}}tanggal\W{{0,3}}(?P<date>{READABLE_DATE})\W{{0,2}}$", re.IGNORECASE)
+# the signing of an older regional regulation is its place and date alone: "Semarang, 24 Maret 1990" (C15)
+PLACE_DATE_RE = re.compile(rf"^(?P<place>[A-Z][A-Za-z -]{{2,30}}),\s*(?:tanggal\s+)?(?P<date>(?i:{READABLE_DATE}))\W{{0,2}}$")
 OLD_PLACE_DATE_RE = re.compile(r"^(?P<place>D[j]?akarta|Jogjakarta|Yogyakarta),? (?:pada )?tanggal (?P<date>.+?)\.?$", re.IGNORECASE)
 LN_RE = re.compile(r"^LEMBARAN NEGARA(?: REPUBLIK INDONESIA)?(?: TAHUN (?P<y1>\d{4}))? NOMOR (?P<n>\d+)(?: TAHUN (?P<y2>\d{4}))?", re.IGNORECASE)
 TTD_RE = re.compile(r"^t\.?t\.?d\.?$", re.IGNORECASE)
@@ -78,6 +83,10 @@ def parse(lines: list[str]) -> dict:
             office = []
             if m["place"]:
                 block["place"] = m["place"]
+            if m["date"]:
+                block["date"] = m["date"]
+        elif (m := PLACE_DATE_RE.match(line)) and block is None:
+            block = out["signed"] = {"place": m["place"], "date": m["date"]}
         elif m := OLD_PLACE_DATE_RE.match(line):
             block = out.setdefault("signed", {})
             block.update(place=m["place"], date=m["date"])
@@ -86,6 +95,8 @@ def parse(lines: list[str]) -> dict:
         elif (m := MARKED_DATE_RE.match(line)) and block is not None:
             if READABLE_DATE_RE.match(m["date"] or ""):      # a blank or misread day is no date, and no name
                 block["date"] = m["date"]
+        elif (m := STAMPED_DATE_RE.match(line)) and block is not None and "date" not in block:
+            block["date"] = m["date"]
         elif TTD_RE.match(line):
             if office and not office[-1].endswith((",", ".")):
                 office[-1] += ","                # "ttd." ends an office printed without a comma

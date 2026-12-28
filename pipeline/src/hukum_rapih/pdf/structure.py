@@ -26,7 +26,8 @@ from .tables import join as join_tables
 from .tables import table_of
 from .vocabulary import CLOSING_LINES, PEMBUKAAN_HEADS
 
-PARSER_VERSION = 46  # 46: a misread heading the headings around it confirm ("Pasa 42", "1 Pasal 39") is restored, and the pasal after a lost heading are read when they go on in order (rules L33, S55; 2026-12-28: Perda Kab. Kutai Kertanegara 4/2019, Perda Kab. Sintang 3/2009)
+PARSER_VERSION = 47  # 47: a place and a date alone after the last pasal are the signing (rules L34, S57; 2026-12-28: Perda Prov. Jawa Tengah 7/1990 "Semarang, 24 Maret 1990"), and a law whose Pasal 1 lost its heading opens at Pasal 2 (S56)
+# 46: a misread heading the headings around it confirm ("Pasa 42", "1 Pasal 39") is restored, and the pasal after a lost heading are read when they go on in order (rules L33, S55; 2026-12-28: Perda Kab. Kutai Kertanegara 4/2019, Perda Kab. Sintang 3/2009)
 # 45: in a Penjelasan "Pasal 8 : Cukup jelas." and "Pasal 12 ayat (2) : …" open the pasal, their text under it (rule S54; 2026-12-28: Perda Kota Surabaya 9/2010 had no pasal in its Penjelasan)
 # 44: the MPR's amendments of the UUD print only the pasal they change (rule S53; 2026-12-28: the first two opened with Pasal 5 and Pasal 18 and gave no text)
 # 42: a later page of a table loses only a heading it repeats, a row that runs on under a tall cell joins that cell, and a repeated heading counts as left out (rule S44; 2026-12-25: UU 23/2014 lost 5 rows, Perpres 59/2017 a third of its words)
@@ -693,20 +694,41 @@ def pasal_follows_or_misprinted(ctx: Context, line: Line, view: View) -> bool:
 
 def pasal_after_a_lost_one(ctx: Context, line: Line, view: View) -> bool:
     """A later pasal whose own next heading goes on from it, after one or more whose heading the copy
-    lost (S55): Pasal 47, then "Pasal 49", "Pasal 50" …. It stands after a sentence or a title and
-    opens a pasal: a reference on its own line goes on in small letters. The lost heading may not come
+    lost (S55): Pasal 47, then "Pasal 49", "Pasal 50" …. A reference on its own line goes on in small
+    letters. The lost heading may not come
     later (pages scanned out of order), and what an amending law prints is another law's wording."""
     num, nxt = line.get(Kind.PASAL)[0], next(iter(view.ahead(1)), None)
-    return (num.isdigit() and int(num) > ctx.last_pasal > 0 and next_heading(view) == int(num) + 1
-            and (after_sentence(view) or after_title(ctx)) and not quote_follows(view)
+    return (num.isdigit() and int(num) > ctx.last_pasal > 0 and goes_on(ctx, view, int(num)) and not quote_follows(view)
             and nxt is not None and not nxt.text[:1].islower()
-            and not amends_so_far(ctx.doc) and not pasal_to_come(view, ctx.last_pasal + 1))
+            and not amends_so_far(ctx.doc) and not pasal_to_come(view, str(ctx.last_pasal + 1)))
 
 
-def pasal_to_come(view: View, n: int) -> bool:
-    """Pasal ``n`` stands as a heading further on, before the law's closing or Penjelasan."""
+def pasal_to_come(view: View, num: str) -> bool:
+    """Pasal ``num`` stands as a heading further on, before the law's closing or Penjelasan."""
     rest = takewhile(lambda ln: Kind.PENJELASAN not in ln and Kind.CLOSING not in ln, view.ahead(len(view.lines)))
-    return any(ln.get(Kind.PASAL) == (str(n),) for ln in rest)
+    return any(ln.get(Kind.PASAL) == (num,) for ln in rest)
+
+
+def goes_on(ctx: Context, view: View, n: int) -> bool:
+    """The next heading is Pasal ``n`` + 1, and this one stands after a sentence or a title, or the one
+    after that is ``n`` + 2 (a title without a number over each pasal: PP 102/1961)."""
+    ahead = (ln.get(Kind.PASAL)[0] for ln in view.ahead(len(view.lines)) if Kind.PASAL in ln)
+    after_next = [next(ahead, ""), next(ahead, "")]
+    return next_heading(view) == n + 1 and (
+        after_sentence(view) or after_title(ctx) or after_next == [str(n + 1), str(n + 2)])
+
+
+def pasal_2_opens_the_body(ctx: Context, line: Line, view: View) -> bool:
+    """"Pasal 2" before "Pasal 3", with no Pasal 1 or Pasal II to come: the copy lost the heading of
+    Pasal 1, whose text stays in the Pembukaan (S56)."""
+    return (line.get(Kind.PASAL)[0] == "2" and next_heading(view) == 3
+            and (after_sentence(view) or after_title(ctx))
+            and not pasal_to_come(view, "1") and not pasal_to_come(view, "II"))
+
+
+def signs_the_law(ctx: Context, line: Line, view: View) -> bool:
+    """"Semarang, 24 Maret 1990" after the last pasal's sentence (S57)."""
+    return after_sentence(view) and next_heading(view) is None and ctx.last_pasal > 0
 
 
 def after_title(ctx: Context) -> bool:
@@ -1403,6 +1425,7 @@ ATTESTATION_OPENS = Cell("attestation_opens", ("S38",), Kind.ATTESTATION, always
                          State.CLOSING)
 # after the first pasal, before a state's own cells: what ends or interrupts a part
 CLOSING_OPENS = Cell("closing_opens", ("S16",), Kind.CLOSING, always, take_closing_line, State.CLOSING)
+SIGNED_AT = Cell("place_and_date", ("S57",), Kind.PLACE_AND_DATE, signs_the_law, take_closing_line, State.CLOSING)
 LAMPIRAN_OPENS = Cell("lampiran_opens", ("S23",), Kind.LAMPIRAN, always, take_lampiran, State.LAMPIRAN)
 SALINAN_OPENS = Cell("salinan_opens", ("S24",), Kind.SALINAN, always, take_salinan, State.SALINAN)
 # the rule above "CATATAN" is left out; the note opens on the line under it
@@ -1433,6 +1456,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         BAB_BEFORE_PASAL, BAGIAN, PARAGRAF,
         Cell("pasal_1_read_as_i_in_bab", ("S30",), Kind.PASAL, pasal_1_read_as_i_in_bab, take_pasal_1_as_i, State.BODY),
         *PASAL_FIRST,
+        Cell("pasal_2_first", ("S56",), Kind.PASAL, pasal_2_opens_the_body, take_pasal_after_a_lost_one, State.BODY),
         Cell("only_pasal", ("S49",), Kind.NAMED_PASAL, names_the_only_pasal, take_named_pasal, State.BODY),
         Cell("diktum_first", ("S50",), Kind.DIKTUM, diktum_opens, take_diktum, State.DIKTUM),
         OPENING, PREAMBLE_LABEL,
@@ -1441,7 +1465,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         Cell("preamble_text", ("S11",), None, always, take_text),
     ),
     State.BODY: (
-        *OPENERS,
+        *OPENERS, SIGNED_AT,
         Cell("bab", ("S5", "S6"), Kind.BAB, bab_follows, take_bab), BAGIAN, PARAGRAF, PASAL_I,
         Cell("pasal", ("S1", "S2", "S3", "S4", "G7"), Kind.PASAL, pasal_follows_or_misprinted, take_pasal),
         Cell("pasal_after_a_lost_one", ("S55",), Kind.PASAL, pasal_after_a_lost_one, take_pasal_after_a_lost_one),
@@ -1465,7 +1489,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         LIST_ITEM, TEXT,
     ),
     State.AMENDING: (
-        *OPENERS,
+        *OPENERS, SIGNED_AT,
         Cell("own_pasal_2", ("S28", "S29"), Kind.PASAL, own_pasal_2, read_again, State.BODY),
         Cell("amendment_point", ("S42",), Kind.LIST_ITEM, next_amendment_point, take_amendment_point),
         Cell("quoted_pasal_1", ("S27", "S29"), Kind.PASAL, is_pasal_1, take_quoted_pasal_1, State.QUOTED),

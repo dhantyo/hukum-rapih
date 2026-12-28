@@ -182,6 +182,27 @@ def test_a_later_pasal_that_does_not_follow_a_lost_heading_is_text(lines):
     assert "Pasal 7" not in [b.label for b in kinds(doc, "pasal")]
 
 
+def test_titles_without_a_number_do_not_hide_the_pasal_after_a_lost_heading():
+    """PP 102/1961 prints "Pasal 16," and a title over each pasal: Pasal 17 to 22 were lost with it."""
+    doc = parse_lines(["Menimbang : a. bahwa x;", "Pasal 1", "Satu.", "Kepegawaian", "Pasal 2,", "Dua.", "Tahun Buku",
+                       "Pasal 3", "Tiga.", "Anggaran", "Pasal 4", "Empat.", "Laba", "Pasal 5", "Lima."])
+    assert [b.label for b in kinds(doc, "pasal")] == ["Pasal 1", "Pasal 3", "Pasal 4", "Pasal 5"]
+
+
+def test_a_law_whose_pasal_1_lost_its_heading_opens_at_pasal_2():
+    """2026-12-28: Perda Kota Depok 5/2015 gave no pasal at all."""
+    lines = ["Menimbang : a. bahwa x;", "Menetapkan : PERATURAN DAERAH TENTANG X.", "Dalam Peraturan ini:", "Isi.",
+             "Pasal 2", "Dua.", "Pasal 3", "Tiga."]
+    assert [b.label for b in kinds(parse_lines(lines), "pasal")] == ["Pasal 2", "Pasal 3"]
+    amending = [*lines, "Pasal II", "Peraturan ini berlaku."]
+    assert "Pasal 3" not in [b.label for b in kinds(parse_lines(amending), "pasal")]
+
+
+def test_the_heading_without_its_number_is_the_one_missing():
+    assert normalise(["Pasal", "Satu.", "Pasal 2", "Pasal ⟦?⟧", "Tiga.", "Pasal 4"]) == [
+        "Pasal 1", "Satu.", "Pasal 2", "Pasal 3", "Tiga.", "Pasal 4"]
+
+
 def test_bab_numbered_in_words():                                     # 1950s: "Bab Pertama"
     doc = parse_lines(["Menimbang : a. bahwa x;", "Bab Pertama", "Ketentuan Umum", "Pasal 1", "x.",
                        "Bab Kedua", "Pajak", "Pasal 2", "y."])

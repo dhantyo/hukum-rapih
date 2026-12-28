@@ -50,6 +50,7 @@ class Kind(StrEnum):
     PENJELASAN_PART = "penjelasan_part"
     PENJELASAN_LABEL = "penjelasan_label"
     CLOSING = "closing"
+    PLACE_AND_DATE = "place_and_date"
     LAMPIRAN = "lampiran"
     SALINAN = "salinan"
     ATTESTATION = "attestation"
@@ -125,6 +126,7 @@ HEAD_DOT_RE = re.compile(r"^((?:BAB|Bab|BAGIAN|Bagian|PARAGRAF|Paragraf|Pasal|PA
 # "Fasal" stands only in scans of 2019 to 2021 there, so it is no old spelling
 MISREAD_PASAL_RE = re.compile(r"^(?:Pasa[i1!|t]|Fasal|Psal|Pasl|Pnsal|Pasel)\s+(\d+[A-Z]?\.?)$")
 CLEAN_PASAL_RE = re.compile(r"^Pasal (\d+)$")
+BARE_PASAL_RE = re.compile(r"^(?:Pasal|PASAL)(?:\W{0,2}| ⟦\?⟧)$")
 ROMAN_PASAL_RE = re.compile(r"^Pasal [IVXLC]+$")
 GLUED_PASAL_RE = re.compile(r"^(?:PASAL|Pasal)\s*(\d+[A-Z]?|[IVXLC]+)$")
 
@@ -215,6 +217,9 @@ def _restore_misread(lines: list[str]) -> list[str]:
         for k in range(last_at + 1, at) if 0 < number - wanted <= LOST_HEADINGS else ():
             if read := next((n for n in range(wanted, number) if _reads_as_pasal(lines[k], n)), None):
                 out[k], wanted = RESTORE_PASAL.fix(str(read)), read + 1
+        bare = [k for k in range(last_at + 1, at) if BARE_PASAL_RE.match(lines[k])]
+        if number - wanted == 1 and len(bare) == 1:      # its number not printed, or illegible
+            out[bare[0]], wanted = RESTORE_PASAL.fix(str(wanted)), number
         # any other number is a reference on its own line, unless the headings go on from it
         if number in (1, wanted) or last < number == after - 1:
             last_at, last = at, number
@@ -299,6 +304,11 @@ RULES = (
     Rule(Kind.CLOSING, ("L21", "L22"), "UU 4/2009, 25/1956, 1/1945 (v3, v5); old spelling, OCR",
          "test_closing::test_closing_kept_line_by_line, test_closing_variants_end_the_last_pasal",
          _regex(rf"^(?:{alternatives(CLOSING_LINES)})")),
+    # the signing of a regional regulation until the 1990s: a place and a date alone on the line
+    Rule(Kind.PLACE_AND_DATE, ("L34",), "2026-12-28: Perda Prov. Jawa Tengah 7/1990 'Semarang, 24 Maret 1990' (v47)",
+         "test_closing::test_a_place_and_date_after_the_last_pasal_is_the_signing",
+         _regex(r"^[A-Z][A-Za-z -]{2,30},\s*(?:tanggal\s+)?\d{1,2}\s+(?i:d?januari|[fp]ebruari|maret|april|mei|d?juni"
+                r"|d?juli|agustus|september|oktober|[nv]o[pv]ember|desember)\s+\d{4}\W{0,2}$")),
     Rule(Kind.LAMPIRAN, ("L23",), "UU 14/2013 (v7)", "test_penjelasan::test_lampiran_after_the_penjelasan",
          _regex(r"^LAMPIRAN(?:\s+[IVXLC]+)?$")),
     Rule(Kind.SALINAN, ("L24",), "UU 14/2013, 2/2025 (v7)",
