@@ -39,10 +39,14 @@ versions:
   date: '2001-11-09'
   date_basis: tanggal_penetapan
   text: uud-perubahan_3_2001_2001-11-09.txt
-  pasal_count: 1
-  parser_version: 18
+  pasal_count: 23
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 11f12075a6c51610d4ea94361ec315079b9f8f583731e4d84d47556bbfe960e6
+  checks:
+    version: 4
+    failed: []
+    word_coverage: 1.0
 bpk:
   id: 101646
   files:

@@ -10,19 +10,15 @@ import { Fold, FoldChevron } from "./law-fold.tsx";
 
 const CLOSED = ":not([open])";
 
+// WARNING: a top-level fold holds its heading's margin inside its box, so pulling it up with a negative margin covers the closed heading above it and takes its clicks.
 const styles = stylex.create({
-  chapterFold: {
-    marginBlockEnd: {
-      [CLOSED]: `calc(${space.s4} - ${space.s7})`,
-      default: 0,
-    },
-  },
   topChapterFold: {
     marginBlockEnd: {
-      [CLOSED]: `calc(-1 * ${space.s7})`,
-      default: 0,
+      [CLOSED]: 0,
+      default: space.s7,
     },
   },
+  afterChapter: { marginBlockStart: 0 },
   hitChapter: {
     paddingBlockEnd: space.s1,
     paddingBlockStart: space.s4,
@@ -61,6 +57,8 @@ export const HeadingSection = (props: {
   label?: string;
   id?: string;
   first: boolean;
+  /** The node before it is a BAB too, whose fold keeps the space between the two. */
+  afterChapter?: boolean;
   top: boolean;
   children: JSX.Element;
 }) => {
@@ -76,8 +74,8 @@ export const HeadingSection = (props: {
       id={props.id}
       top={props.top}
       class={
-        props.node.tag === "chapter"
-          ? css(styles.chapterFold, props.top && styles.topChapterFold)
+        props.node.tag === "chapter" && props.top
+          ? css(styles.topChapterFold)
           : undefined
       }
       head={
@@ -86,7 +84,8 @@ export const HeadingSection = (props: {
             lawText.chapter,
             headingStyle(props.node.tag),
             props.node.tag === "chapter" ? styles.hitChapter : styles.hitPart,
-            props.first && props.top && styles.firstChapter
+            props.first && props.top && styles.firstChapter,
+            props.afterChapter === true && props.top && styles.afterChapter
           )}
         >
           <FoldChevron />
