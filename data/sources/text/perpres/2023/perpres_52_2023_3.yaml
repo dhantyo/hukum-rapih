@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/320354/Perpres%20Nomor%2052%20Tahu
 sha256: a9a8e6721ff638143565259504a4fb7376f50442e416e1821b5df0933daa43dd
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 288
 ocr:
   engine: indra
@@ -31,6 +31,7 @@ quality:
   words: 56694
   known: 0.986
   low_pages: []
+  doubtful_pages: []
   blank_pages: []
   maps: []
   languages: {}

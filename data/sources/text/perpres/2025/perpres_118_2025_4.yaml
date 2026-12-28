@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/404245/Perpres%20Nomor%20118%20Tah
 sha256: aca0bc4b76f34b813a69767593d3b70e203d2843801e7df1c03d47c1207f3d79
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 304
 ocr:
   engine: indra
@@ -32,6 +32,7 @@ quality:
   words: 49496
   known: 0.991
   low_pages: []
+  doubtful_pages: []
   blank_pages: []
   maps: []
   languages: {}
