@@ -856,6 +856,40 @@ tables:
     col: 0
     rows: 1
     cols: 3
+- page: 78
+  first: 3
+  last: 13
+  header: 0
+  rows:
+  - - Uralar
+    - •ahun 2020 (Auditeay
+    - • rahun 2019 (Audited)
+  - - Pendapatan PBB Perkebunan
+    - 2.875.110.174.042
+    - 2.679.871.714.018
+  - - Pendapatan PBB Kehutanan
+    - 736.092.315.967
+    - 707.311.119.548
+  - - Pendapatan PBB Pertambangan Mineral dan Batubara
+    - 3.624.067.977.841
+    - 3.488.813.971.721
+  - - Pendapatan PBB Pertambangan Minyak Bumi dan Gas Bumi Pendapatan PBB Pertambangan Panas Bumi
+    - 14.020.848.448.733
+    - 14.254.853.341.298
+  - - ''
+    - 453.101.854.619
+    - 368.605.843.245
+  - - Pendapatan PBB Lainnya
+    - 164.257.323.164
+    - 128.202.931.607
+  - - Jumlah
+    - 21.873.478.094.366
+    - 21.627.658.921.437
+  spans:
+  - row: 4
+    col: 0
+    rows: 2
+    cols: 1
 - page: 79
   first: 5
   last: 14
@@ -2740,6 +2774,43 @@ tables:
     col: 0
     rows: 1
     cols: 2
+- page: 147
+  first: 4
+  last: 20
+  header: 0
+  rows:
+  - - Koreksi Nitai Aset Non Revaluasi
+    - 31 Desember 2020 (Audited)
+    - 31 Desember 2019 (Audited)
+  - - 1. Koreksi Nilai Aset Tetap Non Revaluasi pada K/L
+    - 59.104.912.220.029
+    - (74.763.226.060.772)
+  - - '2. Koreksi Nilai Aset Lainnya Non Revaluasi pada KIL
+
+      3. Koreksi Nilai Aset Tetap Non Revaluasi pada BUN'
+    - (1.680.370.687.043)
+    - 2.942.057.554.556
+  - - ''
+    - (2.268.049.973)
+    - (3.670.950.852)
+  - - 4. Koreksi Nilai Aset Lainnya Non Revaluasi pada BUN
+    - 15.705.822.438.822
+    - (5.381.414.523.626)
+  - - 5. Penyesuaian Konsolidasi Jumlah
+    - (1.830.941.809.421)
+    - (4.868.822.846.000)
+  - - ''
+    - 71.297.154.112.414
+    - (82.075.076.826.694)
+  spans:
+  - row: 2
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 5
+    col: 0
+    rows: 2
+    cols: 1
 - page: 153
   first: 7
   last: 12
