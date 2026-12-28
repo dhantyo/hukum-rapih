@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_54_2020_2020-04-03.txt
   pasal_count: 13
-  parser_version: 42
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a75f3155e53d975e687187514e4c2b31f439d8a89829a55b5ab05150741c99da
   extra_pdf_sha256:
@@ -40,7 +40,7 @@ versions:
   ocr_fixed: 12
   ocr_unknown: 12
   checks:
-    version: 3
+    version: 4
     failed: []
     word_coverage: 0.9999
     ocr_unknown_rate: 0.0015
@@ -88,4 +88,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: lines of slanted scans read again (pdf/slant.py, 2026-12-28)

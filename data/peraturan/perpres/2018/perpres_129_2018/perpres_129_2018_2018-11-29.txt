@@ -3994,9 +3994,7 @@ ATTACHMENT Lampiran IV
 
     KEMENTERIAN NEGARA/LEMBAGA: [999] BENDAHARA UMUM NEGARA
 
-    UNIT ORGANISASI [999.01]
-
-    BA BUN PENGELOLAAN UTANG PEMERINTAH
+    UNIT ORGANISASI [999.01] BA BUN PENGELOLAAN UTANG PEMERINTAH
 
     (dalam ribuan rupiah)
 
@@ -4445,31 +4443,23 @@ ATTACHMENT Lampiran IV
 
     FUNGSI, SUB FUNGSI, BELANJA
 
-    KODE SD BELANJA BELANJA
+    KODE SD BELANJA BELANJA JUMLAH
 
-    PROGRAM, KEGIATAN JUMLAH
-
-    BUNGA DAN BELANJA HIBAH
+    PROGRAM, KEGIATAN BUNGA DAN BELANJA HIBAH
 
     PEGAWAI BARANG
 
     PINJAMAN
 
-    (1) (2) (3) (4) (5) (6) (7)
-
-    (8)
+    (1) (2) (3) (4) (5) (6) (7) (8)
 
     03.02 PENANGGULANGAN BENCANA 0 0 0 119.030.000 119.030.000
 
-    999.02.07 Program Pengelolaan Hibah O 0 0 119.030.000
-
-    119.030.000
+    999.02.07 Program Pengelolaan Hibah O 0 0 119.030.000 119.030.000
 
     Negara
 
-    Pengelolaan Hibah Pencegahan PLN 0 0 0 119.030.000
-
-    119.030.000
+    Pengelolaan Hibah Pencegahan PLN 0 0 0 119.030.000 119.030.000
 
     Risiko Banjir
 
@@ -4477,9 +4467,7 @@ ATTACHMENT Lampiran IV
 
     River Basins (FMSRB)
 
-    04 EKONOMI 777.170.000
-
-    777.170.000
+    04 EKONOMI 777.170.000 777.170.000
 
     (-3/48-)
 
@@ -4634,9 +4622,7 @@ ATTACHMENT Lampiran IV
 
     KEMENTERIAN NEGARA/LEMBAGA: [999] BENDAHARA UMUM NEGARA
 
-    UNIT ORGANISASI
-
-    [999.02] BA BUN PENGELOLAAN HIBAH
+    UNIT ORGANISASI [999.02] BA BUN PENGELOLAAN HIBAH
 
     (dalam ribuan rupiah)
 
@@ -6419,9 +6405,9 @@ ATTACHMENT Lampiran IV
 
     JENIS BELANJA
 
-    FUNGSI, SUB FUNGSI, PROGRAM, BELANJA JUMLAH
+    FUNGSI, SUB FUNGSI, PROGRAM,
 
-    KODE SD BELANJA BELANJA
+    KODE SD BELANJA BELANJA BELANJA JUMLAH
 
     KEGIATAN BELANJA SUBSIDI
 
@@ -6694,9 +6680,7 @@ ATTACHMENT Lampiran IV
 
     KEMENTERIAN NEGARA/LEMBAGA [999] BENDAHARA UMUM NEGARA
 
-    [999.07] BA BUN PENGELOLAAN BELANJA SUBSIDI
-
-    UNIT ORGANISASI
+    UNIT ORGANISASI [999.07] BA BUN PENGELOLAAN BELANJA SUBSIDI
 
     (dalam ribuan rupiah)
 
@@ -6904,57 +6888,243 @@ ATTACHMENT Lampiran IV
 
     (dalam ribuan rupiah)
 
-    JENIS BELANJA
+    TABLE
+      TR
+        TH{rowspan 2}
+          KODE
 
-    FUNGSI, SUB FUNGSI, PROGRAM, SD BELANJA BELANJA BELANJA JUMLAH
+        TH{rowspan 2}
+          FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
 
-    KODE BELANJA SUBSIDI
+        TH{rowspan 2}
+          SD
 
-    KEGIATAN
+        TH{colspan 4}
+          JENIS BELANJA
 
-    PEGAWAI BARANG MODAL
+        TH{rowspan 2}
+          JUMLAH
 
-    (3) (4) (5) (6) (7) (8)
+      TR
+        TH
+          BELANJA PEGAWAI
 
-    (1) (2)
+        TH
+          BELANJA BARANG
 
-    0 0 12.000.000 12.000.000
+        TH
+          BELANJA MODAL
 
-    d. Subsidi BMDTP Obat dan Makanan 0
+        TH
+          BELANJA SUBSIDI
 
-    0 0 0 29.503.224.800 29.503.224.800
+      TR
+        TH
+          (1)
 
-    04.03 PERTANIAN, KEHUTANAN,
+        TH
+          (2)
 
-    PERIKANAN, DAN KELAUTAN
+        TH
+          (3)
 
-    0 0 29.503.224.800 29.503.224.800
+        TH
+          (4)
 
-    0
+        TH
+          (5)
 
-    999.07.11 Program Pengelolaan Subsidi
+        TH
+          (6)
 
-    O 0 29.503.224.800 29.503.224.800
+        TH
+          (7)
 
-    Pengelolaan Subsidi Pupuk RM O
+        TH
+          (8)
 
-    0 0 29.503.224.800 29.503.224.800
+      TR
+        TC
+        TC
+          d. Subsidi BMDTP Obat dan Makanan
 
-    0
+        TC
+        TC
+          0
 
-    1 Subsidi Pupuk
+        TC
+          0
 
-    0 159.971.896.000 159.971.896.000
+        TC
+          0
 
-    04.05 BAHAN BAKAR DAN ENERGI 0
+        TC
+          12.000.000
 
-    0 0 0 159.971.896.000 159.971.896.000
+        TC
+          12.000.000
 
-    999.07.11 Program Pengelolaan Subsidi
+      TR
+        TC
+          04.03
 
-    RM 0 0 0 159.971.896.000 159.971.896.000
+        TC
+          PERTANIAN, KEHUTANAN, PERIKANAN, DAN KELAUTAN
 
-    |Pengelolaan Subsidi Energi
+        TC
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          29.503.224.800
+
+        TC
+          29.503.224.800
+
+      TR
+        TC
+          999.07.11
+
+        TC
+          Program Pengelolaan Subsidi
+
+        TC
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          29.503.224.800
+
+        TC
+          29.503.224.800
+
+      TR
+        TC
+        TC
+          Pengelolaan Subsidi Pupuk
+
+        TC
+          RM
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          29.503.224.800
+
+        TC
+          29.503.224.800
+
+      TR
+        TC
+          1
+
+        TC
+          Subsidi Pupuk
+
+        TC
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          29.503.224.800
+
+        TC
+          29.503.224.800
+
+      TR
+        TC
+          04.05
+
+        TC
+          BAHAN BAKAR DAN ENERGI
+
+        TC
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          159.971.896.000
+
+        TC
+          159.971.896.000
+
+      TR
+        TC
+          999.07.11
+
+        TC
+          Program Pengelolaan Subsidi
+
+        TC
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          159.971.896.000
+
+        TC
+          159.971.896.000
+
+      TR
+        TC
+        TC
+          Pengelolaan Subsidi Energi
+
+        TC
+          RM
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          159.971.896.000
+
+        TC
+          159.971.896.000
+
 
     (-20/48-)
 
@@ -10433,55 +10603,199 @@ ATTACHMENT Lampiran IV
 
     (dalam ribuan rupiah)
 
-    JENIS BELANJA
+    TABLE
+      TR
+        TH{rowspan 2}
+          KODE
 
-    FUNGSI, SUB FUNGSI, BELANJA BELANJA LAIN-JUMLAH
+        TH{rowspan 2}
+          FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
 
-    KODE SD
+        TH{rowspan 2}
+          SD
 
-    PROGRAM, KEGIATAN BELANJA PEGAWAI BELANJA BARANG
+        TH{colspan 4}
+          JENIS BELANJA
 
-    MODAL LAIN
+        TH{rowspan 2}
+          JUMLAH
 
-    (2) (3) (4) (5) (6) (7) (8)
+      TR
+        TH
+          BELANJA PEGAWAI
 
-    (1)
+        TH
+          BELANJA BARANG
 
-    646.018.430 646.018.430
+        TH
+          BELANJA MODAL
 
-    O1 PELAYANAN UMUM
+        TH
+          BELANJA LAIN. LAIN
 
-    01.01 LEMBAGA EKSEKUTIF DAN 0 0 0 646.018.430 646.018.430
+      TR
+        TH
+          (1)
 
-    LEGISLATIF, KEUANGAN DAN
+        TH
+          (2)
 
-    FISKAL, SERTA URUSAN LUAR
+        TH
+          (3)
 
-    NEGERI
+        TH
+          (4)
 
-    O 0 0 97.626.719 97.626.719
+        TH
+          (5)
 
-    999.99.13 Program Pengelolaan Transaksi
+        TH
+          (6)
 
-    Khusus
+        TH
+          (7)
 
-    0 0 0 97.626.719 97.626.719
+        TH
+          (8)
 
-    Pengelolaan Pembayaran Selisih RM
+      TR
+        TC
+          O1
 
-    Harga Beras Bulog
+        TC
+          PELAYANAN UMUM
 
-    O 0 0 97.626.719 97.626.719
+        TC
+        TC
+          0
 
-    1 Pembayaran Selisih Harga Beras
+        TC
+          0
 
-    Bulog
+        TC
+          0
 
-    0 0 0 548.391.711 548.391.711
+        TC
+          646.018.430
 
-    999.99.13 Program Pengelolaan Transaksi
+        TC
+          646.018.430
 
-    Khusus
+      TR
+        TC
+          01.01
+
+        TC
+          LEMBAGA EKSEKUTIF DAN LEGISLATIF, KEUANGAN DAN FISKAL, SERTA URUSAN LUAR NEGERI
+
+        TC
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          646.018.430
+
+        TC
+          646.018.430
+
+      TR
+        TC
+          999.99.13
+
+        TC
+          Program Pengelolaan Transaksi Khusus
+
+        TC
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          97.626.719
+
+        TC
+          97.626.719
+
+      TR
+        TC
+        TC
+          Pengelolaan Pembayaran Selisih Harga Beras Bulog
+
+        TC
+          RM
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          97.626.719
+
+        TC
+          97.626.719
+
+      TR
+        TC
+          1
+
+        TC
+          Pembayaran Selisih Harga Beras Bulog
+
+        TC
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          97.626.719
+
+        TC
+          97.626.719
+
+      TR
+        TC
+          999.99.13
+
+        TC
+          Program Pengelolaan Transaksi Khusus
+
+        TC
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          0
+
+        TC
+          548.391.711
+
+        TC
+          548.391.711
+
 
     (-43/48-)
 
@@ -10501,53 +10815,33 @@ ATTACHMENT Lampiran IV
 
     JENIS BELANJA
 
-    FUNGSI, SUB FUNGSI, BELANJA BELANJA LAIN-JUMLAH
+    FUNGSI, SUB FUNGSI,
 
-    KODE SD
+    KODE SD BELANJA BELANJA LAIN-JUMLAH
 
-    PROGRAM, KEGIATAN BELANJA PEGAWAI BELANJA BARANG LAIN
+    PROGRAM, KEGIATAN BELANJA PEGAWAI BELANJA BARANG
 
-    MODAL
+    MODAL LAIN
 
-    (5) (6) (7) (8)
+    (1) (2) (3) (4) (5) (6) (7) (8)
 
-    (1) (2) (3) (4)
-
-    0 0 548.391.711 548.391.711
-
-    RM 0
-
-    Pengelolaan Pembayaran Belanja
+    Pengelolaan Pembayaran Belanja RM 0 0 0 548.391.711 548.391.711
 
     Terkait Pengelolaan Kas Negara
 
-    0 0 548.391.711 548.391.711
-
-    0
-
-    Pembiayaan Operasional BUN
+    Pembiayaan Operasional BUN 0 0 0 548.391.711 548.391.711
 
     Pengelolaan Kas Negara
 
-    594.003.882 o 594.003.882
+    04 EKONOMI 594.003.882 o 594.003.882
 
-    04 EKONOMI 594.003.882
+    04.90 EKONOMI LAINNYA 0 594.003.882 0 0. 594.003.882
 
-    0 594.003.882 0 0.
-
-    04.90 EKONOMI LAINNYA 326.070.000
-
-    0 326.070.000 0 0
-
-    999.99.13 Program Pengelolaan Transaksi
+    999.99.13 Program Pengelolaan Transaksi 0 326.070.000 0 0 326.070.000
 
     Khusus
 
-    326.070.000 0 0 326.070.000
-
-    RM 0
-
-    Pengelolaan Transaksi Khusus
+    Pengelolaan Transaksi Khusus RM 0 326.070.000 0 0 326.070.000
 
     untuk Dana Dukungan Kelayakan
 
@@ -113132,59 +113426,330 @@ ATTACHMENT Lampiran XIII
 
     (dalam ribuan rupiah)
 
-    Setoran Bagian
+    TABLE
+      TR
+        TH
+          No
 
-    Nama Daerah Iuran Tetap Iuran Produksi Jumlah
+        TH
+          Nama Daerah
 
-    No Pemerintah
+        TH
+          Iuran Tetap
 
-    (1) (2) (3) (4) (5) (6)
+        TH
+          Setoran Bagian Pemerintah
 
-    19 Kab. Pamekasan 33.739 33.739
+        TH
+          Iuran Produksi
 
-    20 Kab. Pasuruan 87.046 87.046
+        TH
+          Jumlah
 
-    21 Kab. Ponorogo 231.198 231.198
+      TR
+        TH
+          (1)
 
-    22 Kab. Probolinggo 33.739 33.739
+        TH
+          (2)
 
-    23 Kab. Sampang 33.739 33.739
+        TH
+          (3)
 
-    Kab. Sidoarjo 33.739 33.739
+        TH
+          (4)
 
-    24
+        TH
+          (5)
 
-    Kab. Situbondo 37.009 37.009
+        TH
+          (6)
 
-    25
+      TR
+        TC
+          19
 
-    33.739 33.739
+        TC
+          Kab. Pamekasan
 
-    26 Kab. Sumenep
+        TC
+          33.739
 
-    Kab. Trenggalek 33.739 33.739
+        TC
+          -
 
-    27
+        TC
+          -
 
-    28 Kab. Tuban 33.739 33.739
+        TC
+          33.739
 
-    Kab. Tulungagung 33.739 33.739
+      TR
+        TC
+          20
 
-    29
+        TC
+          Kab. Pasuruan
 
-    Kota Blitar 33.739 33.739
+        TC
+          87.046
 
-    30
+        TC
+          -
 
-    Kota Kediri 33.739 33.739
+        TC
+          -
 
-    31
+        TC
+          87.046
 
-    32 Kota Madiun 33.739 33.739
+      TR
+        TC
+          21
 
-    |Kota Malang 33.739 33.739
+        TC
+          Kab. Ponorogo
 
-    33
+        TC
+          231.198
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          231.198
+
+      TR
+        TC
+          22
+
+        TC
+          Kab. Probolinggo
+
+        TC
+          33.739
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          33.739
+
+      TR
+        TC
+          23
+
+        TC
+          Kab. Sampang
+
+        TC
+          33.739
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          33.739
+
+      TR
+        TC
+          24
+
+        TC
+          Kab. Sidoarjo
+
+        TC
+          33.739
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          33.739
+
+      TR
+        TC
+          25
+
+        TC
+          Kab. Situbondo
+
+        TC
+          37.009
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          37.009
+
+      TR
+        TC
+          26
+
+        TC
+          Kab. Sumenep
+
+        TC
+          33.739
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          33.739
+
+      TR
+        TC
+          27
+
+        TC
+          Kab. Trenggalek
+
+        TC
+          33.739
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          33.739
+
+      TR
+        TC
+          28
+
+        TC
+          Kab. Tuban
+
+        TC
+          33.739
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          33.739
+
+      TR
+        TC
+          29
+
+        TC
+          Kab. Tulungagung
+
+        TC
+          33.739
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          33.739
+
+      TR
+        TC
+          30
+
+        TC
+          Kota Blitar
+
+        TC
+          33.739
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          33.739
+
+      TR
+        TC
+          31
+
+        TC
+          Kota Kediri
+
+        TC
+          33.739
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          33.739
+
+      TR
+        TC
+          32
+
+        TC
+          Kota Madiun
+
+        TC
+          33.739
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          33.739
+
+      TR
+        TC
+          33
+
+        TC
+          Kota Malang
+
+        TC
+          33.739
+
+        TC
+          -
+
+        TC
+          -
+
+        TC
+          33.739
+
 
     (-14/20-)
 

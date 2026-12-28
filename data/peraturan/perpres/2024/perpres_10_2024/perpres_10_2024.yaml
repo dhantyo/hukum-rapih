@@ -38,7 +38,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_10_2024_2024-01-26.txt
   pasal_count: 5
-  parser_version: 37
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 216ca056e8897ee202091fb77d6dbf43c14918f162362c312d494c798f4948a2
   ocr: true
@@ -46,7 +46,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 19
   checks:
-    version: 3
+    version: 4
     failed: []
     word_coverage: 0.999
     ocr_unknown_rate: 0.0065
@@ -76,4 +76,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/103363/perpres-no-16-tahun-2019
       note: null
 uji_materi: null
-recheck: lines of slanted scans read again (pdf/slant.py, 2026-12-28)

@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_88_2024_2024-08-22.txt
   pasal_count: 12
-  parser_version: 37
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e2eb145a2218893bfec51c61a7a639c28654493086769ef67f9565b13c44d001
   ocr: true
@@ -38,7 +38,7 @@ versions:
   ocr_fixed: 3
   ocr_unknown: 1550
   checks:
-    version: 3
+    version: 4
     failed: []
     word_coverage: 0.9999
     ocr_unknown_rate: 0.0402
@@ -59,4 +59,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: lines of slanted scans read again (pdf/slant.py, 2026-12-28)

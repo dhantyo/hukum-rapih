@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_22_2017_2017-03-02.txt
   pasal_count: 7
-  parser_version: 42
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 405f458df634fdc3f9811aa5b8329d40d2c10113e2ec1b61e6a43b3b949b47a3
   extra_pdf_sha256:
@@ -39,7 +39,7 @@ versions:
   ocr_fixed: 1
   ocr_unknown: 16
   checks:
-    version: 3
+    version: 4
     failed: []
     word_coverage: 0.9999
     ocr_unknown_rate: 0.0004
@@ -83,4 +83,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: lines of slanted scans read again (pdf/slant.py, 2026-12-28)
