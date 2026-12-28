@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/335387/5.%20Lampiran%20IV%20Salina
 sha256: 262a508603301a75c7e4a1f27b62d2204cd5fa707bf170b2b22d1fbfdcb26367
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 72
 ocr:
   engine: indra
@@ -19,9 +19,9 @@ ocr:
     51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72]
   edge_rows:
     1: [0, 1, 2, 49]
-    2: [0, 1, 2, 44]
+    2: [0, 1, 2, 43]
     3: [0, 1, 2, 39]
-    4: [0, 1, 2, 36]
+    4: [0, 1, 2, 34]
     5: [0, 1, 2, 43]
     6: [0, 1, 2, 26]
     7: [0, 1, 2, 43]
@@ -91,7 +91,7 @@ ocr:
     71: [0, 1, 2, 26]
     72: [0, 1, 2]
 quality:
-  words: 1444
+  words: 1446
   known: 0.997
   low_pages: []
   blank_pages: []
