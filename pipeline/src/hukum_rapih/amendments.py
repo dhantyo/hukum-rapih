@@ -25,6 +25,7 @@ instruction that cannot be read keeps no pasal, so the merged text is marked inc
 
 from __future__ import annotations
 
+import itertools
 import re
 from dataclasses import dataclass, field
 
@@ -138,6 +139,9 @@ MPR_LEAD = re.compile(
     r"(?:mengubah(?:\s+dan/atau\s+menambah)?|[Pp]engubahan\s+dan/atau\s+penambahan)\s+(.+?)\s+"
     r"Undang-Undang\s+Dasar\s+Negara\s+Republik\s+Indonesia\s+(?:Tahun\s+)?1945\s+sehingga\s+selengkapnya"
     r"\s+(?:menjadi\s+)?berbunyi\s+sebagai\s+berikut\s*[:.]?")
+# Perubahan Ketiga names ayat (1) to (3) of Pasal 23 and puts the matter of its ayat (4) and (5) in Pasal
+# 23C and 23E: the pasal it prints is whole (the MPR's consolidated text ends it at ayat (3)).
+MPR_WHOLE = {"23"}
 MPR_END = re.compile(r"\bATURAN\s+(?:PERALIHAN|TAMBAHAN)\b|Naskah\s+perubahan\s+ini\b"
                      r"|Perubahan\s+tersebut\s+diputuskan\b")
 # Decisions besides the lead-in that change the text but are not pasal wording we can apply:
@@ -676,6 +680,17 @@ def _numbered(text: str, label, numbers, pattern=None) -> list[tuple[str | None,
     return parts
 
 
+def _from_the_ayat_named(text: str, named: list[str]) -> str:
+    """``text`` with its ayat counted from the first one the lead-in names, where the copy prints
+    others: "Pasal 27 Ayat (3)" prints "(1) Setiap warga negara ...", "Pasal 13 ayat (2)" prints (3) and
+    (4) (BPK's Perubahan Kedua and Pertama; the MPR's consolidated text has the numbers named)."""
+    printed = [f"({x})" for x in AYAT_LABEL.findall(text)]
+    if not named or not printed or set(printed) & set(named) or not text.startswith(printed[0]):
+        return text
+    count = itertools.count(int(re.search(r"\d+", named[0])[0]))
+    return AYAT_LABEL.sub(lambda _: f"({next(count)})", text)
+
+
 def _mpr(text: str) -> list[Instruction]:
     """The MPR's amendments of the UUD 1945: the lead-in names the pasal it changes or adds, by
     ayat where only some change, and the BAB headings; then the changed pasal follow, each with
@@ -700,8 +715,10 @@ def _mpr(text: str) -> list[Instruction]:
     targets = [x for x in dict.fromkeys([*_headings(content), *named]) if x not in misread]       # "Pasal 281" is 28I
     found = _split_pasal(content, [(x, "diubah") for x in targets])
     for p in found:
-        _narrow(p, named[p.num] if named.get(p.num) else [] if p.num in named
-                else [f"({x})" for x in AYAT_LABEL.findall(p.text)])
+        p.text = _from_the_ayat_named(p.text, named.get(p.num, []))
+        printed = [f"({x})" for x in AYAT_LABEL.findall(p.text)]
+        if p.num not in MPR_WHOLE:         # one printed from a later ayat than (1) is a change of some
+            _narrow(p, printed if p.num not in named or printed[:1] > ["(1)"] else named[p.num])
     got = {p.num for p in found}
     out = [Instruction(1, lead[0], found + [NewPasal(x, "diubah") for x in targets if x not in got])]
     for item in others + [m[0].strip() for m in MPR_OTHER.finditer(text[: lead.start()])]:

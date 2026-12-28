@@ -494,3 +494,27 @@ def test_the_first_two_amendments_of_the_uud_word_their_lead_in_their_own_way():
     assert [(p.num, p.ayat, p.text) for p in instructions(text)[0].pasal] == [
         ("5", ["(1)"], "(1) Presiden berhak mengajukan."), ("19", [], "Anggota dipilih."),
         ("28I", [], "Hak untuk hidup."), ("30", [], "Usaha pertahanan.")]
+
+
+@pytest.mark.parametrize("lead, printed, changed", [
+    ("Pasal 27 Ayat (3)", "PARA (1)\n      Bela negara.", [("(3)", "Bela negara.")]),              # Perubahan Kedua
+    ("Pasal 13 ayat (2)", "PARA (3)\n      Mengangkat duta.\n\n    PARA (4)\n      Menerima duta.",    # Pertama
+     [("(2)", "Mengangkat duta."), ("(3)", "Menerima duta.")]),
+    ("Pasal 26 Ayat (2) dan Ayat (3)", "PARA (2)\n      Penduduk.\n\n    PARA (3)\n      Hal-hal.",
+     [("(2)", "Penduduk."), ("(3)", "Hal-hal.")]),
+])
+def test_an_ayat_printed_under_another_number_is_the_one_the_mpr_names(lead, printed, changed):
+    pasal = lead.split()[1]
+    text = (f"PREAMBLE\n  P. Majelis Permusyawaratan Rakyat mengubah {lead} Undang-Undang Dasar Negara Republik "
+            f"Indonesia Tahun 1945 sehingga selengkapnya berbunyi sebagai berikut:\n\nBODY\n  ART {pasal} -\n    {printed}\n")
+    [change] = instructions(text)[0].pasal
+    assert change.ayat == [label for label, _ in changed]
+    assert [(line.num, line.text) for line in change.lines] == changed
+
+
+def test_pasal_23_of_the_uud_is_changed_whole():      # Perubahan Ketiga: its ayat (4) and (5) moved to 23C and 23E
+    text = ("PREAMBLE\n  P. Majelis Permusyawaratan Rakyat mengubah dan/atau menambah Pasal 23 Ayat (1) dan (2) "
+            "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 sehingga selengkapnya berbunyi sebagai berikut:\n\n"
+            "BODY\n  ART 23 -\n    PARA (1)\n      Anggaran.\n\n    PARA (2)\n      Rancangan.\n")
+    [change] = instructions(text)[0].pasal
+    assert (change.ayat, [line.num for line in change.lines]) == ([], ["(1)", "(2)"])
