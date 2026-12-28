@@ -19,6 +19,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import NamedTuple
 
+from . import headings
 from .amendments import (
     Instruction,
     changes_of,
@@ -212,7 +213,7 @@ def instructions_for(bluebell: str, entry: dict, text_of: Callable[[str], str]) 
         found = instructions(bluebell, entry["id"])
     else:
         found = through(bluebell, amended).get("", []) if blocks(amended) else ordinary_instructions(bluebell)
-    return end_replaced_parts(delete_units(found, amended), amended)
+    return headings.place(end_replaced_parts(delete_units(found, amended), amended))
 
 
 def _entry(amending: dict | None, target: str) -> dict:
