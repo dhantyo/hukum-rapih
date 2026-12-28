@@ -155,8 +155,9 @@ def test_a_promulgation_with_a_marked_place_and_date():
     (["Semarang, 24 Maret 1990"], "Semarang", "24 Maret 1990"),                              # Perda Prov. Jawa Tengah 7/1990
     (["Ditetapkan di: Unaaha", "Pada tanggal: 10 - 7 - 2014"], "Unaaha", "10 - 7 - 2014"),   # Perda Kab. Konawe 1/2014
     (["Ditetapkan di Batam pada tanggal 20 November 2017"], "Batam", "20 November 2017"),    # Perda Kota Batam 7/2017
-    (["Ditetapkan di Sendawar", "1. Lung, SH Kasubbag Kumdang pada tanggal, 19 Januari 2012."],
-     "Sendawar", "19 Januari 2012"),                                                         # Perda Kab. Kutai Barat 9/2012
+    (["Ditetapkan di Sukadana", "PARAF KOORDINASI pada tanggal 18 November 2011"],
+     "Sukadana", "18 November 2011"),                                                        # Perda Kab. Lampung Timur 11/2011
+    (["Ditetapkan di Natar", "BUPATI X,", "ttd", "NAMA", "TAHUN 2005 NOMOR 27 TANGGAL 05-01-2005"], "Natar", None),
     (["Ditetapkan di Buol", "pada tanggal: 39 - 14 - 2017"], "Buol", None),
 ])
 def test_the_dates_of_regional_regulations(lines, place, date):
@@ -175,3 +176,11 @@ def test_a_place_and_date_after_the_last_pasal_is_the_signing():
     doc = parse_lines(law)
     assert [b.text for b in kinds(doc, "closing")] == ["Semarang, 24 Maret 1990", "GUBERNUR,", "ttd"]
     assert "Jakarta, 12 Desember 2003." in " ".join(b.text for b in kinds(doc, "text"))      # inside a pasal
+
+
+def test_the_first_date_of_the_signing_stays():
+    """2026-12-28: UU 14/1957 took the date of its promulgation, Perda Prov. Jawa Tengah 7/1990 its gazette's."""
+    c = parse(["Semarang, 24 Maret 1990", "GUBERNUR,", "Tanggal 19 Pebruari 1991 Nomor 21 Tahun 1991"])
+    assert c["signed"]["date"] == "24 Maret 1990"
+    c = parse(["Ditetapkan di Jakarta", "pada tanggal 11", "pada tanggal 11 November 2003"])
+    assert c["signed"]["date"] == "11 November 2003"

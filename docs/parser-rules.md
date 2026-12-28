@@ -227,7 +227,7 @@ every cell reading (`step` in `pdf/structure.py`). The observer cannot change th
 | C2 | `Disahkan`, `Disahkah`, `Disjahkan`, `Ditetapkan`, `Dikeluarkan` [di place] [pada]: the signing | UU 11/2008, 14/2008 | `SIGNED_RE` | `test_closing::test_modern_closing`, `test_line_breaks_and_blank_place` |
 | C3 | `Diundangkan`, `Diumumkan` [di place] [pada tanggal date]: the promulgation | UU 30/1947, 25/1956 | `PROMULGATED_RE` | `test_closing::test_1947_closing`, `test_1956_closing_with_cosigner` |
 | C4 | `Djakarta, tanggal …` alone is the signing's place and date | UU 1/1945 | `OLD_PLACE_DATE_RE` | **new** `test_closing::test_old_place_and_date_line_is_the_signing` |
-| C5 | `(pada) tanggal …` is the date of the open block | all | `DATE_RE` | `test_closing::test_modern_closing` |
+| C5 | `(pada) tanggal …` is the date of the open block; a later one, the gazette's or an approval's, does not replace a date already read (2026-12-28: UU 14/1957) | all | `DATE_RE` | `test_closing::test_modern_closing` |
 | C6 | LN line with the year before or after the number | UU 4/2009, 25/1956 | `LN_RE` | `test_closing::test_modern_closing`, `test_1956_closing_with_cosigner` |
 | C7 | `ttd.` ends an office printed without a comma | UU 19/1997 | `TTD_RE` | `test_closing::test_offices_without_comma_and_a_misprinted_disahkan` |
 | C8 | An office over two lines (`… MANUSIA` / `REPUBLIK INDONESIA,`) | UU 4/2009 | `CONTINUES_RE` | `test_closing::test_modern_closing` |
@@ -236,7 +236,7 @@ every cell reading (`step` in `pdf/structure.py`). The observer cannot change th
 | C11 | Fields not printed are left out | all | `parse` | `test_closing::test_nothing_invented_from_nothing`, `test_1947_closing` |
 | C12 | The closing lines are read back from a stored text's `CONCLUSIONS` | v7 | `conclusions` | **new** `test_closing::test_closing_lines_are_read_back_from_a_stored_text` |
 | C13 | A mark after `Ditetapkan di` or `tanggal` (`Ditetapkan di : Bungku`, `pada tanggal, 30 Desember 2020`): the date is taken only when it reads as a day, a month and a year (`10 - 7 - 2014` too); a blank or misread one is left out, and is not the signer's name | 2026-12-28: Perda Kab. Wajo 11/2020, Perda Kab. Buol 5/2017 | `MARKED_DATE_RE`, `READABLE_DATE_RE` | `test_closing::test_a_marked_date_is_taken_only_when_it_reads_as_one` |
-| C14 | A date line with a stamp or a misread word before `tanggal` gives the date when the open block has none; a letter's date (`Surat Keputusan tanggal …`) does not | 2026-12-28: Perda Kab. Kutai Barat 9/2012 | `STAMPED_DATE_RE` | `test_closing::test_the_dates_of_regional_regulations`, `test_the_date_of_the_approval_letter_is_not_the_signing` |
+| C14 | A date line with a stamp or a misread word before `tanggal` right under the place gives the date; a letter's date (`Surat Keputusan tanggal …`) does not | 2026-12-28: Perda Kab. Lampung Timur 11/2011 | `STAMPED_DATE_RE` | `test_closing::test_the_dates_of_regional_regulations`, `test_the_date_of_the_approval_letter_is_not_the_signing` |
 | C15 | A place and date alone, before any other block, is the signing: `Semarang, 24 Maret 1990` | 2026-12-28: Perda Prov. Jawa Tengah 7/1990 | `PLACE_DATE_RE` | `test_closing::test_the_dates_of_regional_regulations` |
 
 ## Citations

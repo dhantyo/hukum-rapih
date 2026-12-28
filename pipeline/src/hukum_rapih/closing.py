@@ -30,8 +30,8 @@ MARKED_DATE_RE = re.compile(r"^(?:pada )?tanggal\s*(?:[:,.;]\s*(?P<date>.*?)\.?)
 READABLE_DATE = (r"(?:0?[1-9]|[12]\d|3[01])\s*(?:(?:D?januari|[FP]ebruari|Maret|April|Mei|D?juni|D?juli|Agustus"
                  r"|September|Oktober|[NV]o[pv]ember|Desember)\s*|[-–/.]\s*(?:0?[1-9]|1[0-2])\s*[-–/.]\s*)(?:19|20)\d\d")
 READABLE_DATE_RE = re.compile(rf"^{READABLE_DATE}\b", re.IGNORECASE)
-# a date line with an initial's stamp or a misread "pada" before it ("Kasubbag Kumdang pada tanggal, 19
-# Januari 2012"), not a letter's date ("Surat Keputusan tanggal 23 Desember 1986") (C14)
+# a date line with an initial's stamp or a misread "pada" before it ("PARAF KOORDINASI pada tanggal
+# 18 November 2011"), not a letter's date ("Surat Keputusan tanggal 23 Desember 1986") (C14)
 STAMPED_DATE_RE = re.compile(rf"^(?!.*\bKeputusan\b).{{1,50}}tanggal\W{{0,3}}(?P<date>{READABLE_DATE})\W{{0,2}}$", re.IGNORECASE)
 # the signing of an older regional regulation is its place and date alone: "Semarang, 24 Maret 1990" (C15)
 PLACE_DATE_RE = re.compile(rf"^(?P<place>[A-Z][A-Za-z -]{{2,30}}),\s*(?:tanggal\s+)?(?P<date>(?i:{READABLE_DATE}))\W{{0,2}}$")
@@ -91,12 +91,14 @@ def parse(lines: list[str]) -> dict:
             block = out.setdefault("signed", {})
             block.update(place=m["place"], date=m["date"])
         elif (m := DATE_RE.match(line)) and block is not None:
-            block["date"] = m["date"]
-        elif (m := MARKED_DATE_RE.match(line)) and block is not None:
-            if READABLE_DATE_RE.match(m["date"] or ""):      # a blank or misread day is no date, and no name
+            if not READABLE_DATE_RE.match(block.get("date", "")):   # a later one is the gazette's or an approval's
                 block["date"] = m["date"]
-        elif (m := STAMPED_DATE_RE.match(line)) and block is not None and "date" not in block:
-            block["date"] = m["date"]
+        elif (m := MARKED_DATE_RE.match(line)) and block is not None:
+            # a blank or misread day is no date, and no name
+            if READABLE_DATE_RE.match(m["date"] or "") and not READABLE_DATE_RE.match(block.get("date", "")):
+                block["date"] = m["date"]
+        elif (m := STAMPED_DATE_RE.match(line)) and block is not None and block.keys() <= {"place"} and not office:
+            block["date"] = m["date"]                # right under the place, not an annex's heading further down
         elif TTD_RE.match(line):
             if office and not office[-1].endswith((",", ".")):
                 office[-1] += ","                # "ttd." ends an office printed without a comma
