@@ -26,6 +26,8 @@ const styles = stylex.create({
     marginInline: "auto",
     paddingInline: space.s4,
     boxSizing: "border-box",
+    flexGrow: 1,
+    inlineSize: "100%",
     paddingBlockStart: space.s5,
   },
 });

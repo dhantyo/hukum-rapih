@@ -3,10 +3,10 @@ import * as stylex from "@stylexjs/stylex";
 import { createMemo, createSignal, For, onSettled, Show } from "solid-js";
 
 import { followHeader } from "../lib/header-follow.ts";
-import { slashed } from "../lib/paths.ts";
 import { PERATURAN_PATH } from "../lib/regulations.ts";
 import { prefetchSearch } from "../lib/search-data.ts";
 import { useSearchSubmit } from "../lib/search-form.ts";
+import { siteSections } from "../lib/site-sections.ts";
 import { Router } from "../router.tsx";
 import { css } from "../styles/css.ts";
 import { field } from "../styles/field.ts";
@@ -108,12 +108,6 @@ const styles = stylex.create({
 
 const TRAILING_SLASH = /\/$/u;
 
-const sections = [
-  { href: slashed(Router.paths.peraturan), label: "Peraturan" },
-  { href: slashed(Router.paths.topik), label: "Topik" },
-  { href: slashed(Router.paths.tentang), label: "Tentang" },
-];
-
 const SectionLink = (props: { href: string; label: string }) => {
   const location = useLocation();
 
@@ -163,7 +157,7 @@ export const SiteHeader = () => {
             Hukum Rapih
           </a>
           <nav class={css(styles.nav)} aria-label="Utama">
-            <For each={sections}>
+            <For each={siteSections}>
               {(section) => (
                 <SectionLink href={section.href} label={section.label} />
               )}
