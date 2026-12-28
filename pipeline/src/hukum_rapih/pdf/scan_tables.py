@@ -13,7 +13,7 @@ import re
 from collections import Counter
 from collections.abc import Callable, Iterable
 from dataclasses import dataclass, field
-from itertools import pairwise
+from itertools import pairwise, takewhile
 from typing import NamedTuple
 
 import cv2
@@ -21,7 +21,6 @@ import numpy as np
 
 from .extract import OCR_DPI
 from .tables import (
-    ONE_AMOUNT,
     PageTable,
     Span,
     agreeing_rows,
@@ -29,6 +28,7 @@ from .tables import (
     best_row,
     cell_text,
     heading_rows,
+    is_amount,
     kept_rows,
     numbers,
     rows_run_together,
@@ -40,6 +40,8 @@ RULING_THICK = 9         # pixels at DPI a cell's box reaches into the rulings r
 GAP = 70                 # white pixels between cells on the sheet the OCR reads
 INK = 140                # darker than this is print
 SLIVER = 225             # darker than this is a ruling's sliver, its pale edge too
+TRACE = 30               # how much darker than the paper beside it a pale ruling is at least
+FAINT_WIDE = 97          # percent of a cell's width that a pale ruling runs over; a line of print stays under it
 SHADE = 30               # how much darker than its cell's paper a sliver is at least
 MOSTLY = 0.7             # share of the printed rows a column must fill to be told apart by rows
 LONG_RULING = 0.2        # share of the page's width a ruling must run to show the page's slant
@@ -172,6 +174,21 @@ def boxes(mask: np.ndarray, sight: Sight = PLAIN) -> list[Box]:
         if w > width * sight.narrow and h > height * sight.low and cv2.contourArea(contour) > 0.7 * w * h:
             found.add((x, y, x + w, y + h))
     return [box for box in found if sum(_holds(box, other) for other in found) < 2]
+
+
+def with_faint(gray: np.ndarray, mask: np.ndarray, found: list[Box]) -> np.ndarray:
+    """``mask`` with the rulings too pale for it that run through a box from side to side: two rows, not
+    one (2026-12-28: UU 18/2023's light blue rulings had left four names in one cell)."""
+    traced = mask.copy()
+    for left, top, right, bottom in found:
+        inside = gray[top:bottom, left + 6:right - 6]
+        if inside.shape[0] < 4 * RULING_WIDE or not inside.shape[1]:
+            continue
+        shade = np.percentile(inside, FAINT_WIDE, axis=1)      # paper on a line of print, darker on a ruling
+        for y in range(RULING_WIDE, len(shade) - RULING_WIDE):
+            if min(shade[y - 5], shade[y + 5]) - shade[y] >= TRACE:
+                traced[top + y - 3:top + y + 4, left - 6:right + 6] = 255
+    return traced
 
 
 def _holds(box: Box, other: Box) -> bool:
@@ -424,12 +441,10 @@ def unmerge(cells: list[Cell], gray: np.ndarray, mask: np.ndarray, look: Look) -
 
 
 def _amount_under_text(cell: Cell) -> bool:
-    lines = [text for _, text in sorted(cell.lines, key=lambda line: line[0][1])]
-    return len(lines) > 1 and _is_amount(lines[-1]) and not any(map(only_numbers, lines[:-1]))
-
-
-def _is_amount(text: str) -> bool:
-    return bool(ONE_AMOUNT.fullmatch(text.strip("() -")))
+    """Text and, on the lines under it, nothing but amounts."""
+    lines = [" ".join(text for _, text in line) for line in _levels(cell.lines)]
+    words = list(takewhile(lambda text: not only_numbers(text), lines))
+    return 0 < len(words) < len(lines) and all(map(is_amount, lines[len(words):]))
 
 
 def only_numbers(text: str) -> bool:
@@ -578,7 +593,7 @@ def _run_together(cells: list[Cell]) -> bool:
     1.200.000.000" beside two names; 2026-12-28: UU 18/2023's coloured tables have no rulings
     between their rows)."""
     return any(_amount_under_text(cell) or rows_run_together(cell.text)
-               or sum(bool(AMOUNT.fullmatch(" ".join(text for _, text in line))) for line in _levels(cell.lines)) > 1
+               or sum(bool(AMOUNT.fullmatch(" ".join(text for _, text in line).strip("()"))) for line in _levels(cell.lines)) > 1
                for cell in cells)
 
 
@@ -642,6 +657,7 @@ def read_scan(gray: np.ndarray, stored: list[str], number: int, read: Read) -> l
     found: list[PageTable] = []
     for sight in (PLAIN, KEEN):
         mask = rulings(level, sight.pale)
+        mask = with_faint(level, mask, boxes(mask, sight))
         ruled = _touching(boxes(mask, sight))
         for table in ruled:
             got = _read_ruled(table, level, mask, stored, read)
