@@ -53,7 +53,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_2016_2016-07-26.txt
   pasal_count: 2
-  parser_version: 27
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 27e61adf12cb2268200c5f3aac6571cc2a86be8850e292717b1a9f58f1e8bd48
   ocr: true
@@ -61,9 +61,9 @@ versions:
   ocr_fixed: 3
   ocr_unknown: 23
   checks:
-    version: 3
+    version: 4
     failed: []
-    word_coverage: 0.9934
+    word_coverage: 0.9997
     ocr_unknown_rate: 0.0021
 pdf_sha256: 81b917b7656d89a08cf694163583fa4bf92a0d216d4727b64939241e33ef6002
 tanggal_pengundangan: '2016-07-27'
@@ -98,4 +98,3 @@ typed_pdf:
   files:
   - https://peraturan.go.id/files/uu12-2016bt.pdf
   - https://peraturan.go.id/files/uu12-2016pjl.pdf
-recheck: lines of slanted scans read again (pdf/slant.py, 2026-12-28)
