@@ -1,23 +1,14 @@
 import { Meta } from "@solidjs/meta";
 import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import { createMemo, For, Show } from "solid-js";
+import { createMemo, Show } from "solid-js";
 import ArrowRight from "~icons/ph/arrow-right";
-import Briefcase from "~icons/ph/briefcase";
-import CarProfile from "~icons/ph/car-profile";
-import Fingerprint from "~icons/ph/fingerprint";
-import FirstAidKit from "~icons/ph/first-aid-kit";
-import HouseLine from "~icons/ph/house-line";
-import ShieldCheck from "~icons/ph/shield-check";
-import ShoppingBag from "~icons/ph/shopping-bag";
-import UsersThree from "~icons/ph/users-three";
 
-import { BillBanners, LawCards } from "../components/law-cards.tsx";
+import { EverydayTopics } from "../components/everyday-topics.tsx";
+import { LawCards } from "../components/law-cards.tsx";
 import { slashed } from "../lib/paths.ts";
-import { draftBillsQuery, overviewQuery } from "../lib/queries.ts";
-import { regulationsUrl } from "../lib/regulations.ts";
+import { overviewQuery, topicsQuery } from "../lib/queries.ts";
 import { Router } from "../router.tsx";
-import { card } from "../styles/card.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
@@ -54,41 +45,6 @@ const styles = stylex.create({
 
 const NEWEST_LAWS = 4;
 
-const PROBLEMS = [
-  {
-    label: "Kerja dan PHK",
-    query: "pemutusan hubungan kerja",
-    icon: Briefcase,
-  },
-  { label: "Perkawinan dan perceraian", query: "perkawinan", icon: UsersThree },
-  {
-    label: "Kekerasan dalam rumah tangga",
-    query: "kekerasan dalam rumah tangga",
-    icon: ShieldCheck,
-  },
-  {
-    label: "Tanah dan sertipikat",
-    query: "pendaftaran tanah",
-    icon: HouseLine,
-  },
-  {
-    label: "Lalu lintas",
-    query: "lalu lintas dan angkutan jalan",
-    icon: CarProfile,
-  },
-  {
-    label: "Hak konsumen",
-    query: "perlindungan konsumen",
-    icon: ShoppingBag,
-  },
-  { label: "Jaminan kesehatan", query: "jaminan kesehatan", icon: FirstAidKit },
-  {
-    label: "Data pribadi",
-    query: "pelindungan data pribadi",
-    icon: Fingerprint,
-  },
-];
-
 const Section = (props: {
   title: string;
   all?: { href: string; label: string };
@@ -112,7 +68,7 @@ const Section = (props: {
 
 const Home = () => {
   const overview = createMemo(async () => await overviewQuery());
-  const drafts = createMemo(async () => await draftBillsQuery());
+  const topics = createMemo(async () => await topicsQuery());
 
   return (
     <main>
@@ -123,41 +79,19 @@ const Home = () => {
       <section class={css(styles.hero)}>
         <h1 class={css(styles.title)}>Hukum Indonesia, mudah dibaca.</h1>
         <p class={css(styles.lead)}>
-          Cari peraturan dari masalah sehari-hari, atau temukan UU dan pasal
-          yang Anda butuhkan.
+          Cari peraturan dari topik sehari-hari, atau temukan UU dan pasal yang
+          Anda butuhkan.
         </p>
       </section>
 
-      <Show when={drafts().length > 0}>
-        <section class={css(styles.section)} aria-label="Sedang panas dibahas">
-          <BillBanners bills={drafts()} />
-        </section>
+      <Show when={topics().everyday.length > 0}>
+        <Section
+          title="Topik sehari-hari"
+          all={{ href: slashed(Router.paths.topik), label: "Semua topik" }}
+        >
+          <EverydayTopics topics={topics().everyday} />
+        </Section>
       </Show>
-      <Section
-        title="Masalah sehari-hari"
-        all={{ href: slashed(Router.paths.topik), label: "Semua topik" }}
-      >
-        <ul class={css(card.grid)}>
-          <For each={PROBLEMS}>
-            {({ label, query, icon: Icon }) => (
-              <li>
-                <a
-                  class={css(linkStyles.base, card.base)}
-                  href={regulationsUrl({ q: query, status: "berlaku" })}
-                >
-                  <Icon
-                    class={css(card.icon)}
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                  />
-                  {label}
-                </a>
-              </li>
-            )}
-          </For>
-        </ul>
-      </Section>
       <Section
         title="Peraturan terbaru"
         all={{

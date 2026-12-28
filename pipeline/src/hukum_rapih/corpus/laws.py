@@ -16,6 +16,7 @@ from typing import Any
 from .. import omnibus
 from ..akn.build import to_akn_tree
 from ..pictures import read_manifests
+from .everyday import read_everyday_topics
 from .koleksi import Collections, Koleksi, ordinal
 from .lampiran import PICTURES_PATH, lampiran_pages, named_lampiran
 from .reader_text import Lampiran, pasal_key, read_lampiran, reader_text, resolve_text_links
@@ -71,6 +72,7 @@ class Laws:
         self.regulations = Regulations(data_dir, types)
         self.collections = Collections(data_dir, self.regulations)
         self.topics = Topics(data_dir, self.regulations, self.collections)
+        self.everyday = read_everyday_topics(data_dir, self.regulations, self.topics)
         self._pictures_root = data_dir / "sources" / "pictures"
         self._amending: dict[tuple[str, str], dict | None] = {}
         self._rows: dict[str, list] = {}
@@ -328,7 +330,7 @@ class Laws:
             "relations": self._relations(law),
             "notes": self._notes(law, bool(family and family["comparable"]), compared),
             "family": _undefined_if_none(family),
-            "topik": [{"name": t.name, "href": topic_href(t)} for t in self.topics.of(law.id)],
+            "topik": [{"name": t.name, "href": topic_href(t.slug)} for t in self.topics.of(law.id)],
         }
 
 

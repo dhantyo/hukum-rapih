@@ -58,7 +58,7 @@ import {
 import type { PastSearch } from "../lib/search-history.ts";
 import type { SearchArticle } from "../lib/search-matches.ts";
 import { matchTopics } from "../lib/topic-index.ts";
-import type { TopicEntry } from "../server/records/topik.ts";
+import type { TopicEntry, TopicIndex } from "../server/records/topik.ts";
 import { css } from "../styles/css.ts";
 import { field } from "../styles/field.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
@@ -559,13 +559,17 @@ const Results = (props: {
     </Group>
   );
 
+  const Topics = () => (
+    <Show when={props.topics.length > 0}>
+      <TopicRows topics={props.topics} query={props.query} />
+    </Show>
+  );
+
   return (
     <>
       <Show when={!props.found.direct}>
         <FullText />
-        <Show when={props.topics.length > 0}>
-          <TopicRows topics={props.topics} query={props.query} />
-        </Show>
+        <Topics />
       </Show>
       <Show when={props.found.articles.length > 0}>
         <Group title="Pasal">
@@ -582,6 +586,7 @@ const Results = (props: {
         </Group>
       </Show>
       <Show when={props.found.direct}>
+        <Topics />
         <FullText />
       </Show>
     </>
@@ -595,7 +600,12 @@ const Panel = (props: {
   const [text, setText] = createSignal(untrack(() => props.shown.q));
   let head: HTMLElement | undefined;
   const [catalog, setCatalog] = createSignal<Catalog | undefined>(undefined);
-  const [topics, setTopics] = createSignal<readonly TopicEntry[]>([]);
+
+  const [topics, setTopics] = createSignal<TopicIndex>({
+    everyday: [],
+    topics: [],
+  });
+
   const [searches, setSearches] = createSignal(readSearches());
   const query = () => text().trim();
 
@@ -614,7 +624,11 @@ const Panel = (props: {
   });
 
   const foundTopics = createMemo(
-    () => matchTopics(topics(), query()).slice(0, TOPIC_LIMIT),
+    () =>
+      [
+        ...matchTopics(topics().everyday, query()),
+        ...matchTopics(topics().topics, query()),
+      ].slice(0, TOPIC_LIMIT),
     {
       equals: (a, b) =>
         a.length === b.length && a.every((topic, at) => topic === b[at]),
@@ -634,8 +648,7 @@ const Panel = (props: {
 
     void (async () => {
       try {
-        const index = await topicsQuery();
-        setTopics(index.topics);
+        setTopics(await topicsQuery());
       } catch (error) {
         console.error("Topics failed to load", error);
       }

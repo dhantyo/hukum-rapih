@@ -24,3 +24,6 @@ export const disclosure = stylex.defineMarker();
 
 /** On the phone drawer's sheet (`data-slot="drawer-content"`), whose close button stands at the right end of the panel's first heading row. */
 export const drawerSheet = stylex.defineMarker();
+
+/** On a box that is one link (`styles/card.ts`): its chevron shows under the pointer and on keyboard focus. */
+export const cardLink = stylex.defineMarker();

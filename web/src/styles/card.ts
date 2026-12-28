@@ -2,7 +2,7 @@ import * as stylex from "@stylexjs/stylex";
 
 import { color, media, size, space } from "./tokens.stylex.ts";
 
-/** The boxes of the home page: a grid of outlined links, each an icon and a name in the ink, whose outline darkens under the pointer. */
+/** The boxes of the home page and of the everyday topics on `/topik/`: a grid of outlined links, each an icon and a name in the ink with facts in grey under it, whose outline darkens under the pointer. */
 export const card = stylex.create({
   grid: {
     margin: 0,
@@ -32,7 +32,17 @@ export const card = stylex.create({
     display: "flex",
     fontWeight: 600,
     minBlockSize: size.tap,
+    position: "relative",
   },
   tall: { alignItems: "start" },
   icon: { flexShrink: 0 },
+  meta: {
+    color: color.textMuted,
+    display: "block",
+    fontSize: size.sm,
+    fontWeight: 400,
+    marginBlockStart: space.s1,
+  },
+  /** Facts that may be long keep clear of the chevron. */
+  clear: { paddingInlineEnd: `calc(${space.s4} + ${space.s1})` },
 });

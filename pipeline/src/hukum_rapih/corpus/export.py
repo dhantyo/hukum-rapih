@@ -11,6 +11,7 @@ from pathlib import Path
 from .catalog import export_catalog
 from .collection_export import export_collections
 from .drafts import export_drafts
+from .everyday import lapsed_law_warnings
 from .laws import Laws, export_laws
 from .public import write_public
 from .release import publish
@@ -54,7 +55,7 @@ def _export(data_dir: Path, stage: Path) -> list[str]:
     """The catalog lists what the other areas wrote; the search index holds the texts of the laws
     and drafts. Collections, topics and the catalog add no search records, so the index is written (by
     the ``pagefind`` subprocess, which a thread waits for) while they are exported. The report
-    keeps one order: laws, collections, topics, drafts, catalog, search."""
+    keeps one order: laws, collections, topics, drafts, catalog, search, then any warnings."""
     stage.mkdir(parents=True, exist_ok=True)
     laws = Laws(data_dir)
     search = SearchRecords()
@@ -66,4 +67,5 @@ def _export(data_dir: Path, stage: Path) -> list[str]:
         topics_line = export_topics(laws, stage)
         catalog_line = export_catalog(laws, data_dir, stage)
         search_line = indexing.result()
-    return [laws_line, collections_line, topics_line, drafts_line, catalog_line, search_line]
+    return [laws_line, collections_line, topics_line, drafts_line, catalog_line, search_line,
+            *lapsed_law_warnings(laws.everyday)]

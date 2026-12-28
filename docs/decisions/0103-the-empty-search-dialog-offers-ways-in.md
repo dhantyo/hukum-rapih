@@ -10,7 +10,7 @@ Date: 2026-12-28 · Decided by: the operator (asked for more than examples, such
 - The dialog is the same on every page.
 - While the reader types, up to two topics are offered too. A word of four letters or more also counts inside another:
   "tanah" finds PERTANAHAN.
-- `/topik/` stands under letters, with a row of letters to jump by.
+- `/topik/` stands under letters, with a row of letters to jump by (since decision 0106 below the everyday topics).
 
 ## Why
 

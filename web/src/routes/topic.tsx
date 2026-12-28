@@ -23,7 +23,8 @@ const styles = stylex.create({
 
 /**
  * A topic's page (decision 0064): the topics above it, the tags under it, how its laws replaced and
- * changed each other over time (decision 0065), then every law in it, newest first.
+ * changed each other over time (decision 0065), then every law in it, newest first. An everyday topic
+ * (decision 0106), which alone has `subjects`, shows its chosen laws in their order, then those subjects.
  */
 const TopicPage = (props: RouteProps<"/topik/:slug">) => {
   const topic = createMemo(async () => await topicQuery(props.params.slug));
@@ -48,6 +49,12 @@ const TopicPage = (props: RouteProps<"/topik/:slug">) => {
           <Show when={record.fromBpk}>
             <p class={css(styles.source)}>Subjek menurut peraturan.bpk.go.id</p>
           </Show>
+          <Show when={record.subjects.length > 0}>
+            <p class={css(styles.source)}>
+              Peraturan utama yang dipilih oleh Hukum Rapih, bukan daftar
+              lengkap dan bukan nasihat hukum.
+            </p>
+          </Show>
           <Show when={record.children.length > 0}>
             <section class={css(styles.section)}>
               <h2>Di dalam topik ini</h2>
@@ -64,6 +71,12 @@ const TopicPage = (props: RouteProps<"/topik/:slug">) => {
             <h2>{record.lawCount} peraturan</h2>
             <Laws />
           </section>
+          <Show when={record.subjects.length > 0}>
+            <section class={css(styles.section)}>
+              <h2>Daftar lengkap menurut BPK</h2>
+              <TopicList topics={record.subjects} />
+            </section>
+          </Show>
         </main>
       )}
     </Show>

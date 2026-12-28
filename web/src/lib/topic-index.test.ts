@@ -27,6 +27,21 @@ describe(matchTopics, () => {
   });
 });
 
+describe("a topic with aliases", () => {
+  const everyday = [
+    { name: "Kekerasan dalam rumah tangga", aliases: ["kdrt"] },
+    { name: "Tanah dan sertipikat", aliases: ["sertifikat", "ppat"] },
+  ];
+
+  it.each([
+    ["an alias alone", "kdrt", [everyday[0]]],
+    ["an alias with a word of the name", "sertifikat tanah", [everyday[1]]],
+    ["nothing for words of two topics", "kdrt tanah", []],
+  ])("is found by %s", (_, query, found) => {
+    expect(matchTopics(everyday, query)).toStrictEqual(found);
+  });
+});
+
 describe(groupByLetter, () => {
   it("puts topics with the same first letter under one heading, in order", () => {
     expect(

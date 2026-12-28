@@ -131,18 +131,19 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   for, and opening it lets the reader change them.
 - **Home page** (`web/src/routes/home.tsx`, decision 0095): one line that says what the reader can find, then three
   sections, low enough to show together in a laptop's window (about 1440 by 790px):
-  - The bills in progress, each a banner over the whole width with the page's colours turned round (the ink as its ground,
-    `textMutedOnInk` for its facts): a flame, "Sedang panas dibahas", the bill's name at `--fs-xl` and its title, its last
-    stage at the right end. It has no heading, because the banner says what it is. Left out when there is no bill.
-    It is the only filled box of the site.
-  - "Masalah sehari-hari", eight everyday problems, each a search among the laws in force ("Cari" is only for the
-    search field).
+  - The bills in progress, each a slim strip over the whole window, attached under the header and above the headline
+    (`web/src/components/bill-strip.tsx`); all of it is the link, and it scrolls away with the page. It has the page's colours turned round (the ink as its ground, `textMutedOnInk` for its facts) and one
+    line (two on a phone): the filled badge "Baru", the bill's name, its last stage and the date. Its full
+    title, which repeats the name, and its versions are on its page. Left out when there is no bill. It is the only filled block of the site.
+  - "Topik sehari-hari", the eight everyday topics (decision 0106), each with its number of laws and a link to its page.
   - "Peraturan terbaru", the four laws last enacted by date, with what each amends or repeals.
-  Problems and laws are the same outlined boxes on the same four columns (`web/src/styles/card.ts`): an icon and a name in
+  Topics and laws are the same outlined boxes on the same four columns (`web/src/styles/card.ts`): an icon and a name in
   the ink, facts in grey under it, the whole box one link; a law's title in its box is a blue, underlined link. A title longer than four lines ends in "…"; the law's page has
   it in full. A
   section that shows only a part has a link with an arrow at the right end of its heading ("Semua topik", "Semua
-  peraturan"). No box has an arrow.
+  peraturan"). No box has an arrow at rest: under the pointer and on
+  keyboard focus a small chevron shows in its lower right corner, halfway down in the strip (`web/src/components/card-chevron.tsx`). On a touch screen the strip always shows it, since
+  nothing else there says it is a link; the boxes show none.
 - **Results page** (`web/src/routes/peraturan.tsx`): the heading names the search (`Hasil untuk "…"`), with
   "Hapus pencarian" after it, which keeps the filters. Without a search the page is the Peraturan list.
 - **Peraturan list** (decision 0100): the kinds of law in a row of links, each with its count under the other
@@ -265,7 +266,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
     columns have the room.
   - Motion: none. "Tukar kolom" swaps the two columns at once (the glide was removed 2026-12-15, decision 0043).
 - **Buttons**: one style (`styles/button.ts`): hairline edge, ink text, the edge darkens to the ink on hover. Focus: 3px accent outline with 2px offset, always visible on keyboard focus.
-- **Topic list** (`web/src/routes/topics.tsx`, decision 0103): a row of the letters in use, then the topics under each letter, as printed, with their number of laws. The letter stands left of its topics, above them on a phone. A row is one link in the ink, like a row of laws. The page has no field of its own: the header's search finds topics.
+- **Topic list** (`web/src/routes/topics.tsx`, decision 0103): first "Topik sehari-hari", the same boxes with icons as on the home page (`web/src/components/everyday-topics.tsx`, decision 0106). Then "Semua topik, A sampai Z": a row of the letters in use, in the same style as the kinds of law on the Peraturan list (`web/src/styles/sticky-links.ts`), which stays under the header while the page scrolls and marks the letter being read (`web/src/components/letter-links.tsx`), the last letters in turn as the page ends, where they cannot reach the top; on a phone it is one row that scrolls sideways. Then the topics under each letter, as printed, with their number of laws. The letter stands left of its topics, above them on a phone. A row is one link in the ink, like a row of laws. The page has no field of its own: the header's search finds topics.
 - **Lists of laws** (`web/src/components/law-row.tsx`, the Peraturan list and the topic pages): rows in fixed columns: number/year, title in the ink with one line of facts under it, status at the end. The whole row is the link and turns grey under the pointer, with 0.75rem between its text and its edges; headings above the rows stay on the page's edge. On a phone the text has the full width, and number and status share the first line.
 
 ## Imagery and icons

@@ -10,9 +10,12 @@ const holds = (name: string, word: string) =>
 /**
  * The topics whose name has every word of `query`, the shortest name first, since the words say
  * most about it. A word of four letters or more also counts inside another, because Indonesian
- * builds words around a root: "tanah" finds PERTANAHAN and "pajak" PERPAJAKAN.
+ * builds words around a root: "tanah" finds PERTANAHAN and "pajak" PERPAJAKAN. A topic's aliases
+ * count as words of its name.
  */
-export const matchTopics = <Topic extends { name: string }>(
+export const matchTopics = <
+  Topic extends { name: string; aliases?: readonly string[] },
+>(
   topics: readonly Topic[],
   query: string
 ) => {
@@ -21,7 +24,11 @@ export const matchTopics = <Topic extends { name: string }>(
   return words[0] === ""
     ? []
     : topics
-        .filter(({ name }) => words.every((word) => holds(norm(name), word)))
+        .filter(({ name, aliases = [] }) => {
+          const text = norm([name, ...aliases].join(" "));
+
+          return words.every((word) => holds(text, word));
+        })
         .toSorted((a, b) => a.name.length - b.name.length);
 };
 

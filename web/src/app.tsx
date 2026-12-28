@@ -1,11 +1,13 @@
 import { Link, Meta, Title } from "@solidjs/meta";
+import { useLocation } from "@solidjs/router";
 import type { JSX } from "@solidjs/web";
 import { httpStatus } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import { Errored, Loading } from "solid-js";
+import { Errored, Loading, Show } from "solid-js";
 import { ProgressProvider } from "solid-route-progress";
 import { RouteProgress } from "solid-route-progress/router";
 
+import { BillStrip } from "./components/bill-strip.tsx";
 import { ErrorPage } from "./components/error-page.tsx";
 import { ScrollTopButton } from "./components/scroll-top-button.tsx";
 import { SiteFooter } from "./components/site-footer.tsx";
@@ -28,10 +30,31 @@ const styles = stylex.create({
   },
 });
 
+const HomeStrip = () => {
+  const location = useLocation();
+
+  return (
+    <Show when={location.pathname === "/"}>
+      <Errored
+        fallback={(error) => {
+          console.error("Bills failed to load", error());
+
+          return null;
+        }}
+      >
+        <Loading>
+          <BillStrip />
+        </Loading>
+      </Errored>
+    </Show>
+  );
+};
+
 const Shell = (props: { children: JSX.Element }) => (
   <ProgressProvider>
     <RouteProgress class={css(styles.progress)} label="Memuat" />
     <SiteHeader />
+    <HomeStrip />
     <div id="main" class={css(styles.page, page.width)}>
       <Errored
         fallback={(error) => {

@@ -108,7 +108,7 @@ def test_a_topic_that_is_its_own_ancestor_is_refused(data):
 def test_a_topic_page_lists_the_path_the_tags_under_it_and_its_laws(data, tmp_path):
     stage = tmp_path / "stage"
 
-    assert export_topics(Laws(data), stage) == "Exported 3 topics"
+    assert export_topics(Laws(data), stage) == "Exported 3 topics and 0 everyday topics"
 
     record = json.loads((stage / "topik" / "tambang.json").read_text(encoding="utf-8"))
     assert record["path"] == [{"name": ENERGI,

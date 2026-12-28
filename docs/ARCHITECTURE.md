@@ -31,7 +31,7 @@ data/
   peraturan/<jenis>/<tahun>/<id>/          one folder per regulation
     <id>.yaml                              title, status, relationships, versions, history
     <id>_<YYYY-MM-DD>.txt                  each text version, dated (Bluebell)
-  topik/<slug>.yaml                        a tag: a topic, or a law's own tag (short name, law, aliases) (decision 0064)
+  topik/<slug>.yaml                        a tag: a topic, an everyday topic (decision 0106), or a law's own tag (short name, law, aliases) (decision 0064)
   ruu/<slug>/
     ruu.yaml                               stages, every known document with provenance
     versions/<doc id>.txt                  draft texts (Bluebell)

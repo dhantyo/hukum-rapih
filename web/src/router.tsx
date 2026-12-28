@@ -32,6 +32,7 @@ export const Router = createRouter({
       preload: () => {
         void overviewQuery();
         void draftBillsQuery();
+        void topicsQuery();
       },
     },
     {

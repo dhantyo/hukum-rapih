@@ -2,56 +2,15 @@ import * as stylex from "@stylexjs/stylex";
 import { SelectEmpty, SelectInput } from "@ui-sdk/solid/select";
 import { createEffect, For, Show } from "solid-js";
 
+import { centreCurrent } from "../lib/centre-current.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
-import { motion } from "../styles/motion.stylex.ts";
+import { stickyLinks } from "../styles/sticky-links.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { FilterSelect } from "./filter-select.tsx";
 import type { FilterOption } from "./filter-select.tsx";
 
-const HEADER_AWAY = stylex.when.ancestor(":has(header[data-hidden])");
-
 const styles = stylex.create({
-  sticky: {
-    transition: {
-      default: `top ${motion.collapseDuration} ${motion.collapseEasing}`,
-      [motion.reduced]: "none",
-    },
-    backgroundColor: color.background,
-    position: { default: "static", [media.tall]: "sticky" },
-    zIndex: 5,
-    top: { [HEADER_AWAY]: 0, default: size.header },
-  },
-  kinds: {
-    borderBlockEndColor: color.line,
-    borderBlockEndStyle: "solid",
-    borderBlockEndWidth: 1,
-    columnGap: space.s5,
-    display: "flex",
-    position: "relative",
-    scrollbarWidth: "thin",
-    overflowX: "auto",
-  },
-  kind: {
-    paddingBlock: space.s2,
-    textDecoration: "none",
-    alignItems: "baseline",
-    borderBlockEndColor: { default: "transparent", ":hover": color.lineStrong },
-    borderBlockEndStyle: "solid",
-    borderBlockEndWidth: 2,
-    boxSizing: "border-box",
-    color: color.text,
-    columnGap: space.s2,
-    display: "inline-flex",
-    flexShrink: 0,
-    minBlockSize: size.tap,
-    outlineOffset: { default: null, ":focus-visible": -3 },
-    whiteSpace: "nowrap",
-  },
-  kindCurrent: {
-    borderBlockEndColor: color.text,
-    fontWeight: 600,
-  },
   kindCount: {
     color: color.textMuted,
     fontSize: size.xs,
@@ -111,19 +70,14 @@ export const JenisLinks = (props: {
     // WARNING: the counts widen the links when they arrive, so the row must find the chosen one again.
     () => ({ selected: props.selected, counts: props.counts }),
     () => {
-      const current = row.querySelector<HTMLElement>("[aria-current]");
-
-      if (current !== null) {
-        row.scrollLeft =
-          current.offsetLeft - (row.clientWidth - current.offsetWidth) / 2;
-      }
+      centreCurrent(row);
     }
   );
 
   return (
-    <div class={css(styles.sticky)}>
+    <div class={css(stickyLinks.bar)}>
       <nav
-        class={css(styles.kinds)}
+        class={css(stickyLinks.row)}
         aria-label="Jenis peraturan"
         ref={(element: HTMLElement) => {
           row = element;
@@ -134,8 +88,8 @@ export const JenisLinks = (props: {
             <a
               class={css(
                 linkStyles.base,
-                styles.kind,
-                option.value === props.selected && styles.kindCurrent
+                stickyLinks.link,
+                option.value === props.selected && stickyLinks.current
               )}
               href={props.getHref(option.value)}
               aria-current={

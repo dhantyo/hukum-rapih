@@ -18,9 +18,9 @@ from .koleksi import Collections, Koleksi
 from .regulations import Regulation, Regulations
 
 
-def topic_href(topic: Topic) -> str:
+def topic_href(slug: str) -> str:
     """A topic's page: ``/topik/pertambangan-migas-mineral-dan-energi/``."""
-    return f"/topik/{topic.slug}/"
+    return f"/topik/{slug}/"
 
 
 @dataclass(frozen=True)
@@ -54,7 +54,7 @@ class Topics:
 
     def _add_files(self, data_dir: Path) -> None:
         for tag in read_tag_files(data_dir):
-            if tag.law is not None:
+            if tag.law is not None or tag.everyday is not None:
                 continue
             if tag.slug in self._by_slug:
                 raise ValueError(f"Topic {tag.slug}: the slug of a BPK subject or another topic")

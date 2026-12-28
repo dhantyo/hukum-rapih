@@ -1,6 +1,7 @@
 # Topik (tags)
 
-Tags group laws, nested from broad to narrow (decision 0064). There are three levels:
+Tags group laws, nested from broad to narrow (decision 0064). There are three levels, and beside them the
+[everyday topics](#everyday-topics):
 
 1. **BPK's subjects.** The `subjek` of each law record, as peraturan.bpk.go.id prints it
    ("PERTAMBANGAN MIGAS, MINERAL DAN ENERGI"), is a top topic, with no file. A law with
@@ -32,6 +33,26 @@ Tags group laws, nested from broad to narrow (decision 0064). There are three le
 A file has `law` or `laws`, never both. A topic's slug must not repeat a BPK subject's slug
 (`slugify` of its name) or another topic's. A `parent` must name a topic, never a law's tag.
 Reading the corpus fails on any of these (`corpus/topik.py`, `tag_files.py`).
+
+## Everyday topics
+
+A file with `everyday` is a short list of main laws under a name people use (decision 0106). It is on the home page, at the
+top of `/topik/` and in the search, not in the A-Z.
+
+```yaml
+slug: tanah-dan-sertipikat      # URL: /topik/tanah-dan-sertipikat/
+name: Tanah dan sertipikat      # shown as written
+everyday: 4                     # its place among the everyday topics
+aliases: [sertifikat, ppat]     # other words that find it in the search
+subjects: [agraria-pertanahan-tata-ruang]   # the topics with every law about it
+laws:                           # exactly the laws shown, in this order: no family joins
+  - uu_5_1960
+  - pp_24_1997
+```
+
+Name an amendment after the law it changes. `hukum-rapih export-corpus` fails on a law or subject it does not know, and
+prints a warning for a law that is no longer in force: take it off the list and look for the law that replaced it. The icon of
+a new topic is chosen in `ICONS` in `web/src/routes/home.tsx`; without one it gets a book.
 
 ## A law's family
 

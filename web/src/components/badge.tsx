@@ -26,6 +26,11 @@ const styles = stylex.create({
   warn: { color: color.warn },
   gone: { color: color.gone },
   revoked: { color: color.goneText },
+  onInk: {
+    borderColor: color.background,
+    backgroundColor: color.background,
+    color: color.text,
+  },
 });
 
 const tones = new Map([
@@ -37,10 +42,11 @@ const tones = new Map([
   ["archive", styles.warn],
   ["media", styles.warn],
   ["leak", styles.gone],
+  ["new", styles.onInk],
 ]);
 
 /**
- * A status or provenance pill: coloured text and border, no fill. A tone not listed gets the quiet
+ * A status or provenance pill: coloured text and border, no fill, but for "new", which is filled to stand out on the strip of the home page. A tone not listed gets the quiet
  * tone; with an `href` the pill is a link.
  */
 export const Badge = (props: ParentProps<{ tone: string; href?: string }>) => {
