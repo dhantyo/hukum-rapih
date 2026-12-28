@@ -1,26 +1,6 @@
 id: uu_18_2023_3
 sha256: b0092cb86c2963179f66cdf84cfa77683105f2a84ccaf91b8fe05fe8aab4e4c7
 tables:
-- page: 5
-  first: 15
-  last: 21
-  header: 0
-  rows:
-  - - Uraian Penerimaan Hasil Penjualan/Penyelesaian Aset eks BPPN Penerimaan Hasil Penjualan/Penyelesaian
-      Aset Bekas Milik Eks Bank Dalam Likuidasi (BDL)
-    - Tahun 2022 (Audited) 643.617.367.500
-    - Tahun 2021 (Audited) 396.116.268.510
-  - - ''
-    - 23.558.898.012
-    - 63.302.727.036
-  - - Jumlah Penerimaan Hasil Penjualan Aset Program Restrukturisasi
-    - 667.176.265.512
-    - 459.418.995.546
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
 - page: 15
   first: 3
   last: 36
@@ -99,56 +79,6 @@ tables:
     col: 0
     rows: 2
     cols: 1
-- page: 16
-  first: 4
-  last: 10
-  header: 0
-  rows:
-  - - Uraian Penerimaan Kiriman Uang antar Rekening Bank Pengeluaran Kiriman Uang antar Rekening Bank
-      Jumlah Kiriman Uang Antar Rekening Bank (neto)
-    - Tahun 2022 (Audited) 20.410.110.617.317.699
-    - Tahun 2021 (Audited) 17.580.778.454.639.782
-  - - ''
-    - (20.410.111.266.428.875)
-    - (17.580.778.604.869.058)
-  - - ''
-    - (649.111.176)
-    - (150.229.276)
-  spans:
-  - row: 0
-    col: 0
-    rows: 3
-    cols: 1
-- page: 17
-  first: 22
-  last: 29
-  header: 0
-  rows:
-  - - Akun
-    - Uraian Akun
-    - 31 Desember 2022 (Audited)
-    - 31 Desember 2021 (Audited) (674.722.326.273)
-  - - '311211'
-    - SILPA
-    - 9.457.907.426.911
-    - ''
-  - - '311212'
-    - Koreksi Pendapatan Tahun Anggaran Yang lalu
-    - (26.247.050.225)
-    - (500.835.220.463)
-  - - Jumlah
-    - ''
-    - 9.431.660.376.686
-    - (1.175.557.546.736)
-  spans:
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 2
 - page: 21
   first: 21
   last: 26
@@ -168,40 +98,6 @@ tables:
     - 31.387.075.088.782
   spans:
   - row: 4
-    col: 0
-    rows: 2
-    cols: 1
-- page: 22
-  first: 25
-  last: 34
-  header: 0
-  rows:
-  - - Koreksi Lainnya pada Kuasa BUN
-    - 31 Desember 2022 (Audited)
-    - 31 Desember 2021 (Audited)
-  - - SAL
-    - '854.804'
-    - (2)
-  - - Penggunaan SAL SAL Earmark
-    - '-'
-    - (20.100.000.000.000)
-  - - ''
-    - '-'
-    - (123.866.330.873.078)
-  - - Ekuitas
-    - 20.515.912.344.859
-    - 2.729.400.471.254
-  - - Mutasi Kas di Bendahara Pengeluaran
-    - (32.123.110.511)
-    - (483.011.012.029)
-  - - Mutasi Kas Lainnya di K/L dari Hibah Mutasi Kas BLU
-    - 1.150.651.829.898 (3.022.293.280.385)
-    - (2.117.759.564.152) 24.305.097.648.836
-  - - Jumlah
-    - 18.612.148.638.665
-    - (119.532.603.329.171)
-  spans:
-  - row: 2
     col: 0
     rows: 2
     cols: 1

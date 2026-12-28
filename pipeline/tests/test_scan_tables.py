@@ -235,6 +235,23 @@ def test_the_amount_under_a_heading_is_on_its_own_row():                        
     assert [row[2] for row in table.rows[:2]] == ["JUMLAH", "2.998.606.225"]
 
 
+@pytest.mark.parametrize("texts", [
+    ["(230.218.568.242.000)", "(86.419.000.000.000)"],               # one under the other, negative
+    ["TA 2022 (Audited)", "(21.460.809.305)"],                       # a heading and the amount under it
+    ["998.213.803.714.799 696.676.588.239.336"],                     # two columns side by side
+])
+def test_rows_that_no_ruling_parts_are_run_together(texts):                       # 2026-12-28: UU 18/2023's coloured tables
+    lines = [((0, 50 * k, 300, 50 * k + 30), text) for k, text in enumerate(texts)]
+    cell = scan_tables.Cell((0, 0, 300, 100), scan_tables.Slot(0, 0, 1, 1), lines)
+    assert scan_tables.split_rows([cell], lambda c: []) is None
+
+
+def test_a_range_of_amounts_is_one_row():                                          # PP 18/2019
+    lines = [((0, 0, 90, 30), "1.560.801"), ((100, 0, 130, 30), "s.d."), ((140, 0, 230, 30), "1.574.300")]
+    cell = scan_tables.Cell((0, 0, 300, 40), scan_tables.Slot(0, 0, 1, 1), lines)
+    assert scan_tables.split_rows([cell], lambda c: [])
+
+
 def test_marks_as_small_as_specks_are_dashes_only_where_they_stand_under_each_other():   # 2026-12-28: UU 18/2023
     cells = {k: v for k, v in CELLS.items() if k[1] < 2 or k[0] == 0}
     stored = ["KODE URAIAN JUMLAH", "1 Sekretariat", "2 Pembinaan", "3 Pengawasan"]
