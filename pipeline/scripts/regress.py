@@ -13,6 +13,8 @@ from __future__ import annotations
 
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -20,7 +22,21 @@ import yaml
 
 HERE = Path(__file__).resolve().parent
 CACHE = Path.home() / ".cache" / "hukum-rapih" / "pdf"
+PAUSES = (5, 20, 60)   # seconds before each new try of a download
 HF = "https://huggingface.co/datasets/Azzindani/ID_REG/resolve/main/"
+
+
+def download(url: str, path: Path) -> None:
+    """``url`` into ``path``; a server error is tried again (2026-12-28: archive.org answered one of three
+    requests for UU 12/1964 with 500), any other answer is raised at once."""
+    for pause in (*PAUSES, None):
+        try:
+            urllib.request.urlretrieve(url, path)
+            return
+        except urllib.error.HTTPError as error:
+            if error.code < 500 or pause is None:
+                raise
+            time.sleep(pause)
 
 
 def pdf_for(law: str, spec: dict) -> Path:
@@ -29,7 +45,7 @@ def pdf_for(law: str, spec: dict) -> Path:
         return path
     CACHE.mkdir(parents=True, exist_ok=True)
     if "url" in spec:
-        urllib.request.urlretrieve(spec["url"], path)
+        download(spec["url"], path)
     else:
         from remotezip import RemoteZip
 
