@@ -518,3 +518,11 @@ def test_pasal_23_of_the_uud_is_changed_whole():      # Perubahan Ketiga: its ay
             "BODY\n  ART 23 -\n    PARA (1)\n      Anggaran.\n\n    PARA (2)\n      Rancangan.\n")
     [change] = instructions(text)[0].pasal
     assert (change.ayat, [line.num for line in change.lines]) == ([], ["(1)", "(2)"])
+
+
+def test_a_part_without_a_number_is_not_the_text_of_the_pasal_before_it():        # Perubahan Keempat, Pasal 37
+    text = ("PREAMBLE\n  P. Pengubahan dan/atau penambahan Pasal 37 ayat (1) Undang-Undang Dasar Negara Republik "
+            "Indonesia Tahun 1945 sehingga selengkapnya berbunyi sebagai berikut.\n\nBODY\n  ART 37 -\n    PARA (1)\n"
+            "      Usul perubahan.\n\n  CHAPTER - ATURAN PERALIHAN\n\n    ART I -\n      Peraturan yang ada berlaku.\n")
+    [change] = instructions(text)[0].pasal
+    assert change.text == "(1) Usul perubahan."

@@ -205,7 +205,8 @@ def flatten(bluebell: str, sections: tuple[str, ...] = ("BODY",)) -> str:
             out.append(f"Pasal {_unescape(m[1])}{m[2]}")
         elif m := re.match(r"(CHAPTER|PART|SUBPART)\s+(\S*)\s*-\s*(.*)$", line):
             word = {"CHAPTER": "BAB", "PART": "Bagian", "SUBPART": "Paragraf"}[m[1]]
-            out.append(f"{word} {m[2]} {_unescape(m[3])}".replace("  ", " "))
+            number = f"{word} {m[2]} " if m[2] else ""        # "ATURAN PERALIHAN" is a part without one (S53)
+            out.append(f"{number}{_unescape(m[3])}")
         elif m := re.match(r"(?:PARA|POINT|ITEM)\s+(.+)$", line):
             out.append(_unescape(m[1]))
         else:
