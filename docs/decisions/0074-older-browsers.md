@@ -26,8 +26,8 @@ kept its unfiltered list. Simulated 2026-12-23 by deleting those features in a c
 - **2026-12-28: down to Chrome 80.** A reader's Kiwi stayed on "Memuat pasal…" at a pasal's own address
   (decision 0093). It was Chrome 137, so its age was not the cause. Reproduced in Chromium by adding a
   node at the start of `<head>` before the app starts, as a browser extension can (Kiwi runs them): that
-  stopped the app on every page, and `web/src/document.tsx` no longer hydrates `<head>`. Not confirmed on
-  the reader's phone. Looking for it with real Chromium builds showed besides that up to 84 the app started
+  stopped the app on every page, and `web/src/document.tsx` no longer hydrates `<head>`. The reader
+  confirmed it: with the extension off, the page loaded. Looking for it with real Chromium builds showed besides that up to 84 the app started
   on no page, for want of `replaceAll` (Chrome 85) and `WeakRef` (84). `build.target` is now Chrome 80, `replaceAll` has its core-js module, and
   `client-setup.ts` has a stand-in for `WeakRef`, which core-js cannot provide. Below Chrome 99 the site
   works but has no styling, since those browsers do not know `@layer`.
