@@ -1,0 +1,53 @@
+name: Index law RAG
+
+# Brings the chat's vectors in line with the release a deploy published (decision 0088). It runs after
+# every deploy, also a failed one, because the release pointer moves before the Worker is deployed.
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: [Deploy site]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rag-index
+  cancel-in-progress: false
+
+jobs:
+  index:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync
+
+      - name: Install rclone
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash
+          rclone version
+
+      - name: Update Vectorize with the changed passages
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_RAG_API_TOKEN }}
+          RCLONE_CONFIG_PREVIEW_TYPE: s3
+          RCLONE_CONFIG_PREVIEW_PROVIDER: Cloudflare
+          RCLONE_CONFIG_PREVIEW_REGION: auto
+          RCLONE_CONFIG_PREVIEW_NO_CHECK_BUCKET: "true"
+          RCLONE_CONFIG_PREVIEW_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          RCLONE_CONFIG_PREVIEW_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          set -euo pipefail
+          : "${CLOUDFLARE_ACCOUNT_ID:?Cloudflare account ID is required}"
+          : "${CLOUDFLARE_API_TOKEN:?RAG API token is required}"
+          : "${RCLONE_CONFIG_PREVIEW_ACCESS_KEY_ID:?R2 access key is required}"
+          : "${RCLONE_CONFIG_PREVIEW_SECRET_ACCESS_KEY:?R2 secret key is required}"
+          export RCLONE_CONFIG_PREVIEW_ENDPOINT="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          bash ../.github/scripts/index-rag.sh preview:hukum-bersih-corpus "$RUNNER_TEMP/rag" | tee -a "$GITHUB_STEP_SUMMARY"
