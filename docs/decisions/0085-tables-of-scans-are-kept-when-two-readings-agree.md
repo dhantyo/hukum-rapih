@@ -16,6 +16,13 @@ their columns run together ("4. Jepang b. Ngurah Rai, Bali" in Perpres 69/2015).
 - **A sliver of a ruling at a cell's side is wiped before the cell is read** (`_print_of`). The number
   check cannot see it: a digit that stands alone is not compared (2026-12-26: "1 320.434.742" for a
   printed "320.434.742").
+- **A page that gives no table is looked at again with a keener eye** (`KEEN`): paler rulings, narrower
+  columns, lower rows. The check is the same for both.
+- **A few cells may be open at a gap in a ruling** (`OPEN`): they stand where the other rows and columns
+  have their borders, unless print is near those (2026-12-28: a gap at the edge of a page of UU 3/2021
+  had left 43 rows as lines).
+- **Dashes too small for the OCR are known by their shape**, and those as small as a speck only where
+  three or more stand under each other in a column.
 - **Each cell is read apart from the others.** The cells are laid on a white sheet with space between
   them and read by Indra, so no line of print crosses a border. A lone digit or dash the OCR misses is
   looked at again.

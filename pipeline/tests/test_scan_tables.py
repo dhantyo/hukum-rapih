@@ -205,10 +205,58 @@ def test_a_sliver_of_the_ruling_is_not_read_as_a_digit_of_the_amount():         
     assert cell.text == "692.736.585"
 
 
+@pytest.mark.parametrize(("stored", "shown"), [
+    ("Total IDR 109,552,199,901,723", "109,552,199,901,723"),      # 2026-12-28: UU 3/2021, the other reading has it alone
+    ("Total IDR I 109,552,199,901,723", "I 109,552,199,901,723"),  # printed so
+])
+def test_a_stroke_before_an_amount_goes_when_the_other_reading_lacks_it(stored, shown):
+    lines = [((0, 0, 5, 30), "I"), ((20, 0, 300, 30), "109,552,199,901,723")]
+    assert " ".join(text for _, text in scan_tables.without_stroke(lines, stored)) == shown
+
+
+def test_a_gap_at_the_edge_of_a_table_leaves_its_cell_open_but_in_place():        # 2026-12-28: UU 3/2021's list of land
+    gray, shades = _page(CELLS)
+    gray[YS[1] + 20:YS[1] + 60, XS[3] - 2:XS[3] + 6] = 255
+    [table] = read_scan(gray, STORED, 1, _reader(shades))
+    assert table.rows[1] == ["1", "Sekretariat", "2.998.606.225"] and len(table.rows) == 4
+
+
+def test_print_over_the_gap_of_an_open_cell_leaves_the_table_as_lines():
+    gray, shades = _page(CELLS)
+    gray[YS[1] + 20:YS[1] + 100, XS[3] - 2:XS[3] + 6] = 255
+    gray[YS[1] + 50:YS[1] + 70, XS[3] - 40:XS[3] + 40] = 0
+    assert read_scan(gray, STORED, 1, _reader(shades)) == []
+
+
+def test_the_amount_under_a_heading_is_on_its_own_row():                          # 2026-12-28: UU 18/2023
+    gray, shades = _page(CELLS)
+    gray[YS[1] - 2:YS[1] + 6, XS[2] + 6:XS[3] - 2] = 255
+    [table] = read_scan(gray, STORED, 1, _reader(shades))
+    assert [row[2] for row in table.rows[:2]] == ["JUMLAH", "2.998.606.225"]
+
+
+def test_marks_as_small_as_specks_are_dashes_only_where_they_stand_under_each_other():   # 2026-12-28: UU 18/2023
+    cells = {k: v for k, v in CELLS.items() if k[1] < 2 or k[0] == 0}
+    stored = ["KODE URAIAN JUMLAH", "1 Sekretariat", "2 Pembinaan", "3 Pengawasan"]
+    for shifts, shown in (((0, 0, 0), "-"), ((0, 200, 90), "")):
+        gray, shades = _page(cells)
+        for r, shift in enumerate(shifts, start=1):
+            gray[YS[r] + 60:YS[r] + 62, XS[3] - 300 + shift:XS[3] - 295 + shift] = 0
+        [table] = read_scan(gray, stored, 1, _reader(shades))
+        assert [row[2] for row in table.rows[1:]] == [shown] * 3
+
+
+def test_a_column_as_narrow_as_two_digits_is_a_column():                          # 2026-12-28: UU 18/2023
+    boxes = [(x, 400 + 60 * r, x + w, 446 + 60 * r) for r in range(4) for x, w in ((200, 24), (238, 28), (280, 400), (694, 400))]
+    blank = np.full((HEIGHT, WIDTH), 255, np.uint8)
+    cells = scan_tables.grid(boxes, blank, np.zeros_like(blank))
+    assert cells and {c.slot.col for c in cells} == {0, 1, 2, 3} and len(cells) == 16
+
+
 def test_rows_whose_borders_are_taken_for_one_are_no_table():
     mask = np.zeros((HEIGHT, WIDTH), np.uint8)
     steps = [(x, 400 + 58 * r + 12 * k, x + 280, 450 + 58 * r + 12 * k) for r in range(4) for k, x in enumerate(range(200, 1500, 300))]
-    assert scan_tables.grid(steps, mask) is None
+    assert scan_tables.grid(steps, 255 - mask, mask) is None
 
 
 def test_a_lone_digit_that_cannot_be_read_again_leaves_the_table_as_lines():

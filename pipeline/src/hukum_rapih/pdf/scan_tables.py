@@ -21,6 +21,7 @@ import numpy as np
 
 from .extract import OCR_DPI
 from .tables import (
+    ONE_AMOUNT,
     PageTable,
     Span,
     agreeing_rows,
@@ -38,16 +39,22 @@ RULING_THICK = 9         # pixels at DPI a cell's box reaches into the rulings r
 GAP = 70                 # white pixels between cells on the sheet the OCR reads
 INK = 140                # darker than this is print
 SLIVER = 225             # darker than this is a ruling's sliver, its pale edge too
+SHADE = 30               # how much darker than its cell's paper a sliver is at least
 MOSTLY = 0.7             # share of the printed rows a column must fill to be told apart by rows
 LONG_RULING = 0.2        # share of the page's width a ruling must run to show the page's slant
 LEVEL = 4                # pixels; the page is turned when its rulings rise by more over its width
+OPEN = 0.15              # share of a table's cells that may lack a ruling on one side
+RULING_WIDE = 14         # pixels between the edges of two cells beside one ruling, at most
 DOT = 8                  # pixels, the widest dot of a dotted line
 DOTTED_LONG = 0.15       # share of the page's width a dotted line runs at least
 SPECK = 15               # joined dark pixels; fewer are a speck of the scan
 SIDE_RULED = 0.8         # share of a cell's side that a ruling must cover
 MIDDLE = 0.12            # of a cell's size, how far from its middle print meant for all of it stands
+ALIGNED = 4              # pixels between the ends of dashes that stand under each other
+DASH_LOW = 5             # pixels; the height of a dash hardly wider than high
 DASH_WIDE = 45           # pixels; a wider stroke is what is left of a ruling
 GLYPHS = 5               # copies of a lone character read as a word
+STROKE = re.compile(r"[1IlijJ|!] (\d{1,3}(?:[.,]\d{3})+)")
 LOOSE_AMOUNT = re.compile(r"(?<!\d)\d{1,3}(?:[.,:;\s]{1,3}\d{3})+(?!\d)")
 AMOUNT = re.compile(r"\d{1,3}(?:[.,]\d{3})+|\d{4,}")
 ZEROS = str.maketrans("OoQD", "0000")
@@ -62,6 +69,18 @@ LINE_LEVEL = 18          # pixels between the baselines of one printed line
 
 Box = tuple[int, int, int, int]                         # left, top, right, bottom
 Read = Callable[[np.ndarray], Iterable[tuple[Box, str]]]   # a picture's lines of print
+
+
+class Sight(NamedTuple):
+    """How a page's rulings and cells are looked for."""
+
+    pale: int                # how much darker than the page round it a ruling is at least, of 255
+    narrow: float            # shares of the page's width and height a cell is wider and higher than
+    low: float
+
+
+PLAIN = Sight(12, 0.012, 0.006)
+KEEN = Sight(5, 0.006, 0.004)    # for hairlines and for columns of two digits, where PLAIN gives no table
 
 
 class Slot(NamedTuple):
@@ -96,11 +115,11 @@ def _levels(lines: list[tuple[Box, str]]) -> list[list[tuple[Box, str]]]:
 
 # ---- the rulings ---------------------------------------------------------------------------
 
-def _strokes(gray: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+def _strokes(gray: np.ndarray, pale: int = PLAIN.pale) -> tuple[np.ndarray, np.ndarray]:
     """The long horizontal and the long vertical strokes of a page, as masks of half its size."""
     small = cv2.resize(gray, None, fx=0.5, fy=0.5, interpolation=cv2.INTER_AREA)
     height, width = small.shape
-    dark = cv2.adaptiveThreshold(small, 255, cv2.ADAPTIVE_THRESH_MEAN_C, cv2.THRESH_BINARY_INV, 31, 12)
+    dark = cv2.adaptiveThreshold(small, 255, cv2.ADAPTIVE_THRESH_MEAN_C, cv2.THRESH_BINARY_INV, 31, pale)
     across = cv2.morphologyEx(dark, cv2.MORPH_OPEN, np.ones((1, width // 25), np.uint8))
     down = cv2.morphologyEx(dark, cv2.MORPH_OPEN, np.ones((height // 45, 1), np.uint8))
     return cv2.dilate(across, np.ones((3, 15), np.uint8)), cv2.dilate(down, np.ones((15, 3), np.uint8))
@@ -126,9 +145,9 @@ def straighten(gray: np.ndarray) -> np.ndarray:
     return cv2.warpAffine(gray, turn, (width, height), flags=cv2.INTER_CUBIC, borderValue=255)
 
 
-def rulings(gray: np.ndarray) -> np.ndarray:
+def rulings(gray: np.ndarray, pale: int = PLAIN.pale) -> np.ndarray:
     """The long horizontal and vertical strokes of a page, as a mask of its size."""
-    whole = cv2.resize(cv2.bitwise_or(*_strokes(gray)), (gray.shape[1], gray.shape[0]), interpolation=cv2.INTER_NEAREST)
+    whole = cv2.resize(cv2.bitwise_or(*_strokes(gray, pale)), (gray.shape[1], gray.shape[0]), interpolation=cv2.INTER_NEAREST)
     return cv2.bitwise_or(whole, _dotted(gray))
 
 
@@ -143,13 +162,13 @@ def _dotted(gray: np.ndarray) -> np.ndarray:
     return cv2.dilate(lines, np.ones((5, 21), np.uint8))
 
 
-def boxes(mask: np.ndarray) -> list[Box]:
+def boxes(mask: np.ndarray, sight: Sight = PLAIN) -> list[Box]:
     """The white rectangles the rulings close in, but for a frame round other rectangles."""
     height, width = mask.shape
     found = set()
     for contour in cv2.findContours(255 - mask, cv2.RETR_CCOMP, cv2.CHAIN_APPROX_SIMPLE)[0]:
         x, y, w, h = cv2.boundingRect(contour)
-        if w > width * 0.012 and h > height * 0.006 and cv2.contourArea(contour) > 0.7 * w * h:
+        if w > width * sight.narrow and h > height * sight.low and cv2.contourArea(contour) > 0.7 * w * h:
             found.add((x, y, x + w, y + h))
     return [box for box in found if sum(_holds(box, other) for other in found) < 2]
 
@@ -180,12 +199,17 @@ def _borders(edges: Iterable[int], apart: float) -> list[float]:
     return [sum(g) / len(g) for g in groups]
 
 
-def grid(table: list[Box], mask: np.ndarray) -> list[Cell] | None:
+def grid(table: list[Box], gray: np.ndarray, mask: np.ndarray) -> list[Cell] | None:
     """The table's cells with the rows and columns each spans; None when they do not fill the grid
-    once each (a cell whose ruling is broken, two tables run together)."""
+    once each (two tables run together). A few cells may be open at a gap in a ruling: they stand
+    where the other rows and columns have their borders, when no print is near those (2026-12-28: a
+    gap at the edge of UU 3/2021's list of land left its 43 rows as lines)."""
     width = mask.shape[1]
-    columns = _borders((x for b in table for x in (b[0], b[2])), width * 0.012)
-    lines = _borders((y for b in table for y in (b[1], b[3])), width * 0.008)
+    # edges further apart than a ruling is wide but nearer than the narrowest cell are one border
+    columns = _borders((x for b in table for x in (b[0], b[2])),
+                       max(min(width * 0.012, 0.6 * min(b[2] - b[0] for b in table)), RULING_WIDE))
+    lines = _borders((y for b in table for y in (b[1], b[3])),
+                     max(min(width * 0.008, 0.6 * min(b[3] - b[1] for b in table)), RULING_WIDE))
     if len(columns) < 3:
         return None
 
@@ -200,10 +224,13 @@ def grid(table: list[Box], mask: np.ndarray) -> list[Cell] | None:
         cells.append(Cell(box, Slot(top, left, bottom - top, right - left)))
         taken.update((r, c) for r in range(top, bottom) for c in range(left, right))
     whole = {(r, c) for r in range(len(lines) - 1) for c in range(len(columns) - 1)}
-    for r, c in whole - set(taken):
+    left_open = 0
+    for r, c in sorted(whole - set(taken)):
         box = (int(columns[c]), int(lines[r]), int(columns[c + 1]), int(lines[r + 1]))
         if not _ruled_round(box, mask):
-            return None
+            left_open += 1
+            if left_open > OPEN * len(whole) or _print_on_a_side(box, gray, mask):
+                return None
         cells.append(Cell((box[0] + 6, box[1] + 6, box[2] - 6, box[3] - 6), Slot(r, c, 1, 1)))
     return cells if max(taken.values(), default=0) == 1 else None
 
@@ -215,6 +242,15 @@ def _ruled_round(box: Box, mask: np.ndarray) -> bool:
     sides = (mask[max(top - 12, 0):top + 12, left:right].any(axis=0), mask[bottom - 12:bottom + 12, left:right].any(axis=0),
              mask[top:bottom, max(left - 12, 0):left + 12].any(axis=1), mask[top:bottom, right - 12:right + 12].any(axis=1))
     return all(side.size and side.mean() >= SIDE_RULED for side in sides)
+
+
+def _print_on_a_side(box: Box, gray: np.ndarray, mask: np.ndarray) -> bool:
+    """Print runs over a side of ``box`` or stands against it, where a ruling should be."""
+    clear = np.where(mask > 0, 255, gray)
+    left, top, right, bottom = box
+    sides = (clear[max(top - 3, 0):top + 3, left:right], clear[bottom - 3:bottom + 3, left:right],
+             clear[top + 6:bottom - 6, max(left - 6, 0):left + 6], clear[top + 6:bottom - 6, right - 3:right + 6])
+    return any(_printed(side) for side in sides)
 
 
 # ---- reading the cells ---------------------------------------------------------------------
@@ -229,9 +265,11 @@ def _print_of(gray: np.ndarray, mask: np.ndarray, box: Box) -> np.ndarray:
     picture[mask[area] > 0] = 255
     if not picture.size:
         return picture
-    _, labels, stats, _ = cv2.connectedComponentsWithStats((picture < SLIVER).astype(np.uint8), connectivity=8)
+    paper = int(np.median(picture))         # grey in a shaded cell
+    darker = picture < min(SLIVER, paper - SHADE)
+    _, labels, stats, _ = cv2.connectedComponentsWithStats(darker.astype(np.uint8), connectivity=8)
     slivers = [n for n, (x, _, w, _, _) in enumerate(stats) if n and (x + w <= RULING_THICK or x >= picture.shape[1] - RULING_THICK)]
-    picture[np.isin(labels, slivers)] = 255
+    picture[np.isin(labels, slivers)] = paper
     return picture
 
 
@@ -317,6 +355,15 @@ def settle(cells: list[Cell], stored: str, again: Callable[[Cell], list[tuple[Bo
 
 # ---- the table -----------------------------------------------------------------------------
 
+def without_stroke(lines: list[tuple[Box, str]], stored: str) -> list[tuple[Box, str]]:
+    """A cell's lines without a stroke of its ruling read as a character before its one amount, which
+    the ``stored`` reading prints alone (2026-12-28: UU 3/2021 had "I 109,552,199,901,723")."""
+    found = STROKE.fullmatch(" ".join(text for _, text in lines))
+    if not found or found[0] in stored or found[1] not in stored:
+        return lines
+    return [(box, found[1]) for box, text in lines if found[1] in text]
+
+
 def separators(text: str, stored: str) -> str:
     """``text``, a cell without words, with the thousands of its amounts set apart as printed: the
     scan's "2 213.700" or "2.940:000" is the amount the stored reading has in full, or takes its own
@@ -346,16 +393,16 @@ Look = Callable[[Cell], list[tuple[Box, str]] | None]     # a cell's print, None
 
 
 def unmerge(cells: list[Cell], gray: np.ndarray, mask: np.ndarray, look: Look) -> list[Cell] | None:
-    """The cells with each one of numbers that reaches over several rows only for a gap in the ruling
-    between them cut at those rows (2026-12-25: PP 9/2024 had "556.800 564.600" on one row;
-    2026-12-26: Perpres 104/2021 the next row's "787.602", the dash of its own row unread). A number
-    printed at the middle of the rows it stands over is meant for them all. None when the print of a
-    row cannot be read."""
+    """The cells with each one that reaches over several rows only for a gap in the ruling between them
+    cut at those rows: one of numbers, or a heading with the amount of the row under it (2026-12-25: PP 9/2024 had "556.800 564.600" on one row;
+    2026-12-26: Perpres 104/2021 the next row's "787.602", the dash of its own row unread;
+    2026-12-28: UU 18/2023 "TA 2022 (Audited) 22.000.000.000"). at the middle of the
+    rows it stands over is meant for them all. None when the print of a row cannot be read."""
     tops = {c.slot.row: c.box[1] for c in cells}
     out = []
     for cell in cells:
         starts = [tops.get(cell.slot.row + k) for k in range(cell.slot.rowspan)]
-        if len(starts) < 2 or None in starts or not only_numbers(cell.text):
+        if len(starts) < 2 or None in starts or not (only_numbers(cell.text) or _amount_under_text(cell)):
             out.append(cell)
             continue
         parts = [Cell((cell.box[0], top, cell.box[2], bottom), cell.slot._replace(row=cell.slot.row + k, rowspan=1),
@@ -373,6 +420,11 @@ def unmerge(cells: list[Cell], gray: np.ndarray, mask: np.ndarray, look: Look) -
                 return None
         out += parts
     return out
+
+
+def _amount_under_text(cell: Cell) -> bool:
+    lines = [text for _, text in sorted(cell.lines, key=lambda line: line[0][1])]
+    return len(lines) > 1 and bool(ONE_AMOUNT.fullmatch(lines[-1])) and not any(map(only_numbers, lines[:-1]))
 
 
 def only_numbers(text: str) -> bool:
@@ -434,11 +486,45 @@ def has_symbol(gray: np.ndarray, mask: np.ndarray, cell: Cell) -> bool:
 
 
 def dashes(gray: np.ndarray, mask: np.ndarray, cells: list[Cell]) -> None:
-    """A dash read as a bullet is a dash, by its shape."""
+    """A dash read as a bullet, or too small to be read, is a dash, by its shape. A dash of a few
+    pixels has a dot's proportions, so it needs a number or a dash above or below it (2026-12-28:
+    UU 3/2021 and UU 18/2023 print dashes 5 pixels wide)."""
+    small = []
     for cell in cells:
-        pieces = _printed(_print_of(gray, mask, cell.box)) if cell.text in BULLETS else []
-        if len(pieces) == 1 and 2 * pieces[0][3] <= pieces[0][2] <= DASH_WIDE:
-            cell.lines = [(cell.lines[0][0], "-")]
+        pieces = _printed(_print_of(gray, mask, cell.box)) if not cell.text or cell.text in BULLETS else []
+        if len(pieces) != 1:
+            continue
+        x, y, w, h = pieces[0]
+        left, top = cell.box[0] - RULING_THICK + x, cell.box[1] - RULING_THICK + y
+        dash = [((left, top, left + w, top + h), "-")]
+        if 2 * h <= w <= DASH_WIDE:
+            cell.lines = dash
+        elif h < w and h <= DASH_LOW:
+            small.append((cell, dash))
+    amounts = {c.slot.col for c in cells if c.text == "-" or only_numbers(c.text)}
+    for cell, dash in small:
+        if cell.slot.col in amounts or sum(c.slot.col == cell.slot.col for c, _ in small) > 1:
+            cell.lines = dash
+    _faint_dashes(gray, mask, [c for c in cells if not c.lines])
+
+
+def _faint_dashes(gray: np.ndarray, mask: np.ndarray, blank: list[Cell]) -> None:
+    """Marks as small as a scan's specks are dashes when three or more of a column's cells hold one
+    each and they stand under each other (2026-12-28: UU 18/2023 prints some 5 by 2 pixels)."""
+    marks: dict[int, list[tuple[int, Cell, Box]]] = {}
+    for cell in blank:
+        picture = _print_of(gray, mask, cell.box)
+        if not picture.size:
+            continue
+        _, _, stats, _ = cv2.connectedComponentsWithStats((picture < INK).astype(np.uint8), connectivity=8)
+        if len(stats) == 2 and stats[1][2] >= 1.5 * stats[1][3]:
+            x, y, w, h = (int(v) for v in stats[1][:4])
+            left, top = cell.box[0] - RULING_THICK + x, cell.box[1] - RULING_THICK + y
+            marks.setdefault(cell.slot.col, []).append((left + w, cell, (left, top, left + w, top + h)))
+    for column in marks.values():
+        for right, cell, box in column:
+            if sum(abs(other - right) <= ALIGNED for other, _, _ in column) >= 3:
+                cell.lines = [(box, "-")]
 
 
 def split_rows(cells: list[Cell], look: Callable[[Cell], list[tuple[Box, str]] | None]) -> list[Cell] | None:
@@ -524,7 +610,7 @@ def read_table(gray: np.ndarray, mask: np.ndarray, cells: list[Cell], stored: li
     zeros(cells)
     second = " ".join(stored[found[0]:found[1] + 1])
     for cell in cells:
-        cell.lines = [(box, separators(text, second)) for box, text in cell.lines]
+        cell.lines = [(box, separators(text, second)) for box, text in without_stroke(cell.lines, second)]
     apart = unmerge(cells, gray, mask, look)
     rows = split_rows(apart, lambda c: look(Cell(_within(c.box), c.slot))) if apart else None
     return (found, rows) if rows else None
@@ -539,20 +625,32 @@ def _within(box: Box) -> Box:
 def read_scan(gray: np.ndarray, stored: list[str], number: int, read: Read) -> list[PageTable]:
     """The ruled tables of the scanned page ``number``, whose picture at ``DPI`` is ``gray``, that
     agree with its ``stored`` rows."""
+    if not stored:
+        return []
     level = straighten(gray)
-    mask, out = rulings(level), []
     # on a slanted page the stored rows run pieces of neighbouring lines together
     printed = stored if level is gray else [" ".join(t for _, t in sorted(line)) for line in _levels(list(read(level)))]
-    gray = level
-    for table in _touching(boxes(mask)):
-        cells = grid(table, mask)
-        got = read_table(gray, mask, cells, stored, read) if cells and stored else None
-        if got:
+    found: list[PageTable] = []
+    for sight in (PLAIN, KEEN):
+        mask = rulings(level, sight.pale)
+        ruled = _touching(boxes(mask, sight))
+        for table in ruled:
+            got = _read_ruled(table, level, mask, stored, read)
+            if got is None:
+                continue
             (first, last), cells = got
-            table = page_table(cells, number, first, last)
-            if agrees(table, stored[first:last + 1], printed):
-                out.append(table)
-    return sorted(out, key=lambda t: t.first)
+            kept = page_table(cells, number, first, last)
+            if not any(first <= t.last and t.first <= last for t in found) and agrees(kept, stored[first:last + 1], printed):
+                found.append(kept)
+        if found and len(found) >= len(ruled):
+            break
+    return sorted(found, key=lambda t: t.first)
+
+
+def _read_ruled(table: list[Box], gray: np.ndarray, mask: np.ndarray, stored: list[str],
+                read: Read) -> tuple[tuple[int, int], list[Cell]] | None:
+    cells = grid(table, gray, mask)
+    return read_table(gray, mask, cells, stored, read) if cells else None
 
 
 def page_table(cells: list[Cell], number: int, first: int, last: int) -> PageTable:
