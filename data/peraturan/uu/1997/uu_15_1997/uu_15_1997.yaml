@@ -96,19 +96,11 @@ history:
     order: 1
     counts:
       diubah: 14
-      disisipkan: 0
+      disisipkan: 7
       dihapus: 1
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uu_29_2009
-      instruction: 12
-      header: 'Judul BAB VIII diubah, sehingga berbunyi sebagai berikut:'
-      affects_wording: false
-    - by: uu_29_2009
-      instruction: 15
-      header: BAB IX dihapus.
-      affects_wording: false
+    not_applied: []
     complete: true
   changes:
   - pasal: '1'
@@ -199,5 +191,47 @@ history:
     type: diubah
     by: uu_29_2009
     instruction: 17
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: 35A
+    type: disisipkan
+    by: uu_29_2009
+    instruction: 18
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: 35B
+    type: disisipkan
+    by: uu_29_2009
+    instruction: 18
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: 35C
+    type: disisipkan
+    by: uu_29_2009
+    instruction: 18
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: 35D
+    type: disisipkan
+    by: uu_29_2009
+    instruction: 18
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: 35E
+    type: disisipkan
+    by: uu_29_2009
+    instruction: 18
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: 35F
+    type: disisipkan
+    by: uu_29_2009
+    instruction: 18
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: 35G
+    type: disisipkan
+    by: uu_29_2009
+    instruction: 18
     point: uu_15_1997_2009-09-15
     wording: read

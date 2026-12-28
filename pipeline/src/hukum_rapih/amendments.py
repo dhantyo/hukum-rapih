@@ -32,6 +32,8 @@ from dataclasses import dataclass, field
 
 from .akn.pembukaan import strip_mark
 from .akn.quotes import QUOTE
+from .headings import NEW, NewHeading
+from .headings import read as read_headings
 from .relations import _num
 
 PASAL = r"[Pp]as[ai]l"
@@ -49,7 +51,7 @@ PASAL_RE = re.compile(PASAL + r"\s+(" + NUM + r")(?=[\s,.;:\"”])")
 # Bagian Pertama ... dihapus", "Bagian Pertama pada BAB II ... diubah" (UU 11/2021), "Di dalam
 # Bab V ditambahkan 1 (satu) bagian" (UU 65/2024), "Penjelasan huruf a Pasal 2" (UU 21/2023).
 _UNIT = r"(?:ayat|huruf|angka|" + PASAL + r"|BAB|Bab|Bagian|Paragraf|Penjelasan|Lampiran|[Jj]udul)"
-_CHANGED = r"di\s?(?:ubah|hapus)"
+_CHANGED = r"(?:di\s?(?:ubah|hapus)|DIHAPUS)"          # in capitals: UU 29/2009, instruction 18
 HEAD = re.compile(
     r"(?:(?<=\s)[0-9lI]{1,3}\s?[.,]?\s+)?"
     r"(?:Ketentuan\s+" + _UNIT + r"|(?:Di\s*antara|Antara)\s+(?:ketentuan\s+)?" + _UNIT
@@ -114,7 +116,7 @@ PENJELASAN_ONLY = re.compile(r"(?:" + PASAL + r"\s+\S+|substansi)\s+tetap,?\s+(?
 # BAB baru", "Mengubah judul Bab IV", "Frasa Bagian Pertama Pengertian pada BAB I ... dihapus".
 HEADING = re.compile(r"^\s*(?:(?:Di\s*antara|Setelah|Sesudah|Di\s+dalam)\s+(?:BAB|Bab|Bagian|Paragraf)\b"
                      # "Di antara Pasal 46 dan Pasal 47 disisipkan 1 (satu) Bagian": Perppu 2/2022, UU 40/2004
-                     r"|Di\s*antara\s+Pasal\s+\S+\s+dan\s+(?:Pasal\s+)?\S+\s+disisipkan\s+\S+\s+\([^)]*\)\s+"
+                     r"|Di\s*antara\s+Pasal\s+\S+\s+dan\s+(?:(?:Pasal|BAB|Bab|Bagian)\s+)?\S+\s+disisipkan\s+\S+\s+\([^)]*\)\s+"
                      r"(?:BAB|[Bb]ab|[Bb]agian|[Pp]aragraf)\b"
                      r"|(?:Ketentuan\s+)?(?:BAB|Bab|Bagian|Paragraf)\b[^,;:]{0,80}?\s+diubah\b"
                      r"|Menambah(?:kan)?\s+(?:\S+\s+){0,2}(?:BAB|[Bb]ab|[Bb]agian|[Pp]aragraf)\b|Mengubah\s+judul"
@@ -185,20 +187,11 @@ class NewPasal:
 
 
 @dataclass
-class NewBab:
-    """The heading of a BAB as an amendment prints it, over its first pasal ("BAB XA HAK ASASI MANUSIA
-    Pasal 28A"); one that ends has no pasal ("BAB IV DEWAN PERTIMBANGAN AGUNG Dihapus.")."""
-    num: str
-    title: str
-    first: str | None
-
-
-@dataclass
 class Instruction:
     n: int
     header: str                     # "Ketentuan Pasal 4 diubah sehingga berbunyi sebagai berikut:"
     pasal: list[NewPasal] = field(default_factory=list)
-    bab: list[NewBab] = field(default_factory=list)      # headings read so far only from the UUD's amendments
+    headings: list[NewHeading] = field(default_factory=list)
     affects_wording: bool = True    # False for one about a heading or the Penjelasan only
 
 
@@ -359,8 +352,10 @@ def instruction(n: int, chunk: str) -> Instruction:
                if not SUBUNIT_BEFORE.search(head, 0, mm.start())]
     ins.pasal = [NewPasal(x, "dihapus") for x in deleted]
     targets = _targets(head, whole_num, inserted, deleted)
-    if not targets and not deleted and HEADING.match(header):    # a BAB or Bagian with its pasal
-        kind = "disisipkan" if re.search(r"disisip|ditambah|[Mm]enambah", header) else "diubah"
+    ins.headings = read_headings(header, content)
+    # a BAB or Bagian with its pasal
+    if not targets and not deleted and (HEADING.match(header) or any(h.first for h in ins.headings)):
+        kind = "disisipkan" if NEW.search(header) else "diubah"
         targets = [(x, kind) for x in _headings(content)]
     ins.pasal += _wording(content, targets, head, whole_num)
     if not ins.pasal:                           # about the Penjelasan or a heading, not wording
@@ -432,6 +427,8 @@ def _headings(content: str) -> list[str]:
         if before and not (before[0][-1] in ".:;" or before[0][0].isupper()):
             continue
         num = _num(m[1])
+        if out and num.isdigit() and num[-1] in LETTER_DIGIT and re.fullmatch(num[:-1] + r"[A-Z]+", out[-1]):
+            num = num[:-1] + LETTER_DIGIT[num[-1]]         # "Pasal 431" after 43H is 43I (UU 5/2018)
         if re.match(r"\d", num) and (not out or pasal_order(num) > pasal_order(out[-1])):
             out.append(num)
     return out
@@ -820,8 +817,9 @@ def _mpr(text: str) -> list[Instruction]:
             _narrow(p, printed if p.num not in named or printed[:1] > ["(1)"] else named[p.num])
     got = {p.num for p in found}
     out = [Instruction(1, lead[0], found + [NewPasal(x, "diubah") for x in targets if x not in got])]
-    out[0].bab = [NewBab(*m.groups()) for m in MPR_BAB.finditer(content)]
-    printed_bab = {bab.num for bab in out[0].bab}
+    out[0].headings = [NewHeading("bab", num, "diubah" if first else "dihapus", title, first)
+                       for num, title, first in (m.groups() for m in MPR_BAB.finditer(content))]
+    printed_bab = {heading.num for heading in out[0].headings}
     for item in others + [m[0].strip() for m in MPR_OTHER.finditer(text[: lead.start()])]:
         if (m := re.search(r"\bBab\s+([IVXLC]+[A-Z]?)\b", item)) and m[1] in printed_bab:
             continue
