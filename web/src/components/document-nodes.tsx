@@ -149,7 +149,11 @@ const LawTable = (props: { node: AknNode }) => (
 );
 
 const DocumentNode = (
-  props: Omit<DocumentNodesProps, "nodes"> & { node: AknNode; first: boolean }
+  props: Omit<DocumentNodesProps, "nodes"> & {
+    node: AknNode;
+    first: boolean;
+    afterChapter: boolean;
+  }
 ) => {
   const explanation = () => props.explanation === true;
   const id = () => elementId(props.node, explanation());
@@ -239,7 +243,6 @@ const DocumentNode = (
           node={props.node}
           id={id()}
           alias={alias()}
-          first={props.first}
           top={props.top === true}
           notes={noteOf(alias(), props.node, props.notes)}
           law={props.law}
@@ -271,6 +274,7 @@ const DocumentNode = (
           label={label() ?? ""}
           id={id()}
           first={props.first}
+          afterChapter={props.node.tag === "chapter" && props.afterChapter}
           top={props.top === true}
         >
           {children()}
@@ -283,10 +287,11 @@ const DocumentNode = (
 /** Law text nodes in order, each drawn by its tag: a paragraph, a pasal, a heading or a numbered item. */
 export const DocumentNodes = (props: DocumentNodesProps) => (
   <For each={props.nodes}>
-    {(node) => (
+    {(node, index) => (
       <DocumentNode
         node={node}
         first={node === props.nodes[0]}
+        afterChapter={props.nodes[index() - 1]?.tag === "chapter"}
         top={props.top}
         anchors={props.anchors}
         explanation={props.explanation}

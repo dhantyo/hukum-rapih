@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/181985/6.3.%20Lampiran%20V%20Salin
 sha256: 259b15fa60d0c8c46741ec0c071ba430e929cec64f7e6798827677702fb6a210
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 422
 ocr:
   engine: indra
@@ -38,6 +38,7 @@ quality:
   words: 27564
   known: 0.977
   low_pages: []
+  doubtful_pages: [139, 141, 144, 337, 338, 379, 380, 381, 382]
   blank_pages: []
   maps: []
   languages: {}

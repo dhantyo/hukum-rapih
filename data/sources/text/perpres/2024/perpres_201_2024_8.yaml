@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/369383/Perpres%20Nomor%20201%20Tah
 sha256: a62b5f3a1e7a72a54259aeda2f6255782811ad2ca03f7c3de3c95243ea9ea610
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 500
 ocr:
   engine: indra
@@ -41,6 +41,7 @@ quality:
   words: 33552
   known: 0.98
   low_pages: []
+  doubtful_pages: [161, 162, 198, 206, 207, 208]
   blank_pages: []
   maps: []
   languages: {}
