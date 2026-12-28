@@ -4,6 +4,7 @@ import { Show, useContext } from "solid-js";
 import NotePencil from "~icons/ph/note-pencil";
 import Scales from "~icons/ph/scales";
 
+import { HelpNav } from "../components/help-nav.tsx";
 import { LawChat } from "../components/law-chat.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { LawChatContext } from "../lib/law-chat.ts";
@@ -27,7 +28,7 @@ const styles = stylex.create({
     display: "flex",
     flexDirection: "column",
     paddingBlockEnd: space.s5,
-    paddingBlockStart: space.s6,
+    paddingBlockStart: space.s4,
     textAlign: "center",
   },
   mark: { blockSize: "2.5rem", color: color.textMuted, inlineSize: "2.5rem" },
@@ -54,6 +55,7 @@ const ChatPage = () => {
         name="description"
         content="Tanyakan isi peraturan Indonesia dan lihat pasal sumber jawabannya."
       />
+      <HelpNav />
       <Show
         when={started()}
         fallback={

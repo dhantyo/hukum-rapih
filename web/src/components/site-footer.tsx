@@ -1,7 +1,7 @@
 import * as stylex from "@stylexjs/stylex";
 import { For } from "solid-js";
 
-import { siteSections } from "../lib/site-sections.ts";
+import { footerSections } from "../lib/site-sections.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { page } from "../styles/page.ts";
@@ -103,7 +103,7 @@ export const SiteFooter = () => (
             sumber resminya, dengan tautan ke berkas asli dan salinan arsipnya.
           </p>
         </div>
-        <LinkColumn heading="Jelajahi" links={siteSections} />
+        <LinkColumn heading="Jelajahi" links={footerSections} />
         <LinkColumn heading="Proyek terbuka" links={projectLinks} />
       </div>
       <p class={css(styles.notice)}>

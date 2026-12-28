@@ -84,7 +84,8 @@ const styles = stylex.create({
   },
 });
 
-const FilterSelect = (
+/** A labelled choice where "" means no filter. */
+export const FilterSelect = (
   props: ParentProps<{
     label: string;
     allLabel: string;

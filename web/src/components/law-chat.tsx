@@ -12,7 +12,13 @@ import { AskedBack } from "./asked-back.tsx";
 import { ChatComposer } from "./chat-composer.tsx";
 import { CopyAnswer } from "./copy-answer.tsx";
 import { ExampleQuestions } from "./example-questions.tsx";
+import {
+  HelpLinkList,
+  LawFirmsHelpLink,
+  LegalAidHelpLink,
+} from "./help-links.tsx";
 import { LawAnswer } from "./law-answer.tsx";
+import { LegalHelpCard } from "./legal-help-card.tsx";
 
 const REDUCED_MOTION_QUERY = "(prefers-reduced-motion: reduce)";
 
@@ -86,7 +92,14 @@ const styles = stylex.create({
     position: "sticky",
     zIndex: 5,
   },
-  below: { marginBlockStart: space.s5 },
+  below: { gap: space.s5, display: "grid", marginBlockStart: space.s5 },
+  helpHeading: {
+    margin: 0,
+    color: color.textMuted,
+    fontSize: size.sm,
+    fontWeight: 500,
+    marginBlockEnd: space.s2,
+  },
 });
 
 type Layout = "page" | "panel";
@@ -119,6 +132,16 @@ const Waiting = () => (
   </p>
 );
 
+const HelpChoices = () => (
+  <div>
+    <p class={css(styles.helpHeading)}>Hubungi orang yang bisa membantu</p>
+    <HelpLinkList
+      legalAid={<LegalAidHelpLink />}
+      lawFirms={<LawFirmsHelpLink />}
+    />
+  </div>
+);
+
 const Message = (props: {
   message: ChatMessage;
   newest: boolean;
@@ -145,11 +168,14 @@ const Message = (props: {
         </Show>
       </LawAnswer>
       <CopyAnswer message={props.message} />
+      <Show when={props.newest && props.message.followUp === undefined}>
+        <LegalHelpCard topic={props.message.topic} />
+      </Show>
     </div>
   </Show>
 );
 
-/** The conversation and its form. In the floating chat it scrolls in its own box. On `/tanya/` it scrolls with the page, and before the first question the examples stand under the form. */
+/** The conversation and its form. In the floating chat it scrolls in its own box, with the ways to a lawyer above the examples, because a phone shows only the top of it. On `/tanya/` it scrolls with the page, and before the first question the examples and the ways to a lawyer stand under the form. */
 export const LawChat = (props: { layout: Layout }) => {
   const chat = useContext(LawChatContext);
   let log!: HTMLDivElement;
@@ -192,6 +218,7 @@ export const LawChat = (props: { layout: Layout }) => {
                 Ceritakan kasus Anda atau sebutkan peraturannya. Jawaban
                 disertai pasal sumbernya.
               </p>
+              <HelpChoices />
               <ExampleQuestions onAsk={ask} />
             </Show>
           }
@@ -216,6 +243,7 @@ export const LawChat = (props: { layout: Layout }) => {
       <Show when={props.layout === "page" && !started()}>
         <div class={css(styles.below)}>
           <ExampleQuestions onAsk={ask} />
+          <HelpChoices />
         </div>
       </Show>
     </div>

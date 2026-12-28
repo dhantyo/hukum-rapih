@@ -1,9 +1,10 @@
 import * as stylex from "@stylexjs/stylex";
-import { createSignal, Show } from "solid-js";
+import { Show } from "solid-js";
 import Check from "~icons/ph/check";
 import Copy from "~icons/ph/copy";
 
 import { answerText } from "../lib/answer-text.ts";
+import { createCopy } from "../lib/copy-text.ts";
 import type { ChatMessage } from "../lib/law-chat.ts";
 import { chat } from "../styles/chat.ts";
 import { css } from "../styles/css.ts";
@@ -25,23 +26,12 @@ const styles = stylex.create({
 
 /** Copies an answer with its sources. */
 export const CopyAnswer = (props: { message: ChatMessage }) => {
-  const [state, setState] = createSignal<keyof typeof COPY_LABELS>("idle");
+  const { state, copy } = createCopy();
 
-  const copy = async () => {
+  const copyAnswer = async () => {
     const { content, citations } = props.message;
 
-    try {
-      await navigator.clipboard.writeText(
-        answerText(content, citations, location.origin)
-      );
-      setState("copied");
-    } catch (error) {
-      if (!(error instanceof DOMException)) {
-        throw error;
-      }
-
-      setState("failed");
-    }
+    await copy(answerText(content, citations, location.origin));
   };
 
   return (
@@ -49,7 +39,7 @@ export const CopyAnswer = (props: { message: ChatMessage }) => {
       type="button"
       class={css(chat.pressable, chat.quiet, styles.copy, chat.focus)}
       onClick={() => {
-        void copy();
+        void copyAnswer();
       }}
     >
       <Show

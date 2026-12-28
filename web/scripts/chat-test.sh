@@ -57,6 +57,7 @@ build() {
         cp -R "../data/peraturan/$law" "$work/data/peraturan/$law"
     done
     cp -R ../data/ruu "$work/data/ruu"
+    cp -R ../data/bantuan-hukum ../data/kantor-hukum "$work/data/"
 
     (cd ../pipeline && uv run hukum-rapih --data-dir "$work/data" export-corpus --publish "$corpus" --public "$OLDPWD/public")
     release="$(tr -d '\n' < "$corpus/active-release")"

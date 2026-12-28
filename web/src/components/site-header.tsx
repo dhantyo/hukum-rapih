@@ -6,7 +6,7 @@ import { followHeader } from "../lib/header-follow.ts";
 import { PERATURAN_PATH } from "../lib/regulations.ts";
 import { prefetchSearch } from "../lib/search-data.ts";
 import { useSearchSubmit } from "../lib/search-form.ts";
-import { siteSections } from "../lib/site-sections.ts";
+import { isWithin, siteSections } from "../lib/site-sections.ts";
 import { Router } from "../router.tsx";
 import { css } from "../styles/css.ts";
 import { field } from "../styles/field.ts";
@@ -108,17 +108,18 @@ const styles = stylex.create({
 
 const TRAILING_SLASH = /\/$/u;
 
-const SectionLink = (props: { href: string; label: string }) => {
+const SectionLink = (props: {
+  href: string;
+  label: string;
+  covers?: readonly string[];
+}) => {
   const location = useLocation();
 
-  const active = createMemo(() => {
-    const section = props.href.replace(TRAILING_SLASH, "");
-
-    return (
-      location.pathname === section ||
-      location.pathname.startsWith(`${section}/`)
-    );
-  });
+  const active = createMemo(() =>
+    (props.covers ?? [props.href]).some((href) =>
+      isWithin(location.pathname, href)
+    )
+  );
 
   return (
     <a
@@ -159,7 +160,11 @@ export const SiteHeader = () => {
           <nav class={css(styles.nav)} aria-label="Utama">
             <For each={siteSections}>
               {(section) => (
-                <SectionLink href={section.href} label={section.label} />
+                <SectionLink
+                  href={section.href}
+                  label={section.label}
+                  covers={section.covers}
+                />
               )}
             </For>
           </nav>

@@ -107,6 +107,8 @@ export default defineConfig({
         "/tanya/",
         "/peraturan/",
         "/topik/",
+        "/bantuan-hukum/",
+        "/kantor-hukum/",
         ...listedPages(),
       ],
       concurrency: 4,

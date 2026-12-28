@@ -7,6 +7,7 @@ import {
   SITE_JENIS,
   siteJenis,
 } from "./schemas.ts";
+import type { LawFirmsSearch } from "./schemas.ts";
 
 /**
  * The fields of an address's query string (`location.search`), the last value of a repeated key.
@@ -55,6 +56,18 @@ export const jenisOf = (path: string) => v.parse(siteJenis, path.split("/")[1]);
  * long; ``law`` is the law's path. */
 export const lampiranUrl = (law: string, number: number, page = 1) =>
   `${law}lampiran/${number}/${page > 1 ? `${page}/` : ""}`;
+
+/** The page of one province's legal aid organisations. */
+export const legalAidUrl = (province: string) => `/bantuan-hukum/${province}/`;
+
+/** The law firms, with the filters that are set. */
+export const lawFirmsUrl = (search: LawFirmsSearch) => {
+  const query = new URLSearchParams(
+    Object.entries(search).filter(([, value]) => value !== "")
+  ).toString();
+
+  return `/kantor-hukum/${query === "" ? "" : `?${query}`}`;
+};
 
 /** The path a bill's pages live under. */
 export const DRAFT_PREFIX = "/ruu";
