@@ -17,7 +17,7 @@ import functools
 import hashlib
 import shutil
 import tempfile
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from pathlib import Path
 
 import httpx
@@ -27,9 +27,9 @@ from pydantic import BaseModel, Field, ValidationError, model_validator
 from . import USER_AGENT
 from .pdf.extract import Page
 from .textstore import (
-    JENIS,
     JUDGE_VERSION,
     PAGE_END,
+    READABLE,
     Checked,
     StoredText,
     all_files,
@@ -157,27 +157,83 @@ def apply(data_dir: Path) -> Iterator[str]:
                f" again, {kinds.count('unreadable')} unreadable; now {new.verdict}")
 
 
+# ---- transcripts ---------------------------------------------------------------------------
+
+EDGE = "~"                          # opens a line that is only a running header, footer or page number
+NOTHING_PRINTED = "⟦kosong⟧"        # the whole transcript of a page with no printed text
+ILLEGIBLE = "⟦tidak terbaca⟧"       # ... and of a page that cannot be read at all
+
+
+def page_of_transcript(text: str) -> PageAnswer:
+    """The answer in a page's transcript: a text file with one printed line a line (decision 0085)."""
+    lines = [line.rstrip() for line in text.splitlines() if line.strip()]
+    if not lines:
+        raise ValueError("an empty transcript")
+    if lines == [ILLEGIBLE]:
+        return PageAnswer(unreadable=True)
+    if lines == [NOTHING_PRINTED]:
+        return PageAnswer(rows=[])
+    return PageAnswer(rows=[line.removeprefix(EDGE).strip() if line.startswith(EDGE) else line for line in lines],
+                      edge_rows=[i for i, line in enumerate(lines) if line.startswith(EDGE)])
+
+
+def answers_from_transcripts(data_dir: Path, queue_dir: Path, by: str) -> Iterator[str]:
+    """Write an ``Answer`` for each queued text with transcripts, ``<id>/<page>.txt`` beside the
+    page's picture; ``apply`` then stores them. A page with no transcript stays queued."""
+    (data_dir / ANSWERS).mkdir(parents=True, exist_ok=True)
+    for entry in sorted(queue_dir.glob("*.yaml")):
+        queued = load_yaml(entry.read_text())
+        pages = {}
+        for n in (p["page"] for p in queued["pages"]):
+            transcript = queue_dir / entry.stem / f"{n}.txt"
+            if not transcript.exists():
+                continue
+            try:
+                pages[n] = page_of_transcript(transcript.read_text())
+            except ValueError as e:
+                yield f"FAIL {entry.stem} page {n}: {e}"
+        if pages:
+            answer = Answer(sha256=queued["sha256"], by=by, pages=pages)
+            (data_dir / ANSWERS / entry.name).write_text(
+                yaml.safe_dump(answer.model_dump(exclude_defaults=True), allow_unicode=True, sort_keys=False))
+            yield f"answer {entry.stem}: {len(pages)} of {len(queued['pages'])} page(s)"
+
+
 # ---- the queue -----------------------------------------------------------------------------
+
+def _not_compared(s: StoredText, pages: list[int]) -> list[int]:
+    done = {*s.checked.pages(), *s.checked.unreadable} if s.checked else set()
+    return sorted(set(pages) - done)
+
 
 def pages_to_check(s: StoredText) -> list[int]:
     """The pages of a poor or bad text that look poorly read and no model compared yet. A text
     judged by an older ``JUDGE_VERSION`` waits for the text store to judge it again."""
     if s.verdict not in ("poor", "bad") or s.quality is None or s.judge_version < JUDGE_VERSION:
         return []
-    done = {*s.checked.pages(), *s.checked.unreadable} if s.checked else set()
-    return sorted({*s.quality.low_pages, *s.quality.blank_pages} - done)
+    return _not_compared(s, s.quality.low_pages + s.quality.blank_pages)
 
 
-def waiting(data_dir: Path) -> dict[str, tuple[StoredText, list[int]]]:
-    """Id -> stored text and its pages to compare, worst files first, up to ``QUEUE_PAGES``
-    pages (the worst file whole, however long). Texts with an answer waiting on main are left
-    out."""
+def doubtful_pages(s: StoredText) -> list[int]:
+    """``pages_to_check`` and, whatever the verdict, the OCR'd pages under ``OCR_KNOWN`` that no
+    model compared yet (Perda, decision 0085)."""
+    if s.quality is None or s.judge_version < JUDGE_VERSION:
+        return []
+    return _not_compared(s, pages_to_check(s) + s.quality.doubtful_pages)
+
+
+def waiting(data_dir: Path, limit: int | None = None,
+            pick: Callable[[StoredText], list[int]] = pages_to_check) -> dict[str, tuple[StoredText, list[int]]]:
+    """Id -> stored text and its pages to compare (``pick``), worst files first, up to ``limit``
+    pages (default ``QUEUE_PAGES``; the worst file whole, however long). Texts with an answer
+    waiting on main are left out."""
     answered = {p.stem for p in (data_dir / ANSWERS).glob("*.yaml")}
     found = [(s, pages) for s in stored_texts(text_root(data_dir))
-             if s.id not in answered and (pages := pages_to_check(s))]
+             if s.id not in answered and (pages := pick(s))]
+    limit = QUEUE_PAGES if limit is None else limit
     out, total = {}, 0
     for s, pages in sorted(found, key=lambda f: (f[0].quality.known, f[0].id)):
-        if out and total + len(pages) > QUEUE_PAGES:
+        if out and total + len(pages) > limit:
             break
         out[s.id] = (s, pages)
         total += len(pages)
@@ -186,7 +242,7 @@ def waiting(data_dir: Path) -> dict[str, tuple[StoredText, list[int]]]:
 
 @functools.cache
 def _mappings(data_dir: Path) -> dict:
-    return {m.id: m for m in all_files(text_root(data_dir), JENIS)}
+    return {m.id: m for m in all_files(text_root(data_dir), READABLE)}
 
 
 def fetch(s: StoredText, to: Path, data_dir: Path) -> None:
@@ -234,10 +290,11 @@ def _remove(queue_dir: Path, id_: str) -> None:
     shutil.rmtree(queue_dir / id_, ignore_errors=True)
 
 
-def collect(data_dir: Path, queue_dir: Path) -> Iterator[str]:
+def collect(data_dir: Path, queue_dir: Path, limit: int | None = None,
+            pick: Callable[[StoredText], list[int]] = pages_to_check) -> Iterator[str]:
     """Bring ``queue_dir`` in line with the text store: an entry with pictures for each text
     ``waiting``, written unless one for the same bytes and pages is there; other entries go."""
-    wanted = waiting(data_dir)
+    wanted = waiting(data_dir, limit, pick)
     queue_dir.mkdir(parents=True, exist_ok=True)
     for old in sorted(queue_dir.glob("*.yaml")):
         if old.stem not in wanted or not _same_entry(old, *wanted[old.stem]):
