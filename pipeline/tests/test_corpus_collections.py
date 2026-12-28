@@ -511,7 +511,7 @@ def test_the_last_amendment_of_the_uud_renumbers_and_replaces_its_aturan(tmp_pat
                      "ATURAN TAMBAHAN": [("I", ["Majelis meninjau."])]}
     assert {num: [note["kind"] for note in notes] for num, notes in record["notes"].items()} == {
         "3": ["dinomori"], "25A": ["dinomori"], "II": ["dihapus"],
-        "ATURAN PERALIHAN": ["diubah"], "ATURAN TAMBAHAN": ["diubah"]}
+        "chp_nn_1": ["diubah"], "chp_nn_2": ["diubah"]}          # the two Aturan
     assert record["incomplete"] is False
     [comparison] = [p for p in (folder / "comparisons").glob("*...*.json")]
     rows = {r["num"]: (r["before"], r["after"]) for r in json.loads(comparison.read_text())["pasal"]}
@@ -578,6 +578,6 @@ def test_the_bab_headings_of_an_amendment_of_the_uud(tmp_path):            # Per
     assert [(n["num"], n["heading"], [a["num"] for a in n["children"]]) for n in record["text"]["body"]] == [
         ("III", "KEKUASAAN", ["15", "16"]), ("IV", "DEWAN PERTIMBANGAN AGUNG", []),
         ("X", "WARGA NEGARA DAN PENDUDUK", ["27", "28"]), ("XA", "HAK ASASI MANUSIA", ["28A", "28B"])]
-    assert {name: [note["kind"] for note in notes] for name, notes in record["notes"].items() if "BAB" in name} == {
-        "BAB IV": ["dihapus"], "BAB X": ["diubah"], "BAB XA": ["disisipkan"]}
+    assert {name: [note["kind"] for note in notes] for name, notes in record["notes"].items() if "chp" in name} == {
+        "chp_IV": ["dihapus"], "chp_X": ["diubah"], "chp_XA": ["disisipkan"]}
     assert record["incomplete"] is False
