@@ -70,7 +70,7 @@ while IFS= read -r entry; do
         deleted=$((deleted + 1))
     else
         echo "Deleting releases/$id"
-        rclone purge "$remote/releases/$id"
+        rclone purge --checkers 32 "$remote/releases/$id"
         deleted=$((deleted + 1))
     fi
 done <<< "$listing"
