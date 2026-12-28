@@ -39,4 +39,29 @@
       "simple": { "limit": 5, "period": 60 },
     },
   ],
+  // The test site of the law chat, deployed by hand with `scripts/chat-test.sh`. It shares nothing with
+  // the live site: its own Worker (web-chat-test) and index, no R2 bucket and no overflow Workers.
+  "env": {
+    "chat-test": {
+      "name": "web-chat-test",
+      "main": "scripts/chat-test-worker.ts",
+      "workers_dev": true,
+      "version_metadata": { "binding": "CF_VERSION_METADATA" },
+      "ai": { "binding": "AI", "remote": true },
+      "vectorize": [
+        {
+          "binding": "LAW_RAG",
+          "index_name": "hukum-rapih-law-rag-test",
+          "remote": true,
+        },
+      ],
+      "ratelimits": [
+        {
+          "name": "RAG_LIMITER",
+          "namespace_id": "872019",
+          "simple": { "limit": 5, "period": 60 },
+        },
+      ],
+    },
+  },
 }
