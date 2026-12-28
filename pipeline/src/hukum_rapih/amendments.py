@@ -26,8 +26,7 @@ instruction that cannot be read keeps no pasal, so the merged text is marked inc
 from __future__ import annotations
 
 import re
-from dataclasses import asdict, dataclass, field
-from pathlib import Path
+from dataclasses import dataclass, field
 
 from .akn.pembukaan import strip_mark
 from .akn.quotes import QUOTE
@@ -710,14 +709,50 @@ def _mpr(text: str) -> list[Instruction]:
     return out
 
 
-def split(rec: dict, folder: Path) -> dict | None:
-    """What an amending law with one target and a text says, pasal by pasal: the JSON of
-    ``build`` as a dict, or None when the law is not such a law or no instruction was found."""
-    amends = (rec.get("relationships") or {}).get("amends") or []
-    texts = [v["text"] for v in rec.get("versions") or [] if v.get("text")]
-    if len(amends) != 1 or not texts:
-        return None
-    found = instructions((folder / texts[-1]).read_text())
-    if not found:
-        return None
-    return {"id": rec["id"], "amends": amends[0]["id"], "instructions": [asdict(i) for i in found]}
+# "38. BAB XI dihapus.", "Bagian Ketiga BAB VII dihapus.", "Ketentuan Bagian Kedua dihapus.": the unit and
+# all it holds, not its heading ("Judul Bagian Kesatu Bab XII dihapus").
+UNIT_DELETED = re.compile(r"(?:\d+\.\s*)?(?:Ketentuan\s+)?((?:(?:BAB|Bab|Bagian|Paragraf)\s+\w+(?:\s+[Bb]elas)?\s+)+)"
+                          r"di\s?hapus\.?")
+_UNIT_NAME = re.compile(r"(BAB|Bagian|Paragraf)\s+(\w+(?:\s+belas)?)", re.IGNORECASE)
+_UNIT_LINE = {"CHAPTER": "bab", "PART": "bagian", "SUBPART": "paragraf"}
+_LEVELS = ("bab", "bagian", "paragraf")
+
+
+def _units(bluebell: str) -> list[tuple[str, dict[str, str]]]:
+    """Each pasal of a stored text's body with the BAB, Bagian and Paragraf it stands in."""
+    out: list[tuple[str, dict[str, str]]] = []
+    here: dict[str, str] = {}
+    for line in bluebell.split("\nATTACHMENT")[0].splitlines():
+        if m := re.match(r"\s*(CHAPTER|PART|SUBPART)\s+(.*?)\s*-", line):
+            level = _UNIT_LINE[m[1]]
+            here = {k: v for k, v in here.items() if _LEVELS.index(k) < _LEVELS.index(level)} | {level: m[2].lower()}
+        elif m := re.match(r"\s*ART\s+(\S+)\s+-", line):
+            out.append((_unescape(m[1]), here))
+    return out
+
+
+def _named(deleted: str) -> dict[str, str]:
+    return {level.lower(): name.lower() for level, name in _UNIT_NAME.findall(deleted)}
+
+
+def delete_units(found: list[Instruction], base: str) -> list[Instruction]:
+    """``found`` with the pasal of each BAB, Bagian or Paragraf an instruction deletes whole, from the
+    text ``base`` it changes. A Bagian named without its BAB is the one between the pasal of the
+    instructions beside it (UU 39/2007, instruction 46). A pasal that another instruction names is left
+    to that one; where the next one deletes a pasal by name, only the heading was left to delete
+    ("BAB V dihapus. Pasal 37 dihapus.": UU 8/2015)."""
+    units = {k: _named(m[1]) for k, ins in enumerate(found)
+             if not ins.pasal and (m := UNIT_DELETED.fullmatch(ins.header))}
+    pasal_in = _units(base) if units else []
+    by_name = {p.num for ins in found for p in ins.pasal}
+    for k, unit in units.items():
+        before = next((p for i in reversed(found[:k]) for p in reversed(i.pasal)), None)
+        after = next((p for i in found[k + 1:] for p in i.pasal), None)
+        inside = [num for num, here in pasal_in if all(here.get(level) == name for level, name in unit.items())]
+        if "bab" not in unit:
+            inside = [num for num in inside if (not before or pasal_order(before.num) < pasal_order(num))
+                      and (not after or pasal_order(num) < pasal_order(after.num))]
+        found[k].pasal = [NewPasal(num, "dihapus") for num in inside if num not in by_name]
+        found[k].affects_wording = bool(found[k].pasal) or not (
+            inside or any(p and p.kind == "dihapus" for p in (before, after)))
+    return found
