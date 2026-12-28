@@ -281,7 +281,7 @@ class PutusanPoint(_Model):
 class Change(_Model):
     """One change to one pasal by one instruction of an amending law."""
     pasal: str
-    type: Literal["diubah", "disisipkan", "dihapus"]
+    type: Literal["diubah", "disisipkan", "dihapus", "dinomori"]
     by: str
     instruction: int | None
     point: str

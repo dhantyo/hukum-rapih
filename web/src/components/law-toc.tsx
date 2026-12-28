@@ -259,6 +259,12 @@ const Counts = (props: { cells: NavCell[] }) => (
   </span>
 );
 
+const nameOf = (chapter: NavChapter) =>
+  [chapter.label, chapter.heading].filter(isPresent).join(" ");
+
+const shortNameOf = (chapter: NavChapter) =>
+  isPresent(chapter.label) ? chapter.label : nameOf(chapter);
+
 const Chapter = (props: {
   chapter: NavChapter;
   here: Here;
@@ -276,11 +282,7 @@ const Chapter = (props: {
         class={css(linkStyles.base, styles.chapterLink)}
         data-nav={props.chapter.id}
         aria-current={reading() ? "true" : undefined}
-        title={
-          isPresent(props.chapter.heading)
-            ? `${props.chapter.label} ${props.chapter.heading}`
-            : props.chapter.label
-        }
+        title={nameOf(props.chapter)}
       >
         <span class={css(styles.meta)}>
           <span>{props.chapter.label}</span>
@@ -301,11 +303,11 @@ const Chapter = (props: {
         <details open={reading()} class={css(fold)}>
           <summary
             class={css(styles.toggle)}
-            aria-label={`Pasal dalam ${props.chapter.label}`}
+            aria-label={`Pasal dalam ${shortNameOf(props.chapter)}`}
           />
           <PasalGrid
             cells={props.chapter.cells}
-            label={`Pasal dalam ${props.chapter.label}`}
+            label={`Pasal dalam ${shortNameOf(props.chapter)}`}
           />
         </details>
       </Show>
@@ -328,11 +330,7 @@ const Minimap = (props: { chapters: NavChapter[]; here: Here }) => (
             target="_self"
             tabindex="-1"
             aria-current={props.here[chapter.id] === true ? "true" : undefined}
-            title={
-              isPresent(chapter.heading)
-                ? `${chapter.label} ${chapter.heading}`
-                : chapter.label
-            }
+            title={nameOf(chapter)}
           />
         </li>
       )}

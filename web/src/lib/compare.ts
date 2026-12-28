@@ -55,6 +55,7 @@ export interface CompareRequest {
 const SEPARATOR = ",";
 const MOST_COLUMNS = 2;
 const NUMBER = /^(?<digits>\d+)(?<suffix>[A-Za-z]*)$/u;
+const PART = /\((?<part>.+)\)$/u;
 
 /** The address for a choice of the two versions, as a person would type it: `?v=a,b`. */
 export const columnsHref = (ids: string[]) =>
@@ -133,12 +134,15 @@ export const pairOf = (ids: string[], { columns }: ColumnSelection) => {
 
 const number = (num: string) => NUMBER.exec(num)?.groups;
 
-/** Pasal numbers in reading order: 5, 5A, 5Z, 5AA, 6, 17. */
+const partOf = (num: string) => PART.exec(num)?.groups?.part ?? "";
+
+/** Pasal numbers in reading order: 5, 5A, 5Z, 5AA, 6, 17, then those named with their part, "I (Aturan Peralihan)". */
 export const byNumber = (x: string, y: string) => {
   const a = number(x);
   const b = number(y);
 
   return (
+    partOf(x).localeCompare(partOf(y)) ||
     Number(a?.digits) - Number(b?.digits) ||
     (a?.suffix.length ?? 0) - (b?.suffix.length ?? 0) ||
     (a?.suffix ?? "").localeCompare(b?.suffix ?? "") ||

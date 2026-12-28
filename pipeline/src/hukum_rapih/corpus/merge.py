@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 from dataclasses import asdict, dataclass, replace
 
-from ..amendments import Line, merged_lines, pasal_order
+from ..amendments import PART_PASAL, Line, merged_lines, pasal_order
 from ..history import undone_by
 from .koleksi import Koleksi
 from .laws import Laws
@@ -94,6 +94,40 @@ def _insert_article(body: list[Node], everything: list[tuple[Node, list[Node]]],
         body.append(node)
 
 
+def _part_article(body: list[Node], numeral: str, part: str) -> Node:
+    """The pasal ``numeral`` of the UUD's ``part`` ("Aturan Tambahan"), put in last when the part has none:
+    what stood there without a pasal, the two ayat of 1945, is then replaced."""
+    chapter = next((n for n in body if n["tag"] == "chapter" and n.get("num") is None
+                    and (n.get("heading") or "").title() == part), None)
+    if chapter is None:
+        chapter = {"tag": "chapter", "eId": f"chp_{part.split()[1].lower()}", "heading": part.upper(), "children": []}
+        body.append(chapter)
+    articles = [n for n in chapter["children"] if n["tag"] == "article"]
+    found = next((a for a in articles if a.get("num") == numeral), None)
+    if found is None:
+        found = {"tag": "article", "num": numeral, "eId": f"{chapter.get('eId')}__art_{numeral}", "children": []}
+        chapter["children"] = [*articles, found]
+    return found
+
+
+def _renumber(body: list[Node], notes: dict[str, list[dict]], pasal: str, renumbered: dict[str, str]) -> str:
+    """Give ``pasal``, or some of its ayat, another number; the number the pasal has then."""
+    everything = _articles(body, [])
+    found, siblings = next((a for a in everything if a[0].get("num") == pasal), (None, []))
+    if found is None:
+        return pasal
+    if pasal not in renumbered:
+        for ayat in found["children"]:
+            if ayat.get("num") in renumbered:
+                ayat["num"] = renumbered[ayat["num"]]
+        return pasal
+    new = renumbered[pasal]
+    del siblings[next(i for i, s in enumerate(siblings) if s is found)]
+    _insert_article(body, _articles(body, []), new, found["children"])
+    notes[new] = notes.pop(pasal, [])
+    return new
+
+
 def merged_doc(laws: Laws, koleksi: Koleksi, point_id: str, original: Document) -> Merged | None:
     """The merged text of ``koleksi`` at history point ``point_id``, without the changes an MK
     ruling up to that point undid (decision 0082); None for the text as enacted."""
@@ -110,9 +144,14 @@ def merged_doc(laws: Laws, koleksi: Koleksi, point_id: str, original: Document) 
     for change in (c for c in history["changes"] if c["point"] in included and c["by"] not in undone):
         pasal, by = change["pasal"], change["by"]
         everything = _articles(body, [])
-        found = next((a[0] for a in everything if a[0].get("num") == pasal), None)
+        part = PART_PASAL.fullmatch(pasal)
+        found = _part_article(body, part[1], part[2]) if part else \
+            next((a[0] for a in everything if a[0].get("num") == pasal), None)
         wording = _wording(laws, change, koleksi.base.id)
-        if change["type"] == "dihapus":
+        if change["type"] == "dinomori":
+            kind = "dinomori"
+            pasal = _renumber(body, notes, pasal, wording["renumbered"])
+        elif change["type"] == "dihapus":
             kind = "dihapus"
             if found:
                 found["children"] = []
@@ -134,7 +173,9 @@ def merged_doc(laws: Laws, koleksi: Koleksi, point_id: str, original: Document) 
         elif not (wording or {}).get("ayat"):    # new wording of some ayat leaves the rest unread
             unreadable.pop(pasal, None)
         href = laws.change_href(by, koleksi.base.id)
-        notes.setdefault(pasal, []).append({
-            "kind": kind, "label": cite_id(by), "href": UNDEFINED if href is None else href,
-            "by": by})
+        note = {"kind": kind, "label": cite_id(by), "href": UNDEFINED if href is None else href, "by": by}
+        if not part:
+            notes.setdefault(pasal, []).append(note)
+        elif part[1] not in notes:       # Pasal I of both parts has one note, which no comparison row answers
+            notes[part[1]] = [{**note, "kind": "dihapus" if kind == "dihapus" else "diubah", "by": UNDEFINED}]
     return Merged(replace(original, body=body), points[up_to], notes, unreadable)

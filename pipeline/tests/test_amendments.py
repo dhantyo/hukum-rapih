@@ -4,6 +4,7 @@ from hukum_rapih.amendments import (
     Line,
     changes,
     delete_units,
+    end_replaced_parts,
     instructions,
     lines,
     merged_lines,
@@ -526,3 +527,60 @@ def test_a_part_without_a_number_is_not_the_text_of_the_pasal_before_it():      
             "      Usul perubahan.\n\n  CHAPTER - ATURAN PERALIHAN\n\n    ART I -\n      Peraturan yang ada berlaku.\n")
     [change] = instructions(text)[0].pasal
     assert change.text == "(1) Usul perubahan."
+
+
+KEEMPAT = """PREAMBLE
+  P. menetapkan: (c) Pengubahan penomoran Pasal 3 ayat (3) dan ayat (4) Perubahan Ketiga Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menjadi Pasal 3 ayat (2) dan ayat (3); Pasal 25E Perubahan Kedua Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menjadi Pasal 25A. (e) Pengubahan dan/atau penambahan Pasal 16; Aturan Peralihan Pasal I dan II; Aturan Tambahan Pasal I dan II Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 sehingga selengkapnya berbunyi sebagai berikut.
+
+BODY
+  ART 16 -
+    Presiden membentuk suatu dewan.
+
+  CHAPTER - ATURAN PERALIHAN
+
+    ART I -
+      Peraturan yang ada berlaku.
+
+    ART II -
+      Lembaga yang ada berfungsi.
+
+  CHAPTER - ATURAN TAMBAHAN
+
+    ART I -
+      Majelis ditugasi meninjau.
+
+    ART III -
+      Undang-Undang Dasar terdiri atas Pembukaan dan pasal-pasal.
+
+      Perubahan tersebut diputuskan dalam rapat paripurna.
+"""
+
+
+def test_the_aturan_of_the_uud_are_named_with_their_part():        # Perubahan Keempat, "Pasal III" for Tambahan II
+    lead = instructions(KEEMPAT)[0]
+    assert [(p.num, p.kind, p.text) for p in lead.pasal] == [
+        ("16", "diubah", "Presiden membentuk suatu dewan."),
+        ("I (Aturan Peralihan)", "diubah", "Peraturan yang ada berlaku."),
+        ("II (Aturan Peralihan)", "diubah", "Lembaga yang ada berfungsi."),
+        ("I (Aturan Tambahan)", "diubah", "Majelis ditugasi meninjau."),
+        ("II (Aturan Tambahan)", "diubah", "Undang-Undang Dasar terdiri atas Pembukaan dan pasal-pasal.")]
+
+
+def test_a_pasal_or_ayat_that_only_gets_another_number():          # Perubahan Keempat, 25E and Pasal 3
+    renumbered = instructions(KEEMPAT)[1]
+    assert [(p.num, p.kind, p.ayat, p.renumbered) for p in renumbered.pasal] == [
+        ("3", "dinomori", ["(3)", "(4)"], {"(3)": "(2)", "(4)": "(3)"}), ("25E", "dinomori", [], {"25E": "25A"})]
+    assert "25E" not in changes(KEEMPAT)["diubah"]
+
+
+def test_a_part_printed_anew_ends_the_pasal_it_leaves_out():        # the Aturan Peralihan of 1945 had four
+    base = ("BODY\n  ART 37 -\n    Isi.\n\n  CHAPTER - ATURAN PERALIHAN\n\n    ART I -\n      Satu.\n\n"
+            "    ART II -\n      Dua.\n\n    ART III -\n      Tiga.\n")
+    lead = end_replaced_parts(instructions(KEEMPAT), base)[0]
+    assert [p.num for p in lead.pasal if p.kind == "dihapus"] == ["III (Aturan Peralihan)"]
+
+
+def test_the_aturan_come_after_the_numbered_pasal():
+    nums = ["I (Aturan Tambahan)", "II (Aturan Peralihan)", "37", "I (Aturan Peralihan)", "5A"]
+    assert sorted(nums, key=pasal_order) == [
+        "5A", "37", "I (Aturan Peralihan)", "II (Aturan Peralihan)", "I (Aturan Tambahan)"]

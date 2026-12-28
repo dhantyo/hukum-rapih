@@ -26,7 +26,7 @@ from .tables import join as join_tables
 from .tables import table_of
 from .vocabulary import CLOSING_LINES, PEMBUKAAN_HEADS
 
-PARSER_VERSION = 44  # 44: the MPR's amendments of the UUD print only the pasal they change (rule S53; 2026-12-28: the first two opened with Pasal 5 and Pasal 18 and gave no text)
+PARSER_VERSION = 45  # 45: the Aturan Peralihan and Tambahan of the UUD 1945 are parts of their own (rule S53; 2026-12-28: they ran into its Pasal 37)
 # 42: a later page of a table loses only a heading it repeats, a row that runs on under a tall cell joins that cell, and a repeated heading counts as left out (rule S44; 2026-12-25: UU 23/2014 lost 5 rows, Perpres 59/2017 a third of its words)
 # 41: in a Lampiran, "LAMPIRAN IIA" over the law's own name and number is the law's next Lampiran, and that heading printed where the other pages have their number is not cut as a page header (rules S51, S52, P28; 2026-12-25: Perpres 60/2022, PP 9/2024), and printed again on each page it is text (Perpres 129/2018)
 # 40: a misread heading word, "Pasai 385" (rule L31; 2026-12-24: PP 22/2021)
@@ -203,7 +203,7 @@ class State(StrEnum):
     PENJELASAN_PASAL_I = "penjelasan_pasal_i"   # Pasal demi Pasal of an amending law: Pasal I, II
     LAMPIRAN = "lampiran"
     DIKTUM = "diktum"                       # a body of diktum units (PERTAMA, KEDUA …), no pasal (S50)
-    UUD_CHANGES = "uud_changes"             # the changed pasal an amendment of the UUD 1945 prints (S53)
+    UUD_CHANGES = "uud_changes"             # what an amendment of the UUD 1945 prints, and the UUD's own Aturan (S53)
 
 
 # CLOSING, SALINAN and CATATAN lie over a part of the document and give way to it (``settle``)
@@ -549,8 +549,15 @@ def is_uud_aturan(ctx: Context, line: Line, view: View) -> bool:
     return bool(UUD_ATURAN.fullmatch(line.text))
 
 
+def uud_aturan_open(ctx: Context, line: Line, view: View) -> bool:
+    """The UUD 1945's own Aturan Peralihan, after its last pasal (S53)."""
+    title = next((b.text for b in ctx.doc.blocks if b.kind == "title"), "")
+    return title.startswith("UNDANG-UNDANG DASAR") and is_uud_aturan(ctx, line, view)
+
+
 def take_uud_aturan(ctx: Context, line: Line, view: View) -> int:
     """A part like a BAB, printed without a number."""
+    ctx.last_ayat = 0
     emit(ctx, Block("bab", text=line.text))
     return 1
 
@@ -1376,6 +1383,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
     ),
     State.BODY: (
         *OPENERS,
+        Cell("uud_aturan_open", ("S53",), None, uud_aturan_open, take_uud_aturan, State.UUD_CHANGES),
         Cell("bab", ("S5", "S6"), Kind.BAB, bab_follows, take_bab), BAGIAN, PARAGRAF, PASAL_I,
         Cell("pasal", ("S1", "S2", "S3", "S4", "G7"), Kind.PASAL, pasal_follows_or_misprinted, take_pasal),
         NAMED_PASAL, SUB_ITEM, AYAT, LIST_ITEM, TEXT,

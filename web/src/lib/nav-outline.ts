@@ -65,7 +65,7 @@ export const outlineOfText = (text: TextOutline) => {
   return {
     chapters: chapters.map((chapter) => ({
       id: chapter.eId ?? "",
-      label: `BAB ${chapter.num ?? ""}`.trim(),
+      label: isPresent(chapter.num) ? `BAB ${chapter.num}` : "",
       heading: chapter.heading,
       cells: cellsOf(articlesIn(chapter), text.anchors),
     })),
