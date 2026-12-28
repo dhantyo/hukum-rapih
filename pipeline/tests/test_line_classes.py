@@ -26,6 +26,8 @@ CASES = [
      ("letter", "b", "bahwa kegiatan usaha pertambangan mineral dan")),
     ("UU 4/2009", "1. Pertambangan adalah sebagian atau seluruh tahapan", Kind.LIST_ITEM,
      ("number", "1", "Pertambangan adalah sebagian atau seluruh tahapan")),
+    ("UU 19/2016", "(1a) Setiap Penyelenggara wajib", Kind.INSERTED_AYAT, ("1", "a", "Setiap Penyelenggara wajib")),
+    ("UU 3/2020", "13a. Surat Izin Penambangan Batuan", Kind.INSERTED_ITEM, ("13", "a", "Surat Izin Penambangan Batuan")),
     ("UU 14/2013", "Menimbang : a. bahwa untuk melaksanakan Putusan", Kind.PREAMBLE,
      ("Menimbang", "a. bahwa untuk melaksanakan Putusan")),
     ("UU 25/1956", "Dengan persetujuan Dewan Perwakilan Rakyat:", Kind.PREAMBLE,
@@ -127,7 +129,7 @@ def test_every_line_class_has_a_case():
 
 def test_every_rule_of_the_inventory_is_in_the_registry_once():
     ids = [i for entry in (JOIN_PASAL, *REPAIRS, *RULES) for i in entry.ids]
-    assert sorted(ids, key=lambda i: int(i[1:])) == [f"L{n}" for n in range(1, 32)]
+    assert sorted(ids, key=lambda i: int(i[1:])) == [f"L{n}" for n in range(1, 34)]
 
 
 def test_every_registry_entry_names_a_test_that_exists():

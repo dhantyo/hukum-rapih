@@ -13,6 +13,7 @@ from operator import itemgetter
 
 from ..amendments import PART_PASAL, Line, merged_lines, pasal_order
 from ..history import undone_by
+from . import merge_headings
 from .koleksi import Koleksi
 from .laws import Laws
 from .pasal import collect_pasal
@@ -27,7 +28,7 @@ _LAST_ART_ID = re.compile(r"art_[^_]+\Z")
 class Merged:
     document: Document
     point: dict
-    notes: dict[str, list[dict]]    # per pasal number, "BAB XA" or part, oldest first: who changed it and how
+    notes: dict[str, list[dict]]    # per pasal number, or the eId of a BAB, Bagian or Paragraf, oldest first: who changed it and how
     unreadable: dict[str, None]     # pasal whose latest change could not be read (an ordered set)
 
 
@@ -96,11 +97,15 @@ def _insert_article(body: list[Node], everything: list[tuple[Node, list[Node]]],
         body.append(node)
 
 
+def _part(body: list[Node], part: str) -> Node | None:
+    return next((n for n in body if n["tag"] == "chapter" and n.get("num") is None
+                 and (n.get("heading") or "").title() == part), None)
+
+
 def _part_article(body: list[Node], numeral: str, part: str) -> Node:
     """The pasal ``numeral`` of the UUD's ``part`` ("Aturan Tambahan"), put in last when the part has none:
     what stood there without a pasal, the two ayat of 1945, is then replaced."""
-    chapter = next((n for n in body if n["tag"] == "chapter" and n.get("num") is None
-                    and (n.get("heading") or "").title() == part), None)
+    chapter = _part(body, part)
     if chapter is None:
         chapter = {"tag": "chapter", "eId": f"chp_{part.split()[1].lower()}", "heading": part.upper(), "children": []}
         body.append(chapter)
@@ -129,36 +134,9 @@ def _renumber(body: list[Node], notes: dict[str, list[dict]], pasal: str, renumb
     return new
 
 
-def _with_heading(body: list[Node], bab: dict) -> str:
-    """Give ``body`` the heading of a BAB an amendment prints, and say what that did. A new BAB takes the
-    pasal from its first one to the end of the BAB they stood in; one that ends leaves its pasal to the
-    BAB before it (Perubahan Keempat puts Pasal 16 in Bab III)."""
-    chapters = [n for n in body if n["tag"] == "chapter"]
-    chapter = next((n for n in chapters if n.get("num") == bab["num"]), None)
-    if chapter is not None and bab["first"] is None:
-        _move(chapter["children"], chapters[chapters.index(chapter) - 1])
-        chapter["children"] = []
-        return "dihapus"
-    if chapter is not None:
-        chapter["heading"] = bab["title"]
-        return "diubah"
-    home, at = next((c, i) for c in chapters for i, n in enumerate(c["children"]) if n.get("num") == bab["first"])
-    new: Node = {"tag": "chapter", "num": bab["num"], "eId": f"chp_{bab['num']}", "heading": bab["title"],
-                 "children": []}
-    _move(home["children"][at:], new)
-    del home["children"][at:]
-    body.insert(next(i for i, n in enumerate(body) if n is home) + 1, new)
-    return "disisipkan"
-
-
-def _move(articles: list[Node], chapter: Node) -> None:
-    chapter["children"] = [*chapter["children"],
-                           *({**a, "eId": f"{chapter['eId']}__art_{a.get('num')}"} for a in articles)]
-
-
 def _headings(laws: Laws, by: str, target: str) -> list[dict]:
     data = laws.amending_law(by, target)
-    return [bab for instruction in data["instructions"] for bab in instruction["bab"]] if data else []
+    return [h for instruction in data["instructions"] for h in instruction["headings"]] if data else []
 
 
 def _note(laws: Laws, koleksi: Koleksi, by: str, kind: str) -> dict:
@@ -177,6 +155,7 @@ def merged_doc(laws: Laws, koleksi: Koleksi, point_id: str, original: Document) 
     body = [_clone(node) for node in original.body]
     notes: dict[str, list[dict]] = {}
     unreadable: dict[str, None] = {}
+    changed_units: list[tuple[Node, dict]] = []      # their notes are keyed at the end, when no eId changes any more
     included = {point["id"] for point in points[1:up_to + 1]}
     undone = undone_by(points[:up_to + 1])
     applied = (c for c in history["changes"] if c["point"] in included and c["by"] not in undone)
@@ -213,11 +192,15 @@ def merged_doc(laws: Laws, koleksi: Koleksi, point_id: str, original: Document) 
             elif not (wording or {}).get("ayat"):    # new wording of some ayat leaves the rest unread
                 unreadable.pop(pasal, None)
             if part and kind != "dihapus":      # its pasal count from I as the other part's do: one note, on the part
-                notes[part[2].upper()] = [_note(laws, koleksi, by, "diubah")]
+                changed_units.append((_part(body, part[2]), _note(laws, koleksi, by, "diubah")))
             else:
                 notes.setdefault(part[1] if part else pasal, []).append(
                     {**_note(laws, koleksi, by, kind), "by": UNDEFINED if part else by})
-        for bab in _headings(laws, by, koleksi.base.id):
-            kind = _with_heading(body, bab)
-            notes.setdefault(f"BAB {bab['num']}", []).append(_note(laws, koleksi, by, kind))
+        for heading in _headings(laws, by, koleksi.base.id):
+            unit, kind = merge_headings.apply(body, heading) or (None, None)
+            if unit is not None:
+                changed_units.append((unit, _note(laws, koleksi, by, kind)))
+    for unit, note in changed_units:
+        if note not in notes.setdefault(unit["eId"], []):
+            notes[unit["eId"]].append(note)
     return Merged(replace(original, body=body), points[up_to], notes, unreadable)

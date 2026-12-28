@@ -26,7 +26,7 @@ from .tables import join as join_tables
 from .tables import table_of
 from .vocabulary import CLOSING_LINES, PEMBUKAAN_HEADS
 
-PARSER_VERSION = 45  # 45: the Aturan Peralihan and Tambahan of the UUD 1945 and its Pembukaan are parts of their own (rules S53, S54; 2026-12-28: they ran into its Pasal 37 and its title)
+PARSER_VERSION = 46  # 46: an ayat or item put in between two others is one of its own: "(1a)", "13a.", "f1." (rules S55, S56; 2026-12-28: about 940 stood in the text of the one before them)
 # 42: a later page of a table loses only a heading it repeats, a row that runs on under a tall cell joins that cell, and a repeated heading counts as left out (rule S44; 2026-12-25: UU 23/2014 lost 5 rows, Perpres 59/2017 a third of its words)
 # 41: in a Lampiran, "LAMPIRAN IIA" over the law's own name and number is the law's next Lampiran, and that heading printed where the other pages have their number is not cut as a page header (rules S51, S52, P28; 2026-12-25: Perpres 60/2022, PP 9/2024), and printed again on each page it is text (Perpres 129/2018)
 # 40: a misread heading word, "Pasai 385" (rule L31; 2026-12-24: PP 22/2021)
@@ -222,6 +222,7 @@ class Context:
     last_pasal: int = 0
     last_bab: int = 0
     last_ayat: int = 0
+    inserted: str = ""              # the last ayat or item an amendment put in after another: "1a", "f2" (S55, S56)
     # open lists inside the current ayat or pasal, outermost first: (kind, last marker); letters
     # inside a numbered item (or numbers inside a lettered one) nest one deeper
     lists: Lists = ()
@@ -723,6 +724,44 @@ def take_ayat(ctx: Context, line: Line, view: View) -> int:
     number, text = line.get(Kind.AYAT)
     ctx.last_ayat, ctx.lists = int(number), ()
     emit(ctx, Block("ayat", label=f"({number})", text=text))
+    return 1
+
+
+def next_inserted(ctx: Context, base: str, suffix: str) -> bool:
+    """"1a" after 1, "1b" after "1a", "f1" after f (S55, S56)."""
+    first = "a" if suffix.isalpha() else "1"
+    return suffix == first or ctx.inserted == base + chr(ord(suffix) - 1)
+
+
+def inserted_ayat_follows(ctx: Context, line: Line, view: View) -> bool:
+    base, suffix, _ = line.get(Kind.INSERTED_AYAT)
+    return int(base) == ctx.last_ayat and next_inserted(ctx, base, suffix) and after_sentence(view)
+
+
+def take_inserted_ayat(ctx: Context, line: Line, view: View) -> int:
+    """An ayat between two others; the count goes on from the one before it."""
+    base, suffix, text = line.get(Kind.INSERTED_AYAT)
+    ctx.inserted, ctx.lists = base + suffix, ()
+    emit(ctx, Block("ayat", label=f"({base}{suffix})", text=text))
+    return 1
+
+
+def _depth_of(lists: Lists, base: str) -> int:
+    """The level of the open list whose last item is ``base``, 0 when none is."""
+    return next((depth for depth in range(len(lists), 0, -1) if lists[depth - 1][1] == base), 0)
+
+
+def inserted_item_follows(ctx: Context, line: Line, view: View) -> bool:
+    base, suffix, _ = line.get(Kind.INSERTED_ITEM)
+    return bool(_depth_of(ctx.lists, base)) and next_inserted(ctx, base, suffix)
+
+
+def take_inserted_item(ctx: Context, line: Line, view: View) -> int:
+    """An item between two others of an open list, whose count goes on from the one before it."""
+    base, suffix, text = line.get(Kind.INSERTED_ITEM)
+    depth = _depth_of(ctx.lists, base)
+    ctx.inserted, ctx.lists = base + suffix, ctx.lists[:depth]
+    emit(ctx, Block("item", label=f"{base}{suffix}.", text=text, level=depth))
     return 1
 
 
@@ -1348,6 +1387,10 @@ PREAMBLE_LABEL = Cell("preamble_label", ("S14", "S15"), Kind.PREAMBLE, always, t
                       State.PREAMBLE)
 AYAT = Cell("ayat", ("S8",), Kind.AYAT, ayat_follows, take_ayat)
 SUB_ITEM = Cell("sub_item", ("S48",), Kind.AYAT, sub_item_fits, take_sub_item)
+INSERTED = (
+    Cell("inserted_ayat", ("S55",), Kind.INSERTED_AYAT, inserted_ayat_follows, take_inserted_ayat),
+    Cell("inserted_item", ("S56",), Kind.INSERTED_ITEM, inserted_item_follows, take_inserted_item),
+)
 LIST_ITEM = Cell("list_item", ("S9", "S10", "G3"), Kind.LIST_ITEM, item_fits, take_item)
 TEXT = Cell("text", ("S11",), None, always, take_text)
 P_PASAL_I = Cell("p_pasal_i", ("S21",), Kind.PASAL, pasal_i_of_penjelasan, take_p_pasal_i,
@@ -1407,14 +1450,14 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         Cell("uud_aturan_open", ("S53",), None, uud_aturan_open, take_uud_aturan, State.UUD_CHANGES),
         Cell("bab", ("S5", "S6"), Kind.BAB, bab_follows, take_bab), BAGIAN, PARAGRAF, PASAL_I,
         Cell("pasal", ("S1", "S2", "S3", "S4", "G7"), Kind.PASAL, pasal_follows_or_misprinted, take_pasal),
-        NAMED_PASAL, SUB_ITEM, AYAT, LIST_ITEM, TEXT,
+        NAMED_PASAL, SUB_ITEM, AYAT, *INSERTED, LIST_ITEM, TEXT,
     ),
     State.DIKTUM: (
         *OPENERS,
         Cell("diktum", ("S50",), Kind.DIKTUM, diktum_follows, take_diktum),
         Cell("diktum_text", ("S50",), Kind.DIKTUM, diktum_text_here, take_diktum_text),
         Cell("diktum_alone", ("S50",), Kind.DIKTUM, diktum_taken, skip),
-        AYAT, LIST_ITEM, TEXT,
+        AYAT, *INSERTED, LIST_ITEM, TEXT,
     ),
     State.UUD_CHANGES: (
         CLOSING_OPENS,
@@ -1424,7 +1467,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         Cell("uud_pasal", ("S53",), Kind.PASAL, uud_pasal_follows, take_uud_pasal),
         Cell("uud_ayat", ("S53",), Kind.AYAT, uud_ayat_follows, take_ayat),
         Cell("uud_ending", ("S53",), None, uud_ending_starts, take_uud_ending),
-        LIST_ITEM, TEXT,
+        *INSERTED, LIST_ITEM, TEXT,
     ),
     State.AMENDING: (
         *OPENERS,
@@ -1434,7 +1477,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         Cell("quoted_heading", ("S27", "S42"), None, quoted_heading, open_quote, State.QUOTED),
         Cell("pasal_of_amending_law", ("S1", "S26"), Kind.PASAL, pasal_follows, take_pasal),
         Cell("quote_opens", ("S42",), None, quote_due, open_quote, State.QUOTED),
-        AYAT, LIST_ITEM, TEXT,
+        AYAT, *INSERTED, LIST_ITEM, TEXT,
     ),
     State.QUOTED: (
         Cell("quote_ends_at_part", ("S42",), None, opener_takes, close_quote, State.AMENDING),
@@ -1446,7 +1489,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         Cell("quoted_paragraf", ("S42",), Kind.PARAGRAF, heading_stands, take_quoted_heading),
         Cell("quoted_pasal", ("S42",), Kind.PASAL, heading_stands, take_quoted_pasal),
         Cell("quoted_ayat", ("S42",), Kind.AYAT, heading_stands, take_ayat),
-        LIST_ITEM, TEXT,
+        *INSERTED, LIST_ITEM, TEXT,
     ),
     State.CLOSING: (
         FILE_OPENS_LAMPIRAN, *OPENERS,
