@@ -4,6 +4,7 @@ import * as v from "valibot";
 
 import { preloadDraft, preloadDraftComparison } from "./lib/draft-page.ts";
 import { preloadLawAddress, preloadLawComparison } from "./lib/law-page.ts";
+import { preloadPasalText } from "./lib/pasal-page.ts";
 import { LATEST, lawUrl, queryOf } from "./lib/paths.ts";
 import {
   draftBillsQuery,
@@ -16,6 +17,7 @@ import {
 import {
   compareSearch,
   lawRouteFilters,
+  pasalRouteFilters,
   regulationsSearch,
 } from "./lib/schemas.ts";
 import { prefetchCatalog } from "./lib/search-data.ts";
@@ -78,6 +80,14 @@ export const Router = createRouter({
           lawUrl(params),
           v.parse(compareSearch, queryOf(location.search))
         );
+      },
+    }),
+    defineRoute({
+      path: "/:jenis/:nomor?/:tahun/:versi?/pasal/:pasal",
+      matchFilters: pasalRouteFilters,
+      component: lazy(async () => await import("./routes/law-pasal.tsx")),
+      preload: ({ params }) => {
+        preloadPasalText(lawUrl(params), params.versi ?? LATEST);
       },
     }),
     defineRoute({
