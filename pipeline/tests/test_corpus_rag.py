@@ -97,6 +97,14 @@ def test_rag_export_uses_current_merged_text_and_keeps_standalone_amendments(
     assert merged["effective_date"] == "2024-01-02"
 
 
+def test_a_long_pasal_is_split_where_an_ayat_starts():
+    # 2026-12-28: UU 11/2008 Pasal 45 ayat (4) was cut between the offence and its penalty
+    first = "Pasal 45. (1) " + "ketentuan pertama " * 60 + "berakhir."
+    second = "(2) Setiap Orang sebagaimana dimaksud pada ayat (1) huruf a " + "dipidana " * 60 + "selesai."
+
+    assert _chunks(f"{first} {second}") == [first, second]
+
+
 def test_long_passages_are_split_without_dropping_the_ending():
     text = "Pasal 1. " + ("ketentuan hukum. " * 150) + "Kalimat terakhir."
 

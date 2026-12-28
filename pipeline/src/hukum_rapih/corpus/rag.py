@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 from pathlib import Path
 from typing import Any
 
@@ -11,15 +12,30 @@ from .search import text_records
 
 MAX_CHARS = 1400
 OVERLAP_CHARS = 120
+# the space before a new ayat: "… rupiah). (4) Setiap Orang", not the reference "ayat (4) huruf a"
+_AYAT_START = re.compile(r"(?<=[.;]) (?=\(\d+[a-z]?\) )")
+
+
+def _last_ayat_start(text: str, start: int, end: int) -> int | None:
+    starts = [match.start() for match in _AYAT_START.finditer(text, start, end)]
+    return starts[-1] if starts else None
 
 
 def _chunks(text: str) -> list[str]:
+    """``text`` in pieces of at most ``MAX_CHARS``. A piece ends where an ayat ends when it can, so
+    a rule stays with its amounts; one cut inside an ayat overlaps the next."""
     chunks = []
     start = 0
 
     while start < len(text):
         end = min(start + MAX_CHARS, len(text))
         if end < len(text):
+            ayat = _last_ayat_start(text, start + MAX_CHARS // 2, end)
+            if ayat is not None:
+                chunks.append(text[start:ayat])
+                start = ayat + 1
+                continue
+
             boundary = text.rfind(" ", start + MAX_CHARS // 2, end)
             if boundary > start:
                 end = boundary
