@@ -40,6 +40,12 @@ const VERSION_DATE = String.raw`\d{4}-\d{2}-\d{2}`;
 /** The segment after a document's address where its versions are compared (decision 0055). It is not a `versi` (`asli` or a date), a Lampiran or a bill's document id (which starts `ruu_`), so no other address takes it. */
 export const COMPARE_SEGMENT = "bandingkan";
 
+/** The segment before a pasal's own in the address where it is read alone (decision 0093). */
+export const PASAL_SEGMENT = "pasal";
+
+const PASAL_KEY = "[A-Za-z0-9_.-]{1,80}";
+const PASAL_PATH = `(?<text>(?<law>${LAW_PATH})(?:(?:asli|${VERSION_DATE})/)?)${PASAL_SEGMENT}/(?<pasal>${PASAL_KEY})/`;
+
 const matching = (source: string, flags = "u") =>
   v.pipe(v.string(), v.regex(new RegExp(`^${source}$`, flags)));
 
@@ -67,6 +73,17 @@ export const lawRouteFilters = {
   tahun: (tahun: string) => v.is(year, tahun),
   versi: (versi: string) => v.is(lawVersion, versi),
 };
+
+const pasalKeySegment = matching(PASAL_KEY);
+
+/** As `lawRouteFilters`, for the address of one pasal of a law's text. */
+export const pasalRouteFilters = {
+  ...lawRouteFilters,
+  pasal: (pasal: string) => v.is(pasalKeySegment, pasal),
+};
+
+/** The parts of a pasal's address, `<the text's address>pasal/<pasal>/`: groups `text`, `law` and `pasal`. */
+export const PASAL_ADDRESS = new RegExp(`^${PASAL_PATH}$`, "u");
 
 const VERSION_ID = "[a-z0-9_-]+";
 const RELEASE_ID = "[a-z0-9][a-z0-9-]{0,63}";

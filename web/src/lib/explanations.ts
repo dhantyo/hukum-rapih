@@ -1,8 +1,8 @@
 import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
+import { ANCHOR_PREFIX } from "./anchors.ts";
 import { cukupJelas, pasalKey } from "./display.ts";
 import { isPresent } from "./text.ts";
 
-const ANCHOR_PREFIX = "pasal-";
 const PASAL_DEMI_PASAL = /pasal\s+demi\s+pasal/iu;
 const PENJELASAN_TITLE = /^penjelasan$/iu;
 
