@@ -94,6 +94,10 @@ data/ruu/perampasan-aset/
   versions/ruu_perampasan-aset_2026-11-19_draft-final.txt
 ```
 
+`data/bantuan-hukum/obh.yaml` is one file: BPHN gives the organisations no id. Their
+contacts are beside it in `kontak.yaml`, by name, which git ignores (decision 0106). One file too is
+`data/kantor-hukum/firma.yaml`, in alphabetical order.
+
 Year folders keep every folder small (GitHub's file browser stops at 1,000 entries).
 
 ### archive.org
@@ -115,6 +119,9 @@ the links stay in `archive_url` fields.
 | RUU document | `/ruu/perampasan-aset/ruu_perampasan-aset_2026-11-19_draft-final` |
 | Topics (the top ones) | `/topik/` |
 | One topic: the tags under it and its laws (decision 0064) | `/topik/pertambangan-migas-mineral-dan-energi/`; the slug of a BPK subject is `slugify` of its name, a file's is its `slug` |
+| Free legal aid: who gets it, and the provinces (decision 0106) | `/bantuan-hukum/` |
+| Law firms, by problem and province (decision 0107) | `/kantor-hukum/?topik=ketenagakerjaan&provinsi=jawa-timur`; the topics are `lawyerTopic` in `web/src/lib/lawyer-topics.ts` |
+| One province's legal aid organisations | `/bantuan-hukum/jawa-timur/`; `slugify` of BPHN's name for the province |
 
 ## Worked examples
 

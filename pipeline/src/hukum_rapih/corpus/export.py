@@ -11,7 +11,9 @@ from pathlib import Path
 from .catalog import export_catalog
 from .collection_export import export_collections
 from .drafts import export_drafts
+from .law_firms import export_law_firms
 from .laws import Laws, export_laws
+from .legal_aid import export_legal_aid
 from .public import write_public
 from .rag import export_rag_chunks
 from .release import publish
@@ -63,6 +65,8 @@ def _export(data_dir: Path, stage: Path) -> list[str]:
         collections_line = export_collections(laws, stage)
         rag_line = export_rag_chunks(stage)
         topics_line = export_topics(laws, stage)
+        legal_aid_line = export_legal_aid(data_dir, stage)
+        law_firms_line = export_law_firms(data_dir, stage)
         catalog_line = export_catalog(laws, data_dir, stage)
         search_line = indexing.result()
     return [
@@ -70,6 +74,8 @@ def _export(data_dir: Path, stage: Path) -> list[str]:
         collections_line,
         rag_line,
         topics_line,
+        legal_aid_line,
+        law_firms_line,
         drafts_line,
         catalog_line,
         search_line,

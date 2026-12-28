@@ -1,0 +1,798 @@
+# Law firms, each from its own website (never from a directory or ranking). The order is alphabetical, not a ranking.
+# practice_areas: as the firm prints them. topics: our words for a reader's problem, each with the printed
+# practice area it rests on. null: the site does not give it, or hides it from automated reading.
+firms:
+  - name: ABNR Counsellors at Law
+    website: https://www.abnrlaw.com
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: Graha CIMB Niaga, 24th Floor, Jl. Jend. Sudirman Kav. 58, Jakarta 12190
+        phones:
+          - '+62 21 250 5125'
+        whatsapp: null
+        email: info@abnrlaw.com
+    practice_areas:
+      - ANTITRUST & INTERNATIONAL TRADE
+      - AVIATION
+      - BANKING & FINANCE
+      - CAPITAL MARKETS
+      - CORPORATE AND COMMERCIAL
+      - DERIVATIVES & STRUCTURED FINANCE
+      - DIGITAL ASSETS
+      - ENERGY, INFRASTRUCTURE AND MINERAL RESOURCES
+      - ENVIRONMENT
+      - FINTECH
+      - FORESTRY AND PLANTATIONS
+      - HEALTHCARE AND LIFE SCIENCES
+      - INFORMATION TECHNOLOGY, E-COMMERCE, MEDIA AND TELECOMMUNICATIONS
+      - INTELLECTUAL PROPERTY
+      - INVESTMENT LAW
+      - ISLAMIC FINANCE
+      - LABOUR AND EMPLOYMENT
+      - LITIGATION AND DISPUTE RESOLUTION
+      - MARITIME LAW
+      - MERGERS & ACQUISITIONS
+      - OIL & GAS
+      - PROJECT FINANCE
+      - REAL ESTATE
+      - RESTRUCTURING & INSOLVENCY
+      - TOURISM AND HOSPITALITY INDUSTRY
+    topics:
+      badan-usaha: CORPORATE AND COMMERCIAL
+      ketenagakerjaan: LABOUR AND EMPLOYMENT
+      tanah-dan-properti: REAL ESTATE
+      kekayaan-intelektual: INTELLECTUAL PROPERTY
+      sengketa: LITIGATION AND DISPUTE RESOLUTION
+      utang-dan-kepailitan: RESTRUCTURING & INSOLVENCY
+      teknologi-dan-data: INFORMATION TECHNOLOGY, E-COMMERCE, MEDIA AND TELECOMMUNICATIONS
+    sources:
+      - https://www.abnrlaw.com/practice
+      - https://www.abnrlaw.com/contact
+    checked: '2026-12-28'
+  - name: AKSET Law
+    website: https://aksetlaw.com
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: The Plaza Office Tower, 29th Floor Unit A2, Jl. M.H. Thamrin Kav. 28-30, Jakarta 10350
+        phones:
+          - '+62 21 2359-9523'
+        whatsapp: null
+        email: info@aksetlaw.com
+    practice_areas:
+      - Arbitration and Dispute Resolution
+      - Agriculture and Biofuels
+      - Banking, Finance and Insurance
+      - Bankruptcy and Restructuring
+      - Capital Investment
+      - Capital Markets
+      - Environment
+      - General Corporate Matters
+      - Infrastructure and Projects
+      - Labor and Employment
+      - Maritime and Shipping
+      - Mergers and Acquisitions
+      - Mining, Oil & Gas, and Energy
+      - Real Estate
+      - Technology, Media and Telecom (TMT)
+    topics:
+      badan-usaha: General Corporate Matters
+      ketenagakerjaan: Labor and Employment
+      tanah-dan-properti: Real Estate
+      sengketa: Arbitration and Dispute Resolution
+      utang-dan-kepailitan: Bankruptcy and Restructuring
+      teknologi-dan-data: Technology, Media and Telecom (TMT)
+    sources:
+      - https://aksetlaw.com/practice-areas/
+      - https://aksetlaw.com/contact/
+    checked: '2026-12-28'
+  - name: AMR Partnership
+    website: https://amr.co.id
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: Gandaria City, Gedung Perkantoran Gandaria 8, Lantai 3 Unit D, Jl. Sultan Iskandar Muda (Arteri Pondok Indah), Jakarta Selatan 12240
+        phones:
+          - '+62-21-29036668'
+        whatsapp: '+628118822252'
+        email: amr@amr.co.id
+    practice_areas:
+      - Trademark
+      - Patent
+      - Industrial Design
+      - Copyright
+      - Litigation
+      - Plant Variety Protection
+      - Geographical Indication
+      - IC Layout Design
+      - Trade Secret
+      - Commercial Services
+    topics:
+      kekayaan-intelektual: Trademark
+    sources:
+      - https://amr.co.id/services
+      - https://amr.co.id/contact-us
+    checked: '2026-12-28'
+  - name: Ashurst Perkins Coie OSP (Oentoeng Suria & Partners)
+    website: https://www.oentoengsuria.com
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: Level 37, Equity Tower, Sudirman Central Business District, Jl. Jend. Sudirman Kav. 52-53, Jakarta Selatan 12190
+        phones:
+          - '+62 21 2996 9200'
+        whatsapp: null
+        email: null
+    practice_areas:
+      - Agribusiness
+      - Banking and finance
+      - Capital markets and securities
+      - Employment
+      - Foreign investment
+      - Hotels, tourism and leisure
+      - Infrastructure and construction
+      - Litigation and dispute resolution
+      - Mergers and acquisitions
+      - Mining, energy and resources
+      - Regulatory
+      - Shipping
+      - Telecommunications
+    topics:
+      ketenagakerjaan: Employment
+      sengketa: Litigation and dispute resolution
+      investasi-asing: Foreign investment
+    sources:
+      - https://www.oentoengsuria.com/en/our-services/
+      - https://www.oentoengsuria.com/en/contact-us/
+    checked: '2026-12-28'
+  - name: Assegaf Hamzah & Partners (AHP)
+    website: https://www.ahp.id
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: Capital Place, Level 36 & 37, Jalan Jenderal Gatot Subroto Kav. 18, Jakarta 12710
+        phones:
+          - '+62 21 2555 7800'
+        whatsapp: null
+        email: null
+      - city: Surabaya
+        province: Jawa Timur
+        address: Pakuwon Center, Superblok Tunjungan City, Lantai 11, Unit 08, Jalan Embong Malang No. 1, 3, 5, Surabaya 60261
+        phones:
+          - '+62 31 5116 4550'
+        whatsapp: null
+        email: null
+    practice_areas:
+      - Banking, Finance & Projects
+      - Capital Markets
+      - Competition/Antitrust, Consumer & Trade
+      - Corporate/Mergers & Acquisitions
+      - Debt & Corporate Restructuring
+      - Dispute Resolution
+      - Energy, Oil & Gas
+      - Employment
+      - Family and Private Client
+      - Foreign Direct Investment
+      - Fraud & Forensics Investigation
+      - Intellectual Property
+      - Islamic Finance
+      - Private Equity
+      - Projects & Natural Resources
+      - Real Estate
+      - Restructuring & Insolvency
+      - Shipping & Aviation
+      - Tax
+      - Technology, Media & Telecommunications
+    topics:
+      keluarga-dan-waris: Family and Private Client
+      badan-usaha: Corporate/Mergers & Acquisitions
+      ketenagakerjaan: Employment
+      tanah-dan-properti: Real Estate
+      kekayaan-intelektual: Intellectual Property
+      sengketa: Dispute Resolution
+      utang-dan-kepailitan: Restructuring & Insolvency
+      pajak: Tax
+      konsumen: Competition/Antitrust, Consumer & Trade
+      investasi-asing: Foreign Direct Investment
+      teknologi-dan-data: Technology, Media & Telecommunications
+    sources:
+      - https://www.ahp.id/
+      - https://www.ahp.id/contact/
+    checked: '2026-12-28'
+  - name: Bimantara Putra Law Office (BPLO)
+    website: https://bploindo.com
+    offices:
+      - city: Karangasem
+        province: Bali
+        address: null
+        phones:
+          - '+628123630138'
+        whatsapp: null
+        email: info@bploindo.com
+      - city: Kerobokan, Badung
+        province: Bali
+        address: null
+        phones:
+          - '+628123630138'
+        whatsapp: null
+        email: info@bploindo.com
+    practice_areas:
+      - property/land disputes
+      - general contract disputes
+      - management agreement disputes
+      - services agreement disputes
+      - construction disputes
+      - consumer protection
+      - IP matters
+      - family law
+      - criminal matter
+      - immigration matters
+    topics:
+      keluarga-dan-waris: family law
+      pidana: criminal matter
+      tanah-dan-properti: property/land disputes
+      kekayaan-intelektual: IP matters
+      sengketa: general contract disputes
+      konsumen: consumer protection
+      imigrasi: immigration matters
+    sources:
+      - https://bploindo.com/
+    checked: '2026-12-28'
+  - name: BP Lawyers Counselors at Law
+    website: https://bplawyers.co.id
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: 18 Office Park 10th A Floor, Jl. TB Simatupang No 18, Pasar Minggu, Jakarta Selatan 12520
+        phones:
+          - '+62821 1234 1235'
+        whatsapp: null
+        email: ask@bplawyers.co.id
+      - city: Surabaya
+        province: Jawa Timur
+        address: Ruko Galaxi Bumi Permai J1-23A, Semolowaru, Kec. Sukolilo, Surabaya, Jawa Timur 60119
+        phones:
+          - '+62821 1234 1235'
+        whatsapp: null
+        email: ask@bplawyers.co.id
+      - city: Malang
+        province: Jawa Timur
+        address: Jl. Arumba No.7, RT.001/RW.004, Tunggulwulung, Kec. Lowokwaru, Kota Malang, Jawa Timur 65143
+        phones:
+          - '+62821 1234 1235'
+        whatsapp: null
+        email: ask@bplawyers.co.id
+    practice_areas:
+      - Antitrust & Business Competition
+      - Arbitration, Litigation & Dispute Resolution
+      - Data Privacy
+      - Financial Technology & Innovation
+      - Foreign Investment & Business Establishment
+      - Franchise & Partnership
+      - Intellectual Property
+      - Infrastructure & Project Finance
+      - Islamic Economic Law (Sharia Economic Law)
+      - Labor & Employment
+      - Corporate Legal & Compliance Retainer
+      - Legal Due Diligence (LDD)
+      - Mergers & Acquisitions
+      - Supply Chain & Distribution
+      - Restructuring & Insolvency
+    topics:
+      badan-usaha: Foreign Investment & Business Establishment
+      ketenagakerjaan: Labor & Employment
+      kekayaan-intelektual: Intellectual Property
+      sengketa: Arbitration, Litigation & Dispute Resolution
+      utang-dan-kepailitan: Restructuring & Insolvency
+      investasi-asing: Foreign Investment & Business Establishment
+      teknologi-dan-data: Data Privacy
+    sources:
+      - https://bplawyers.co.id/practice-areas/
+      - https://bplawyers.co.id/contact-our-firm/
+    checked: '2026-12-28'
+  - name: DNT Lawyers (Dalimunthe & Tampubolon Lawyers)
+    website: https://dntlawyers.com
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: Harmoni Plaza F-10, Gambir, Jakarta Pusat 10130
+        phones:
+          - '(021) 22064438'
+        whatsapp: null
+        email: info@dntlawyers.com
+      - city: Makassar
+        province: Sulawesi Selatan
+        address: Jl. Ahmad Yani No.3, Pattunuang, Kec. Wajo, Kota Makassar, Sulawesi Selatan 90111
+        phones:
+          - '0811-9508-700'
+        whatsapp: null
+        email: info@dntlawyers.com
+      - city: Badung
+        province: Bali
+        address: Jalan Sunset Road No. 818 X Blok 2, Desa/Kelurahan Seminyak, Kecamatan Kuta, Kabupaten Badung, Bali 80361
+        phones:
+          - '0811-3960-1788'
+        whatsapp: null
+        email: info@dntlawyers.com
+    practice_areas:
+      - Commercial Disputes & Investigations
+      - Civil and Commercial Case
+      - Manpower, Foreign Workers and Immigration Law
+      - Environmental and Natural Resources Law
+      - Fisheries Crime, Ocean and Maritime Law
+      - Cyber, Privacy and E-commerce Law
+      - Real Estate and Land Use Law
+      - Money Laundering
+      - Corruption Law
+    topics:
+      pidana: Corruption Law
+      ketenagakerjaan: Manpower, Foreign Workers and Immigration Law
+      tanah-dan-properti: Real Estate and Land Use Law
+      sengketa: Civil and Commercial Case
+      imigrasi: Manpower, Foreign Workers and Immigration Law
+      teknologi-dan-data: Cyber, Privacy and E-commerce Law
+    sources:
+      - https://dntlawyers.com/practice-areas/
+      - https://dntlawyers.com/contacts/
+    checked: '2026-12-28'
+  - name: Familaw
+    website: https://familaw.id
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: LeGreen Office, Jakarta
+        phones:
+          - '+62 813 9933 3059'
+        whatsapp: null
+        email: familaw@gmail.com
+    practice_areas:
+      - Jasa Perceraian & Hak Asuh Anak
+      - Gugatan Pembagian Harta Gono Gini
+      - Pendampingan Penyelesaian Hukum Pidana
+      - Permohonan Pengesahan Perkawinan / Isbat Nikah
+      - Penetapan Ahli Waris
+      - Permohonan Pergantian Nama
+    topics:
+      keluarga-dan-waris: Jasa Perceraian & Hak Asuh Anak
+      pidana: Pendampingan Penyelesaian Hukum Pidana
+    sources:
+      - https://familaw.id/
+      - https://familaw.id/kontak/
+    checked: '2026-12-28'
+  - name: K&K Advocates
+    website: https://www.kk-advocates.com
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: KMO Building, 5th floor, Suite 502, Jl. Kyai Maja No.1, Kebayoran Baru, Jakarta Selatan 12120
+        phones:
+          - '+62 21 29023331'
+        whatsapp: null
+        email: null
+    practice_areas:
+      - INTELLECTUAL PROPERTY
+      - General Corporate
+      - Technology, Media, and Telecommunication
+      - Dispute Resolution
+    topics:
+      badan-usaha: General Corporate
+      kekayaan-intelektual: INTELLECTUAL PROPERTY
+      sengketa: Dispute Resolution
+      teknologi-dan-data: Technology, Media, and Telecommunication
+    sources:
+      - https://www.kk-advocates.com/practicearea
+    checked: '2026-12-28'
+  - name: Makarim & Taira S.
+    website: https://www.makarim.com
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: Summitmas I, 16th & 17th floors, Jl. Jend. Sudirman Kav. 61-62, Jakarta 12190
+        phones:
+          - '+6221 5080 8300'
+        whatsapp: null
+        email: info@makarim.com
+    practice_areas:
+      - Antitrust & Competition
+      - Banking & Finance
+      - Capital Markets
+      - Construction
+      - Employment
+      - Foreign Investment, General Corporate Practice
+      - Franchising & Licensing
+      - Insolvency & Restructuring
+      - Intellectual Property Rights
+      - Litigation, Arbitration & Dispute Resolution
+      - Mergers & Acquisitions
+      - Projects & Energy
+      - Real Estate
+    topics:
+      badan-usaha: Foreign Investment, General Corporate Practice
+      ketenagakerjaan: Employment
+      tanah-dan-properti: Real Estate
+      kekayaan-intelektual: Intellectual Property Rights
+      sengketa: Litigation, Arbitration & Dispute Resolution
+      utang-dan-kepailitan: Insolvency & Restructuring
+      investasi-asing: Foreign Investment, General Corporate Practice
+    sources:
+      - https://www.makarim.com/practice-areas
+      - https://www.makarim.com/contact-us
+    checked: '2026-12-28'
+  - name: Markus Sajogo & Associates (MS&A)
+    website: https://www.sajogolaw.com
+    offices:
+      - city: Surabaya
+        province: Jawa Timur
+        address: MS&A Building, Jl. Untung Suropati 64, Surabaya 60264
+        phones:
+          - '62 31 567 7140'
+          - '62 31 561 4624'
+          - '62 31 568 6831'
+        whatsapp: null
+        email: lawfirm@sajogolaw.com
+    practice_areas:
+      - Intellectual Property Rights
+      - Arbitration and Alternative Dispute Resolution (A.D.R.)
+      - International trade agreements and Joint Venture
+      - Company Law, mergers and acquisitions
+      - Construction Law
+      - Finance and Banking Law
+      - Insurance and Collateral Law
+      - Capital Market Law
+      - Foreign and Domestic Investment
+      - Exports and Imports Law
+      - Consumer's Protection Law
+      - License and Franchise Law
+      - International Hotel Management and Tourism Law
+      - Apartment and Condominium Law
+      - Real Estate and Property Law
+      - Environment Law
+      - Mining and Energy Law
+      - Forestry and Plantations Law
+      - Maritime & Transportation Law
+      - Labor Law
+      - Software & Information Technology Law
+      - Bankruptcy Law, Debt Restructuring, and Suspension of Payment
+      - Civil litigation at District Courts (Pengadilan Negeri)
+    topics:
+      badan-usaha: Company Law, mergers and acquisitions
+      ketenagakerjaan: Labor Law
+      tanah-dan-properti: Real Estate and Property Law
+      kekayaan-intelektual: Intellectual Property Rights
+      sengketa: Civil litigation at District Courts (Pengadilan Negeri)
+      utang-dan-kepailitan: Bankruptcy Law, Debt Restructuring, and Suspension of Payment
+      konsumen: Consumer's Protection Law
+      investasi-asing: Foreign and Domestic Investment
+      teknologi-dan-data: Software & Information Technology Law
+    sources:
+      - https://www.sajogolaw.com/legal-service
+      - https://www.sajogolaw.com/contact
+    checked: '2026-12-28'
+  - name: Mochtar Karuwin Komar (MKK)
+    website: https://www.mkklaw.net
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: 11th Floor WTC1, Jl. Jend. Sudirman Kav. 29-31, Jakarta 12920
+        phones:
+          - '+62 21 571 1130'
+        whatsapp: null
+        email: null
+    practice_areas:
+      - Automotive
+      - Aviation
+      - Banking and Finance, Financial Services
+      - Capital Markets
+      - Competition Law
+      - Construction
+      - Corporate and Mergers and Acquisitions
+      - Data Protection and Privacy
+      - Distribution, Trade and Consumer Protection
+      - Employment and Labor Law
+      - Environmental Law
+      - FinTech
+      - Food, Beverage and Cosmetic Industries
+      - Foreign Investment
+      - Forestry and Plantation
+      - Health, Medical and Pharmaceutical Industries
+      - Information and Communications Technology and Media
+      - Intellectual Property
+      - Land and Property
+      - Litigation, Tax Litigation and Dispute Resolution
+      - Mining and Natural Resources
+      - Oil and Gas
+      - Power Generation and Electricity
+      - Project and Infrastructure
+      - Public Law
+      - Renewable Energy and Energy Transition
+      - Restructuring, Bankruptcy and Suspension of Debt Payment Obligations
+      - Shipping
+    topics:
+      badan-usaha: Corporate and Mergers and Acquisitions
+      ketenagakerjaan: Employment and Labor Law
+      tanah-dan-properti: Land and Property
+      kekayaan-intelektual: Intellectual Property
+      sengketa: Litigation, Tax Litigation and Dispute Resolution
+      utang-dan-kepailitan: Restructuring, Bankruptcy and Suspension of Debt Payment Obligations
+      pajak: Litigation, Tax Litigation and Dispute Resolution
+      konsumen: Distribution, Trade and Consumer Protection
+      investasi-asing: Foreign Investment
+      teknologi-dan-data: Data Protection and Privacy
+    sources:
+      - https://www.mkklaw.net/services/
+      - https://www.mkklaw.net/contact
+    checked: '2026-12-28'
+  - name: SIP Law Firm
+    website: https://siplawfirm.id
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: No. 7 Building, Jl. Buncit Raya No.7, Jakarta Selatan 12760
+        phones:
+          - '+62-21 799 7973'
+          - '+62-21 799 7975'
+        whatsapp: '+62 811-1211-504'
+        email: null
+      - city: Surabaya
+        province: Jawa Timur
+        address: Puri Regency Bussines Centre, Jl. Puri Jambangan Baru III, No.19, Blok AK, Surabaya
+        phones:
+          - '+62-31 9900 3117'
+        whatsapp: null
+        email: null
+      - city: Yogyakarta
+        province: DI Yogyakarta
+        address: Prima SR Hotel & Convention Lt.3, Jalan Magelang KM.11, Yogyakarta
+        phones:
+          - '+62-274 2880777'
+        whatsapp: null
+        email: null
+    practice_areas:
+      - Administrative Litigation and Dispute Resolution
+      - Antitrust and Competition
+      - Arbitration
+      - Aviation and Aerospace
+      - Banking and Finance
+      - Bankruptcy and Insolvency
+      - Capital Market
+      - Civil Litigation and Dispute Resolution
+      - Constitutional and Statutory Disputes
+      - Construction and Infrastructure
+      - Corporate and Commerce
+      - Criminal Defense Litigation and Investigation
+      - Customs and Excise
+      - Environmental, Social, and Governance (ESG)
+      - Family and Marriage
+      - Immigration
+      - Insurance and Reinsurance
+      - Intellectual Property
+      - Labour and Employment
+      - Licensing and Compliance
+      - Medical and Healthcare
+      - Mining
+      - New and Renewable Energy
+      - Property
+      - Shariah Finance and Islamic Economy
+      - Shipping and Maritime
+      - Taxation
+      - Technology, Media, and Telecommunication
+    topics:
+      keluarga-dan-waris: Family and Marriage
+      pidana: Criminal Defense Litigation and Investigation
+      badan-usaha: Corporate and Commerce
+      ketenagakerjaan: Labour and Employment
+      tanah-dan-properti: Property
+      kekayaan-intelektual: Intellectual Property
+      sengketa: Civil Litigation and Dispute Resolution
+      utang-dan-kepailitan: Bankruptcy and Insolvency
+      pajak: Taxation
+      imigrasi: Immigration
+      teknologi-dan-data: Technology, Media, and Telecommunication
+    sources:
+      - https://siplawfirm.id/legal-services
+      - https://siplawfirm.id/contact
+    checked: '2026-12-28'
+  - name: SSEK Law Firm
+    website: https://www.ssek.com
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: Mayapada Tower I, 14th Floor, Jl. Jend. Sudirman Kav. 28, Jakarta 12920
+        phones:
+          - '+62 21 2953 2000'
+        whatsapp: null
+        email: ssek@ssek.com
+    practice_areas:
+      - Antitrust & Competition Law
+      - Arbitration & Dispute Resolution
+      - Banking & Finance
+      - Capital Markets & Securities
+      - Energy, Mining & Geothermal
+      - Environment
+      - Forestry & Plantation
+      - Infrastructure & Project Finance
+      - Intellectual Property
+      - Labor & Employment
+      - Life Sciences & Healthcare
+      - Litigation
+      - Mergers & Acquisitions
+      - Oil & Gas
+      - Real Estate
+      - Restructuring & Insolvency
+      - Risk Management & Compliance
+    topics:
+      ketenagakerjaan: Labor & Employment
+      tanah-dan-properti: Real Estate
+      kekayaan-intelektual: Intellectual Property
+      sengketa: Litigation
+      utang-dan-kepailitan: Restructuring & Insolvency
+    sources:
+      - https://www.ssek.com/our-expertise/
+      - https://www.ssek.com/
+    checked: '2026-12-28'
+  - name: Suria Nataadmadja & Associates
+    website: https://surialaw.com
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: The East Tower, 12th Floor, Jl. Dr. Ide Anak Agung Gde Agung Kav. E.3.2.No.1, South Jakarta 12950
+        phones:
+          - '+ 62 21 2902 7300'
+        whatsapp: null
+        email: null
+    practice_areas:
+      - Litigation & Dispute Settlement
+      - Energy & Mining
+      - Mergers & Acquisitions
+      - Foreign Direct Investment
+      - Manpower & Employment
+      - Capital Market & Securities
+    topics:
+      ketenagakerjaan: Manpower & Employment
+      sengketa: Litigation & Dispute Settlement
+      investasi-asing: Foreign Direct Investment
+    sources:
+      - https://surialaw.com/
+      - https://surialaw.com/contact
+    checked: '2026-12-28'
+  - name: UMBRA
+    website: https://umbra.law
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: Telkom Landmark Tower, Tower 2, 49th Floor, Jl. Gatot Subroto Kav. 52, Jakarta 12710
+        phones:
+          - '(+62) 21 5082 0999'
+        whatsapp: null
+        email: null
+    practice_areas:
+      - MERGER & ACQUISITIONS
+      - CAPITAL MARKETS & SECURITIES
+      - CORPORATE
+      - PROJECT & ISLAMIC FINANCE
+      - PROJECT DEVELOPMENT (POWER, INFRASTRUCTURE AND MANUFACTURING)
+      - SPECIAL SITUATIONS AND RESTRUCTURING
+      - COMPLEX LITIGATION AND ALTERNATIVE DISPUTE RESOLUTIONS
+      - STATE OWNED-ENTERPRISES
+      - CORPORATE COMPLIANCE AND INVESTIGATIVE AUDIT
+      - GENERAL CORPORATE & COMMERCIALS
+      - GOVERNMENT RELATIONSHIP AND PUBLIC POLICY
+      - ESTATE PLANNING
+    topics:
+      keluarga-dan-waris: ESTATE PLANNING
+      badan-usaha: GENERAL CORPORATE & COMMERCIALS
+      sengketa: COMPLEX LITIGATION AND ALTERNATIVE DISPUTE RESOLUTIONS
+      utang-dan-kepailitan: SPECIAL SITUATIONS AND RESTRUCTURING
+    sources:
+      - https://umbra.law/practice-areas/
+      - https://umbra.law/contact-us/
+    checked: '2026-12-28'
+  - name: Vidhi Law Office
+    website: https://www.vlobali.com
+    offices:
+      - city: Badung
+        province: Bali
+        address: Jl. By Pass Ngurah Rai No. 2001, Simpang Dewa Ruci, Kuta, Bali 80361
+        phones:
+          - '+62361 759722'
+        whatsapp: '+62811 3996 986'
+        email: info@vlobali.com
+    practice_areas:
+      - CRIMINAL LAW
+      - CIVIL LITIGATION
+      - CORPORATE & COMMERCIAL
+      - FAMILY LAW
+      - PROPERTY LAW
+      - CYBER & MEDIA LAW
+      - IMMIGRATION AND VISA
+      - MEDIATION AND ARBITRATION
+    topics:
+      keluarga-dan-waris: FAMILY LAW
+      pidana: CRIMINAL LAW
+      badan-usaha: CORPORATE & COMMERCIAL
+      tanah-dan-properti: PROPERTY LAW
+      sengketa: CIVIL LITIGATION
+      imigrasi: IMMIGRATION AND VISA
+      teknologi-dan-data: CYBER & MEDIA LAW
+    sources:
+      - https://www.vlobali.com/
+    checked: '2026-12-28'
+  - name: Walalangi & Partners
+    website: https://www.wplaws.com
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: Pacific Century Place, 19th floor, Jalan Jenderal Sudirman Kav 52-53, SCBD Lot 10, Senayan, Kebayoran Baru, Jakarta Selatan, DKI Jakarta 12190
+        phones:
+          - '+62 21 5080 8600'
+        whatsapp: null
+        email: info@wplaws.com
+    practice_areas:
+      - mergers & acquisitions
+      - banking & finance
+      - real property
+      - project development
+      - foreign direct investment
+      - antitrust
+      - debt & corporate restructuring
+      - bankruptcy, dissolutions and liquidations
+      - capital market (debt and equity)
+      - employment and crisis management
+      - corporate
+      - healthcare
+      - TMT and personal data protection
+      - energy & natural resources
+      - constructions and commercial litigation
+    topics:
+      badan-usaha: corporate
+      ketenagakerjaan: employment and crisis management
+      tanah-dan-properti: real property
+      sengketa: constructions and commercial litigation
+      utang-dan-kepailitan: bankruptcy, dissolutions and liquidations
+      investasi-asing: foreign direct investment
+      teknologi-dan-data: TMT and personal data protection
+    sources:
+      - https://www.wplaws.com/
+    checked: '2026-12-28'
+  - name: Wijaya & Co
+    website: https://www.wijayaco.com
+    offices:
+      - city: Jakarta
+        province: DKI Jakarta
+        address: 8/F., Suite 802, Wisma Staco, Jalan Casablanca Kav. 18, Jakarta 12870
+        phones:
+          - '+62(0)21 831-7025'
+        whatsapp: null
+        email: null
+    practice_areas:
+      - Wealth Protection
+      - Trust
+      - Non-Disclosure Agreements
+      - Grant of Probate
+      - Affidavit of Inheritance
+      - Affidavit of Foreign Law
+      - Company Incorporation
+      - Wali Adhal
+      - The Origin of a Child
+      - Guardianship of a Child
+      - Foreign Marriage
+      - Marriage Annulment
+      - Marriage Legalization
+      - Out of Wedlock Child
+      - Last Will & Testament
+      - Child Custody Certificate
+      - Step Child Adoption
+      - Foreign Divorce
+      - Marriage Registration
+      - Prenuptial Agreement
+      - Postnuptial Agreement
+      - Divorce Case
+      - Mixed-Marriage
+    topics:
+      keluarga-dan-waris: Divorce Case
+      badan-usaha: Company Incorporation
+    sources:
+      - https://www.wijayaco.com/services
+      - https://www.wijayaco.com/contact
+    checked: '2026-12-28'

@@ -98,6 +98,33 @@ What we know about each site we read, and from where it answers. Dated, newest f
   them on laws in `data/`. The other 9 test the KUHP, KUHPerdata, KUHD, UU 49 Prp/1960 and UU
   39/1999.
 
+## bphn.go.id (legal aid organisations; 2026-12-28)
+
+- `https://bphn.go.id/layanan/bantuan-hukum/obh` lists the accredited organisations: name, email,
+  address, province, accreditation (A, B or C), phone, mobile and fax. 777 on 2026-12-28.
+- It answers automated visitors with a Cloudflare "verify you are human" check, which we do not
+  get around. To renew the list: open the page, show 100 rows, save each of its pages as text,
+  then run `hukum-rapih import-obh <pages> --retrieved YYYY-MM-DD`. Commit `obh.yaml`; upload
+  `kontak.yaml`, which git ignores, to `private/bantuan-hukum/kontak.yaml` in the R2 bucket
+  `hukum-bersih-corpus` before the deploy (decision 0106).
+- A few organisations wrote phone numbers or emails into their address; `obh.yaml` keeps the
+  address up to there.
+- The saved text separates cells with tabs and wraps lines at 72 columns, also inside a word after
+  "-" or "/". Ampersands are escaped twice.
+- The page has no speciality and does not say until when an accreditation holds.
+- Provinces lag behind: only Papua and Papua Barat of the Papua provinces, and an organisation in
+  Tarakan under Kalimantan Timur.
+
+## Law firms' own websites (2026-12-28)
+
+- `data/kantor-hukum/firma.yaml` is written by hand from each firm's own pages (`sources` in its
+  entry), not from directories or rankings. `practice_areas` are as printed; `topics` are ours, each
+  with the printed area it rests on.
+- Office contacts only: a lawyer's own email or mobile is left out. Several sites hide their email
+  from automated reading; it stays null.
+- Not read: the sites of Hadiputranto, Hadinoto & Partners (429), HBT and Leks&Co (403), and Lubis
+  Ganie Surowidjojo, Dentons HPRP, Bahar & Partners and Januar Jahja & Partners (no connection).
+
 ## Other hosts (2026-11-20 and 21)
 
 | Host | From a GitHub runner (US) | From the Claude container |
