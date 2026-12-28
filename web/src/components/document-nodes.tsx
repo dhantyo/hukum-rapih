@@ -243,7 +243,6 @@ const DocumentNode = (
           node={props.node}
           id={id()}
           alias={alias()}
-          first={props.first}
           top={props.top === true}
           notes={noteOf(alias(), props.node, props.notes)}
           law={props.law}

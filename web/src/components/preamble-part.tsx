@@ -3,6 +3,7 @@ import * as stylex from "@stylexjs/stylex";
 
 import type { AknNode } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
+import { foldEnd } from "../styles/fold-end.ts";
 import { lawText } from "../styles/law-text.ts";
 import { media, size, space } from "../styles/tokens.stylex.ts";
 import { FoldPreview } from "./article-section.tsx";
@@ -37,6 +38,7 @@ export const PreamblePart = (props: {
 }) => (
   <Fold
     id={props.id}
+    class={css(foldEnd.article)}
     head={
       <>
         <h3 class={css(lawText.articleHeading)}>
