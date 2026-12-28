@@ -491,3 +491,34 @@ describe("the BAB of a law's comparison", () => {
     ).toStrictEqual(["bab-1", "bab-2"]);
   });
 });
+
+describe(chaptersOfText, () => {
+  it("names the pasal of a part without a number with the part", () => {
+    expect(
+      chaptersOfText({
+        body: [
+          {
+            tag: "chapter",
+            num: "XVI",
+            eId: "chp_XVI",
+            heading: "PERUBAHAN",
+            children: [article("37")],
+          },
+          {
+            tag: "chapter",
+            eId: "chp_nn_1",
+            heading: "ATURAN PERALIHAN",
+            children: [article("I"), article("II")],
+          },
+        ],
+        anchors: {},
+        opening: false,
+        closing: false,
+        explanation: false,
+      }).map(({ title, nums }) => [title, nums])
+    ).toStrictEqual([
+      ["BAB XVI", ["37"]],
+      ["", ["I (Aturan Peralihan)", "II (Aturan Peralihan)"]],
+    ]);
+  });
+});

@@ -147,7 +147,14 @@ MPR_END = re.compile(r"\bATURAN\s+(?:PERALIHAN|TAMBAHAN)\b|Naskah\s+perubahan\s+
 # Decisions besides the lead-in that change the text but are not pasal wording we can apply:
 # renumbering ("Pengubahan penomoran Pasal 3 ayat (3) ... menjadi Pasal 3 ayat (2)") and the
 # removal of a chapter heading.
-MPR_OTHER = re.compile(r"(?:[Pp]engubahan\s+penomoran|[Pp]enghapusan\s+judul)\s[^.;]*")
+MPR_OTHER = re.compile(r"[Pp]engubahan\s+penomoran\s[^.]*|[Pp]enghapusan\s+judul\s[^.;]*")
+# "Pasal 25E Perubahan Kedua ... menjadi Pasal 25A", "Pasal 3 ayat (3) dan ayat (4) ... menjadi Pasal 3 ayat (2) ..."
+MPR_RENUMBERED = re.compile(r"Pasal\s+(\d+[A-Z]?)\b([^;]*?)\s+menjadi\s+Pasal\s+(\d+[A-Z]?)\b([^;]*)")
+# The UUD ends in two parts without a number whose pasal both count from I. Such a pasal is named with its
+# part, "I (Aturan Peralihan)", wherever a pasal is told from the others by its number.
+PART_PASAL = re.compile(r"([IVXLC]+) \((Aturan (?:Peralihan|Tambahan))\)")
+MPR_BAB = re.compile(r"\bBAB\s+([IVXLC]+[A-Z]?)\s+([A-Z][A-Z ,]+?)\s+(?:Pasal\s+(\d+[A-Z]?)\b|Dihapus\b)")
+MPR_PART = re.compile(r"(Aturan\s+(?:Peralihan|Tambahan))\s+Pasal\s+(.+)")
 
 PAGE = re.compile(r"(?:PRESIDEN\s+REPUBLIK\s+INDONESIA\s*)?-\s?\d{1,3}\s?-")
 # In scanned "salinan" copies each page ends with a catchword ("Ketentuan...") and an "SK No"
@@ -168,10 +175,21 @@ class Line:
 @dataclass
 class NewPasal:
     num: str
-    kind: str                       # diubah | disisipkan | dihapus
+    kind: str                       # diubah | disisipkan | dihapus | dinomori
     text: str = ""                  # the new wording, as one string
     lines: list[Line] = field(default_factory=list)
     ayat: list[str] = field(default_factory=list)   # the ayat it changes ("(2)"); none: all of it
+    # dinomori: the new number of the pasal ({"25E": "25A"}) or of some of its ayat ({"(3)": "(2)"})
+    renumbered: dict[str, str] = field(default_factory=dict)
+
+
+@dataclass
+class NewBab:
+    """The heading of a BAB as an amendment prints it, over its first pasal ("BAB XA HAK ASASI MANUSIA
+    Pasal 28A"); one that ends has no pasal ("BAB IV DEWAN PERTIMBANGAN AGUNG Dihapus.")."""
+    num: str
+    title: str
+    first: str | None
 
 
 @dataclass
@@ -179,6 +197,7 @@ class Instruction:
     n: int
     header: str                     # "Ketentuan Pasal 4 diubah sehingga berbunyi sebagai berikut:"
     pasal: list[NewPasal] = field(default_factory=list)
+    bab: list[NewBab] = field(default_factory=list)      # headings read so far only from the UUD's amendments
     affects_wording: bool = True    # False for one about a heading or the Penjelasan only
 
 
@@ -454,9 +473,39 @@ def changes_of(found: list[Instruction]) -> dict[str, list[str]]:
     out: dict[str, set[str]] = {"diubah": set(), "disisipkan": set(), "dihapus": set()}
     for ins in found:
         for p in ins.pasal:
-            out[p.kind].add(p.num)
+            if p.kind in out:
+                out[p.kind].add(p.num)
     out["diubah"] -= out["disisipkan"] | out["dihapus"]
     return {k: sorted(v, key=pasal_order) for k, v in out.items() if v}
+
+
+def in_part(num: str, heading: str | None) -> str:
+    """The number of a pasal that stands in the part ``heading``, with the part's name when it has no number."""
+    named = f"{num} ({(heading or '').title()})"
+    return named if PART_PASAL.fullmatch(named) else num
+
+
+def part_pasal(bluebell: str) -> list[str]:
+    """The pasal of a stored text's Aturan Peralihan and Tambahan, each with its part."""
+    out: list[str] = []
+    part = None
+    for line in bluebell.split("\nATTACHMENT")[0].splitlines():
+        if m := re.match(r"\s*CHAPTER\s+(\S+\s+)?-\s*(.*)$", line):
+            part = None if m[1] else m[2]
+        elif part and (m := re.match(r"\s*ART\s+(\S+)\s+-", line)):
+            out.append(in_part(m[1], part))
+    return out
+
+
+def end_replaced_parts(found: list[Instruction], base: str) -> list[Instruction]:
+    """``found`` with the pasal of the text ``base`` that an amendment of the UUD leaves out of a part it
+    prints anew: Perubahan Keempat's Aturan Peralihan ends at Pasal III, that of 1945 at Pasal IV."""
+    for ins in found:
+        printed = {p.num: m[2] for p in ins.pasal if (m := PART_PASAL.fullmatch(p.num))}
+        if printed:
+            ins.pasal += [NewPasal(num, "dihapus") for num in part_pasal(base)
+                          if num not in printed and PART_PASAL.fullmatch(num)[2] in printed.values()]
+    return found
 
 
 def _split_pasal(content: str, targets: list[tuple[str, str]],
@@ -515,6 +564,8 @@ def _narrow(p: NewPasal, named: list[str]) -> None:
 def pasal_order(num: str) -> tuple[int, int, str]:
     """The order of pasal numbers: 3, 3A, 3Z, 3AA, 4."""
     m = re.match(r"(\d+)(.*)", num)
+    if part := PART_PASAL.fullmatch(num):          # after the body, one part after the other
+        return 10**6, 1, f"{part[2]} {part[1]}"
     return (int(m[1]), len(m[2]), m[2].upper()) if m else (10**6, 0, num)
 
 
@@ -692,6 +743,35 @@ def _from_the_ayat_named(text: str, named: list[str]) -> str:
     return AYAT_LABEL.sub(lambda _: f"({next(count)})", text)
 
 
+def _mpr_part(item: str, content: str) -> list[NewPasal]:
+    """The pasal of a part the lead-in names ("Aturan Tambahan Pasal I dan II"), numbered as named: the copy
+    heads the second one "Pasal III". None when it does not print as many as named."""
+    named = MPR_PART.fullmatch(item)
+    if not named:
+        return []
+    part = " ".join(named[1].split())
+    numbers = re.findall(r"\b[IVXLC]+\b", named[2])
+    after = content.partition(part.upper())[2]
+    printed = re.split(r"\bPasal\s+[IVXLC]+\s+", MPR_END.split(after)[0])[1:]
+    if len(printed) != len(numbers):
+        return []
+    return [NewPasal(f"{num} ({part})", "diubah", text.strip(), lines(text.strip()))
+            for num, text in zip(numbers, printed, strict=True)]
+
+
+def _mpr_renumbered(item: str) -> list[NewPasal]:
+    """The pasal and ayat that only get another number: "Pasal 25E ... menjadi Pasal 25A"."""
+    if not re.match(r"[Pp]engubahan\s+penomoran\b", item):
+        return []
+    out = []
+    for old, old_rest, new, new_rest in MPR_RENUMBERED.findall(item):
+        before, after = ([f"({n})" for n in re.findall(r"\((\d+)\)", rest)] for rest in (old_rest, new_rest))
+        if len(before) == len(after) and (before or old != new):
+            out.append(NewPasal(old, "dinomori", ayat=before,
+                                renumbered=dict(zip(before, after, strict=True)) if before else {old: new}))
+    return out
+
+
 def _mpr(text: str) -> list[Instruction]:
     """The MPR's amendments of the UUD 1945: the lead-in names the pasal it changes or adds, by
     ayat where only some change, and the BAB headings; then the changed pasal follow, each with
@@ -722,7 +802,17 @@ def _mpr(text: str) -> list[Instruction]:
             _narrow(p, printed if p.num not in named or printed[:1] > ["(1)"] else named[p.num])
     got = {p.num for p in found}
     out = [Instruction(1, lead[0], found + [NewPasal(x, "diubah") for x in targets if x not in got])]
+    out[0].bab = [NewBab(*m.groups()) for m in MPR_BAB.finditer(content)]
+    printed_bab = {bab.num for bab in out[0].bab}
     for item in others + [m[0].strip() for m in MPR_OTHER.finditer(text[: lead.start()])]:
+        if (m := re.search(r"\bBab\s+([IVXLC]+[A-Z]?)\b", item)) and m[1] in printed_bab:
+            continue
+        if parts := _mpr_part(item, text[lead.end():]):
+            out[0].pasal += parts
+            continue
+        if renumbered := _mpr_renumbered(item):
+            out.append(Instruction(len(out) + 1, item, renumbered))
+            continue
         heading = bool(re.match(r"(?:Bab|BAB)\b|[Pp]enghapusan\s+judul", item))
         out.append(Instruction(len(out) + 1, item, affects_wording=not heading))
     return out

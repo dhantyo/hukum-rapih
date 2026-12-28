@@ -33,11 +33,11 @@ LegalResourceImpact) and Laws.Africa's points in time:
         missing_before: 0             # and the fields above, as they stand without them
       changes:                        # every change to a pasal, oldest first
       - pasal: '4'
-        type: diubah                  # diubah | disisipkan | dihapus
+        type: diubah                  # diubah | disisipkan | dihapus | dinomori (another number)
         by: uu_3_2020
         instruction: 2                # its number in Pasal I of the amending law
         point: uu_4_2009_2020-06-10
-        wording: read                 # read | unreadable | none (deleted)
+        wording: read                 # read | unreadable | none (deleted or renumbered)
 
 Only regulations that have been amended get a ``history``. Recomputed from the stored texts on
 every run (idempotent). The merged texts themselves are not stored: the website builds them from
@@ -208,6 +208,11 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
                     blind_here = blind_here or ins.affects_wording
                 either = bool(has) and amendments.CHANGES_OR_ADDS.search(ins.header)
                 for p in ins.pasal:
+                    if p.kind == "dinomori":               # its wording stays, so it is not counted
+                        has.add(p.renumbered.get(p.num, p.num))
+                        changes.append({"pasal": p.num, "type": p.kind, "by": by, "instruction": ins.n,
+                                        "point": point["id"], "wording": "none"})
+                        continue
                     kind = "disisipkan" if either and p.kind == "diubah" and p.num not in has else p.kind
                     has.add(p.num)
                     wording = "none" if kind == "dihapus" else "read" if p.text else "unreadable"

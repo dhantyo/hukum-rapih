@@ -10,6 +10,7 @@ import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 import type { PasalNote } from "./article-notes.tsx";
+import { ArticleNotes } from "./article-notes.tsx";
 import { ArticleSection } from "./article-section.tsx";
 import {
   ExplanationEntry,
@@ -105,6 +106,16 @@ const noteOf = (
   Object.hasOwn(notes, node.num)
     ? notes[node.num]
     : undefined;
+
+const headingNotes = (node: AknNode, notes: DocumentNodesProps["notes"]) => {
+  const name = isPresent(node.num) ? `BAB ${node.num}` : (node.heading ?? "");
+
+  return node.tag === "chapter" &&
+    notes !== undefined &&
+    Object.hasOwn(notes, name)
+    ? notes[name]
+    : undefined;
+};
 
 const TableCell = (props: { cell: AknNode }) => (
   <Show
@@ -277,6 +288,9 @@ const DocumentNode = (
           afterChapter={props.node.tag === "chapter" && props.afterChapter}
           top={props.top === true}
         >
+          <Show when={headingNotes(props.node, props.notes)}>
+            {(notes) => <ArticleNotes notes={notes()} num="" />}
+          </Show>
           {children()}
         </HeadingSection>
       </Match>

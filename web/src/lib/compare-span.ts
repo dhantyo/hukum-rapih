@@ -54,15 +54,29 @@ export interface ListedVersion {
 const LATEST = "latest";
 const RANGE_DASH = "–";
 
+const titled = (heading: string) =>
+  heading
+    .toLowerCase()
+    .replaceAll(/\b[a-z]/gu, (letter) => letter.toUpperCase());
+
+const partOf = (node: AknNode) =>
+  node.tag === "chapter" && !isPresent(node.num) && isPresent(node.heading)
+    ? titled(node.heading)
+    : undefined;
+
 const articlesOf = (nodes: readonly AknNode[]) => {
   const found: AknNode[] = [];
 
-  const visit = (list: readonly AknNode[]) => {
+  const visit = (list: readonly AknNode[], part?: string) => {
     for (const node of list) {
       if (node.tag === "article") {
-        found.push(node);
+        found.push(
+          part === undefined || !isPresent(node.num)
+            ? node
+            : { ...node, num: `${node.num} (${part})` }
+        );
       } else {
-        visit(node.children);
+        visit(node.children, partOf(node));
       }
     }
   };
@@ -96,7 +110,7 @@ export const chaptersOfText = (outline: TextOutline) =>
       ? [
           {
             id: node.eId,
-            title: `BAB ${node.num ?? ""}`.trim(),
+            title: isPresent(node.num) ? `BAB ${node.num}` : "",
             heading: node.heading,
             nums: articlesOf([node]).flatMap((article) =>
               isPresent(article.num) ? [article.num] : []

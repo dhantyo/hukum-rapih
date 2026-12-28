@@ -30,6 +30,7 @@ const noteLabels = {
   diubah: "Diubah oleh",
   disisipkan: "Disisipkan oleh",
   dihapus: "Dihapus oleh",
+  dinomori: "Dinomori ulang oleh",
   unreadable: "Diubah oleh",
 };
 

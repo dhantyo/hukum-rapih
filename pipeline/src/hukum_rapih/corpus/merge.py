@@ -8,8 +8,10 @@ from __future__ import annotations
 
 import re
 from dataclasses import asdict, dataclass, replace
+from itertools import groupby
+from operator import itemgetter
 
-from ..amendments import Line, merged_lines, pasal_order
+from ..amendments import PART_PASAL, Line, merged_lines, pasal_order
 from ..history import undone_by
 from .koleksi import Koleksi
 from .laws import Laws
@@ -25,7 +27,7 @@ _LAST_ART_ID = re.compile(r"art_[^_]+\Z")
 class Merged:
     document: Document
     point: dict
-    notes: dict[str, list[dict]]    # per pasal number, oldest first: who changed it and how
+    notes: dict[str, list[dict]]    # per pasal number, "BAB XA" or part, oldest first: who changed it and how
     unreadable: dict[str, None]     # pasal whose latest change could not be read (an ordered set)
 
 
@@ -94,6 +96,76 @@ def _insert_article(body: list[Node], everything: list[tuple[Node, list[Node]]],
         body.append(node)
 
 
+def _part_article(body: list[Node], numeral: str, part: str) -> Node:
+    """The pasal ``numeral`` of the UUD's ``part`` ("Aturan Tambahan"), put in last when the part has none:
+    what stood there without a pasal, the two ayat of 1945, is then replaced."""
+    chapter = next((n for n in body if n["tag"] == "chapter" and n.get("num") is None
+                    and (n.get("heading") or "").title() == part), None)
+    if chapter is None:
+        chapter = {"tag": "chapter", "eId": f"chp_{part.split()[1].lower()}", "heading": part.upper(), "children": []}
+        body.append(chapter)
+    articles = [n for n in chapter["children"] if n["tag"] == "article"]
+    found = next((a for a in articles if a.get("num") == numeral), None)
+    if found is None:
+        found = {"tag": "article", "num": numeral, "eId": f"{chapter.get('eId')}__art_{numeral}", "children": []}
+        chapter["children"] = [*articles, found]
+    return found
+
+
+def _renumber(body: list[Node], notes: dict[str, list[dict]], pasal: str, renumbered: dict[str, str]) -> str:
+    """Give ``pasal``, or some of its ayat, another number; the number the pasal has then."""
+    everything = _articles(body, [])
+    found = next((a[0] for a in everything if a[0].get("num") == pasal), None)
+    if found is None:
+        return pasal
+    if pasal not in renumbered:
+        for ayat in found["children"]:
+            if ayat.get("num") in renumbered:
+                ayat["num"] = renumbered[ayat["num"]]
+        return pasal
+    new = renumbered[pasal]
+    found["num"], found["eId"] = new, _LAST_ART_ID.sub(f"art_{new}", found["eId"])
+    notes[new] = notes.pop(pasal, [])
+    return new
+
+
+def _with_heading(body: list[Node], bab: dict) -> str:
+    """Give ``body`` the heading of a BAB an amendment prints, and say what that did. A new BAB takes the
+    pasal from its first one to the end of the BAB they stood in; one that ends leaves its pasal to the
+    BAB before it (Perubahan Keempat puts Pasal 16 in Bab III)."""
+    chapters = [n for n in body if n["tag"] == "chapter"]
+    chapter = next((n for n in chapters if n.get("num") == bab["num"]), None)
+    if chapter is not None and bab["first"] is None:
+        _move(chapter["children"], chapters[chapters.index(chapter) - 1])
+        chapter["children"] = []
+        return "dihapus"
+    if chapter is not None:
+        chapter["heading"] = bab["title"]
+        return "diubah"
+    home, at = next((c, i) for c in chapters for i, n in enumerate(c["children"]) if n.get("num") == bab["first"])
+    new: Node = {"tag": "chapter", "num": bab["num"], "eId": f"chp_{bab['num']}", "heading": bab["title"],
+                 "children": []}
+    _move(home["children"][at:], new)
+    del home["children"][at:]
+    body.insert(next(i for i, n in enumerate(body) if n is home) + 1, new)
+    return "disisipkan"
+
+
+def _move(articles: list[Node], chapter: Node) -> None:
+    chapter["children"] = [*chapter["children"],
+                           *({**a, "eId": f"{chapter['eId']}__art_{a.get('num')}"} for a in articles)]
+
+
+def _headings(laws: Laws, by: str, target: str) -> list[dict]:
+    data = laws.amending_law(by, target)
+    return [bab for instruction in data["instructions"] for bab in instruction["bab"]] if data else []
+
+
+def _note(laws: Laws, koleksi: Koleksi, by: str, kind: str) -> dict:
+    href = laws.change_href(by, koleksi.base.id)
+    return {"kind": kind, "label": cite_id(by), "href": UNDEFINED if href is None else href}
+
+
 def merged_doc(laws: Laws, koleksi: Koleksi, point_id: str, original: Document) -> Merged | None:
     """The merged text of ``koleksi`` at history point ``point_id``, without the changes an MK
     ruling up to that point undid (decision 0082); None for the text as enacted."""
@@ -107,34 +179,45 @@ def merged_doc(laws: Laws, koleksi: Koleksi, point_id: str, original: Document) 
     unreadable: dict[str, None] = {}
     included = {point["id"] for point in points[1:up_to + 1]}
     undone = undone_by(points[:up_to + 1])
-    for change in (c for c in history["changes"] if c["point"] in included and c["by"] not in undone):
-        pasal, by = change["pasal"], change["by"]
-        everything = _articles(body, [])
-        found = next((a[0] for a in everything if a[0].get("num") == pasal), None)
-        wording = _wording(laws, change, koleksi.base.id)
-        if change["type"] == "dihapus":
-            kind = "dihapus"
-            if found:
-                found["children"] = []
-        elif change["wording"] != "read" or not (wording and wording["lines"]):
-            kind = "unreadable"
-        else:
-            lines = [Line(**line) for line in wording["lines"]]
-            if found and wording["ayat"]:           # some ayat only: the others stay
-                old = [Line(x.num, x.text, x.indent) for x in collect_pasal([found])[0].lines]
-                lines = merged_lines(old, lines, wording["ayat"])
-            children = lines_to_nodes([asdict(line) for line in lines])
-            kind = "disisipkan" if change["type"] == "disisipkan" or not found else "diubah"
-            if found:
-                found["children"] = children
+    applied = (c for c in history["changes"] if c["point"] in included and c["by"] not in undone)
+    for by, changes in groupby(applied, key=itemgetter("by")):
+        for change in changes:
+            pasal = change["pasal"]
+            everything = _articles(body, [])
+            part = PART_PASAL.fullmatch(pasal)
+            found = _part_article(body, part[1], part[2]) if part else \
+                next((a[0] for a in everything if a[0].get("num") == pasal), None)
+            wording = _wording(laws, change, koleksi.base.id)
+            if change["type"] == "dinomori":
+                kind = "dinomori"
+                pasal = _renumber(body, notes, pasal, wording["renumbered"])
+            elif change["type"] == "dihapus":
+                kind = "dihapus"
+                if found:
+                    found["children"] = []
+            elif change["wording"] != "read" or not (wording and wording["lines"]):
+                kind = "unreadable"
             else:
-                _insert_article(body, everything, pasal, children)
-        if kind == "unreadable":
-            unreadable[pasal] = None
-        elif not (wording or {}).get("ayat"):    # new wording of some ayat leaves the rest unread
-            unreadable.pop(pasal, None)
-        href = laws.change_href(by, koleksi.base.id)
-        notes.setdefault(pasal, []).append({
-            "kind": kind, "label": cite_id(by), "href": UNDEFINED if href is None else href,
-            "by": by})
+                lines = [Line(**line) for line in wording["lines"]]
+                if found and wording["ayat"]:           # some ayat only: the others stay
+                    old = [Line(x.num, x.text, x.indent) for x in collect_pasal([found])[0].lines]
+                    lines = merged_lines(old, lines, wording["ayat"])
+                children = lines_to_nodes([asdict(line) for line in lines])
+                kind = "disisipkan" if change["type"] == "disisipkan" or not found else "diubah"
+                if found:
+                    found["children"] = children
+                else:
+                    _insert_article(body, everything, pasal, children)
+            if kind == "unreadable":
+                unreadable[pasal] = None
+            elif not (wording or {}).get("ayat"):    # new wording of some ayat leaves the rest unread
+                unreadable.pop(pasal, None)
+            if part and kind != "dihapus":      # its pasal count from I as the other part's do: one note, on the part
+                notes[part[2].upper()] = [_note(laws, koleksi, by, "diubah")]
+            else:
+                notes.setdefault(part[1] if part else pasal, []).append(
+                    {**_note(laws, koleksi, by, kind), "by": UNDEFINED if part else by})
+        for bab in _headings(laws, by, koleksi.base.id):
+            kind = _with_heading(body, bab)
+            notes.setdefault(f"BAB {bab['num']}", []).append(_note(laws, koleksi, by, kind))
     return Merged(replace(original, body=body), points[up_to], notes, unreadable)

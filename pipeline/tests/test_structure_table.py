@@ -247,6 +247,26 @@ def test_an_amendment_of_the_uud_opens_with_the_pasal_it_changes():      # Perub
         ("text", "", "Perubahan tersebut diputuskan dalam rapat paripurna."), ("closing", "", "Ditetapkan di Jakarta")]
 
 
+def test_the_uud_opens_with_its_pembukaan():
+    doc = parse_lines(["UNDANG-UNDANG DASAR NEGARA REPUBLIK INDONESIA", "TAHUN 1945", "PEMBUKAAN",
+                       "Bahwa sesungguhnya kemerdekaan itu", "ialah hak segala bangsa.", "Dan perjuangan pergerakan",
+                       "telah sampailah.", "UNDANG-UNDANG DASAR", "BAB I", "BENTUK", "Pasal 1", "Satu."])
+    assert [(b.kind, b.text) for b in doc.blocks[:6]] == [
+        ("title", "UNDANG-UNDANG DASAR NEGARA REPUBLIK INDONESIA TAHUN 1945"), ("preamble", "PEMBUKAAN"),
+        ("preamble", "Bahwa sesungguhnya kemerdekaan itu ialah hak segala bangsa."),
+        ("preamble", "Dan perjuangan pergerakan telah sampailah."), ("preamble", "UNDANG-UNDANG DASAR"),
+        ("bab", "BENTUK")]
+
+
+def test_the_uud_ends_in_parts_of_their_own():
+    doc = parse_lines(["UNDANG-UNDANG DASAR", "NEGARA REPUBLIK INDONESIA TAHUN 1945", "BAB I", "BENTUK", "Pasal 1",
+                       "(1) Satu.", "(2) Dua.", "ATURAN PERALIHAN", "Pasal I", "Panitia mengatur.", "ATURAN TAMBAHAN",
+                       "(1) Dalam enam bulan.", "(2) Majelis bersidang."])
+    assert [(b.kind, b.label, b.text) for b in doc.blocks[-6:]] == [
+        ("bab", "", "ATURAN PERALIHAN"), ("pasal", "Pasal I", ""), ("text", "", "Panitia mengatur."),
+        ("bab", "", "ATURAN TAMBAHAN"), ("ayat", "(1)", "Dalam enam bulan."), ("ayat", "(2)", "Majelis bersidang.")]
+
+
 def test_a_cell_name_is_one_cell():
     cells = {id(c): c for row in TABLE.values() for c in row}.values()
     names = [c.name for c in cells]

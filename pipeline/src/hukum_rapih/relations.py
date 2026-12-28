@@ -188,10 +188,12 @@ def changes_in_text(text: str) -> dict[str, list[str]]:
 
 def _pasal_numbers(rec: dict, folder: Path) -> set[str]:
     """Pasal numbers of a law's own text (empty if it has none)."""
+    from . import amendments
+
     for v in rec.get("versions") or []:
         if v.get("text") and (folder / v["text"]).exists():
             body = (folder / v["text"]).read_text().split("ATTACHMENT")[0]
-            return set(re.findall(r"^\s*ART\s+(\S+)\s+-", body, re.MULTILINE))
+            return {*re.findall(r"^\s*ART\s+(\S+)\s+-", body, re.MULTILINE), *amendments.part_pasal(body)}
     return set()
 
 

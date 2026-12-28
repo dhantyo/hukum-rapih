@@ -33,12 +33,12 @@ versions:
   date: null
   date_basis: tanggal_penetapan
   text: uud_1945_1945.txt
-  pasal_count: 37
-  parser_version: 44
+  pasal_count: 41
+  parser_version: 45
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c59c0fee8ceff7e5a983c06ce55efca03d6b341ff54c3d0612ae87bf3cedd519
   checks:
-    version: 3
+    version: 4
     failed:
     - name: no_closing_date
       detail: no date of signing
@@ -91,27 +91,7 @@ history:
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uud-perubahan_2_2000
-      instruction: 2
-      header: Bab IXA
-      affects_wording: false
-    - by: uud-perubahan_2_2000
-      instruction: 3
-      header: Bab X
-      affects_wording: false
-    - by: uud-perubahan_2_2000
-      instruction: 4
-      header: Bab XA
-      affects_wording: false
-    - by: uud-perubahan_2_2000
-      instruction: 5
-      header: Bab XII
-      affects_wording: false
-    - by: uud-perubahan_2_2000
-      instruction: 6
-      header: Bab XV
-      affects_wording: false
+    not_applied: []
     complete: true
   - id: uud_1945_2001-11-09
     kind: gabungan
@@ -126,19 +106,7 @@ history:
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uud-perubahan_3_2001
-      instruction: 2
-      header: Bab VIIA
-      affects_wording: false
-    - by: uud-perubahan_3_2001
-      instruction: 3
-      header: Bab VIIB
-      affects_wording: false
-    - by: uud-perubahan_3_2001
-      instruction: 4
-      header: Bab VIIIA
-      affects_wording: false
+    not_applied: []
     complete: true
   - id: uud_1945_2002-08-10
     kind: gabungan
@@ -148,37 +116,13 @@ history:
     - uud-perubahan_4_2002
     order: 4
     counts:
-      diubah: 11
-      disisipkan: 2
-      dihapus: 0
+      diubah: 14
+      disisipkan: 4
+      dihapus: 1
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uud-perubahan_4_2002
-      instruction: 2
-      header: Bab XIII
-      affects_wording: false
-    - by: uud-perubahan_4_2002
-      instruction: 3
-      header: Aturan Peralihan Pasal I, II, dan III
-      affects_wording: true
-    - by: uud-perubahan_4_2002
-      instruction: 4
-      header: Aturan Tambahan Pasal I dan II
-      affects_wording: true
-    - by: uud-perubahan_4_2002
-      instruction: 5
-      header: Pengubahan penomoran Pasal 3 ayat (3) dan ayat (4) Perubahan Ketiga
-        Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menjadi Pasal 3 ayat
-        (2) dan ayat (
-      affects_wording: true
-    - by: uud-perubahan_4_2002
-      instruction: 6
-      header: Penghapusan judul Bab IV tentang Dewan Pertimbangan Agung dan penghapusan
-        substansi Pasal 16 serta penempatannya ke dalam Bab III tentang Kekuasaan
-        Pemerintahan
-      affects_wording: false
-    complete: false
+    not_applied: []
+    complete: true
   changes:
   - pasal: '5'
     type: diubah
@@ -600,3 +544,51 @@ history:
     instruction: 1
     point: uud_1945_2002-08-10
     wording: read
+  - pasal: I (Aturan Peralihan)
+    type: diubah
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: II (Aturan Peralihan)
+    type: diubah
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: III (Aturan Peralihan)
+    type: diubah
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: I (Aturan Tambahan)
+    type: disisipkan
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: II (Aturan Tambahan)
+    type: disisipkan
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: IV (Aturan Peralihan)
+    type: dihapus
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: none
+  - pasal: '3'
+    type: dinomori
+    by: uud-perubahan_4_2002
+    instruction: 2
+    point: uud_1945_2002-08-10
+    wording: none
+  - pasal: 25E
+    type: dinomori
+    by: uud-perubahan_4_2002
+    instruction: 2
+    point: uud_1945_2002-08-10
+    wording: none

@@ -51,6 +51,17 @@ describe(outlineOfChanges, () => {
     ).toStrictEqual([["chp_II", ["5", "7A"]]]);
   });
 
+  it("leaves the part out of a number that stands under it", () => {
+    const { chapters } = outlineOfChanges([
+      chapter("chp_nn_1", ""),
+      changed("IV (Aturan Peralihan)", "del"),
+    ]);
+
+    expect(chapters[0].cells).toMatchObject([
+      { num: "IV", href: "#pasal-iv (aturan peralihan)" },
+    ]);
+  });
+
   it("points each pasal at the row the list draws and marks how it changed", () => {
     const { chapters } = outlineOfChanges([
       chapter("bab-1", "BAB I"),
