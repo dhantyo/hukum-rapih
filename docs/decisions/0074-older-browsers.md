@@ -10,7 +10,7 @@ kept its unfiltered list. Simulated 2026-12-23 by deleting those features in a c
 
 ## What
 
-- **`build.target` is Chrome 87, Edge 88, Firefox 78 and Safari 14** (`web/vite.config.ts`, Vite's
+- **`build.target` is Chrome 87 (Chrome 80 since 2026-12-28, below), Edge 88, Firefox 78 and Safari 14** (`web/vite.config.ts`, Vite's
   former default for browsers with ES modules): Rolldown writes newer syntax in older forms.
 - **Calls newer than that are polyfilled** in `web/src/client-setup.ts`, one core-js module per
   feature (`Array.prototype.at`, `findLast`, `toReversed`, `toSorted`, `with`, `Map.groupBy`,
@@ -23,6 +23,17 @@ kept its unfiltered list. Simulated 2026-12-23 by deleting those features in a c
   `grep -l -- '.toSorted(' web/dist/client/assets/*.js` and the like, and test as above: delete
   the feature in an init script and load the page, on a production build (`vite preview`): the
   dev server loads each module on its own and hides an ordering fault.
+- **2026-12-28: down to Chrome 80.** A reader's older Kiwi stayed on "Memuat pasal…" at a pasal's own
+  address (decision 0093). Its version is not known and the cause there is not confirmed. Looking for it
+  with real Chromium builds showed that up to 84 the app started on no page, for want of `replaceAll`
+  (Chrome 85) and `WeakRef` (84). `build.target` is now Chrome 80, `replaceAll` has its core-js module, and
+  `client-setup.ts` has a stand-in for `WeakRef`, which core-js cannot provide. Below Chrome 99 the site
+  works but has no styling, since those browsers do not know `@layer`.
+- **Test with the real browser.** Old Linux builds are at
+  `storage.googleapis.com/chromium-browser-snapshots/Linux_x64/<position>/chrome-linux.zip` (737004 is 81,
+  768920 is 84, 812804 is 87, 961500 is 99), driven over `--remote-debugging-port`, since Playwright no
+  longer drives the oldest. Known there: 99 and 102 lock up on the second page of the site opened in one
+  tab, with scripts off too, and not when the font files are blocked; 105 does not. Not checked on Android.
 - Pagefind's own scripts (`search-index/<release>/pagefind*.js`) are not built by us; they need only
   WebAssembly and a Worker.
 

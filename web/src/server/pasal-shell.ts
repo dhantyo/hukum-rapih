@@ -16,7 +16,8 @@ const assetAt = async (fetchAsset: FetchAsset, url: URL, pathname: string) =>
 
 /**
  * The page at a pasal's address: the shell with that pasal's name as its title, so a shared link
- * says what it opens before any script runs. 404 when the site has no such text; null for any other
+ * says what it opens before any script runs. An address with no final slash is sent to the one with
+ * it, as every other page's is: the shell links to the whole text by a relative address. 404 when the site has no such text; null for any other
  * address and where there is no shell.
  */
 export const pasalPage = async (url: URL, fetchAsset: FetchAsset) => {
@@ -24,6 +25,10 @@ export const pasalPage = async (url: URL, fetchAsset: FetchAsset) => {
 
   if (address === undefined) {
     return null;
+  }
+
+  if (!url.pathname.endsWith("/")) {
+    return Response.redirect(new URL(`${url.pathname}/`, url).href, 308);
   }
 
   const [shell, text] = await Promise.all([

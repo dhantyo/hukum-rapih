@@ -135,7 +135,7 @@ export default defineConfig({
   server: { port: 3000 },
   optimizeDeps: { exclude: ["@ui-sdk/core"] },
   build: {
-    target: ["chrome87", "edge88", "firefox78", "safari14"],
+    target: ["chrome80", "edge88", "firefox78", "safari14"],
     assetsInlineLimit: 0,
     rolldownOptions: {
       output: {

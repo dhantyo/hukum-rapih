@@ -24,7 +24,7 @@ const open = async (pathname: string) =>
 describe("the page served at a pasal's address", () => {
   it.each([
     ["/uu/4/2009/pasal/45a/", "Pasal 45A UU 4/2009 · Hukum Rapih"],
-    ["/uu/4/2009/asli/pasal/27", "Pasal 27 UU 4/2009 · Hukum Rapih"],
+    ["/uu/4/2009/asli/pasal/27/", "Pasal 27 UU 4/2009 · Hukum Rapih"],
     ["/uu/4/2009/pasal/chp_II__art_2_2/", "UU 4/2009 · Hukum Rapih"],
   ])("is the shell, titled by the address: %s", async (pathname, title) => {
     const page = await open(pathname);
@@ -32,6 +32,15 @@ describe("the page served at a pasal's address", () => {
     expect(page?.status).toBe(200);
     await expect(page?.text()).resolves.toBe(
       `<title data-m="1">${title}</title><main></main>`
+    );
+  });
+
+  it("sends an address with no final slash to the one with it", async () => {
+    const page = await open("/uu/4/2009/pasal/27");
+
+    expect(page?.status).toBe(308);
+    expect(page?.headers.get("Location")).toBe(
+      "https://example.test/uu/4/2009/pasal/27/"
     );
   });
 
