@@ -7,7 +7,7 @@ title: Perubahan Kedua Undang-Undang Dasar Negara Republik Indonesia Tahun 1945
 tentang: null
 short_name: null
 status: null
-tanggal_penetapan: null
+tanggal_penetapan: '2000-08-18'
 tempat_penetapan: null
 pejabat_penetapan: null
 pemrakarsa: null
@@ -17,12 +17,36 @@ relationships:
   amends:
   - id: uud_1945
     order: 2
+    changes:
+      diubah:
+      - '18'
+      - '19'
+      - '20'
+      - '26'
+      - '27'
+      - '30'
   amended_by: []
   revokes: []
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: uud-perubahan_2_2000_2000-08-18
+  kind: asli
+  source: official
+  date: '2000-08-18'
+  date_basis: tanggal_penetapan
+  text: uud-perubahan_2_2000_2000-08-18.txt
+  pasal_count: 25
+  parser_version: 44
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e8f1669214348851b48a1efcc2daafce1a809bb0b312c8cba772459e0e02ab6f
+  checks:
+    version: 3
+    failed:
+    - name: ayat_order
+      detail: Pasal 20 starts (5), Pasal 26 starts (2)
+    word_coverage: 0.9993
 bpk:
   id: 101646
   files:
@@ -31,5 +55,4 @@ bpk:
     filename: UUD45_perubahan2.pdf
     sha256: e8f1669214348851b48a1efcc2daafce1a809bb0b312c8cba772459e0e02ab6f
     bytes: 23271
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 18

@@ -25,6 +25,7 @@ instruction that cannot be read keeps no pasal, so the merged text is marked inc
 
 from __future__ import annotations
 
+import itertools
 import re
 from dataclasses import dataclass, field
 
@@ -135,9 +136,12 @@ CHANGES_OR_ADDS = re.compile(r"dan/atau\s+(?:menambah|penambahan)|diubah\s+dan\s
 
 # The MPR's amendments of the UUD 1945 (2026-11-28: Perubahan Ketiga and Keempat).
 MPR_LEAD = re.compile(
-    r"(?:mengubah\s+dan/atau\s+menambah|[Pp]engubahan\s+dan/atau\s+penambahan)\s+(.+?)\s+"
-    r"Undang-Undang\s+Dasar\s+Negara\s+Republik\s+Indonesia\s+Tahun\s+1945\s+sehingga\s+selengkapnya"
-    r"\s+(?:menjadi\s+)?berbunyi\s+sebagai\s+berikut\s*[:.]")
+    r"(?:mengubah(?:\s+dan/atau\s+menambah)?|[Pp]engubahan\s+dan/atau\s+penambahan)\s+(.+?)\s+"
+    r"Undang-Undang\s+Dasar\s+Negara\s+Republik\s+Indonesia\s+(?:Tahun\s+)?1945\s+sehingga\s+selengkapnya"
+    r"\s+(?:menjadi\s+)?berbunyi\s+sebagai\s+berikut\s*[:.]?")
+# Perubahan Ketiga names ayat (1) to (3) of Pasal 23 and puts the matter of its ayat (4) and (5) in Pasal
+# 23C and 23E: the pasal it prints is whole (the MPR's consolidated text ends it at ayat (3)).
+MPR_WHOLE = {"23"}
 MPR_END = re.compile(r"\bATURAN\s+(?:PERALIHAN|TAMBAHAN)\b|Naskah\s+perubahan\s+ini\b"
                      r"|Perubahan\s+tersebut\s+diputuskan\b")
 # Decisions besides the lead-in that change the text but are not pasal wording we can apply:
@@ -201,7 +205,8 @@ def flatten(bluebell: str, sections: tuple[str, ...] = ("BODY",)) -> str:
             out.append(f"Pasal {_unescape(m[1])}{m[2]}")
         elif m := re.match(r"(CHAPTER|PART|SUBPART)\s+(\S*)\s*-\s*(.*)$", line):
             word = {"CHAPTER": "BAB", "PART": "Bagian", "SUBPART": "Paragraf"}[m[1]]
-            out.append(f"{word} {m[2]} {_unescape(m[3])}".replace("  ", " "))
+            number = f"{word} {m[2]} " if m[2] else ""        # "ATURAN PERALIHAN" is a part without one (S53)
+            out.append(f"{number}{_unescape(m[3])}")
         elif m := re.match(r"(?:PARA|POINT|ITEM)\s+(.+)$", line):
             out.append(_unescape(m[1]))
         else:
@@ -676,6 +681,17 @@ def _numbered(text: str, label, numbers, pattern=None) -> list[tuple[str | None,
     return parts
 
 
+def _from_the_ayat_named(text: str, named: list[str]) -> str:
+    """``text`` with its ayat counted from the first one the lead-in names, where the copy prints
+    others: "Pasal 27 Ayat (3)" prints "(1) Setiap warga negara ...", "Pasal 13 ayat (2)" prints (3) and
+    (4) (BPK's Perubahan Kedua and Pertama; the MPR's consolidated text has the numbers named)."""
+    printed = [f"({x})" for x in AYAT_LABEL.findall(text)]
+    if not named or not printed or set(printed) & set(named) or not text.startswith(printed[0]):
+        return text
+    count = itertools.count(int(re.search(r"\d+", named[0])[0]))
+    return AYAT_LABEL.sub(lambda _: f"({next(count)})", text)
+
+
 def _mpr(text: str) -> list[Instruction]:
     """The MPR's amendments of the UUD 1945: the lead-in names the pasal it changes or adds, by
     ayat where only some change, and the BAB headings; then the changed pasal follow, each with
@@ -690,17 +706,20 @@ def _mpr(text: str) -> list[Instruction]:
     content = text[lead.end(): end.start() if end else len(text)]
     named: dict[str, list[str]] = {}
     others: list[str] = []
-    for item in re.split(r";|,\s*(?=(?:dan\s+)?(?:Pasal|Bab|BAB|Aturan)\b)", lead[1]):
+    for item in re.split(r";|,\s*(?=(?:dan\s+)?(?:[Pp]asal\s*\d|(?:Bab|BAB|Aturan)\b))", lead[1]):
         item = re.sub(r"^\s*(?:dan\s+)?", "", item).strip()
-        if m := re.fullmatch(r"Pasal\s+(\d+)\s?([A-Z]?)\b(.*)", item):          # "Pasal 23 D"
+        if m := re.fullmatch(r"[Pp]asal\s*(\d+)\s?([A-Z]?)\b(.*)", item):       # "Pasal 23 D", "Pasal19", "pasal 28G"
             named[m[1] + m[2]] = [f"({x})" for x in re.findall(r"\((\d+[a-z]?)\)", m[3])]
         elif item:
             others.append(item)
-    targets = list(dict.fromkeys([*_headings(content), *named]))
+    misread = {x for x in _headings(content) if x not in named and any(re.fullmatch(_ocr(n), x) for n in named)}
+    targets = [x for x in dict.fromkeys([*_headings(content), *named]) if x not in misread]       # "Pasal 281" is 28I
     found = _split_pasal(content, [(x, "diubah") for x in targets])
     for p in found:
-        _narrow(p, named[p.num] if named.get(p.num) else [] if p.num in named
-                else [f"({x})" for x in AYAT_LABEL.findall(p.text)])
+        p.text = _from_the_ayat_named(p.text, named.get(p.num, []))
+        printed = [f"({x})" for x in AYAT_LABEL.findall(p.text)]
+        if p.num not in MPR_WHOLE:         # one printed from a later ayat than (1) is a change of some
+            _narrow(p, printed if p.num not in named or printed[:1] > ["(1)"] else named[p.num])
     got = {p.num for p in found}
     out = [Instruction(1, lead[0], found + [NewPasal(x, "diubah") for x in targets if x not in got])]
     for item in others + [m[0].strip() for m in MPR_OTHER.finditer(text[: lead.start()])]:

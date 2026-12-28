@@ -205,3 +205,11 @@ def test_a_check_the_stored_text_could_not_run_is_no_worse():
     new = run_checks(REC, law(), ocr_unknown=30)
     assert new.worse_than(stored) == []
     assert new.worse_than(run_checks(REC, law(), ocr_unknown=0)) == ["ocr_unknown"]
+
+
+@pytest.mark.parametrize(("ayat", "fails"), [(["(3)", "(5)"], False), (["(3)", "(2)"], True)])
+def test_an_amendment_of_the_uud_prints_only_the_ayat_it_changes(ayat, fails):      # Perubahan Ketiga, Keempat
+    front = TITLE + "PREAMBLE\n  (c) Pengubahan penomoran menjadi ayat (3); Pasal 25E Perubahan Kedua menjadi Pasal 25A.\n\n"
+    body = "  ART 6A -\n" + "".join(f"    PARA {a}\n      Teks.\n\n" for a in ayat)
+    amendment = run_checks({**REC, "type": "uud-perubahan"}, law(body, front=front)).failed
+    assert ("ayat_order" in amendment, "missed_heading" in amendment) == (fails, False)

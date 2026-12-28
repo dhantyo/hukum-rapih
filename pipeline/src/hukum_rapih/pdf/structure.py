@@ -26,7 +26,7 @@ from .tables import join as join_tables
 from .tables import table_of
 from .vocabulary import CLOSING_LINES, PEMBUKAAN_HEADS
 
-PARSER_VERSION = 43  # 43: "Pasal !" alone before "Pasal 2" is Pasal 1 (rule L2; 2026-12-27: UU 5/1999, whose 53 pasal had stayed in the preamble)
+PARSER_VERSION = 44  # 44: the MPR's amendments of the UUD print only the pasal they change (rule S53; 2026-12-28: the first two opened with Pasal 5 and Pasal 18 and gave no text)
 # 42: a later page of a table loses only a heading it repeats, a row that runs on under a tall cell joins that cell, and a repeated heading counts as left out (rule S44; 2026-12-25: UU 23/2014 lost 5 rows, Perpres 59/2017 a third of its words)
 # 41: in a Lampiran, "LAMPIRAN IIA" over the law's own name and number is the law's next Lampiran, and that heading printed where the other pages have their number is not cut as a page header (rules S51, S52, P28; 2026-12-25: Perpres 60/2022, PP 9/2024), and printed again on each page it is text (Perpres 129/2018)
 # 40: a misread heading word, "Pasai 385" (rule L31; 2026-12-24: PP 22/2021)
@@ -203,6 +203,7 @@ class State(StrEnum):
     PENJELASAN_PASAL_I = "penjelasan_pasal_i"   # Pasal demi Pasal of an amending law: Pasal I, II
     LAMPIRAN = "lampiran"
     DIKTUM = "diktum"                       # a body of diktum units (PERTAMA, KEDUA …), no pasal (S50)
+    UUD_CHANGES = "uud_changes"             # the changed pasal an amendment of the UUD 1945 prints (S53)
 
 
 # CLOSING, SALINAN and CATATAN lie over a part of the document and give way to it (``settle``)
@@ -492,6 +493,81 @@ def pasal_follows(ctx: Context, line: Line, view: View) -> bool:
     num = line.get(Kind.PASAL)[0]
     n = pasal_number(num)
     return n == ctx.last_pasal + 1 or (num[-1].isalpha() and n == ctx.last_pasal)
+
+
+UUD_AMENDMENT_TITLE = re.compile(r"PERUBAHAN\s+\w+\s+UNDANG-UNDANG\s+DASAR\b")
+UUD_LEAD_END = re.compile(r"berikut\s*[:.]?\s*$", re.IGNORECASE)
+UUD_BAB = re.compile(r"BAB\s+([IVXLC]+[A-Z]?)")
+UUD_ATURAN = re.compile(r"ATURAN (?:PERALIHAN|TAMBAHAN)")
+UUD_ENDING = re.compile(r"Naskah perubahan ini\b|Perubahan tersebut diputuskan\b")
+UUD_LAST_PASAL = 37
+
+
+def uud_changes_open(ctx: Context, line: Line, view: View) -> bool:
+    """The first heading after the lead-in of an amendment of the UUD 1945 ("mengubah Pasal 5 Ayat
+    (1), Pasal 7, … berbunyi sebagai berikut:"), whatever its number (S53)."""
+    title = next((b.text for b in ctx.doc.blocks if b.kind == "title"), "")
+    return bool(UUD_AMENDMENT_TITLE.match(title) and UUD_LEAD_END.search(view.before))
+
+
+def uud_pasal_number(num: str) -> int:
+    """The number of a heading; past the UUD's last pasal its final digit is a letter ("Pasal 281" is 28I)."""
+    n = pasal_number(num)
+    return n if n <= UUD_LAST_PASAL else int(num[:2])
+
+
+def uud_pasal_follows(ctx: Context, line: Line, view: View) -> bool:
+    """A later number than the last one, or the same with a letter (S53)."""
+    num = line.get(Kind.PASAL)[0]
+    n = uud_pasal_number(num)
+    return n > ctx.last_pasal or (num != str(n) and n == ctx.last_pasal)
+
+
+def is_roman_pasal(ctx: Context, line: Line, view: View) -> bool:
+    """The Aturan Peralihan and Tambahan number their pasal in Roman numerals, each from I (S53)."""
+    return not line.get(Kind.PASAL)[0][0].isdigit()
+
+
+def take_uud_pasal(ctx: Context, line: Line, view: View) -> int:
+    num = line.get(Kind.PASAL)[0]
+    ctx.last_pasal = uud_pasal_number(num)
+    emit(ctx, Block("pasal", label=f"Pasal {num}"))
+    ctx.last_ayat, ctx.lists = 0, ()
+    return 1
+
+
+def uud_ayat_follows(ctx: Context, line: Line, view: View) -> bool:
+    """Only the changed ayat are printed: "Pasal 13", then (3) and (4) (S53)."""
+    return int(line.get(Kind.AYAT)[0]) > ctx.last_ayat and after_sentence(view)
+
+
+def is_uud_bab(ctx: Context, line: Line, view: View) -> bool:
+    return bool(UUD_BAB.fullmatch(line.text))
+
+
+def is_uud_aturan(ctx: Context, line: Line, view: View) -> bool:
+    return bool(UUD_ATURAN.fullmatch(line.text))
+
+
+def take_uud_aturan(ctx: Context, line: Line, view: View) -> int:
+    """A part like a BAB, printed without a number."""
+    emit(ctx, Block("bab", text=line.text))
+    return 1
+
+
+def take_uud_bab(ctx: Context, line: Line, view: View) -> int:
+    title, used = take_title(view, caps=True)
+    emit(ctx, Block("bab", label=line.text, text=title))
+    return used
+
+
+def uud_ending_starts(ctx: Context, line: Line, view: View) -> bool:
+    return bool(UUD_ENDING.match(line.text))
+
+
+def take_uud_ending(ctx: Context, line: Line, view: View) -> int:
+    emit(ctx, Block("text", text=line.text))
+    return 1
 
 
 def take_pasal(ctx: Context, line: Line, view: View, num: str = "") -> int:
@@ -1287,6 +1363,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         Cell("title_continues", ("S13", "S11"), None, always, take_text),
     ),
     State.PREAMBLE: (
+        Cell("uud_changes_open", ("S53",), Kind.PASAL, uud_changes_open, take_uud_pasal, State.UUD_CHANGES),
         BAB_BEFORE_PASAL, BAGIAN, PARAGRAF,
         Cell("pasal_1_read_as_i_in_bab", ("S30",), Kind.PASAL, pasal_1_read_as_i_in_bab, take_pasal_1_as_i, State.BODY),
         *PASAL_FIRST,
@@ -1309,6 +1386,16 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         Cell("diktum_text", ("S50",), Kind.DIKTUM, diktum_text_here, take_diktum_text),
         Cell("diktum_alone", ("S50",), Kind.DIKTUM, diktum_taken, skip),
         AYAT, LIST_ITEM, TEXT,
+    ),
+    State.UUD_CHANGES: (
+        CLOSING_OPENS,
+        Cell("uud_bab", ("S53",), None, is_uud_bab, take_uud_bab),
+        Cell("uud_aturan", ("S53",), None, is_uud_aturan, take_uud_aturan),
+        Cell("uud_roman_pasal", ("S53",), Kind.PASAL, is_roman_pasal, take_quoted_pasal),
+        Cell("uud_pasal", ("S53",), Kind.PASAL, uud_pasal_follows, take_uud_pasal),
+        Cell("uud_ayat", ("S53",), Kind.AYAT, uud_ayat_follows, take_ayat),
+        Cell("uud_ending", ("S53",), None, uud_ending_starts, take_uud_ending),
+        LIST_ITEM, TEXT,
     ),
     State.AMENDING: (
         *OPENERS,

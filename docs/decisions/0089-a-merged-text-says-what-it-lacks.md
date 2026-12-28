@@ -16,7 +16,7 @@ bar of [0060](0060-version-notice-bar.md) and stands beside the warning of
   - "bunyi baru Pasal 8 belum terbaca": the pasal shows its earlier wording. More than four are counted;
   - "2 perubahan belum tersedia": amendments we do not have.
 - **It looks back over every version before it.** The record listed only what the newest amendment left
-  out, so the UUD 1945's newest text said nothing of its first two amendments, whose text we do not have.
+  out, so the UUD 1945's newest text said nothing of its first two amendments, which had no text here until 0091.
 - An instruction that changes only the Penjelasan does not count, also when the list skipped its number.
 - A law page can carry two warnings, this one and the one on omnibus laws (`DocumentView.warnings`).
 
