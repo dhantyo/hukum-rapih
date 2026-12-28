@@ -4,6 +4,8 @@
 # marker (release-id), then the pointer. A reader that sees the pointer finds a complete release.
 # The Pagefind index is left out: the browser reads it from the static assets, never from R2.
 # Releases are immutable: re-uploading the same release only fills in what is missing.
+# A release is thousands of small files, so the wait is per file, not for bandwidth: rclone's default
+# of 4 at a time took 32 minutes for 15,116 files (2026-12-27).
 #
 # Usage: upload-release.sh <corpus-dir> <remote>
 # Prints the release id.
@@ -25,7 +27,7 @@ if remote_release="$(rclone cat "$prefix/release-id")" &&
    [[ "$remote_release" == "$release" ]]; then
     echo "Release $release already exists. Skipping upload." >&2
 else
-    rclone copy "$corpus/releases/$release" "$prefix" --immutable --checksum --exclude /release-id --exclude "/pagefind/**" --stats 10s --stats-one-line -v >&2
+    rclone copy "$corpus/releases/$release" "$prefix" --immutable --checksum --transfers 32 --checkers 32 --exclude /release-id --exclude "/pagefind/**" --stats 10s --stats-one-line -v >&2
     rclone copyto "$corpus/releases/$release/release-id" "$prefix/release-id" --immutable --checksum >&2
 fi
 
