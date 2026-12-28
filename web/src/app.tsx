@@ -6,10 +6,12 @@ import { Errored, Loading } from "solid-js";
 import { ProgressProvider } from "solid-route-progress";
 import { RouteProgress } from "solid-route-progress/router";
 
+import { ChatLauncher } from "./components/chat-launcher.tsx";
 import { ErrorPage } from "./components/error-page.tsx";
 import { ScrollTopButton } from "./components/scroll-top-button.tsx";
 import { SiteFooter } from "./components/site-footer.tsx";
 import { SiteHeader } from "./components/site-header.tsx";
+import { createLawChat, LawChatContext } from "./lib/law-chat.ts";
 import { Router } from "./router.tsx";
 import { css } from "./styles/css.ts";
 import { page } from "./styles/page.ts";
@@ -29,24 +31,27 @@ const styles = stylex.create({
 });
 
 const Shell = (props: { children: JSX.Element }) => (
-  <ProgressProvider>
-    <RouteProgress class={css(styles.progress)} label="Memuat" />
-    <SiteHeader />
-    <div id="main" class={css(styles.page, page.width)}>
-      <Errored
-        fallback={(error) => {
-          console.error(error());
-          httpStatus(500);
+  <LawChatContext value={createLawChat()}>
+    <ProgressProvider>
+      <RouteProgress class={css(styles.progress)} label="Memuat" />
+      <SiteHeader />
+      <div id="main" class={css(styles.page, page.width)}>
+        <Errored
+          fallback={(error) => {
+            console.error(error());
+            httpStatus(500);
 
-          return <ErrorPage kind="error" />;
-        }}
-      >
-        <Loading fallback={<main />}>{props.children}</Loading>
-      </Errored>
-    </div>
-    <SiteFooter />
-    <ScrollTopButton />
-  </ProgressProvider>
+            return <ErrorPage kind="error" />;
+          }}
+        >
+          <Loading fallback={<main />}>{props.children}</Loading>
+        </Errored>
+      </div>
+      <SiteFooter />
+      <ScrollTopButton />
+      <ChatLauncher />
+    </ProgressProvider>
+  </LawChatContext>
 );
 
 const App = () => (

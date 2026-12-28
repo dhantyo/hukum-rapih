@@ -118,6 +118,10 @@ export const Router = createRouter({
       component: lazy(async () => await import("./routes/about.tsx")),
     },
     {
+      path: "/tanya",
+      component: lazy(async () => await import("./routes/tanya.tsx")),
+    },
+    {
       path: "*404",
       component: lazy(async () => await import("./routes/not-found.tsx")),
     },

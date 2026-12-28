@@ -24,6 +24,7 @@ export const color = stylex.defineVars({
   delText: "light-dark(#6b2e24, #efc6bb)",
   modBackground: "light-dark(#f1e8d2, #3a3020)",
   modText: "light-dark(#5a4314, #ecd9a8)",
+  shadow: "light-dark(rgb(0 0 0 / 0.16), rgb(0 0 0 / 0.6))",
   scrim: "light-dark(rgb(0 0 0 / 0.4), rgb(0 0 0 / 0.6))",
 });
 
@@ -57,6 +58,7 @@ export const size = stylex.defineVars({
   xl: "1.625rem",
   xxl: "2rem",
   tap: "2.75rem",
+  launcher: "3.5rem",
   page: "84rem",
   reading: "64rem",
   measure: "42rem",
@@ -66,6 +68,12 @@ export const size = stylex.defineVars({
   hang: "2.4rem",
   hangSm: "1.9rem",
   radius: "0",
+  chatCard: "0.875rem",
+  chatBubble: "1.375rem",
+  chatPill: "999px",
+  chatIcon: "1.125rem",
+  chatRound: "2.25rem",
+  chatPage: "48rem",
   header: { default: "4rem", "@media (max-width: 960px)": "7rem" },
   search: "20rem",
   drawer: "22rem",

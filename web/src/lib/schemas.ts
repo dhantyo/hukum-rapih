@@ -144,7 +144,7 @@ export const publicDocumentPath = v.union([
 
 export const staticPagePath = v.union([
   publicDocumentPath,
-  matching("/(?:tentang/|peraturan/|topik/)?"),
+  matching("/(?:tentang/|tanya/|peraturan/|topik/)?"),
   matching(`/(?:ruu|topik)/${SLUG}/`),
 ]);
 
