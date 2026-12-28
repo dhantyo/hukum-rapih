@@ -13,6 +13,7 @@ from typing import Any
 from urllib.parse import urlsplit
 
 from ..records import load_record
+from ..relations import only_enacts
 from .jstext import judul
 from .titles import tanggal
 
@@ -116,7 +117,8 @@ class Regulation:
     def omnibus(self) -> bool:
         """Whether it changes other laws from pasal of its own (Cipta Kerja), so that it is a law of
         its own beside being an amendment of each (decision 0084)."""
-        return any(a.get("at") for a in self.relationships["amends"])
+        amends = self.relationships["amends"]
+        return bool(amends) and all(a.get("at") for a in amends)
 
     @property
     def path(self) -> str:
@@ -300,6 +302,13 @@ class Regulations:
     def get(self, law_id: str) -> Regulation | None:
         return self._by_id.get(law_id)
 
+    def text_law(self, law: Regulation) -> Regulation:
+        """The regulation whose text the amendments of ``law`` change: the Perppu it only enacts
+        (UU 1/2015: Perppu 1/2014), else itself (decision 0088)."""
+        enacted = next(iter(law.relationships["enacts"]), None)
+        perppu = self.get(enacted) if enacted else None
+        return perppu if perppu and perppu.has_text and only_enacts(law.versions, perppu.versions) else law
+
     def omnibus_of(self, law: Regulation) -> Regulation | None:
         """The omnibus law that ``law`` is or enacts, if any (UU 6/2023: Perppu 2/2022)."""
         return next((other for other in (law, *map(self.get, law.relationships["enacts"]))
@@ -308,8 +317,11 @@ class Regulations:
     def listed_amends(self, law: Regulation) -> list[dict]:
         """The ``amends`` a law's page and its row list: none for an omnibus law while the changes to
         some laws are not read, since the others would pass for all it amends (decision 0084)."""
-        source = self.omnibus_of(law)
-        return [] if source and source.unread_changes else law.relationships["amends"]
+        amends = law.relationships["amends"]
+        source = self.omnibus_of(law) or law
+        if not source.unread_changes:
+            return amends
+        return [a for a in amends if not a.get("at")] if source is law else []
 
     def page_of_work(self, akn: str) -> str | None:
         """Site page (``/uu/6/2011/``) of the regulation with this Akoma Ntoso Work, if it has one."""

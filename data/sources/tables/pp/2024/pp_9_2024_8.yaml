@@ -94,13 +94,13 @@ tables:
     - 1.580.900
   spans:
   - row: 0
-    col: 1
-    rows: 1
-    cols: 2
-  - row: 0
     col: 0
     rows: 2
     cols: 1
+  - row: 0
+    col: 1
+    rows: 1
+    cols: 2
 - page: 3
   first: 8
   last: 41
@@ -395,13 +395,13 @@ tables:
     - 1.764.400
   spans:
   - row: 0
-    col: 1
-    rows: 1
-    cols: 2
-  - row: 0
     col: 0
     rows: 2
     cols: 1
+  - row: 0
+    col: 1
+    rows: 1
+    cols: 2
 - page: 6
   first: 3
   last: 25
@@ -1585,13 +1585,13 @@ tables:
     - 1.989.700
   spans:
   - row: 0
-    col: 1
-    rows: 1
-    cols: 2
-  - row: 0
     col: 0
     rows: 2
     cols: 1
+  - row: 0
+    col: 1
+    rows: 1
+    cols: 2
 - page: 18
   first: 9
   last: 42
@@ -2096,13 +2096,13 @@ tables:
     - 2.873.400
   spans:
   - row: 0
-    col: 1
-    rows: 1
-    cols: 2
-  - row: 0
     col: 0
     rows: 2
     cols: 1
+  - row: 0
+    col: 1
+    rows: 1
+    cols: 2
 - page: 25
   first: 9
   last: 38
@@ -2197,10 +2197,10 @@ tables:
     - 3.985.600
   spans:
   - row: 0
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 0
     col: 1
     rows: 1
     cols: 2
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1

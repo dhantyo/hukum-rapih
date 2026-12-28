@@ -520,41 +520,138 @@ ATTACHMENT Lampiran II
 
     STANDAR LUAS RUMAH NEGARA
 
-    LUAS (m2)
+    TABLE
+      TR
+        TH{rowspan 2}
+          TIPE
 
-    TIPE PENGGUNA
+        TH{rowspan 2}
+          PENGGUNA
 
-    BANGUNAN TANAH
+        TH{colspan 2}
+          LUAS (m2)
 
-    KHUSUS Menteri
+      TR
+        TH
+          BANGUNAN
 
-    Pimpinan Lembaga Tinggi Negara 400 1.000
+        TH
+          TANAH
 
-    Sekretaris Jenderal/Direktur Jenderal/Inspektur Jenderal
+      TR
+        TC{rowspan 2}
+          KHUSUS
 
-    A Pejabat yang setingkat 250 600
+        TC
+          Menteri
 
-    Anggota Lembaga Tinggi Negara/Dewan
+        TC{rowspan 2}
+          400
 
-    Direktur/Kepala Pusat/Kepala Biro
+        TC{rowspan 2}
+          1.000
 
-    B Pejabat yang setingkat 120 350
+      TR
+        TC
+          Pimpinan Lembaga Tinggi Negara
 
-    Pegawai Negeri Sipil Golongan IV/d dan IV/e
+      TR
+        TC{rowspan 3}
+          A
 
-    C Kepala Sub Direktorat/Kepala Bagian/Kepala Bidang
+        TC
+          Sekretaris Jenderal/Direktur Jenderal/Inspektur Jenderal
 
-    Pejabat yang setingkat 70 200
+        TC{rowspan 3}
+          250
 
-    Pegawai Negeri Sipil Gol. IV/a dan IV/c
+        TC{rowspan 3}
+          600
 
-    D Kepala Seksi/Kepala Sub Bagian/Kepala Sub Bidang
+      TR
+        TC
+          Pejabat yang setingkat
 
-    Pejabat yang setingkat 50 120
+      TR
+        TC
+          Anggota Lembaga Tinggi Negara/Dewan
 
-    Pegawai Negeri Sipil Gol. III
+      TR
+        TC{rowspan 3}
+          B
 
-    E Pegawai Negeri Sipil Gol I dan Gol II 36 100
+        TC
+          Direktur/Kepala Pusat/Kepala Biro
+
+        TC{rowspan 3}
+          120
+
+        TC{rowspan 3}
+          350
+
+      TR
+        TC
+          Pejabat yang setingkat
+
+      TR
+        TC
+          Pegawai Negeri Sipil Golongan IV/d dan IV/e
+
+      TR
+        TC{rowspan 3}
+          C
+
+        TC
+          Kepala Sub Direktorat/Kepala Bagian/Kepala Bidang
+
+        TC{rowspan 3}
+          70
+
+        TC{rowspan 3}
+          200
+
+      TR
+        TC
+          Pejabat yang setingkat
+
+      TR
+        TC
+          Pegawai Negeri Sipil Gol. IV/a dan IV/c
+
+      TR
+        TC{rowspan 3}
+          D
+
+        TC
+          Kepala Seksi/Kepala Sub Bagian/Kepala Sub Bidang
+
+        TC{rowspan 3}
+          50
+
+        TC{rowspan 3}
+          120
+
+      TR
+        TC
+          Pejabat yang setingkat
+
+      TR
+        TC
+          Pegawai Negeri Sipil Gol. III
+
+      TR
+        TC
+          E
+
+        TC
+          Pegawai Negeri Sipil Gol I dan Gol II
+
+        TC
+          36
+
+        TC
+          100
+
 
     Keterangan:
 

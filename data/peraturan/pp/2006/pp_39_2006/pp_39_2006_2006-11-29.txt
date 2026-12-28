@@ -527,29 +527,202 @@ ATTACHMENT Lampiran
 
     II. DATA KEUANGAN DAN INDIKATOR KELUARAN PER SUB KEGIATAN
 
-    Anggaran (Rp.000) Indikator Keluaran (Output) Satuan (Unit)
+    TABLE
+      TR
+        TH{rowspan 2}
+          Nomor Kode dan Nama Sub Kegiatan
 
-    Nomor Kode dan Nama
+        TH{colspan 4}
+          Anggaran (Rp.000)
 
-    Sub Kegiatan
+        TH
+          Indikator Keluaran (Output)
 
-    No. Loan PHLN Rupiah Total
+        TH
+          Satuan (Unit)
 
-    1 2 3 4 5 6 7
+      TR
+        TH
+          No. Loan
 
-    Total
+        TH
+          PHLN
+
+        TH
+          Rupiah
+
+        TH
+          Total
+
+        TH
+        TH
+      TR
+        TH
+          1
+
+        TH
+          2
+
+        TH
+          3
+
+        TH
+          4
+
+        TH
+          5
+
+        TH
+          6
+
+        TH
+          7
+
+      TR
+        TC
+          Total
+
+        TC{colspan 2}
+        TC
+        TC
+        TC
+        TC
 
     III. TARGET DAN REALIASI PELAKSANAAN PER SUB KEGIATAN
 
-    S/D Triwulan Lalu (%) Triwulan Ini (%) S/D Triwulan Ini (%)
+    TABLE
+      TR
+        TH{rowspan 3}
+          Sub Kegiatan
 
-    Sub Kegiatan Keuangan Fisik Keuangan Fisik Keuangan Fisik Lokasi
+        TH{colspan 4}
+          S/D Triwulan Lalu (%)
 
-    S R S R S R S R S R S R
+        TH{colspan 4}
+          Triwulan Ini (%)
 
-    1 2 3 4 5 6 7 8 9 10 11 12 13 14
+        TH{colspan 4}
+          S/D Triwulan Ini (%)
 
-    Total Kegiatan *)
+        TH{rowspan 3}
+          Lokasi
+
+      TR
+        TH{colspan 2}
+          Keuangan
+
+        TH{colspan 2}
+          Fisik
+
+        TH{colspan 2}
+          Keuangan
+
+        TH{colspan 2}
+          Fisik
+
+        TH{colspan 2}
+          Keuangan
+
+        TH{colspan 2}
+          Fisik
+
+      TR
+        TH
+          S
+
+        TH
+          R
+
+        TH
+          S
+
+        TH
+          R
+
+        TH
+          S
+
+        TH
+          R
+
+        TH
+          S
+
+        TH
+          R
+
+        TH
+          S
+
+        TH
+          R
+
+        TH
+          S
+
+        TH
+          R
+
+      TR
+        TH
+          1
+
+        TH
+          2
+
+        TH
+          3
+
+        TH
+          4
+
+        TH
+          5
+
+        TH
+          6
+
+        TH
+          7
+
+        TH
+          8
+
+        TH
+          9
+
+        TH
+          10
+
+        TH
+          11
+
+        TH
+          12
+
+        TH
+          13
+
+        TH
+          14
+
+      TR
+        TC
+          Total Kegiatan *)
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
 
     S: Sasaran; R: Realisasi
 
@@ -557,11 +730,39 @@ ATTACHMENT Lampiran
 
     IV. KENDALA DAN LANGKAH TINDAK LANJUT YANG DIPERLUKAN
 
-    No Sub Kegiatan Kendala Tindak Lanjut yang Diperlukan Pihak yang Diharapkan Dapat
+    TABLE
+      TR
+        TH
+          No
 
-    Membantu Penyelesaian Masalah
+        TH
+          Sub Kegiatan
 
-    1 2 3 4 5
+        TH
+          Kendala
+
+        TH
+          Tindak Lanjut yang Diperlukan
+
+        TH
+          Pihak yang Diharapkan Dapat Membantu Penyelesaian Masalah
+
+      TR
+        TH
+          1
+
+        TH
+          2
+
+        TH
+          3
+
+        TH
+          4
+
+        TH
+          5
+
 
     …………………………………,………..
 
@@ -591,21 +792,105 @@ ATTACHMENT Lampiran
 
     Indikator Hasil:..........................................................................................................................................................................................
 
-    Anggaran (Rp. 000) Penyerapan (%) Indikator Kinerja Keluaran (Outputs)*)
+    TABLE
+      TR
+        TH{rowspan 2}
+          Nomor Kode dan Nama Kegiatan
 
-    Nomor Kode dan Nama
+        TH{colspan 4}
+          Anggaran (Rp. 000)
 
-    Lokasi
+        TH{colspan 2}
+          Penyerapan (%)
 
-    Kegiatan No. Satuan
+        TH{colspan 4}
+          Indikator Kinerja Keluaran (Outputs)*)
 
-    PHLN RM TOTAL S R Narasi S R
+        TH{rowspan 2}
+          Lokasi
 
-    Loan (Unit) (%) (%)
+      TR
+        TH
+          No. Loan
 
-    1 2 3 4 5 6 7 8 9 10 11 12
+        TH
+          PHLN
 
-    Jumlah
+        TH
+          RM
+
+        TH
+          TOTAL
+
+        TH
+          S
+
+        TH
+          R
+
+        TH
+          Narasi
+
+        TH
+          Satuan (Unit)
+
+        TH
+          S (%)
+
+        TH
+          R (%)
+
+      TR
+        TH
+          1
+
+        TH
+          2
+
+        TH
+          3
+
+        TH
+          4
+
+        TH
+          5
+
+        TH
+          6
+
+        TH
+          7
+
+        TH
+          8
+
+        TH
+          9
+
+        TH
+          10
+
+        TH
+          11
+
+        TH
+          12
+
+      TR
+        TC
+          Jumlah
+
+        TC{colspan 2}
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
 
     S= Sasaran; R= Realisasi
 
@@ -613,11 +898,39 @@ ATTACHMENT Lampiran
 
     KENDALA DAN LANGKAH TINDAK LANJUT YANG DIPERLUKAN
 
-    Pihak yang Diharapkan Dapat
+    TABLE
+      TR
+        TH
+          No
 
-    No Kegiatan Kendala Tindak Lanjut yang Diperlukan Membantu Penyelesaian Masalah
+        TH
+          Kegiatan
 
-    1 2 3 4 5
+        TH
+          Kendala
+
+        TH
+          Tindak Lanjut yang Diperlukan
+
+        TH
+          Pihak yang Diharapkan Dapat Membantu Penyelesaian Masalah
+
+      TR
+        TH
+          1
+
+        TH
+          2
+
+        TH
+          3
+
+        TH
+          4
+
+        TH
+          5
+
 
     …………………………………,………..
 
@@ -647,43 +960,145 @@ ATTACHMENT Lampiran
 
     …………………………………………………………………………………………..
 
-    Anggaran (Rp. 000) Penyerapan Indikator Kinerja Keluaran (Outputs) *) Instansi
+    TABLE
+      TR
+        TH{rowspan 2}
+          No.
 
-    Nomor Kode dan Nama (%) Penang
+        TH{rowspan 2}
+          Nomor SP DIPA
 
-    No. Nomor SP DIPA Lokasi
+        TH{rowspan 2}
+          Nomor Kode dan Nama Program/Kegiatan
 
-    Program/Kegiatan No. Satuan S R -gung
+        TH{colspan 4}
+          Anggaran (Rp. 000)
 
-    PHLN Rupiah TOTAL S R Narasi Jawab
+        TH{colspan 2}
+          Penyerapan (%)
 
-    Loan (Unit) (%) (%)
+        TH{colspan 5}
+          Indikator Kinerja Keluaran (Outputs) *)
 
-    1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+        TH{rowspan 2}
+          Instansi Penang -gung Jawab
 
-    1 …../……/../…. ……… PROGRAM A
+        TH{rowspan 2}
+          Lokasi
 
-    Indikator hasil……..
+      TR
+        TH
+          No. Loan
 
-    ….Kegiatan 1
+        TH
+          PHLN
 
-    ….Kegiatan 2
+        TH
+          Rupiah
 
-    ….Kegiatan 3
+        TH
+          TOTAL
 
-    ….Kegiatan dst
+        TH
+          S
 
-    ………PROGRAM B
+        TH
+          R
 
-    Indikator hasil……..
+        TH
+          Narasi
 
-    ….Kegiatan 1
+        TH{colspan 2}
+          Satuan (Unit)
 
-    ….Kegiatan 2
+        TH
+          S (%)
 
-    ….Kegiatan 3
+        TH
+          R (%)
 
-    ….Kegiatan dst
+      TR
+        TC
+          1
+
+        TC
+          2
+
+        TC
+          3
+
+        TC
+          4
+
+        TC
+          5
+
+        TC
+          6
+
+        TC
+          7
+
+        TC
+          8
+
+        TC
+          9
+
+        TC
+          10
+
+        TC{colspan 2}
+          11
+
+        TC
+          12
+
+        TC
+          13
+
+        TC
+          14
+
+        TC
+          15
+
+      TR
+        TC
+          1 …../……/../…. ……… PROGRAM A Indikator hasil…….. ….Kegiatan 1 ….Kegiatan 2 ….Kegiatan 3 ….Kegiatan dst ………PROGRAM B Indikator hasil…….. ….Kegiatan 1 ….Kegiatan 2 ….Kegiatan 3 ….Kegiatan dst
+
+          2....
+
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+      TR
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC{colspan 5}
+          2....
+
 
     2 …../……/../…. ……...PROGRAM A
 
@@ -713,75 +1128,207 @@ ATTACHMENT Lampiran
 
     TRIWULAN XX TAHUN ANGGARAN 200X
 
-    Anggaran (Rp. 000) Indikator Kinerja Hasil *)
+    TABLE
+      TR
+        TH{rowspan 2}
+          Kode
 
-    Penyerapan (%) Instansi Penanggung
+        TH{rowspan 2}
+          Fungsi/Sub Fungsi/Program
 
-    Kode Fungsi/Sub Fungsi/Program
+        TH{colspan 3}
+          Anggaran (Rp. 000)
 
-    Satuan T R Jawab
+        TH{colspan 2}
+          Penyerapan (%)
 
-    PHLN Rupiah TOTAL T R Narasi
+        TH{colspan 4}
+          Indikator Kinerja Hasil *)
 
-    (Unit) (%) (%)
+        TH{rowspan 2}
+          Instansi Penanggung Jawab
 
-    1 2 3 4 5 6 7 8 9 10 11 12
+      TR
+        TH
+          PHLN
 
-    XX Fungsi A
+        TH
+          Rupiah
 
-    XX Sub Fungsi AA
+        TH
+          TOTAL
 
-    Program
+        TH
+          T
 
-    XXXXX A1
+        TH
+          R
 
-    Program
+        TH
+          Narasi
 
-    XXXXX A2
+        TH
+          Satuan (Unit)
 
-    Program
+        TH
+          T (%)
 
-    XXXXX A3
+        TH
+          R (%)
 
-    XX Sub Fungsi AB
+      TR
+        TC
+          1
 
-    Program
+        TC{colspan 2}
+          2 3
 
-    XXXXX B1
+        TC
+          4
 
-    Program
+        TC
+          5
 
-    XXXXX B2
+        TC
+          6
 
-    Program
+        TC
+          7
 
-    XXXXX B3
+        TC
+          8
 
-    Fungsi
+        TC
+          9
 
-    XX …..
+        TC
+          10
 
-    XX Sub
+        TC
+          11
 
-    Program
+        TC
+          12
 
-    Program
+      TR
+        TC
+          XX XX XXXXX XXXXX XXXXX XX XXXXX XXXXX
 
-    Program
+        TC{colspan 2}
+          Fungsi A Sub Fungsi AA Program A1 Program A2 Program A3 Sub Fungsi AB Program B1 Program B2
 
-    XXXXX …..
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
 
-    JUMLAH
+    TABLE
+      TR
+        TC
+          XXXXX
+
+        TC
+          Program B3
+
+      TR
+        TC
+        TC
+          Fungsi
+
+      TR
+        TC
+          XX
+
+        TC
+          …..
+
+      TR
+        TC
+          XX
+
+        TC
+          Sub Fungsi ….
+
+      TR
+        TC
+        TC
+          Program
+
+      TR
+        TC
+          XXXXX
+
+        TC
+          …. Program
+
+      TR
+        TC
+          XXXXX
+
+        TC
+          …. Program
+
+      TR
+        TC
+          XXXXX
+
+        TC
+          …..
+
+      TR
+        TC
+        TC
+          JUMLAH
+
 
     LANJUTAN FORMULIR C
 
     KENDALA DAN LANGKAH TINDAK LANJUT YANG DIPERLUKAN
 
-    No Kode Program/Kegiatan Kendala Tindak Lanjut yang Diperlukan Pihak yang Diharapkan Dapat
+    TABLE
+      TR
+        TH
+          No
 
-    Membantu Penyelesaian Masalah
+        TH
+          Kode
 
-    1 2 3 4 5 6
+        TH
+          Program/Kegiatan
+
+        TH
+          Kendala
+
+        TH
+          Tindak Lanjut yang Diperlukan
+
+        TH
+          Pihak yang Diharapkan Dapat Membantu Penyelesaian Masalah
+
+      TR
+        TH
+          1
+
+        TH
+          2
+
+        TH
+          3
+
+        TH
+          4
+
+        TH
+          5
+
+        TH
+          6
+
 
     …………………………………,………..
 
@@ -795,79 +1342,208 @@ ATTACHMENT Lampiran
 
     PELAPORAN PELAKSANAAN RENCANA PEMBANGUNAN
 
-    PERIODE FORMULIR PENYAMPAIAN
+    TABLE
+      TR
+        TC
+          NO
 
-    NO JENIS PELAPORAN PELAPOR PENERIMA LAPORAN TEMBUSAN
+        TC
+          JENIS PELAPORAN
 
-    PELAPORAN PELAPORAN LAPORAN
+        TC
+          PERIODE PELAPORAN
 
-    1 Laporan Dalam Rangka Triwulan a. Penganggungjawab Form-A 5 hari kerja a. Penanggungjawab Kepala Bappeda
+        TC
+          PELAPOR
 
-    Pelaksanaan Rencana Kegiatan (Kepala Unit setelah triwulan Program (Kepala Unit dimana kegiatan
+        TC
+          FORMULIR PELAPORAN
 
-    Pembangunan Kerja) berakhir Organisasi) berlokasi
+        TC
+          PENYAMPAIAN LAPORAN
 
-    Kementerian/Lembaga *)
+        TC
+          PENERIMA LAPORAN
 
-    b Penanggungjawab Form-B 10 hari kerja b Menteri/Pimpinan LPND
+        TC
+          TEMBUSAN
 
-    . Program (Kepala Unit setelah triwulan.
+      TR
+        TC{rowspan 3}
+          1
 
-    Organisasi) berakhir
+        TC{rowspan 3}
+          Laporan Dalam Rangka Pelaksanaan Rencana Pembangunan Kementerian/Lembaga *)
 
-    c. Para Menteri/ Pimpinan Form-C 14 hari kerja c. 1. Menteri Perencanaan
+        TC{rowspan 6}
+          Triwulan Triwulan
 
-    Lembaga setelah triwulan 2. Menteri Keuangan
+        TC
+          a. Penganggungjawab Kegiatan (Kepala Unit Kerja)
 
-    berakhir 3. Menteri PAN
+        TC
+          Form-A
 
-    2. Laporan Dalam Rangka Triwulan a. Penganggungjawab Form-A Tidak diatur a. Penanggungjawab
+        TC
+          5 hari kerja setelah triwulan berakhir
 
-    Pelaksanaan Dana Kegiatan Program
+        TC
+          a. Penanggungjawab Program (Kepala Unit Organisasi)
 
-    Dekonsentrasi di SKPD
+        TC
+          Kepala Bappeda dimana kegiatan berlokasi
 
-    Provinsi b Penanggungjawab Form-B Tidak diatur b Kepala SKPD
+      TR
+        TC
+          b Penanggungjawab. Program (Kepala Unit Organisasi)
 
-    . Program.
+        TC
+          Form-B
 
-    c. Kepala SKPD Form-C 5 hari kerja c. 1. Menteri/Pimpinan
+        TC
+          10 hari kerja setelah triwulan berakhir
 
-    setelah triwulan LPND
+        TC
+          b Menteri/Pimpinan LPND.
 
-    berakhir 2. Kepala Bappeda
+        TC
+      TR
+        TC
+          c. Para Menteri/ Pimpinan Lembaga
 
-    Provinsi
+        TC
+          Form-C
 
-    d. Kepala Bappeda Provinsi Form-C 14 hari kerja d. 1. Menteri Perencanaan
+        TC
+          14 hari kerja setelah triwulan berakhir
 
-    setelah triwulan 2. Menteri Keuangan
+        TC
+          c. 1. Menteri Perencanaan
 
-    berakhir 3. Menteri Dalam Negeri
+          2. Menteri Keuangan
 
-    3. Laporan Dalam Rangka Triwulan a. Penganggungjawab Form-A Tidak diatur Penanggungjawab
+          3. Menteri PAN
 
-    Pelaksanaan Dana Kegiatan Program
+        TC
+      TR
+        TC{rowspan 3}
+          2.
 
-    Pembantuan di SKPD
+        TC{rowspan 3}
+          Laporan Dalam Rangka Pelaksanaan Dana Dekonsentrasi di SKPD Provinsi
 
-    Kabupaten/ Kota b. Penanggungjawab Form-B Tidak diatur Kepala SKPD
+        TC
+          a. Penganggungjawab Kegiatan
 
-    Program
+        TC
+          Form-A
 
-    c. Kepala SKPD Form-C 5 hari kerja setelah 1. Menteri/Kepala Kepala SKPD Provinsi
+        TC
+          Tidak diatur
 
-    triwulan berakhir Lembaga yang tugas dan
+        TC
+          a. Penanggungjawab Program
 
-    terkait kewenangannya sama
+        TC
+      TR
+        TC
+          b Penanggungjawab. Program
 
-    2. Kepala Bappeda
+        TC
+          Form-B
 
-    d. Kepala Bappeda Form-C 10 hari kerja Kepala Bappeda Provinsi
+        TC
+          Tidak diatur
 
-    Kabupaten/Kota setelah triwulan
+        TC
+          b Kepala SKPD.
 
-    berakhir
+        TC
+      TR
+        TC
+          c. Kepala SKPD
+
+        TC
+          Form-C
+
+        TC
+          5 hari kerja setelah triwulan berakhir
+
+        TC
+          c. 1. Menteri/Pimpinan LPND
+
+          2. Kepala Bappeda Provinsi
+
+        TC
+      TR
+        TC{rowspan 4}
+          3.
+
+        TC{rowspan 4}
+          Laporan Dalam Rangka Pelaksanaan Dana Pembantuan di SKPD Kabupaten/ Kota
+
+        TC{rowspan 4}
+          Triwulan
+
+        TC
+          a. Penganggungjawab Kegiatan
+
+        TC
+          Form-A
+
+        TC
+          Tidak diatur
+
+        TC
+          Penanggungjawab Program
+
+        TC
+      TR
+        TC
+          b. Penanggungjawab Program
+
+        TC
+          Form-B
+
+        TC
+          Tidak diatur
+
+        TC
+          Kepala SKPD
+
+        TC
+      TR
+        TC
+          c. Kepala SKPD
+
+        TC
+          Form-C
+
+        TC
+          5 hari kerja setelah triwulan berakhir
+
+        TC
+          1. Menteri/Kepala Lembaga terkait
+
+          2. Kepala Bappeda
+
+        TC
+          Kepala SKPD Provinsi yang tugas dan kewenangannya sama
+
+      TR
+        TC
+          d. Kepala Bappeda Kabupaten/Kota
+
+        TC
+          Form-C
+
+        TC
+          10 hari kerja setelah triwulan berakhir
+
+        TC
+          Kepala Bappeda Provinsi
+
+        TC
 
     \*) KETERANGAN: Apabila terdapat kegiatan kementerian/lembaga yang pelaksanaannya berlokasi di provinsi/kebupaten/kota (bukan dalam rangka tugas dekonsesntrasi/
 
@@ -963,45 +1639,85 @@ ATTACHMENT Lampiran
 
     triwulan ini (periode pada triwulan pelaksanaan kegiatan)
 
-    Kolom 7: Cantumkan prosentase realisasi penyerapan dari total anggaran hanya untuk
+    TABLE
+      TR
+        TC
+          Kolom 7
 
-    triwulan ini.
+        TC
+          :
 
-    Kolom 8 Cantumkan prosentase sasaran tertimbang pelaksanaan fisik hanya untuk
+        TC
+          Cantumkan prosentase realisasi penyerapan dari total anggaran hanya untuk
 
-    triwulan yang sedang dilaksanakan.
+      TR
+        TC
+          Kolom 8
 
-    Kolom 9: Cantumkan prosentase realisasi tertimbang pelaksanaan fisik hanya untuk
+        TC
+        TC
+          triwulan ini. Cantumkan prosentase sasaran tertimbang pelaksanaan fisik hanya untuk
 
-    triwulan yang sedang dilaksanakan
+      TR
+        TC
+          Kolom 9
 
-    Kolom 10: Cantumkan prosentase sasaran penyerapan dari total anggaran sampai
+        TC
+          :
 
-    dengan triwulan ini. Sasaran tersebut merupakan akumulasi jumlah sasaran
+        TC
+          triwulan yang sedang dilaksanakan. Cantumkan prosentase realisasi tertimbang pelaksanaan fisik hanya untuk
 
-    pada triwulan sebelumnya dengan sasaran pada triwulan ini.
+      TR
+        TC
+          Kolom 10
 
-    Kolom 11: Cantumkan prosentase realisasi penyerapan dari total anggaran sampai
+        TC
+          :
 
-    dengan triwulan yang ini. Realisasi tersebut merupakan akumulasi jumlah
+        TC
+          triwulan yang sedang dilaksanakan Cantumkan prosentase sasaran penyerapan dari total anggaran sampai
 
-    realiasi pada triwulan sebelumnya dengan realisasi pada triwulan ini.
+      TR
+        TC
+          Kolom 11
 
-    Kolom 12: Cantumkan prosentase sasaran tertimbang pelaksanaan fisik sampai dengan
+        TC
+          :
 
-    triwulan ini. Jumlah sasaran tersebut merupakan akumulasi jumlah sasaran
+        TC
+          dengan triwulan ini. Sasaran tersebut merupakan akumulasi jumlah sasaran pada triwulan sebelumnya dengan sasaran pada triwulan ini. Cantumkan prosentase realisasi penyerapan dari total anggaran sampai
 
-    pada triwulan sebelumnya dengan sasaran pelaksanaan fisik pada triwulan ini.
+      TR
+        TC
+          Kolom 12
 
-    Kolom 13: Cantumkan prosentase realisasi tertimbang pelaksanaan fisik sampai
+        TC
+          :
 
-    dengan triwulan ini. Jumlah sasaran tersebut merupakan akumulasi jumlah
+        TC
+          dengan triwulan yang ini. Realisasi tersebut merupakan akumulasi jumlah realiasi pada triwulan sebelumnya dengan realisasi pada triwulan ini. Cantumkan prosentase sasaran tertimbang pelaksanaan fisik sampai dengan
 
-    sasaran pada triwulan sebelumnya dengan sasaran pelaksanaan fisik pada
+      TR
+        TC
+          Kolom 13
 
-    triwulan ini.
+        TC
+          :
 
-    Kolom 14: Diisi lokasi dimana Sub Kegiatan tersebut dilaksanakan.
+        TC
+          triwulan ini. Jumlah sasaran tersebut merupakan akumulasi jumlah sasaran pada triwulan sebelumnya dengan sasaran pelaksanaan fisik pada triwulan ini. Cantumkan prosentase realisasi tertimbang pelaksanaan fisik sampai
+
+      TR
+        TC
+          Kolom 14
+
+        TC
+          :
+
+        TC
+          dengan triwulan ini. Jumlah sasaran tersebut merupakan akumulasi jumlah sasaran pada triwulan sebelumnya dengan sasaran pelaksanaan fisik pada triwulan ini. Diisi lokasi dimana Sub Kegiatan tersebut dilaksanakan.
+
 
     PERHATIAN 1:
 
@@ -1249,93 +1965,157 @@ ATTACHMENT Lampiran
 
     LAPORAN KONSOLIDASI PROGRAM
 
-    Departemen/Lembaga/Provinsi/Kabupaten/Kota/SKPD: Pilih sesuai dengan instansi yang membuat
+    TABLE
+      TR
+        TH{colspan 3}
+          Departemen/Lembaga/Provinsi/Kabupaten/Kota/SKPD: Pilih sesuai dengan instansi yang membuat
 
-    laporan dan diisi bersesuaian.
+      TR
+        TC
+        TC
+        TC
+          laporan dan diisi bersesuaian. Misalnya Departemen: Sosial atau Provinsi: DKI Jakarta
 
-    Misalnya Departemen: Sosial atau Provinsi: DKI Jakarta
+      TR
+        TC
+          • Indikator Hasil
 
-    • Indikator Hasil: Cantumkan indikator kinerja (sedapat mungkin bersifat kuantitatif) yang
+        TC
+          :
 
-    mencerminkan berfungsinya seluruh kegiatan-kegiatan dalam program
+        TC
+          Cantumkan indikator kinerja (sedapat mungkin bersifat kuantitatif) yang mencerminkan berfungsinya seluruh kegiatan-kegiatan dalam program bersangkutan telah selesai dilaksanakan. Indikator hasil dapat didekati dengan menggunakan sasaran program yang tercantum dalam dokumen DIPA.
 
-    bersangkutan telah selesai dilaksanakan. Indikator hasil dapat didekati dengan
+      TR
+        TC
+          Kolom 1
 
-    menggunakan sasaran program yang tercantum dalam dokumen DIPA.
+        TC
+          :
 
-    Kolom 1: Diisi nomor urut
+        TC
+          Diisi nomor urut
 
-    Kolom 2: Diisi sesuai dengan Nomor Surat Pengesahan DIPA sebagaimana tercantum
+      TR
+        TC
+          Kolom 2
 
-    pada halaman 1 dokumen DIPA.
+        TC
+          :
 
-    Kolom 3: Diisi sesuai dengan nomor kode dan nama program dan kegiatan sebagaimana
+        TC
+          Diisi sesuai dengan Nomor Surat Pengesahan DIPA sebagaimana tercantum
 
-    tercantum pada dokumen DIPA
+      TR
+        TC
+          Kolom 3
 
-    Kolom 4: Diisi Nomor Naskah Perjanjian Pinjaman/Hibah Luar Negeri bagi kegiatan yang
+        TC
+          :
 
-    mendapat Pinjaman/Hibah Luar Negeri (PHLN). Dalam satu kegiatan bisa
+        TC
+          pada halaman 1 dokumen DIPA. Diisi sesuai dengan nomor kode dan nama program dan kegiatan sebagaimana
 
-    terdiri dari beberapa sumber Pinjaman/Hibah Luar Negeri
+      TR
+        TC
+          Kolom 4
 
-    Kolom 5: Diisi jumlah anggaran untuk masing-masing kegiatan yang bersumber dari
+        TC
+          :
 
-    PHLN. Bagi kegiatan yang mendapat beberapa PHLN diperinci jumlah
+        TC
+          tercantum pada dokumen DIPA Diisi Nomor Naskah Perjanjian Pinjaman/Hibah Luar Negeri bagi kegiatan yang
 
-    anggarannya untuk masing-masing sumber PHLN tersebut.
+      TR
+        TC
+          Kolom 5
 
-    Kolom 6: Diisi jumlah dana anggaran (dalam ribu rupiah) untuk masing-masing kegiatan
+        TC
+          :
 
-    yang bersumber dari Rupiah Murni.
+        TC
+          mendapat Pinjaman/Hibah Luar Negeri (PHLN). Dalam satu kegiatan bisa terdiri dari beberapa sumber Pinjaman/Hibah Luar Negeri Diisi jumlah anggaran untuk masing-masing kegiatan yang bersumber dari
 
-    Kolom 7: Diisi jumlah dana PHLN ditambah dengan Rupiah Murni, yaitu kolom 5
+      TR
+        TC
+          Kolom 6
 
-    ditambah kolom 6.
+        TC
+          :
 
-    Kolom 8: Diisi prosentase sasaran penyerapan anggaran kumulatif sampai dengan
+        TC
+          PHLN. Bagi kegiatan yang mendapat beberapa PHLN diperinci jumlah anggarannya untuk masing-masing sumber PHLN tersebut. Diisi jumlah dana anggaran (dalam ribu rupiah) untuk masing-masing kegiatan
 
-    triwulan ini.
+      TR
+        TC
+          Kolom 7
 
-    Kolom 9: Diisi prosentase realisasi penyerapan anggaran kumulatif sampai dengan
+        TC
+          :
 
-    triwulan ini.
+        TC
+          yang bersumber dari Rupiah Murni. Diisi jumlah dana PHLN ditambah dengan Rupiah Murni, yaitu kolom 5
 
-    Kolom 10: Diisi dengan narasi indikator kinerja keluaran masing-masing kegiatan.
+      TR
+        TC
+          Kolom 8
 
-    a. Kegiatan adalah sekumpulan tindakan pengerahan sumberdaya baik yang
+        TC
+          :
 
-    berupa personil (sumber daya manusia), barang modal termasuk peralatan
+        TC
+          ditambah kolom 6. Diisi prosentase sasaran penyerapan anggaran kumulatif sampai dengan
 
-    dan teknologi, dana, atau kombinasi dari beberapa atau kesemua jenis
+      TR
+        TC
+          Kolom 9
 
-    sumberdaya tersebut sebagai masukan (input) untuk menghasilkan
+        TC
+          :
 
-    keluaran (output) dalam bentuk barang/ jasa.
+        TC
+          triwulan ini. Diisi prosentase realisasi penyerapan anggaran kumulatif sampai dengan
 
-    Contoh Nama Kegiatan:
+      TR
+        TC
+          Kolom 10
 
-    - Pembangunan Jalan
+        TC
+          :
 
-    - Pembinaan Akuntansi Keuangan Negara
+        TC
+          triwulan ini. Diisi dengan narasi indikator kinerja keluaran masing-masing kegiatan.
 
-    b. Indikator Kinerja adalah sesuatu yang akan dihasilkan dari suatu kegiatan
+          a. Kegiatan adalah sekumpulan tindakan pengerahan sumberdaya baik yang berupa personil (sumber daya manusia), barang modal termasuk peralatan dan teknologi, dana, atau kombinasi dari beberapa atau kesemua jenis sumberdaya tersebut sebagai masukan (input) untuk menghasilkan keluaran (output) dalam bentuk barang/ jasa.
 
-    berupa barang atau jasa.
+      TR
+        TC
+        TC
+        TC
+          Contoh Nama Kegiatan: - Pembangunan Jalan - Pembinaan Akuntansi Keuangan Negara
 
-    Contoh Narasi Indikator Kinerja (Kolom 7):
+      TR
+        TC
+        TC
+        TC
+          b. Indikator Kinerja adalah sesuatu yang akan dihasilkan dari suatu kegiatan
 
-    - Terbangunnya Jalan
+      TR
+        TC
+        TC
+        TC
+          berupa barang atau jasa. Contoh Narasi Indikator Kinerja (Kolom 7):
 
-    - Pelaksanaan Pembinaan
+      TR
+        TC
+          Kolom 11
 
-    Kolom 11: Diisi satuan (unit) dari narasi indikator kinerja yang dicantumkan pada kolom 7,
+        TC
+          :
 
-    misalnya narasi: Terbangunnya Jalan maka satuan (unit) diisi XX Km, atau
+        TC
+          - Terbangunnya Jalan - Pelaksanaan Pembinaan Diisi satuan (unit) dari narasi indikator kinerja yang dicantumkan pada kolom 7, misalnya narasi: Terbangunnya Jalan maka satuan (unit) diisi XX Km, atau misalnya narasi: Pelaksanaan Pembinaan maka untuk satuan (unit) diisi frekuensi pembinaan (X kali).
 
-    misalnya narasi: Pelaksanaan Pembinaan maka untuk satuan (unit) diisi
-
-    frekuensi pembinaan (X kali).
 
     Kolom 12: Diisi prosentase sasaran pencapaian kinerja dari indikator kinerja yang telah
 

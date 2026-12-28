@@ -110,7 +110,7 @@ tables:
   header: 3
   rows:
   - - 'NO'
-    - TUNJANGAN POKOK UNTUK 1 A!
+    - TUNJANGAN POKOK UNTUK 1 A
     - NAK
   - - ''
     - MENURUT PERHITUNGAN
@@ -432,7 +432,7 @@ tables:
   header: 3
   rows:
   - - 'NO'
-    - TUNJANGAN POKOK UNTUK 1 A.
+    - TUNJANGAN POKOK UNTUK 1 A
     - NAK
   - - ''
     - MENURUT PERHITUNGAN
@@ -1247,7 +1247,7 @@ tables:
   header: 3
   rows:
   - - 'NO'
-    - 'TUNJANGAN POKOK UNTUK 2 A:'
+    - TUNJANGAN POKOK UNTUK 2 A
     - NAK
   - - ''
     - MENURUT PERHITUNGAN
@@ -1350,6 +1350,81 @@ tables:
     col: 0
     rows: 2
     cols: 1
+- page: 15
+  first: 3
+  last: 25
+  header: 1
+  rows:
+  - - '1'
+    - '2'
+    - '3'
+  - - '31'
+    - 842.201 s.d. 850.800
+    - '850.800'
+  - - '32'
+    - 850.801 s.d. 859.500
+    - '859.500'
+  - - '33'
+    - 859.501 s.d. 868.200
+    - '868.200'
+  - - '34'
+    - 868.201 s.d. 876.800
+    - '876.800'
+  - - '35'
+    - 876.801 s.d. 885.500
+    - '885.500'
+  - - '36'
+    - 885.501 s.d. 894.100
+    - '894.100'
+  - - '37'
+    - 894.101 s.d. 902.800
+    - '902.800'
+  - - '38'
+    - 902.801 s.d. 911.500
+    - '911.500'
+  - - '39'
+    - 911.501 s.d. 920.100
+    - '920.100'
+  - - '40'
+    - 920.101 s.d. 928.800
+    - '928.800'
+  - - '41'
+    - 928.801 s.d. 937.500
+    - '937.500'
+  - - '42'
+    - 937.501 s.d. 946.100
+    - '946.100'
+  - - '43'
+    - 946.101 s.d. 954.800
+    - '954.800'
+  - - '44'
+    - 954.801 s.d. 963.400
+    - '963.400'
+  - - '45'
+    - 963.401 s.d. 972.100
+    - '972.100'
+  - - '46'
+    - 972.101 s.d. 980.800
+    - '980.800'
+  - - '47'
+    - 980.801 s.d. 989.400
+    - '989.400'
+  - - '48'
+    - 989.401 s.d. 998.100
+    - '998.100'
+  - - '49'
+    - 998.101 s.d. 1.006.800
+    - 1.006.800
+  - - '50'
+    - 1.006.801 s.d. 1.015.400
+    - 1.015.400
+  - - '51'
+    - 1.015.401 s.d. 1.024.100
+    - 1.024.100
+  - - '52'
+    - 1.024.101 s.d. 1.032.700
+    - 1.032.700
+  spans: []
 - page: 16
   first: 9
   last: 42
@@ -1634,7 +1709,7 @@ tables:
   header: 3
   rows:
   - - 'NO'
-    - TUNJANGAN POKOK UNTUK 3 AI
+    - TUNJANGAN POKOK UNTUK 3 A
     - NAK
   - - ''
     - MENURUT PERHITUNGAN
@@ -1737,7 +1812,7 @@ tables:
   header: 3
   rows:
   - - 'NO'
-    - TUNJANGAN POKOK UNTUK 3 Al
+    - TUNJANGAN POKOK UNTUK 3 A
     - NAK
   - - ''
     - MENURUT PERHITUNGAN
@@ -2168,8 +2243,8 @@ tables:
   header: 3
   rows:
   - - 'NO'
-    - TUNJANGAN POKOK UNTUK 3 AI
-    - VAK
+    - TUNJANGAN POKOK UNTUK 3 A
+    - NAK
   - - ''
     - MENURUT PERHITUNGAN
     - DITETAPKAN
@@ -2352,7 +2427,7 @@ tables:
   header: 3
   rows:
   - - 'NO'
-    - TUNJANGAN POKOK UNTUK 3 AI
+    - TUNJANGAN POKOK UNTUK 3 A
     - NAK
   - - ''
     - MENURUT PERHITUNGAN
@@ -3683,7 +3758,7 @@ tables:
   header: 3
   rows:
   - - 'NO'
-    - TUNJANGAN POKOK UNTUK 2 AI
+    - TUNJANGAN POKOK UNTUK 2 A
     - NAK
   - - ''
     - MENURUT PERHITUNGAN

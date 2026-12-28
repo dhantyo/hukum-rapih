@@ -1336,27 +1336,255 @@ ATTACHMENT Lampiran
 
     jadwal-jadwal penurunan tarif berikut ini:
 
-    Tarif Preferensial AIFTA
+    TABLE
+      TR
+        TH{rowspan 3}
+          Pos Tarif
 
-    Pos Tarif
+        TH{rowspan 3}
+          Tarif Dasar
 
-    Tarif Dasar Tidak lebih dari tanggal 1 Januari
+        TH{colspan 11}
+          Tarif Preferensial AIFTA
 
-    31.12.2019
+      TR
+        TH{colspan 10}
+          Tidak lebih dari tanggal 1 Januari
 
-    2010 2011 2012 2013 2014 2015 2016 2017 2018 2019
+        TH{rowspan 2}
+          31.12.2019
 
-    CPO 80 76 72 68 64 60 56 52 48 44 40 37.5
+      TR
+        TH
+          2010
 
-    RPO 90 86 82 78 74 70 66 62 58 54 50 45
+        TH
+          2011
 
-    Kopi 100 95 90 85 80 75 70 65 60 55 50 45
+        TH
+          2012
 
-    Teh 100 95 90 85 80 75 70 65 60 55 50 45
+        TH
+          2013
 
-    Hitam
+        TH
+          2014
 
-    Merica 70 68 66 64 62 60 58 56 54 52 51 50
+        TH
+          2015
+
+        TH
+          2016
+
+        TH
+          2017
+
+        TH
+          2018
+
+        TH
+          2019
+
+      TR
+        TC
+          CPO
+
+        TC
+          80
+
+        TC
+          76
+
+        TC
+          72
+
+        TC
+          68
+
+        TC
+          64
+
+        TC
+          60
+
+        TC
+          56
+
+        TC
+          52
+
+        TC
+          48
+
+        TC
+          44
+
+        TC
+          40
+
+        TC
+          37.5
+
+      TR
+        TC
+          RPO
+
+        TC
+          90
+
+        TC
+          86
+
+        TC
+          82
+
+        TC
+          78
+
+        TC
+          74
+
+        TC
+          70
+
+        TC
+          66
+
+        TC
+          62
+
+        TC
+          58
+
+        TC
+          54
+
+        TC
+          50
+
+        TC
+          45
+
+      TR
+        TC
+          Kopi
+
+        TC
+          100
+
+        TC
+          95
+
+        TC
+          90
+
+        TC
+          85
+
+        TC
+          80
+
+        TC
+          75
+
+        TC
+          70
+
+        TC
+          65
+
+        TC
+          60
+
+        TC
+          55
+
+        TC
+          50
+
+        TC
+          45
+
+      TR
+        TC
+          Teh Hitam
+
+        TC
+          100
+
+        TC
+          95
+
+        TC
+          90
+
+        TC
+          85
+
+        TC
+          80
+
+        TC
+          75
+
+        TC
+          70
+
+        TC
+          65
+
+        TC
+          60
+
+        TC
+          55
+
+        TC
+          50
+
+        TC
+          45
+
+      TR
+        TC
+          Merica
+
+        TC
+          70
+
+        TC
+          68
+
+        TC
+          66
+
+        TC
+          64
+
+        TC
+          62
+
+        TC
+          60
+
+        TC
+          58
+
+        TC
+          56
+
+        TC
+          54
+
+        TC
+          52
+
+        TC
+          51
+
+        TC
+          50
+
 
     (iii) Setiap penawaran yang lebih baik yang dilakukan
 
@@ -1780,15 +2008,23 @@ ATTACHMENT Lampiran
 
     (ii) Metode Tidak Langsung
 
-    Nilai Bahan-bahan, Nilai Bahan-bahan,
+    TABLE
+      TR
+        TC
+          Nilai Bahan-bahan, bagian, atau produk non AIFTA yang diimpor
 
-    bagian, atau produk + Bagian, Atau Produk
+        TC
+          Nilai Bahan-bahan, + Bagian, Atau Produk Asal yang tidak Ditentukan
 
-    non AIFTA yang Asal yang tidak
+        TC
+          x 100 % ≤65%
 
-    diimpor Ditentukan x 100 % ≤65%
+      TR
+        TC
+        TC
+          Harga FOB
 
-    Harga FOB
+        TC
 
     5
 
@@ -2272,301 +2508,1043 @@ ATTACHMENT Lampiran
 
     A. Serat dan benang
 
-    No HS 2002 Uraian Barang
+    TABLE
+      TR
+        TC
+          No
 
-    1 5004.00 Benang sutra (selain benang pintal dari sisa sutra) tidak disiapkan untuk penjualan eceran.
+        TC
+          HS 2002
 
-    2 5005.00 Benang pintal dari sisa sutra, tidak disiapkan untuk penjualan eceran.
+        TC
+          Uraian Barang
 
-    3 5006.00 Benang sutra dan benang pintal dari sisasutra, disiapkan untuk penjualan eceran;benang sutra untuk
+      TR
+        TC
+          1
 
-    bedah.
+        TC
+          5004.00
 
-    Wol dan bulu hewan halus atau kasar, digaruk atau disisir (termasuk wol disisir dalam bentuk fragmen).
+        TC
+          Benang sutra (selain benang pintal dari sisa sutra) tidak disiapkan untuk penjualan eceran.
 
-    4 5105.10 -Wol digaruk
+      TR
+        TC
+          2
 
-    - Wol top dan wol disisir lainnya:
+        TC
+          5005.00
 
-    5 5105.21 --Wol disisir dalam bentuk fragmen
+        TC
+          Benang pintal dari sisa sutra, tidak disiapkan untuk penjualan eceran.
 
-    6 5105.29 --Lain-lain
+      TR
+        TC
+          3
 
-    - Bulu hewan halus, digaruk atau disisir:
+        TC
+          5006.00
 
-    7 5105.31 --Dari kambing Kashmir
+        TC
+          Benang sutra dan benang pintal dari sisasutra, disiapkan untuk penjualan eceran;benang sutra untuk bedah.
 
-    8 5105.39 --Lain-lain.
+      TR
+        TC
+        TC
+        TC
+          Wol dan bulu hewan halus atau kasar, digaruk atau disisir (termasuk wol disisir dalam bentuk fragmen).
 
-    9 5105.40 -Bulu hewan kasar, digaruk atau disisir
+      TR
+        TC
+          4
 
-    Benang dari wol digaruk, tidak disiapkan untuk penjualan eceran.
+        TC
+          5105.10
 
-    10 5106.10 -Mengandung wol 85% atau lebih menurut beratnya
+        TC
+          -Wol digaruk
 
-    11 5106.20 -Mengandung wol kurang dari 85% menurut beratnya
+      TR
+        TC
+        TC
+        TC
+          - Wol top dan wol disisir lainnya:
 
-    Benang dari wol disisir, tidak disiapkan untuk penjualan eceran.
+      TR
+        TC
+          5
 
-    12 5107.10 -Mengandung wol 85% atau lebih menurut beratnya
+        TC
+          5105.21
 
-    13 5107.20 -Mengandung wol kurang dari 85% menurut beratnya
+        TC
+          --Wol disisir dalam bentuk fragmen
 
-    Benang dari bulu hewan halus (digaruk atau disisir), tidak disiapkan untuk penjualan eceran.
+      TR
+        TC
+          6
 
-    14 5108.10 -Digaruk
+        TC
+          5105.29
 
-    15 5108.20 -Disisir
+        TC
+          --Lain-lain
 
-    Benang dari wol atau dari bulu hewan halus, disiapkan untuk penjualan eceran.
+      TR
+        TC
+        TC
+        TC
+          - Bulu hewan halus, digaruk atau disisir:
 
-    16 5109.10 -Mengandung wol atau bulu hewan halus 85% atau lebih menurut beratnya
+      TR
+        TC
+          7
 
-    17 5109.90 -Lain-lain
+        TC
+          5105.31
 
-    18 5110.00 Benang dari bulu hewan kasar atau dari bulu kuda (termasuk benang lilit dari bulu kuda),disiapkan untuk
+        TC
+          --Dari kambing Kashmir
 
-    penjualan eceran maupun tidak.
+      TR
+        TC
+          8
 
-    Benang jahit dari kapas, disiapkan untuk penjualan eceran maupun tidak.
+        TC
+          5105.39
 
-    - Tidak disiapkan untuk penjualan eceran:
+        TC
+          --Lain-lain.
 
-    19 5204.11 --Mengandung kapas 85% atau lebih menurut beratnya
+      TR
+        TC
+          9
 
-    20 5204.19 ---Lain-lain
+        TC
+          5105.40
 
-    21 5204.20 -Disiapkan untuk penjualan eceran
+        TC
+          -Bulu hewan kasar, digaruk atau disisir
 
-    Benang kapas (selain benang jahit),mengandung kapas 85% atau lebih menurut beratnya, tidak
+      TR
+        TC
+        TC
+        TC
+          Benang dari wol digaruk, tidak disiapkan untuk penjualan eceran.
 
-    disiapkan untuk penjualan eceran.
+      TR
+        TC
+          10
 
-    - Benang tunggal, dari serat tidak disisir:
+        TC
+          5106.10
 
-    22 5205.11 --Ukuran 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14)
+        TC
+          -Mengandung wol 85% atau lebih menurut beratnya
 
-    23 5205.12 --Ukuran kurang dari 714,29 desiteks tetapi tidak kurang dari 232,56 desiteks (melebihi nomor metrik 14 tetapi tidak
+      TR
+        TC
+          11
 
-    melebihi nomor metrik 43)
+        TC
+          5106.20
 
-    24 5205.13 --Ukuran kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tapi tidak
+        TC
+          -Mengandung wol kurang dari 85% menurut beratnya
 
-    melebihi nomor metrik 52)
+      TR
+        TC
+        TC
+        TC
+          Benang dari wol disisir, tidak disiapkan untuk penjualan eceran.
 
-    25 5205.14 --Ukuran kurang dari 192,31 desiteks tetapi tidak kurang dari 125 desiteks (melebihi nomor metrik 52 tetapi tidak
+      TR
+        TC
+          12
 
-    melebihi nomor metrik 80)
+        TC
+          5107.10
 
-    26 5205.15 --Ukuran kurang dari 125 desiteks (melebihi nomor metrik 80)
+        TC
+          -Mengandung wol 85% atau lebih menurut beratnya
 
-    - Benang tunggal, dari serat disisir:
+      TR
+        TC
+          13
 
-    27 5205.21 --Ukuran 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14)
+        TC
+          5107.20
 
-    28 5205.22 --Ukuran kurang dari 714,29 desiteks tetapi tidak kurang dari 232,56 desiteks (melebihi nomor metrik 14 tetapi tidak
+        TC
+          -Mengandung wol kurang dari 85% menurut beratnya
 
-    melebihi nomor metrik 43)
+      TR
+        TC
+        TC
+        TC
+          Benang dari bulu hewan halus (digaruk atau disisir), tidak disiapkan untuk penjualan eceran.
 
-    29 5205.23 --Ukuran kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak
+      TR
+        TC
+          14
 
-    melebihi nomor metrik 52)
+        TC
+          5108.10
 
-    30 5205.24 --Ukuran kurang dari 192,31 desiteks tetapi tidak kurang dari 125 desiteks (melebihi nomor metrik 52 tetapi tidak
+        TC
+          -Digaruk
 
-    melebihi nomor metrik 80)
+      TR
+        TC
+          15
 
-    31 5205.26 --Ukuran kurang dari 125 desiteks tetapi tidak kurang dari 106,38 desiteks (melebihi nomor metrik 80 tetapi tidak
+        TC
+          5108.20
 
-    melebihi nomor metrik 94)
+        TC
+          -Disisir
 
-    32 5205.27 --Ukuran kurang dari 106,38 desiteks tetapi tidak kurang dari 83,33 desiteks (melebihi nomor metrik 94 tetapi tidak
+      TR
+        TC
+        TC
+        TC
+          Benang dari wol atau dari bulu hewan halus, disiapkan untuk penjualan eceran.
 
-    melebihi nomor metrik 120)
+      TR
+        TC
+          16
 
-    33 5205.28 --Ukuran kurang dari 83,33 desiteks (melebihi nomor metrik 120)
+        TC
+          5109.10
 
-    - Benang rangkap (dilipat) atau benang kabel, dari serat tidak disisir:
+        TC
+          -Mengandung wol atau bulu hewan halus 85% atau lebih menurut beratnya
 
-    34 5205.31 --Ukuran tiap benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14 benang tunggal)
+      TR
+        TC
+          17
 
-    35 5205.32 --Ukuran tiap benang tunggal kurang dari 714,29 desiteks tetapi tidak kurang dari 232,56 desiteks (melebihi
+        TC
+          5109.90
 
-    nomor metrik 14 tetapi tidak melebihi nomor metrik 43 tiap benang tunggal)
+        TC
+          -Lain-lain
 
-    36 5205.33 --Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi
+      TR
+        TC
+          18
 
-    nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal)
+        TC
+          5110.00
 
-    37 5205.34 --Ukuran tiap benang tunggal kurang dari 192,31 desiteks tetapi tidak kurang dari 125 desiteks (melebihi nomor
+        TC
+          Benang dari bulu hewan kasar atau dari bulu kuda (termasuk benang lilit dari bulu kuda),disiapkan untuk penjualan eceran maupun tidak.
 
-    metrik 52 tetapi tidak melebihi nomor metrik 80 tiap benang tunggal)
+      TR
+        TC
+        TC
+        TC
+          Benang jahit dari kapas, disiapkan untuk penjualan eceran maupun tidak.
 
-    38 5205.35 --Ukuran tiap benang tunggal kurang dari 125 Desiteks (melebihi dari nomor metrik 80 tiap benang tunggal)
+      TR
+        TC
+        TC
+        TC
+          - Tidak disiapkan untuk penjualan eceran:
 
-    - Benang rangkap (dilipat) atau benang kabel, dari serat disisir
+      TR
+        TC
+          19
 
-    39 5205.41 --Ukuran tiap benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14 tiap benang tunggal)
+        TC
+          5204.11
 
-    40 5205.42 --Ukuran tiap benang tunggal kurang dari 714,29 desiteks tetapi tidak kurang dari 232,56 desiteks (melebihi
+        TC
+          --Mengandung kapas 85% atau lebih menurut beratnya
 
-    nomor metrik 14 tetapi tidak melebihi nomor metrik 43 tiap benang tunggal)
+      TR
+        TC
+          20
 
-    41 5205.43 --Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi
+        TC
+          5204.19
 
-    nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal)
+        TC
+          ---Lain-lain
 
-    42 5205.44 --Ukuran tiap benang tunggal kurang dari 192,31 desiteks tetapi tidak kurang dari 125 desiteks (melebihi
+      TR
+        TC
+          21
 
-    nomor metrik 52 tetapi tidak melebihi nomor metrik 80 tiap benang tunggal)
+        TC
+          5204.20
 
-    43 5205.46 --Ukuran tiap benang tunggal kurang dari 125 Desiteks tetapi tidak kurang dari 106,38 desiteks (melebihi nomor
+        TC
+          -Disiapkan untuk penjualan eceran
 
-    metrik 80 tetapi tidak melebihi nomor metrik 94 tiap benang tunggal)
+      TR
+        TC
+        TC
+        TC
+          Benang kapas (selain benang jahit),mengandung kapas 85% atau lebih menurut beratnya, tidak disiapkan untuk penjualan eceran.
 
-    44 5205.47 --Ukuran tiap benang tunggal kurang dari 106,38 desiteks tetapi tidak kurang dari 83,33 desiteks (melebihi
+      TR
+        TC
+        TC
+        TC
+          - Benang tunggal, dari serat tidak disisir:
 
-    nomor metrik 94 tetapi tidak melebihi nomor metrik 120 tiap benang tunggal)
+      TR
+        TC
+          22
 
-    45 5205.48 --Ukuran tiap benang tunggal kurang dari 83.33 desiteks (melebihi nomor metrik 120 tiap benang tunggal)
+        TC
+          5205.11
 
-    Benang kapas (selain benang jahit),mengandung kapas kurang dari 85% menurut beratnya, tidak
+        TC
+          --Ukuran 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14)
 
-    disiapkan untuk penjualan eceran.
+      TR
+        TC
+          23
 
-    - Benang tunggal, dari serat tidak disisir:
+        TC
+          5205.12
 
-    46 5206.11 --Ukuran 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14)
+        TC
+          --Ukuran kurang dari 714,29 desiteks tetapi tidak kurang dari 232,56 desiteks (melebihi nomor metrik 14 tetapi tidak melebihi nomor metrik 43)
 
-    47 5206.12 --Ukuran kurang dari 714,29 desiteks tetapi tidak kurang dari 232,56 desiteks (melebihi nomor metrik 14 tetapi tidak
+      TR
+        TC
+          24
 
-    melebihi nomor metrik 43)
+        TC
+          5205.13
 
-    48 5206.13 --Ukuran kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak
+        TC
+          --Ukuran kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tapi tidak melebihi nomor metrik 52)
 
-    melebihi nomor metrik 52)
+      TR
+        TC
+          25
 
-    49 5206.14 --Ukuran kurang dari 192,31 desiteks tetapi tidak kurang dari 125 desiteks (melebihi nomor metrik 52 tetapi tidak
+        TC
+          5205.14
 
-    melebihi nomor metrik 80)
+        TC
+          --Ukuran kurang dari 192,31 desiteks tetapi tidak kurang dari 125 desiteks (melebihi nomor metrik 52 tetapi tidak melebihi nomor metrik 80)
 
-    50 5206.15 --Ukuran kurang dari 125 desiteks (melebihi nomor metrik 80)
+      TR
+        TC
+          26
 
-    - Benang tunggal, dari serat disisir:
+        TC
+          5205.15
 
-    51 5206.21 --Ukuran 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14)
+        TC
+          --Ukuran kurang dari 125 desiteks (melebihi nomor metrik 80) - Benang tunggal, dari serat disisir:
 
-    52 5206.22 --Ukuran kurang dari 714,29 desiteks tetapi tidak kurang dari 232,56 desiteks (melebihi nomor metrik 14 tetapi tidak
+      TR
+        TC
+          27
 
-    melebihi nomor metrik 43)
+        TC
+          5205.21
 
-    53 5206.23 --Ukuran kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak
+        TC
+          --Ukuran 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14)
 
-    melebihi nomor metrik 52)
+      TR
+        TC
+          28
 
-    54 5206.24 --Ukuran kurang dari 192,31 desiteks tetapi tidak kurang dari 125 desiteks (melebihi nomor metrik 52 tetapi tidak
+        TC
+          5205.22
 
-    melebihi nomor metrik 80)
+        TC
+          --Ukuran kurang dari 714,29 desiteks tetapi tidak kurang dari 232,56 desiteks (melebihi nomor metrik 14 tetapi tidak melebihi nomor metrik 43)
 
-    55 5206.25 --Ukuran kurang dari 125 desiteks (melebihi nomor metrik 80)
+      TR
+        TC
+          29
 
-    - Benang rangkap (dilipat) atau benang kabel, dari serat tidak disisir:
+        TC
+          5205.23
 
-    56 5206.31 --Ukuran tiap benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14 tiap benang tunggal)
+        TC
+          --Ukuran kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52)
 
-    57 5206.32 --Ukuran tiap benang tunggal kurang dari 714,29 desiteks tetapi tidak kurang dari 232.56 decitex(melebihi nomor
+      TR
+        TC
+          30
 
-    metrik 14 tapi tidak melebihi nomor metrik 43 tiap benang tunggal)
+        TC
+          5205.24
 
-    58 5206.33 --Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi
+        TC
+          --Ukuran kurang dari 192,31 desiteks tetapi tidak kurang dari 125 desiteks (melebihi nomor metrik 52 tetapi tidak melebihi nomor metrik 80)
 
-    nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal)
+      TR
+        TC
+          31
 
-    59 5206.34 --Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi
+        TC
+          5205.26
 
-    nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal)
+        TC
+          --Ukuran kurang dari 125 desiteks tetapi tidak kurang dari 106,38 desiteks (melebihi nomor metrik 80 tetapi tidak melebihi nomor metrik 94)
 
-    60 5206.35 --Ukuran tiap benang tunggal kurang dari 125 desiteks (melebihi nomor metrik 80 tiap benang tunggal)
+      TR
+        TC
+          32
 
-    61 5206.41 --Ukuran tiap benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14 tiap benang tunggal)
+        TC
+          5205.27
 
-    62 5206.42 --Ukuran tiap benang tunggal kurang dari 714,29 desiteks tetapi tidak kurang dari 232,56 desiteks (melebihi
+        TC
+          --Ukuran kurang dari 106,38 desiteks tetapi tidak kurang dari 83,33 desiteks (melebihi nomor metrik 94 tetapi tidak melebihi nomor metrik 120)
 
-    nomor metrik 14 tetapi tidak melebihi nomor metrik 43 tiap benang tunggal)
+      TR
+        TC
+          33
 
-    63 5206.43 --Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi
+        TC
+          5205.28
 
-    nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal)
+        TC
+          --Ukuran kurang dari 83,33 desiteks (melebihi nomor metrik 120)
 
-    64 5206.44 --Ukuran tiap benang tunggal kurang dari 192,31 desiteks tetapi tidak kurang dari 125 desiteks (melebihi
+      TR
+        TC
+        TC
+        TC
+          - Benang rangkap (dilipat) atau benang kabel, dari serat tidak disisir:
 
-    nomor metrik 52 tetapi tidak melebihi nomor metrik 80 tiap benang tunggal)
+      TR
+        TC
+          34
 
-    65 5206.45 --Ukuran tiap benang tunggal kurang dari 125 desiteks (melebihi nomor metrik 80 tiap benang tunggal)
+        TC
+          5205.31
 
-    Benang kapas (selain benang jahit) disiapkan untuk penjualan eceran.
+        TC
+          --Ukuran tiap benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14 benang tunggal)
 
-    66 5207.10 -Mengandung kapas 85% atau lebih menurut beratnya
+      TR
+        TC
+          35
 
-    67 5207.90 -Lain-lain
+        TC
+          5205.32
 
-    Benang lena.
+        TC
+          --Ukuran tiap benang tunggal kurang dari 714,29 desiteks tetapi tidak kurang dari 232,56 desiteks (melebihi nomor metrik 14 tetapi tidak melebihi nomor metrik 43 tiap benang tunggal)
 
-    68 5306.10 - Tunggal
+      TR
+        TC
+          36
 
-    69 5306.20 - Rangkap (dilipat) atau dibentuk kabel
+        TC
+          5205.33
 
-    Benang dari serat jute atau dari serat tekstil kulit pohon lainnya dari pos 53.03.
+        TC
+          --Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal)
 
-    70 5307.10 - Tunggal
+      TR
+        TC
+          37
 
-    71 5307.20 - Rangkap (dilipat) atau dibentuk kabel
+        TC
+          5205.34
 
-    Benang dari serat tekstil nabati lainnya; benang kertas.
+        TC
+          --Ukuran tiap benang tunggal kurang dari 192,31 desiteks tetapi tidak kurang dari 125 desiteks (melebihi nomor metrik 52 tetapi tidak melebihi nomor metrik 80 tiap benang tunggal)
 
-    72 5308.20 -Benang true hemp
+      TR
+        TC
+          38
 
-    73 5308.90 - Lain-lain
+        TC
+          5205.35
 
-    Benang jahit dari filamen buatan, disiapkan untuk penjualan eceran maupun tidak.
+        TC
+          --Ukuran tiap benang tunggal kurang dari 125 Desiteks (melebihi dari nomor metrik 80 tiap benang tunggal)
 
-    74 5401.10 -Dari filamen sintetik
+      TR
+        TC
+        TC
+        TC
+          - Benang rangkap (dilipat) atau benang kabel, dari serat disisir
 
-    75 5401.20 -Dari filamen buatan
+      TR
+        TC
+          39
 
-    Benang filamen sintetik (selain benang jahit), tidak disiapkan untuk penjualan eceran, termasuk mono
+        TC
+          5205.41
 
-    filamen sintetik yang kurang dari 67 desiteks.
+        TC
+          --Ukuran tiap benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14 tiap benang tunggal)
 
-    76 5402.10 - Benang kekuatan tinggi dari nilon atau poliamida lainnya
+      TR
+        TC
+          40
 
-    77 5402.20 - Benang kekuatan tinggi Dari poliester
+        TC
+          5205.42
 
-    - Benang tekstur:
+        TC
+          --Ukuran tiap benang tunggal kurang dari 714,29 desiteks tetapi tidak kurang dari 232,56 desiteks (melebihi nomor metrik 14 tetapi tidak melebihi nomor metrik 43 tiap benang tunggal)
 
-    78 5402.31 -- Dari nilon atau poliamida lainnya, ukuran tiap benang tunggalnya tidak lebih dari 50 teks
+      TR
+        TC
+          41
 
-    79 5402.32 -- Dari nilon atau poliamida lainnya, ukuran tiap benang tunggalnya lebih dari 50 teks
+        TC
+          5205.43
 
-    80 5402.33 -- Dari poliester
+        TC
+          --Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal)
 
-    81 5402.39 --Lain-lain
+      TR
+        TC
+          42
 
-    - Benang lainnya, tunggal, tanpa antihan atau dengan antihan tidak melebihi 50 putaran tiap meter:
+        TC
+          5205.44
 
-    82 5402.41 - - Dari nilon atau poliamida lainnya
+        TC
+          --Ukuran tiap benang tunggal kurang dari 192,31 desiteks tetapi tidak kurang dari 125 desiteks (melebihi nomor metrik 52 tetapi tidak melebihi nomor metrik 80 tiap benang tunggal)
 
-    83 5402.42 -- Dari poliester, diorientasi sebagian
+      TR
+        TC
+          43
 
-    84 5402.43 -- Dari poliester, Lain-Lain
+        TC
+          5205.46
 
-    85 5402.49 -- Lain-lain
+        TC
+          --Ukuran tiap benang tunggal kurang dari 125 Desiteks tetapi tidak kurang dari 106,38 desiteks (melebihi nomor metrik 80 tetapi tidak melebihi nomor metrik 94 tiap benang tunggal)
 
-    - Benang lainnya, tunggal, dengan antihan tidak melebihi 50 putaran tiap meter:
+      TR
+        TC
+          44
 
-    86 5402.51 -- Dari nilon atau poliamida lainnya
+        TC
+          5205.47
 
-    87 5402.52 -- Dari poliester
+        TC
+          --Ukuran tiap benang tunggal kurang dari 106,38 desiteks tetapi tidak kurang dari 83,33 desiteks (melebihi nomor metrik 94 tetapi tidak melebihi nomor metrik 120 tiap benang tunggal)
+
+      TR
+        TC
+          45
+
+        TC
+          5205.48
+
+        TC
+          --Ukuran tiap benang tunggal kurang dari 83.33 desiteks (melebihi nomor metrik 120 tiap benang tunggal)
+
+      TR
+        TC
+        TC
+        TC
+          Benang kapas (selain benang jahit),mengandung kapas kurang dari 85% menurut beratnya, tidak disiapkan untuk penjualan eceran.
+
+      TR
+        TC
+        TC
+        TC
+          - Benang tunggal, dari serat tidak disisir:
+
+      TR
+        TC
+          46
+
+        TC
+          5206.11
+
+        TC
+          --Ukuran 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14)
+
+      TR
+        TC
+          47
+
+        TC
+          5206.12
+
+        TC
+          --Ukuran kurang dari 714,29 desiteks tetapi tidak kurang dari 232,56 desiteks (melebihi nomor metrik 14 tetapi tidak melebihi nomor metrik 43)
+
+      TR
+        TC
+          48
+
+        TC
+          5206.13
+
+        TC
+          --Ukuran kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52)
+
+      TR
+        TC
+          49
+
+        TC
+          5206.14
+
+        TC
+          --Ukuran kurang dari 192,31 desiteks tetapi tidak kurang dari 125 desiteks (melebihi nomor metrik 52 tetapi tidak melebihi nomor metrik 80)
+
+      TR
+        TC
+          50
+
+        TC
+          5206.15
+
+        TC
+          --Ukuran kurang dari 125 desiteks (melebihi nomor metrik 80)
+
+      TR
+        TC
+        TC
+        TC
+          - Benang tunggal, dari serat disisir:
+
+      TR
+        TC
+          51
+
+        TC
+          5206.21
+
+        TC
+          --Ukuran 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14)
+
+      TR
+        TC
+          52
+
+        TC
+          5206.22
+
+        TC
+          --Ukuran kurang dari 714,29 desiteks tetapi tidak kurang dari 232,56 desiteks (melebihi nomor metrik 14 tetapi tidak melebihi nomor metrik 43)
+
+      TR
+        TC
+          53
+
+        TC
+          5206.23
+
+        TC
+          --Ukuran kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52)
+
+      TR
+        TC
+          54
+
+        TC
+          5206.24
+
+        TC
+          --Ukuran kurang dari 192,31 desiteks tetapi tidak kurang dari 125 desiteks (melebihi nomor metrik 52 tetapi tidak melebihi nomor metrik 80)
+
+      TR
+        TC
+          55
+
+        TC
+          5206.25
+
+        TC
+          --Ukuran kurang dari 125 desiteks (melebihi nomor metrik 80)
+
+      TR
+        TC
+        TC
+        TC
+          - Benang rangkap (dilipat) atau benang kabel, dari serat tidak disisir:
+
+      TR
+        TC
+          56
+
+        TC
+          5206.31
+
+        TC
+          --Ukuran tiap benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14 tiap benang tunggal)
+
+      TR
+        TC
+          57
+
+        TC
+          5206.32
+
+        TC
+          --Ukuran tiap benang tunggal kurang dari 714,29 desiteks tetapi tidak kurang dari 232.56 decitex(melebihi nomor metrik 14 tapi tidak melebihi nomor metrik 43 tiap benang tunggal)
+
+      TR
+        TC
+          58
+
+        TC
+          5206.33
+
+        TC
+          --Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal)
+
+      TR
+        TC
+          59
+
+        TC
+          5206.34
+
+        TC
+          --Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal)
+
+      TR
+        TC
+          60
+
+        TC
+          5206.35
+
+        TC
+          --Ukuran tiap benang tunggal kurang dari 125 desiteks (melebihi nomor metrik 80 tiap benang tunggal)
+
+      TR
+        TC
+          61
+
+        TC
+          5206.41
+
+        TC
+          --Ukuran tiap benang tunggal 714,29 desiteks atau lebih (tidak melebihi nomor metrik 14 tiap benang tunggal)
+
+      TR
+        TC
+          62
+
+        TC
+          5206.42
+
+        TC
+          --Ukuran tiap benang tunggal kurang dari 714,29 desiteks tetapi tidak kurang dari 232,56 desiteks (melebihi nomor metrik 14 tetapi tidak melebihi nomor metrik 43 tiap benang tunggal)
+
+      TR
+        TC
+          63
+
+        TC
+          5206.43
+
+        TC
+          --Ukuran tiap benang tunggal kurang dari 232,56 desiteks tetapi tidak kurang dari 192,31 desiteks (melebihi nomor metrik 43 tetapi tidak melebihi nomor metrik 52 tiap benang tunggal)
+
+      TR
+        TC
+          64
+
+        TC
+          5206.44
+
+        TC
+          --Ukuran tiap benang tunggal kurang dari 192,31 desiteks tetapi tidak kurang dari 125 desiteks (melebihi nomor metrik 52 tetapi tidak melebihi nomor metrik 80 tiap benang tunggal)
+
+      TR
+        TC
+          65
+
+        TC
+          5206.45
+
+        TC
+          --Ukuran tiap benang tunggal kurang dari 125 desiteks (melebihi nomor metrik 80 tiap benang tunggal)
+
+      TR
+        TC
+        TC
+        TC
+          Benang kapas (selain benang jahit) disiapkan untuk penjualan eceran.
+
+      TR
+        TC
+          66
+
+        TC
+          5207.10
+
+        TC
+          -Mengandung kapas 85% atau lebih menurut beratnya
+
+      TR
+        TC
+          67
+
+        TC
+          5207.90
+
+        TC
+          -Lain-lain
+
+      TR
+        TC
+        TC
+        TC
+          Benang lena.
+
+      TR
+        TC
+          68
+
+        TC
+          5306.10
+
+        TC
+          - Tunggal
+
+      TR
+        TC
+          69
+
+        TC
+          5306.20
+
+        TC
+          - Rangkap (dilipat) atau dibentuk kabel
+
+      TR
+        TC
+        TC
+        TC
+          Benang dari serat jute atau dari serat tekstil kulit pohon lainnya dari pos 53.03.
+
+      TR
+        TC
+          70
+
+        TC
+          5307.10
+
+        TC
+          - Tunggal
+
+      TR
+        TC
+          71
+
+        TC
+          5307.20
+
+        TC
+          - Rangkap (dilipat) atau dibentuk kabel
+
+      TR
+        TC
+        TC
+        TC
+          Benang dari serat tekstil nabati lainnya; benang kertas.
+
+      TR
+        TC
+          72
+
+        TC
+          5308.20
+
+        TC
+          -Benang true hemp
+
+      TR
+        TC
+          73
+
+        TC
+          5308.90
+
+        TC
+          - Lain-lain
+
+      TR
+        TC
+        TC
+        TC
+          Benang jahit dari filamen buatan, disiapkan untuk penjualan eceran maupun tidak.
+
+      TR
+        TC
+          74
+
+        TC
+          5401.10
+
+        TC
+          -Dari filamen sintetik
+
+      TR
+        TC
+          75
+
+        TC
+          5401.20
+
+        TC
+          -Dari filamen buatan
+
+      TR
+        TC
+        TC
+        TC
+          Benang filamen sintetik (selain benang jahit), tidak disiapkan untuk penjualan eceran, termasuk mono filamen sintetik yang kurang dari 67 desiteks.
+
+      TR
+        TC
+          76
+
+        TC
+          5402.10
+
+        TC
+          - Benang kekuatan tinggi dari nilon atau poliamida lainnya
+
+      TR
+        TC
+          77
+
+        TC
+          5402.20
+
+        TC
+          - Benang kekuatan tinggi Dari poliester
+
+      TR
+        TC
+        TC
+        TC
+          - Benang tekstur:
+
+      TR
+        TC
+          78
+
+        TC
+          5402.31
+
+        TC
+          -- Dari nilon atau poliamida lainnya, ukuran tiap benang tunggalnya tidak lebih dari 50 teks
+
+      TR
+        TC
+          79
+
+        TC
+          5402.32
+
+        TC
+          -- Dari nilon atau poliamida lainnya, ukuran tiap benang tunggalnya lebih dari 50 teks
+
+      TR
+        TC
+          80
+
+        TC
+          5402.33
+
+        TC
+          -- Dari poliester
+
+      TR
+        TC
+          81
+
+        TC
+          5402.39
+
+        TC
+          --Lain-lain
+
+      TR
+        TC
+        TC
+        TC
+          - Benang lainnya, tunggal, tanpa antihan atau dengan antihan tidak melebihi 50 putaran tiap meter:
+
+      TR
+        TC
+          82
+
+        TC
+          5402.41
+
+        TC
+          - - Dari nilon atau poliamida lainnya
+
+      TR
+        TC
+          83
+
+        TC
+          5402.42
+
+        TC
+          -- Dari poliester, diorientasi sebagian
+
+      TR
+        TC
+          84
+
+        TC
+          5402.43
+
+        TC
+          -- Dari poliester, Lain-Lain
+
+      TR
+        TC
+          85
+
+        TC
+          5402.49
+
+        TC
+          -- Lain-lain
+
+      TR
+        TC
+        TC
+        TC
+          - Benang lainnya, tunggal, dengan antihan tidak melebihi 50 putaran tiap meter:
+
+      TR
+        TC
+          86
+
+        TC
+          5402.51
+
+        TC
+          -- Dari nilon atau poliamida lainnya
+
+      TR
+        TC
+          87
+
+        TC
+          5402.52
+
+        TC
+          -- Dari poliester
+
 
     88 5402.59 -- Lain-lain
 
@@ -2674,211 +3652,909 @@ ATTACHMENT Lampiran
 
     124 5507.00 Serat stapel tiruan, digaruk, disisir atau diproses secara lain untuk dipintal.
 
-    Benang jahit dari serat stapel buatan, disiapkan untuk penjualan eceran maupun tidak.
+    TABLE
+      TR
+        TC
+        TC
+        TC
+          Benang jahit dari serat stapel buatan, disiapkan untuk penjualan eceran maupun tidak.
 
-    125 5508.10 - Dari serat stapel sintetis
+      TR
+        TC
+          125
 
-    126 5508.20 - Dari serat stapel buatan
+        TC
+          5508.10
 
-    Benang (selain benang jahit) dari serat stapel sintetik, tidak disiapkan untuk penjualan eceran.
+        TC
+          - Dari serat stapel sintetis
 
-    - Mengandung serat stapel dari nilon atau poliamida lainnya 85 % atau lebih menurut beratnya:
+      TR
+        TC
+          126
 
-    127 5509.11 - - Benang tunggal
+        TC
+          5508.20
 
-    128 5509.12 - - Benang rangkap (dilipat) atau dibentuk kabel
+        TC
+          - Dari serat stapel buatan
 
-    - Mengandung serat stapel dari poliester 85% atau lebih menurut beratnya:
+      TR
+        TC
+        TC
+        TC
+          Benang (selain benang jahit) dari serat stapel sintetik, tidak disiapkan untuk penjualan eceran.
 
-    129 5509.21 - - Benang tunggal
+      TR
+        TC
+        TC
+        TC
+          - Mengandung serat stapel dari nilon atau poliamida lainnya 85 % atau lebih menurut beratnya:
 
-    130 5509.22 - - Benang rangkap (dilipat) atau dibentuk kabel
+      TR
+        TC
+          127
 
-    - Mengandung serat stapel dari akrilik atau modakrilik 85% atau lebih menurut beratnya:
+        TC
+          5509.11
 
-    131 5509.31 - - Benang tunggal
+        TC
+          - - Benang tunggal
 
-    132 5509.32 - - Benang rangkap (dilipat) atau dibentuk kabel
+      TR
+        TC
+          128
 
-    - Benang lainnya, mengandung serat stapel sintetik 85% atau lebih menurut beratnya:
+        TC
+          5509.12
 
-    133 5509.41 - - Benang tunggal
+        TC
+          - - Benang rangkap (dilipat) atau dibentuk kabel
 
-    134 5509.42 - - Benang rangkap (dilipat) atau dibentuk kabel
+      TR
+        TC
+        TC
+        TC
+          - Mengandung serat stapel dari poliester 85% atau lebih menurut beratnya:
 
-    - Benang lainnya, dari serat stapel poliester:
+      TR
+        TC
+          129
 
-    135 5509.51 - - Dicampur terutama atau semata-mata dengan serat stapel tiruan:
+        TC
+          5509.21
 
-    136 5509.52 - - Dicampur terutama atau semata-mata dengan wol atau bulu hewan halus:
+        TC
+          - - Benang tunggal
 
-    137 5509.53 - - Dicampur terutama atau semata-mata dengan kapas:
+      TR
+        TC
+          130
 
-    138 5509.59 - - Lain-lain:
+        TC
+          5509.22
 
-    - Benang lainnya, dari serat stapel akrilik atau modakrilik:
+        TC
+          - - Benang rangkap (dilipat) atau dibentuk kabel
 
-    139 5509.61 - - Dicampur terutama atau semata-mata dengan wol atau bulu hewan halus:
+      TR
+        TC
+        TC
+        TC
+          - Mengandung serat stapel dari akrilik atau modakrilik 85% atau lebih menurut beratnya:
 
-    140 5509.62 - - Dicampur terutama atau semata-mata dengan kapas:
+      TR
+        TC
+          131
 
-    141 5509.69 - - Lain-lain:
+        TC
+          5509.31
 
-    - Benang lainnya:
+        TC
+          - - Benang tunggal
 
-    142 5509.91 - - Dicampur terutama atau semata-mata dengan wol atau bulu hewan halus:
+      TR
+        TC
+          132
 
-    143 5509.92 - - Dicampur terutama atau semata-mata dengan kapas:
+        TC
+          5509.32
 
-    144 5509.99 - - Lain-lain:
+        TC
+          - - Benang rangkap (dilipat) atau dibentuk kabel
 
-    Benang (selain benang jahit) dari serat stapel tiruan, tidak disiapkan untuk penjualan eceran.
+      TR
+        TC
+        TC
+        TC
+          - Benang lainnya, mengandung serat stapel sintetik 85% atau lebih menurut beratnya:
 
-    - Mengandung serat stapel tiruan 85% atau lebih menurut beratnya:
+      TR
+        TC
+          133
 
-    145 5510.11 - - Benang tunggal
+        TC
+          5509.41
 
-    146 5510.12 - - Benang rangkap (dilipat) atau dibentuk kabel
+        TC
+          - - Benang tunggal
 
-    147 5510.20 - Benang lainnya, dicampur terutama atau semata-mata dengan wol atau bulu hewan halus
+      TR
+        TC
+          134
 
-    148 5510.30 - Benang lainnya, dicampur terutama atau semata-mata dengan kapas
+        TC
+          5509.42
 
-    149 5510.90 - Benang lainnya
+        TC
+          - - Benang rangkap (dilipat) atau dibentuk kabel
 
-    Benang (selain benang jahit) dari serat stapel buatan, disiapkan untuk penjualan eceran.
+      TR
+        TC
+        TC
+        TC
+          - Benang lainnya, dari serat stapel poliester:
 
-    150 5511.10 - Dari serat stapel sintetik, mengandung serat tersebut 85% atau lebih menurut beratnya
+      TR
+        TC
+          135
 
-    151 5511.20 - Dari serat stapel sintetik, mengandung serat tersebut kurang dari 85% menurut beratnya
+        TC
+          5509.51
 
-    152 5511.30 - Dari serat stapel tiruan
+        TC
+          - - Dicampur terutama atau semata-mata dengan serat stapel tiruan:
+
+      TR
+        TC
+          136
+
+        TC
+          5509.52
+
+        TC
+          - - Dicampur terutama atau semata-mata dengan wol atau bulu hewan halus:
+
+      TR
+        TC
+          137
+
+        TC
+          5509.53
+
+        TC
+          - - Dicampur terutama atau semata-mata dengan kapas:
+
+      TR
+        TC
+          138
+
+        TC
+          5509.59
+
+        TC
+          - - Lain-lain:
+
+      TR
+        TC
+        TC
+        TC
+          - Benang lainnya, dari serat stapel akrilik atau modakrilik:
+
+      TR
+        TC
+          139
+
+        TC
+          5509.61
+
+        TC
+          - - Dicampur terutama atau semata-mata dengan wol atau bulu hewan halus:
+
+      TR
+        TC
+          140
+
+        TC
+          5509.62
+
+        TC
+          - - Dicampur terutama atau semata-mata dengan kapas:
+
+      TR
+        TC
+          141
+
+        TC
+          5509.69
+
+        TC
+          - - Lain-lain:
+
+      TR
+        TC
+        TC
+        TC
+          - Benang lainnya:
+
+      TR
+        TC
+          142
+
+        TC
+          5509.91
+
+        TC
+          - - Dicampur terutama atau semata-mata dengan wol atau bulu hewan halus:
+
+      TR
+        TC
+          143
+
+        TC
+          5509.92
+
+        TC
+          - - Dicampur terutama atau semata-mata dengan kapas:
+
+      TR
+        TC
+          144
+
+        TC
+          5509.99
+
+        TC
+          - - Lain-lain:
+
+      TR
+        TC
+        TC
+        TC
+          Benang (selain benang jahit) dari serat stapel tiruan, tidak disiapkan untuk penjualan eceran.
+
+      TR
+        TC
+        TC
+        TC
+          - Mengandung serat stapel tiruan 85% atau lebih menurut beratnya:
+
+      TR
+        TC
+          145
+
+        TC
+          5510.11
+
+        TC
+          - - Benang tunggal
+
+      TR
+        TC
+          146
+
+        TC
+          5510.12
+
+        TC
+          - - Benang rangkap (dilipat) atau dibentuk kabel
+
+      TR
+        TC
+          147
+
+        TC
+          5510.20
+
+        TC
+          - Benang lainnya, dicampur terutama atau semata-mata dengan wol atau bulu hewan halus
+
+      TR
+        TC
+          148
+
+        TC
+          5510.30
+
+        TC
+          - Benang lainnya, dicampur terutama atau semata-mata dengan kapas
+
+      TR
+        TC
+          149
+
+        TC
+          5510.90
+
+        TC
+          - Benang lainnya
+
+      TR
+        TC
+        TC
+        TC
+          Benang (selain benang jahit) dari serat stapel buatan, disiapkan untuk penjualan eceran.
+
+      TR
+        TC
+          150
+
+        TC
+          5511.10
+
+        TC
+          - Dari serat stapel sintetik, mengandung serat tersebut 85% atau lebih menurut beratnya
+
+      TR
+        TC
+          151
+
+        TC
+          5511.20
+
+        TC
+          - Dari serat stapel sintetik, mengandung serat tersebut kurang dari 85% menurut beratnya
+
+      TR
+        TC
+          152
+
+        TC
+          5511.30
+
+        TC
+          - Dari serat stapel tiruan
+
 
     B. Bahan / Karpet dan Penutup Lantai dari Tekstil Lainnya; Benang Khusus, benang pintal, benang dan Tali dan Kabel dan Artikel
 
     daripadanya
 
-    HS 2002 Uraian Barang
+    TABLE
+      TR
+        TC
+        TC
+          HS 2002
 
-    Kain tenunan dari sutra atau sisa sutra.
+        TC
+          Uraian Barang
 
-    1 5007.10 - Kain dari sutra noil:
+      TR
+        TC
+        TC
+        TC
+          Kain tenunan dari sutra atau sisa sutra.
 
-    2 5007.20 - Kain lainnya, mengandung sutra atau sisa sutra selain sutra noil 85% atau lebih menurut beratnya:
+      TR
+        TC
+          1
 
-    3 5007.90 - Kain lainnya:
+        TC
+          5007.10
 
-    Kain tenunan dari wol atau bulu hewan halus digaruk.
+        TC
+          - Kain dari sutra noil:
 
-    - Mengandung wol atau bulu hewan halus 85% atau lebih menurut beratnya:
+      TR
+        TC
+          2
 
-    4 5111.11 - - Dengan berat tidak melebihi 300 g/m2:
+        TC
+          5007.20
 
-    5 5111.19 - - Lain-lain:
+        TC
+          - Kain lainnya, mengandung sutra atau sisa sutra selain sutra noil 85% atau lebih menurut beratnya:
 
-    6 5111.20 - Lain-lain, dicampur terutama atau semata-mata dengan filamen buatan:
+      TR
+        TC
+          3
 
-    7 5111.30 - Lain-lain, dicampur terutama atau semata-mata dengan serat stapel buatan:
+        TC
+          5007.90
 
-    8 5111.90 - Lain-lain:
+        TC
+          - Kain lainnya:
 
-    Kain tenunan dari wol atau bulu hewan halus disisir
+      TR
+        TC
+        TC
+        TC
+          Kain tenunan dari wol atau bulu hewan halus digaruk.
 
-    - Mengandung wol atau bulu hewan halus 85% atau lebih menurut beratnya:
+      TR
+        TC
+        TC
+        TC
+          - Mengandung wol atau bulu hewan halus 85% atau lebih menurut beratnya:
 
-    9 5112.11 - - Dengan berat tidak melebihi 200 g/m2:
+      TR
+        TC
+          4
 
-    10 5112.19 - - Lain-lain:
+        TC
+          5111.11
 
-    11 5112.20 - Lain-lain, dicampur terutama atau semata-mata dengan filamen buatan:
+        TC
+          - - Dengan berat tidak melebihi 300 g/m2:
 
-    12 5112.30 - Lain-lain, dicampur terutama atau semata-mata dengan serat stapel buatan:
+      TR
+        TC
+          5
 
-    13 5112.90 - Lain-lain:
+        TC
+          5111.19
 
-    14 5113.00 Kain tenunan dari bulu hewan kasar atau bulu kuda.
+        TC
+          - - Lain-lain:
 
-    Kain tenunan dari kapas, mengandung kapas 85% atau lebih menurut beratnya, beratnya tidak lebih 200 g/m2.
+      TR
+        TC
+          6
 
-    - Tidak dikelantang:
+        TC
+          5111.20
 
-    15 5208.11 - - Tenunan polos, beratnya tidak lebih dari 100 g/m2
+        TC
+          - Lain-lain, dicampur terutama atau semata-mata dengan filamen buatan:
 
-    16 5208.12 - - Tenunan polos, beratnya lebih dari 100 g/m2
+      TR
+        TC
+          7
 
-    17 5208.13 - - Kepar 3-benang atau 4-benang,termasuk kepar silang
+        TC
+          5111.30
 
-    18 5208.19 - - Kain lainnya
+        TC
+          - Lain-lain, dicampur terutama atau semata-mata dengan serat stapel buatan:
 
-    - Dikelantang:
+      TR
+        TC
+          8
 
-    19 5208.21 - - Tenunan polos, beratnya tidak lebih dari 100 g/m2:
+        TC
+          5111.90
 
-    20 5208.22 - - Tenunan polos,beratnya lebih dari 100 g/m2
+        TC
+          - Lain-lain:
 
-    21 5208.23 - - Kepar 3-benang atau 4-benang, termasuk kepar silang
+      TR
+        TC
+        TC
+        TC
+          Kain tenunan dari wol atau bulu hewan halus disisir
 
-    22 5208.29 - - Kain lainnya
+      TR
+        TC
+        TC
+        TC
+          - Mengandung wol atau bulu hewan halus 85% atau lebih menurut beratnya:
 
-    - Dicelup:
+      TR
+        TC
+          9
 
-    23 5208.31 - - Tenunan polos, beratnya tidak lebih dari 100 g/m2:
+        TC
+          5112.11
 
-    24 5208.32 - - Tenunan polos, beratnya lebih dari 100 g/m2
+        TC
+          - - Dengan berat tidak melebihi 200 g/m2:
 
-    25 5208.33 - - Kepar 3-benang atau 4-benang, termasuk kepar silang
+      TR
+        TC
+          10
 
-    26 5208.39 - - Kain lainnya
+        TC
+          5112.19
 
-    - Dari benang aneka warna:
+        TC
+          - - Lain-lain:
 
-    27 5208.41 - - Tenunan polos, beratnya tidak lebih dari 100 g/m2
+      TR
+        TC
+          11
 
-    28 5208.42 - - Tenun polos, beratnya lebih dari 100 g/m2
+        TC
+          5112.20
 
-    29 5208.43 - - Kepar 3-benang atau 4-benang, termasuk kapar silang
+        TC
+          - Lain-lain, dicampur terutama atau semata-mata dengan filamen buatan:
 
-    30 5208.49 - - Kain lainnya
+      TR
+        TC
+          12
 
-    - Dicetak:
+        TC
+          5112.30
 
-    31 5208.51 - - Tenunan polos, beratnya tidak lebih dari 100 g/m2
+        TC
+          - Lain-lain, dicampur terutama atau semata-mata dengan serat stapel buatan:
 
-    32 5208.52 - - Tenunan polos, beratnya lebih dari 100 g/m2
+      TR
+        TC
+          13
 
-    33 5208.53 - - Kepar 3-benang atau 4-benang, termasuk kepar silang
+        TC
+          5112.90
 
-    34 5208.59 - - Kain lainnya
+        TC
+          - Lain-lain:
 
-    Kain tenunan dari kapas, mengandung kapas 85% atau lebih menurut beratnya, beratnya lebih dari 200 g/m2.
+      TR
+        TC
+          14
 
-    - Tidak dikelantang:
+        TC
+          5113.00
 
-    35 5209.11 - - Tenunan polos
+        TC
+          Kain tenunan dari bulu hewan kasar atau bulu kuda.
 
-    36 5209.12 - - Kepar 3-benang atau 4-benang, termasuk kepar silang
+      TR
+        TC
+        TC
+        TC
+          Kain tenunan dari kapas, mengandung kapas 85% atau lebih menurut beratnya, beratnya tidak lebih 200 g/m2.
 
-    37 5209.19 - - Kain lainnya
+      TR
+        TC
+        TC
+        TC
+          - Tidak dikelantang:
 
-    - Dikelantang:
+      TR
+        TC
+          15
 
-    38 5209.21 - - Tenunan polos
+        TC
+          5208.11
 
-    39 5209.22 - - Kepar 3-benang atau 4-benang, termasuk kepar silang
+        TC
+          - - Tenunan polos, beratnya tidak lebih dari 100 g/m2
 
-    40 5209.29 - - Kain lainnya
+      TR
+        TC
+          16
 
-    - Dicelup:
+        TC
+          5208.12
 
-    41 5209.31 - - Tenunan polos
+        TC
+          - - Tenunan polos, beratnya lebih dari 100 g/m2
 
-    42 5209.32 - - Kepar 3-benang atau 4-benang, termasuk kepar silang
+      TR
+        TC
+          17
 
-    43 5209.39 - - Kain lainnya
+        TC
+          5208.13
 
-    - Dari benang aneka warna:
+        TC
+          - - Kepar 3-benang atau 4-benang,termasuk kepar silang
 
-    44 5209.41 - - Tenunan polos
+      TR
+        TC
+          18
+
+        TC
+          5208.19
+
+        TC
+          - - Kain lainnya
+
+      TR
+        TC
+        TC
+        TC
+          - Dikelantang:
+
+      TR
+        TC
+          19
+
+        TC
+          5208.21
+
+        TC
+          - - Tenunan polos, beratnya tidak lebih dari 100 g/m2:
+
+      TR
+        TC
+          20
+
+        TC
+          5208.22
+
+        TC
+          - - Tenunan polos,beratnya lebih dari 100 g/m2
+
+      TR
+        TC
+          21
+
+        TC
+          5208.23
+
+        TC
+          - - Kepar 3-benang atau 4-benang, termasuk kepar silang
+
+      TR
+        TC
+          22
+
+        TC
+          5208.29
+
+        TC
+          - - Kain lainnya
+
+      TR
+        TC
+        TC
+        TC
+          - Dicelup:
+
+      TR
+        TC
+          23
+
+        TC
+          5208.31
+
+        TC
+          - - Tenunan polos, beratnya tidak lebih dari 100 g/m2:
+
+      TR
+        TC
+          24
+
+        TC
+          5208.32
+
+        TC
+          - - Tenunan polos, beratnya lebih dari 100 g/m2
+
+      TR
+        TC
+          25
+
+        TC
+          5208.33
+
+        TC
+          - - Kepar 3-benang atau 4-benang, termasuk kepar silang
+
+      TR
+        TC
+          26
+
+        TC
+          5208.39
+
+        TC
+          - - Kain lainnya
+
+      TR
+        TC
+        TC
+        TC
+          - Dari benang aneka warna:
+
+      TR
+        TC
+          27
+
+        TC
+          5208.41
+
+        TC
+          - - Tenunan polos, beratnya tidak lebih dari 100 g/m2
+
+      TR
+        TC
+          28
+
+        TC
+          5208.42
+
+        TC
+          - - Tenun polos, beratnya lebih dari 100 g/m2
+
+      TR
+        TC
+          29
+
+        TC
+          5208.43
+
+        TC
+          - - Kepar 3-benang atau 4-benang, termasuk kapar silang
+
+      TR
+        TC
+          30
+
+        TC
+          5208.49
+
+        TC
+          - - Kain lainnya
+
+      TR
+        TC
+        TC
+        TC
+          - Dicetak:
+
+      TR
+        TC
+          31
+
+        TC
+          5208.51
+
+        TC
+          - - Tenunan polos, beratnya tidak lebih dari 100 g/m2
+
+      TR
+        TC
+          32
+
+        TC
+          5208.52
+
+        TC
+          - - Tenunan polos, beratnya lebih dari 100 g/m2
+
+      TR
+        TC
+          33
+
+        TC
+          5208.53
+
+        TC
+          - - Kepar 3-benang atau 4-benang, termasuk kepar silang
+
+      TR
+        TC
+          34
+
+        TC
+          5208.59
+
+        TC
+          - - Kain lainnya
+
+      TR
+        TC
+        TC
+        TC
+          Kain tenunan dari kapas, mengandung kapas 85% atau lebih menurut beratnya, beratnya lebih dari 200 g/m2.
+
+      TR
+        TC
+        TC
+        TC
+          - Tidak dikelantang:
+
+      TR
+        TC
+          35
+
+        TC
+          5209.11
+
+        TC
+          - - Tenunan polos
+
+      TR
+        TC
+          36
+
+        TC
+          5209.12
+
+        TC
+          - - Kepar 3-benang atau 4-benang, termasuk kepar silang
+
+      TR
+        TC
+          37
+
+        TC
+          5209.19
+
+        TC
+          - - Kain lainnya
+
+      TR
+        TC
+        TC
+        TC
+          - Dikelantang:
+
+      TR
+        TC
+          38
+
+        TC
+          5209.21
+
+        TC
+          - - Tenunan polos
+
+      TR
+        TC
+          39
+
+        TC
+          5209.22
+
+        TC
+          - - Kepar 3-benang atau 4-benang, termasuk kepar silang
+
+      TR
+        TC
+          40
+
+        TC
+          5209.29
+
+        TC
+          - - Kain lainnya
+
+      TR
+        TC
+        TC
+        TC
+          - Dicelup:
+
+      TR
+        TC
+          41
+
+        TC
+          5209.31
+
+        TC
+          - - Tenunan polos
+
+      TR
+        TC
+          42
+
+        TC
+          5209.32
+
+        TC
+          - - Kepar 3-benang atau 4-benang, termasuk kepar silang
+
+      TR
+        TC
+          43
+
+        TC
+          5209.39
+
+        TC
+          - - Kain lainnya
+
+      TR
+        TC
+        TC
+        TC
+          - Dari benang aneka warna:
+
+      TR
+        TC
+          44
+
+        TC
+          5209.41
+
+        TC
+          - - Tenunan polos
+
 
     45 5209.42 - - Denim
 
@@ -2986,213 +4662,909 @@ ATTACHMENT Lampiran
 
     Kain tenunan lainnya dari kapas.
 
-    - Beratnya tidak lebih dari 200 g/m2:
+    TABLE
+      TR
+        TC
+        TC
+        TC
+          - Beratnya tidak lebih dari 200 g/m2:
 
-    82 5212.11 - - Tidak dikelantang
+      TR
+        TC
+          82
 
-    83 5212.12 - - Dikelantang
+        TC
+          5212.11
 
-    84 5212.13 - - Dicelup
+        TC
+          - - Tidak dikelantang
 
-    85 5212.14 - - Dari benang aneka warna
+      TR
+        TC
+          83
 
-    86 5212.15 - - Dicetak
+        TC
+          5212.12
 
-    - Beratnya lebih dari 200 g/m2:
+        TC
+          - - Dikelantang
 
-    87 5212.21 - - Tidak dikelantang
+      TR
+        TC
+          84
 
-    88 5212.22 - - Dikelantang
+        TC
+          5212.13
 
-    89 5212.23 - - Dicelup
+        TC
+          - - Dicelup
 
-    90 5212.24 - - Dari benang aneka warna
+      TR
+        TC
+          85
 
-    91 5212.25 - - Dicetak
+        TC
+          5212.14
 
-    Kain tenunan dari lena.
+        TC
+          - - Dari benang aneka warna
 
-    - Mengandung lena 85% atau lebih menurut beratnya:
+      TR
+        TC
+          86
 
-    92 5309.11 - - Tidak dikelantang atau dikelantang
+        TC
+          5212.15
 
-    93 5309.19 - - Lain-lain
+        TC
+          - - Dicetak
 
-    - Mengandung lena kurang dari 85 % menurut beratnya:
+      TR
+        TC
+        TC
+        TC
+          - Beratnya lebih dari 200 g/m2:
 
-    94 5309.21 - - Tidak dikelantang atau dikelantang
+      TR
+        TC
+          87
 
-    95 5309.29 - - Lain-lain
+        TC
+          5212.21
 
-    Kain tenunan dari serat jute atau dari serat tekstil kulit pohon lainnya dari pos 53.03.
+        TC
+          - - Tidak dikelantang
 
-    96 5310.10 - Tidak dikelantang:
+      TR
+        TC
+          88
 
-    97 5310.90 - Lain-lain
+        TC
+          5212.22
 
-    98 5311.00 Kain tenunan dari serat tekstil nabati lainnya; kain tenunan dari benang kertas.
+        TC
+          - - Dikelantang
 
-    Kain tenunan dari benang filamen sintetik, termasuk kain tenunan yang diperoleh dari bahan pada pos 54.04.
+      TR
+        TC
+          89
 
-    99 5407.10 - Kain tenunan diperoleh dari benang kekuatan tinggi dari nilon atau poliamida lainnya atau dari poliester:
+        TC
+          5212.23
 
-    100 5407.20 - Kain tenunan diperoleh dari strip atau sejenisnya:
+        TC
+          - - Dicelup
 
-    101 5407.30 - Kain yang dirinci dalam Catatan 9 pada Bagian XI
+      TR
+        TC
+          90
 
-    - Kain tenunan lainnya, mengandung filamen nilon atau poliamida lainnya 85 % atau lebih menurut beratnya:
+        TC
+          5212.24
 
-    102 5407.41 - - Tidak dikelantang atau dikelantang:
+        TC
+          - - Dari benang aneka warna
 
-    103 5407.42 - - Dicelup
+      TR
+        TC
+          91
 
-    104 5407.43 - - Dari benang aneka warna
+        TC
+          5212.25
 
-    105 5407.44 - - Dicetak
+        TC
+          - - Dicetak
 
-    - Kain tenunan lainnya, mengandung filamen poliester tekstur 85% atau lebih menurut beratnya:
+      TR
+        TC
+        TC
+        TC
+          Kain tenunan dari lena.
 
-    106 5407.51 - - Tidak dikelantang atau dikelantang
+      TR
+        TC
+        TC
+        TC
+          - Mengandung lena 85% atau lebih menurut beratnya:
 
-    107 5407.52 - - Dicelup
+      TR
+        TC
+          92
 
-    108 5407.53 - - Dari benang aneka warna
+        TC
+          5309.11
 
-    109 5407.54 - - Dicetak
+        TC
+          - - Tidak dikelantang atau dikelantang
 
-    - Kain tenunan lainnya, mengandung filamen poliester 85 % atau lebih menurut beratnya:
+      TR
+        TC
+          93
 
-    110 5407.61 - - Mengandung filamen poliester bukan tekstur 85 % atau lebih menurut beratnya
+        TC
+          5309.19
 
-    111 5407.69 - - Lain-lain
+        TC
+          - - Lain-lain
 
-    - Kain tenunan lainnya, mengandung filamen sintetik 85 % atau lebih menurut beratnya:
+      TR
+        TC
+        TC
+        TC
+          - Mengandung lena kurang dari 85 % menurut beratnya:
 
-    112 5407.71 - - Tidak dikelantang atau dikelantang
+      TR
+        TC
+          94
 
-    113 5407.72 - - Dicelup
+        TC
+          5309.21
 
-    114 5407.73 - - Dari benang aneka warna
+        TC
+          - - Tidak dikelantang atau dikelantang
 
-    115 5407.74 - - Dicetak
+      TR
+        TC
+          95
 
-    - Kain tenunan lainnya, mengandung filamen sintetik, kurang dari 85% menurut beratnya, dicampur terutama atau
+        TC
+          5309.29
 
-    semata-mata dengan kapas
+        TC
+          - - Lain-lain
 
-    116 5407.81 - - Tidak dikelantang atau dikelantang:
+      TR
+        TC
+        TC
+        TC
+          Kain tenunan dari serat jute atau dari serat tekstil kulit pohon lainnya dari pos 53.03.
 
-    117 5407.82 - - Dicelup
+      TR
+        TC
+          96
 
-    118 5407.83 - - Dari benang aneka warna
+        TC
+          5310.10
 
-    119 5407.84 - - Dicetak
+        TC
+          - Tidak dikelantang:
 
-    - Kain tenunan lainnya:
+      TR
+        TC
+          97
 
-    120 5407.91 - - Tidak dikelantang atau dikelantang:
+        TC
+          5310.90
 
-    121 5407.92 - - Dicelup
+        TC
+          - Lain-lain
 
-    122 5407.93 - - Dari benang aneka warna
+      TR
+        TC
+          98
 
-    123 5407.94 - - Dicetak
+        TC
+          5311.00
 
-    Kain tenunan dari benang filamen tiruan, termasuk kain tenunan yang diperoleh dari bahan pada pos 54.05.
+        TC
+          Kain tenunan dari serat tekstil nabati lainnya; kain tenunan dari benang kertas.
 
-    124 5408.10 - Kain tenunan yang diperoleh dari benang dengan kekuatan tinggi dari rayon viskose:
+      TR
+        TC
+        TC
+        TC
+          Kain tenunan dari benang filamen sintetik, termasuk kain tenunan yang diperoleh dari bahan pada pos 54.04.
 
-    - Kain tenunan lainnya, mengandung filamen atau lebih menurut beratnya:
+      TR
+        TC
+          99
 
-    125 5408.21 - - Tidak dikelantang atau dikelantang
+        TC
+          5407.10
 
-    126 5408.22 - - Dicelup
+        TC
+          - Kain tenunan diperoleh dari benang kekuatan tinggi dari nilon atau poliamida lainnya atau dari poliester:
 
-    127 5408.23 - - Dari benang aneka warna
+      TR
+        TC
+          100
 
-    128 5408.24 - - Dicetak
+        TC
+          5407.20
 
-    - Kain tenunan lainnya:
+        TC
+          - Kain tenunan diperoleh dari strip atau sejenisnya:
 
-    129 5408.31 - - Tidak dikelantang atau dikelantang:
+      TR
+        TC
+          101
 
-    130 5408.32 - - Dicelup
+        TC
+          5407.30
 
-    131 5408.33 - - Dari benang aneka warna
+        TC
+          - Kain yang dirinci dalam Catatan 9 pada Bagian XI
 
-    132 5408.34 - - Dicetak
+      TR
+        TC
+        TC
+        TC
+          - Kain tenunan lainnya, mengandung filamen nilon atau poliamida lainnya 85 % atau lebih menurut beratnya:
 
-    Kain tenunan dari serat stapel sintetik, mengandung serat stapel sintetik 85% atau lebih menurut beratnya.
+      TR
+        TC
+          102
 
-    - Mengandung serat stapel poliester 85% atau lebih menurut beratnya:
+        TC
+          5407.41
 
-    133 5512.11 - - Tidak dikelantang atau dikelantang
+        TC
+          - - Tidak dikelantang atau dikelantang:
 
-    134 5512.19 - - Lain-lain
+      TR
+        TC
+          103
 
-    - Mengandung serat stapel akrilik atau modakrilik 85% atau lebih menurut beratnya:
+        TC
+          5407.42
 
-    135 5512.21 - - Tidak dikelantang atau dikelantang
+        TC
+          - - Dicelup
 
-    136 5512.29 - - Lain-lain
+      TR
+        TC
+          104
 
-    - Lain-lain:
+        TC
+          5407.43
 
-    137 5512.91 - - Tidak dikelantang atau dikelantang
+        TC
+          - - Dari benang aneka warna
 
-    138 5512.99 - - Lain-lain
+      TR
+        TC
+          105
 
-    Kain tenunan dari serat stapel sintetik, mengandung serat tersebut kurang dari 85 % menurut beratnya,
+        TC
+          5407.44
 
-    dicampur terutama atau semata-mata dengan kapas, dengan berat tidak melebihi 170 g/m2.
+        TC
+          - - Dicetak
 
-    - Tidak dikelantang atau dikelantang:
+      TR
+        TC
+        TC
+        TC
+          - Kain tenunan lainnya, mengandung filamen poliester tekstur 85% atau lebih menurut beratnya:
 
-    139 5513.11 - - Dari serat stapel poliester, tenunan polos
+      TR
+        TC
+          106
 
-    140 5513.12 - - Kepar 3-benang atau 4-benang, termasuk kepar silang, dari serat stapel poliester
+        TC
+          5407.51
 
-    141 5513.13 - - Kain tenunan lainnya dari serat stapel poliester
+        TC
+          - - Tidak dikelantang atau dikelantang
 
-    142 5513.19 - - Kain tenunan lainnya
+      TR
+        TC
+          107
 
-    - Dicelup:
+        TC
+          5407.52
 
-    143 5513.21 - - Dari serat stapel poliester, tenunan polos
+        TC
+          - - Dicelup
 
-    144 5513.22 - - Kepar 3-benang atau 4-benang, termasuk kepar silang, dari serat stapel poliester
+      TR
+        TC
+          108
 
-    145 5513.23 - - Kain tenunan lainnya dari serat stapel poliester
+        TC
+          5407.53
 
-    146 5513.29 - - Kain tenunan lainnya
+        TC
+          - - Dari benang aneka warna
 
-    - Dari benang aneka warna:
+      TR
+        TC
+          109
 
-    147 5513.31 - - Dari serat stapel poliester, tenunan polos
+        TC
+          5407.54
 
-    148 5513.32 - - Kepar 3-benang atau 4-benang, termasuk kepar silang, dari serat stapel poliester
+        TC
+          - - Dicetak
 
-    149 5513.33 - - Kain tenunan lainnya dari serat stapel poliester
+      TR
+        TC
+        TC
+        TC
+          - Kain tenunan lainnya, mengandung filamen poliester 85 % atau lebih menurut beratnya:
 
-    150 5513.39 - - Kain tenunan lainnya
+      TR
+        TC
+          110
 
-    - Dicetak:
+        TC
+          5407.61
 
-    151 5513.41 - - Dari serat stapel poliester, tenunan polos
+        TC
+          - - Mengandung filamen poliester bukan tekstur 85 % atau lebih menurut beratnya
 
-    152 5513.42 - - Kepar 3-benang atau 4-benang, termasuk kepar silang dari serat stapel poliester
+      TR
+        TC
+          111
 
-    153 5513.43 - - Kain tenunan lainnya dari serat stapel poliester
+        TC
+          5407.69
 
-    154 5513.49 - - Kain tenunan lainnya
+        TC
+          - - Lain-lain
 
-    Kain tenunan dari serat stapel sintetik, mengandung serat tersebut kurang dari 85 % menurut beratnya,
+      TR
+        TC
+        TC
+        TC
+          - Kain tenunan lainnya, mengandung filamen sintetik 85 % atau lebih menurut beratnya:
 
-    dicampur terutama atau semata - mata dengan kapas, dengan berat melebihi 170 g/m2.
+      TR
+        TC
+          112
 
-    - Tidak dikelantang atau dikelantang:
+        TC
+          5407.71
 
-    155 5514.11 - - Dari serat stapel poliester, tenunan polos
+        TC
+          - - Tidak dikelantang atau dikelantang
+
+      TR
+        TC
+          113
+
+        TC
+          5407.72
+
+        TC
+          - - Dicelup
+
+      TR
+        TC
+          114
+
+        TC
+          5407.73
+
+        TC
+          - - Dari benang aneka warna
+
+      TR
+        TC
+          115
+
+        TC
+          5407.74
+
+        TC
+          - - Dicetak
+
+      TR
+        TC
+        TC
+        TC
+          - Kain tenunan lainnya, mengandung filamen sintetik, kurang dari 85% menurut beratnya, dicampur terutama atau semata-mata dengan kapas
+
+      TR
+        TC
+          116
+
+        TC
+          5407.81
+
+        TC
+          - - Tidak dikelantang atau dikelantang:
+
+      TR
+        TC
+          117
+
+        TC
+          5407.82
+
+        TC
+          - - Dicelup
+
+      TR
+        TC
+          118
+
+        TC
+          5407.83
+
+        TC
+          - - Dari benang aneka warna
+
+      TR
+        TC
+          119
+
+        TC
+          5407.84
+
+        TC
+          - - Dicetak
+
+      TR
+        TC
+        TC
+        TC
+          - Kain tenunan lainnya:
+
+      TR
+        TC
+          120
+
+        TC
+          5407.91
+
+        TC
+          - - Tidak dikelantang atau dikelantang:
+
+      TR
+        TC
+          121
+
+        TC
+          5407.92
+
+        TC
+          - - Dicelup
+
+      TR
+        TC
+          122
+
+        TC
+          5407.93
+
+        TC
+          - - Dari benang aneka warna
+
+      TR
+        TC
+          123
+
+        TC
+          5407.94
+
+        TC
+          - - Dicetak
+
+      TR
+        TC
+        TC
+        TC
+          Kain tenunan dari benang filamen tiruan, termasuk kain tenunan yang diperoleh dari bahan pada pos 54.05.
+
+      TR
+        TC
+          124
+
+        TC
+          5408.10
+
+        TC
+          - Kain tenunan yang diperoleh dari benang dengan kekuatan tinggi dari rayon viskose:
+
+      TR
+        TC
+        TC
+        TC
+          - Kain tenunan lainnya, mengandung filamen atau lebih menurut beratnya:
+
+      TR
+        TC
+          125
+
+        TC
+          5408.21
+
+        TC
+          - - Tidak dikelantang atau dikelantang
+
+      TR
+        TC
+          126
+
+        TC
+          5408.22
+
+        TC
+          - - Dicelup
+
+      TR
+        TC
+          127
+
+        TC
+          5408.23
+
+        TC
+          - - Dari benang aneka warna
+
+      TR
+        TC
+          128
+
+        TC
+          5408.24
+
+        TC
+          - - Dicetak
+
+      TR
+        TC
+        TC
+        TC
+          - Kain tenunan lainnya:
+
+      TR
+        TC
+          129
+
+        TC
+          5408.31
+
+        TC
+          - - Tidak dikelantang atau dikelantang:
+
+      TR
+        TC
+          130
+
+        TC
+          5408.32
+
+        TC
+          - - Dicelup
+
+      TR
+        TC
+          131
+
+        TC
+          5408.33
+
+        TC
+          - - Dari benang aneka warna
+
+      TR
+        TC
+          132
+
+        TC
+          5408.34
+
+        TC
+          - - Dicetak
+
+      TR
+        TC
+        TC
+        TC
+          Kain tenunan dari serat stapel sintetik, mengandung serat stapel sintetik 85% atau lebih menurut beratnya.
+
+      TR
+        TC
+        TC
+        TC
+          - Mengandung serat stapel poliester 85% atau lebih menurut beratnya:
+
+      TR
+        TC
+          133
+
+        TC
+          5512.11
+
+        TC
+          - - Tidak dikelantang atau dikelantang
+
+      TR
+        TC
+          134
+
+        TC
+          5512.19
+
+        TC
+          - - Lain-lain
+
+      TR
+        TC
+        TC
+        TC
+          - Mengandung serat stapel akrilik atau modakrilik 85% atau lebih menurut beratnya:
+
+      TR
+        TC
+          135
+
+        TC
+          5512.21
+
+        TC
+          - - Tidak dikelantang atau dikelantang
+
+      TR
+        TC
+          136
+
+        TC
+          5512.29
+
+        TC
+          - - Lain-lain
+
+      TR
+        TC
+        TC
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+          137
+
+        TC
+          5512.91
+
+        TC
+          - - Tidak dikelantang atau dikelantang
+
+      TR
+        TC
+          138
+
+        TC
+          5512.99
+
+        TC
+          - - Lain-lain
+
+      TR
+        TC
+        TC
+        TC
+          Kain tenunan dari serat stapel sintetik, mengandung serat tersebut kurang dari 85 % menurut beratnya, dicampur terutama atau semata-mata dengan kapas, dengan berat tidak melebihi 170 g/m2.
+
+      TR
+        TC
+        TC
+        TC
+          - Tidak dikelantang atau dikelantang:
+
+      TR
+        TC
+          139
+
+        TC
+          5513.11
+
+        TC
+          - - Dari serat stapel poliester, tenunan polos
+
+      TR
+        TC
+          140
+
+        TC
+          5513.12
+
+        TC
+          - - Kepar 3-benang atau 4-benang, termasuk kepar silang, dari serat stapel poliester
+
+      TR
+        TC
+          141
+
+        TC
+          5513.13
+
+        TC
+          - - Kain tenunan lainnya dari serat stapel poliester
+
+      TR
+        TC
+          142
+
+        TC
+          5513.19
+
+        TC
+          - - Kain tenunan lainnya
+
+      TR
+        TC
+        TC
+        TC
+          - Dicelup:
+
+      TR
+        TC
+          143
+
+        TC
+          5513.21
+
+        TC
+          - - Dari serat stapel poliester, tenunan polos
+
+      TR
+        TC
+          144
+
+        TC
+          5513.22
+
+        TC
+          - - Kepar 3-benang atau 4-benang, termasuk kepar silang, dari serat stapel poliester
+
+      TR
+        TC
+          145
+
+        TC
+          5513.23
+
+        TC
+          - - Kain tenunan lainnya dari serat stapel poliester
+
+      TR
+        TC
+          146
+
+        TC
+          5513.29
+
+        TC
+          - - Kain tenunan lainnya
+
+      TR
+        TC
+        TC
+        TC
+          - Dari benang aneka warna:
+
+      TR
+        TC
+          147
+
+        TC
+          5513.31
+
+        TC
+          - - Dari serat stapel poliester, tenunan polos
+
+      TR
+        TC
+          148
+
+        TC
+          5513.32
+
+        TC
+          - - Kepar 3-benang atau 4-benang, termasuk kepar silang, dari serat stapel poliester
+
+      TR
+        TC
+          149
+
+        TC
+          5513.33
+
+        TC
+          - - Kain tenunan lainnya dari serat stapel poliester
+
+      TR
+        TC
+          150
+
+        TC
+          5513.39
+
+        TC
+          - - Kain tenunan lainnya
+
+      TR
+        TC
+        TC
+        TC
+          - Dicetak:
+
+      TR
+        TC
+          151
+
+        TC
+          5513.41
+
+        TC
+          - - Dari serat stapel poliester, tenunan polos
+
+      TR
+        TC
+          152
+
+        TC
+          5513.42
+
+        TC
+          - - Kepar 3-benang atau 4-benang, termasuk kepar silang dari serat stapel poliester
+
+      TR
+        TC
+          153
+
+        TC
+          5513.43
+
+        TC
+          - - Kain tenunan lainnya dari serat stapel poliester
+
+      TR
+        TC
+          154
+
+        TC
+          5513.49
+
+        TC
+          - - Kain tenunan lainnya
+
+      TR
+        TC
+        TC
+        TC
+          Kain tenunan dari serat stapel sintetik, mengandung serat tersebut kurang dari 85 % menurut beratnya, dicampur terutama atau semata - mata dengan kapas, dengan berat melebihi 170 g/m2.
+
+      TR
+        TC
+        TC
+        TC
+          - Tidak dikelantang atau dikelantang:
+
+      TR
+        TC
+          155
+
+        TC
+          5514.11
+
+        TC
+          - - Dari serat stapel poliester, tenunan polos
+
 
     156 5514.12 - - Kepar 3-benang atau 4-benang, termasuk kepar
 
@@ -3300,523 +5672,2019 @@ ATTACHMENT Lampiran
 
     193 5516.41 - - Tidak dikelantang atau dikelantang
 
-    194 5516.42 - - Dicelup
+    TABLE
+      TR
+        TC
+          194
 
-    195 5516.43 - - Dari benang aneka warna
+        TC
+          5516.42
 
-    196 5516.44 - - Dicetak
+        TC
+          - - Dicelup
 
-    - Lain-lain:
+      TR
+        TC
+          195
 
-    197 5516.91 - - Tidak dikelantang atau dikelantang
+        TC
+          5516.43
 
-    198 5516.92 - - Dicelup
+        TC
+          - - Dari benang aneka warna
 
-    199 5516.93 - - Dari benang aneka warna
+      TR
+        TC
+          196
 
-    200 5516.94 - - Dicetak
+        TC
+          5516.44
 
-    Gumpalan bahan tekstil dan barang daripadanya; serat tekstil, panjangnya tidak melebihi 5 mm (flock), debu
+        TC
+          - - Dicetak
 
-    tekstil dan mill nep. Artikel kebersiahan, dari gumpalan
+      TR
+        TC
+        TC
+        TC
+          - Lain-lain:
 
-    201 5601.10 - Pembalut saniter dan tampon, popok bayi dan pembebat untuk bayi serta barang saniter semacam itu
+      TR
+        TC
+          197
 
-    - Gumpalan; barang dari gumpalan lainnya:
+        TC
+          5516.91
 
-    202 5601.21 - - Dari kapas
+        TC
+          - - Tidak dikelantang atau dikelantang
 
-    203 5601.22 - - Dari serat buatan:
+      TR
+        TC
+          198
 
-    204 5601.29 - - Lain-lain
+        TC
+          5516.92
 
-    205 5601.30 - Textile flock dan abu tekstil serta mill nep:
+        TC
+          - - Dicelup
 
-    Kain kempa diresapi, dilapisi, ditutupi atau dilaminasi maupun tidak.
+      TR
+        TC
+          199
 
-    206 5602.10 - Kain kempa tenunan jarum dan kain serat tusuk-ikat
+        TC
+          5516.93
 
-    - Kain kempa lainnya tidak diresapi, dilapisi, ditutupi atau dilaminasi:
+        TC
+          - - Dari benang aneka warna
 
-    207 5602.21 - - Dari wol atau bulu hewan halus
+      TR
+        TC
+          200
 
-    208 5602.29 - - Dari bahan tekstil lainnya:
+        TC
+          5516.94
 
-    209 5602.90 - Lain-lain:
+        TC
+          - - Dicetak
 
-    Bukan tenunan, diresapi, dilapisi, ditutupi, dilaminasi maupun tidak.
+      TR
+        TC
+        TC
+        TC
+          Gumpalan bahan tekstil dan barang daripadanya; serat tekstil, panjangnya tidak melebihi 5 mm (flock), debu tekstil dan mill nep. Artikel kebersiahan, dari gumpalan
 
-    - Dari filamen buatan:
+      TR
+        TC
+          201
 
-    210 5603.11 - - Beratnya tidak lebih dari 25 g/m2:
+        TC
+          5601.10
 
-    211 5603.12 - - Beratnya lebih dari 25 g/m2 tetapi tidak lebih dari 70 g/m2:
+        TC
+          - Pembalut saniter dan tampon, popok bayi dan pembebat untuk bayi serta barang saniter semacam itu
 
-    212 5603.13 - - Beratnya lebih dari 70 g/m2 tetapi tidak lebih dari 150 g/m2:
+      TR
+        TC
+        TC
+        TC
+          - Gumpalan; barang dari gumpalan lainnya:
 
-    213 5603.14 - - Beratnya lebih dari 150 g/m2:
+      TR
+        TC
+          202
 
-    - Lain-lain:
+        TC
+          5601.21
 
-    214 5603.91 - - Beratnya tidak lebih dari 25 g/m2
+        TC
+          - - Dari kapas
 
-    215 5603.92 - - Beratnya lebih dari 25 g/m2 tetapi tidak lebih dari 70 g/m2
+      TR
+        TC
+          203
 
-    216 5603.93 - - Beratnya lebih dari 70 g/m2 tetapi tidak lebih dari 150 g/m2
+        TC
+          5601.22
 
-    217 5603.94 - - Beratnya lebih dari 150 g/m2
+        TC
+          - - Dari serat buatan:
 
-    Benang dan tali karet, ditutupi tekstil; benang tekstil, dan strip serta sejenisnya dari pos 54.04 atau 54.05,
+      TR
+        TC
+          204
 
-    diresapi, dilapisi, ditutupi atau disarungi dengan karet atau plastik.
+        TC
+          5601.29
 
-    218 5604.10 - Benang dan tali karet, ditutupi tekstil
+        TC
+          - - Lain-lain
 
-    219 5604.20 - Benang kekuatan tinggi dari poliester, dari nilon atau dari poliamida lainnya atau dari rayon viskose, diresapi atau
+      TR
+        TC
+          205
 
-    dilapisi
+        TC
+          5601.30
 
-    220 5604.90 - Lain-lain:
+        TC
+          - Textile flock dan abu tekstil serta mill nep:
 
-    221 5605.00 Benang dilapisi logam, berpalut atau tidak, menjadi benang tekstil, atau strip serta sejenisnya dari pos 54.04
+      TR
+        TC
+        TC
+        TC
+          Kain kempa diresapi, dilapisi, ditutupi atau dilaminasi maupun tidak.
 
-    atau 54.05, dikombinasikan dengan logam dalam bentuk benang, strip atau bubuk atau ditutupi dengan logam.
+      TR
+        TC
+          206
 
-    222 5606.00 Benang berpalut, dan strip serta sejenisnya dari pos 54.04 atau 54.05, berpalut (selain yang disebutkan dalam
+        TC
+          5602.10
 
-    pos 56.05 dan benang bulu kuda berpalut); benang chenille termasuk benang flock chenille); benang loop-wale.
+        TC
+          - Kain kempa tenunan jarum dan kain serat tusuk-ikat
 
-    Benang pintal, tali, tambang dan kabel, dianyam, dijalin maupun tidak dan diresapi, dilapisi, ditutupi atau
+      TR
+        TC
+        TC
+        TC
+          - Kain kempa lainnya tidak diresapi, dilapisi, ditutupi atau dilaminasi:
 
-    disarungi dengan karet atau plastik maupun tidak.
+      TR
+        TC
+          207
 
-    223 5607.10 - Dari serat jute atau serat tekstil kulit pohon lainnya dari pos 53.03
+        TC
+          5602.21
 
-    - Dari serat sisal atau serat tekstil lainnya dari genus Agava:
+        TC
+          - - Dari wol atau bulu hewan halus
 
-    224 5607.21 - - Benang pintal untuk pengikat atau pembungkus
+      TR
+        TC
+          208
 
-    225 5607.29 - - Lain-lain
+        TC
+          5602.29
 
-    - Dari polietilena atau polipropilena:
+        TC
+          - - Dari bahan tekstil lainnya:
 
-    226 5607.41 - - Benang pengikat atau benang pintal pembungkus
+      TR
+        TC
+          209
 
-    227 5607.49 - - Lain-lain:
+        TC
+          5602.90
 
-    228 5607.50 - Dari serat sintetik lainnya:
+        TC
+          - Lain-lain:
 
-    229 5607.90 - Lain-lain
+      TR
+        TC
+        TC
+        TC
+          Bukan tenunan, diresapi, dilapisi, ditutupi, dilaminasi maupun tidak.
 
-    Jaring rajutan dari benang pintal, tali atau tambang; jaring ikan jadi dibuat dari tekstil dan jaring jadi lainnya,
+      TR
+        TC
+        TC
+        TC
+          - Dari filamen buatan:
 
-    dari bahan tekstil.
+      TR
+        TC
+          210
 
-    - Dari bahan tekstil buatan:
+        TC
+          5603.11
 
-    230 5608.11 - - Jaring ikan jadi
+        TC
+          - - Beratnya tidak lebih dari 25 g/m2:
 
-    231 5608.19 - - Lain-lain:
+      TR
+        TC
+          211
 
-    232 5608.90 - Lain-lain:
+        TC
+          5603.12
 
-    233 5609.00 Barang dari benang, strip atau sejenisnya dari pos 54.04 atau 54.05, benang pintal, tali, tambang atau kabel,
+        TC
+          - - Beratnya lebih dari 25 g/m2 tetapi tidak lebih dari 70 g/m2:
 
-    tidak dirinci atau termasuk dalam pos lainnya.
+      TR
+        TC
+          212
 
-    Karpet dan penutup lantai tekstil lainnya, rajutan, sudah jadi maupun belum.
+        TC
+          5603.13
 
-    234 5701.10 - Dari wol atau bulu hewan halus
+        TC
+          - - Beratnya lebih dari 70 g/m2 tetapi tidak lebih dari 150 g/m2:
 
-    235 5701.90 - Dari bahan tekstil lainnya:
+      TR
+        TC
+          213
 
-    Karpet dan penutup lantai tekstil lainnya, tenunan, tidak berumbai-umbai atau tidak dibentuk flock seperti
+        TC
+          5603.14
 
-    beludru, sudah jadi maupun belum, termasuk "Kelem", "Schumacks", "Karamanie" dan babut tenunan tangan
+        TC
+          - - Beratnya lebih dari 150 g/m2:
 
-    yang semacam itu.
+      TR
+        TC
+        TC
+        TC
+          - Lain-lain:
 
-    236 5702.10 - "Kelem", "Schumacks", "Karamanie" dan babut tenunan tangan semacam itu
+      TR
+        TC
+          214
 
-    237 5702.20 - Penutup lantai dari serat kelapa (coir)
+        TC
+          5603.91
 
-    - Lainnya, dengan konstruksi bulu, belum jadi:
+        TC
+          - - Beratnya tidak lebih dari 25 g/m2
 
-    238 5702.31 - - Dari wol atau bulu hewan halus
+      TR
+        TC
+          215
 
-    239 5702.32 - - Dari bahan tekstil buatan
+        TC
+          5603.92
 
-    240 5702.39 - - Dari bahan tekstil lainnya:
+        TC
+          - - Beratnya lebih dari 25 g/m2 tetapi tidak lebih dari 70 g/m2
 
-    - Lainnya, dengan konstruksi bulu, sudah jadi:
+      TR
+        TC
+          216
 
-    241 5702.41 - - Dari wol atau bulu hewan halus:
+        TC
+          5603.93
 
-    242 5702.42 - - Dari bahan tekstil buatan:
+        TC
+          - - Beratnya lebih dari 70 g/m2 tetapi tidak lebih dari 150 g/m2
 
-    243 5702.49 - - Dari bahan tekstil lainnya:
+      TR
+        TC
+          217
 
-    - Lainnya, bukan dengan konstruksi bulu, belum jadi:
+        TC
+          5603.94
 
-    244 5702.51 - - Dari wol atau bulu hewan halus
+        TC
+          - - Beratnya lebih dari 150 g/m2
 
-    245 5702.52 - - Dari bahan tekstil buatan
+      TR
+        TC
+        TC
+        TC
+          Benang dan tali karet, ditutupi tekstil; benang tekstil, dan strip serta sejenisnya dari pos 54.04 atau 54.05, diresapi, dilapisi, ditutupi atau disarungi dengan karet atau plastik.
 
-    246 5702.59 - - Dari bahan tekstil lainnya:
+      TR
+        TC
+          218
 
-    - Lainnya, bukan dengan konstruksi bulu, sudah jadi:
+        TC
+          5604.10
 
-    247 5702.91 - - Dari wol atau bulu hewan halus:
+        TC
+          - Benang dan tali karet, ditutupi tekstil
 
-    248 5702.92 - - Dari bahan tekstil buatan:
+      TR
+        TC
+          219
 
-    249 5702.99 - - Dari bahan tekstil lainnya:
+        TC
+          5604.20
 
-    Karpet dan penutup lantai tekstil lainnya, berumbai, sudah jadi maupun belum.
+        TC
+          - Benang kekuatan tinggi dari poliester, dari nilon atau dari poliamida lainnya atau dari rayon viskose, diresapi atau dilapisi
 
-    250 5703.10 - Dari wol atau bulu hewan halus:
+      TR
+        TC
+          220
 
-    251 5703.20 - Dari nilon atau poliamida lainnya:
+        TC
+          5604.90
 
-    252 5703.30 - Dari bahan tekstil buatan lainnya:
+        TC
+          - Lain-lain:
 
-    253 5703.90 - Dari bahan tekstil lainnya:
+      TR
+        TC
+          221
 
-    Karpet dan penutup lantai tekstil lainnya, dari kain kempa, tidak berumbai atau tidak dibentuk flock, sudah jadi
+        TC
+          5605.00
 
-    maupun belum.
+        TC
+          Benang dilapisi logam, berpalut atau tidak, menjadi benang tekstil, atau strip serta sejenisnya dari pos 54.04 atau 54.05, dikombinasikan dengan logam dalam bentuk benang, strip atau bubuk atau ditutupi dengan logam.
 
-    254 5704.10 - Ubin, mempunyai luas permukaan maksimum 0,3 m2
+      TR
+        TC
+          222
 
-    255 5704.90 - Lain-lain
+        TC
+          5606.00
 
-    256 5705.00 Karpet dan penutup lantai tekstil lainnya, sudah jadi maupun belum.
+        TC
+          Benang berpalut, dan strip serta sejenisnya dari pos 54.04 atau 54.05, berpalut (selain yang disebutkan dalam pos 56.05 dan benang bulu kuda berpalut); benang chenille termasuk benang flock chenille); benang loop-wale.
 
-    Kain tenunan berbulu dan kain chenille, selain kain dari pos 58.02 atau 58.06.
+      TR
+        TC
+        TC
+        TC
+          Benang pintal, tali, tambang dan kabel, dianyam, dijalin maupun tidak dan diresapi, dilapisi, ditutupi atau disarungi dengan karet atau plastik maupun tidak.
 
-    257 5801.10 - Dari wol atau bulu hewan halus:
+      TR
+        TC
+          223
 
-    - Dari kapas:
+        TC
+          5607.10
 
-    258 5801.21 - - Kain bulu pakan tidak dipotong
+        TC
+          - Dari serat jute atau serat tekstil kulit pohon lainnya dari pos 53.03
 
-    259 5801.22 - - Kain corduroy dipotong
+      TR
+        TC
+        TC
+        TC
+          - Dari serat sisal atau serat tekstil lainnya dari genus Agava:
 
-    260 5801.23 - - Kain bulu pakan lainnya
+      TR
+        TC
+          224
 
-    261 5801.24 - - Kain bulu lusi, épinglé (tidak dipotong)
+        TC
+          5607.21
 
-    262 5801.25 - - Kain bulu lusi, dipotong
+        TC
+          - - Benang pintal untuk pengikat atau pembungkus
 
-    263 5801.26 - - Kain chenille
+      TR
+        TC
+          225
 
-    - Dari serat buatan:
+        TC
+          5607.29
 
-    264 5801.31 - - Kain bulu pakan tidak dipotong
+        TC
+          - - Lain-lain
 
-    265 5801.32 - - Kain corduroy dipotong
+      TR
+        TC
+        TC
+        TC
+          - Dari polietilena atau polipropilena:
 
-    266 5801.33 - - Kain bulu pakan lainnya
+      TR
+        TC
+          226
 
-    267 5801.34 - - Kain bulu lusi, épinglé (tidak dipotong)
+        TC
+          5607.41
 
-    268 5801.35 - - Kain bulu lusi, dipotong
+        TC
+          - - Benang pengikat atau benang pintal pembungkus
 
-    269 5801.36 - - Kain chenille
+      TR
+        TC
+          227
 
-    270 5801.90 - Dari bahan tekstil lainnya:
+        TC
+          5607.49
 
-    Terry towelling dan kain tenunan terry semacam itu, selain kain pita dari pos 58.06; kain tekstil berumbai, selain
+        TC
+          - - Lain-lain:
 
-    produk dari pos 57.03.
+      TR
+        TC
+          228
 
-    - Terry towelling dan kain tenunan terry semacam itu, dari kapas:
+        TC
+          5607.50
 
-    271 5802.11 - - Tidak dikelantang
+        TC
+          - Dari serat sintetik lainnya:
 
-    272 5802.19 - - Lain-lain
+      TR
+        TC
+          229
 
-    273 5802.20 - Terry towelling dan kain tenunan terry semacam itu, dari bahan tekstil lainnya
+        TC
+          5607.90
 
-    274 5802.30 - Kain tekstil berumbai
+        TC
+          - Lain-lain
 
-    Gauze, selain kain pita dari pos 58.06.
+      TR
+        TC
+        TC
+        TC
+          Jaring rajutan dari benang pintal, tali atau tambang; jaring ikan jadi dibuat dari tekstil dan jaring jadi lainnya, dari bahan tekstil.
 
-    275 5803.10 - Dari kapas:
+      TR
+        TC
+        TC
+        TC
+          - Dari bahan tekstil buatan:
 
-    276 5803.90 - Dari bahan tekstil lainnya:
+      TR
+        TC
+          230
 
-    Kain tule dan kain jaring lainnya, tidak termasuk kain tenunan, rajutan atau kaitan; renda dalam lembaran, strip
+        TC
+          5608.11
 
-    atau motif, selain kain dari pos 60.02 sampai dengan 60.06.
+        TC
+          - - Jaring ikan jadi
 
-    277 5804.10 - Kain tule dan kain jaring lainnya:
+      TR
+        TC
+          231
 
-    - Renda dibuat secara mekanik:
+        TC
+          5608.19
 
-    278 5804.21 - - Dari serat buatan
+        TC
+          - - Lain-lain:
 
-    279 5804.29 - - Dari bahan tekstil lainnya
+      TR
+        TC
+          232
 
-    280 5804.30 - Renda buatan tangan
+        TC
+          5608.90
 
-    281 5805.00 Permadani dinding tenunan tangan dari tipe Gobelin, Flander, Aubusson, Beauvais dan sejenisnya, dan
+        TC
+          - Lain-lain:
 
-    permadani dinding dikerjakan dengan jarum (misalnya, bintik kecil, jeratan silang), sudah jadi maupun belum.
+      TR
+        TC
+          233
 
-    Kain pita tenunan, selain barang dari pos 58.07; kain pita terdiri dari benang lusi tanpa benang pakan yang
+        TC
+          5609.00
 
-    digabungkan dengan perekat (bolduc).
+        TC
+          Barang dari benang, strip atau sejenisnya dari pos 54.04 atau 54.05, benang pintal, tali, tambang atau kabel, tidak dirinci atau termasuk dalam pos lainnya.
 
-    282 5806.10 - Kain tenunan berbulu (termasuk terry towelling dan kain terry semacam itu) dan kain chenille:
+      TR
+        TC
+        TC
+        TC
+          Karpet dan penutup lantai tekstil lainnya, rajutan, sudah jadi maupun belum.
 
-    283 5806.20 - Kain tenunan lainnya mengandung benang elastomer atau benang karet 5% atau lebih menurut beratnya
+      TR
+        TC
+          234
 
-    - Kain tenunan lainnya:
+        TC
+          5701.10
 
-    284 5806.31 - - Dari kapas:
+        TC
+          - Dari wol atau bulu hewan halus
 
-    285 5806.32 - - Dari serat buatan:
+      TR
+        TC
+          235
 
-    286 5806.39 - - Dari bahan tekstil lainnya:
+        TC
+          5701.90
 
-    287 5806.40 - Kain terdiri dari benang lusi tanpa benang pakan digabung dengan perekat (bolduc)
+        TC
+          - Dari bahan tekstil lainnya:
 
-    Label, lencana dan barang semacam itu dari bahan tekstil, dalam bentuk lembaran, strip atau dipotong menjadi
+      TR
+        TC
+        TC
+        TC
+          Karpet dan penutup lantai tekstil lainnya, tenunan, tidak berumbai-umbai atau tidak dibentuk flock seperti beludru, sudah jadi maupun belum, termasuk "Kelem", "Schumacks", "Karamanie" dan babut tenunan tangan yang semacam itu.
 
-    berbentuk atau berukuran, tidak disulam.
+      TR
+        TC
+          236
 
-    288 5807.10 - Tenunan
+        TC
+          5702.10
 
-    289 5807.90 - Lain-lain
+        TC
+          - "Kelem", "Schumacks", "Karamanie" dan babut tenunan tangan semacam itu
 
-    Kain jalinan dalam lembaran; kain perapih hiasan dalam lembaran, tanpa sulaman, selain rajutan atau kaitan;
+      TR
+        TC
+          237
 
-    jumbai, pompon dan barang semacam itu.
+        TC
+          5702.20
 
-    290 5808.10 - Kain jalinan dalam lembaran:
+        TC
+          - Penutup lantai dari serat kelapa (coir)
 
-    291 5808.90 - Lain-lain:
+      TR
+        TC
+        TC
+        TC
+          - Lainnya, dengan konstruksi bulu, belum jadi:
 
-    292 5809.00 Kain tenunan dari benang logam dan kain tenunan dari benang dilapisi logam dari pos 56.05, dari jenis yang
+      TR
+        TC
+          238
 
-    digunakan dalam pakaian, sebagai kain perabotan rumah atau untuk keperluan semacam itu, tidak dirinci atau
+        TC
+          5702.31
 
-    termasuk dalam pos lainnya.
+        TC
+          - - Dari wol atau bulu hewan halus
 
-    Kain sulaman dalam lembaran, strip atau motif.
+      TR
+        TC
+          239
 
-    293 5810.10 - Kain sulaman tanpa terlihat alasnya
+        TC
+          5702.32
 
-    - Kain sulaman lainnya:
+        TC
+          - - Dari bahan tekstil buatan
 
-    294 5810.91 - - Dari kapas
+      TR
+        TC
+          240
 
-    295 5810.92 - - Dari serat buatan
+        TC
+          5702.39
 
-    296 5810.99 - - Dari bahan tekstil lainnya
+        TC
+          - - Dari bahan tekstil lainnya:
 
-    297 5811.00 Produk tekstil dilapisi dalam lembaran, disusun dari satu atau lebih lapisan bahan tekstil disatukan dengan cara
+      TR
+        TC
+        TC
+        TC
+          - Lainnya, dengan konstruksi bulu, sudah jadi:
 
-    dijalin atau secara lain, selain kain sulaman dari pos 58.10.
+      TR
+        TC
+          241
 
-    Kain tekstil dilapisi dengan perekat atau zat mengandung pati, dari jenis yang digunakan untuk kulit buku atau
+        TC
+          5702.41
 
-    sejenisnya; kain kalkir; kanvas lukis siap pakai; buckram dan kain tekstil kaku semacam itu jenis yang
+        TC
+          - - Dari wol atau bulu hewan halus:
 
-    digunakan untuk dasar topi.
+      TR
+        TC
+          242
 
-    298 5901.10 - Kain tekstil dilapisi perekat atau zat mengandung pati, dari jenis yang digunakan untuk kulit luar buku atau sejenisnya
+        TC
+          5702.42
 
-    299 5901.90 - Lain-lain:
+        TC
+          - - Dari bahan tekstil buatan:
 
-    Kain untuk ban dari benang nilon atau poliamida lainnya, poliester atau rayon viskose berkekuatan tinggi.
+      TR
+        TC
+          243
 
-    300 5902.10 - Dari nilon atau poliamida lainnya:
+        TC
+          5702.49
 
-    301 5902.20 - Dari poliester:
+        TC
+          - - Dari bahan tekstil lainnya:
 
-    302 5902.90 - Lain-lain:
+      TR
+        TC
+        TC
+        TC
+          - Lainnya, bukan dengan konstruksi bulu, belum jadi:
 
-    Kain tekstil diresapi, dilapisi, ditutupi atau dilaminasi dengan plastik, selain yang dimaksud pada pos 59.02.
+      TR
+        TC
+          244
 
-    303 5903.10 - Dengan poli (vinil klorida):
+        TC
+          5702.51
 
-    304 5903.20 - Dengan poliuretan:
+        TC
+          - - Dari wol atau bulu hewan halus
 
-    305 5903.90 - Lain-lain:
+      TR
+        TC
+          245
 
-    Linoleum, dipotong menjadi bentuk maupun tidak; penutup lantai yang terdiri dari lapisan atau penutup di atas
+        TC
+          5702.52
 
-    dasar tekstil, dipotong menjadi bentuk maupun tidak.
+        TC
+          - - Dari bahan tekstil buatan
 
-    306 5904.10 - Linoleum
+      TR
+        TC
+          246
 
-    307 5904.90 - Lain-lain:
+        TC
+          5702.59
 
-    308 5905.00 Penutup dinding dari tekstil.
+        TC
+          - - Dari bahan tekstil lainnya:
 
-    Kain tekstil berkaret, selain yang dimaksud dalam pos 59.02.
+      TR
+        TC
+        TC
+        TC
+          - Lainnya, bukan dengan konstruksi bulu, sudah jadi:
 
-    309 5906.10 - Pita berperekat dengan lebar tidak melebihi 20 cm
+      TR
+        TC
+          247
 
-    - Lain-lain:
+        TC
+          5702.91
 
-    310 5906.91 - - Rajutan atau kaitan
+        TC
+          - - Dari wol atau bulu hewan halus:
 
-    311 5906.99 - - Lain-lain:
+      TR
+        TC
+          248
 
-    312 5907.00 Kain tekstil selain diresapi, dilapisi atau ditutupi; kanvas dilukis menjadi layar pentas, kain latar belakang studio
+        TC
+          5702.92
 
-    atausejenisnya.
+        TC
+          - - Dari bahan tekstil buatan:
 
-    313 5908.00 Sumbu, tenunan, anyaman atau rajutan dari tekstil untuk lampu, kompor, korek api, lilin atau sejenisnya; kaos
+      TR
+        TC
+          249
 
-    lampu gas pijar dan kain kaos lampu rajutan berbentuk tabung untuk kaos lampu gas, diresapi maupun tidak.
+        TC
+          5702.99
 
-    314 5909.00 Selang tekstil dan tabung tekstil semacam itu, dengan atau tanpa lapisan, pelindung atau aksesori dari bahan
+        TC
+          - - Dari bahan tekstil lainnya:
 
-    lain.
+      TR
+        TC
+        TC
+        TC
+          Karpet dan penutup lantai tekstil lainnya, berumbai, sudah jadi maupun belum.
 
-    315 5910.00 Ban atau belting penggerak atau pengangkut, dari bahan tekstil, diresapi, dilapisi, ditutupi atau dilaminasi
+      TR
+        TC
+          250
 
-    dengan plastik, atau diperkuat dengan logam atau bahan lain maupun tidak.
+        TC
+          5703.10
 
-    Produk dan barang tekstil untuk penggunaan teknis, dirinci dalam Catatan 7 pada Bab ini.
+        TC
+          - Dari wol atau bulu hewan halus:
 
-    316 5911.10 - Kain tekstil, kain kempa dan kain tenunan dilapisi kain kempa, dilapisi, ditutupi, atau dilaminasi dengan karet, kulit
+      TR
+        TC
+          251
 
-    samak atau bahan lain, dari jenis yang digunakan untuk "card clothing", dan kain semacam itu dari jenis yang digunakan
+        TC
+          5703.20
 
-    untuk keperluan teknis lainnya, termasuk kain pita yang dibuat dari beludru yang diresapi dengan karet, untuk menutup
+        TC
+          - Dari nilon atau poliamida lainnya:
 
-    weaving spindle (weaving beam)
+      TR
+        TC
+          252
 
-    317 5911.20 - Kain ayak, sudah jadi maupun belum
+        TC
+          5703.30
 
-    - Kain tekstil dan kain kempa, tanpa ujung atau dipasang alat penyambung, dari jenis yang digunakan dalam mesin
+        TC
+          - Dari bahan tekstil buatan lainnya:
 
-    pembuatan kertas atau mesin semacam itu (misalnya, untuk pulp atau semen asbes):
+      TR
+        TC
+          253
 
-    318 5911.31 - - Beratnya kurang dari 650 g/m2
+        TC
+          5703.90
 
-    319 5911.32 - - Beratnya 650 g/m2 atau lebih
+        TC
+          - Dari bahan tekstil lainnya:
 
-    320 5911.40 - Kain saring dari jenis yang digunakan dalam penyaringan minyak atau sejenisnya, termasuk yang terbuat dari rambut
+      TR
+        TC
+        TC
+        TC
+          Karpet dan penutup lantai tekstil lainnya, dari kain kempa, tidak berumbai atau tidak dibentuk flock, sudah jadi maupun belum.
 
-    manusia
+      TR
+        TC
+          254
 
-    321 5911.90 - Lain-lain:
+        TC
+          5704.10
 
-    Kain berbulu, termasuk kain "berbulu panjang" dan kain terry, rajutan atau kaitan.
+        TC
+          - Ubin, mempunyai luas permukaan maksimum 0,3 m2
 
-    322 6001.10 - Kain "berbulu panjang":
+      TR
+        TC
+          255
 
-    - Kain bulu bergelung:
+        TC
+          5704.90
 
-    323 6001.21 - - Dari kapas
+        TC
+          - Lain-lain
 
-    324 6001.22 - - Dari serat buatan:
+      TR
+        TC
+          256
 
-    325 6001.29 - - Dari bahan tekstil lainnya:
+        TC
+          5705.00
 
-    - Lain-lain:
+        TC
+          Karpet dan penutup lantai tekstil lainnya, sudah jadi maupun belum.
 
-    326 6001.91 - - Dari kapas:
+      TR
+        TC
+        TC
+        TC
+          Kain tenunan berbulu dan kain chenille, selain kain dari pos 58.02 atau 58.06.
 
-    327 6001.92 - - Dari serat buatan:
+      TR
+        TC
+          257
 
-    328 6001.99 - - Dari bahan tekstil lainnya:
+        TC
+          5801.10
 
-    Kain rajutan atau kaitan dengan lebar tidak melebihi 30 cm, mengandung benang elastomer atau benang karet
+        TC
+          - Dari wol atau bulu hewan halus:
 
-    5% atau lebih menurut beratnya, selain yang dimaksud dalam pos 60.01.
+      TR
+        TC
+        TC
+        TC
+          - Dari kapas:
 
-    329 6002.40 - Mengandung benang elastomer 5 % atau lebih menurut beratnya tetapi tidak mengandung benang karet
+      TR
+        TC
+          258
 
-    330 6002.90 - Lain-lain
+        TC
+          5801.21
 
-    Kain rajutan atau kaitan dengan lebar tidak melebihi 30 cm, selain yang dimaksud dalam pos 60.01 atau 60.02
+        TC
+          - - Kain bulu pakan tidak dipotong
 
-    331 6003.10 - Dari wol atau bulu hewan halus
+      TR
+        TC
+          259
 
-    332 6003.20 - Dari kapas
+        TC
+          5801.22
 
-    333 6003.30 - Dari serat sintetik
+        TC
+          - - Kain corduroy dipotong
 
-    334 6003.40 - Dari serat tiruan
+      TR
+        TC
+          260
 
-    335 6003.90 - Lain-lain
+        TC
+          5801.23
 
-    Kain rajutan atau kaitan dengan lebar melebihi 30 cm, mengandung benang elastomer atau benang karet 5 %
+        TC
+          - - Kain bulu pakan lainnya
 
-    atau lebih menurut beratnya, selain yang dimaksud dalam pos 60.01.
+      TR
+        TC
+          261
 
-    336 6004.10 - Mengandung benang elastomer 5 % atau lebih menurut beratnya tetapi tidak mengandung benang karet:
+        TC
+          5801.24
 
-    337 6004.90 - Lain-lain:
+        TC
+          - - Kain bulu lusi, épinglé (tidak dipotong)
 
-    Kain rajut lusi (termasuk kain yang dibuat dengan mesin rajut galon), selain yang dimaksud dalam pos 60.01
+      TR
+        TC
+          262
 
-    sampai dengan 60.04.
+        TC
+          5801.25
 
-    338 6005.10 - Dari wol atau bulu hewan halus
+        TC
+          - - Kain bulu lusi, dipotong
 
-    - Dari kapas:
+      TR
+        TC
+          263
 
-    339 6005.21 - - Tidak dikelantang atau dikelantang
+        TC
+          5801.26
 
-    340 6005.22 - - Dicelup
+        TC
+          - - Kain chenille
 
-    341 6005.23 - - Dari benang aneka warna
+      TR
+        TC
+        TC
+        TC
+          - Dari serat buatan:
 
-    342 6005.24 - - Dicetak
+      TR
+        TC
+          264
 
-    - Dari serat sintetik:
+        TC
+          5801.31
 
-    343 6005.31 - - Tidak dikelantang atau dikelantang:
+        TC
+          - - Kain bulu pakan tidak dipotong
 
-    344 6005.32 - - Dicelup:
+      TR
+        TC
+          265
 
-    345 6005.33 - - Dari benang aneka warna
+        TC
+          5801.32
 
-    346 6005.34 - - Dicetak:
+        TC
+          - - Kain corduroy dipotong
 
-    - Dari serat tiruan:
+      TR
+        TC
+          266
 
-    347 6005.41 - - Tidak dikelantang atau dikelantang
+        TC
+          5801.33
 
-    348 6005.42 - - Dicelup
+        TC
+          - - Kain bulu pakan lainnya
 
-    349 6005.43 - - Dari benang aneka warna
+      TR
+        TC
+          267
 
-    350 6005.44 - - Dicetak
+        TC
+          5801.34
 
-    351 6005.90 - Lain-lain
+        TC
+          - - Kain bulu lusi, épinglé (tidak dipotong)
 
-    Kain rajutan atau kaitan lainnya.
+      TR
+        TC
+          268
 
-    352 6006.10 - Dari wol atau bulu hewan halus
+        TC
+          5801.35
 
-    - Dari kapas:
+        TC
+          - - Kain bulu lusi, dipotong
 
-    353 6006.21 - - Tidak dikelantang atau dikelantang
+      TR
+        TC
+          269
 
-    354 6006.22 - - Dicelup
+        TC
+          5801.36
 
-    355 6006.23 - - Dari benang aneka warna
+        TC
+          - - Kain chenille
 
-    356 6006.24 - - Dicetak
+      TR
+        TC
+          270
 
-    - Dari serat sintetik:
+        TC
+          5801.90
 
-    357 6006.31 - - Tidak dikelantang atau dikelantang:
+        TC
+          - Dari bahan tekstil lainnya:
 
-    358 6006.32 - - Dicelup:
+      TR
+        TC
+        TC
+        TC
+          Terry towelling dan kain tenunan terry semacam itu, selain kain pita dari pos 58.06; kain tekstil berumbai, selain produk dari pos 57.03.
 
-    359 6006.33 - - Dari benang aneka warna
+      TR
+        TC
+        TC
+        TC
+          - Terry towelling dan kain tenunan terry semacam itu, dari kapas:
 
-    360 6006.34 - - Dicetak:
+      TR
+        TC
+          271
+
+        TC
+          5802.11
+
+        TC
+          - - Tidak dikelantang
+
+      TR
+        TC
+          272
+
+        TC
+          5802.19
+
+        TC
+          - - Lain-lain
+
+      TR
+        TC
+          273
+
+        TC
+          5802.20
+
+        TC
+          - Terry towelling dan kain tenunan terry semacam itu, dari bahan tekstil lainnya
+
+      TR
+        TC
+          274
+
+        TC
+          5802.30
+
+        TC
+          - Kain tekstil berumbai
+
+      TR
+        TC
+        TC
+        TC
+          Gauze, selain kain pita dari pos 58.06.
+
+      TR
+        TC
+          275
+
+        TC
+          5803.10
+
+        TC
+          - Dari kapas:
+
+      TR
+        TC
+          276
+
+        TC
+          5803.90
+
+        TC
+          - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          Kain tule dan kain jaring lainnya, tidak termasuk kain tenunan, rajutan atau kaitan; renda dalam lembaran, strip atau motif, selain kain dari pos 60.02 sampai dengan 60.06.
+
+      TR
+        TC
+          277
+
+        TC
+          5804.10
+
+        TC
+          - Kain tule dan kain jaring lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          - Renda dibuat secara mekanik:
+
+      TR
+        TC
+          278
+
+        TC
+          5804.21
+
+        TC
+          - - Dari serat buatan
+
+      TR
+        TC
+          279
+
+        TC
+          5804.29
+
+        TC
+          - - Dari bahan tekstil lainnya
+
+      TR
+        TC
+          280
+
+        TC
+          5804.30
+
+        TC
+          - Renda buatan tangan
+
+      TR
+        TC
+          281
+
+        TC
+          5805.00
+
+        TC
+          Permadani dinding tenunan tangan dari tipe Gobelin, Flander, Aubusson, Beauvais dan sejenisnya, dan permadani dinding dikerjakan dengan jarum (misalnya, bintik kecil, jeratan silang), sudah jadi maupun belum.
+
+      TR
+        TC
+        TC
+        TC
+          Kain pita tenunan, selain barang dari pos 58.07; kain pita terdiri dari benang lusi tanpa benang pakan yang digabungkan dengan perekat (bolduc).
+
+      TR
+        TC
+          282
+
+        TC
+          5806.10
+
+        TC
+          - Kain tenunan berbulu (termasuk terry towelling dan kain terry semacam itu) dan kain chenille:
+
+      TR
+        TC
+          283
+
+        TC
+          5806.20
+
+        TC
+          - Kain tenunan lainnya mengandung benang elastomer atau benang karet 5% atau lebih menurut beratnya
+
+      TR
+        TC
+        TC
+        TC
+          - Kain tenunan lainnya:
+
+      TR
+        TC
+          284
+
+        TC
+          5806.31
+
+        TC
+          - - Dari kapas:
+
+      TR
+        TC
+          285
+
+        TC
+          5806.32
+
+        TC
+          - - Dari serat buatan:
+
+      TR
+        TC
+          286
+
+        TC
+          5806.39
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+          287
+
+        TC
+          5806.40
+
+        TC
+          - Kain terdiri dari benang lusi tanpa benang pakan digabung dengan perekat (bolduc)
+
+      TR
+        TC
+        TC
+        TC
+          Label, lencana dan barang semacam itu dari bahan tekstil, dalam bentuk lembaran, strip atau dipotong menjadi berbentuk atau berukuran, tidak disulam.
+
+      TR
+        TC
+          288
+
+        TC
+          5807.10
+
+        TC
+          - Tenunan
+
+      TR
+        TC
+          289
+
+        TC
+          5807.90
+
+        TC
+          - Lain-lain
+
+      TR
+        TC
+        TC
+        TC
+          Kain jalinan dalam lembaran; kain perapih hiasan dalam lembaran, tanpa sulaman, selain rajutan atau kaitan; jumbai, pompon dan barang semacam itu.
+
+      TR
+        TC
+          290
+
+        TC
+          5808.10
+
+        TC
+          - Kain jalinan dalam lembaran:
+
+      TR
+        TC
+          291
+
+        TC
+          5808.90
+
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+          292
+
+        TC
+          5809.00
+
+        TC
+          Kain tenunan dari benang logam dan kain tenunan dari benang dilapisi logam dari pos 56.05, dari jenis yang digunakan dalam pakaian, sebagai kain perabotan rumah atau untuk keperluan semacam itu, tidak dirinci atau termasuk dalam pos lainnya.
+
+      TR
+        TC
+        TC
+        TC
+          Kain sulaman dalam lembaran, strip atau motif.
+
+      TR
+        TC
+          293
+
+        TC
+          5810.10
+
+        TC
+          - Kain sulaman tanpa terlihat alasnya
+
+      TR
+        TC
+        TC
+        TC
+          - Kain sulaman lainnya:
+
+      TR
+        TC
+          294
+
+        TC
+          5810.91
+
+        TC
+          - - Dari kapas
+
+      TR
+        TC
+          295
+
+        TC
+          5810.92
+
+        TC
+          - - Dari serat buatan
+
+      TR
+        TC
+          296
+
+        TC
+          5810.99
+
+        TC
+          - - Dari bahan tekstil lainnya
+
+      TR
+        TC
+          297
+
+        TC
+          5811.00
+
+        TC
+          Produk tekstil dilapisi dalam lembaran, disusun dari satu atau lebih lapisan bahan tekstil disatukan dengan cara dijalin atau secara lain, selain kain sulaman dari pos 58.10.
+
+      TR
+        TC
+        TC
+        TC
+          Kain tekstil dilapisi dengan perekat atau zat mengandung pati, dari jenis yang digunakan untuk kulit buku atau sejenisnya; kain kalkir; kanvas lukis siap pakai; buckram dan kain tekstil kaku semacam itu jenis yang digunakan untuk dasar topi.
+
+      TR
+        TC
+          298
+
+        TC
+          5901.10
+
+        TC
+          - Kain tekstil dilapisi perekat atau zat mengandung pati, dari jenis yang digunakan untuk kulit luar buku atau sejenisnya
+
+      TR
+        TC
+          299
+
+        TC
+          5901.90
+
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+        TC
+        TC
+          Kain untuk ban dari benang nilon atau poliamida lainnya, poliester atau rayon viskose berkekuatan tinggi.
+
+      TR
+        TC
+          300
+
+        TC
+          5902.10
+
+        TC
+          - Dari nilon atau poliamida lainnya:
+
+      TR
+        TC
+          301
+
+        TC
+          5902.20
+
+        TC
+          - Dari poliester:
+
+      TR
+        TC
+          302
+
+        TC
+          5902.90
+
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+        TC
+        TC
+          Kain tekstil diresapi, dilapisi, ditutupi atau dilaminasi dengan plastik, selain yang dimaksud pada pos 59.02.
+
+      TR
+        TC
+          303
+
+        TC
+          5903.10
+
+        TC
+          - Dengan poli (vinil klorida):
+
+      TR
+        TC
+          304
+
+        TC
+          5903.20
+
+        TC
+          - Dengan poliuretan:
+
+      TR
+        TC
+          305
+
+        TC
+          5903.90
+
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+        TC
+        TC
+          Linoleum, dipotong menjadi bentuk maupun tidak; penutup lantai yang terdiri dari lapisan atau penutup di atas dasar tekstil, dipotong menjadi bentuk maupun tidak.
+
+      TR
+        TC
+          306
+
+        TC
+          5904.10
+
+        TC
+          - Linoleum
+
+      TR
+        TC
+          307
+
+        TC
+          5904.90
+
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+          308
+
+        TC
+          5905.00
+
+        TC
+          Penutup dinding dari tekstil.
+
+      TR
+        TC
+        TC
+        TC
+          Kain tekstil berkaret, selain yang dimaksud dalam pos 59.02.
+
+      TR
+        TC
+          309
+
+        TC
+          5906.10
+
+        TC
+          - Pita berperekat dengan lebar tidak melebihi 20 cm
+
+      TR
+        TC
+        TC
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+          310
+
+        TC
+          5906.91
+
+        TC
+          - - Rajutan atau kaitan
+
+      TR
+        TC
+          311
+
+        TC
+          5906.99
+
+        TC
+          - - Lain-lain:
+
+      TR
+        TC
+          312
+
+        TC
+          5907.00
+
+        TC
+          Kain tekstil selain diresapi, dilapisi atau ditutupi; kanvas dilukis menjadi layar pentas, kain latar belakang studio atausejenisnya.
+
+      TR
+        TC
+          313
+
+        TC
+          5908.00
+
+        TC
+          Sumbu, tenunan, anyaman atau rajutan dari tekstil untuk lampu, kompor, korek api, lilin atau sejenisnya; kaos lampu gas pijar dan kain kaos lampu rajutan berbentuk tabung untuk kaos lampu gas, diresapi maupun tidak.
+
+      TR
+        TC
+          314
+
+        TC
+          5909.00
+
+        TC
+          Selang tekstil dan tabung tekstil semacam itu, dengan atau tanpa lapisan, pelindung atau aksesori dari bahan lain.
+
+      TR
+        TC
+          315
+
+        TC
+          5910.00
+
+        TC
+          Ban atau belting penggerak atau pengangkut, dari bahan tekstil, diresapi, dilapisi, ditutupi atau dilaminasi dengan plastik, atau diperkuat dengan logam atau bahan lain maupun tidak.
+
+      TR
+        TC
+        TC
+        TC
+          Produk dan barang tekstil untuk penggunaan teknis, dirinci dalam Catatan 7 pada Bab ini.
+
+      TR
+        TC
+          316
+
+        TC
+          5911.10
+
+        TC
+          - Kain tekstil, kain kempa dan kain tenunan dilapisi kain kempa, dilapisi, ditutupi, atau dilaminasi dengan karet, kulit samak atau bahan lain, dari jenis yang digunakan untuk "card clothing", dan kain semacam itu dari jenis yang digunakan untuk keperluan teknis lainnya, termasuk kain pita yang dibuat dari beludru yang diresapi dengan karet, untuk menutup weaving spindle (weaving beam)
+
+      TR
+        TC
+          317
+
+        TC
+          5911.20
+
+        TC
+          - Kain ayak, sudah jadi maupun belum
+
+      TR
+        TC
+        TC
+        TC
+          - Kain tekstil dan kain kempa, tanpa ujung atau dipasang alat penyambung, dari jenis yang digunakan dalam mesin pembuatan kertas atau mesin semacam itu (misalnya, untuk pulp atau semen asbes):
+
+      TR
+        TC
+          318
+
+        TC
+          5911.31
+
+        TC
+          - - Beratnya kurang dari 650 g/m2
+
+      TR
+        TC
+          319
+
+        TC
+          5911.32
+
+        TC
+          - - Beratnya 650 g/m2 atau lebih
+
+      TR
+        TC
+          320
+
+        TC
+          5911.40
+
+        TC
+          - Kain saring dari jenis yang digunakan dalam penyaringan minyak atau sejenisnya, termasuk yang terbuat dari rambut manusia
+
+      TR
+        TC
+          321
+
+        TC
+          5911.90
+
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+        TC
+        TC
+          Kain berbulu, termasuk kain "berbulu panjang" dan kain terry, rajutan atau kaitan.
+
+      TR
+        TC
+          322
+
+        TC
+          6001.10
+
+        TC
+          - Kain "berbulu panjang":
+
+      TR
+        TC
+        TC
+        TC
+          - Kain bulu bergelung:
+
+      TR
+        TC
+          323
+
+        TC
+          6001.21
+
+        TC
+          - - Dari kapas
+
+      TR
+        TC
+          324
+
+        TC
+          6001.22
+
+        TC
+          - - Dari serat buatan:
+
+      TR
+        TC
+          325
+
+        TC
+          6001.29
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+          326
+
+        TC
+          6001.91
+
+        TC
+          - - Dari kapas:
+
+      TR
+        TC
+          327
+
+        TC
+          6001.92
+
+        TC
+          - - Dari serat buatan:
+
+      TR
+        TC
+          328
+
+        TC
+          6001.99
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          Kain rajutan atau kaitan dengan lebar tidak melebihi 30 cm, mengandung benang elastomer atau benang karet 5% atau lebih menurut beratnya, selain yang dimaksud dalam pos 60.01.
+
+      TR
+        TC
+          329
+
+        TC
+          6002.40
+
+        TC
+          - Mengandung benang elastomer 5 % atau lebih menurut beratnya tetapi tidak mengandung benang karet
+
+      TR
+        TC
+          330
+
+        TC
+          6002.90
+
+        TC
+          - Lain-lain
+
+      TR
+        TC
+        TC
+        TC
+          Kain rajutan atau kaitan dengan lebar tidak melebihi 30 cm, selain yang dimaksud dalam pos 60.01 atau 60.02
+
+      TR
+        TC
+          331
+
+        TC
+          6003.10
+
+        TC
+          - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+          332
+
+        TC
+          6003.20
+
+        TC
+          - Dari kapas
+
+      TR
+        TC
+          333
+
+        TC
+          6003.30
+
+        TC
+          - Dari serat sintetik
+
+      TR
+        TC
+          334
+
+        TC
+          6003.40
+
+        TC
+          - Dari serat tiruan
+
+      TR
+        TC
+          335
+
+        TC
+          6003.90
+
+        TC
+          - Lain-lain
+
+      TR
+        TC
+        TC
+        TC
+          Kain rajutan atau kaitan dengan lebar melebihi 30 cm, mengandung benang elastomer atau benang karet 5 % atau lebih menurut beratnya, selain yang dimaksud dalam pos 60.01.
+
+      TR
+        TC
+          336
+
+        TC
+          6004.10
+
+        TC
+          - Mengandung benang elastomer 5 % atau lebih menurut beratnya tetapi tidak mengandung benang karet:
+
+      TR
+        TC
+          337
+
+        TC
+          6004.90
+
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+        TC
+        TC
+          Kain rajut lusi (termasuk kain yang dibuat dengan mesin rajut galon), selain yang dimaksud dalam pos 60.01 sampai dengan 60.04.
+
+      TR
+        TC
+          338
+
+        TC
+          6005.10
+
+        TC
+          - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+        TC
+        TC
+          - Dari kapas:
+
+      TR
+        TC
+          339
+
+        TC
+          6005.21
+
+        TC
+          - - Tidak dikelantang atau dikelantang
+
+      TR
+        TC
+          340
+
+        TC
+          6005.22
+
+        TC
+          - - Dicelup
+
+      TR
+        TC
+          341
+
+        TC
+          6005.23
+
+        TC
+          - - Dari benang aneka warna
+
+      TR
+        TC
+          342
+
+        TC
+          6005.24
+
+        TC
+          - - Dicetak
+
+      TR
+        TC
+        TC
+        TC
+          - Dari serat sintetik:
+
+      TR
+        TC
+          343
+
+        TC
+          6005.31
+
+        TC
+          - - Tidak dikelantang atau dikelantang:
+
+      TR
+        TC
+          344
+
+        TC
+          6005.32
+
+        TC
+          - - Dicelup:
+
+      TR
+        TC
+          345
+
+        TC
+          6005.33
+
+        TC
+          - - Dari benang aneka warna
+
+      TR
+        TC
+          346
+
+        TC
+          6005.34
+
+        TC
+          - - Dicetak:
+
+      TR
+        TC
+        TC
+        TC
+          - Dari serat tiruan:
+
+      TR
+        TC
+          347
+
+        TC
+          6005.41
+
+        TC
+          - - Tidak dikelantang atau dikelantang
+
+      TR
+        TC
+          348
+
+        TC
+          6005.42
+
+        TC
+          - - Dicelup
+
+      TR
+        TC
+          349
+
+        TC
+          6005.43
+
+        TC
+          - - Dari benang aneka warna
+
+      TR
+        TC
+          350
+
+        TC
+          6005.44
+
+        TC
+          - - Dicetak
+
+      TR
+        TC
+          351
+
+        TC
+          6005.90
+
+        TC
+          - Lain-lain
+
+      TR
+        TC
+        TC
+        TC
+          Kain rajutan atau kaitan lainnya.
+
+      TR
+        TC
+          352
+
+        TC
+          6006.10
+
+        TC
+          - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+        TC
+        TC
+          - Dari kapas:
+
+      TR
+        TC
+          353
+
+        TC
+          6006.21
+
+        TC
+          - - Tidak dikelantang atau dikelantang
+
+      TR
+        TC
+          354
+
+        TC
+          6006.22
+
+        TC
+          - - Dicelup
+
+      TR
+        TC
+          355
+
+        TC
+          6006.23
+
+        TC
+          - - Dari benang aneka warna
+
+      TR
+        TC
+          356
+
+        TC
+          6006.24
+
+        TC
+          - - Dicetak
+
+      TR
+        TC
+        TC
+        TC
+          - Dari serat sintetik:
+
+      TR
+        TC
+          357
+
+        TC
+          6006.31
+
+        TC
+          - - Tidak dikelantang atau dikelantang:
+
+      TR
+        TC
+          358
+
+        TC
+          6006.32
+
+        TC
+          - - Dicelup:
+
+      TR
+        TC
+          359
+
+        TC
+          6006.33
+
+        TC
+          - - Dari benang aneka warna
+
+      TR
+        TC
+          360
+
+        TC
+          6006.34
+
+        TC
+          - - Dicetak:
+
 
     - Dari serat tiruan:
 
@@ -3854,83 +7722,207 @@ ATTACHMENT Lampiran
 
     tekstil
 
-    HS 2002 Uraian Barang
+    TABLE
+      TR
+        TC
+        TC
+          HS 2002
 
-    - Gumpalan kapas,kasa,pembalut dan barang semacam itu (misalnya, perban, plester berperekat,tapal
+        TC
+          Uraian Barang
 
-    obat),diresapi atau dilapisi dengan zat farmasi atau disiapkan dalam bentuk atau kemasan untuk penjualan
+      TR
+        TC
+        TC
+        TC
+          - Gumpalan kapas,kasa,pembalut dan barang semacam itu (misalnya, perban, plester berperekat,tapal obat),diresapi atau dilapisi dengan zat farmasi atau disiapkan dalam bentuk atau kemasan untuk penjualan eceran untuk keperluan media, pembedahan, perawatan gigi, atau veteriner.
 
-    eceran untuk keperluan media, pembedahan, perawatan gigi, atau veteriner.
+      TR
+        TC
+          1
 
-    1 3005.90 - Lain-lain:
+        TC
+          3005.90
 
-    Pelat, lembaran, film, foil dan strip, dari plastik.
+        TC
+          - Lain-lain:
 
-    - Seluler:
+      TR
+        TC
+        TC
+        TC
+          Pelat, lembaran, film, foil dan strip, dari plastik.
 
-    3921.12 - - Dari polimer vinil klorida
+      TR
+        TC
+        TC
+        TC
+          - Seluler:
 
-    2 ex. (Kain tenun, rajut atau bukan-kain tenunan dilapisi, ditutupi atau dilaminasi dengan plastik)
+      TR
+        TC
+        TC
+          3921.12
 
-    3921.12
+        TC
+          - - Dari polimer vinil klorida
 
-    3921.13 - - Dari poliuretan:
+      TR
+        TC
+          2
 
-    3 ex. (Kain tenun, rajut atau bukan-kain tenunan dilapisi, ditutupi atau dilaminasi dengan plastik)
+        TC
+          ex.
 
-    3921.13
+        TC
+          (Kain tenun, rajut atau bukan-kain tenunan dilapisi, ditutupi atau dilaminasi dengan plastik)
 
-    3921.90 - Lain-lain:
+      TR
+        TC
+        TC
+          3921.12 3921.13
 
-    4 ex. (Kain tenun, rajut atau bukan-kain tenunan dilapisi, ditutupi atau dilaminasi dengan plastik)
+        TC
+          - - Dari poliuretan:
 
-    3921.90
+      TR
+        TC
+          3
 
-    Peti, kopor, tas perempuan, tas eksekutif, tas kantor, tas sekolah, dompet kacamata, tas teropong, tas kamera,
+        TC
+          ex.
 
-    tas peralatan musik, kopor senjata, sarung pistol dan kemasan semacam itu; tas untuk bepergian, tas makanan
+        TC
+          (Kain tenun, rajut atau bukan-kain tenunan dilapisi, ditutupi atau dilaminasi dengan plastik)
 
-    dan minuman bersekat, tas rias, ransel, tas tangan, tas belanja, dompet, pundi, tempat peta, tempat rokok,
+      TR
+        TC
+        TC
+          3921.13 3921.90
 
-    kantong tembakau, tas perkakas, tas olah raga, tempat botol, kotak perhiasan, kotak bedak, tempat pisau dan
+        TC
+          - Lain-lain:
 
-    kemasan semacam itu dari kulit samak atau dari kulit komposisi, dengan lembaran dari plastik, atau dari bahan
+      TR
+        TC
+          4
 
-    tekstil, atau dari serat vulkanisasi atau dari kertas karton seluruhnya atau sebagian besar dibungkus bahan
+        TC
+          ex.
 
-    tersebut atau dengan kertas.
+        TC
+          (Kain tenun, rajut atau bukan-kain tenunan dilapisi, ditutupi atau dilaminasi dengan plastik)
 
-    - Peti, kopor, tas perempuan, tas eksekutif, tas kantor, tas sekolah dan kemasan semacam Itu:
+      TR
+        TC
+        TC
+          3921.90
 
-    4202.12 - - Dengan permukaan luar dari plastik atau bahan tekstil:
+        TC
+          Peti, kopor, tas perempuan, tas eksekutif, tas kantor, tas sekolah, dompet kacamata, tas teropong, tas kamera, tas peralatan musik, kopor senjata, sarung pistol dan kemasan semacam itu; tas untuk bepergian, tas makanan dan minuman bersekat, tas rias, ransel, tas tangan, tas belanja, dompet, pundi, tempat peta, tempat rokok, kantong tembakau, tas perkakas, tas olah raga, tempat botol, kotak perhiasan, kotak bedak, tempat pisau dan kemasan semacam itu dari kulit samak atau dari kulit komposisi, dengan lembaran dari plastik, atau dari bahan tekstil, atau dari serat vulkanisasi atau dari kertas karton seluruhnya atau sebagian besar dibungkus bahan tersebut atau dengan kertas.
 
-    5 ex. (Koper, tas dan barang datar dengan permukaan luar terutama dari bahan tekstil)
+      TR
+        TC
+        TC
+        TC
+          - Peti, kopor, tas perempuan, tas eksekutif, tas kantor, tas sekolah dan kemasan semacam Itu:
 
-    4202.12
+      TR
+        TC
+        TC
+          4202.12
 
-    - Tas tangan, dengan tali bahu maupun tidak, termasuk yang tanpa gagang:
+        TC
+          - - Dengan permukaan luar dari plastik atau bahan tekstil:
 
-    4202.22 - - Dengan permukaan luar dari lembaran plastik atau dari bahan tekstil
+      TR
+        TC
+          5
 
-    6 ex. (Koper, tas dan barang datar dengan permukaan luar terutama dari bahan tekstil)
+        TC
+          ex.
 
-    4202.22
+        TC
+          (Koper, tas dan barang datar dengan permukaan luar terutama dari bahan tekstil)
 
-    - Barang dari jenis yang biasa dibawa dalam saku atau dalam tas tangan:
+      TR
+        TC
+        TC
+          4202.12
 
-    4202.32 - - Dengan permukaan luar dari lembaran plastik atau dari bahan tekstil
+        TC
+          - Tas tangan, dengan tali bahu maupun tidak, termasuk yang tanpa gagang:
 
-    7 ex. (Koper, tas dan barang datar dengan permukaan luar terutama dari bahan tekstil)
+      TR
+        TC
+        TC
+          4202.22
 
-    4202.32
+        TC
+          - - Dengan permukaan luar dari lembaran plastik atau dari bahan tekstil
 
-    - Lain-lain:
+      TR
+        TC
+          6
 
-    4202.92 - - Dengan permukaan luar dari lembaran plastik atau dari bahan tekstil:
+        TC
+          ex.
 
-    8 ex. (Koper, tas dan barang datar dengan permukaan luar terutama dari bahan tekstil)
+        TC
+          (Koper, tas dan barang datar dengan permukaan luar terutama dari bahan tekstil)
 
-    4202.92
+      TR
+        TC
+        TC
+          4202.22
+
+        TC
+          - Barang dari jenis yang biasa dibawa dalam saku atau dalam tas tangan:
+
+      TR
+        TC
+        TC
+          4202.32
+
+        TC
+          - - Dengan permukaan luar dari lembaran plastik atau dari bahan tekstil
+
+      TR
+        TC
+          7
+
+        TC
+          ex.
+
+        TC
+          (Koper, tas dan barang datar dengan permukaan luar terutama dari bahan tekstil)
+
+      TR
+        TC
+        TC
+          4202.32
+
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+        TC
+          4202.92
+
+        TC
+          - - Dengan permukaan luar dari lembaran plastik atau dari bahan tekstil:
+
+      TR
+        TC
+          8
+
+        TC
+          ex. 4202.92
+
+        TC
+          (Koper, tas dan barang datar dengan permukaan luar terutama dari bahan tekstil)
+
 
     Mantel panjang, car-coat, jubah bertopi,jubah,anorak (termasuk jaket-ski), wind-cheater,wind-jaket dan barang
 
@@ -4032,323 +8024,1371 @@ ATTACHMENT Lampiran
 
     42 6104.33 - - Dari serat sintetik
 
-    43 6104.39 - - Dari bahan tekstil lainnya
+    TABLE
+      TR
+        TC
+          43
 
-    - Gaun:
+        TC
+          6104.39
 
-    44 6104.41 - - Dari wol atau bulu hewan halus
+        TC
+          - - Dari bahan tekstil lainnya
 
-    45 6104.42 - - Dari kapas
+      TR
+        TC
+        TC
+        TC
+          - Gaun:
 
-    46 6104.43 - - Dari serat sintetik
+      TR
+        TC
+          44
 
-    47 6104.44 - - Dari serat tiruan
+        TC
+          6104.41
 
-    48 6104.49 - - Dari bahan tekstil lainnya
+        TC
+          - - Dari wol atau bulu hewan halus
 
-    - Rok dan rok terpisah:
+      TR
+        TC
+          45
 
-    49 6104.51 - - Dari wol atau bulu hewan halus
+        TC
+          6104.42
 
-    50 6104.52 - - Dari kapas
+        TC
+          - - Dari kapas
 
-    51 6104.53 - - Dari serat sintetik
+      TR
+        TC
+          46
 
-    52 6104.59 - - Dari bahan tekstil lainnya
+        TC
+          6104.43
 
-    - Celana panjang, pakaian terusan berpenutup di depan dan bertali, Celana panjang sampai lutut dan celana pendek:
+        TC
+          - - Dari serat sintetik
 
-    53 6104.61 - - Dari wol atau bulu hewan halus
+      TR
+        TC
+          47
 
-    54 6104.62 - - Dari kapas
+        TC
+          6104.44
 
-    55 6104.63 - - Dari serat sintetik
+        TC
+          - - Dari serat tiruan
 
-    56 6104.69 - - Dari bahan tekstil lainnya
+      TR
+        TC
+          48
 
-    Kemeja pria atau anak laki-laki, rajutan atau kaitan.
+        TC
+          6104.49
 
-    57 6105.10 - Dari kapas
+        TC
+          - - Dari bahan tekstil lainnya
 
-    58 6105.20 - Dari serat buatan:
+      TR
+        TC
+        TC
+        TC
+          - Rok dan rok terpisah:
 
-    59 6105.90 - Dari bahan tekstil lainnya
+      TR
+        TC
+          49
 
-    Blus, kemeja dan kemeja blus, untuk wanita atau anak perempuan, rajutan atau kaitan.
+        TC
+          6104.51
 
-    60 6106.10 - Dari kapas
+        TC
+          - - Dari wol atau bulu hewan halus
 
-    61 6106.20 - Dari serat buatan
+      TR
+        TC
+          50
 
-    62 6106.90 - Dari bahan tekstil lainnya
+        TC
+          6104.52
 
-    Celana kolor, celana dalam, kemeja tidur, piama, pakaian mandi, dressing gown dan barang semacam itu, untuk
+        TC
+          - - Dari kapas
 
-    pria atau anak laki-laki, rajutan atau kaitan.
+      TR
+        TC
+          51
 
-    - Celana kolor dan celana dalam:
+        TC
+          6104.53
 
-    63 6107.11 - - Dari kapas
+        TC
+          - - Dari serat sintetik
 
-    64 6107.12 - - Dari serat buatan
+      TR
+        TC
+          52
 
-    65 6107.19 - - Dari bahan tekstil lainnya
+        TC
+          6104.59
 
-    - Kemeja tidur dan piyama:
+        TC
+          - - Dari bahan tekstil lainnya
 
-    66 6107.21 - - Dari kapas
+      TR
+        TC
+        TC
+        TC
+          - Celana panjang, pakaian terusan berpenutup di depan dan bertali, Celana panjang sampai lutut dan celana pendek:
 
-    67 6107.22 - - Dari serat buatan
+      TR
+        TC
+          53
 
-    68 6107.29 - - Dari bahan tekstil lainnya
+        TC
+          6104.61
 
-    - Lain-lain:
+        TC
+          - - Dari wol atau bulu hewan halus
 
-    69 6107.91 - - Dari kapas
+      TR
+        TC
+          54
 
-    70 6107.92 - - Dari serat buatan
+        TC
+          6104.62
 
-    71 6107.99 - - Dari bahan tekstil lainnya
+        TC
+          - - Dari kapas
 
-    Rok dalam, petticoat, celana dalam, panty, gaun malam, piama, gaun rumah, pakaian mandi, dressing gown dan
+      TR
+        TC
+          55
 
-    barang semacam itu, untuk wanita dan anak perempuan, rajutan atau kaitan.
+        TC
+          6104.63
 
-    - Rok dalam dan petticoat:
+        TC
+          - - Dari serat sintetik
 
-    72 6108.11 - - Dari serat buatan
+      TR
+        TC
+          56
 
-    73 6108.19 - - Dari bahan tekstil lainnya:
+        TC
+          6104.69
 
-    - Celana dalam dan panty:
+        TC
+          - - Dari bahan tekstil lainnya
 
-    74 6108.21 - - Dari kapas
+      TR
+        TC
+        TC
+        TC
+          Kemeja pria atau anak laki-laki, rajutan atau kaitan.
 
-    75 6108.22 - - Dari serat buatan
+      TR
+        TC
+          57
 
-    76 6108.29 - - Dari bahan tekstil lainnya
+        TC
+          6105.10
 
-    - Gaun tidur dan piyama:
+        TC
+          - Dari kapas
 
-    77 6108.31 - - Dari kapas
+      TR
+        TC
+          58
 
-    78 6108.32 - - Dari serat buatan
+        TC
+          6105.20
 
-    79 6108.39 - - Dari bahan tekstil lainnya
+        TC
+          - Dari serat buatan:
 
-    - Lain-lain:
+      TR
+        TC
+          59
 
-    80 6108.91 - - Dari kapas
+        TC
+          6105.90
 
-    81 6108.92 - - Dari serat buatan
+        TC
+          - Dari bahan tekstil lainnya
 
-    82 6108.99 - - Dari bahan tekstil lainnya
+      TR
+        TC
+        TC
+        TC
+          Blus, kemeja dan kemeja blus, untuk wanita atau anak perempuan, rajutan atau kaitan.
 
-    T-shirt, singlet dan kaus kutang lainnya, rajutan atau kaitan.
+      TR
+        TC
+          60
 
-    83 6109.10 - Dari kapas:
+        TC
+          6106.10
 
-    84 6109.90 - Dari bahan tekstil lainnya:
+        TC
+          - Dari kapas
 
-    Jersey, pullover, cardigan, rompi dan barang semacam itu, rajutan atau kaitan.
+      TR
+        TC
+          61
 
-    - Dari wol atau bulu hewan halus:
+        TC
+          6106.20
 
-    85 6110.11 - - Dari wol
+        TC
+          - Dari serat buatan
 
-    86 6110.12 - - Dari kambing Kashmir
+      TR
+        TC
+          62
 
-    87 6110.19 - - Lain-lain
+        TC
+          6106.90
 
-    88 6110.20 - Dari kapas
+        TC
+          - Dari bahan tekstil lainnya
 
-    89 6110.30 - Dari serat buatan
+      TR
+        TC
+        TC
+        TC
+          Celana kolor, celana dalam, kemeja tidur, piama, pakaian mandi, dressing gown dan barang semacam itu, untuk pria atau anak laki-laki, rajutan atau kaitan.
 
-    90 6110.90 - Dari bahan tekstil lainnya
+      TR
+        TC
+        TC
+        TC
+          - Celana kolor dan celana dalam:
 
-    Garmen dan aksesori pakaian untuk bayi, rajutan atau kaitan.
+      TR
+        TC
+          63
 
-    91 6111.10 - Dari wol atau bulu hewan halus:
+        TC
+          6107.11
 
-    92 6111.20 - Dari kapas:
+        TC
+          - - Dari kapas
 
-    93 6111.30 - Dari serat sintetik:
+      TR
+        TC
+          64
 
-    94 6111.90 - Dari bahan tekstil lainnya:
+        TC
+          6107.12
 
-    Track suit, ski suit dan pakaian renang, rajutan atau kaitan.
+        TC
+          - - Dari serat buatan
 
-    95 6112.11 - - Dari kapas
+      TR
+        TC
+          65
 
-    96 6112.12 - - Dari serat sintetik
+        TC
+          6107.19
 
-    97 6112.19 - - Dari bahan tekstil lainnya
+        TC
+          - - Dari bahan tekstil lainnya
 
-    98 6112.20 - Ski suit
+      TR
+        TC
+        TC
+        TC
+          - Kemeja tidur dan piyama:
 
-    - Pakaian renang pria atau anak laki-laki:
+      TR
+        TC
+          66
 
-    99 6112.31 - - Dari serat sintetik
+        TC
+          6107.21
 
-    100 6112.39 - - Dari bahan tekstil lainnya:
+        TC
+          - - Dari kapas
 
-    - Pakaian renang wanita atau anak perempuan:
+      TR
+        TC
+          67
 
-    101 6112.41 - - Dari serat sintetik
+        TC
+          6107.22
 
-    102 6112.49 - - Dari bahan tekstil lainnya
+        TC
+          - - Dari serat buatan
 
-    103 6113.00 Garmen, dibuat dari kain rajutan atau kaitan dari pos 59.03, 59.06 atau 59.07.
+      TR
+        TC
+          68
 
-    Garmen lainnya, rajutan atau kaitan.
+        TC
+          6107.29
 
-    104 6114.10 - Dari wol atau bulu hewan halus
+        TC
+          - - Dari bahan tekstil lainnya
 
-    105 6114.20 - Dari kapas
+      TR
+        TC
+        TC
+        TC
+          - Lain-lain:
 
-    106 6114.30 - Dari serat buatan
+      TR
+        TC
+          69
 
-    107 6114.90 - Dari bahan tekstil lainnya
+        TC
+          6107.91
 
-    Panty hose, tight, stocking, sock dan kaus kaki lainnya, termasuk kaus kaki dikempa bergradasi (misalnya,
+        TC
+          - - Dari kapas
 
-    stocking untuk penderita varises) dan alas kaki tanpa sol, rajutan atau kaitan.
+      TR
+        TC
+          70
 
-    - Panty hose dan tight lainnya:
+        TC
+          6107.92
 
-    108 6115.11 - - Dari serat sintetik, ukuran tiap 'benang tunggal kurang dari 67 desiteks
+        TC
+          - - Dari serat buatan
 
-    109 6115.12 - - Dari serat sintetik, ukuran tiap benang tunggal kurang dari 67 desiteks atau lebih:
+      TR
+        TC
+          71
 
-    110 6115.19 - - Dari bahan tekstil lainnya:
+        TC
+          6107.99
 
-    111 6115.20 - Kaus kaki panjang atau sampai lutut untuk wanita, ukuran tiap benang tunggal kurang dari 67 desiteks:
+        TC
+          - - Dari bahan tekstil lainnya
 
-    - Lain-lain:
+      TR
+        TC
+        TC
+        TC
+          Rok dalam, petticoat, celana dalam, panty, gaun malam, piama, gaun rumah, pakaian mandi, dressing gown dan barang semacam itu, untuk wanita dan anak perempuan, rajutan atau kaitan.
 
-    112 6115.91 - - Dari wol atau bulu hewan halus:
+      TR
+        TC
+        TC
+        TC
+          - Rok dalam dan petticoat:
 
-    113 6115.92 - - Dari kapas:
+      TR
+        TC
+          72
 
-    114 6115.93 - - Dari serat sintetik:
+        TC
+          6108.11
 
-    115 6115.99 - - Dari bahan tekstil lainnya:
+        TC
+          - - Dari serat buatan
 
-    Sarung tangan, mitten dan mitt, rajutan atau kaitan.
+      TR
+        TC
+          73
 
-    116 6116.10 - Diresapi, dilapisi atau ditutupi dengan plastik atau karet
+        TC
+          6108.19
 
-    - Lain-lain:
+        TC
+          - - Dari bahan tekstil lainnya:
 
-    117 6116.91 - - Dari wol atau bulu hewan halus
+      TR
+        TC
+        TC
+        TC
+          - Celana dalam dan panty:
 
-    118 6116.92 - - Dari kapas
+      TR
+        TC
+          74
 
-    119 6116.93 - - Dari serat sintetik
+        TC
+          6108.21
 
-    120 6116.99 - - Dari bahan tekstil lainnya
+        TC
+          - - Dari kapas
 
-    Aksesori pakaian jadi lainnya, rajutan atau kaitan; bagian dari garmen atau bagian dari pakaian, rajutan atau
+      TR
+        TC
+          75
 
-    kaitan.
+        TC
+          6108.22
 
-    121 6117.10 - Syal, scarf, muffler, mantilla, veil dan sejenisnya:
+        TC
+          - - Dari serat buatan
 
-    122 6117.20 - Dasi, dasi kupu-kupu dan cravat:
+      TR
+        TC
+          76
 
-    123 6117.80 - Aksesori lainnya:
+        TC
+          6108.29
 
-    124 6117.90 - Bagian
+        TC
+          - - Dari bahan tekstil lainnya
 
-    Mantel panjang, car coat, jubah bertopi, cloak, anorak (termasuk jaket ski) wind-cheater, wind-jaket dan barang
+      TR
+        TC
+        TC
+        TC
+          - Gaun tidur dan piyama:
 
-    semacam itu, untuk pria atau anak laki-laki, selain yang dimaksud dalam pos 62.03.
+      TR
+        TC
+          77
 
-    - Mantel panjang, jas hujan, car-coat, jubah bertopi, cloak dan barang semacam itu:
+        TC
+          6108.31
 
-    125 6201.11 - - Dari wol atau bulu hewan halus
+        TC
+          - - Dari kapas
 
-    126 6201.12 - - Dari kapas
+      TR
+        TC
+          78
 
-    127 6201.13 - - Dari serat buatan
+        TC
+          6108.32
 
-    128 6201.19 - - Dari bahan tekstil lainnya:
+        TC
+          - - Dari serat buatan
 
-    - Lain-lain:
+      TR
+        TC
+          79
 
-    129 6201.91 - - Dari wol atau bulu hewan halus
+        TC
+          6108.39
 
-    130 6201.92 - - Dari kapas
+        TC
+          - - Dari bahan tekstil lainnya
 
-    131 6201.93 - - Dari serat buatan
+      TR
+        TC
+        TC
+        TC
+          - Lain-lain:
 
-    132 6201.99 - - Dari bahan tekstil lainnya:
+      TR
+        TC
+          80
 
-    Mantel panjang, car-coat, jubah bertopi, cloak, anorak (termasuk jaket ski), wind-cheater, wind-jaket dan
+        TC
+          6108.91
 
-    barang semacam itu, untuk wanita atau anak perempuan, selain yang dimaksud dalam pos 62.04.
+        TC
+          - - Dari kapas
 
-    - Mantel panjang, jas hujan, car-coats, jubah bertopi, cloak dan barang semacam itu:
+      TR
+        TC
+          81
 
-    133 6202.11 - - Dari wol atau bulu hewan halus
+        TC
+          6108.92
 
-    134 6202.12 - - Dari kapas
+        TC
+          - - Dari serat buatan
 
-    135 6202.13 - - Dari serat buatan
+      TR
+        TC
+          82
 
-    136 6202.19 - - Dari bahan tekstil lainnya:
+        TC
+          6108.99
 
-    - Lain-lain:
+        TC
+          - - Dari bahan tekstil lainnya
 
-    137 6202.91 - - Dari wol atau bulu hewan halus
+      TR
+        TC
+        TC
+        TC
+          T-shirt, singlet dan kaus kutang lainnya, rajutan atau kaitan.
 
-    138 6202.92 - - Dari kapas
+      TR
+        TC
+          83
 
-    139 6202.93 - - Dari serat buatan
+        TC
+          6109.10
 
-    140 6202.99 - - Dari bahan tekstil lainnya:
+        TC
+          - Dari kapas:
 
-    Setelan, ensemble, jas, blazer,celana panjang, pakaian terusan berpenutup di depan dan bertali, celana panjang
+      TR
+        TC
+          84
 
-    sampai lutut dan celana pendek (selain pakaian renang).
+        TC
+          6109.90
 
-    - Setelan:
+        TC
+          - Dari bahan tekstil lainnya:
 
-    141 6203.11 - - Dari wol atau bulu hewan halus
+      TR
+        TC
+        TC
+        TC
+          Jersey, pullover, cardigan, rompi dan barang semacam itu, rajutan atau kaitan.
 
-    142 6203.12 - - Dari serat sintetik
+      TR
+        TC
+        TC
+        TC
+          - Dari wol atau bulu hewan halus:
 
-    143 6203.19 - - Dari bahan tekstil lainnya:
+      TR
+        TC
+          85
 
-    - Ensemble:
+        TC
+          6110.11
 
-    144 6203.21 - - Dari wol atau bulu hewan halus
+        TC
+          - - Dari wol
 
-    145 6203.22 - - Dari kapas
+      TR
+        TC
+          86
 
-    146 6203.23 - - Dari serat sintetik
+        TC
+          6110.12
 
-    147 6203.29 - - Dari bahan tekstil lainnya:
+        TC
+          - - Dari kambing Kashmir
 
-    - Jas dan blazer:
+      TR
+        TC
+          87
 
-    148 6203.31 - - Dari wol atau bulu hewan halus
+        TC
+          6110.19
 
-    149 6203.32 - - Dari kapas
+        TC
+          - - Lain-lain
 
-    150 6203.33 - - Dari serat sintetik
+      TR
+        TC
+          88
 
-    151 6203.39 - - Dari bahan tekstil lainnya:
+        TC
+          6110.20
 
-    - Celana panjang, pakaian terusan berpenutup di depan dan bertali, celana panjang sampai lutut dan celana pendek:
+        TC
+          - Dari kapas
 
-    152 6203.41 - - Dari wol atau bulu hewan halus
+      TR
+        TC
+          89
 
-    153 6203.42 - - Dari kapas:
+        TC
+          6110.30
 
-    154 6203.43 - - Dari serat sintetik:
+        TC
+          - Dari serat buatan
 
-    155 6203.49 - - Dari bahan tekstil lainnya:
+      TR
+        TC
+          90
+
+        TC
+          6110.90
+
+        TC
+          - Dari bahan tekstil lainnya
+
+      TR
+        TC
+        TC
+        TC
+          Garmen dan aksesori pakaian untuk bayi, rajutan atau kaitan.
+
+      TR
+        TC
+          91
+
+        TC
+          6111.10
+
+        TC
+          - Dari wol atau bulu hewan halus:
+
+      TR
+        TC
+          92
+
+        TC
+          6111.20
+
+        TC
+          - Dari kapas:
+
+      TR
+        TC
+          93
+
+        TC
+          6111.30
+
+        TC
+          - Dari serat sintetik:
+
+      TR
+        TC
+          94
+
+        TC
+          6111.90
+
+        TC
+          - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          Track suit, ski suit dan pakaian renang, rajutan atau kaitan.
+
+      TR
+        TC
+          95
+
+        TC
+          6112.11
+
+        TC
+          - - Dari kapas
+
+      TR
+        TC
+          96
+
+        TC
+          6112.12
+
+        TC
+          - - Dari serat sintetik
+
+      TR
+        TC
+          97
+
+        TC
+          6112.19
+
+        TC
+          - - Dari bahan tekstil lainnya
+
+      TR
+        TC
+          98
+
+        TC
+          6112.20
+
+        TC
+          - Ski suit
+
+      TR
+        TC
+        TC
+        TC
+          - Pakaian renang pria atau anak laki-laki:
+
+      TR
+        TC
+          99
+
+        TC
+          6112.31
+
+        TC
+          - - Dari serat sintetik
+
+      TR
+        TC
+          100
+
+        TC
+          6112.39
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          - Pakaian renang wanita atau anak perempuan:
+
+      TR
+        TC
+          101
+
+        TC
+          6112.41
+
+        TC
+          - - Dari serat sintetik
+
+      TR
+        TC
+          102
+
+        TC
+          6112.49
+
+        TC
+          - - Dari bahan tekstil lainnya
+
+      TR
+        TC
+          103
+
+        TC
+          6113.00
+
+        TC
+          Garmen, dibuat dari kain rajutan atau kaitan dari pos 59.03, 59.06 atau 59.07.
+
+      TR
+        TC
+        TC
+        TC
+          Garmen lainnya, rajutan atau kaitan.
+
+      TR
+        TC
+          104
+
+        TC
+          6114.10
+
+        TC
+          - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+          105
+
+        TC
+          6114.20
+
+        TC
+          - Dari kapas
+
+      TR
+        TC
+          106
+
+        TC
+          6114.30
+
+        TC
+          - Dari serat buatan
+
+      TR
+        TC
+          107
+
+        TC
+          6114.90
+
+        TC
+          - Dari bahan tekstil lainnya
+
+      TR
+        TC
+        TC
+        TC
+          Panty hose, tight, stocking, sock dan kaus kaki lainnya, termasuk kaus kaki dikempa bergradasi (misalnya, stocking untuk penderita varises) dan alas kaki tanpa sol, rajutan atau kaitan.
+
+      TR
+        TC
+        TC
+        TC
+          - Panty hose dan tight lainnya:
+
+      TR
+        TC
+          108
+
+        TC
+          6115.11
+
+        TC
+          - - Dari serat sintetik, ukuran tiap 'benang tunggal kurang dari 67 desiteks
+
+      TR
+        TC
+          109
+
+        TC
+          6115.12
+
+        TC
+          - - Dari serat sintetik, ukuran tiap benang tunggal kurang dari 67 desiteks atau lebih:
+
+      TR
+        TC
+          110
+
+        TC
+          6115.19
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+          111
+
+        TC
+          6115.20
+
+        TC
+          - Kaus kaki panjang atau sampai lutut untuk wanita, ukuran tiap benang tunggal kurang dari 67 desiteks:
+
+      TR
+        TC
+        TC
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+          112
+
+        TC
+          6115.91
+
+        TC
+          - - Dari wol atau bulu hewan halus:
+
+      TR
+        TC
+          113
+
+        TC
+          6115.92
+
+        TC
+          - - Dari kapas:
+
+      TR
+        TC
+          114
+
+        TC
+          6115.93
+
+        TC
+          - - Dari serat sintetik:
+
+      TR
+        TC
+          115
+
+        TC
+          6115.99
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          Sarung tangan, mitten dan mitt, rajutan atau kaitan.
+
+      TR
+        TC
+          116
+
+        TC
+          6116.10
+
+        TC
+          - Diresapi, dilapisi atau ditutupi dengan plastik atau karet
+
+      TR
+        TC
+        TC
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+          117
+
+        TC
+          6116.91
+
+        TC
+          - - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+          118
+
+        TC
+          6116.92
+
+        TC
+          - - Dari kapas
+
+      TR
+        TC
+          119
+
+        TC
+          6116.93
+
+        TC
+          - - Dari serat sintetik
+
+      TR
+        TC
+          120
+
+        TC
+          6116.99
+
+        TC
+          - - Dari bahan tekstil lainnya
+
+      TR
+        TC
+        TC
+        TC
+          Aksesori pakaian jadi lainnya, rajutan atau kaitan; bagian dari garmen atau bagian dari pakaian, rajutan atau kaitan.
+
+      TR
+        TC
+          121
+
+        TC
+          6117.10
+
+        TC
+          - Syal, scarf, muffler, mantilla, veil dan sejenisnya:
+
+      TR
+        TC
+          122
+
+        TC
+          6117.20
+
+        TC
+          - Dasi, dasi kupu-kupu dan cravat:
+
+      TR
+        TC
+          123
+
+        TC
+          6117.80
+
+        TC
+          - Aksesori lainnya:
+
+      TR
+        TC
+          124
+
+        TC
+          6117.90
+
+        TC
+          - Bagian
+
+      TR
+        TC
+        TC
+        TC
+          Mantel panjang, car coat, jubah bertopi, cloak, anorak (termasuk jaket ski) wind-cheater, wind-jaket dan barang semacam itu, untuk pria atau anak laki-laki, selain yang dimaksud dalam pos 62.03.
+
+      TR
+        TC
+        TC
+        TC
+          - Mantel panjang, jas hujan, car-coat, jubah bertopi, cloak dan barang semacam itu:
+
+      TR
+        TC
+          125
+
+        TC
+          6201.11
+
+        TC
+          - - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+          126
+
+        TC
+          6201.12
+
+        TC
+          - - Dari kapas
+
+      TR
+        TC
+          127
+
+        TC
+          6201.13
+
+        TC
+          - - Dari serat buatan
+
+      TR
+        TC
+          128
+
+        TC
+          6201.19
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+          129
+
+        TC
+          6201.91
+
+        TC
+          - - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+          130
+
+        TC
+          6201.92
+
+        TC
+          - - Dari kapas
+
+      TR
+        TC
+          131
+
+        TC
+          6201.93
+
+        TC
+          - - Dari serat buatan
+
+      TR
+        TC
+          132
+
+        TC
+          6201.99
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          Mantel panjang, car-coat, jubah bertopi, cloak, anorak (termasuk jaket ski), wind-cheater, wind-jaket dan barang semacam itu, untuk wanita atau anak perempuan, selain yang dimaksud dalam pos 62.04.
+
+      TR
+        TC
+        TC
+        TC
+          - Mantel panjang, jas hujan, car-coats, jubah bertopi, cloak dan barang semacam itu:
+
+      TR
+        TC
+          133
+
+        TC
+          6202.11
+
+        TC
+          - - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+          134
+
+        TC
+          6202.12
+
+        TC
+          - - Dari kapas
+
+      TR
+        TC
+          135
+
+        TC
+          6202.13
+
+        TC
+          - - Dari serat buatan
+
+      TR
+        TC
+          136
+
+        TC
+          6202.19
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+          137
+
+        TC
+          6202.91
+
+        TC
+          - - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+          138
+
+        TC
+          6202.92
+
+        TC
+          - - Dari kapas
+
+      TR
+        TC
+          139
+
+        TC
+          6202.93
+
+        TC
+          - - Dari serat buatan
+
+      TR
+        TC
+          140
+
+        TC
+          6202.99
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          Setelan, ensemble, jas, blazer,celana panjang, pakaian terusan berpenutup di depan dan bertali, celana panjang sampai lutut dan celana pendek (selain pakaian renang).
+
+      TR
+        TC
+        TC
+        TC
+          - Setelan:
+
+      TR
+        TC
+          141
+
+        TC
+          6203.11
+
+        TC
+          - - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+          142
+
+        TC
+          6203.12
+
+        TC
+          - - Dari serat sintetik
+
+      TR
+        TC
+          143
+
+        TC
+          6203.19
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          - Ensemble:
+
+      TR
+        TC
+          144
+
+        TC
+          6203.21
+
+        TC
+          - - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+          145
+
+        TC
+          6203.22
+
+        TC
+          - - Dari kapas
+
+      TR
+        TC
+          146
+
+        TC
+          6203.23
+
+        TC
+          - - Dari serat sintetik
+
+      TR
+        TC
+          147
+
+        TC
+          6203.29
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          - Jas dan blazer:
+
+      TR
+        TC
+          148
+
+        TC
+          6203.31
+
+        TC
+          - - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+          149
+
+        TC
+          6203.32
+
+        TC
+          - - Dari kapas
+
+      TR
+        TC
+          150
+
+        TC
+          6203.33
+
+        TC
+          - - Dari serat sintetik
+
+      TR
+        TC
+          151
+
+        TC
+          6203.39
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          - Celana panjang, pakaian terusan berpenutup di depan dan bertali, celana panjang sampai lutut dan celana pendek:
+
+      TR
+        TC
+          152
+
+        TC
+          6203.41
+
+        TC
+          - - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+          153
+
+        TC
+          6203.42
+
+        TC
+          - - Dari kapas:
+
+      TR
+        TC
+          154
+
+        TC
+          6203.43
+
+        TC
+          - - Dari serat sintetik:
+
+      TR
+        TC
+          155
+
+        TC
+          6203.49
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
 
     Setelan, ensemble, jas, gaun, rok, rok terpisah, celana panjang, pakaian terusan berpenutup di depan dan
 
@@ -4366,95 +9406,411 @@ ATTACHMENT Lampiran
 
     - Ensemble:
 
-    160 6204.21 - - Dari wol atau dari bulu hewan halus
+    TABLE
+      TR
+        TC
+          160
 
-    161 6204.22 - - Dari kapas
+        TC
+          6204.21
 
-    162 6204.23 - - Dari serat sintetik
+        TC
+          - - Dari wol atau dari bulu hewan halus
 
-    163 6204.29 - - Bahan tekstil lainnya:
+      TR
+        TC
+          161
 
-    - Jas dan blazer:
+        TC
+          6204.22
 
-    164 6204.31 - - Dari wol atau bulu hewan halus
+        TC
+          - - Dari kapas
 
-    165 6204.32 - - Dari kapas
+      TR
+        TC
+          162
 
-    166 6204.33 - - Dari serat sintetik
+        TC
+          6204.23
 
-    167 6204.39 - - Dari bahan tekstil lainnya:
+        TC
+          - - Dari serat sintetik
 
-    - Gaun:
+      TR
+        TC
+          163
 
-    168 6204.41 - - Dari wol atau bulu hewan halus
+        TC
+          6204.29
 
-    169 6204.42 - - Dari kapas
+        TC
+          - - Bahan tekstil lainnya:
 
-    170 6204.43 - - Dari serat sintetik
+      TR
+        TC
+        TC
+        TC
+          - Jas dan blazer:
 
-    171 6204.44 - - Dari serat tiruan
+      TR
+        TC
+          164
 
-    172 6204.49 - - Dari bahan tekstil lainnya:
+        TC
+          6204.31
 
-    - Rok dan rok terpisah:
+        TC
+          - - Dari wol atau bulu hewan halus
 
-    173 6204.51 - - Dari wol atau bulu hewan halus
+      TR
+        TC
+          165
 
-    174 6204.52 - - Dari kapas
+        TC
+          6204.32
 
-    175 6204.53 - - Dari serat sintetik
+        TC
+          - - Dari kapas
 
-    176 6204.59 - - Dari bahan tekstil lainnya:
+      TR
+        TC
+          166
 
-    - Celana panjang, bib dan brace overall, celana panjang sampai lutut dan celana pendek:
+        TC
+          6204.33
 
-    177 6204.61 - - Dari wol atau bulu hewan halus
+        TC
+          - - Dari serat sintetik
 
-    178 6204.62 - - Dari kapas
+      TR
+        TC
+          167
 
-    179 6204.63 - - Dari serat sintetik
+        TC
+          6204.39
 
-    180 6204.69 - - Dari bahan tekstil lainnya:
+        TC
+          - - Dari bahan tekstil lainnya:
 
-    Kemeja pria atau anak laki-laki.
+      TR
+        TC
+        TC
+        TC
+          - Gaun:
 
-    181 6205.10 - Dari wol atau bulu hewan halus
+      TR
+        TC
+          168
 
-    182 6205.20 - Dari kapas
+        TC
+          6204.41
 
-    183 6205.30 - Dari serat buatan
+        TC
+          - - Dari wol atau bulu hewan halus
 
-    184 6205.90 - Dari bahan tekstil lainnya:
+      TR
+        TC
+          169
 
-    Blus, kemeja dan blus kemeja, untuk wanita atau anak perempuan.
+        TC
+          6204.42
 
-    185 6206.10 - Dari sutra atau sisa sutra
+        TC
+          - - Dari kapas
 
-    186 6206.20 - Dari wol atau bulu hewan halus
+      TR
+        TC
+          170
 
-    187 6206.30 - Dari kapas
+        TC
+          6204.43
 
-    188 6206.40 - Dari serat buatan
+        TC
+          - - Dari serat sintetik
 
-    189 6206.90 - Dari bahan tekstil lainnya:
+      TR
+        TC
+          171
 
-    Singlet dan kaus kutang lainnya, celana kolor, celana dalam, pakaian tidur, piama, bathrobe, dressing gown dan
+        TC
+          6204.44
 
-    barang semacam itu, untuk pria atau anak laki-laki.
+        TC
+          - - Dari serat tiruan
 
-    - Celana kolor dan celana dalam:
+      TR
+        TC
+          172
 
-    190 6207.11 - - Dari kapas
+        TC
+          6204.49
 
-    191 6207.19 - - Dari bahan tekstil lainnya
+        TC
+          - - Dari bahan tekstil lainnya:
 
-    - Pakaian tidur dan piyama:
+      TR
+        TC
+        TC
+        TC
+          - Rok dan rok terpisah:
 
-    192 6207.21 - - Dari kapas
+      TR
+        TC
+          173
 
-    193 6207.22 - - Dari serat buatan
+        TC
+          6204.51
 
-    194 6207.29 - - Dari bahan tekstil lainnya:
+        TC
+          - - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+          174
+
+        TC
+          6204.52
+
+        TC
+          - - Dari kapas
+
+      TR
+        TC
+          175
+
+        TC
+          6204.53
+
+        TC
+          - - Dari serat sintetik
+
+      TR
+        TC
+          176
+
+        TC
+          6204.59
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          - Celana panjang, bib dan brace overall, celana panjang sampai lutut dan celana pendek:
+
+      TR
+        TC
+          177
+
+        TC
+          6204.61
+
+        TC
+          - - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+          178
+
+        TC
+          6204.62
+
+        TC
+          - - Dari kapas
+
+      TR
+        TC
+          179
+
+        TC
+          6204.63
+
+        TC
+          - - Dari serat sintetik
+
+      TR
+        TC
+          180
+
+        TC
+          6204.69
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          Kemeja pria atau anak laki-laki.
+
+      TR
+        TC
+          181
+
+        TC
+          6205.10
+
+        TC
+          - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+          182
+
+        TC
+          6205.20
+
+        TC
+          - Dari kapas
+
+      TR
+        TC
+          183
+
+        TC
+          6205.30
+
+        TC
+          - Dari serat buatan
+
+      TR
+        TC
+          184
+
+        TC
+          6205.90
+
+        TC
+          - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          Blus, kemeja dan blus kemeja, untuk wanita atau anak perempuan.
+
+      TR
+        TC
+          185
+
+        TC
+          6206.10
+
+        TC
+          - Dari sutra atau sisa sutra
+
+      TR
+        TC
+          186
+
+        TC
+          6206.20
+
+        TC
+          - Dari wol atau bulu hewan halus
+
+      TR
+        TC
+          187
+
+        TC
+          6206.30
+
+        TC
+          - Dari kapas
+
+      TR
+        TC
+          188
+
+        TC
+          6206.40
+
+        TC
+          - Dari serat buatan
+
+      TR
+        TC
+          189
+
+        TC
+          6206.90
+
+        TC
+          - Dari bahan tekstil lainnya:
+
+      TR
+        TC
+        TC
+        TC
+          Singlet dan kaus kutang lainnya, celana kolor, celana dalam, pakaian tidur, piama, bathrobe, dressing gown dan barang semacam itu, untuk pria atau anak laki-laki.
+
+      TR
+        TC
+        TC
+        TC
+          - Celana kolor dan celana dalam:
+
+      TR
+        TC
+          190
+
+        TC
+          6207.11
+
+        TC
+          - - Dari kapas
+
+      TR
+        TC
+          191
+
+        TC
+          6207.19
+
+        TC
+          - - Dari bahan tekstil lainnya
+
+      TR
+        TC
+        TC
+        TC
+          - Pakaian tidur dan piyama:
+
+      TR
+        TC
+          192
+
+        TC
+          6207.21
+
+        TC
+          - - Dari kapas
+
+      TR
+        TC
+          193
+
+        TC
+          6207.22
+
+        TC
+          - - Dari serat buatan
+
+      TR
+        TC
+          194
+
+        TC
+          6207.29
+
+        TC
+          - - Dari bahan tekstil lainnya:
+
 
     - Lain-lain:
 
@@ -4774,111 +10130,321 @@ ATTACHMENT Lampiran
 
     6406.10
 
-    - Lain-lain:
+    TABLE
+      TR
+        TC
+        TC
+        TC
+          - Lain-lain:
 
-    6406.99 - - Dari bahan lain:
+      TR
+        TC
+        TC
+          6406.99
 
-    303 ex. (Penghangat kaki dan pelindung kaki dari bahan tekstil)
+        TC
+          - - Dari bahan lain:
 
-    6406.99
+      TR
+        TC
+          303
 
-    304 6501.00 Bentuk topi, badan topi dan tudung topi dari kain kempa, tidak diberi bentuk atau tidak dibuat pinggirannya;
+        TC
+          ex.
 
-    plateux dan manchon (termasuk manchon belah), dari kain kempa.
+        TC
+          (Penghangat kaki dan pelindung kaki dari bahan tekstil)
 
-    305 6502.00 Model topi, dianyam atau dibuat dengan merakit strip dari berbagai bahan, tidak diberi bentuk, tidak
+      TR
+        TC
+          304
 
-    dibuat pinggiran, tidak diberi garis dan tidak dirapikan pinggirannya.
+        TC
+          6406.99 6501.00
 
-    306 6503.00 Topi kain kempa dan tutup kepala kain kempa lainnya, dibuat dari badan topi, tudung atau plateux dari pos 65.01
+        TC
+          Bentuk topi, badan topi dan tudung topi dari kain kempa, tidak diberi bentuk atau tidak dibuat pinggirannya; plateux dan manchon (termasuk manchon belah), dari kain kempa.
 
-    diberi garis atau dirapihkan pinggirannya maupun tidak
+      TR
+        TC
+          305
 
-    307 6504.00 Topi dan tutup kepala lainnya, dianyam atau dibuat dengan merakit strip dari berbagai bahan, diberi
+        TC
+          6502.00
 
-    garis atau dirapikan pinggirannya maupun tidak.
+        TC
+          Model topi, dianyam atau dibuat dengan merakit strip dari berbagai bahan, tidak diberi bentuk, tidak dibuat pinggiran, tidak diberi garis dan tidak dirapikan pinggirannya.
 
-    Topi dan tutup kepala lainnya, rajutan atau kaitan, atau dibuat dari renda, kain kempa atau kain tekstil lainnya,
+      TR
+        TC
+          306
 
-    dalam lembaran (tetapi tidak dalam bentuk strip), diberi garis, dirapikan pinggirannya maupun tidak; jaring
+        TC
+          6503.00
 
-    rambut dari berbagai bahan, diberi garis dirapikan pinggirannya maupun tidak.
+        TC
+          Topi kain kempa dan tutup kepala kain kempa lainnya, dibuat dari badan topi, tudung atau plateux dari pos 65.01 diberi garis atau dirapihkan pinggirannya maupun tidak
 
-    308 6505.90 - Lain-lain:
+      TR
+        TC
+          307
 
-    Payung dan payung panas (termasuk payung berbentuk tongkat jalan, payung taman dan payung semacam itu).
+        TC
+          6504.00
 
-    309 6601.10 - Payung taman dan payung semacam itu
+        TC
+          Topi dan tutup kepala lainnya, dianyam atau dibuat dengan merakit strip dari berbagai bahan, diberi garis atau dirapikan pinggirannya maupun tidak.
 
-    - Lain-lain:
+      TR
+        TC
+        TC
+        TC
+          Topi dan tutup kepala lainnya, rajutan atau kaitan, atau dibuat dari renda, kain kempa atau kain tekstil lainnya, dalam lembaran (tetapi tidak dalam bentuk strip), diberi garis, dirapikan pinggirannya maupun tidak; jaring rambut dari berbagai bahan, diberi garis dirapikan pinggirannya maupun tidak.
 
-    310 6601.91 - - Mempunyai tangkai teleskopis
+      TR
+        TC
+          308
 
-    311 6601.99 - - Lain-lain
+        TC
+          6505.90
 
-    Serat kaca (termasuk wol kaca) dan barang daripadanya (misalnya, benang, kain tenunan).
+        TC
+          - Lain-lain:
 
-    - Sliver, roving, benang dan chopped strands:
+      TR
+        TC
+        TC
+        TC
+          Payung dan payung panas (termasuk payung berbentuk tongkat jalan, payung taman dan payung semacam itu).
 
-    7019.19 - - Lain-lain:
+      TR
+        TC
+          309
 
-    312 7019.19.10 - - - Benang
+        TC
+          6601.10
 
-    (AHTN
+        TC
+          - Payung taman dan payung semacam itu
 
-    2002/1)
+      TR
+        TC
+        TC
+        TC
+          - Lain-lain:
 
-    - Lembaran tipis (voile), web, mat, matras, papan dan dan produk bukan tenunan semacam itu:
+      TR
+        TC
+          310
 
-    - Kain tenunan lainnya:
+        TC
+          6601.91
 
-    7019.51 - - Dengan lebar tidak melebihi 30 cm
+        TC
+          - - Mempunyai tangkai teleskopis
 
-    313 ex. (Kain tenunan dari serat kaca)
+      TR
+        TC
+          311
 
-    7019.51
+        TC
+          6601.99
 
-    7019.52 - - Dengan lebar melebihi, tenunan polos, dengan berat kurang dari 250 g/m2, dari filamen dengan ukuran
+        TC
+          - - Lain-lain
 
-    benang tunggalnya tidak lebih dari 136 teks
+      TR
+        TC
+        TC
+        TC
+          Serat kaca (termasuk wol kaca) dan barang daripadanya (misalnya, benang, kain tenunan).
 
-    314 ex. (Kain tenunan dari serat kaca)
+      TR
+        TC
+        TC
+        TC
+          - Sliver, roving, benang dan chopped strands:
 
-    7019.52
+      TR
+        TC
+        TC
+          7019.19
 
-    7019.59 - - Lain-lain
+        TC
+          - - Lain-lain:
 
-    315 ex. (Kain tenunan dari serat kaca)
+      TR
+        TC
+          312
 
-    7019.59
+        TC
+          7019.19.10
 
-    Bagian dan aksesori kendaraan bermotor dari pos 87.01 sampai dengan 87.05
+        TC
+          - - - Benang
 
-    -Bagian dan aksesori bodi lainnya (termasuk kabin)
+      TR
+        TC
+        TC
+          (AHTN 2002/1)
 
-    316 8708.21 - -Sabuk pengaman:
+        TC
+          - Lembaran tipis (voile), web, mat, matras, papan dan dan produk bukan tenunan semacam itu:
 
-    317 8804.00 Parasut (termasuk parasut dan paraglider yang dapat dikemudikan) dan rotochutes; bagian dan aksesorinya.
+      TR
+        TC
+        TC
+        TC
+          - Kain tenunan lainnya:
 
-    Tali arloji, ban arloji dan gelang arloji,serta bagiannya.
+      TR
+        TC
+        TC
+          7019.51
 
-    318 9113.90 -Lain-lain
+        TC
+          - - Dengan lebar tidak melebihi 30 cm
 
-    Alas kasur; barang keperluan tidur danperabotan semacam itu (misalnya, kasur,selimut tebal, eider-down,
+      TR
+        TC
+          313
 
-    bantalan kursi,poufe dan bantal) dilengkapi dengan pegas atau diisi atau dilengkapi bagian dalamnya dengan
+        TC
+          ex.
 
-    berbagai bahan atau dengan karet atau plastikseluler, disarungi maupun tidak.
+        TC
+          (Kain tenunan dari serat kaca)
 
-    9404.90 - Lain-lain:
+      TR
+        TC
+        TC
+          7019.51 7019.52
 
-    319 ex.9404.90 (Bantal dan bantal kapas; selimut, eiderdowns; selimut dan barang semacam itu dari bahan tekstil)
+        TC
+          - - Dengan lebar melebihi, tenunan polos, dengan berat kurang dari 250 g/m2, dari filamen dengan ukuran benang tunggalnya tidak lebih dari 136 teks
 
-    Boneka yang hanya menyerupai manusia.
+      TR
+        TC
+          314
 
-    -Bagian dan aksesoris:
+        TC
+          ex.
 
-    9502.91 - - Garment dan aksesorinya, alas kaki dan tutup kepala
+        TC
+          (Kain tenunan dari serat kaca)
+
+      TR
+        TC
+        TC
+          7019.52 7019.59
+
+        TC
+          - - Lain-lain
+
+      TR
+        TC
+          315
+
+        TC
+          ex.
+
+        TC
+          (Kain tenunan dari serat kaca)
+
+      TR
+        TC
+        TC
+          7019.59
+
+        TC
+          Bagian dan aksesori kendaraan bermotor dari pos 87.01 sampai dengan 87.05
+
+      TR
+        TC
+        TC
+        TC
+          -Bagian dan aksesori bodi lainnya (termasuk kabin)
+
+      TR
+        TC
+          316
+
+        TC
+          8708.21
+
+        TC
+          - -Sabuk pengaman:
+
+      TR
+        TC
+          317
+
+        TC
+          8804.00
+
+        TC
+          Parasut (termasuk parasut dan paraglider yang dapat dikemudikan) dan rotochutes; bagian dan aksesorinya.
+
+      TR
+        TC
+        TC
+        TC
+          Tali arloji, ban arloji dan gelang arloji,serta bagiannya.
+
+      TR
+        TC
+          318
+
+        TC
+          9113.90
+
+        TC
+          -Lain-lain
+
+      TR
+        TC
+        TC
+        TC
+          Alas kasur; barang keperluan tidur danperabotan semacam itu (misalnya, kasur,selimut tebal, eider-down, bantalan kursi,poufe dan bantal) dilengkapi dengan pegas atau diisi atau dilengkapi bagian dalamnya dengan berbagai bahan atau dengan karet atau plastikseluler, disarungi maupun tidak.
+
+      TR
+        TC
+        TC
+          9404.90
+
+        TC
+          - Lain-lain:
+
+      TR
+        TC
+          319
+
+        TC
+          ex.9404.90
+
+        TC
+          (Bantal dan bantal kapas; selimut, eiderdowns; selimut dan barang semacam itu dari bahan tekstil)
+
+      TR
+        TC
+        TC
+        TC
+          Boneka yang hanya menyerupai manusia.
+
+      TR
+        TC
+        TC
+        TC
+          -Bagian dan aksesoris:
+
+      TR
+        TC
+        TC
+          9502.91
+
+        TC
+          - - Garment dan aksesorinya, alas kaki dan tutup kepala
+
 
     Pita mesin ketik atau pita semacam itu, bertinta atau disiapkan secara lain untuk memberi kesan, dalam
 
@@ -5940,23 +11506,35 @@ ATTACHMENT Lampiran
 
     dalam tabel berikut ini:
 
-    Keadaan-keadaan produksi atau fabrikasi di negara pertama Disisipkan dalam Kotak 8
+    TABLE
+      TR
+        TC
+          Keadaan-keadaan produksi atau fabrikasi di negara pertama dinamai Kotak 11 dalam formulir ini
 
-    dinamai Kotak 11 dalam formulir ini
+        TC
+          Disisipkan dalam Kotak 8
 
-    (a) Barang yang secara keseluruhan diperoleh atau “WO”
+      TR
+        TC
+          (a) Barang yang secara keseluruhan diperoleh atau diproduksi di wilayah pihak pengekspor
 
-    diproduksi di wilayah pihak pengekspor
+        TC
+          “WO”
 
-    (b) Barang yang memenuhi Aturan 4 (Produk-Produk yang “RVC [ ]% + CTSH”
+      TR
+        TC
+          (b) Barang yang memenuhi Aturan 4 (Produk-Produk yang tidak Diproduksi atau Diperoleh secara Keseluruhan) dari Surat Ketentuan Asal AIFTA
 
-    tidak Diproduksi atau Diperoleh secara Keseluruhan) dari
+        TC
+          “RVC [ ]% + CTSH”
 
-    Surat Ketentuan Asal AIFTA
+      TR
+        TC
+          (c) Barang yang memenuhi Aturan 6 (Aturan Khusus Produk) dari Ketentuan Asal Barang AIFTA
 
-    (c) Barang yang memenuhi Aturan 6 (Aturan Khusus Produk) Kriteria Penggolongan yang
+        TC
+          Kriteria Penggolongan yang sesuai
 
-    dari Ketentuan Asal Barang AIFTA sesuai
 
     4. MASING-MASING BARANG HARUS MEMENUHI KUALIFIKASI: barang seharusnya tercatat bahwa
 
@@ -11780,21 +17358,35 @@ ATTACHMENT Lampiran
 
     shown in the following table:
 
-    Circumstances of production or manufacture in the first Insert in Box 8
+    TABLE
+      TR
+        TC
+          Circumstances of production or manufacture in the first country named in Box 11 of this form
 
-    country named in Box 11 of this form
+        TC
+          Insert in Box 8
 
-    (a) Goods wholly obtained or produced in the territory of "WO"
+      TR
+        TC
+          (a) Goods wholly obtained or produced in the territory of the exporting Party
 
-    the exporting Party
+        TC
+          "WO"
 
-    (b) Goods satisfying Rule 4 (Not Wholly Produced or “RVC [ 1% + CTSH”
+      TR
+        TC
+          (b) Goods satisfying Rule 4 (Not Wholly Produced or Obtained Products) of the AIFTA Rules of Origin
 
-    Obtained Products) of the AIFTA Rules of Origin
+        TC
+          “RVC [1% + CTSH"
 
-    (c) Goods satisfying Rule 6 (Product Specific Rules) of the Appropriate qualifying criteria
+      TR
+        TC
+          (c) Goods satisfying Rule 6 (Product Specific Rules) of the AIFTA Rules of Origin
 
-    AIFTA Rules of Origin
+        TC
+          Appropriate qualifying criteria
+
 
     4. EACH ARTICLE MUST QUALIFY: It should be noted that all the goods in a
 

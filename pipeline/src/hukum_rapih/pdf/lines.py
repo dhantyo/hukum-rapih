@@ -110,8 +110,8 @@ def _first(*matchers: Callable[[str], Fields | None]) -> Callable[[str], Fields 
 PASAL_NUMBER_ALONE_RE = re.compile(r"^\d+[A-Z]?\.?$")
 # "Pasal. 1": a speck after the word
 OCR_DIGITS_RE = re.compile(r"^(PASAL|Pasal)\.?(\s*)([0-9SOolI|]*[0-9][0-9SOolI|]*)([A-Z]?\.?)$")
-# "Pasal l" alone is a misread 1 before "Pasal 2", a misread I before "Pasal Il" (UU 2/1968)
-LONE_L_RE = re.compile(r"^(?:PASAL|Pasal)\s+l\.?$")
+# "Pasal l" or "Pasal !" alone is a misread 1 before "Pasal 2", a misread I before "Pasal Il" (UU 2/1968)
+LONE_L_RE = re.compile(r"^(?:PASAL|Pasal)\s+[l!]\.?$")
 NEXT_PASAL_2_RE = re.compile(r"^(?:PASAL|Pasal)\.?\s*2\.?$")
 HEADING_RE = re.compile(r"^(?:PASAL|Pasal)\.?\s*\S+$")
 LONE_L_WITHIN = 400  # lines a "Pasal l" looks ahead for the next heading
@@ -167,7 +167,8 @@ JOIN_PASAL = Repair(("L1",), "scans, UU 18/2025 (v5)", "test_headings::test_pasa
 
 
 def _lone_l(lines: list[str], at: int) -> str:
-    """"Pasal l" is Pasal 1 when the next heading is Pasal 2 (L2; 2026-12-24: PP 46/2005)."""
+    """"Pasal l" is Pasal 1 when the next heading is Pasal 2 (L2; 2026-12-24: PP 46/2005), and so is
+    "Pasal !" (2026-12-27: UU 5/1999)."""
     nxt = next((ln for ln in lines[at + 1:at + LONE_L_WITHIN] if HEADING_RE.match(ln)), "")
     return "Pasal 1" if NEXT_PASAL_2_RE.match(nxt) else lines[at]
 

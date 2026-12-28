@@ -104,25 +104,34 @@ ATTACHMENT Lampiran
 
     AUDITOR
 
-    JABATAN BESARNYA
+    TABLE
+      TR
+        TC
+          JABATAN FUNGSIONAL
 
-    JENJANG JABATAN
+        TC
+          JENJANG JABATAN
 
-    FUNGSIONAL TUNJANGAN
+        TC
+          BESARNYA TUNJANGAN
 
-    Auditor Utama Rp 1.400.000,00
+      TR
+        TC{rowspan 2}
+          Auditor
 
-    Auditor Madya Rp 1.100.000,00
+        TC
+          Auditor Utama Auditor Madya Auditor Muda Auditor Pertama
 
-    Auditor Muda Rp 700.000,00
+        TC
+          Rp 1.400.000,00 Rp 1.100.000,00 Rp 700.000,00 Rp 450.000,00
 
-    Auditor Auditor Pertama Rp 450.000,00
+      TR
+        TC
+          Auditor Penyelia Auditor Pelaksana Lanjutan Auditor Pelaksana
 
-    Auditor Penyelia Rp 500.000,00
+        TC
+          Rp 500.000,00 Rp 400.000,00 Rp 300.000,00
 
-    Auditor Pelaksana Lanjutan Rp 400.000,00
-
-    Auditor Pelaksana Rp 300.000,00
 
     PRESIDEN REPUBLIK INDONESIA,
 

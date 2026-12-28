@@ -40,19 +40,19 @@ tables:
     - Pendapatan Pertambangan Mineral dan Batubara
     - 24.960.724.137
   - - '42132'
-    - Pendapatan luran Tetap Pertambangan Mineral dan Batubara
+    - Pendapatan Iuran Tetap Pertambangan Mineral dan Batubara
     - 571.198.698
   - - '421321'
-    - Pendapatan luran Tetap Pertambangan Mineral dan Batubara – Eksplorasi
+    - Pendapatan Iuran Tetap Pertambangan Mineral dan Batubara – Eksplorasi
     - 155.746.751
   - - '421322'
-    - Pendapatan luran Tetap Pertambangan Mineral dan Batubara - Operasi Produksi
+    - Pendapatan Iuran Tetap Pertambangan Mineral dan Batubara - Operasi Produksi
     - 415.451.947
   - - '42133'
     - Pendapatan Iuran Produksi/Royalti Pertambangan Mineral dan Batubara
     - 24.389.525.438
   - - '421331'
-    - Pendapatan luran Produksi/Royalti Pertambangan Batubara
+    - Pendapatan Iuran Produksi/Royalti Pertambangan Batubara
     - 19.128.059.644
   - - '421332'
     - Pendapatan Iuran Produksi/Royalti Pertambangan Tembaga
@@ -64,7 +64,7 @@ tables:
     - Pendapatan Iuran Produksi/Royalti Pertambangan Perak
     - 57.187.977
   - - '421335'
-    - Pendapatan Iuran Produksi/Royalti Pertambangan Nikel
+    - Pendapatan luran Produksi/Royalti Pertambangan Nikel
     - 644.086.049
   - - '421336'
     - Pendapatan Iuran Produksi/Royalti Pertambangan Timah
@@ -88,7 +88,7 @@ tables:
     - Pendapatan Provisi Sumber Daya Hutan
     - 930.974.040
   - - '42143'
-    - Pendapatan luran Izin Usaha Pemanfaatan Hasil Hutan (IIUPHH)
+    - Pendapatan Iuran Izin Usaha Pemanfaatan Hasil Hutan (IIUPHH)
     - 217.586.437
   spans: []
 - page: 2
@@ -145,13 +145,13 @@ tables:
     - Pendapatan Iuran Tetap Panas Bumi-Eksplorasi
     - 23.751.312
   - - '421632'
-    - Pendapatan Iuran Tetap Panas Bumi-Operasi Produksi
+    - Pendapatan luran Tetap Panas Bumi-Operasi Produksi
     - 4.930.560
   - - '42164'
-    - Pendapatan Iuran Produksi/Royalti Panas Bumi
+    - Pendapatan luran Produksi/Royalti Panas Bumi
     - 3.544.316
   - - '421641'
-    - Pendapatan luran Produksi/Royalti Panas Bumi
+    - Pendapatan Iuran Produksi/Royalti Panas Bumi
     - 3.544.316
   - - '422'
     - PENDAPATAN DARI KEKAYAAN NEGARA DIPISAHKAN (KND)
@@ -405,7 +405,7 @@ tables:
   spans: []
 - page: 6
   first: 5
-  last: 50
+  last: 51
   header: 2
   rows:
   - - KODE
@@ -439,7 +439,7 @@ tables:
     - Pendapatan Iuran Badan Usaha dari Kegiatan Usaha Penyediaan dan Pendistribusian BBM
     - 678.242.124
   - - '425172'
-    - Pendapatan luran Badan Usaha dari Kegiatan Usaha Gas Bumi Melalui Pipa
+    - Pendapatan Iuran Badan Usaha dari Kegiatan Usaha Gas Bumi Melalui Pipa
     - 271.757.875
   - - '4252'
     - Pendapatan Administrasi dan Penegakan Hukum
@@ -532,7 +532,7 @@ tables:
     - Pendapatan Uang Sitaan Hasil Korupsi yang Telah Diputuskan/Ditetapkan Pengadilan
     - 49.266.772
   - - '425242'
-    - Pendapatan Uang Sitaan Tindak Pidana Pencucian Uang yang Telah Diputuskan/Ditetapkan Pengadilan
+    - Pendapatan Uang Sitaan Tindak Pidana Pencucian Uang yang Telah Diputuskan /Ditetapkan Pengadilan
     - 1.438.480
   - - '425243'
     - Pendapatan Uang Pengganti Tindak Pidana Korupsi yang Telah Diputuskan/Ditetapkan Pengadilan

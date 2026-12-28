@@ -133,7 +133,8 @@ export type NoticeView =
   | { kind: "latest-version"; text: string; links: NoticeLink[]; note: string }
   | { kind: "amending-law"; text: string; links: NoticeLink[] }
   | { kind: "original-text"; text: string; links: NoticeLink[] }
-  | { kind: "unread-changes"; text: string; links: NoticeLink[] };
+  | { kind: "unread-changes"; text: string; links: NoticeLink[] }
+  | { kind: "incomplete"; text: string; links: NoticeLink[] };
 
 /** A law's path and the names of its Lampiran, each on a page of its own. */
 export interface LawLampiran {
@@ -243,8 +244,8 @@ export interface DocumentView {
   body: DocumentBody;
   /** Which text this is and where else to go; none when the page needs no explaining, and none on a comparison. */
   notice?: NoticeView;
-  /** What the newest text of a law lacks, above the notice. */
-  warning?: NoticeView;
+  /** What the text on the page lacks, above the notice. */
+  warnings?: NoticeView[];
   /** The page is a comparison's: the text spans the rail's column, and the panel moves into the drawer below 1344px. */
   comparing: boolean;
 }

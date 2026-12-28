@@ -13,6 +13,7 @@ states the changes.
 from __future__ import annotations
 
 import re
+from collections.abc import Callable
 from dataclasses import asdict, dataclass
 from functools import lru_cache
 from pathlib import Path
@@ -41,21 +42,23 @@ MISCITED = re.compile(r"\b(beberapa\s+ketentuan)\s+(?:dalam\s+)?Undang(?:-Undang
                       r"(?=\d+\s+Tahun\s+\d{4}\s+tentang\b)", re.IGNORECASE)
 # What the lead-in says is done, after the citation, its title, publication data and chain; its colon
 # may be missing before the list (UU 11/2020, UU 36/2009).
-CHANGED = re.compile(r"\b(?:diubah|dihapus|disisipkan)\b(?:(?!\s1\.\s)[^:]){0,120}(?::|(?=\s1\.\s))",
-                     re.IGNORECASE)
+# Or only "…, sebagai berikut:" before the list, the verb left out (UU 7/2021, UU 8/1983).
+CHANGED = re.compile(r"\b(?:diubah|dihapus|disisipkan)\b(?:(?!\s1\.\s)[^:]){0,120}(?::|(?=\s1\.\s))"
+                     r"|\),\s+sebagai\s+berikut:(?=\s+1\.\s)", re.IGNORECASE)
 # The laws whose changes are merged, by year: ``scripts/compare_omnibus.py`` found the same changes in
 # two PDFs, Perppu 2/2022 and the Lampiran of UU 6/2023, which prints it again (decision 0084).
 MERGED = frozenset({
-    "uu_2_1981", "uu_5_1997", "uu_10_1997", "uu_36_1999", "uu_41_1999", "uu_29_2000", "uu_22_2001",
+    "uu_2_1981", "uu_6_1983", "uu_8_1983", "uu_7_1992", "uu_25_1992", "uu_5_1997", "uu_10_1997",
+    "uu_5_1999", "uu_36_1999", "uu_41_1999", "uu_29_2000", "uu_36_2000", "uu_37_2000", "uu_22_2001",
     "uu_2_2002", "uu_28_2002", "uu_32_2002", "uu_13_2003", "uu_19_2003", "uu_31_2004", "uu_38_2004",
-    "uu_23_2007", "uu_25_2007", "uu_26_2007", "uu_27_2007", "uu_40_2007", "uu_17_2008", "uu_20_2008",
-    "uu_1_2009", "uu_4_2009", "uu_10_2009", "uu_18_2009", "uu_22_2009", "uu_30_2009", "uu_32_2009",
-    "uu_33_2009", "uu_35_2009", "uu_36_2009", "uu_38_2009", "uu_39_2009", "uu_41_2009", "uu_44_2009",
-    "uu_13_2010", "uu_1_2011", "uu_4_2011", "uu_6_2011", "uu_20_2011", "uu_24_2011", "uu_2_2012",
-    "uu_16_2012", "uu_18_2012", "uu_18_2013", "uu_19_2013", "uu_3_2014", "uu_6_2014", "uu_7_2014",
-    "uu_21_2014", "uu_30_2014", "uu_32_2014", "uu_33_2014", "uu_39_2014", "uu_7_2016", "uu_13_2016",
-    "uu_20_2016", "uu_2_2017", "uu_6_2017", "uu_18_2017", "uu_8_2019", "uu_11_2019", "uu_17_2019",
-    "uu_22_2019",
+    "uu_40_2004", "uu_23_2007", "uu_25_2007", "uu_26_2007", "uu_27_2007", "uu_40_2007", "uu_17_2008",
+    "uu_20_2008", "uu_21_2008", "uu_1_2009", "uu_4_2009", "uu_10_2009", "uu_18_2009", "uu_22_2009",
+    "uu_30_2009", "uu_32_2009", "uu_33_2009", "uu_35_2009", "uu_36_2009", "uu_38_2009", "uu_39_2009",
+    "uu_41_2009", "uu_44_2009", "uu_13_2010", "uu_1_2011", "uu_4_2011", "uu_6_2011", "uu_20_2011",
+    "uu_24_2011", "uu_2_2012", "uu_16_2012", "uu_18_2012", "uu_18_2013", "uu_19_2013", "uu_3_2014",
+    "uu_6_2014", "uu_7_2014", "uu_21_2014", "uu_23_2014", "uu_30_2014", "uu_32_2014", "uu_33_2014",
+    "uu_39_2014", "uu_7_2016", "uu_13_2016", "uu_20_2016", "uu_2_2017", "uu_6_2017", "uu_18_2017",
+    "uu_8_2019", "uu_11_2019", "uu_17_2019", "uu_22_2019",
 })
 HEADING_LINES = 7    # a pasal's heading, its ayat label and the lead-in
 REACH = 6000         # a chain of eight amending laws, each with title and publication data
@@ -100,21 +103,27 @@ def _lead_ins(body: str) -> list[_LeadIn]:
     return found
 
 
-@lru_cache(maxsize=8)                            # read again for each law it changes
 def blocks(bluebell: str) -> tuple[Block, ...]:
     """Each law the BODY's lead-ins name, in order, with the changes to it; of two lead-ins for the
     same law the first counts."""
+    out: dict[str, Block] = {}
+    for block in _every_block(bluebell):
+        out.setdefault(block.target, block)
+    return tuple(out.values())
+
+
+@lru_cache(maxsize=8)                            # read again for each law it changes
+def _every_block(bluebell: str) -> tuple[Block, ...]:
     body = MISCITED.sub(r"\1 dalam Undang-Undang Nomor ", flatten(bluebell, ("BODY",)))
     lead_ins = _lead_ins(body)
-    out: dict[str, Block] = {}
+    out = []
     for lead, following in zip(lead_ins, [*lead_ins[1:], None]):
         content = body[lead.end:following.start if following else len(body)]
         if not (following and lead.pasal.isdigit() and following.pasal == str(int(lead.pasal) + 1)):
             content = _own_part(content, lead.pasal)     # a pasal with no lead-in comes between
-        target = target_id(lead.cited)
-        out.setdefault(target, Block(target, re.sub(r"\s+", " ", lead.cited[0]), lead.pasal, lead.header,
-                                     OWN_TITLE.sub("", content).strip()))
-    return tuple(out.values())
+        out.append(Block(target_id(lead.cited), re.sub(r"\s+", " ", lead.cited[0]), lead.pasal, lead.header,
+                         OWN_TITLE.sub("", content).strip()))
+    return tuple(out)
 
 
 def _own_part(content: str, pasal: str) -> str:
@@ -144,12 +153,63 @@ def instructions(bluebell: str, target: str) -> list[Instruction]:
     return numbered_list(block.content) or [instruction(1, f"{block.header} {block.content}")]
 
 
-def instructions_for(bluebell: str, entry: dict | None) -> list[Instruction]:
+# How a law that amends an omnibus law names a change inside one of its blocks: "Ketentuan Pasal 1 pada
+# angka 1 dalam Pasal 7 diubah", "Di antara angka 6 dan angka 7 dalam Pasal 7 disisipkan 1 (satu)
+# angka" (UU 4/2026 on UU 4/2023, whose Pasal 7 changes UU 24/2004).
+INSIDE = re.compile(r"\s*(?:pada\s+angka\s+\d+[a-z]?|(?<=[Aa]ntara)\s+angka\s+\d+[a-z]?\s+dan\s+angka\s+\d+[a-z]?)"
+                    r"\s+dalam\s+Pasal\s+(\d+[A-Z]?)\b,?")
+_STARTS = r"(?=(?:Ketentuan|Di\s?antara|Judul|Setelah|Pasal\s+\d+[A-Z]*\s+(?:pada\s+angka|di\s?hapus))\b)"
+# An instruction put into a block, under its new number: "6a. Di antara Pasal 7 dan Pasal 8 disisipkan ...".
+PUT_IN = re.compile(r"(?<!\S)\d+[a-z]\.\s*" + _STARTS)          # "47a.Ketentuan" too
+
+
+def _steps(bluebell: str) -> list[str]:
+    """The instructions of an amending law's Pasal I by its own numbers, each up to the next: an
+    instruction that prints others keeps them, whatever their numbers."""
+    body = flatten(bluebell)
+    starts: list[re.Match] = []
+    while step := re.compile(rf"(?<!\S){len(starts) + 1}\.\s+" + _STARTS).search(body, starts[-1].end() if starts else 0):
+        starts.append(step)
+    return [body[step.end():following.start() if following else len(body)].strip()
+            for step, following in zip(starts, [*starts[1:], None])]
+
+
+@lru_cache(maxsize=8)
+def through(bluebell: str, omnibus: str) -> dict[str, list[Instruction]]:
+    """What a law that amends the omnibus law with the text ``omnibus`` changes in the laws that one
+    changes, per law; under "" what it changes in the omnibus law itself. There the first change inside
+    each block stands too, as one not applied: the block is shown as it was printed."""
+    target_of = {block.pasal: block.target for block in _every_block(omnibus)}
+    out: dict[str, list[Instruction]] = {}
+    for step in _steps(bluebell):
+        inside = INSIDE.search(step[:200])
+        target = target_of.get(inside[1], "") if inside else ""
+        if target and target not in out:
+            own = out.setdefault("", [])
+            own.append(Instruction(len(own) + 1, instruction(0, step).header))
+        found = out.setdefault(target, [])
+        if not target:
+            parts = [step]
+        elif step.startswith("Di"):
+            parts = PUT_IN.split(step)[1:]
+        else:
+            parts = [INSIDE.sub("", step, count=1)]
+        for part in parts:
+            found.append(instruction(len(found) + 1, part.strip()))
+    return out
+
+
+def instructions_for(bluebell: str, entry: dict, text_of: Callable[[str], str]) -> list[Instruction]:
     """The instructions of an amending law for the law its ``amends`` entry names, from its text:
-    those of its own Pasal I, or the block of an omnibus law."""
-    if entry and entry.get("at"):
+    those of its own Pasal I, the block of an omnibus law, or those inside the omnibus law it
+    amends. Of a law that amends an omnibus law, only the changes to its own pasal count for that
+    one. ``text_of`` gives the stored text of a law."""
+    if entry.get("through"):
+        return through(bluebell, text_of(entry["through"])).get(entry["id"], [])
+    if entry.get("at"):
         return instructions(bluebell, entry["id"])
-    return ordinary_instructions(bluebell)
+    amended = text_of(entry["id"])
+    return through(bluebell, amended).get("", []) if blocks(amended) else ordinary_instructions(bluebell)
 
 
 def _entry(amending: dict | None, target: str) -> dict:
@@ -160,32 +220,34 @@ def _entry(amending: dict | None, target: str) -> dict:
 
 def replaced_by(amending: dict | None, amended_by: list[str], target: str, records: dict[str, dict]) -> list[str]:
     """The omnibus laws among ``amended_by`` that a later one repealed and replaced: it states its
-    changes to ``target`` anew, so theirs end (decision 0085; Perppu 2/2022 repealed UU 11/2020)."""
+    changes to ``target`` anew, so theirs end (decision 0086; Perppu 2/2022 repealed UU 11/2020)."""
     if not _entry(amending, target).get("at"):
         return []
     repealed = amending["relationships"].get("revokes") or []
     return [law for law in amended_by if law in repealed and _entry(records.get(law), target).get("at")]
 
 
-def split_for(rec: dict, folder: Path, target: str) -> dict | None:
+def split_for(rec: dict, folder: Path, target: str, text_of: Callable[[str], str]) -> dict | None:
     """What ``rec`` says about ``target``, pasal by pasal, as ``amendments.split`` gives it; None when
     it does not amend that law or no instruction was found."""
     entry = _entry(rec, target)
     if not entry:
         return None
-    if not entry.get("at"):
+    if not entry.get("at") and not blocks(text_of(target)):
         return split(rec, folder)
     texts = [v["text"] for v in rec.get("versions") or [] if v.get("text")]
-    found = instructions((folder / texts[-1]).read_text(), target) if texts else []
+    found = instructions_for((folder / texts[-1]).read_text(), entry, text_of) if texts else []
     return {"id": rec["id"], "amends": target, "instructions": [asdict(i) for i in found]} if found else None
 
 
-def amends(stated: list[dict], bluebell: str) -> list[dict]:
+def amends(stated: list[dict], bluebell: str, text_of: Callable[[str], str], omnibus: str = "") -> list[dict]:
     """The ``amends`` entries of an omnibus law for the targets whose changes are merged, from its
-    ``relations``, each with the pasal it changes."""
-    return [{"id": r["target"], "at": r["at"], "changes": changes_of(instructions(bluebell, r["target"]))}
-            for r in stated if r["type"] == "substitution" and r["confidence"] == "clean"
-            and r["target"] in MERGED]
+    ``relations``, each with the pasal it changes; with ``omnibus``, of a law that changes them
+    inside that omnibus law."""
+    entries = [{"id": r["target"], "at": r["at"], **({"through": omnibus} if omnibus else {})}
+               for r in stated if r["type"] == "substitution" and r["confidence"] == "clean"
+               and r["target"] in MERGED]
+    return [{**entry, "changes": changes_of(instructions_for(bluebell, entry, text_of))} for entry in entries]
 
 
 def opens(bluebell: str, pasal: str, cite: str) -> bool:
@@ -201,8 +263,18 @@ def relations(source: dict, bluebell: str, records: dict[str, dict]) -> list[dic
     """The amendments of an omnibus law as ``Relation`` dicts, none when it names fewer than two
     laws; ``clean`` when the target is a record held here that is not newer than ``source``."""
     found = [t for t in targets(bluebell) if t[0] != source["id"]]
-    if len(found) < 2:
-        return []
+    return _relations(source, found, records) if len(found) > 1 else []
+
+
+def relations_through(source: dict, bluebell: str, omnibus: str, records: dict[str, dict]) -> list[dict]:
+    """The amendments ``source`` makes inside the omnibus law with the text ``omnibus``, as
+    ``relations`` gives them; they stand in its Pasal I."""
+    changed = through(bluebell, omnibus) if blocks(omnibus) else {}
+    return _relations(source, [(block.target, block.citation, "I") for block in blocks(omnibus)
+                               if block.target in changed], records)
+
+
+def _relations(source: dict, found: list[tuple[str, str, str]], records: dict[str, dict]) -> list[dict]:
     out = []
     for target, citation, pasal in found:
         rec = records.get(target)

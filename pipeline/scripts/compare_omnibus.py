@@ -30,7 +30,7 @@ sys.path.insert(0, str(HERE.parent / "src"))
 from hukum_rapih import omnibus
 from hukum_rapih.amendments import Instruction, NewPasal, flatten
 from hukum_rapih.records import load_record
-from hukum_rapih.relations import _pasal_numbers
+from hukum_rapih.relations import _pasal_numbers, text_law
 
 DATA = HERE.parent.parent / "data" / "peraturan"
 PERPPU, REPLACED, ENACTING = "perppu_2_2022", "uu_11_2020", "uu_6_2023"
@@ -90,7 +90,10 @@ def known_pasal(target: str) -> set[str]:
     if not path.exists():
         return set()
     record = load_record(path)
-    known = _pasal_numbers(record, path.parent)
+    enacted = (record["relationships"].get("enacts") or [""])[0]
+    held = {enacted: load_record(record_path(enacted))} if enacted and record_path(enacted).exists() else {}
+    source = text_law(record, held)
+    known = _pasal_numbers(source, record_path(source["id"]).parent)
     for by in record["relationships"]["amended_by"]:
         for entry in load_record(record_path(by))["relationships"]["amends"]:
             if entry["id"] == target:

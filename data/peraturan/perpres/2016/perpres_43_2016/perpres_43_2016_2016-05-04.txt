@@ -1393,63 +1393,236 @@ ATTACHMENT Lampiran
 
     Information to be provided in advance by vessels requesting port entry
 
-    1. Intended port of call
+    TABLE
+      TR
+        TH{colspan 13}
+          1. Intended port of call
 
-    2. Port State
+        TH{colspan 13}
+      TR
+        TC{colspan 13}
+          2. Port State
 
-    3. Estimated date and time of arrival
+        TC{colspan 13}
+      TR
+        TC{colspan 13}
+          3. Estimated date and time of arrival
 
-    4. Purpose(s)
+        TC{colspan 13}
+      TR
+        TC{colspan 13}
+          4. Purpose(s)
 
-    5. Port and date of last port call
+        TC{colspan 13}
+      TR
+        TC{colspan 13}
+          5. Port and date of last port call
 
-    6. Name of the vessel
+        TC{colspan 13}
+      TR
+        TC{colspan 13}
+          6. Name of the vessel
 
-    7. Flag State
+        TC{colspan 13}
+      TR
+        TC{colspan 13}
+          7. Flag State
 
-    8. Type of vessel
+        TC{colspan 13}
+      TR
+        TC{colspan 13}
+          8. Type of vessel
 
-    9. International Radio Call Sign
+        TC{colspan 13}
+      TR
+        TC{colspan 13}
+          9. International Radio Call Sign
 
-    10. Vessel contact information
+        TC{colspan 13}
+      TR
+        TC{colspan 13}
+          10. Vessel contact information
 
-    11. Vessel owner(s)
+        TC{colspan 13}
+      TR
+        TC{colspan 13}
+          11. Vessel owner(s)
 
-    12. Certificate of registry ID
+        TC{colspan 13}
+      TR
+        TC{colspan 13}
+          12. Certificate of registry ID
 
-    13. IMO ship ID, if available
+        TC{colspan 13}
+      TR
+        TC{colspan 13}
+          13. IMO ship ID, if available
 
-    14. External ID, if available
+        TC{colspan 13}
+      TR
+        TC{colspan 13}
+          14. External ID, if available
 
-    15. RFMO ID, if applicable
+        TC{colspan 13}
+      TR
+        TC{colspan 13}
+          15. RFMO ID, if applicable
 
-    16. VMS No Yes: National Yes: RFMO(s) Type:
+        TC{colspan 13}
+      TR
+        TC{colspan 4}
+          16. VMS
 
-    17. Vessel dimensions Length Beam Draft
+        TC{colspan 5}
+          No
 
-    18. Vessel master name and nationality
+        TC{colspan 8}
+          Yes: National
 
-    19. Relevant fishing authorization(s)
+        TC{colspan 6}
+          Yes: RFMO(s)
 
-    Identifier Issued by Validity Fishing Species Gear
+        TC{colspan 3}
+          Type:
 
-    area(s)
+      TR
+        TC{colspan 7}
+          17. Vessel dimensions
 
-    20. Relevant transshipment authorization(s)
+        TC{colspan 3}
+          Length
 
-    Identifier Issued by Validity
+        TC{colspan 5}
+        TC{colspan 4}
+          Beam
 
-    Identifier Issued by Validity
+        TC{colspan 3}
+        TC{colspan 3}
+          Draft
 
-    21. Transshipment information concerning donor vessels
+        TC
+      TR
+        TC{colspan 13}
+          18. Vessel master name and nationality
 
-    Date Location Name Flag State ID Species Product Catch Quantity
+        TC{colspan 13}
+      TR
+        TC{colspan 26}
+          19. Relevant fishing authorization(s)
 
-    number form area
+      TR
+        TC{colspan 3}
+          Identifier
 
-    22. Total catch onboard 23. Catch to be offloaded
+        TC{colspan 4}
+          Issued by
 
-    Species Product form Catch area Quantity Quantity
+        TC{colspan 5}
+          Validity
+
+        TC{colspan 6}
+          Fishing area(s)
+
+        TC{colspan 4}
+          Species
+
+        TC{colspan 4}
+          Gear
+
+      TR
+        TC{colspan 26}
+          20. Relevant transshipment authorization(s)
+
+      TR
+        TC{colspan 2}
+          Identifier
+
+        TC{colspan 4}
+        TC{colspan 5}
+          Issued by
+
+        TC{colspan 5}
+        TC{colspan 4}
+          Validity
+
+        TC{colspan 6}
+      TR
+        TC{colspan 2}
+          Identifier
+
+        TC{colspan 4}
+        TC{colspan 5}
+          Issued by
+
+        TC{colspan 5}
+        TC{colspan 4}
+          Validity
+
+        TC{colspan 6}
+      TR
+        TC{colspan 24}
+          21. Transshipment information concerning donor vessels
+
+        TC{colspan 2}
+      TR
+        TC
+          Date
+
+        TC{colspan 4}
+          Location
+
+        TC{colspan 3}
+          Name
+
+        TC{colspan 3}
+          Flag State
+
+        TC{colspan 3}
+          ID number
+
+        TC{colspan 4}
+          Species
+
+        TC{colspan 3}
+          Product form
+
+        TC{colspan 4}
+          Catch area
+
+        TC
+          Quantity
+
+
+    TABLE
+      TR
+        TH{colspan 2}
+          22. Total catch
+
+        TH
+          onboard
+
+        TH
+        TH
+        TH
+          23. Catch to be offloaded
+
+      TR
+        TC
+          Species
+
+        TC
+        TC
+          Product form
+
+        TC
+          Catch area
+
+        TC
+          Quantity
+
+        TC
+          Quantity
+
 
     ANNEX B
 
@@ -1547,69 +1720,214 @@ ATTACHMENT Lampiran
 
     Report of the results of the inspection
 
-    1. Inspection report no 2. Port State
+    TABLE
+      TR
+        TH{colspan 5}
+          1. Inspection report no
 
-    3. Inspecting authority
+        TH{colspan 4}
+        TH{colspan 4}
+          2. Port State
 
-    4. Name of principal inspector ID
+        TH{colspan 3}
+      TR
+        TC{colspan 5}
+          3. Inspecting authority
 
-    5. Port of inspection
+        TC{colspan 11}
+      TR
+        TC{colspan 5}
+          4. Name of principal inspector
 
-    6. Commencement of inspection YYYY MM DD HH
+        TC{colspan 7}
+        TC
+          ID
 
-    7. Completion of inspection YYYY MM DD HH
+        TC{colspan 3}
+      TR
+        TC{colspan 5}
+          5. Port of inspection
 
-    8. Advanced notification received Yes No
+        TC{colspan 11}
+      TR
+        TC{colspan 6}
+          6. Commencement of inspection
 
-    9. Purpose(s) LAN TRX PRO OTH (specify)
+        TC{colspan 4}
+          YYYY
 
-    10. Port and State and date YYYY MM DD
+        TC{colspan 3}
+          MM
 
-    of last port call
+        TC{colspan 2}
+          DD
 
-    11. Vessel name
+        TC
+          HH
 
-    12. Flag State
+      TR
+        TC{colspan 4}
+          7. Completion of inspection
 
-    13. Type of vessel
+        TC{colspan 6}
+          YYYY
 
-    14. International Radio Call Sign
+        TC{colspan 3}
+          MM
 
-    15. Certificate of registry ID
+        TC{colspan 2}
+          DD
 
-    16. IMO ship ID, if available
+        TC
+          HH
 
-    17. External ID, if available
+      TR
+        TC{colspan 7}
+          8. Advanced notification received
 
-    18. Port of registry
+        TC{colspan 6}
+          Yes
 
-    19. Vessel owner(s)
+        TC{colspan 3}
+          No
 
-    20. Vessel beneficial owner(s), if
+      TR
+        TC
+          9. Purpose(s)
 
-    known and different from vessel
+        TC{colspan 2}
+          LAN
 
-    owner
+        TC{colspan 4}
+          TRX
 
-    21. Vessel operator(s), if different
+        TC{colspan 3}
+          PRO
 
-    from vessel owner
+        TC{colspan 6}
+          OTH (specify)
 
-    22. Vessel master name and nationality
+      TR
+        TC{colspan 4}
+          10. Port and State and date of last port call
 
-    23. Fishing master name and nationality
+        TC{colspan 4}
+        TC{colspan 3}
+        TC{colspan 2}
+          YYYY
 
-    24. Vessel agent
+        TC
+          MM
 
-    25. VMS No Yes: National Yes: RFMOs Type:
+        TC{colspan 2}
+          DD
 
-    26. Status in RFMO areas where fishing or fishing related activities have been
+      TR
+        TC{colspan 2}
+          11. Vessel name
 
-    undertaken, including any IUU vessel listing
+        TC{colspan 14}
+      TR
+        TC{colspan 2}
+          12. Flag State
 
-    Vessel identifier RFMO Flag State Vessel on authorized Vessel on IUU
+        TC{colspan 14}
+      TR
+        TC{colspan 2}
+          13. Type of vessel
 
-    status vessel list vessel list
+        TC{colspan 14}
+      TR
+        TC{colspan 7}
+          14. International Radio Call Sign
+
+        TC{colspan 9}
+      TR
+        TC{colspan 7}
+          15. Certificate of registry ID
+
+        TC{colspan 9}
+      TR
+        TC{colspan 7}
+          16. IMO ship ID, if available
+
+        TC{colspan 9}
+      TR
+        TC{colspan 8}
+          17. External ID, if available
+
+        TC{colspan 8}
+      TR
+        TC{colspan 3}
+          18. Port of registry
+
+        TC{colspan 13}
+      TR
+        TC{colspan 3}
+          19. Vessel owner(s)
+
+        TC{colspan 13}
+      TR
+        TC{colspan 7}
+          20. Vessel beneficial owner(s), if known and different from vessel owner
+
+        TC{colspan 9}
+      TR
+        TC{colspan 7}
+          21. Vessel operator(s), if different from vessel owner
+
+        TC{colspan 9}
+      TR
+        TC{colspan 8}
+          22. Vessel master name and nationality
+
+        TC{colspan 8}
+      TR
+        TC{colspan 8}
+          23. Fishing master name and nationality
+
+        TC{colspan 8}
+      TR
+        TC{colspan 2}
+          24. Vessel agent
+
+        TC{colspan 14}
+      TR
+        TC
+          25. VMS
+
+        TC{colspan 3}
+          No
+
+        TC{colspan 5}
+          Yes: National
+
+        TC{colspan 4}
+          Yes: RFMOs
+
+        TC{colspan 3}
+          Type:
+
+      TR
+        TC{colspan 16}
+          26. Status in RFMO areas where fishing or fishing related activities have been undertaken, including any IUU vessel listing
+
+      TR
+        TC
+          Vessel identifier
+
+        TC{colspan 3}
+          RFMO
+
+        TC{colspan 4}
+          Flag State status
+
+        TC{colspan 5}
+          Vessel on authorized vessel list
+
+        TC{colspan 3}
+          Vessel on IUU vessel list
+
 
     27. Relevant fishing authorization(s)
 
@@ -3175,65 +3493,227 @@ ATTACHMENT Lampiran
 
     pelabuhan
 
-    1. Pelabuhan tujuan
+    TABLE
+      TR
+        TH{colspan 4}
+          1. Pelabuhan tujuan
 
-    2. Negara Pelabuhan
+        TH{colspan 5}
+      TR
+        TC{colspan 4}
+          2. Negara Pelabuhan
 
-    3. Perkiraan tanggal dan waktu kedatangan
+        TC{colspan 5}
+      TR
+        TC{colspan 4}
+          3. Perkiraan tanggal dan waktu kedatangan
 
-    4. Maksud kedatangan
+        TC{colspan 5}
+      TR
+        TC{colspan 4}
+          4. Maksud kedatangan
 
-    5. Pelabuhan dan tanggal permintaan izin
+        TC{colspan 5}
+      TR
+        TC{colspan 4}
+          5. Pelabuhan dan tanggal permintaan izin masuk pelabuhan terakhir
 
-    masuk pelabuhan terakhir
+        TC{colspan 5}
+      TR
+        TC{colspan 4}
+          6. Nama kapal
 
-    6. Nama kapal
+        TC{colspan 5}
+      TR
+        TC{colspan 4}
+          7. Negara bendera
 
-    7. Negara bendera
+        TC{colspan 5}
+      TR
+        TC{colspan 4}
+          8. Tipe kapal
 
-    8. Tipe kapal
+        TC{colspan 5}
+      TR
+        TC{colspan 4}
+          9. Kode panggil radio internasional
 
-    9. Kode panggil radio internasional
+        TC{colspan 5}
+      TR
+        TC{colspan 4}
+          10. Informasi kontak kapal
 
-    10. Informasi kontak kapal
+        TC{colspan 5}
+      TR
+        TC{colspan 4}
+          11. Pemilik kapal
 
-    11. Pemilik kapal
+        TC{colspan 5}
+      TR
+        TC{colspan 4}
+          12. Identitas sertifikat pendaftaran
 
-    12. Identitas sertifikat pendaftaran
+        TC{colspan 5}
+      TR
+        TC{colspan 4}
+          13. Identitas kapal dari IMO, jika tersedia
 
-    13. Identitas kapal dari IMO, jika tersedia
+        TC{colspan 5}
+      TR
+        TC{colspan 4}
+          14. Identitas External, jika tersedia
 
-    14. Identitas External, jika tersedia
+        TC{colspan 5}
+      TR
+        TC{colspan 4}
+          15. Identitas RFMO, jika tersedia
 
-    15. Identitas RFMO, jika tersedia
+        TC{colspan 5}
+      TR
+        TC
+          16. VMS
 
-    16. VMS Tidak Ya: Nasional Ya: RFMO(s) Tipe
+        TC
+          Tidak
 
-    17. Dimensi kapal Panjang Lebar Kedalaman
+        TC{colspan 2}
+          Ya: Nasional
 
-    18. Nama dan kebangsaan Nakhoda kapal
+        TC{colspan 2}
+          Ya: RFMO(s)
 
-    19. Perizinan penangkapan ikan yang relevan
+        TC{colspan 3}
+          Tipe
 
-    Dikeluarkan
+      TR
+        TC{colspan 2}
+          17. Dimensi kapal
 
-    Pemeriksa oleh Validitas Area Penangkapan Spesies Alat penangkapan
+        TC
+          Panjang
 
-    20. Perizinan transshipment yang relevan
+        TC
+        TC
+          Lebar
 
-    Pemeriksa Dikeluarkan oleh Validitas
+        TC
+        TC{colspan 2}
+          Kedalaman
 
-    Pemeriksa Dikeluarkan oleh Validitas
+        TC
+      TR
+        TC{colspan 4}
+          18. Nama dan kebangsaan Nakhoda kapal
 
-    21. Informasi transshipment mengenai kapal donor
+        TC{colspan 5}
+      TR
+        TC{colspan 9}
+          19. Perizinan penangkapan ikan yang relevan
 
-    Negara Nomor Bentuk Area
+      TR
+        TC
+          Pemeriksa
 
-    Tanggal Lokasi Nama bendera ID Spesies Produk penangkapan Jumlah
+        TC
+          Dikeluarkan oleh
 
-    22. Total tangkapan di kapal 23. Tangkapan yang akan diturunkan
+        TC
+          Validitas
 
-    Spesies Formulir Produk Area penangkapan Kuantitas Kuantitas
+        TC{colspan 2}
+          Area Penangkapan
+
+        TC{colspan 2}
+          Spesies
+
+        TC{colspan 2}
+          Alat penangkapan
+
+      TR
+        TC{colspan 9}
+          20. Perizinan transshipment yang relevan
+
+      TR
+        TC{colspan 2}
+          Pemeriksa
+
+        TC
+        TC{colspan 2}
+          Dikeluarkan oleh
+
+        TC
+        TC
+          Validitas
+
+        TC{colspan 2}
+      TR
+        TC{colspan 2}
+          Pemeriksa
+
+        TC
+        TC{colspan 2}
+          Dikeluarkan oleh
+
+        TC
+        TC
+          Validitas
+
+        TC{colspan 2}
+      TR
+        TC{colspan 9}
+          21. Informasi transshipment mengenai kapal donor
+
+      TR
+        TC
+          Tanggal
+
+        TC
+          Lokasi
+
+        TC
+          Nama
+
+        TC
+          Negara bendera
+
+        TC
+          Nomor ID
+
+        TC
+          Spesies
+
+        TC
+          Bentuk Produk
+
+        TC
+          Area penangkapan
+
+        TC
+          Jumlah
+
+      TR
+        TC{colspan 5}
+          22. Total tangkapan di kapal
+
+        TC{colspan 4}
+          23. Tangkapan yang akan diturunkan
+
+      TR
+        TC
+          Spesies
+
+        TC{colspan 2}
+          Formulir Produk
+
+        TC{colspan 2}
+          Area penangkapan
+
+        TC{colspan 2}
+          Kuantitas
+
+        TC{colspan 2}
+          Kuantitas
+
 
     ANNEX B
 
@@ -3351,145 +3831,449 @@ ATTACHMENT Lampiran
 
     Laporan Hasil Pemeriksaan
 
-    1. No Hasil Pemeriksaan 2. Negara Pelabuhan
+    TABLE
+      TR
+        TH
+          1. No Hasil Pemeriksaan
 
-    3. Otoritas yang memeriksa
+        TH{colspan 2}
+        TH
+        TH{colspan 5}
+          2. Negara Pelabuhan
 
-    4. Nama pemeriksa utama ID
+        TH{colspan 4}
+      TR
+        TC
+          3. Otoritas yang memeriksa
 
-    5. Pelabuhan tempat diperiksa
+        TC{colspan 12}
+      TR
+        TC
+          4. Nama pemeriksa utama
+
+        TC{colspan 5}
+        TC{colspan 3}
+          ID
+
+        TC{colspan 4}
+      TR
+        TC
+          5. Pelabuhan tempat diperiksa
+
+        TC{colspan 12}
+      TR
+        TC{colspan 2}
+          6. Saat berlangsungnya pemeriksaan
+
+        TC
+          YYYY
+
+        TC{colspan 3}
+          MM
+
+        TC{colspan 3}
+          DD
+
+        TC{colspan 4}
+          HH
+
+      TR
+        TC{colspan 2}
+          7. Saat selesainya pemeriksaan
+
+        TC
+          YYYY
+
+        TC{colspan 3}
+          MM
+
+        TC{colspan 3}
+          DD
+
+        TC{colspan 4}
+          HH
+
+      TR
+        TC{colspan 2}
+          8. Pemberitahuan awal diterima
+
+        TC
+          Yes
+
+        TC
+        TC{colspan 2}
+        TC{colspan 7}
+          No
+
+      TR
+        TC
+          9. Maksud
+
+        TC{colspan 2}
+          LAN
+
+        TC
+          TRX
+
+        TC{colspan 4}
+          PRO
+
+        TC{colspan 5}
+          OTH (specify)
+
+      TR
+        TC{colspan 2}
+          10. Pelabuhan dan Negara dan tanggal permintaan izin masuk pelabuhan terakhir
+
+        TC{colspan 2}
+        TC{colspan 4}
+        TC
+          YY
+
+        TC{colspan 2}
+          MM
+
+        TC{colspan 2}
+          DD
+
+      TR
+        TC{colspan 2}
+          11. Nama Kapal
+
+        TC
+        TC
+        TC{colspan 2}
+        TC{colspan 2}
+        TC
+        TC{colspan 2}
+        TC{colspan 2}
+      TR
+        TC
+          12. Negara bendera
+
+        TC{colspan 12}
+      TR
+        TC{colspan 2}
+          13. Tipe kapal
+
+        TC{colspan 11}
+      TR
+        TC{colspan 3}
+          14. Kode panggil radio internasional
+
+        TC{colspan 10}
+      TR
+        TC
+          15. ID sertifikat pendaftaran
+
+        TC{colspan 12}
+      TR
+        TC{colspan 3}
+          16. ID kapal IMO, jika tersedia
+
+        TC{colspan 10}
+      TR
+        TC{colspan 3}
+          17. ID eksternal, jika tersedia
+
+        TC{colspan 10}
+      TR
+        TC
+          18. Pelabuhan tempat pendaftaran
+
+        TC{colspan 12}
+      TR
+        TC
+          19. Pemilik kapal
+
+        TC{colspan 12}
+      TR
+        TC{colspan 4}
+          20. Penerima manfaat atas kapal, jika diketahui dan berbeda dari pemilik kapal
+
+        TC{colspan 9}
+      TR
+        TC{colspan 4}
+          21. Operator kapal, jika berbeda dari pemilik kapal
+
+        TC{colspan 9}
+      TR
+        TC{colspan 4}
+          22. Nama Nakhoda kapal dan kebangsaan
+
+        TC{colspan 9}
+      TR
+        TC{colspan 4}
+          23. nama dan kebangsaan nahkoda
+
+        TC{colspan 9}
+      TR
+        TC
+          24. Agen kapal
+
+        TC{colspan 12}
+      TR
+        TC
+          25. VMS
+
+        TC{colspan 2}
+          Tidak
+
+        TC{colspan 3}
+          Ya: National
+
+        TC{colspan 4}
+          Ya: RFMOs
+
+        TC{colspan 3}
+          Tipe:
+
+      TR
+        TC{colspan 13}
+          26. Status di wilayah RFMO dimana penangkapan ikan atau aktifitas terkait penangkapan ikan telah dilakukan, dan apakah termasuk daftar kapal IUU Fishing
+
+      TR
+        TC
+          Pemeriksa kapal
+
+        TC{colspan 2}
+          RFMO
+
+        TC{colspan 2}
+          Status Negara bendera
+
+        TC{colspan 3}
+          Kapal dalam daftar kapal yang diizinkan
+
+        TC{colspan 5}
+          Kapal dalam daftar IUU Fishing
+
+      TR
+        TC
+          27. Perizinan penangkapan ikan yang terkait
+
+        TC
+        TC
+        TC
+        TC
+        TC{colspan 2}
+        TC
+        TC{colspan 4}
+        TC
+      TR
+        TC
+          Pemeriksa
+
+        TC
+          Diterbit kan oleh
+
+        TC
+          Validitas
+
+        TC{colspan 2}
+          Daerah penangkapan
+
+        TC{colspan 3}
+          Spesies
+
+        TC{colspan 5}
+          Alat tangkap
+
+      TR
+        TC{colspan 13}
+          28. Perizinan transshipment yang terkait
+
+      TR
+        TC
+          Pemeriksa
+
+        TC
+        TC{colspan 4}
+          Diterbitkan oleh
+
+        TC{colspan 2}
+        TC{colspan 5}
+          Validitas
+
+
+    TABLE
+      TR
+        TH
+          Pemeriksa
+
+        TH
+        TH{colspan 3}
+          Diterbitkan oleh
+
+        TH
+        TH{colspan 4}
+          Validitas
+
+      TR
+        TC{colspan 10}
+          29. Informasi transshipment mengenai kapal donor
 
-    6. Saat berlangsungnya pemeriksaan YYYY MM DD HH
+      TR
+        TC
+          Nama
 
-    7. Saat selesainya pemeriksaan YYYY MM DD HH
+        TC
+          Negara bendera
 
-    8. Pemberitahuan awal diterima Yes No
+        TC
+          No ID
 
-    9. Maksud LAN TRX PRO OTH (specify)
+        TC
+          Spesies
 
-    10. Pelabuhan dan Negara dan tanggal
+        TC
+          Formulir Produk
 
-    permintaan izin masuk pelabuhan terakhir YY MM DD
+        TC{colspan 2}
+          Daerah tangkapan
 
-    11. Nama Kapal
+        TC{colspan 3}
+          Kuantitas
 
-    12. Negara bendera
+      TR
+        TC
+          30. Evaluasi atas tangkapan yang diturunkan dari kapal (kuantitas)
 
-    13. Tipe kapal
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC
+        TC{colspan 2}
+        TC
+      TR
+        TC
+          Spesies
 
-    14. Kode panggil radio internasional
+        TC
+          Bentuk produk
 
-    15. ID sertifikat pendaftaran
+        TC
+          Daerah tangkapan
 
-    16. ID kapal IMO, jika tersedia
+        TC
+          Kuantita s yang dideklar asikan
 
-    17. ID eksternal, jika tersedia
+        TC
+          Kuantitas yang diturunka n dari kapal
 
-    18. Pelabuhan tempat
+        TC{colspan 5}
+          Perbedaan antara kuantitas yang dideklarasikan dan kuantitas hasil pemeriksaan, jika ada
 
-    pendaftaran
+      TR
+        TC{colspan 10}
+          31. tangkapan yang dipertahankan di kapal (kuantitas)
 
-    19. Pemilik kapal
+      TR
+        TC
+          Spesies
 
-    20. Penerima manfaat atas kapal, jika diketahui dan berbeda dari
+        TC
+          Bentuk produk
 
-    pemilik kapal
+        TC
+          Daerah tangkapan
 
-    21. Operator kapal, jika berbeda dari pemilik kapal
+        TC
+          Kuantita s yang dideklara sikan
 
-    22. Nama Nakhoda kapal dan kebangsaan
+        TC
+          Kuantitas yang dipertaha nkan
 
-    23. nama dan kebangsaan nahkoda
+        TC{colspan 5}
+          Perbedaan antara kuantitas yang dideklarasikan dan kuantitas hasil pemeriksaan, jika ada
 
-    24. Agen kapal
+      TR
+        TC{colspan 3}
+          32. Pemeriksaan logbook dan dokumentasi lainnya
 
-    25. VMS Tidak Ya: National Ya: RFMOs Tipe:
+        TC{colspan 2}
+          Ya
 
-    26. Status di wilayah RFMO dimana penangkapan ikan atau aktifitas terkait penangkapan ikan telah dilakukan,
+        TC{colspan 2}
+          Tidak
 
-    dan apakah termasuk daftar kapal IUU Fishing
+        TC{colspan 3}
+          Komentar
 
-    Kapal dalam
+      TR
+        TC{colspan 3}
+          33. Kepatuhan dengan skema dokumentasi tangkapan yang berlaku
 
-    daftar kapal
+        TC{colspan 2}
+          Ya
 
-    Status Negara yang Kapal dalam
+        TC{colspan 2}
+          Tidak
 
-    Pemeriksa kapal RFMO bendera diizinkan daftar IUU Fishing
+        TC{colspan 3}
+          Komentar
 
-    27. Perizinan penangkapan ikan
+      TR
+        TC
+          34. Kepatuhan dengan skeman informasi perdagangan yang berlaku
 
-    yang terkait
+        TC
+        TC
+        TC{colspan 2}
+          Komentar
 
-    Diterbit Daerah
+        TC{colspan 2}
+          Tidak
 
-    Pemeriksa kan oleh Validitas penangkapan Spesies Alat tangkap
+        TC{colspan 3}
+          Komentar
 
-    28. Perizinan transshipment yang terkait
+      TR
+        TC{colspan 4}
+          35. Tipe alat tangkap yang digunakan
 
-    Pemeriksa Diterbitkan oleh Validitas
+        TC{colspan 6}
+      TR
+        TC
+          36. Alat tangkap diperiksa sesuai dengan huruf e Lampiran B
 
-    Pemeriksa Diterbitkan oleh Validitas
+        TC
+        TC
+        TC{colspan 2}
+          Ya
 
-    29. Informasi transshipment mengenai kapal donor
+        TC{colspan 2}
+          Tidak
 
-    Negara Formulir Daerah
+        TC{colspan 3}
+          Komentar
 
-    Nama bendera No ID Spesies Produk tangkapan Kuantitas
+      TR
+        TC{colspan 10}
+          37. Temuan oleh pemeriksa
 
-    30. Evaluasi atas tangkapan yang
+      TR
+        TC{colspan 10}
+          38. Pelanggaran nyata dicatat termasuk rujukan kepada instrument hukum yang terkait
 
-    diturunkan dari kapal (kuantitas)
+      TR
+        TC{colspan 10}
+          39. Komentar oleh Nakhoda
 
-    Kuantitas
+      TR
+        TC{colspan 10}
+          40. Tindakan yang diambil
 
-    Kuantita yang Perbedaan antara kuantitas
+      TR
+        TC{colspan 10}
+          41. Tanda tangan Nahkoda
 
-    s yang diturunka yang dideklarasikan dan
+      TR
+        TC{colspan 10}
+          42. Tanda tangan Pemeriksa
 
-    Bentuk Daerah dideklar n dari kuantitas hasil pemeriksaan,
-
-    Spesies produk tangkapan asikan kapal jika ada
-
-    31. tangkapan yang dipertahankan di kapal (kuantitas)
-
-    Kuantita Kuantitas Perbedaan antara kuantitas
-
-    s yang yang yang dideklarasikan dan
-
-    Bentuk Daerah dideklara dipertaha kuantitas hasil pemeriksaan,
-
-    Spesies produk tangkapan sikan nkan jika ada
-
-    32. Pemeriksaan logbook dan dokumentasi lainnya Ya Tidak Komentar
-
-    33. Kepatuhan dengan skema dokumentasi tangkapan Komentar
-
-    yang berlaku Ya Tidak
-
-    34. Kepatuhan dengan skeman Komentar
-
-    informasi perdagangan yang
-
-    berlaku Tidak Komentar
-
-    35. Tipe alat tangkap yang digunakan
-
-    36. Alat tangkap diperiksa sesuai
-
-    dengan huruf e Lampiran B Ya Tidak Komentar
-
-    37. Temuan oleh pemeriksa
-
-    38. Pelanggaran nyata dicatat termasuk rujukan kepada instrument hukum yang terkait
-
-    39. Komentar oleh Nakhoda
-
-    40. Tindakan yang diambil
-
-    41. Tanda tangan Nahkoda
-
-    42. Tanda tangan Pemeriksa
 
     ANNEX D
 

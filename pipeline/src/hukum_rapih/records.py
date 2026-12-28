@@ -129,6 +129,7 @@ class Amends(_Model):
     id: str
     order: int | None = None   # "Perubahan Kedua" -> 2
     at: str | None = None      # the pasal of an omnibus law that changes it: "Pasal 109" (decision 0084)
+    through: str | None = None  # the omnibus law inside which it is changed: "uu_4_2023" (decision 0088)
     changes: Changes | None = None
 
 
@@ -255,7 +256,7 @@ class GabunganPoint(_Model):
     after: list[str]
     order: int                 # "Perubahan Pertama" -> 1
     counts: Counts
-    # the omnibus laws a new one replaced, whose changes end here (decision 0085)
+    # the omnibus laws a new one replaced, whose changes end here (decision 0086)
     undoes: list[str] | None = None
     missing_before: int        # earlier amendments we do not have
     unreadable: list[str]      # pasal whose new wording could not be read, so far

@@ -15,7 +15,12 @@ source_url: https://peraturan.bpk.go.id/Details/39655/uu-no-21-tahun-2008
 source_pdf_url: https://peraturan.bpk.go.id/Download/29223/UU%20Nomor%2021%20Tahun%202008.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_4_2023
+  - uu_6_2023
+  - uu_4_2026
   revokes: []
   revoked_by: []
   enacts: []
@@ -94,3 +99,511 @@ uji_materi:
     mempunyai kekuatan hukum mengikat; 2. Memerintahkan pemuatan putusan ini dalam
     Berita Negara Republik Indonesia sebagaimana mestinya; 3. Menolak permohonan Pemohon
     untuk selain dan selebihnya.'
+history:
+  points:
+  - id: uu_21_2008_2008-07-16
+    kind: asli
+    date: '2008-07-16'
+    date_basis: tanggal_berlaku
+    text: uu_21_2008_2008-07-16.txt
+  - id: uu_21_2008_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 1
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_21_2008_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 1
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+    undoes:
+    - uu_11_2020
+  - id: uu_21_2008_2023-01-12
+    kind: gabungan
+    date: '2023-01-12'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_4_2023
+    order: 3
+    counts:
+      diubah: 40
+      disisipkan: 20
+      dihapus: 5
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_21_2008_2026-06-17
+    kind: gabungan
+    date: '2026-06-17'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_4_2026
+    order: 4
+    counts:
+      diubah: 2
+      disisipkan: 2
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_4_2026
+      instruction: 4
+      header: 'Di antara Bagian Kesatu dan Bagian Kedua disisipkan 1 (satu) bagian,
+        yakni Bagian Kesatu A sehingga berbunyi sebagai berikut:'
+      affects_wording: false
+    complete: true
+  changes:
+  - pasal: '9'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_21_2008_2020-11-02
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_21_2008_2022-12-30
+    wording: read
+  - pasal: '1'
+    type: diubah
+    by: uu_4_2023
+    instruction: 1
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 2A
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 2
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_4_2023
+    instruction: 3
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_4_2023
+    instruction: 4
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_4_2023
+    instruction: 5
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 6A
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 6
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_4_2023
+    instruction: 7
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_4_2023
+    instruction: 8
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: uu_4_2023
+    instruction: 9
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 17A
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 10
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_4_2023
+    instruction: 11
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: uu_4_2023
+    instruction: 12
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 20A
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 13
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_4_2023
+    instruction: 14
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 21A
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 15
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 21B
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 15
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 21C
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 15
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '24'
+    type: diubah
+    by: uu_4_2023
+    instruction: 16
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '25'
+    type: diubah
+    by: uu_4_2023
+    instruction: 17
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_4_2023
+    instruction: 18
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: uu_4_2023
+    instruction: 19
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '28'
+    type: dihapus
+    by: uu_4_2023
+    instruction: 20
+    point: uu_21_2008_2023-01-12
+    wording: none
+  - pasal: '29'
+    type: dihapus
+    by: uu_4_2023
+    instruction: 21
+    point: uu_21_2008_2023-01-12
+    wording: none
+  - pasal: '30'
+    type: dihapus
+    by: uu_4_2023
+    instruction: 22
+    point: uu_21_2008_2023-01-12
+    wording: none
+  - pasal: '31'
+    type: dihapus
+    by: uu_4_2023
+    instruction: 23
+    point: uu_21_2008_2023-01-12
+    wording: none
+  - pasal: '34'
+    type: diubah
+    by: uu_4_2023
+    instruction: 24
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '35'
+    type: diubah
+    by: uu_4_2023
+    instruction: 25
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '38'
+    type: diubah
+    by: uu_4_2023
+    instruction: 26
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '40'
+    type: diubah
+    by: uu_4_2023
+    instruction: 27
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '41'
+    type: diubah
+    by: uu_4_2023
+    instruction: 28
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 41A
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 29
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 41B
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 29
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 41C
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 29
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '42'
+    type: dihapus
+    by: uu_4_2023
+    instruction: 30
+    point: uu_21_2008_2023-01-12
+    wording: none
+  - pasal: '43'
+    type: diubah
+    by: uu_4_2023
+    instruction: 31
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '44'
+    type: diubah
+    by: uu_4_2023
+    instruction: 32
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '45'
+    type: diubah
+    by: uu_4_2023
+    instruction: 33
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 45A
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 34
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '46'
+    type: diubah
+    by: uu_4_2023
+    instruction: 35
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '47'
+    type: diubah
+    by: uu_4_2023
+    instruction: 36
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '48'
+    type: diubah
+    by: uu_4_2023
+    instruction: 37
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 48A
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 38
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 48B
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 38
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 48C
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 38
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '49'
+    type: diubah
+    by: uu_4_2023
+    instruction: 39
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '50'
+    type: diubah
+    by: uu_4_2023
+    instruction: 40
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '51'
+    type: diubah
+    by: uu_4_2023
+    instruction: 41
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '52'
+    type: diubah
+    by: uu_4_2023
+    instruction: 42
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '53'
+    type: diubah
+    by: uu_4_2023
+    instruction: 43
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '54'
+    type: diubah
+    by: uu_4_2023
+    instruction: 44
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 54A
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 45
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 54B
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 45
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '59'
+    type: diubah
+    by: uu_4_2023
+    instruction: 46
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '60'
+    type: diubah
+    by: uu_4_2023
+    instruction: 47
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '61'
+    type: diubah
+    by: uu_4_2023
+    instruction: 48
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '62'
+    type: diubah
+    by: uu_4_2023
+    instruction: 49
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '63'
+    type: diubah
+    by: uu_4_2023
+    instruction: 50
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '64'
+    type: diubah
+    by: uu_4_2023
+    instruction: 51
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '65'
+    type: diubah
+    by: uu_4_2023
+    instruction: 52
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '66'
+    type: diubah
+    by: uu_4_2023
+    instruction: 53
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 66A
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 54
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 66B
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 54
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 66C
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 54
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: 67A
+    type: disisipkan
+    by: uu_4_2023
+    instruction: 55
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '68'
+    type: diubah
+    by: uu_4_2023
+    instruction: 56
+    point: uu_21_2008_2023-01-12
+    wording: read
+  - pasal: '1'
+    type: diubah
+    by: uu_4_2026
+    instruction: 1
+    point: uu_21_2008_2026-06-17
+    wording: read
+  - pasal: 17B
+    type: disisipkan
+    by: uu_4_2026
+    instruction: 2
+    point: uu_21_2008_2026-06-17
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: uu_4_2026
+    instruction: 3
+    point: uu_21_2008_2026-06-17
+    wording: read
+  - pasal: 22A
+    type: disisipkan
+    by: uu_4_2026
+    instruction: 5
+    point: uu_21_2008_2026-06-17
+    wording: read
+  - pasal: 67A
+    type: dihapus
+    by: uu_4_2026
+    instruction: 6
+    point: uu_21_2008_2026-06-17
+    wording: none

@@ -23,14 +23,14 @@ tables:
     - ''
     - ''
     - ''
-  - - 'NO'
+  - - 'No'
     - STRATEGI
     - PROGRAM
     - KEGIATAN
     - SASARAN
     - OUTPUT
     - SATUAN
-    - TARGBT
+    - TARGET
     - ''
     - ''
     - ''
@@ -86,7 +86,7 @@ tables:
       Daerah melalui forum perencanaan dan pembangunan daerah
     - Tersusunnya dokumen perencanaan pembangunan daerah yang memasukkan/ mengintegrasikan Perhutanan
       Sosial
-    - Jumlah dokumen perencanaan pembangunan dacrah yang memasukkan/ mengintegrasikan Perhutanan Sosial
+    - Jumlah dokumen perencanaan pembangunan daerah yang memasukkan/ mengintegrasikan Perhutanan Sosial
       per tahun
     - dokumen
     - '33'
@@ -98,8 +98,8 @@ tables:
     - '37'
     - '37'
     - Kementerian Dalam Negeri
-    - Kementerian Lingkungan Hidup dan Kehutanan, Kementerian Perencanaan Pembangunan Nasional/ Badan
-      Perencanaan Pembangunan Nasional, Pemerintah Daerah provinsi, dan Pemerintah Daerah kabupaten /kota
+    - Kementerian Lingkungan Hidup dan Kehutanan, Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan
+      Pembangunan Nasional, Pemerintah Daerah provinsi, dan Pemerintah Daerah kabupaten /kota
   spans:
   - row: 0
     col: 0
@@ -856,10 +856,6 @@ tables:
     rows: 1
     cols: 17
   - row: 4
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 4
     col: 1
     rows: 2
     cols: 1
@@ -1298,10 +1294,6 @@ tables:
     col: 7
     rows: 1
     cols: 8
-  - row: 3
-    col: 0
-    rows: 2
-    cols: 1
   - row: 3
     col: 1
     rows: 2
@@ -2239,10 +2231,6 @@ tables:
     rows: 2
     cols: 1
   - row: 3
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 3
     col: 1
     rows: 2
     cols: 1
@@ -2387,10 +2375,6 @@ tables:
     cols: 1
   - row: 1
     col: 2
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 1
     rows: 2
     cols: 1
   - row: 3
@@ -2848,10 +2832,6 @@ tables:
     cols: 1
   - row: 1
     col: 16
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 0
     rows: 2
     cols: 1
   - row: 3
@@ -3837,7 +3817,7 @@ tables:
     - ''
     - Mengalokasikan SDM Pendamping, penugasan Pendamping, dan anggaran operasional Pendamping
     - Teralokasikannya SDM Pendamping, penugasan Pendamping, dan anggaran operasional Pendamping
-    - Jumlah Pendamping/ penyuluh Pemerintah Daerah kabupaten / kota yang akan diberdayakan untuk Pendamping
+    - Jumlah Pendamping/ penyuluh Pemerintah Daerah kabupaten /kota yang akan diberdayakan untuk Pendamping
       Perhutanan Sosial
     - Pendamping (kumulatif)
     - '300'
@@ -3858,22 +3838,6 @@ tables:
     rows: 1
     cols: 17
   - row: 1
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 3
-    rows: 2
-    cols: 1
-  - row: 1
     col: 4
     rows: 2
     cols: 1
@@ -3891,6 +3855,22 @@ tables:
     cols: 8
   - row: 1
     col: 15
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 3
     rows: 2
     cols: 1
   - row: 1

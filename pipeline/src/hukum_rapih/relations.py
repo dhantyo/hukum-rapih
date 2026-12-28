@@ -141,6 +141,13 @@ def from_title(tentang: str) -> dict:
     return out
 
 
+def may_amend(kind: str, target: str) -> bool:
+    """Whether a regulation of type ``kind`` can amend ``target``: a PP or a Perpres is below a UU, and
+    one whose title names an amended UU carries it out ("Pelaksanaan Undang-Undang Nomor 15 Tahun 1997
+    ... Sebagaimana Telah Diubah dengan ... tentang Perubahan atas ...": PP 3/2014, 2026-12-26)."""
+    return not (kind in ("pp", "perpres") and target.split("_")[0] in ("uu", "perppu", "uu-drt"))
+
+
 def of_constitution(rec: dict) -> list[dict]:
     """An amendment of the UUD 1945 amends it; its number is its order (decision 0027)."""
     return [{"id": UUD, "order": int(rec["number"])}] if rec["type"] == "uud-perubahan" else []
@@ -188,6 +195,25 @@ def _pasal_numbers(rec: dict, folder: Path) -> set[str]:
     return set()
 
 
+# A law that only enacts a Perppu says so in Pasal 1 and when it takes effect in Pasal 2.
+ENACTING_PASAL = 2
+
+
+def only_enacts(law: list[dict], perppu: list[dict]) -> bool:
+    """Whether a law with the ``versions`` ``law`` only enacts the Perppu with the ``versions``
+    ``perppu``, whose pasal are then its own ("ditetapkan menjadi Undang-Undang dan melampirkannya":
+    UU 1/2015 and Perppu 1/2014; decision 0088)."""
+    own, enacted = (next((v.get("pasal_count") or 0 for v in versions if v.get("text")), 0)
+                    for versions in (law, perppu))
+    return 0 < own <= ENACTING_PASAL < enacted
+
+
+def text_law(rec: dict, recs: dict[str, dict]) -> dict:
+    """The record whose text an amendment of ``rec`` changes: the Perppu it only enacts, else itself."""
+    enacted = recs.get(next(iter(from_title(rec.get("tentang") or "")["enacts"]), ""))
+    return enacted if enacted and only_enacts(rec.get("versions") or [], enacted.get("versions") or []) else rec
+
+
 # OCR misreads of a pasal number's last character: 43I -> 431, 16B -> 168, 62D -> 620.
 _LAST = {"1": "I", "8": "B", "0": "D", "6": "G", "5": "S"}
 
@@ -226,10 +252,15 @@ def build(data_dir: Path) -> dict[str, int]:
             pasal[i] = _pasal_numbers(recs[i], paths[i].parent) if i in recs else set()
         return pasal[i]
 
+    def text_of(i: str) -> str:
+        named = [v["text"] for v in (recs.get(i) or {}).get("versions") or [] if v.get("text")]
+        path = paths[i].parent / named[-1] if named else None
+        return path.read_text() if path and path.exists() else ""
+
     stated: dict[str, list[dict]] = {}          # what each UU and Perppu's own text says
     for k, rec in recs.items():
         found = from_title(rec.get("tentang") or "")
-        found["amends"] += of_constitution(rec)
+        found["amends"] = [a for a in found["amends"] if may_amend(rec["type"], a["id"])] + of_constitution(rec)
         text = ""
         if found["amends"] or rec["type"] in ("keppres", "uu", "perppu"):
             for v in rec.get("versions") or []:
@@ -239,7 +270,7 @@ def build(data_dir: Path) -> dict[str, int]:
             stated[k] = revocations.relations(rec, text, recs, pasal_of)
             if not (found["amends"] or found["enacts"]):
                 stated[k] += (changed := omnibus.relations(rec, text, recs))
-                for entry in omnibus.amends(changed, text):
+                for entry in omnibus.amends(changed, text, text_of):
                     rel[k]["amends"].append(entry)
                     rel[entry["id"]]["amended_by"].append(k)
             for r in stated[k]:                 # a clean revocation of the whole law
@@ -256,7 +287,15 @@ def build(data_dir: Path) -> dict[str, int]:
         if found["amends"]:
             from . import amendments
 
-            changes = (amendments.changes(text)
+            amended = found["amends"][0]["id"]
+            alone = len(found["amends"]) == 1
+            if text and alone:
+                inside = omnibus.relations_through(rec, text, text_of(amended), recs)
+                stated[k] = [*stated.get(k, []), *inside]
+                for entry in omnibus.amends(inside, text, text_of, amended):
+                    rel[k]["amends"].append(entry)
+                    rel[entry["id"]]["amended_by"].append(k)
+            changes = (amendments.changes_of(omnibus.instructions_for(text, {"id": amended} if alone else {"id": ""}, text_of))
                        or changes_in_text(text)) if text else {}
             for entry in found["amends"]:
                 # with one target, all instructions belong to it; with several we cannot tell
@@ -303,7 +342,8 @@ def build(data_dir: Path) -> dict[str, int]:
                          for n in ins]
                 entry["changes"]["disisipkan"] = sorted({n for n in fixed if n}, key=_natural)
     for k, rec in recs.items():                 # check numbers against the base law's pasal
-        known = _pasal_numbers(rec, paths[k].parent)
+        source = text_law(rec, recs)
+        known = _pasal_numbers(source, paths[source["id"]].parent)
         if not known:
             continue
         for by in rel[k]["amended_by"]:

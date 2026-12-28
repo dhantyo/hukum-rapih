@@ -674,9 +674,9 @@ def all_files(root: Path, jenis: tuple[str, ...]) -> list[Mapping]:
 
 def todo(mappings: list[Mapping], root: Path, jenis: tuple[str, ...], only: set[str],
          retry_failed: bool) -> list[Mapping]:
-    """The mappings to read, newest year first within each type, in ``jenis`` order."""
-    picked = [m for m in mappings if m.jenis in jenis and (not only or m.id in only)
-              and due(m, root, retry_failed or bool(only))]
+    """The mappings to read, newest year first within each type, in ``jenis`` order: the files named
+    in ``only``, stored well or not, else those that are due."""
+    picked = [m for m in mappings if m.jenis in jenis and (m.id in only if only else due(m, root, retry_failed))]
     return sorted(picked, key=lambda m: (jenis.index(m.jenis), -int(m.tahun) if m.tahun.isdigit() else 0, m.id))
 
 
@@ -723,6 +723,9 @@ def run(root: Path, jenis: tuple[str, ...] = JENIS, limit: int = 0, only: set[st
             if isinstance(read, Read) and read.stats.get("ocr_missing"):
                 yield f"STOP no OCR on this runner: {read.stats['ocr_missing']}"
                 return
+            if only and isinstance(read, Exception) and paths(root, m.jenis, m.tahun, m.id)[0].exists():
+                yield f"skip {m.id}: not read again, its stored text is kept: {type(read).__name__}: {str(read)[:120]}"
+                continue
             s = store(root, m, read, source)
             q = f" {s.pages} pages, {s.quality.known:.3f} known" if s.quality else ""
             yield f"{'FAIL' if s.verdict == 'failed' else 'ok'} {m.id} {s.verdict}{q}" + \

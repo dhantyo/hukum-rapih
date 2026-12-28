@@ -52,7 +52,7 @@ _CHANGED = r"di\s?(?:ubah|hapus)"
 HEAD = re.compile(
     r"(?:(?<=\s)[0-9lI]{1,3}\s?[.,]?\s+)?"
     r"(?:Ketentuan\s+" + _UNIT + r"|(?:Di\s*antara|Antara)\s+(?:ketentuan\s+)?" + _UNIT
-    + r"|(?:Setelah|Sesudah)\s+" + _UNIT + r"|Di\s+dalam\s+(?:BAB|Bab|Bagian)"
+    + r"|(?:Setelah|Sesudah|Sebelum)\s+" + _UNIT + r"|Di\s+dalam\s+(?:BAB|Bab|Bagian)"
     r"|" + PASAL + r"\s+[0-9][0-9OIl]*[A-Z]{0,2}\s+(?:ayat\s+\S+\s+)?" + _CHANGED
     + r"|(?:Frasa\s+)?(?:(?:Bagian|Paragraf)\s+\S+(?:\s+\S+)?\s+(?:pada\s+)?)?(?:BAB|Bab)\s+\S+"
     r"(?:\s+[A-Z][A-Z,/-]*)*\s+" + _CHANGED     # its title in capitals, never a quoted pasal
@@ -76,10 +76,10 @@ FOLLOWS = re.compile(r"(?:berbunyi\s+(?:sebagai\s+)?|sebagai\s+)beri?kut(?:\s*:|
 # next number ("2. Pasal 7 dihapus. 3. Di antara ...").
 SENTENCE_END = re.compile(r"\.\s+(?=[A-Z0-9])")
 # Where a new pasal goes, which names no changed pasal: "Di antara Pasal 15 dan Bab VI",
-# "Diantara pasal 5 dan pasal 6", "Setelah Bab IC", "Sesudah pasal 1".
+# "Diantara pasal 5 dan pasal 6", "Setelah Bab IC", "Sesudah pasal 1", "Sebelum Pasal 44 dalam BAB IX" (UU 28/2007).
 POSITION = re.compile(r"(?:[Dd]i\s*antara|Antara)\s+(?:ketentuan\s+)?" + _UNIT + r"\s+\S+(?:\s+" + _UNIT
                       + r"\s+\S+)?\s+dan\s+(?:"
-                      + _UNIT + r"\s+)?\S+|(?:[Ss]etelah|[Ss]esudah)\s+" + _UNIT + r"\s+\S+")
+                      + _UNIT + r"\s+)?\S+|(?:[Ss]etelah|[Ss]esudah|[Ss]ebelum)\s+" + _UNIT + r"\s+\S+")
 # A place inside one pasal, which changes that pasal: "Di antara Pasal 1 angka 19 dan Pasal 1 angka 20
 # disisipkan 1 (satu) angka baru" (UU 11/2020, UU 30/2014).
 WITHIN = re.compile(r"antara\s+" + PASAL + r"\s+(" + NUM + r")\s+(?:ayat|huruf|angka)\s+\S+\s+dan\s+"
@@ -252,7 +252,8 @@ def numbered_list(part: str) -> list[Instruction]:
         if n and n > expected:                 # expected .. n - 1 were not recognised
             lost = _number_at(part, expected, done, start)
             text = part[done if lost is None else lost: start].strip()[:160]
-            out.append(Instruction(len(out) + 1, text or f"nomor {expected} tidak ditemukan dalam teks"))
+            out.append(Instruction(len(out) + 1, text or f"nomor {expected} tidak ditemukan dalam teks",
+                                   affects_wording=not PENJELASAN_ONLY.search(text)))
         stop = cuts[k + 1][0] if k + 1 < len(cuts) else len(part)
         if n and after and after > n + 1 and (lost := _number_at(part, n + 1, at, stop)) is not None:
             stop = lost

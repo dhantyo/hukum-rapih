@@ -972,209 +972,264 @@ ATTACHMENT Lampiran
 
     DAN TEMPAT MASUK/KELUAR
 
-    Rute Angkutan Lintas Batas (Nomor AH):
+    TABLE
+      TR
+        TH
+          Negara
 
-    Negara Tempat Masuk/Keluar
+        TH
+          Rute Angkutan Lintas Batas (Nomor AH): Asal-Tujuan
 
-    Asal-Tujuan
+        TH
+          Tempat Masuk/Keluar
 
-    Brunei AH150: Sungai Tujoh/Miri (Tempat Sungai Tujoh
+      TR
+        TC{rowspan 2}
+          Brunei Darussalam
 
-    Darussalam pemeriksaan Brunei Darussalam/Malaysia) – Kuala Lurah
+        TC
+          AH150: Sungai Tujoh/Miri (Tempat pemeriksaan Brunei Darussalam/Malaysia) – Kuala Lurah/Limbang (Tempat pemeriksaan Brunei Darussalam/Malaysia)
 
-    Kuala Lurah/Limbang (Tempat pemeriksaan
+        TC
+          Sungai Tujoh Kuala Lurah
 
-    Brunei Darussalam/Malaysia)
+      TR
+        TC
+          AH150: Puni/Limbang (Tempat pemeriksaan Brunei Darussalam/Malaysia) – Labu/Lawas (Tempat pemeriksaan Brunei Darussalam/Malaysia) –
 
-    AH150: Puni/Limbang (Tempat pemeriksaan Puni
+        TC
+          Puni Labu
 
-    Brunei Darussalam/Malaysia) – Labu
+      TR
+        TC{rowspan 2}
+          Kamboja
 
-    Labu/Lawas (Tempat pemeriksaan Brunei
+        TC
+          AH1: Poi Pet/Aranyaprathet (Perbatasan Kamboja/Thailand) – Sisophon – Phnom Penh – Bavet/Moc Bai (Perbatasan Kamboja/Vietnam)
 
-    Darussalam/Malaysia) –
+        TC
+          Poi Pet Bavet
 
-    Kamboja AH1: Poi Pet/Aranyaprathet (Perbatasan Poi Pet
+      TR
+        TC
+          AH11: Trapeing Kreal/Nong Nok Khien (Perbatasan Kamboja/Laos) – Stung Treng – Kampong Cham – Phnom Penh – Sihanoukville Port
 
-    Kamboja/Thailand) – Sisophon – Phnom Penh Bavet
+        TC
+          Trapeing Kreal
 
-    – Bavet/Moc Bai (Perbatasan
+      TR
+        TC
+          Indonesia
 
-    Kamboja/Vietnam)
+        TC
+          AH150: Pontianak – Entikong/Tebedu (Perbatasan Indonesia/Malaysia, Sarawak)
 
-    AH11: Trapeing Kreal/Nong Nok Khien Trapeing Kreal
+        TC
+          Pos Perbatasan Entikong
 
-    (Perbatasan Kamboja/Laos) – Stung Treng –
+      TR
+        TC{rowspan 3}
+          Laos
 
-    Kampong Cham – Phnom Penh – Sihanoukville
+        TC
+          AH3: Boten/Mohan (Perbatasan Laos/China) – Luang Namtha – Houi Sai/Chiang Khong (Perbatasan Laos/Thailand)
 
-    Port
+        TC
+          Boten Hou Sai
 
-    Indonesia AH150: Pontianak – Entikong/Tebedu Pos Perbatasan Entikong
+      TR
+        TC
+          AH12: Natrey (J.R.AH.3) – Oudomsay – Luang Phrabang – Vientiane/Nongkhai (Perbatasan Laos/Thailand)
 
-    (Perbatasan Indonesia/Malaysia, Sarawak)
+        TC
+          Vientiane
 
-    Laos AH3: Boten/Mohan (Perbatasan Laos/China) – Boten
+      TR
+        TC
+          AH11: Vientiane (J.R.AH.12) – BanLao – Thakhek – Savannakhet – Pakse – Nong Nok
 
-    Luang Namtha – Houi Sai/Chiang Khong Hou Sai
+        TC
+          Nong Nok Khien
 
-    (Perbatasan Laos/Thailand)
+      TR
+        TC{rowspan 3}
+        TC
+          Khien/Trapeing Kreal (Perbatasan Laos/Kamboja)
 
-    AH12: Natrey (J.R.AH.3) – Oudomsay – Luang Vientiane
+        TC
+      TR
+        TC
+          AH15: Namphao/Cau Treo (Perbatasan Laos/Vietnam) – Ban Lao (J.R.AH.11)
 
-    Phrabang – Vientiane/Nongkhai (Perbatasan
+        TC
+          Namphao
 
-    Laos/Thailand)
+      TR
+        TC
+          AH16: Savannakhet/Mukdahan (Perbatasan Laos/Thailand) – Danesavanh/Lao Bao (Perbatasan Laos/Vietnam)
 
-    AH11: Vientiane (J.R.AH.12) – BanLao – Nong Nok Khien
+        TC
+          Savannakhet Danesavanh
 
-    Thakhek – Savannakhet – Pakse – Nong Nok
+      TR
+        TC{rowspan 2}
+          Malaysia
 
-    Rute Angkutan Lintas Batas (Nomor AH):
+        TC
+          AH2: Bukit Kayu Hitam/Sadao (Perbatasan Malaysia/Thailand) – Kuala Lumpur – Seremban – Senai Utara AH2 (Timur): Senai Utara – Johor Bharu/ Tempat pemeriksaan Woodlands (Perbatasan Malaysia/Singapura) AH2 (Barat): Senai Utara – Tempat pemeriksaan Tanjung Kupang/Kuas (Perbatasan Malaysia/Singapura)
 
-    Negara Tempat Masuk/Keluar
+        TC
+          Malaysia Barat Wilayah Utara:
 
-    Asal-Tujuan
+          1. Bukit Kayu Hitam, Kedah Wilayah Selatan:
 
-    Khien/Trapeing Kreal (Perbatasan
+          1. Johor Bahru, Johor (Jalan lintas)
 
-    Laos/Kamboja)
+          2. Tanjung Kupang, Johor (Sambungan kedua)
 
-    AH15: Namphao/Cau Treo (Perbatasan Namphao
+      TR
+        TC
+          AH150: Entikong/Tebedu (Perbatasan Indonesia/Malaysia) Serian – Sibu – Bintulu – Miri – Sg. Tujoh (Tempat pemeriksaan Malaysia/Brunei Darussalam)
 
-    Laos/Vietnam) – Ban Lao (J.R.AH.11)
+        TC
+          Malaysia Timur
 
-    AH16: Savannakhet/Mukdahan (Perbatasan Savannakhet
+          1. Entikong, Kalimantan Barat/Tebedu, Sarawak (Tempat pemeriksaan perbatasan Indonesia/Malaysia)
 
-    Laos/Thailand) – Danesavanh/Lao Bao Danesavanh
+          2. Miri/Sg. Tujoh (Tempat pemeriksaan Malaysia/Brunei)
 
-    (Perbatasan Laos/Vietnam)
+          3. Limbang/Kuala Lurah – Limbang/Puni (Tempat pemeriksaan Malaysia/Brunei)
 
-    Malaysia AH2: Bukit Kayu Hitam/Sadao (Perbatasan Malaysia Barat
+          4. Lawas/Labu (Tempat pemeriksaan Malaysia/Brunei) – Kota Kinabalu
 
-    Malaysia/Thailand) – Kuala Lumpur – Wilayah Utara:
+      TR
+        TC{rowspan 2}
+          Myanmar
 
-    Seremban – Senai Utara
+        TC
+          AH1: Tamu – Mandalay – Meiktila – Yangon – Bago – Phayagyi – Thaton – Myawadi/Mae Sot (Perbatasan Myanmar/Thailand)
 
-    1. Bukit Kayu Hitam,
+        TC
+          Myawadi
 
-    Kedah
+      TR
+        TC
+          AH2: Meiktila – Loilem – Kyaingtong – Tachileik/Mae Sai (Perbatasan Myanmar/Thailand)
 
-    AH2 (Timur): Senai Utara – Johor Bharu/
+        TC
+          Tachileik
 
-    Tempat pemeriksaan Woodlands (Perbatasan
+      TR
+        TC
+          Filipina
 
-    Malaysia/Singapura)
+        TC
+          AH26: Laoag City – Manila – Matnog (Pelayanan Kapal Ferry) – San Isidro – Tacloban City – Liloan (Pelayanan Kapal Ferry) – Lipata – Surigao City – Davao City – General Santos City – Zamboanga City
 
-    Wilayah Selatan:
+        TC
+          Zamboanga City; Davao City General Santos City
 
-    AH2 (Barat): Senai Utara – Tempat 1. Johor Bahru, Johor
+      TR
+        TC{rowspan 2}
+          Singapura
 
-    pemeriksaan Tanjung Kupang/Kuas (Jalan lintas)
+        TC
+          AH2 (Timur): (Perbatasan Malaysia/Singapura) Johor Bahru/Tempat pemeriksaan Woodlands – Bukit Timah Expressway – Pan Island Expressway – Anak Bukit Interchange – Clementi Road – West Coast Highway
 
-    (Perbatasan Malaysia/Singapura) 2. Tanjung Kupang, Johor
+        TC
+          Tempat pemeriksaan Woodlands
 
-    (Sambungan kedua)
+      TR
+        TC
+          AH2 (Barat): (Perbatasan Malaysia/Singapura) Tempat pemeriksaan Tanjung Kupang/Kuas – Ayer Rajah Expressway – University Flyover Interchange – Clementi Road – West Coast Highway
 
-    AH150: Entikong/Tebedu (Perbatasan Malaysia Timur
+        TC
+          Tempat pemeriksaan Tuas
 
-    Indonesia/Malaysia) Serian – Sibu – Bintulu – 1. Entikong, Kalimantan
+      TR
+        TC{rowspan 3}
+          Thailand
 
-    Miri – Sg. Tujoh (Tempat pemeriksaan Barat/Tebedu,
+        TC
+          AH1: Mae Sot/Myawadi (Perbatasan Thailand/Myanmar) – Tak – Bangkok – Hin Kong – Nakhon Nayok – Aranyaprathet/Poipet (Perbatasan Thailand/Kamboja)
 
-    Malaysia/Brunei Darussalam) Sarawak (Tempat
+        TC
+          Mae Sot Aranyaprathet
 
-    pemeriksaan
+      TR
+        TC
+          AH2: Mae Sai/Tachileik (Perbatasan Thailand/Myanmar) – Chiang Rai – Lampang – Tak – Bangkok (West Outer Ring Road) – Nakhon Pathom – Pak Tho – Chumphon – Suratthani – Phattalung – Hat Yai – Sadao/Bukit Kayu Hitam (Perbatasan Thailand/Malaysia)
 
-    perbatasan
+        TC
+          Mae Sai Sadao
 
-    Indonesia/Malaysia)
+      TR
+        TC
+          AH3: Chiang Rai – Chiang Khong/Houayxay (Perbatasan Thailand/Laos)
 
-    2. Miri/Sg. Tujoh (Tempat
+        TC
+          Chiang Khong
 
-    pemeriksaan
+      TR
+        TC{rowspan 3}
+        TC
+          AH12: Hin Kong – Saraburi – Nakhon Ratchasima – Khon Kaen – Nongkhai/Vientiane (Perbatasan Thailand/Laos)
 
-    Malaysia/Brunei)
+        TC
+          Nongkhai
 
-    3. Limbang/Kuala Lurah
+      TR
+        TC
+          AH16: Tak – Phitsanulok – Khon Kaen – Kalasin – Somdet – Mukdahan/Savannakhet (Perbatasan Thailand/Laos)
 
-    – Limbang/Puni
+        TC
+          Mukdahan
 
-    (Tempat pemeriksaan
+      TR
+        TC
+          AH19: Nakhon Ratchasima – Kabinburi – Laem Chabung East Outer Bangkok Ring Road (Tub Chang) – Bang Pa In
 
-    Malaysia/Brunei)
+        TC
+          Nongkhai
 
-    4. Lawas/Labu (Tempat
+      TR
+        TC{rowspan 5}
+          Vietnam
 
-    pemeriksaan
+        TC
+          AH1: Moc Bai/Bavet (Perbatasan Vietnam/Kamboja) – An Suong (Ho Chi Minh City)
 
-    Malaysia/Brunei) –
+        TC
+          Gerbang perbatasan Moc Bai (Tay Ninh)
 
-    Kota Kinabalu
+      TR
+        TC
+          AH1: Dong Ha – Da Nang/Tien Sa
 
-    Negara Rute Angkutan Lintas Batas (Nomor AH): Asal-Tujuan Tempat Masuk/Keluar
+        TC
+          Gerbang perbatasan Lao Bao (Quang Tri)
 
-    Myanmar AH1: Tamu – Mandalay – Meiktila – Yangon – Bago – Phayagyi – Thaton – Myawadi/Mae Sot (Perbatasan Myanmar/Thailand) Myawadi
+      TR
+        TC
+          AH15: Cau Treo/Namphao (Perbatasan Vietnam/Laos) – Bai Vot – Vinh – Cua Lo
 
-    AH2: Meiktila – Loilem – Kyaingtong – Tachileik/Mae Sai (Perbatasan Myanmar/Thailand) Tachileik
+        TC
+          Gerbang perbatasan Cau Treo (Ha Tinh)
 
-    Filipina AH26: Laoag City – Manila – Matnog (Pelayanan Kapal Ferry) – San Isidro – Tacloban City – Liloan (Pelayanan Kapal Ferry) – Lipata – Surigao City – Davao City – General Santos City – Zamboanga City Zamboanga City; Davao City General Santos City
+      TR
+        TC
+          AH16: Lao Bao/Danesavanh (Perbatasan Vietnam/Laos) – Dong Ha
 
-    Singapura AH2 (Timur): (Perbatasan Malaysia/Singapura) Johor Bahru/Tempat pemeriksaan Woodlands – Bukit Timah Expressway – Pan Island Expressway – Anak Bukit Interchange – Clementi Road – West Coast Highway Tempat pemeriksaan Woodlands
+        TC
+          Gerbang perbatasan Lao Bao (Quang Tri)
 
-    AH2 (Barat): (Perbatasan Malaysia/Singapura) Tempat pemeriksaan Tanjung Kupang/Kuas – Ayer Rajah Expressway – University Flyover Interchange – Clementi Road – West Coast Highway Tempat pemeriksaan Tuas
+      TR
+        TC
+          AH17: Dong Nai – Vung Tau
 
-    Thailand AH1: Mae Sot/Myawadi (Perbatasan Thailand/Myanmar) – Tak – Bangkok – Hin Kong – Nakhon Nayok – Aranyaprathet/Poipet (Perbatasan Thailand/Kamboja) Mae Sot Aranyaprathet
+        TC
+          Gerbang perbatasan Moc Bai (Tay Ninh)
 
-    AH2: Mae Sai/Tachileik (Perbatasan Thailand/Myanmar) – Chiang Rai – Lampang – Tak – Bangkok (West Outer Ring Road) – Nakhon Pathom – Pak Tho – Chumphon – Suratthani – Phattalung – Hat Yai – Sadao/Bukit Kayu Hitam (Perbatasan Thailand/Malaysia) Mae Sai Sadao
-
-    AH3: Chiang Rai – Chiang Khong/Houayxay (Perbatasan Thailand/Laos) Chiang Khong
-
-    Rute Angkutan Lintas Batas (Nomor AH):
-
-    Negara Tempat Masuk/Keluar
-
-    Asal-Tujuan
-
-    AH12: Hin Kong – Saraburi – Nakhon Nongkhai
-
-    Ratchasima – Khon Kaen – Nongkhai/Vientiane
-
-    (Perbatasan Thailand/Laos)
-
-    AH16: Tak – Phitsanulok – Khon Kaen – Kalasin Mukdahan
-
-    – Somdet – Mukdahan/Savannakhet
-
-    (Perbatasan Thailand/Laos)
-
-    AH19: Nakhon Ratchasima – Kabinburi – Laem Nongkhai
-
-    Chabung East Outer Bangkok Ring Road (Tub
-
-    Chang) – Bang Pa In
-
-    Vietnam AH1: Moc Bai/Bavet (Perbatasan Gerbang perbatasan Moc
-
-    Vietnam/Kamboja) – An Suong (Ho Chi Minh Bai (Tay Ninh)
-
-    City)
-
-    AH1: Dong Ha – Da Nang/Tien Sa Gerbang perbatasan Lao
-
-    Bao (Quang Tri)
-
-    AH15: Cau Treo/Namphao (Perbatasan Gerbang perbatasan Cau
-
-    Vietnam/Laos) – Bai Vot – Vinh – Cua Lo Treo (Ha Tinh)
-
-    AH16: Lao Bao/Danesavanh (Perbatasan Gerbang perbatasan Lao
-
-    Vietnam/Laos) – Dong Ha Bao (Quang Tri)
-
-    AH17: Dong Nai – Vung Tau Gerbang perbatasan Moc
-
-    Bai (Tay Ninh)
 
     Catatan:
 
@@ -2344,79 +2399,447 @@ ATTACHMENT Lampiran
 
     AND POINTS OF ENTRY/EXIT
 
-    Country Cross Border Transport Routes (AH Number): Origin – Destination Points of Entry/Exit
+    TABLE
+      TR
+        TC
+          Country
 
-    Brunei Darussalam AH150: Sungai Tujoh/Miri (Brunei Darussalam / Malaysia Checkpoint) – Kuala Lurah/Limbang (Brunei Darussalam / Malaysia Checkpoint) Sungai Tujoh Kuala Lurah
+        TC
+          Cross Border Transport Routes (AH Number): Origin - Destination
 
-    AH150: Puni/Limbang (Brunei Darussalam / Malaysia Checkpoint) – Labu/Lawas (Brunei Darussalam / Malaysia Checkpoint) Puni Labu
+        TC
+          Points of Entry/Exit
 
-    Cambodia AH1: Poi Pet/Aranyaprathet (Cambodia/Thailand Border) - Sisophon - Phnom Penh - Bavet/Moc Bai (Cambodia / Vietnam Border) Poi Pet Bavet
+      TR
+        TC
+          Brunei Darussalam
 
-    AH11: Trapeing Kreal/ Nong Nok Khien (Cambodia / Lao PDR Border) - Stung Treng - Kampong Cham – Phnom Penh – Sihanoukville Port Trapeing Kreal
+        TC
+          AH150: Sungai Tujoh/Miri (Brunei Darussalam I Malaysia Checkpoint) -
 
-    Indonesia AH 150: Pontianak – Entikong/Tebedu (Indonesia/Malaysia, Sarawak Border) Entikong frontier post
+        TC
+          Sungai Tujoh Kuala Lurah
 
-    Lao PDR AH3: Boten/Mohan (Lao PDR/China Border) - Luang Namtha - Houi Sai/Chiang Khong (Lao PDR/Thailand Border) Boten Hou Sai
+      TR
+        TC
+        TC
+          Kuala Lurah/Limbang (Brunei Darussalam I Malavsia Checkpoint) AH150: Puni/Limbang (Brunei Darussalam I Malaysia Checkpoint) -Labu/Lawas (Brunei Darussalam I Malaysia Checkpoint)
 
-    AH12: Natrey (J.R.AH.3)-Oudomsay - Luang Phrabang – Vientiane/Nongkhai (Lao PDR/Thailand Border) Vientiane
+        TC
+          Puni Labu
 
-    AH11: Vientiane (J.R.AH.12) - BanLao - Thakhek – Savannakhet - Pakse – Nong Nok Khien /Trapeing Kreal (Lao PDR/ Cambodia Border) Nong Nok Khien
+      TR
+        TC
+          Cambodia
 
-    Country Cross Border Transport Routes (AH Number): Origin – Destination Points of Entry/Exit
+        TC
+          AH1: Poi Pet/Aranyaprathet (Cambodia/Thailand Border) -
 
-    AH16: Savannakhet/Mukdahan (Lao PDR/ Thailand Border) – Danesavanh/Lao Bao (Lao PDR/ Viet Nam Border) Savanakhet Danesavanh
+        TC
+          Poi Pet Ba vet
 
-    Malaysia AH 2: Bukit Kayu Hitam/Sadao (Malaysia/Thailand Border) – Kuala Lumpur – Seremban – Senai Utara AH 2 (Timur / East): Senai Utara – Johor Bharu/Woodlands Checkpoint (Malaysia/Singapore Border) AH 2 (Barat / West): Senai Utara – Tanjung Kupang/Tuas Checkpoint (Malaysia/Singapore Border) West Malaysia Northern point: 1. Bukit Kayu Hitam, Kedah Southern Point: 1. Johor Bahru, Johor (Causeway) 2. Tanjung Kupang, Johor (2nd Link)
+      TR
+        TC
+        TC
+          Sisophon - Phnom Penh - Bavet/Moc Bai (Cambodia I Vietnam Border) AH11: Trapeing Kreal/ Nong Nok
 
-    AH 150: Entikong/Tebedu (Indonesia/Malaysia Border) Serian – Sibu – Bintulu – Miri –Sg. Tujoh (Malaysia/Brunei Darussalam Check Point) East Malaysia 1. Entikong, Kalimantan Barat/Tebedu, Sarawak (Indonesia/Malaysia Border Check point) 2. Miri/Sg. Tujoh (Malaysia/Brunei Check Point) 3. Limbang/Kuala Lurah-Limbang/Puni (Malaysia/Brunei Check Point) 4. Lawas/Labu (Malaysia/Brunei Check Point)-Kota Kinabalu
+        TC
+          Trapeing Kreal
 
-    Myanmar AH1: Tamu-Mandalay-Meiktila-Yangon-Bago-Phayagyi-Thaton-Myawadi/Mae Sot (Myanmar/Thailand Border) Myawadi
+      TR
+        TC
+          Indonesia
 
-    AH2: Meiktila-Loilem-Kyaingtong-Tachileik/Mae Sai (Myanmar/Thailand Border) Tachileik
+        TC
+          Khien (Cambodia I Lao PDR Border) -Stung Treng - Kampong Cham -Phnom Penh - Sihanoukville Port AH 150: Pontianak - Entikong/Tebedu (Indonesia/Malaysia, Sarawak Border)
 
-    Philippines AH 26: Laoag City – Manila -Matnog (Ferry Service) - San Isidro - Tacloban City - Liloan (Ferry Service) – Lipata - Surigao City - Davao City -General Santos City -Zamboanga City Zamboanga City; Davao City; General Santos City
+        TC
+          Entikong frontier post
 
-    Country Cross Border Transport Routes (AH Number): Origin – Destination Points of Entry/Exit
+      TR
+        TC
+          Lao PDR
 
-    Singapore AH2 (East): (Malaysia/Singapore Border) Johor Bahru/Woodlands Checkpoint - Bukit Timah Expressway - Pan Island Expressway - Anak Bukit Interchange - Clementi Road - West Coast Highway Woodlands Checkpoint
+        TC
+          AH3: Boten/Mohan (Lao PDR/China Border) - Luang Nam th a - Houi Sai/Chiang Khong (Lao PDR/Thailand
 
-    AH2 (West): (Malaysia/Singapore Border) Tanjung Kupang/Tuas Checkpoint - Ayer Rajah Expressway – University Flyover Interchange - Clementi Road - West Coast Highway Tuas Checkpoint
+        TC
+          Bo ten Hou Sai
 
-    Thailand AH1: Mae Sot/Myawadi (Thailand/Myanmar Border) - Tak - Bangkok – Hin Kong - Nakhon Nayok –Aranyaprathet/Poipet (Thailand/Cambodia Border) Mae Sot Aranyaprathet
+      TR
+        TC
+        TC
+          Border) AH12: Natrey (J.R.AH.3)-0udomsay -
 
-    AH2: Mae Sai/Tachileik (Thailand/Myanmar Border) - Chiang Rai -Lampang - Tak – Bangkok (West Outer Ring Road) -Nakhon Pathom - Pak Tho -Chumphon - Suratthani - Phattalung - Hat Yai – Sadao/Bukit Kayu Hitam (Thailand/Malaysia Border) Mae Sai Sadao
+        TC
+          Vientiane
 
-    AH3: Chiang Rai - Chiang Khong/Houayxay (Thailand/Lao PDR Border) Chiang Khong
+      TR
+        TC
+        TC
+          Luang Phrabang -Vientiane/Nongkhai (Lao PDR/Thailand Border) AH11: Vientiane (J.R.AH.12) - BanLao - Thakhek - Savannakhet - Pakse -Nong Nok Khien /Trapeing Kreal (Lao
 
-    AH12: Hin Kong - Saraburi – Nakhon Ratchasima - Khon Kaen – Nongkhai/Vientiane (Thailand/Lao PDR Border) Nongkhai
+        TC
+          Nong Nok Khien
 
-    AH16: Tak - Phitsanulok – Khon Kaen - Kalasin - Somdet – Mukdahan/Savannakhet (Thailand/Lao PDR Border) Mukdahan
+      TR
+        TC
+        TC
+          PDR/ Cambodia Border)
 
-    AH19: Nakhon Ratchasima -Kabinburi - Laem Chabung East Outer Bangkok Ring Road (Tub Chang) - Bang Pa In Nongkhai
+        TC
+      TR
+        TC
+        TC
+          AH15: Namphao/Cau Treo (Lao PDR/Viet Nam Border)- Ban Lao (J.R.AH.11)
 
-    Viet Nam AH1: Moc Bai/Bavet (Viet Nam/Cambodia Border) - An Suong (Ho Chi Minh City) Moc Bai border gate (Tay Ninh)
+        TC
+          Namphao
 
-    Country Cross Border Transport Routes (AH Points of Entry/Exit
 
-    Number): Origin – Destination
+    TABLE
+      TR
+        TH
+          Country
 
-    AH1: Dong Ha – Da Nang/Tien Sa Lao Bao border gate
+        TH
+          Cross Border Transport Routes (AH Number): Origin - Destination
 
-    (Quang Tri)
+        TH{colspan 2}
+          Points of Entry/Exit
 
-    AH15: Cau Treo/Namphao (Viet Cau Treo border gate (Ha
+      TR
+        TC
+        TC
+          AH16: Savannakhet/Mukdahan (Lao PDR/ Thailand Border) -Danesavanh/Lao Bao (Lao PDR/ Viet
 
-    Nam/Lao PDR Border) – Bai Vot – Tinh)
+        TC
+          Savanakhet Danesavanh
 
-    Vinh – Cua Lo
+        TC
+      TR
+        TC
+          Malaysia
 
-    AH16: Lao Bao/Danesavanh (Viet Lao Bao border gate
+        TC
+          Nam Border) AH 2: Bukit Kayu Hitam/Sadao (Malaysia/Thailand Border) - Kuala
 
-    Nam/Lao PDR Border) – Dong Ha (Quang Tri)
+        TC
+          West Malaysia Northern point:
 
-    AH17: Dong Nai – Vung Tau Moc Bai border gate (Tay
+        TC
+      TR
+        TC
+        TC
+          Lumpur - Seremban - Senai Utara
 
-    Ninh)
+        TC
+          1. Bukit Kayu Kedah
+
+        TC
+          Hitam,
+
+      TR
+        TC
+        TC
+          AH 2 (Timur I East): Senai Utara -Johor Bharu/Woodlands Checkpoint (Malaysia/Singapore Border)
+
+        TC
+          Southern Point:
+
+          1. Johor Bahru,
+
+        TC
+          Johor
+
+      TR
+        TC
+        TC
+          AH 2 (Barat I West): Senai Utara -Tanjung Kupang/Tuas Checkpoint
+
+        TC
+          (Causeway)
+
+          2. Tanjung Kupang, (2nd Link)
+
+        TC
+          Johor
+
+      TR
+        TC
+        TC
+          (Malaysia/Singapore Border) AH 150: Entikong/Tebedu (Indonesia/Malaysia Border) Serian -
+
+        TC{colspan 2}
+          East Malaysia
+
+          1. Entikong, Kalimantan
+
+      TR
+        TC
+        TC
+          Sibu - Bintulu - Miri -Sg. Tujoh (Malaysia/Brunei Darussalam Check
+
+        TC{colspan 2}
+          Barat/Tebedu, Sarawak (Indonesia/Malaysia Border
+
+      TR
+        TC
+        TC
+          Point)
+
+        TC
+          Check point)
+
+          2. Miri/Sg. (Malaysia/Brunei
+
+        TC
+          Tujoh Check
+
+      TR
+        TC
+        TC
+        TC
+          Point)
+
+          3. Limbang/Kuala
+
+        TC
+          Lurah-
+
+      TR
+        TC
+        TC
+        TC
+          Limbang/Puni (Malaysia/Brunei
+
+        TC
+          Check
+
+      TR
+        TC
+        TC
+        TC{colspan 2}
+          Point)
+
+          4. Lawas/Labu (Malaysia/Brunei Check Point)-Kota Kinabalu
+
+      TR
+        TC
+          Myanmar
+
+        TC
+          AH1: Tamu-Mandalay-Meiktila-Yangon-Bago-Phayagyi-Thaton-Myawadi/Mae Sot (Myanmar/Thailand
+
+        TC
+          Myawadi
+
+        TC
+      TR
+        TC
+        TC
+          Border) AH2: Meiktila-Loilem-Kyaingtong-Tachileik/Mae Sai (Myanmar/Thailand
+
+        TC
+          Tachileik
+
+        TC
+      TR
+        TC
+          Philippines
+
+        TC
+          Border) AH 26: Laoag City - Manila -Matnog (Ferry Service) - San Isidro - Tacloban City - Liloan (Ferry Service) - Lipata -Surigao City - Davao City -General Santos Citv -Zarnboanca City
+
+        TC
+          Zamboanga City; Davao City; General Santos City
+
+        TC
+          .
+
+
+    TABLE
+      TR
+        TH
+          Country
+
+        TH
+          Cross Border Transport Routes (AH Number): Origin - Destination
+
+        TH
+          Points of Entry/Exit
+
+      TR
+        TC
+          Singapore
+
+        TC
+          AH2 (East): (Malaysia/Singapore
+
+        TC
+          Woodlands Checkpoint
+
+      TR
+        TC
+        TC
+          Border) Johor Bahru/Woodlands
+
+        TC
+      TR
+        TC
+        TC
+          Checkpoint - Bukit Timah Expressway - Pan Island Expressway - Anak Bukit Interchange - Clementi Road - West
+
+        TC
+      TR
+        TC
+        TC
+          Coast Highway AH2 (West): (Malaysia/Singapore Border) Tanjung Kupang/Tuas
+
+        TC
+          Tuas Checkpoint
+
+      TR
+        TC
+        TC
+          Checkpoint - Ayer Rajah Expressway - University Flyover Interchange -Clementi Road - West Coast
+
+        TC
+      TR
+        TC
+          Thailand
+
+        TC
+          Hiohwav AH1: Mae Sot/Myawadi (Thailand/Myanmar Border) - Tak -Bangkok - Hin Kong - Nakhon Nayok
+
+        TC
+          Mae Sot Aranyaprathet
+
+      TR
+        TC
+        TC
+          -Aranyaprathet/Poipet (Thailand/Cambodia Border) AH2: Mae Sai/Tachileik
+
+        TC
+          Mae Sai
+
+      TR
+        TC
+        TC
+          (Thailand/Myanmar Border) - Chiang Rai -Lampang - Tak - Bangkok (West
+
+        TC
+          Sadao
+
+      TR
+        TC
+        TC
+          Outer Ring Road) -Nakhon Pathom -Pak Tho -Chumphon - Suratthani -Phattalung - Hat Yai - Sadao/Bukit Kayu Hitam (Thailand/Malaysia
+
+        TC
+      TR
+        TC
+        TC
+          Border) AH3: Chiang Rai - Chiang
+
+        TC
+          Chiang Khong
+
+      TR
+        TC
+        TC
+          Khong/Houayxay (Thailand/Lao PDR Border)
+
+        TC
+      TR
+        TC
+        TC
+          AH12: Hin Kong - Saraburi - Nakhon
+
+        TC
+          Nongkhai
+
+      TR
+        TC
+        TC
+          Ratchasima - Khon Kaen -Nongkhai/Vientiane (Thailand/Lao
+
+        TC
+      TR
+        TC
+        TC
+          PDR Border) AH16: Tak - Phitsanulok - Khon Kaen
+
+        TC
+          Mukdahan
+
+      TR
+        TC
+        TC
+          -. Kala sin - Somdet -
+
+        TC
+      TR
+        TC
+        TC
+          Mukdahan/Savannakhet (Thailand/Lao PDR Border)
+
+        TC
+      TR
+        TC
+        TC
+          AH19: Nakhon Ratchasima -Kabinburi
+
+        TC
+          Nongkhai
+
+      TR
+        TC
+          Viet Nam
+
+        TC
+          - Laem Chabung East Outer Bangkok Rinq Road (Tub Chane) - Banq Pa In AH1: Moc Bai/Bavet (Viet
+
+        TC
+          Moc Bai border gate (Tay
+
+      TR
+        TC
+        TC
+          Nam/Cambodia Border) - An Suong (Ho Chi Minh City)
+
+        TC
+          Ninh)
+
+      TR
+        TC{rowspan 4}
+        TC
+          AH1: Dong Ha – Da Nang/Tien Sa
+
+        TC
+          Lao Bao border gate (Quang Tri)
+
+      TR
+        TC
+          AH15: Cau Treo/Namphao (Viet Nam/Lao PDR Border) – Bai Vot – Vinh – Cua Lo
+
+        TC
+          Cau Treo border gate (Ha Tinh)
+
+      TR
+        TC
+          AH16: Lao Bao/Danesavanh (Viet Nam/Lao PDR Border) – Dong Ha
+
+        TC
+          Lao Bao border gate (Quang Tri)
+
+      TR
+        TC
+          AH17: Dong Nai – Vung Tau
+
+        TC
+          Moc Bai border gate (Tay Ninh)
+
 
     Note:
 
@@ -2454,7 +2877,7 @@ ATTACHMENT Lampiran
 
     DMទlédatun Dongina
 
-    P. 19740803 190803 2 00,
+    \P. 19740803 190803 2 00,
 
     -
 

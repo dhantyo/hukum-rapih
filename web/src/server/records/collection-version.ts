@@ -21,6 +21,7 @@ const collectionVersion = v.object({
   status: v.nullable(v.object({ key: v.string(), label: v.string() })),
   amended: v.number(),
   base: v.object({ label: v.string(), href: internalLink }),
+  textOf: v.optional(v.string()),
   amendments: v.array(citation),
   amendedBy: v.array(citation),
   versions: v.array(
@@ -37,13 +38,7 @@ const collectionVersion = v.object({
   incomplete: v.boolean(),
   missing: v.number(),
   unreadable: v.array(v.string()),
-  unapplied: v.array(
-    v.object({
-      header: v.string(),
-      instruction: v.nullable(v.number()),
-      by: citation,
-    })
-  ),
+  unapplied: v.array(v.object({ ...citation.entries, whole: v.boolean() })),
   notes: v.record(
     v.string(),
     v.array(

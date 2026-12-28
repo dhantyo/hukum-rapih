@@ -29,14 +29,14 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_111_2022_2022-09-13.txt
   pasal_count: 21
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ba707dbe12c2c2c96bb642c2dc1b96e2c1e46d049165aaf072d63a37f40266cd
   extra_pdf_sha256:
   - 2993761051dc46e4b97b0f9f3930dafc7aef285ad6cfa51dbfcb1a28a6331248
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 5
+  ocr_fixed: 9
   ocr_unknown: 10
   checks:
     version: 3

@@ -380,67 +380,6 @@ tables:
     - Semua cakupan produk yang termasuk dalam KBLI ini
     - ''
   spans: []
-- page: 10
-  first: 3
-  last: 31
-  header: 0
-  rows:
-  - - No.
-    - BIDANG USAHA
-    - KBLI
-    - CAKUPAN PRODUK
-    - PERSYARATAN
-  - - '60.'
-    - Industri makanan bayi
-    - '10791'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - ''
-  - - '61.'
-    - Industri krimer nabati
-    - '10795'
-    - Pembuatan krimer nabati
-    - ''
-  - - '62.'
-    - Industri pengolahan jagung
-    - '00000'
-    - Pembuatan glucosa, fructosa, lactosa, maltosa, dan/atau sacharosa, yang berbahan jagung
-    - ''
-  - - '63.'
-    - Industri pemintalan benang
-    - '13112'
-    - Benang dari kapas, polyester, nylon, acrylic, spandex, dan/atau rayon, serta campurannya
-    - ''
-  - - '64.'
-    - Industri pertenunan (bukan pertenunan karung goni dan karung lainnya)
-    - '13121'
-    - Kain tenun yang dibuat dengan alat tenun mesin (ATM)
-    - ''
-  - - '65.'
-    - Industri penyempurnaan kain
-    - '13132'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - Terintegrasi dengan KBLI 13133
-  - - '66.'
-    - Industri pencetakan kain
-    - '13133'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - Terintegrasi dengan KBLI 13132
-  - - '67.'
-    - Industri batik
-    - '13134'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - ''
-  - - '68.'
-    - Industri kain rajutan
-    - '13911'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - ''
-  - - '69.'
-    - Industri karpet dan permadani
-    - '13930'
-    - Semua cakupan produk yang termasuk dalam KBLl ini
-    - ''
-  spans: []
 - page: 12
   first: 3
   last: 28
@@ -485,7 +424,7 @@ tables:
   - - '85.'
     - Industri kimia dasar organik lainnya
     - '20119'
-    - – Paraformaldehida – Dimethyl phthalate
+    - '- Paraformaldehida – Dimethyl phthalate'
     - ''
   - - '86.'
     - Industri pupuk buatan tunggal hara makro primer
@@ -522,66 +461,8 @@ tables:
     - Industri bahan farmasi
     - '21011'
     - Semua cakupan produk yang termasuk dalam KBLI ini, kecuali produk-produk yang telah masuk dalam
-      cakupan fasilitas pengurangan PPh badan sebagaimana diatur dengan PMK Nomor 130/ PMK.010/2020 dan
-      perubahannya.
-    - ''
-  spans: []
-- page: 14
-  first: 3
-  last: 34
-  header: 0
-  rows:
-  - - No.
-    - BIDANG USAHA
-    - KBLI
-    - CAKUPAN PRODUK
-    - PERSYARATAN
-  - - '93.'
-    - Industri produk farmasi untuk manusia
-    - '21012'
-    - Semua cakupan produk yang termasuk dalam KBLI ini, kecuali produk-produk yang telah masuk dalam
       cakupan fasilitas pengurangan PPh badan sebagaimana diatur dengan PMK Nomor 130/PMK.010/2020 dan
-      perubahannya
-    - ''
-  - - '94.'
-    - Industri produk obat tradisional
-    - '21022'
-    - Fitofarmaka
-    - ''
-  - - '95.'
-    - Industri ban luar dan ban dalam
-    - '22111'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - ''
-  - - '96.'
-    - Industri barang dari plastik untuk bangunan
-    - '22210'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - ''
-  - - '97.'
-    - Industri barang plastik lembaran
-    - '22291'
-    - PET film
-    - ''
-  - - '98.'
-    - Industri kaca lembaran
-    - '23111'
-    - Semua cakupan produk yang termasuk dalam KBL.ini
-    - ''
-  - - '99.'
-    - Industri kaca pengaman
-    - '23112'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - ''
-  - - '100.'
-    - Industri peralatan saniter dari porselen
-    - '23923'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - ''
-  - - '101.'
-    - Industri bahan bangunan dari tanah liat/keramik bukan batu bata dan genteng
-    - '23929'
-    - Semua cakupan produk yang termasuk dalam KBL ini
+      perubahannya.
     - ''
   spans: []
 - page: 15
@@ -613,9 +494,9 @@ tables:
   - - '105.'
     - Industri penggilingan baja (steel rolling)
     - '24102'
-    - '- Hot rolled coil/sheet steel (termasuk stainless steel) dari bahan baku slab dan/atau Cold rolled
+    - Hot rolled coil/sheet steel (termasuk stainless steel) dari bahan baku slab dan/atau Cold rolled
       coil/sheet steel (termasuk stainless steel) dilapisi atau tidak dilapisi dengan logam atau non logam
-      lainnya dari bahan baku hot rolled coil steel'
+      lainnya dari bahan baku hot rolled coil steel
     - ''
   - - '106.'
     - Industri pembuatan logam dasar mulia
@@ -648,7 +529,7 @@ tables:
   - - '109.'
     - Industri barang logam lainnya YTDL (Yang Tidak Dapat Diklasifikasi di Tempat Lain)
     - '25999'
-    - – Pembuatan baling-baling kapal – Pembuatan jangkar kapal - Pembuatan rantai kapal
+    - – Pembuatan baling-baling kapal – Pembuatan jangkar kapal – Pembuatan rantai kapal
     - ''
   spans: []
 - page: 17
@@ -664,7 +545,7 @@ tables:
   - - '110.'
     - Industri semi konduktor dan komponen elektronik lainnya
     - '26120'
-    - Semua cakupan produk yang termasuk dalam KBLl ini, kecuali produk-produk yang telah masuk dalam
+    - Semua cakupan produk yang termasuk dalam KBLI ini, kecuali produk-produk yang telah masuk dalam
       cakupan fasilitas pengurangan PPh badan sebagaimana diatur dengan PMK Nomor 130/PMK.010/2020 dan
       perubahannya
     - ''
@@ -812,7 +693,7 @@ tables:
   - - '140.'
     - Industri suku cadang dan aksesori kendaraan bermotor roda empat atau lebih
     - '29300'
-    - Semua cakupan produk dalam KBLI ini, kecuali produk-produk yang telah masuk dalam cakupan fasilitas
+    - Semua cakupan produk dalam KBL ini, kecuali produk-produk yang telah masuk dalam cakupan fasilitas
       pengurangan PPh badan sebagaimana diatur dengan PMK Nomor 130/PMK.010/2020 dan perubahannya
     - ''
   - - '141.'
@@ -842,13 +723,13 @@ tables:
   - - '143.'
     - Industri sepeda motor roda dua dan tiga
     - '30911'
-    - Semua cakupan produk yang termasuk dalam KBL ini
+    - Semua cakupan produk yang termasuk dalam KBLI ini
     - ''
   - - '144.'
     - Industri komponen dan perlengkapan sepeda motor roda dua dan tiga
     - '30912'
-    - '- Pembuatan engine atau engine part - Pembuatan die casting component, brake system Pembuatan transmission
-      system'
+    - – Pembuatan engine atau engine part - Pembuatan die casting component, brake system Pembuatan transmission
+      system
     - ''
   - - '145.'
     - Industri sepeda dan kursi roda termasuk becak
@@ -939,7 +820,7 @@ tables:
     - Pengelolaan dan pembuangan sampah berbahaya
     - '38220'
     - Pengelolaan sampah berbahaya yang menghasilkan produk tanah pemucat bekas bebas minyak (TPBBM) atau
-      eco environment oil (recovered oil
+      eco environment oil (recovered oil)
     - ''
   - - '160.'
     - Aktivitas remediasi dan pengelolaan sampah lainnya
@@ -993,7 +874,7 @@ tables:
   - - '167.'
     - Pembesaran ikan air tawar di karamba jaring apung/karamba jaring tancap
     - '03222'
-    - '- Nila Patin'
+    - '- Nila - Patin'
     - Seluruh provinsi di Indonesia, kecuali DKI Jakarta
   spans: []
 - page: 28
@@ -1195,10 +1076,6 @@ tables:
     col: 1
     rows: 5
     cols: 1
-  - row: 2
-    col: 0
-    rows: 5
-    cols: 1
 - page: 34
   first: 3
   last: 26
@@ -1287,11 +1164,11 @@ tables:
     - ''
   spans:
   - row: 1
-    col: 1
+    col: 0
     rows: 4
     cols: 1
   - row: 1
-    col: 0
+    col: 1
     rows: 4
     cols: 1
 - page: 36
@@ -1383,10 +1260,6 @@ tables:
     rows: 4
     cols: 1
   - row: 5
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 5
     col: 1
     rows: 2
     cols: 1
@@ -1426,24 +1299,20 @@ tables:
     - ''
   - - ''
     - ''
-    - 20117A
+    - 20117Α
     - Industri kimia dasar organik yang menghasilkan ethylene
     - ''
   spans:
   - row: 1
-    col: 1
+    col: 0
     rows: 3
     cols: 1
   - row: 1
-    col: 0
+    col: 1
     rows: 3
     cols: 1
   - row: 4
     col: 1
-    rows: 2
-    cols: 1
-  - row: 4
-    col: 0
     rows: 2
     cols: 1
 - page: 40
@@ -1705,11 +1574,11 @@ tables:
     - ''
   spans:
   - row: 1
-    col: 1
+    col: 0
     rows: 9
     cols: 1
   - row: 1
-    col: 0
+    col: 1
     rows: 9
     cols: 1
 - page: 45
@@ -1797,7 +1666,7 @@ tables:
   - - ''
     - ''
     - 20132D
-    - Industri karet buatan yang menghasilkan ethylene-propylene-non-conjugated diene rubber (EPDM yang
+    - Industri karet buatan yang menghasilkan ethylene-propylene-non-conjugated diene rubber (EPDM) yang
       terintegrasi dengan industri kimia dasar organik (KBLI 20117)
     - ''
   spans:
@@ -1922,10 +1791,6 @@ tables:
     rows: 5
     cols: 1
   - row: 6
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 6
     col: 1
     rows: 4
     cols: 1
@@ -1978,10 +1843,6 @@ tables:
   - row: 1
     col: 1
     rows: 4
-    cols: 1
-  - row: 5
-    col: 0
-    rows: 2
     cols: 1
   - row: 5
     col: 1
@@ -2128,10 +1989,6 @@ tables:
     col: 1
     rows: 6
     cols: 1
-  - row: 1
-    col: 0
-    rows: 6
-    cols: 1
 - page: 55
   first: 3
   last: 24
@@ -2186,10 +2043,6 @@ tables:
   - row: 1
     col: 1
     rows: 2
-    cols: 1
-  - row: 3
-    col: 0
-    rows: 5
     cols: 1
   - row: 3
     col: 1
@@ -2248,10 +2101,6 @@ tables:
     col: 1
     rows: 2
     cols: 1
-  - row: 4
-    col: 0
-    rows: 2
-    cols: 1
 - page: 57
   first: 3
   last: 21
@@ -2259,7 +2108,7 @@ tables:
   rows:
   - - No.
     - BIDANG USAHA
-    - KBDI
+    - KBLI
     - CAKUPAN PRODUK
     - PERSYARATAN
   - - ''
@@ -2343,10 +2192,6 @@ tables:
     rows: 2
     cols: 1
   - row: 4
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 4
     col: 1
     rows: 3
     cols: 1
@@ -2411,10 +2256,6 @@ tables:
     rows: 4
     cols: 1
   - row: 5
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 5
     col: 1
     rows: 4
     cols: 1
@@ -2470,10 +2311,6 @@ tables:
     cols: 1
   - row: 1
     col: 1
-    rows: 3
-    cols: 1
-  - row: 4
-    col: 0
     rows: 3
     cols: 1
   - row: 4
@@ -2595,16 +2432,8 @@ tables:
     - Seluruh provinsi di Indonesia
   spans:
   - row: 2
-    col: 0
-    rows: 5
-    cols: 1
-  - row: 2
     col: 1
     rows: 5
-    cols: 1
-  - row: 7
-    col: 0
-    rows: 2
     cols: 1
   - row: 7
     col: 1
@@ -2668,67 +2497,6 @@ tables:
   - - '211.'
     - Industri makanan dari cokelat dan kembang gula
     - '10732'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - Seluruh provinsi di Indonesia
-  spans: []
-- page: 65
-  first: 3
-  last: 32
-  header: 0
-  rows:
-  - - No.
-    - BIDANG USAHA
-    - KBLI
-    - CAKUPAN PRODUK
-    - PERSYARATAN
-  - - '212.'
-    - Industri pengolahan kopi
-    - '10761'
-    - Kopi bubuk, kopi sangrai, kopi ekstrak, kopi instan, dan/atau sari kopi
-    - Seluruh provinsi di Indonesia, kecuali DKI Jakarta
-  - - '213.'
-    - Industri produk masak dari kelapa
-    - '10773'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - Seluruh provinsi di Indonesia
-  - - '214.'
-    - Industri pemintalan benang
-    - '13112'
-    - Benang dari kapas, polyester nylon, acrylic, spandex, dan/atau rayon, serta campurannya
-    - Seluruh provinsi di Indonesia
-  - - '215.'
-    - Industri batik
-    - '13134'
-    - Semua cakupan produk yang termasuk dalam KBLl ini
-    - Seluruh provinsi di Indonesia
-  - - '216.'
-    - Industri pakaian jadi (konveksi] dari tekstil
-    - '14111'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - Seluruh provinsi di Indonesia
-  - - '217.'
-    - Industri pakaian jadi (konveksi) dari kulit
-    - '14112'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - Seluruh provinsi di Indonesia
-  - - '218.'
-    - Industri pakaian jadi rajutan
-    - '14301'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - Seluruh provinsi di Indonesia
-  - - '219.'
-    - Industri penyamakan kulit
-    - '15112'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - Seluruh provinsi di Indonesia
-  - - '220.'
-    - Industri barang dari kulit dan kulit buatan untuk keperluan pribadi
-    - '15121'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - Seluruh provinsi di Indonesia
-  - - '221.'
-    - Industri barang dari kulit dan kulit buatan untuk keperluan teknik/industri
-    - '15122'
     - Semua cakupan produk yang termasuk dalam KBLI ini
     - Seluruh provinsi di Indonesia
   spans: []
@@ -2832,68 +2600,6 @@ tables:
     - '26420'
     - Pemutar CD, VCD/DVD, blu-ray dan/atau kombinasinya, head unit mobil (radio dan televisi yang dipasang
       dalam mobil)
-    - Seluruh provinsi di Indonesia
-  spans: []
-- page: 68
-  first: 3
-  last: 31
-  header: 0
-  rows:
-  - - No.
-    - BIDANG USAHA
-    - KBLI
-    - CAKUPAN PRODUK
-    - PERSYARATAN
-  - - '236.'
-    - Industri peralatan audio dan video elektronik lainnya
-    - '26490'
-    - '- Pembuatan konsol video game Pembuatan speaker aktif'
-    - Seluruh provinsi di Indonesia
-  - - '237.'
-    - Industri pengubah tegangan (transformaton, pengubah arus (rectifien dan pengontrol tegangan (voltage
-      stabilizer)
-    - '27113'
-    - Industri transformator dengan tegangan 70KV-500KV
-    - '- Seluruh provinsi di Indonesia Melakukan alih teknologi'
-  - - '238.'
-    - Industri peralatan pengontrol dan pendistribusian listrik
-    - '27120'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - Seluruh provinsi di Indonesia
-  - - '239.'
-    - Industri peralatan listrik rumah tangga
-    - '27510'
-    - Kulkas dan/atau mesin cuci
-    - Seluruh provinsi di Indonesia
-  - - '240.'
-    - Industri kompor
-    - '27530'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - Seluruh provinsi di Indonesia
-  - - '241.'
-    - Industri pompa lainnya, kompresor, kran, dan klep/katup
-    - '28130'
-    - Kompresor untuk - Refrigerator dan AC - Cold storage
-    - Seluruh provinsi di Indonesia
-  - - '242.'
-    - Industri mesin pertanian dan kehutanan
-    - '28210'
-    - '- Perakitan traktor pertanian - Pembuatan mesin penggilingan padi (Rice Milling Unit)'
-    - Seluruh provinsi di Indonesia
-  - - '243.'
-    - Industri furnitur dari kayu
-    - '31001'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - Seluruh provinsi di Indonesia
-  - - '244.'
-    - Industri furnitur dari rotan dan/atau bambu
-    - '31002'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
-    - Seluruh provinsi di Indonesia
-  - - '245.'
-    - Industri barang perhiasan dari logam mulia untuk keperluan pribadi
-    - '32112'
-    - Semua cakupan produk yang termasuk dalam KBLI ini
     - Seluruh provinsi di Indonesia
   spans: []
 - page: 69

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_76_2023_2023-11-28.txt
   pasal_count: 13
-  parser_version: 41
+  parser_version: 42
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 84412f3d2bc67d78082cf709c61c17708cc489161942773819e1c848b19a4a56
   extra_pdf_sha256:
@@ -41,7 +41,7 @@ versions:
   - 03804a31fd1926ba092a255bff0e3127410dd05388fe14843aed621fff050b48
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 20
+  ocr_fixed: 23
   ocr_unknown: 8
   checks:
     version: 3

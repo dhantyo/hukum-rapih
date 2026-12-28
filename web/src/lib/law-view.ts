@@ -219,7 +219,9 @@ export const lawView = (law: OutlinedLaw) => {
       law.family === undefined || strip === undefined
         ? undefined
         : noticeOf(law.family, strip),
-    warning: law.text ? unreadNotice(law.unread) : undefined,
+    warnings: [law.text ? unreadNotice(law.unread) : undefined].flatMap(
+      (warning) => warning ?? []
+    ),
     comparing: false,
   } satisfies DocumentView;
 };

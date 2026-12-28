@@ -1,86 +1,6 @@
 id: perpres_49_2021_3
 sha256: 0fccda0cfa9c1202037fb878d209f3100c91a547d90a23b39364cf12c033ad2b
 tables:
-- page: 1
-  first: 10
-  last: 24
-  header: 0
-  rows:
-  - - No.
-    - BIDANG USAHA
-    - KBLI
-    - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
-    - KEMITRAAN
-    - SEKTOR
-  - - '1.'
-    - 'Pertanian tanaman pangan dengan luas kurang dari 25 Ha:'
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - '- Padi hibrida'
-    - '01121'
-    - V
-    - ''
-    - Pertanian
-  - - ''
-    - '- Padi inbrida'
-    - '01122'
-    - V
-    - ''
-    - Pertanian
-  - - ''
-    - '- Jagung'
-    - '01111'
-    - V
-    - ''
-    - Pertanian
-  - - ''
-    - '- Kedelai'
-    - '01113'
-    - V
-    - ''
-    - Pertanian
-  - - ''
-    - '- Kacang tanah'
-    - '01114'
-    - V
-    - ''
-    - Pertanian
-  - - ''
-    - '- Kacang hijau'
-    - '01115'
-    - V
-    - ''
-    - Pertanian
-  - - '2.'
-    - 'Pemungutan hasil hutan:'
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - '- Getah pinus'
-    - '02303'
-    - V
-    - ''
-    - Kehutanan
-  - - ''
-    - '- Bambu'
-    - 02308
-    - V
-    - ''
-    - Kehutanan
-  spans:
-  - row: 1
-    col: 0
-    rows: 7
-    cols: 1
-  - row: 8
-    col: 0
-    rows: 3
-    cols: 1
 - page: 2
   first: 3
   last: 27
@@ -176,20 +96,16 @@ tables:
     col: 0
     rows: 6
     cols: 1
-  - row: 8
-    col: 0
-    rows: 3
-    cols: 1
 - page: 3
-  first: 3
+  first: 0
   last: 31
   header: 0
   rows:
   - - No.
     - BIDANG USAHA
     - KBLI
-    - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
-    - KOMIIRAAN
+    - DLALOKASIKAN UNTUK KOPERASI DAN UMKM
+    - KEMITRAAN
     - SEKTOR
   - - ''
     - '- Garam Gunung Krayan - Garam Kusamba Bali'
@@ -319,11 +235,7 @@ tables:
     - V
     - ''
     - Pekerjaan Umum dan Perumahan Rakyat
-  spans:
-  - row: 4
-    col: 0
-    rows: 3
-    cols: 1
+  spans: []
 - page: 7
   first: 3
   last: 42
@@ -390,15 +302,15 @@ tables:
     rows: 5
     cols: 1
 - page: 8
-  first: 3
-  last: 35
+  first: 0
+  last: 34
   header: 0
   rows:
   - - No.
     - BIDANG USAHA
     - KBLI
-    - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
-    - KEMITRAAN
+    - DLALOKASIKAN UNTUK KOPERASI DAN UMKM
+    - KEMIITRAAN
     - SEKTOR
   - - ''
     - '- Konstruksi bangunan pengolahan, penyaluran dan penampungan drainase yang menggunakan teknologi
@@ -487,7 +399,7 @@ tables:
     - ''
     - Pekerjaan Umum dan Perumahan Rakyat
   - - ''
-    - '- pelabuhan bukan perikanan'
+    - pelabuhan bukan perikanan
     - '42912'
     - V
     - ''
@@ -505,11 +417,7 @@ tables:
     - V
     - ''
     - Pekerjaan Umum dan Perumahan Rakyat
-  spans:
-  - row: 3
-    col: 0
-    rows: 4
-    cols: 1
+  spans: []
 - page: 10
   first: 3
   last: 35
@@ -582,98 +490,7 @@ tables:
     - V
     - ''
     - Pekerjaan Umum dan Perumahan Rakyat
-  spans:
-  - row: 4
-    col: 0
-    rows: 7
-    cols: 1
-- page: 12
-  first: 3
-  last: 38
-  header: 0
-  rows:
-  - - No.
-    - BIDANG USAHA
-    - KBLI
-    - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
-    - KEMITRAAN
-    - SEKTOR
-  - - '42.'
-    - Dekorasi yang menggunakan teknologi sederhana dan madya
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - '- Interior'
-    - '43304'
-    - V
-    - ''
-    - Pekerjaan Umum dan Perumahan Rakyat
-  - - ''
-    - '- Eksterior'
-    - '43305'
-    - V
-    - ''
-    - Pekerjaan Umum dan Perumahan Rakyat
-  - - ''
-    - '- Penyelesaian konstruksi bangunan lainnya'
-    - '43309'
-    - V
-    - ''
-    - Pekerjaan Umum dan Perumahan Rakyat
-  - - '43.'
-    - 'Pemasangan kontruksi yang menggunakan teknologi sederhana dan madya:'
-    - ''
-    - ''
-    - ''
-    - '-'
-  - - ''
-    - '- Pemasangan pondasi dan tiang pancang'
-    - '43901'
-    - V
-    - ''
-    - Pekerjaan Umum dan Perumahan Rakyat
-  - - ''
-    - '- Pemasangan perancah (steiger)'
-    - '43902'
-    - V
-    - ''
-    - Pekerjaan Umum dan Perumahan Rakyat
-  - - ''
-    - '- Pemasangan atap/roof covering'
-    - '43903'
-    - V
-    - ''
-    - Pekerjaan Umum dan Perumahan Rakyat
-  - - ''
-    - '- Kerangka baja'
-    - '43904'
-    - V
-    - ''
-    - Pekerjaan Umum dan Perumahan Rakyat
-  - - ''
-    - '- Penyewaan alat konstruksi dengan operator yang menggunakan teknologi sederhana dan madya'
-    - '43905'
-    - V
-    - ''
-    - Pekerjaan Umum dan Perumahan Rakyat
-  - - '44.'
-    - Konstruksi khusus lainnya YTDL yang menggunakan teknologi sederhana dan madya yang belum diklasifikasikan
-      dalam kelompok 43901 s.d. 43905
-    - '43909'
-    - V
-    - ''
-    - Pekerjaan Umum dan Perumahan Rakyat
-  spans:
-  - row: 1
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 5
-    col: 0
-    rows: 6
-    cols: 1
+  spans: []
 - page: 13
   first: 3
   last: 27
@@ -683,7 +500,7 @@ tables:
     - BIDANG USAHA
     - KBLI
     - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
-    - KEMIITRAAN
+    - KBMITRAAN
     - SEKTOR
   - - '45.'
     - Industri jasa pemeliharaan dan perbaikan sepeda motor kecuali yang terintegrasi dengan bidang usaha
@@ -752,91 +569,7 @@ tables:
     - V
     - ''
     - Perdagangan
-  spans:
-  - row: 2
-    col: 0
-    rows: 10
-    cols: 1
-- page: 14
-  first: 3
-  last: 27
-  header: 0
-  rows:
-  - - No.
-    - BIDANG USAHA
-    - KBLI
-    - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
-    - KEMITRAAN
-    - SEKTOR
-  - - ''
-    - '- Makanan lainnya'
-    - '47249'
-    - V
-    - ''
-    - Perdagangan
-  - - ''
-    - '- Barang dan obat farmasi untuk manusia bukan di apotik'
-    - '47722'
-    - V
-    - ''
-    - Kesehatan
-  - - ''
-    - '- Alas kaki'
-    - '47712'
-    - V
-    - ''
-    - Perdagangan
-  - - '47.'
-    - Perdagangan eceran melalui pemesanan pos dan internet
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - '- Perdagangan eceran melalui media untuk komoditi makanan, minuman, tembakau, kimia, farmasi, kosmetik
-      dan alat laboratorium'
-    - '47911'
-    - V
-    - ''
-    - Perdagangan
-  - - ''
-    - '- Perdagangan eceran melalui media untuk komoditi tekstil, pakaian, alas kaki, dan barang keperluan
-      pribadi'
-    - '47912'
-    - V
-    - ''
-    - Perdagangan
-  - - ''
-    - '- Perdagangan eceran melalui media untuk barang perlengkapan rumah tangga dan perlengkapan dapur'
-    - '47913'
-    - V
-    - ''
-    - Perdagangan
-  - - '48.'
-    - 'Jasa Penginapan:'
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - '- Hotel Bintang 1'
-    - '55110'
-    - V
-    - ''
-    - Pariwisata
-  spans:
-  - row: 1
-    col: 0
-    rows: 3
-    cols: 1
-  - row: 4
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 8
-    col: 0
-    rows: 2
-    cols: 1
+  spans: []
 - page: 15
   first: 3
   last: 31
@@ -992,11 +725,7 @@ tables:
     - V
     - ''
     - Industri
-  spans:
-  - row: 4
-    col: 0
-    rows: 6
-    cols: 1
+  spans: []
 - page: 17
   first: 3
   last: 29
@@ -1098,19 +827,7 @@ tables:
     - ''
     - V
     - Industri/Perikanan dan Kelautan
-  spans:
-  - row: 2
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 6
-    col: 0
-    rows: 4
-    cols: 1
-  - row: 11
-    col: 0
-    rows: 5
-    cols: 1
+  spans: []
 - page: 19
   first: 3
   last: 31
@@ -1177,9 +894,9 @@ tables:
     - V
     - Industri
   spans: []
-- page: 21
+- page: 20
   first: 3
-  last: 27
+  last: 30
   header: 0
   rows:
   - - No.
@@ -1188,103 +905,76 @@ tables:
     - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
     - KEMITRAAN
     - SEKTOR
-  - - '100.'
-    - Konstruksi jembatan dan jalan layang yang menggunakan teknologi sederhana dan madya
-    - '42102'
+  - - '90.'
+    - Industri peralatan dan perlengkapan kapal kayu untuk wisata bahari dan penangkapan ikan
+    - '30113'
+    - ''
+    - V
+    - Industri
+  - - '91.'
+    - Industri barang perhiasan berharga untuk keperluan pribadi dari logam mulia
+    - '32112'
+    - ''
+    - V
+    - Industri
+  - - '92.'
+    - Industri barang perhiasan berharga bukan untuk keperluan pribadi dari logam mulia
+    - '32113'
+    - ''
+    - V
+    - Industri
+  - - '93.'
+    - Industri perhiasan imitasi dan barang sejenis
+    - '32120'
+    - ''
+    - V
+    - Industri
+  - - '94.'
+    - Industri permata
+    - '32111'
+    - ''
+    - V
+    - Industri
+  - - '95.'
+    - Industri kerajinan yang tidak diklasifikasikan di tempat lain
+    - '32903'
+    - ''
+    - V
+    - Industri
+  - - '96.'
+    - Jasa reparasi kapal, perahu dan bangunan terapung
+    - '33151'
+    - ''
+    - V
+    - Industri
+  - - '97.'
+    - Jasa reparasi alat angkutan lainnya, bukan kendaraan bermotor
+    - '33159'
+    - ''
+    - V
+    - Industri
+  - - '98.'
+    - Industri daur ulang barang-barang bukan logam
+    - '38302'
+    - ''
+    - V
+    - Industri
+  - - '99.'
+    - 'Konstruksi gedung:'
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- gedung perkantoran'
+    - '41012'
     - ''
     - V
     - Pekerjaan Umum dan Perumahan Rakyat
-  - - '101.'
-    - Usaha pemasaran, distribusi, perdagangan besar, dan ekspor hasil perikanan
-    - '46206'
-    - ''
-    - V
-    - Perikanan dan Kelautan
-  - - '102.'
-    - Aktivitas agen kurir
-    - '53202'
-    - ''
-    - V
-    - Komunikasi dan Informatika
-  - - '103.'
-    - Konsultasi di bidang instalasi tenaga listrik
-    - '71102'
-    - ''
-    - V
-    - Energi Sumber Daya Mineral
-  - - '104.'
-    - 'Aktivitas penyewaan dan sewa guna usaha tanpa hak opsi:'
-    - ''
-    - ''
-    - ''
-    - ''
   - - ''
-    - '- Alat transportasi darat (rental without operator)'
-    - '77311'
+    - '- gedung industri'
+    - '41013'
     - ''
     - V
-    - Perdagangan
-  - - ''
-    - '- Mesin pertanian dan peralatannya'
-    - '77392'
-    - ''
-    - V
-    - Perdagangan
-  - - ''
-    - '- Mesin kantor dan peralatannya'
-    - '77394'
-    - ''
-    - V
-    - Perdagangan
-  - - ''
-    - '- Mesin lainnya dan peralatannya yang tidak diklasifikasikan di tempat lain (pembangkit tenaga
-      listrik, tekstil, pengolahan/pengerjaan logam/kayu, percetakan, dan las listrik)'
-    - '77399'
-    - ''
-    - V
-    - Perdagangan
-  - - '105.'
-    - Laboratorium kesehatan klinik
-    - '86903'
-    - ''
-    - V
-    - Kesehatan
-  spans:
-  - row: 5
-    col: 0
-    rows: 5
-    cols: 1
-- page: 22
-  first: 3
-  last: 12
-  header: 0
-  rows:
-  - - No.
-    - BIDANG USAHA
-    - KBLI
-    - DIALOKASIKAN UNTUK KOPERASI DAN UMKM
-    - KEMITRAAN
-    - SEKTOR
-  - - '106.'
-    - 'Reparasi peralatan:'
-    - ''
-    - ''
-    - ''
-    - ''
-  - - ''
-    - '- Peralatan komunikasi'
-    - '95120'
-    - ''
-    - V
-    - Industri
-  - - ''
-    - '- Alat-alat elektronik konsumen'
-    - '95210'
-    - ''
-    - V
-    - Industri
-  spans:
-  - row: 1
-    col: 0
-    rows: 3
-    cols: 1
+    - Pekerjaan Umum dan Perumahan Rakyat
+  spans: []

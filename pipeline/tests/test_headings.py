@@ -108,6 +108,7 @@ def test_ocr_letters_for_digits_and_spaced_marks_in_headings():
 
 @pytest.mark.parametrize(("lines", "read"), [
     (["Pasal l", "x.", "Pasal 2"], "Pasal 1"),                        # 2026-12-24: PP 46/2005
+    (["Pasal !", "x.", "Pasal 2"], "Pasal 1"),                        # 2026-12-27: UU 5/1999
     (["Pasal l", "x.", "Pasal Il"], "Pasal l"),                       # 2026-12-24: UU 2/1968's Pasal I
     (["Pasal. 1", "x.", "Pasal 2"], "Pasal 1"),                       # 2026-12-24: PP 46/1974
 ])

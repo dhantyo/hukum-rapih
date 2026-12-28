@@ -118,6 +118,12 @@ def test_the_second_pasal_of_a_place_may_lack_its_word():             # UU 11/20
     assert read(text) == [("128A", "disisipkan", "Perlakuan tertentu.")]
 
 
+def test_a_pasal_put_in_before_another():                              # UU 28/2007, instruction 57
+    text = law("Sebelum Pasal 44 dalam BAB IX disisipkan 1 (satu) pasal, yakni Pasal 43A yang berbunyi sebagai "
+               "berikut: Pasal 43A Bukti permulaan.")
+    assert read(text) == [("43A", "disisipkan", "Bukti permulaan.")]
+
+
 def test_an_inserted_pasal_ends_in_a_letter_even_when_printed_as_a_digit():  # UU 1/2025, UU 35/2014
     text = law("Beberapa ketentuan diubah sebagai berikut: 1. Di antara Pasal 3L dan Pasal 4 disisipkan 3 (tiga) "
                "pasal, yakni Pasal 3N, Pasal 30, dan Pasal 3P sehingga berbunyi sebagai berikut: Pasal 3N Satu. "
@@ -379,6 +385,12 @@ def test_pasal_named_after_the_bab_they_come_with_are_inserted():               
                "serta Pasal 52A dan Pasal 52B sehingga berbunyi sebagai berikut: BAB VIIA LAYANAN Pasal 52A Satu. "
                "BAB VIIB DANA Pasal 52B Dua.")
     assert read(text) == [("52A", "disisipkan", "Satu."), ("52B", "disisipkan", "Dua.")]
+
+
+def test_a_skipped_instruction_on_the_penjelasan_only_leaves_the_text_complete():    # UU 39/2007, instruction 4
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Pasal 3 dihapus. 2. Pasal 4 tetap dengan perubahan "
+               "penjelasan Pasal 4 ayat (2) sehingga penjelasan Pasal 4 menjadi lain. 3. Pasal 5 dihapus.")
+    assert [(i.n, i.affects_wording) for i in instructions(text)] == [(1, True), (2, False), (3, True)]
 
 
 def test_pasal_go_from_z_to_aa():                                        # UU 1/2025, UU 19/2003
