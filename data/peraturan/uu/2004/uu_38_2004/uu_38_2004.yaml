@@ -121,7 +121,7 @@ history:
     counts:
       diubah: 41
       disisipkan: 18
-      dihapus: 5
+      dihapus: 9
     missing_before: 0
     unreadable: []
     not_applied:
@@ -135,11 +135,7 @@ history:
       header: Ketentuan Pasal 47 tetap, penjelasan Pasal 47 ayat (2) dan ayat (3)
         diubah sebagaimana tercantum dalam penjelasan pasal demi pasal.
       affects_wording: false
-    - by: uu_2_2022
-      instruction: 41
-      header: Bab VI dihapus.
-      affects_wording: true
-    complete: false
+    complete: true
   - id: uu_38_2004_2022-12-30
     kind: gabungan
     date: '2022-12-30'
@@ -155,7 +151,7 @@ history:
     missing_before: 0
     unreadable: []
     not_applied: []
-    complete: false
+    complete: true
     undoes:
     - uu_11_2020
   changes:
@@ -513,6 +509,30 @@ history:
     instruction: 40
     point: uu_38_2004_2022-01-12
     wording: read
+  - pasal: '58'
+    type: dihapus
+    by: uu_2_2022
+    instruction: 41
+    point: uu_38_2004_2022-01-12
+    wording: none
+  - pasal: '59'
+    type: dihapus
+    by: uu_2_2022
+    instruction: 41
+    point: uu_38_2004_2022-01-12
+    wording: none
+  - pasal: '60'
+    type: dihapus
+    by: uu_2_2022
+    instruction: 41
+    point: uu_38_2004_2022-01-12
+    wording: none
+  - pasal: '61'
+    type: dihapus
+    by: uu_2_2022
+    instruction: 41
+    point: uu_38_2004_2022-01-12
+    wording: none
   - pasal: 61A
     type: disisipkan
     by: uu_2_2022

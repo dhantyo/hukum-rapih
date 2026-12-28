@@ -22,10 +22,10 @@ from typing import NamedTuple
 from .amendments import (
     Instruction,
     changes_of,
+    delete_units,
     flatten,
     instruction,
     numbered_list,
-    split,
 )
 from .amendments import instructions as ordinary_instructions
 from .revocations import CHAIN, CITE, target_id
@@ -204,12 +204,14 @@ def instructions_for(bluebell: str, entry: dict, text_of: Callable[[str], str]) 
     those of its own Pasal I, the block of an omnibus law, or those inside the omnibus law it
     amends. Of a law that amends an omnibus law, only the changes to its own pasal count for that
     one. ``text_of`` gives the stored text of a law."""
-    if entry.get("through"):
-        return through(bluebell, text_of(entry["through"])).get(entry["id"], [])
-    if entry.get("at"):
-        return instructions(bluebell, entry["id"])
     amended = text_of(entry["id"])
-    return through(bluebell, amended).get("", []) if blocks(amended) else ordinary_instructions(bluebell)
+    if entry.get("through"):
+        found = through(bluebell, text_of(entry["through"])).get(entry["id"], [])
+    elif entry.get("at"):
+        found = instructions(bluebell, entry["id"])
+    else:
+        found = through(bluebell, amended).get("", []) if blocks(amended) else ordinary_instructions(bluebell)
+    return delete_units(found, amended)
 
 
 def _entry(amending: dict | None, target: str) -> dict:
@@ -228,13 +230,12 @@ def replaced_by(amending: dict | None, amended_by: list[str], target: str, recor
 
 
 def split_for(rec: dict, folder: Path, target: str, text_of: Callable[[str], str]) -> dict | None:
-    """What ``rec`` says about ``target``, pasal by pasal, as ``amendments.split`` gives it; None when
-    it does not amend that law or no instruction was found."""
+    """What ``rec`` says about ``target``, pasal by pasal; None when it does not amend that law, no
+    instruction was found, or its title names several laws and the instructions do not say which."""
     entry = _entry(rec, target)
-    if not entry:
+    ordinary = [a for a in rec["relationships"]["amends"] if not a.get("at")]
+    if not entry or not entry.get("at") and len(ordinary) != 1:
         return None
-    if not entry.get("at") and not blocks(text_of(target)):
-        return split(rec, folder)
     texts = [v["text"] for v in rec.get("versions") or [] if v.get("text")]
     found = instructions_for((folder / texts[-1]).read_text(), entry, text_of) if texts else []
     return {"id": rec["id"], "amends": target, "instructions": [asdict(i) for i in found]} if found else None
