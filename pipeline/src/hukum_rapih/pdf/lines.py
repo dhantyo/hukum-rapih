@@ -202,7 +202,7 @@ RESTORE_PASAL = Repair(("L33",), "2026-12-28: UU 8/2016 'Pasal 12 8', Perda Kab.
 
 def _reads_as_pasal(line: str, number: int) -> bool:
     """``line`` is a misread "Pasal ``number``": a speck, a margin number or a letter may stand before
-    it and a small letter or a few marks after it. Not a heading that reads as it stands ("Pasal 4",
+    it and a small letter, a border read as "I" or "1", or a few marks after it. Not a heading that reads as it stands ("Pasal 4",
     an amending law's "Pasal I"), an inserted one ("Pasal 16 B") nor a reference ("dalam Pasal 53",
     "Pasal 53, …")."""
     if CLEAN_PASAL_RE.match(line) or ROMAN_PASAL_RE.match(line):
@@ -210,7 +210,7 @@ def _reads_as_pasal(line: str, number: int) -> bool:
     digits = r"\s?".join(f"[{re.escape(MISREAD_DIGITS.get(d, d))}]" for d in str(number))
     word = r"([^\W\d_]\w{2,5}?)(?!(?<=asa)l)"       # the l of "Pasal" is not the 1 of "Pasal 14"
     m = re.match(rf"^(?:[^\w\s(]{{1,3}}\s*|\w{{1,3}}[.,]?\s+)?{word}\s*[.,:]?\s*{digits}"
-                 r"(?:\s+[c-z][.,]?|(?:\s*[^\w\s(),;]){1,3})?$", line)
+                 r"(?:\s+(?:[c-z][.,]?|[I1])|(?:\s*[^\w\s(),;]){1,3})?$", line)
     return bool(m) and not m[1].startswith("p") and SequenceMatcher(None, m[1].lower(), "pasal").ratio() >= LIKE_PASAL
 
 

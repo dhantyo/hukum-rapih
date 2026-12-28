@@ -57,3 +57,17 @@ def test_a_wide_table_among_upright_pages_is_read_across(tmp_path):
 ])
 def test_only_numbers_that_add_up_make_a_booklet(numbers, order):
     assert booklet_order(numbers) == order
+
+
+@pytest.mark.parametrize("turn", [90, 270])
+def test_a_page_the_pdf_turns_is_read_as_a_reader_sees_it(tmp_path, turn):
+    """2026-12-28: Perda Kab. Magelang 6/2008 and Perda Kab. Buton 32/2011 are typed on sheets the PDF turns
+    (``/Rotate 90``); their words were read across the print and gave no pasal."""
+    doc = pymupdf.open()
+    page = doc.new_page(width=612, height=936)
+    page.set_rotation(turn)
+    for x, number in ((80, 1), (520, 2)):
+        for i, line in enumerate([f"Pasal {number}", *TEXT]):
+            page.insert_text(pymupdf.Point(x, 72 + 18 * i) * page.derotation_matrix, line, fontsize=11, rotate=turn)
+    doc.save(tmp_path / "turned.pdf")
+    assert lines_of(tmp_path / "turned.pdf") == ["Pasal 1", *TEXT, "Pasal 2", *TEXT]

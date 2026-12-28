@@ -206,8 +206,8 @@ def read_pages(pdf: Path, stats: dict | None = None, ocr: bool = True) -> list[P
                 stats["ocr_missing"] = "; ".join(errors)
         # Header and footer of scanned pages are found by position (edges.py), only in a layout
         # the document's own pages show.
-        words = {p.number: read[p.number] if p.number in read else visible(p, p.get_text("words")) for p in doc}
-        sheets = gaps({p.number: (words[p.number], p.rect.width, p.rect.height) for p in doc if not p.rotation})
+        words = {p.number: read[p.number] if p.number in read else upright(p, visible(p, p.get_text("words"))) for p in doc}
+        sheets = gaps({p.number: (words[p.number], p.rect.width, p.rect.height) for p in doc})
         boxes = {n: (row_boxes(found, slope_of(found, doc[n].rect.width)), doc[n].rect.width, doc[n].rect.height)
                  for n, found in read.items() if n not in sheets}
         layout = detect_layout([b for n, b in boxes.items() if n > 0])
@@ -341,6 +341,17 @@ def visible(page, words: list[tuple]) -> list[tuple]:
             else:
                 cur.append(ch)
     return out
+
+
+def upright(page, words: list[tuple]) -> list[tuple]:
+    """The words where a reader sees them. PyMuPDF gives their boxes on the page before the PDF turns it
+    (``/Rotate``), so the lines of a turned page were read across the print (P32)."""
+    if not page.rotation:
+        return words
+    import pymupdf
+
+    turned = page.rotation_matrix
+    return [(*(pymupdf.Rect(w[:4]) * turned), *w[4:]) for w in words]
 
 
 def tessdata() -> str | None:

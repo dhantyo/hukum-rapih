@@ -141,6 +141,8 @@ def test_a_misread_pasal_heading_does_not_swallow_the_pasal_after_it():
     ("PasalS", 5),                           # Perda Prov. Sumatera Selatan 16/2010
     ("Pasal, 23", 23),
     ("asal 3", 3),
+    ("Pasal 7 I", 7),                        # Perda Prov. Gorontalo 13/2013: the page's border
+    ("Pasal 15 1", 15),
 ])
 def test_a_misread_heading_is_restored_between_the_headings_around_it(printed, number):
     lines = [f"Pasal {number - 2}", f"Pasal {number - 1}", "Isi.", printed, "Isi.", f"Pasal {number + 1}"]
