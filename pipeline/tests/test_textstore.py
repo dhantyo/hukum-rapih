@@ -513,6 +513,18 @@ def test_a_file_named_is_read_again_though_it_is_stored_well(tmp_path, monkeypat
     assert len(fetched) == 1 and [line.split()[1] for line in out if line.startswith("ok ")] == ["pp_5_2020"]
 
 
+def test_a_file_named_that_cannot_be_read_again_keeps_its_stored_text(tmp_path, monkeypatch):
+    root = tmp_path / "data/sources/text"
+    archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW)})
+    list(textstore.run(root, ("pp",)))
+    before = {f.name: f.read_text() for f in (root / "pp/2020").iterdir()}
+    monkeypatch.setattr(textstore, "extract", lambda pdf: (_ for _ in ()).throw(TimeoutError("not read in 30 min")))
+
+    out = list(textstore.run(root, ("pp",), only={"pp_5_2020"}))
+    assert any(line.startswith("skip pp_5_2020") and "TimeoutError" in line for line in out)
+    assert {f.name: f.read_text() for f in (root / "pp/2020").iterdir()} == before
+
+
 def test_a_failed_file_is_read_again_only_when_asked(tmp_path, monkeypatch):
     root = tmp_path / "data/sources/text"
     fetched = archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW)})
