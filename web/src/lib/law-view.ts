@@ -39,7 +39,7 @@ const amendingNotice = (family: Family, base: string) => {
     ? undefined
     : ({
         kind: "amending-law",
-        text: `Undang-undang pengubah ${baseLabel}`,
+        text: `Perubahan atas ${baseLabel}`,
         links: [
           {
             href: lawAddress(made.href, base, true),
@@ -81,7 +81,7 @@ const baseFact = (law: OutlinedLaw, family: Family | undefined) => {
 
   return isPresent(step?.href) && step.href !== law.path
     ? ({
-        label: "Undang-undang pokok",
+        label: "Naskah pokok",
         value: step.label,
         href: step.href,
       } satisfies Fact)

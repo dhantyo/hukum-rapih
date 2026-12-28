@@ -23,6 +23,9 @@ Completes [0091](0091-the-uud-has-its-four-amendments.md): the UUD's newest text
   MPR's division. A heading says what changed it, and so do the two Aturan, once for all their pasal.
 - **The Pembukaan is the preamble** (rule S54). It stood in the title, which no page shows. It opens
   unfolded, unlike a law's Menimbang and Mengingat: it is prose of the UUD itself.
+- **The notices no longer call every amendment an undang-undang** (words of 0060): "Teks tiap versi
+  disusun otomatis dari naskah perubahannya", "Perubahan atas UUD 1945", "Naskah pokok". The MPR amends the
+  UUD, and a PP is amended by a PP.
 - The second pasal of the new Aturan Tambahan is II, as the lead-in names it; the copy prints "Pasal III",
   which the amendment's own page keeps.
 

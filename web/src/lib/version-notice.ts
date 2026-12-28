@@ -9,7 +9,7 @@ import { isPresent } from "./text.ts";
 import { originalLink } from "./version-pair.ts";
 
 const MERGED_NOTE =
-  "Teks tiap versi disusun otomatis dari undang-undang yang mengubahnya.";
+  "Teks tiap versi disusun otomatis dari naskah perubahannya.";
 
 const dated = (here: StripVersion) =>
   isPresent(here.date) ? tanggalSingkat(here.date) : undefined;
