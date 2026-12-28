@@ -478,13 +478,13 @@ def test_pasal_go_from_z_to_aa():                                        # UU 1/
 
 
 def test_the_mpr_names_what_it_changes_then_prints_only_that():     # UUD 1945, Perubahan Ketiga
-    lead, chapter = instructions(UUD_AMENDMENT)
+    [lead] = instructions(UUD_AMENDMENT)
     assert [(p.num, p.kind, p.ayat) for p in lead.pasal] == [
         ("1", "diubah", ["(2)", "(3)"]), ("3", "diubah", ["(1)", "(3)", "(4)"]), ("7A", "diubah", []),
         ("22C", "diubah", ["(1)", "(2)"]), ("23D", "diubah", [])]
     assert lead.pasal[2].text == "Presiden dapat diberhentikan."         # the BAB heading is not its text
     assert lead.pasal[4].text == "Negara memiliki suatu bank sentral."
-    assert (chapter.header, chapter.pasal, chapter.affects_wording) == ("Bab VIIA", [], False)
+    assert [(bab.num, bab.first) for bab in lead.bab] == [("VIIA", "22C")]
 
 
 def test_the_first_two_amendments_of_the_uud_word_their_lead_in_their_own_way():     # Perubahan Pertama, Kedua

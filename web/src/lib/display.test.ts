@@ -1,7 +1,13 @@
 import { describe, expect, it } from "vitest";
 
 import type { AknNode } from "../server/records/reader-text.ts";
-import { cukupJelas, openingSummary, pasalKey, preview } from "./display.ts";
+import {
+  cukupJelas,
+  hasPrintedOpening,
+  openingSummary,
+  pasalKey,
+  preview,
+} from "./display.ts";
 import { tanggal, tanggalSingkat } from "./labels.ts";
 import { citeOf, norm, parseCite, pasalOf } from "./search-query.ts";
 
@@ -130,5 +136,21 @@ describe("search query", () => {
     ["ite", undefined],
   ])("reads the pasal of %s", (query, found) => {
     expect(pasalOf(query)).toStrictEqual(found);
+  });
+});
+
+describe(hasPrintedOpening, () => {
+  it("tells the UUD's Pembukaan from a law's list of grounds", () => {
+    expect(
+      hasPrintedOpening([
+        paragraph("PEMBUKAAN"),
+        paragraph(
+          "Bahwa sesungguhnya kemerdekaan itu ialah hak segala bangsa."
+        ),
+      ])
+    ).toBeTruthy();
+    expect(
+      hasPrintedOpening([paragraph("DENGAN RAHMAT TUHAN YANG MAHA ESA")])
+    ).toBeFalsy();
   });
 });

@@ -26,7 +26,7 @@ from .tables import join as join_tables
 from .tables import table_of
 from .vocabulary import CLOSING_LINES, PEMBUKAAN_HEADS
 
-PARSER_VERSION = 45  # 45: the Aturan Peralihan and Tambahan of the UUD 1945 are parts of their own (rule S53; 2026-12-28: they ran into its Pasal 37)
+PARSER_VERSION = 45  # 45: the Aturan Peralihan and Tambahan of the UUD 1945 and its Pembukaan are parts of their own (rules S53, S54; 2026-12-28: they ran into its Pasal 37 and its title)
 # 42: a later page of a table loses only a heading it repeats, a row that runs on under a tall cell joins that cell, and a repeated heading counts as left out (rule S44; 2026-12-25: UU 23/2014 lost 5 rows, Perpres 59/2017 a third of its words)
 # 41: in a Lampiran, "LAMPIRAN IIA" over the law's own name and number is the law's next Lampiran, and that heading printed where the other pages have their number is not cut as a page header (rules S51, S52, P28; 2026-12-25: Perpres 60/2022, PP 9/2024), and printed again on each page it is text (Perpres 129/2018)
 # 40: a misread heading word, "Pasai 385" (rule L31; 2026-12-24: PP 22/2021)
@@ -549,10 +549,29 @@ def is_uud_aturan(ctx: Context, line: Line, view: View) -> bool:
     return bool(UUD_ATURAN.fullmatch(line.text))
 
 
+def titled_uud(ctx: Context) -> bool:
+    title = next((b.text for b in ctx.doc.blocks if b.kind == "title"), "")
+    return title.startswith("UNDANG-UNDANG DASAR")
+
+
 def uud_aturan_open(ctx: Context, line: Line, view: View) -> bool:
     """The UUD 1945's own Aturan Peralihan, after its last pasal (S53)."""
-    title = next((b.text for b in ctx.doc.blocks if b.kind == "title"), "")
-    return title.startswith("UNDANG-UNDANG DASAR") and is_uud_aturan(ctx, line, view)
+    return titled_uud(ctx) and is_uud_aturan(ctx, line, view)
+
+
+def uud_pembukaan_opens(ctx: Context, line: Line, view: View) -> bool:
+    return titled_uud(ctx) and line.text == "PEMBUKAAN"
+
+
+def uud_alinea_starts(ctx: Context, line: Line, view: View) -> bool:
+    """A paragraph of the UUD's Pembukaan, which has no labels: the line after a heading or a sentence's
+    end, and the heading "UNDANG-UNDANG DASAR" over the body (S54)."""
+    return titled_uud(ctx) and after_sentence(view)
+
+
+def take_alinea(ctx: Context, line: Line, view: View) -> int:
+    emit(ctx, Block("preamble", text=line.text))
+    return 1
 
 
 def take_uud_aturan(ctx: Context, line: Line, view: View) -> int:
@@ -1364,6 +1383,7 @@ FILE_OPENS_LAMPIRAN = Cell("file_opens_lampiran", ("S34",), None, file_opens_no_
 
 TABLE: dict[State, tuple[Cell, ...]] = {
     State.FRONT: (
+        Cell("uud_pembukaan_opens", ("S54",), None, uud_pembukaan_opens, take_alinea, State.PREAMBLE),
         BAB_BEFORE_PASAL, *PASAL_FIRST, OPENING, PREAMBLE_LABEL,
         Cell("crest_caption", ("S13",), Kind.CREST_CAPTION, no_block_yet, skip),
         Cell("title", ("S13",), None, no_block_yet, take_title_line),
@@ -1379,6 +1399,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         OPENING, PREAMBLE_LABEL,
         Cell("label_alone", ("S14",), None, label_alone, take_after_label),
         Cell("preamble_item", ("S14",), Kind.LIST_ITEM, in_preamble_list, take_flat_item),
+        Cell("uud_alinea", ("S54",), None, uud_alinea_starts, take_alinea),
         Cell("preamble_text", ("S11",), None, always, take_text),
     ),
     State.BODY: (

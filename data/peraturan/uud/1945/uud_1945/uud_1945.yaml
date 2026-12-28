@@ -91,27 +91,7 @@ history:
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uud-perubahan_2_2000
-      instruction: 2
-      header: Bab IXA
-      affects_wording: false
-    - by: uud-perubahan_2_2000
-      instruction: 3
-      header: Bab X
-      affects_wording: false
-    - by: uud-perubahan_2_2000
-      instruction: 4
-      header: Bab XA
-      affects_wording: false
-    - by: uud-perubahan_2_2000
-      instruction: 5
-      header: Bab XII
-      affects_wording: false
-    - by: uud-perubahan_2_2000
-      instruction: 6
-      header: Bab XV
-      affects_wording: false
+    not_applied: []
     complete: true
   - id: uud_1945_2001-11-09
     kind: gabungan
@@ -126,19 +106,7 @@ history:
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uud-perubahan_3_2001
-      instruction: 2
-      header: Bab VIIA
-      affects_wording: false
-    - by: uud-perubahan_3_2001
-      instruction: 3
-      header: Bab VIIB
-      affects_wording: false
-    - by: uud-perubahan_3_2001
-      instruction: 4
-      header: Bab VIIIA
-      affects_wording: false
+    not_applied: []
     complete: true
   - id: uud_1945_2002-08-10
     kind: gabungan
@@ -153,17 +121,7 @@ history:
       dihapus: 1
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uud-perubahan_4_2002
-      instruction: 2
-      header: Bab XIII
-      affects_wording: false
-    - by: uud-perubahan_4_2002
-      instruction: 4
-      header: Penghapusan judul Bab IV tentang Dewan Pertimbangan Agung dan penghapusan
-        substansi Pasal 16 serta penempatannya ke dalam Bab III tentang Kekuasaan
-        Pemerintahan
-      affects_wording: false
+    not_applied: []
     complete: true
   changes:
   - pasal: '5'
@@ -625,12 +583,13 @@ history:
   - pasal: '3'
     type: dinomori
     by: uud-perubahan_4_2002
-    instruction: 3
+    instruction: 2
     point: uud_1945_2002-08-10
     wording: none
   - pasal: 25E
     type: dinomori
     by: uud-perubahan_4_2002
-    instruction: 3
+    instruction: 2
     point: uud_1945_2002-08-10
     wording: none
+recheck: PEMBUKAAN in the title (rule S54, v45)

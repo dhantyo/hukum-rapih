@@ -20,5 +20,5 @@ Completes what [0027](0027-uud-1945-and-the-1959-decree.md) and [0063](0063-the-
 ## What we gave up
 
 - The renumbering, the Aturan Peralihan and the Aturan Tambahan of Perubahan Keempat are not applied. The
-  page says so (0089). Done since: [0092](0092-a-change-can-give-another-number.md).
+  page says so (0089). Done since: [0092](0092-the-uud-is-whole.md).
 - Typing errors of BPK's copies stay ("danWakil Presiden", "medapatkan").

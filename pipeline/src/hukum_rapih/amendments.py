@@ -153,6 +153,7 @@ MPR_RENUMBERED = re.compile(r"Pasal\s+(\d+[A-Z]?)\b([^;]*?)\s+menjadi\s+Pasal\s+
 # The UUD ends in two parts without a number whose pasal both count from I. Such a pasal is named with its
 # part, "I (Aturan Peralihan)", wherever a pasal is told from the others by its number.
 PART_PASAL = re.compile(r"([IVXLC]+) \((Aturan (?:Peralihan|Tambahan))\)")
+MPR_BAB = re.compile(r"\bBAB\s+([IVXLC]+[A-Z]?)\s+([A-Z][A-Z ,]+?)\s+(?:Pasal\s+(\d+[A-Z]?)\b|Dihapus\b)")
 MPR_PART = re.compile(r"(Aturan\s+(?:Peralihan|Tambahan))\s+Pasal\s+(.+)")
 
 PAGE = re.compile(r"(?:PRESIDEN\s+REPUBLIK\s+INDONESIA\s*)?-\s?\d{1,3}\s?-")
@@ -183,10 +184,20 @@ class NewPasal:
 
 
 @dataclass
+class NewBab:
+    """The heading of a BAB as an amendment prints it, over its first pasal ("BAB XA HAK ASASI MANUSIA
+    Pasal 28A"); one that ends has no pasal ("BAB IV DEWAN PERTIMBANGAN AGUNG Dihapus.")."""
+    num: str
+    title: str
+    first: str | None
+
+
+@dataclass
 class Instruction:
     n: int
     header: str                     # "Ketentuan Pasal 4 diubah sehingga berbunyi sebagai berikut:"
     pasal: list[NewPasal] = field(default_factory=list)
+    bab: list[NewBab] = field(default_factory=list)      # headings read so far only from the UUD's amendments
     affects_wording: bool = True    # False for one about a heading or the Penjelasan only
 
 
@@ -791,11 +802,14 @@ def _mpr(text: str) -> list[Instruction]:
             _narrow(p, printed if p.num not in named or printed[:1] > ["(1)"] else named[p.num])
     got = {p.num for p in found}
     out = [Instruction(1, lead[0], found + [NewPasal(x, "diubah") for x in targets if x not in got])]
-    for item in list(others):
+    out[0].bab = [NewBab(*m.groups()) for m in MPR_BAB.finditer(content)]
+    printed_bab = {bab.num for bab in out[0].bab}
+    for item in others + [m[0].strip() for m in MPR_OTHER.finditer(text[: lead.start()])]:
+        if (m := re.search(r"\bBab\s+([IVXLC]+[A-Z]?)\b", item)) and m[1] in printed_bab:
+            continue
         if parts := _mpr_part(item, text[lead.end():]):
             out[0].pasal += parts
-            others.remove(item)
-    for item in others + [m[0].strip() for m in MPR_OTHER.finditer(text[: lead.start()])]:
+            continue
         if renumbered := _mpr_renumbered(item):
             out.append(Instruction(len(out) + 1, item, renumbered))
             continue

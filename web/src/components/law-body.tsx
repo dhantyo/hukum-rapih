@@ -3,7 +3,7 @@ import * as stylex from "@stylexjs/stylex";
 import { For, Show } from "solid-js";
 
 import { CONCLUSIONS_ID, EXPLANATION_ID } from "../lib/anchors.ts";
-import { openingSummary } from "../lib/display.ts";
+import { hasPrintedOpening, openingSummary } from "../lib/display.ts";
 import { splitExplanations } from "../lib/explanations.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
@@ -50,7 +50,7 @@ const styles = stylex.create({
 });
 
 const PartFold = (props: {
-  part: "pembukaan" | "batang" | "penutup";
+  part: "pembukaan" | "pembukaan-uud" | "batang" | "penutup";
   title: string;
   meta?: string;
   base?: Parameters<typeof css>[0];
@@ -96,7 +96,11 @@ export const LawBody = (props: {
       </Show>
       <Show when={props.text.preamble.length > 0}>
         <PartFold
-          part="pembukaan"
+          part={
+            hasPrintedOpening(props.text.preamble)
+              ? "pembukaan-uud"
+              : "pembukaan"
+          }
           title="Pembukaan"
           meta={openingSummary(props.text.preamble).join(" · ")}
           base={[styles.preamble, lawText.measure]}
