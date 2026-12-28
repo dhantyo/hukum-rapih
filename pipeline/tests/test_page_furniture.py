@@ -162,4 +162,5 @@ def test_a_heading_announced_with_a_long_run_of_dots_is_a_page_turn():      # Pe
 
     assert clean_lines([["Isi.", "BAB XIII………………"], ["BAB XIII", "KETENTUAN PENUTUP"]]) == [
         "Isi.", "BAB XIII", "KETENTUAN PENUTUP"]
+    assert clean_lines([["Isi.", "/Pasal 1……………"], ["Pasal 1"]]) == ["Isi.", "Pasal 1"]     # Perda Kab. Tabalong 18/2010
     assert clean_lines([["Isi.", "Pasal 9 ........", "Lain."]]) == ["Isi.", "Pasal 9 ........", "Lain."]

@@ -203,6 +203,12 @@ def test_the_heading_without_its_number_is_the_one_missing():
         "Pasal 1", "Satu.", "Pasal 2", "Pasal 3", "Tiga.", "Pasal 4"]
 
 
+def test_a_gap_after_the_m_does_not_hide_a_pembukaan_head():
+    doc = parse_lines(["PERATURAN DAERAH", "M enimbang : a. bahwa x;", "M engingat : 1. Undang-Undang X;",
+                       "M EM UTUSKAN :", "M enetapkan : PERATURAN DAERAH.", "Pasal 1", "Isi."])
+    assert [b.label for b in kinds(doc, "preamble")] == ["Menimbang", "Mengingat", "MEMUTUSKAN", "Menetapkan"]
+
+
 def test_bab_numbered_in_words():                                     # 1950s: "Bab Pertama"
     doc = parse_lines(["Menimbang : a. bahwa x;", "Bab Pertama", "Ketentuan Umum", "Pasal 1", "x.",
                        "Bab Kedua", "Pajak", "Pasal 2", "y."])

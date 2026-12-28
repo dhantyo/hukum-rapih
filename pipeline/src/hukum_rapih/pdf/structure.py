@@ -26,7 +26,8 @@ from .tables import join as join_tables
 from .tables import table_of
 from .vocabulary import CLOSING_LINES, PEMBUKAAN_HEADS
 
-PARSER_VERSION = 47  # 47: a place and a date alone after the last pasal are the signing (rules L34, S57; 2026-12-28: Perda Prov. Jawa Tengah 7/1990 "Semarang, 24 Maret 1990"), and a law whose Pasal 1 lost its heading opens at Pasal 2 (S56)
+PARSER_VERSION = 48  # 48: "M enimbang", a font's gap after the M (rule L35; 2026-12-28: Perda Kab. Tegal 16/2006 had its Pembukaan in the title)
+# 47: a place and a date alone after the last pasal are the signing (rules L34, S57; 2026-12-28: Perda Prov. Jawa Tengah 7/1990 "Semarang, 24 Maret 1990"), and a law whose Pasal 1 lost its heading opens at Pasal 2 (S56)
 # 46: a misread heading the headings around it confirm ("Pasa 42", "1 Pasal 39") is restored, and the pasal after a lost heading are read when they go on in order (rules L33, S55; 2026-12-28: Perda Kab. Kutai Kertanegara 4/2019, Perda Kab. Sintang 3/2009)
 # 45: in a Penjelasan "Pasal 8 : Cukup jelas." and "Pasal 12 ayat (2) : …" open the pasal, their text under it (rule S54; 2026-12-28: Perda Kota Surabaya 9/2010 had no pasal in its Penjelasan)
 # 44: the MPR's amendments of the UUD print only the pasal they change (rule S53; 2026-12-28: the first two opened with Pasal 5 and Pasal 18 and gave no text)

@@ -1,0 +1,59 @@
+"""Two printed pages on one sheet (rule P31): where the gap lies, and in which order the pages are read."""
+
+import pymupdf
+import pytest
+
+from hukum_rapih.pdf.extract import clean_lines, note_pages, read_pages
+from hukum_rapih.pdf.spreads import booklet_order
+
+TEXT = ["Dalam Peraturan Daerah ini yang dimaksud", "dengan Daerah adalah Kabupaten Tegal dan", "Bupati adalah Bupati Tegal.",
+        "Pemerintah Daerah adalah Bupati beserta", "perangkat daerah otonom yang lain."]
+
+
+def sheets(path, pairs, size=(936, 612), left_at=80, right_at=520):
+    """A PDF of sheets, each with a left and a right page of lines."""
+    doc = pymupdf.open()
+    for left, right in pairs:
+        page = doc.new_page(width=size[0], height=size[1])
+        for x, lines in ((left_at, left), (right_at, right)):
+            for i, line in enumerate(lines):
+                page.insert_text((x, 72 + 18 * i), line, fontsize=11)
+    doc.save(path)
+    return path
+
+
+def lines_of(path):
+    stats = {}
+    return clean_lines(note_pages(read_pages(path, stats, ocr=False), stats), stats)
+
+
+def test_the_left_page_is_read_before_the_right_one(tmp_path):          # Perda Kab. Tegal 16/2009
+    pdf = sheets(tmp_path / "a.pdf", [(["- 1 -", "Pasal 1", *TEXT], ["- 2 -", "Pasal 2", *TEXT]),
+                                      (["- 3 -", "Pasal 3", *TEXT], ["- 4 -", "Pasal 4", *TEXT])])
+    assert lines_of(pdf) == [line for n in range(1, 5) for line in (f"Pasal {n}", *TEXT)]
+
+
+def test_the_pages_of_a_folded_booklet_are_put_in_order(tmp_path):      # Perda Kab. Bone 26/2009
+    numbered = {n: [f"-{n}-", f"Pasal {n}", *TEXT] for n in range(1, 9)}
+    pdf = sheets(tmp_path / "b.pdf", [(numbered[8], numbered[1][1:]), (numbered[2], numbered[7]),
+                                      (numbered[6], numbered[3]), (numbered[4], numbered[5])])
+    assert [line for line in lines_of(pdf) if line.startswith("Pasal")] == [f"Pasal {n}" for n in range(1, 9)]
+
+
+def test_a_wide_table_among_upright_pages_is_read_across(tmp_path):
+    doc = pymupdf.open(sheets(tmp_path / "table.pdf", [(TEXT, ["Rp 1.000 setiap satu kali parkir kendaraan"] * 5)]))
+    for _ in range(3):
+        page = doc.new_page()
+        for i, line in enumerate(TEXT):
+            page.insert_text((72, 72 + 18 * i), line, fontsize=11)
+    doc.save(tmp_path / "law.pdf")
+    assert lines_of(tmp_path / "law.pdf")[0] == f"{TEXT[0]} Rp 1.000 setiap satu kali parkir kendaraan"
+
+
+@pytest.mark.parametrize(("numbers", "order"), [
+    ([(16, None), (2, 15), (14, 3)], [(0, 1), (1, 0), (2, 1), (2, 0), (1, 1), (0, 0)]),
+    ([(1, 2), (3, 4), (5, 6)], None),
+    ([(None, None), (None, 2)], None),
+])
+def test_only_numbers_that_add_up_make_a_booklet(numbers, order):
+    assert booklet_order(numbers) == order

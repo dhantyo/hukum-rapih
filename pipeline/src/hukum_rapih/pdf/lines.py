@@ -125,6 +125,8 @@ HEAD_DOT_RE = re.compile(r"^((?:BAB|Bab|BAGIAN|Bagian|PARAGRAF|Paragraf|Pasal|PA
 # the misreadings the text store holds on a line of their own with a number (82 lines, 2026-12-24);
 # "Fasal" stands only in scans of 2019 to 2021 there, so it is no old spelling
 MISREAD_PASAL_RE = re.compile(r"^(?:Pasa[i1!|t]|Fasal|Psal|Pasl|Pnsal|Pasel)\s+(\d+[A-Z]?\.?)$")
+# a font whose M is followed by a gap: "M enimbang", "M EM UTUSKAN"
+SPLIT_M_RE = re.compile(r"^(?:M enimbang|M engingat|M enetapkan|M emutuskan|M emperhatikan|M endengar|M ?EM ?UTUSKAN)\b")
 CLEAN_PASAL_RE = re.compile(r"^Pasal (\d+)$")
 BARE_PASAL_RE = re.compile(r"^(?:Pasal|PASAL)(?:\W{0,2}| ⟦\?⟧)$")
 ROMAN_PASAL_RE = re.compile(r"^Pasal [IVXLC]+$")
@@ -148,6 +150,10 @@ def _misread_pasal(line: str) -> str:
     return f"Pasal {m[1]}" if (m := MISREAD_PASAL_RE.match(line)) else line
 
 
+def _split_m(line: str) -> str:
+    return SPLIT_M_RE.sub(lambda m: m[0].replace(" ", ""), line)
+
+
 def _glued_pasal(line: str) -> str:
     return f"Pasal {m[1]}" if (m := GLUED_PASAL_RE.match(line)) else line
 
@@ -165,6 +171,8 @@ REPAIRS = (
            "test_headings::test_headings_with_a_full_stop_and_old_numbering", _head_dot),
     Repair(("L5",), "UU 18/2025 (v7), OCR: 'PasalI', 'PASAL 3', 'Pasal12'",
            "test_headings::test_ocr_glued_or_capital_pasal_heading_is_read_as_pasal_n", _glued_pasal),
+    Repair(("L35",), "2026-12-28: Perda Kab. Tegal 16/2006 'M enimbang'",
+           "test_headings::test_a_gap_after_the_m_does_not_hide_a_pembukaan_head", _split_m),
 )
 
 
