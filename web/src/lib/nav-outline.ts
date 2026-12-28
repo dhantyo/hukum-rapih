@@ -76,9 +76,11 @@ export const outlineOfText = (text: TextOutline) => {
   } satisfies NavOutline;
 };
 
+const PART_NAME = / \(.+\)$/u;
+
 const cellOf = (row: Extract<SpanEntry, { kind: "changed" }>["row"]) =>
   ({
-    num: row.num,
+    num: row.num.replace(PART_NAME, ""),
     href: `#pasal-${row.key}`,
     mark: markOf(row.status),
   }) satisfies NavCell;

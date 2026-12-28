@@ -1,5 +1,6 @@
 import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
+import { Show } from "solid-js";
 
 import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
@@ -73,13 +74,14 @@ export const HeadingSection = (props: {
           )}
         >
           <FoldChevron />
-          <span class={css(styles.headingNumber)}>{number()}</span>
-          {isPresent(heading()) && (
-            <>
-              {" "}
-              <span class={css(lawText.headingSub)}>{heading()}</span>
-            </>
-          )}
+          <Show when={number()}>
+            {(shown) => (
+              <span class={css(styles.headingNumber)}>{shown()} </span>
+            )}
+          </Show>
+          <Show when={isPresent(heading())}>
+            <span class={css(lawText.headingSub)}>{heading()}</span>
+          </Show>
         </h2>
       }
     >
