@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_22_2013_2013-04-11.txt
   pasal_count: 2
-  parser_version: 42
+  parser_version: 50
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3249e1364e849d507db18b1b1b7dc8da398bc74c7beaf8ba67eeb1c7e2c9be7d
   extra_pdf_sha256:
@@ -40,10 +40,10 @@ versions:
   ocr_fixed: 1
   ocr_unknown: 4
   checks:
-    version: 3
+    version: 6
     failed: []
     word_coverage: 0.9982
-    ocr_unknown_rate: 0.0023
+    ocr_unknown_rate: 0.0024
 tanggal_pengundangan: '2013-04-11'
 tanggal_berlaku: '2013-04-11'
 lembaran_negara: 'LN. 2013 No. 57, LL SETNEG : 4 HLM'
@@ -184,4 +184,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables with several rows in a cell taken out (2026-12-28)

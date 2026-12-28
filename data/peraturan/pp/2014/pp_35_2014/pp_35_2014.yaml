@@ -30,13 +30,13 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_35_2014_2014-05-21.txt
   pasal_count: 2
-  parser_version: 42
+  parser_version: 50
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 34ef540b1621da13d14314b953fa9c412be1624129d398c0d6bb09f74f867419
   extra_pdf_sha256:
   - 312178ea472c76d07e357e29372949c6b84acb4b13b99131fc1449d2e474b5a4
   checks:
-    version: 3
+    version: 6
     failed: []
     word_coverage: 1.0
 tanggal_pengundangan: '2014-05-21'
@@ -150,4 +150,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables with several rows in a cell taken out (2026-12-28)
