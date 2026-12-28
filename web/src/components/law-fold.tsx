@@ -16,10 +16,18 @@ const CLOSED = ":not([open])";
 const HEAD_HOVER = ":hover";
 const VIEW_TOP = 100;
 
+// WARNING: `top` must not skip a closed fold, or its placeholder height shows as empty space; `contain` keeps the heading in place when it closes.
 const styles = stylex.create({
   top: {
-    containIntrinsicSize: "none auto 60rem",
-    contentVisibility: "auto",
+    containIntrinsicSize: {
+      [CLOSED]: "none",
+      default: "none auto 60rem",
+    },
+    contain: "layout paint style",
+    contentVisibility: {
+      [CLOSED]: "visible",
+      default: "auto",
+    },
   },
   summary: {
     borderRadius: size.radius,

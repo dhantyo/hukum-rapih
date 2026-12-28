@@ -1,4 +1,4 @@
-# 0090 A pasal copies its own citation
+# 0096 A pasal copies its own citation
 
 Date: 2026-12-27 · Decided by: the operator; change by Claude
 

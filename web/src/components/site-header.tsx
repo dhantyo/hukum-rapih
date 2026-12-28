@@ -161,7 +161,7 @@ const SectionLink = (props: { href: string; label: string }) => {
 /**
  * The site's name, search, sections and settings, on the columns of a document page: the search
  * stands over the text and the sections over the rail. It is the site's only search, the same on
- * every page (decision 0092). */
+ * every page (decision 0098). */
 export const SiteHeader = () => {
   const [settingsOpen, setSettingsOpen] = createSignal(false);
   let header!: HTMLElement;

@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/189709/Perpres%20Nomor%20115%20Tah
 sha256: 2d95109069cf96ab7dc8eb2a61bf44ef19ac1d43684b631e95a7215c34195f64
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 276
 ocr:
   engine: indra
@@ -30,6 +30,7 @@ quality:
   words: 86657
   known: 0.968
   low_pages: []
+  doubtful_pages: [170, 180, 184, 185, 187, 233, 236]
   blank_pages: []
   maps: []
   languages: {}

@@ -1,6 +1,15 @@
 import pytest
 
-from hukum_rapih.amendments import Line, changes, instructions, lines, merged_lines, pasal_order
+from hukum_rapih.amendments import (
+    Line,
+    changes,
+    delete_units,
+    end_replaced_parts,
+    instructions,
+    lines,
+    merged_lines,
+    pasal_order,
+)
 
 AMENDING = """PREFACE
   UNDANG-UNDANG NOMOR 3 TAHUN 2020
@@ -116,6 +125,12 @@ def test_the_second_pasal_of_a_place_may_lack_its_word():             # UU 11/20
     text = law("Di antara Pasal 128 dan 129 disisipkan 1 (satu) pasal, yakni Pasal 128A sehingga berbunyi "
                "sebagai berikut: Pasal 128A Perlakuan tertentu.")
     assert read(text) == [("128A", "disisipkan", "Perlakuan tertentu.")]
+
+
+def test_a_pasal_put_in_before_another():                              # UU 28/2007, instruction 57
+    text = law("Sebelum Pasal 44 dalam BAB IX disisipkan 1 (satu) pasal, yakni Pasal 43A yang berbunyi sebagai "
+               "berikut: Pasal 43A Bukti permulaan.")
+    assert read(text) == [("43A", "disisipkan", "Bukti permulaan.")]
 
 
 def test_an_inserted_pasal_ends_in_a_letter_even_when_printed_as_a_digit():  # UU 1/2025, UU 35/2014
@@ -381,15 +396,191 @@ def test_pasal_named_after_the_bab_they_come_with_are_inserted():               
     assert read(text) == [("52A", "disisipkan", "Satu."), ("52B", "disisipkan", "Dua.")]
 
 
+def test_a_skipped_instruction_on_the_penjelasan_only_leaves_the_text_complete():    # UU 39/2007, instruction 4
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Pasal 3 dihapus. 2. Pasal 4 tetap dengan perubahan "
+               "penjelasan Pasal 4 ayat (2) sehingga penjelasan Pasal 4 menjadi lain. 3. Pasal 5 dihapus.")
+    assert [(i.n, i.affects_wording) for i in instructions(text)] == [(1, True), (2, False), (3, True)]
+
+
+BASE_WITH_UNITS = """BODY
+
+  CHAPTER I - UMUM
+
+    ART 1 -
+      Satu.
+
+  CHAPTER II - TARIF
+
+    PART Kesatu - Umum
+
+      ART 2 -
+        Dua.
+
+    PART Kedua - Denda
+
+      ART 3 -
+        Tiga.
+
+      SUBPART 1 - Bunga
+
+        ART 4 -
+          Empat.
+
+  CHAPTER III - PIDANA
+
+    PART Kedua - Penyidikan
+
+      ART 5 -
+        Lima.
+
+  CHAPTER IV - PENUTUP
+
+    ART 6 -
+      Enam.
+
+ATTACHMENT
+  HEADING PENJELASAN
+
+  ART 5 -
+    Cukup jelas.
+"""
+
+
+@pytest.mark.parametrize("list_of_changes, expected", [
+    ("1. Pasal 1 dihapus. 2. BAB II dihapus. 3. Pasal 6 dihapus.", ["2", "3", "4"]),                  # UU 18/2025
+    ("1. Pasal 1 dihapus. 2. Bagian Kedua BAB II dihapus. 3. Pasal 6 dihapus.", ["3", "4"]),         # UU 18/2025
+    ("1. Pasal 1 dihapus. 2. Bagian Kedua Bab III dihapus. 3. Pasal 6 dihapus.", ["5"]),
+    ("1. Pasal 4 dihapus. 2. Ketentuan Bagian Kedua dihapus. 3. Pasal 6 dihapus.", ["5"]),            # UU 39/2007
+    ("1. Pasal 1 dihapus. 2. BAB II dihapus. 3. Pasal 3 dihapus.", ["2", "4"]),
+    ("1. Pasal 1 dihapus. 2. Judul Bagian Kedua Bab II dihapus. 3. Pasal 6 dihapus.", []),           # UU 18/2025
+])
+def test_a_unit_deleted_whole_deletes_its_pasal(list_of_changes, expected):
+    found = delete_units(instructions(law(f"Beberapa ketentuan diubah sebagai berikut: {list_of_changes}")),
+                         BASE_WITH_UNITS)
+    assert [(p.num, p.kind) for p in found[1].pasal] == [(num, "dihapus") for num in expected]
+    assert found[1].affects_wording is bool(expected)
+
+
+@pytest.mark.parametrize("list_of_changes, unread", [
+    ("1. Pasal 1 dihapus. 2. BAB III dihapus. 3. Pasal 5 dihapus.", False),      # UU 14/2025: only the heading is left
+    ("1. BAB IX dihapus. 2. Pasal 5 dihapus.", False),                           # UU 8/2015: a heading not in the text
+    ("1. BAB IX dihapus. 2. BAB III dihapus.", True),                            # nothing says what it held
+])
+def test_a_deleted_unit_without_pasal_of_its_own(list_of_changes, unread):
+    found = delete_units(instructions(law(f"Beberapa ketentuan diubah sebagai berikut: {list_of_changes}")),
+                         BASE_WITH_UNITS)
+    first = next(i for i in found if "BAB" in i.header)
+    assert (first.pasal, first.affects_wording) == ([], unread)
+
+
 def test_pasal_go_from_z_to_aa():                                        # UU 1/2025, UU 19/2003
     assert sorted(["4", "3B", "3AA", "3", "3Z", "3A"], key=pasal_order) == ["3", "3A", "3B", "3Z", "3AA", "4"]
 
 
 def test_the_mpr_names_what_it_changes_then_prints_only_that():     # UUD 1945, Perubahan Ketiga
-    lead, chapter = instructions(UUD_AMENDMENT)
+    [lead] = instructions(UUD_AMENDMENT)
     assert [(p.num, p.kind, p.ayat) for p in lead.pasal] == [
         ("1", "diubah", ["(2)", "(3)"]), ("3", "diubah", ["(1)", "(3)", "(4)"]), ("7A", "diubah", []),
         ("22C", "diubah", ["(1)", "(2)"]), ("23D", "diubah", [])]
     assert lead.pasal[2].text == "Presiden dapat diberhentikan."         # the BAB heading is not its text
     assert lead.pasal[4].text == "Negara memiliki suatu bank sentral."
-    assert (chapter.header, chapter.pasal, chapter.affects_wording) == ("Bab VIIA", [], False)
+    assert [(bab.num, bab.first) for bab in lead.bab] == [("VIIA", "22C")]
+
+
+def test_the_first_two_amendments_of_the_uud_word_their_lead_in_their_own_way():     # Perubahan Pertama, Kedua
+    text = ("PREAMBLE\n  P. Majelis Permusyawaratan Rakyat mengubah Pasal 5 Ayat (1), Pasal19, pasal 28I, dan Pasal 30 "
+            "Undang-Undang Dasar Negara Republik Indonesia 1945 sehingga selengkapnya berbunyi sebagai berikut:\n\n"
+            "BODY\n  ART 5 -\n    PARA (1)\n      Presiden berhak mengajukan.\n\n  ART 19 -\n    Anggota dipilih.\n\n"
+            "  ART 281 -\n    Hak untuk hidup.\n\n  ART 30 -\n    Usaha pertahanan.\n")
+    assert [(p.num, p.ayat, p.text) for p in instructions(text)[0].pasal] == [
+        ("5", ["(1)"], "(1) Presiden berhak mengajukan."), ("19", [], "Anggota dipilih."),
+        ("28I", [], "Hak untuk hidup."), ("30", [], "Usaha pertahanan.")]
+
+
+@pytest.mark.parametrize("lead, printed, changed", [
+    ("Pasal 27 Ayat (3)", "PARA (1)\n      Bela negara.", [("(3)", "Bela negara.")]),              # Perubahan Kedua
+    ("Pasal 13 ayat (2)", "PARA (3)\n      Mengangkat duta.\n\n    PARA (4)\n      Menerima duta.",    # Pertama
+     [("(2)", "Mengangkat duta."), ("(3)", "Menerima duta.")]),
+    ("Pasal 26 Ayat (2) dan Ayat (3)", "PARA (2)\n      Penduduk.\n\n    PARA (3)\n      Hal-hal.",
+     [("(2)", "Penduduk."), ("(3)", "Hal-hal.")]),
+])
+def test_an_ayat_printed_under_another_number_is_the_one_the_mpr_names(lead, printed, changed):
+    pasal = lead.split()[1]
+    text = (f"PREAMBLE\n  P. Majelis Permusyawaratan Rakyat mengubah {lead} Undang-Undang Dasar Negara Republik "
+            f"Indonesia Tahun 1945 sehingga selengkapnya berbunyi sebagai berikut:\n\nBODY\n  ART {pasal} -\n    {printed}\n")
+    [change] = instructions(text)[0].pasal
+    assert change.ayat == [label for label, _ in changed]
+    assert [(line.num, line.text) for line in change.lines] == changed
+
+
+def test_pasal_23_of_the_uud_is_changed_whole():      # Perubahan Ketiga: its ayat (4) and (5) moved to 23C and 23E
+    text = ("PREAMBLE\n  P. Majelis Permusyawaratan Rakyat mengubah dan/atau menambah Pasal 23 Ayat (1) dan (2) "
+            "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 sehingga selengkapnya berbunyi sebagai berikut:\n\n"
+            "BODY\n  ART 23 -\n    PARA (1)\n      Anggaran.\n\n    PARA (2)\n      Rancangan.\n")
+    [change] = instructions(text)[0].pasal
+    assert (change.ayat, [line.num for line in change.lines]) == ([], ["(1)", "(2)"])
+
+
+def test_a_part_without_a_number_is_not_the_text_of_the_pasal_before_it():        # Perubahan Keempat, Pasal 37
+    text = ("PREAMBLE\n  P. Pengubahan dan/atau penambahan Pasal 37 ayat (1) Undang-Undang Dasar Negara Republik "
+            "Indonesia Tahun 1945 sehingga selengkapnya berbunyi sebagai berikut.\n\nBODY\n  ART 37 -\n    PARA (1)\n"
+            "      Usul perubahan.\n\n  CHAPTER - ATURAN PERALIHAN\n\n    ART I -\n      Peraturan yang ada berlaku.\n")
+    [change] = instructions(text)[0].pasal
+    assert change.text == "(1) Usul perubahan."
+
+
+KEEMPAT = """PREAMBLE
+  P. menetapkan: (c) Pengubahan penomoran Pasal 3 ayat (3) dan ayat (4) Perubahan Ketiga Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menjadi Pasal 3 ayat (2) dan ayat (3); Pasal 25E Perubahan Kedua Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menjadi Pasal 25A. (e) Pengubahan dan/atau penambahan Pasal 16; Aturan Peralihan Pasal I dan II; Aturan Tambahan Pasal I dan II Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 sehingga selengkapnya berbunyi sebagai berikut.
+
+BODY
+  ART 16 -
+    Presiden membentuk suatu dewan.
+
+  CHAPTER - ATURAN PERALIHAN
+
+    ART I -
+      Peraturan yang ada berlaku.
+
+    ART II -
+      Lembaga yang ada berfungsi.
+
+  CHAPTER - ATURAN TAMBAHAN
+
+    ART I -
+      Majelis ditugasi meninjau.
+
+    ART III -
+      Undang-Undang Dasar terdiri atas Pembukaan dan pasal-pasal.
+
+      Perubahan tersebut diputuskan dalam rapat paripurna.
+"""
+
+
+def test_the_aturan_of_the_uud_are_named_with_their_part():        # Perubahan Keempat, "Pasal III" for Tambahan II
+    lead = instructions(KEEMPAT)[0]
+    assert [(p.num, p.kind, p.text) for p in lead.pasal] == [
+        ("16", "diubah", "Presiden membentuk suatu dewan."),
+        ("I (Aturan Peralihan)", "diubah", "Peraturan yang ada berlaku."),
+        ("II (Aturan Peralihan)", "diubah", "Lembaga yang ada berfungsi."),
+        ("I (Aturan Tambahan)", "diubah", "Majelis ditugasi meninjau."),
+        ("II (Aturan Tambahan)", "diubah", "Undang-Undang Dasar terdiri atas Pembukaan dan pasal-pasal.")]
+
+
+def test_a_pasal_or_ayat_that_only_gets_another_number():          # Perubahan Keempat, 25E and Pasal 3
+    renumbered = instructions(KEEMPAT)[1]
+    assert [(p.num, p.kind, p.ayat, p.renumbered) for p in renumbered.pasal] == [
+        ("3", "dinomori", ["(3)", "(4)"], {"(3)": "(2)", "(4)": "(3)"}), ("25E", "dinomori", [], {"25E": "25A"})]
+    assert "25E" not in changes(KEEMPAT)["diubah"]
+
+
+def test_a_part_printed_anew_ends_the_pasal_it_leaves_out():        # the Aturan Peralihan of 1945 had four
+    base = ("BODY\n  ART 37 -\n    Isi.\n\n  CHAPTER - ATURAN PERALIHAN\n\n    ART I -\n      Satu.\n\n"
+            "    ART II -\n      Dua.\n\n    ART III -\n      Tiga.\n")
+    lead = end_replaced_parts(instructions(KEEMPAT), base)[0]
+    assert [p.num for p in lead.pasal if p.kind == "dihapus"] == ["III (Aturan Peralihan)"]
+
+
+def test_the_aturan_come_after_the_numbered_pasal():
+    nums = ["I (Aturan Tambahan)", "II (Aturan Peralihan)", "37", "I (Aturan Peralihan)", "5A"]
+    assert sorted(nums, key=pasal_order) == [
+        "5A", "37", "I (Aturan Peralihan)", "II (Aturan Peralihan)", "I (Aturan Tambahan)"]

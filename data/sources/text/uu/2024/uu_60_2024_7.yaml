@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/364412/7.%20Lampiran%20Salinan%20U
 sha256: 702cf1f6c2cc7eb2f47fa5e14b53987917dec509dcf561077ea481612d7f5c39
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 417
 ocr:
   engine: indra
@@ -473,6 +473,7 @@ quality:
   words: 96647
   known: 0.977
   low_pages: []
+  doubtful_pages: [48, 172, 396]
   blank_pages: []
   maps: []
   languages: {}

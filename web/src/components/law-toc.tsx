@@ -1,3 +1,4 @@
+import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { Toggle, ToggleIcon } from "@ui-sdk/solid/toggle";
 import { createEffect, createSignal, For, Show, useContext } from "solid-js";
@@ -233,7 +234,15 @@ const styles = stylex.create({
   },
 });
 
-const PasalGrid = (props: { cells: NavCell[]; label: string }) => (
+const targetOf = (href: string) => (href.startsWith("#") ? "_self" : undefined);
+
+const chapterHref = (chapter: NavChapter) => chapter.href ?? `#${chapter.id}`;
+
+const PasalGrid = (props: {
+  cells: NavCell[];
+  label: string;
+  current?: string;
+}) => (
   <ol class={css(styles.grid)} aria-label={props.label}>
     <For each={props.cells}>
       {(cell) => (
@@ -241,7 +250,8 @@ const PasalGrid = (props: { cells: NavCell[]; label: string }) => (
           <a
             class={css(linkStyles.base, styles.cell)}
             href={cell.href}
-            target="_self"
+            target={targetOf(cell.href)}
+            aria-current={cell.href === props.current ? "page" : undefined}
             data-mk={cell.mark}
           >
             {cell.num}
@@ -265,10 +275,17 @@ const Counts = (props: { cells: NavCell[] }) => (
   </span>
 );
 
+const nameOf = (chapter: NavChapter) =>
+  [chapter.label, chapter.heading].filter(isPresent).join(" ");
+
+const shortNameOf = (chapter: NavChapter) =>
+  isPresent(chapter.label) ? chapter.label : nameOf(chapter);
+
 const Chapter = (props: {
   chapter: NavChapter;
   here: Here;
   changes: boolean;
+  current?: string;
 }) => {
   const counted = () => countsOf(props.chapter.cells).length > 0;
   const reading = () => props.here[props.chapter.id] === true;
@@ -277,16 +294,12 @@ const Chapter = (props: {
     <li data-ch={props.chapter.id} class={css(styles.chapter)}>
       {/* oxlint-disable-next-line jsx-a11y/control-has-associated-label */}
       <a
-        href={`#${props.chapter.id}`}
-        target="_self"
+        href={chapterHref(props.chapter)}
+        target={targetOf(chapterHref(props.chapter))}
         class={css(linkStyles.base, styles.chapterLink)}
         data-nav={props.chapter.id}
         aria-current={reading() ? "true" : undefined}
-        title={
-          isPresent(props.chapter.heading)
-            ? `${props.chapter.label} ${props.chapter.heading}`
-            : props.chapter.label
-        }
+        title={nameOf(props.chapter)}
       >
         <span class={css(styles.meta)}>
           <span>{props.chapter.label}</span>
@@ -307,11 +320,12 @@ const Chapter = (props: {
         <details open={reading()} class={css(fold)}>
           <summary
             class={css(styles.toggle)}
-            aria-label={`Pasal dalam ${props.chapter.label}`}
+            aria-label={`Pasal dalam ${shortNameOf(props.chapter)}`}
           />
           <PasalGrid
             cells={props.chapter.cells}
-            label={`Pasal dalam ${props.chapter.label}`}
+            current={props.current}
+            label={`Pasal dalam ${shortNameOf(props.chapter)}`}
           />
         </details>
       </Show>
@@ -330,15 +344,11 @@ const Minimap = (props: { chapters: NavChapter[]; here: Here }) => (
           {/* oxlint-disable-next-line jsx-a11y/control-has-associated-label */}
           <a
             class={css(styles.tickMark)}
-            href={`#${chapter.id}`}
-            target="_self"
+            href={chapterHref(chapter)}
+            target={targetOf(chapterHref(chapter))}
             tabindex="-1"
             aria-current={props.here[chapter.id] === true ? "true" : undefined}
-            title={
-              isPresent(chapter.heading)
-                ? `${chapter.label} ${chapter.heading}`
-                : chapter.label
-            }
+            title={nameOf(chapter)}
           />
         </li>
       )}
@@ -383,6 +393,10 @@ export const Toc = (props: {
   explanation?: boolean;
   /** A law's path and the names of its Lampiran, each on a page of its own */
   lampiran?: { law: string; names: readonly string[] };
+  /** The address of the pasal the page shows, where each is a page of its own (decision 0093). */
+  current?: string;
+  /** The way from the whole text to its pasal one at a time. */
+  reader?: JSX.Element;
 }) => {
   const { place, here } = useContext(ReadingPlaceContext);
 
@@ -419,7 +433,7 @@ export const Toc = (props: {
         <h2 class={css(panel.title)}>
           {props.changes === true ? "Yang berubah" : "Daftar isi"}
         </h2>
-        <Show when={props.changes !== true}>
+        <Show when={props.changes !== true && props.current === undefined}>
           <Toggle
             class={css(styles.foldToggle)}
             pressed={collapsed()}
@@ -451,6 +465,7 @@ export const Toc = (props: {
           </Toggle>
         </Show>
       </div>
+      {props.reader}
       <Show when={targets().length > 0}>
         <PasalJump
           targets={targets().map(({ num, href }) => ({ num, href }))}
@@ -468,13 +483,18 @@ export const Toc = (props: {
             <Chapter
               chapter={chapter}
               here={here}
+              current={props.current}
               changes={props.changes === true}
             />
           )}
         </For>
         <Show when={props.outline.loose.length > 0}>
           <li>
-            <PasalGrid cells={props.outline.loose} label="Pasal" />
+            <PasalGrid
+              cells={props.outline.loose}
+              current={props.current}
+              label="Pasal"
+            />
           </li>
         </Show>
         <Show when={props.explanation}>

@@ -61,7 +61,7 @@ class Amendment:
     date: str | None
     order: int
     gap: int                        # amendments before this one that we do not have
-    data: dict                      # its instructions, as ``amendments.split`` returns them
+    data: dict                      # its instructions, as ``omnibus.split_for`` returns them
 
 
 class Laws:
@@ -104,7 +104,7 @@ class Laws:
             law = self.regulations.get(law_id)
             self._amending[law_id, target] = law and omnibus.split_for(
                 {"id": law.id, "relationships": law.relationships, "versions": law.versions},
-                law.folder, target, self._text_of(target))
+                law.folder, target, self._text_of)
         return self._amending[law_id, target]
 
     def change_href(self, by: str, target: str) -> str | None:

@@ -1,8 +1,10 @@
+import { useLocation } from "@solidjs/router";
 import * as stylex from "@stylexjs/stylex";
 import { createSignal, onSettled, Show } from "solid-js";
 import ArrowUp from "~icons/ph/arrow-up";
 
 import { useHydrated } from "../lib/after-hydration.ts";
+import { pasalAddress } from "../lib/paths.ts";
 import { scrollToTop, watchScrollTop } from "../lib/scroll-top.ts";
 import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
@@ -31,10 +33,14 @@ const styles = stylex.create({
     transform: { [SHOWN]: "none", default: `translateY(${space.s2})` },
     zIndex: 10,
   },
+  abovePager: {
+    insetBlockEnd: `calc(${size.tap} + ${space.s6} + ${space.s2})`,
+  },
   icon: { blockSize: ICON, flexShrink: 0, inlineSize: ICON },
 });
 
 const Button = () => {
+  const location = useLocation();
   const [shown, setShown] = createSignal(false);
 
   onSettled(() =>
@@ -46,7 +52,11 @@ const Button = () => {
   return (
     <button
       type="button"
-      class={css(button.base, styles.root)}
+      class={css(
+        button.base,
+        styles.root,
+        pasalAddress(location.pathname) !== undefined && styles.abovePager
+      )}
       aria-label={LABEL}
       title={LABEL}
       data-shown={shown() ? "" : undefined}
@@ -58,7 +68,7 @@ const Button = () => {
   );
 };
 
-/** A floating "Ke atas" button, once the page has been scrolled past a viewport. It renders nothing until the page has hydrated, so the prerendered HTML is the same with or without it. */
+/** A floating "Ke atas" button, once the page has been scrolled past a viewport. It renders nothing until the page has hydrated, so the prerendered HTML is the same with or without it. On the page of one pasal it stands above the bar with the next one. */
 export const ScrollTopButton = () => {
   const ready = useHydrated();
 

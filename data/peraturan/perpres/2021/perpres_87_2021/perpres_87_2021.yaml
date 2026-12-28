@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_87_2021_2021-09-09.txt
   pasal_count: 13
-  parser_version: 42
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a7a8e4667daad0c2358b05d63a001776fa398672982531dfa9f18204479ad4fe
   extra_pdf_sha256:
@@ -39,7 +39,7 @@ versions:
   ocr_fixed: 6
   ocr_unknown: 2
   checks:
-    version: 3
+    version: 4
     failed: []
     word_coverage: 0.9998
     ocr_unknown_rate: 0.0001

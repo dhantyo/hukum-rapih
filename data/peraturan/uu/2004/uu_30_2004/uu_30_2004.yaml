@@ -136,7 +136,7 @@ history:
     counts:
       diubah: 36
       disisipkan: 5
-      dihapus: 1
+      dihapus: 3
     missing_before: 0
     unreadable: []
     not_applied:
@@ -148,11 +148,7 @@ history:
       instruction: 34
       header: 'Judul Bab VIII diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
-    - by: uu_2_2014
-      instruction: 42
-      header: Ketentuan Bab XI dihapus.
-      affects_wording: true
-    complete: false
+    complete: true
   changes:
   - pasal: '1'
     type: diubah
@@ -388,6 +384,18 @@ history:
     instruction: 41
     point: uu_30_2004_2014-01-15
     wording: read
+  - pasal: '84'
+    type: dihapus
+    by: uu_2_2014
+    instruction: 42
+    point: uu_30_2004_2014-01-15
+    wording: none
+  - pasal: '85'
+    type: dihapus
+    by: uu_2_2014
+    instruction: 42
+    point: uu_30_2004_2014-01-15
+    wording: none
   - pasal: '88'
     type: diubah
     by: uu_2_2014

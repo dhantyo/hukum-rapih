@@ -15,7 +15,11 @@ source_url: https://peraturan.bpk.go.id/Details/40787/uu-no-40-tahun-2004
 source_pdf_url: https://peraturan.bpk.go.id/Download/30525/UU%20Nomor%2040%20Tahun%202004.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_11_2020
+  - perppu_2_2022
+  - uu_4_2023
+  - uu_6_2023
   revokes: []
   revoked_by: []
   enacts: []
@@ -93,3 +97,149 @@ uji_materi:
     2004 Nomor 150, Tambahan Lembaran Negara Republik Indonesia Nomor 4456) tidak
     mempunyai kekuatan hukum mengikat; Menolak permohonan Pemohon selebihnya; Memerintahkan
     pemuatan Putusan ini dalam Berita Negara sebagaimana mestinya;
+history:
+  points:
+  - id: uu_40_2004_2004-10-19
+    kind: asli
+    date: '2004-10-19'
+    date_basis: tanggal_berlaku
+    text: uu_40_2004_2004-10-19.txt
+  - id: uu_40_2004_2020-11-02
+    kind: gabungan
+    date: '2020-11-02'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2020
+    order: 1
+    counts:
+      diubah: 1
+      disisipkan: 5
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_40_2004_2022-12-30
+    kind: gabungan
+    date: '2022-12-30'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_2_2022
+    - uu_6_2023
+    order: 2
+    counts:
+      diubah: 1
+      disisipkan: 5
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+    undoes:
+    - uu_11_2020
+  - id: uu_40_2004_2023-01-12
+    kind: gabungan
+    date: '2023-01-12'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_4_2023
+    order: 3
+    counts:
+      diubah: 3
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '18'
+    type: diubah
+    by: uu_11_2020
+    instruction: 1
+    point: uu_40_2004_2020-11-02
+    wording: read
+  - pasal: 46A
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 2
+    point: uu_40_2004_2020-11-02
+    wording: read
+  - pasal: 46B
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 2
+    point: uu_40_2004_2020-11-02
+    wording: read
+  - pasal: 46C
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 2
+    point: uu_40_2004_2020-11-02
+    wording: read
+  - pasal: 46D
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 2
+    point: uu_40_2004_2020-11-02
+    wording: read
+  - pasal: 46E
+    type: disisipkan
+    by: uu_11_2020
+    instruction: 2
+    point: uu_40_2004_2020-11-02
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: perppu_2_2022
+    instruction: 1
+    point: uu_40_2004_2022-12-30
+    wording: read
+  - pasal: 46A
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_40_2004_2022-12-30
+    wording: read
+  - pasal: 46B
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_40_2004_2022-12-30
+    wording: read
+  - pasal: 46C
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_40_2004_2022-12-30
+    wording: read
+  - pasal: 46D
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_40_2004_2022-12-30
+    wording: read
+  - pasal: 46E
+    type: disisipkan
+    by: perppu_2_2022
+    instruction: 2
+    point: uu_40_2004_2022-12-30
+    wording: read
+  - pasal: '36'
+    type: diubah
+    by: uu_4_2023
+    instruction: 1
+    point: uu_40_2004_2023-01-12
+    wording: read
+  - pasal: '37'
+    type: diubah
+    by: uu_4_2023
+    instruction: 2
+    point: uu_40_2004_2023-01-12
+    wording: read
+  - pasal: '38'
+    type: diubah
+    by: uu_4_2023
+    instruction: 3
+    point: uu_40_2004_2023-01-12
+    wording: read

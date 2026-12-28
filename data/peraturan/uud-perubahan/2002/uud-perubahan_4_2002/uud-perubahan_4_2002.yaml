@@ -29,6 +29,11 @@ relationships:
       - '33'
       - '34'
       - '37'
+      - I (Aturan Peralihan)
+      - II (Aturan Peralihan)
+      - III (Aturan Peralihan)
+      dihapus:
+      - IV (Aturan Peralihan)
   amended_by: []
   revokes: []
   revoked_by: []
@@ -41,10 +46,14 @@ versions:
   date: '2002-08-10'
   date_basis: tanggal_penetapan
   text: uud-perubahan_4_2002_2002-08-10.txt
-  pasal_count: 4
-  parser_version: 18
+  pasal_count: 18
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fb5f83279e9c3540c51ae6c37d9640ff66224b661e4a31e0e10974b91978e755
+  checks:
+    version: 4
+    failed: []
+    word_coverage: 1.0
 bpk:
   id: 101646
   files:

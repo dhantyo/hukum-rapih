@@ -87,6 +87,13 @@ def article_label(node: Node) -> str:
     return f"Pasal {_js(node.get('num'))}"
 
 
+def chapter_label(node: Node) -> str:
+    """"BAB IV", or a part without a number as printed ("ATURAN PERALIHAN", rule S53)."""
+    if node.get("num") is None and node.get("heading"):
+        return node["heading"]
+    return f"BAB {_js(node.get('num'))}"
+
+
 def collect_pasal(nodes: list[Node], chapter: str | None = None,
                   out: list[Pasal] | None = None) -> list[Pasal]:
     """Every article of a reader tree in reading order, each with the chapter it sits in."""
@@ -96,6 +103,6 @@ def collect_pasal(nodes: list[Node], chapter: str | None = None,
             out.append(Pasal(article_label(node), node.get("num") or "",
                              node.get("eId") or "", chapter, _flatten(node)))
         elif node["tag"] != "p":
-            nested = f"BAB {_js(node.get('num'))}" if node["tag"] == "chapter" else chapter
+            nested = chapter_label(node) if node["tag"] == "chapter" else chapter
             collect_pasal(node["children"], nested, out)
     return out

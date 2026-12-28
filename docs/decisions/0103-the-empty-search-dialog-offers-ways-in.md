@@ -1,10 +1,10 @@
-# 0097 The empty search dialog offers ways in, and topics are listed from A to Z
+# 0103 The empty search dialog offers ways in, and topics are listed from A to Z
 
 Date: 2026-12-28 · Decided by: the operator (asked for more than examples, such as an A-Z, and chose this version over those under "Tried"); change by Claude
 
 ## What
 
-- With nothing typed, the dialog lists "Pencarian terakhir" (decision 0096) and "Telusuri": "Semua peraturan" and "Semua
+- With nothing typed, the dialog lists "Pencarian terakhir" (decision 0102) and "Telusuri": "Semua peraturan" and "Semua
   topik". While there is no history, an empty state says so, what the field understands, and what will stand there.
   The three example searches are gone.
 - The dialog is the same on every page.

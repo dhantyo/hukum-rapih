@@ -26,7 +26,8 @@ from .tables import join as join_tables
 from .tables import table_of
 from .vocabulary import CLOSING_LINES, PEMBUKAAN_HEADS
 
-PARSER_VERSION = 42  # 42: a later page of a table loses only a heading it repeats, a row that runs on under a tall cell joins that cell, and a repeated heading counts as left out (rule S44; 2026-12-25: UU 23/2014 lost 5 rows, Perpres 59/2017 a third of its words)
+PARSER_VERSION = 45  # 45: the Aturan Peralihan and Tambahan of the UUD 1945 and its Pembukaan are parts of their own (rules S53, S54; 2026-12-28: they ran into its Pasal 37 and its title)
+# 42: a later page of a table loses only a heading it repeats, a row that runs on under a tall cell joins that cell, and a repeated heading counts as left out (rule S44; 2026-12-25: UU 23/2014 lost 5 rows, Perpres 59/2017 a third of its words)
 # 41: in a Lampiran, "LAMPIRAN IIA" over the law's own name and number is the law's next Lampiran, and that heading printed where the other pages have their number is not cut as a page header (rules S51, S52, P28; 2026-12-25: Perpres 60/2022, PP 9/2024), and printed again on each page it is text (Perpres 129/2018)
 # 40: a misread heading word, "Pasai 385" (rule L31; 2026-12-24: PP 22/2021)
 # 39: a body of Roman units ("I. Pasal 2 sub B dibaca:", "II. …") right under Menetapkan with no Pasal 1 is read as those units, the numeral as printed; an amending law's first "Pasal II" before another "Pasal II" is its Pasal I, kept as printed (rules L30, S50, S3; 2026-12-24: PP 28/1949, PP 38/1954, Perpres 27/1963 and PP 6/1997 gave no pasal). 38: a page that starts a pasal again from its heading, repeating word for word what the page before printed of it, replaces that copy, and so does a page scanned twice (rule P27; 2026-12-24: UU 9/1990 printed Pasal 9 (1) a. to c. twice, its retyped page 5 starting the pasal again, and its last page twice). 37: a pasal named by words ("Pasal tunggal", "Satu-satunya pasal.", "Pasal penutup") is a pasal without a number, its heading as printed; a body of diktum units ("Pertama:", "KEDUA.") with no Pasal 1 is read as those units; "Pasal l" before "Pasal 2" and "Pasal. 1" are Pasal 1; a control code a font gives for a symbol is the replacement mark (rules L2, L29, L30, S49, S50; 2026-12-24: UU 9/1949, PP 8/1946, PP 13/1958, Perpres 14/1965 and PP 46/2005 gave no pasal, Perpres 38/2014 no valid XML). 36: government site marks are page furniture wherever printed (a bare "depkumham.go.id", "www.bphn.go.id", a "jdih.*.go.id" stamp), and so is a serial or site mark before page-turn words ("SK No 081129 A Pasal 72 . .."); the copy certification's lines are kept apart as left_out, which word coverage does not count (rules P12, P19, S25; 2026-12-23: PP 10/2011 kept 40 marks, UU 71/1958 to UU 80/1958 the BPHN footer, and short PP failed word coverage on the certification alone). 35: before a pasal's first ayat, "(1)" after a lettered item ending in a colon opens a list in that item, not an ayat; a Penjelasan list may start as the first line under a pasal; "Pasal 2. …" is a page-turn word (rules S48, S36, P21; 2026-12-23: UU 1/1962 ran Pasal 1's points b to p into ayat (6) and kept "Pasal 2. …" in the text). 34: a Pembukaan head whose colon was read as a full stop or a "1" ("Menimbang. a. bahwa", "Menimbang 1 a. bahwa") still opens its list at "a." (rule L13; 2026-12-20: UU 62/2024 and UU 9/2023 had every Menimbang point run into one paragraph). 33: an amendment point's verb is looked for down to the end of its sentence, not only on its next line, and in a Lampiran a closing line of a part the law's closing already holds, or one with blanks ("TAHUN ... NOMOR ..."), is the Lampiran's text (rules S42, S47; 2026-12-19: UU 13/2022 read points 18 and 19 into the quoted Pasal 99 and its Lampiran II examples into its closing). 32: a Lampiran heading right after a line showing an example ("Contoh:") is the example, text of the Lampiran (rule S46; 2026-12-19: UU 12/2011 read two quoted headings as Lampiran II and Lampiran I again). 31: a Lampiran's heading printed again after its cover page of a few title lines is the same Lampiran, the heading a line of its text (rule S45; 2026-12-19: UU 1/2021 listed each of its 17 annexes twice). 30: a heading row each page of a Lampiran table repeats, with no row numbering the columns, is the joined table's heading, printed once (rule S44; 2026-12-18: UU 10/2008's electoral districts had "NO. PROVINSI ..." as a row on each page). 29: "Agar setiap orang mengetahuinya," followed by a capitalised subject opens a pasal's sentence, not the closing (rule L21; 2026-12-16: UU 10/2004 and UU 12/2011 lost every pasal after the one on promulgation to the closing). 28: a Lampiran table read from the PDF and kept in data/sources/tables is a table, its pages joined into one, written as a Bluebell TABLE (rule S44, plan step 6; 2026-12-14: UU 23/2014 had its 144 table pages as lines of five columns run together). 27: a Lampiran printed after the closing in a form L23 does not read ("LAMPIRAN 1", "LAMPIRAN A", "LAMPIRAN UNDANG-UNDANG 1950 No. 12") is a Lampiran, and "LAMPIRAN 2" in "LAMPIRAN 1" the next one (rule S43, plan step 6; 2026-12-14: UU 5/2003 and 17 other laws had it as closing text); "LAMPIRAN GAMBAR LIHAT FISIK" is a note (UU 15/1958); an attachment keeps its Roman number ("Lampiran II", was "Lampiran Ii"). 26: an amending law's quoted wording is read as its own structure in a QUOTE under the change that brings it, no longer as Pasal I's text and ayat (rule S42, plan step 5; 2026-12-14: UU 16/2019 and 206 other amending laws read quoted ayat as their own). 25: "Presiden Republik Indonesia," in small letters is the jabatan, no longer run into the title (2026-12-14: UU 7/1951 and 171 other old laws). 24: "Mendengar" and "Memperhatikan" are Pembukaan heads, no longer run into the Mengingat list; the Pembukaan's parts are named in the stored text (akn/pembukaan.py, decision 0037; 2026-12-14: Perppu 44/1960). 23: notes about the copy (BPK's "CATATAN", "Kutipan:", "Sumber: LN", a picture Lampiran's menu text, an erratum under "CATATAN") are kept apart as Catatan, not law text (2026-12-14: UU 5/1968, UU 14/1969, UU 10/1970; plan step 3). 22: a letter-spaced "P E N J E L A S A N" is the Penjelasan heading and ends a copy certification (2026-12-13: UU 9/1990 lost its Penjelasan after "Salinan sesuai dengan aslinya"). 21: the Penjelasan's structure (decision 0021): "(2)" printed without "Ayat", "Ayat (2a)" and "Huruf 1" are labels; a list after a colon is read as items; "Angka 1" with no Pasal I printed opens Pasal I; "Fatsal pertama. …" run into its text is a pasal; the heading keeps only its title and a paragraph starts at each sentence end under a pasal too; "Mengetahui:" and djpp footers leave the last entry (2026-11-28: UU 1/1974 "(2)", Perppu 2/2022 "Huruf 1", UU 13/1997, UU 1/1945, UU 13/1952 one block, UU 30/1964, UU 9/1976). 20: a joined file (decision 0023) with no Penjelasan or Lampiran heading of its own starts a Lampiran once the law's own text has ended, and a copy certification ends with its file; "PARA PEJABAT" in a text is no longer taken for leaked markup (2026-11-28: UU 13/2014 and 17 other ratification laws had the treaty, a file of its own, as Penjelasan or closing text; UU 2/2023). 19: a treaty's ARTICLE or PART line printed in a Lampiran no longer fails the AKN leak check (2026-11-28: UU 15/2009, UU 21/2009, UU 26/2014 kept their old text). 18: in a Lampiran, only a Penjelasan heading naming the law itself opens its Penjelasan; an enacted Perppu's stays in the Lampiran (2026-11-27: UU 9/2017 had the Perppu's heading for its Penjelasan, its own lost in the Lampiran). 17: a heading after "… berbunyi sebagai berikut:" is the amended law's quoted pasal, never a skipped or misprinted number of the law's own (UU 7/2021 lost Pasal 5 and 8). 16: page header and footer of scanned pages removed by where the OCR put them, not by their (misread) text (pdf/edges.py). 15: misread words of scanned pages corrected when the spell check is confident (pdf/ocr_fix.py, decision 0013). 14: scanned pages read with Indra OCR instead of Tesseract (decision 0012; parser unchanged). 13: misprinted pasal numbers confirmed by the next heading ("Pasal 9" twice, UU 19/1948). 12: OCR letters for digits in heading numbers ("Pasal S1"), spaced marks ("Pasal 84 ,"); amending Penjelasan: Angka above Ayat (UU 11, 12, 13/2022). 11: OCR specks after a Pasal heading ("Pasal 4 :", UU 29/2024); parallel OCR (same words). 10: OCR speck before a Pasal heading ("' Pasal 8", UU 135/2024). 9: browser print headers/footers dropped; separate Penjelasan PDF read (UU 19/2003). 8: v7 dropped a Penjelasan after a copy certification (UU 2/2025): fixed;
@@ -202,6 +203,7 @@ class State(StrEnum):
     PENJELASAN_PASAL_I = "penjelasan_pasal_i"   # Pasal demi Pasal of an amending law: Pasal I, II
     LAMPIRAN = "lampiran"
     DIKTUM = "diktum"                       # a body of diktum units (PERTAMA, KEDUA …), no pasal (S50)
+    UUD_CHANGES = "uud_changes"             # what an amendment of the UUD 1945 prints, and the UUD's own Aturan (S53)
 
 
 # CLOSING, SALINAN and CATATAN lie over a part of the document and give way to it (``settle``)
@@ -491,6 +493,107 @@ def pasal_follows(ctx: Context, line: Line, view: View) -> bool:
     num = line.get(Kind.PASAL)[0]
     n = pasal_number(num)
     return n == ctx.last_pasal + 1 or (num[-1].isalpha() and n == ctx.last_pasal)
+
+
+UUD_AMENDMENT_TITLE = re.compile(r"PERUBAHAN\s+\w+\s+UNDANG-UNDANG\s+DASAR\b")
+UUD_LEAD_END = re.compile(r"berikut\s*[:.]?\s*$", re.IGNORECASE)
+UUD_BAB = re.compile(r"BAB\s+([IVXLC]+[A-Z]?)")
+UUD_ATURAN = re.compile(r"ATURAN (?:PERALIHAN|TAMBAHAN)")
+UUD_ENDING = re.compile(r"Naskah perubahan ini\b|Perubahan tersebut diputuskan\b")
+UUD_LAST_PASAL = 37
+
+
+def uud_changes_open(ctx: Context, line: Line, view: View) -> bool:
+    """The first heading after the lead-in of an amendment of the UUD 1945 ("mengubah Pasal 5 Ayat
+    (1), Pasal 7, … berbunyi sebagai berikut:"), whatever its number (S53)."""
+    title = next((b.text for b in ctx.doc.blocks if b.kind == "title"), "")
+    return bool(UUD_AMENDMENT_TITLE.match(title) and UUD_LEAD_END.search(view.before))
+
+
+def uud_pasal_number(num: str) -> int:
+    """The number of a heading; past the UUD's last pasal its final digit is a letter ("Pasal 281" is 28I)."""
+    n = pasal_number(num)
+    return n if n <= UUD_LAST_PASAL else int(num[:2])
+
+
+def uud_pasal_follows(ctx: Context, line: Line, view: View) -> bool:
+    """A later number than the last one, or the same with a letter (S53)."""
+    num = line.get(Kind.PASAL)[0]
+    n = uud_pasal_number(num)
+    return n > ctx.last_pasal or (num != str(n) and n == ctx.last_pasal)
+
+
+def is_roman_pasal(ctx: Context, line: Line, view: View) -> bool:
+    """The Aturan Peralihan and Tambahan number their pasal in Roman numerals, each from I (S53)."""
+    return not line.get(Kind.PASAL)[0][0].isdigit()
+
+
+def take_uud_pasal(ctx: Context, line: Line, view: View) -> int:
+    num = line.get(Kind.PASAL)[0]
+    ctx.last_pasal = uud_pasal_number(num)
+    emit(ctx, Block("pasal", label=f"Pasal {num}"))
+    ctx.last_ayat, ctx.lists = 0, ()
+    return 1
+
+
+def uud_ayat_follows(ctx: Context, line: Line, view: View) -> bool:
+    """Only the changed ayat are printed: "Pasal 13", then (3) and (4) (S53)."""
+    return int(line.get(Kind.AYAT)[0]) > ctx.last_ayat and after_sentence(view)
+
+
+def is_uud_bab(ctx: Context, line: Line, view: View) -> bool:
+    return bool(UUD_BAB.fullmatch(line.text))
+
+
+def is_uud_aturan(ctx: Context, line: Line, view: View) -> bool:
+    return bool(UUD_ATURAN.fullmatch(line.text))
+
+
+def titled_uud(ctx: Context) -> bool:
+    title = next((b.text for b in ctx.doc.blocks if b.kind == "title"), "")
+    return title.startswith("UNDANG-UNDANG DASAR")
+
+
+def uud_aturan_open(ctx: Context, line: Line, view: View) -> bool:
+    """The UUD 1945's own Aturan Peralihan, after its last pasal (S53)."""
+    return titled_uud(ctx) and is_uud_aturan(ctx, line, view)
+
+
+def uud_pembukaan_opens(ctx: Context, line: Line, view: View) -> bool:
+    return titled_uud(ctx) and line.text == "PEMBUKAAN"
+
+
+def uud_alinea_starts(ctx: Context, line: Line, view: View) -> bool:
+    """A paragraph of the UUD's Pembukaan, which has no labels: the line after a heading or a sentence's
+    end, and the heading "UNDANG-UNDANG DASAR" over the body (S54)."""
+    return titled_uud(ctx) and after_sentence(view)
+
+
+def take_alinea(ctx: Context, line: Line, view: View) -> int:
+    emit(ctx, Block("preamble", text=line.text))
+    return 1
+
+
+def take_uud_aturan(ctx: Context, line: Line, view: View) -> int:
+    """A part like a BAB, printed without a number."""
+    ctx.last_ayat = 0
+    emit(ctx, Block("bab", text=line.text))
+    return 1
+
+
+def take_uud_bab(ctx: Context, line: Line, view: View) -> int:
+    title, used = take_title(view, caps=True)
+    emit(ctx, Block("bab", label=line.text, text=title))
+    return used
+
+
+def uud_ending_starts(ctx: Context, line: Line, view: View) -> bool:
+    return bool(UUD_ENDING.match(line.text))
+
+
+def take_uud_ending(ctx: Context, line: Line, view: View) -> int:
+    emit(ctx, Block("text", text=line.text))
+    return 1
 
 
 def take_pasal(ctx: Context, line: Line, view: View, num: str = "") -> int:
@@ -1280,12 +1383,14 @@ FILE_OPENS_LAMPIRAN = Cell("file_opens_lampiran", ("S34",), None, file_opens_no_
 
 TABLE: dict[State, tuple[Cell, ...]] = {
     State.FRONT: (
+        Cell("uud_pembukaan_opens", ("S54",), None, uud_pembukaan_opens, take_alinea, State.PREAMBLE),
         BAB_BEFORE_PASAL, *PASAL_FIRST, OPENING, PREAMBLE_LABEL,
         Cell("crest_caption", ("S13",), Kind.CREST_CAPTION, no_block_yet, skip),
         Cell("title", ("S13",), None, no_block_yet, take_title_line),
         Cell("title_continues", ("S13", "S11"), None, always, take_text),
     ),
     State.PREAMBLE: (
+        Cell("uud_changes_open", ("S53",), Kind.PASAL, uud_changes_open, take_uud_pasal, State.UUD_CHANGES),
         BAB_BEFORE_PASAL, BAGIAN, PARAGRAF,
         Cell("pasal_1_read_as_i_in_bab", ("S30",), Kind.PASAL, pasal_1_read_as_i_in_bab, take_pasal_1_as_i, State.BODY),
         *PASAL_FIRST,
@@ -1294,10 +1399,12 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         OPENING, PREAMBLE_LABEL,
         Cell("label_alone", ("S14",), None, label_alone, take_after_label),
         Cell("preamble_item", ("S14",), Kind.LIST_ITEM, in_preamble_list, take_flat_item),
+        Cell("uud_alinea", ("S54",), None, uud_alinea_starts, take_alinea),
         Cell("preamble_text", ("S11",), None, always, take_text),
     ),
     State.BODY: (
         *OPENERS,
+        Cell("uud_aturan_open", ("S53",), None, uud_aturan_open, take_uud_aturan, State.UUD_CHANGES),
         Cell("bab", ("S5", "S6"), Kind.BAB, bab_follows, take_bab), BAGIAN, PARAGRAF, PASAL_I,
         Cell("pasal", ("S1", "S2", "S3", "S4", "G7"), Kind.PASAL, pasal_follows_or_misprinted, take_pasal),
         NAMED_PASAL, SUB_ITEM, AYAT, LIST_ITEM, TEXT,
@@ -1308,6 +1415,16 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         Cell("diktum_text", ("S50",), Kind.DIKTUM, diktum_text_here, take_diktum_text),
         Cell("diktum_alone", ("S50",), Kind.DIKTUM, diktum_taken, skip),
         AYAT, LIST_ITEM, TEXT,
+    ),
+    State.UUD_CHANGES: (
+        CLOSING_OPENS,
+        Cell("uud_bab", ("S53",), None, is_uud_bab, take_uud_bab),
+        Cell("uud_aturan", ("S53",), None, is_uud_aturan, take_uud_aturan),
+        Cell("uud_roman_pasal", ("S53",), Kind.PASAL, is_roman_pasal, take_quoted_pasal),
+        Cell("uud_pasal", ("S53",), Kind.PASAL, uud_pasal_follows, take_uud_pasal),
+        Cell("uud_ayat", ("S53",), Kind.AYAT, uud_ayat_follows, take_ayat),
+        Cell("uud_ending", ("S53",), None, uud_ending_starts, take_uud_ending),
+        LIST_ITEM, TEXT,
     ),
     State.AMENDING: (
         *OPENERS,

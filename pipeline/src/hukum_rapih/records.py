@@ -129,6 +129,7 @@ class Amends(_Model):
     id: str
     order: int | None = None   # "Perubahan Kedua" -> 2
     at: str | None = None      # the pasal of an omnibus law that changes it: "Pasal 109" (decision 0084)
+    through: str | None = None  # the omnibus law inside which it is changed: "uu_4_2023" (decision 0088)
     changes: Changes | None = None
 
 
@@ -280,7 +281,7 @@ class PutusanPoint(_Model):
 class Change(_Model):
     """One change to one pasal by one instruction of an amending law."""
     pasal: str
-    type: Literal["diubah", "disisipkan", "dihapus"]
+    type: Literal["diubah", "disisipkan", "dihapus", "dinomori"]
     by: str
     instruction: int | None
     point: str

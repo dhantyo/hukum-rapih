@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_19_2019_2019-03-13.txt
   pasal_count: 9
-  parser_version: 42
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e6c317d346176277d3805497856b607fdf8923a027846535eaa2e878f1ffae6f
   extra_pdf_sha256:
@@ -45,7 +45,7 @@ versions:
   ocr_fixed: 2
   ocr_unknown: 3
   checks:
-    version: 3
+    version: 4
     failed: []
     word_coverage: 1.0
     ocr_unknown_rate: 0.0

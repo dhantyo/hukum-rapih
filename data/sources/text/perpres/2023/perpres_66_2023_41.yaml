@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/360252/40.%20Perpres%20Nomor%2066%
 sha256: 8d561d9e6df30a9ad20f35dba8f838a1e6e12348554d33e7e74d68225bcf62b5
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 183
 ocr:
   engine: indra
@@ -26,6 +26,7 @@ quality:
   words: 794
   known: 0.931
   low_pages: []
+  doubtful_pages: [61, 63, 183]
   blank_pages: []
   maps: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21, 23, 24, 25, 26, 28, 29, 30, 31, 32,
     34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 53, 54, 55, 56, 57, 59, 60,

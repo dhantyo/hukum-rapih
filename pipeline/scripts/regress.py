@@ -13,6 +13,8 @@ from __future__ import annotations
 
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -20,7 +22,23 @@ import yaml
 
 HERE = Path(__file__).resolve().parent
 CACHE = Path.home() / ".cache" / "hukum-rapih" / "pdf"
+RETRY_AFTER = (3, 6, 12, 24, 48)     # seconds
 HF = "https://huggingface.co/datasets/Azzindani/ID_REG/resolve/main/"
+
+
+def fetch(url: str) -> bytes:
+    """The file at ``url``. One of archive.org's servers can answer 500 or 503 while the next try is
+    served by another (2026-12-28: the PDFs of 1964, every second time)."""
+    for wait in RETRY_AFTER:
+        try:
+            with urllib.request.urlopen(url, timeout=120) as answer:
+                return answer.read()
+        except urllib.error.HTTPError as e:
+            if e.code < 500:
+                raise
+            time.sleep(wait)
+    with urllib.request.urlopen(url, timeout=120) as answer:
+        return answer.read()
 
 
 def pdf_for(law: str, spec: dict) -> Path:
@@ -29,7 +47,7 @@ def pdf_for(law: str, spec: dict) -> Path:
         return path
     CACHE.mkdir(parents=True, exist_ok=True)
     if "url" in spec:
-        urllib.request.urlretrieve(spec["url"], path)
+        path.write_bytes(fetch(spec["url"]))
     else:
         from remotezip import RemoteZip
 

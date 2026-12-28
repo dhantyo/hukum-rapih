@@ -12,6 +12,7 @@ import {
   createReadingPlace,
   ReadingPlaceContext,
 } from "../lib/reading-place.ts";
+import type { TextOutline } from "../lib/text-outline.ts";
 import { isPresent } from "../lib/text.ts";
 import { DocLayout } from "./doc-layout.tsx";
 import { DocumentBody } from "./document-body.tsx";
@@ -20,11 +21,13 @@ import { Toc } from "./law-toc.tsx";
 import { NoticeBar } from "./notice-bar.tsx";
 import { Provenance } from "./provenance.tsx";
 import { RailBlock } from "./rail-block.tsx";
+import { ReadByPasal } from "./read-by-pasal.tsx";
 import { Related } from "./related.tsx";
 import { Names, StatusRow } from "./status-row.tsx";
 import { VersionStrip } from "./version-strip.tsx";
 
-const Status = (props: { status: StatusView }) => (
+/** The line under a title that says where the document stands, or where its text came from. */
+export const Status = (props: { status: StatusView }) => (
   <Switch>
     <Match when={ofKind(props.status, "status")}>
       {(status) => (
@@ -66,15 +69,22 @@ const readingNow = (versions: StripVersion[]) => {
         .join(" · ");
 };
 
-const goneStatus = (view: DocumentView) => {
+/** The status of a law no longer in force, which has the banner instead of the status line. */
+export const goneStatus = (view: DocumentView) => {
   const status = ofKind(view.status, "status");
 
   return status !== undefined && isGone(status.state) ? status : undefined;
 };
 
+const lawTextOf = (view: DocumentView) =>
+  view.body.kind === "law-text" || view.body.kind === "merged-text"
+    ? view.text
+    : undefined;
+
 // WARNING: Toc rebuilds its rows whenever a prop is written, and a view is built again for any change on the page, so each prop it gets comes from a memo of `createPageNav`.
 const PanelSections = (props: {
   sections: DocumentView["panel"]["sections"];
+  text: TextOutline | undefined;
   nav: ReturnType<typeof createPageNav>;
 }) => (
   <For each={props.sections} keyed={false}>
@@ -88,6 +98,11 @@ const PanelSections = (props: {
                 changes={props.nav.changes()}
                 explanation={props.nav.explanation()}
                 lampiran={props.nav.lampiran()}
+                reader={
+                  <Show when={props.text}>
+                    {(text) => <ReadByPasal text={text()} inPanel />}
+                  </Show>
+                }
               />
             )}
           </Show>
@@ -155,14 +170,23 @@ export const DocumentPage = (props: { view: DocumentView }) => {
         }
         panelLabel={props.view.panel.label}
         hasPanel={props.view.panel.sections.length > 0}
-        panel={<PanelSections sections={props.view.panel.sections} nav={nav} />}
+        panel={
+          <PanelSections
+            sections={props.view.panel.sections}
+            text={lawTextOf(props.view)}
+            nav={nav}
+          />
+        }
         comparing={props.view.comparing}
       >
-        <Show when={props.view.warning}>
+        <For each={props.view.warnings} keyed={false}>
           {(warning) => <NoticeBar notice={warning()} />}
-        </Show>
+        </For>
         <Show when={props.view.notice}>
           {(notice) => <NoticeBar notice={notice()} />}
+        </Show>
+        <Show when={lawTextOf(props.view)}>
+          {(text) => <ReadByPasal text={text()} />}
         </Show>
         <DocumentBody body={props.view.body} />
       </DocLayout>

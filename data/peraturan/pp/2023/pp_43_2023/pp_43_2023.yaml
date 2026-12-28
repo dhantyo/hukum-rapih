@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_43_2023_2023-09-19.txt
   pasal_count: 30
-  parser_version: 36
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c2cd87d59b5eb9d7b6cd3a615c2ed72e9098cb2a39641fe380dd3f93804f42be
   ocr: true
@@ -38,7 +38,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 199
   checks:
-    version: 3
+    version: 4
     failed:
     - name: missed_heading
       detail: penjelasan 1

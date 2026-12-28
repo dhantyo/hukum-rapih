@@ -1,4 +1,4 @@
-# 0099 The footer says what the text is worth
+# 0105 The footer says what the text is worth
 
 Date: 2026-12-28 · Decided by: the operator (asked to refine the footer); change by Claude
 

@@ -94,7 +94,11 @@ history:
     missing_before: 0
     unreadable:
     - '29'
-    not_applied: []
+    not_applied:
+    - by: perppu_40_1960
+      instruction: null
+      header: teks perubahan belum dapat dibaca
+      affects_wording: true
     complete: false
   changes:
   - pasal: '29'

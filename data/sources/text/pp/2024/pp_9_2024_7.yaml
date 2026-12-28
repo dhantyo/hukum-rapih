@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/335389/7.%20Lampiran%20VI%20Salina
 sha256: 9c0e59846eb59a714e61d4f45e9da56494f6dc4cc5fd4b550dce55104ec68375
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 30
 ocr:
   engine: indra
@@ -38,7 +38,7 @@ ocr:
     20: [0, 1, 2, 45]
     21: [0, 1, 2, 45]
     22: [0, 1, 2, 11]
-    23: [0, 1, 2, 46]
+    23: [0, 1, 2, 45]
     24: [0, 1, 2, 39]
     25: [0, 1, 2, 32]
     26: [0, 1, 2, 45]
@@ -47,7 +47,7 @@ ocr:
     29: [0, 1, 2, 28]
     30: [0, 1, 2]
 quality:
-  words: 629
+  words: 631
   known: 0.995
   low_pages: []
   blank_pages: []

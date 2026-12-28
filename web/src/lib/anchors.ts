@@ -4,6 +4,9 @@ import { isPresent } from "./text.ts";
 export const CONCLUSIONS_ID = "penutup";
 export const EXPLANATION_ID = "penjelasan";
 
+/** What the short anchor of a pasal opens with: "pasal-27". */
+export const ANCHOR_PREFIX = "pasal-";
+
 const EXPLANATION_PREFIX = `${EXPLANATION_ID}-`;
 
 /** The DOM id the reader gives a node; Penjelasan nodes carry a prefix so they never clash with the body. */

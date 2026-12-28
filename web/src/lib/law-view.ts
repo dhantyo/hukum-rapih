@@ -40,7 +40,7 @@ const amendingNotice = (family: Family, base: string) => {
     ? undefined
     : ({
         kind: "amending-law",
-        text: `Undang-undang pengubah ${baseLabel}`,
+        text: `Perubahan atas ${baseLabel}`,
         links: [
           {
             href: lawAddress(made.href, base, true),
@@ -82,7 +82,7 @@ const baseFact = (law: OutlinedLaw, family: Family | undefined) => {
 
   return isPresent(step?.href) && step.href !== law.path
     ? ({
-        label: "Undang-undang pokok",
+        label: "Naskah pokok",
         value: step.label,
         href: step.href,
       } satisfies Fact)
@@ -227,7 +227,9 @@ export const lawView = (law: OutlinedLaw) => {
       law.family === undefined || strip === undefined
         ? undefined
         : noticeOf(law.family, strip, isGone(law.status)),
-    warning: law.text ? unreadNotice(law.unread) : undefined,
+    warnings: [law.text ? unreadNotice(law.unread) : undefined].flatMap(
+      (warning) => warning ?? []
+    ),
     comparing: false,
   } satisfies DocumentView;
 };

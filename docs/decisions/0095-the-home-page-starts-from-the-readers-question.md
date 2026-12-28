@@ -1,4 +1,4 @@
-# 0089 The home page starts from the reader's question
+# 0095 The home page starts from the reader's question
 
 Date: 2026-12-27 · Decided by: the operator; change by Claude
 
@@ -8,9 +8,9 @@ Date: 2026-12-27 · Decided by: the operator; change by Claude
   Tahun 2003 tentang Ketenagakerjaan") puts the law it names first, in force or not (`isCited` in
   `web/src/lib/search-query.ts`). "pasal 27 ayat (3) uu ite" finds the pasal.
 - **Status on every result.** A full-text result says whether its law is in force, as a row of the
-  Peraturan list does, and laws in force come first (extends decision 0088).
+  Peraturan list does, and laws in force come first (extends decision 0094).
 - **Examples and problems.** The home page offers eight everyday problems. They stand
-  nowhere else, and there are no example searches to click (decision 0097).
+  nowhere else, and there are no example searches to click (decision 0103).
   A problem is only a search with "Berlaku" chosen: the site does not say which law applies to a case.
 - **Newest by date.** "Peraturan terbaru" lists the laws last enacted (`latest` in
   `listings/overview.json`), with what each amends or repeals. `recent`, by year and number, still

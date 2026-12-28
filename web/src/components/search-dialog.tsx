@@ -92,7 +92,7 @@ const styles = stylex.create({
     whiteSpace: "nowrap",
   },
   current: { color: color.text },
-  pasal: { display: { default: "inline", [media.narrow]: "none" } },
+  pasal: { display: { default: "inline", [media.smallPhone]: "none" } },
   words: { display: { default: "inline", [media.phone]: "none" } },
   keys: {
     borderColor: color.line,

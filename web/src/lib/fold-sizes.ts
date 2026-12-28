@@ -96,11 +96,15 @@ const whenIdle = (task: (deadline: IdleDeadline | undefined) => void) => {
   }
 };
 
+const forgetSize = (box: HTMLElement) => {
+  box.removeAttribute(MEASURED);
+  box.style.containIntrinsicBlockSize = "";
+};
+
 /** Clears recorded heights so skipped boxes above the reader are measured again after layout changes. */
 export const resetSkippedSizes = () => {
   for (const box of document.querySelectorAll<HTMLElement>(`[${MEASURED}]`)) {
-    box.removeAttribute(MEASURED);
-    box.style.containIntrinsicBlockSize = "";
+    forgetSize(box);
   }
 };
 
@@ -229,6 +233,19 @@ export const watchFoldSizes = () => {
     }
   };
 
+  // WARNING: a closed fold with a recorded `auto` size remembers its heading's height and reopens with it.
+  const onToggle = ({ target }: Event) => {
+    if (
+      target instanceof HTMLDetailsElement &&
+      !target.open &&
+      target.hasAttribute(MEASURED)
+    ) {
+      forgetSize(target);
+    }
+
+    schedule();
+  };
+
   for (const input of INPUTS) {
     window.addEventListener(input, noteInput, { passive: true });
   }
@@ -236,7 +253,7 @@ export const watchFoldSizes = () => {
   window.addEventListener("scrollend", schedule);
   window.addEventListener("hashchange", schedule);
   window.addEventListener("resize", onResize);
-  document.addEventListener("toggle", schedule, { capture: true });
+  document.addEventListener("toggle", onToggle, { capture: true });
   schedule();
 
   return {
@@ -255,7 +272,7 @@ export const watchFoldSizes = () => {
       window.removeEventListener("scrollend", schedule);
       window.removeEventListener("hashchange", schedule);
       window.removeEventListener("resize", onResize);
-      document.removeEventListener("toggle", schedule, { capture: true });
+      document.removeEventListener("toggle", onToggle, { capture: true });
     },
   };
 };

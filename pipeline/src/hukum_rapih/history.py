@@ -33,11 +33,11 @@ LegalResourceImpact) and Laws.Africa's points in time:
         missing_before: 0             # and the fields above, as they stand without them
       changes:                        # every change to a pasal, oldest first
       - pasal: '4'
-        type: diubah                  # diubah | disisipkan | dihapus
+        type: diubah                  # diubah | disisipkan | dihapus | dinomori (another number)
         by: uu_3_2020
         instruction: 2                # its number in Pasal I of the amending law
         point: uu_4_2009_2020-06-10
-        wording: read                 # read | unreadable | none (deleted)
+        wording: read                 # read | unreadable | none (deleted or renumbered)
 
 Only regulations that have been amended get a ``history``. Recomputed from the stored texts on
 every run (idempotent). The merged texts themselves are not stored: the website builds them from
@@ -51,7 +51,7 @@ from pathlib import Path
 
 from . import amendments, omnibus
 from .records import load_record, save_record
-from .relations import _pasal_numbers
+from .relations import _pasal_numbers, text_law
 
 DATE_FIELDS = ("tanggal_berlaku", "tanggal_pengundangan", "tanggal_penetapan")
 
@@ -136,8 +136,12 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
     unreadable: list[str] = []
     # the pasal the text has so far: where an instruction "changes or adds", one it does not have
     # yet is inserted (``amendments.CHANGES_OR_ADDS``)
-    enacted_pasal = _pasal_numbers(rec, folders[rec["id"]]) if original else set()
-    base_text = _text(rec, folders[rec["id"]])
+    source = text_law(rec, recs)
+    enacted_pasal = _pasal_numbers(source, folders[source["id"]]) if original else set()
+
+    def text_of(law: str) -> str:
+        return _text(recs[law], folders[law]) if law in recs else ""
+
     has = set(enacted_pasal)
     blind: set[str] = set()                      # the amending laws whose changes we cannot read
 
@@ -163,7 +167,7 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
         relationships = (amending or {}).get("relationships") or {}
         entry = next((a for a in relationships.get("amends") or [] if a.get("id") == rec["id"]), None)
         text = _text(amending, folders[by]) if amending else ""
-        found = omnibus.instructions_for(text, entry, base_text) if text else []
+        found = omnibus.instructions_for(text, entry or {"id": rec["id"]}, text_of) if text else []
         # A law that makes a Perppu which amended this law a law ("Penetapan Peraturan Pemerintah
         # Pengganti Undang-Undang Nomor 1 Tahun 2016 ... menjadi Undang-Undang") adds no change
         # of its own: the Perppu's are merged at the Perppu's point. It joins that point and
@@ -204,6 +208,11 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
                     blind_here = blind_here or ins.affects_wording
                 either = bool(has) and amendments.CHANGES_OR_ADDS.search(ins.header)
                 for p in ins.pasal:
+                    if p.kind == "dinomori":               # its wording stays, so it is not counted
+                        has.add(p.renumbered.get(p.num, p.num))
+                        changes.append({"pasal": p.num, "type": p.kind, "by": by, "instruction": ins.n,
+                                        "point": point["id"], "wording": "none"})
+                        continue
                     kind = "disisipkan" if either and p.kind == "diubah" and p.num not in has else p.kind
                     has.add(p.num)
                     wording = "none" if kind == "dihapus" else "read" if p.text else "unreadable"
@@ -224,11 +233,10 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
                     point["counts"][kind] += 1
                     if kind != "dihapus" and num not in unreadable:
                         unreadable.append(num)
-            if not (entry or {}).get("changes"):
-                blind.add(by)
-                point["not_applied"].append({"by": by, "instruction": None,
-                                             "header": "teks perubahan belum dapat dibaca",
-                                             "affects_wording": True})
+            blind.add(by)
+            point["not_applied"].append({"by": by, "instruction": None,
+                                         "header": "teks perubahan belum dapat dibaca",
+                                         "affects_wording": True})
         point["missing_before"] = missing
         point["unreadable"] = sorted(unreadable, key=amendments.pasal_order)
         if blind_here or not (found or enacts):

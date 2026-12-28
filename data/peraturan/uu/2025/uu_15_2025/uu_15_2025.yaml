@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_15_2025_2025-09-18.txt
   pasal_count: 13
-  parser_version: 21
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 94c626e1217505467bc8ceee50de20c3dd80123bdf4965111530114ef3f5ecc8
   extra_pdf_sha256:
@@ -42,12 +42,12 @@ versions:
   ocr: true
   ocr_engine: indra
   ocr_fixed: 247
-  ocr_unknown: 10478
+  ocr_unknown: 21
   checks:
-    version: 2
+    version: 4
     failed: []
-    word_coverage: 0.9999
-    ocr_unknown_rate: 0.0179
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0
 pdf_sha256: 94c626e1217505467bc8ceee50de20c3dd80123bdf4965111530114ef3f5ecc8
 tanggal_pengundangan: '2025-09-18'
 tanggal_berlaku: '2025-09-18'

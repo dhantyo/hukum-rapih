@@ -2,12 +2,15 @@ import { handleRequest } from "./dist/server/server.js";
 import { isPresent } from "./src/lib/text.ts";
 import type { CorpusBucket } from "./src/server/corpus.ts";
 import { overflowShard } from "./src/server/overflow.ts";
+import { pasalPage } from "./src/server/pasal-shell.ts";
 
 interface Fetcher {
   fetch: (request: Request) => Promise<Response>;
 }
 
 interface Env {
+  /** The site's own static files, for the page a pasal's address is served from (decision 0093). */
+  ASSETS?: Fetcher;
   CORPUS: CorpusBucket;
   CF_VERSION_METADATA?: { id: string };
   /** The overflow Workers (decision 0076); absent outside a deploy, which keeps every file. */
@@ -39,6 +42,20 @@ interface WorkerContext {
 
 export default {
   async fetch(request: Request, env: Env, context?: WorkerContext) {
+    const { ASSETS: assets } = env;
+
+    const pasal =
+      assets === undefined
+        ? null
+        : await pasalPage(
+            new URL(request.url),
+            async (asset) => await assets.fetch(asset)
+          );
+
+    if (pasal !== null) {
+      return pasal;
+    }
+
     const overflowed = await fromOverflow(request, env);
 
     if (overflowed !== null) {

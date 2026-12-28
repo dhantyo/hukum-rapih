@@ -18,6 +18,29 @@ source_url: https://peraturan.bpk.go.id/Details/350166/uu-no-4-tahun-2026
 source_pdf_url: https://peraturan.bpk.go.id/Download/413875/UU%20Nomor%204%20Tahun%202026.pdf
 relationships:
   amends:
+  - id: uu_7_1992
+    at: Pasal I
+    through: uu_4_2023
+    changes:
+      diubah:
+      - '1'
+      - '7'
+      disisipkan:
+      - 28B
+      dihapus:
+      - 37D
+  - id: uu_21_2008
+    at: Pasal I
+    through: uu_4_2023
+    changes:
+      diubah:
+      - '1'
+      - '20'
+      disisipkan:
+      - 17B
+      - 22A
+      dihapus:
+      - 67A
   - id: uu_4_2023
     changes:
       diubah:

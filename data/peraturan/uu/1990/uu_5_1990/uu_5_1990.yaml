@@ -58,7 +58,7 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/295135/uu-no-32-tahun-2024
       note: null
 uji_materi: null
-reparse_error: 'v42: new text has 43 pasal, stored text 45'
+reparse_error: 'v44: new text has 43 pasal, stored text 45'
 recheck: 'watermark 14; closing: no date of signing'
 relations:
 - mod: textualMod
@@ -117,15 +117,11 @@ history:
     counts:
       diubah: 18
       disisipkan: 9
-      dihapus: 0
+      dihapus: 1
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uu_32_2024
-      instruction: 18
-      header: BAB X dihapus.
-      affects_wording: true
-    complete: false
+    not_applied: []
+    complete: true
   changes:
   - pasal: '1'
     type: diubah
@@ -229,6 +225,12 @@ history:
     instruction: 17
     point: uu_5_1990_2024-08-07
     wording: read
+  - pasal: '38'
+    type: dihapus
+    by: uu_32_2024
+    instruction: 18
+    point: uu_5_1990_2024-08-07
+    wording: none
   - pasal: '39'
     type: diubah
     by: uu_32_2024

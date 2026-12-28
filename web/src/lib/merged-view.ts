@@ -12,6 +12,7 @@ import type {
   StripVersion,
   VersionStripView,
 } from "./document-view.ts";
+import { incompleteNotice } from "./incomplete-notice.ts";
 import { isGone, tanggal } from "./labels.ts";
 import { regulationsUrl } from "./regulations.ts";
 import { unreadNotice } from "./unread-notice.ts";
@@ -127,7 +128,7 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
   const points = pointsOf(collection, reading);
 
   const explanation = version.text.explanation
-    ? `Penjelasan menurut teks asli ${version.base.label}.`
+    ? `Penjelasan menurut teks asli ${version.textOf ?? version.base.label}.`
     : undefined;
 
   const strip = {
@@ -182,7 +183,11 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
       noted === undefined ? explanation : undefined
     ),
     notice: shown,
-    warning: reading ? unreadNotice(version.unread) : undefined,
+    warnings: reading
+      ? [unreadNotice(version.unread), incompleteNotice(version)].flatMap(
+          (warning) => warning ?? []
+        )
+      : [],
     comparing: !reading,
   } satisfies DocumentView;
 };

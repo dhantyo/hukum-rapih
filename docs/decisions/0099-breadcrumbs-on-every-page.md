@@ -1,4 +1,4 @@
-# 0093 Breadcrumbs on every page, by one rule
+# 0099 Breadcrumbs on every page, by one rule
 
 Date: 2026-12-27 · Decided by: the operator; change by Claude
 

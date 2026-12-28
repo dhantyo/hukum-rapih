@@ -26,7 +26,7 @@ type LawStatus = Extract<StatusView, { kind: "status" }>;
 
 /**
  * Under the title of a law that is no longer in force: its state and what ended it, each law that
- * repealed it a link. The one filled, coloured notice of the site (decision 0088).
+ * repealed it a link. The one filled, coloured notice of the site (decision 0094).
  */
 export const GoneBanner = (props: { status: LawStatus }) => {
   const revokers = () => props.status.revokedBy ?? [];

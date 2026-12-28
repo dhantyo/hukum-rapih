@@ -97,7 +97,7 @@ const LinkGroup = (props: { heading: string; children: JSX.Element }) => (
   </nav>
 );
 
-/** What the text is worth, the main kinds of law, and where to report an error in the text (decision 0099). */
+/** What the text is worth, the main kinds of law, and where to report an error in the text (decision 0105). */
 export const SiteFooter = () => (
   <footer class={css(styles.footer)}>
     <div class={css(styles.inner, page.width)}>

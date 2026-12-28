@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/343630/Perpres%20Nomor%2057%20Tahu
 sha256: c0f1a1613175a2ca78329dc18e2fce92d4059bf429e102ea6253f9c6c3059903
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-10'
+read_on: '2026-12-28'
 pages: 304
 ocr:
   engine: indra
@@ -291,7 +291,7 @@ ocr:
     248: [24]
     249: [25]
     250: [25]
-    251: [21]
+    251: [22]
     252: [23]
     253: [25]
     254: [25]
@@ -349,6 +349,7 @@ quality:
   words: 42894
   known: 0.98
   low_pages: []
+  doubtful_pages: [35, 63, 128, 141, 142, 143, 160]
   blank_pages: []
   maps: []
   languages: {}

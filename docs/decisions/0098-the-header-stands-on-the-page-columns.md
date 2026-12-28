@@ -1,4 +1,4 @@
-# 0092 The header stands on the page's columns
+# 0098 The header stands on the page's columns
 
 Date: 2026-12-27 · Decided by: the operator; change by Claude
 
@@ -6,12 +6,12 @@ Date: 2026-12-27 · Decided by: the operator; change by Claude
 
 - **The search is in the middle**, with the same space to the name and to the sections, and 34rem wide at most.
   From 1344px that width puts its left edge on the text column's. It is also the smallest width of the dialog,
-  which so opens at the size of the field. Changes the place decision 0091 gave it.
+  which so opens at the size of the field. Changes the place decision 0097 gave it.
 - **The gear has no outline** and is larger, with a tooltip. The three themes are named in words.
 - **The dialog opens over the button**, not in the middle of the window.
 - **One search field on the whole site.** Home and Peraturan lose their own. On a results page the button
   shows the words searched for, and the heading names the search. Replaces the forms of decisions 0031, 0042
-  and 0044 and the home field of 0089.
+  and 0044 and the home field of 0095.
 - **One row down to 641px**, where it took two up to 960px. A phone keeps two rows: name and search, then
   sections and gear.
 - The markup is in the order it is seen, with no CSS `order`.

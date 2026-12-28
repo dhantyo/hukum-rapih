@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: pp_15_2008_2008-02-04.txt
   pasal_count: 7
-  parser_version: 36
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b37cb7d26d78d4584232bf27afe5ae1aed813e56a8ec5a1c78585466f6aa88f0
   ocr: true
@@ -38,7 +38,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 19
   checks:
-    version: 3
+    version: 4
     failed: []
     word_coverage: 0.9998
     ocr_unknown_rate: 0.0011

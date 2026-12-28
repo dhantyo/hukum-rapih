@@ -1,4 +1,4 @@
-# 0094 The Peraturan list is made to scan
+# 0100 The Peraturan list is made to scan
 
 Date: 2026-12-27 · Decided by: the operator (asked for better usability of the page); design by Claude
 
@@ -7,11 +7,11 @@ Date: 2026-12-27 · Decided by: the operator (asked for better usability of the 
 - **Kinds of law are visible.** They are a row of links with the number of laws each holds under the chosen year
   and status, not a picker. On a narrow window the row scrolls sideways and brings the chosen kind into view.
   During a search the counts are left out: they would not count the full-text results.
-- **Year and status stay pickers** (since decision 0098 on the title's line, and status over its column when there is no search), on one line with the count and the order ("terbaru dulu"). The year picker
+- **Year and status stay pickers** (since decision 0104 on the title's line, and status over its column when there is no search), on one line with the count and the order ("terbaru dulu"). The year picker
   offers only years that have a law under the other filters.
 - **"Hapus filter" keeps the words of a search.** "Atur ulang" went to the bare list and lost them.
 - **Rows have columns**: number, title with its facts, status. The whole row opens the law. (Until
-  2026-12-28 the laws stood under a heading for each year; the number says the year already, decision 0098.)
+  2026-12-28 the laws stood under a heading for each year; the number says the year already, decision 0104.)
 - **Titles are links in the accent**, here, in the search results and on the topic pages, which use the same
   rows (`web/src/components/law-row.tsx`). (In the ink until 2026-12-28: the operator found that they no longer read as
   something to open.)

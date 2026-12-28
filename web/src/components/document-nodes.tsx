@@ -3,6 +3,8 @@ import { For, Match, Show, Switch } from "solid-js";
 
 import { aliasOf, elementId } from "../lib/anchors.ts";
 import { pasalKey } from "../lib/display.ts";
+import { pasalKeyOf } from "../lib/pasal-sequence.ts";
+import { pasalUrl } from "../lib/paths.ts";
 import { linkedParts } from "../lib/text-links.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
@@ -10,6 +12,7 @@ import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 import type { PasalNote } from "./article-notes.tsx";
+import { ArticleNotes } from "./article-notes.tsx";
 import { ArticleSection } from "./article-section.tsx";
 import {
   ExplanationEntry,
@@ -75,7 +78,8 @@ const styles = stylex.create({
   },
 });
 
-const headingLabels = new Map([
+/** The word printed before the number of each kind of heading. */
+export const headingLabels = new Map([
   ["article", "Pasal"],
   ["chapter", "BAB"],
   ["part", "Bagian"],
@@ -92,6 +96,8 @@ interface DocumentNodesProps {
   /** The path of the law the text belongs to, which the notes link a comparison under. */
   law?: string;
   explanations?: ReadonlyMap<string, AknNode>;
+  /** Each pasal has a page of its own under the text's address, which its heading links to (decision 0093). */
+  paged?: boolean;
 }
 
 const noteOf = (
@@ -105,6 +111,16 @@ const noteOf = (
   Object.hasOwn(notes, node.num)
     ? notes[node.num]
     : undefined;
+
+const headingNotes = (node: AknNode, notes: DocumentNodesProps["notes"]) => {
+  const name = isPresent(node.num) ? `BAB ${node.num}` : (node.heading ?? "");
+
+  return node.tag === "chapter" &&
+    notes !== undefined &&
+    Object.hasOwn(notes, name)
+    ? notes[name]
+    : undefined;
+};
 
 const TableCell = (props: { cell: AknNode }) => (
   <Show
@@ -149,12 +165,21 @@ const LawTable = (props: { node: AknNode }) => (
 );
 
 const DocumentNode = (
-  props: Omit<DocumentNodesProps, "nodes"> & { node: AknNode; first: boolean }
+  props: Omit<DocumentNodesProps, "nodes"> & {
+    node: AknNode;
+    first: boolean;
+    afterChapter: boolean;
+  }
 ) => {
   const explanation = () => props.explanation === true;
   const id = () => elementId(props.node, explanation());
   const alias = () => aliasOf(id(), props.anchors);
   const label = () => headingLabels.get(props.node.tag);
+
+  const pageHref = () =>
+    props.paged === true && isPresent(props.node.eId)
+      ? pasalUrl("", pasalKeyOf(props.node.eId, props.anchors ?? {}))
+      : undefined;
 
   const pasalExplanation = () =>
     !explanation() && alias() !== undefined && isPresent(props.node.num)
@@ -170,6 +195,7 @@ const DocumentNode = (
       notes={props.notes}
       law={props.law}
       explanations={props.explanations}
+      paged={props.paged}
     />
   );
 
@@ -239,8 +265,8 @@ const DocumentNode = (
           node={props.node}
           id={id()}
           alias={alias()}
-          first={props.first}
           top={props.top === true}
+          href={pageHref()}
           notes={noteOf(alias(), props.node, props.notes)}
           law={props.law}
           explanation={
@@ -271,8 +297,12 @@ const DocumentNode = (
           label={label() ?? ""}
           id={id()}
           first={props.first}
+          afterChapter={props.node.tag === "chapter" && props.afterChapter}
           top={props.top === true}
         >
+          <Show when={headingNotes(props.node, props.notes)}>
+            {(notes) => <ArticleNotes notes={notes()} num="" />}
+          </Show>
           {children()}
         </HeadingSection>
       </Match>
@@ -283,10 +313,11 @@ const DocumentNode = (
 /** Law text nodes in order, each drawn by its tag: a paragraph, a pasal, a heading or a numbered item. */
 export const DocumentNodes = (props: DocumentNodesProps) => (
   <For each={props.nodes}>
-    {(node) => (
+    {(node, index) => (
       <DocumentNode
         node={node}
         first={node === props.nodes[0]}
+        afterChapter={props.nodes[index() - 1]?.tag === "chapter"}
         top={props.top}
         anchors={props.anchors}
         explanation={props.explanation}
@@ -294,6 +325,7 @@ export const DocumentNodes = (props: DocumentNodesProps) => (
         notes={props.notes}
         law={props.law}
         explanations={props.explanations}
+        paged={props.paged}
       />
     )}
   </For>

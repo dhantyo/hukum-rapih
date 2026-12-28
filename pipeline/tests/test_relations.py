@@ -1,6 +1,6 @@
 import pytest
 
-from hukum_rapih.relations import changes_in_text, from_title
+from hukum_rapih.relations import changes_in_text, from_title, may_amend
 
 
 def test_amendment_titles():
@@ -29,6 +29,11 @@ def test_amendment_titles():
 def test_a_short_citation_in_a_title_names_its_law(title, expected):
     found = from_title(title)
     assert {"amends": found["amends"], "enacts": found["enacts"]} == expected
+
+
+def test_a_government_regulation_amends_no_law_it_carries_out():        # PP 3/2014, PP 37/2025
+    assert not may_amend("pp", "uu_15_1997")
+    assert may_amend("pp", "pp_19_2024") and may_amend("perppu", "uu_4_2009") and may_amend("uu", "perppu_1_2007")
 
 
 def test_not_an_amendment():

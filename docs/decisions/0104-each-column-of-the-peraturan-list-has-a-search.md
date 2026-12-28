@@ -1,4 +1,4 @@
-# 0098 Each column of the Peraturan list has a search
+# 0104 Each column of the Peraturan list has a search
 
 Date: 2026-12-28 · Decided by: the operator (asked for a search in each column, over column names alone); change by Claude
 
@@ -20,7 +20,7 @@ results and looks in the full text too.
 
 ## Cost
 
-- The page has text fields beside the header's search, which decision 0092 made the only one. They only narrow the list in
+- The page has text fields beside the header's search, which decision 0098 made the only one. They only narrow the list in
   view: they never look in the full text, and allow no typing errors.
 - The list starts lower on a phone, where the title's field has its own line.
 - Nothing marks where a year ends but the numbers themselves.

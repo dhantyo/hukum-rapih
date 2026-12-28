@@ -33,8 +33,6 @@ const BELOW_SHELL = "@media (min-width: 961px) and (max-width: 1343px)";
 const DRAGGED = ":is([data-dragging])";
 const TAB_BORDER = "1px";
 
-// WARNING: the drawer tab is fixed over the page's start edge, so a page with one clears it by this much more than the page padding.
-const CLEAR_TAB = `calc(${size.tab} + ${space.s2} - ${space.s4})`;
 const BAR_SHOWN = ":is([data-visible])";
 const PANEL_HEIGHT = `calc(100vh - ${space.s6} - ${size.header})`;
 
@@ -83,16 +81,6 @@ const styles = stylex.create({
       [media.shell]: `${size.panel} ${size.gutter} minmax(0, 1fr) ${size.gutter} ${size.rail}`,
     },
   },
-  besideTab: {
-    paddingInlineStart: { default: 0, [media.tablet]: CLEAR_TAB },
-  },
-  besideTabComparing: {
-    paddingInlineStart: {
-      [BELOW_SHELL]: CLEAR_TAB,
-      default: 0,
-      [media.tablet]: CLEAR_TAB,
-    },
-  },
   meta: {
     gridRow: 3,
     gridColumnEnd: "-1",
@@ -103,7 +91,7 @@ const styles = stylex.create({
     gridColumn: { default: "1 / -1", [media.shell]: 5 },
     gridRow: { default: 3, [media.shell]: 4 },
     fontSize: size.sm,
-    marginBlockEnd: { default: space.s4, [media.shell]: 0 },
+    marginBlockEnd: { default: space.s2, [media.shell]: 0 },
     marginBlockStart: { default: 0, [media.shell]: `calc(${space.s2} * -1)` },
     position: { default: "static", [media.shell]: "sticky" },
     top: {
@@ -162,6 +150,7 @@ const styles = stylex.create({
       [media.tablet]: 1,
     },
   },
+  // WARNING: the tab is fixed over the page's side padding (`space.s4`); wider than that it covers the text, whose edge is the header's.
   tab: {
     font: "inherit",
     padding: 0,
@@ -190,7 +179,7 @@ const styles = stylex.create({
     visibility: { default: null, ":is([data-open])": "hidden" },
     zIndex: 20,
     "::before": {
-      inset: `0 calc(${size.tab} - ${size.tap} - ${TAB_BORDER}) 0 0`,
+      inset: `0 calc(${size.tab} - ${space.s5} - ${TAB_BORDER}) 0 0`,
       content: '""',
       position: "absolute",
     },
@@ -289,7 +278,7 @@ const PanelDrawer = (props: {
       class={css(styles.tab, props.comparing && styles.tabComparing)}
       aria-label={`Buka ${props.label.toLowerCase()}`}
     >
-      <CaretRight width="15" height="15" aria-hidden="true" />
+      <CaretRight width="11" height="11" aria-hidden="true" />
     </DrawerTrigger>
     <DrawerBackdrop class={css(styles.backdrop)} />
     <DrawerContent
@@ -349,13 +338,7 @@ export const DocLayout = (props: {
   const [drawerOpen, setDrawerOpen] = createSignal(false);
 
   return (
-    <main
-      class={css(
-        styles.shell,
-        wide() && styles.shellComparing,
-        hasPanel() && (wide() ? styles.besideTabComparing : styles.besideTab)
-      )}
-    >
+    <main class={css(styles.shell, wide() && styles.shellComparing)}>
       <div class={css(styles.full)}>
         <Breadcrumbs crumbs={props.crumbs} />
       </div>

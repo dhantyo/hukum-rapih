@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_201_2024_2024-11-30.txt
   pasal_count: 13
-  parser_version: 42
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c82eb3991e169595e42335341864f6077b5ee3704ce2ef2aa012a76a5f62076f
   extra_pdf_sha256:
@@ -48,7 +48,7 @@ versions:
   ocr_fixed: 6
   ocr_unknown: 9
   checks:
-    version: 3
+    version: 4
     failed: []
     word_coverage: 1.0
     ocr_unknown_rate: 0.0

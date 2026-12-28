@@ -2,7 +2,7 @@ import * as stylex from "@stylexjs/stylex";
 
 /**
  * Monochrome greys; the one colour is `accent`, for links and focus, and the comparison marks keep
- * their tints (decision 0061), as does the banner of a law no longer in force (`gone*`, decision 0088). Each colour is `light-dark(light, dark)`: the page's `color-scheme` picks one. `document.tsx`
+ * their tints (decision 0061), as does the banner of a law no longer in force (`gone*`, decision 0094). Each colour is `light-dark(light, dark)`: the page's `color-scheme` picks one. `document.tsx`
  * sets it from the reader's theme on `<html>` (`colorScheme` in `lib/reading-preferences.ts`),
  * and with no choice it is `light dark`, which follows the system.
  */
@@ -73,16 +73,16 @@ export const size = stylex.defineVars({
   header: { default: "4rem", "@media (max-width: 640px)": "7rem" },
   search: "20rem",
   drawer: "22rem",
-  tab: "1.25rem",
+  tab: "0.75rem",
   tableReserve: "60vh",
 });
 
 export const media = stylex.defineConsts({
   tablet: "@media (max-width: 960px)",
   phone: "@media (max-width: 640px)",
-  narrow: "@media (max-width: 359px)",
   tall: "@media (min-height: 600px)",
   roomy: "@media (min-width: 961px) and (min-height: 700px)",
+  smallPhone: "@media (max-width: 359px)",
   shell: "@media (min-width: 1344px)",
   wide: "@media (min-width: 1920px)",
   ultrawide: "@media (min-width: 2560px)",

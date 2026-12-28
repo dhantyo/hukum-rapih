@@ -1,4 +1,4 @@
-# 0088 A law no longer in force says so first, and ranks after the ones that are
+# 0094 A law no longer in force says so first, and ranks after the ones that are
 
 Date: 2026-12-26 · Decided by the operator; change by Claude
 

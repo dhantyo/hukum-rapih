@@ -5,6 +5,7 @@ import type { CompareCell, ComparedPasal } from "./compared-pasal.ts";
 import {
   countsOf,
   outlineOfChanges,
+  outlineOfStops,
   outlineOfText,
   rangeOf,
 } from "./nav-outline.ts";
@@ -49,6 +50,17 @@ describe(outlineOfChanges, () => {
     expect(
       chapters.map((one) => [one.id, one.cells.map((cell) => cell.num)])
     ).toStrictEqual([["chp_II", ["5", "7A"]]]);
+  });
+
+  it("leaves the part out of a number that stands under it", () => {
+    const { chapters } = outlineOfChanges([
+      chapter("chp_nn_1", ""),
+      changed("IV (Aturan Peralihan)", "del"),
+    ]);
+
+    expect(chapters[0].cells).toMatchObject([
+      { num: "IV", href: "#pasal-iv (aturan peralihan)" },
+    ]);
   });
 
   it("points each pasal at the row the list draws and marks how it changed", () => {
@@ -134,5 +146,47 @@ describe("a range and the counts", () => {
       { mark: "mod", count: 2 },
       { mark: "ins", count: 1 },
     ]);
+  });
+});
+
+describe(outlineOfStops, () => {
+  const under = [
+    { tag: "chapter", eId: "chp_I", num: "I", heading: "UMUM", children: [] },
+  ];
+
+  it("leads each pasal, and each BAB by its first, to a page of its own", () => {
+    const outline = outlineOfStops(
+      [
+        { key: "1", eId: "art_1", label: "Pasal 1", under: [] },
+        { key: "2", eId: "chp_I__art_2", label: "Pasal 2", under },
+        { key: "2a", eId: "chp_I__art_2A", label: "Pasal 2A", under },
+      ],
+      "/uu/4/2009/asli/"
+    );
+
+    expect(outline).toStrictEqual({
+      chapters: [
+        {
+          id: "chp_I",
+          label: "BAB I",
+          heading: "UMUM",
+          href: "/uu/4/2009/asli/pasal/2/",
+          cells: [
+            { num: "2", href: "/uu/4/2009/asli/pasal/2/" },
+            { num: "2A", href: "/uu/4/2009/asli/pasal/2a/" },
+          ],
+        },
+      ],
+      loose: [{ num: "1", href: "/uu/4/2009/asli/pasal/1/" }],
+    });
+  });
+
+  it("keeps the heading of a pasal with no number", () => {
+    const { loose } = outlineOfStops(
+      [{ key: "art_nn_1", eId: "art_nn_1", label: "Pasal Penutup", under: [] }],
+      "/pp/45/1958/"
+    );
+
+    expect(loose[0].num).toBe("Pasal Penutup");
   });
 });

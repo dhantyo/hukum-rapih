@@ -10,7 +10,7 @@ import pytest
 
 from hukum_rapih.pdf import structure
 from hukum_rapih.pdf.lines import classify, normalise
-from hukum_rapih.pdf.structure import TABLE, Block, Context, State, View, step
+from hukum_rapih.pdf.structure import TABLE, Block, Context, State, View, parse_lines, step
 
 RULES = Path(__file__).parents[2] / "docs" / "parser-rules.md"
 S = State
@@ -221,6 +221,50 @@ def test_every_state_reads_every_line():
     for state, cells in TABLE.items():
         last = cells[-1]
         assert last.kind is None and last.guard is structure.always, state
+
+
+UUD_LEAD = ["PERUBAHAN KEDUA", "UNDANG-UNDANG DASAR", "NEGARA REPUBLIK INDONESIA TAHUN 1945",
+            "DENGAN RAHMAT TUHAN YANG MAHA ESA", "MAJELIS PERMUSYAWARATAN RAKYAT REPUBLIK INDONESIA,",
+            "berdasarkan Pasal 37 Undang-Undang Dasar mengubah Pasal 18 dan",
+            "Pasal 28I sehingga selengkapnya berbunyi sebagai berikut:"]
+
+
+def test_an_amendment_of_the_uud_opens_with_the_pasal_it_changes():      # Perubahan Kedua and Keempat, 2026-12-28
+    doc = parse_lines([*UUD_LEAD, "Pasal 18", "(3) Pemerintahan daerah dipilih.", "(6) Pemerintahan daerah berhak.",
+                       "Pasal 18A", "Hubungan wewenang diatur.", "BAB XA", "HAK ASASI MANUSIA", "Pasal 281",
+                       "Hak untuk hidup.", "Pasal 28J", "Setiap orang wajib.", "Pasal 30", "Usaha pertahanan.",
+                       "ATURAN PERALIHAN", "Pasal I", "Peraturan yang ada berlaku.",
+                       "Perubahan tersebut diputuskan dalam rapat", "paripurna.", "Ditetapkan di Jakarta"])
+    body = doc.blocks[next(i for i, b in enumerate(doc.blocks) if b.kind == "pasal"):]
+    assert [(b.kind, b.label, b.text) for b in body] == [
+        ("pasal", "Pasal 18", ""), ("ayat", "(3)", "Pemerintahan daerah dipilih."),
+        ("ayat", "(6)", "Pemerintahan daerah berhak."),
+        ("pasal", "Pasal 18A", ""), ("text", "", "Hubungan wewenang diatur."),
+        ("bab", "BAB XA", "HAK ASASI MANUSIA"), ("pasal", "Pasal 281", ""), ("text", "", "Hak untuk hidup."),
+        ("pasal", "Pasal 28J", ""), ("text", "", "Setiap orang wajib."),
+        ("pasal", "Pasal 30", ""), ("text", "", "Usaha pertahanan."),
+        ("bab", "", "ATURAN PERALIHAN"), ("pasal", "Pasal I", ""), ("text", "", "Peraturan yang ada berlaku."),
+        ("text", "", "Perubahan tersebut diputuskan dalam rapat paripurna."), ("closing", "", "Ditetapkan di Jakarta")]
+
+
+def test_the_uud_opens_with_its_pembukaan():
+    doc = parse_lines(["UNDANG-UNDANG DASAR NEGARA REPUBLIK INDONESIA", "TAHUN 1945", "PEMBUKAAN",
+                       "Bahwa sesungguhnya kemerdekaan itu", "ialah hak segala bangsa.", "Dan perjuangan pergerakan",
+                       "telah sampailah.", "UNDANG-UNDANG DASAR", "BAB I", "BENTUK", "Pasal 1", "Satu."])
+    assert [(b.kind, b.text) for b in doc.blocks[:6]] == [
+        ("title", "UNDANG-UNDANG DASAR NEGARA REPUBLIK INDONESIA TAHUN 1945"), ("preamble", "PEMBUKAAN"),
+        ("preamble", "Bahwa sesungguhnya kemerdekaan itu ialah hak segala bangsa."),
+        ("preamble", "Dan perjuangan pergerakan telah sampailah."), ("preamble", "UNDANG-UNDANG DASAR"),
+        ("bab", "BENTUK")]
+
+
+def test_the_uud_ends_in_parts_of_their_own():
+    doc = parse_lines(["UNDANG-UNDANG DASAR", "NEGARA REPUBLIK INDONESIA TAHUN 1945", "BAB I", "BENTUK", "Pasal 1",
+                       "(1) Satu.", "(2) Dua.", "ATURAN PERALIHAN", "Pasal I", "Panitia mengatur.", "ATURAN TAMBAHAN",
+                       "(1) Dalam enam bulan.", "(2) Majelis bersidang."])
+    assert [(b.kind, b.label, b.text) for b in doc.blocks[-6:]] == [
+        ("bab", "", "ATURAN PERALIHAN"), ("pasal", "Pasal I", ""), ("text", "", "Panitia mengatur."),
+        ("bab", "", "ATURAN TAMBAHAN"), ("ayat", "(1)", "Dalam enam bulan."), ("ayat", "(2)", "Majelis bersidang.")]
 
 
 def test_a_cell_name_is_one_cell():
