@@ -34,9 +34,15 @@ versions:
   date_basis: tanggal_penetapan
   text: uud_1945_1945.txt
   pasal_count: 37
-  parser_version: 18
+  parser_version: 44
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c59c0fee8ceff7e5a983c06ce55efca03d6b341ff54c3d0612ae87bf3cedd519
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
 bpk:
   id: 101646
   files:
@@ -57,44 +63,56 @@ history:
     date: '1945'
     date_basis: year
     text: uud_1945_1945.txt
-  - id: uud_1945_1999
+  - id: uud_1945_1999-10-19
     kind: gabungan
-    date: '1999'
-    date_basis: year
+    date: '1999-10-19'
+    date_basis: tanggal_penetapan
     after:
     - uud-perubahan_1_1999
     order: 1
     counts:
-      diubah: 0
+      diubah: 9
       disisipkan: 0
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uud-perubahan_1_1999
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
-    complete: false
-  - id: uud_1945_2000
+    not_applied: []
+    complete: true
+  - id: uud_1945_2000-08-18
     kind: gabungan
-    date: '2000'
-    date_basis: year
+    date: '2000-08-18'
+    date_basis: tanggal_penetapan
     after:
     - uud-perubahan_2_2000
     order: 2
     counts:
-      diubah: 0
-      disisipkan: 0
+      diubah: 6
+      disisipkan: 19
       dihapus: 0
     missing_before: 0
     unreadable: []
     not_applied:
     - by: uud-perubahan_2_2000
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
-    complete: false
+      instruction: 2
+      header: Bab IXA
+      affects_wording: false
+    - by: uud-perubahan_2_2000
+      instruction: 3
+      header: Bab X
+      affects_wording: false
+    - by: uud-perubahan_2_2000
+      instruction: 4
+      header: Bab XA
+      affects_wording: false
+    - by: uud-perubahan_2_2000
+      instruction: 5
+      header: Bab XII
+      affects_wording: false
+    - by: uud-perubahan_2_2000
+      instruction: 6
+      header: Bab XV
+      affects_wording: false
+    complete: true
   - id: uud_1945_2001-11-09
     kind: gabungan
     date: '2001-11-09'
@@ -121,7 +139,7 @@ history:
       instruction: 4
       header: Bab VIIIA
       affects_wording: false
-    complete: false
+    complete: true
   - id: uud_1945_2002-08-10
     kind: gabungan
     date: '2002-08-10'
@@ -162,6 +180,210 @@ history:
       affects_wording: false
     complete: false
   changes:
+  - pasal: '5'
+    type: diubah
+    by: uud-perubahan_1_1999
+    instruction: 1
+    point: uud_1945_1999-10-19
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uud-perubahan_1_1999
+    instruction: 1
+    point: uud_1945_1999-10-19
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uud-perubahan_1_1999
+    instruction: 1
+    point: uud_1945_1999-10-19
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uud-perubahan_1_1999
+    instruction: 1
+    point: uud_1945_1999-10-19
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uud-perubahan_1_1999
+    instruction: 1
+    point: uud_1945_1999-10-19
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: uud-perubahan_1_1999
+    instruction: 1
+    point: uud_1945_1999-10-19
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: uud-perubahan_1_1999
+    instruction: 1
+    point: uud_1945_1999-10-19
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: uud-perubahan_1_1999
+    instruction: 1
+    point: uud_1945_1999-10-19
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uud-perubahan_1_1999
+    instruction: 1
+    point: uud_1945_1999-10-19
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 18A
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 18B
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 20A
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 22A
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 22B
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 25E
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 28A
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 28B
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 28C
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 28D
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 28E
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 28F
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 28G
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 28H
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 28I
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 28J
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: '30'
+    type: diubah
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 36A
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 36B
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
+  - pasal: 36C
+    type: disisipkan
+    by: uud-perubahan_2_2000
+    instruction: 1
+    point: uud_1945_2000-08-18
+    wording: read
   - pasal: '1'
     type: diubah
     by: uud-perubahan_3_2001
