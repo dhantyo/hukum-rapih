@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import itertools
 import re
+import string
 from dataclasses import dataclass, field
 
 from .akn.pembukaan import strip_mark
@@ -729,7 +730,24 @@ def _numbered(text: str, label, numbers, pattern=None) -> list[tuple[str | None,
         parts.append((current, text[last:m.start()].strip()))
         current, last, pos = lab, m.end(), m.end()
     parts.append((current, text[last:].strip()))
-    return parts
+    return [piece for part in parts for piece in _with_inserted(*part)]
+
+
+def _with_inserted(label: str | None, text: str) -> list[tuple[str | None, str]]:
+    """A numbered part cut at what an amendment put in after it: "6. ... 6a. ... 6b. ..." (UU 3/2020 Pasal
+    1), "(1) ... (1a) ...", "f. ... f1. ..."."""
+    if not label:
+        return [(label, text)]
+    printed, base = label, re.search(r"\w+", label)[0]
+    out: list[tuple[str | None, str]] = []
+    for suffix in "123456789" if base.isalpha() else string.ascii_lowercase:
+        inserted = printed.replace(base, base + suffix)
+        m = re.search(r"(?<=[.;:])(\s+(?:dan/atau|dan|atau))?\s+" + re.escape(inserted) + r"\s", text)
+        if not m:
+            break
+        out.append((label, text[:m.end(1) if m[1] else m.start()].strip()))
+        label, text = inserted, text[m.end():]
+    return [*out, (label, text.strip())]
 
 
 def _from_the_ayat_named(text: str, named: list[str]) -> str:
