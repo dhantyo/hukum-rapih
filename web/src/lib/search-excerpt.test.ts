@@ -5,6 +5,7 @@ import {
   hitTitle,
   isRelated,
   searchWords,
+  tellingWords,
   withoutHeading,
 } from "./search-excerpt.ts";
 
@@ -74,5 +75,18 @@ describe(hitTitle, () => {
 
   it("leaves the title of anything else", () => {
     expect(hitTitle("/koleksi/ite/", "UU ITE")).toBe("UU ITE");
+  });
+});
+
+describe(tellingWords, () => {
+  it("keeps the words that say what to find", () => {
+    expect(tellingWords(searchWords("di phk tanpa pesangon"))).toStrictEqual([
+      "pesangon",
+    ]);
+    expect(tellingWords(searchWords("tilang tidak pakai helm"))).toStrictEqual([
+      "tilang",
+      "pakai",
+      "helm",
+    ]);
   });
 });

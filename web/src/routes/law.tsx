@@ -77,7 +77,7 @@ export const LawAddress = (props: { path: string; version: string }) => {
                   slug={slug()}
                   version={props.version}
                   title={versionTitle(law, props.version)}
-                  page={mergedPage(law)}
+                  page={mergedPage(law, props.version)}
                 />
               </Show>
             )}

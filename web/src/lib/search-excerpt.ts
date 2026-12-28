@@ -76,6 +76,33 @@ export const searchWords = (query: string) =>
     .split(" ")
     .filter((word) => word !== "" && !CITE_WORDS.has(word) && word !== "pasal");
 
+const MIN_TELLING_WORD = 4;
+
+const FILLER_WORDS = new Set([
+  "adalah",
+  "apakah",
+  "atau",
+  "bagaimana",
+  "boleh",
+  "dalam",
+  "dari",
+  "dengan",
+  "karena",
+  "oleh",
+  "pada",
+  "saya",
+  "tanpa",
+  "tidak",
+  "untuk",
+  "yang",
+]);
+
+/** The words of a query worth a search of their own: not the short ones, nor those on nearly every record ("tidak" is on 53,000). */
+export const tellingWords = (words: readonly string[]) =>
+  words.filter(
+    (word) => word.length >= MIN_TELLING_WORD && !FILLER_WORDS.has(word)
+  );
+
 /** "/uu/3/2011/" with "Transfer Dana" -> "UU 3/2011 tentang Transfer Dana", as the catalog names a law. */
 export const hitTitle = (url: string, title: string) => {
   const cite = lawCite(url);

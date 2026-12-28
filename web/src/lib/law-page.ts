@@ -32,11 +32,12 @@ export const versionTitle = (law: OutlinedLaw, version: string) => {
     : `${pageTitle(law)} (versi ${tanggal(version)})`;
 };
 
-/** What a merged text's page takes from the record of the law it belongs to. */
-export const mergedPage = (law: OutlinedLaw) =>
+/** What the page of a merged text, `version` (`latest` or a date), takes from the record of the law it belongs to. */
+export const mergedPage = (law: OutlinedLaw, version: string) =>
   ({
     at: "text",
     comparable: law.family?.comparable === true,
+    dated: version === LATEST ? undefined : version,
     lampiran: { law: law.path, names: law.lampiran ?? [] },
     topics: law.topik,
   }) satisfies MergedPage;

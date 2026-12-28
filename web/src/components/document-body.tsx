@@ -68,7 +68,7 @@ const OwnText = (props: { body: Extract<Body, { kind: "law-text" }> }) => {
 
   return (
     <>
-      <LawText served={Served} />
+      <LawText served={Served} cite={props.body.cite} />
       <LampiranHeads lampiran={props.body.lampiran} />
     </>
   );
@@ -106,7 +106,7 @@ const MergedBody = (props: {
       <Show when={props.body.note}>
         {(note) => <MergedNotes note={note()} />}
       </Show>
-      <LawText served={Served} />
+      <LawText served={Served} cite={props.body.cite} />
       <Show when={props.body.lampiran}>
         {(lampiran) => <LampiranHeads lampiran={lampiran()} />}
       </Show>
@@ -158,7 +158,7 @@ const DraftTextBody = (props: {
         Teks diambil otomatis dari PDF dan bisa memuat kesalahan baca; PDF-nya
         yang berlaku.
       </p>
-      <LawText served={Served} />
+      <LawText served={Served} cite={props.body.cite} />
     </>
   );
 };

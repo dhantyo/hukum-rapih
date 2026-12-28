@@ -222,6 +222,15 @@ export const spanEntries = (
   );
 };
 
+const chapterHeadings = (text: ReaderText | undefined) =>
+  new Map(
+    (text?.body ?? []).flatMap((node) =>
+      node.tag === "chapter" && isPresent(node.heading)
+        ? [[`BAB ${node.num ?? ""}`.trim(), node.heading] as const]
+        : []
+    )
+  );
+
 const isDrawn = (row: ComparedPasal) =>
   row.status !== "same" || row.renumbered === true;
 
@@ -234,7 +243,8 @@ export const hasUnchanged = (rows: readonly ComparedPasal[]) =>
  * Every pasal of a bill's pair in the pair file's order: the rows that changed, or only their
  * number, as they are; the others (the same words under the same number) gathered into runs of
  * neighbours, their text taken from `text` (one of the two compared documents, found by the
- * pasal's eId; a pasal it lacks is left out); and the BAB each pasal opens.
+ * pasal's eId; a pasal it lacks is left out); and the BAB each pasal opens, with its heading as
+ * `text` prints it (the pair file names a BAB by the newer document's number, without a heading).
  */
 export const draftSpanEntries = (
   rows: readonly ComparedPasal[],
@@ -244,6 +254,7 @@ export const draftSpanEntries = (
     articlesOf(text?.body ?? []).map((node) => [node.eId, node])
   );
 
+  const headings = chapterHeadings(text);
   const entries: SpanEntry[] = [];
   let opened = 0;
 
@@ -254,6 +265,7 @@ export const draftSpanEntries = (
         kind: "chapter",
         id: `bab-${opened}`,
         title: row.chapter,
+        heading: headings.get(row.chapter),
       });
     }
 

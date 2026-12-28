@@ -1,11 +1,10 @@
-import * as stylex from "@stylexjs/stylex";
 import { For, Show } from "solid-js";
 
 import type { SiteJenis } from "../lib/schemas.ts";
 import { isPresent } from "../lib/text.ts";
-import { css } from "../styles/css.ts";
-import { linkStyles } from "../styles/link.ts";
-import { color, size, space } from "../styles/tokens.stylex.ts";
+import { lawFacts, LawRowFlag, LawRowItem, LawRowList } from "./law-row.tsx";
+import { MatchedText } from "./marked-text.tsx";
+import { StatusLabel } from "./status-label.tsx";
 
 export interface RegulationRowItem {
   u: string;
@@ -23,97 +22,51 @@ export interface RegulationRowItem {
   hasText: boolean;
 }
 
-const styles = stylex.create({
-  list: {
-    margin: 0,
-    padding: 0,
-    listStyle: "none",
-    borderBlockStartColor: color.lineStrong,
-    borderBlockStartStyle: "solid",
-    borderBlockStartWidth: 1,
-  },
-  row: {
-    paddingBlock: space.s3,
-    borderBlockEndColor: color.line,
-    borderBlockEndStyle: "solid",
-    borderBlockEndWidth: 1,
-  },
-  title: {
-    textDecoration: { default: "none", ":hover": "underline" },
-    fontWeight: 600,
-  },
-  meta: {
-    color: color.textMuted,
-    fontSize: size.sm,
-    marginBlockStart: space.s1,
-  },
-  flag: { color: color.text, fontWeight: 600 },
-});
+const isDraft = (item: RegulationRowItem) => item.jenis === "ruu";
 
-const DraftMeta = (props: { item: RegulationRowItem }) => (
-  <>
-    RUU
-    <Show when={isPresent(props.item.stageText)}>
-      {" · "}
-      {props.item.stageText}
-    </Show>
-    <Show when={isPresent(props.item.date)}>
-      {" · "}
-      {props.item.date}
-    </Show>
-    {" · "}
-    <span class={css(styles.flag)}>Sedang dibahas</span>
-  </>
+const factsOf = (item: RegulationRowItem) =>
+  isDraft(item)
+    ? [item.stageText, item.date].filter(isPresent)
+    : lawFacts(item);
+
+const Status = (props: { item: RegulationRowItem }) => (
+  <Show when={props.item.statusLabel} keyed>
+    {(label) => (
+      <Show
+        when={isDraft(props.item)}
+        fallback={
+          <StatusLabel statusKey={props.item.statusKey ?? ""} label={label} />
+        }
+      >
+        <LawRowFlag>{label}</LawRowFlag>
+      </Show>
+    )}
+  </Show>
 );
 
-const LawMeta = (props: { item: RegulationRowItem }) => (
-  <>
-    <Show when={isPresent(props.item.short)}>
-      <strong>{props.item.short}</strong>
-      {" · "}
-    </Show>
-    {props.item.cite}
-    <Show when={isPresent(props.item.date)}>
-      {" · ditetapkan "}
-      {props.item.date}
-    </Show>
-    <Show
-      when={
-        props.item.statusKey !== "berlaku" && isPresent(props.item.statusLabel)
-      }
-    >
-      {" · "}
-      <span class={css(styles.flag)}>{props.item.statusLabel}</span>
-    </Show>
-    <Show when={props.item.amends.length > 0}>
-      {" · mengubah "}
-      {props.item.amends.join(", ")}
-    </Show>
-    <Show when={!props.item.hasText}>{" · belum ada teks"}</Show>
-  </>
-);
-
-/** Laws and draft bills as rows, not cards: the title as printed, then one line of meta. */
+/** Laws and draft bills in the order given, with what was looked for in the number and in the title marked. */
 export const RegulationRows = (props: {
   items: readonly RegulationRowItem[];
+  marks: { cite: string; title: string };
 }) => (
-  <ul class={css(styles.list)}>
+  <LawRowList>
     <For each={props.items}>
       {(item) => (
-        <li class={css(styles.row)}>
-          <a class={css(linkStyles.base, styles.title)} href={item.u}>
-            {item.title}
-          </a>
-          <div class={css(styles.meta)}>
-            <Show
-              when={item.jenis === "ruu"}
-              fallback={<LawMeta item={item} />}
-            >
-              <DraftMeta item={item} />
-            </Show>
-          </div>
-        </li>
+        <LawRowItem
+          href={item.u}
+          cite={<MatchedText text={item.cite} query={props.marks.cite} />}
+          title={
+            <MatchedText text={item.title} query={props.marks.title} inLink />
+          }
+          status={<Status item={item} />}
+          short={
+            isPresent(item.short) ? (
+              <MatchedText text={item.short} query={props.marks.title} />
+            ) : null
+          }
+          facts={factsOf(item)}
+        />
       )}
     </For>
-  </ul>
+  </LawRowList>
 );

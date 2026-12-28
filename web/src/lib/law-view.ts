@@ -1,4 +1,5 @@
 import type { Family } from "../server/records/law.ts";
+import { lawCitation } from "./citation.ts";
 import { cited, lawJenis, namedIn, relationFacts } from "./document-view.ts";
 import type {
   DocumentView,
@@ -9,7 +10,7 @@ import type {
   RelatedSection,
   VersionStripView,
 } from "./document-view.ts";
-import { tanggal } from "./labels.ts";
+import { isGone, tanggal } from "./labels.ts";
 import type { OutlinedLaw } from "./laws.ts";
 import { hasMergedVersion, lawAddress, lawCompareUrl } from "./paths.ts";
 import { regulationsUrl } from "./regulations.ts";
@@ -153,9 +154,9 @@ const tocOf = (law: OutlinedLaw) =>
     ? [{ kind: "toc", text: law.text, lampiran: lampiranOf(law) }]
     : []) satisfies PanelSection[];
 
-const noticeOf = (family: Family, strip: VersionStripView) =>
+const noticeOf = (family: Family, strip: VersionStripView, gone: boolean) =>
   family.isBase
-    ? stripNotice(strip, false)
+    ? stripNotice(strip, false, gone)
     : amendingNotice(family, strip.base);
 
 const rulingName = (ruling: {
@@ -184,12 +185,14 @@ export const lawView = (law: OutlinedLaw) => {
   return {
     jenis,
     crumbs: [
-      jenis.root,
+      ...jenis.trail,
       {
         href: regulationsUrl({ tahun: String(law.year) }),
         label: String(law.year),
       },
-      { label: law.cite },
+      ...(law.family?.isBase === true && strip?.merged === true
+        ? [{ href: law.path, label: law.cite }, { label: "Teks asli" }]
+        : [{ label: law.cite }]),
     ],
     eyebrow: law.title,
     title: lawHeading(law),
@@ -209,7 +212,12 @@ export const lawView = (law: OutlinedLaw) => {
     },
     related: relatedOf(law),
     body: law.text
-      ? { kind: "law-text", path: law.path, lampiran: lampiranOf(law) }
+      ? {
+          kind: "law-text",
+          path: law.path,
+          lampiran: lampiranOf(law),
+          cite: lawCitation(law.cite, law.path, strip),
+        }
       : {
           kind: "missing",
           reason: law.missingText ?? "pending",
@@ -218,7 +226,7 @@ export const lawView = (law: OutlinedLaw) => {
     notice:
       law.family === undefined || strip === undefined
         ? undefined
-        : noticeOf(law.family, strip),
+        : noticeOf(law.family, strip, isGone(law.status)),
     warnings: [law.text ? unreadNotice(law.unread) : undefined].flatMap(
       (warning) => warning ?? []
     ),

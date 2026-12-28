@@ -36,26 +36,26 @@ const ICON = "1.25rem";
 const styles = stylex.create({
   trigger: {
     padding: 0,
-    borderColor: color.lineStrong,
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
+    borderStyle: "none",
     placeItems: "center",
     backgroundColor: {
-      default: color.background,
+      default: "transparent",
       ":is([data-open])": color.backgroundSubtle,
       ":hover": color.backgroundSubtle,
     },
     color: color.text,
     cursor: "pointer",
     display: "grid",
+    flexShrink: 0,
+    marginInlineEnd: `calc(-1 * ${space.s3})`,
     outlineColor: color.accent,
-    outlineOffset: { default: null, ":focus-visible": 2 },
+    outlineOffset: { default: null, ":focus-visible": -3 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 3 },
     minHeight: size.tap,
     minWidth: size.tap,
   },
+  triggerIcon: { blockSize: "1.5rem", inlineSize: "1.5rem" },
   icon: {
     blockSize: ICON,
     flexShrink: 0,
@@ -71,7 +71,7 @@ const styles = stylex.create({
     backgroundColor: color.surface,
     boxSizing: "border-box",
     color: color.text,
-    inlineSize: "min(29rem, calc(100vw - 2rem))",
+    inlineSize: "min(29rem, var(--available-width))",
     maxBlockSize: "var(--available-height)",
     overflowY: "auto",
   },
@@ -119,6 +119,8 @@ const styles = stylex.create({
   },
   control: { gap: space.s2, display: "grid", minInlineSize: 0 },
   group: { gap: space.s2, display: "flex", flexWrap: "wrap" },
+  themes: { gap: space.s2, display: "flex" },
+  theme: { gap: space.s1, paddingInline: space.s2, whiteSpace: "nowrap" },
   stack: { gap: space.s2, display: "grid" },
   item: {
     padding: `${space.s1} ${space.s3}`,
@@ -233,7 +235,7 @@ const ThemeChoice = () => {
   return (
     <Fieldset legend="Tema">
       <SegmentedControl
-        class={css(styles.group)}
+        class={css(styles.themes)}
         aria-label="Tema"
         value={state().value}
         onValueChange={(next) => {
@@ -244,21 +246,13 @@ const ThemeChoice = () => {
       >
         <For each={themeOptions}>
           {([value, name, Glyph]) => (
-            <Tooltip>
-              <TooltipTrigger
-                render={(props) => (
-                  <SegmentedControlItem
-                    {...props}
-                    value={value}
-                    aria-label={name}
-                    class={css(styles.item)}
-                  >
-                    <Glyph class={css(styles.icon)} aria-hidden="true" />
-                  </SegmentedControlItem>
-                )}
-              />
-              <TooltipContent class={css(styles.tip)}>{name}</TooltipContent>
-            </Tooltip>
+            <SegmentedControlItem
+              value={value}
+              class={css(styles.item, styles.theme)}
+            >
+              <Glyph class={css(styles.icon)} aria-hidden="true" />
+              {name}
+            </SegmentedControlItem>
           )}
         </For>
       </SegmentedControl>
@@ -301,7 +295,7 @@ const SizeChoice = () => {
   );
 };
 
-/** The settings popover behind the gear: theme, font and size (DESIGN.md "Tampilan"). */
+/** The settings behind the header's gear: how the page looks (theme) and, where there is law text, its font and size (DESIGN.md "Tampilan"). */
 export const ReadingSettings = (props: {
   onOpenChange: (open: boolean) => void;
 }) => {
@@ -310,9 +304,22 @@ export const ReadingSettings = (props: {
   return (
     <Preferences preferences={readingPreferences}>
       <Popover onOpenChange={props.onOpenChange}>
-        <PopoverTrigger class={css(styles.trigger)} aria-label="Pengaturan">
-          <GearSix class={css(styles.icon)} aria-hidden="true" />
-        </PopoverTrigger>
+        <Tooltip>
+          <TooltipTrigger
+            render={(attributes) => (
+              <PopoverTrigger
+                {...attributes}
+                class={css(styles.trigger)}
+                aria-label="Pengaturan"
+              >
+                <GearSix class={css(styles.triggerIcon)} aria-hidden="true" />
+              </PopoverTrigger>
+            )}
+          />
+          <TooltipContent class={css(styles.tip)} align="end">
+            Pengaturan
+          </TooltipContent>
+        </Tooltip>
         <PopoverContent
           class={css(styles.pop)}
           align="end"

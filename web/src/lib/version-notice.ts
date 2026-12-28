@@ -21,13 +21,15 @@ const noticeBetween = (
   strip: VersionStripView,
   comparable: boolean,
   here: StripVersion,
-  newestHref: string
+  newestHref: string,
+  gone: boolean
 ) => {
+  const last = gone ? "terakhir" : "terbaru";
   const newest = newestOf(strip);
 
   const latest = {
     href: lawAddress(newestHref, strip.base, true),
-    label: "Lihat versi terbaru",
+    label: `Lihat versi ${last}`,
   };
 
   if (here === strip.versions[0]) {
@@ -45,7 +47,7 @@ const noticeBetween = (
 
     return {
       kind: "latest-version",
-      text: [`Teks terbaru, ${afterLabel(here.label)}`, dated(here)]
+      text: [`Teks ${last}, ${afterLabel(here.label)}`, dated(here)]
         .filter(isPresent)
         .join(" · "),
       links: original
@@ -59,7 +61,7 @@ const noticeBetween = (
     comparable && here.id !== undefined && newest?.id !== undefined
       ? {
           href: lawCompareUrl(strip.base, [here.id, newest.id]),
-          label: "Bandingkan dengan versi terbaru",
+          label: `Bandingkan dengan versi ${last}`,
         }
       : undefined;
 
@@ -75,9 +77,14 @@ const noticeBetween = (
  * The notice of a reading page whose strip has merged texts (decision 0060): the base law's own
  * text ("Teks asli"), a merged text that is not the newest, or the newest one. A strip with no
  * merged text and a strip with no point being read have none. `comparable` is whether the page
- * may offer a comparison.
+ * may offer a comparison; `gone`, whether the law is no longer in force, whose newest text is
+ * its last ("terakhir"), not a current one.
  */
-export const stripNotice = (strip: VersionStripView, comparable: boolean) => {
+export const stripNotice = (
+  strip: VersionStripView,
+  comparable: boolean,
+  gone: boolean
+) => {
   const here = strip.versions.find((point) => point.here);
 
   const newest = newestOf(strip);
@@ -87,6 +94,6 @@ export const stripNotice = (strip: VersionStripView, comparable: boolean) => {
     newest !== undefined &&
     (newest !== here || here !== strip.versions[0]) &&
     isPresent(newest.href)
-    ? noticeBetween(strip, comparable, here, newest.href)
+    ? noticeBetween(strip, comparable, here, newest.href, gone)
     : undefined;
 };

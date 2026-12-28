@@ -1,8 +1,8 @@
 import * as stylex from "@stylexjs/stylex";
-import { Show } from "solid-js";
-import MinusSquare from "~icons/ph/minus-square";
-import NotePencil from "~icons/ph/note-pencil";
-import PlusSquare from "~icons/ph/plus-square";
+import { For, Show } from "solid-js";
+import Minus from "~icons/ph/minus-bold";
+import Pencil from "~icons/ph/pencil-simple-bold";
+import Plus from "~icons/ph/plus-bold";
 
 import { markOf } from "../lib/compared-pasal.ts";
 import type {
@@ -29,15 +29,25 @@ const styles = stylex.create({
   mod: { color: color.warn },
   legend: {
     margin: 0,
-    gap: `${space.s1} ${space.s4}`,
-    color: color.textMuted,
+    padding: 0,
+    gap: space.s2,
+    listStyle: "none",
     display: "flex",
     flexWrap: "wrap",
-    fontSize: size.xs,
-    justifyContent: "center",
-    marginBlockStart: space.s2,
   },
-  legendItem: { gap: space.s1, alignItems: "center", display: "inline-flex" },
+  chip: {
+    borderRadius: size.radius,
+    gap: space.s2,
+    paddingBlock: space.s1,
+    paddingInline: space.s3,
+    alignItems: "center",
+    display: "inline-flex",
+    fontVariantNumeric: "tabular-nums",
+    fontWeight: 600,
+  },
+  chipIns: { backgroundColor: color.insBackground, color: color.insText },
+  chipDel: { backgroundColor: color.delBackground, color: color.delText },
+  chipMod: { backgroundColor: color.modBackground, color: color.modText },
   modText: {
     backgroundColor: color.modBackground,
     color: color.modText,
@@ -70,6 +80,17 @@ const styles = stylex.create({
     columnGap: pairColumns.gap,
     display: "grid",
     gridTemplateColumns: pairColumns.grid,
+    position: "relative",
+    "::before": {
+      blockSize: "100%",
+      borderInlineStartColor: color.line,
+      borderInlineStartStyle: "solid",
+      borderInlineStartWidth: 1,
+      content: '""',
+      insetBlockStart: 0,
+      insetInlineStart: "50%",
+      position: "absolute",
+    },
   },
   cell: {
     margin: 0,
@@ -157,9 +178,9 @@ const styles = stylex.create({
 });
 
 const MARKS = {
-  ins: { icon: PlusSquare, style: styles.ins, label: "disisipkan" },
-  del: { icon: MinusSquare, style: styles.del, label: "dihapus" },
-  mod: { icon: NotePencil, style: styles.mod, label: "diubah" },
+  ins: { icon: Plus, style: styles.ins, label: "baru" },
+  del: { icon: Minus, style: styles.del, label: "dihapus" },
+  mod: { icon: Pencil, style: styles.mod, label: "diubah" },
 } as const;
 
 const markIcon = (kind: Mark) => {
@@ -176,25 +197,29 @@ export const MarkIcon = (props: { kind: Mark }) => (
   </Show>
 );
 
-/** What the marks in a comparison mean: each kind once, with its mark in the contents and its tint in the text. */
-export const Legend = () => (
-  <p class={css(styles.legend)}>
-    <span class={css(styles.legendItem)}>
-      <MarkIcon kind="ins" />
-      <ins class={css(changes.ins)}>disisipkan</ins>
-    </span>
-    <span class={css(styles.legendItem)}>
-      <MarkIcon kind="del" />
-      <del class={css(changes.del)}>dihapus</del>
-    </span>
-    <span class={css(styles.legendItem)}>
-      <MarkIcon kind="mod" />
-      <mark class={css(styles.modText)}>diubah</mark>
-    </span>
-    <span class={css(styles.legendItem)}>
-      <span class={css(styles.gap)}>tidak ada padanan</span>
-    </span>
-  </p>
+const CHIPS = [
+  { kind: "mod", icon: Pencil, tint: styles.chipMod, word: "diubah" },
+  { kind: "ins", icon: Plus, tint: styles.chipIns, word: "baru" },
+  { kind: "del", icon: Minus, tint: styles.chipDel, word: "dihapus" },
+] as const;
+
+/**
+ * What a comparison found and what its colours mean, in one line: a chip for each kind of change,
+ * in the tint the text uses, with its mark and how many pasal it touched.
+ */
+export const Legend = (props: { counts: Record<Mark, number> }) => (
+  <ul class={css(styles.legend)}>
+    <For each={CHIPS}>
+      {({ kind, icon: Icon, tint, word }) => (
+        <li class={css(styles.chip, tint)}>
+          <Icon width="16" height="16" aria-hidden="true" />
+          <span>
+            {props.counts[kind]} pasal {word}
+          </span>
+        </li>
+      )}
+    </For>
+  </ul>
 );
 
 // WARNING: a comparison holds thousands of rows, lines and pieces and none changes once built, so they are plain elements with every value read before the JSX: a <Show> or <Switch> per piece, and a property read in JSX, which the compiler wraps in its own computation, took most of the first render (UU 4/2009 and perampasan-aset at 4x CPU).
@@ -216,7 +241,7 @@ const plainPiece = {
   ins: (value: string) => <ins class={INS}>{value}</ins>,
   del: (value: string) => <del class={DEL}>{value}</del>,
   repealed: (value: string) => <span class={REPEALED}>{value}</span>,
-  gap: () => <span class={GAP}>tidak ada padanan</span>,
+  gap: () => <span class={GAP}>tidak ada di versi ini</span>,
 };
 
 const modPiece = (value: string, old: boolean) => {

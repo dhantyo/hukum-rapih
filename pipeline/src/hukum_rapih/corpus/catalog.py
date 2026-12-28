@@ -18,6 +18,7 @@ from .titles import tanggal
 from .write import write_json
 
 RECENT_LAWS = 20
+LATEST_LAWS = 8
 
 
 # --- the catalog -------------------------------------------------------------------------
@@ -77,8 +78,19 @@ def law_row(laws: Laws, law: Regulation) -> dict[str, Any]:
     }
 
 
+def _latest(laws: Laws, listed: list[Regulation]) -> list[dict[str, Any]]:
+    """The laws last enacted, newest first; those of one day keep the order of ``listed``. A law
+    whose date is unknown is left out. ``revokes`` is what the record says it repeals as a whole."""
+    dated = sorted((law for law in listed if law.tanggal_penetapan),
+                   key=lambda law: law.tanggal_penetapan or "", reverse=True)
+    return [{**law_row(laws, law), "revokes": [cite_id(i) for i in law.relationships["revokes"]]}
+            for law in dated[:LATEST_LAWS]]
+
+
 def _overview(laws: Laws, listed: list[Regulation]) -> dict[str, Any]:
-    return {"recent": [law_row(laws, law) for law in listed[:RECENT_LAWS]]}
+    """``recent`` opens ``/peraturan/``, by year and number; ``latest`` is the home page's, by date."""
+    return {"recent": [law_row(laws, law) for law in listed[:RECENT_LAWS]],
+            "latest": _latest(laws, listed)}
 
 
 def _draft_row(bill: dict[str, Any]) -> dict[str, Any]:

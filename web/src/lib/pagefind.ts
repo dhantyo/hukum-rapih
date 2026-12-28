@@ -6,6 +6,8 @@ export interface SearchHit {
 
 export interface PagefindResult {
   id: string;
+  /** How well the record matches, as Pagefind scores it: the words' share of its text. */
+  score: number;
   data: () => Promise<SearchHit>;
 }
 
@@ -28,6 +30,40 @@ export const pagefindFilters = (selected: Record<string, string>) =>
       .filter(([, value]) => value !== "")
       .map(([name, value]) => [name, [value]])
   );
+
+/**
+ * The results of one search per word, as one list: a result holds the more weight the more of the
+ * words it has, the rarer they are and the better it scores, so "pesangon" counts for more than
+ * "pakai". A result that is not in force (its id is not in `current`) holds half.
+ */
+export const mergeByWeight = (
+  searches: readonly PagefindResult[][],
+  current: ReadonlySet<string>
+) => {
+  const merged = new Map<string, { result: PagefindResult; weight: number }>();
+
+  for (const results of searches.toSorted((a, b) => a.length - b.length)) {
+    for (const result of results) {
+      const known = merged.get(result.id) ?? { result, weight: 0 };
+      known.weight +=
+        ((current.has(result.id) ? 1 : 0.5) * result.score) / results.length;
+      merged.set(result.id, known);
+    }
+  }
+
+  return [...merged.values()]
+    .toSorted((a, b) => b.weight - a.weight)
+    .map(({ result }) => result);
+};
+
+/** `results` with those in force (`current`, their ids) first, each part in the order it had. */
+export const currentFirst = (
+  results: readonly PagefindResult[],
+  current: ReadonlySet<string>
+) => [
+  ...results.filter(({ id }) => current.has(id)),
+  ...results.filter(({ id }) => !current.has(id)),
+];
 
 const isPagefind = (value: unknown): value is Pagefind =>
   typeof value === "object" &&

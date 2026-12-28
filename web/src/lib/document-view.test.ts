@@ -342,6 +342,7 @@ describe(lawView, () => {
       kind: "law-text",
       path: "/uu/11/2008/",
       lampiran: { law: "/uu/11/2008/", names: ["Lampiran I"] },
+      cite: { name: "UU 11/2008", href: "/uu/11/2008/" },
     });
     expect(view.comparing).toBeFalsy();
   });
@@ -455,6 +456,15 @@ describe(mergedView, () => {
     ]);
     expect(view.title).toBe("UU ITE");
     expect(view.subtitle).toBe("Informasi dan Transaksi Elektronik");
+  });
+
+  it("puts a dated version of a law under the law's own address in the crumbs", () => {
+    const view = mergedView(collection, { ...reading, dated: "2016-11-25" });
+
+    expect(view.crumbs.slice(-2)).toStrictEqual([
+      { href: "/uu/11/2008/", label: "UU 11/2008" },
+      { label: "Versi 25 November 2016" },
+    ]);
   });
 
   it("says only the state of a merged text, on a strip that knows where it is", () => {
@@ -809,6 +819,10 @@ describe("the notice bar", () => {
       text: "Teks asli",
       links: [{ href: "/uu/11/2008/", label: "Lihat versi terbaru" }],
     });
+    expect(view.crumbs.slice(-2)).toStrictEqual([
+      { href: "/uu/11/2008/", label: "UU 11/2008" },
+      { label: "Teks asli" },
+    ]);
   });
 
   it("says nothing on a law with no merged text and on a law with no versions", () => {
@@ -874,6 +888,7 @@ describe(billView, () => {
     });
 
     expect(view.crumbs).toStrictEqual([
+      { href: "/peraturan/", label: "Peraturan" },
       { href: "/peraturan/?jenis=ruu", label: "Sedang dibahas" },
       { label: "RUU Perampasan Aset" },
     ]);
@@ -883,6 +898,10 @@ describe(billView, () => {
       kind: "draft-text",
       slug: "perampasan-aset",
       id: "newer",
+      cite: {
+        name: "RUU Perampasan Aset, Draf RUU (19 November 2026)",
+        href: "/ruu/perampasan-aset/newer/",
+      },
     });
   });
 
@@ -997,7 +1016,8 @@ describe(billView, () => {
     });
 
     expect(view.crumbs).toStrictEqual([
-      { href: "/peraturan/?jenis=ruu", label: "RUU" },
+      { href: "/peraturan/", label: "Peraturan" },
+      { href: "/peraturan/?jenis=ruu", label: "Sedang dibahas" },
       { href: "/ruu/perampasan-aset/", label: "RUU Perampasan Aset" },
       { label: "Draf RUU (19 November 2026)" },
     ]);
@@ -1020,6 +1040,10 @@ describe(billView, () => {
       kind: "draft-text",
       slug: "perampasan-aset",
       id: "newer",
+      cite: {
+        name: "RUU Perampasan Aset, Draf RUU (19 November 2026)",
+        href: "/ruu/perampasan-aset/newer/",
+      },
     });
 
     expect(view.related[0]).toMatchObject({

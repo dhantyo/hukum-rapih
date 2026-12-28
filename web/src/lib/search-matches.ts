@@ -1,18 +1,10 @@
-import type {
-  Catalog,
-  CatalogCollection,
-  LawCatalogEntry,
-} from "./catalog-record.ts";
+import type { Catalog, LawCatalogEntry } from "./catalog-record.ts";
 import { baseIdOf } from "./catalog-record.ts";
-import { CITE_WORDS, JENIS } from "./labels.ts";
-import type { SiteJenis } from "./schemas.ts";
-import { citeOf, norm, parseCite, pasalOf } from "./search-query.ts";
+import { CITE_WORDS } from "./labels.ts";
+import { citeOf, isCited, norm, parseCite, pasalOf } from "./search-query.ts";
 import { isPresent } from "./text.ts";
 
 const ARTICLE_LIMIT = 3;
-const COLLECTION_LIMIT = 6;
-
-const REPLACED_ROLE = "dicabut";
 
 const STATUS_LABEL = new Map([
   ["berlaku", "Berlaku"],
@@ -37,27 +29,6 @@ const toSearchLaw = (law: LawCatalogEntry) => {
     changed: law.k,
   };
 };
-
-const toSearchCollection = (
-  group: CatalogCollection,
-  byId: Map<string, LawCatalogEntry>
-) => ({
-  url: byId.get(baseIdOf(group) ?? "")?.u ?? group.u,
-  name: group.name,
-  subject: group.named ? group.t : null,
-  count: group.mem.filter(([, role]) => role !== REPLACED_ROLE).length,
-  changed: group.k,
-  members: group.mem.map(([id, role]) => {
-    const law = byId.get(id);
-
-    return {
-      role,
-      cite: law?.c ?? id,
-      title: isPresent(law?.t) ? law.t : null,
-      url: law?.u ?? null,
-    };
-  }),
-});
 
 const tokenCache = new Map<string, string[]>();
 
@@ -89,15 +60,6 @@ const matchesWords = (query: string) => {
   };
 };
 
-const hasCitation = (
-  law: LawCatalogEntry,
-  citation: string,
-  jenis: SiteJenis | undefined
-) =>
-  law.c.toLowerCase().endsWith(` ${citation}`) &&
-  (jenis === undefined ||
-    law.c.toLowerCase().startsWith(`${JENIS[jenis].cite.toLowerCase()} `));
-
 const articleMatches = (query: string, catalog: Catalog) => {
   const article = pasalOf(query);
 
@@ -118,7 +80,7 @@ const articleMatches = (query: string, catalog: Catalog) => {
 
   const matchesLaw = (law: LawCatalogEntry) => {
     if (cite !== undefined) {
-      return hasCitation(law, cite.citation, cite.jenis);
+      return isCited(law.c, cite);
     }
 
     return (
@@ -136,26 +98,14 @@ const articleMatches = (query: string, catalog: Catalog) => {
   }));
 };
 
-const matchingCollections = (
-  catalog: Catalog,
-  matches: (text: string) => boolean
-) =>
-  catalog.koleksi
-    .map((group) => ({
-      group,
-      score:
-        group.named && [group.name, ...group.a].some(matches)
-          ? 2
-          : Number(matches(group.t)),
-    }))
-    .filter(({ score }) => score > 0)
-    .toSorted(
-      (left, right) =>
-        right.score - left.score ||
-        Number(right.group.named) - Number(left.group.named)
-    )
-    .slice(0, COLLECTION_LIMIT)
-    .map(({ group }) => group);
+const namedLaws = (query: string, catalog: Catalog) => {
+  const byId = new Map(catalog.laws.map((law) => [law.id, law]));
+  const matches = matchesWords(query);
+
+  return catalog.koleksi
+    .filter((group) => group.named && [group.name, ...group.a].some(matches))
+    .flatMap((group) => byId.get(baseIdOf(group) ?? "")?.u ?? []);
+};
 
 export const tokenise = (catalog: Catalog) => {
   for (const law of catalog.laws) {
@@ -171,20 +121,10 @@ export const tokenise = (catalog: Catalog) => {
 
 export type SearchLaw = ReturnType<typeof toSearchLaw>;
 
-export type SearchCollection = ReturnType<typeof toSearchCollection>;
-
 export type SearchArticle = ReturnType<typeof articleMatches>[number];
 
-/** The query-specific shortcuts above the list: a pasal of a named law and the collections a query names. */
-export const shortcutMatches = (query: string, catalog: Catalog) => {
-  const byId = new Map(catalog.laws.map((law) => [law.id, law]));
-
-  const collections = isPresent(citeOf(query))
-    ? []
-    : matchingCollections(catalog, matchesWords(query));
-
-  return {
-    articles: articleMatches(query, catalog),
-    collections: collections.map((group) => toSearchCollection(group, byId)),
-  };
-};
+/** What a query names outright: a pasal of a named law, and the addresses of the laws whose common name or alias it is ("UU ITE", "ciptaker"). */
+export const shortcutMatches = (query: string, catalog: Catalog) => ({
+  articles: articleMatches(query, catalog),
+  named: isPresent(citeOf(query)) ? [] : namedLaws(query, catalog),
+});

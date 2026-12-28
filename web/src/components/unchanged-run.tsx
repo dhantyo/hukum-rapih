@@ -69,7 +69,7 @@ export const UnchangedRun = (props: { pasal: UnchangedPasal[] }) => (
         =
       </span>
       <strong class={css(styles.name)}>{runName(props.pasal)}</strong>
-      <span>tidak berubah, sama di semua versi</span>
+      <span>tidak berubah, sama di kedua versi</span>
       <Show when={props.pasal.length > 1}>
         <span>({props.pasal.length} pasal)</span>
       </Show>

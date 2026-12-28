@@ -1,9 +1,14 @@
 import { describe, expect, it } from "vitest";
 
-import { rankRegulations } from "./regulation-search.ts";
+import { rankRegulations, withNamedFirst } from "./regulation-search.ts";
 import type { RegulationItem } from "./regulations.ts";
 
-const law = (cite: string, title: string, short: string | null = null) =>
+const law = (
+  cite: string,
+  title: string,
+  short: string | null = null,
+  statusKey = "berlaku"
+) =>
   ({
     u: `/uu/${cite}/`,
     jenis: "uu",
@@ -12,7 +17,7 @@ const law = (cite: string, title: string, short: string | null = null) =>
     cite,
     year: 2020,
     number: "1",
-    statusKey: "berlaku",
+    statusKey,
     statusLabel: "Berlaku",
     date: null,
     stageText: null,
@@ -40,6 +45,68 @@ const items = [
 
 const cites = (query: string) =>
   rankRegulations(items, query).map((found) => found.cite);
+
+const labour = [
+  law("UU 13/2003", "Ketenagakerjaan", null, "tidak_berlaku"),
+  law("UU 25/1997", "Ketenagakerjaan", null, "dicabut"),
+  law("UU 27/2026", "Pelindungan Ketenagakerjaan"),
+];
+
+const labourCites = (query: string) =>
+  rankRegulations(labour, query).map((found) => found.cite);
+
+describe("a citation", () => {
+  it.each([
+    "UU 4 tahun 2009",
+    "uu no. 4 tahun 2009",
+    "Undang-Undang Nomor 4 Tahun 2009",
+    "UU Nomor 4 Tahun 2009 tentang Pertambangan Mineral dan Batubara",
+    "UU 4/2009",
+  ])("finds the law first, as people write it: %s", (query) => {
+    expect(cites(query)[0]).toBe("UU 4/2009");
+  });
+
+  it("finds a law no longer in force", () => {
+    expect(labourCites("UU 13 tahun 2003")[0]).toBe("UU 13/2003");
+  });
+});
+
+describe(withNamedFirst, () => {
+  it("puts the law a name points to first, once, even when the words did not find it", () => {
+    const [other] = items;
+
+    expect(withNamedFirst([other, minerba], items, [minerba.u])).toStrictEqual([
+      minerba,
+      other,
+    ]);
+    expect(withNamedFirst([other], items, [minerba.u])).toStrictEqual([
+      minerba,
+      other,
+    ]);
+  });
+
+  it("leaves out a named law that the filters took away", () => {
+    const [other] = items;
+
+    expect(withNamedFirst([other], [other], [minerba.u])).toStrictEqual([
+      other,
+    ]);
+  });
+});
+
+describe("laws no longer in force", () => {
+  it.each(["ketenagakerjaan", "uu ketenagakerjan"])(
+    "come after the law in force for %s (2026-12-26: UU 13/2003 stood above UU 27/2026)",
+    (query) => {
+      expect(labourCites(query)[0]).toBe("UU 27/2026");
+      expect(labourCites(query)).toHaveLength(3);
+    }
+  );
+
+  it("keep their place for a citation, which names one law", () => {
+    expect(labourCites("uu 13/2003")[0]).toBe("UU 13/2003");
+  });
+});
 
 describe(rankRegulations, () => {
   it("finds a law by its cite written in words, best match first", () => {

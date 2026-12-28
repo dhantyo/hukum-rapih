@@ -100,7 +100,7 @@ export const readPasalText = async (path: string, version: string) => {
 
     return collection === null || full === null
       ? null
-      : textPage(mergedView(collection, mergedPage(law)), full, {
+      : textPage(mergedView(collection, mergedPage(law, version)), full, {
           ...page,
           law: full.law,
         });

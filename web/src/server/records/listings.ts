@@ -16,8 +16,11 @@ export const lawRow = v.object({
   hasText: v.boolean(),
 });
 
+const latestRow = v.object({ ...lawRow.entries, revokes: v.array(v.string()) });
+
 const overview = v.object({
   recent: v.array(lawRow),
+  latest: v.array(latestRow),
 });
 
 const draftListing = v.object({
@@ -37,6 +40,7 @@ const draftListing = v.object({
 
 export type LawRow = v.InferOutput<typeof lawRow>;
 
+/** `recent` holds the laws of the highest year and number, which open the Peraturan list; `latest` the laws last enacted, newest first, with the laws each repeals as a whole. */
 export type LawOverview = v.InferOutput<typeof overview>;
 
 export type DraftListing = v.InferOutput<typeof draftListing>;

@@ -4,9 +4,8 @@ import type {
   LawRow,
 } from "../server/records/listings.ts";
 import type { Catalog, LawCatalogEntry } from "./catalog-record.ts";
-import { JENIS, stageLabel } from "./labels.ts";
+import { isGone, JENIS, stageLabel } from "./labels.ts";
 import { isLawHref, jenisOf } from "./paths.ts";
-import { SITE_JENIS } from "./schemas.ts";
 import type { RegulationsSearch, SiteJenis } from "./schemas.ts";
 import { isPresent } from "./text.ts";
 
@@ -14,10 +13,16 @@ export const PAGE_SIZE = 50;
 export const PERATURAN_PATH = "/peraturan/";
 export const BILLS_URL = "/peraturan/?jenis=ruu";
 
+/** The kinds of law the list can show, in the order shown; Perppu and the UUD go by their citation word. */
 export const REGULATION_JENIS = [
-  ...SITE_JENIS.map((value) => ({ value, label: JENIS[value].label })),
-  { value: "ruu", label: "RUU (Sedang dibahas)" },
-] as const;
+  { value: "uu", label: JENIS.uu.label },
+  { value: "pp", label: JENIS.pp.label },
+  { value: "perpres", label: JENIS.perpres.label },
+  { value: "perppu", label: JENIS.perppu.cite },
+  { value: "uud", label: JENIS.uud.cite },
+  { value: "uud-perubahan", label: JENIS["uud-perubahan"].cite },
+  { value: "ruu", label: "RUU" },
+] as const satisfies readonly { value: SiteJenis | "ruu"; label: string }[];
 
 export const REGULATION_STATUSES = [
   { value: "berlaku", label: "Berlaku" },
@@ -52,6 +57,7 @@ const STATUS_LABELS = new Map([
 ]);
 
 const DRAFT_STATUS_KEY = "ruu";
+const BILL_CITE = "RUU";
 const DRAFT_STATUS_LABEL = "Sedang dibahas";
 const YEAR = /(?<!\d)\d{4}(?!\d)/u;
 const CITE_NUMBER_YEAR = /(?<number>\S+)\/(?<year>\d{4})$/u;
@@ -95,7 +101,7 @@ const toDraftItem = (draft: DraftListing) =>
     jenis: "ruu",
     title: draft.name,
     short: null,
-    cite: "RUU",
+    cite: BILL_CITE,
     year: yearOf(draft.last?.date),
     number: "",
     statusKey: DRAFT_STATUS_KEY,
@@ -136,7 +142,8 @@ const toCatalogItem = (
   } satisfies RegulationItem;
 };
 
-const leadingInteger = (number: string) => {
+/** The number a law's number opens with ("16" of "16a"), or `NaN`. */
+export const leadingInteger = (number: string) => {
   const digits = LEADING_INTEGER.exec(number);
 
   return digits === null ? Number.NaN : Number(digits[0]);
@@ -184,6 +191,32 @@ export const buildCatalogItems = (
   return [...laws, ...drafts.map(toDraftItem)].toSorted(compareItems);
 };
 
+/** Every law page and bill of the catalog, for a search that has only the catalog to read. */
+export const buildSearchItems = (catalog: Catalog) => [
+  ...buildCatalogItems(catalog, []),
+  ...catalog.laws
+    .filter((law) => law.c === BILL_CITE)
+    .map(
+      (bill) =>
+        ({
+          u: bill.u,
+          jenis: "ruu",
+          title: bill.t,
+          short: bill.s,
+          cite: bill.c,
+          year: bill.y,
+          number: bill.n,
+          statusKey: DRAFT_STATUS_KEY,
+          statusLabel: DRAFT_STATUS_LABEL,
+          date: null,
+          stageText: null,
+          changed: bill.k,
+          amends: [],
+          hasText: true,
+        }) satisfies RegulationItem
+    ),
+];
+
 const matchesStatus = (item: RegulationItem, status: string) => {
   switch (status) {
     case "berlaku": {
@@ -191,7 +224,7 @@ const matchesStatus = (item: RegulationItem, status: string) => {
     }
 
     case "tidak_berlaku": {
-      return item.statusKey === "tidak_berlaku" || item.statusKey === "dicabut";
+      return isGone(item.statusKey);
     }
 
     case "ruu": {
@@ -220,6 +253,21 @@ export const availableYears = (items: readonly RegulationItem[]) =>
   [...new Set(items.map((item) => item.year))]
     .filter((year) => year > 0)
     .toSorted((a, b) => b - a);
+
+/** How many items each jenis has under the other filters, so a kind of law tells what choosing it gives; "" is every kind. */
+export const countByJenis = (
+  items: readonly RegulationItem[],
+  filters: RegulationFilters
+) => {
+  const narrowed = filterRegulations(items, { ...filters, jenis: "" });
+  const counts = new Map<string, number>([["", narrowed.length]]);
+
+  for (const { jenis } of narrowed) {
+    counts.set(jenis, (counts.get(jenis) ?? 0) + 1);
+  }
+
+  return counts;
+};
 
 export const paginateRegulations = (
   items: readonly RegulationItem[],
@@ -253,6 +301,14 @@ export const regulationsUrl = (filters: Partial<RegulationsSearch>) => {
 
   if (isPresent(filters.q)) {
     params.set("q", filters.q);
+  }
+
+  if (isPresent(filters.nomor)) {
+    params.set("nomor", filters.nomor);
+  }
+
+  if (isPresent(filters.judul)) {
+    params.set("judul", filters.judul);
   }
 
   if (isPresent(filters.jenis)) {

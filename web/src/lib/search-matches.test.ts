@@ -60,7 +60,7 @@ const catalog: Catalog = {
       name: "UU ITE",
       named: true,
       t: "Informasi dan Transaksi Elektronik",
-      a: [],
+      a: ["dunia maya"],
       k: 2,
       u: "/koleksi/ite/",
       mem: [
@@ -73,37 +73,20 @@ const catalog: Catalog = {
 };
 
 describe(shortcutMatches, () => {
-  it("lists a collection with the laws inside it, resolved from the catalog", () => {
-    const [collection] = shortcutMatches("ite", catalog).collections;
-
-    expect(collection).toMatchObject({
-      name: "UU ITE",
-      subject: "Informasi dan Transaksi Elektronik",
-      count: 2,
-      changed: 2,
-    });
-
-    expect(collection.members).toStrictEqual([
-      {
-        role: "pokok",
-        cite: "UU 11/2008",
-        title: "Informasi dan Transaksi Elektronik",
-        url: "/uu/11/2008/",
-      },
-      {
-        role: "perubahan pertama",
-        cite: "UU 19/2016",
-        title: "Perubahan atas UU 11/2008",
-        url: "/uu/19/2016/",
-      },
-      { role: "dicabut", cite: "uu_gone", title: null, url: null },
+  it("points a common name to the law it names, not to the laws that amend it", () => {
+    expect(shortcutMatches("ite", catalog).named).toStrictEqual([
+      "/uu/11/2008/",
     ]);
   });
 
-  it("shows no collection for a query that is a citation", () => {
-    expect(shortcutMatches("uu 11/2008", catalog).collections).toStrictEqual(
-      []
-    );
+  it("points an alias to the law it names", () => {
+    expect(shortcutMatches("dunia maya", catalog).named).toStrictEqual([
+      "/uu/11/2008/",
+    ]);
+  });
+
+  it("names no law for a query that is a citation", () => {
+    expect(shortcutMatches("uu 11/2008", catalog).named).toStrictEqual([]);
   });
 
   it.each([

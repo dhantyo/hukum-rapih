@@ -14,6 +14,7 @@ import { color, font, size, space } from "../styles/tokens.stylex.ts";
 import { ArticleNotes } from "./article-notes.tsx";
 import type { PasalNote } from "./article-notes.tsx";
 import { Fold, FoldChevron } from "./law-fold.tsx";
+import { PasalCopyButton } from "./pasal-copy.tsx";
 
 const CLOSED = ":not([open])";
 
@@ -36,6 +37,7 @@ const styles = stylex.create({
     whiteSpace: "nowrap",
   },
   hitArticle: { paddingBlock: space.s1 },
+  besideCopy: { paddingInlineEnd: space.s8 },
 });
 
 /** The first words of a fold's text, shown beside its heading while it is closed. */
@@ -67,6 +69,8 @@ export const ArticleSection = (props: {
       ? props.node.heading
       : `Pasal ${props.node.num ?? ""}`.trim();
 
+  const copyable = () => isPresent(props.alias) && isPresent(props.node.num);
+
   return (
     <Fold
       id={props.id}
@@ -83,7 +87,11 @@ export const ArticleSection = (props: {
           )}
           <h3
             id={isPresent(props.id) ? `${props.id}-h` : undefined}
-            class={css(lawText.articleHeading, styles.hitArticle)}
+            class={css(
+              lawText.articleHeading,
+              styles.hitArticle,
+              copyable() && styles.besideCopy
+            )}
           >
             <FoldChevron />
             <Show when={props.href} fallback={heading()}>
@@ -94,6 +102,12 @@ export const ArticleSection = (props: {
               )}
             </Show>
           </h3>
+          <Show when={copyable()}>
+            <PasalCopyButton
+              num={props.node.num ?? ""}
+              anchor={props.alias ?? ""}
+            />
+          </Show>
           <FoldPreview node={props.node} />
         </>
       }
