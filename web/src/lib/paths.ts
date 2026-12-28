@@ -3,6 +3,8 @@ import * as v from "valibot";
 import { citeLaw } from "./labels.ts";
 import {
   COMPARE_SEGMENT,
+  PASAL_ADDRESS,
+  PASAL_SEGMENT,
   publicDocumentPath,
   SITE_JENIS,
   siteJenis,
@@ -98,6 +100,34 @@ export const lawAddress = (href: string, base: string, merged: boolean) => {
   return merged && href === base ? `${base}${ORIGINAL_TEXT}/` : href;
 };
 
+/** The address of the text `version` (`latest`, `asli` or a date) of the law at `path`. */
+export const lawTextUrl = (path: string, version: string) =>
+  version === LATEST ? path : `${path}${version}/`;
+
+/** The address of one pasal, read alone, of the text at `text` (decision 0093); `key` is its `PasalStop.key`. With an empty `text` it is relative to the whole text's page, whichever version that shows. */
+export const pasalUrl = (text: string, key: string) =>
+  `${text}${PASAL_SEGMENT}/${key}/`;
+
+/** A pasal's address taken apart: the text it is in, that text's law and the pasal's key; none for any other address. */
+export const pasalAddress = (pathname: string) => {
+  const found = PASAL_ADDRESS.exec(slashed(pathname))?.groups;
+
+  return found === undefined
+    ? undefined
+    : { text: found.text, law: found.law, key: found.pasal };
+};
+
+const PLAIN_NUMBER = /^[0-9a-z]{1,8}$/iu;
+
+/** What a pasal's address says of the page before the law is read: "Pasal 27 UU 11/2008". */
+export const pasalPageName = (address: { law: string; key: string }) => {
+  const cite = lawCite(address.law) ?? "";
+
+  return PLAIN_NUMBER.test(address.key)
+    ? `Pasal ${address.key.toUpperCase()} ${cite}`
+    : cite;
+};
+
 /** Whether a family's versions include a merged text, which moves the base law's own text to `asli/`. */
 export const hasMergedVersion = (versions: { href?: string }[]) =>
   versions.some(
@@ -105,7 +135,8 @@ export const hasMergedVersion = (versions: { href?: string }[]) =>
       version.href !== undefined && COLLECTION_PAGE.test(version.href)
   );
 
-/** Whether a page shows the text of a law or a bill document, read or compared: the pages the font
- * and size settings change. */
+/** Whether a page shows the text of a law or a bill document, whole, compared or one pasal of it: the
+ * pages the font and size settings change. */
 export const showsText = (pathname: string) =>
-  v.is(publicDocumentPath, slashed(pathname));
+  v.is(publicDocumentPath, slashed(pathname)) ||
+  pasalAddress(pathname) !== undefined;

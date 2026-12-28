@@ -128,6 +128,13 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
 - **One address per law** (decision 0038): `/<jenis>/<nomor>/<tahun>/` (only `uu` has pages so far) opens the merged current text of a law that has amendments, `/asli/` the text as enacted, `/<date>/` a dated version. There is no Koleksi section. The merged text is the same reading view as any law page, built automatically and never an official consolidation; under each changed pasal "Diubah oleh / Disisipkan oleh / Dihapus oleh UU n/yyyy", and a change whose wording could not be read keeps the previous text and says so (`backgroundSubtle` tint).
 - **Jump target**: the pasal a link jumped to gets `backgroundSubtle`, which fades out after about two
   seconds (it marks where you landed; it is not a selection).
+- **One pasal** (`web/src/components/pasal-reader.tsx`, decision 0093): the title is the pasal ("Pasal 27"), with the law
+  above it and the BAB and Bagian it stands under below it; then its text and its Penjelasan. The bar with the pasal
+  before and after (`pasal-pager.tsx`) stays at the bottom of the window whatever the length of the pasal, so the
+  buttons do not move while a reader steps through; each names the pasal it opens, with "6 dari 236" between them. At
+  either end the button is disabled, not gone. Left and right arrow keys do the same. No swipe: on a phone it is the
+  browser's "back", and wide tables scroll sideways. On the whole text each pasal's heading is a blue link to its page;
+  the rest of the row folds.
 - **Fact list** (right rail, under the version strip; decision 0050): label above value, `--fs-sm`; a
   block is a muted heading over its content, and where there is no rail one quiet full-width button with its chevron at the right end
   that opens it. An amending law is named once: on the strip its name is a link to the law, and the
@@ -165,7 +172,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
     and "Angka 3" are shown as printed (decision 0040), with a `max-content` grid track so they stay on one line.
   - Each pasal has a short anchor `#pasal-27` (first pasal with that number) beside its Akoma
     Ntoso eId; the pasal cells of the contents link to it. There is no "#" link on the heading
-    (removed 2026-12-18: readers did not know what it was for).
+    (removed 2026-12-18: readers did not know what it was for); the heading itself links to the pasal's own page (decision 0093).
   - Long laws use `content-visibility: auto` per chapter.
 - **Settings (gear in the header)**: one popover, each option its own labelled group divided by a hairline. Every page: Tema, a sun, a moon and a system icon with tooltips, stored in the browser and applied before first paint. Pages with a law or draft text add, under "Teks peraturan": Huruf, Ukuran, Penjelasan (Di akhir / Per pasal / Sembunyi, and "Tampilkan Cukup jelas") and Bagian yang ditampilkan. The font and size are reader-only. Built from ui-sdk controls; the chosen one takes an ink border.
 - **Table of contents**: "Tutup semua · Buka semua" as quiet links beside its title; closing

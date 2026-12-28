@@ -1,3 +1,4 @@
+import { useNavigate } from "@solidjs/router";
 import * as stylex from "@stylexjs/stylex";
 import {
   Combobox,
@@ -68,6 +69,7 @@ const announce = (change: ListAnnouncement) => {
 export const PasalJump = (props: {
   targets: readonly { num: string; href: string }[];
 }) => {
+  const navigate = useNavigate();
   const [query, setQuery] = createSignal("");
 
   return (
@@ -80,8 +82,10 @@ export const PasalJump = (props: {
         setQuery(details.reason === "item-press" ? "" : next);
       }}
       onValueChange={(next) => {
-        if (next !== null) {
+        if (next?.startsWith("#") === true) {
           location.hash = next;
+        } else if (next !== null) {
+          navigate(next);
         }
       }}
       announcement={announce}

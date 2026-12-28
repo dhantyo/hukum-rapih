@@ -8,6 +8,7 @@ import type { AknNode } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { foldEnd } from "../styles/fold-end.ts";
 import { lawText } from "../styles/law-text.ts";
+import { linkClass } from "../styles/link.ts";
 import { fold } from "../styles/markers.stylex.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
 import { ArticleNotes } from "./article-notes.tsx";
@@ -44,7 +45,10 @@ export const FoldPreview = (props: { node: AknNode }) => (
   </span>
 );
 
-/** A pasal of the body: a fold with its heading, its notes and its text. */
+/**
+ * A pasal of the body: a fold with its heading, its notes and its text. The words of the heading
+ * open the pasal alone (decision 0093); the rest of the row, with its arrow, folds.
+ */
 export const ArticleSection = (props: {
   node: AknNode;
   id?: string;
@@ -53,6 +57,8 @@ export const ArticleSection = (props: {
   /** The path of the law the text belongs to, which its notes link a comparison under. */
   law?: string;
   top: boolean;
+  /** The page of this pasal alone, which its heading then links to. */
+  href?: string;
   explanation?: JSX.Element;
   children: JSX.Element;
 }) => {
@@ -80,7 +86,13 @@ export const ArticleSection = (props: {
             class={css(lawText.articleHeading, styles.hitArticle)}
           >
             <FoldChevron />
-            {heading()}
+            <Show when={props.href} fallback={heading()}>
+              {(href) => (
+                <a class={linkClass} href={href()}>
+                  {heading()}
+                </a>
+              )}
+            </Show>
           </h3>
           <FoldPreview node={props.node} />
         </>

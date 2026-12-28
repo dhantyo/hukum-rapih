@@ -13,6 +13,7 @@ import { defineConfig } from "vitest/config";
 
 import { draftUrl } from "./src/lib/paths.ts";
 import { staticPagePath } from "./src/lib/schemas.ts";
+import { PASAL_SHELL } from "./src/server/pasal-shell.ts";
 
 const corpusRelease = () => {
   const directory = process.env.HUKUM_CORPUS_DIR;
@@ -101,9 +102,17 @@ export default defineConfig({
     prerender({
       mode: "hybrid",
       emitPages: true,
-      pages: ["/", "/tentang/", "/peraturan/", "/topik/", ...listedPages()],
+      pages: [
+        "/",
+        "/tentang/",
+        "/peraturan/",
+        "/topik/",
+        PASAL_SHELL,
+        ...listedPages(),
+      ],
       concurrency: 4,
-      filter: (path) => v.is(staticPagePath, slashed(path)),
+      filter: (path) =>
+        v.is(staticPagePath, slashed(path)) || slashed(path) === PASAL_SHELL,
       failOnError: false,
       // WARNING: prerender-crawler 0.3.0 keeps every page until the crawl ends, and a page's Response holds its whole render (decision 0076).
       onRendered: (page) => {

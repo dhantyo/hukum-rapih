@@ -78,6 +78,8 @@ export const LawBody = (props: {
   notes?: Record<string, PasalNote[]>;
   /** The path of the law the text belongs to, which the notes link a comparison under. */
   law?: string;
+  /** Whether each pasal has a page of its own: a law's text, not a bill's. */
+  paged?: boolean;
 }) => {
   const explanations = () => splitExplanations(props.text);
 
@@ -115,6 +117,7 @@ export const LawBody = (props: {
           anchors={props.text.anchors}
           notes={props.notes}
           law={props.law}
+          paged={props.paged}
           explanations={explanations().byPasal}
         />
       </PartFold>
