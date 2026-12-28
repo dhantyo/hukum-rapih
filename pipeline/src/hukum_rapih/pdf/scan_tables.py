@@ -31,6 +31,7 @@ from .tables import (
     heading_rows,
     kept_rows,
     numbers,
+    rows_run_together,
 )
 
 DPI = OCR_DPI
@@ -424,7 +425,11 @@ def unmerge(cells: list[Cell], gray: np.ndarray, mask: np.ndarray, look: Look) -
 
 def _amount_under_text(cell: Cell) -> bool:
     lines = [text for _, text in sorted(cell.lines, key=lambda line: line[0][1])]
-    return len(lines) > 1 and bool(ONE_AMOUNT.fullmatch(lines[-1])) and not any(map(only_numbers, lines[:-1]))
+    return len(lines) > 1 and _is_amount(lines[-1]) and not any(map(only_numbers, lines[:-1]))
+
+
+def _is_amount(text: str) -> bool:
+    return bool(ONE_AMOUNT.fullmatch(text.strip("() -")))
 
 
 def only_numbers(text: str) -> bool:
@@ -568,9 +573,13 @@ def _printed_rows(here: list[Cell]) -> list[tuple[int, int]] | None:
 
 
 def _run_together(cells: list[Cell]) -> bool:
-    """Amounts stand one under the other in a cell: rows not told apart (2026-12-25: Perpres
-    129/2018 had "1.440.553.463 1.200.000.000" beside two names)."""
-    return any(sum(bool(AMOUNT.fullmatch(" ".join(text for _, text in line))) for line in _levels(c.lines)) >= 2 for c in cells)
+    """A cell holds the amounts of several rows, one under the other or side by side, or a heading and
+    the amount under it: rows not told apart (2026-12-25: Perpres 129/2018 had "1.440.553.463
+    1.200.000.000" beside two names; 2026-12-28: UU 18/2023's coloured tables have no rulings
+    between their rows)."""
+    return any(_amount_under_text(cell) or rows_run_together(cell.text)
+               or sum(bool(AMOUNT.fullmatch(" ".join(text for _, text in line))) for line in _levels(cell.lines)) > 1
+               for cell in cells)
 
 
 def _stored_range(cells: list[Cell], stored: list[list[str]]) -> tuple[int, int]:

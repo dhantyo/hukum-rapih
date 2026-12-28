@@ -11,6 +11,9 @@ their columns run together ("4. Jepang b. Ngurah Rai, Bali" in Perpres 69/2015).
 - **The rulings give the cells** (`pdf/scan_tables.py`): long strokes, and dotted lines, are found in
   the page's picture with OpenCV. The boxes they close in must fill a grid once each, else there is no
   table. A heading over several columns keeps its span (`tables.Span`).
+- **A cell holds the amounts of one row** (`rows_run_together`, for typed PDFs too): a table whose rows no
+  ruling parts, and which could not be told apart, stays as lines (2026-12-28: 93 stored tables had a
+  whole column in one cell, most of them the salary tables of PP 34/2003 and PP 34 to 36/2014).
 - **A slanted page is straightened first**, by the slope of its rulings (`straighten`): the borders of a
   row lie at the height of the next row's across such a page.
 - **A sliver of a ruling at a cell's side is wiped before the cell is read** (`_print_of`). The number
