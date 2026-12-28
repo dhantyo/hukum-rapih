@@ -451,7 +451,25 @@ def clean_lines(pages: list[list[str]], stats: dict | None = None) -> list[str]:
         if is_page_turn(ln) and any(_announces(ln, o) for o in near):
             continue
         kept.append(_cut_page_turn_tail(ln, near))
-    return [CONTROL_CHAR_RE.sub("\ufffd", ln) for ln in kept]
+    return [CONTROL_CHAR_RE.sub("\ufffd", ln) for ln in _join_fractions(kept)]
+
+
+FRACTION_RE = re.compile(r"(?P<above>[a-z]+(?: [a-z]+)*) x (?P<rest>\d+ \([a-z ]+\) .+[;.])")
+
+
+def _join_fractions(lines: list[str]) -> list[str]:
+    """A fraction printed over two lines, words above the bar and a bare number below it, is one
+    line with a slash: "masa kerja x 1 (satu) bulan Upah;" over "12" is "masa kerja/12 x 1 (satu)
+    bulan Upah;" (rule P33; 2026-12-28: PP 35/2021 Pasal 16 read as a full month's wage for each
+    month worked)."""
+    out: list[str] = []
+    for ln in lines:
+        above = FRACTION_RE.fullmatch(out[-1]) if out and re.fullmatch(r"\d{1,3}", ln) else None
+        if above:
+            out[-1] = f"{above['above']}/{ln} x {above['rest']}"
+        else:
+            out.append(ln)
+    return out
 
 
 PASAL_HEAD_RE = re.compile(r"Pasal\s+\d+[A-Za-z]?")

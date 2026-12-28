@@ -71,6 +71,16 @@ def test_page_numbers_and_serials_on_a_text_line():               # UU 20/2023, 
         "Rp 1.000.000,- (satu juta rupiah)."
 
 
+def test_a_fraction_printed_over_two_lines_is_one_line():      # 2026-12-28: PP 35/2021 Pasal 16
+    from hukum_rapih.pdf.extract import clean_lines
+
+    page = ["proporsional dengan perhitungan:", "masa kerja x 1 (satu) bulan Upah;", "12", "c. PKWT"]
+    assert clean_lines([page]) == [
+        "proporsional dengan perhitungan:", "masa kerja/12 x 1 (satu) bulan Upah;", "c. PKWT"]
+    drawing = ["40 x 40 cm (warna terang)", "600", "Gambar 20."]         # Perpres 15/2023
+    assert clean_lines([drawing]) == drawing
+
+
 def test_a_serial_or_watermark_before_the_page_turn_words_goes_with_them():
     # 2026-12-23: PP 108/2021 kept "SK No 081129 A" in Pasal 71's text; PP 10/2011 "depkumham.go.id"
     page = ["teks", "fungsional pegawai negeri sipil.", "SK No 081129 A Pasal 72 . .."]

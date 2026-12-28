@@ -58,6 +58,7 @@ PDF pages to cleaned printed lines, before anything is classified.
 | P26 | Further PDFs of the same law (a separate Penjelasan, a treaty, decision 0023) read after it, each cleaned on its own; where each starts goes on to the structure (S34) | UU 19/2003 (v9), UU 13/2014 (v20) | `structure.parse_pdf(extra)`, `structure.parse_files` | `test_penjelasan::test_separate_penjelasan_pdf_is_read_after_the_law`, `test_joined_files.py` |
 | P27 | A page that starts a pasal again from its heading, repeating word for word what the page before printed of it (a retyped page, or a page scanned twice), replaces that copy | 2026-12-24: UU 9/1990 (v38), Pasal 9 on its retyped page 5 and its last page scanned twice; the only file of the text store it changes | `extract._drop_restarted_pasal` | `test_page_furniture::test_a_page_that_starts_a_pasal_again_replaces_the_copy_before_it` |
 | P28 | A Lampiran heading (`LAMPIRAN II`) printed where a scan's other pages have their number is not a page header and stays | 2026-12-25: 46 joined files, PP 9/2024 (v41) | `extract.Page.cut`, `LAMPIRAN_HEAD_RE` | `test_page_furniture::test_a_lampiran_heading_in_the_page_numbers_place_is_kept` |
+| P33 | A fraction printed over two lines (words above the bar, a bare number below, before ` x 1 (satu) …`) is one line with a slash | 2026-12-28: PP 35/2021 Pasal 16, `masa kerja/12 x 1 (satu) bulan Upah`; the only file of the text store it changes | `extract._join_fractions` | `test_page_furniture::test_a_fraction_printed_over_two_lines_is_one_line` |
 
 ## Line classification
 
