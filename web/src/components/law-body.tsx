@@ -7,12 +7,15 @@ import { openingSummary } from "../lib/display.ts";
 import { splitExplanations } from "../lib/explanations.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
+import { foldEnd } from "../styles/fold-end.ts";
 import { lawText } from "../styles/law-text.ts";
 import { fold, foldHead } from "../styles/markers.stylex.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
 import type { PasalNote } from "./article-notes.tsx";
 import { DocumentNodes } from "./document-nodes.tsx";
 import { Fold, FoldChevron } from "./law-fold.tsx";
+
+const CLOSED = ":not([open])";
 
 const styles = stylex.create({
   prefaceBlock: { display: "none" },
@@ -23,6 +26,7 @@ const styles = stylex.create({
     borderBlockWidth: 1,
     fontSize: size.base,
     marginBlockEnd: 0,
+    paddingBlockEnd: { [CLOSED]: 0, default: space.s4 },
   },
   preambleSummary: {
     gap: `${space.s1} ${space.s3}`,
@@ -42,14 +46,6 @@ const styles = stylex.create({
     fontFamily: font.ui,
     fontSize: size.sm,
     lineHeight: 1.55,
-    marginBlockStart: space.s7,
-  },
-  penjelasan: {
-    borderBlockStartColor: color.line,
-    borderBlockStartStyle: "none",
-    borderBlockStartWidth: 2,
-    marginBlockStart: 64,
-    paddingBlockStart: 0,
   },
 });
 
@@ -108,7 +104,7 @@ export const LawBody = (props: {
           <DocumentNodes nodes={props.text.preamble} />
         </PartFold>
       </Show>
-      <PartFold part="batang" title="Batang tubuh">
+      <PartFold part="batang" title="Batang tubuh" base={foldEnd.main}>
         <DocumentNodes
           nodes={props.text.body}
           top
@@ -122,7 +118,7 @@ export const LawBody = (props: {
         <PartFold
           part="penutup"
           title="Pengesahan dan pengundangan"
-          base={[styles.conclusions, lawText.measure]}
+          base={[styles.conclusions, lawText.measure, foldEnd.main]}
         >
           <div id={CONCLUSIONS_ID}>
             <DocumentNodes nodes={props.text.conclusions} spaced />
@@ -133,9 +129,9 @@ export const LawBody = (props: {
         <Fold
           id={EXPLANATION_ID}
           top
-          class={css(styles.penjelasan, lawText.measure)}
+          class={css(lawText.measure, foldEnd.main)}
           head={
-            <h2 class={css(lawText.chapter)}>
+            <h2 class={css(lawText.chapter, lawText.chapterFoldHead)}>
               <FoldChevron />
               Penjelasan
             </h2>

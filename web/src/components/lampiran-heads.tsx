@@ -14,7 +14,6 @@ const styles = stylex.create({
     borderBlockEndColor: color.line,
     borderBlockEndStyle: "solid",
     borderBlockEndWidth: 1,
-    marginBlockStart: 64,
   },
   head: { marginBlock: 0, paddingBlockStart: 0 },
   link: {
