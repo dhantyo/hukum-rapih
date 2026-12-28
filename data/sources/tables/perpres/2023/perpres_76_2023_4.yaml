@@ -539,7 +539,7 @@ tables:
     cols: 3
 - page: 5
   first: 6
-  last: 28
+  last: 22
   header: 2
   rows:
   - - KODE
@@ -701,7 +701,7 @@ tables:
     cols: 3
 - page: 6
   first: 6
-  last: 15
+  last: 14
   header: 3
   rows:
   - - KODE
@@ -1087,7 +1087,7 @@ tables:
     cols: 3
 - page: 13
   first: 6
-  last: 27
+  last: 26
   header: 3
   rows:
   - - KODE
@@ -2007,7 +2007,7 @@ tables:
     cols: 3
 - page: 26
   first: 6
-  last: 28
+  last: 27
   header: 3
   rows:
   - - KODE
@@ -2199,7 +2199,7 @@ tables:
     cols: 3
 - page: 27
   first: 6
-  last: 34
+  last: 25
   header: 3
   rows:
   - - KODE
@@ -2739,7 +2739,7 @@ tables:
     cols: 3
 - page: 30
   first: 6
-  last: 41
+  last: 25
   header: 3
   rows:
   - - KODE
@@ -2921,7 +2921,7 @@ tables:
     cols: 3
 - page: 31
   first: 6
-  last: 27
+  last: 26
   header: 3
   rows:
   - - KODE
@@ -3289,7 +3289,7 @@ tables:
     cols: 3
 - page: 33
   first: 6
-  last: 43
+  last: 28
   header: 3
   rows:
   - - KODE
@@ -3661,9 +3661,191 @@ tables:
     col: 7
     rows: 1
     cols: 3
+- page: 35
+  first: 6
+  last: 27
+  header: 3
+  rows:
+  - - KODE
+    - KEMENTERIAN/LEMBAGA, UNIT ORGANISASI, FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - RINCIAN JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - ''
+    - K P J M
+    - ''
+    - ''
+  - - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA MODAL
+    - BANTUAN SOSIAL
+    - JUMLAH
+    - '2025'
+    - '2026'
+    - '2027'
+  - - '1'
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - '10'
+  - - '1283'
+    - Pembinaan inovasi daerah
+    - ''
+    - 4.041.000
+    - '99.000'
+    - ''
+    - 4.140.000
+    - 4.140.000
+    - 4.140.000
+    - 4.140.000
+  - - '6142'
+    - Penguatan Strategi Kebijakan Bidang Pemerintahan Dalam Negeri
+    - ''
+    - 4.970.000
+    - '30.000'
+    - ''
+    - 5.000.000
+    - 5.000.000
+    - 5.000.000
+    - 5.000.000
+  - - '6143'
+    - Pembinaan Strategi Kebijakan Pemerintah Daerah
+    - ''
+    - '700.000'
+    - ''
+    - ''
+    - '700.000'
+    - '700.000'
+    - '700.000'
+    - '700.000'
+  - - '010.12'
+    - Badan Pengembangan Sumber Daya Manusia
+    - 83.334.091
+    - 121.361.065
+    - 1.373.000
+    - ''
+    - 206.068.156
+    - 210.004.389
+    - 214.430.034
+    - 219.795.989
+  - - '01'
+    - PELAYANAN UMUM
+    - 83.334.091
+    - 121.361.065
+    - 1.373.000
+    - ''
+    - 206.068.156
+    - 210.004.389
+    - 214.430.034
+    - 219.795.989
+  - - '01.03'
+    - PELAYANAN UMUM
+    - 83.334.091
+    - 69.587.150
+    - 1.373.000
+    - ''
+    - 154.294.241
+    - 157.244.170
+    - 160.560.538
+    - 164.581.508
+  - - 010.12.CM
+    - Program Pembinaan Kapasitas Pemerintahan Daerah dan Desa
+    - ''
+    - 2.185.291
+    - ''
+    - ''
+    - 2.185.291
+    - 2.228.632
+    - 2.277.380
+    - 2.336.458
+  - - '1285'
+    - Pengembangan dan Pelaksanaan Standarisasi dan Sertifikasi
+    - ''
+    - 2.185.291
+    - ''
+    - ''
+    - 2.185.291
+    - 2.228.632
+    - 2.277.380
+    - 2.336.458
+  - - 010.12.WA
+    - Program Dukungan Manajemen
+    - 83.334.091
+    - 67.401.859
+    - 1.373.000
+    - ''
+    - 152.108.950
+    - 155.015.538
+    - 158.283.158
+    - 162.245.050
+  - - '6132'
+    - Layanan Legislasi dan Litigasi Bidang Pengembangan Sumber Daya Manusia
+    - ''
+    - '175.000'
+    - ''
+    - ''
+    - '175.000'
+    - '178.470'
+    - '182.372'
+    - '187.105'
+  - - '6133'
+    - Pengelolaan keuangan, BMN, dan Umum Bidang Pengembangan Sumber Daya Manusia
+    - 83.334.091
+    - 64.891.859
+    - 1.373.000
+    - ''
+    - 149.598.950
+    - 152.460.741
+    - 155.677.943
+    - 159.578.711
+  - - '6134'
+    - Pengelolaan Komunikasi dan Informasi Publik Bidang Pengembangan Sumber Daya Manusia
+    - ''
+    - 1.350.000
+    - ''
+    - ''
+    - 1.350.000
+    - 1.372.016
+    - 1.396.780
+    - 1.426.802
+  - - '6135'
+    - Pengelolaan Organisasi dan SDM Bidang Pengembangan Sumber Daya Manusia
+    - ''
+    - '985.000'
+    - ''
+    - ''
+    - '985.000'
+    - 1.004.311
+    - 1.026.063
+    - 1.052.432
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 3
 - page: 36
   first: 6
-  last: 22
+  last: 17
   header: 3
   rows:
   - - KODE
@@ -3955,6 +4137,178 @@ tables:
     col: 7
     rows: 1
     cols: 3
+- page: 39
+  first: 6
+  last: 29
+  header: 3
+  rows:
+  - - KODE
+    - KEMENTERIAN/LEMBAGA, UNIT ORGANISASI, FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - RINCIAN JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - ''
+    - KP J M
+    - ''
+    - ''
+  - - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA MODAL
+    - BANTUAN SOSIAL
+    - JUMLAH
+    - '2025'
+    - '2026'
+    - '2027'
+  - - '1'
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - '10'
+  - - '01.01'
+    - LEMBAGA EKSEKUTIF DAN LEGISLATIF, MASALAH KEUANGAN DAN FISKAL, SERTA URUSAN LUAR NEGERI
+    - ''
+    - 62.577.371
+    - ''
+    - ''
+    - 62.577.371
+    - 62.577.371
+    - 62.577.371
+    - 62.577.371
+  - - 011.03.AA
+    - Program Diplomasi dan Kerja sama Internasional
+    - ''
+    - 57.660.197
+    - ''
+    - ''
+    - 57.660.197
+    - 57.660.197
+    - 57.660.197
+    - 57.660.197
+  - - '6025'
+    - Pemantapan Diplomasi dan Kerja Sama Internasional di Kawasan Amerika dan Eropa
+    - ''
+    - 57.660.197
+    - ''
+    - ''
+    - 57.660.197
+    - 57.660.197
+    - 57.660.197
+    - 57.660.197
+  - - 011.03.WA
+    - Program Dukungan Manajemen
+    - ''
+    - 4.917.174
+    - ''
+    - ''
+    - 4.917.174
+    - 4.917.174
+    - 4.917.174
+    - 4.917.174
+  - - '1318'
+    - Pengelolaan Keuangan, BMN, Umum dan Organisasi Ditjen Amerika dan Eropa
+    - ''
+    - 4.917.174
+    - ''
+    - ''
+    - 4.917.174
+    - 4.917.174
+    - 4.917.174
+    - 4.917.174
+  - - '011.04'
+    - Ditjen Kerja Sama Asean
+    - ''
+    - 24.759.914
+    - '100.000'
+    - ''
+    - 24.859.914
+    - 24.884.001
+    - 24.932.410
+    - 25.005.178
+  - - '01'
+    - PELAYANAN UMUM
+    - ''
+    - 24.759.914
+    - '100.000'
+    - ''
+    - 24.859.914
+    - 24.884.001
+    - 24.932.410
+    - 25.005.178
+  - - '01.01'
+    - LEMBAGA EKSEKUTIF DAN LEGISLATIF, MASALAH KEUANGAN DAN FISKAL, SERTA URUSAN LUAR NEGERI
+    - ''
+    - 24.759.914
+    - '100.000'
+    - ''
+    - 24.859.914
+    - 24.884.001
+    - 24.932.410
+    - 25.005.178
+  - - 011.04.AK
+    - Program Peran dan Kepemimpinan Indonesia di bidang Kerja sama Mulltilateral
+    - ''
+    - 18.867.397
+    - ''
+    - ''
+    - 18.867.397
+    - 18.885.690
+    - 18.922.431
+    - 18.977.649
+  - - '6020'
+    - Peningkatan Peran dan Kepemimpinan Indonesia dalam Kerja Sama ASEAN
+    - ''
+    - 18.867.397
+    - ''
+    - ''
+    - 18.867.397
+    - 18.885.690
+    - 18.922.431
+    - 18.977.649
+  - - 011.04.WA
+    - Program Dukungan Manajemen
+    - ''
+    - 5.892.517
+    - '100.000'
+    - ''
+    - 5.992.517
+    - 5.998.311
+    - 6.009.979
+    - 6.027.529
+  - - '1323'
+    - Pengelolaan Keuangan, BMN, Umum dan Organisasi Ditjen Kerja Sama ASEAN
+    - ''
+    - 5.892.517
+    - '100.000'
+    - ''
+    - 5.992.517
+    - 5.998.311
+    - 6.009.979
+    - 6.027.529
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 3
 - page: 40
   first: 6
   last: 27
@@ -4129,7 +4483,7 @@ tables:
     cols: 3
 - page: 41
   first: 6
-  last: 43
+  last: 27
   header: 3
   rows:
   - - KODE
@@ -4311,7 +4665,7 @@ tables:
     cols: 3
 - page: 42
   first: 6
-  last: 28
+  last: 27
   header: 3
   rows:
   - - KODE
@@ -4503,7 +4857,7 @@ tables:
     cols: 3
 - page: 43
   first: 6
-  last: 20
+  last: 16
   header: 3
   rows:
   - - KODE
@@ -4605,7 +4959,7 @@ tables:
     cols: 3
 - page: 45
   first: 6
-  last: 38
+  last: 23
   header: 3
   rows:
   - - KODE
@@ -4787,7 +5141,7 @@ tables:
     cols: 3
 - page: 47
   first: 6
-  last: 23
+  last: 22
   header: 3
   rows:
   - - KODE
@@ -4959,7 +5313,7 @@ tables:
     cols: 3
 - page: 51
   first: 6
-  last: 34
+  last: 21
   header: 3
   rows:
   - - KODE
@@ -5303,7 +5657,7 @@ tables:
     cols: 3
 - page: 53
   first: 6
-  last: 23
+  last: 21
   header: 3
   rows:
   - - KODE
@@ -5647,7 +6001,7 @@ tables:
     cols: 3
 - page: 56
   first: 6
-  last: 16
+  last: 15
   header: 2
   rows:
   - - KODE KEMENTERIAN/LEMBAGA, UNIT ORGANISASI, FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -5735,9 +6089,172 @@ tables:
     col: 6
     rows: 1
     cols: 3
+- page: 57
+  first: 6
+  last: 25
+  header: 2
+  rows:
+  - - KODE
+    - KEMENTERIAN/LEMBAGA, UNIT ORGANISASI, FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
+    - RINCIAN JENIS BELANJA
+    - ''
+    - ''
+    - ''
+    - ''
+    - K P J M
+    - ''
+    - ''
+  - - ''
+    - ''
+    - BELANJA PEGAWAI
+    - BELANJA BARANG
+    - BELANJA MODAL
+    - BANTUAN SOSIAL
+    - JUMLAH
+    - '2025'
+    - '2026'
+    - '2027'
+  - - l
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - '10'
+  - - '013'
+    - KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA RI
+    - 8.123.064.454
+    - 8.375.999.675
+    - 2.128.017.081
+    - ''
+    - 18.627.081.210
+    - 19.076.724.304
+    - 19.545.853.418
+    - 20.047.376.744
+  - - '013.01'
+    - Sekretariat Jenderal
+    - 4.531.700.632
+    - 830.664.508
+    - 49.846.726
+    - ''
+    - 5.412.211.866
+    - 5.587.243.943
+    - 5.778.955.838
+    - 5.988.729.820
+  - - '03'
+    - KETERTIBAN DAN KEAMANAN
+    - 4.531.700.632
+    - 830.664.508
+    - 49.846.726
+    - ''
+    - 5.412.211.866
+    - 5.587.243.943
+    - 5.778.955.838
+    - 5.988.729.820
+  - - '03.03'
+    - PEMBINAAN HUKUM
+    - 4.531.700.632
+    - 830.664.508
+    - 49.846.726
+    - ''
+    - 5.412.211.866
+    - 5.587.243.943
+    - 5.778.955.838
+    - 5.988.729.820
+  - - 013.01.WA
+    - Program Dukungan Manajemen
+    - 4.531.700.632
+    - 830.664.508
+    - 49.846.726
+    - ''
+    - 5.412.211.866
+    - 5.587.243.943
+    - 5.778.955.838
+    - 5.988.729.820
+  - - '1552'
+    - Hubungan Masyarakat, Hukum dan Kerja Sama Kementerian Hukum dan HAM
+    - ''
+    - 7.682.856
+    - ''
+    - ''
+    - 7.682.856
+    - 7.944.207
+    - 8.230.575
+    - 8.543.981
+  - - '1553'
+    - Pengelolaan dan Pembinaan Kepegawaian Kementerian Hukum dan HAM
+    - ''
+    - 95.193.806
+    - ''
+    - ''
+    - 95.193.806
+    - 98.682.998
+    - 102.505.610
+    - 106.689.176
+  - - '1554'
+    - Pengelolaan Keuangan dan Pelaksanaan Anggaran Kementerian Hukum dan HAM
+    - ''
+    - 10.347.630
+    - ''
+    - ''
+    - 10.347.630
+    - 10.699.646
+    - 11.085.342
+    - 11.507.442
+  - - '1555'
+    - Perencanaan, Penganggaran dan Pelaksanaan Program dan dalam Kerangka Pengeluaran Jangka Menengah
+      dan Berbasis Kinerja
+    - ''
+    - 16.818.335
+    - ''
+    - ''
+    - 16.818.335
+    - 17.390.490
+    - 18.017.371
+    - 18.703.435
+  - - '1556'
+    - Pengelolaan Barang Milik Negara Kementerian Hukum dan HAM
+    - ''
+    - 12.024.262
+    - ''
+    - ''
+    - 12.024.262
+    - 12.433.301
+    - 12.881.490
+    - 13.372.008
+  - - '1557'
+    - Pelayanan Ketatausahaan dan Kerumahtanggaan Kementerian Hukum dan HAM
+    - 4.182.186.971
+    - 384.310.986
+    - ''
+    - ''
+    - 4.566.497.957
+    - 4.714.098.132
+    - 4.875.799.550
+    - 5.052.769.975
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 5
+  - row: 0
+    col: 7
+    rows: 1
+    cols: 3
 - page: 58
   first: 6
-  last: 36
+  last: 26
   header: 3
   rows:
   - - KODE
@@ -5929,7 +6446,7 @@ tables:
     cols: 3
 - page: 60
   first: 6
-  last: 37
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -6244,7 +6761,7 @@ tables:
     cols: 3
 - page: 62
   first: 6
-  last: 35
+  last: 23
   header: 3
   rows:
   - - KODE
@@ -6416,7 +6933,7 @@ tables:
     cols: 3
 - page: 63
   first: 6
-  last: 41
+  last: 26
   header: 3
   rows:
   - - KODE
@@ -7195,7 +7712,7 @@ tables:
     cols: 3
 - page: 67
   first: 6
-  last: 40
+  last: 26
   header: 3
   rows:
   - - KODE
@@ -7367,7 +7884,7 @@ tables:
     cols: 3
 - page: 68
   first: 6
-  last: 17
+  last: 14
   header: 3
   rows:
   - - KODE
@@ -7459,7 +7976,7 @@ tables:
     cols: 3
 - page: 70
   first: 6
-  last: 26
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -7641,7 +8158,7 @@ tables:
     cols: 3
 - page: 71
   first: 6
-  last: 43
+  last: 26
   header: 3
   rows:
   - - KODE
@@ -8399,7 +8916,7 @@ tables:
     cols: 3
 - page: 75
   first: 6
-  last: 39
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -8591,7 +9108,7 @@ tables:
     cols: 3
 - page: 76
   first: 6
-  last: 33
+  last: 25
   header: 3
   rows:
   - - KODE
@@ -8985,7 +9502,7 @@ tables:
     cols: 3
 - page: 79
   first: 6
-  last: 26
+  last: 25
   header: 3
   rows:
   - - KODE
@@ -9565,7 +10082,7 @@ tables:
     cols: 3
 - page: 83
   first: 6
-  last: 40
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -9757,7 +10274,7 @@ tables:
     cols: 3
 - page: 84
   first: 6
-  last: 26
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -12794,7 +13311,7 @@ tables:
     cols: 3
 - page: 108
   first: 6
-  last: 35
+  last: 22
   header: 3
   rows:
   - - KODE
@@ -12956,7 +13473,7 @@ tables:
     cols: 3
 - page: 109
   first: 6
-  last: 24
+  last: 23
   header: 2
   rows:
   - - KODE
@@ -13624,7 +14141,7 @@ tables:
     cols: 5
 - page: 115
   first: 6
-  last: 34
+  last: 25
   header: 3
   rows:
   - - KODE
@@ -13879,7 +14396,7 @@ tables:
     cols: 3
 - page: 119
   first: 6
-  last: 26
+  last: 22
   header: 3
   rows:
   - - KODE
@@ -14041,7 +14558,7 @@ tables:
     cols: 3
 - page: 121
   first: 6
-  last: 26
+  last: 21
   header: 3
   rows:
   - - KODE
@@ -14203,7 +14720,7 @@ tables:
     cols: 3
 - page: 122
   first: 6
-  last: 33
+  last: 22
   header: 3
   rows:
   - - KODE
@@ -14375,7 +14892,7 @@ tables:
     cols: 3
 - page: 124
   first: 6
-  last: 32
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -14557,7 +15074,7 @@ tables:
     cols: 3
 - page: 125
   first: 6
-  last: 23
+  last: 22
   header: 3
   rows:
   - - KODE
@@ -14729,7 +15246,7 @@ tables:
     cols: 3
 - page: 126
   first: 6
-  last: 25
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -14992,7 +15509,7 @@ tables:
     cols: 3
 - page: 130
   first: 6
-  last: 26
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -15156,7 +15673,7 @@ tables:
     cols: 3
 - page: 131
   first: 6
-  last: 26
+  last: 25
   header: 3
   rows:
   - - KODE
@@ -15346,7 +15863,7 @@ tables:
     cols: 1
 - page: 132
   first: 6
-  last: 36
+  last: 23
   header: 3
   rows:
   - - KODE
@@ -15518,7 +16035,7 @@ tables:
     cols: 5
 - page: 133
   first: 6
-  last: 25
+  last: 22
   header: 3
   rows:
   - - KODE
@@ -15844,7 +16361,7 @@ tables:
     cols: 3
 - page: 135
   first: 6
-  last: 35
+  last: 22
   header: 3
   rows:
   - - KODE
@@ -16006,7 +16523,7 @@ tables:
     cols: 3
 - page: 136
   first: 6
-  last: 37
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -16350,7 +16867,7 @@ tables:
     cols: 3
 - page: 140
   first: 6
-  last: 24
+  last: 23
   header: 3
   rows:
   - - KODE
@@ -16502,7 +17019,7 @@ tables:
     cols: 3
 - page: 141
   first: 6
-  last: 20
+  last: 18
   header: 3
   rows:
   - - KODE
@@ -16634,7 +17151,7 @@ tables:
     cols: 3
 - page: 144
   first: 6
-  last: 34
+  last: 27
   header: 3
   rows:
   - - KODE
@@ -16820,7 +17337,7 @@ tables:
     cols: 1
 - page: 145
   first: 6
-  last: 26
+  last: 22
   header: 3
   rows:
   - - KODE
@@ -18358,7 +18875,7 @@ tables:
     cols: 3
 - page: 162
   first: 6
-  last: 26
+  last: 25
   header: 3
   rows:
   - - KODE
@@ -18732,7 +19249,7 @@ tables:
     cols: 3
 - page: 164
   first: 6
-  last: 38
+  last: 24
   header: 2
   rows:
   - - KODE
@@ -18914,7 +19431,7 @@ tables:
     cols: 3
 - page: 165
   first: 6
-  last: 25
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -19096,7 +19613,7 @@ tables:
     cols: 3
 - page: 166
   first: 6
-  last: 32
+  last: 25
   header: 3
   rows:
   - - KODE
@@ -19268,7 +19785,7 @@ tables:
     cols: 3
 - page: 167
   first: 6
-  last: 25
+  last: 23
   header: 3
   rows:
   - - KODE
@@ -19556,7 +20073,7 @@ tables:
     cols: 1
 - page: 169
   first: 6
-  last: 27
+  last: 22
   header: 3
   rows:
   - - KODE
@@ -19728,7 +20245,7 @@ tables:
     cols: 3
 - page: 171
   first: 6
-  last: 24
+  last: 23
   header: 3
   rows:
   - - KODE
@@ -20062,7 +20579,7 @@ tables:
     cols: 3
 - page: 173
   first: 6
-  last: 32
+  last: 25
   header: 3
   rows:
   - - KODE
@@ -20244,7 +20761,7 @@ tables:
     cols: 3
 - page: 174
   first: 6
-  last: 37
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -20415,8 +20932,8 @@ tables:
     rows: 1
     cols: 3
 - page: 175
-  first: 7
-  last: 38
+  first: 6
+  last: 23
   header: 2
   rows:
   - - KODE
@@ -20578,7 +21095,7 @@ tables:
     cols: 3
 - page: 176
   first: 6
-  last: 23
+  last: 22
   header: 3
   rows:
   - - KODE
@@ -20720,7 +21237,7 @@ tables:
     cols: 3
 - page: 178
   first: 6
-  last: 38
+  last: 24
   header: 2
   rows:
   - - KODE
@@ -20912,7 +21429,7 @@ tables:
     cols: 3
 - page: 184
   first: 6
-  last: 40
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -21094,7 +21611,7 @@ tables:
     cols: 3
 - page: 185
   first: 6
-  last: 28
+  last: 27
   header: 3
   rows:
   - - KODE
@@ -21276,7 +21793,7 @@ tables:
     cols: 3
 - page: 187
   first: 6
-  last: 24
+  last: 23
   header: 3
   rows:
   - - KODE
@@ -21449,7 +21966,7 @@ tables:
     cols: 3
 - page: 188
   first: 6
-  last: 38
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -21631,7 +22148,7 @@ tables:
     cols: 3
 - page: 191
   first: 6
-  last: 38
+  last: 25
   header: 3
   rows:
   - - KODE
@@ -21823,7 +22340,7 @@ tables:
     cols: 3
 - page: 193
   first: 6
-  last: 25
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -22005,7 +22522,7 @@ tables:
     cols: 3
 - page: 194
   first: 6
-  last: 23
+  last: 22
   header: 3
   rows:
   - - KODE
@@ -22158,7 +22675,7 @@ tables:
     cols: 5
 - page: 197
   first: 6
-  last: 14
+  last: 13
   header: 2
   rows:
   - - KODE KEMENTERIAN/LEMBAGA, UNIT ORGANISASI, FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -22230,7 +22747,7 @@ tables:
     cols: 3
 - page: 198
   first: 6
-  last: 38
+  last: 23
   header: 3
   rows:
   - - KODE
@@ -22412,7 +22929,7 @@ tables:
     cols: 3
 - page: 199
   first: 6
-  last: 35
+  last: 23
   header: 3
   rows:
   - - KODE
@@ -22584,7 +23101,7 @@ tables:
     cols: 3
 - page: 200
   first: 6
-  last: 33
+  last: 21
   header: 3
   rows:
   - - KODE
@@ -22746,7 +23263,7 @@ tables:
     cols: 3
 - page: 202
   first: 6
-  last: 25
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -22928,7 +23445,7 @@ tables:
     cols: 3
 - page: 203
   first: 6
-  last: 35
+  last: 22
   header: 3
   rows:
   - - KODE
@@ -23738,7 +24255,7 @@ tables:
     cols: 3
 - page: 213
   first: 6
-  last: 33
+  last: 21
   header: 3
   rows:
   - - KODE
@@ -23891,7 +24408,7 @@ tables:
     cols: 3
 - page: 214
   first: 6
-  last: 31
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -24255,7 +24772,7 @@ tables:
     cols: 3
 - page: 216
   first: 6
-  last: 28
+  last: 25
   header: 3
   rows:
   - - KODE
@@ -25305,7 +25822,7 @@ tables:
     cols: 3
 - page: 224
   first: 6
-  last: 21
+  last: 20
   header: 3
   rows:
   - - KODE
@@ -25623,7 +26140,7 @@ tables:
     cols: 3
 - page: 226
   first: 6
-  last: 16
+  last: 15
   header: 3
   rows:
   - - KODE
@@ -25715,7 +26232,7 @@ tables:
     cols: 3
 - page: 227
   first: 6
-  last: 27
+  last: 26
   header: 3
   rows:
   - - KODE
@@ -26291,7 +26808,7 @@ tables:
     cols: 3
 - page: 231
   first: 6
-  last: 21
+  last: 20
   header: 3
   rows:
   - - KODE
@@ -26879,7 +27396,7 @@ tables:
     cols: 3
 - page: 236
   first: 6
-  last: 26
+  last: 25
   header: 3
   rows:
   - - KODE
@@ -27375,7 +27892,7 @@ tables:
     cols: 3
 - page: 241
   first: 6
-  last: 25
+  last: 23
   header: 2
   rows:
   - - KODE
@@ -27973,7 +28490,7 @@ tables:
     cols: 3
 - page: 245
   first: 6
-  last: 22
+  last: 21
   header: 3
   rows:
   - - KODE
@@ -28125,7 +28642,7 @@ tables:
     cols: 3
 - page: 246
   first: 6
-  last: 31
+  last: 22
   header: 3
   rows:
   - - KODE
@@ -28469,7 +28986,7 @@ tables:
     cols: 3
 - page: 248
   first: 6
-  last: 25
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -28843,7 +29360,7 @@ tables:
     cols: 3
 - page: 250
   first: 6
-  last: 25
+  last: 24
   header: 2
   rows:
   - - KODE
@@ -30499,7 +31016,7 @@ tables:
     cols: 3
 - page: 261
   first: 6
-  last: 27
+  last: 26
   header: 3
   rows:
   - - KODE
@@ -32475,7 +32992,7 @@ tables:
     cols: 3
 - page: 277
   first: 6
-  last: 26
+  last: 24
   header: 3
   rows:
   - - KODE
@@ -34996,7 +35513,7 @@ tables:
     cols: 3
 - page: 303
   first: 6
-  last: 13
+  last: 11
   header: 2
   rows:
   - - KODE KEMENTERIAN/LEMBAGA, UNIT ORGANISASI, FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -35050,7 +35567,7 @@ tables:
     cols: 3
 - page: 304
   first: 6
-  last: 41
+  last: 28
   header: 3
   rows:
   - - KODE
@@ -35416,7 +35933,7 @@ tables:
     cols: 3
 - page: 306
   first: 6
-  last: 29
+  last: 27
   header: 3
   rows:
   - - KODE
@@ -35683,7 +36200,7 @@ tables:
     cols: 3
 - page: 308
   first: 6
-  last: 40
+  last: 25
   header: 3
   rows:
   - - KODE
@@ -35875,7 +36392,7 @@ tables:
     cols: 3
 - page: 309
   first: 6
-  last: 34
+  last: 21
   header: 3
   rows:
   - - KODE
@@ -36221,7 +36738,7 @@ tables:
     cols: 3
 - page: 311
   first: 6
-  last: 20
+  last: 14
   header: 2
   rows:
   - - KODE KEMENTERIAN/LEMBAGA, UNIT ORGANISASI, FUNGSI, SUB FUNGSI, PROGRAM, KEGIATAN
@@ -36302,7 +36819,7 @@ tables:
     cols: 3
 - page: 313
   first: 6
-  last: 27
+  last: 22
   header: 3
   rows:
   - - KODE
@@ -36465,7 +36982,7 @@ tables:
     cols: 3
 - page: 314
   first: 6
-  last: 17
+  last: 14
   header: 3
   rows:
   - - KODE
@@ -36561,7 +37078,7 @@ tables:
     cols: 1
 - page: 315
   first: 6
-  last: 37
+  last: 23
   header: 3
   rows:
   - - KODE
@@ -36733,7 +37250,7 @@ tables:
     cols: 3
 - page: 316
   first: 6
-  last: 16
+  last: 13
   header: 3
   rows:
   - - KODE
@@ -37261,7 +37778,7 @@ tables:
     cols: 3
 - page: 322
   first: 6
-  last: 24
+  last: 19
   header: 3
   rows:
   - - KODE
@@ -37495,7 +38012,7 @@ tables:
     cols: 3
 - page: 325
   first: 6
-  last: 39
+  last: 25
   header: 3
   rows:
   - - KODE
@@ -38491,7 +39008,7 @@ tables:
     cols: 3
 - page: 332
   first: 6
-  last: 40
+  last: 28
   header: 3
   rows:
   - - KODE
@@ -39789,7 +40306,7 @@ tables:
     cols: 3
 - page: 342
   first: 6
-  last: 40
+  last: 26
   header: 3
   rows:
   - - KODE
@@ -40942,8 +41459,8 @@ tables:
     rows: 1
     cols: 5
 - page: 349
-  first: 7
-  last: 34
+  first: 6
+  last: 24
   header: 2
   rows:
   - - KODE
@@ -41124,8 +41641,8 @@ tables:
     rows: 1
     cols: 3
 - page: 350
-  first: 7
-  last: 17
+  first: 6
+  last: 13
   header: 3
   rows:
   - - KODE
@@ -41206,8 +41723,8 @@ tables:
     rows: 2
     cols: 1
 - page: 351
-  first: 7
-  last: 37
+  first: 6
+  last: 25
   header: 3
   rows:
   - - KODE
@@ -41605,7 +42122,7 @@ tables:
     cols: 3
 - page: 354
   first: 6
-  last: 31
+  last: 25
   header: 2
   rows:
   - - KODE
@@ -42012,7 +42529,7 @@ tables:
     cols: 3
 - page: 357
   first: 6
-  last: 36
+  last: 27
   header: 3
   rows:
   - - KODE
@@ -42347,7 +42864,7 @@ tables:
     cols: 3
 - page: 360
   first: 6
-  last: 35
+  last: 29
   header: 3
   rows:
   - - KODE
@@ -42511,7 +43028,7 @@ tables:
     cols: 3
 - page: 361
   first: 6
-  last: 20
+  last: 17
   header: 3
   rows:
   - - KODE
@@ -43059,7 +43576,7 @@ tables:
     cols: 3
 - page: 367
   first: 6
-  last: 25
+  last: 18
   header: 3
   rows:
   - - KODE 1
@@ -44230,7 +44747,7 @@ tables:
     cols: 2
 - page: 376
   first: 6
-  last: 22
+  last: 21
   header: 3
   rows:
   - - KODE
@@ -44464,7 +44981,7 @@ tables:
     cols: 3
 - page: 378
   first: 6
-  last: 33
+  last: 27
   header: 3
   rows:
   - - KODE
@@ -44772,7 +45289,7 @@ tables:
     cols: 3
 - page: 380
   first: 6
-  last: 20
+  last: 19
   header: 3
   rows:
   - - KODE
@@ -45361,7 +45878,7 @@ tables:
     cols: 3
 - page: 385
   first: 6
-  last: 24
+  last: 23
   header: 3
   rows:
   - - KODE
