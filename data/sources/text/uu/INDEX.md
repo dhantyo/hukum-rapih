@@ -1,6 +1,6 @@
 # UU: stored texts
 
-2,054 of 2,054 files read: ✅ 2,040 · 🟡 14 · 🔴 0 · 🗺️ 0 · ⛔ 0.
+2,055 of 2,055 files read: ✅ 2,041 · 🟡 14 · 🔴 0 · 🗺️ 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (14)
@@ -20,7 +20,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [uu_9_1990](1990/uu_9_1990.txt) · 29 pages · 97.0%: page 19: under 70% of its words known
 - 🟡 [uu_35_2009](2009/uu_35_2009.txt) · 96 pages · 99.2%: page 89: under 70% of its words known
 
-## 2026 (8)
+## 2026 (9)
 
 - ✅ [uu_1_2026](2026/uu_1_2026.txt) · 260 pages · 99.9%
 - ✅ [uu_2_2026](2026/uu_2_2026.txt) · 26 pages · 99.6%
@@ -28,6 +28,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_4_2026](2026/uu_4_2026.txt) · 207 pages · 99.3%
 - ✅ [uu_5_2026](2026/uu_5_2026.txt) · 26 pages · 99.7%
 - ✅ [uu_10_2026](2026/uu_10_2026.txt) · 50 pages · 96.9%
+- ✅ [uu_26_2026](2026/uu_26_2026.txt) · 105 pages · 99.6%
 - ✅ [uu_27_2026](2026/uu_27_2026.txt) · 176 pages · 99.9%
 - ✅ [uu_28_2026](2026/uu_28_2026.txt) · 86 pages · 99.5%
 
