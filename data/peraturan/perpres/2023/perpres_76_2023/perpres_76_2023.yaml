@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_76_2023_2023-11-28.txt
   pasal_count: 13
-  parser_version: 44
+  parser_version: 50
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 84412f3d2bc67d78082cf709c61c17708cc489161942773819e1c848b19a4a56
   extra_pdf_sha256:
@@ -44,7 +44,7 @@ versions:
   ocr_fixed: 23
   ocr_unknown: 8
   checks:
-    version: 4
+    version: 6
     failed: []
     word_coverage: 1.0
     ocr_unknown_rate: 0.0
@@ -124,4 +124,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables with two names in a cell taken out (2027-01-01)
