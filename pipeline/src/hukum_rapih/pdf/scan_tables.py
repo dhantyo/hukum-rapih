@@ -482,7 +482,8 @@ def unmerge(cells: list[Cell], gray: np.ndarray, mask: np.ndarray, look: Look) -
     out = []
     for cell in cells:
         starts = [tops.get(cell.slot.row + k) for k in range(cell.slot.rowspan)]
-        if len(starts) < 2 or None in starts or not (only_numbers(cell.text) or _amount_under_text(cell)):
+        if len(starts) < 2 or None in starts or not (
+                only_numbers(cell.text) or _amount_under_text(cell) or _names_each_row(cell, starts, cells)):
             out.append(cell)
             continue
         parts = [Cell((cell.box[0], top, cell.box[2], bottom), cell.slot._replace(row=cell.slot.row + k, rowspan=1),
@@ -500,6 +501,22 @@ def unmerge(cells: list[Cell], gray: np.ndarray, mask: np.ndarray, look: Look) -
                 return None
         out += parts
     return out
+
+
+def _names_each_row(cell: Cell, starts: list[int], cells: list[Cell]) -> bool:
+    """The cell has print for each row it reaches over, level with an amount of that row: names run
+    together for a gap in their ruling (2027-01-01: Perpres 104/2021 had "Kab. Mimika Kab. Nabire").
+    The name of a merged cell stands in its middle, level with none or one."""
+    for k, (top, bottom) in enumerate(pairwise([*starts, cell.box[3]])):
+        names = [box for box, _ in cell.lines if top <= (box[1] + box[3]) / 2 < bottom]
+        amounts = [(box[1] + box[3]) / 2 for other in cells if other.slot.row == cell.slot.row + k and other.slot.rowspan == 1
+                   for box, text in other.lines if is_amount(text)]
+        if not names or not amounts:
+            return False
+        levels = ((names[0][1] + names[0][3]) / 2, (min(b[1] for b in names) + max(b[3] for b in names)) / 2)
+        if not any(abs(level - amount) <= LINE_LEVEL / 2 for level in levels for amount in amounts):
+            return False
+    return True
 
 
 def _amount_under_text(cell: Cell) -> bool:

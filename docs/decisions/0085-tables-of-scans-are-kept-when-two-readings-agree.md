@@ -20,6 +20,9 @@ their columns run together ("4. Jepang b. Ngurah Rai, Bali" in Perpres 69/2015).
   stand; a line over several cells is cut by how much print each has, or the cells are read one by one.
   Every cell is still read by itself as well: where that gives a number of as many digits but other
   ones, the table stays as lines.
+- **A cell over several rows is cut when its print stands level with an amount in each of them**: names
+  run together at a gap in their ruling (2027-01-01: 148 cells, "Kab. Mimika Kab. Nabire" in Perpres
+  104/2021). The name of a merged cell stands in the middle of its rows.
 - **A slanted page is straightened first**, by the slope of its rulings (`straighten`): the borders of a
   row lie at the height of the next row's across such a page.
 - **A sliver of a ruling at a cell's side is wiped before the cell is read** (`_print_of`). The number

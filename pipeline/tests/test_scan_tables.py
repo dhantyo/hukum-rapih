@@ -290,13 +290,30 @@ def test_what_stands_on_one_printed_line_is_one_row(words):
     assert scan_tables.split_rows([cell], lambda c: [])
 
 
-@pytest.mark.parametrize(("shade", "names"), [(215, ["Sekretariat", "Pembinaan"]), (255, ["Sekretariat Pembinaan", ""])])
-def test_a_faint_ruling_parts_two_names_that_a_merged_cell_holds_together(shade, names):    # 2026-12-28: UU 18/2023
-    gray, shades = _page({**CELLS, (2, 2): "787.602"})
-    gray[YS[2]:YS[2] + 4, XS[1] + 6:XS[2] - 2] = shade
-    stored = ["KODE URAIAN JUMLAH", "1 Sekretariat 2.998.606.225", "2 Pembinaan 787.602", "3 Pengawasan 692.736.585"]
-    [table] = read_scan(gray, stored, 1, _reader(shades))
-    assert [row[1] for row in table.rows[1:3]] == names
+@pytest.mark.parametrize(("shade", "parted"), [(215, True), (240, False)])
+def test_a_ruling_too_pale_for_the_mask_parts_a_cell(shade, parted):              # 2026-12-28: UU 18/2023
+    gray = np.full((600, 900), 255, np.uint8)
+    gray[300:304, 100:800] = shade
+    mask = np.zeros_like(gray)
+    assert bool(scan_tables.with_faint(gray, mask, [(100, 200, 800, 400)])[302, 450]) is parted
+
+
+@pytest.mark.parametrize(("names", "shown"), [
+    ([("Kab. Mimika", 410), ("Kab. Nabire", 470)], ["Kab. Mimika", "Kab. Nabire"]),       # 2027-01-01: Perpres 104/2021
+    ([("Pusat Pertumbuhan", 428), ("Kelautan", 456)], ["Pusat Pertumbuhan Kelautan"]),   # one name in the middle of two rows
+])
+def test_names_level_with_their_amounts_are_rows_of_their_own(names, shown):
+    def line(text, left, top):
+        return ((left, top, left + 200, top + 26), text)
+
+    gray, mask = np.full((600, 900), 255, np.uint8), np.zeros((600, 900), np.uint8)
+    for text, top in names:
+        gray[top:top + 26, 110:110 + 12 * len(text)] = 0
+    cells = [scan_tables.Cell((100, 400, 480, 520), scan_tables.Slot(0, 0, 2, 1), [line(text, 110, top) for text, top in names]),
+             scan_tables.Cell((500, 400, 800, 458), scan_tables.Slot(0, 1, 1, 1), [line("7.940.963", 510, 410)]),
+             scan_tables.Cell((500, 462, 800, 520), scan_tables.Slot(1, 1, 1, 1), [line("4.371.768", 510, 470)])]
+    apart = scan_tables.unmerge(cells, gray, mask, lambda cell: [])
+    assert [cell.text for cell in apart if cell.slot.col == 0] == shown
 
 
 def test_marks_as_small_as_specks_are_dashes_only_where_they_stand_under_each_other():   # 2026-12-28: UU 18/2023
