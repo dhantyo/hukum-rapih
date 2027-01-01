@@ -50,7 +50,7 @@ def _reader(shades: dict[int, str]):
             ys, xs = np.nonzero(cv2.dilate(inside, np.ones((3, 3), np.uint8)))
             if len(xs) and text != "-":              # fewer: a blur's edge in an enlarged cell
                 scale = (np.ptp(ys) + 1) / 30
-                yield (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())), text[:round((np.ptp(xs) + 5 * scale) / 12 / scale)]
+                yield (xs.min() + 0.4, ys.min() + 0.3, xs.max() - 0.4, ys.max() - 0.3), text[:round((np.ptp(xs) + 5 * scale) / 12 / scale)]
     return read
 
 

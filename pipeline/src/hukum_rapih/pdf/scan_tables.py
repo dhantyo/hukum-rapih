@@ -708,7 +708,7 @@ def read_scan(gray: np.ndarray, stored: list[str], number: int, read: Read) -> l
     if not stored:
         return []
     level = straighten(gray)
-    page = [(box, text) for box, text in read(level)]
+    page = [(tuple(round(v) for v in box), text) for box, text in read(level)]      # the OCR gives fractions
     # on a slanted page the stored rows run pieces of neighbouring lines together
     printed = stored if level is gray else [" ".join(t for _, t in sorted(line)) for line in _levels(page)]
 
@@ -721,7 +721,7 @@ def read_scan(gray: np.ndarray, stored: list[str], number: int, read: Read) -> l
         return table if agrees(table, stored[first:last + 1], printed) else None
 
     mask = rulings(level)
-    library = [[Cell(_inset(box), Slot(*place)) for box, place in grid] for grid in grids(level) if len(grid) >= MIN_CELLS]
+    library = [[Cell(_inset(box), Slot(*place)) for box, place in found] for found in grids(level) if len(found) >= MIN_CELLS]
     passed = [tried(cells, mask, page) or tried(cells, mask, None) for cells in library]
     for sight in (PLAIN, KEEN):
         mask = rulings(level, sight.pale)
