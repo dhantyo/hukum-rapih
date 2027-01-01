@@ -1,6 +1,63 @@
 id: uu_3_2021_3
 sha256: d260b77731a82b74901e5f5b9afafc96b3d290e19868808bfeb6e4230958e858
 tables:
+- page: 14
+  first: 25
+  last: 26
+  header: 0
+  rows:
+  - - IV. Kenaikan/Penurunan (II - II)
+    - 192.247.496.355
+    - (347.032.469.038)
+  - - V. Saldo Akhir (| + IV) a
+    - 1.220.126.090.533
+    - 1.027.878.594.178
+  spans: []
+- page: 15
+  first: 5
+  last: 12
+  header: 0
+  rows:
+  - - 'No'
+    - Pengusaka
+    - Reimbursement PPN
+    - Bonus Produksi
+    - Milai
+  - - '1.'
+    - PT Partamina Geothermal Energi (Parsero)
+    - 175.882.676.409
+    - 48.447.537.322
+    - 224.330.213.731
+  - - '2.'
+    - Star Energy Geothermial Salak, Ltd
+    - 310.438.829.715
+    - 5.205.416.816
+    - 315.644.246.331
+  - - '3.'
+    - Star Energy Geothermal Darajat II, Ltl
+    - 259.188.490.318
+    - 3.007.583.562
+    - 262.196.073.880
+  - - '4.'
+    - Star Energy Geothermal Wayang Windu, Ltd
+    - 376.704.935.577
+    - 3.337.387.596
+    - 380.042.323.173
+  - - '5.'
+    - PT. Geo Dipa Energy (Persero)
+    - 23.082.537.027
+    - 14.830.696.381
+    - 37.913.233.408
+  - - Jumlah*)
+    - ''
+    - 1.145.297.469.046
+    - 74.828.621.477
+    - 1.220.126.090.523
+  spans:
+  - row: 6
+    col: 0
+    rows: 1
+    cols: 2
 - page: 15
   first: 29
   last: 46
@@ -384,6 +441,24 @@ tables:
   - - Jumlah
     - '2.331'
   spans: []
+- page: 33
+  first: 33
+  last: 42
+  header: 0
+  rows:
+  - - Sisa Aset Properti eks BPPN yang perlu ditelusuri (TA 2013)
+    - '626'
+    - 400.289.684.383,89
+  - - Sisa Aset Properti eks BPPN yang perlu ditelusuri (TA 2014)
+    - '358'
+    - 122.069.231.521
+  - - Sisa Aset Properti eks BPPN yang perlu ditelusuri (TA 2015)
+    - '272'
+    - 85.328.090.117
+  - - Sisa Aset Properti eks BPPN yang perlu ditelusuri (TA 2020)
+    - '248'
+    - 73.615.607.202
+  spans: []
 - page: 55
   first: 35
   last: 41
@@ -714,7 +789,7 @@ tables:
   rows:
   - - Uraian
     - Tahun 2020 (Audited) I
-    - tahun 2019 (Audited)
+    - • (ahun 2019 (Audited)
   - - Pendapatan PPh Minyak Bumi
     - 10.767.293.105.466
     - 24.476.377.046.788
@@ -790,7 +865,7 @@ tables:
   - - ''
     - Uraian
     - ''
-    - tahun 2020 (Audited)
+    - Tahun 2020 (Audited)
     - Tahun 2019 (Audited)
   - - Pendapatan PPN Dalam Negeri
     - ''
@@ -861,9 +936,9 @@ tables:
   last: 13
   header: 0
   rows:
-  - - Uralar
-    - •ahun 2020 (Auditeay
-    - • rahun 2019 (Audited)
+  - - Uraian
+    - Tahun 2020 (Audited)
+    - Tahun 2019 (Audited)
   - - Pendapatan PBB Perkebunan
     - 2.875.110.174.042
     - 2.679.871.714.018
@@ -873,10 +948,10 @@ tables:
   - - Pendapatan PBB Pertambangan Mineral dan Batubara
     - 3.624.067.977.841
     - 3.488.813.971.721
-  - - Pendapatan PBB Pertambangan Minyak Bumi dan Gas Bumi Pendapatan PBB Pertambangan Panas Bumi
+  - - Pendapatan PBB Pertambangan Minyak Bumi dan Gas Bumi
     - 14.020.848.448.733
     - 14.254.853.341.298
-  - - ''
+  - - Pendapatan PBB Pertambangan Panas Bumi
     - 453.101.854.619
     - 368.605.843.245
   - - Pendapatan PBB Lainnya
@@ -885,19 +960,15 @@ tables:
   - - Jumlah
     - 21.873.478.094.366
     - 21.627.658.921.437
-  spans:
-  - row: 4
-    col: 0
-    rows: 2
-    cols: 1
+  spans: []
 - page: 79
   first: 5
   last: 14
   header: 0
   rows:
-  - - traian
+  - - Uraian
     - Tahun 2020 (Audited)
-    - • Tahun 2019 (Audited)
+    - Tahun 2019 (Audited)
   - - Pendapatan Bea Materai
     - 1.451.068.784.948
     - 1.480.547.017.178
@@ -933,11 +1004,11 @@ tables:
   rows:
   - - Uraian
     - Kahun 2020 (Audited)
-    - Tahun 2019 (Audited)
-  - - Pendapatan Bea Keluar Pendapatan Denda Administrasi Bea Keluar
+    - I Tahun 2019 (Audited)
+  - - Pendapatan Bea Keluar
     - 4.039.312.741.098
     - 3.431.785.216.838
-  - - ''
+  - - Pendapatan Denda Administrasi Bea Keluar
     - 972.895.569
     - 373.535.431
   - - Pendapatan Bunga Bea Keluar
@@ -946,11 +1017,28 @@ tables:
   - - Jumlah
     - 4.052.791.964.188
     - 3.432.159.153.269
-  spans:
-  - row: 1
-    col: 0
-    rows: 2
-    cols: 1
+  spans: []
+- page: 82
+  first: 24
+  last: 29
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2020 (Audited)
+    - Tahun 2019 (Audited)
+  - - Pendapatan Bagian Pemerintah atas Laba BUMN
+    - 44.598.740.807.393
+    - 50.629.562.819.999
+  - - Pendapatan dari KND Lainnya
+    - 21.481.610.487.738
+    - 30.091.907.824.703
+  - - Pendapatan Penyesuaian Nilai Investasi
+    - 104.214.490.130.849
+    - 156.689.413.217.400
+  - - Jumlah
+    - 170.294.841.425.980
+    - 237.410.883.862.102
+  spans: []
 - page: 86
   first: 31
   last: 45
@@ -1234,25 +1322,32 @@ tables:
     - 277.233.309.943.610
   spans: []
 - page: 97
-  first: 12
+  first: 9
   last: 20
   header: 0
   rows:
+  - - Akun
+    - Uraian
+    - Tahun 2020 (Audited
+    - Tahun 2019 (Audited
+  - - '542111'
+    - Beban Pembayaran Discount Surat Perbendaharaan Negara
+    - 1.742.915.185.000
+    - 3.353.190.803.000
   - - '542121'
     - Beban Pembayaran Discount Obligasi Negara
     - 3.918.914.715.768
     - 3.274.832.902.500
   - - '542141'
-    - Beban Pembayaran Discount Obligasi Negara Valas Beban Pembayaran Discount SBSN -Jangka Panjang Beban
-      Pembayaran Discount Surat Perbendaharaan Negara Syariah
+    - Beban Pembayaran Discount Obligasi Negara Valas
     - 394.554.456.100
     - 373.544.996.000
   - - '545111'
-    - ''
+    - Beban Pembayaran Discount SBSN -Jangka Panjang
     - 1.703.892.389.373
     - 1.123.099.682.600
   - - '545131'
-    - ''
+    - Beban Pembayaran Discount Surat Perbendaharaan Negara Syariah
     - 600.422.875.000
     - 1.527.970.567.000
   - - Jumlah
@@ -1260,11 +1355,7 @@ tables:
     - 8.360.699.621.241
     - 9.652.638.951.100
   spans:
-  - row: 1
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 4
+  - row: 6
     col: 0
     rows: 1
     cols: 2
@@ -1274,7 +1365,7 @@ tables:
   header: 0
   rows:
   - - Uraian
-    - rahun 2020 (Audited)
+    - •ahun 2020 (Audited)
     - Tahun 2019 (Audited)
   - - Beban Subsidi Minyak Solar
     - 13.992.009.748.310
@@ -1288,16 +1379,16 @@ tables:
   - - Beban Subsidi Listrik
     - 47.988.113.661.517
     - 51.711.774.354.480
-  - - Beban Subsidi Pupuk Beban Subsidi PPh-DTP
+  - - Beban Subsidi Pupuk
     - 26.045.775.388.134
     - 29.975.667.317.918
-  - - ''
+  - - Beban Subsidi PPh-DTP
     - '-'
     - 10.557.240.293.147
-  - - Beban Subsidi BM-DTP Beban Subsidi PT KAl
+  - - Beban Subsidi BM-DTP
     - '-'
     - 354.326.302.000
-  - - ''
+  - - Beban Subsidi PT KAl
     - 2.887.184.259.086
     - 2.316.457.506.279
   - - Beban Subsidi PT PELNI
@@ -1333,50 +1424,78 @@ tables:
   - - Beban Subsidi Imbal Jasa Penjaminan KUR
     - '-'
     - 4.699.315.947
-  - - Beban Subsidi Listrik-Penanganan Pandemi Covid-19 Beban Subsidi Bantuan Uang Muka Perumahan-Penanganan
-      Pandemi Covid-19
+  - - Beban Subsidi Listrik-Penanganan Pandemi Covid-19
     - 12.267.506.577.246
     - '-'
-  - - ''
+  - - Beban Subsidi Bantuan Uang Muka Perumahan-Penanganan Pandemi Covid-19
     - 367.038.000.000
     - '-'
   - - Beban Subsidi Bunga KPR-Penanganan Pandemi Covid-19
     - 115.747.765.525
     - '-'
-  spans:
-  - row: 5
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 7
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 20
-    col: 0
-    rows: 2
-    cols: 1
+  spans: []
 - page: 99
-  first: 38
+  first: 37
   last: 43
   header: 0
   rows:
+  - - ''
+    - Uraiar
+    - ''
+    - ''
+    - ahun 2020 (Audited) I
+    - Tahun 2019 (Audited)
   - - Beban Hibah kepada Pemerintah Luar Negeri
+    - ''
+    - ''
+    - ''
     - 29.411.577.792
     - 234.274.387.286
   - - Beban Hibah kepada Pemerintah Daerah
+    - ''
+    - ''
+    - ''
     - 3.981.718.191.660
     - 6.241.521.667.087
   - - Beban Hibah kepada Pemerintah dalam Rangka Pemulihan Ekonomi Nasional
+    - ''
+    - ''
+    - ''
     - 1.787.401.112.712
     - '-'
-  - - Baban Hibah Lainnya
-    - 129.939.658
+  - - Beban Hibah Lainnya
+    - ''
+    - ''
+    - ''
+    - 129.939.658 1
     - 411.231.836
   - - Jumlah
-    - 5.798.660.821.822
-    - 6.476.207.286,209
-  spans: []
+    - ''
+    - ''
+    - ''
+    - 5.798.660.821.822 8.
+    - 6.476.207.286.209
+  spans:
+  - row: 1
+    col: 0
+    rows: 1
+    cols: 3
+  - row: 2
+    col: 0
+    rows: 1
+    cols: 3
+  - row: 3
+    col: 0
+    rows: 1
+    cols: 3
+  - row: 4
+    col: 0
+    rows: 1
+    cols: 3
+  - row: 5
+    col: 0
+    rows: 1
+    cols: 3
 - page: 101
   first: 21
   last: 30
@@ -1494,6 +1613,54 @@ tables:
     - 87.032.902.063.295
     - 104.713.947.999.521
   spans: []
+- page: 104
+  first: 3
+  last: 22
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2020 (Audited)
+    - Tahun 2019 (Audited)
+  - - Beban Dana Tunjangan Profesi Guru PNSD (TPG)
+    - 52.333.831.058.494
+    - 52.001.837.749.380
+  - - Beban Dana Tunjangan Khusus Guru PNSD di Daerah Khusus
+    - 995.067.035.767
+    - 1.977.231.267.885
+  - - Beban Dana Tambahan Penghasilan Guru Pegawai Negeri Sipil Daerah
+    - 168.035.770.138
+    - 463.968.756.915
+  - - Beban Dana Bantuan Operasional Sekolah (BOS)
+    - 51.413.477.330.782
+    - 49.200.273.626.885
+  - - Beban Dana Bantuan Operasional Kesehatan
+    - 10.834.908.476.291
+    - 9.729.473.301.595
+  - - Beban Dana Bantuan Operasional Keluarga Berencana
+    - 1.638.121.587.819
+    - 1.723.241.760.092
+  - - Beban Dana Peningkatan Kapasitas Koperasi
+    - 168.829.475.417
+    - 193.663.883.050
+  - - Beban Dana Pelayanan Administrasi Kependudukan
+    - 858.464.679.519
+    - 867.822.995.199
+  - - Beban Dana Bantuan Operasional Penyelenggaraan PAUD (BOP-PAUD)
+    - 3.665.172.473.990
+    - 3.659.144.963.421
+  - - Beban Dana Bantuan Operasional Penyelenggaraan Kesetaraan
+    - 1.096.715.820.783
+    - 1.167.549.190.102
+  - - Beban Dana Bantuan Operasional Penyelenggaraan Museum dan Taman Budaya
+    - 115.348.463.502
+    - 127.476.500.000
+  - - Beban Dana Pelayanan Kepariwisataan
+    - 126.754.437.032
+    - 210.693.561.000
+  - - Jumlah
+    - 123.414.726.609.534
+    - 121.322.377.555.524
+  spans: []
 - page: 106
   first: 27
   last: 45
@@ -1501,7 +1668,7 @@ tables:
   rows:
   - - Uraian
     - Tahun 2020 (Audited)
-    - Tahun 2019 (Audited)
+    - • Tahun 2019 (Audited)
   - - Beban Cadangan Beras Pemerintah
     - 2.583.365.569.008
     - 880.895.042.614
@@ -1514,10 +1681,10 @@ tables:
   - - Beban Ongkos Angkut Beras PNS Distrik Pedalaman Papua
     - 108.794.852.646
     - 103.520.762.425
-  - - Beban Karena Rugi Selisih Kurs dalam Pengelolaan Rekening Milik BUN Beban Lain-Lain BUN Lainnya
+  - - Beban Karena Rugi Selisih Kurs dalam Pengelolaan Rekening Milik BUN
     - 543.291.772.307
     - 635.037.508.668
-  - - ''
+  - - Beban Lain-Lain BUN Lainnya
     - 12.315.017.585.414
     - '-'
   - - Beban Lain-lain Penanganan Pandemi Covid-19
@@ -1538,11 +1705,7 @@ tables:
   - - Beban Pihak Ketiga Panas Bumi -Penggantian Bonus Produksi
     - 91.134.138.274
     - 82.064.311.148
-  spans:
-  - row: 5
-    col: 0
-    rows: 2
-    cols: 1
+  spans: []
 - page: 107
   first: 3
   last: 7
@@ -1586,22 +1749,22 @@ tables:
     - ''
     - 13.644.871.210.388
     - 13.351.596.641.309
-  - - Beban Penyusutan Jalan dan Jembatan Beban Penyusutan Irigasi
+  - - Beban Penyusutan Jalan dan Jembatan
     - ''
     - ''
     - 77.186.614.118.471
     - 90.457.968.883.373
-  - - ''
+  - - Beban Penyusutan Irigasi
     - ''
     - ''
     - 25.113.271.980.801
     - 34.388.148.666.323
-  - - Beban Penyusutan Jaringan Beban Penyusutan Aset Tetap Lainnya
+  - - Beban Penyusutan Jaringan
     - ''
     - ''
     - 1.646.796.632.170
     - 2.053.072.972.453
-  - - ''
+  - - Beban Penyusutan Aset Tetap Lainnya
     - ''
     - ''
     - 1.590.074.606.977
@@ -1646,13 +1809,12 @@ tables:
     - ''
     - '-'
     - '-'
-  - - Beban Penyusutan Aset Tetap yang Tidak Digunakan dalam Operasional Pemerintah Beban Penyusutan Aset
-      yang Berasal dari Kontraktor Kontrak Kerja Sama
+  - - Beban Penyusutan Aset Tetap yang Tidak Digunakan dalam Operasional Pemerintah
     - ''
     - ''
     - 1.907.313.279.869
     - 2.782.722.791.815
-  - - ''
+  - - Beban Penyusutan Aset yang Berasal dari Kontraktor Kontrak Kerja Sama
     - ''
     - ''
     - 26.191.320.007.615
@@ -1682,11 +1844,19 @@ tables:
     cols: 3
   - row: 4
     col: 0
-    rows: 2
+    rows: 1
+    cols: 3
+  - row: 5
+    col: 0
+    rows: 1
     cols: 3
   - row: 6
     col: 0
-    rows: 2
+    rows: 1
+    cols: 3
+  - row: 7
+    col: 0
+    rows: 1
     cols: 3
   - row: 8
     col: 0
@@ -1722,7 +1892,11 @@ tables:
     cols: 3
   - row: 16
     col: 0
-    rows: 2
+    rows: 1
+    cols: 3
+  - row: 17
+    col: 0
+    rows: 1
     cols: 3
   - row: 18
     col: 0
@@ -1739,7 +1913,7 @@ tables:
   rows:
   - - Uraian
     - —tahun 2020 (Audited)
-    - Tahun 2019 (Audited)
+    - II Tahun 2019 (Audited)
   - - Beban Penyisihan Piutang Tidak Tertagih - Piutang PPh Migas
     - '38.896'
     - '-'
@@ -1755,11 +1929,10 @@ tables:
   - - Beban Penyisihan Piutang Tidak Tertagih - Piutang PBB dan BPHTB
     - 1.818.411.959.141
     - 3.019.767.987.122
-  - - Beban Penyisihan Piutang Tidak Tertagih - Piutang Cukai dan Bea Materai Beban Penyisihan Piutang
-      Tidak Tertagih - Piutang Pajak Lainnya
+  - - Beban Penyisihan Piutang Tidak Tertagih - Piutang Cukai dan Bea Materai
     - 47.164.005.949
     - 9.471.191.328
-  - - ''
+  - - Beban Penyisihan Piutang Tidak Tertagih - Piutang Pajak Lainnya
     - 511.584.224.822
     - 594.489.740.229
   - - Beban Penyisihan Piutang Tidak Tertagih - Piutang Pajak Perdagangan Internasional
@@ -1774,11 +1947,7 @@ tables:
   - - Beban Penyisihan Piutang Tidak Tertagih - Bagian Lancar Piutang Pemberian Pinjaman
     - 364.301.183.075
     - (1.823.598.864.031)
-  spans:
-  - row: 6
-    col: 0
-    rows: 2
-    cols: 1
+  spans: []
 - page: 111
   first: 20
   last: 31
@@ -1831,6 +2000,51 @@ tables:
   - - Jumlah
     - 15.930.051.895.610
     - 6.376.631.896.948
+  spans: []
+- page: 113
+  first: 10
+  last: 24
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2020 (Audited)
+    - Tahun 2019 (Audited)
+  - - Pendapatan BLU Lainnya
+    - 68.947.505.785
+    - 60.296.406.733
+  - - Pendapatan dari Penerimaan Klaim Asuransi BMN
+    - 4.821.299.061
+    - 4.950.810.289
+  - - Pendapatan dari Selisih Kurs
+    - 1.843.487.181.965
+    - 12.531.024.709
+  - - Pendapatan Penyelesaian Ganti Kerugian Negara
+    - 33.071.130.987
+    - 45.492.863.731
+  - - Penerimaan Kembali Belanja Tahun Anggaran yang Lalu I
+    - 2.424.633.478.019
+    - 5.239.509.424.727
+  - - Penerimaan Kembali Belanja Tahun Anggaran yang Lalu II
+    - 176.625.321.942
+    - 172.806.638.038
+  - - Pendapatan Setoran Sisa Utang dari Pensiunan
+    - 18.033.647.648
+    - 24.218.407.398
+  - - Pendapatan Selisih Kurs yang Belum Terealisasi
+    - 17.818.255.957.464
+    - 74.723.098.430.575
+  - - Pendapatan Penyesuaian Lainnya
+    - 4.253.083.286.888
+    - 92.742.711.721
+  - - Pendapatan Perolehan Aset Lainnya
+    - 19.564.631.485.724
+    - 25.461.150.481.941
+  - - Pendapatan Penyesuaian Nilai Persediaan
+    - 8.415.130.671.125
+    - 19.914.934.665.817
+  - - Jumlah
+    - 54.620.720.966.608
+    - 125.751.731.865.679
   spans: []
 - page: 118
   first: 4
@@ -2039,36 +2253,31 @@ tables:
   - - Uraian
     - TA 2020 (Audited)
     - TA 2019 (Audited)
-  - - Pendapatan PPN Dalam Negeri Pendapatan PPN Impor Pendapatan PPN Lainnya Pendapatan PPnBM Dalam Negeri
-      Pendapatan PPnBM Impor Pendapatan PPnBM Lainnya
+  - - Pendapatan PPN Dalam Negeri
     - 298.670.175.293.033
     - 344.440.292.858.365
-  - - ''
+  - - Pendapatan PPN Impor
     - 140.453.213.447.920
     - 171.368.962.616.010
-  - - ''
+  - - Pendapatan PPN Lainnya
     - 713.064.561.571
     - 162.381.392.806
-  - - ''
+  - - Pendapatan PPnBM Dalam Negeri
     - 5.554.000.093.959
     - 10.847.390.983.819
-  - - ''
+  - - Pendapatan PPnBM Impor
     - 3.000.581.915.947
     - 4.725.154.762.635
-  - - ''
+  - - Pendapatan PPnBM Lainnya
     - 809.312.322
     - 33.111.241.396
-  - - Pendapatan PPN Ditangqung Pemerintah
+  - - Pendapatan PPN Ditanggung Pemerintah
     - 1.936.218.632.936
     - '-'
   - - Jumlah Pendapatan PPN dan PPnBM
     - 450.328.063.257.688
     - 531.577.293.855.031
-  spans:
-  - row: 1
-    col: 0
-    rows: 5
-    cols: 1
+  spans: []
 - page: 125
   first: 7
   last: 14
@@ -2209,13 +2418,13 @@ tables:
   - - Uraian
     - TA 2020 (Audited)
     - TA 2019 (Audited)
-  - - Belanja Barang Belanja Jasa Belanja Pemeliharaan
+  - - Belanja Barang
     - 154.711.094.977.522
     - 131.972.860.461.463
-  - - ''
+  - - Belanja Jasa
     - 31.719.971.475.536
     - 32.584.478.436.045
-  - - ''
+  - - Belanja Pemeliharaan
     - 38.090.179.431.346
     - 36.134.531.242.498
   - - Belanja Perjalanan
@@ -2230,11 +2439,7 @@ tables:
   - - Jumlah Belanja Barang
     - 422.338.225.598.487
     - 334.418.207.630.784
-  spans:
-  - row: 1
-    col: 0
-    rows: 3
-    cols: 1
+  spans: []
 - page: 130
   first: 3
   last: 16
@@ -2258,18 +2463,13 @@ tables:
   - - Belanja Pembayaran Loss On Bond Redemption
     - '-'
     - 383.890.000.000
-  - - Belanja Pembayaran Discount Surat Berharga Syariah Negara Jumlah Belanja Pembayaran Bunga atas Utang
-      DN
+  - - Belanja Pembayaran Discount Surat Berharga Syariah Negara
     - 7.928.023.941.373
     - 3.388.493.490.600
-  - - ''
+  - - Jumlah Belanja Pembayaran Bunga atas Utang DN
     - 297.154.737.528.797
     - 254.075.967.998.852
-  spans:
-  - row: 6
-    col: 0
-    rows: 2
-    cols: 1
+  spans: []
 - page: 131
   first: 11
   last: 15
@@ -2278,24 +2478,19 @@ tables:
   - - Uraian
     - TA 2020 (Audited)
     - TA 2019 (Audited)
-  - - Belanja Hibah Kepada Pemerintah Luar Negeri Belanja Hibah Kepada Pemerintah Daerah Belanja Hibah
-      Lainnya
+  - - Belanja Hibah Kepada Pemerintah Luar Negeri
     - 29.411.577.792
     - 234.274.387.286
-  - - ''
+  - - Belanja Hibah Kepada Pemerintah Daerah
     - 6.246.365.438.842
     - 6.241.521.667.087
-  - - ''
+  - - Belanja Hibah Lainnya
     - 130.909.594
     - 409.607.672
   - - Jumlah Belanja Hibah
     - 6.275.907.926.228
     - 6.476.205.662.045
-  spans:
-  - row: 1
-    col: 0
-    rows: 3
-    cols: 1
+  spans: []
 - page: 132
   first: 3
   last: 12
@@ -2332,6 +2527,33 @@ tables:
     - 120.035.189.519.041
     - 11.699.746.548.649
   spans: []
+- page: 133
+  first: 39
+  last: 45
+  header: 0
+  rows:
+  - - Uraian
+    - mTA 2020 (Audit ed)
+    - Il TA 2019 (Audit ed)
+  - - Dana Otonomi Khusus Aceh
+    - 7.555.278.348.000
+    - 8.357.471.654.000
+  - - Dana Otonomi Khusus Papua
+    - 7.999.969.920.000
+    - 8.674.676.695.000
+  - - Dana Otonomi Khusus Papua Barat
+    - 4.001.479.428.000
+    - 3.947.794.959.000
+  - - Dana Keistimewaan Daerah Istimewa Yogyakarta
+    - 1.320.000.000.000
+    - 1.200.000.000.000
+  - - Dana Insentif Daerah
+    - 18.455.285.206.000
+    - 9.694.447.489.000
+  - - Jumlah
+    - 39.332.012.902.000
+    - 31.874.390.797.000
+  spans: []
 - page: 134
   first: 43
   last: 46
@@ -2351,6 +2573,24 @@ tables:
     - (225.929.135.037.521)
   spans: []
 - page: 135
+  first: 13
+  last: 17
+  header: 0
+  rows:
+  - - Uraian
+    - tA 2020 (Audit ed)
+    - TA 2019 (Audit ed)
+  - - Pendipatan dari Penindahtanganan BMN
+    - 281.310.250.571
+    - 341.531.328.482
+  - - Pendpatan atas Penglolaan BMN dan Kekayaan Negaa dari Pengbla Barang
+    - 853.626.200
+    - 4.499.504.300
+  - - Jumla h Penerima an Pengelol aan dan Penjuala n BMN
+    - 282.163.876.771
+    - 346.030.832.782
+  spans: []
+- page: 135
   first: 29
   last: 36
   header: 0
@@ -2358,27 +2598,22 @@ tables:
   - - Ur aian
     - TA 2020 (Audited
     - TA 2019 (Audited
-  - - Penerimaan Hasil Penjualan/Penyelesaian Aset eks BPPN Penerimaan Hasil Penjualan/Penyelesaian Aset
-      Bekas Milik Eks Bank Dalam Likuidasi (BDL) Jumla h Hasil Penjuala n Aset Program Res trukturi sasi
+  - - Penerimaan Hasil Penjualan/Penyelesaian Aset eks BPPN
     - 259.445.722.509
     - 169.188.403.022
-  - - ''
+  - - Penerimaan Hasil Penjualan/Penyelesaian Aset Bekas Milik Eks Bank Dalam Likuidasi (BDL)
     - 40.078.986.901
     - 10.793.752.140
-  - - ''
+  - - Jumla h Hasil Penjuala n Aset Program Res trukturi sasi
     - 299.524.709.410
     - 179.982.155.162
-  spans:
-  - row: 1
-    col: 0
-    rows: 3
-    cols: 1
+  spans: []
 - page: 136
   first: 12
   last: 19
   header: 0
   rows:
-  - - Ura an
+  - - Ura
     - TA 2020 (Audited)
     - TA 2019 (Audited)
   - - Belanja Modal Tanah
@@ -2780,14 +3015,14 @@ tables:
   header: 0
   rows:
   - - Koreksi Nitai Aset Non Revaluasi
-    - 31 Desember 2020 (Audited)
+    - 31 Desember 2020 Audited)
     - 31 Desember 2019 (Audited)
   - - 1. Koreksi Nilai Aset Tetap Non Revaluasi pada K/L
     - 59.104.912.220.029
     - (74.763.226.060.772)
-  - - '2. Koreksi Nilai Aset Lainnya Non Revaluasi pada KIL
+  - - '2. Koreksi Nilai Aset Lainnya Non Revaluasi pada K/L
 
-      3. Koreksi Nilai Aset Tetap Non Revaluasi pada BUN'
+      3. Koreksi Nilai Aset Tetap Non Ravaluasi pada BUN'
     - (1.680.370.687.043)
     - 2.942.057.554.556
   - - ''
@@ -2796,14 +3031,114 @@ tables:
   - - 4. Koreksi Nilai Aset Lainnya Non Revaluasi pada BUN
     - 15.705.822.438.822
     - (5.381.414.523.626)
-  - - 5. Penyesuaian Konsolidasi Jumlah
-    - (1.830.941.809.421)
+  - - 5. Penyesuaian Konsolidasi
+    - (1.830.941.809.421) 1
     - (4.868.822.846.000)
-  - - ''
+  - - Jumtah
     - 71.297.154.112.414
     - (82.075.076.826.694)
   spans:
   - row: 2
+    col: 0
+    rows: 2
+    cols: 1
+- page: 147
+  first: 24
+  last: 35
+  header: 0
+  rows:
+  - - Kementerian Negara/Lembaga
+    - 31 Desember 2020 (Audited)
+  - - Kementerian Sekretariat Negara Kementerian PUPR
+    - 60.241.594.956.027
+  - - ''
+    - (18.635.855.226.050)
+  - - Kementerian Pertahanan
+    - 13.352.810.994.272
+  - - Kementerian Pendidikan dan Kebudayaan
+    - 4.938.740.294.339
+  - - Kementerian Kesehatan Kementerian Perhubungan
+    - (4.477.101.037.857)
+  - - ''
+    - 1.434.096.937.805
+  - - Kepolisian RI
+    - 1.269.014.410.230
+  - - Kementerian Negara/Lembaga lainnya
+    - 981.610.891.263
+  - - Jumlah
+    - 59.104.912.220.029
+  spans:
+  - row: 1
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 5
+    col: 0
+    rows: 2
+    cols: 1
+- page: 149
+  first: 35
+  last: 41
+  header: 0
+  rows:
+  - - Koreksi Lainnya
+    - 31 Desember 2020 (Audited)
+    - 31 Desember 2019 (Audited)
+  - - '1. Koreksi Lainnya pada K/L
+
+      2. Koreksi Lainnya pada BUN
+
+      3. Penyesuaian konsolidasi LKPP'
+    - 9.091.462.482.372
+    - (7.606.703.373.338)
+  - - ''
+    - 25.058.730.405.441
+    - (48.872.200.812.343)
+  - - ''
+    - (2.163.578.030.866)
+    - (1.298.150.552.384)
+  - - Jumlah
+    - 31.986.614,856.947
+    - (57.777.054.738.065) 7
+  spans:
+  - row: 1
+    col: 0
+    rows: 3
+    cols: 1
+- page: 150
+  first: 4
+  last: 14
+  header: 0
+  rows:
+  - - Kementerian Negara/Lembaga
+    - 31 Desember 2020 (Auditad)
+    - 31 December 2019 (Audited)
+  - - Kementerian Komunikasi dan Informatika
+    - 10.994.673.781.808
+    - 2.146.839.824.485
+  - - Kementerian Riset, Teknologi, dan Pendidikan Tinggi
+    - (6.210.220.841.332)
+    - (40.721.498.306)
+  - - Kementerian Pendidikan dan Kebudayaan Kementerian Energi dan Sumber Daya Mineral
+    - 5.920.224.645.590
+    - (302.477.453)
+  - - ''
+    - 5.507.903.674.672
+    - 250.679.958.529
+  - - Kəmenterian Kevangan Kementerian Pertahanan
+    - (4.531.119.200.934)
+    - (12.234.512.866.453)
+  - - ''
+    - (1.591.943.414.416)
+    - 863.856.283.759
+  - - Kementerian Negara!Lembaga lainnya
+    - (998.056.163.016)
+    - 1.407.457.202.101
+  - - Jumlah
+    - 9.091.462.482.372
+    - (7.606.703.373.338)
+  spans:
+  - row: 3
     col: 0
     rows: 2
     cols: 1
@@ -2812,10 +3147,13 @@ tables:
     rows: 2
     cols: 1
 - page: 153
-  first: 7
+  first: 4
   last: 12
   header: 0
   rows:
+  - - Koreksi Lainnya pada BUN 999.07
+    - 31 Desember 2020 (Audited)
+    - 31 Desember 2019 (Audited)
   - - Kementerian PUPR
     - 16.010.143.398
     - 60.257.298.971
@@ -2835,7 +3173,7 @@ tables:
     - (1.358.176.531.478)
     - 1.732.661.632.352
   spans:
-  - row: 4
+  - row: 5
     col: 0
     rows: 2
     cols: 1
@@ -2866,6 +3204,1008 @@ tables:
     - Kanaikan[penurunan
     - '% Konaikan/ penurunan'
   spans: []
+- page: 231
+  first: 52
+  last: 54
+  header: 0
+  rows:
+  - - 139 LK PLN 1
+    - Pinjaman Luar Negeri
+    - ADB
+    - STAR ADDITIONAL FINANCING
+    - '21268000'
+    - 17JE53EA
+    - 09 Desember 2019
+    - 15 Januari 2020
+    - 30 September 2025
+    - USD
+    - 90.000.000
+    - ''
+    - Rp1.500.000
+    - Rp22.053.000.000
+    - 8.638.511.591
+    - 6.340.891.956
+    - ВРКР
+    - BPK
+  - - 140 LK PLN 2
+    - Pinjaman Luar Negeri
+    - ADB-OF
+    - STAR PROJECT
+    - '21238000'
+    - '10859501'
+    - 26 November 2012
+    - 19 Februari 2013
+    - 25 September 2020
+    - USD
+    - 56.918.189
+    - 57.115.235
+    - ''
+    - ''
+    - 3.287.892.557
+    - 1.221.066.105
+    - ''
+    - BPK
+  spans: []
+- page: 233
+  first: 6
+  last: 49
+  header: 2
+  rows:
+  - - 'No'
+    - ''
+    - PHLN
+    - PEMBERI PINJAMAN
+    - PROYEK
+    - Loan |GrantID
+    - No Register
+    - Date sign
+    - Date effective
+    - Closing date
+    - Loan/Grant Amount
+    - ''
+    - Disbursement s.d 2019
+    - Disbursement Tahun 2020
+    - Nilai Ekuivalen IDR Disbursement
+    - ''
+    - enis Belanja Pada T P
+    - hun 2020 (Rupiah) 2
+    - ''
+    - Neraca (Rupiah)
+    - ''
+    - ''
+    - ''
+    - Kementerian/Lembaga selaku Executing Agency
+    - Pemeriksa (BPK|BPKP/KAP)
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Belanja Pegawai
+    - Belanja Barang
+    - Belanja Modal
+    - Belanja Bantuan Sosial
+    - Aset Lancar
+    - Aset Tetap
+    - Aset Lain
+    - Kowajiban
+    - ''
+    - ''
+  - - Kementerian Sekretariat Negara
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - LK HLN 1
+    - Hibah Luar Negeri
+    - IBRD
+    - INEY (STUNTING)
+    - GIBR0296
+    - 278EATNA
+    - 01-08-2018
+    - 01-08-2018
+    - 31-12-2021
+    - USD
+    - 20.000.000
+    - ''
+    - 3.000.000
+    - 44.091.500.000
+    - ''
+    - 29.736.103.027
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Kementerian Sekretariat Negara cq. Sekretariat Wakil Presiden
+    - BPK
+  - - Kementerian Dalam Negeri
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '2'
+    - LK HLN 1
+    - Hibah Luar Negeri
+    - IBRD
+    - INEY (STUNTING)
+    - GIBRO296
+    - 278EATNA
+    - 01-08-2018
+    - 01-08-2018
+    - 31-12-2021
+    - USD
+    - 20.000.000
+    - ''
+    - 3.000.000
+    - 44.091.500.000
+    - ''
+    - 23.328.008.943
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Kementerian Dalam Negeri
+    - BPK
+  - - Kementerian Keuangan
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '3'
+    - LK HLN 1
+    - Hibah Luar Negeri
+    - IBRD
+    - IIFD
+    - GIBRO290
+    - 24DE9BGA
+    - 25-04-2016
+    - 25-04-2016
+    - 31-12-2021
+    - USD
+    - 8.280.000
+    - ''
+    - 1.271.561
+    - 18.158.175.318
+    - ''
+    - 16.166.262.526
+    - 515.204.204
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - BPK
+  - - '4'
+    - LK HLN 2
+    - Hibah Luar Negeri
+    - IBRD
+    - PFM MDTF II
+    - GIBRO289
+    - 2H816GHA
+    - 21-03-2016
+    - 21-03-2016
+    - 14-08-2020
+    - USD
+    - 2.384.321
+    - ''
+    - (220.288)
+    - (3.148.298.554)
+    - ''
+    - 870.449.145
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - Kementerian Perhubungan
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '5'
+    - LK HLN 1
+    - Hibah Luar Negeri
+    - KfW
+    - STUDY SURABAYA REGIONAL RAIL
+    - GBDE0078
+    - 2PVSR06J
+    - 12-01-2015
+    - 12-01-2015
+    - 09-07-2020
+    - EUR
+    - 1.325.000
+    - ''
+    - '247.250'
+    - 3.901.982.042
+    - ''
+    - ''
+    - 3.901.982.042
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - Kementerian Lingkungan Hidup dan Kehutanan
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '6'
+    - LK HLN 1
+    - Hibah Luar Negeri
+    - ADB
+    - Community-Focused Investments
+    - GADBO159
+    - 25AWBGKA
+    - 26-10-2016
+    - 24-01-2017
+    - 30-06-2022
+    - USD
+    - 17.000.000
+    - ''
+    - 3.297.708
+    - 48.405.526.920
+    - ''
+    - 40.500.056.226
+    - 4.890.325.014
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - BPK
+  - - '7'
+    - LK HLN 2
+    - Hibah Luar Negeri
+    - IBRD
+    - BioCF-ISFL
+    - GIBR0297
+    - 2P9VGJLA
+    - 31-10-2018
+    - 31-10-2018
+    - 30-09-2021
+    - USD
+    - 1.500.000
+    - ''
+    - '425.945'
+    - 5.901.846.170
+    - ''
+    - 1.443.738.600
+    - 246.250.000
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - BPK
+  - - '8'
+    - LK HLN 3
+    - Hibah Luar Negeri
+    - IBRD
+    - FCPF REDD + READINESS PREPRATION
+    - GIBR0276
+    - '71671901'
+    - 10-06-2011
+    - 10-06-2011
+    - 31-12-2020
+    - USD
+    - 8.196.428
+    - ''
+    - '877.170'
+    - 12.721.383.328
+    - ''
+    - 14.533.109.625
+    - 113.000.000
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - BPK
+  - - '9'
+    - LK HLN 4
+    - Hibah Luar Negeri
+    - IBRD
+    - Forest Investment Program
+    - GIBR0293
+    - 22PS3RQA
+    - 29-06-2016
+    - 29-09-2016
+    - 31-12-2021
+    - USD
+    - 17.350.000
+    - ''
+    - 4.791.690
+    - 68.761.010.210
+    - ''
+    - 49.255.712.253
+    - 852.635.600
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - BPK
+  - - '10'
+    - LK HLN 5
+    - Hibah Luar Negeri
+    - IBRD
+    - OPTF-HCFC Phase Out
+    - GIBR0281
+    - '73921901'
+    - 11-07-2013
+    - 11-07-2013
+    - 30-06-2023
+    - USD
+    - 6.969.350
+    - ''
+    - '461.983'
+    - 6.543.881.324
+    - ''
+    - 4.501.381.798
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ВPKP
+  - - '11'
+    - LK HLN 6
+    - Hibah Luar Negeri
+    - KEW
+    - FOREST PROG -SUP FOR MIN FORES
+    - GBDE0068
+    - '71227101'
+    - 19-10-2010
+    - 19-10-2010
+    - 07-01-2021
+    - EUR
+    - 20.000.000
+    - ''
+    - 1.195.667
+    - 19.306.000.902
+    - ''
+    - 16.029.224.607
+    - 221.760.000
+    - ''
+    - ''
+    - 3.899.759.008
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '12'
+    - LK HLN 7
+    - Hibah Luar Negeri
+    - KfW
+    - Forest Program IV
+    - GBDE0082
+    - 2KYJATA
+    - 23-04-2019
+    - 23-04-2019
+    - 30-12-2026
+    - EUR
+    - 23.500.000
+    - ''
+    - '413.597'
+    - 6.953.524.611
+    - ''
+    - 1.197.614.800
+    - 3.868.733.809
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '13'
+    - LK HLN 8
+    - Hibah Luar Negeri
+    - KEW
+    - FOREST PROGRAMME II
+    - GBDE0075
+    - 267XEYY5
+    - 16-07-2014
+    - 16-07-2014
+    - 31-12-2022
+    - EUR
+    - 23.000.000
+    - ''
+    - 2.949.691
+    - 51.576.895.863
+    - ''
+    - 58.601.519.518
+    - 4.717.453.195
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - BPK
+  - - '14'
+    - LK HLN 9
+    - Hibah Luar Negeri
+    - KEW
+    - FOREST PROGRAMME II SULAWESI
+    - GBDE0079
+    - 21LHDAJA
+    - 29-12-2015
+    - 29-12-2015
+    - 31-12-2024
+    - EUR
+    - 13.500.000
+    - ''
+    - 2.346.521
+    - 40.045.008.147
+    - ''
+    - 32.200.458.653
+    - 743.772.182
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - BPK
+  - - '15'
+    - LKHLN 10
+    - Hibah Luar Negeri
+    - KfW
+    - Gunung Leuser Ecosystem
+    - GBDE0077
+    - 2AHFUGNL
+    - 25-11-2014
+    - 25-11-2014
+    - 07-12-2020
+    - EUR
+    - 8.460.000
+    - ''
+    - 2.263.571
+    - 37.924.098.126
+    - ''
+    - 6.429.799.068
+    - ''
+    - ''
+    - ''
+    - 453.300.000
+    - ''
+    - ''
+    - ''
+    - ВPKP
+  - - Kementerian Pekerjaan Umum dan Perumahan Rakyat
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '16'
+    - LK HLN 1
+    - Hibah Luar Negeri
+    - IBRD
+    - Support TF for PAMSIMAS III
+    - GIBR0298
+    - 2B7K43PA
+    - 29-01-2019
+    - 29-01-2019
+    - 31-12-2021
+    - USD
+    - 23.600.000
+    - ''
+    - 6.200.000
+    - 87.227.400.000
+    - ''
+    - 26.528.284.600
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - BPK
+  - - '17'
+    - LK HLN 2
+    - Hibah Luar Negeri
+    - IBRD
+    - Tourism
+    - GIBR0295
+    - 2XNH4UXA
+    - 21-11-2017
+    - 21-11-2017
+    - 30-06-2020
+    - USD
+    - 2.100.000
+    - ''
+    - 1.021.247
+    - 14.000.668.049
+    - ''
+    - 14.000.668.049
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - BPK
+  - - '18'
+    - LK HLN 3
+    - Hibah Luar Negeri
+    - KEW
+    - Emission Reduction in Cities
+    - GBDE0074
+    - '73657101'
+    - 02-05-2013
+    - 02-05-2013
+    - 12-01-2021
+    - EUR
+    - 6.980.000
+    - ''
+    - '410.000'
+    - 6.832.481.700
+    - ''
+    - ''
+    - 6.832.481.700
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ВРКР
+  - - Kementerian Perencanaan Pembangunan Nasional/Bappenas
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '19'
+    - LK HLN 1
+    - Hibah Luar Negeri
+    - A D B GROUP
+    - COREMAP CTI
+    - GADB0150
+    - '74828801'
+    - 23-12-2013
+    - 23-03-2014
+    - 31-12-2022
+    - USD
+    - 8.000.000,00
+    - ''
+    - '431.120'
+    - 6.115.267.015
+    - ''
+    - 1.133.908.090
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - BPK
+  - - '20'
+    - LK HLN 2
+    - Hibah Luar Negeri
+    - IBRD
+    - COREMAP - CTI
+    - GIBR0285
+    - '74975701'
+    - 17-03-2014
+    - 15-06-2014
+    - 30-06-2022
+    - USD
+    - 10.000.000,00
+    - ''
+    - 1.500.000
+    - 21.155.200.000
+    - ''
+    - 20.969.053.092
+    - 46.813.636
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - BPK
+  - - '21'
+    - LK HLN 3
+    - Hibah Luar Negeri
+    - IBRD
+    - INEY (STUNTING)
+    - GIBR0296
+    - 278EATNA
+    - 01-08-2018
+    - 01-08-2018
+    - 31-12-2021
+    - USD
+    - 20.000.000,00
+    - ''
+    - 3.000.000
+    - 44.091.500.000
+    - ''
+    - 5.594.188.736
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - BPK
+  - - '22'
+    - LK HLN 4
+    - Hibah Luar Negeri
+    - IFAD
+    - IPDMIP-IFAD
+    - GIFAD0007
+    - 2E6LVHNA
+    - 13-02-2017
+    - 13-02-2017
+    - 30-09-2023
+    - EUR
+    - 1.410.000,00
+    - ''
+    - '175.337'
+    - 3.062.035.030
+    - ''
+    - 4.136.351.675
+    - 339.270.000
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ВРКР
+  - - Kementerian Desa, PDT dan Transmigrasi
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '23'
+    - LKHLN 1
+    - Hibah Luar Negeri
+    - IFAD
+    - TEKAD
+    - GIFAD0010
+    - 2JUD5HBA
+    - 23-12-2019
+    - 23-12-2019
+    - 30-06-2026
+    - EUR
+    - 1.360.000
+    - ''
+    - '250.000'
+    - 4.170.852.500
+    - ''
+    - 202.581.000
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - BPK
+  - - Total
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 367.358.474.031
+    - 27.289.681.382
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 6
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 8
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 9
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 10
+    rows: 2
+    cols: 2
+  - row: 0
+    col: 12
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 13
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 14
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 19
+    rows: 1
+    cols: 4
+  - row: 0
+    col: 23
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 24
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 0
+    rows: 1
+    cols: 25
+  - row: 4
+    col: 0
+    rows: 1
+    cols: 25
+  - row: 6
+    col: 0
+    rows: 1
+    cols: 25
+  - row: 9
+    col: 0
+    rows: 1
+    cols: 25
+  - row: 11
+    col: 0
+    rows: 1
+    cols: 25
+  - row: 22
+    col: 0
+    rows: 1
+    cols: 25
+  - row: 26
+    col: 0
+    rows: 1
+    cols: 25
+  - row: 31
+    col: 0
+    rows: 1
+    cols: 25
+  - row: 33
+    col: 0
+    rows: 1
+    cols: 14
 - page: 235
   first: 9
   last: 11
@@ -4142,6 +5482,68 @@ tables:
     col: 5
     rows: 2
     cols: 1
+- page: 362
+  first: 7
+  last: 20
+  header: 0
+  rows:
+  - - Klaster
+    - BA BUN
+    - PAGU DIPA
+    - REALISASI
+  - - e. LPEI
+    - ''
+    - 5.000.000.000.000
+    - 5.000.000.000.000
+  - - 1. PT PII
+    - ''
+    - 1.570.000.000.000
+    - 1.570.000.000.000
+  - - g. Bio Farma
+    - ''
+    - 2.000,000.000.000
+    - 2.000.000.000.000
+  - - 2. Pemberian pinjaman (Investasi) kepada BUMN
+    - '999.03'
+    - 19.650.000.000.000
+    - 19.650.000.000.000
+  - - a. Garuda
+    - ''
+    - 8.500.000.000.000
+    - 8.500.000.000.000
+  - - b. KAI
+    - ''
+    - 3.500.000.000.000
+    - 3.500.000.000.000
+  - - c. Perumnas
+    - ''
+    - 650,000.000.000
+    - 650.000.000.000
+  - - d. PTPN IJI
+    - ''
+    - 4.000.000.000.000
+    - 4.000.000.000.000
+  - - e. Krakatau Steel
+    - ''
+    - 3.000.000.000.000
+    - 3.000.000.000.000
+  - - 3. IJP Korporasi
+    - '999.07'
+    - 4.803.000.000.000
+    - 9.105.288.357
+  - - 4. Kompensasi Penugasan Dukungan Loss Limit
+    - 999,99
+    - 764.200.000
+    - 764.200.000
+  - - 5. Stop Loss Penjaminan
+    - '999.03'
+    - 2.000.000.000.000
+    - 2.000.000.000.000
+  - - 5. Pembiayaan SWF
+    - '999.03'
+    - 15.000.000.000.000
+    - 15.000.000.000.000
+  spans: []
 - page: 367
   first: 8
   last: 13
@@ -6167,7 +7569,7 @@ tables:
     - 3=(1+2)
     - '4'
     - '5'
-    - 6=(4+5)$
+    - 6=(4+5)
     - '7'
     - '8'
     - '9'
@@ -6271,7 +7673,7 @@ tables:
     - 2.841.539
     - (832)
     - 2.840.707
-    - '95.00'
+    - 95,00
     - 2.699.462
   - - '85'
     - PT Survai Udara Penas (Persero)
@@ -6288,7 +7690,7 @@ tables:
     - ''
     - (154.627)
     - (141.627)
-    - ''
+    - '-'
     - (141.627)
     - 100,00
     - ''
@@ -6643,6 +8045,183 @@ tables:
     col: 0
     rows: 1
     cols: 2
+- page: 447
+  first: 7
+  last: 25
+  header: 0
+  rows:
+  - - 'NO'
+    - PERUSAHAAN MINORITAS
+    - STATUS LAPORAN
+    - ASET LANCAR
+    - ASET TIDAK LANCAR
+    - TOTAL ASET
+    - LIABILITAS JANGKA PENDEK
+    - LIABILITAS JANGKA PANJANG
+    - TOTAL LIABILITAS
+    - MODAL SAHAM
+    - TAMBAHAN MODAL DISETOR
+    - BPYBDS
+    - EKUITAS LAIN
+    - SALDO LABA
+    - EKUITAS YANG DIATRIBUSIKA N KEPADA PEMILIK ENTITAS
+    - KEPENTINGAN NON PENGENDALI
+    - JUMLAH EKUITAS
+    - '% SAHAM NEGARA'
+    - KEPEMILIKAN NEGARA (Rp Juta)
+  - - ''
+    - ''
+    - ''
+    - '1'
+    - '2'
+    - 3=(1+2)
+    - '4'
+    - '5'
+    - 6=(4+5)
+    - '7'
+    - '8'
+    - '9'
+    - '10'
+    - '11'
+    - 12=7+8+9+1 0+11
+    - '13'
+    - 14=12+13
+    - '15'
+    - '16'
+  - - '32'
+    - PT Asuransi Jasa Indonesia
+    - Unaudited 2020
+    - ''
+    - ''
+    - 14.055.335
+    - ''
+    - ''
+    - 11.232.650
+    - '425.000'
+    - '-'
+    - '-'
+    - '115.827'
+    - 2.272.965
+    - 2.813.792
+    - '8.893'
+    - 2.822.685
+    - 0,00%
+    - '1'
+  - - '33'
+    - PT Jasa Raharja
+    - Unaudited 2020
+    - ''
+    - ''
+    - 17.366.939
+    - ''
+    - ''
+    - 5.989.296
+    - 8.500.000
+    - '-'
+    - '-'
+    - (527.140
+    - 3.334.377
+    - 11.307.237
+    - '70.406'
+    - 11.377.643
+    - 0,00%
+    - '1'
+  - - '34'
+    - PT Jaminan Kredit Indonesia
+    - Unaudited 2020
+    - ''
+    - ''
+    - 19.380.636
+    - ''
+    - ''
+    - 8.824.082
+    - 7.638.733
+    - '-'
+    - '-'
+    - '268.385'
+    - 2.649.422
+    - 10.556.540
+    - '14'
+    - 10.556.554
+    - 0,00%
+    - '1'
+  - - '35'
+    - PT Asuransi Kredit Indonesia
+    - Unaudited 2020
+    - ''
+    - ''
+    - 25.041.791
+    - ''
+    - ''
+    - 13.213.531
+    - '400.000'
+    - 6.211.000
+    - '-'
+    - (103.770
+    - 5.320.143
+    - 11.827.373
+    - '887'
+    - 11.828.260
+    - 0,00%
+    - '1'
+  - - ''
+    - Jumlah Kepemilikan Negara pada Perusahaan Kepemilikan Minoritas dengan Metode Ekuitas
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '555.010'
+  - - ''
+    - Jumlah Kepemilikan Negara pada Perusahaan Kepemilikan Minoritas dengan Metode Biaya
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 2.045.059
+  - - ''
+    - Total Kepemilikan Negara pada Perusahaan Kepemilikan Minoritas
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 2.600.069
+  spans: []
 - page: 449
   first: 7
   last: 11
@@ -6705,3 +8284,259 @@ tables:
     - '2.077'
     - 6.473.404.076.516
   spans: []
+- page: 503
+  first: 7
+  last: 58
+  header: 0
+  rows:
+  - - No.
+    - Nama Emiten
+    - Core Business
+    - Bank Asal
+    - Jumlah Lembar
+    - Persentase Kepemilikan
+    - Nilai Per 31 Desember 2019
+    - Nilai Per 31 Desember 2020
+    - Mutasi
+    - Status Emiten
+    - Keterangan Nilai Penyajian
+    - Alamat Emiten
+    - Keterangan
+  - - '1'
+    - PT Asuransi Jiwa Intan Life
+    - '-'
+    - Intan
+    - ''
+    - n/a
+    - Rp 223.500
+    - Rp 223.500
+    - Rp
+    - Tidak Diketahui
+    - Sesuai Lampiran A Perjanjian Pengelolaan Aset tanggal 24 Maret 2004
+    - '-'
+    - Permintaan Informasi kepada Ditjen AHU , Kemenkumham melalui Surat Nomor S-425/KN.5/2015 tanggal
+      13 Februari 2015 dengan tanggapan Perseroan tidak tercatat sebagai badan hukum
+  - - '2'
+    - PT Bunas Multifinance
+    - '-'
+    - BUN
+    - '750.000'
+    - 15,00%
+    - Rp 75.000.000
+    - Rp 75.000.000
+    - Rp
+    - Dicabut ijin usahanya tahun 2006, berdasarkan surat Kepala Biro Pembiayaan dan Penjaminan Bapepam-LK
+      Nomor S-462/BL.10/2012 tanggal 27 Juli 2012
+    - Sesuai Lampiran A Perjanjian Pengelolaan Aset tanggal 24 Maret 2004
+    - '-'
+    - '-'
+  - - '3'
+    - PT Danaloka Pratama
+    - '-'
+    - BDNI
+    - '380'
+    - 14,29%
+    - Rp 141.550.000
+    - Rp 141.550.000
+    - Rp
+    - Tidak Diketahui
+    - Sesuai Lampiran A Perjanjian Pengelolaan Aset tanggal 24 Maret 2004
+    - '-'
+    - Permintaan Informasi kepada Ditjen AHU , Kemenkumham melaluiSurat Nomor S-426/KN.5/2015 tanggal
+      13 Februari 2015
+  - - '4'
+    - PT Pama Indonesia Ltd
+    - '-'
+    - BDNI
+    - '1.500'
+    - 15,00%
+    - Rp 28.310.000
+    - Rp 28.310.000
+    - Rp
+    - Tidak Diketahui
+    - Sesuai Lampiran A Perjanjian Pengelolaan Aset tanggal 24 Maret 2004
+    - '-'
+    - Permintaan Informasi kepada Ditjen AHU , Kemenkumham melalui Surat Nomor S-427/KN.5/2015 tanggal
+      13 Februari 2015 dengan tanggapan Perseroan masih tercatat sebagai badan hukum, namun alamat perseroan
+      tidak diketahui
+  - - '5'
+    - PT Pama Ventura Indonesia
+    - '-'
+    - BDNI
+    - '200'
+    - 20.00%
+    - Rp 234.871
+    - Rp 234.871
+    - Rp
+    - Tidak Diketahui
+    - Sesuai Lampiran A Perjanjian Pengelolaan Aset tanggal 24 Maret 2004
+    - '-'
+    - Permintaan Informasi kepada Ditjen AHU , Kemenkumham melalui Surat Nomor S-447/KN.5/2015 tanggal
+      13 Februari 2015 dengan tanggapan Perseroan masih tercatat sebagai badan hukum, namun alamat perseroan
+      tidak diketahui
+  - - '6'
+    - PT Servitia Finance
+    - '-'
+    - BUS
+    - '24.750'
+    - 99,00%
+    - Rp 1.500.000.000
+    - Rp 1.500.000.000
+    - Rp
+    - Dicabut ijin usahanya tahun 2006, berdasarkan surat Kepala Biro Pembiayaan dan Penjaminan Bapepam-LK
+      Nomor S-462/BL.10/2012 tanggal 27 Juli 2012
+    - Sesuai Lampiran A Perjanjian Pengelolaan Aset tanggal 24 Maret 2004
+    - '-'
+    - '-'
+  - - '7'
+    - PT Aplikanusa Lintasarta
+    - '-'
+    - 19 Bank
+    - '400'
+    - n/a
+    - Rp 125.015.692
+    - Rp 125.015.692
+    - Rp
+    - Aktif
+    - Sesuai Lampiran Surat Menteri Keuangan No. S-99/MK.6/2008 tanggal 28 April 2008
+    - Jalan MH. Thamrin Kav. 3, Kebon Sirih, Menteng, Gedung Menara Thamrin Lt. 19, RT.10/RW.10, Kb. Sirih,
+      Menteng, Jakarta Pusat, 10250
+    - Permintaan Informasi kepada Ditjen AHU , Kemenkumham melalui Surat Surat Nomor S-448/KN.5/2015 tanggal
+      13 Februari 2015 dengan tanggapan Perseroan masih aktif beroperasi
+  - - '8'
+    - PT Bhakti Sarana Ventura
+    - Jasa Modal Ventura
+    - BDNI
+    - '450'
+    - 5,43%
+    - Rp 385.154.000
+    - Rp 385.154.000
+    - Rp
+    - Tidak Diketahui
+    - Sesuai KMK No. 153/KMK.06/2007
+    - '-'
+    - Permintaan Informasi kepada Ditjen AHU , Kemenkumham melalui Surat Nomor S-449/KN.5/2015 tanggal
+      13 Februari 2015 dengan tanggapan Perseroan masih tercatat sebagai badan hukum, namun alamat perseroan
+      tidak diketahui,
+  - - '9'
+    - PT Dbs Securities Indonesia
+    - '-'
+    - BDNI
+    - '330'
+    - 15,00%
+    - Rp
+    - Rp
+    - Rp
+    - Telah Likuidasi Tahun 2012
+    - ''
+    - '-'
+    - '-'
+  - - '10'
+    - PT Sarana Jambi Ventura
+    - Jasa Modal Ventura
+    - BDNI
+    - '208.179'
+    - 2,31%
+    - Rp 323.903.996
+    - Rp 208.179.000
+    - Rp (115.724.996)
+    - Aktif
+    - 'nilai per 31-12-20 berdasar surat no: 01/DIR/SJVII/2020 tgl 4-1-21'
+    - 'Jalan Kapten Pattimura No. 119 Jambi - 36129, Phone (0741) 668388, 668389, Fax : (0741) 668 390'
+    - '-'
+  - - '11'
+    - PT Sarana Kalbar Ventura
+    - Jasa Modal Ventura
+    - BDNI-BNN
+    - '535.270'
+    - 3.67%
+    - Rp 355.094.954
+    - Rp 535.270.000
+    - Rp 180.175.046
+    - Aktif
+    - Nilai saham per 31-12-20 berdasar surat No.005/SKV/01/2021 tgl 7-1-21
+    - 'Jalan M Sohor No. 9 AB, Pontianak 78121. Phone :
+
+      0561) 736 613, Fax (0561) 746 883'
+    - '-'
+  - - '12'
+    - PT Sarana Kalsel Ventura
+    - Jasa Modal Ventura
+    - BDNI
+    - '193.066'
+    - 1,04%
+    - Rp 390.958.650
+    - Rp 390.958.650
+    - Rp
+    - Aktif
+    - Nilai Buku saham berdasarkan surat Direktur Utama PT Sarana Kalsel Ventura Nomor 015/SKV/07/I/2018
+      tanggal 26 Januari 2018
+    - Jalan Pramuka No.4, Banjarmasin. Phone (0511) 327 3208, 327 3209, Fax (0511) 325 4252
+    - '-'
+  - - '13'
+    - PT Sarana Maluku Ventura
+    - Jasa Modal Ventura
+    - BNN
+    - '63.106'
+    - 1,33%
+    - Rp 31.286.000
+    - Rp 63.106.000
+    - Rp 31.820.000
+    - Aktif
+    - Nilai nominal berdasar surat Direktur Utama PT Sarana Maluku Ventura Nomor 052/SMV/VII|2020 tanggal
+      7 Agustus 2020
+    - Jalan Jend Sudirman, hative kecil, Kompleks Pondok Permai (Aster) RT.004/RW.05,Kecamatan Sirimau
+      Kota Ambon 97128
+    - ''
+  spans: []
+- page: 505
+  first: 7
+  last: 13
+  header: 0
+  rows:
+  - - No.
+    - Nama Emiten
+    - Core Business
+    - Bank Asal
+    - Jumlah Lembar
+    - Persentase Kepemilikan
+    - Nilai Per 31 Desember 2019
+    - Nilai Per 31 Desember 2020
+    - Mutasi
+    - Status Emiten
+    - Keterangan Nilai Penyajian
+    - Alamat Emiten
+    - Keterangan
+  - - '25'
+    - PT Sejahtera Eka Graha
+    - Pengembangan dan pengelolaan sarana nermukiman dan nenvediaan
+    - ''
+    - '273.000'
+    - 96.53%
+    - Rp 22.470.000.000
+    - Rp
+    - Rp (22.470.000.000)
+    - Aktif
+    - Berdasarkan Lampiran A-1 Perjanjian Pengelolaan Aset Tahun 2017
+    - Kawasan Bogor Raya, Bogor
+    - Telah diserahkan pengelolaannya kepada Direktur Kekayaan Negara Dipisahkan BA 999.03 Aset Investasi
+      sesuai Surat Perintah Direktur Jenderal Kekayaan Negara nomor PRIN-25.1/KN/2020 tanggal 17 Januari
+      2020 dan Berita Acara Serah Terima tentana Pencelolaan Aset Saham Nomor BA-1/KN.2/2020 tanuaal 23
+  - - Total
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - Rp 45.973.331.847
+    - Rp 19.410.065.713
+    - Rp (26.563.266.134)
+    - ''
+    - ''
+    - ''
+    - ''
+  spans:
+  - row: 2
+    col: 0
+    rows: 1
+    cols: 2
