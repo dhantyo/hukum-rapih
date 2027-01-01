@@ -20,6 +20,7 @@ import cv2
 import numpy as np
 
 from .extract import OCR_DPI
+from .library_grids import grids
 from .tables import (
     PageTable,
     Span,
@@ -47,11 +48,15 @@ MOSTLY = 0.7             # share of the printed rows a column must fill to be to
 LONG_RULING = 0.2        # share of the page's width a ruling must run to show the page's slant
 LEVEL = 4                # pixels; the page is turned when its rulings rise by more over its width
 OPEN = 0.15              # share of a table's cells that may lack a ruling on one side
+RULING_HALF = 6          # pixels from the middle of a ruling to the cell beside it
 RULING_WIDE = 14         # pixels between the edges of two cells beside one ruling, at most
 DOT = 8                  # pixels, the widest dot of a dotted line
 DOTTED_LONG = 0.15       # share of the page's width a dotted line runs at least
 SPECK = 15               # joined dark pixels; fewer are a speck of the scan
 SIDE_RULED = 0.8         # share of a cell's side that a ruling must cover
+OFF, CLEAR = 3, 1        # characters a part of a cut line may differ from its print (bold is wider), and
+#                          how many fewer than at the next space
+INTO = 12                # pixels a line of print must reach into a cell to be partly in it
 MIDDLE = 0.12            # of a cell's size, how far from its middle print meant for all of it stands
 ALIGNED = 4              # pixels between the ends of dashes that stand under each other
 DASH_LOW = 5             # pixels; the height of a dash hardly wider than high
@@ -71,6 +76,7 @@ ZERO = re.compile(r"[-\s.]*[OoQ0][.\s]*")
 LINE_LEVEL = 18          # pixels between the baselines of one printed line
 
 Box = tuple[int, int, int, int]                         # left, top, right, bottom
+Lines = list[tuple[Box, str]]                            # lines of print and where they stand
 Read = Callable[[np.ndarray], Iterable[tuple[Box, str]]]   # a picture's lines of print
 
 
@@ -315,6 +321,51 @@ def read_cells(gray: np.ndarray, mask: np.ndarray, cells: list[Cell], read: Read
                 dx, dy = cell.box[0] - RULING_THICK - x, cell.box[1] - RULING_THICK - y
                 cell.lines.append(((box[0] + dx, box[1] + dy, box[2] + dx, box[3] + dy), text.strip()))
                 break
+
+
+def place_lines(gray: np.ndarray, mask: np.ndarray, cells: list[Cell], page: Lines, read: Read) -> bool:
+    """Fill the cells' ``lines`` with the ``page``'s lines of print. One that runs on into other cells
+    is cut at their borders, or read again in each: False when that gives other numbers (2026-12-28:
+    UU 3/2021 had amounts one column too far)."""
+    for box, text in page:
+        text = text.strip()
+        touched = sorted((c for c in cells if min(box[2], c.box[2]) - max(box[0], c.box[0]) > INTO
+                          and c.box[1] <= (box[1] + box[3]) / 2 < c.box[3]), key=lambda c: c.box[0])
+        widths = [_print_width(gray, mask, (c.box[0], box[1], c.box[2], box[3])) for c in touched]
+        touched = [c for c, width in zip(touched, widths, strict=True) if width] or touched[:1]
+        parts = cut_at(text, [width for width in widths if width]) if len(touched) > 1 else [text]
+        if parts:
+            for cell, part in zip(touched, parts, strict=False):
+                cell.lines.append(((max(box[0], cell.box[0]), box[1], min(box[2], cell.box[2]), box[3]), part))
+            continue
+        alone = [read_alone(gray, mask, Cell((c.box[0], box[1] - LINE_LEVEL // 2, c.box[2], box[3] + LINE_LEVEL // 2), c.slot),
+                            read, 1.5) for c in touched]
+        if re.sub(r"\D", "", text) != re.sub(r"\D", "", "".join(line for lines in alone for _, line in lines)):
+            return False
+        for cell, lines in zip(touched, alone, strict=True):
+            cell.lines += lines
+    return True
+
+
+def _print_width(gray: np.ndarray, mask: np.ndarray, box: Box) -> int:
+    """How wide the print in ``box`` runs, its rulings left out."""
+    pieces = _printed(_print_of(gray, mask, box))
+    return max(x + w for x, _, w, _ in pieces) - min(x for x, *_ in pieces) if pieces else 0
+
+
+def cut_at(text: str, widths: list[int]) -> list[str]:
+    """``text`` cut at the spaces that leave each cell as much of it as it has print, of ``widths``;
+    empty when no space fits (2026-12-28: UU 3/2021's "74 LK PLN 13" belongs to two cells)."""
+    letter = sum(widths) / max(len(text) - len(widths) + 1, 1)
+    parts, rest = [], text
+    for width in widths[:-1]:
+        spaces = sorted((abs(k - width / letter), k) for k, ch in enumerate(rest) if ch == " ")
+        if not spaces or spaces[0][0] > OFF or (len(spaces) > 1 and spaces[1][0] - spaces[0][0] < CLEAR):
+            return []
+        at = spaces[0][1]
+        parts.append(rest[:at].strip())
+        rest = rest[at + 1:]
+    return [*parts, rest.strip()]
 
 
 def read_alone(gray: np.ndarray, mask: np.ndarray, cell: Cell, read: Read, scale: float) -> list[tuple[Box, str]]:
@@ -605,10 +656,13 @@ def _stored_range(cells: list[Cell], stored: list[list[str]]) -> tuple[int, int]
 
 
 def read_table(gray: np.ndarray, mask: np.ndarray, cells: list[Cell], stored: list[str],
-               read: Read) -> tuple[tuple[int, int], list[Cell]] | None:
-    """The stored rows the table of ``cells`` stands for and its cells, read; None when the page's
-    two readings do not agree."""
-    read_cells(gray, mask, cells, read)
+               read: Read, page: Lines | None = None) -> tuple[tuple[int, int], list[Cell]] | None:
+    """The stored rows the table of ``cells`` stands for and its cells, filled with the ``page``'s
+    lines or, without them, read one by one; None when they do not agree with the stored rows."""
+    if page is None:
+        read_cells(gray, mask, cells, read)
+    elif not place_lines(gray, mask, cells, page, read):
+        return None
     def look(cell: Cell) -> list[tuple[Box, str]] | None:
         """What an empty cell prints: nothing, or its print read alone; None when that fails."""
         if not _printed(_print_of(gray, mask, cell.box)):
@@ -648,34 +702,50 @@ def _within(box: Box) -> Box:
 
 def read_scan(gray: np.ndarray, stored: list[str], number: int, read: Read) -> list[PageTable]:
     """The ruled tables of the scanned page ``number``, whose picture at ``DPI`` is ``gray``, that
-    agree with its ``stored`` rows."""
+    agree with its ``stored`` rows. Grids come from img2table and from the rulings found here; of two
+    tables for the same rows the one that tells more cells apart is kept, as a ruling one of them
+    misses runs two rows together (a dotted one, a gap)."""
     if not stored:
         return []
     level = straighten(gray)
+    page = [(box, text) for box, text in read(level)]
     # on a slanted page the stored rows run pieces of neighbouring lines together
-    printed = stored if level is gray else [" ".join(t for _, t in sorted(line)) for line in _levels(list(read(level)))]
-    found: list[PageTable] = []
+    printed = stored if level is gray else [" ".join(t for _, t in sorted(line)) for line in _levels(page)]
+
+    def tried(cells: list[Cell], mask: np.ndarray, lines: Lines | None) -> PageTable | None:
+        got = read_table(level, mask, [Cell(c.box, c.slot) for c in cells], stored, read, lines)
+        if got is None:
+            return None
+        (first, last), filled = got
+        table = page_table(filled, number, first, last)
+        return table if agrees(table, stored[first:last + 1], printed) else None
+
+    mask = rulings(level)
+    library = [[Cell(_inset(box), Slot(*place)) for box, place in grid] for grid in grids(level) if len(grid) >= MIN_CELLS]
+    passed = [tried(cells, mask, page) or tried(cells, mask, None) for cells in library]
     for sight in (PLAIN, KEEN):
         mask = rulings(level, sight.pale)
         mask = with_faint(level, mask, boxes(mask, sight))
-        ruled = _touching(boxes(mask, sight))
-        for table in ruled:
-            got = _read_ruled(table, level, mask, stored, read)
-            if got is None:
-                continue
-            (first, last), cells = got
-            kept = page_table(cells, number, first, last)
-            if not any(first <= t.last and t.first <= last for t in found) and agrees(kept, stored[first:last + 1], printed):
-                found.append(kept)
-        if found and len(found) >= len(ruled):
+        own = [tried(cells, mask, None) if (cells := grid(table, level, mask)) else None
+               for table in _touching(boxes(mask, sight))]
+        passed += own
+        if own and all(own):
             break
-    return sorted(found, key=lambda t: t.first)
+    return sorted(_finest([table for table in passed if table]), key=lambda t: t.first)
 
 
-def _read_ruled(table: list[Box], gray: np.ndarray, mask: np.ndarray, stored: list[str],
-                read: Read) -> tuple[tuple[int, int], list[Cell]] | None:
-    cells = grid(table, gray, mask)
-    return read_table(gray, mask, cells, stored, read) if cells else None
+def _finest(tables: list[PageTable]) -> list[PageTable]:
+    """Of the tables that stand for the same stored rows, the one with the most filled cells."""
+    kept: list[PageTable] = []
+    for table in sorted(tables, key=lambda t: -sum(bool(cell) for row in t.rows for cell in row)):
+        if not any(table.first <= other.last and other.first <= table.last for other in kept):
+            kept.append(table)
+    return kept
+
+
+def _inset(box: Box) -> Box:
+    """A cell of img2table's, which reaches to the middle of its rulings, without them."""
+    return box[0] + RULING_HALF, box[1] + RULING_HALF, box[2] - RULING_HALF, box[3] - RULING_HALF
 
 
 def page_table(cells: list[Cell], number: int, first: int, last: int) -> PageTable:

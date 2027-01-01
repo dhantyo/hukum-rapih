@@ -56,7 +56,7 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - Sample families: Minerba (UU 4/2009), PT (UU 40/2007), BUMN (UU 19/2003), Penanaman Modal (UU 25/2007).
 - BPK's modern spelling in retyped old laws (`docs/sources.md`).
 - Era sample check: two UU per decade, rendered PDF pages compared with the parsed text by eye.
-- Rows and columns of scanned tables from a library: img2table and `wired-table-rec` pass on pages `pdf/scan_tables.py` refuses (numbers in `docs/ARCHITECTURE.md`, "Reused instead of written"). Read each cell apart as now: with the page's own text lines a value can slide into the next column, which the check does not see.
+- Scanned tables read before 2027-01-01 come from our own rulings only. With img2table (`pdf/library_grids.py`) 4 more of 112 sampled PP and Perpres pages give a table; reading those files again is `lampiran-tables.yml` by name.
 - Lampiran tables of scans (decision 0085): not read yet are tables printed sideways (a quarter of the sampled pages with a text layer), without rulings, or with shaded cells that mean something (a timeline).
 - Lines of slanted scans (`pdf/slant.py`, 2026-12-27): the 195 files with scanned rows of amounts outside a table were read again (2026-12-28). Other scanned files were not: in 50 sampled pages without such rows 2 changed. They are read by name (`text-store --only`).
 - Merged texts that are not complete (decision 0089 says so on the page). They lack an instruction or a wording that could not be read; `not_applied` and `unreadable` in each record's `history` say which.
