@@ -10,6 +10,7 @@ import numpy as np
 
 from hukum_rapih.pdf import scan_tables
 from hukum_rapih.pdf.scan_tables import DPI, read_scan, rulings
+from hukum_rapih.pdf.tables import PageTable
 
 XS, YS = [200, 500, 1200, 1900], [400, 520, 640, 760, 880]
 WIDTH, HEIGHT = 8 * DPI, 11 * DPI
@@ -125,7 +126,8 @@ def test_a_dash_read_as_a_bullet_is_a_dash():
     def read(picture):                       # the OCR finds the dash of this page and calls it a bullet
         yield from _reader(shades)(picture)
         ys, xs = np.nonzero(picture == 0)
-        yield (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())), "•"
+        if len(xs):
+            yield (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())), "•"
 
     [table] = read_scan(gray, STORED, 1, read)
     assert table.rows[2] == ["2", "Pembinaan", "-"]
@@ -221,11 +223,32 @@ def test_a_gap_at_the_edge_of_a_table_leaves_its_cell_open_but_in_place():      
     assert table.rows[1] == ["1", "Sekretariat", "2.998.606.225"] and len(table.rows) == 4
 
 
-def test_print_over_the_gap_of_an_open_cell_leaves_the_table_as_lines():
-    gray, shades = _page(CELLS)
+def test_print_over_the_gap_of_an_open_cell_gives_no_grid():
+    gray, _ = _page(CELLS)
     gray[YS[1] + 20:YS[1] + 100, XS[3] - 2:XS[3] + 6] = 255
     gray[YS[1] + 50:YS[1] + 70, XS[3] - 40:XS[3] + 40] = 0
-    assert read_scan(gray, STORED, 1, _reader(shades)) == []
+    mask = rulings(gray)
+    [table] = scan_tables._touching(scan_tables.boxes(mask))
+    assert scan_tables.grid(table, gray, mask) is None
+
+
+@pytest.mark.parametrize(("text", "widths", "parts"), [
+    ("457 Kab. Mappi", [30, 100], ["457", "Kab. Mappi"]),                          # UU 18/2023, page 157
+    ("74 LK PLN 13", [20, 90], ["74", "LK PLN 13"]),                               # UU 3/2021: not "74 LK"
+    ("1 Jan 2020 USD", [10, 80, 30], ["1", "Jan 2020", "USD"]),
+    ("Negeri EXIM BANK OF CHINA TOLL ROAD", [35, 130, 50], ["Negeri", "EXIM BANK OF CHINA", "TOLL ROAD"]),   # bold
+    ("1.040.142.146", [60, 70], []),                                               # no space to cut at
+    ("Jumlah Pendapatan 12", [20, 120], []),                                       # none that fits the print
+    ("a b c d", [22, 40], []),                                                     # two fit as well
+])
+def test_a_line_over_cells_is_cut_by_how_much_print_each_cell_has(text, widths, parts):
+    assert scan_tables.cut_at(text, widths) == parts
+
+
+def test_of_two_grids_for_the_same_rows_the_finer_is_kept():
+    run_together = PageTable(page=1, first=1, last=2, header=0, rows=[["1 2", "Sekretariat Pembinaan"]])
+    apart = PageTable(page=1, first=1, last=2, header=0, rows=[["1", "Sekretariat"], ["2", "Pembinaan"]])
+    assert scan_tables._finest([run_together, apart]) == [apart]
 
 
 def test_the_amount_under_a_heading_is_on_its_own_row():                          # 2026-12-28: UU 18/2023
