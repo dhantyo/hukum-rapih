@@ -1,67 +1,618 @@
 id: uu_18_2023_3
 sha256: b0092cb86c2963179f66cdf84cfa77683105f2a84ccaf91b8fe05fe8aab4e4c7
 tables:
+- page: 1
+  first: 14
+  last: 22
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Belanja Lain-lain Dana Cadangan
+    - 5.541.378.587.250
+    - 1.347.009.217.679
+  - - Belanja Lain-lain Jasa Pelayanan BUN
+    - 93.648.376.675
+    - 86.755.531.200
+  - - Belanja Lain-lain BUN
+    - 379.968.882.402.407
+    - 47.042.382.585.406
+  - - Belanja Lain-lain Tanggap Darurat
+    - 16.381.452.464.426
+    - 22.863.339.664.231
+  - - Belanja Penyesuaian Selisih Kurs Invoice|SPP ke SP2D
+    - '2.766'
+    - '1.015'
+  - - Belanja Lain-lain Lainnya
+    - 2.400.412.698.186
+    - 8.364.938.627.603
+  - - Jumlah Belanja Lain-lain
+    - 404.385.774.531.710
+    - 79.704.425.627.134
+  spans: []
+- page: 2
+  first: 4
+  last: 12
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Dana Bagi Hasil - SDA Minyak Bumi
+    - 14.388.156.301.036
+    - 8.453.991.849.717
+  - - Dana Bagi Hasil - SDA Gas Bumi
+    - 13.022.127.844.187
+    - 5.263.346.306.680
+  - - Dana Bagi Hasil - SDA Pertambangan Umum
+    - 68.713.989.486.607
+    - 21.343.854.565.786
+  - - Dana Bagi Hasil - SDA Pertambangan Panas Bumi
+    - 1.726.630.460.219
+    - 2.905.207.150.935
+  - - Dana Bagi Hasil - SDA Kehutanan
+    - 1.868.480.715.683
+    - 2.748.072.053.851
+  - - Dana Bagi Hasil Perikanan
+    - 1.104.562.665.044
+    - 851.949.249.549
+  - - Jumlah Dana Bagi Hasil SDA
+    - 100.823.947.472.776
+    - 41.566.421.176.518
+  spans: []
+- page: 3
+  first: 10
+  last: 17
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Dana Otonomi Khusus Aceh
+    - 7.560.000.000.000
+    - 7.555.827.806.000
+  - - Dana Otonomi Khusus Papua
+    - 8.187.594.963.000
+    - 7.911.837.607.000
+  - - Dana Otonomi Khusus Papua Barat
+    - 4.688.668.607.000
+    - 4.015.253.771.000
+  - - Dana Keistimewaan Daerah Istimewa Yogyakarta
+    - 1.320.000.000.000
+    - 1.320.000.000.000
+  - - Dana Insentif Daerah
+    - 6.993.672.774.000
+    - 13.464.278.795.000
+  - - Jumlah
+    - 28.749.936.344.000
+    - 34.267.197.979.000
+  spans: []
+- page: 4
+  first: 3
+  last: 5
+  header: 0
+  rows:
+  - - Dana Penguatan Kapasitas Kelembagaan Sentra Industri Kecil dan Menengah
+    - 145.057.021.000
+    - '-'
+  - - Jumlah Dana Alokasi Khusus Non Fisik
+    - 118.380.687.000.719
+    - 127.568.624.079.263
+  spans: []
+- page: 4
+  first: 25
+  last: 28
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Arus Kas Masuk
+    - 28.333.153.856.434
+    - 25.389.967.277.263
+  - - Arus Kas Keluar
+    - 375.507.176.342.479
+    - 409.248.614.915.101
+  - - Arus Kas Bersih Aktivitas Investasi
+    - (347.174.022.486.045)
+    - (383.858.647.637.838)
+  spans: []
+- page: 5
+  first: 15
+  last: 21
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Penerimaan Hasil Penjualan/Penyelesaian Aset eks BPPN
+    - 643.617.367.500
+    - 396.116.268.510
+  - - Penerimaan Hasil Penjualan/Penyelesaian Aset Bekas Milik Eks Bank Dalam Likuidasi (BDL)
+    - 23.558.898.012
+    - 63.302.727.036
+  - - Jumlah Penerimaan Hasil Penjualan Aset Program Restrukturisasi
+    - 667.176.265.512
+    - 459.418.995.546
+  spans: []
+- page: 6
+  first: 4
+  last: 11
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Belanja Modal Tanah
+    - 19.595.016.027.337
+    - 26.723.352.041.155
+  - - Belanja Modal Peralatan dan Mesin
+    - 100.701.911.264.860
+    - 85.415.781.156.713
+  - - Belanja Modal Gedung dan Bangunan
+    - 30.368.008.162.912
+    - 29.507.430.578.203
+  - - Belanja Modal Jalan, Irigasi, dan Jaringan
+    - 72.951.253.743.088
+    - 85.595.377.571.642
+  - - Belanja Modal Fisik Lainnya
+    - 6.754.076.109.763
+    - 5.957.791.964.587
+  - - Belanja Modal BLU
+    - 10.200.036.816.110
+    - 6.432.520.237.676
+  - - Jumlah Belanja Modal
+    - 240.570.302.124.070
+    - 239.632.253.549.976
+  spans: []
+- page: 7
+  first: 6
+  last: 24
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Investasi Pemerintah
+    - 3.000.000.000.000
+    - '-'
+  - - Pengeluaran Pembiayaan Investasi Pemerintah Non Permanen dalam rangka Program Pemulihan Ekonomi
+      Nasional (PEN)
+    - 1.201.143.500.000
+    - '-'
+  - - Pengeluaran Pembiayaan Dana Kerjasama Pembangunan Internasional
+    - 1.000.000.000.000
+    - 2.000.000.000.000
+  - - Pengeluaran Pembiayaan Investasi Pemerintah Non Permanen atas Transaksi pada Rekening Investasi
+      BUN
+    - 19.100.000.000.000
+    - '-'
+  - - Pengeluaran Pembiayaan untuk Pengadaan Tanah Proyek Strategis Nasional
+    - 28.840.000.000.000
+    - 14.423.000.000.000
+  - - Pengeluaran Pemberian Pinjaman PEN Daerah
+    - '-'
+    - 9.764.903.573.011
+  - - Pembentukan Dana Cadangan Penjaminan Pemerintah
+    - 316.863.000.000
+    - 715.736.000.000
+  - - Pembentukan Dana Cadangan Penjaminan Pemerintah Dalam Rangka Pelaksanaan Program PEN - Penanganan
+      Pandemi Covid-19
+    - 814.000.000.000
+    - 2.000.000.000.000
+  - - Jumlah Pengeluaran Investasi Pemerintah
+    - 54.272.006.500.000
+    - 28.903.639.573.011
+  spans: []
+- page: 8
+  first: 11
+  last: 23
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Penerimaan Pembiayaan Dalam Negeri -Perbankan
+    - '-'
+    - 143.966.330.873.078
+  - - Penerimaan Pembiayaan Dalam Negeri -Non Perbankan
+    - '-'
+    - '-'
+  - - Penerimaan dari Penjualan Surat Berharga Negara Dalam Negeri
+    - 973.418.285.498.601
+    - 1.177.926.764.401.916
+  - - Penerimaan dari Penjualan Surat Berharga Negara - Valuta Asing
+    - 124.037.949.770.694
+    - 174.841.489.803.384
+  - - Penerimaan Pembiayaan Pinjaman Dalam Negeri
+    - 10.125.528.103.890
+    - 2.482.142.954.931
+  - - Jumlah Penerimaan Pembiayaan Dalam Negeri
+    - 1.107.581.763.373.185
+    - 1.499.216.728.033.309
+  spans: []
+- page: 9
+  first: 3
+  last: 7
+  header: 0
+  rows:
+  - - Penerimaan Penerbitan/Penjualan SBSN dalam Rangka Pembiayaan Proyek Melalui SBSN PBS
+    - 29.536.460.397.001
+    - 27.576.059.350.781
+  - - Jumlah Penerimaan dari Penjualan Surat Berharga Negara Dalam Negeri
+    - 973.418.285.498.601
+    - 1.177.926.764.401.916
+  spans: []
+- page: 9
+  first: 15
+  last: 23
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Penerimaan Obligasi Negara Valuta Asing
+    - 74.532.499.770.694
+    - 132.055.489.803.384
+  - - Penerimaan dari Penjualan Surat Berharga Syariah Negara Valuta Asing - Jangka Panjang
+    - 49.505.450.000.000
+    - 42.786.000.000.000
+  - - Jumlah Penerimaan dari Penjualan Surat Berharga Negara - Valuta Asing
+    - 124.037.949.770.694
+    - 174.841.489.803.384
+  spans: []
+- page: 9
+  first: 38
+  last: 43
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Penarikan Pinjaman Tunai
+    - 65.592.711.439.666
+    - 41.564.200.800.000
+  - - Penarikan Pinjaman Kegiatan
+    - 42.690.372.146.935
+    - 32.603.915.806.248
+  - - Jumlah Penerimaan Pembiayaan LN
+    - 108.283.083.586.601
+    - 74.168.116.606.248
+  spans: []
+- page: 10
+  first: 13
+  last: 19
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Penerimaan Cicilan Pengembalian Pemberian Pinjaman Dalam Negeri
+    - 29.858.499.715
+    - 18.586.038.219
+  - - Penerimaan Cicilan Pengembalian Pemberian Pinjaman Luar Negeri
+    - 3.922.298.597.655
+    - 3.916.015.795.105
+  - - Jumlah Penerimaan Cicilan Pengembalian Pemberian Pinjaman
+    - 3.952.157.097.370
+    - 3.934.601.833.324
+  spans: []
+- page: 11
+  first: 9
+  last: 15
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Pengeluaran Pembiayaan Cicilan Pokok Utang Luar Negeri - Pinjaman Tunai
+    - 37.619.613.777.567
+    - 35.813.236.693.591
+  - - Pengeluaran Pembiayaan Cicilan Pokok Utang Luar Negeri - Pinjaman Kegiatan
+    - 41.662.291.467.890
+    - 46.269.743.695.910
+  - - Jumlah Pengeluaran Pembiayaan Luar Negeri
+    - 79.281.905.245.457
+    - 82.082.980.389.501
+  spans: []
+- page: 12
+  first: 3
+  last: 5
+  header: 0
+  rows:
+  - - Transaksi Non Anggaran Pihak Ketiga (neto)
+    - 23.360.027.823.784
+    - 58.761.639.376.438
+  - - Kiriman Uang antar Rekening Bank (neto)
+    - (649.111.176)
+    - (150.229.276)
+  - - Arus Kas Bersih Aktivitas Transitoris
+    - 20.042.387.123.266
+    - 39.284.569.942.339
+  spans: []
+- page: 12
+  first: 14
+  last: 50
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Penerimaan Non Anggaran PFK
+    - ''
+    - ''
+  - - Penerimaan PFK 10 % Gaji
+    - 25.504.271.807.301
+    - 24.968.884.217.094
+  - - Penerimaan PFK Beras BULOG
+    - 301.458.681.292
+    - 281.419.699.507
+  - - Penerimaan PFK 3 % luran Jaminan Kesehatan Pemerintah Daerah
+    - 9.730.400.014.403
+    - 9.442.753.100.307
+  - - Penerimaan PFK 2 % Asuransi Bidan/Dokter PTT
+    - '-'
+    - '-'
+  - - Penerimaan PFK 2 % Asuransi Kesehatan PensiunTNI/Polri
+    - 1.074.346.520
+    - 3.483.302.316
+  - - Penerimaan Setoran | Potongan PFK 1% luran Jaminan Kesehatan bagi Anggota Keluarga yang Lain
+    - 4.340.889.187
+    - 3.460.625.827
+  - - Penerimaan PFK Lain-lain
+    - 507.093.858.839
+    - 296.018.630.522
+  - - Jumlah Penerimaan PFK
+    - 36.048.639.597.542
+    - 34.996.019.575.573
+  - - Penerimaan Non Anggaran Pihak Ketiga Setoran Pajak Rokok dan Piutang Lainnya
+    - ''
+    - ''
+  - - Penerimaan Non Anggaran Pihak Ketiga Setoran Pajak Rokok
+    - 21.705.480.691.701
+    - 18.841.900.641.438
+  - - Penerimaan Non Anggaran Pihak Ketiga Pengalihan Piutang
+    - '-'
+    - 2.000.000.000
+  - - Penerimaan Non Anggaran Pihak Ketiga Hasil Penjualan/Penyelesaian Aset Bekas Milik Eks Bank Dalam
+      Likuidasi
+    - 151.343.770
+    - 1.405.445.487
+  - - Penerimaan Non Anggaran Pihak Ketiga Pemotongan DAU atau DBH untuk Alokasi Dana Desa (ADD)
+    - 60.765.915.687
+    - 142.396.185.327
+  - - Penerimaan PFK Kontribusi Pajak Rokok untuk mendukung Program Jaminan Kesehatan
+    - 284.259.999.596
+    - 1.153.260.488.032
+  - - Penerimaan Non Anggaran Pihak Ketiga Dana Hasil Pemotongan (DHP) untuk Dana Desa
+    - 67.906.138.390.431
+    - 71.853.796.501.029
+  - - Jumlah Penerimaan Non Anggaran Fihak Ketiga Setoran/Potongan Pajak Rokok dan Piutang Lainnya
+    - 89.956.796.341.185
+    - 91.994.759.261.313
+  - - Penerimaan Wesel Pemerintah
+    - '-'
+    - '-'
+  - - Pengeluaran Non Anggaran PFK
+    - ''
+    - ''
+  - - Pengeluaran Perhitungan Fihak Ketiga 10% Gaji
+    - (22.021.688.086.123)
+    - (22.006.532.844.474)
+  spans: []
+- page: 13
+  first: 3
+  last: 36
+  header: 0
+  rows:
+  - - Pengembalian Penerimaan Perhitungan Fihak Ketiga (PFK) 2% Gaji Terusan
+    - (2.028.180.273.264)
+    - (1.967.712.362.212)
+  - - Pengembalian Penerimaan Perhitungan Fihak Ketiga (PFK) Beras Bulog
+    - (301.480.627.378)
+    - (281.447.529.747)
+  - - Pengembalian Penerimaan PFK 3% luran Jaminan Kesehatan
+    - (11.327.710.057.307)
+    - (10.762.661.675.729)
+  - - Pengembalian Penerimaan PFK 2 % Asuransi Bidan/Dokter PTT
+    - '-'
+    - '-'
+  - - Pengembalian Penerimaan Perhitungan Pihak Ketiga (PFK) 1% Gaji
+    - (3.895.699.233)
+    - (3.519.732.043)
+  - - Pengembalian Penerimaan PFK Lain-lain
+    - (517.251.051.376)
+    - (229.976.913.522)
+  - - Jumlah Pengeluaran PFK
+    - (36.200.205.794.681)
+    - (35.251.851.057.727)
+  - - Pengeluaran Non Anggaran Fihak Ketiga Setoran/Potongan Pajak Rokok dan Piutang Lainnya
+    - ''
+    - ''
+  - - Pengeluaran Non Anggaran Pihak Ketiga Setoran Pajak Rokok
+    - (21.401.489.943.775)
+    - (18.854.940.649.953)
+  - - Pengembalian Penerimaan Non Anggaran Pihak Ketiga Pengalihan Piutang
+    - '-'
+    - (2.000.000.000)
+  - - Pengembalian Penerimaan Non Anggaran Pihak Ketiga Hasil Penjualan/Penyelesaian Aset Bekas Milik
+      Eks Bank Dalam Likuidasi
+    - (1.405.445.487)
+    - (113.566.813)
+  - - Pengembalian Penerimaan Non Anggaran Pihak Ketiga Pemotongan DAU atau DBH untuk Alokasi Dana Desa
+      (ADD)
+    - (60.765.915.687)
+    - (142.396.185.327)
+  - - Pengeluaran Non Anggaran Pihak Ketiga Kontribusi Pajak Rokok untuk mendukung Program Jaminan Kesehatan
+    - (284.259.999.596)
+    - (1.153.260.488.032)
+  - - Pengeluaran Non Anggaran Pihak Ketiga Dana Hasil Pemotongan (DHP) untuk Dana Desa
+    - (67.906.138.390.431)
+    - (71.853.796.501.029)
+  - - Jumlah Pengeluaran Non Anggaran Fihak Ketiga Setoran/Potongan Pajak Rokok dan Piutang Lainnya
+    - (89.654.059.694.976)
+    - (92.006.507.391.154)
+  - - Jumlah Perhitungan Fihak Ketiga (neto)
+    - 151.170.449.070
+    - (267.579.611.995)
+  spans: []
+- page: 13
+  first: 50
+  last: 51
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Penerimaan Transito
+    - ''
+    - ''
+  spans: []
+- page: 14
+  first: 3
+  last: 26
+  header: 0
+  rows:
+  - - Penerimaan Transito
+    - 7.157.979.701.854
+    - 10.199.228.732.680
+  - - Penerimaan Dana Dari BLU pada Rekening BUN
+    - 2.149.095.459.091
+    - 2.881.009.769.735
+  - - Penerimaan penyetoran dana hibah langsung yang telah disahkan
+    - 464.413.060
+    - 783.490.696
+  - - Penerimaan atas transaksi pemindahan kas antar BLU
+    - '-'
+    - '-'
+  - - Penerimaan Persekot/Uang Muka
+    - '-'
+    - 1.317.760
+  - - Penerimaan Transito Tambahan Uang Persediaan
+    - 76.949.092.307.037
+    - 143.797.349.038.589
+  - - Penerimaan Escrow
+    - 29.805.455.049.871
+    - 8.038.704.086.097
+  - - Jumlah Penerimaan Transito
+    - 116.062.086.930.913
+    - 164.917.076.435.557
+  - - Pengeluaran Transito
+    - ''
+    - ''
+  - - Pengeluaran Transito
+    - (7.065.399.224.030)
+    - (9.673.030.086.942)
+  - - Pengembalian Penerimaan Surplus BLU pada Rekening Kas Negara ke Rekening Kas BLU
+    - (2.149.095.459.091)
+    - (2.881.009.769.735)
+  - - Pengeluaran penyetoran dana hibah langsung yang telah disahkan
+    - (464.413.060)
+    - (783.490.696)
+  - - Pengeluaran atas transaksi pemindahan kas antar BLU
+    - '-'
+    - '-'
+  - - Pengeluaran Persekot Gaji
+    - '-'
+    - '-'
+  - - Pengeluaran Tambahan Uang Persediaan
+    - (76.934.674.527.894)
+    - (143.828.663.303.924)
+  - - Pengeluaran Escrow
+    - (33.380.615.345.250)
+    - (27.742.929.377.088)
+  - - Jumlah Pengeluaran Transito
+    - (119.530.248.969.325)
+    - (184.126.416.028.385)
+  - - Jumlah Transito (neto)
+    - (3.468.162.038.412)
+    - (19.209.339.592.828)
+  spans: []
+- page: 14
+  first: 39
+  last: 47
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Penerimaan Non Anggaran Pihak Ketiga
+    - ''
+    - ''
+  - - Penerimaan Non Anggaran Pihak Ketiga
+    - 67.653.593.843.752
+    - 47.477.366.601.063
+  - - Penerimaan Non Anggaran Pihak Ketiga Rekening Pemerintah Lainnya
+    - 1.174.714.894.129.610
+    - 1.409.833.250.304.160
+  - - Penerimaan Non Anggaran Pihak Ketiga Migas
+    - 718.693.308.384
+    - 6.466.246.645.221
+  - - Penerimaan Non Anggaran Pihak Ketiga NonMigas
+    - 637.136.376.401.370
+    - 646.338.286.452.734
+  spans: []
 - page: 15
   first: 3
   last: 36
   header: 0
   rows:
-  - - Penerimaan Non Anggaran Pihak Ketiga dalam Rekening Khusus Penerimaan Non Anggaran Pihak Ketiga
-      Optimalisasi Kas Jumlah Penerimaan Non Anggaran Pihak Ketiga Pengeluaran Non Anggaran Fihak Ketiga
-      Pengeluaran Non Anggaran Fihak Ketiga Pengeluaran Non Anggaran Pihak Ketiga Rekening Pemerintah
-      Lainnya Pengeluaran Non Anggaran Pihak Ketiga Migas Pengeluaran Non Anggaran Pihak Ketiga Non-Migas
-      Pengeluaran Non Anggaran Pihak Ketiga dalam Rekening Khusus Pengeluaran Non Anggaran Pihak Ketiga
-      Optimalisasi Kas Jumlah Pengeluaran Non Anggaran Pihak Ketiga Neto PFK terkait Kesalahan Sistem
-      Perbankan Penerimaan Non Anggaran Pihak Ketiga karena kesalahan Sistem Perbankan Pengeluaran Non
-      Anggaran Pihak Ketiga karena Kesalahan Sistem Perbankan
+  - - Penerimaan Non Anggaran Pihak Ketiga dalam Rekening Khusus
     - 12.235.900.092.053
     - 9.279.438.271.091
-  - - ''
+  - - Penerimaan Non Anggaran Pihak Ketiga Optimalisasi Kas
     - 59.240.475.106.648
     - 109.300.000.000.000
-  - - ''
+  - - Jumlah Penerimaan Non Anggaran Pihak Ketiga
     - 1.951.699.932.881.817
     - 2.228.694.588.274.269
-  - - ''
+  - - Pengeluaran Non Anggaran Fihak Ketiga
+    - ''
+    - ''
+  - - Pengeluaran Non Anggaran Fihak Ketiga
     - (67.656.545.297.434)
     - (47.631.378.880.325)
-  - - ''
+  - - Pengeluaran Non Anggaran Pihak Ketiga Rekening Pemerintah Lainnya
     - (1.104.622.742.269.130)
     - (1.375.871.284.489.847)
-  - - ''
+  - - Pengeluaran Non Anggaran Pihak Ketiga Migas
     - (47.607.131.905.781)
     - (48.470.815.149.654)
-  - - ''
+  - - Pengeluaran Non Anggaran Pihak Ketiga Non-Migas
     - (636.976.599.635.567)
     - (646.129.859.804.299)
-  - - ''
+  - - Pengeluaran Non Anggaran Pihak Ketiga dalam Rekening Khusus
     - (12.239.255.767.493)
     - (9.279.438.271.091)
-  - - ''
+  - - Pengeluaran Non Anggaran Pihak Ketiga Optimalisasi Kas
     - (59.240.475.106.648)
     - (42.550.000.000.000)
-  - - ''
+  - - Jumlah Pengeluaran Non Anggaran Pihak Ketiga
     - (1.928.342.749.982.053)
     - (2.169.932.776.595.216)
-  - - ''
+  - - Neto
     - 23.357.182.899.764
     - 58.761.811.679.053
-  - - ''
+  - - PFK terkait Kesalahan Sistem Perbankan
+    - ''
+    - ''
+  - - Penerimaan Non Anggaran Pihak Ketiga karena kesalahan Sistem Perbankan
     - 24.788.242.815.554
     - 77.922.666.557.397
-  - - ''
+  - - Pengeluaran Non Anggaran Pihak Ketiga karena Kesalahan Sistem Perbankan
     - (24.785.433.906.236)
     - (77.922.634.573.129)
   - - ''
     - 2.808.909.318
     - 31.984.268
-  - - Koreksi Pemindahbukuan Koreksi Pengeluaran Pemindahbukuan Koreksi Penerimaan Pemindahbukuan
+  - - Koreksi Pemindahbukuan
     - ''
     - ''
-  - - ''
+  - - Koreksi Pengeluaran Pemindahbukuan
     - 3.668.620.729
     - 1.962.022.738
-  - - ''
+  - - Koreksi Penerimaan Pemindahbukuan
     - (3.632.606.027)
     - (2.166.309.621)
   - - ''
@@ -70,15 +621,25 @@ tables:
   - - Transaksi Non Anggaran Pihak Ketiga (neto)
     - 23.360.027.823.784
     - 58.761.639.376.438
-  spans:
-  - row: 0
-    col: 0
-    rows: 11
-    cols: 1
-  - row: 14
-    col: 0
-    rows: 2
-    cols: 1
+  spans: []
+- page: 16
+  first: 4
+  last: 10
+  header: 0
+  rows:
+  - - Uraian
+    - Tahun 2022 (Audited)
+    - Tahun 2021 (Audited)
+  - - Penerimaan Kiriman Uang antar Rekening Bank
+    - 20.410.110.617.317.699
+    - 17.580.778.454.639.782
+  - - Pengeluaran Kiriman Uang antar Rekening Bank
+    - (20.410.111.266.428.875)
+    - (17.580.778.604.869.058)
+  - - Jumlah Kiriman Uang Antar Rekening Bank (neto)
+    - (649.111.176)
+    - (150.229.276)
+  spans: []
 - page: 17
   first: 22
   last: 29
@@ -105,6 +666,102 @@ tables:
     col: 0
     rows: 1
     cols: 2
+- page: 18
+  first: 6
+  last: 11
+  header: 0
+  rows:
+  - - Koreksi Nilai Persediaan
+    - 31 Desember 2022 (Audited)
+    - 31 Desember 2021 (Audited)
+  - - KIL
+    - 3.732.183.512.634
+    - 1.362.201.219.049
+  - - BUN
+    - '500.000'
+    - 2.965.004
+  - - Jumlah
+    - 3.732.184.012.634
+    - 1.362.204.184.053
+  spans: []
+- page: 19
+  first: 3
+  last: 13
+  header: 0
+  rows:
+  - - 2. Koreksi Nilai Aset Lainnya Non Revaluasi pada K/L
+    - (3.227.034.316.067)
+    - (4.602.689.490.509)
+  - - 3. Koreksi Nilai Aset Tetap Non Revaluasi pada BUN
+    - 126.610.907.944
+    - (63.758.033.662)
+  - - 4. Koreksi Nilai Aset Lainnya Non Revaluasi pada BUN
+    - 4.596.584.726.734
+    - 22.866.254.743.626
+  - - 5. Penyesuaian Konsolidasi
+    - 5.701.893.036.000
+    - 1.458.540.633.000
+  - - Jumlah
+    - (60.953.016.315.937)
+    - 10.261.922.785.650
+  spans: []
+- page: 19
+  first: 17
+  last: 22
+  header: 0
+  rows:
+  - - Kementerian Negara/Lembaga
+    - Nilai
+  - - Kementerian Pekerjaan Umum Dan Perumahan Rakyat
+    - (59.864.299.004.558)
+  - - Kementerian Komunikasi dan Informatika
+    - (5.667.403.769.832)
+  - - Kementerian Perhubungan
+    - (2.923.647.242.242)
+  - - Kementerian Negara/Lembaga lainnya
+    - 304.279.346.084
+  - - Saldo 31 Desember 2022
+    - (68.151.070.670.548)
+  spans: []
+- page: 20
+  first: 27
+  last: 32
+  header: 0
+  rows:
+  - - Uraian
+    - Nilai
+  - - 1. Kementerian Pekerjaan Umum dan Perumahan Rakyat
+    - 752.315.305.783
+  - - 2. Kementerian Pertahanan
+    - 84.689.491.568
+  - - 3. Kepolisian RI
+    - 34.690.789.135
+  - - 4. Kementerian Negara/Lembaga lainnya
+    - 44.871.321.297
+  - - Saldo 31 Desember 2022
+    - 916.566.907.783
+  spans: []
+- page: 21
+  first: 8
+  last: 14
+  header: 0
+  rows:
+  - - Koreksi Lainnya
+    - 31 Desember 2022 (Audited)
+    - 31 Desember 2021 (Audited)
+  - - 1. Koreksi Lainnya pada K/L
+    - 31.387.075.088.782
+    - (2.196.658.239.987)
+  - - 2. Koreksi Lainnya pada BUN
+    - (17.407.588.622.362)
+    - 110.584.975.274.337
+  - - 3. Penyesuaian konsolidasi LKPP
+    - 1.609.116.924.890
+    - (23.390.228.476.760)
+  - - Jumlah*)
+    - 15.588.603.391.310
+    - 84.998.088.557.590
+  spans: []
 - page: 21
   first: 21
   last: 26
@@ -118,15 +775,288 @@ tables:
     - (5.238.323.747.030)
   - - 3. Kementerian Keuangan
     - 2.143.127.100.391
-  - - 4. Kementerian Negara/Lembaga lainnya Saldo 31 Desember 2022
+  - - 4. Kementerian Negara/Lembaga lainnya
     - 705.077.697.400
-  - - ''
+  - - Saldo 31 Desember 2022
     - 31.387.075.088.782
-  spans:
-  - row: 4
-    col: 0
-    rows: 2
-    cols: 1
+  spans: []
+- page: 22
+  first: 4
+  last: 17
+  header: 0
+  rows:
+  - - Uraian
+    - 31 Desember 2022 (Audited)
+    - 31 Desember 2021 (Audited)
+  - - a. 999.00 Kuasa BUN
+    - 18.612.148.638.665
+    - (119.532.603.329.171)
+  - - b. 999.01 Pengelolaan Utang
+    - 825.169.398.659
+    - (507.896.124.594)
+  - - c. 999.02 Pengelolaan Hibah
+    - 1.037.365.564.206
+    - 794.259.119.266
+  - - d. 999.03 Pengelolaan Investasi Pemerintah
+    - (52.049.031.031.088)
+    - (9.177.731.853.301)
+  - - e. 999.05 Transfer ke Daerah
+    - (4.137.591.470.498)
+    - 1.781.335.408.789
+  - - f. 999.07 Pengelolaan Belanja Subsidi
+    - (5.708.407.644.565)
+    - (745.476.633.201)
+  - - g. 999.08 Pengelolaan Belanja Lain-lain
+    - 590.056.898.607
+    - (3.432.686.314.671)
+  - - h. 999.09 Pengelolaan Badan Lainnya
+    - 5.281.424.623.005
+    - 7.046.876.393.764
+  - - i. 999.99 Pengelolaan Transaksi Khusus
+    - 13.769.960.869.124
+    - 234.069.400.521.556
+  - - j. Penyesuaian Koreksi Lainnya pada BUN
+    - 4.371.315.531.523
+    - 289.498.085.900
+  - - Jumlah
+    - (17.407.588.622.362)
+    - 110.584.975.274.337
+  spans: []
+- page: 22
+  first: 25
+  last: 34
+  header: 0
+  rows:
+  - - Koreksi Lainnya pada Kuasa BUN
+    - 31 Desember 2022 (Audited)
+    - 31 Desember 2021 (Audited)
+  - - SAL
+    - '854.804'
+    - (2)
+  - - Penggunaan SAL
+    - '-'
+    - (20.100.000.000.000)
+  - - SAL Earmark
+    - '-'
+    - (123.866.330.873.078)
+  - - Ekuitas
+    - 20.515.912.344.859
+    - 2.729.400.471.254
+  - - Mutasi Kas di Bendahara Pengeluaran
+    - (32.123.110.511)
+    - (483.011.012.029)
+  - - Mutasi Kas Lainnya di K/L dari Hibah
+    - 1.150.651.829.898
+    - (2.117.759.564.152)
+  - - Mutasi Kas BLU
+    - (3.022.293.280.385)
+    - 24.305.097.648.836
+  - - Jumlah
+    - 18.612.148.638.665
+    - (119.532.603.329.171)
+  spans: []
+- page: 23
+  first: 4
+  last: 9
+  header: 0
+  rows:
+  - - Koreksi Lainnya pada BUN Pengelolaan Utang (BA 999.01)
+    - 31 Desember 2022 (Audited)
+    - 31 Desember 2021 (Audited)
+  - - Penyesuaian Utang Yang Masih Harus Dibayar
+    - (2.395.705.414)
+    - (506.957.218.644)
+  - - Penyesuaian Pinjaman Luar Negeri
+    - 830.920.779.513
+    - 266.674.050
+  - - Penyesuaian Reksus Ditangguhkan
+    - (3.355.675.440)
+    - (1.205.580.000)
+  - - Jumlah
+    - 825.169.398.659
+    - (507.896.124.594)
+  spans: []
+- page: 23
+  first: 22
+  last: 37
+  header: 0
+  rows:
+  - - Koreksi Lainnya pada BUN Pengelolaan Investasi Pemerintah
+    - 31 Desember 2022 (Audited)
+    - 31 Desember 2021 (Audited)
+  - - UAP DJPK
+    - 36.456.899.772
+    - '-'
+  - - KPA Dit PNBP DJA
+    - 40.596.841.126.574
+    - 30.473.256.223.843
+  - - BLU LPDB KUMKM
+    - 136.425.904.251
+    - 266.140.256.789
+  - - KPA Kemen BUMN
+    - (19.543.900.681.635)
+    - (35.998.836.581.056)
+  - - KPA DJKN
+    - 14.535.366.629.542
+    - 48.051.621.830.147
+  - - UAIP
+    - (69.716.919.075.080)
+    - (53.397.138.267.955)
+  - - LMAN
+    - 989.109.042.522
+    - 1.524.726.770.726
+  - - KPA Dit. SMI (DJPB)
+    - (19.387.840.078.412)
+    - 60.577.452.142.969
+  - - KPA Badan Bank Tanah
+    - 304.805.204.600
+    - '-'
+  - - KPA Dit. Pembiayaan (Modal Awal BP Tapera)
+    - '-'
+    - 159.771.236
+  - - KPA BLU PPDP
+    - '-'
+    - (60.675.114.000.000)
+  - - KPA Modal Awal BP Tapera
+    - 599.047.486
+    - '-'
+  - - BPDLH
+    - 24.949.292
+    - '-'
+  - - Jumlah
+    - (52.049.031.031.088)
+    - (9.177.731.853.301)
+  spans: []
+- page: 24
+  first: 18
+  last: 26
+  header: 0
+  rows:
+  - - Kementerian/Lembaga Negara
+    - 31 Desember 2022 (Audited)
+    - 31 Desember 2021 (Audited)
+  - - Kementerian PUPR
+    - (38.656.857.919)
+    - 33.432.908.730
+  - - Kementerian Pertanian
+    - (171.930.552)
+    - (9.744.533.109)
+  - - Kementerian Keuangan
+    - (3.630.824.095.110)
+    - (3.636.523.015.665)
+  - - Kementerian Koperasi dan UKM
+    - (2.037.666.297.086)
+    - 4.096.379.422.758
+  - - Kementerian BUMN
+    - '-'
+    - (1.229.021.415.915)
+  - - Bapebti
+    - (1.088.463.898)
+    - '-'
+  - - Jumlah
+    - (5.708.407.644.565)
+    - (745.476.633.201)
+  spans: []
+- page: 25
+  first: 34
+  last: 37
+  header: 0
+  rows:
+  - - Uraian
+    - Nilai
+  - - Triwulan IV Tahun 2021
+    - (584.613.907.178)
+  - - PPh DTP Pasal 21
+    - (1.217.432.290.582)
+  - - PPh DTP Final WP P3-TGAI
+    - (20.877.273.632)
+  spans: []
+- page: 26
+  first: 3
+  last: 6
+  header: 0
+  rows:
+  - - PPh DTP Final atas UMKM
+    - (177.534.985.850)
+  - - PPN DTP Non Vaksin
+    - (1.161.843.683.065)
+  - - PPN DTP Kertas Koran
+    - (413.765.076)
+  - - Jumlah
+    - (3.162.715.905.383)
+  spans: []
+- page: 27
+  first: 12
+  last: 23
+  header: 0
+  rows:
+  - - Unit Badan Lainnya
+    - 31 Desember 2022 (Audited)
+    - 31 Desember 2021 (Audited)
+  - - 1) Yayasan Gedung Veteran
+    - (2.326.894.868)
+    - (3.783.336.195)
+  - - 2) Baznas
+    - (5.388.923.800)
+    - 17.135.870.741
+  - - 3) Badan Wakaf Indonesia
+    - 3.423.218.750
+    - 5.210.732.068
+  - - 4) SKK Migas
+    - 25.382.208.452
+    - 26.434.577.467
+  - - 5) OJK
+    - 1.497.920.448.816
+    - 118.659.139.009
+  - - 6) Badan Pengelola Keuangan Haji
+    - 3.827.905.183.164
+    - 6.883.219.410.674
+  - - 7) Otorita Asahan
+    - (1.455.757.188)
+    - '-'
+  - - 8) Taman Mini Indonesia Indah
+    - (64.034.860.321)
+    - '-'
+  - - Jumlah
+    - 5.281.424.623.005
+    - 7.046.876.393.764
+  spans: []
+- page: 28
+  first: 21
+  last: 32
+  header: 0
+  rows:
+  - - Transaksi Antar Entitas
+    - 31 Desember 2022 (Audited)
+    - 31 Desember 2021 (Audited)
+  - - Ditagihkan Ke Entitas Lain
+    - 11.850.744.434.441.046
+    - 12.124.768.007.320.379
+  - - Diterima Dari Entitas Lain
+    - (11.866.832.009.214.400)
+    - (12.147.598.164.884.392)
+  - - Pengesahan Hibah Langsung
+    - 17.365.806.652.678
+    - 25.420.088.853.809
+  - - Pengesahan Pengembalian Hibah Langsung
+    - (48.673.349.010)
+    - (48.962.130.279)
+  - - Pengesahan Hibah Langsung TAYL
+    - 1.036.262.395.320
+    - 788.797.157.737
+  - - Setoran Surplus BLU
+    - (2.149.095.459.091)
+    - (2.881.009.769.735)
+  - - Transfer Keluar
+    - (641.817.820.238.770)
+    - (356.467.482.885.176)
+  - - Transfer Masuk
+    - 641.805.412.534.984
+    - 356.378.552.413.249
+  - - Jumlah
+    - 104.317.762.757
+    - 359.826.075.592
+  spans: []
 - page: 45
   first: 4
   last: 46
@@ -6959,6 +7889,350 @@ tables:
     - 21.616.890.642.022
     - 99.06%
   spans: []
+- page: 107
+  first: 7
+  last: 30
+  header: 0
+  rows:
+  - - KODE BA
+    - URAIAN BA
+    - Belanja Pegawai
+    - Belanja Barang
+    - Belanja Modal
+    - Bunga Utang
+    - Belanja Subsidi
+    - Belanja Hibah
+    - Belanja Bansos
+    - Belanja Lain-lain
+    - Total Belanja
+  - - ''
+    - ''
+    - '51'
+    - '52'
+    - '53'
+    - '54'
+    - '55'
+    - '56'
+    - '57'
+    - '58'
+    - ''
+  - - nn
+    - Majelis Permusyawaratan Rakyat
+    - 97.976.675.829
+    - 618.111.745.012
+    - 16.007.892.412
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 732.096.313.253
+  - - '002'
+    - Dewan Perwakilan Rakyat
+    - 1.078.887.773.144
+    - 4.190.447.531.398
+    - 333.586.227.389
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 5.602.921.531.931
+  - - '004'
+    - Badan Pemeriksa Keuangan
+    - 2.480.883.932.348
+    - 1.377.641.871.650
+    - 130.052.787.381
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 3.988.578.591.379
+  - - '005'
+    - Mahkamah Agung
+    - 7.048.276.739.941
+    - 2.634.148.576.563
+    - 1.596.501.752.127
+    - ''
+    - • -
+    - ''
+    - ''
+    - ''
+    - 11.278.927.068.631
+  - - '006'
+    - Kejaksaan Republik Indonesia
+    - 4.452.290.203.872
+    - 1.785.419.270.349
+    - 4.560.454.262.951
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 10.798.163.737.172
+  - - noy
+    - Kementerian Sekretariat Negara
+    - 442.614.533.921
+    - 2.810.055.525.774
+    - 166.618.050.441
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 3.419.288.110.136
+  - - '010'
+    - Kementerian Dalam Negeri
+    - 821.065.217.234
+    - 2.194.007.150.142
+    - 185.723.757.390
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 3.200.796.124.766
+  - - '011'
+    - Kementerian Luar Negeri
+    - 3.482.077.510.148
+    - 3.299.409.762.382
+    - 856.747.027.661
+    - '-'
+    - ''
+    - ''
+    - ''
+    - ''
+    - 7.638.234.300.191
+  - - '012'
+    - Kementerian Pertahanan
+    - 51.652.374.517.989
+    - 43.934.132.295.817
+    - 54.852.260.334.957
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 150.438.767.148.763
+  - - '214'
+    - Kementerian Hukum dan Hak Asasi Manusia RI
+    - 7.252.879.079.935
+    - 6.801.454.394.710
+    - 1.946.064.452.763
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 16.000.397.927.408
+  - - '015'
+    - Kementerian Keuangan
+    - 21.966.323.841.851
+    - 51.566.852.762.935
+    - 2.368.472.201.603
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 75.901.648.806.389
+  - - 018
+    - Kementerian Pertanian
+    - 2.235.033.530.507
+    - 12.766.093.092.775
+    - 645.942.308.969
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 15.647.068.932.251
+  - - 019
+    - Kementerian Perindustrian
+    - 743.692.626.032
+    - 1.555.953.657.261
+    - 285.432.738.117
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 2.585.079.021.410
+  - - ကု
+    - Kementerian Energi dan Sumber Daya Mineral
+    - 832.258.149.449
+    - 3.525.435.952.926
+    - 1.255.667.092.929
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 5.613.361.195.304
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 10
+    rows: 2
+    cols: 1
+- page: 114
+  first: 7
+  last: 25
+  header: 0
+  rows:
+  - - KODE BA
+    - URAIAN BA
+    - Belanja Pegawai
+    - Belanja Barang
+    - Belanja Modal
+    - Bunga Utang
+    - Belanja Subsidi
+    - Belanja Hibah
+    - Belanja Bansos
+    - Belanja Lain-lain
+    - Total Belanja
+  - - ''
+    - ''
+    - '51'
+    - '52'
+    - '53'
+    - '54'
+    - '55'
+    - '56'
+    - '57'
+    - '58'
+    - ''
+  - - '119'
+    - Badan Keamanan Laut
+    - 76.688.914.072
+    - 463.265.772.367
+    - 215.585.140.304
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 755.539.826.743
+  - - '1'
+    - Kementerian Koordinator Bidang Kemaritiman
+    - 70.663.323.897
+    - 254.344.847.978
+    - 1.729.597.550
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 326.737.769.425
+  - - '122.'
+    - Sedan Pembinaan lectori
+    - 68.661.008.887
+    - 210.202.021.712
+    - 24.628.927.258
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 303.491.957.857
+  - - '123'
+    - tambago Perindungen Seksi an
+    - 18.588.260.603
+    - 93.517.538.924
+    - 67.771.865.104
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 179.877.664.631
+  - - '124'
+    - Beden Rist dan Inovasi
+    - 2.417.417.647.834
+    - 1.372.419.012.763
+    - 1.895.934.378.215
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - 5.685.771.038.812
+  - - '999'
+    - Bendahara Umum Negara
+    - 144.760.288.597.066
+    - 1.249.177.651.197
+    - ''
+    - 386.341.819.789.815
+    - 252.812.907.867.326
+    - 5.803.272.496.643
+    - ''
+    - 404.385.774.531.710
+    - 1.195.353.240.933.760
+  - - ''
+    - JUMLAH BELANJA K/L (SAI)
+    - 402.441.656.300.351
+    - 426.149.081.519.090
+    - 240.570.302.124.070
+    - 386.341.819.789.815
+    - 252.812.907.867.326
+    - 5.803.272.496.643
+    - 161.523.078.405.990
+    - 404.385.774.531.710
+    - 2.280.027.893.034.990
+  - - ''
+    - PERBEDAAN PENCATATAN ANTARA BUN DAN SAI
+    - '17'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '17'
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '-'
+  - - ''
+    - JUMLAH BELANJA PEMERINTAH PUSAT
+    - 402.441.656.300.334
+    - 426.149.081.519.090
+    - 240.570.302.124.070
+    - 386.341.819.789.815
+    - 252.812.907.867.326
+    - 5.803.272.496.643
+    - 161.523.078.405.990
+    - 404.385.774.531.710
+    - 2.280.027.893.034.980
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 10
+    rows: 2
+    cols: 1
 - page: 116
   first: 5
   last: 51
@@ -6972,14 +8246,14 @@ tables:
     - LOAN_ID
     - REGISTER
     - DATE_SIGNED
-    - DATE EFFECTIVE
+    - DATE_EFFECTIVE
     - CLOSING DATE
     - LOAN_AMOUNT
     - ''
-    - DISBURSEMENT S.D.. 2021
+    - DISBURSEMENT S.D. 2021
     - DISBURSEMEN* 2022
     - ''
-    - Jenis Belanja
+    - Jenis Belanja en is
     - Pada Tahun 2022 (Rupi
     - ל
     - Neraca
@@ -7026,10 +8300,10 @@ tables:
     - 32.895.000
     - 5.779.000
     - 9.649.000
-    - ''
+    - '-'
     - '-'
     - 142.711.025.760
-    - ''
+    - '-'
     - '-'
     - 142.711.025.760
     - '-'
@@ -7040,7 +8314,7 @@ tables:
     - '012'
     - LK PLN 28
     - UNICREDIT BANK AUSTR
-    - Udayana Army Hospital
+    - Udayana Army Hospıtal
     - '23867000'
     - 1S3MWLGA
     - 10/01/2022
@@ -7114,7 +8388,7 @@ tables:
     - EXIM BANK KOREA
     - RADAR DAN SENJATA PESAWAT T-50
     - '28858000'
-    - ISEZNPHA
+    - 1SE2NPHA
     - 05/07/2019
     - 05/07/2019
     - 12/04/2022
@@ -7256,9 +8530,9 @@ tables:
     - '012'
     - LK PLN 37
     - UNICREDIT BANK AUSTR
-    - Suhardı Hardjolukıto Hospıtal
+    - Suhardı Hardjolukito Hospital
     - '23869000'
-    - IY4VNVWA
+    - IYAVNVWA
     - 20/05/2022
     - 15/09/2022
     - 15/08/2024
@@ -7370,7 +8644,7 @@ tables:
     - 12.733.668.287
     - 389.729.000
     - ''
-    - Kementerıan PUPR
+    - Kementerian PUPR
     - BPKP
   - - '50'
     - 018
@@ -7490,7 +8764,7 @@ tables:
     - 256.651.094
     - 585.000.000
     - ''
-    - Kementerian pertanıan
+    - Kementerian pertanian
     - BPKP
   - - '55'
     - 018
@@ -7498,7 +8772,7 @@ tables:
     - IBRD
     - SIMURP
     - '20430000'
-    - 1NF3PM6A
+    - INF3PMGA
     - 25/07/2018
     - 23/08/2018
     - 30/06/2024
@@ -7514,7 +8788,7 @@ tables:
     - '-'
     - '-'
     - ''
-    - Kementerian PUPR
+    - Kementerıan PUPR
     - BPK
   - - '56'
     - 018
@@ -7522,7 +8796,7 @@ tables:
     - ADB-OF
     - FMSRB SECTOR PROJECT
     - '21252000'
-    - 1RUX78CA
+    - IRUX78CA
     - 02/11/2016
     - 09/12/2016
     - 30/06/2023
@@ -7579,12 +8853,12 @@ tables:
     - '-'
     - 2.547.667.700
     - '-'
-    - ''
+    - '-'
     - 29.264.010.235
     - '-'
-    - ''
+    - '-'
     - 29.264.010.235
-    - ''
+    - '-'
     - ''
     - ''
     - ''
@@ -7604,7 +8878,7 @@ tables:
     - 32.272.763
     - '-'
     - '-'
-    - 486.759,503.906
+    - 486.759.503.906
     - '-'
     - '-'
     - 486.759.503.906
@@ -7616,7 +8890,7 @@ tables:
     - '022'
     - LK PLN 3
     - JICA
-    - PATIMBAN PORT DEV. PROJECT (I)
+    - PATIMBAN PORT DEV. PROJECT (1)
     - '27777000'
     - 1AVH2LAA
     - 15/11/2017
@@ -7640,9 +8914,9 @@ tables:
     - '022'
     - LK PLN 4
     - JICA
-    - E/S JKT MRT EAST WEST PHASE I
+    - E/S JKT MRT EAST WEST PHASE
     - '27769000'
-    - 1LZT4FLA
+    - ILZT4FLA
     - 04/12/2015
     - 31/03/2016
     - 31/12/2024
@@ -7666,7 +8940,7 @@ tables:
     - IBRD
     - MASTRAN
     - '20455000'
-    - INQ2EH7A
+    - I NO2EHA
     - 29/06/2022
     - 21/09/2022
     - 30/06/2027
@@ -7807,10 +9081,10 @@ tables:
   - - '66'
     - '023'
     - LK PLN 3
-    - KW
-    - Hasanuddın Unıversity Hospital
+    - KAW
+    - Hasanuddın Unıversıty Hospital
     - '23594000'
-    - 17T39EMA 7
+    - 17T39EMA
     - 01/11/2017
     - 31/08/2018
     - 15/05/2023
@@ -7893,6 +9167,18 @@ tables:
     col: 23
     rows: 2
     cols: 1
+  - row: 15
+    col: 1
+    rows: 1
+    cols: 13
+  - row: 24
+    col: 1
+    rows: 1
+    cols: 13
+  - row: 32
+    col: 1
+    rows: 1
+    cols: 13
 - page: 125
   first: 5
   last: 22
@@ -8215,204 +9501,6 @@ tables:
     - 366.052.378.219
     - 5.484.677.365
     - 360.567.700.854
-  spans: []
-- page: 128
-  first: 5
-  last: 42
-  header: 0
-  rows:
-  - - 'No'
-    - Kode Satker
-    - Nama Satker BLU
-    - Status
-    - Keterangan
-    - Nama Kementerian
-    - Rumpun
-    - Pendapatan
-    - Belanja
-    - Aset
-    - Kewajiban
-    - Ekuitas
-  - - '13'
-    - '247140'
-    - BALAI BESAR STANDARDISASI DAN PELAYANAN JASA INDUSTRI BAHAN DAN BARANG TEKNIK
-    - Audited
-    - ''
-    - Kementerian Perindustrian
-    - Barang Jasa Lainnya
-    - 60.066.466.149
-    - 32.719.913.062
-    - 393.174.107.050
-    - 11.211.349.465
-    - 381.962.757.585
-  - - '14'
-    - '247161'
-    - BALAI BESAR STANDARDISASI DAN PELAYANAN JASA PENCEGAHAN PENCEMARAN INDUSTRI
-    - Audited
-    - ''
-    - Kementerian Perindustrian
-    - Barang Jasa Lainnya
-    - 14.809.358.248
-    - 14.502.474.658
-    - 126.873.263.237
-    - 376.035.960
-    - 126.497.227.277
-  - - '15'
-    - '257847'
-    - RUMAH SAKIT OTAK DR. DRS. M. HATTA BUKITTINGI
-    - Audited
-    - ''
-    - Kementerian Kesehatan
-    - Kesehatan
-    - 55.391.024.475
-    - 63.933.024.033
-    - 310.869.940.354
-    - 2.096.068.489
-    - 308.773.871.865
-  - - '16'
-    - '258462'
-    - RUMAH SAKIT UMUM PUSAT DR. TADJUDIN CHALID MAKASSAR
-    - Audited
-    - ''
-    - Kementerian Kesehatan
-    - Kesehatan
-    - 67.342.688.213
-    - 82.435.492.847
-    - 712.944.905.529
-    - 1.115.037.777
-    - 711.829.867.752
-  - - '17'
-    - '287494'
-    - POLITEKNIK ILMU PELAYARAN MAKASSAR
-    - Audited
-    - ''
-    - Kementerian Perhubungan
-    - Pendidikan
-    - 167.358.699.663
-    - 163.972.025.179
-    - 1.348.827.714.649
-    - 21.261.235.120
-    - 1.327.566.479.529
-  - - '18'
-    - '288127'
-    - POLITEKNIK PENERBANGAN INDONESIA CURUG
-    - Audited
-    - ''
-    - Kementerian Perhubungan
-    - Pendidikan
-    - 56.625.754.607
-    - 56.211.919.728
-    - 3.616.157.482.483
-    - 5.275.842.647
-    - 3.610.881.639.836
-  - - '19'
-    - '288372'
-    - KANTOR UPBU JUWATA
-    - Audited
-    - ''
-    - Kementerian Perhubungan
-    - Barang Jasa Lainnya
-    - 26.766.999.495
-    - 39.250.106.860
-    - 23.135.017.868.354
-    - 612.391.089
-    - 23.134.405.477.265
-  - - '20'
-    - '288393'
-    - KANTOR UPBU JALALUDDIN
-    - Audited
-    - ''
-    - Kementerian Perhubungan
-    - Barang Jasa Lainnya
-    - 15.694.995.823
-    - 15.873.255.485
-    - 526.477.343.327
-    - 52.016.000
-    - 526.425.327.327
-  - - '21'
-    - '288401'
-    - KANTOR UPBU MUTIARA SIS-AL JUFRI
-    - Audited
-    - ''
-    - Kementerian Perhubungan
-    - Barang Jasa Lainnya
-    - 32.303.041.566
-    - 31.495.061.590
-    - 3.459.439.936.932
-    - 26.559.360
-    - 3.459.413.377.572
-  - - '22'
-    - '307314'
-    - UIN ALAUDDIN MAKASSAR
-    - Audited
-    - ''
-    - Kementerian Agama
-    - Pendidikan
-    - 130.634.030.792
-    - 144.540.161.010
-    - 1.711.660.864.923
-    - 12.777.870.267
-    - 1.698.882.994.656
-  - - '23'
-    - '307843'
-    - UIN MATARAM
-    - Audited
-    - ''
-    - Kementerian Agama
-    - Pendidikan
-    - 65.451.246.797
-    - 45.626.628.393
-    - 684.374.590.362
-    - 2.086.200.138
-    - 682.288.390.224
-  - - '24'
-    - '344576'
-    - RUMKITAL DR RAMELAN
-    - Unaudited
-    - Menunggu opini
-    - Kementerian Pertahanan
-    - Kesehatan
-    - 452.133.184.458
-    - 544.816.140.415
-    - 884.826.930.373
-    - 32.540.065.561
-    - 852.286.864.812
-  - - '25'
-    - '344807'
-    - RSAU DR. ESNAWAN ANTARIKSA
-    - Unaudited
-    - Menunggu opini
-    - Kementerian Pertahanan
-    - Kesehatan
-    - 104.191.835.343
-    - 118.502.414.879
-    - 227.649.885.506
-    - 6.037.674.023
-    - 221.612.211.483
-  - - '26'
-    - '344808'
-    - RSAU DR. MOH. SALAMUN
-    - Audited
-    - ''
-    - Kementerian Pertahanan
-    - Kesehatan
-    - 102.559.339.325
-    - 108.093.704.639
-    - 105.884.264.675
-    - 14.280.582.081
-    - 91.603.682.594
-  - - '27'
-    - '344809'
-    - RSPAU DR. S. HARDJOLUKITO
-    - Audited
-    - ''
-    - Kementerian Pertahanan
-    - Kesehatan
-    - 167.480.047.080
-    - 189.086.400.715
-    - 304.964.559.091
-    - 8.903.074.946
-    - 296.061.484.145
   spans: []
 - page: 129
   first: 5
@@ -9173,354 +10261,6 @@ tables:
     - 206.364.536.604
     - 8.869.421.339
     - 197.495.115.265
-  spans: []
-- page: 133
-  first: 5
-  last: 43
-  header: 0
-  rows:
-  - - 'No'
-    - Kode Satker
-    - Nama Satker BLU
-    - Status
-    - Keterangan
-    - Nama Kementerian
-    - Rumpun
-    - Pendapatan
-    - Belanja
-    - Aset
-    - Kewajiban
-    - Ekuitas
-  - - '85'
-    - '418392'
-    - RUMKIT TK.III R.W. MONGINSIDI DAM XIII/MERDEKA
-    - Audited
-    - ''
-    - Kementerian Pertahanan
-    - Kesehatan
-    - 60.767.490.028
-    - 94.459.250.774
-    - 84.288.170.886
-    - '-'
-    - 84.288.170.886
-  - - '86'
-    - '418393'
-    - RUMKIT TK.II UDAYANA KESDAM IX/UDY
-    - Audited
-    - ''
-    - Kementerian Pertahanan
-    - Kesehatan
-    - 47.307.780.480
-    - 55.015.123.264
-    - 85.640.718.572
-    - 5.167.470.687
-    - 80.473.247.885
-  - - '87'
-    - '418394'
-    - RUMKIT TK.II KARTIKA HUSADA KESDAM XII/TPR
-    - Audited
-    - ''
-    - Kementerian Pertahanan
-    - Kesehatan
-    - 80.731.822.274
-    - 62.411.856.705
-    - 112.786.492.355
-    - 731.487.948
-    - 112.055.004.407
-  - - '88'
-    - '418395'
-    - RUMKIT TK.II JA LATUMENTEN KESDAM XVI/PTM
-    - Audited
-    - ''
-    - Kementerian Pertahanan
-    - Kesehatan
-    - 42.961.108.660
-    - 44.655.480.605
-    - 75.658.565.192
-    - 1.485.051.452
-    - 74.173.513.740
-  - - '89'
-    - '418396'
-    - RUMKIT TK.II MARTHEN INDEY KESDAM XVII/CEN
-    - Audited
-    - ''
-    - Kementerian Pertahanan
-    - Kesehatan
-    - 50.325.164.945
-    - 60.964.360.907
-    - 66.563.298.978
-    - 4.635.386.046
-    - 61.927.912.932
-  - - '90'
-    - '418397'
-    - RUMKIT TK.II M. RIDWAN MEURAKSA KESDAM JAYA
-    - Audited
-    - ''
-    - Kementerian Pertahanan
-    - Kesehatan
-    - 95.548.543.885
-    - 110.634.479.180
-    - 105.638.303.768
-    - 250.905.981
-    - 105.387.397.787
-  - - '91'
-    - '418398'
-    - RUMKIT TK.II BANDA ACEH KESDAM IM
-    - Audited
-    - ''
-    - Kementerian Pertahanan
-    - Kesehatan
-    - 92.469.521.741
-    - 91.841.850.132
-    - 93.849.722.184
-    - 13.325.645.359
-    - 80.524.076.825
-  - - '92'
-    - '419171'
-    - POLITEKNIK PELAYARAN SULAWESI UTARA
-    - Tidak diaudit
-    - DIPA BLU belum 1 tahun penuh
-    - Kementerian Perhubungan
-    - Pendidikan
-    - 2.082.421.019
-    - 4.476.998.600
-    - 389.072.738.266
-    - 41.020.788
-    - 389.031.717.478
-  - - '93'
-    - '419172'
-    - POLITEKNIK PELAYARAN SUMATERA BARAT
-    - Tidak diaudit
-    - DIPA BLU belum 1 tahun penuh
-    - Kementerian Perhubungan
-    - Pendidikan
-    - 6.406.945.434
-    - 1.619.286.660
-    - 351.655.340.521
-    - 125.891.000
-    - 351.529.449.521
-  - - '94'
-    - '420010'
-    - BADAN PELAKSANA OTORITA LABUAN BAJO FLORES
-    - Tidak diaudit
-    - DIPA BLU belum 1 tahun penuh
-    - Kementerian Pariwisata dan Ekonomi Kreatif
-    - Kawasan
-    - ''
-    - '-'
-    - 34.255.494.294
-    - '-'
-    - 34.255.494.294
-  - - '95'
-    - '423501'
-    - UIN SYARIF HIDAYATULLAH JAKARTA
-    - Audited
-    - ''
-    - Kementerian Agama
-    - Pendidikan
-    - 381.910.433.770
-    - 352.800.381.713
-    - 4.684.868.192.443
-    - 12.641.466.981
-    - 4.672.226.725.462
-  - - '96'
-    - '423523'
-    - UNIVERSITAS ISLAM NEGERI SUNAN GUNUNG JATI BANDUNG
-    - Audited
-    - ''
-    - Kementerian Agama
-    - Pendidikan
-    - 188.844.616.390
-    - 193.424.995.536
-    - 2.383.622.545.197
-    - 12.744.655.710
-    - 2.370.877.889.487
-  - - '97'
-    - '423532'
-    - INSTITUT AGAMA ISLAM NEGERI (IAIN) SYEKH NURJATI CIREBON
-    - Unaudited
-    - Menunggu opini
-    - Kementerian Agama
-    - Pendidikan
-    - 36.199.195.871
-    - 38.477.093.034
-    - 468.159.942.739
-    - 2.253.157.827
-    - 465.906.784.912
-  - - '98'
-    - '423548'
-    - UIN SULTAN MAULANA HASANUDDIN BANTEN
-    - Audited
-    - ''
-    - Kementerian Agama
-    - Pendidikan
-    - 60.806.829.625
-    - 57.233.284.722
-    - 1.333.773.436.110
-    - 5.545.146.642
-    - 1.328.228.289.468
-  spans: []
-- page: 135
-  first: 5
-  last: 45
-  header: 0
-  rows:
-  - - 'No'
-    - Kode Satker
-    - Nama Satker BLU
-    - Status
-    - Keterangan
-    - Nama Kementerian
-    - Rumpun
-    - Pendapatan
-    - Belanja
-    - Aset
-    - Kewajiban
-    - Ekuitas
-  - - '114'
-    - '427781'
-    - KANTOR MUSEUM NASIONAL
-    - Audited
-    - ''
-    - Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi
-    - Barang Jasa Lainnya
-    - 5.344.830.658
-    - 982.753.200
-    - 2.266.297.990.672
-    - ''
-    - 2.266.297.990.672
-  - - '115'
-    - '439039'
-    - BADAN PENGELOLA DANA LINGKUNGAN HIDUP (BPDLH)
-    - Unaudited
-    - Menunggu opini
-    - Kementerian Keuangan
-    - Pengelola Dana
-    - 181.605.589.454
-    - 126.797.834.643
-    - 6.432.946.065.113
-    - 5.091.246.385.014
-    - 1.341.699.680.099
-  - - '116'
-    - '440781'
-    - PUSAT INVESTASI PEMERINTAH
-    - Audited
-    - '-'
-    - Kementerian Keuangan
-    - Pengelola Dana
-    - 338.358.951.259
-    - 69.922.540.744
-    - 11.305.176.283.319
-    - 10.000.000.000.000
-    - 1.305.176.283.319
-  - - '117'
-    - '445372'
-    - BADAN PENYELENGGARA JAMINAN PRODUK HALAL
-    - Audited
-    - ''
-    - Kementerian Agama
-    - Barang Jasa Lainnya
-    - 38.971.152.199
-    - 6.536.944.112
-    - 176.881.083.934
-    - 17.946.878.936
-    - 158.934.204.998
-  - - '118'
-    - '446135'
-    - LEMBAGA PENGELOLA DANA BERGULIR KOPERASI DAN USAHA MIKRO, KECIL DAN MENENGAH (LPDB-KUMKM)
-    - Unaudited
-    - Menunggu opini
-    - Kementerian Koperasi dan Usaha Kecil dan Menengah
-    - Pengelola Dana
-    - 239.376.161.180
-    - 215.918.927.562
-    - 7.279.701.195.744
-    - 6.673.457.655.900
-    - 606.243.539.844
-  - - '119'
-    - '446141'
-    - LEMBAGA LAYANAN PEMASARAN KOPERASI DAN USAHA KECIL DAN MENENGAH (LLP-KUKM)
-    - Audited
-    - '0'
-    - Kementerian Koperasi dan Usaha Kecil dan Menengah
-    - Barang Jasa Lainnya
-    - 19.635.986.012
-    - 22.379.768.545
-    - 704.206.065.016
-    - 11.819.803.605
-    - 692.386.261.411
-  - - '120'
-    - '449730'
-    - POLITEKNIK PELAYARAN SORONG
-    - Audited
-    - ''
-    - Kementerian Perhubungan
-    - Pendidikan
-    - 25.110.884.371
-    - 20.971.109.464
-    - 345.182.811.158
-    - 17.632.094.785
-    - 327.550.716.373
-  - - '121'
-    - '449731'
-    - POLITEKNIK PELAYARAN MALAHAYATI
-    - Audited
-    - ''
-    - Kementerian Perhubungan
-    - Pendidikan
-    - 49.764.044.624
-    - 34.860.694.025
-    - 433.474.411.485
-    - 35.920.193.081
-    - 397.554.218.404
-  - - '122'
-    - '455401'
-    - LEMBAGA DANA KERJA SAMA PEMBANGUNAN INTERNASIONAL
-    - Unaudited
-    - Menunggu opini
-    - Kementerian Keuangan
-    - Pengelola Dana
-    - 372.665.763.962
-    - 24.854.901.397
-    - 6.689.538.061.394
-    - 6.004.760.299.623
-    - 684.777.761.771
-  - - '123'
-    - '467005'
-    - BALAI PENGELOLA KERETA API RINGAN SUMATERA SELATAN
-    - Audited
-    - ''
-    - Kementerian Perhubungan
-    - Barang Jasa Lainnya
-    - 21.158.330.618
-    - 18.999.207.686
-    - 9.257.460.943.820
-    - 9.002.267.210
-    - 9.248.458.676.610
-  - - '124'
-    - '467385'
-    - BALAI PENGUJIAN PERKERETAAPIAN
-    - Tidak diaudit
-    - DIPA BLU belum 1 tahun penuh
-    - Kementerian Perhubungan
-    - Barang Jasa Lainnya
-    - 10.050.227.100
-    - '-'
-    - 113.133.269.347
-    - 311.231.649
-    - 112.822.037.698
-  - - '125'
-    - '477120'
-    - POLITEKNIK ENERGI DAN MINERAL AKAMIGAS
-    - Audited
-    - ''
-    - Kementerian Energi dan Sumber Daya Mineral
-    - Pendidikan
-    - 65.331.148.414
-    - 59.716.977.683
-    - 733.361.000.657
-    - 17.624.155.343
-    - 715.736.845.314
   spans: []
 - page: 136
   first: 5
@@ -10932,168 +11672,6 @@ tables:
     - 1.041.967.674.238
     - 8.809.502.691
     - 1.033.158.171.547
-  spans: []
-- page: 148
-  first: 5
-  last: 45
-  header: 0
-  rows:
-  - - 'No'
-    - Kode Satker
-    - Nama Satker BLU
-    - Status
-    - Keterangan
-    - Nama Kementerian
-    - Rumpun
-    - Pendapatan
-    - Belanja
-    - Aset
-    - Kewajiban
-    - Ekuitas
-  - - '251'
-    - '677613'
-    - POLITEKNIK NEGERI UJUNG PANDANG
-    - Tidak diaudit
-    - DIPA BLU belum 1 tahun penuh
-    - Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi
-    - Pendidikan
-    - 22.408.988.474
-    - 17.430.109.603
-    - 974.355.084.433
-    - 9.230.039.513
-    - 965.125.044.920
-  - - '252'
-    - '679330'
-    - RUMKIT BHAYANGKARA BANDA ACEH
-    - Audited
-    - ''
-    - Kepolisian Negara Republik Indonesia
-    - Kesehatan
-    - 15.811.476.567
-    - 12.093.954.706
-    - 48.715.400.932
-    - 213.520.844
-    - 48.501.880.088
-  - - '253'
-    - '679389'
-    - RUMKIT BHAYANGKARA PADANG
-    - Audited
-    - ''
-    - Kepolisian Negara Republik Indonesia
-    - Kesehatan
-    - 18.179.564.817
-    - 20.577.474.920
-    - 60.737.951.559
-    - 1.731.216.702
-    - 59.006.734.857
-  - - '254'
-    - '679415'
-    - RUMKIT BHAYANGKARA PEKANBARU
-    - Audited
-    - ''
-    - Kepolisian Negara Republik Indonesia
-    - Kesehatan
-    - 15.293.564.638
-    - 20.338.157.465
-    - 109.869.364.826
-    - 168.591.764
-    - 109.700.773.062
-  - - '255'
-    - '679457'
-    - RUMKIT BHAYANGKARA BENGKULU
-    - Audited
-    - ''
-    - Kepolisian Negara Republik Indonesia
-    - Kesehatan
-    - 31.749.853.615
-    - 41.906.330.813
-    - 94.905.866.811
-    - 7.344.635.441
-    - 87.561.231.370
-  - - '256'
-    - '679571'
-    - RUMKIT BHAYANGKARA INDRAMAYU
-    - Audited
-    - ''
-    - Kepolisian Negara Republik Indonesia
-    - Kesehatan
-    - 53.911.996.054
-    - 48.365.565.227
-    - 159.016.053.632
-    - 4.327.356.349
-    - 154.688.697.283
-  - - '257'
-    - '679614'
-    - RUMKIT BHAYANGKARA NGANJUK
-    - Audited
-    - ''
-    - Kepolisian Negara Republik Indonesia
-    - Kesehatan
-    - 94.034.597.341
-    - 90.674.293.503
-    - 125.194.278.680
-    - 8.155.049.736
-    - 117.039.228.944
-  - - '258'
-    - '679621'
-    - RUMKIT BHAYANGKARA TULUNGAGUNG
-    - Audited
-    - ''
-    - Kepolisian Negara Republik Indonesia
-    - Kesehatan
-    - 61.106.180.403
-    - 50.959.574.354
-    - 113.363.672.177
-    - 2.527.008.115
-    - 110.836.664.062
-  - - '259'
-    - '679635'
-    - RUMKIT BHAYANGKARA LUMAJANG
-    - Audited
-    - ''
-    - Kepolisian Negara Republik Indonesia
-    - Kesehatan
-    - 64.186.813.597
-    - 67.197.352.381
-    - 112.683.671.648
-    - 6.075.407.757
-    - 106.608.263.891
-  - - '260'
-    - '679710'
-    - RUMKIT BHAYANGKARA KUPANG
-    - Audited
-    - ''
-    - Kepolisian Negara Republik Indonesia
-    - Kesehatan
-    - 35.901.581.863
-    - 44.527.283.022
-    - 214.409.629.687
-    - 4.481.698.181
-    - 209.927.931.506
-  - - '261'
-    - '679787'
-    - RUMKIT BHAYANGKARA BANJARMASIN
-    - Audited
-    - ''
-    - Kepolisian Negara Republik Indonesia
-    - Kesehatan
-    - 65.623.853.401
-    - 56.764.862.830
-    - 138.890.976.861
-    - 10.586.302.003
-    - 128.304.674.858
-  - - '262'
-    - '679841'
-    - RUMKIT BHAYANGKARA PALU
-    - Audited
-    - ''
-    - Kepolisian Negara Republik Indonesia
-    - Kesehatan
-    - 19.502.604.208
-    - 22.193.779.062
-    - 60.930.665.771
-    - 742.510.200
-    - 60.188.155.571
   spans: []
 - page: 149
   first: 5
@@ -23343,6 +23921,156 @@ tables:
     - Kota Tegal
     - 9.637.069.151
     - 9.637.069.151
+  spans: []
+- page: 200
+  first: 7
+  last: 42
+  header: 2
+  rows:
+  - - No.
+    - Daerah
+    - Pagu
+    - Realisasi
+  - - '1'
+    - '2'
+    - '3'
+    - '4'
+  - - '239'
+    - Provinsi DI Yogyakarta
+    - 4.040.401.272
+    - 3.936.300.312
+  - - '240'
+    - Kab. Bantul
+    - 4.212.615.465
+    - 4.212.615.465
+  - - '241'
+    - Kab. Gunung Kidul
+    - 1.738.888.557
+    - 1.738.888.557
+  - - '242'
+    - Kab. Kulon Progo
+    - 1.129.962.570
+    - 1.129.962.570
+  - - '243'
+    - Kab. Sleman
+    - 1.767.860.896
+    - 1.722.311.956
+  - - '244'
+    - Kota Yogyakarta
+    - 1.115.304.552
+    - 1.073.731.617
+  - - '245'
+    - Provinsi Jawa Timur
+    - 748.216.103.149
+    - 698.975.050.639
+  - - '246'
+    - Kab. Bangkalan
+    - 25.430.125.067
+    - 23.842.389.752
+  - - '247'
+    - Kab. Banyuwangi
+    - 27.793.316.044
+    - 27.793.316.044
+  - - '248'
+    - Kab. Blitar
+    - 28.224.266.792
+    - 28.224.266.792
+  - - '249'
+    - Kab. Bojonegoro
+    - 64.308.102.400
+    - 62.651.204.050
+  - - '250'
+    - Kab. Bondowoso
+    - 57.874.054.455
+    - 57.874.054.455
+  - - '251'
+    - Kab. Gresik
+    - 26.108.720.857
+    - 26.108.720.857
+  - - '252'
+    - Kab. Jember
+    - 92.444.994.113
+    - 92.444.994.113
+  - - '253'
+    - Kab. Jombang
+    - 47.332.095.796
+    - 46.112.584.276
+  - - '254'
+    - Kab. Kediri
+    - 65.137.279.171
+    - 62.666.096.566
+  - - '255'
+    - Kab. Lamongan
+    - 54.569.635.577
+    - 53.169.088.157
+  - - '256'
+    - Kab. Lumajang
+    - 30.098.891.431
+    - 30.098.891.431
+  - - '257'
+    - Kab. Madiun
+    - 25.352.478.194
+    - 24.699.271.544
+  - - '258'
+    - Kab. Magetan
+    - 26.367.797.377
+    - 24.737.638.252
+  - - '259'
+    - Kab. Malang
+    - 101.672.544.846
+    - 99.224.137.056
+  - - '260'
+    - Kab. Mojokerto
+    - 27.030.378.125
+    - 27.030.378.125
+  - - '261'
+    - Kab. Nganjuk
+    - 28.249.214.771
+    - 28.249.214.771
+  - - '262'
+    - Kab. Ngawi
+    - 30.694.717.286
+    - 30.694.717.286
+  - - '263'
+    - Kab. Pacitan
+    - 27.715.556.440
+    - 27.043.858.780
+  - - '264'
+    - Kab. Pamekasan
+    - 92.362.096.212
+    - 92.362.096.212
+  - - '265'
+    - Kab. Pasuruan
+    - 243.916.459.596
+    - 243.916.459.596
+  - - '266'
+    - Kab. Ponorogo
+    - 29.748.134.069
+    - 29.748.134.069
+  - - '267'
+    - Kab. Probolinggo
+    - 82.642.548.313
+    - 82.642.548.313
+  - - '268'
+    - Kab. Sampang
+    - 35.180.482.695
+    - 35.180.482.695
+  - - '269'
+    - Kab. Sidoarjo
+    - 29.998.640.444
+    - 29.998.640.444
+  - - '270'
+    - Kab. Situbondo
+    - 56.110.297.867
+    - 56.110.297.867
+  - - '271'
+    - Kab. Sumenep
+    - 45.569.163.849
+    - 45.569.163.849
+  - - '272'
+    - '| Kab. Trenggalek'
+    - 26.484.420.940
+    - 25.842.995.470
   spans: []
 - page: 201
   first: 7
@@ -35796,6 +36524,236 @@ tables:
     col: 0
     rows: 1
     cols: 2
+- page: 242
+  first: 6
+  last: 27
+  header: 2
+  rows:
+  - - No.
+    - Daerah
+    - Dana Otsus Bersifat Umum
+    - ''
+    - Dana Otsus Telah Ditentukan Penggunaannya
+    - ''
+    - DTI dalam Rangka Otsus
+    - ''
+    - Total
+    - ''
+  - - ''
+    - ''
+    - Pagu
+    - Realisasi
+    - Pagu
+    - Realisasi
+    - Pagu
+    - Realisasi
+    - Pagu
+    - Realisasi
+  - - '1'
+    - Provinsi Aceh
+    - 7.560.000.000.000
+    - 7.560.000.000.000
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - 7.560.000.000.000
+    - 7.560.000.000.000
+  - - '2'
+    - Provinsi Papua
+    - 616.896.000.000
+    - 616.896.000.000
+    - 963.900.000.000
+    - 963.900.000.000
+    - 2.211.859.366.000
+    - 2.211.859.366.000
+    - 3.792.655.366.000
+    - 3.792.655.366.000
+  - - '3'
+    - Kab. Biak Numfor
+    - 57.618.812.000
+    - 57.618.812.000
+    - 66.337.448.000
+    - 66.337.448.000
+    - 1.572.516.000
+    - 1.572.516.000
+    - 125.528.776.000
+    - 125.528.776.000
+  - - '4'
+    - Kab. Jayapura
+    - 54.462.893.000
+    - 54.462.893.000
+    - 62.703.988.000
+    - 62.703.988.000
+    - 4.492.904.000
+    - 4.492.904.000
+    - 121.659.785.000
+    - 121.659.785.000
+  - - '5'
+    - Kab. Jayawijaya
+    - 84.143.005.000
+    - 84.143.005.000
+    - 96.875.170.000
+    - 96.875.170.000
+    - 5.166.839.000
+    - 5.166.839.000
+    - 186.185.014.000
+    - 186.185.014.000
+  - - '6'
+    - Kab. Merauke
+    - 64.993.211.000
+    - 64.993.211.000
+    - 74.827.710.000
+    - 74.827.710.000
+    - 4.492.904.000
+    - 4.492.904.000
+    - 144.313.825.000
+    - 144.313.825.000
+  - - '7'
+    - Kab. Mimika
+    - 63.162.475.000
+    - 63.162.475.000
+    - 72.719.955.000
+    - 72.719.955.000
+    - 4.492.904.000
+    - 4.492.904.000
+    - 140.375.334.000
+    - 140.375.334.000
+  - - '8'
+    - Kab. Nabire
+    - 59.604.792.000
+    - 59.604.792.000
+    - 68.623.938.000
+    - 68.623.938.000
+    - 8.132.156.000
+    - 8.132.156.000
+    - 136.360.886.000
+    - 136.360.886.000
+  - - '9'
+    - Kab. Paniai
+    - 75.081.626.000
+    - 75.081.626.000
+    - 86.442.661.000
+    - 86.442.661.000
+    - 3.369.678.000
+    - 3.369.678.000
+    - 164.893.965.000
+    - 164.893.965.000
+  - - '10'
+    - Kab. Puncak Jaya
+    - 83.766.060.000
+    - 83.766.060.000
+    - 96.441.188.000
+    - 96.441.188.000
+    - 10.895.292.000
+    - 10.895.292.000
+    - 191.102.540.000
+    - 191.102.540.000
+  - - '11'
+    - Kab. Kepulauan Yapen
+    - 59.508.200.000
+    - 59.508.200.000
+    - 68.512.730.000
+    - 68.512.730.000
+    - 9.187.988.000
+    - 9.187.988.000
+    - 137.208.918.000
+    - 137.208.918.000
+  - - '12'
+    - Kota Jayapura
+    - 54.704.841.000
+    - 54.704.841.000
+    - 62.982.547.000
+    - 62.982.547.000
+    - 4.155.936.000
+    - 4.155.936.000
+    - 121.843.324.000
+    - 121.843.324.000
+  - - '13'
+    - Kab. Sarmi
+    - 54.090.098.000
+    - 54.090.098.000
+    - 62.274.785.000
+    - 62.274.785.000
+    - 10.973.918.000
+    - 10.973.918.000
+    - 127.338.801.000
+    - 127.338.801.000
+  - - '14'
+    - Kab. Keerom
+    - 50.493.357.000
+    - 50.493.357.000
+    - 58.133.799.000
+    - 58.133.799.000
+    - 11.681.550.000
+    - 11.681.550.000
+    - 120.308.706.000
+    - 120.308.706.000
+  - - '15'
+    - Kab. Yahukimo
+    - 98.020.943.000
+    - 98.020.943.000
+    - 112.853.059.000
+    - 112.853.059.000
+    - 3.369.678.000
+    - 3.369.678.000
+    - 214.243.680.000
+    - 214.243.680.000
+  - - '16'
+    - Kab. Pegunungan Bintang
+    - 73.376.857.000
+    - 73.376.857.000
+    - 84.479.935.000
+    - 84.479.935.000
+    - 10.782.969.000
+    - 10.782.969.000
+    - 168.639.761.000
+    - 168.639.761.000
+  - - '17'
+    - Kab. Tolikara
+    - 90.879.265.000
+    - 90.879.265.000
+    - 104.630.732.000
+    - 104.630.732.000
+    - 10.333.679.000
+    - 10.333.679.000
+    - 205.843.676.000
+    - 205.843.676.000
+  - - '18'
+    - Kab. Boven Digoel
+    - 59.953.772.000
+    - 59.953.772.000
+    - 69.025.724.000
+    - 69.025.724.000
+    - 8.738.698.000
+    - 8.738.698.000
+    - 137.718.194.000
+    - 137.718.194.000
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 8
+    rows: 1
+    cols: 2
 - page: 243
   first: 5
   last: 26
@@ -36180,6 +37138,449 @@ tables:
     col: 0
     rows: 1
     cols: 2
+- page: 246
+  first: 6
+  last: 29
+  header: 0
+  rows:
+  - - 'No'
+    - Sektor / Sub Sektor
+    - Alokasi (Rp)
+    - PAGU/DIPA (Rp)
+    - Realisasi (Rp) (CaLK LKPP)
+    - Target Output
+    - Realisasi Output
+    - KL/ BA BUN Terkait Pelaksana Program PEN
+  - - I
+    - Penanganan Kesehatan
+    - 122.539.096.233.000
+    - 70.029.755.274.634
+    - 68.325.853.513.028
+    - ''
+    - ''
+    - ''
+  - - ''
+    - 1. Diagnostik
+    - 3.663.880.000.000
+    - 16.786.443.000
+    - 16.375.504.070
+    - ''
+    - ''
+    - ''
+  - - ''
+    - a. Tracing
+    - 2.613.480.000.000
+    - 16.786.443.000
+    - 16.375.504.070
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 16.786.443.000
+    - 16.375.504.070
+    - 60 Layanan
+    - 60 Layanan
+    - Kemenkes
+  - - ''
+    - b. Testing
+    - 1.050.400.000.000
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - 2. Therapeutic
+    - 37.972.051.378.638
+    - 40.785.931.525.000
+    - 39.050.413.677.868
+    - ''
+    - ''
+    - ''
+  - - ''
+    - a. Biaya perawatan pasien atau klaim pasien
+    - 32.957.215.115.728
+    - 30.464.481.838.000
+    - 29.155.960.068.509
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 30.464.481.838.000
+    - 29.155.960.068.509
+    - 448.594 Kasus
+    - 852.780 Kasus
+    - Kemenkes
+  - - ''
+    - b. Insentif dan/atau santunan tenaga kesehatan
+    - 3.916.575.000.000
+    - 3.537.617.905.000
+    - 3.529.041.056.184
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 3.537.617.905.000
+    - 3.529.041.056.184
+    - 3 Layanan
+    - 3 Layanan
+    - Kemenkes
+  - - ''
+    - c. Rumah sakit darurat/lapangan dan isolasi
+    - 1.391.508.000
+    - 728.962.518.000
+    - 727.267.909.876
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 728.962.518.000
+    - 727.267.909.876
+    - ''
+    - a.l 21.665 orang dan 1 Kegiatan
+    - BNPB
+  - - ''
+    - d. Relawan dan dukungan sumber daya manusia bagi Gugus Tugas Corona Virus Disease 2019 (COVID-19)/Satuan
+      Tugas Corona Virus Disease 2019 (COVID-19)
+    - 3.392.629.000
+    - 1.263.973.716.000
+    - 1.261.769.476.209
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 1.260.254.760.000
+    - 1.258.593.600.036
+    - ''
+    - a.l 2.600.000 orang dan 2 Rekomendasi
+    - BNPB
+  - - ''
+    - ''
+    - ''
+    - 3.718.956.000
+    - 3.175.876.173
+    - 3 Layanan dan 32 Orang
+    - 3 Layanan dan 32 Orang
+    - Kemenkes
+  - - ''
+    - e. Pengawasan Kekarantinaan
+    - 42.617.700.000
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans: []
+- page: 247
+  first: 6
+  last: 28
+  header: 0
+  rows:
+  - - 'No'
+    - Sektor / Sub Sektor
+    - Alokasi (Rp)
+    - PAGU/DIPA (Rp)
+    - Realisasi (Rp) (CaLK LKPP)
+    - Target Output
+    - Realisasi Output
+    - KL/ BA BUN Terkait Pelaksana Program PEN
+  - - ''
+    - f. Sarana dan/atau prasarana kesehatan dalam penangangan Corona Virus Disease (COVID-19)
+    - 928.736.544.500
+    - 4.635.734.035.000
+    - 4.348.718.934.327
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 4.635.734.035.000
+    - 4.348.718.934.327
+    - a.l. 16.416.574 Pasang dan 1.886.264 Pieces
+    - a.l.15.458.956 Pasang dan 742.621 Pieces
+    - Kemenkes
+  - - ''
+    - g. Obat Corona Virus Disease (COVID-19)
+    - 122.122.881.410
+    - 155.161.513.000
+    - 27.656.232.763
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 155.161.513.000
+    - 27.656.232.763
+    - 34 Provinsi
+    - 34 Provinsi
+    - Kemenkes
+  - - ''
+    - 3. Vaksinasi
+    - 19.984.676.572.000
+    - 5.971.695.456.000
+    - 4.231.236.868.407
+    - ''
+    - ''
+    - ''
+  - - ''
+    - a. Pengadaan vaksin
+    - 10.000.000.000.000
+    - 4.919.737.300.000
+    - 3.191.738.909.390
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 4.919.737.300.000
+    - 3.191.738.909.390
+    - 1 Paket dan 34 Provinsi
+    - 1 Paket dan 34 Provinsi
+    - Kemenkes
+  - - ''
+    - b. Sentra vaksin politeknik kesehatan
+    - 71.846.372.000
+    - 4.294.601.000
+    - 3.577.757.925
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 4.294.601.000
+    - 3.577.757.925
+    - 33 Layanan
+    - 33 Layanan
+    - Kemenkes
+  - - ''
+    - c. Sistem Informasi Satu Data
+    - 683.710.000.000
+    - 245.000.000.000
+    - 233.490.582.652
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 245.000.000.000
+    - 233.490.582.652
+    - 2 Sistem Informasi
+    - 2 Sistem Informasi
+    - Kemenkes
+  - - ''
+    - d. Operasional vaksinasi
+    - 9.229.120.200.000
+    - 802.663.555.000
+    - 802.429.618.440
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 300.000.000.000
+    - 299.990.000.000
+    - ''
+    - 1 operasi
+    - Kemenhan
+  - - ''
+    - ''
+    - ''
+    - 187.240.985.000
+    - 187.213.958.440
+    - 34 Operasi
+    - 34 Operasi
+    - BIN
+  - - ''
+    - ''
+    - ''
+    - 305.478.810.000
+    - 305.477.930.000
+    - ''
+    - 14.239.357 orang
+    - Polri
+  - - ''
+    - ''
+    - ''
+    - 9.943.760.000
+    - 9.747.730.000
+    - 994.850 Orang
+    - 994.850 Orang
+    - BKKBN
+  spans: []
+- page: 248
+  first: 6
+  last: 31
+  header: 0
+  rows:
+  - - 'No'
+    - Sektor / Sub Sektor
+    - Alokasi (Rp)
+    - PAGU/DIPA (Rp)
+    - Realisasi (Rp) (CaLK LKPP)
+    - Target Output
+    - Realisasi Output
+    - KL/ BA BUN Terkait Pelaksana Program PEN
+  - - ''
+    - 4. Penelitian
+    - ''
+    - 208.979.975.000
+    - 75.641.631.075
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 208.979.975.000
+    - 75.641.631.075
+    - 2 Rekomendasi Kebijakan
+    - 2 Rekomendasi Kebijakan
+    - Kemenkes
+  - - ''
+    - 5. Insentif Perpajakan Kesehatan
+    - 8.500.000.000.000
+    - 1.719.509.999.000
+    - 5.360.417.085.271
+    - ''
+    - ''
+    - ''
+  - - ''
+    - Tahun 2022
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - DTP
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - a. PPN DTP Non Vaksin
+    - ''
+    - 290.188.915.000
+    - 290.188.915.000
+    - ''
+    - 1.034 WP Pemanfaat
+    - '999.07'
+  - - ''
+    - b. PPN DTP Vaksin
+    - ''
+    - 48.560.075.000
+    - 48.560.075.000
+    - ''
+    - 2 WP Pemanfaat
+    - '999.07'
+  - - ''
+    - Non DTP
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - c. PPh 21 Final 0% atas tambahan penghasilan tenaga kesehatan
+    - ''
+    - ''
+    - 3.252.838.619.260
+    - ''
+    - 673.979 WP Pemanfaat
+    - Kemenkeu
+  - - ''
+    - d. PPh 22 Dibebaskan (PMK-226/PMK.03/2021)
+    - ''
+    - ''
+    - 10.814.772.208
+    - ''
+    - 264 WP Pemanfaat
+    - Kemenkeu
+  - - ''
+    - e. PPh 22 Impor (PMK-226/PMK.03/2021)
+    - ''
+    - ''
+    - 560.930.108
+    - ''
+    - 3 WP Pemanfaat
+    - Kemenkeu
+  - - ''
+    - f. Fasilitas Impor alkes (34/PMK.04/2020 s.t.d.t.d PMK 164/PMK.04/2022)
+    - ''
+    - ''
+    - 41.352.524.722
+    - ''
+    - ''
+    - ''
+  - - ''
+    - g. Fasilitas Impor vaksin (188/PMK.04/2020)
+    - ''
+    - ''
+    - 268.314.969.293
+    - ''
+    - ''
+    - ''
+  - - ''
+    - h. Pembebasan Bea Masuk Pasal 25 & 25 UU kepabeanan (70/PMK.04/2012)
+    - ''
+    - ''
+    - 8.764.705.918
+    - ''
+    - ''
+    - ''
+  - - ''
+    - i. Pembebasan Bea Masuk Pasal 25 & 25 UU kepabeanan (PMK 171/PMK.04/2019)
+    - ''
+    - ''
+    - 58.260.565.944
+    - ''
+    - ''
+    - ''
+  - - ''
+    - Kurang Bayar 2020
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - a. PPN DTP Non Vaksin
+    - ''
+    - 1.161.843.684.000
+    - 1.161.843.683.065
+    - ''
+    - 1.958 WP Pemanfaat
+    - '999.07'
+  - - ''
+    - Kurang Bayar 2021
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  spans: []
 - page: 249
   first: 6
   last: 20
@@ -36270,6 +37671,685 @@ tables:
     col: 0
     rows: 9
     cols: 1
+- page: 250
+  first: 6
+  last: 28
+  header: 0
+  rows:
+  - - 'No'
+    - Sektor / Sub Sektor
+    - Alokasi (Rp)
+    - PAGU/DIPA (Rp)
+    - Realisasi (Rp) (CaLK LKPP)
+    - Target Output
+    - Realisasi Output
+    - KL/ BA BUN Terkait Pelaksana Program PEN
+  - - Il
+    - Perlindungan Masyarakat
+    - 154.761.500.000.000
+    - 157.912.071.054.368
+    - 153.393.164.472.314
+    - ''
+    - ''
+    - ''
+  - - ''
+    - 1. Program Keluarga Harapan (PKH)
+    - 28.709.800.000.000
+    - 28.709.816.300.000
+    - 28.552.492.933.475
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 28.709.816.300.000
+    - 28.552.492.933.475
+    - 10.000.000 Keluarga
+    - 10.000.000 Keluarga
+    - Kemensos
+  - - ''
+    - 2. Program Kartu Sembako
+    - 45.120.000.000.000
+    - 51.786.449.800.000
+    - 50.755.134.444.928
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 650.038.000.000
+    - 650.038.000.000
+    - 1 Operasi
+    - 0 operasi tapi Disalurkan di 15 Kodam yang terdiri dari 209 Kodim
+    - Kemenhan
+  - - ''
+    - ''
+    - ''
+    - 51.136.411.800.000
+    - 50.105.096.444.928
+    - 56.400.000 Keluarga
+    - 55.830.194 Keluarga
+    - Kemensos
+  - - ''
+    - 3. Program Kartu Prakerja
+    - 20.000.000.000.000
+    - 17.999.997.500.000
+    - 16.362.629.363.174
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 17.999.997.500.000
+    - 16.362.629.363.174
+    - ''
+    - 5.076.928 peserta, pencabutan peserta 92.138 dalam 25 Batch
+    - '999.08'
+  - - ''
+    - 4. Program Jaminan Kehilangan Pekerjaan (JKP) (Ciptaker)
+    - 973.000.000.000
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - 5. Bantuan Langsung Tunai (BLT) Dana Desa
+    - 28.800.000.000.000
+    - 27.200.000.000.000
+    - 26.943.101.100.000
+    - ''
+    - 7,49 juta Keluarga Penerima Manfaat
+    - '999.05'
+  - - ''
+    - 6. Bantuan Pedagang Kaki Lima dan Warung (PKLW) Nelayan
+    - 1.200.000.000.000
+    - 1.710.061.562.000
+    - 1.709.862.417.800
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 855.296.000.000
+    - 855.296.000.000
+    - 1 Operasi
+    - 0 operasi tapi Disalurkan di 14 Kodam yang terdiri dari 97 Kodim
+    - Kemenhan
+  spans: []
+- page: 251
+  first: 6
+  last: 23
+  header: 0
+  rows:
+  - - 'No'
+    - Sektor / Sub Sektor
+    - Alokasi (Rp)
+    - PAGU/DIPA (Rp)
+    - Realisasi (Rp) (CaLK LKPP)
+    - Target Output
+    - Realisasi Output
+    - KL/ BA BUN Terkait Pelaksana Program PEN Polri
+  - - ''
+    - ''
+    - ''
+    - 854.765.562.000
+    - 854.566.417.800
+    - ''
+    - 683.038 Orang
+    - ''
+  - - ''
+    - 7. Program perluasan atau penebalan perlindungan masyarakat lainnya
+    - 17.378.700.000.000
+    - 27.417.000.612.368
+    - 25.981.198.932.937
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 13.455.993.884.000
+    - 13.436.077.709.528
+    - 571.181 Orang, 41.300.000 Keluarga dan 150 Lembaga
+    - 721.728 Orang, 41.300.000 Keluarga dan 200 Lembaga
+    - Kemensos Kemenaker
+  - - ''
+    - Bantuan Subsidi Upah
+    - ''
+    - 7.711.797.600.000
+    - 7.267.143.600.000
+    - 12.804.701 Orang
+    - 12.111.906 Orang
+    - ''
+  - - ''
+    - Dukungan APBD untuk Perlinmas (termasuk 2% DAU/DBH)
+    - ''
+    - 6.134.450.701.642
+    - 5.163.219.196.683
+    - ''
+    - ''
+    - ''
+  - - ''
+    - Diskon Listrik
+    - ''
+    - 114.758.426.726
+    - 114.758.426.726
+    - ''
+    - 0,24 terawatt hour (TWh) atas kekurangan bayar Tahun 2021
+    - '999.07'
+  - - ''
+    - 8. Bantuan Kuota Internet
+    - 9.000.000.000.000
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - 9. Bantuan Beras Bulog 2021
+    - 3.580.000.000.000
+    - 3.088.745.280.000
+    - 3.088.745.280.000
+    - ''
+    - ''
+    - ''
+  - - ''
+    - Penyelesaian Tunggakan Cadangan Beras Pemerintah untuk Bantuan Beras Pemberlakukan Pembatasan Kegiatan
+      Masyarakat
+    - ''
+    - 3.088.745.280.000
+    - 3.088.745.280.000
+    - ''
+    - 288 juta Kilogram beras
+    - '999.08'
+  spans:
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
+  - row: 3
+    col: 7
+    rows: 2
+    cols: 1
+- page: 252
+  first: 6
+  last: 25
+  header: 0
+  rows:
+  - - 'No'
+    - Sektor / Sub Sektor
+    - Alokasi (Rp)
+    - PAGU/DIPA (Rp)
+    - Realisasi (Rp) (CaLK LKPP)
+    - Target Output
+    - Realisasi Output
+    - KL/ BA BUN Terkait Pelaksana Program PEN
+  - - IIl
+    - Penguatan Pemulihan Ekonomi
+    - 178.320.756.984.200
+    - 186.138.497.480.356
+    - 174.523.654.381.328
+    - ''
+    - ''
+    - Kemen ESDM Kemenhub
+  - - ''
+    - 1. Program Padat Karya
+    - 17.980.886.761.700
+    - 22.194.978.592.000
+    - 21.139.753.743.799
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 442.868.572.000
+    - 400.207.030.116
+    - 40.000 Sambungan Rumah
+    - 40.000 Sambungan Rumah
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 8.250.829.573.000
+    - 7.415.426.973.035
+    - 657,19 Km; 314 Layanan; dan 1.600 Unit
+    - 565,01 Km; 330,46 Layanan; dan 1.619,61 Unit •
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 45.698.614.000
+    - 44.082.557.752
+    - 220 Hektar dan 251 Unit
+    - 220 Hektar dan 268,80 Unit
+    - KKP
+  - - ''
+    - ''
+    - ''
+    - 13.455.581.833.000
+    - 13.280.037.182.896
+    - a.l 373.200,562 meter dan 453 unit
+    - a.l 373.176,47 meter dan 453 unit
+    - KemenPUPR
+  - - ''
+    - 2. Infrastruktur Konektivitas
+    - 20.329.224.076.000
+    - 22.658.756.821.000
+    - 20.131.591.960.685
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 573.569.883.000
+    - 573.569.883.000
+    - 1 Unit
+    - 1 Unit
+    - Kemenhub
+  - - ''
+    - ''
+    - ''
+    - 19.183.613.535.000
+    - 16.825.056.566.109
+    - a.l. 3.102,55 Kilometer
+    - a.l 2.873,32 Kilometer
+    - Kemen PUPR
+  - - ''
+    - Konektivitas Kawasan (DAK Fisik)
+    - ''
+    - 2.901.573.403.000
+    - 2.732.965.511.576
+    - ''
+    - ''
+    - '999.05'
+  - - ''
+    - '- Jalan'
+    - ''
+    - 1.370.876.064.000
+    - 1.330.908.584.107
+    - ''
+    - 303,34 km Jalan
+    - ''
+  - - ''
+    - '- Transportasi Laut/Perairan'
+    - ''
+    - 530.697.339.000
+    - 463.161.480.375
+    - ''
+    - 101.5 unit rehabilitasi fasilitas pelabuhan pada 43 Kab/Kota
+    - ''
+  spans:
+  - row: 1
+    col: 7
+    rows: 4
+    cols: 1
+- page: 253
+  first: 6
+  last: 25
+  header: 0
+  rows:
+  - - 'No'
+    - Sektor / Sub Sektor
+    - Alokasi (Rp)
+    - PAGU/DIPA (Rp)
+    - Realisasi (Rp) (CaLK LKPP)
+    - Target Output
+    - Realisasi Output
+    - KL/ BA BUN Terkait Pelaksana Program PEN
+  - - ''
+    - '- Transportasi Perdesaan'
+    - ''
+    - 1.000.000.000.000
+    - 938.895.447.094
+    - ''
+    - 38,5 km Jalan desa Strategis, 28 unit sarana transportasi darat
+    - ''
+  - - ''
+    - 3. Pariwisata dan Ekonomi Kreatif
+    - 4.545.572.884.000
+    - 5.132.921.075.000
+    - 4.633.817.600.530
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 2.422.652.062.000
+    - 2.265.460.854.016
+    - a.l. 162,86 Kilometer
+    - a.l 152,73 Kilometer
+    - Kemen PUPR
+  - - ''
+    - ''
+    - ''
+    - 265.689.990.000
+    - 255.381.245.577
+    - a.l 2 Kegiatan
+    - a.l 2 Kegiatan
+    - Kemen Pariwisata
+  - - ''
+    - ''
+    - ''
+    - 8.372.000.000
+    - 7.904.680.668
+    - 5 Materi teknis dan Ranperkada RDTR
+    - (5 Materi teknis dan Ranperkada RDTR
+    - Kemen ATR/BPN
+  - - ''
+    - Penguatan Destinasi Pariwisata Prioritas (DPP) dan Sentra Industri Kecil Menengah (SIKM)
+    - ''
+    - 2.436.207.023.000
+    - 2.105.070.820.269
+    - ''
+    - ''
+    - '999.05'
+  - - ''
+    - '- Industri Kecil dan Menengah'
+    - ''
+    - 753.233.579.000
+    - 644.875.402.963
+    - ''
+    - 12 paket pembangunan SIKM, 69 paket revitalisasi SIKM
+    - ''
+  - - ''
+    - '- Jalan'
+    - ''
+    - 794.600.662.000
+    - 735.006.615.489
+    - ''
+    - 210,86 km jalan
+    - ''
+  - - ''
+    - '- Lingkungan Hidup'
+    - ''
+    - 171.167.800.000
+    - 151.769.891.749
+    - ''
+    - 225 unit kontainer sampah, 155 unit/paket alat angkut sampah
+    - ''
+  - - ''
+    - '- Pariwisata'
+    - ''
+    - 431.881.642.000
+    - 311.634.178.252
+    - ''
+    - 55 DTW
+    - ''
+  spans: []
+- page: 254
+  first: 6
+  last: 26
+  header: 0
+  rows:
+  - - 'No'
+    - Sektor / Sub Sektor
+    - Alokasi (Rp)
+    - PAGU/DIPA (Rp)
+    - Realisasi (Rp) (CaLK LKPP)
+    - Target Output
+    - Realisasi Output
+    - KL/ BA BUN Terkait Pelaksana Program PEN
+  - - ''
+    - '- Perdagangan'
+    - ''
+    - 150.000.000.000
+    - 148.565.499.439
+    - ''
+    - 1 unit pasar rakyat tematik wisata di Bali
+    - ''
+  - - ''
+    - '- Usaha Mikro Kecil dan Menengah (UMKM)'
+    - ''
+    - 135.323.340.000
+    - 113.219.232.377
+    - ''
+    - 13 paket pembangunan PLUT, 7 paket Revitalisasi PLUT
+    - ''
+  - - ''
+    - 4. Ketahanan Pangan
+    - 33.052.824.842.000
+    - 43.119.237.212.000
+    - 36.844.854.308.233
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 7.829.209.139.000
+    - 7.321.826.466.651
+    - a.l. 30.253.450 ekor
+    - a.l 11.813.939.826 ekor
+    - Kementan
+  - - ''
+    - ''
+    - ''
+    - 572.107.596.000
+    - 563.422.886.548
+    - a.l. 45.010 Kelompok Masyarakat
+    - a.l 10.903 Kelompok Masyarakat
+    - KKP
+  - - ''
+    - ''
+    - ''
+    - 26.393.368.628.000
+    - 21.521.405.617.400
+    - a.l. 37.130,30 Kilometer
+    - a.l 37.068,57 Kilometer
+    - Kemen PUPR
+  - - ''
+    - ''
+    - ''
+    - 37.454.961.000
+    - 36.954.702.286
+    - a.l. 253.000 Bidang
+    - al. 281.499 Bidang
+    - Kemen ATR/BPN
+  - - ''
+    - ''
+    - ''
+    - 172.500.339.000
+    - 153.794.309.511
+    - ''
+    - a.l 20 Lokasi dan 20 Provinsi
+    - BNPB
+  - - ''
+    - Pengembangan Food Estate dan Sentra Produksi Pangan (DAK Fisik)
+    - ''
+    - 8.114.596.549.000
+    - 7.247.450.325.837
+    - ''
+    - ''
+    - '999.05'
+  - - ''
+    - '- Irigasi'
+    - ''
+    - 1.500.000.000.000
+    - 1.271.036.217.158
+    - ''
+    - 74.757,86 ha rehabilitasi jaringan irigasi
+    - ''
+  - - ''
+    - '- Jalan'
+    - ''
+    - 2.700.880.000.000
+    - 2.505.948.635.657
+    - ''
+    - 784.32 km
+    - ''
+  - - ''
+    - '- Kehutanan'
+    - ''
+    - 350.000.000.000
+    - 313.126.608.906
+    - ''
+    - 14.326 ha hutan rakyat, 2.034 unit sumur resapan
+    - ''
+  spans: []
+- page: 255
+  first: 6
+  last: 25
+  header: 0
+  rows:
+  - - 'No'
+    - Sektor / Sub Sektor
+    - Alokasi (Rp)
+    - PAGU/DIPA (Rp)
+    - Realisasi (Rp) (CaLK LKPP)
+    - Target Output
+    - Realisasi Output
+    - KL/ BA BUN Terkait Pelaksana Program PEN
+  - - ''
+    - '- Kelautan dan Perikanan'
+    - ''
+    - 1.134.884.349.000
+    - 1.006.193.999.677
+    - ''
+    - 38 pelabuhan, 22 KKPD dan 118 Lokasi
+    - ''
+  - - ''
+    - '- Lingkungan Hidup'
+    - ''
+    - 178.832.200.000
+    - 156.731.428.595
+    - ''
+    - 25 paket pengadaan peralatan uji kualitas air dan merkuri, 60 unit Pengadaan Sistem
+    - ''
+  - - ''
+    - '- Perdagangan'
+    - ''
+    - 50.000.000.000
+    - '0'
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '- Pertanian'
+    - ''
+    - 2.200.000.000.000
+    - 1.994.413.435.844
+    - ''
+    - 701,5 unit Pembangunan Irigasi air tanah dangkal (Sektor Tanaman Pangan), 514,8 unit
+    - ''
+  - - ''
+    - 5. Information and Communication Technology (ICT)
+    - 13.452.949.762.000
+    - 17.861.571.175.000
+    - 14.542.123.809.881
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 41.783.653.000
+    - 32.816.007.281
+    - 1 layanan dan 2 Unit
+    - 1 layanan dan 2 Unit
+    - Kemen ATR/BPN
+  - - ''
+    - ''
+    - ''
+    - 17.819.787.522.000
+    - 14.509.307.802.600
+    - a.l. 29 Gbps
+    - a.l. 29,71 Gbps
+    - Kominfo
+  - - ''
+    - 6. Kawasan Industri (KI)
+    - 1.356.863.721.000
+    - 950.133.147.000
+    - 918.139.417.794
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 16.498.441.000
+    - 16.498.441.000
+    - 1,10 Kilometer
+    - 1,10 Kilometer
+    - Kemenhub
+  - - ''
+    - ''
+    - ''
+    - 933.634.706.000
+    - 901.640.976.794
+    - a.l 24,55 Kilometer
+    - a.l 24,55 Kilometer
+    - Kemen PUPR
+  spans: []
+- page: 256
+  first: 6
+  last: 17
+  header: 0
+  rows:
+  - - 'No'
+    - Sektor / Sub Sektor
+    - Alokasi (Rp)
+    - PAGU/DIPA (Rp)
+    - Realisasi (Rp) (CaLK LKPP)
+    - Target Output
+    - Realisasi Output
+    - KL/ BA BUN Terkait Pelaksana Program PEN
+  - - ''
+    - 7. Dukungan Usaha Mikro, Kecil, dan Menengah(UMKM)
+    - 28.432.228.187.500
+    - 26.167.143.465.000
+    - 26.165.342.967.858
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 74.712.000.000
+    - 74.710.945.000
+    - 324.834 Sertifikat
+    - 65.528 Sertifikat
+    - Kemenag
+  - - ''
+    - a. Subsidi Bunga UMKM
+    - ''
+    - 23.113.280.536.000
+    - 23.113.047.044.984
+    - ''
+    - 46 penyalur dan 7.615.497 Debitur
+    - '999.07'
+  - - ''
+    - b. Imbal Jasa Penjaminan (IJP) UMKM
+    - ''
+    - 2.144.864.482.000
+    - 2.143.298.531.622
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 2.144.864.482.000
+    - 2.143.298.531.622
+    - ''
+    - 2 penjamin
+    - '999.07'
+  - - ''
+    - c. Dukungan Loss Limit PT Reasuransi Indonesia Utama (RIU)
+    - ''
+    - 815.463.345.000
+    - 815.463.345.000
+    - ''
+    - ''
+    - ''
+  spans: []
 - page: 257
   first: 6
   last: 24
@@ -36302,6 +38382,254 @@ tables:
     - 2 Jaminan kepada PT Askrindo dan PT Jamkrindo, tidak terdapat klaim atas Loss Limit.
     - '999.03'
   spans: []
+- page: 258
+  first: 6
+  last: 18
+  header: 0
+  rows:
+  - - 'No'
+    - Sektor / Sub Sektor
+    - Alokasi (Rp)
+    - PAGU/DIPA (Rp)
+    - Realisasi (Rp) (CaLK LKPP)
+    - Target Output
+    - Realisasi Output
+    - KL BA BUN Terkait Pelaksana Program PEN
+  - - ''
+    - d. Pembayaran Dana Bantuan - Penanganan Dampak Pandemi COVID-19
+    - ''
+    - 18.823.102.000
+    - 18.823.101.252
+    - ''
+    - 1 dokumen berupa dokumen penyelesaian tagihan listrik Tahun 2020
+    - '999.08'
+  - - ''
+    - 8. Dukungan Korporasi dan BUMN
+    - 1.900.206.750.000
+    - 349.170.594.000
+    - 205.574.149.757
+    - ''
+    - ''
+    - ''
+  - - ''
+    - a. IJP Korporasi
+    - ''
+    - 277.131.909.000
+    - 195.558.342.584
+    - ''
+    - ''
+    - ''
+  - - ''
+    - Subsidi lJP Pelaku Usaha Korporasi dan IJP Loss Limit
+    - ''
+    - 277.131.909.000
+    - 195.558.342.584
+    - ''
+    - 2 penjamin
+    - '999.07'
+  - - ''
+    - b. IJP BUMN
+    - ''
+    - 72.038.685.000
+    - 10.015.807.173
+    - ''
+    - ''
+    - ''
+  - - ''
+    - Subsidi IJP BUMN
+    - ''
+    - 72.038.685.000
+    - 10.015.807.173
+    - ''
+    - 1 penjamin
+    - '999.07'
+  spans: []
+- page: 259
+  first: 6
+  last: 30
+  header: 0
+  rows:
+  - - 'No'
+    - Sektor / Sub Sektor
+    - Alokasi (Rp)
+    - PAGU/DIPA (Rp)
+    - Realisasi (Rp) (CaLK LKPP)
+    - Target Output
+    - Realisasi Output
+    - KL/ BA BUN Terkait Pelaksana Program PEN
+  - - ''
+    - 9. Penyertaan Modal Negara
+    - 26.850.000.000.000
+    - 34.350.000.000.000
+    - 34.350.000.000.000
+    - ''
+    - ''
+    - ''
+  - - ''
+    - PMN Kepada PT Waskita Karya
+    - ''
+    - 3.000.000.000.000
+    - 3.000.000.000.000
+    - ''
+    - ''
+    - '999.03'
+  - - ''
+    - PMN Kepada PT Hutama Karya
+    - ''
+    - 31.350.000.000.000
+    - 31.350.000.000.000
+    - ''
+    - ''
+    - '999.03'
+  - - ''
+    - 10. Insentif perpajakan
+    - 19.530.000.000.000
+    - 5.146.742.290.000
+    - 8.192.635.303.333
+    - ''
+    - 66.162 WP Pemanfaat 61 WP Pemanfaat
+    - ''
+  - - ''
+    - Tahun 2022
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - DTP
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - a. PPh DTP Pasal 21
+    - ''
+    - 2.108.854.515.000
+    - 2.108.854.514.191
+    - ''
+    - ''
+    - '999.07'
+  - - ''
+    - b. PPh DTP Final P3-TGAI
+    - ''
+    - 209.540.234.000
+    - 209.537.893.632
+    - ''
+    - ''
+    - '999.07'
+  - - ''
+    - c. PPh DTP Final UMKM
+    - ''
+    - 177.672.270.000
+    - 177.672.269.278
+    - ''
+    - 86.188 WP Pemanfaat
+    - '999.07'
+  - - ''
+    - d. PPN Rumah Tapak dan Rumah Susun
+    - ''
+    - 1.524.165.754.000
+    - 1.524.165.753.275
+    - ''
+    - 1.948 WP Pemanfaat
+    - '999.07'
+  - - ''
+    - e. PPnBM Kendaraan Bermotor
+    - ''
+    - 1.111.299.639.000
+    - 1.111.299.638.016
+    - ''
+    - 9 WP Pemanfaat
+    - '999.07'
+  - - ''
+    - f. PPN DTP Sewa Outlet
+    - ''
+    - 14.796.112.000
+    - 14.796.111.590
+    - ''
+    - 49 WP Pemanfaat
+    - '999.07'
+  - - ''
+    - g. PPN DTP Kertas Koran
+    - ''
+    - 413.766.000
+    - 413.765.076
+    - ''
+    - 2 WP Pemanfaat
+    - '999.07'
+  - - ''
+    - Non DTP
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - h. Pengurangan PPh 25 (PMK-3/PMK.03/2022)
+    - ''
+    - ''
+    - 2.877.291.043.709
+    - ''
+    - 4.824 WP Pemanfaat
+    - ''
+  - - ''
+    - i. PPh 22 Impor (PMK-3/PMK.03/2022)
+    - ''
+    - ''
+    - 168.604.314.566
+    - ''
+    - 99 WP Pemanfaat
+    - ''
+  - - ''
+    - 11. Program Prioritas Lainnya
+    - 3.390.000.000.000
+    - 7.006.699.609.356
+    - 6.198.677.619.458
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 592.867.498.000
+    - 575.647.790.337
+    - al. 290 Badan Usaha
+    - al. 293 Badan Usaha
+    - Kemeninves BKPM
+  - - ''
+    - ''
+    - ''
+    - 55.418.610.000
+    - 34.793.691.007
+    - a.l. 11.387 orang
+    - a.l 11.448 orang
+    - BPMI
+  - - ''
+    - Subsidi Bunga Pinjaman Daerah (PEN)
+    - ''
+    - 231.594.584.000
+    - 155.176.756.597
+    - ''
+    - '|30 pemda'
+    - '999.07'
+  spans:
+  - row: 4
+    col: 0
+    rows: 5
+    cols: 1
+  - row: 4
+    col: 5
+    rows: 5
+    cols: 1
+  - row: 4
+    col: 6
+    rows: 5
+    cols: 1
 - page: 260
   first: 6
   last: 14
@@ -37869,6 +40197,286 @@ tables:
     - 2.515.663.768.876
     - 46.844.382.779.053
   spans: []
+- page: 274
+  first: 4
+  last: 70
+  header: 0
+  rows:
+  - - Benih Ternak Unggul (PEN)
+    - 69.326.123.000
+    - 62.278.081.807
+    - 5.551.024
+    - 6.045.675
+    - Dosis
+  - - Daerah irigasi Way Rarem yang ditingkatkan (PEN)
+    - 74.810.984.000
+    - 59.987.225.900
+    - '8'
+    - '8'
+    - Km
+  - - PUBLIKASI/ LAPORAN STATISTIK TANAMAN PANGAN TERINTEGRASI DENGAN KERANGKA SAMPEL AREA
+    - 64.769.345.000
+    - 59.808.810.608
+    - '506'
+    - '506'
+    - layanan
+  - - Layanan Verifikasi dan Validasi Penerima Pupuk Bersubsidi
+    - 59.838.459.000
+    - 58.839.600.172
+    - '519'
+    - '422'
+    - layanan
+  - - Daerah irigasi Lhok guci yang dibangun (PEN)
+    - 56.478.526.000
+    - 56.461.798.000
+    - '6'
+    - '6'
+    - Km
+  - - Area pengendalian OPT Hortikultura (PEN)
+    - 55.409.150.000
+    - 54.740.590.768
+    - '11.005'
+    - '10.951'
+    - Unit
+  - - PLTS Atap
+    - 52.838.320.000
+    - 52.836.800.000
+    - '3'
+    - '3'
+    - MWp
+  - - Bangunan Konservasi Air dan Antisipasi Anomali Iklim
+    - 52.500.000.000
+    - 51.997.244.417
+    - '347'
+    - '396'
+    - Unit
+  - - Publikasi Media Sosial dan Owned Media
+    - 51.303.910.000
+    - 51.165.180.361
+    - '15'
+    - '15'
+    - Promosi
+  - - Prasarana Pascapanen Hortikultura (PEN)
+    - 51.700.000.000
+    - 50.957.133.324
+    - '220'
+    - '218'
+    - Unit
+  - - Asuransi Pertanian
+    - 55.077.811.200
+    - 50.869.224.000
+    - '382.484'
+    - '353.259'
+    - Unit
+  - - Pelaku Ekraf yang mendapat penguatan kapasitas melalui Kreasi Indonesia
+    - 50.000.000.000
+    - 49.999.206.946
+    - '400'
+    - '400'
+    - Orang
+  - - Area Penanganan Organisme Pengganggu Tumbuhan (OPT) Tanaman Perkebunan (PEN)
+    - 50.063.694.000
+    - 49.984.696.189
+    - '11.631'
+    - '11.631'
+    - Ha
+  - - Penguatan Tata Kelola Destinasi Pariwisata melalui Anugerah Desa Wisata Indonesia (ADWI) 2022
+    - 49.100.000.000
+    - 49.098.938.472
+    - '1'
+    - '1'
+    - kegiatan
+  - - Sistem Informasi Sumber Daya Kelautan dan Perikanan Terintegrasi yang Operasional
+    - 49.000.000.000
+    - 48.914.985.028
+    - '1'
+    - '1'
+    - Unit
+  - - Ternak Unggas dan Aneka Ternak (PEN)
+    - 57.056.521.000
+    - 48.669.038.182
+    - '452.220'
+    - '393.970'
+    - ekor
+  - - Penataan Kawasan Destinasi Wisata Manado Likupang (PEN)
+    - 48.280.398.000
+    - 48.280.397.840
+    - '22'
+    - '22'
+    - Hektar
+  - - Embung Pertanian (PEN)
+    - 48.000.000.000
+    - 47.964.000.000
+    - '400'
+    - '400'
+    - Unit
+  - - Daerah irigasi Way Umpu yang ditingkatkan (PEN)
+    - 58.015.355.000
+    - 47.949.828.750
+    - '33'
+    - '33'
+    - Km
+  - - Fasilitasi Usaha Ekonomi Produktif di Kawasan Konservasi
+    - 49.104.226.000
+    - 47.905.931.077
+    - '500'
+    - '1.663'
+    - Lembaga
+  - - Penataan Kawasan Destinasi Wisata Danau Toba (PEN)
+    - 68.092.871.000
+    - 46.073.003.029
+    - '21'
+    - '19'
+    - Hektar
+  - - Wirausaha Industri Logam, Mesin, Elektronika, dan Alat Angkut yang Mendapatkan Pelatihan Kewirausahaan
+      dan Teknis Produksi Serta Fasilitasi Mesin/Peralatan
+    - 46.185.064.000
+    - 45.429.580.000
+    - '1.165'
+    - '1.697'
+    - IKM
+  - - Publikasi Media Elektronik
+    - 45.500.000.000
+    - 45.416.787.103
+    - '13'
+    - '13'
+    - Promosi
+  - - Pelabuhan perikanan UPT Pusat dan PP Perintis yang ditingkatkan fasillitasnya, termasuk untuk menunjang
+      PNBP perikanan tangkap (PEN)
+    - 45.078.062.000
+    - 44.520.557.414
+    - '48'
+    - '48'
+    - Lokasi
+  - - Fasilitas Produksi Fitofarmaka
+    - 43.219.246.000
+    - 43.219.230.187
+    - ''
+    - '1'
+    - Unit
+  - - Fasilitasi Pemberdayaan dan Pembangunan Masyarakat Perdesaan (READSI) untuk peningkatan kapasitas
+      petani
+    - 44.326.000.000
+    - 42.397.675.212
+    - '2.394'
+    - '2.373'
+    - Kelompok Masyarakat
+  - - Publikasi Media Digital
+    - 42.450.000.000
+    - 42.381.024.078
+    - '15'
+    - '15'
+    - Promosi
+  - - Nursery Modern - SBSN
+    - 47.400.000.000
+    - 42.376.124.925
+    - '1'
+    - '1'
+    - Unit
+  - - Satuan Tugas Percepatan Investasi (Penambahan dari SP SABA 999.08) (PEN)
+    - 41.763.961.000
+    - 41.669.303.050
+    - '1'
+    - '1'
+    - Badan Usaha
+  - - Peta Peluang Investasi Proyek Prioritas Strategis yang Siap Ditawarkan di Bidang Industri Manufaktur
+      (Penambahan dari SP SABA 999.08) (PEN)
+    - 42.075.000.000
+    - 41.552.933.635
+    - '11'
+    - '11'
+    - Rekomendasi Kebijakan
+  - - Kawasan Bawang Merah (PEN)
+    - 41.995.895.000
+    - 41.451.725.612
+    - '5.983'
+    - '5.983'
+    - Unit
+  - - Wirausaha Industri Pangan, Furnitur dan Bahan Bangunan yang Mendapatkan Pelatihan Kewirausahaan
+      Dan Teknis Produksi serta Fasilitasi Mesin/Peralatan
+    - 41.332.068.000
+    - 41.210.089.610
+    - '1.092'
+    - '1.981'
+    - IKM
+  - - Peta Peluang Investasi Proyek Prioritas Strategis yang Siap Ditawarkan di Bidang Sumber Daya Alam
+      (Penambahan dari SP SABA 999.08) (PEN)
+    - 42.075.000.000
+    - 41.177.820.117
+    - '11'
+    - '11'
+    - Rekomendasi Kebijakan
+  - - Pengamanan Pantai Weda yang dibangun (PEN)
+    - 41.482.671.000
+    - 41.057.111.600
+    - '1'
+    - '1'
+    - Km
+  - - Wirausaha Industri Aneka dan IKM Kimia, Sandang, dan Kerajinan Yang Telah Mendapatkan Pelatihan
+      Kewirausahaan Dan Teknis Produksi, Serta Fasilitasi Mesin/Peralatan
+    - 40.962.803.000
+    - 40.213.587.503
+    - '1.340'
+    - '4.537'
+    - Industri
+  - - Eksekusi Realisasi Investasi Proyek-Proyek Mangkrak di Wilayah Timur (Penambahan dari SP SABA 999.08)
+      (PEN)
+    - 40.000.000.000
+    - 39.826.957.731
+    - '40'
+    - '41'
+    - Badan Usaha
+  - - Sarana Pascapanen Hortikultura (PEN)
+    - 40.006.000.000
+    - 39.732.507.028
+    - '280'
+    - '280'
+    - Unit
+  - - Eksekusi Realisasi Investasi Proyek-Proyek Mangkrak di Wilayah Barat (Penambahan dari SP SABA 999.08)
+      (PEN)
+    - 39.200.000.000
+    - 39.065.251.183
+    - '40'
+    - '41'
+    - Badan Usaha
+  - - Peralatan/sarana pakan dan obat ikan yang disalurkan ke masyarakat
+    - 37.135.981.000
+    - 36.744.038.650
+    - '301'
+    - '301'
+    - Unit
+  - - Peta Jalan (Roadmap) Investasi Strategis di Bidang Hilirisasi Perkebunan, Kelautan, Perikanan, dan
+      Kehutanan (Penambahan dari SP SABA 999.08) (PEN)
+    - 36.242.000.000
+    - 34.684.131.956
+    - '4'
+    - '4'
+    - Rekomendasi Kebijakan
+  - - Kawasan Tebu (PEN)
+    - 34.163.167.000
+    - 33.904.631.132
+    - '4.800'
+    - '4.800'
+    - Ha
+  - - Promosi dan Publikasi Event Daerah
+    - 33.752.820.000
+    - 33.740.212.574
+    - '20'
+    - '20'
+    - Promosi
+  - - Alat dan Mesin Pertanian Pra Panen Sub Sektor Hortikultura (PEN)
+    - 36.064.000.000
+    - 33.361.821.000
+    - '2.240'
+    - '2.240'
+    - Unit
+  - - Nursery (PEN)
+    - 34.396.706.000
+    - 32.670.921.636
+    - '20'
+    - '20'
+    - Unit
+  spans: []
 - page: 290
   first: 5
   last: 27
@@ -39051,6 +41659,232 @@ tables:
     col: 11
     rows: 2
     cols: 1
+- page: 296
+  first: 5
+  last: 26
+  header: 3
+  rows:
+  - - No.
+    - BA
+    - KEMENTERIAN NEGARA/LEMBAGA
+    - KAS DI BENDAHARA PENGELUARAN
+    - ''
+    - ''
+    - KAS DI BENDAHARA PENERIMAAN
+    - ''
+    - ''
+    - KAS LAINNYA DAN SETARA KAS
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - 31/12/2022
+    - 31/12/2021
+    - Jumlah Rekening
+    - 31/12/2022
+    - 31/12/2021
+    - Jumlah Rekening
+    - 31/12/2022
+    - 31/12/2021
+    - Jumlah rekening
+  - - ''
+    - ''
+    - ''
+    - Audited
+    - Audited
+    - ''
+    - Audited
+    - Audited
+    - ''
+    - Audited
+    - Audited
+    - ''
+  - - '78'
+    - '113'
+    - Badan Nasional Penanggulangan Terorisme
+    - '-'
+    - '-'
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '79'
+    - '114'
+    - Sekretariat Kabinet
+    - 683.175.177
+    - 1.353.714.428
+    - '10'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - 93.496.509
+    - '-'
+  - - '80'
+    - '115'
+    - Badan Pengawas Pemilihan Umum
+    - 2.311.053.522
+    - 385.440.462
+    - '587'
+    - '-'
+    - '-'
+    - '-'
+    - 2.566.135.036
+    - 5.957.770.932
+    - '51'
+  - - '81'
+    - '116'
+    - Lembaga Penyiaran Publik Radio Republik Indonesia
+    - '-'
+    - 86.594.000
+    - '70'
+    - '-'
+    - '-'
+    - '1'
+    - 9.526.984.608
+    - 47.729.847
+    - '2'
+  - - '82'
+    - '117'
+    - Lembaga Penyiaran Publik Televisi Republik Indonesia
+    - 34.425.000
+    - '-'
+    - '30'
+    - '-'
+    - '-'
+    - '3'
+    - 31.279.740
+    - 86.186.611
+    - '5'
+  - - '83'
+    - '118'
+    - Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas Sabanq
+    - '-'
+    - '-'
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '3'
+  - - '84'
+    - '119'
+    - Badan Keamanan Laut
+    - '-'
+    - '-'
+    - '20'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '806.728'
+    - '-'
+  - - '85'
+    - '120'
+    - Kementerian Koordinator Bidang Kemaritiman dan Investasi
+    - '-'
+    - '-'
+    - '2'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '87'
+    - '122'
+    - Badan Pembinaan Ideologi Pancasila
+    - '-'
+    - '-'
+    - '2'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '88'
+    - '123'
+    - Lembaga Perlindungan Saksi dan Korban
+    - '-'
+    - '-'
+    - '1'
+    - '-'
+    - '-'
+    - '-'
+    - 893.242.834
+    - 56.523.648.176
+    - '-'
+  - - '89'
+    - '124'
+    - Badan Riset dan Inovasi Nasional
+    - '1'
+    - '-'
+    - '38'
+    - '-'
+    - '-'
+    - '11'
+    - 27.119.962.344
+    - ''
+    - '63'
+  - - JUMLAH KAS PADA K/L
+    - ''
+    - ''
+    - 215.927.152.362
+    - 248.050.262.873
+    - ''
+    - 28.613.691.120
+    - 37.421.908.700
+    - ''
+    - 5.302.250.061.457
+    - 8.373.024.000.581
+    - '-'
+  spans:
+  - row: 0
+    col: 0
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 9
+    rows: 1
+    cols: 3
+  - row: 1
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 8
+    rows: 2
+    cols: 1
+  - row: 1
+    col: 11
+    rows: 2
+    cols: 1
+  - row: 14
+    col: 0
+    rows: 1
+    cols: 3
 - page: 297
   first: 5
   last: 10
@@ -44822,6 +47656,183 @@ tables:
     cols: 3
   - row: 0
     col: 6
+    rows: 1
+    cols: 3
+- page: 341
+  first: 7
+  last: 24
+  header: 2
+  rows:
+  - - No.
+    - BA
+    - KEMENTERIAN NEGARA/LEMBAGA
+    - 31 DESEMBER 2022 (Audited)
+    - ''
+    - ''
+    - 31 DESEMBER 2021 (Audited)
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - BRUTO
+    - PENYISIHAN
+    - NETTO
+    - BRUTO
+    - PENYISIHAN
+    - NETTO
+  - - '81'
+    - '116'
+    - LEMBAGA PENYIARAN PUBLIK RADIO REPUBLIK INDONESIA
+    - 1.032.736.000 -
+    - 887.724.740
+    - 145.011.260
+    - 3.352.682.500-
+    - 3.257.912.533
+    - 94.769.967
+  - - '82'
+    - '117'
+    - LEMBAGA PENYIARAN PUBLIK TELEVISI REPUBLIK INDONESIA
+    - 100.062.170.922
+    - 88.971.729.775
+    - 11.090.441.147
+    - 103.398.639.570
+    - 90.360.346.709
+    - 13.038.292.861
+  - - '83'
+    - '118'
+    - BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS DAN PELABUHAN BEBAS SABANG
+    - 1.733.809.077
+    - 1.531.261.745
+    - 202.547.332
+    - 1.994.455.782
+    - 1.546.075.613
+    - 448.380.169
+  - - '84'
+    - '119'
+    - BADAN KEAMANAN LAUT
+    - ''
+    - ''
+    - ''
+    - '0'
+    - '0'
+    - ''
+  - - '85'
+    - '120'
+    - KEMENTERIAN KOORDINATOR BIDANG KEMARITIMAN DAN INVESTASI
+    - 506.543.981
+    - 2.532.720
+    - 504.011.261
+    - 129.032.361
+    - '645.162'
+    - 128.387.199
+  - - '86'
+    - '122'
+    - BADAN PEMBINAAN IDEOLOGI PANCASILA (BPIP)
+    - 90.000.000-
+    - 45.000.000
+    - 45.000.000
+    - 103.765.136
+    - '518.826'
+    - 103.246.310
+  - - '87'
+    - '123'
+    - LEMBAGA PERLINDUNGAN SAKSI DAN KORBAN
+    - ''
+    - ''
+    - ''
+    - '-'
+    - '-'
+    - ''
+  - - '88'
+    - '124'
+    - BADAN RISET DAN INOVASI NASIONAL
+    - 66.576.265.753
+    - 54.757.827.659
+    - 11.818.438.094
+    - ''
+    - ''
+    - ''
+  - - JUMLAH PADA K/L
+    - ''
+    - ''
+    - 82.479.068.140.154
+    - 57.442.861.114.751
+    - 25.036.207.025.403
+    - 74.154.494.738.696
+    - 42.609.691.630.060
+    - 31.544.803.108.636
+  - - '89'
+    - '999'
+    - BENDAHARA UMUM NEGARA
+    - 241.374.054.869.037
+    - 202.194.832.006.023
+    - 39.179.222.863.014
+    - 229.086.433.471.524
+    - 191.302.366.378.909
+    - 37.784.067.092.615
+  - - JUMLAH K/L DAN BUN
+    - ''
+    - ''
+    - 323.853.123.009.191
+    - 259.637.693.120.774
+    - 64.215.429.888.417
+    - 303.240.928.210.220
+    - 233.912.058.008.969
+    - 69.328.870.201.251
+  - - JURNAL ELIMINASI/PENYESUAIAN
+    - ''
+    - ''
+    - 50.145.017.711
+    - 32.495.983.158
+    - 17.649.034.553
+    - ''
+    - ''
+    - ''
+  - - TOTAL
+    - ''
+    - ''
+    - 323.802.977.991.480
+    - 259.605.197.137.616
+    - 64.197.780.853.864
+    - 303.240.928.210.220 -
+    - 233.912.058.008.969
+    - 69.328.870.201.251
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 6
+    rows: 1
+    cols: 3
+  - row: 10
+    col: 0
+    rows: 1
+    cols: 3
+  - row: 12
+    col: 0
+    rows: 1
+    cols: 3
+  - row: 13
+    col: 0
+    rows: 1
+    cols: 3
+  - row: 14
+    col: 0
     rows: 1
     cols: 3
 - page: 343
@@ -52313,301 +55324,6 @@ tables:
     - (59.970)
     - (157.147)
   spans: []
-- page: 386
-  first: 6
-  last: 36
-  header: 0
-  rows:
-  - - 'NO'
-    - BUMN
-    - STATUS LAPORAN
-    - PENDAPATAN USAHA
-    - HPP+ BEBAN USAHA
-    - LABA USAHA
-    - PENDAPATAN LAIN - LAIN
-    - BEBAN LAIN - LAIN
-    - EBIT
-    - BEBAN BUNGA
-    - LABA SEBELUM PAJAK
-    - BEBAN (MANFAAT) PAJAK
-    - LABA RUGI TAHUN BERJALAN
-    - PENDAPATAN KOMPREHENSIF
-    - LABA RUGI KOMPREHENSIF
-    - LABA RUGI TAHUN BERJALAN DIATRIBUSIKA N KEPADA ENTITAS PENGENDALI
-    - LABA RUGI KOMPREHENSIF DIATRIBUSIKAN KEPADA ENTITAS PENGENDALI
-  - - ''
-    - ''
-    - ''
-    - '1'
-    - '2'
-    - 3= (1-2)
-    - '4'
-    - '5'
-    - 6 = (3+4-5)
-    - '7'
-    - 8=(6-7)
-    - '9'
-    - 10 = (8-9)
-    - '11'
-    - 12=10+11
-    - '13'
-    - '14'
-  - - '43'
-    - PT Reasuransi Indonesia Utama (Persero)
-    - Audited 2022
-    - 4.518.685
-    - 4.411.690
-    - '106.995'
-    - '42.186'
-    - '329.275'
-    - (180.094)
-    - '63.000'
-    - (243.094)
-    - (24.075)
-    - (219.019)
-    - (25.809)
-    - (244.828)
-    - (219.020)
-    - (244.828)
-  - - '44'
-    - PT Taspen (Persero)
-    - Audited 2022
-    - 41.255.895
-    - 40.860.400
-    - '395.495'
-    - ''
-    - '13.146'
-    - '382.349'
-    - '-'
-    - '382.349'
-    - '268.504'
-    - '113.845'
-    - (1.634.074)
-    - (1.520.229)
-    - '112.383'
-    - (1.521.660)
-  - - '45'
-    - PT Garuda Indonesia (Persero) Tbk
-    - Audited 2022
-    - 31.240.784
-    - 37.479.002
-    - (6.238.218)
-    - 70.916.300
-    - '-'
-    - 64.678.082
-    - 6.138.642
-    - 58.539.440
-    - 2.952.733
-    - 55.586.707
-    - '10.972'
-    - 55.597.679
-    - 55.605.075
-    - 55.588.171
-  - - '46'
-    - PT Pelayaran Nasional Indonesia (Persero)
-    - Audited 2022
-    - 4.906.600
-    - 4.800.570
-    - '106.030'
-    - '168.366'
-    - '-'
-    - '274.396'
-    - '-'
-    - '274.396'
-    - '100.777'
-    - '173.619'
-    - '88.909'
-    - '262.528'
-    - '173.248'
-    - '262.145'
-  - - '47'
-    - PT Kereta Api Indonesia (Persero)
-    - Unaudited 2022
-    - 25.171.611
-    - 21.380.798
-    - 3.790.813
-    - '279.641'
-    - 1.117.141
-    - 2.953.313
-    - '973.162'
-    - 1.980.152
-    - '442.519'
-    - 1.537.633
-    - '806.379'
-    - 2.344.012
-    - 1.629.178
-    - 2.435.528
-  - - '48'
-    - PT Bahana Pembinaan Usaha Indonesia (Persero)
-    - Unaudited 2022
-    - 31.250.102
-    - 27.298.687
-    - 3.951.415
-    - 1.364.323
-    - '-'
-    - 5.315.738
-    - '-'
-    - 5.315.738
-    - 1.313.437
-    - 4.002.301
-    - '-'
-    - 4.002.301
-    - 4.002.301
-    - 4.002.301
-  - - '49'
-    - PT Biro Klasifikasi Indonesia (Persero)
-    - Audited 2022
-    - 5.545.831
-    - 4.965.307
-    - '580.525'
-    - '365.455'
-    - '64.686'
-    - '881.294'
-    - '-'
-    - '881.294'
-    - '192.908'
-    - '688.386'
-    - (84.921)
-    - '603.465'
-    - '646.304'
-    - '566.619'
-  - - '50'
-    - PT Danareksa (Persero)
-    - Audited 2022
-    - 9.505.672
-    - 5.986.154
-    - 3.519.518
-    - '142.365'
-    - 2.240.286
-    - 1.421.597
-    - '-'
-    - 1.421.597
-    - '176.321'
-    - 1.245.276
-    - 3.223.856
-    - 4.469.132
-    - '683.454'
-    - (6.490.208)
-  - - '51'
-    - PT PANN (Persero)
-    - TW 1/ 2022
-    - '3.377'
-    - '5.983'
-    - (2.606)
-    - '3.008'
-    - '888'
-    - (486)
-    - '-'
-    - (486)
-    - '-'
-    - (486)
-    - '-'
-    - (486)
-    - (486)
-    - (486)
-  - - '52'
-    - PT ASDP Indonesia Ferry (Persero)
-    - Unaudited 2022
-    - 4.322.157
-    - 3.756.739
-    - '565.418'
-    - '89.456'
-    - '37.433'
-    - '617.441'
-    - '134.155'
-    - '483.286'
-    - '27.730'
-    - '455.556'
-    - '-'
-    - '455.556'
-    - '435.229'
-    - '435.229'
-  - - '53'
-    - PT Djakarta Lloyd (Persero)
-    - Unaudited 2022
-    - '296.237'
-    - '309.880'
-    - (13.643)
-    - '59.105'
-    - '53.445'
-    - (7.983)
-    - '16.231'
-    - (24.214)
-    - '3.890'
-    - (28.104)
-    - '26'
-    - (28.078)
-    - (28.104)
-    - (28.078)
-  - - '54'
-    - PT Iglas (Persero) (dalam likuidasi)
-    - TW III / 2022
-    - '-'
-    - '384'
-    - (384)
-    - '180'
-    - '5.546'
-    - (5.749)
-    - '1.546'
-    - (7.295)
-    - (1.489)
-    - (5.805)
-    - '-'
-    - (5.805)
-    - (5.805)
-    - (5.805)
-  - - '55'
-    - PT Industri Sandang Nusantara (Persero) (dalam likuidasi)
-    - TW 1/ 2022
-    - '4.900'
-    - '7.585'
-    - (2.685)
-    - '36'
-    - '29'
-    - (2.678)
-    - '1.097'
-    - (3.775)
-    - '-'
-    - (3.775)
-    - '-'
-    - (3.775)
-    - (3.775)
-    - (3.775)
-  - - '56'
-    - PT Primissima (Persero)
-    - Unaudited 2022
-    - '41.735'
-    - '57.391'
-    - (15.656)
-    - '10.976'
-    - '15.962'
-    - (20.642)
-    - '2.465'
-    - (23.107)
-    - '-'
-    - (23.107)
-    - '-'
-    - (23.107)
-    - (23.107)
-    - (23.107)
-  - - '57'
-    - PT Aviasi Pariwisata Indonesia (Persero)
-    - Protorma Audited 2022
-    - 15.498.535
-    - 9.118.244
-    - 6.380.291
-    - 1.157.467
-    - 5.954.298
-    - 1.583.460
-    - 2.901.012
-    - (1.317.551)
-    - (403.725)
-    - (913.827)
-    - (155.034)
-    - (1.068.861)
-    - (922.871)
-    - (1.085.895)
-  spans: []
 - page: 387
   first: 6
   last: 25
@@ -53649,4 +56365,700 @@ tables:
     - '7.963'
     - '7.963'
     - '7.963'
+  spans: []
+- page: 398
+  first: 6
+  last: 35
+  header: 0
+  rows:
+  - - 'NO'
+    - PERUSAHAAN MINORITAS
+    - STATUS LAPORAN
+    - ASET LANCAR
+    - ASET TIDAK LANCAR
+    - TOTAL ASET
+    - LIABILITAS JANGKA PENDEK
+    - LIABILITAS JANGKA PANJANG
+    - TOTAL LIABILITAS
+    - MODAL SAHAM
+    - TAMBAHAN MODAL DISETOR
+    - BPYBDS
+    - EKUITAS LAIN
+    - SALDO LABA
+    - EKUITAS YANG DIATRIBUSIK AN KEPADA PEMILIK ENTITAS
+    - KEPENTINGA N NON PENGENDALI
+    - JUMLAH EKUITAS
+    - '% SAHAM NEGARA'
+    - KEPEMILIKAN NEGARA (Rp Juta)
+  - - ''
+    - ''
+    - ''
+    - '1'
+    - '2'
+    - 3=(1+2)
+    - '4'
+    - '5'
+    - 6=(4+5)
+    - '7'
+    - ४
+    - '9'
+    - '10'
+    - '11'
+    - 12=7+8+9+10+1 1
+    - '13'
+    - 14=12+13
+    - '15'
+    - '16'
+  - - '1'
+    - PT Perkebunan Nusantara I
+    - Audited 2022
+    - '949.522'
+    - 2.298.432
+    - 3.247.954
+    - '357.007'
+    - 2.625.233
+    - 2.982.241
+    - '160.997'
+    - '56.967'
+    - '-'
+    - '910.001'
+    - (862.317)
+    - '265.648'
+    - '65'
+    - '265.713'
+    - 24,00%
+    - '63.755'
+  - - '2'
+    - PT Perkebunan Nusantara II
+    - Audited 2022
+    - 2.021.842
+    - 8.539.284
+    - 10.561.126
+    - 2.243.963
+    - 4.034.084
+    - 6.278.047
+    - '327.606'
+    - '40.130'
+    - '-'
+    - 3.997.263
+    - (82.038)
+    - 4.282.961
+    - '117'
+    - 4.283.079
+    - 10,00%
+    - '32.761'
+  - - '3'
+    - PT Perkebunan Nusantara IV
+    - Audited 2022
+    - 6.149.481
+    - 16.851.745
+    - 23.001.226
+    - 3.419.977
+    - 7.790.586
+    - 11.210.563
+    - 2.942.116
+    - (22.832)
+    - '-'
+    - 3.688.289
+    - 5.353.262
+    - 11.960.835
+    - (170.172)
+    - 11.790.663
+    - 10,00%
+    - '294.212'
+  - - '4'
+    - PT Perkebunan Nusantara V
+    - Audited 2022
+    - 4.242.900
+    - 7.893.549
+    - 12.136.449
+    - 1.777.032
+    - 5.562.785
+    - 7.339.817
+    - 1.313.322
+    - (2.057)
+    - '-'
+    - 1.178.486
+    - 2.306.878
+    - 4.796.630
+    - '2'
+    - 4.796.632
+    - 10,00%
+    - '131.332'
+  - - '5'
+    - PT Perkebunan Nusantara VI
+    - Audited 2022
+    - 1.525.172
+    - 3.820.081
+    - 5.345.254
+    - '821.739'
+    - 2.262.628
+    - 3.084.367
+    - '653.293'
+    - '29.778'
+    - '-'
+    - '785.378'
+    - '797.960'
+    - 2.266.409
+    - (5.522)
+    - 2.260.887
+    - 10,00%
+    - '65.329'
+  - - '6'
+    - PT Perkebunan Nusantara VII
+    - Audited 2022
+    - 2.318.910
+    - 10.361.671
+    - 12.680.581
+    - 1.640.396
+    - 11.416.324
+    - 13.056.720
+    - 1.401.223
+    - '175.839'
+    - '-'
+    - 4.530.220
+    - (6.483.248)
+    - (375.965)
+    - (173)
+    - (376.138)
+    - 10,00%
+    - '140.122'
+  - - '7'
+    - PT Perkebunan Nusantara VIII
+    - Audited 2022
+    - '561.648'
+    - 10.482.584
+    - 11.044.232
+    - 1.321.421
+    - 4.650.142
+    - 5.971.563
+    - '930.302'
+    - '65.640'
+    - '-'
+    - 6.160.735
+    - (2.085.792)
+    - 5.070.885
+    - '1.784'
+    - 5.072.669
+    - 13,17%
+    - '122.528'
+  - - '8'
+    - PT Perkebunan Nusantara IX
+    - Audited 2022
+    - '855.071'
+    - 4.115.841
+    - 4.970.912
+    - 1.234.052
+    - 2.608.643
+    - 3.842.695
+    - 1.599.815
+    - '57.679'
+    - '-'
+    - 1.884.313
+    - (2.413.590)
+    - 1.128.217
+    - '-'
+    - 1.128.217
+    - 10,00%
+    - '159.981'
+  - - '9'
+    - PT Perkebunan Nusantara X
+    - Audited 2022
+    - 2.118.617
+    - 11.796.596
+    - 13.915.213
+    - 1.461.513
+    - '851.912'
+    - 2.313.425
+    - 1.845.596
+    - '272.844'
+    - '-'
+    - 6.624.909
+    - 2.782.056
+    - 11.525.405
+    - '76.383'
+    - 11.601.788
+    - 10,00%
+    - '184.560'
+  - - '10'
+    - PT Perkebunan Nusantara XI
+    - Audited 2022
+    - 1.341.140
+    - 5.819.249
+    - 7.160.389
+    - 1.109.339
+    - 1.191.354
+    - 2.300.692
+    - 1.168.481
+    - '-'
+    - '-'
+    - 3.597.363
+    - '93.853'
+    - 4.859.697
+    - '-'
+    - 4.859.697
+    - 10,00%
+    - '116.848'
+  - - '11'
+    - PT Perkebunan Nusantara XII
+    - Audited 2022
+    - '895.039'
+    - 8.911.032
+    - 9.806.072
+    - '502.096'
+    - 3.737.256
+    - 4.239.352
+    - 1.272.976
+    - '71.762'
+    - '-'
+    - 5.453.091
+    - (1.230.839)
+    - 5.566.990
+    - (270)
+    - 5.566.720
+    - 10,00%
+    - '127.298'
+  - - '12'
+    - PT Perkebunan Nusantara XIII
+    - Audited 2022
+    - '948.708'
+    - 4.018.811
+    - 4.967.519
+    - '573.968'
+    - 7.135.286
+    - 7.709.254
+    - 1.029.738
+    - '-'
+    - '-'
+    - 2.216.352
+    - (6.015.560)
+    - (2.769.470)
+    - '27.735'
+    - (2.741.735)
+    - 10,00%
+    - '102.974'
+  - - '13'
+    - PT Perkebunan Nusantara XIV
+    - Audited 2022
+    - '263.358'
+    - 2.300.962
+    - 2.564.321
+    - '997.059'
+    - 3.381.312
+    - 4.378.371
+    - '235.000'
+    - '-'
+    - '-'
+    - 1.496.758
+    - (3.545.808)
+    - (1.814.050)
+    - (1)
+    - (1.814.051)
+    - 10,00%
+    - '23.500'
+  - - '14'
+    - PT Rekayasa Industri
+    - Audited 2022
+    - 5.034.344
+    - '531.019'
+    - 5.565.363
+    - 11.614.137
+    - '817.152'
+    - 12.431.289
+    - '450.000'
+    - '-'
+    - '-'
+    - '372.119'
+    - (7.749.568)
+    - (6.927.449)
+    - '61.523'
+    - (6.865.926)
+    - 4,97%
+    - '22.366'
+  - - '15'
+    - PT Asean Bintulu Fertilizer
+    - Audited 2022
+    - 1.172.961
+    - 3.241.429
+    - 4.414.390
+    - '276.692'
+    - '552.986'
+    - '829.679'
+    - 2.517.911
+    - '-'
+    - '-'
+    - ''
+    - 1.066.800
+    - 3.584.711
+    - '-'
+    - 3.584.711
+    - 13,00%
+    - '138.684'
+  - - '6'
+    - PT Istaka Karya (Persero) (dalam pailit)
+    - Audited 2020
+    - '238.151'
+    - '247.267'
+    - '485.417'
+    - '375.782'
+    - '62.330'
+    - '438.112'
+    - '652.898'
+    - ''
+    - ''
+    - '147.662'
+    - (753.254)
+    - '47.306'
+    - '-'
+    - '47.306'
+    - 7,66%
+    - '50.000'
+  spans: []
+- page: 400
+  first: 6
+  last: 39
+  header: 0
+  rows:
+  - - 'NO'
+    - PERUSAHAAN MINORITAS
+    - STATUS LAPORAN
+    - ASET LANCAR
+    - ASET TIDAK LANCAR
+    - TOTAL ASET
+    - LIABILITAS JANGKA PENDEK
+    - LIABILITAS JANGKA PANJANG
+    - TOTAL LIABILITAS
+    - MODAL SAHAM
+    - TAMBAHAN MODAL DISETOR
+    - BPYBDS
+    - EKUITAS LAIN
+    - SALDO LABA
+    - EKUITAS YANG DIATRIBUSIK AN KEPADA PEMILIK ENTITAS
+    - KEPENTINGA N NON PENGENDALI
+    - JUMLAH EKUITAS
+    - '% SAHAM NEGARA'
+    - KEPEMILIKAN NEGARA (Rp Juta)
+  - - ''
+    - ''
+    - ''
+    - '1'
+    - '2'
+    - 3=(1+2)
+    - '4'
+    - '5'
+    - 6=(4+5)
+    - '7'
+    - '8'
+    - '9'
+    - '10'
+    - '11'
+    - 12=7+8+9+10+1
+    - '13'
+    - 14=12+13
+    - '15'
+    - '16'
+  - - '34'
+    - PT Taman Wisata Candi Borobudur, Prambanan dan Ratu Boko
+    - Audited 2022
+    - '154.220'
+    - '667.835'
+    - '822.054'
+    - '77.690'
+    - '187.302'
+    - '264.992'
+    - '250.000'
+    - '106'
+    - '-'
+    - (8.712)
+    - '315.503'
+    - '556.897'
+    - '166'
+    - '557.062'
+    - 0,00%
+    - '1'
+  - - '35'
+    - PT Angkasa Pura !
+    - Audited 2022
+    - 3.216.762
+    - 37.918.579
+    - 41.135.341
+    - 2.945.366
+    - 28.826.912
+    - 31.772.278
+    - 6.414.412
+    - '39.388'
+    - '-'
+    - '64.543'
+    - 2.840.809
+    - 9.359.151
+    - '3.912'
+    - 9.363.063
+    - 0,00%
+    - '1'
+  - - '36'
+    - PT Angkasa Pura II
+    - Audited 2022
+    - 5.313.126
+    - 37.041.052
+    - 42.354.178
+    - 8.162.686
+    - 16.673.681
+    - 24.836.367
+    - 15.971.652
+    - '821.974'
+    - '-'
+    - (1.156.914)
+    - 1.690.373
+    - 17.327.085
+    - '190.726'
+    - 17.517.811
+    - 0,00%
+    - '1'
+  - - '37'
+    - PT Sucofindo
+    - Audited 2022
+    - 2.401.826
+    - 1.880.383
+    - 4.282.209
+    - '550.917'
+    - '522.680'
+    - 1.073.597
+    - '300.000'
+    - '1.141'
+    - '-'
+    - '526.955'
+    - 2.380.057
+    - 3.208.154
+    - '459'
+    - 3.208.613
+    - 0,00%
+    - '1'
+  - - '38'
+    - PT Surveyor Indonesia
+    - Audited 2022
+    - 1.352.608
+    - '774.453'
+    - 2.127.062
+    - '319.801'
+    - '130.382'
+    - '450.183'
+    - '25.000'
+    - '105'
+    - '-'
+    - '160.576'
+    - 1.495.693
+    - 1.681.374
+    - (4.495)
+    - 1.676.879
+    - 0,00%
+    - '1'
+  - - '39'
+    - PT Perikanan Indonesia
+    - Unaudited 2022
+    - '227.790'
+    - 1.008.502
+    - 1.236.291
+    - '339.055'
+    - '686.306'
+    - 1.025.361
+    - '495.217'
+    - '222.106'
+    - '-'
+    - (12.602)
+    - (493.790)
+    - '210.930'
+    - ''
+    - '210.930'
+    - 0,00%
+    - '1'
+  - - '40'
+    - PT Berdikari
+    - Audited 2022
+    - 1.141.432
+    - '202.405'
+    - 1.343.837
+    - 1.150.135
+    - '16.966'
+    - 1.167.101
+    - '75.000'
+    - '423'
+    - '-'
+    - '6.448'
+    - '94.892'
+    - '176.762'
+    - (26)
+    - '176.736'
+    - 0,00%
+    - '1'
+  - - '41'
+    - PT Sang Hyang Seri
+    - Unaudited 2022
+    - '407.809'
+    - 5.889.029
+    - 6.296.837
+    - 1.159.053
+    - 2.094.152
+    - 3.253.205
+    - 1.506.993
+    - '141.106'
+    - '-'
+    - 3.935.103
+    - (2.539.577)
+    - 3.043.625
+    - '7'
+    - 3.043.632
+    - 0,00%
+    - '1'
+  - - '42'
+    - PT Garam
+    - Audited 2022
+    - '177.699'
+    - '573.082'
+    - '750.782'
+    - '80.729'
+    - '91.082'
+    - '171.811'
+    - '600.000'
+    - '-'
+    - '-'
+    - '292.844'
+    - (313.874)
+    - '578.970'
+    - '-'
+    - '578.970'
+    - 0,00%
+    - '1'
+  - - PT
+    - Perusahaan Perdagangan Indonesia
+    - Unaudited 2022
+    - '895.961'
+    - 3.685.471
+    - 4.581.432
+    - '722.687'
+    - '977.429'
+    - 1.700.116
+    - '942.745'
+    - '-'
+    - '-'
+    - '288.585'
+    - 1.649.976
+    - 2.881.306
+    - '10'
+    - 2.881.316
+    - 0,00%
+    - '1'
+  - - '44'
+    - PT Nindya Karya
+    - Audited 2022
+    - 3.469.969
+    - 1.379.084
+    - 4.849.054
+    - 2.950.874
+    - '404.404'
+    - 3.355.278
+    - '559.497'
+    - '-'
+    - '-'
+    - '203.697'
+    - '713.543'
+    - 1.476.737
+    - '17.038'
+    - 1.493.776
+    - 0,00%
+    - '1'
+  - - '2_'
+    - PT Kawasan Berikat Nusantara
+    - Audited 2022
+    - '646.367'
+    - 3.854.225
+    - 4.500.592
+    - '570.692'
+    - '617.548'
+    - 1.188.240
+    - '363.945'
+    - '111.968'
+    - '-'
+    - '117.640'
+    - 2.718.063
+    - 3.311.616
+    - '735'
+    - 3.312.351
+    - 0,00%
+    - '1'
+  - - '46'
+    - PT Kawasan Industri Wijayakusuma
+    - Audited 2022
+    - '783.732'
+    - 1.449.778
+    - 2.233.510
+    - '253.055'
+    - '194.219'
+    - '447.275'
+    - '89.488'
+    - '933.131'
+    - '-'
+    - '21.311'
+    - '592.342'
+    - 1.636.272
+    - '149.963'
+    - 1.786.235
+    - 0,00%
+    - '1'
+  - - '47'
+    - PT Kawasan Industri Medan
+    - Audited 2022
+    - '262.343'
+    - '788.373'
+    - 1.050.716
+    - '100.054'
+    - '412.456'
+    - '512.510'
+    - '150.000'
+    - '-'
+    - '-'
+    - '44.242'
+    - '343.964'
+    - '538.206'
+    - '-'
+    - '538.206'
+    - 0,00%
+    - '1'
+  - - '48.'
+    - Vi Kawasan Industri
+    - TW 111 / 2022
+    - '70.949'
+    - '939.225'
+    - 1.010.174
+    - '35.201'
+    - '348.655'
+    - '383.856'
+    - '40.000'
+    - '-'
+    - '-'
+    - '69.773'
+    - '516.545'
+    - '626.318'
+    - ''
+    - '626.318'
+    - 0,00%
+    - '1'
+  - - '49'
+    - PT Balai Pustaka
+    - TW III / 2022
+    - '35.355'
+    - '196.831'
+    - '232.186'
+    - '108.583'
+    - '55.875'
+    - '164.458'
+    - '14.400'
+    - '-'
+    - '-'
+    - '44.605'
+    - '8.723'
+    - '67.728'
+    - '-'
+    - '67.728'
+    - 0,01%
+    - '1'
   spans: []
