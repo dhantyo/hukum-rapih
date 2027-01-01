@@ -78,11 +78,15 @@ def _record_of(stored: StoredText) -> Path:
 
 
 def main(file_ids: list[str]) -> None:
+    failed = 0
     for file_id in file_ids:
         try:
             read_file(file_id)
         except Exception as e:  # noqa: BLE001 - reported per file; the others go on
+            failed += 1
             print(f"{file_id}: skipped, {type(e).__name__}: {str(e)[:200]}", flush=True)
+    if failed:
+        sys.exit(f"{failed} of {len(file_ids)} file(s) not read")
 
 
 def read_file(file_id: str) -> None:
