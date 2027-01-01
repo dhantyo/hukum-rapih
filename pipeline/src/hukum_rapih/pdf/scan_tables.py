@@ -54,6 +54,7 @@ DOT = 8                  # pixels, the widest dot of a dotted line
 DOTTED_LONG = 0.15       # share of the page's width a dotted line runs at least
 SPECK = 15               # joined dark pixels; fewer are a speck of the scan
 SIDE_RULED = 0.8         # share of a cell's side that a ruling must cover
+SURE_DIGITS = 4          # of a number that is compared between two readings
 OFF, CLEAR = 3, 1        # characters a part of a cut line may differ from its print (bold is wider), and
 #                          how many fewer than at the next space
 INTO = 12                # pixels a line of print must reach into a cell to be partly in it
@@ -351,6 +352,16 @@ def _print_width(gray: np.ndarray, mask: np.ndarray, box: Box) -> int:
     """How wide the print in ``box`` runs, its rulings left out."""
     pieces = _printed(_print_of(gray, mask, box))
     return max(x + w for x, _, w, _ in pieces) - min(x for x, *_ in pieces) if pieces else 0
+
+
+def _read_differently(gray: np.ndarray, mask: np.ndarray, cells: list[Cell], read: Read) -> bool:
+    """A number of as many digits comes out otherwise when its cell is read by itself: on a blurred
+    page neither reading is sure (2026-12-28: UU 3/2021 had "1.960.224.070.627", printed
+    "3.960.224.870.627"). A shorter one lost a digit that touches a ruling, which says nothing."""
+    again = [Cell(cell.box, cell.slot) for cell in cells]
+    read_cells(gray, mask, again, read)
+    pairs = [(re.sub(r"\D", "", a.text), re.sub(r"\D", "", b.text)) for a, b in zip(cells, again, strict=True)]
+    return any(a != b and len(a) == len(b) >= SURE_DIGITS for a, b in pairs)
 
 
 def cut_at(text: str, widths: list[int]) -> list[str]:
@@ -661,7 +672,7 @@ def read_table(gray: np.ndarray, mask: np.ndarray, cells: list[Cell], stored: li
     lines or, without them, read one by one; None when they do not agree with the stored rows."""
     if page is None:
         read_cells(gray, mask, cells, read)
-    elif not place_lines(gray, mask, cells, page, read):
+    elif not place_lines(gray, mask, cells, page, read) or _read_differently(gray, mask, cells, read):
         return None
     def look(cell: Cell) -> list[tuple[Box, str]] | None:
         """What an empty cell prints: nothing, or its print read alone; None when that fails."""
@@ -720,9 +731,7 @@ def read_scan(gray: np.ndarray, stored: list[str], number: int, read: Read) -> l
         table = page_table(filled, number, first, last)
         return table if agrees(table, stored[first:last + 1], printed) else None
 
-    mask = rulings(level)
-    library = [[Cell(_inset(box), Slot(*place)) for box, place in found] for found in grids(level) if len(found) >= MIN_CELLS]
-    passed = [tried(cells, mask, page) or tried(cells, mask, None) for cells in library]
+    passed: list[PageTable | None] = []
     for sight in (PLAIN, KEEN):
         mask = rulings(level, sight.pale)
         mask = with_faint(level, mask, boxes(mask, sight))
@@ -731,6 +740,9 @@ def read_scan(gray: np.ndarray, stored: list[str], number: int, read: Read) -> l
         passed += own
         if own and all(own):
             break
+    mask = rulings(level)
+    library = [[Cell(_inset(box), Slot(*place)) for box, place in found] for found in grids(level) if len(found) >= MIN_CELLS]
+    passed += [tried(cells, mask, page) or tried(cells, mask, None) for cells in library]
     return sorted(_finest([table for table in passed if table]), key=lambda t: t.first)
 
 
