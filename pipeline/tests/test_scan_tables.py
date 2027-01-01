@@ -245,6 +245,18 @@ def test_a_line_over_cells_is_cut_by_how_much_print_each_cell_has(text, widths, 
     assert scan_tables.cut_at(text, widths) == parts
 
 
+@pytest.mark.parametrize(("alone", "differs"), [
+    ("3.960.224.870.627", True),         # 2026-12-28: UU 3/2021, a blurred page
+    ("1.960.224.070.627", False),
+    ("1.960.224.070.62", False),         # the last digit touches the ruling
+])
+def test_a_number_read_otherwise_in_its_cell_is_not_sure(alone, differs):
+    cell = scan_tables.Cell((0, 0, 300, 40), scan_tables.Slot(0, 0, 1, 1), [((0, 0, 290, 30), "1.960.224.070.627")])
+    blank = np.full((60, 320), 255, np.uint8)
+    read = lambda picture: [((100, 75, 250, 100), alone)]
+    assert scan_tables._read_differently(blank, np.zeros_like(blank), [cell], read) is differs
+
+
 def test_of_two_grids_for_the_same_rows_the_finer_is_kept():
     run_together = PageTable(page=1, first=1, last=2, header=0, rows=[["1 2", "Sekretariat Pembinaan"]])
     apart = PageTable(page=1, first=1, last=2, header=0, rows=[["1", "Sekretariat"], ["2", "Pembinaan"]])

@@ -18,6 +18,8 @@ their columns run together ("4. Jepang b. Ngurah Rai, Bali" in Perpres 69/2015).
   to use a library). Both go through the same check, and of two tables for the same rows the one that
   tells more cells apart is kept. In img2table's cells the page's own lines are placed by where they
   stand; a line over several cells is cut by how much print each has, or the cells are read one by one.
+  Every cell is still read by itself as well: where that gives a number of as many digits but other
+  ones, the table stays as lines.
 - **A slanted page is straightened first**, by the slope of its rulings (`straighten`): the borders of a
   row lie at the height of the next row's across such a page.
 - **A sliver of a ruling at a cell's side is wiped before the cell is read** (`_print_of`). The number

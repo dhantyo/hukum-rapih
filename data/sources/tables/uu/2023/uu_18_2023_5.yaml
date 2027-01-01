@@ -2,16 +2,10 @@ id: uu_18_2023_5
 sha256: c97e6bd902d36fb0ff54acb413857d79a3d0b6e4886f739fccd7a2a8399ed229
 tables:
 - page: 1
-  first: 11
+  first: 12
   last: 39
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Pengelolaan keuangan negara yang optimal guna mendukung perekonomian yang produktif, kompetitif,
       inklusif dan berkeadilan serta mendukung pemulihan ekonomi nasional
@@ -33,7 +27,7 @@ tables:
     - 75%
   - - ''
     - ''
-    - Indeks ketimpangan
+    - – Indeks ketimpangan
     - 4 (skala 5)
     - 3 (skala 5)
     - 75%
@@ -51,9 +45,9 @@ tables:
     - 139%
   - - ''
     - ''
-    - Rasio defisit terhadap PDB
+    - – Rasio defisit terhadap PDB
     - -4,85%
-    - -2.38%
+    - -2,38%
     - 152,99%
   - - ''
     - ''
@@ -63,13 +57,13 @@ tables:
     - 110,81%
   - - ''
     - ''
-    - Rasio penerimaan perpajakan terhadap PDB
-    - 8.42%
+    - – Rasio penerimaan perpajakan terhadap PDB
+    - 8,42%
     - 10,41%
     - 123,63%
   - - ''
     - ''
-    - Debt Dynamic
+    - – Debt Dynamic
     - -2,67%
     - -4,78%
     - 120%
@@ -92,25 +86,19 @@ tables:
     - 94,05%
     - 134,36%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 11
     cols: 1
-  - row: 12
+  - row: 11
     col: 1
     rows: 2
     cols: 1
 - page: 2
-  first: 3
+  first: 4
   last: 21
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '3'
     - Penerimaan negara yang optimal
     - Persentase realisasi penerimaan negara
@@ -161,64 +149,23 @@ tables:
     - 88,69
     - 105,84%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 4
+  - row: 3
     col: 1
     rows: 3
     cols: 1
-  - row: 7
+  - row: 6
     col: 1
     rows: 2
     cols: 1
-- page: 2
-  first: 23
-  last: 27
-  header: 0
-  rows:
-  - - 'No'
-    - Jenis Belanja
-    - Pagu (Miliar Rp)
-    - Realisasi (Miliar Rp)
-    - '%'
-  - - '1'
-    - Belanja Pegawai
-    - 22.161,6
-    - 21.966,3
-    - 99,10
-  - - '2'
-    - Belanja Barang
-    - 52.869,3
-    - 51.566,7
-    - 97,50
-  - - '3'
-    - Belanja Modal
-    - 2.572,1
-    - 2.368,5
-    - 92,10
-  - - Jumlah
-    - ''
-    - 77.603,0
-    - 75.901,5
-    - 97,80
-  spans:
-  - row: 4
-    col: 0
-    rows: 1
-    cols: 2
 - page: 16
-  first: 11
+  first: 12
   last: 38
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Meningkatnya Daya Saing dan Kemandirian Industri Pengolahan Nonmigas
     - Tenaga kerja di sektor industri pengolahan nonmigas
@@ -286,25 +233,19 @@ tables:
     - 162 IKM
     - 162%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 8
     cols: 1
-  - row: 9
+  - row: 8
     col: 1
     rows: 3
     cols: 1
 - page: 17
-  first: 3
+  first: 4
   last: 60
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - ''
     - ''
     - Kemampuan sektor Industri Kecil Menengah melalui penerapan Making Indonesia 4.0
@@ -332,8 +273,8 @@ tables:
   - - ''
     - ''
     - Tingkat Komponen Dalam Negeri (TKDN) (rerata tertimbang)
-    - 50,9%
-    - 49.8%
+    - 50.9%
+    - 49,8%
     - 97,84%
   - - ''
     - ''
@@ -345,7 +286,7 @@ tables:
     - ''
     - SNI bidang industri yang diterapkan dan diberlakukan
     - 10%
-    - 5.6%
+    - 5,6%
     - 56%
   - - ''
     - ''
@@ -432,227 +373,35 @@ tables:
     - 3 Kj
     - 100%
   spans:
-  - row: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
-  - row: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 3
+  - row: 2
     col: 1
     rows: 7
     cols: 1
-  - row: 10
+  - row: 9
     col: 1
     rows: 5
     cols: 1
-  - row: 15
+  - row: 14
     col: 1
     rows: 4
     cols: 1
-  - row: 19
+  - row: 18
     col: 1
     rows: 3
     cols: 1
-- page: 18
-  first: 3
-  last: 58
-  header: 0
-  rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
-  - - ''
-    - ''
-    - Persentase nilai tambah sektor industri yang diciptakan di luar Jawa
-    - 31,5%
-    - 31,96%
-    - 101,46%
-  - - ''
-    - ''
-    - Sentra industri kecil dan menengah (IKM) di luar Jawa yang beroperasi
-    - 29 Sentra IKM
-    - 37 Sentra
-    - 127,59%
-  - - '7'
-    - Tersedianya Regulasi Pembangunan Industri yang Efektif
-    - Efektivitas regulasi yang ditetapkan di lingkungan Kemenperin
-    - 76%
-    - 77,48%
-    - 101,95%
-  - - ''
-    - ''
-    - Persentase kesesuaian jumlah peraturan perundang-undangan di bidang perindustrian yang ditetapkan
-      dengan program penyusunan peraturan perundang-undangan
-    - 65%
-    - 66,67%
-    - 102,56%
-  - - '8'
-    - Terselenggaranya Urusan Pemerintahan di Bidang Perindustrian yang Berdaya saing dan Berkelanjutan
-    - Perusahaan industri menengah besar yang tersertifikasi Standar Industri Hijau (SIH)
-    - 46 Perusahaan
-    - 66 Perusahaan
-    - 143,48%
-  - - ''
-    - ''
-    - Infrastruktur kompetensi industri
-    - 10 SKKNI
-    - 7 SKKNI
-    - 70%
-  - - '9'
-    - Tercapainya Pengawasan Internal yang Efektif dan Efisien
-    - Batas toleransi temuan pengawasan eksternal
-    - 1,3%
-    - 0,033%
-    - 197,64%
-  - - ''
-    - ''
-    - Rekomendasi hasil pengawasan internal telah ditindaklanjuti oleh satker
-    - 92%
-    - 86,52%
-    - 94,04%
-  - - ''
-    - ''
-    - Index Penerapan Manajemen Risiko (MRI) Kementerian Perindustrian
-    - 3 Level
-    - 2,85 Level
-    - 95%
-  - - '10'
-    - Terwujudnya ASN Kementerian Perindustrian yang Profesional dan Berkepribadian
-    - Rata-rata Indeks Profesionalitas ASN Kemenperin
-    - 73 Indeks
-    - 56,87 Indeks
-    - 77,9%
-  - - ''
-    - ''
-    - Persentase lulusan pendidikan dan pelatihan dengan predikat minimal baik
-    - 85%
-    - 96,91%
-    - 114,01%
-  - - '11'
-    - Terwujudnya Sistem Informasi Industri yang Berkualitas
-    - Data dan informasi sesuai dengan kebutuhan pengambil keputusan
-    - 3,12 Skala
-    - 3,34 Skala
-    - 107,05%
-  - - ''
-    - ''
-    - Tingkat ketepatan waktu penyampaian informasi baku secara periodik
-    - 83%
-    - 100%
-    - 120,48%
-  - - '12'
-    - Terwujudnya Birokrasi yang Efektif, Efisien, dan Berorientasi pada Layanan Prima
-    - Tingkat akuntabilitas laporan keuangan dan BMN
-    - Opini WTP
-    - Opini WTP
-    - 100%
-  - - ''
-    - ''
-    - Indeks RB Kementerian Perindustrian
-    - 78,6
-    - 79,2
-    - 100,76%
-  - - '13'
-    - Tersusunnya Perencanaan Program, Pengelolaan Keuangan serta Pengendalian yang Berkualitas dan Akuntabel
-    - Tingkat kesesuaian dokumen perencanaan dengan rencana program dan kegiatan prioritas nasional
-    - 95.9%
-    - 97,96%
-    - 102,15%
-  - - ''
-    - ''
-    - Nilai Sistem Akuntabilitas Kinerja Instansi Pemerintah (SAKIP) Kementerian Perindustrian
-    - 78,2
-    - 78,7
-    - 100,38%
-  spans:
-  - row: 1
-    col: 0
-    rows: 2
-    cols: 1
-  - row: 1
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 5
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 7
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 10
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 12
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 14
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 16
-    col: 1
-    rows: 2
-    cols: 1
-- page: 19
-  first: 3
-  last: 7
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp.000)
-    - Realisasi (Rp.000)
-    - ''
-  - - '1'
-    - Program Pendidikan dan Pelatihan Vokasi
-    - 482.342.061
-    - 475.617.095
-    - 98,61
-  - - '2'
-    - Program Nilai Tambah dan Daya Saing Industr
-    - 745.867.747
-    - 732.213.934
-    - 98,17
-  - - '3'
-    - Program Dukungan Manajemen
-    - 1.406.090.418
-    - 1.377.234.331
-    - 97,95
-  - - Jumlah
-    - ''
-    - 2.634.300.226
-    - 2.585.065.361
-    - 98,13
-  spans:
-  - row: 4
-    col: 0
-    rows: 1
-    cols: 2
 - page: 24
-  first: 11
+  first: 12
   last: 38
-  header: 1
+  header: 0
   rows:
-  - - No Sasaran Strategis
-    - ''
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Meningkatnya Pertumbuhan Ekspor Barang Non Migas yang Bernilai Tambah
     - Neraca Perdagangan Barang
@@ -663,13 +412,13 @@ tables:
     - ''
     - Pertumbuhan Ekspor Riil Barang dan Jasa
     - 5,1 – 5,5 Persen
-    - 16,28 Persena)
+    - 16,28 Persena
     - 295,6%
   - - ''
     - ''
     - Pertumbuhan Ekspor Non Migas
     - 0,8 – 1,2 Persen
-    - 25,8 Persena
+    - 25,8 Persena)
     - 2,150
   - - ''
     - ''
@@ -710,137 +459,13 @@ tables:
     - 123,58%
   spans:
   - row: 0
-    col: 0
-    rows: 1
-    cols: 2
-  - row: 1
     col: 1
     rows: 5
     cols: 1
-  - row: 7
+  - row: 6
     col: 1
     rows: 2
     cols: 1
-- page: 25
-  first: 3
-  last: 43
-  header: 1
-  rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi Capaian
-    - ''
-  - - ''
-    - ''
-    - Kontribusi Produk Dalam Negeri Terhadap Konsumsi Rumah Tangga Nasional
-    - 94,5 Persen
-    - 97,10 Persen
-    - 101,72%
-  - - '5'
-    - Optimalnya Peranan Perdagangan Berjangka Komoditi, Sistem Resi Gudang, Dan Pasar Lelang Komoditas
-    - Pertumbuhan Nilai Transaksi Perdagangan Berjangka Komoditi (PBK)
-    - 10 Persen
-    - 20,22 Persen
-    - 202,20%
-  - - ''
-    - ''
-    - Pertumbuhan Nilai Resi Gudang yang Diterbitkan
-    - 9 Persen
-    - 1.046,45 Persen
-    - 11.627,26%
-  - - ''
-    - ''
-    - Pertumbuhan Realisasi Nilai Transaksi Pasar Lelang Komoditas
-    - 75 Persen
-    - -65,48 Persen
-    - -87,31%
-  - - '6'
-    - Meningkatnya Kinerja Perdagangan yang Bersih, Akuntabel dan Profesional
-    - Indeks Reformasi Birokrasi
-    - Nilai 80
-    - Nilai 80,091)
-    - 100,11%
-  - - ''
-    - ''
-    - Unit Kerja yang Mendapatkan Predikat “Wilayah Bebas dari Korupsi (WBK)” dan/atau “Wilayah Birokrasi
-      Bersih dan Melayani (WBBM)”
-    - 7 Unit Kerja
-    - 12 Unit Kerja
-    - 171,43%
-  - - ''
-    - ''
-    - Nilai Hasil Evaluasi Akuntabilitas Kinerja Instansi Pemerintah (AKIP)
-    - Predikat BB
-    - Predikat BB
-    - 100%
-  - - ''
-    - ''
-    - Opini BPK Terhadap Laporan Keuangan
-    - WTP
-    - WDP
-    - 75%
-  - - ''
-    - ''
-    - Tingkat Kematangan Sistem Pemerintahan Berbasis Elektronik
-    - Predikat Baik
-    - Predikat Baik5)
-    - 100%
-  - - '7'
-    - Meningkatnya Kapabilitas SDM Perdagangan
-    - Indeks Profesionalisme SDM Perdagangan
-    - Predikat Sedang
-    - Predikat Sedang
-    - 100%
-  - - '8'
-    - Optimalisasi Pemanfaatan Forum G20 untuk Peningkatan Perdagangan dan Sukses Penyelenggaraan Side
-      Events G20
-    - Persentase Posisi Kepentingan Perdagangan Indonesia yang diterima dalam Deklarasi Presidensi G20
-    - 75 Persen
-    - 100 Persen
-    - 133%
-  - - ''
-    - ''
-    - Indeks Kepuasan Penyelenggaraan Side Events G20
-    - 75 Indeks
-    - 88,67 Indeks
-    - 118,2%
-  - - '9'
-    - Meningkatnya Kualitas Ekosistem Perdagangan Digital
-    - Pertumbuhan UMKM yang Memasarkan Produk melalui Perdagangan Sistem Elektronik
-    - 5 Persen
-    - 22 Persen
-    - 446%
-  spans:
-  - row: 0
-    col: 4
-    rows: 1
-    cols: 2
-  - row: 2
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 5
-    col: 1
-    rows: 5
-    cols: 1
-- page: 25
-  first: 55
-  last: 56
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Sekretariat Jenderal
-    - 764.880.907.000
-    - 749.259.730.5179
-    - 97,96
-  spans: []
 - page: 26
   first: 3
   last: 17
@@ -865,7 +490,7 @@ tables:
     - Inspektorat Jenderal
     - 35.261.692.000
     - 34.817.763.386
-    - '98.74'
+    - 98,74
   - - '6'
     - Direktorat Jenderal Pengembangan Ekspor Nasional
     - 194.756.928.000
@@ -875,12 +500,12 @@ tables:
     - Badan Pengawas Perdagangan Berjangka Komoditi
     - 48.919.597.000
     - 47.851.419.341
-    - 97,82
+    - '97.82'
   - - '8'
     - Badan Pengkajian dan Pengembangan Perdagangan
     - 29.051.025.000
     - 28.777.026.652
-    - 99,06
+    - '99.06'
   - - '9'
     - Direktorat Jenderal Perlindungan Konsumen dan Tertib Niaga
     - 230.476.318.000
@@ -890,23 +515,17 @@ tables:
     - ''
     - 2.144.324.384.000
     - 2.077.601.618.322
-    - 96,89
+    - '96.89'
   spans:
   - row: 8
     col: 0
     rows: 1
     cols: 2
 - page: 32
-  first: 11
+  first: 12
   last: 42
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Meningkatnya Ketersediaan, Akses dan Konsumsi Pangan Berkualitas
     - Peningkatan Ketersediaan Pangan Strategis dalam Negeri (%)
@@ -957,21 +576,15 @@ tables:
     - '100'
     - 232,56%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 8
     cols: 1
 - page: 33
-  first: 3
+  first: 4
   last: 33
-  header: 1
+  header: 0
   rows:
-  - - No Sasaran Strategis
-    - ''
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - ''
     - ''
     - Tingkat Pemenuhan Prasarana Pertanian (%)
@@ -982,7 +595,7 @@ tables:
     - ''
     - Tingkat Kemanfaatan Sarana Produksi Pertanian (%)
     - 88,14
-    - '95.53'
+    - 95,53
     - 108,18%
   - - '2'
     - Meningkatnya Nilai Tambah dan Daya Saing Komoditas Pertanian
@@ -1030,93 +643,38 @@ tables:
     - ''
     - Nilai Kinerja Anggaran Kementerian Pertanian (Nilai)
     - 91,98
-    - '95.05'
+    - 95,05
     - 103,34%
   spans:
   - row: 0
     col: 0
-    rows: 1
-    cols: 2
-  - row: 1
-    col: 0
     rows: 2
     cols: 1
-  - row: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 3
+  - row: 2
     col: 1
     rows: 2
     cols: 1
-  - row: 5
+  - row: 4
     col: 1
     rows: 2
     cols: 1
-  - row: 7
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 9
-    col: 1
-    rows: 2
-    cols: 1
-- page: 33
-  first: 35
-  last: 44
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Program Pendidikan dan Pelatihan Vokasi
-    - 996.638.241.000
-    - 976.908.225.660
-    - 98,02
-  - - '2'
-    - Program Nilai Tambah dan Daya Saing Industri
-    - 1.670.264.263.000
-    - 1.640.546.750.916
-    - 98,22
-  - - '3'
-    - Program Ketersediaan, Akses dan Konsumsi Pangan Berkualitas
-    - 9.072.152.553.000
-    - 8.419.154.139.551
-    - 92,90
-  - - '4'
-    - Program Riset dan Inovasi Ilmu Pengetahuan dan Teknologi
-    - 110.718.523.000
-    - 91.812.800.589
-    - 82,92
-  - - '5'
-    - Program Dukungan Manajemen
-    - 4.603.170.404.000
-    - 4.521.737.594.437
-    - 98,23
-  - - Jumlah
-    - ''
-    - 16.442.614.461.000
-    - 15.645.607.042.565
-    - 95,15
-  spans:
   - row: 6
-    col: 0
-    rows: 1
-    cols: 2
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 8
+    col: 1
+    rows: 2
+    cols: 1
 - page: 35
-  first: 11
+  first: 12
   last: 42
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Terwujudnya Lingkungan Hidup dan Hutan yang Berkualitas serta Tanggap Terhadap Perubahan Iklim
     - Indeks Kualitas Lingkungan Hidup
@@ -1127,7 +685,7 @@ tables:
     - ''
     - Penurunan Emisi GRK pada Sektor Kehutanan dan Limbah
     - 17,22%
-    - 56.83%
+    - 56,83%
     - 330,02%
   - - ''
     - ''
@@ -1204,33 +762,27 @@ tables:
     - 1.370 kasus
     - 139,65%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 6
     cols: 1
-  - row: 7
+  - row: 6
     col: 1
     rows: 3
     cols: 1
-  - row: 10
+  - row: 9
     col: 1
     rows: 3
     cols: 1
-  - row: 13
+  - row: 12
     col: 1
     rows: 2
     cols: 1
 - page: 36
-  first: 3
+  first: 4
   last: 13
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - ''
     - SDMLHK yang Berdaya Saing
     - Indeks Sistem Pemerintah Berbasis Elektronik
@@ -1262,70 +814,19 @@ tables:
     - 3 Level
     - 100%
   spans:
-  - row: 1
+  - row: 0
     col: 0
     rows: 5
     cols: 1
-  - row: 1
+  - row: 0
     col: 1
     rows: 5
     cols: 1
-- page: 36
-  first: 15
-  last: 24
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Program Pengelolaan Hutan Berkelanjutan
-    - 2,489 Triliun
-    - 2,421 Triliun
-    - 97,27
-  - - '2'
-    - Program Dukungan Manajemen
-    - 3,150 Triliun
-    - 3,081 Triliun
-    - 97,79
-  - - '3'
-    - Program Kualitas Lingkungan Hidup
-    - 598,504 Miliar
-    - 589,108 Miliar
-    - 98,43
-  - - '4'
-    - Program Ketahanan Bencana dan Perubahan Iklim
-    - 175,248 Miliar
-    - 165,749 Miliar
-    - 94,58
-  - - '5'
-    - Program Pendidikan dan Latihan Vokasi
-    - 89,597 Miliar
-    - 89,122 Miliar
-    - 99,47
-  - - Jumlah
-    - ''
-    - 6,503 Triliun
-    - 6,346 Triliun
-    - 97,59
-  spans:
-  - row: 6
-    col: 0
-    rows: 1
-    cols: 2
 - page: 39
-  first: 9
+  first: 10
   last: 25
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Terwujudnya Tenaga Kerja yang Kompeten, Tangguh, Lincah, Produktif, dan Berdaya Saing dalam Hubungan
       Industrial yang Kondusif yang Mendukung Indonesia yang Maju, Berdaulat, Mandiri, dan Berkepribadian
@@ -1353,70 +854,24 @@ tables:
     - 2,84
     - 94,67%
   spans:
-  - row: 3
+  - row: 2
     col: 0
     rows: 2
     cols: 1
-  - row: 3
+  - row: 2
     col: 1
     rows: 2
     cols: 1
-- page: 39
-  first: 27
-  last: 33
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Dukungan Manajemen Internal
-    - 1.158.606.474.000
-    - 1.086.064.060.582
-    - 93,74
-  - - '2'
-    - Pembinaan Ketenagakerjaan
-    - 8.820.195.895.000
-    - 8.332.775.338.513
-    - 94,47
-  - - '3'
-    - Pendidikan dan Pelatihan Vokasi
-    - 3.092.098.943.000
-    - 2.966.362.500.713
-    - 95,93
-  - - '4'
-    - Riset dan Inovasi, IImu Pengetahuan dan Teknologi
-    - 50.665.947.000
-    - 50.665.947.000
-    - '100'
-  - - Jumlah
-    - ''
-    - 13.121.567.259.000
-    - 12.435.867.846.808
-    - 94,77
-  spans:
-  - row: 5
-    col: 0
-    rows: 1
-    cols: 2
 - page: 41
-  first: 10
+  first: 11
   last: 43
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Meningkatnya ketersediaan air melalui infrastruktur sumber daya air
     - Persentase penyediaan air baku untuk air bersih di wilayah sungai kewenangan pusat
     - 68,74%
-    - 69,63%
+    - 69.63%
     - 101,29%
   - - ''
     - ''
@@ -1481,33 +936,27 @@ tables:
     - 107,57
     - 107,57%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 4
     cols: 1
-  - row: 6
+  - row: 5
     col: 1
     rows: 2
     cols: 1
-  - row: 8
+  - row: 7
     col: 1
     rows: 2
     cols: 1
-  - row: 10
+  - row: 9
     col: 1
     rows: 2
     cols: 1
 - page: 42
-  first: 3
+  first: 4
   last: 14
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - ''
     - ''
     - pembiayaan yang efisien dan efektif
@@ -1539,70 +988,19 @@ tables:
     - 70,33
     - 123,39%
   spans:
-  - row: 1
+  - row: 0
     col: 0
     rows: 5
     cols: 1
-  - row: 1
+  - row: 0
     col: 1
     rows: 5
     cols: 1
-- page: 42
-  first: 16
-  last: 22
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Program Pendidikan dan Pelatihan Vokasi
-    - 100.200.855
-    - 93.364.547
-    - 93,18
-  - - '2'
-    - Program Ketahanan Sumber Daya Air
-    - 46.743.352.176
-    - 43.774.443.993
-    - 93,65
-  - - '3'
-    - Program Infrastruktur Konektivitas
-    - 55.769.061.019
-    - 52.186.585.989
-    - 93,58
-  - - '4'
-    - Program Perumahan dan Kawasan Permukiman
-    - 24.818.739.787
-    - 23.683.847.610
-    - '95.43'
-  - - '5'
-    - Program Dukungan Manajemen
-    - 7.984.538.501
-    - 7.620.746.627
-    - 95,44
-  - - Jumlah
-    - ''
-    - 135.415.892.338
-    - 127.358.988.767
-    - 94,05
-  spans:
-  - row: 6
-    col: 0
-    rows: 1
-    cols: 2
 - page: 44
-  first: 12
+  first: 13
   last: 39
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1.'
     - Kontribusi Koperasi, UMKM, dan Kewirausahaan yang Produktif, Mandiri, dan Berdaya Saing Dalam Mendukung
       Perekonomian Nasional
@@ -1663,7 +1061,7 @@ tables:
     - Tingkat implementasi kemitraan strategis umkm
     - 65%
     - 150%
-    - 230,77%
+    - 230.77%
   - - '5.'
     - Pertumbuhan wirausaha produktif
     - Persentase pertumbuhan wirausaha
@@ -1671,33 +1069,27 @@ tables:
     - 1,34%
     - 52,14%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 3
     cols: 1
-  - row: 4
+  - row: 3
     col: 1
     rows: 3
     cols: 1
-  - row: 7
+  - row: 6
     col: 1
     rows: 2
     cols: 1
-  - row: 9
+  - row: 8
     col: 1
     rows: 2
     cols: 1
 - page: 45
-  first: 3
+  first: 4
   last: 26
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - ''
     - ''
     - Penumbuhan start-up
@@ -1738,13 +1130,13 @@ tables:
     - Meningkatnya Tata Kelola Birokrasi yang Berintegritas dan Berkinerja Tinggi
     - Indeks Reformasi Birokrasi
     - BB
-    - '**)'
     - '**'
+    - '**)'
   - - ''
     - ''
     - Indeks profesionalitas ASN
     - Sedang
-    - '**)'
+    - '*)'
     - '**)'
   - - ''
     - ''
@@ -1757,334 +1149,20 @@ tables:
     - Nilai Indikator Kinerja Pelaksanaan Anggaran (IKPA)
     - '90'
     - 88,59
-    - 98.43%
+    - 98,43%
   spans:
-  - row: 2
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 4
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 7
-    col: 1
-    rows: 4
-    cols: 1
-- page: 45
-  first: 30
-  last: 35
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Program Kewirausahaan, Usaha Mikro, Kecil Menengah, dan Koperasi
-    - 917.594.115.000
-    - 861.512.971.074
-    - 93,89
-  - - '2'
-    - Program Dukungan Manajemen
-    - 358.681.605.000
-    - 340.332.032.807
-    - 94,88
-  - - Jumlah
-    - ''
-    - 1.276.275.720.000
-    - 1.201.845.003.881
-    - 94,17
-  spans:
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 2
-- page: 47
-  first: 11
-  last: 33
-  header: 0
-  rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
-  - - '1'
-    - Berkembangnya status pembangunan desa (versi IDM)
-    - Jumlah desa mandiri
-    - 3.944 desa
-    - 6.238 desa*
-    - 158,16%
-  - - ''
-    - ''
-    - Jumlah desa berkembang
-    - 56.791 desa
-    - 54.151 desa*
-    - 95,35%
-  - - ''
-    - ''
-    - Jumlah desa tertinggal
-    - 14.152 desa
-    - 14.566 desa*
-    - 97,07%
-  - - '2'
-    - Meningkatnya status perkembangan Kawasan Perdesaan
-    - Nilai rata-rata indeks perkembangan 62 Kawasan Perdesaan Prioritas Nasional (KPPN)
-    - 55,50
-    - 58,83
-    - 106%
-  - - ''
-    - ''
-    - Nilai rata-rata indeks perkembangan 30 Kawasan Perdesaan Prioritas Kementerian
-    - 54,00
-    - 54,64
-    - 101,19%
-  - - '3'
-    - Menurunnya angka kemiskinan di pedesaan
-    - Persentase kemiskinan di pedesaan
-    - 11,60%
-    - 12,36%
-    - 93,45%
-  - - '4'
-    - Terevitalisasinya Badan Usaha Milik Desa (BUM Desa)
-    - Jumlah BUM Desa berkembang
-    - 7.500 BUM Desa
-    - 7.662 BUM Desa
-    - 102,16%
-  - - ''
-    - ''
-    - Jumlah BUM Desa Maju
-    - 1150 BUMDesa
-    - 1208 BUMDesa***
-    - 105,04%
-  spans:
-  - row: 1
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 4
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 7
-    col: 1
-    rows: 2
-    cols: 1
-- page: 48
-  first: 3
-  last: 51
-  header: 0
-  rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
-  - - '5'
-    - Terevitalisasinya Badan Usaha Milik Desa Bersama (Bumdesma)
-    - Jumlah Bumdes Bersama (Bumdesma) berkembang
-    - 245 Bumdesma
-    - 331 Bumdesma
-    - 135,10%
-  - - ''
-    - ''
-    - Jumlah Bumdes Bersama (Bumdesma) maju
-    - 155 Bumdesma
-    - 373 Bumdesma
-    - 240,65%
-  - - '6'
-    - Meningkatnya investasi di pedesaan mendukung transformasi ekonomi
-    - Persentase kenaikan investasi di pedesaan
-    - 1,75%
-    - 7,59%
-    - 433,71%
-  - - '7'
-    - Meningkatnya status perkembangan Kawasan Transmigrasi yang direvitalisasi
-    - Nilai rata-rata indeks perkembangan 52 Kawasan Transmigrasi Prioritas Nasional yang direvitalisasi
-    - 53,12
-    - 53,66
-    - 101,02%
-  - - ''
-    - ''
-    - Nilai rata-rata indeks perkembangan 100 Kawasan Transmigrasi Prioritas Kementerian yang direvitalisasi
-    - 39,28
-    - 39,94
-    - 101,68
-  - - '8'
-    - Berkurangnya jumlah daerah tertinggal
-    - Jumlah kabupaten daerah tertinggal
-    - '44'
-    - '44'
-    - 100%
-  - - '9'
-    - Menurunnya penduduk miskin di daerah tertinggal
-    - Persentase penduduk miskin di daerah tertinggal
-    - 24,80%
-    - 24,56%
-    - 100,97
-  - - '10'
-    - Meningkatnya rata-rata IPM di daerah tertinggal
-    - Nilai rata-rata Indeks Pembangunan Manusia di daerah tertinggal
-    - 61,00
-    - 61,27
-    - 100,44%
-  - - '11'
-    - Meningkatnya kapasitas SDM desa dan perdesaan, daerah tertinggal, dan transmigrasi
-    - Persentase Pejabat yang memenuhi Standar Kompetensi Jabatan
-    - 85%
-    - 93,30%
-    - 109,76%
-  - - ''
-    - ''
-    - Persentase Kader Pemberdayaan Masyarakat Pedesaan yang mampu melakukan pendampingan masyarakat pedesaan
-    - 85%
-    - 93,30%
-    - 109,76%
-  - - '12'
-    - Meningkatnya kualitas reformasi birokrasi dan kapasitas organisasi
-    - Nilai Pelaksanaan Reformasi Birokrasi Kementerian Desa, PDTT
-    - '76'
-    - 78,79
-    - 103,67%
-  - - ''
-    - ''
-    - Indeks Kesehatan Organisasi
-    - '76'
-    - 78,79
-    - 103,67%
-  spans:
-  - row: 1
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 4
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 9
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 11
-    col: 1
-    rows: 2
-    cols: 1
-- page: 49
-  first: 3
-  last: 37
-  header: 0
-  rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
-  - - ''
-    - ''
-    - Indeks penerapan Sistem Pemerintahan Berbasis Elektronik (SPBE)
-    - '3'
-    - 2,75
-    - 91,67%
-  - - ''
-    - ''
-    - Indeks Penerapan Sistem Merit
-    - 0,75
-    - 0,69
-    - 92%
-  - - '13'
-    - Meningkatnya pengawasan, pengendalian dan akuntabilitas aparatur yang baik serta aturan yang efektif
-    - Opini BPK RI atas penyajian Laporan Keuangan Kementerian Desa, PDT, dan Transmigrasi (Bagian anggaran
-      067)
-    - WTP
-    - WTP
-    - 100%
-  - - ''
-    - ''
-    - Indeks Integritas Organisasi
-    - '70'
-    - '92'
-    - 131,43%
-  - - ''
-    - ''
-    - Nilai SAKIP Kementerian Desa, PDTT
-    - '76'
-    - 64,89
-    - 85,38%
-  - - ''
-    - ''
-    - Tingkat maturitas SPIP (Sistem Pengendalian Intern Pemerintah)
-    - '3'
-    - 3,149
-    - 104,97%
-  - - '14'
-    - Meningkatnya kualitas implementasi kebijakan yang berbasis pada ilmu pengetahuan, inovasi, serta
-      data dan informasi dalam keterpaduan rencana untuk meningkatkan daya saing pembangunan desa, perdesaan,
-      daerah tertinggal, dan transmigrasi
-    - Persentase dokumen pengembangan kebijakan dan perencanaan induk yang menjadi rujukan dalam pelaksanaan
-      kebijakan
-    - 85%
-    - 42,86%
-    - 50,42%
-  - - ''
-    - ''
-    - Persentase layanan data dan sistem informasi yang terintegrasi
-    - 85%
-    - 98%
-    - 115,29
-  spans:
-  - row: 1
-    col: 0
-    rows: 2
-    cols: 1
   - row: 1
     col: 1
     rows: 2
     cols: 1
   - row: 3
     col: 1
-    rows: 4
-    cols: 1
-  - row: 7
-    col: 1
     rows: 2
     cols: 1
-- page: 49
-  first: 39
-  last: 51
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Peningkatan dan Pengawasan Akuntabilitas Aparatur Kementerian Desa, Pembangunan Daerah Tertinggal,
-      dan Transmigrasi
-    - 40.791.803.000
-    - 40.791.803.000
-    - 97.98%
-  - - '2'
-    - Pembangunan Desa dan Perdesaan
-    - 175.007.596.000
-    - 169.508.714.893
-    - 96.86%
-  - - '3'
-    - Pengembangan Ekonomi dan Investasi Desa, Daerah Tertinggal, dan Transmigrasi
-    - 311.235.151.000
-    - 242.235.559.676
-    - 77,83%
-  - - '4'
-    - Percepatan Pembangunan Daerah Tertinggal
-    - 68.835.963.000
-    - 66.644.131.656
-    - 96,82%
-  spans: []
+  - row: 6
+    col: 1
+    rows: 4
+    cols: 1
 - page: 50
   first: 3
   last: 18
@@ -2122,16 +1200,10 @@ tables:
     rows: 1
     cols: 2
 - page: 56
-  first: 12
+  first: 13
   last: 39
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Terwujudnya integrasi, sinkronisasi, dan sinergi perencanaan pembangunan nasional
     - Indeks Perencanaan Pembangunan Nasional
@@ -2149,7 +1221,7 @@ tables:
     - Persentase Rekomendasi Kebijakan Penyelesaian Isu Strategis Pembangunan Nasional yang dijalankan
       oleh K/L
     - 91 - 93,9%
-    - 99,65%
+    - 99.65%
     - 106,12%
   - - ''
     - ''
@@ -2177,55 +1249,19 @@ tables:
     - 97,98%
     - 108,87%
   spans:
-  - row: 3
+  - row: 2
     col: 1
     rows: 2
     cols: 1
-  - row: 5
+  - row: 4
     col: 1
     rows: 3
     cols: 1
-- page: 56
-  first: 41
-  last: 44
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Perencanaan Pembangunan Nasional
-    - 726.936.291.220
-    - 701.135.462.569
-    - 96,45
-  - - '2'
-    - Dukungan Manajemen
-    - 680.888.147.780
-    - 659.148.048.599
-    - 96,81
-  - - Jumlah
-    - ''
-    - 1.407.824.439.000
-    - 1.360.283.511.168
-    - 96,62
-  spans:
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 2
 - page: 59
-  first: 11
+  first: 12
   last: 44
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Menciptakan SDM yang Unggul dan Profesional
     - Peningkatan Indeks Profesionalitas ASN
@@ -2299,33 +1335,27 @@ tables:
     - 117 Negara
     - 278,57%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 4
     cols: 1
-  - row: 5
+  - row: 4
     col: 1
     rows: 2
     cols: 1
-  - row: 7
+  - row: 6
     col: 1
     rows: 3
     cols: 1
-  - row: 10
+  - row: 9
     col: 1
     rows: 2
     cols: 1
 - page: 60
-  first: 3
+  first: 4
   last: 25
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - ''
     - ''
     - BUMN yang telah mengimplementasikan roadmap/ rekomendasi perbaikan level INDI 4.0 BUMN berdasarkan
@@ -2361,8 +1391,8 @@ tables:
     - ''
     - Kontribusi BUMN pada Pengembangan Energi Baru Terbarukan
     - 15,70%
-    - 36,90%
-    - 235.03%
+    - 36.90%
+    - 235,03%
   - - '9'
     - Kontribusi BUMN dalam Peningkatan Value BUMN untuk Pemegang Saham
     - Net Profit
@@ -2376,79 +1406,23 @@ tables:
     - Rp 2.201,00 T
     - 107,70%
   spans:
-  - row: 2
+  - row: 1
     col: 1
     rows: 2
     cols: 1
-  - row: 5
+  - row: 4
     col: 1
     rows: 2
     cols: 1
-  - row: 7
+  - row: 6
     col: 1
     rows: 2
     cols: 1
-- page: 63
-  first: 10
-  last: 16
-  header: 0
-  rows:
-  - - 'No'
-    - Sasaran strategis
-    - Indikator Kinerja Utama
-    - Target
-    - Realisasi
-    - Capaian
-  - - '1'
-    - Terwujudnya efektivitas pencegahan dan pemberantasan tindak pidana pencucian uang dan pendanaan
-      terorisme di Indonesia.
-    - Indeks efektivitas pencegahan dan pemberantasan tindak pidana pencucian uang dan pendanaan terorisme
-      Indonesia.
-    - 6,16 indeks
-    - 7,47 indeks
-    - 121,27%*
-  spans: []
-- page: 63
-  first: 19
-  last: 24
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - Capaian
-  - - '1'
-    - Program Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang
-    - 45.084.863.000
-    - 44.196.460.953
-    - 35,12%
-  - - '2'
-    - Program Dukungan Manajemen
-    - 170.533.897.000
-    - 169.306.388.487
-    - 16,06%
-  - - Total
-    - ''
-    - 215.618.760.000
-    - 213.502.849.440
-    - 99,02%
-  spans:
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 2
 - page: 66
-  first: 9
+  first: 10
   last: 21
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Meningkatnya Pemanfaatan Rekomendasi, Pendapat, dan Pertimbangan atas Pengelolaan dan Tanggung Jawab
       Keuangan Negara serta Penyelesaian Ganti Kerugian Negara yang Didukung Tata Kelola Organisasi Berkinerja
@@ -2470,21 +1444,15 @@ tables:
     - 89,26 (A)
     - 101,18
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 3
     cols: 1
 - page: 69
-  first: 12
+  first: 13
   last: 40
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian(%)
   - - '1'
     - Meningkatnya pemanfaatan data statistik yang berkualitas
     - Persentase pengguna data yang menggunakan data BPS sebagai dasar perencanaan, monitoring, dan evaluasi
@@ -2497,7 +1465,7 @@ tables:
     - Persentase publikasi statistic yang menerapkan standar akurasi sebagai dasar perencanaan, monitoring,
       dan evaluasi pembangunan nasional (%)
     - '78'
-    - '97.98'
+    - 97,98
     - 120,00%
   - - '2'
     - Penguatan komitmen K/L/D/I terhadap SSN
@@ -2509,10 +1477,10 @@ tables:
     - ''
     - Persentase K/L/D/I yang menyampaikan metadata sektoral dan khusus sesuai standar (%)
     - '68'
-    - '75.68'
+    - 75,68
     - 111,29%
   - - '3'
-    - Penguatan statistik sectoral K/L/D/l
+    - Penguatan statistik sectoral K/L/D/I
     - Persentase K/L/D/I yang mampu menyelenggarakan statistik sektoral secara mandiri sesuai NSPK (%)
     - '38'
     - '49'
@@ -2524,25 +1492,19 @@ tables:
     - WTP
     - 100,00%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 3
+  - row: 2
     col: 1
     rows: 2
     cols: 1
 - page: 70
-  first: 3
+  first: 4
   last: 7
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian(%)
   - - ''
     - saing dalam kerangka tata Kelola kelembagaan
     - Persentase kepuasan pengguna data terhadap sarana dan prasarana pelayanan BPS (%)
@@ -2550,62 +1512,13 @@ tables:
     - 97,21
     - 99,19%
   spans: []
-- page: 70
-  first: 9
-  last: 22
-  header: 0
-  rows:
-  - - 'No'
-    - Program/Sasaran
-    - Pagu (miliar rupiah)
-    - Realisasi (miliar rupiah)
-    - '%'
-  - - '1'
-    - Program Penyediaan dan Pelayanan Informasi Statistik/Meningkatnya pemanfaatan data statistic yang
-      berkualitas
-    - 5.471,74
-    - 5.310,53
-    - 97,05
-  - - '2'
-    - Program Penyediaan dan Pelayanan Informasi Statistik/Penguatan komitmen K/L/D/l terhadap SSN
-    - 36,38
-    - 21,37
-    - 58,74
-  - - '3'
-    - Program Penyediaan dan Pelayanan Informasi Statistik/Penguatan statistik sektoral K/L/D/I
-    - 3,20
-    - 2,85
-    - 89,29
-  - - '4'
-    - Program Dukungan Manajemen/SDM statistik yang unggul dan berdaya saing dalam kerangka tata kelola
-      kelembagaan
-    - 3.049,57
-    - 2.976,37
-    - 97,60
-  - - Total
-    - ''
-    - 8.560,89
-    - 8.311,12
-    - 97,08
-  spans:
-  - row: 5
-    col: 0
-    rows: 1
-    cols: 2
 - page: 72
-  first: 12
+  first: 13
   last: 44
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Satuan
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
-    - Meningkatnya Pengawasan Pembangunan atas Akuntabilitas Keuangan Negara dan Daerah
+    - Meningkatnya Pengawasan Pembangunan atas Akuntabilitas Keuangan_ Negara dan Daerah
     - Nilai Potensi Penerimaan Negara/ Daerah yang Terealisasi
     - Rp (Juta)
     - 2.102.118,00
@@ -2668,26 +1581,19 @@ tables:
     - '23'
     - 383,33%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 3
     cols: 1
-  - row: 4
+  - row: 3
     col: 1
     rows: 4
     cols: 1
 - page: 73
-  first: 3
+  first: 4
   last: 26
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Satuan
-    - Target
-    - Realisasi
-    - Capaian
   - - ''
     - Pembangunan atas Efektivitas Pengendalian Korupsi
     - Pengendalian Korupsi Baik
@@ -2711,7 +1617,7 @@ tables:
     - 70,77%
   - - ''
     - ''
-    - Persentase K/L/P dengan Maturitas SPIP \geq Level 3
+    - Persentase K/L/P dengan Maturitas SPIP 2 Level 3
     - '%'
     - 81,81
     - 67,63
@@ -2742,71 +1648,30 @@ tables:
     - Indeks Kesehatan BPKP
     - Poin
     - '73'
-    - 75,91
-    - 103.99%
+    - '75.91'
+    - 103,99%
   spans:
-  - row: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
-  - row: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 3
+  - row: 2
     col: 1
     rows: 3
     cols: 1
-  - row: 6
+  - row: 5
     col: 1
     rows: 3
     cols: 1
-- page: 73
-  first: 28
-  last: 32
-  header: 0
-  rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Belanja Pegawai
-    - 924.874.855.000
-    - 903.199.899.041
-    - 97,66
-  - - '2'
-    - Belanja Barang
-    - 687.354.666.000
-    - 660.980.755.615
-    - 96,16
-  - - '3'
-    - Belanja Modal
-    - 233.193.339.000
-    - 154.043.821.957
-    - 66,06
-  - - Jumlah
-    - ''
-    - 1.845.422.860.000
-    - 1.718.224.476.613
-    - 93,11%
-  spans:
-  - row: 4
-    col: 0
-    rows: 1
-    cols: 2
 - page: 75
-  first: 11
+  first: 12
   last: 18
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Meningkatnya pelindungan dan kesejahteraan PMI dan keluarganya
     - Produktivitas tingkat upah Pekerja Migran Indonesia terhadap pendapatan per kapita
@@ -2832,80 +1697,20 @@ tables:
     - WTP
     - 100%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 3
+  - row: 2
     col: 1
     rows: 2
     cols: 1
-- page: 75
-  first: 20
-  last: 29
-  header: 0
-  rows:
-  - - N
-    - Sasaran Strategis
-    - Indikator Kinerja Sasaran Strategis
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Meningkatnya pelindungan dan kesejahteraan PMI dan keluarganya
-    - Produktivitas tingkat upah PMI terhadap pendapatan per kapita
-    - 208.791.748.000
-    - 185.490.914.412
-    - 88,84%
-  - - ''
-    - ''
-    - Penurunan kasus Pekerja Migran Indonesia
-    - ''
-    - ''
-    - ''
-  - - '2'
-    - Meningkatnya tata Kelola pemerintahan yang baik
-    - Nilai Reformasi Birokrasi
-    - 154.895.633.000
-    - 153.980.269.268
-    - 99,41%
-  - - ''
-    - ''
-    - Opini BPK atas Laporan Keuangan
-    - ''
-    - ''
-    - ''
-  - - Jumlah
-    - ''
-    - ''
-    - 363.687.381.000
-    - 339.471.183.680
-    - 93,34%
-  spans:
-  - row: 1
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 5
-    col: 0
-    rows: 1
-    cols: 3
 - page: 78
-  first: 13
+  first: 16
   last: 40
   header: 0
   rows:
-  - - No.
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian (%)
-  - - '1'
+  - - I
     - Meningkatnya pemerataan ekonomi untuk mendorong kemandirian bangsa melalui optimalisasi penerapan
       tata kelola pengadaan
     - Persentase penggunaan produk dalam negeri dalam proses pengadaan barang/jasa
@@ -2955,178 +1760,23 @@ tables:
     - Predikat Baik
     - 100%
   spans:
-  - row: 1
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 6
-    col: 1
-    rows: 2
-    cols: 1
-- page: 83
-  first: 12
-  last: 45
-  header: 1
-  rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - ''
-    - Target
-    - Realisasi
-    - '% capaian'
-  - - '1'
-    - Meningkatnya daya saing produk Indonesia
-    - '1'
-    - Persentase produk Indonesia ber-SNI yang diterima negara tujuan ekspor
-    - 30%
-    - 29,49 %
-    - 98,30%
-  - - ''
-    - ''
-    - '2'
-    - Persentase produk ekspor yang ber-SNI
-    - 4%
-    - 5,21%
-    - 130,25%
-  - - ''
-    - ''
-    - '3'
-    - Persentase produk ber-SNI
-    - 15%
-    - 15,56 %
-    - 103,73%
-  - - '2'
-    - Tersedianya Standar Nasional Indonesia (SNI) untuk mendukung ekspor produk Indonesia
-    - '4'
-    - Persentase ketersediaan SNI untuk mendukung ekspor produk Indonesia
-    - 50%
-    - 62,49 %
-    - 124,98%
-  - - '3'
-    - Meningkatnya kepatuhan produk terhadap SNI
-    - '5'
-    - Persentase peningkatan produk yang sesuai dengan SNI
-    - 55%
-    - 64,30%
-    - 116,91%
-  - - '4'
-    - Meningkatnya kualitas Lembaga Penilaian Kesesuaian (LPK) dan keberterimaan skema akreditasi
-    - '6'
-    - Persentase SNI yang tercakup dalam ruang lingkup LPK
-    - 11%
-    - 11,1%
-    - 100,91%
-  - - ''
-    - ''
-    - '7'
-    - Persentase LPK terakreditasi
-    - 11,5%
-    - 12,5%
-    - 108,70%
-  - - ''
-    - ''
-    - '8'
-    - Persentase pertumbuhan LPK terakreditasi
-    - 4%
-    - 6,30%
-    - 157,50%
-  - - ''
-    - ''
-    - '9'
-    - Persentase Skema akreditasi yang diakui (sesuai dengan standar) Internasional
-    - 70%
-    - 70%
-    - 100,00%
-  spans:
   - row: 0
-    col: 2
-    rows: 1
-    cols: 2
-  - row: 1
-    col: 1
-    rows: 3
-    cols: 1
-  - row: 6
-    col: 1
-    rows: 4
-    cols: 1
-- page: 84
-  first: 3
-  last: 15
-  header: 1
-  rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - ''
-    - Target
-    - Realisasi
-    - '% capaian'
-  - - '5'
-    - Meningkatnya ketertelusuran pengukuran nasional ke Sistem Internasional
-    - '10'
-    - Jumlah kemampuan pengukuran dan kalibrasi yang mendapatkan pengakuan global
-    - 144 CMC
-    - 146 CMC
-    - 101,39%
-  - - ''
-    - ''
-    - '11'
-    - Persentase kemampuan pengukuran dan kalibrasi yang mendapatkan pengakuan global
-    - 36.6%
-    - 37,11%
-    - 101,39%
-  spans:
-  - row: 0
-    col: 2
-    rows: 1
-    cols: 2
-  - row: 1
-    col: 1
-    rows: 2
-    cols: 1
-- page: 84
-  first: 17
-  last: 20
-  header: 0
-  rows:
-  - - 'No'
-    - Program/Sasaran/Indikator
-    - Pagu
-    - Realisasi
-    - '%'
-  - - '1'
-    - Program Standardisasi Nasional
-    - 66.151.661.000
-    - 65.478.921.870
-    - 98.98%
-  - - '2'
-    - Program Dukungan Manajemen
-    - 134.321.750.000
-    - 133.299.438.470
-    - 99.24%
-  - - Total
-    - ''
-    - 193.185.710.000
-    - 190.949.727.409
-    - 98,84%
-  spans:
-  - row: 3
     col: 0
-    rows: 1
-    cols: 2
+    rows: 3
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 5
+    col: 1
+    rows: 2
+    cols: 1
 - page: 86
-  first: 11
+  first: 12
   last: 23
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian (%)
   - - '1'
     - Peningkatan kontribusi iptek dalam menjamin perlindungan keselamatan, keamanan dan garda aman nuklir
     - Indeks Keselamatan Nuklir (IKN)
@@ -3146,61 +1796,21 @@ tables:
     - '93'
     - 101,08%
   - - '2'
-    - Peningkatan Birokrasi yang Efektif, Efisien, dan Akuntabel serta Berkinerja Tinggi
+    - Peningkatan Birokrasi yang Efektif, Efisien,_ dan Akuntabel serta Berkinerja Tinggi
     - Indeks Reformasi Birokrasi
     - '82'
     - Masih dalam proses penilaian KemenPANRB
     - Masih dalam proses penilaian KemenPANRB
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 3
     cols: 1
-- page: 86
-  first: 25
-  last: 32
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu Awal Anggaran
-    - Pagu Revisi Anggaran
-    - Realisasi
-    - Capaian (%)
-  - - '1'
-    - Program Riset dan Inovasi Ilmu Pengetahuan dan Teknologi
-    - 25.723.420
-    - 25.977.716
-    - 25.090.947
-    - 96,59%
-  - - '2'
-    - Program Dukungan Manajemen dan Pelaksanaan Teknis Lainnya BAPETEN
-    - 94.792.376
-    - 92.028.747
-    - 90.377.301
-    - 98,21%
-  - - TOTAL
-    - ''
-    - 120.515.796
-    - 118.006.463
-    - 115.468.248
-    - 97,85%
-  spans:
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 2
 - page: 89
-  first: 11
+  first: 12
   last: 32
   header: 0
   rows:
-  - - No.
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1.'
     - Terwujudnya Layanan Prima Meteorologi, Klimatologi dan Geofisika Tematik Berbasis Dampak dan Resiko
     - Akurasi Informasi Meteorologi, Klimatologi dan Geofisika
@@ -3226,20 +1836,15 @@ tables:
     - 77,76 (Nilai)
     - 89,38%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 3
     cols: 1
 - page: 89
-  first: 34
+  first: 36
   last: 39
   header: 0
   rows:
-  - - No.
-    - Program/Sasaran/Indikator
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - Capaian (%)
   - - '1'
     - Program Meteorologi, Klimatologi, dan Geofisika
     - 1.670.315.012.000
@@ -3256,22 +1861,15 @@ tables:
     - 2.398.120.690.946
     - 84,33
   spans:
-  - row: 3
+  - row: 2
     col: 0
     rows: 1
     cols: 2
 - page: 98
-  first: 11
+  first: 13
   last: 42
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target Awal
-    - Target Revisi
-    - Realisasi
-    - Capaian
   - - '1'
     - Meningkatnya ketersediaan informasi geospasial dasar yang berkualitas dan siap pakai sesuai kebutuhan
       pembangunan nasional
@@ -3284,7 +1882,7 @@ tables:
   - - ''
     - ''
     - Pertumbuhan Penggunaan IGD untuk memenuhi kebutuhan pembangunan nasional
-    - 9.45%
+    - 9,45%
     - 9,08%
     - 11,83%
     - 130,29%
@@ -3320,50 +1918,19 @@ tables:
     - 8,36 Indeks (Skala Likert 1-10)
     - 109,71%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 3
+  - row: 2
     col: 1
     rows: 3
     cols: 1
 - page: 99
-  first: 3
-  last: 12
-  header: 0
-  rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target Awal
-    - Target Revisi
-    - Realisasi
-    - Capaian
-  - - ''
-    - berkualitas untuk mendukung ketersediaan, akses, dan pemanfaatan informasi geospasial nasional
-    - ''
-    - ''
-    - 1-10)
-    - ''
-    - ''
-  - - '4'
-    - Terwujudnya birokrasi yang bersih, efektif, dan terpercaya
-    - Nilai Reformasi Birokrasi BIG
-    - 76 (Nilai RB)
-    - 76 (Nilai RB)
-    - 74,02 (Nilai RB)
-    - 97,39%
-  spans: []
-- page: 99
-  first: 14
+  first: 15
   last: 17
   header: 0
   rows:
-  - - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
   - - Dukungan Manajemen
     - 164.973.492.000
     - 157.103.380.268
@@ -3377,86 +1944,83 @@ tables:
     - 406.248.130.224
     - 89,83%
   spans: []
-- page: 102
-  first: 10
-  last: 28
+- page: 104
+  first: 13
+  last: 42
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1.'
-    - Terwujudnya kepastian hukum persaingan usaha untuk menjamin iklim investasi yang sehat dengan advokasi
-      nilai-nilai persaingan usaha yang sehat, penegakan hukum persaingan usaha dan pengawasan pelaksanaan
-      kemitraan yang sehat
-    - Tingkat persaingan usaha yang sehat sesuai dengan prinsip-prinsip UU Nomor 5 Tahun 1999(Indeks Persepsi
-      Persaingan Usaha, skala1 – 7)
-    - '4.7'
-    - '4.87'
-    - 104%
+    - Meningkatnya Realisasi Investasi di KPBPB Batam
+    - Nilai Realisasi Investasi di KPBPB Batam
+    - 25.000.000.000.000
+    - 30.401.000.000.000
+    - 121,60%
+  - - '2.'
+    - Meningkatnya prasarana dan sarana pendukung investasi di KPBPB Batam
+    - Persentase Pembangunan Infrastruktur yang Mendukung Investasi di KPBPB Batam
+    - 100% (32 paket)
+    - 31 paket
+    - 96.88%
   - - ''
     - ''
-    - Persentase penyelesaian proses penegakan hukum persaingan usaha yang sesuai dengan peraturan berlaku
-    - '90'
-    - '100'
-    - 111%
-  - - '2.'
-    - Terwujudnya tata kelola kelembagaan KPPU melalui e-government dalam rangka peningkatan kualitas
-      layanan manajemen baik internal maupun eksternal
-    - Indeks Tingkat efektivitas pemanfaatan e-government (Percepatan dan kemudahan pelayanan, transparansi
-      pelayanan, kepastian waktu dan keamanan data, skala 1 -100)
-    - '79'
-    - 77,73
-    - 98,39%
+    - Persentase Penyelesaian Pengembangan Kawasan Berwawasan Lingkungan dan Energi Baru Terbarukan
+    - 100%
+    - 100%
+    - 100%
+  - - ''
+    - ''
+    - Persentase Penyelesaian Pengembangan Kawasan yang Mendukung Edukasi, UMKM, dan Pariwisata
+    - 100%
+    - 93%
+    - 93%
+  - - '3.'
+    - Meningkatnya Kualitas Pelayanan Perijinan
+    - Persentase ketepatan waktu penyelesaian perijinan
+    - Pertanahan (100%) Dirlalin (100%) PTSP (100%) SPAM (100%)
+    - Pertanahan (100%) Dirlalin (100%) PTSP (100%) SPAM (83%)
+    - 95,75%
+  - - ''
+    - ''
+    - Tercapainya Kepuasan Masyarakat terhadap Pelayanan Publik
+    - 285,00
+    - 81,69
+    - 96,11%
+  - - '4.'
+    - Optimalisasi Pemanfaatan Aset BLU
+    - Realisasi PNBP (Pendapatan Kantor Pusat)
+    - Rp 640.147.950.000
+    - Rp 1.001.439.693.768,6 8
+    - 156,44%
+  - - ''
+    - ''
+    - Realisasi PNBP (Pendapatan Unit Mandiri)
+    - Rp 1.058.168.608.000
+    - Rp 961.615.677.245,70
+    - 90,88%
+  - - ''
+    - ''
+    - Total
+    - Rp 1.698.316.558.000
+    - Rp 1.963.055.371.014,3 8
+    - 115,59%
   spans:
   - row: 1
     col: 1
+    rows: 3
+    cols: 1
+  - row: 4
+    col: 1
     rows: 2
     cols: 1
-- page: 102
-  first: 30
-  last: 33
+  - row: 6
+    col: 1
+    rows: 3
+    cols: 1
+- page: 105
+  first: 4
+  last: 17
   header: 0
   rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1.'
-    - Pengawasan Persaingan Usaha
-    - 34.778.671.000
-    - 34.092.838.578
-    - 98,03
-  - - '2.'
-    - Dukungan Manajemen
-    - 100.863.994.000
-    - 99.921.783.352
-    - 99,06
-  - - Jumlah
-    - ''
-    - 135.642.665.000
-    - 134.014.621.930
-    - 96,59
-  spans:
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 2
-- page: 105
-  first: 3
-  last: 17
-  header: 1
-  rows:
-  - - No Sasaran Strategis Indikator Kinerja
-    - ''
-    - ''
-    - Target
-    - Realisasi
-    - Capaian
   - - ''
     - ''
     - Persentase Penyelesaian Modernisasi Pengelolaan BLU
@@ -3480,118 +2044,26 @@ tables:
     - ''
     - Persentase penyelesaian perencanaan pengembangan KPBPB Batam
     - 100%
-    - 99,69%
+    - 99.69%
     - 99,69%
   spans:
   - row: 0
     col: 0
-    rows: 1
-    cols: 3
-  - row: 1
-    col: 0
     rows: 2
     cols: 1
-  - row: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 3
+  - row: 2
     col: 1
     rows: 2
     cols: 1
-- page: 105
-  first: 19
-  last: 28
-  header: 0
-  rows:
-  - - 'No'
-    - Penyerapan Anggaran Berdasakan Kegiatan
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1.'
-    - Belanja Rupiah Murni
-    - 40.576.629.000,00
-    - 40.375.751.560,00
-    - 99,51
-  - - '2.'
-    - Belanja Pinjaman Hibah Luar Negeri
-    - 124.000.000.000,00
-    - 7.043.739.354,00
-    - 5,68
-  - - '3.'
-    - Belanja Rupiah Murni Pendamping
-    - 17.964.129.000,00
-    - 1.822.389.780,00
-    - 10,15
-  - - '4.'
-    - Belanja PNBP
-    - 2.007.677.500.000
-    - 1.588.622.837.698,73
-    - 79,13
-  - - I
-    - Program Pengembangan Kawasan Strategis
-    - 1.146.044.748.000,00
-    - 805.599.209.433,96
-    - 70,29
-  - - Il
-    - Program Dukungan Manajemen
-    - 861.632.752.000,00
-    - 783.023.628.264,77
-    - 90,87
-  - - Jumlah
-    - ''
-    - 2.190.218.258.000,00
-    - 1.637.864.718.392,73
-    - 74,78
-  spans:
-  - row: 7
-    col: 0
-    rows: 1
-    cols: 2
-- page: 107
-  first: 5
-  last: 17
-  header: 0
-  rows:
-  - - 'NO'
-    - KEMENTERIAN/LEMBAGA
-  - - '1'
-    - Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan
-  - - '2'
-    - Kementerian Kesehatan
-  - - '3'
-    - Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi
-  - - '4'
-    - Kementerian Sosial
-  - - '5'
-    - Kementerian Agama
-  - - '6'
-    - Kementerian Pemberdayaan Perempuan dan Perlindungan Anak
-  - - '7'
-    - Kementerian Pemuda dan Olah Raga
-  - - '8'
-    - Badan Kependudukan dan Keluarga Berencana Nasional
-  - - '9'
-    - Badan SAR Nasional
-  - - '10'
-    - Perpustakaan Nasional Republik Indonesia
-  - - '11'
-    - Badan Nasional Penanggulangan Bencana
-  - - '12'
-    - Badan Pengawas Obat dan Makanan
-  spans: []
 - page: 108
-  first: 9
+  first: 10
   last: 25
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Meningkatnya implementasi kebijakan pembangunan manusia dan kebudayaan yang maju dan berkelanjutan
     - Indeks PMK
@@ -3617,148 +2089,11 @@ tables:
     - '3'
     - 100%
   spans: []
-- page: 108
-  first: 28
-  last: 33
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '6'
-  - - '1'
-    - Program Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Kemenko PMK
-    - 220.380.969
-    - 217.771.149.233
-    - 98,82%
-  - - '2'
-    - Program Koordinasi Pengembangan Kebijakan Pembangunan Manusia dan Kebudayaan
-    - • • 7 • •
-    - • • •
-    - '- I had y t to 1'
-  spans: []
-- page: 110
-  first: 11
-  last: 43
-  header: 0
-  rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
-  - - '1'
-    - Menguatnya promotif preventif di FKTP melalui UKBM dan pendekatan keluarga
-    - Persentase kabupaten/kota melaksanakan SPM
-    - 100%
-    - 70,04%
-    - 70,04%
-  - - ''
-    - ''
-    - AKI (per 100.000 kelahiran hidup)
-    - '205'
-    - '189'
-    - 108,5%
-  - - ''
-    - ''
-    - AKB (per 1.000 kelahiran hidup)
-    - 18,6
-    - 16,85
-    - 110,4%
-  - - ''
-    - ''
-    - Prevalensi stunting (pendek dan sangat pendek) (%)
-    - 18,4%
-    - 21,6%
-    - 82,60%
-  - - ''
-    - ''
-    - Wasting (kurus dan sangat kurus) pada balita
-    - 7,5%
-    - 7,7%
-    - 97,33%
-  - - ''
-    - ''
-    - Insidensi HIV (per 100.000 penduduk yang tidak terinfeksi HIV)
-    - 0,19
-    - 0,09%
-    - 153%
-  - - ''
-    - ''
-    - Insidensi tuberkulosis penduduk)
-    - '231'
-    - '354'
-    - 46,75%
-  - - ''
-    - ''
-    - Kabupaten/kota yang mencapal eliminasi malaria
-    - '365'
-    - '372'
-    - 102%
-  - - ''
-    - ''
-    - Kabupaten/kota yang mencapai eliminasi kusta
-    - '458'
-    - '403'
-    - 88%
-  - - ''
-    - ''
-    - Indeks pengendalian penyakit menular
-    - 0,4873
-    - 0,5869
-    - 120%
-  - - ''
-    - ''
-    - Prevalensi obesitas pada penduduk usia > 18 tahun
-    - 21,8
-    - '4'
-    - 181%
-  - - ''
-    - ''
-    - Persentase merokok 10- 18 tahun
-    - 8,9
-    - 9,1
-    - 98%
-  - - ''
-    - ''
-    - Jumlah kabupaten/kota sehat
-    - '280'
-    - '282'
-    - 100,71
-  - - '2'
-    - Terpenuhinya sarana, prasarana, obat, BMHP, dan alat kesehatan yankes primer
-    - Persentase kabupaten/kota, dengan SPA puskesmas yang memenuhi standar
-    - '64'
-    - 73-
-    - -114,06%
-  - - ''
-    - ''
-    - Persentase kabupaten/kota dengan
-    - '88'
-    - 89,34
-    - 101,52%
-  spans:
-  - row: 1
-    col: 1
-    rows: 13
-    cols: 1
-  - row: 14
-    col: 1
-    rows: 2
-    cols: 1
 - page: 111
-  first: 3
+  first: 4
   last: 61
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - ''
     - ''
     - puskesmas yang memiliki ketersediaan obat sesuai standar
@@ -3861,29 +2196,23 @@ tables:
     - 41,22
     - 103,05
   spans:
-  - row: 2
+  - row: 1
     col: 1
     rows: 2
     cols: 1
-  - row: 6
+  - row: 5
     col: 1
     rows: 2
     cols: 1
-  - row: 8
+  - row: 7
     col: 1
     rows: 3
     cols: 1
 - page: 112
-  first: 3
+  first: 4
   last: 21
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '14'
     - Meningkatnya sistem pembinaan jabatan fungsional dan karier SDM kesehatan
     - Persentase faskes dengan SDM kesehatan tersertifikasi
@@ -3916,229 +2245,7 @@ tables:
     - 110,6
     - 138,25%
   spans:
-  - row: 2
-    col: 1
-    rows: 2
-    cols: 1
-- page: 112
-  first: 23
-  last: 73
-  header: 0
-  rows:
-  - - 'No'
-    - Sasaran Strategis
-    - 'No'
-    - Indikator Kinerja
-    - '% Realisasi Kinerja'
-    - Alokasi Anggaran
-    - Realisasi Anggaran
-    - '% Kinerja Anggaran'
-    - Efisiensi
-  - - '1'
-    - Menguatnya promotif preventif di FKTP melalui UKBM dan Pendekatan Keluarga
-    - '1'
-    - Persentase kabupaten/kota yang melaksanakan SPM
-    - 70,04
-    - 561.772.838.000
-    - 412.025.882.681
-    - 73,00
-    - '-3'
-  - - ''
-    - ''
-    - '2'
-    - AKI (per100.000 kelahiran hidup)
-    - 108,50
-    - 568.131.569.000
-    - 196.208.309.966
-    - 35,00
-    - 74,00
-  - - ''
-    - ''
-    - '3'
-    - AKB (per 1.000 kelahiran hidup)
-    - 110,40
-    - 210.577.389.000
-    - 188.777.557.896
-    - 90,00
-    - 20,80
-  - - ''
-    - ''
-    - '4'
-    - Prevalensi stunting (pendek dan sangat pendek) (%)
-    - 82,60
-    - 791.083.872.000
-    - 665.036.464.035
-    - 84,00
-    - 1,5
-  - - ''
-    - ''
-    - '5'
-    - Wasting (kurus dan sangat kurus) pada balita(%)
-    - 97,33
-    - 623.077.934.000
-    - 525.441.865.380
-    - 84,00
-    - 13,00
-  - - ''
-    - ''
-    - '6'
-    - Insidensi HIV (per100.000 penduduk yang tidak terinfeksi HIV)
-    - 153,00
-    - 384.144.266.000
-    - 370.517.269.176
-    - 96,50
-    - 56,60
-  - - ''
-    - ''
-    - '7'
-    - Insidensi Tuberculosis (per 100.000 penduduk)
-    - 46,75
-    - 965.444.308.000
-    - 874.871.612.161
-    - 90,60
-    - -43,9
-  - - ''
-    - ''
-    - '8'
-    - Kabupaten/kota yang mencapai eliminasi malaria
-    - 102,00
-    - 77.887.910.000
-    - 71.090.390.460
-    - 91,30
-    - 10,70
-  - - ''
-    - ''
-    - '9'
-    - Kabupaten/kota yang mencapai eliminasi kusta
-    - 88,00
-    - 15.004.500.000
-    - 12.020.801.200
-    - 80,20
-    - 7,90
-  - - ''
-    - ''
-    - '10'
-    - Indeks pengendalian penyakit menular
-    - 120,00
-    - 206.546.776.000
-    - 181.051.025.188
-    - 87,70
-    - 32,20
-  - - ''
-    - ''
-    - '11'
-    - Prevalensi obesitas pada pendudukusia>18 tahun
-    - 181,00
-    - 32.778.160.000
-    - 22.227.704.599
-    - 67,80
-    - 113,00
-  - - ''
-    - ''
-    - '12'
-    - Persentase merokok penduduk usia 10-18tahun
-    - 98,00
-    - 8.265.914.000
-    - 6.217.443.025
-    - 75,20
-    - 23,00
-  - - ''
-    - ''
-    - '13'
-    - Jumlahka bupaten/kota sehat
-    - 100,71
-    - 71.458.164.000
-    - 63.788.916.991
-    - 89,30
-    - 11,00
-  - - '2'
-    - Terpenuhinya sarana, prasarana, obat, BMHP, dan alat kesehatan yankes primer
-    - '1'
-    - Persentase kabupaten/kota, dengan SPA puskesmas yang memenuhi standar
-    - 114,06
-    - 1.634.396.000
-    - 732.070.200
-    - 45,00
-    - 69,06
-  - - ''
-    - ''
-    - '2'
-    - Persentase kabupaten/kota dengan puskesmas yang memiliki ketersediaan obat sesuai standar
-    - 101,52
-    - 8.832.261.977.000
-    - 6.657.007.793.636
-    - 75,37
-    - 26,15
-  - - '3'
-    - Menguatnya tata kelola manajemen pelayanan dan kolaborasi publik-swasta
-    - '1'
-    - PersentaseF KTP terakreditasi
-    - 70,54
-    - 1.121.405.000
-    - 1.067.089.036
-    - 95,20
-    - 25,00
-  - - ''
-    - ''
-    - '2'
-    - Persentase klinik pratama dan praktek mandiri dokter yang melakukan pelayanan program prioritas
-    - 100,00
-    - 1.719.742.000
-    - 1.562.925.120
-    - 90,88
-    - 9,12
-  - - '4'
-    - Terpenuhinya sarana prasarana, alat kesehatan, obat, dan bahan medis habis pakai (BMHP) pelayanan
-      kesehatan rujukan
-    - '1'
-    - Persentase fasyankes rujukan milik pemerintah yang memenuhi Sarana Prasarana dan Alat(SPA) sesuai
-      standar
-    - 107,00
-    - 2.022.984.850.000
-    - 1.942.926.458.577
-    - 96,00
-    - 11,00
-  - - '5'
-    - Menguatnya tatakelola manajemen dan pelayanan spesialistik
-    - '1'
-    - Persentase penurunan jumlah kematian di Rumah Sakit
-    - 100,00
-    - 1.445.074.000
-    - 732.199.344
-    - 50,67
-    - 49,33
-  - - '6'
-    - Menguatnya dan terdistribusinya mutu RS, layanan unggulan dan pengembangan layanan lain
-    - '1'
-    - Persentase kepuasan pasien di fasyankes rujukan
-    - 155,80
-    - 3.529.646.000
-    - 3.342.411.544
-    - 100,00
-    - 0,00
-  - - ''
-    - ''
-    - '2'
-    - Jumlah Rumah Sakit yang memiliki layanan unggulan internasional
-    - 100,00
-    - 6.063.369.000
-    - 6.063.369.000
-    - 94,07
-    - 5,93
-  spans:
   - row: 1
-    col: 1
-    rows: 13
-    cols: 1
-  - row: 14
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 16
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 20
     col: 1
     rows: 2
     cols: 1
@@ -4298,16 +2405,10 @@ tables:
     rows: 1
     cols: 4
 - page: 116
-  first: 9
+  first: 10
   last: 43
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Meningkatnya Pemerataan Layanan Pendidikan Bermutu di Seluruh Jenjang
     - Angka Partisipasi Kasar (APK) Pendidikan Anak Usia Dini (PAUD) 3-6 tahun
@@ -4316,7 +2417,7 @@ tables:
     - 98,62%
   - - ''
     - ''
-    - Angka Partsipasi Kasar (APK) SD/MI/SDLB/Sederajat
+    - Angka Partisipasi Kasar (APK) SD/MI/SDLB/Sederajat
     - 99,30%
     - 99,10%
     - 99,80%
@@ -4347,8 +2448,7 @@ tables:
   - - ''
     - ''
     - 'Proporsi Peserta Didik yang Memiliki Nilai di Atas Batas Minimum dalam Asesmen Kompetensi Minimum:
-
-      a. Literasi
+      a.Literasi
 
       b. Numerasi'
     - 47,50% 28,30%
@@ -4380,21 +2480,15 @@ tables:
     - 45,22%
     - 105,73%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 5
     cols: 1
 - page: 117
-  first: 3
+  first: 4
   last: 26
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - ''
     - ''
     - Pekerjaan/Berwirausaha dalam Tahun Setelah Kelulusan dengan Gaji/Pendapatan Minimum 1x UMP
@@ -4453,11 +2547,11 @@ tables:
     - 78,79 (2021)
     - 94,93%
   spans:
-  - row: 3
+  - row: 2
     col: 1
     rows: 2
     cols: 1
-  - row: 6
+  - row: 5
     col: 1
     rows: 4
     cols: 1
@@ -4492,16 +2586,10 @@ tables:
     - Rp. 72.994.908.331.000
   spans: []
 - page: 120
-  first: 9
+  first: 10
   last: 36
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Meningkatnya Taraf Kesejahteraan Sosial, Kualitas, dan Kelangsungan Hidup Fakir Miskin, Kelompok
       Rentan, dan Orang Tidak Mampu
@@ -4543,65 +2631,19 @@ tables:
     - 90,14
     - 100,16%
   spans:
-  - row: 2
+  - row: 1
     col: 1
     rows: 3
     cols: 1
-  - row: 5
+  - row: 4
     col: 1
     rows: 2
     cols: 1
-- page: 121
-  first: 3
-  last: 8
-  header: 0
-  rows:
-  - - 'No'
-    - Jenis Belanja
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Belanja Pegawai
-    - 468.493.079.000
-    - 428.746.038.370
-    - 91,52%
-  - - '2'
-    - Belanja Barang
-    - 4.207.499.366.000
-    - 4.055.732.477.234
-    - 96,39%
-  - - '3'
-    - Belanja Modal
-    - 165.352.408.000
-    - 165.239.956.722
-    - 99,93%
-  - - '4'
-    - Belanja Bansos
-    - 93.086.716.563.000
-    - 91.884.679.114.935
-    - 98,71%
-  - - Jumlah
-    - ''
-    - 97.928.061.416.000
-    - 96.534.397.587.261
-    - 98,58%
-  spans:
-  - row: 5
-    col: 0
-    rows: 1
-    cols: 2
 - page: 123
-  first: 9
+  first: 10
   last: 41
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Meningkatnya kualitas pemahaman dan pengamalan ajaran agama
     - Indeks Kesalehan Umat Beragama
@@ -4661,21 +2703,15 @@ tables:
     - 7,57
     - 63,08%
   spans:
-  - row: 4
+  - row: 3
     col: 1
     rows: 3
     cols: 1
 - page: 124
-  first: 3
+  first: 4
   last: 61
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - ''
     - ''
     - APK MI/Ula/SDTK/ Adhi Widya Pasraman
@@ -4757,7 +2793,7 @@ tables:
   - - '11'
     - Menguatnya pendidikan tnggi yang berkualitas
     - Persentase PTK yang memiliki prodi/kelas Internasional
-    - 4,38
+    - '- 4 4,38'
     - 13,00
     - 120,00%
   - - ''
@@ -4797,113 +2833,43 @@ tables:
     - '100'
     - 117,65%
   spans:
-  - row: 1
+  - row: 0
     col: 0
     rows: 7
     cols: 1
-  - row: 1
+  - row: 0
     col: 1
     rows: 7
     cols: 1
-  - row: 9
+  - row: 8
     col: 1
     rows: 4
     cols: 1
-  - row: 14
+  - row: 13
     col: 1
     rows: 4
     cols: 1
-  - row: 18
+  - row: 17
     col: 1
     rows: 2
     cols: 1
 - page: 125
-  first: 3
+  first: 4
   last: 6
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target e (e
-    - Capaian
   - - ''
     - pengembangan dan kebijakan
     - dijadikan dasar kebijakan (policy paper)
     - ''
     - ''
-  spans: []
-- page: 125
-  first: 8
-  last: 17
-  header: 0
-  rows:
-  - - 'No'
-    - Sumber Dana
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Badan Layanan Umum (BLU)
-    - 2.813.452.436.000
-    - 2.325.110.033.854
-    - 82,64
-  - - '2'
-    - Hibah Dalam Negeri (HDN)
-    - 3.662.253.000
-    - 3.662.253.000
-    - 100,00
-  - - '3'
-    - Hibah Langsung Dalam Negeri (HLD)
-    - 946.041.334.000
-    - 908.312.380.091
-    - 96,01
-  - - '4'
-    - Penerimaan Negara Bukan Pajak (PNBP)
-    - 1.777.480.197.000
-    - 1.639.336.135.713
-    - 92,23
-  - - '5'
-    - Pinjaman Luar Negeri (PLN)
-    - 1.032.616.466.000
-    - 772.663.932.831
-    - 74,83
-  - - '6'
-    - Rupiah Murni (RM)
-    - 60.103.191.182.000
-    - 58.986.478.364.190
-    - 98,14
-  - - '7'
-    - Rupiah Murni Pendamping (RMP)
-    - 18.440.000.000
-    - 13.836.245.126
-    - 75,03
-  - - '8'
-    - Surat Berharga Syariah Negara (SBSN)
-    - 3.046.878.645.000
-    - 2.982.720.904.768
-    - 97,89
-  - - Jumlah
     - ''
-    - 68.921.312.321.000
-    - 68.583.267.520.101
-    - 99,51
-  spans:
-  - row: 9
-    col: 0
-    rows: 1
-    cols: 2
+  spans: []
 - page: 126
-  first: 10
+  first: 11
   last: 31
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1.'
     - Meningkatkan Pemberdayaan Perempuan, Perlindungan Hak Perempuan, Pemenuhan Hak Anak dan Perlindungan
       Khusus Anak untuk Mewujudkan Indonesia Ramah Perempuan dan Layak Anak
@@ -4972,25 +2938,19 @@ tables:
     - WTP
     - 100%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 9
     cols: 1
-  - row: 10
+  - row: 9
     col: 1
     rows: 2
     cols: 1
 - page: 129
-  first: 11
+  first: 12
   last: 39
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Meningkatnya kualitas pemuda yang berdaya saing, berbudaya dan berideologi Pancasila
     - Indeks Pembangunan Pemuda
@@ -5060,46 +3020,23 @@ tables:
     - 3,85
     - 96%
   spans:
-  - row: 2
+  - row: 1
     col: 1
     rows: 2
     cols: 1
-  - row: 4
+  - row: 3
     col: 1
     rows: 6
     cols: 1
-  - row: 10
+  - row: 9
     col: 1
     rows: 2
     cols: 1
 - page: 130
-  first: 3
-  last: 4
-  header: 0
-  rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
-  - - ''
-    - ''
-    - Opini BPK
-    - WTP
-    - WTP
-    - 100,00%
-  spans: []
-- page: 130
-  first: 6
+  first: 7
   last: 15
   header: 0
   rows:
-  - - 'No'
-    - Eselon I
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
   - - '1'
     - Sekretariat
     - 299.861.824.000
@@ -5146,21 +3083,15 @@ tables:
     - 3.022.341.856.699
     - 96,77%
   spans:
-  - row: 9
+  - row: 8
     col: 0
     rows: 1
     cols: 2
 - page: 131
-  first: 10
+  first: 11
   last: 33
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1.'
     - Menurunnya angka kelahiran total
     - Angka Kelahiran (Total Fertility Rate/TFR) per WUS usia 15-49 tahun
@@ -5217,51 +3148,15 @@ tables:
     - 80,3
     - 99,1%
   spans:
-  - row: 7
+  - row: 6
     col: 1
     rows: 3
     cols: 1
-- page: 131
-  first: 35
-  last: 39
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '6'
-  - - '1.'
-    - Pengelolaan Program Pembangunan Keluarga Kependudukan dan Keluarga Berencana
-    - 1.551.814.964.000
-    - 1.470.545.927.646
-    - 94,76
-  - - '2.'
-    - Pelaksanaan Dukungan Manajemen
-    - 2.304.794.728.000
-    - 2.230.891.771.758
-    - 96,79
-  - - Jumlah
-    - ''
-    - 3.856.609.692.000
-    - 3.701.437.699.404
-    - 95,98
-  spans:
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 2
 - page: 133
-  first: 9
+  first: 10
   last: 26
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1.'
     - Meningkatnya keandalan sumber daya pencarian dan pertolongan
     - Persentase tingkat pemenuhan kebutuhan minimum sumber daya pencarian dan pertolongan
@@ -5299,199 +3194,19 @@ tables:
     - 99,33%
     - 99,35%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 3
     cols: 1
-  - row: 5
+  - row: 4
     col: 1
     rows: 2
     cols: 1
-- page: 133
-  first: 28
-  last: 33
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Dukungan Manajemen
-    - 858.157.412.000
-    - 805.934.148.752
-    - 98,96
-  - - '2'
-    - Pencarian dan Pertolongan pada Kecelakaan dan Bencana
-    - 898.068.910.000
-    - 872.178.624.512
-    - 99,85
-  - - Jumlah
-    - ''
-    - 1.756.226.322.000
-    - 1.802.953.100.175
-    - 99,41
-  spans:
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 2
-- page: 135
-  first: 11
-  last: 38
-  header: 0
-  rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
-  - - '1.'
-    - Terwujudnya Pembangunan Literasi dan Kegemaran Membaca Masyarakat
-    - Nilai Kegemaran Membaca Masyarakat
-    - 63,30
-    - 63,58
-    - 100,44%
-  - - ''
-    - ''
-    - Indeks Pembangunan Literasi Masyarakat
-    - 13,0
-    - 13,55
-    - 104,23%
-  - - '2.'
-    - Terwujudnya Perpustakaan sesuai Standar Nasional Perpustakaan dan Berbasis Inklusi Sosial untuk
-      Memperkuat Budaya Literasi
-    - Rasio Ketercukupan Koleksi Perpustakaan dengan Penduduk
-    - '1:14'
-    - '1:10'
-    - 140,00%
-  - - ''
-    - ''
-    - Rasio Ketercukupan Tenaga Perpustakaan dengan Penduduk
-    - '1:18.000'
-    - '1:17.978'
-    - 100,12%
-  - - ''
-    - ''
-    - Persentase Peningkatan Perpustakaan sesuai Standar
-    - 21,42
-    - 47,53
-    - 221,89%
-  - - ''
-    - ''
-    - Tingkat Kemanfaatan Perpustakaan oleh Masyarakat
-    - 1,50
-    - 2,08
-    - 138,67%
-  - - '3.'
-    - Terwujudnya Layanan Prima, Pelestarian Pengembangan dan Pemanfaatan Bahan Perpustakaan dan Naskah
-      Nusantara
-    - Kepatuhan Standar Pelayanan Publik
-    - 80,00
-    - 89,16
-    - 111,45%
-  - - ''
-    - ''
-    - Persentase Peningkatan Kunjungan Perpustakaan di PERPUSNAS
-    - 1,5
-    - 50,94
-    - 3396%
-  - - ''
-    - ''
-    - Persentase Peningkatan Serah Simpan Karya Cetak dan Karya Rekam menjadi Koleksi Nasiona;
-    - '5'
-    - 9,82
-    - 196,40%
-  - - ''
-    - ''
-    - Persentase Peningkatan Pelestarian Bahan Pustaka dan Naskah Kuno
-    - 3,8
-    - 3,61
-    - 95%
-  - - '4'
-    - Terwujudnya Tata Kelola dan Manajemen Perpustakaan Nasional yang Baik dan Handal
-    - Indeks Reformasi Birokrasi PERPUSNAS
-    - '85'
-    - 76,92 (2021)
-    - 90,49%
-  - - ''
-    - ''
-    - Indeks SPBE
-    - 3,34
-    - 3,51
-    - 105,09%
-  - - ''
-    - ''
-    - Opini BPK atas Laporan Keuangan PERPUSNAS
-    - WTP
-    - WTP (2021)
-    - 100%
-  - - ''
-    - ''
-    - Indeks Persepsi Anti Korupsi
-    - 3,9
-    - 3,16
-    - 81,03
-  spans:
-  - row: 1
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 3
-    col: 1
-    rows: 4
-    cols: 1
-  - row: 7
-    col: 1
-    rows: 4
-    cols: 1
-  - row: 11
-    col: 1
-    rows: 4
-    cols: 1
-- page: 136
-  first: 3
-  last: 6
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - ''
-  - - '1.'
-    - Perpustakaan dan Literasi
-    - 430.894.811.000
-    - 423.166.976.907
-    - 98,21%
-  - - '2.'
-    - Dukungan Manajemen
-    - 229.409.689.000
-    - 225.558.783.950
-    - 98,32%
-  - - Jumlah
-    - ''
-    - 660.304.500.000
-    - 650.032.541.210
-    - 98,44%
-  spans:
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 2
 - page: 137
-  first: 10
+  first: 11
   last: 26
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Menurunnya risiko bencana di daerah rawan bencana
     - Indeks Risiko Bencana
@@ -5520,47 +3235,11 @@ tables:
     - N/A*
     - N/A*
   spans: []
-- page: 137
-  first: 29
-  last: 32
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Program Ketahanan Bencana
-    - 5.194.077.796.000
-    - 4.799.884.392.734
-    - 92,41%
-  - - '2'
-    - Program Dukungan Manajemen
-    - 275.256.288.000
-    - 245.796.089.709
-    - 89,30%
-  - - Jumlah
-    - ''
-    - 5.469.334.084.000
-    - 5.045.680.482.443
-    - 92,25%
-  spans:
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 2
 - page: 140
-  first: 10
+  first: 11
   last: 44
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1.'
     - Terwujudnya Obat dan Makanan yang aman dan bermutu
     - Indeks Pengawasan Obat dan Makanan
@@ -5641,33 +3320,27 @@ tables:
     - 93,6
     - 100,65%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 3
     cols: 1
-  - row: 4
+  - row: 3
     col: 1
     rows: 2
     cols: 1
-  - row: 6
+  - row: 5
     col: 1
     rows: 3
     cols: 1
-  - row: 10
+  - row: 9
     col: 1
     rows: 4
     cols: 1
 - page: 141
-  first: 3
+  first: 4
   last: 31
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - ''
     - ''
     - Indeks Pelayanan Publik di bidang Obat dan Makanan
@@ -5755,93 +3428,31 @@ tables:
     - 94,84
     - 101,43%
   spans:
-  - row: 3
+  - row: 2
     col: 1
     rows: 2
     cols: 1
-  - row: 5
+  - row: 4
     col: 1
     rows: 3
     cols: 1
-  - row: 8
+  - row: 7
     col: 1
     rows: 2
     cols: 1
-  - row: 10
+  - row: 9
     col: 1
     rows: 3
     cols: 1
-  - row: 13
+  - row: 12
     col: 1
     rows: 2
     cols: 1
-- page: 141
-  first: 33
-  last: 36
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '6'
-  - - '1.'
-    - Program Pengawasan Obat dan Makanan
-    - 866.529.385.000
-    - 862.085.188.154
-    - 99,49
-  - - '2.'
-    - Program Dukungan Manajemen
-    - 1.162.063.958.000
-    - 1.153.116.041.958
-    - 99,23
-  - - Jumlah
-    - ''
-    - 2.028.593.343.000
-    - 2.015.201.230.112
-    - 99,34
-  spans:
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 2
-- page: 143
-  first: 5
-  last: 14
-  header: 0
-  rows:
-  - - 'NO'
-    - KEMENTERIAN/LEMBAGA
-  - - '1'
-    - Kementerian Koordinator Bidang Kemaritiman dan Investasi
-  - - '2'
-    - Kementerian Perhubungan
-  - - '3'
-    - Kementerian Kelautan dan Perikanan
-  - - '4'
-    - Kementerian Pariwisata dan Ekonomi Kreatif
-  - - '5'
-    - Badan Koordinasi Penanaman Modal
-  - - '6'
-    - Kementerian Energi dan Sumber Daya Mineral
-  - - '7'
-    - Lembaga Penyiaran Publik Radio Republik Indonesia
-  - - '8'
-    - Lembaga Penyiaran Publik Televisi Republik Indonesia
-  - - '9'
-    - Badan Pangan Nasional
-  spans: []
 - page: 144
-  first: 9
+  first: 10
   last: 41
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Teguhnya Jatidiri Indonesia sebagai Negara Maritim yang Mandiri dan Berdaulat
     - Efektivitas Kepemimpinan Maritim
@@ -5916,29 +3527,23 @@ tables:
     - '100'
     - 100%
   spans:
-  - row: 5
+  - row: 4
     col: 1
     rows: 2
     cols: 1
-  - row: 7
+  - row: 6
     col: 1
     rows: 2
     cols: 1
-  - row: 9
+  - row: 8
     col: 1
     rows: 2
     cols: 1
 - page: 145
-  first: 3
+  first: 4
   last: 19
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - ''
     - Kebijakan Kemaritiman yang Efektif dan Efisien
     - ''
@@ -5947,7 +3552,7 @@ tables:
     - ''
   - - '10'
     - Terlaksananya Pengendalian Pelaksanaan Kebijakan Kemaritiman yang Efektif dan Efisien
-    - Persentase Hasil pengendalian yang ditindaklanjuti
+    - Persentase Hasil pengendalian yang ditinda klanjuti
     - '100'
     - '100'
     - 100%
@@ -5976,51 +3581,11 @@ tables:
     - WTP
     - 120%
   spans: []
-- page: 145
-  first: 28
-  last: 36
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu Awal (Rp)
-    - Tambahan Pagu Anggaran (Rp)
-    - Jumlah Pagu Anggaran (Rp)
-    - '%'
-  - - '1'
-    - Program Dukungan Manajemen
-    - 173.276.257.000,00
-    - 15.396.516.000,00
-    - 188.672.773.000,00
-    - 54,66
-  - - '2'
-    - Program Koordinasi Pengembangan Kebijakan
-    - 87.649.910.000,00
-    - 68.846.419.000,00
-    - 156.496.329.000,00
-    - 45,34
-  - - Jumlah
-    - ''
-    - 260.926.167.000,00
-    - 84.242.935.000,00
-    - 345.169.102.000,00
-    - '100'
-  spans:
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 2
 - page: 153
-  first: 10
+  first: 11
   last: 21
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Terwujudnya Konektivitas Nasional
     - Rasio Konektivitas Nasional
@@ -6046,56 +3611,15 @@ tables:
     - 19,934
     - 114,643%
   spans:
-  - row: 2
+  - row: 1
     col: 1
     rows: 2
     cols: 1
-- page: 153
-  first: 23
-  last: 27
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - ''
-  - - '1'
-    - Program Pendidikan dan Pelatihan Vokasi (DL)
-    - 2.210.901.765.000
-    - 2.199.525.072.893
-    - 99,485%
-  - - '2'
-    - Program Infrastruktur Konektivitas (GA)
-    - 22.816.068.543.000
-    - 22.319.043.225.570
-    - 97,822%
-  - - '3'
-    - Program Dukungan Manajemen (WA)
-    - 8.451.265.607.000
-    - 8.301.082.804.040
-    - 98,223%
-  - - Jumlah
-    - ''
-    - 33.478.235.915.000
-    - 32.819.651.102.503
-    - 98,033%
-  spans:
-  - row: 4
-    col: 0
-    rows: 1
-    cols: 2
 - page: 158
-  first: 9
+  first: 10
   last: 31
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Kesejahteraan masyarakat kelautan dan perikanan meningkat
     - Indeks Kesejahteraan Masyarakat KP
@@ -6163,29 +3687,23 @@ tables:
     - '34'
     - 120,00%
   spans:
-  - row: 2
+  - row: 1
     col: 1
     rows: 2
     cols: 1
-  - row: 4
+  - row: 3
     col: 1
     rows: 5
     cols: 1
-  - row: 10
+  - row: 9
     col: 1
     rows: 2
     cols: 1
 - page: 159
-  first: 3
+  first: 4
   last: 28
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - ''
     - ''
     - Persentase Kepatuhan (compliance) Pelaku Usaha Kelautan dan Perikanan
@@ -6247,102 +3765,31 @@ tables:
     - 93,49
     - 105,04%
   spans:
-  - row: 1
+  - row: 0
     col: 0
     rows: 2
     cols: 1
-  - row: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 3
+  - row: 2
     col: 1
     rows: 4
     cols: 1
-  - row: 7
+  - row: 6
     col: 1
     rows: 2
     cols: 1
-  - row: 9
+  - row: 8
     col: 1
     rows: 2
     cols: 1
-- page: 159
-  first: 30
-  last: 44
-  header: 0
-  rows:
-  - - 'No'
-    - Eselon I
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '6'
-  - - '1'
-    - Sekretariat Jenderal
-    - 534.535.057.000
-    - 522.851.228.283
-    - 97,81%
-  - - '2'
-    - Inspektorat Jenderal
-    - 73.801.484.000
-    - 73.623.936.137
-    - 99,76%
-  - - '3'
-    - Ditjen Perikanan Tangkap
-    - 733.810.783.000
-    - 721.340.693.780
-    - 98,30%
-  - - '4'
-    - Ditjen Perikanan Budidaya
-    - 953.833.625.000
-    - 944.650.891.776
-    - 99,04%
-  - - '5'
-    - Ditjen Pengawasan Sumberdaya Kelautan Dan Perikanan
-    - 777.246.625.000
-    - 775.747.149.360
-    - 99,81%
-  - - '6'
-    - Ditjen Penguatan Daya Saing Produk Kelautan Dan Perikanan
-    - 318.841.301.000
-    - 314.524.616.688
-    - 98,65%
-  - - '7'
-    - Ditjen Pengelolaan Ruang Laut
-    - 359.411.191.000
-    - 350.776.773.122
-    - 97,60%
-  - - '8'
-    - Badan Riset dan Sumber Daya Manusia Kelautan dan Perikanan
-    - 1.270.431.801.000
-    - 1.251.690.152.765
-    - 98,52%
-  - - '9'
-    - Badan Karantina Ikan Pengendalian Mutu dan Keamanan Hasil Perikanan
-    - 446.967.317.000
-    - 442.587.187.822
-    - 99,02%
-  - - Jumlah
-    - ''
-    - 5.468.879.184.000
-    - 5.397.792.629.733
-    - 98,70%
-  spans:
-  - row: 10
-    col: 0
-    rows: 1
-    cols: 2
 - page: 164
-  first: 9
+  first: 10
   last: 39
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Meningkatnya kontribusi pariwisata dan ekonomi kreatif terhadap ketahanan ekonomi
     - Nilai devisa pariwisata
@@ -6400,7 +3847,7 @@ tables:
   - - '5'
     - Bertumbuhnya investasi dan akses pembiayaan sektor pariwisata dan ekonomi kreatif
     - Jumlah investasi pariwisata dan ekonomi kreatif
-    - 2,42
+    - 2 2,42
     - 2,42*
     - 100%*
   - - ''
@@ -6410,33 +3857,27 @@ tables:
     - 142,08
     - 137,61%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 3
     cols: 1
-  - row: 5
+  - row: 4
     col: 1
     rows: 3
     cols: 1
-  - row: 8
+  - row: 7
     col: 1
     rows: 2
     cols: 1
-  - row: 10
+  - row: 9
     col: 1
     rows: 2
     cols: 1
 - page: 165
-  first: 3
+  first: 4
   last: 17
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '6'
     - Terwujudnya pelindungan dan pemanfaatan kekayaan intelektual produk kreatif
     - Persentase peningkatan HKI yang dikomersialisasikan
@@ -6468,136 +3909,15 @@ tables:
     - 79,73
     - 100,92%
   spans:
-  - row: 2
+  - row: 1
     col: 1
     rows: 3
     cols: 1
-- page: 165
-  first: 21
-  last: 26
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Program Pendidikan dan Pelatihan Vokasi
-    - 1.008.721.254.000
-    - 963.634.063.982
-    - 95,53%
-  - - '2'
-    - Program Kepariwisataan dan Ekonomi Kreatif
-    - 1.617.502.941.000
-    - 1.587.399.163.330
-    - 95,53%
-  - - '3'
-    - Program Dukungan Manajemen
-    - 968.684.992.000
-    - 940.549.805.214
-    - 97,08%
-  - - Jumlah
-    - ''
-    - 3.594.909.187.000
-    - 3.491.583.032.526
-    - 97,13%
-  spans:
-  - row: 4
-    col: 0
-    rows: 1
-    cols: 2
-- page: 169
-  first: 11
-  last: 29
-  header: 0
-  rows:
-  - - No.
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian (%)
-  - - '1'
-    - Meningkatnya realisasi penanaman modal
-    - Nilai realisasi penanaman modal (Rp Triliun)
-    - 968,4
-    - 1207,2
-    - '120'
-  - - ''
-    - ''
-    - Nilai realisasi penanaman modal sektor sekunder (Rp Triliun)
-    - 352,5
-    - 497,7
-    - '120'
-  - - ''
-    - ''
-    - Sebaran penanaman modal berkualitas (di Luar Jawa) (%(Persen))
-    - 49,7
-    - 52,73
-    - 106,10
-  - - ''
-    - ''
-    - Kontribusi penanaman modal dalam negeri/PMDN termasuk UMKM (%(Persen))
-    - 50,3
-    - 45,80
-    - 91,05
-  - - '2'
-    - Meningkatnya kepercayaan pelaku usaha/penanam modal
-    - Peringkat kemudahan berusaha (ease of doing business) (Peringkat EoDB)
-    - '51'
-    - N/A*
-    - N/A*
-  - - '3'
-    - Terwujudnya birokrasi yang bersih, efektif, dan melayani
-    - Nilai Reformasi Birokrasi BKPM (Predikat/(Nilai))
-    - A (80)
-    - BB (78,20)
-    - 97,75
-  - - ''
-    - ''
-    - Opini atas laporan keuangan BKPM (Opini BPK)
-    - WTP
-    - WTP
-    - '100'
-  spans: []
-- page: 169
-  first: 33
-  last: 37
-  header: 0
-  rows:
-  - - 'No'
-    - Program/Sasaran/Indikator
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - Capaian (%)
-  - - '1'
-    - Program Dukungan Manajemen
-    - 316.255.038.000
-    - 306.756.234.512
-    - 97,00
-  - - '2'
-    - Program Penanaman Modal
-    - 942.187.007.000
-    - 919.040.693.765
-    - 97,54
-  - - ''
-    - Total
-    - 1.258.442.045.000
-    - 1.225.796.928.277
-    - 97,41
-  spans: []
 - page: 174
-  first: 9
+  first: 10
   last: 41
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1'
     - Meningkatnya Kemandirian dan Ketahanan Energi
     - Indeks Kemandirian Energi Nasional
@@ -6683,33 +4003,27 @@ tables:
     - 86,15
     - 100,76%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 6
+  - row: 5
     col: 1
     rows: 2
     cols: 1
-  - row: 9
+  - row: 8
     col: 1
     rows: 2
     cols: 1
-  - row: 11
+  - row: 10
     col: 1
     rows: 3
     cols: 1
 - page: 175
-  first: 3
+  first: 4
   last: 15
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '10'
     - Organisasi yang Fit dan SDM Unggul
     - Nilai Evaluasi Kelembagaan
@@ -6741,105 +4055,19 @@ tables:
     - WTP
     - 100%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 4
+  - row: 3
     col: 1
     rows: 2
     cols: 1
-- page: 175
-  first: 17
-  last: 30
-  header: 0
-  rows:
-  - - 'No'
-    - Eselon I
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Sekretariat Jenderal
-    - 359,05
-    - 355,948
-    - 99,14
-  - - '2'
-    - Inspektorat Jenderal
-    - 80,52
-    - 80,46
-    - 99,93%
-  - - '3'
-    - Ditjen Migas
-    - 1.973,76
-    - 1.901,14
-    - 96,32%
-  - - '4'
-    - Ditjen Ketenagalistrikan
-    - 255,86
-    - 254,08
-    - 99,30%
-  - - '5'
-    - Ditjen Minerba
-    - 593,63
-    - 584,59
-    - 98,48%
-  - - '6'
-    - Setjen DEN
-    - 48,13
-    - 48,08
-    - 99.89%
-  - - '7'
-    - Badan Litbang ESDM
-    - 290,58
-    - 290,48
-    - 99,97%
-  - - '8'
-    - BPSDM ESDM
-    - 601,56
-    - 598,08
-    - 99,42%
-  - - '9'
-    - Badan Geologi
-    - 438,10
-    - 404,31
-    - 92,29%
-  - - '10'
-    - BPH Migas
-    - 256,15
-    - 254,89
-    - 99,51%
-  - - '11'
-    - Ditjen EBTKE
-    - 788,37
-    - 769,37
-    - 97,59%
-  - - '12'
-    - BPMA
-    - 72,27
-    - 71,93
-    - 99,52%
-  - - Jumlah
-    - ''
-    - 5.757,98
-    - 5.613,36
-    - 97,49%
-  spans:
-  - row: 13
-    col: 0
-    rows: 1
-    cols: 2
 - page: 179
-  first: 9
+  first: 10
   last: 20
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1.'
     - Meningkatkan tata Kelola LPP RRI yang transparan dan akuntabel
     - Penilaian dan Evaluasi Reformasi Birokrasi di LPP RRI
@@ -6868,60 +4096,24 @@ tables:
     - 98,49%
   - - ''
     - ''
-    - Layanan Media Multiplatjorm yang mempunyai standar kualitas yang Bagus
+    - Layanan Media Multiplatform yang mempunyai standar kualitas yang Bagus
     - 80%
     - 79%
     - 98,75 %
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 2
     cols: 1
-  - row: 3
+  - row: 2
     col: 1
     rows: 3
     cols: 1
-- page: 179
-  first: 22
-  last: 25
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Program Dukungan Manajemen
-    - 835.123.247.000
-    - 799.762.744.127
-    - 95,77
-  - - '2.'
-    - Program Penyiaran Publik
-    - 151.785.116.000
-    - 141.835.729.601
-    - 93,45
-  - - Jumlah
-    - ''
-    - 986.908.363.000
-    - 941.598.473.728
-    - 95,41
-  spans:
-  - row: 3
-    col: 0
-    rows: 1
-    cols: 2
 - page: 181
-  first: 10
+  first: 11
   last: 18
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1.'
     - Meningkatnya kualitas konten (meliputi pendidikan, budaya, Pendidikan agama, dan infrastruktur)
       penyiaran TV Publik
@@ -6960,39 +4152,19 @@ tables:
     - N/A
     - N/A
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 4
     cols: 1
-  - row: 5
+  - row: 4
     col: 1
     rows: 2
     cols: 1
-- page: 181
-  first: 20
-  last: 21
-  header: 0
-  rows:
-  - - No Tahun
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - 1. 2022
-    - 1.625.093.315.000
-    - 1.535.371.076.122
-    - 94,48%
-  spans: []
 - page: 183
-  first: 12
+  first: 13
   last: 44
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - '1.'
     - Nilai Reformasi Birokrasi
     - Rasio ketersediaan setiap komoditas pangan terhadap kebutuhan
@@ -7033,25 +4205,19 @@ tables:
     - 69,23%
     - 98,90%
   spans:
-  - row: 1
+  - row: 0
     col: 1
     rows: 4
     cols: 1
-  - row: 5
+  - row: 4
     col: 1
     rows: 2
     cols: 1
 - page: 184
-  first: 3
+  first: 4
   last: 40
   header: 0
   rows:
-  - - 'No'
-    - Sasaran Strategis
-    - Indikator Kinerja
-    - Target
-    - Realisasi
-    - Capaian
   - - ''
     - ''
     - Jumlah provinsi dengan disparitas harga komoditas (yang menjadi kewenangan) di tingkat konsumen
@@ -7122,53 +4288,23 @@ tables:
     - 92,29
     - 108,57%
   spans:
-  - row: 1
+  - row: 0
     col: 0
     rows: 3
     cols: 1
-  - row: 1
+  - row: 0
     col: 1
     rows: 3
     cols: 1
-  - row: 4
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 6
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 10
-    col: 1
-    rows: 2
-    cols: 1
-- page: 184
-  first: 43
-  last: 47
-  header: 0
-  rows:
-  - - 'No'
-    - Program
-    - Pagu (Rp)
-    - Realisasi (Rp)
-    - '%'
-  - - '1'
-    - Program Ketersediaan, Akses dan Komsumsi Pangan Berkualitas
-    - 187.086.278.000
-    - 155.070.786.746
-    - 82,89
-  - - '2.'
-    - Dukungan Manajemen
-    - 90.279.388.000
-    - 86.445.785.744
-    - 95,75
-  - - Jumlah
-    - ''
-    - 277.365.666.000
-    - 241.516.572.522
-    - 87,08
-  spans:
   - row: 3
-    col: 0
-    rows: 1
-    cols: 2
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 5
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 9
+    col: 1
+    rows: 2
+    cols: 1
