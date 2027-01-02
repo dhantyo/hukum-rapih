@@ -239,31 +239,40 @@ tables:
   last: 45
   header: 1
   rows:
-  - - No. Uraian
+  - - No.
+    - Uraian
     - 31 Desember 2020 (Audited
     - (Rp triliun) 31 Desember 2019 (Audited
-  - - 1 Ekuitas Awal
+  - - '1'
+    - Ekuitas Awal
     - 5.127,31
     - 1.407,80
-  - - 2 Surplus/Defisit LO
+  - - '2'
+    - Surplus/Defisit LO
     - (872,61)
     - (249,22)
-  - - 3 Koreksi-Koreksi yang Langsung Menambah/
+  - - '3'
+    - Koreksi-Koreksi yang Langsung Menambah/
     - 218,92
     - 3.968,33
-  - - Mengurangi Ekuitas
+  - - ''
+    - Mengurangi Ekuitas
     - ''
     - ''
-  - - 4 Transaksi Antar Entitas
+  - - '4'
+    - Transaksi Antar Entitas
     - (0,42)
     - 0,4
-  - - 5 Reklasifikasi Kewajiban Ke Ekuitas
+  - - '5'
+    - Reklasifikasi Kewajiban Ke Ekuitas
     - ''
     - ''
-  - - 6 Kenaikan/Penurunan Ekuitas
+  - - '6'
+    - Kenaikan/Penurunan Ekuitas
     - (654,11)
     - 3.719,50
-  - - 7 Ekuitas Akhir
+  - - '7'
+    - Ekuitas Akhir
     - 4.473,20
     - 5.127,31
   spans: []
@@ -3347,11 +3356,14 @@ tables:
 - page: 144
   first: 11
   last: 23
-  header: 0
+  header: 1
   rows:
-  - - Uraian PPh Migas
-    - TA 2020 (Audited) 33.026.736.126.169
-    - TA 2019 (Audited) 59.150.314.819.928
+  - - Uraian
+    - TA 2020 (Audited)
+    - TA 2019 (Audited)
+  - - PPh Migas
+    - 33.026.736.126.169
+    - 59.150.314.819.928
   - - PPh Nonmigas
     - 545.850.307.089.643
     - 701.961.892.831.112
@@ -3469,31 +3481,44 @@ tables:
   last: 34
   header: 1
   rows:
-  - - Uraian
+  - - ''
+    - Uraian
     - Jumlah (Rp)
-  - - 1 PT Bank Rakyat Indonesia (Persero) Tbk
+  - - '1'
+    - PT Bank Rakyat Indonesia (Persero) Tbk
     - 11.774.153.468.000
-  - - 2 PT Bank Mandiri (Persero) Tbk
+  - - '2'
+    - PT Bank Mandiri (Persero) Tbk
     - 9.893.567.936.000
-  - - 3 PT Pertamina (Persero)
+  - - '3'
+    - PT Pertamina (Persero)
     - 8.500.000.000.000
-  - - 4 PT Telekomunikasi Indonesia (Persero) Tbk
+  - - '4'
+    - PT Telekomunikasi Indonesia (Persero) Tbk
     - 7.950.281.728.753
-  - - 5 PT Bank Negara Indonesia (Persero) Tbk
+  - - '5'
+    - PT Bank Negara Indonesia (Persero) Tbk
     - 2.307.671.406.731
-  - - 6 PT Pupuk Indonesia (Persero)
+  - - '6'
+    - PT Pupuk Indonesia (Persero)
     - 973.500.000.000
-  - - 7 PT Pelabuhan Indonesia Il (Persero)
+  - - '7'
+    - PT Pelabuhan Indonesia Il (Persero)
     - 708.218.661.061
-  - - 8 PT Pelabuhan Indonesia III (Persero)
+  - - '8'
+    - PT Pelabuhan Indonesia III (Persero)
     - 524.815.825.889
-  - - 9 PT Sarana Multi Infrastruktur
+  - - '9'
+    - PT Sarana Multi Infrastruktur
     - 500.000.000.000
-  - - 10 PT Wijaya Karya (Persero) Tbk
+  - - '10'
+    - PT Wijaya Karya (Persero) Tbk
     - 297.314.781.801
-  - - 11 BUMN Lainnya
+  - - '11'
+    - BUMN Lainnya
     - 1.169.409.245.364
   - - Jumlah
+    - ''
     - 44.598.933.053.599
   spans: []
 - page: 149
@@ -3819,46 +3844,60 @@ tables:
   last: 18
   header: 1
   rows:
-  - - Kode Uraian Fungsi
+  - - Kode
+    - Uraian Fungsi
     - Anggaran
     - TA 2020
-  - - 01 Pelayanan Umum
+  - - '01'
+    - Pelayanan Umum
     - 485.001.503.987.000
     - 537.819.962.588.642
-  - - 02 Pertahanan
+  - - '02'
+    - Pertahanan
     - 117.957.524.683.000
     - 136.908.191.938.700
-  - - 03 Ketertiban dan Keamanan
+  - - '03'
+    - Ketertiban dan Keamanan
     - 406.988.927.797.000
     - 154.107.557.701.779
-  - - 04 Ekonomi
+  - - '04'
+    - Ekonomi
     - 416.491.563.418.000
     - 399.930.041.167.603
-  - - 05 Lingkungan Hidup
+  - - '05'
+    - Lingkungan Hidup
     - 13.910.544.071.000
     - 13.041.839.102.312
-  - - 06 Perumahan dan Fasilitas Umum
+  - - '06'
+    - Perumahan dan Fasilitas Umum
     - 20.648.417.043.000
     - 22.784.116.591.807
-  - - 07 Kesehatan
+  - - '07'
+    - Kesehatan
     - 81.621.103.093.000
     - 105.088.539.465.934
-  - - 08 Pariwisata dan Budaya
+  - - 08
+    - Pariwisata dan Budaya
     - 3.062.804.280.000
     - 3.151.797.244.833
-  - - 09 Agama
+  - - 09
+    - Agama
     - 9.948.800.197.000
     - 9.488.004.219.828
-  - - 10 Pendidikan
+  - - '10'
+    - Pendidikan
     - 148.909.121.180.000
     - 155.113.072.967.127
-  - - 11 Perlindungan Sosial
+  - - '11'
+    - Perlindungan Sosial
     - 270.699.896.604.000
     - 295.517.798.037.702
-  - - Perbedaan Pencatatan Antara SiAP dan SAI
+  - - ''
+    - Perbedaan Pencatatan Antara SiAP dan SAI
     - ''
     - (6.371)
-  - - Total
+  - - ''
+    - Total
     - 1.975.240.206.353.000
     - 1.832.950.921.019.896
   spans: []
@@ -6087,55 +6126,72 @@ tables:
   last: 20
   header: 0
   rows:
-  - - 027 Kementerian Sosial
+  - - '027'
+    - Kementerian Sosial
     - 291.503.280.236
     - 54.507.761.516
-  - - 029 Kementerian Lingkungan Hidup dan Kehutanan
+  - - 029
+    - Kementerian Lingkungan Hidup dan Kehutanan
     - ''
     - 75.250.935.699
-  - - 032 Kementerian Kelautan dan Perikanan
+  - - '032'
+    - Kementerian Kelautan dan Perikanan
     - 58.314.847.051
     - 35.147.301.020
-  - - 033 Kementerian Pekerjaan Umum dan Perumahan Rakyat
+  - - '033'
+    - Kementerian Pekerjaan Umum dan Perumahan Rakyat
     - ''
     - 1.136.406.640.982
-  - - 040 Kementerian Pariwisata
+  - - '040'
+    - Kementerian Pariwisata
     - 1.544.743.620
     - ''
-  - - 044 Kementerian Koperasi dan Usaha Kecil dan Menengah
+  - - '044'
+    - Kementerian Koperasi dan Usaha Kecil dan Menengah
     - 76.801.207.401
     - ''
-  - - 047 Kementerian Pemberdayaan Perempuan dan
+  - - '047'
+    - Kementerian Pemberdayaan Perempuan dan
     - 18.572.498.029
     - ''
-  - - Perlindungan Anak
+  - - '-'
+    - Perlindungan Anak
     - ''
     - ''
-  - - 055 Kementerian Perencanaan Pembangunan Nasional
+  - - '055'
+    - Kementerian Perencanaan Pembangunan Nasional
     - 9.768.500.685
     - ''
-  - - 057 Perpustakaan Nasional Republik Indonesia
+  - - '057'
+    - Perpustakaan Nasional Republik Indonesia
     - 14.667.998.175
     - ''
-  - - 065 Badan Koordinasi Penanaman Modal
+  - - '065'
+    - Badan Koordinasi Penanaman Modal
     - 11.908.458.103
     - ''
-  - - 067 Kementerian Desa, Pembangunan Daerah Tertinggal
+  - - '067'
+    - Kementerian Desa, Pembangunan Daerah Tertinggal
     - 1.592.952.538.207
     - 128.440.517.466
-  - - dan Transmigrasi
+  - - ''
+    - dan Transmigrasi
     - ''
     - ''
-  - - 068 Badan Kependudukan dan Keluarga Berencana Nasional
+  - - 068
+    - Badan Kependudukan dan Keluarga Berencana Nasional
     - 4.286.019.290
     - ''
-  - - 090 Kementerian Perdagangan
+  - - 090
+    - Kementerian Perdagangan
     - 28.787.176.424
     - 307.112.186.855
-  - - 092 Kamenterian Pemuda dan Olah Raga
+  - - 092
+    - Kamenterian Pemuda dan Olah Raga
     - 88.149.737.882
     - ''
-  - - Jumlah
+  - - ''
+    - Jumlah
     - 3.732.386.548.682
     - 4.997.725.298.175
   spans: []
@@ -10896,38 +10952,53 @@ tables:
 - page: 317
   first: 18
   last: 32
-  header: 1
+  header: 0
   rows:
   - - Utang
-    - Nilai (Rp) Penjelasan
+    - Nilai (Rp)
+    - Penjelasan
   - - Utang kepada Pihak
-    - 402.845.323.788 Utang retur SP2D di KPPN
+    - 402.845.323.788
+    - Utang retur SP2D di KPPN
   - - Ketiga Lainnya
+    - ''
     - ''
   - - (Utang Retur)
     - ''
+    - ''
   - - Utang kepada Pihak
-    - 287.055.510 Utang Retur Migas dengan SP2D Nomor
+    - 287.055.510
+    - Utang Retur Migas dengan SP2D Nomor
   - - Ketiga Lainnya
+    - ''
     - 209992803000047 Tanggal 20 November 2020 (dengan
   - - (Utang Retur)
+    - ''
     - nilai valuta asing sebesar USD20.351,33 an. KG BERAU
   - - ''
+    - ''
     - PETROLEUM LTD
   - - Utang Jangka
-    - 223.294.665 Kewajiban ini berasal dari Kelebihan Limpah Bank/Pos
+    - 223.294.665
+    - Kewajiban ini berasal dari Kelebihan Limpah Bank/Pos
   - - Pendek Lain-lain
+    - ''
     - Persepsi sampai dengan tahun 2019 yang belum diminta
   - - ''
+    - ''
     - pengembalian oleh Bank/Pos Persepsi.
   - - Utang Karena
-    - 527.250 Dobel transaksi retur pada RR RPKBUNP SPAN BRI.
+    - '527.250'
+    - Dobel transaksi retur pada RR RPKBUNP SPAN BRI.
   - - Kesalahan
+    - ''
     - Sudah ditindaklanjuti melalui S-74/PB.3/2021 tanggal 18
   - - Perbankan
+    - ''
     - Januari 2020
   - - Jumlah
     - 403.356.201.213
+    - ''
   spans: []
 - page: 318
   first: 4
