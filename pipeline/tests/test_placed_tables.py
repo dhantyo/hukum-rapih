@@ -116,6 +116,9 @@ def test_the_years_of_a_heading_are_no_rows():
 
 # ---- columns and rows with no rulings to go by ------------------------------------------------
 
+BLANK = np.zeros((400, 2000), np.uint8)
+
+
 def _line(at, *pieces):
     return [(left, at * PITCH, right, at * PITCH + TALL, text) for left, right, text in pieces]
 
@@ -126,16 +129,16 @@ def test_columns_are_where_amounts_stand_under_each_other():
              _line(1, (400, 1225, "Perbedaan Pencatatan Antara SiAP dan SAI"), (1680, 1790, "(6.371)")),
              _line(2, (400, 500, "Total"), (1200, 1400, "1.975.240"), (1590, 1790, "1.832.950"))]
 
-    columns = _columns((390, 0, 1800, 200), lines, [0, 1, 2])
+    columns = _columns((390, 0, 1800, 200), lines, [0, 1, 2], BLANK)
 
-    assert [left for left, _ in columns[1:]] == [1194, 1584]
+    assert [left for left, _ in columns[1:]] == [1194, 1406]
 
 
 def test_words_that_start_under_each_other_after_a_name_are_a_column():
     """The note numbers of a balance sheet (UU 3/2021 page 35: "F.2.1.1")."""
     lines = [_line(k, (400, 700, "Pendapatan"), (1000, 1100, f"F.2.1.{k}"), (1500, 1700, "594.033")) for k in range(4)]
 
-    assert [left for left, _ in _columns((390, 0, 1710, 300), lines, [0, 1, 2, 3])[1:]] == [994, 1494]
+    assert [left for left, _ in _columns((390, 0, 1710, 300), lines, [0, 1, 2, 3], BLANK)[1:]] == [994, 1494]
 
 
 def _filled(row, col, *lines, rowspan=1, colspan=1):
@@ -194,3 +197,49 @@ def test_amounts_level_with_the_two_lines_of_one_name_are_one_row():
     [table] = place_tables(np.full_like(gray, 255), [[p for p in row if p[4]] for row in pieces], [AREA], 1, [], _nothing)
 
     assert table.rows[3:] == [["Tunjangan Pegawai Transito", "84.032", "77.910"], ["Uang Makan", "10.833", "10.780"]]
+
+
+def test_a_column_starts_at_its_ruling_so_a_centred_heading_stands_over_it():
+    """2027-01-02: UU 18/2023 page 861 had "BRUTO" over the names, as few amounts stood under it."""
+    lines = [_line(k, (400, 700, "Badan"), (1400, 1500, "578.019")) for k in range(3)]
+    mask = BLANK.copy()
+    mask[:, 1000:1004] = 255
+
+    assert [left for left, _ in _columns((390, 0, 1510, 200), lines, [0, 1, 2], mask)[1:]] == [1000]
+
+
+def test_a_minus_at_the_left_of_its_cell_is_no_column():
+    """UU 18/2023 page 827: "-     4.962.971.604" under one heading."""
+    lines = [_line(0, (400, 500, "URAIAN"), (1180, 1300, "BRUTO"), (1500, 1700, "PENYUSUTAN")),
+             *(_line(k, (400, 700, "Kementerian"), (1150, 1350, "13.646"), (1400, 1410, "-"), (1600, 1750, "4.962")) for k in (1, 2, 3))]
+
+    assert len(_columns((390, 0, 1760, 300), lines, [1, 2, 3], BLANK)) == 3
+
+
+def test_words_of_several_columns_in_one_cell_leave_the_table_as_lines():
+    """UU 18/2023 page 1016: dates, series and currency stood in one cell beside the amounts."""
+    rows = [_line(k, (400, 520, "28-Jul-22"), (600, 720, "15-Mar-34"), (1400, 1600, "792.000")) for k in range(2)]
+
+    assert place_tables(np.full((3300, 2550), 255, np.uint8), rows, [(380, -10, 1700, 100)], 1, [], _nothing) == []
+
+
+def test_a_minus_read_with_the_amount_before_it_goes_to_its_own_cell():
+    """UU 18/2023 page 827: "13.646.277.700 -" was one piece of print over two cells."""
+    gray, pieces = _page([(a, b, c) for a, b, c in ROWS])
+    for k, (label, first, second) in enumerate(pieces[1:], start=1):
+        pieces[k] = [label, (first[0], first[1], LEFTS[2] - 20, first[3], first[4] + " -"), second]
+
+    [table] = place_tables(np.full_like(gray, 255), pieces, [AREA], 1, [], _nothing)
+
+    assert [row[1:] for row in table.rows[1:]] == [[row[1], f"- {row[2]}"] for row in ROWS[1:]]
+
+
+@pytest.mark.parametrize(("heading", "kept"), [
+    (["URAIAN", "BRUTO", "NETO"], True), (["URAIAN BRUTO", "NETO", ""], False)], ids=["its own", "over its neighbour"])
+def test_amounts_stand_under_a_heading_of_their_own(heading, kept):
+    """2027-01-02: UU 18/2023 page 827 had "NETO" over the depreciation."""
+    cells = [_filled(0, c, (500 * c + 10, 10, text)) if text else _filled(0, c) for c, text in enumerate(heading)]
+    for row in (1, 2, 3):
+        cells += [_filled(row, 0, (10, 60 * row + 10, "Badan")), *(_filled(row, c, (500 * c + 10, 60 * row + 10, "13.646")) for c in (1, 2))]
+
+    assert bool(_checked(cells, _pieces(cells), 1, 0)) is kept

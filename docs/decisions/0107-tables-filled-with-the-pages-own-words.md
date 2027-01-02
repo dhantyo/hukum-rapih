@@ -18,8 +18,9 @@ lines were compared, and it cannot see a table without rulings between its colum
   last, img2table's own columns for tables without rulings.
 - A heading printed white on black is turned round first.
 - **The table is kept only when every word has one place**: it holds all the letters of the rows it stands for,
-  no row has the amounts of two printed lines, no name stands level with another row's amount, no amount stands
-  among the names, no column is empty, and no row is the torn-off end of an amount.
+  no cell has two amounts, no name stands level with another row's amount, no amount stands among the names,
+  each column has a heading of its own, and no row is the torn-off end of an amount. A list whose columns of
+  words fall together stays lines.
 - A ruled cell left empty that prints something takes a dash, or words the page's reading missed. A number
   missed there is left out.
 

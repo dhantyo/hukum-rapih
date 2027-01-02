@@ -186,12 +186,10 @@ def _checked(cells: list[Cell], inside: list[list[Piece]], number: int, first: i
     held = " ".join(cell for row in table.rows for cell in row)
     together = any(rows_run_together(cell) for row in table.rows for cell in row)
     whole = agree(held, printed) and _letters(held) >= _letters(printed)
-    full = all(any(re.search(r"\w", cell) for cell in column)              # no border taken for two
-               for column in zip(*table.rows[table.header:], strict=True))
     if _has_torn_number(table) or any(TWO_NOTES.fullmatch(cell) for row in table.rows for cell in row):
         return None
     within = sum(bool(AMOUNT_IN_WORDS.search(cell)) for row in table.rows for cell in row)
-    return table if whole and full and not together and within <= STRAY * len(table.rows) and len(table.rows[0]) > 1 and len(table.rows) > 1 else None
+    return table if whole and _has_its_columns(table) and not together and within <= STRAY * len(table.rows) and len(table.rows[0]) > 1 and len(table.rows) > 1 else None
 
 
 def _beside_others(cells: list[Cell], amounts: dict[int, list[float]]) -> bool:
@@ -200,7 +198,7 @@ def _beside_others(cells: list[Cell], amounts: dict[int, list[float]]) -> bool:
     for cell in cells:
         for box, text in cell.lines:
             middle = (box[1] + box[3]) / 2
-            level = {row for row, heights in amounts.items() if any(abs(h - middle) < LINE_LEVEL for h in heights)}
+            level = {row for row, heights in amounts.items() if any(abs(h - middle) < LINE_LEVEL / 2 for h in heights)}
             if level and not _ends_in_number(text) and not level & set(range(cell.slot.row, cell.slot.row + cell.slot.rowspan)):
                 return True
     return False
@@ -211,14 +209,33 @@ def _has_torn_number(table: PageTable) -> bool:
     return any(re.fullmatch(r"\d{1,2}\)?", "".join(row)) for row in table.rows[table.header:])
 
 
+def _has_its_columns(table: PageTable) -> bool:
+    """No border was taken for two, nor a heading put over its neighbour: each column has words or a
+    heading of its own, and under a heading row nothing but the first column stands without one."""
+    heading, body = table.rows[:table.header], table.rows[table.header:]
+    headed = {c for row in heading for c, cell in enumerate(row) if cell}
+    headed |= {c for s in table.spans if s.row < table.header for c in range(s.col, s.col + s.cols)}
+    for c, column in enumerate(zip(*body, strict=True)):
+        if not any(re.search(r"\w", cell) for cell in column) and c not in headed:
+            return False
+        if heading and c and c not in headed:
+            return False
+    return True
+
+
 def _letters(text: str) -> int:
     return len("".join(text.split()))
 
 
 def _headed(table: PageTable) -> PageTable:
     """``table`` with the rows over its first amount that print over the amounts as its heading."""
-    above = next((k for k, row in enumerate(table.rows) if any(_ends_in_number(c) or re.search(r"\d[.,]\d", c) for c in row[1:])), 0)
-    heading = [k for k, row in enumerate(table.rows[:above]) if row[-1]]
+    above = next((k for k, row in enumerate(table.rows) if any(re.search(r"\d[.,]\d", c) or (_ends_in_number(c) and re.search(r"\d", c))
+                                                               for c in row[1:])), 0)
+    of_amounts = {c for c, column in enumerate(zip(*table.rows[above:], strict=True)) if c and sum(any(ch.isdigit() for ch in cell)
+                                                                                      for cell in column) > len(column) / 2}
+    of_amounts |= {c for s in table.spans if s.row >= above and s.col in of_amounts for c in range(s.col, s.col + s.cols)}
+    above = next((k for k, row in enumerate(table.rows[:above]) if any(row[c] in ("-", "–") for c in of_amounts)), above)   # a nil
+    heading = [k for k, row in enumerate(table.rows[:above]) if any(row[c] for c in of_amounts)]
     return table.model_copy(update={"header": max(table.header, heading[-1] + 1 if heading else 0)})
 
 
@@ -294,12 +311,12 @@ def _by_lines(level: np.ndarray, area: Box, inside: list[list[Piece]], number: i
     """The table in ``area`` with a row for each printed line that has an amount, and a column where
     amounts stand under each other."""
     first = next(k for k, row in enumerate(inside) if row)
-    lines = [row for row in inside[first:] if row]
+    lines = [[part for piece in row for part in _sign_apart(piece)] for row in inside[first:] if row]
     with_amount = [k for k, row in enumerate(lines) if any(_ends_in_number(p[4]) for p in row)]
     if len(with_amount) < 2:
         return None
     mask = rulings(level)
-    columns = _columns(area, lines, with_amount)
+    columns = _columns(area, lines, with_amount, mask)
     placed = []                                 # the cells of each printed line, by column
     over: dict[int, dict[int, int]] = {}        # a heading's line over several columns: from which to which
     for k, row in enumerate(lines):
@@ -324,7 +341,8 @@ def _by_lines(level: np.ndarray, area: Box, inside: list[list[Piece]], number: i
     groups = _text_joined(placed, with_amount, mask)
     placed = [[Cell(_around([row[c] for c in group]), Slot(0, g, 1, 1), [ln for c in group for ln in row[c].lines])
                for g, group in enumerate(groups)] for row in placed]
-    if len(groups) < 2:
+    if len(groups) < 2 or _lost_columns(placed[with_amount[0]:]) or any(
+            _words_apart(c) for row in placed[:with_amount[0]] for c, number in zip(row, _numeric(placed, with_amount), strict=True) if number):
         return None
     rows = _rows_of(placed, with_amount, mask, area, bool(over))
     group_of = {c: g for g, group in enumerate(groups) for c in group}
@@ -336,6 +354,16 @@ def _by_lines(level: np.ndarray, area: Box, inside: list[list[Piece]], number: i
                 continue
             filled.append(Cell(_around(parts), Slot(r, c, 1, wide.get(c, c) - c + 1), [ln for part in parts for ln in part.lines]))
     return _checked(filled, inside[first:], number, first)
+
+
+def _sign_apart(piece: Piece) -> list[Piece]:
+    """An amount read with the minus or nil of the next cell ("13.646.277.700 -") as two pieces."""
+    x0, y0, x1, y1, text = piece[:5]
+    amount, _, sign = text.rpartition(" ")
+    if sign not in ("-", "–") or not _ends_in_number(amount):
+        return [piece]
+    border = x1 - (y1 - y0) / 2
+    return [(x0, y0, border, y1, amount), (border, y0, x1, y1, sign)]
 
 
 def _parted(level: np.ndarray, mask: np.ndarray, piece: Piece) -> bool:
@@ -351,15 +379,21 @@ def _around(cells: Sequence[Cell]) -> Box:
     return (min(c.box[0] for c in cells), min(c.box[1] for c in cells), max(c.box[2] for c in cells), max(c.box[3] for c in cells))
 
 
-def _columns(area: Box, lines: list[list[Piece]], with_amount: list[int]) -> list[tuple[int, int]]:
+def _columns(area: Box, lines: list[list[Piece]], with_amount: list[int], mask: np.ndarray) -> list[tuple[int, int]]:
     """The left and right of each column: of amounts where they stand under each other, and of words
-    where the second words of several lines start."""
+    where the second words of several lines start. Between two lies the ruling, where one is printed."""
     body = [p for row in lines[with_amount[0]:] for p in row]
-    amounts = _under_each_other([p for p in body if len(p[4].split()) == 1 and _ends_in_number(p[4])])
+    amounts = _with_signs(_under_each_other([p for p in body if len(p[4].split()) == 1 and _ends_in_number(p[4])]),
+                          body, [p for row in lines[:with_amount[0]] for p in row])
     words = [p for p in body if not _ends_in_number(p[4])]
     amounts = [(left, right) for left, right in amounts
                if sum(p[0] + LOOSE < right and p[2] - LOOSE > left for p in words) <= STRAY * len(with_amount)]
-    starts = {left - CLEAR_OF for left, _ in amounts}
+    upright = _uprights(mask, round(min(p[1] for p in body)), round(max(p[3] for p in body)))
+    starts = set()
+    for (_, before), (left, _) in pairwise([(area[0] - AROUND, area[0] - AROUND), *amounts]):
+        ruled = [x for x in upright if max(before - CLEAR_OF, area[0] + LOOSE) < x <= left + CLEAR_OF]
+        after_words = before < area[0] or any(before < (p[0] + p[2]) / 2 < left for p in words)
+        starts.add(ruled[-1] if ruled else left - CLEAR_OF if after_words else before + CLEAR_OF)
     for after, before in pairwise([area[0] - AROUND, *(edge for column in amounts for edge in column), area[2] + AROUND]):
         between = [[p for p in row if not _ends_in_number(p[4]) and after <= (p[0] + p[2]) / 2 <= before] for row in lines[with_amount[0]:]]
         later = sorted(p[0] for row in between for p in sorted(row, key=lambda p: p[0])[1:])
@@ -370,6 +404,39 @@ def _columns(area: Box, lines: list[list[Piece]], with_amount: list[int]) -> lis
     words_left = any(p[0] < min(starts, default=right) - LOOSE for p in body)
     borders = [left, *sorted(x for x in starts if x > left)] if words_left else sorted(starts)
     return [(round(a), round(b)) for a, b in pairwise([*borders, right])]
+
+
+def _uprights(mask: np.ndarray, top: int, bottom: int) -> list[int]:
+    """Where a vertical ruling runs along more than half of the lines from ``top`` to ``bottom``."""
+    covered = (mask[top:bottom] > 0).mean(axis=0) > 0.5
+    return [x for x in range(1, len(covered)) if covered[x] and not covered[x - 1]]
+
+
+def _with_signs(columns: list[tuple[float, float]], body: list[Piece], heading: list[Piece]) -> list[tuple[float, float]]:
+    """``columns`` with each one of dashes alone, which no heading stands over, as one with the next: a
+    minus or a nil printed at the left of its cell (UU 18/2023's "-     4.962.971.604")."""
+    out: list[tuple[float, float]] = []
+    for left, right in reversed(columns):
+        printed = [p[4] for p in body if left <= (p[0] + p[2]) / 2 <= right]
+        headed = any(left <= (p[0] + p[2]) / 2 <= right for p in heading)
+        if out and not headed and all(text in ("-", "–") for text in printed):
+            out[-1] = (left, out[-1][1])
+        else:
+            out.append((left, right))
+    return out[::-1]
+
+
+def _lost_columns(placed: list[list[Cell]]) -> bool:
+    """Many lines print words apart from each other in one cell: columns of words that were not told
+    apart, as in a list of leases (UU 18/2023 page 1008)."""
+    lines = [[cell for cell in row if cell.lines] for row in placed]
+    apart = [any(_words_apart(cell) for cell in row) for row in lines if row]
+    return sum(apart) > STRAY * len(apart)
+
+
+def _words_apart(cell: Cell) -> bool:
+    pieces = [(box, text) for box, text in sorted(cell.lines) if not MARKER.fullmatch(text) and text not in ("-", "–")]
+    return any(b[0] - a[2] > a[3] - a[1] for (a, _), (b, _) in pairwise(pieces))
 
 
 def _under_each_other(pieces: list[Piece]) -> list[tuple[float, float]]:
