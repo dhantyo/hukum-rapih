@@ -26,6 +26,8 @@ dependencies = [
 bpk = ["scrapling[fetchers]>=0.5.1", "curl-cffi>=0.17.0"]
 # OCR of scanned pages with Indra OCR (decision 0012); without it, Tesseract reads them
 ocr = ["indra-ocr>=1.1.2", "img2table>=2.0.0", "opencv-contrib-python-headless>=4.10"]
+# the paragraphs and margin notes of a Lampiran page (decision 0106); scripts/lampiran_paragraphs.py
+layout = ["rapid-layout>=1.2.1", "onnxruntime>=1.20"]
 
 [project.scripts]
 hukum-rapih = "hukum_rapih.cli:main"
@@ -47,9 +49,10 @@ line-length = 100
 target-version = "py312"
 
 [tool.uv]
-# indra-ocr and img2table each ask for another build of OpenCV, and two builds overwrite each other's
-# cv2; the contrib headless one has what both use, so theirs are left out.
+# indra-ocr, img2table and rapid-layout each ask for another build of OpenCV, and two builds overwrite
+# each other's cv2; the contrib headless one has what all use, so theirs are left out.
 override-dependencies = [
     "opencv-python-headless ; python_version < '3'",
     "opencv-contrib-python ; python_version < '3'",
+    "opencv-python ; python_version < '3'",
 ]

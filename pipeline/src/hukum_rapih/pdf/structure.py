@@ -22,6 +22,7 @@ from pathlib import Path
 from ..textstore import StoredPdf, stored_lines
 from .lines import Kind, Line, classify, normalise
 from .ocr_fix import Fixes
+from .paragraphs import join
 from .tables import join as join_tables
 from .tables import table_of
 from .vocabulary import CLOSING_LINES, PEMBUKAAN_HEADS
@@ -128,16 +129,6 @@ class Document:
     @property
     def bab_count(self) -> int:
         return sum(1 for b in self.blocks if b.kind == "bab" and not b.quoted)
-
-
-def join(a: str, b: str) -> str:
-    if not a:
-        return b
-    if not b:
-        return a
-    if re.search(r"[A-Za-z]-$", a):           # Undang-\nUndang
-        return a + b
-    return f"{a} {b}"
 
 
 def tidy(text: str) -> str:

@@ -206,7 +206,7 @@ def read_pages(pdf: Path, stats: dict | None = None, ocr: bool = True) -> list[P
                 stats["ocr_missing"] = "; ".join(errors)
         # Header and footer of scanned pages are found by position (edges.py), only in a layout
         # the document's own pages show.
-        words = {p.number: read[p.number] if p.number in read else upright(p, visible(p, p.get_text("words"))) for p in doc}
+        words = {p.number: read[p.number] if p.number in read else page_words(p, ocr=False) for p in doc}
         sheets = {n: _two_pages(words[n], gap, ocr=n in read)
                   for n, gap in gaps({p.number: (words[p.number], p.rect.width, p.rect.height) for p in doc}).items()}
         if not hold_pages([(s.rows[:s.second], s.rows[s.second:]) for s in sheets.values()],
@@ -302,6 +302,11 @@ def _indra_lines(conv, page) -> list[tuple]:
     return [(*(v * scale for v in box), text) for box, text in indra_print(page_picture(page), conv)]
 
 
+def page_words(page, ocr: bool) -> list[tuple]:
+    """A page's words as ``read_pages`` takes them: Indra's lines of a scan, or its text layer's."""
+    return _indra_lines(_indra(), page) if ocr else upright(page, visible(page, page.get_text("words")))
+
+
 def page_picture(page):
     """The page in grey at ``OCR_DPI``, as an array of its pixels."""
     import numpy as np
@@ -390,8 +395,14 @@ def rows(words: list[tuple]) -> list[str]:
 
 
 def row_boxes(words: list[tuple], slope: float = 0.0) -> list[Row]:
-    """``rows`` with each printed line's box; ``slope``: how the lines of a slanted scan rise
-    (``slant.py``)."""
+    """``rows`` with each printed line's box; ``slope`` as in ``printed_lines``."""
+    return [Row(min(w[0] for w in ws), min(w[1] for w in ws), max(w[2] for w in ws),
+                max(w[3] for w in ws), " ".join(w[4] for w in ws)) for ws in printed_lines(words, slope)]
+
+
+def printed_lines(words: list[tuple], slope: float = 0.0) -> list[list[tuple]]:
+    """The words of each printed line, left to right; ``slope``: how the lines of a slanted scan
+    rise (``slant.py``)."""
     items = sorted(((w[1] + w[3]) / 2 - slope * (w[0] + w[2]) / 2, w[0], max(w[3] - w[1], 1.0), w)
                    for w in words if w[4].strip())
     lines: list[list] = []                       # [centre, height, [word, ...]]
@@ -400,12 +411,7 @@ def row_boxes(words: list[tuple], slope: float = 0.0) -> list[Row]:
             lines[-1][2].append(w)
         else:
             lines.append([cy, h, [w]])
-    out = []
-    for _, _, ws in lines:
-        ws.sort(key=lambda w: w[0])
-        out.append(Row(min(w[0] for w in ws), min(w[1] for w in ws), max(w[2] for w in ws),
-                       max(w[3] for w in ws), " ".join(w[4] for w in ws)))
-    return out
+    return [sorted(ws, key=lambda w: w[0]) for _, _, ws in lines]
 
 
 # A page number or the "SK No" serial printed level with a line of text ends up on that line
@@ -456,6 +462,11 @@ def _clean_page(raw: list[str], first_page: bool, header_cut: bool = False) -> l
         if is_page_turn(out[k]) or SLASH_TURN_RE.match(out[k]):
             del out[k]
     return [ln for ln in out if not NEVER_CONTENT_RE.match(ln)]
+
+
+def is_furniture(row: str) -> bool:
+    """A printed line that a page after the first prints as its header, number or serial."""
+    return not _clean_page([row], first_page=False)
 
 
 # Page-turn words ("catchwords"): the first words of the next page, printed at the foot of a
