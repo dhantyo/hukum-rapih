@@ -44,6 +44,60 @@ tables:
     - 669.808.470.045
   spans: []
 - page: 2
+  first: 19
+  last: 33
+  header: 1
+  rows:
+  - - Tahun
+    - Skema Pembayaran Jumlah (Rp)
+    - Pembayaran Tanggal/Keterangan
+    - Jumlah (Rp)
+  - - '2016'
+    - ''
+    - 15 Februari 2016
+    - ''
+  - - ''
+    - 1.500.000.000.000
+    - ''
+    - 1.500.000.000.000
+  - - '2017'
+    - ''
+    - 24 Januari 2017
+    - ''
+  - - ''
+    - 1.500.000.000.000
+    - ''
+    - 1.500.000.000.000
+  - - '2018'
+    - ''
+    - 10 Januari 2018
+    - ''
+  - - ''
+    - 1.500.000.000.000
+    - ''
+    - 1.500.000.000.000
+  - - '2019'
+    - ''
+    - Diubah meniadi kewajiban jangka pendek
+    - ''
+  - - ''
+    - 1.500.000.000.000
+    - ''
+    - 1.500.000.000.000
+  - - '2020'
+    - ''
+    - ''
+    - '-'
+  - - ''
+    - 1.557.126.930.000
+    - ''
+    - '-'
+  - - Jumlah
+    - 7.557.126.930.000
+    - ''
+    - 6.000.000.000.000
+  spans: []
+- page: 2
   first: 40
   last: 45
   header: 1
@@ -1273,6 +1327,54 @@ tables:
     col: 0
     rows: 1
     cols: 2
+- page: 63
+  first: 26
+  last: 44
+  header: 1
+  rows:
+  - - No BUMN
+    - REALISASI
+    - KETERANGAM
+  - - PENYERTAAN MODAL NEGARA
+    - 17.500.000.000.000
+    - ''
+  - - 1 1 PT Hutama Karya (Persero)
+    - 7.500.000.000.900
+    - PP 71/2020
+  - - 2 PT Bahana Pembinaan Usaha Indonesia (Persero)
+    - 6.000.000.000.000
+    - PP 72/2020
+  - - 3PT Permodalan Nasional Madani (Persero!
+    - 1.500.000.000.000
+    - PP 63/2020
+  - - 4 PT Pangembangan Pariwisata Indonesia!!TDC
+    - 500.000.000.000
+    - PP 64/2020
+  - - 5 | PT Bio Farma (Parserol
+    - 2.000.000,000.000
+    - PP 80/2020
+  - - Investasi Non Permanen PEN
+    - 19.650.000.000.000
+    - ''
+  - - 1 PT Garuda Indonesia (Persero)
+    - 8.500.000.000.000
+    - ''
+  - - 2 PT Kereta Api Indonesia (Persero)
+    - 3.500.000.000.000
+    - ''
+  - - 3 Parum Perumnas
+    - 650.000.000.000
+    - ''
+  - - 4 PT Perkebunan Nusantara IlI (Persaro)
+    - 4.000.000.000.000
+    - ''
+  - - 5 | PT Krakatau Steel (Persero)
+    - 3.000.000.000.000
+    - ''
+  - - TOTAL
+    - 37.150.000.000.000
+    - ''
+  spans: []
 - page: 64
   first: 5
   last: 10
@@ -6665,16 +6767,20 @@ tables:
   header: 0
   rows:
   - - Catatan
-    - 6.3.7 Koreksi Lainnya
+    - 6.3.7
+    - Koreksi Lainnya
     - '459'
   - - Catatan
-    - 6.4 Transaksi Antar Entitas
+    - '6.4'
+    - Transaksi Antar Entitas
     - '464'
   - - Catatan
-    - 6.5 Kenaikan/Penurunan Ekuitas
+    - '6.5'
+    - Kenaikan/Penurunan Ekuitas
     - '469'
   - - Catatan
-    - 6.6 Ekuitas Akhir
+    - '6.6'
+    - Ekuitas Akhir
     - '469'
   spans: []
 - page: 169
@@ -7832,123 +7938,163 @@ tables:
   header: 1
   rows:
   - - '-'
-    - No. Nama BUMN Non Perbankan (Minoritas)
+    - No.
+    - Nama BUMN Non Perbankan (Minoritas)
     - Jumlah (Rp) -
   - - '-'
-    - 1 PT Jakarta Industrial Estate Pulogadung
+    - '1'
+    - PT Jakarta Industrial Estate Pulogadung
     - 27.072.840.908
   - - ''
-    - 2 PT Surabaya Industrial Estate Rungkut
+    - '2'
+    - PT Surabaya Industrial Estate Rungkut
     - 27.088.902.500
   - - ''
-    - 3 PT Socfin Indonesia
+    - '3'
+    - PT Socfin Indonesia
     - 29.532.092.400
   - - ''
-    - 4 PT Bukit Asam (Persero) Tbk
+    - '4'
+    - PT Bukit Asam (Persero) Tbk
     - '1.632'
   - - ''
-    - 5 PT Aneka Tambang (Persero) Tbk
+    - '5'
+    - PT Aneka Tambang (Persero) Tbk
     - '3'
   - - ''
-    - 6 PT Perusahaan Gas Negara (Persero) Tbk
+    - '6'
+    - PT Perusahaan Gas Negara (Persero) Tbk
     - '42'
   - - ''
-    - 7 PT Perkebunan Nusantara IV
+    - '7'
+    - PT Perkebunan Nusantara IV
     - 4.414.343.300
   - - ''
-    - 8 PT Asuransi Jasa Indonesia (Persero)
+    - '8'
+    - PT Asuransi Jasa Indonesia (Persero)
     - '129.694'
   - - ''
-    - g PT Jasa Raharja (Persero)
+    - g
+    - PT Jasa Raharja (Persero)
     - '156.000'
   - - ''
-    - 10 Perum Jaminan Kredit Indonesia
+    - '10'
+    - Perum Jaminan Kredit Indonesia
     - '56.554'
   - - ''
+    - ''
     - Jumlah I
     - 88.108.523.033
   - - ''
-    - II Pembayaran Dividen Interim
+    - II
+    - Pembayaran Dividen Interim
     - ''
   - - ''
+    - ''
     - PT Socfin Indonesia
     - 31.835.631.600
   - - ''
+    - ''
     - Jumlah Il
     - 31.835.631.600
   - - ''
+    - ''
     - Parbankan (Mayorítas)
     - ''
   - - ''
+    - ''
     - PT Bank Rakyat Indonesia (Persero) Tbk
     - 11.774.153.468.000
   - - ''
-    - 2 PT Bank Mandiri (Persero) Tok
+    - '2'
+    - PT Bank Mandiri (Persero) Tok
     - 9.893.567.936.000
   - - ''
-    - 3 PT Bank Negara Indonesia (Persero) Tbk
+    - '3'
+    - PT Bank Negara Indonesia (Persero) Tbk
     - 2.307.671.406.731
   - - ''
-    - 4 PT Bank Tabungan Negara (Persero) Tok
+    - '4'
+    - PT Bank Tabungan Negara (Persero) Tok
     - 12.555.782.009
   - - ''
+    - ''
     - Jumlah III
     - 23.987.948.592.740
   - - ''
-    - IV Non Perbankan (Mayoritas)
+    - IV
+    - Non Perbankan (Mayoritas)
     - ''
   - - ''
+    - ''
     - PT Pertamina (Persero)
     - $8.500.000.000.000
   - - ''
-    - 2 PT Telekomunikasi Indonesia (Persero) Tbk
+    - '2'
+    - PT Telekomunikasi Indonesia (Persero) Tbk
     - 7.950.281.728.753
   - - ''
-    - 3 PT Pupuk Indonesia (Persero)
+    - '3'
+    - PT Pupuk Indonesia (Persero)
     - 973.500.000.000
   - - ''
-    - 4 PT Semen Indonesia (Persero) Tbk
+    - '4'
+    - PT Semen Indonesia (Persero) Tbk
     - 122.023.622.510
   - - ''
-    - 5 PT Jasa Marga (Persero) Tbk
+    - '5'
+    - PT Jasa Marga (Persero) Tbk
     - 77.249.117.305
   - - ''
-    - 6 PT Pelabuhan Indonesia Il (Persero)
+    - '6'
+    - PT Pelabuhan Indonesia Il (Persero)
     - 708.218.561.061
   - - ''
+    - ''
     - PT Pelabuhan Indonesia IlI (Persero)
     - 524.815.825.889
   - - ''
-    - 8 PT Pelabuhan Indonesia IV (Persero)
+    - '8'
+    - PT Pelabuhan Indonesia IV (Persero)
     - 83.958.445.763
   - - ''
-    - 9 PT Biofarma (Persero)
+    - '9'
+    - PT Biofarma (Persero)
     - 71.187.955.348
   - - ''
-    - 10 PT Pelabuhan Indonesia | (Persero)
+    - '10'
+    - PT Pelabuhan Indonesia | (Persero)
     - 60.050.953.594
   - - ''
-    - 11 PT Wijaya Karya (Persero) Tbk
+    - '11'
+    - PT Wijaya Karya (Persero) Tbk
     - 297.314.781.801
   - - ''
-    - 12 PT Waskita Karya (Persero) Tbk
+    - '12'
+    - PT Waskita Karya (Persero) Tbk
     - 30.975.850.789
   - - ''
-    - 13 PT Semen Baturaja (Persero) Thk
+    - '13'
+    - PT Semen Baturaja (Persero) Thk
     - 4.650.521.000
   - - ''
-    - 14 PT Pembangunan Perumahan (Persero) Tbk
+    - '14'
+    - PT Pembangunan Perumahan (Persero) Tbk
     - 107.005.744.428
   - - ''
-    - 15 PT Adhi Karya (Persaro) Tbk
+    - '15'
+    - PT Adhi Karya (Persaro) Tbk
     - 33.854.377.955
   - - ''
-    - 16 PT Kawasan Berikat Nusantara (Persero)
+    - '16'
+    - PT Kawasan Berikat Nusantara (Persero)
     - 16.934.781.205
   - - ''
-    - 17 Perum Jasa Tirta Il
+    - '17'
+    - Perum Jasa Tirta Il
     - 20.764.222.676
   - - SK No 095032A
+    - ''
     - ''
     - ''
   spans: []
@@ -7958,72 +8104,95 @@ tables:
   header: 1
   rows:
   - - ''
-    - No. Nama BUMN
+    - No.
+    - Nama BUMN
     - Jumlah (Rp)
   - - ''
-    - 18 Perum Jasa Tirta !
+    - '18'
+    - Perum Jasa Tirta !
     - 17.669.777.501
   - - ''
-    - 19 PT Sucofinda (Persero)
+    - '19'
+    - PT Sucofinda (Persero)
     - 49.337.320.926
   - - ''
-    - 20 PT Surveyor Indonesia (Persero)
+    - '20'
+    - PT Surveyor Indonesia (Persero)
     - 14.047.751.110
   - - ''
-    - 21 PT Kawasan Industri Makassar
+    - '21'
+    - PT Kawasan Industri Makassar
     - 1.145.953.248
   - - ''
-    - 22 Perum Percetakan Uang Rapublik Indonesia
+    - '22'
+    - Perum Percetakan Uang Rapublik Indonesia
     - 73.000.000.000
   - - ''
-    - 23 PT Biro Klasifikasi Indonesia (Persero)
+    - '23'
+    - PT Biro Klasifikasi Indonesia (Persero)
     - 11.015.000.000
   - - ''
-    - 24 Perum Perhutani
+    - '24'
+    - Perum Perhutani
     - 20.594.000.000
   - - '-'
-    - 25 Kawasan Industri Medan
+    - '25'
+    - Kawasan Industri Medan
     - 9.246.913.364
   - - '-'
+    - ''
     - Jumish IV
     - 19.778.843.306.226
   - - ''
-    - v Pembayaran Piutang Sebelum TA 2020
+    - v
+    - Pembayaran Piutang Sebelum TA 2020
     - ''
   - - ''
+    - ''
     - PT Inhutani V
     - 300.000.000
   - - ''
-    - 2 PT Bina Karya
+    - '2'
+    - PT Bina Karya
     - 70.000.000
   - - ''
+    - ''
     - Perum Perumnas
     - 1.000.000.000
   - - ''
+    - ''
     - Jumlah V
     - 1.370.000.000
   - - ''
-    - VI BUMN di Bawah Kementerian Keuangan
+    - VI
+    - BUMN di Bawah Kementerian Keuangan
     - ''
   - - ''
+    - ''
     - PT Sarana Multi Infrastruktur
     - 500.000.000.000
   - - ''
-    - 2 PT Sarana Multigriya Finansial
+    - '2'
+    - PT Sarana Multigriya Finansial
     - 100.000.000.000
   - - ''
-    - 3 PT Penjaminan Infrastruktur indonesia
+    - '3'
+    - PT Penjaminan Infrastruktur indonesia
     - 110.827.000.000
   - - ''
+    - ''
     - Jumlah Vi
     - 710.827.000.000
   - - ''
+    - ''
     - JUMLAH I + I + III + IV + V
     - 44.598.933.053.599
   - - PENDAPATAN DARI SURPLUS BANK INDONESIA
     - ''
+    - ''
     - 21.481.610.487.738
   - - ''
+    - ''
     - JUMLAH TOTAL
     - 66.080.543.541.337
   spans: []
@@ -8499,6 +8668,159 @@ tables:
     - 5.631.173.929.193
     - (117.674.848.807)
     - 97.95%
+  spans: []
+- page: 204
+  first: 7
+  last: 30
+  header: 1
+  rows:
+  - - KODE BA ESELONI
+    - URAIAN KODE BA ESELON I
+    - PAGU APBN
+    - PAGU DIPA
+    - REALISASI
+    - REALISASI DI ATAS (DI BAWAH) PAGU DIPA
+    - (dalam rupiah) %
+  - - '04'
+    - DITJEN PERHUBUNGAN LAUT
+    - 8.999.716.035.000
+    - 9.911.938.562.000
+    - 9.513.422.842.201
+    - (398.515.719.799||
+    - 95,98%
+  - - '05'
+    - OITJEN PERHUBUNGAN UDARA
+    - 6.120,807,171.000
+    - 5.806.575.875.000
+    - 5.481.792.247.764
+    - (324.783.627.236)|
+    - 94,41%
+  - - 08
+    - DIREKTORAT JENDERAL PERKERETAAPIAN
+    - 7.860.229.196.000
+    - 10.944.517.605.000
+    - 10.271.105.992.183
+    - (873.411.612.817)|
+    - 93,85%
+  - - '11'
+    - BADAN PENELITIAN DAN PENGEMBANGAN PERHUBUNGAN
+    - 163.660.744.000
+    - 157.347.077.000
+    - 155.444.975.066
+    - (1.902.101.934|
+    - 88,79%
+  - - '12'
+    - BADAN PENGEMBANGAN SUMBER DAYA MANUSIA PERHUBUNGAN
+    - 3.021.179.217.000
+    - 2.840.209.124.000
+    - 2.764.482.039.080
+    - (75.727.084.920
+    - 97,33%
+  - - '13'
+    - BADAN PENGELOLA TRANSPORTASI JARODETABEK
+    - 218.835.890,000
+    - 227.635.890.000
+    - 225.070.281.970
+    - (2.565.608.030)
+    - 98,87%
+  - - '023'
+    - KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN
+    - 70.718.123.434.000
+    - 86.386.047.573.000
+    - 79.061.797.338.948
+    - (7.324.250.234.052)
+    - 91,52%
+  - - '01'
+    - SEKRETARIAT JENDERAL
+    - 22.081.627.145.000
+    - 34.145.468.261.000
+    - 30.894.234.132.631
+    - (3.251.234.128.369)
+    - 90.48%
+  - - '02'
+    - INSPEKTORAT JENDERAL
+    - 185.402.955.000
+    - 185.402.955.000
+    - 169.643.631.744
+    - (15.759.323.256)
+    - 91,50%
+  - - '03'
+    - DITJEN PENDIDIKAN DASAR DAN MENENGAH
+    - 5.069.637.405.000
+    - 4.812.589.293.000
+    - 4.675.871.795.073
+    - (136.717.497.927)
+    - 97,16%
+  - - '05'
+    - DITJEN PENDIDIKAN ANAK USIA DINI DAN PENDIDIKAN MASYARAKAT
+    - 133.964.454.000
+    - 144.673.267.000
+    - 140.710.035.493
+    - (3.963.231.507)
+    - 97,28%
+  - - '11'
+    - BADAN PENELITIAN DAN PENGEMBANSAN
+    - 683.792.559.000
+    - '633.292.559.000:'
+    - 536.219.861.394
+    - (97.072.697.606;
+    - 84.67%
+  - - '13'
+    - BADAN PENGEMBANGAN BAHASA DAN PERBUKUAN
+    - 416.162.160.000
+    - 385.182.180.000
+    - 352.864.488.030
+    - (32.297.671.970|
+    - 91.61%
+  - - '15'
+    - DITJEN KEBUDAYAAN
+    - 1.394,431.152.000
+    - 1.327.431.152.000
+    - 1.239.607.365.702
+    - (87.823.786.2981
+    - 93,38%
+  - - '16'
+    - OITJEN GURU DAN TENAGA KEPENDIDIKAN
+    - 2.518.394.435.000
+    - 2.236.061.732.000
+    - 2.131.732.037.567
+    - (104.329.694.433|
+    - 95,33%
+  - - '17'
+    - OITJEN PENDIDIKAN TINGGI
+    - 31.617.158.059.000
+    - 35.887.814.203.000
+    - 32.885.032.852.127
+    - (3.002.781.350.8731
+    - 91,63%
+  - - '18'
+    - OIREKTORAT JENDERAL PENDIDIKAN VOKASI
+    - 6.617.553.110.000
+    - 6.628.151.991.000;
+    - 6.035.881.139.187
+    - (592.270.851.813|
+    - 91,06%
+  - - '024'
+    - KEMENTERIAN KESEHATAN
+    - 78.506.724.870.000
+    - 107.033.608.465.000
+    - 102.207.399.746.493
+    - (4.826.208.718.507)
+    - 95,49%
+  - - '01'
+    - SEKRETARIAT JENDERAL
+    - 50.442.594.268.000
+    - 51.171.377.446.000
+    - 50.240.067.587.738
+    - (931.309.858.262||
+    - 98,18%
+  - - '02'
+    - '|INSPEKTORAT JENDERAL'
+    - 84.965.935.000
+    - 81.480.999.000
+    - 78.736.761.553
+    - (2.744.237.447||
+    - 96,63%)
   spans: []
 - page: 207
   first: 7
@@ -13352,12 +13674,6 @@ tables:
     - 1.000.000.000.000
   - - Dana Abadi Perguruan Tinggi
     - 3.000.000.000.000
-  - - Jumlah Realisasi Pembiayaan
-    - ''
-  - - Total Realisasi Anggaran Pendidikan
-    - ''
-  - - '% Realisasi Anggaran Pendidikan'
-    - ''
   spans: []
 - page: 235
   first: 9
@@ -14006,77 +14322,92 @@ tables:
   last: 23
   header: 1
   rows:
-  - - No. Daerah
+  - - No.
+    - Daerah
     - PAU
     - PPh Perorangan
     - Realisasi P88
     - Total
   - - ''
+    - ''
     - '3'
     - ''
     - ''
     - 4+5
-  - - 53 Kab. Pakpak Bharat
+  - - '53'
+    - Kab. Pakpak Bharat
     - 9.538.362.639
     - 5.585.918.540
     - 3.952.444.099
     - 9.538.362.639
-  - - 54 Kab. Nias Selatan
+  - - '54'
+    - Kab. Nias Selatan
     - 11.308.906.362
     - 6.132.185.806
     - 5.176.740.556
     - 11.308.906.362
-  - - 55 Kab. Humbang Hasundutan
+  - - '55'
+    - Kab. Humbang Hasundutan
     - 10.357.163.896
     - 6,241.392.187
     - 4.115.771.709
     - 10.357.163.896
-  - - 56 Kab. Serdang Bedagai
+  - - '56'
+    - Kab. Serdang Bedagai
     - 25.669.475.806
     - 10.382.438.233
     - 15.287.037.572
     - 25.689.475.805
-  - - 57 Kab. Samosir
+  - - '57'
+    - Kab. Samosir
     - 10.588.350.423
     - 6.828.832,886
     - 3.759.517.537
     - 10.588.350.423
-  - - 58 Kota Gunungsitofi
+  - - '58'
+    - Kota Gunungsitofi
     - 12.256.052.183
     - 8.956.024.041
     - 3.300.028.142
     - 12.256.052.183
-  - - 59 Provinsi Sumatera Barat
+  - - '59'
+    - Provinsi Sumatera Barat
     - 126.832.386.290
     - 117.596.434.412
     - 9.235.951.878
     - 126.832.386.290
-  - - 60 Kab. Lima Puluh Kota
+  - - '60'
+    - Kab. Lima Puluh Kota
     - 12.457.929.235
     - 8.231.570.851
     - 4.226.358.284
     - 12,457.929.235
-  - - 61 Kab. Agam
+  - - '61'
+    - Kab. Agam
     - 15.022.088.728
     - 9.496.676.913
     - 5,525.411.815
     - 15.022.088.728
-  - - 82 Kab. Kepulauan Mentawai
+  - - '82'
+    - Kab. Kepulauan Mentawai
     - 9.602.659.795
     - 4.841.894.205
     - 4.760.765.590
     - 9.602.659.795
-  - - 63 Kab. Padang Pariaman
+  - - '63'
+    - Kab. Padang Pariaman
     - 6.855.006.957
     - 3.096.488.815
     - 3.758.518.142
     - 6.855.006.957
-  - - 64 Kab. Pasaman
+  - - '64'
+    - Kab. Pasaman
     - 9.548.740.290
     - 5.658.469.036
     - 3.890.271.254
     - 9.548.740.290
-  - - 65 |Kab. Pesisir Selatan
+  - - '65'
+    - '|Kab. Pesisir Selatan'
     - 11.596.581.178
     - 4.332.208.404
     - 7.264.372.774
@@ -14323,77 +14654,92 @@ tables:
   last: 23
   header: 1
   rows:
-  - - No. Daerah
+  - - No.
+    - Daerah
     - PAGU
     - PPh Perorangan
     - Realisasi P88
     - Total
-  - - 1 2
+  - - '1'
+    - '2'
     - '3'
     - ''
     - '5'
     - 4+5
-  - - 105 Kab. Muaro Jambi
+  - - '105'
+    - Kab. Muaro Jambi
     - 69.950,618.201
     - 6.641.859.512
     - 63.308.758.689
     - 69.950.618.201
-  - - 106 Kab. Sarolangun
+  - - '106'
+    - Kab. Sarolangun
     - 35.255.946.815
     - 5.466.847.010
     - 29.789.099.805
     - 35.255.946.815
-  - - 107 Kab. Tanjung Jabung Barat
+  - - '107'
+    - Kab. Tanjung Jabung Barat
     - 130.522.695.657
     - 7.166.342.865
     - 123.356.352.792
     - 130.522.695.657
-  - - 108 Kab. Tanjung Jabung Timur
+  - - '108'
+    - Kab. Tanjung Jabung Timur
     - 58.566.269.188
     - 6.966.965.504
     - 51.599.303.684
     - 58.566.269.188
-  - - 109 Kab. Teho
+  - - '109'
+    - Kab. Teho
     - 23.401.917.326
     - 5.391.521.624
     - 18.010.395.702
     - 23.401.917.326
-  - - 110 Kota Jambi
+  - - '110'
+    - Kota Jambi
     - 62.351.931.035
     - 34.799.281.400
     - 27.552.649.635
     - 62.351.931.035
-  - - 111 Kota Sungai Penuh
+  - - '111'
+    - Kota Sungai Penuh
     - 9.485.385.289
     - 6.125.698.232
     - 3.339.687.057
     - 9.465,385.289
-  - - 112 Provinsi Sumatera Selatan
+  - - '112'
+    - Provinsi Sumatera Selatan
     - 618.638.614.053
     - 209.498.342.896
     - 409.140.271.157
     - 618.638.614.053
-  - - 113 Kab. Lahat
+  - - '113'
+    - Kab. Lahat
     - 115.659.079.940
     - 12.906.406.059
     - 102.752,673.881
     - 115.659.079.940
-  - - 114 Kab. Musi Banyuasin
+  - - '114'
+    - Kab. Musi Banyuasin
     - 701.940.644.992
     - 20.472.356.498
     - 681.468.288.494
     - 701.940.644.992
-  - - 115 Kab. Musi Rawas
+  - - '115'
+    - Kab. Musi Rawas
     - 152.607.425.687
     - 9.270.889.344
     - 143.336.536.343
     - 152.607.425.687
-  - - 116 Kab. Musi Rawas Utara
+  - - '116'
+    - Kab. Musi Rawas Utara
     - 22.603.577.407
     - 7.383.398.876
     - 15.220.178,531
     - 22.603.577.407
-  - - 117 |Kab. Muara Enim
+  - - '117'
+    - '|Kab. Muara Enim'
     - 376.916.500.950
     - 37.205.208.400
     - 339.711.292.550
@@ -15543,12 +15889,14 @@ tables:
   header: 1
   rows:
   - - No.
+    - '-'
     - Daerah
     - PAGU
     - PPh Perorangan
     - Realisasi PBB
     - Total
   - - ''
+    - ''
     - '2'
     - '3'
     - ''
@@ -15556,78 +15904,91 @@ tables:
     - 4+5
   - - '261'
     - Kab. Nganjuk
+    - ''
     - 28.835.914.247
     - 21.703.968.126
     - 7,131.946.121
     - 28.835.914.247
   - - '262'
     - Kab. Ngawi
+    - '-'
     - 29.138.642.256
     - 19.153.772.556
     - 9.984.869.700
     - 29.138.642.256
   - - '263'
     - Kab. Pacitan
+    - ''
     - 20.929.437.200
     - 16.771.790.869
     - 4.157.646.331
     - 20.929.437.200
   - - '264'
     - Kab. Pamekasan
+    - ''
     - 25.552.368.992
     - 18.036.502.976
     - 7.515.866.016
     - 25.552.368.992
   - - '265'
     - Kab. Pasuruan
+    - ''
     - 54.180.307.948
     - 47.418.734.254
     - 6.761.573.694
     - 54.180.307.948
   - - '266'
     - Kab. Ponoroga
+    - ''
     - 30.232.315.098
     - 21.546.079.247
     - 8.686.235.851
     - 30.232.315.098
   - - '267'
     - Kab, Probolinggo
+    - ''
     - 28.031.643.967
     - 20.570.515.561
     - 7.461.128.406
     - 28.031.643.967
   - - '268'
     - Kab. Sampang
+    - ''
     - 26.605.931.881
     - 14.777.188.908
     - 11.828.742.973
     - 26.605.931.881
   - - '269'
     - Kab. Sidoarjo
+    - ''
     - 122.440.690.036
     - 105.878.627.269
     - 16.562.062.767
     - 122.440.690.036
   - - '270'
     - Kab. Situbondo
+    - '-'
     - 24.895.690.949
     - 17.837.118.617
     - 6.858.572.332
     - 24.695.690.949
   - - '271'
     - Kab. Sumenep
+    - '-'
     - 30.367.547.001
     - 17.120.108.523
     - 13.247.438.478
     - 30.367.547.001
   - - '272'
     - Kab. Trenggalek
+    - ''
     - 23.752.716.353
     - 17.860.668.122
     - 5.892.048.231
     - 23.752.716.353
   - - '273'
     - Kab. Tuban
+    - ''
     - 74.836.068.629
     - 28.788.895.025
     - 46.047.173.604
@@ -16534,13 +16895,19 @@ tables:
 - page: 271
   first: 7
   last: 23
-  header: 1
+  header: 2
   rows:
   - - No.
     - Daerah
     - PAGU
+    - ''
+    - Realisasi
+    - ''
+  - - ''
+    - ''
+    - ''
     - PPh Perorangan
-    - Realisasi PBB
+    - PBB
     - Total
   - - '1'
     - '2'
@@ -17296,77 +17663,92 @@ tables:
   last: 23
   header: 1
   rows:
-  - - No. Daerah
+  - - No.
+    - Daerah
     - PAGU
     - PPh Perorangan
     - Realisasi PBB
     - Total
-  - - 1 2
+  - - '1'
+    - '2'
     - '3'
     - ''
     - '5'
     - 4+5
-  - - 482 Kab. Seram Bagian Barat
+  - - '482'
+    - Kab. Seram Bagian Barat
     - 7.310.034.905
     - 2.801.786.104
     - 4,508.248.801
     - 7.310.034.905
-  - - 483 Kab. Seram Bagian Timur
+  - - '483'
+    - Kab. Seram Bagian Timur
     - 23.223.506.022
     - 2.327.707.297
     - 20.895.798.725
     - 23.223.506.022
-  - - 484 Kəb. Maluku Barat Daya
+  - - '484'
+    - Kəb. Maluku Barat Daya
     - 11.403.973.355
     - 6.486.190.566
     - 4.917.782.788
     - 11.403.973.355
-  - - 485 Kab. Buru Selatan
+  - - '485'
+    - Kab. Buru Selatan
     - 6.292.789.366
     - 1.992.330.420
     - 4.300.458.946
     - 6.292.789.366
-  - - 486 Kab. Kepulauan Aru
+  - - '486'
+    - Kab. Kepulauan Aru
     - 7.432.116.763
     - 2.574,371.850
     - 4.857.744.913
     - 7.432.116.763
-  - - 487 Kota Tual
+  - - '487'
+    - Kota Tual
     - 5.689.100.234
     - 2.079.931.880
     - 3.609.168.354
     - 5.689.100.234
-  - - 488 Provinsi Maluku Utara
+  - - '488'
+    - Provinsi Maluku Utara
     - 40.609.857.945
     - 30.163.453.914
     - 10.446.404.031
     - 40.609.857.945
-  - - 489 Kab. Halmahera Tengah
+  - - '489'
+    - Kab. Halmahera Tengah
     - 7.162.493.144
     - 2.135.215.753
     - 5.027.277.391
     - 7.162.493.144
-  - - 480 Kab. Halmahera Barat
+  - - '480'
+    - Kab. Halmahera Barat
     - 6.893.961.964
     - 2.794.742.816
     - 4.099.219.148
     - 6.893.961.964
-  - - 491 Kota Ternate
+  - - '491'
+    - Kota Ternate
     - 17.286.412.409
     - 13.353.657.076
     - 3.932.755.333
     - 17.286.412.409
-  - - 492 Kab. Halmahera Timur
+  - - '492'
+    - Kab. Halmahera Timur
     - 12.139.130.316
     - 3.091.843.133
     - 9.047.287.183
     - 12.139.130.316
-  - - 493 Kota Tidore Kepulauan
+  - - '493'
+    - Kota Tidore Kepulauan
     - 8.643.686.934
     - 4.808.882.958
     - 3.834.803.976
     - 8.643.686.934
-  - - 494 |Kab. Kepulauan Sula
+  - - '494'
+    - '|Kab. Kepulauan Sula'
     - 6.659,529.126
     - 2.123.431.393
     - 4.536.097.733
@@ -18550,401 +18932,314 @@ tables:
     - Dasrah
     - Pagu
     - Realisasi
-  - - ''
-    - '-'
-    - ''
-    - ''
   - - '1'
     - '2'
     - '3'
     - ''
-  - - '225'
-    - Kab. Rembang
+  - - 225 Kab. Rembang
+    - ''
     - 29.927.595.266
     - 27.585.260.014
-  - - '226'
-    - Kab. Semarang
+  - - 226 Kab. Semarang
+    - ''
     - 9.224.224.375
     - 8.509.764.219
-  - - '227'
-    - Kab. Sragen
+  - - 227 Kab. Sragen
+    - ''
     - 7.011.925.183
     - 6.469.552.827
-  - - '228'
-    - Kab. Sukoharjo
+  - - 228 Kab. Sukoharjo
+    - ''
     - 7.027,094.572
     - 6.483.793.965
-  - - '229'
-    - Kab. Tegal
+  - - 229 Kab. Tegal
+    - ''
     - 7.485.479.790
     - 8.904.547.417
-  - - '230'
-    - Kab. Temanggung
+  - - 230 Kab. Temanggung
+    - ''
     - 31.104.159.154
     - 28.698.506.772
-  - - '231'
-    - Kab. Wonogiri
+  - - 231 Kab. Wonogiri
+    - ''
     - 8.684.757.402
     - 8.008.887.798
-  - - '232'
-    - Kab. Wonosobo
+  - - 232 Kab. Wonosobo
+    - ''
     - 12.894.088.165
     - 11.897.337.723
-  - - 233 Kota
-    - Magelang
+  - - '233'
+    - Kota Magelang
     - 6.556.824.036
     - 6.048.680.601
-  - - '234'
-    - Kota Pekalongan
+  - - 234 Kota Pekalongan
+    - ''
     - 7.103.935.039
     - 6.554,360.138
-  - - '235'
-    - Kota Salatiga
+  - - 235 Kota Salatiga
+    - ''
     - 6.699.456.036
     - 6.179.676.155
-  - - '236'
-    - Kota Semarang
+  - - 236 Kota Semarang
+    - ''
     - 8.907.105.479
     - 8.215.382.603
-  - - '237'
-    - Kota Surakarta
+  - - 237 Kota Surakarta
+    - ''
     - 7.061.651.328
     - 6.514.487.496
-  - - '238'
-    - Kota Tegal
+  - - 238 Kota Tegal
+    - ''
     - 6.479.374.518
     - 5.977.162.694
-  - - '239'
-    - Provinsi DI Yogyakarta
+  - - 239 Provinsi DI Yogyakarta
+    - ''
     - 3.889.725.912
     - 3.591.562.731
-  - - '240'
-    - Kab. Bantu!
+  - - 240 Kab. Bantu!
+    - ''
     - 3.954.819.963
     - 3.651.759.746
-  - - 241 Kab.
-    - Gunung Kidul
+  - - '241'
+    - Kab. Gunung Kidul
     - 1.474.105.275
     - 1.360.418.664
-  - - '242'
-    - Kab. Kulon Progo
+  - - 242 Kab. Kulon Progo
+    - ''
     - 972.430.744
     - 897.890.097
-  - - '243'
-    - Kab. Sleman
+  - - 243 Kab. Sleman
+    - ''
     - 1.690.510.753
     - 1.560.660.663
-  - - '244'
-    - Kota Yogyakarta
+  - - 244 Kota Yogyakarta
+    - ''
     - 984.156.382
     - 908.708.756
-  - - '245'
-    - Provinsi Jawa Timur
+  - - 245 Provinsi Jawa Timur
+    - ''
     - 540.994.216.135
     - 498.848.284.475
-  - - '246'
-    - Kab. Bangkalan
+  - - 246 Kab. Bangkalan
+    - ''
     - 17.581.348.189
     - 16.211.009.227
-  - - '247'
-    - Kab. Banyuwangi
+  - - 247 Kab. Banyuwangi
+    - ''
     - 18.864.654.005
     - 17.397.287.565
-  - - '248'
-    - Kab. Blitar
+  - - 248 Kab. Blitar
+    - ''
     - 19.679.388.654
     - 18.092.898.308
-  - - '249'
-    - Kab. Bojonegoro
+  - - 249 Kab. Bojonegoro
+    - ''
     - 50.187.665.799
     - 46.268.746.079
-  - - '250'
-    - Kab. Bondowoso
+  - - 250 Kab. Bondowoso
+    - ''
     - 33.937.954.349
     - 31.292.981.201
-  - - '251'
-    - Kab. Gresik
+  - - 251 Kab. Gresik
+    - ''
     - 17.347.492.004
     - 15.995.997.535
-  - - '252'
-    - Kab. Jember
+  - - 252 Kab. Jember
+    - ''
     - 52.154.502.171
     - 48.129.717.657
-  - - '253'
-    - Kab. Jombang
+  - - 253 Kab. Jombang
+    - ''
     - 42.244.088.524
     - 38.950.616.613
-  - - '254'
-    - Kab. Kediri
+  - - 254 Kab. Kediri
+    - ''
     - 38.835,182.131
     - 35.822.999.936
-  - - '255'
-    - Kab. Lamongan
+  - - 255 Kab. Lamongan
+    - ''
     - 39.513.835.418
     - 36.428.488.903
-  - - '256'
-    - Kab. Lumajang
+  - - 256 Kab. Lumajang
+    - ''
     - 23.511.443.753
     - 21.676.888.481
-  spans:
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+  spans: []
 - page: 317
   first: 7
   last: 40
-  header: 1
-  rows:
-  - - No.
-    - Daerah
-    - Pagu
-    - Realisasi
-  - - ''
-    - ''
-    - ''
-    - '-'
-  - - '1'
-    - ''
-    - '3'
-    - '4'
-  - - '289'
-    - Kab. Mempawah
-    - 5.228.810
-    - 4.268.012
-  - - '290'
-    - Kab. Sambas
-    - 5.228.810
-    - 4.268.012
-  - - 291 Kab.
-    - Sanggau
-    - 5.228.810
-    - 3.210.210
-  - - '292'
-    - Kab. Sintang
-    - 5.228.810
-    - 4.268.012
-  - - '293'
-    - Kota Pontianak
-    - 5.228.810
-    - 3.994.310
-  - - '294'
-    - Kota Singkawang
-    - 5.228.810
-    - 5.017.480
-  - - '295'
-    - Kab. Kayong Utara
-    - 5.228.810
-    - 3.994.310
-  - - '296'
-    - Kab. Kubu Raya
-    - 5.228.810
-    - 4.258.285
-  - - '297'
-    - Kab. Sekadau
-    - 5.228.810
-    - 3.752.154
-  - - '298'
-    - Kab. Melawi
-    - 5.228.810
-    - 5.017.480
-  - - '299'
-    - Provinsi Kalimantan Tengah
-    - 63.683.401
-    - 63.683.401
-  - - '300'
-    - Kab. Barito Selatan
-    - 5.789.429
-    - 5.789.429
-  - - '301'
-    - Kab. Barito Utara
-    - '-'
-    - '-'
-  - - '302'
-    - Kab. Kapuas
-    - 2.894.714
-    - 2.894.714
-  - - '303'
-    - Kab. Kotawaringin Barat
-    - 23.307.051
-    - 23.307.051
-  - - '304'
-    - Kab. Kotawaringin Timur
-    - 5.976.154
-    - 5.976.154
-  - - '305'
-    - Kota Palangkaraya
-    - 5.789.429
-    - 5.789.429
-  - - '306'
-    - Kab. Barito Timur
-    - '-'
-    - ''
-  - - '307'
-    - Kab. Murung Raya
-    - 5.789.429
-    - 5.789.429
-  - - '308'
-    - Kab. Pulang Pisau
-    - 27.814.077
-    - 27.814.077
-  - - '309'
-    - Kab. Gunung Mas
-    - 5.789.429
-    - 5.789.429
-  - - '310'
-    - Kab. Lamandau
-    - '-'
-    - ''
-  - - '311'
-    - Kab. Sukamara
-    - 5.789.429
-    - 5.789.429
-  - - '312'
-    - Kab. Katingan
-    - 1.447.357
-    - 1.447.357
-  - - '313'
-    - Kab. Seruyan
-    - '-'
-    - '-'
-  - - '314'
-    - Provinsi Kalimantan Selatan
-    - '288.000'
-    - '147.100'
-  - - '315'
-    - Kab. Banjar
-    - '55.000'
-    - '27.900'
-  - - '316'
-    - Kab. Barito Kuala
-    - '23.000'
-    - '11.700'
-  - - '317'
-    - Kab. Hulu Sungai Selatan
-    - '23.000'
-    - '11.700'
-  - - '318'
-    - Kab. Hulu Sungai Tengah
-    - '23.000'
-    - '11.700'
-  - - '319'
-    - '|Kab. Hulu Sungai Utara'
-    - '23.000'
-    - '11.700'
-  - - '320'
-    - Kab. Kotabaru
-    - '23.000'
-    - '11.700'
-  spans: []
-- page: 324
-  first: 7
-  last: 39
   header: 0
   rows:
   - - No. Daerah
     - Pagu
+    - ''
     - Realisasi
-  - - '2'
+    - ''
+  - - '1'
     - '3'
+    - ''
     - '4'
-  - - 513 Kab. Keerom
-    - '-'
     - ''
-  - - 514 Kab. Yahukimo
+  - - 289 Kab. Mempawah
     - ''
+    - 5.228.810
     - ''
-  - - 515 Kab. Pegunungan Bintang
-    - '-'
+    - 4.268.012
+  - - 290 Kab. Sambas
     - ''
-  - - 516 Kab. Tolikara
+    - 5.228.810
     - ''
+    - 4.268.012
+  - - 291 Kab. Sanggau
     - ''
-  - - 517 Kab. Boven Digoe!
+    - 5.228.810
     - ''
-    - '-'
-  - - 518 Kab. Mappi
+    - 3.210.210
+  - - 292 Kab. Sintang
     - ''
+    - 5.228.810
     - ''
-  - - 519 Kab. Asmat
+    - 4.268.012
+  - - 293 Kota Pontianak
     - ''
+    - 5.228.810
     - ''
-  - - 520 Kab. Waropen
+    - 3.994.310
+  - - 294 Kota Singkawang
     - ''
+    - 5.228.810
     - ''
-  - - 521 Kab. Mamberamo Raya
+    - 5.017.480
+  - - 295 Kab. Kayong Utara
     - ''
-    - '-'
-  - - 522 Kab. Mamberamo Tengah
+    - 5.228.810
     - ''
+    - 3.994.310
+  - - 296 Kab. Kubu Raya
     - ''
-  - - 523 Kab. Nduga
+    - 5.228.810
     - ''
+    - 4.258.285
+  - - 297 Kab. Sekadau
     - ''
-  - - 524 Kab. Dogiyai
+    - 5.228.810
     - ''
+    - 3.752.154
+  - - 298 Kab. Melawi
     - ''
-  - - 525 Kab. Intan Jaya
+    - 5.228.810
     - ''
+    - 5.017.480
+  - - 299 Provinsi Kalimantan Tengah
     - ''
-  - - 526 Kab. Puncak
+    - 63.683.401
     - ''
+    - 63.683.401
+  - - 300 Kab. Barito Selatan
     - ''
-  - - 527 Kab. Deiyai
+    - 5.789.429
     - ''
-    - ''
-  - - 528 Kab. Supiori
-    - ''
-    - ''
-  - - 529 Provinsi Papua Barat
-    - ''
-    - ''
-  - - 530 Kab. Sorong
-    - ''
-    - ''
-  - - 531 Kab. Manokwari
-    - ''
-    - '-'
-  - - 532 Kab. Manokwari Selatan
-    - ''
-    - ''
-  - - 533 Kab. Fak Fak
-    - ''
-    - ''
-  - - 534 Kota Sorong
-    - ''
-    - ''
-  - - 535 Kab. Pegunungan Arfak
-    - ''
-    - ''
-  - - 536 Kab. Sorong Selatan
-    - ''
-    - ''
-  - - 537 Kab. Raja Ampat
-    - ''
-    - ''
-  - - 538 Kab. Teluk Bintuni
-    - ''
-    - ''
-  - - 539 Kab. Teluk Wondama
-    - ''
-    - ''
-  - - 540 Kab. Tambrauw
+    - 5.789.429
+  - - 301 Kab. Barito Utara
     - ''
     - '-'
-  - - 541 Kab. Maybrat
     - ''
     - ''
-  - - 542 Kab. Kaimana
+  - - 302 Kab. Kapuas
+    - ''
+    - 2.894.714
+    - ''
+    - 2.894.714
+  - - 303 Kab. Kotawaringin Barat
+    - ''
+    - 23.307.051
+    - ''
+    - 23.307.051
+  - - 304 Kab. Kotawaringin Timur
+    - ''
+    - 5.976.154
+    - ''
+    - 5.976.154
+  - - 305 Kota Palangkaraya
+    - ''
+    - 5.789.429
+    - ''
+    - 5.789.429
+  - - 306 Kab. Barito Timur
+    - ''
+    - '-'
     - ''
     - ''
-  - - JUMLAH
-    - 3.391.311.758.299
-    - 3.124.018.679.699
+  - - 307 Kab. Murung Raya
+    - ''
+    - 5.789.429
+    - ''
+    - 5.789.429
+  - - 308 Kab. Pulang Pisau
+    - ''
+    - 27.814.077
+    - ''
+    - 27.814.077
+  - - 309 Kab. Gunung Mas
+    - ''
+    - 5.789.429
+    - ''
+    - 5.789.429
+  - - 310 Kab. Lamandau
+    - ''
+    - ''
+    - ''
+    - ''
+  - - 311 Kab. Sukamara
+    - ''
+    - 5.789.429
+    - ''
+    - 5.789.429
+  - - 312 Kab. Katingan
+    - ''
+    - 1.447.357
+    - ''
+    - 1.447.357
+  - - 313 Kab. Seruyan
+    - ''
+    - '-'
+    - ''
+    - '-'
+  - - 314 Provinsi Kalimantan Selatan
+    - ''
+    - '288.000'
+    - ''
+    - '147.100'
+  - - 315 Kab. Banjar
+    - ''
+    - '55.000'
+    - ''
+    - '27.900'
+  - - 316 Kab. Barito Kuala
+    - ''
+    - '23.000'
+    - ''
+    - '11.700'
+  - - 317 Kab. Hulu Sungai Selatan
+    - ''
+    - '23.000'
+    - ''
+    - '11.700'
+  - - 318 Kab. Hulu Sungai Tengah
+    - ''
+    - '23.000'
+    - ''
+    - '11.700'
+  - - 319 |Kab. Hulu Sungai Utara
+    - ''
+    - '23.000'
+    - ''
+    - '11.700'
+  - - 320 Kab. Kotabaru
+    - ''
+    - '23.000'
+    - ''
+    - '11.700'
   spans: []
 - page: 336
   first: 7
@@ -19002,20 +19297,30 @@ tables:
   - - No Klaster| Sub Klaster
     - Alokasi (Rp)
     - DIPA (Rp)
-    - KLI BA BUN Realisasi (Rp) Terkait Pelaksana (CalK LKPP) Program PEN
+    - Realisasi (Rp) (CalK LKPP)
+    - KLI BA BUN Terkait Pelaksana
+  - - ''
+    - ''
+    - ''
+    - ''
+    - Program PEN
   - - 1 Perlindungan Sosial
     - 230.200.000.000.000
     - 230.031.454.878.153
     - 216.587.101.593.829
+    - ''
   - - '- Program Keluarga Harapan (PKH)'
     - 41.970.000.000.000
     - 41.973,586.000.000
     - 41.940.368.869.358
+    - ''
   - - a. PKH
     - ''
     - 36.713,986.000.D00
     - 36.683.018.869.358
+    - ''
   - - ''
+    - ''
     - ''
     - ''
     - Kemensos
@@ -19023,19 +19328,24 @@ tables:
     - ''
     - 4.505.850.000.000
     - 4.505.850.000.000
+    - ''
   - - c. Biaya Distribusi Bansos beras bagi penerima PKH
     - ''
     - 753.750.000.000
     - 751.500.000.000,
+    - ''
   - - '- Sembako (BNPT)'
     - 46.200.000.000.000
     - 42.609.011.689.480
     - 43.888.985.603.016
+    - ''
   - - a. Sembako (BPNT)
     - ''
     - 42.590.761.689.480
     - 39.376.633.472.066
+    - ''
   - - ''
+    - ''
     - ''
     - ''
     - Kemensos
@@ -19043,34 +19353,42 @@ tables:
     - ''
     - 18.250.000.000
     - 12.462.850.950
+    - ''
   - - c. Bansos Tunai (BST) bagi penerima sembako non PKH
     - ''
     - 4.499.889.280.000
     - 4.499.889.280.000
+    - ''
   - - '- Paket Sembako Jabodetabek'
     - 7.000.000.000.000
     - 7.100.874.000.000
     - 7.094.322.604.917
+    - ''
   - - a. Paket Sambako
     - ''
     - 6.732.786.600.000
-    - 6.726.251.483.944 Kemensos
+    - 6.726.251.483.944
+    - Kemensos
   - - b. Biaya Kirim Paket Sembako
     - ''
     - 368.087.400.000
     - 368.071.120.973
+    - ''
   - - • Bansos Tunai (BST) Non Jabodetabek
     - 33.610.000.000.000
     - 33.067.963.599.673
     - 32.603.359.599.673
+    - ''
   - - a. Bansos Tunai (BST)
     - ''
     - 32.139.126.000.000
-    - 31.674.522.000.000 Kemensos
+    - 31.674.522.000.000
+    - Kemensos
   - - '| b. Biaya Distribusi Bansos Tunai (BST)'
     - ''
     - '928.837.599.673 '
     - 928.837.599.673
+    - ''
   spans: []
 - page: 353
   first: 7
@@ -19407,64 +19725,88 @@ tables:
   rows:
   - - No Klaster| Sub Klaster Alokasi (Rp)
     - DIPA (Rp)
-    - KL/ BA BUN Realisasi (Rp) Terkait Pelaksana (CaLK LKPP) Program PEN
+    - Realisasi (Rp) (CaLK LKPP)
+    - KL/ BA BUN Terkait Pelaksana
+  - - ''
+    - ''
+    - ''
+    - Program PEN
   - - a. Kemenag
     - 2.646.511.473.000
     - 2.653.932.732.310
+    - ''
   - - '- Bantuan Ops. Pendidikan & Bantuan Pembelajaran Daring Pesantren'
     - 2.603.315.000.000
-    - 2.613.814.929.000 Kemenag
+    - 2.613.814.929.000
+    - Kemenag
   - - '- Sertifikasi Daí dan Bantuan Ormas Keagamaan'
     - 43.196.473.000
     - 40.117.803.310
+    - ''
   - - b. KemenPUPR
     - 1.803.891.153.000
     - 1.663.728.571.253
+    - ''
   - - • Dukungan pembalian produk rakyat/UMKM
     - 1.363.581.763.000
     - 1.342.102.155.257
+    - ''
   - - ''
+    - ''
     - ''
     - Kemen PUPR
   - - • Dukungan Prioritas Nasional
     - 254.739.517.000
     - 137.773.841.044
+    - ''
   - - • Dukungan utk Food Estate dan Kawasan Industri
     - 185.369.873.000
     - 183.852.574.952
+    - ''
   - - c. Kamenaker
     - 533.048.515.000
     - 531.784.194.630
+    - ''
   - - ''
+    - ''
     - ''
     - Kemenaker
   - - • Darmpak Covid Bidang Naker
     - ''
     - 531.784.194.630
+    - ''
   - - d. BKPM
     - 84.902.904.000
     - 83.916.739.373
+    - ''
   - - ''
+    - ''
     - ''
     - BKPM
   - - '- Peta investasi Proyek Prioritas Strategis'
     - ''
     - 83.916.739.373
+    - ''
   - - e. Kementan
     - 1.521.644.541.000
     - 1.330.461.286.108
+    - ''
   - - '- Swasembada Gula'
     - 137.387.173.000
     - 92.988.110.300
+    - ''
   - - ''
+    - ''
     - ''
     - Kementan
   - - '- Antisipasi kekurangan pangan akibat covid-19.'
     - 1.260.040.868.000
     - 1.115.502.611.608
+    - ''
   - - '- Rehabilitasi Jaringan Irigasi Tersier dan Perbaikan Jalan Usaha Tani (JUT)'
     - 124.216.500.000
     - 121.970.564.200
+    - ''
   spans: []
 - page: 357
   first: 7
@@ -20057,9 +20399,10 @@ tables:
 - page: 371
   first: 6
   last: 34
-  header: 3
+  header: 2
   rows:
   - - ''
+    - ''
     - ''
     - KAŠ DI BENDAHARA PENGELUARAN
     - ''
@@ -20068,7 +20411,8 @@ tables:
     - KAS LAIMNYA DAN SETARA KAS
     - ''
   - - '0.'
-    - BA KEMENTERAN NEGABANLEMBAGA
+    - BA
+    - KEMENTERAN NEGABANLEMBAGA
     - 31 Besember 2020
     - 31 Desember 2019
     - 31 Dezember 2020
@@ -20076,6 +20420,7 @@ tables:
     - 31 Desember 2020
     - 31 Dasember 2019
   - - '-'
+    - '-'
     - ''
     - Audited
     - Audited
@@ -20084,7 +20429,8 @@ tables:
     - Audited
     - Audited
   - - '46'
-    - 087 KEMENTERIAN DESA. PEMBANGUNAN DAERAH TERTINGGAL DAN TRANSMIGRASI
+    - 087
+    - KEMENTERIAN DESA. PEMBANGUNAN DAERAH TERTINGGAL DAN TRANSMIGRASI
     - ''
     - '500.000'
     - ''
@@ -20092,7 +20438,8 @@ tables:
     - 219 087,387
     - 1.178.000
   - - '47'
-    - 068 BAGAN KEPENDUDUKAN DAN KELUARGA BERENCANA NASIONAL
+    - 068
+    - BAGAN KEPENDUDUKAN DAN KELUARGA BERENCANA NASIONAL
     - '-'
     - ''
     - ''
@@ -20100,7 +20447,8 @@ tables:
     - 114.807,412
     - 170.275 490
   - - '48'
-    - 074 XOMISI NASIONAL HAK ASASI MANUSIA
+    - '074'
+    - XOMISI NASIONAL HAK ASASI MANUSIA
     - ''
     - ''
     - '-'
@@ -20108,7 +20456,8 @@ tables:
     - 4.126.952 986
     - 3.439.915 392
   - - '49'
-    - 075 |RADAN METEORCLOGI, KUMATOLOGI, DAN GEOFISIKA
+    - '075'
+    - '|RADAN METEORCLOGI, KUMATOLOGI, DAN GEOFISIKA'
     - 385.363.300
     - 3.337.00
     - '-'
@@ -20116,7 +20465,8 @@ tables:
     - 8.881.622
     - 3,780.165
   - - '50'
-    - 078 |KOMISI PEMILIHAN UMUM
+    - 078
+    - '|KOMISI PEMILIHAN UMUM'
     - 411.849.034
     - 1.149.243.313
     - ''
@@ -20124,7 +20474,8 @@ tables:
     - 2.179.138.992.023
     - 366.268.764.461
   - - '51'
-    - 077 MAHKAMAH KONSTITUSI
+    - '077'
+    - MAHKAMAH KONSTITUSI
     - ''
     - ''
     - ''
@@ -20132,7 +20483,8 @@ tables:
     - 13 073.774
     - 101 921.980
   - - '52'
-    - 078 PUSAT PELAPORAN DAN ANALISIS TRANSAKSI KEUANGAN
+    - 078
+    - PUSAT PELAPORAN DAN ANALISIS TRANSAKSI KEUANGAN
     - ''
     - 16 777 287
     - ''
@@ -20140,7 +20492,8 @@ tables:
     - ''
     - ''
   - - '53'
-    - 079 LEMBAGA ILMU PENGETAHUAN MOONESIA
+    - 079
+    - LEMBAGA ILMU PENGETAHUAN MOONESIA
     - ''
     - 2.642.352
     - ''
@@ -20148,7 +20501,8 @@ tables:
     - 29.096.417.181
     - 899.375.091
   - - '54'
-    - 080 BADAN TENAGA NUKLR MASIONAL
+    - 080
+    - BADAN TENAGA NUKLR MASIONAL
     - 199 420 426
     - ''
     - ''
@@ -20156,7 +20510,8 @@ tables:
     - 1.860,042.957
     - 522 968,861
   - - '55'
-    - 081 |BADAN PENGKAJIAN DAN PEMERAPAN TEKNOLOGI
+    - 081
+    - '|BADAN PENGKAJIAN DAN PEMERAPAN TEKNOLOGI'
     - 13.016 884
     - 814 521.772
     - 462.913 075
@@ -20164,7 +20519,8 @@ tables:
     - 14 935 337.281
     - 2 489 073.382
   - - '56'
-    - 082 LEMBAGA PENERBANGAN OAN ANTARIKSA NASIONAL
+    - 082
+    - LEMBAGA PENERBANGAN OAN ANTARIKSA NASIONAL
     - ''
     - ''
     - ''
@@ -20172,7 +20528,8 @@ tables:
     - 26.145.558 048
     - 1.772 240
   - - '57'
-    - 083 BAOAN WFORMASI GEOSPASIAL
+    - 083
+    - BAOAN WFORMASI GEOSPASIAL
     - '-'
     - '-'
     - ''
@@ -20180,7 +20537,8 @@ tables:
     - 80.932.826
     - 139.085.359
   - - '56'
-    - 084 BADAN STANDARISASI NASIONAL
+    - 084
+    - BADAN STANDARISASI NASIONAL
     - '-'
     - '-'
     - ''
@@ -20188,7 +20546,8 @@ tables:
     - ''
     - ''
   - - '59'
-    - 085 EADAN PENGAWAS TENAGA NUKLIR
+    - 085
+    - EADAN PENGAWAS TENAGA NUKLIR
     - ''
     - ''
     - ''
@@ -20196,7 +20555,8 @@ tables:
     - ''
     - ''
   - - '60'
-    - 086 LEMBAGA ADMNNISTRASI NEGARA
+    - 086
+    - LEMBAGA ADMNNISTRASI NEGARA
     - ''
     - ''
     - ''
@@ -20204,7 +20564,8 @@ tables:
     - ''
     - 18.792.786
   - - '61'
-    - 087 ARSIP NASIONAL REPUBLIK INDONESIA
+    - 087
+    - ARSIP NASIONAL REPUBLIK INDONESIA
     - ''
     - 2,720.000
     - '-'
@@ -20212,7 +20573,8 @@ tables:
     - ''
     - ''
   - - '62'
-    - 088 BADAN KEPEGAWAIAN NEGARA
+    - 088
+    - BADAN KEPEGAWAIAN NEGARA
     - 2.205.725
     - ''
     - '-'
@@ -20220,7 +20582,8 @@ tables:
     - 4.071.600
     - 44.019.000
   - - '63'
-    - 089 BACAN PENGAWASAN KEUANGAN DAN PEMBANGUNAN
+    - 089
+    - BACAN PENGAWASAN KEUANGAN DAN PEMBANGUNAN
     - ''
     - 111 982.741
     - ''
@@ -20228,7 +20591,8 @@ tables:
     - ''
     - '200.650'
   - - '84'
-    - 090 KEMENTERIAN PERUAGANGAN
+    - 090
+    - KEMENTERIAN PERUAGANGAN
     - 8,904.250.259
     - 7.139.338,465
     - 1.395.411.780
@@ -20236,7 +20600,8 @@ tables:
     - 511.571.588
     - 738,698 927
   - - '65'
-    - 092 KEMENTERIAN PEMUDA DAN CLAH RAGA
+    - 092
+    - KEMENTERIAN PEMUDA DAN CLAH RAGA
     - 134.909 200
     - 7.611.000
     - 2.082.163
@@ -20244,7 +20609,8 @@ tables:
     - 303 808.686
     - 2,873.893 828
   - - '66'
-    - 293 KOMNSI PEMBERANTASAN KORUPSI
+    - '293'
+    - KOMNSI PEMBERANTASAN KORUPSI
     - 302 117.588
     - ''
     - '0'
@@ -20252,7 +20618,8 @@ tables:
     - '90767076881'
     - 29.125.942.979
   - - '67'
-    - 095 DEWAN PERWAKILAN DAERAH
+    - 095
+    - DEWAN PERWAKILAN DAERAH
     - ''
     - 2.607.730.318
     - '-'
@@ -20260,7 +20627,8 @@ tables:
     - 4.532.662.246
     - 7.683.851.598
   - - '68'
-    - 100 KDMISI YUDISIAL
+    - '100'
+    - KDMISI YUDISIAL
     - ''
     - ''
     - ''
@@ -20268,7 +20636,8 @@ tables:
     - ''
     - 4.266.989
   - - '69'
-    - 103 BADAN NASIONAL PENANGGUNANGAN BENCANA
+    - '103'
+    - BADAN NASIONAL PENANGGUNANGAN BENCANA
     - 481.036.991.370
     - ''
     - ''
@@ -20276,7 +20645,8 @@ tables:
     - 92.462.532.750
     - 27.509.790.021
   - - '70'
-    - 104 BADAN MASTONAL PENEMPATAN DAN PERLINDUNGAN TENAGA KERJA INDONESIA
+    - '104'
+    - BADAN MASTONAL PENEMPATAN DAN PERLINDUNGAN TENAGA KERJA INDONESIA
     - 284.513.200
     - ''
     - '411.825'
@@ -20284,7 +20654,8 @@ tables:
     - ''
     - ''
   - - '21'
-    - 106 |LEMSAGA KEBUJAKAN PENGADAAN BARANG/JASA PEMERINTAH
+    - '106'
+    - '|LEMSAGA KEBUJAKAN PENGADAAN BARANG/JASA PEMERINTAH'
     - ''
     - ''
     - ''
@@ -20293,15 +20664,15 @@ tables:
     - ''
   spans:
   - row: 0
-    col: 2
+    col: 3
     rows: 1
     cols: 2
   - row: 0
-    col: 4
+    col: 5
     rows: 1
     cols: 2
   - row: 0
-    col: 6
+    col: 7
     rows: 1
     cols: 2
 - page: 378
@@ -20309,21 +20680,24 @@ tables:
   last: 29
   header: 0
   rows:
-  - - ''
+  - - '-'
+    - '-'
     - ''
     - ''
     - '-'
     - ''
     - ''
     - (Delam Rupiah)
-  - - ''
+  - - '-'
+    - '-'
     - BELANJA DIBAYAR DI MUKA
     - ''
     - ''
     - UANG MUKA BELANJA
     - PENDAPATAM YANG MASIH HARUS DITERIMA
     - ''
-  - - No. A KEMENTERIAR NEGARAILEMBAGA
+  - - No.
+    - A KEMENTERIAR NEGARAILEMBAGA
     - 31 DESEMBER 2020
     - 31 DESEMBER 2019
     - 31 DESEMBER 2020
@@ -20331,90 +20705,103 @@ tables:
     - 31 DESEMBER 2020
     - 31 DESEMBER 2019
   - - ''
+    - ''
     - (Audited)
     - (Audited)
     - (Audited)
     - (Audited)
     - (Audited)
     - (Audited)
-  - - 76 111 BADAN NASIONAL PENGELOLA PERBATASAN
+  - - '76'
+    - 111 BADAN NASIONAL PENGELOLA PERBATASAN
     - ''
     - ''
     - ''
     - ''
     - ''
     - '-'
-  - - 77 112 BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS & PELABUHAN BERAS BATAM
+  - - '77'
+    - 112 BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS & PELABUHAN BERAS BATAM
     - ''
     - ''
     - ''
     - ''
     - 27.736.730.919
     - 30.206.210.977
-  - - 78 113 BADAN NASIONAL PENANEGULANGAN TERORISME
+  - - '78'
+    - 113 BADAN NASIONAL PENANEGULANGAN TERORISME
     - 216.682,354
     - ''
     - ''
     - ''
     - ''
     - ''
-  - - 79 114 SEKRETARIAT KABINET
+  - - '79'
+    - 114 SEKRETARIAT KABINET
     - ''
     - ''
     - ''
     - ''
     - ''
     - ''
-  - - 80 115 BADAN PENGAWAS PEMILU
+  - - '80'
+    - 115 BADAN PENGAWAS PEMILU
     - 6.801.089.845
     - 144,827.210.119
     - 1.139.100.000
     - ''
     - ''
     - ''
-  - - 81 116 LEMBAGA PENYIARAN PUBLIK RRI
+  - - '81'
+    - 116 LEMBAGA PENYIARAN PUBLIK RRI
     - ''
     - 79 311 444
     - ''
     - ''
     - ''
     - ''
-  - - 82 117 LEMBAGA PENYIARAN PUBLIK TVRI
+  - - '82'
+    - 117 LEMBAGA PENYIARAN PUBLIK TVRI
     - 151.350.000
     - '-'
     - ''
     - ''
     - ''
     - ''
-  - - 83 118 BADAN PENGUSAHAAN KAWASAN PERDAGAKGAN BEBAS DAN PELABUHAN BEBAS SABAMG
+  - - '83'
+    - 118 BADAN PENGUSAHAAN KAWASAN PERDAGAKGAN BEBAS DAN PELABUHAN BEBAS SABAMG
     - ''
     - ''
     - ''
     - ''
     - ''
     - ''
-  - - 64 119 BACAN KEAMANAN LAUT
+  - - '64'
+    - 119 BACAN KEAMANAN LAUT
     - 107.083.006.978
     - 95.123.449.077
     - ''
     - ''
     - ''
     - ''
-  - - 85. 120 |KEMENTERIAN KOORDINATOR BIDANG KEMARITIMAN
+  - - '85.'
+    - 120 |KEMENTERIAN KOORDINATOR BIDANG KEMARITIMAN
     - ''
     - ''
     - ''
     - ''
     - ''
     - ''
-  - - 86 121 IBADAN EKONOMI KREATIF
+  - - '86'
+    - 121 IBADAN EKONOMI KREATIF
     - ''
     - 5.226.680.846
     - ''
     - ''
     - ''
     - ''
-  - - 87 122 BADAN PEMBINAAN IDEDLOGI PANCASILA
+  - - '87'
+    - 122 BADAN PEMBINAAN IDEDLOGI PANCASILA
     - 18.386.663
     - 3.333.746.667
     - ''
@@ -20422,41 +20809,47 @@ tables:
     - '-'
     - ''
   - - JUMLAH PAOA K/L
+    - ''
     - 10.046.042.502.461
     - 10.459.108.928.890
     - 24.358.362.515.650
     - 24.512.477.796.562
     - 3.873.433.233.292
     - 3.028.979.606.205
-  - - 88, 999 01 PENGELOLAAN UTANG
+  - - 88,
+    - 999 01 PENGELOLAAN UTANG
     - ''
     - ''
     - ''
     - ''
     - ''
     - ''
-  - - 89 999.02 PENGELOLAAN HIBAH
+  - - '89'
+    - 999.02 PENGELOLAAN HIBAH
     - ''
     - ''
     - ''
     - ''
     - ''
     - ''
-  - - 90 999 03 INVESTASI PEMERINTAH
+  - - '90'
+    - 999 03 INVESTASI PEMERINTAH
     - ''
     - ''
     - ''
     - ''
     - ''
     - ''
-  - - 91 999.04 PENERUSAN PINJAMAN
+  - - '91'
+    - 999.04 PENERUSAN PINJAMAN
     - ''
     - ''
     - ''
     - ''
     - ''
     - ''
-  - - 92 B99.0S TRANSFER KE DAERAH
+  - - '92'
+    - B99.0S TRANSFER KE DAERAH
     - ''
     - ''
     - ''
@@ -20465,11 +20858,11 @@ tables:
     - ''
   spans:
   - row: 1
-    col: 1
+    col: 2
     rows: 1
     cols: 2
   - row: 1
-    col: 5
+    col: 6
     rows: 1
     cols: 2
 - page: 379
@@ -21334,7 +21727,8 @@ tables:
   header: 1
   rows:
   - - No.
-    - BA KEMENTERIAN SEGARAILEMBAGA -
+    - BA
+    - KEMENTERIAN SEGARAILEMBAGA -
     - BRUTO
     - 31 DESEMBER 2020 (Audited) PENYISIBAN
     - NETTO
@@ -21342,7 +21736,8 @@ tables:
     - 31 DESEMBER 2019 (Auuited) PENYISIMAN
     - (dalam Bupiah) NETTO
   - - '37'
-    - 055 KEMENTERIAN PPNIBAPPENAS
+    - '055'
+    - KEMENTERIAN PPNIBAPPENAS
     - 542.701.763
     - (2.628.360)
     - 540.073.403
@@ -21350,7 +21745,8 @@ tables:
     - ''
     - ''
   - - '38'
-    - KEMENTERIAN AGRARIA DAN TATA RUANGIBADAN PERTANAHAN 056 NASIONAL
+    - '056'
+    - KEMENTERIAN AGRARIA DAN TATA RUANGIBADAN PERTANAHAN NASIONAL
     - 2.851.725.197
     - (2.579.193.928||
     - 372.531.269
@@ -21358,7 +21754,8 @@ tables:
     - (2.420.943.359),
     - 587.550.816
   - - '39'
-    - 057 PERPUSTAKRAN WASIONAL REPUBLIK INOONESIA
+    - '057'
+    - PERPUSTAKRAN WASIONAL REPUBLIK INOONESIA
     - ''
     - ''
     - ''
@@ -21366,7 +21763,8 @@ tables:
     - ''
     - ''
   - - '40'
-    - 059 KEMENTERIAN KOMUNIKASI DAN INFORMATIKA
+    - 059
+    - KEMENTERIAN KOMUNIKASI DAN INFORMATIKA
     - 1.660.011.687.564
     - (1.465.350.501.382)
     - 194.661.186,182,
@@ -21374,7 +21772,8 @@ tables:
     - (1.363.499.875.646)
     - 116,811.357.535
   - - '41'
-    - 060 KEPOLISIAN NEGARA REPUBLIK INDONESIA
+    - '060'
+    - KEPOLISIAN NEGARA REPUBLIK INDONESIA
     - 2.366,229.950
     - (11.831.150)
     - 2.354.398.800
@@ -21382,7 +21781,8 @@ tables:
     - (37.821.032)
     - 2.363.161.299
   - - '42'
-    - 063 BADAN PENGAWAS OBAT DAN MAKANAN
+    - '063'
+    - BADAN PENGAWAS OBAT DAN MAKANAN
     - 1.832.806.942
     - (9.164.035)
     - 1.823.642.907 !
@@ -21390,7 +21790,8 @@ tables:
     - (71.498.411)
     - 14.226.183.622
   - - '43'
-    - 064 LEMBAGA KETAHANAN NASIOMAI
+    - '064'
+    - LEMBAGA KETAHANAN NASIOMAI
     - ''
     - ''
     - ''
@@ -21398,7 +21799,8 @@ tables:
     - ''
     - ''
   - - '44'
-    - 085 BADAN KOCRDINASI PENANAMAN MODAL
+    - 085
+    - BADAN KOCRDINASI PENANAMAN MODAL
     - 10.583.334,368
     - ''
     - 10.583.334.368
@@ -21406,7 +21808,8 @@ tables:
     - ''
     - 15.304.508
   - - '45'
-    - 086 BADAN NARKUTIKA NASIONAL
+    - 086
+    - BADAN NARKUTIKA NASIONAL
     - 122,189.407
     - 1610,948)
     - 121.578.459
@@ -21414,7 +21817,8 @@ tables:
     - (2.678.938)
     - 533.106.287
   - - '46'
-    - KEMENTERIAN DESA, PEMBANGUNAN DAERAH TERTINGGAL DAN 067 TRANSMIGRASI
+    - '067'
+    - KEMENTERIAN DESA, PEMBANGUNAN DAERAH TERTINGGAL DAN TRANSMIGRASI
     - 1.381.596.736
     - (56.448.233)
     - 1.325.148.503
@@ -21422,7 +21826,8 @@ tables:
     - (2.522.535)
     - $48.513.913
   - - '47'
-    - 088 BADAN KEPENOUDUKAN DAN KELUARGA BERENCANA NASIONAL
+    - 088
+    - BADAN KEPENOUDUKAN DAN KELUARGA BERENCANA NASIONAL
     - 473.800.369
     - (2.369.002)
     - 471.431.367
@@ -21430,7 +21835,8 @@ tables:
     - (5.847.528),
     - 1.163.258.647|
   - - '48'
-    - 074 KOMISI NASIONAL HAK ASASI MANUSIA
+    - '074'
+    - KOMISI NASIONAL HAK ASASI MANUSIA
     - ''
     - ''
     - ''
@@ -21438,7 +21844,8 @@ tables:
     - ''
     - 5.725 000 |
   - - '48'
-    - 075 BADAN METEOROLOGI, KLIMATOLOGI, DAN GEOFISIKA
+    - '075'
+    - BADAN METEOROLOGI, KLIMATOLOGI, DAN GEOFISIKA
     - 3.017.709.463
     - (15.088.547)
     - 3.002.620.916
@@ -21446,7 +21853,8 @@ tables:
     - (21.778.058)
     - 4.333,833,533 1
   - - '50'
-    - 076 KOMISI PEMAILIHAN UMUM
+    - '076'
+    - KOMISI PEMAILIHAN UMUM
     - ''
     - ''
     - ''
@@ -21454,7 +21862,8 @@ tables:
     - ''
     - ''
   - - '51'
-    - 077 |MAHKAMAH KONSTITUSI
+    - '077'
+    - '|MAHKAMAH KONSTITUSI'
     - 248.330.625
     - (1.241.652)
     - 247.088.973
@@ -21462,7 +21871,8 @@ tables:
     - (257.365)
     - 51.215.597
   - - '52'
-    - 078 PUSAT PELAPORAN DAN ANALISIS TRANSAKSI KEUANGAN
+    - 078
+    - PUSAT PELAPORAN DAN ANALISIS TRANSAKSI KEUANGAN
     - ''
     - ''
     - ''
@@ -21470,7 +21880,8 @@ tables:
     - ''
     - ''
   - - '53'
-    - 079 İLEMBAGA ILMU PENGETARUAM INDOMESIA
+    - 079
+    - İLEMBAGA ILMU PENGETARUAM INDOMESIA
     - €.768.081.825
     - (3.890.319.956)
     - 2.877.761 869
@@ -21484,7 +21895,8 @@ tables:
   header: 1
   rows:
   - - No.
-    - BA KEMENTERIAN NEGARAILEMBAGA
+    - BA
+    - KEMENTERIAN NEGARAILEMBAGA
     - BRUTO
     - 31 DESEMBER 2020 (Auditod) PENYISIMAN
     - WETTO
@@ -21492,7 +21904,8 @@ tables:
     - 31 DESEMBER 2019 (Audited) PENYISIHAN
     - (dalam Rupiah) NETTO
   - - '54'
-    - 090 BADAN TENAGA NUKLIR NASIOMAL
+    - 090
+    - BADAN TENAGA NUKLIR NASIOMAL
     - 1.849.451.625
     - (80.131.058)
     - 1.769.320.567
@@ -21500,7 +21913,8 @@ tables:
     - (1.807.085.515)
     - 1.552.899.188
   - - '65'
-    - 981 BADAN PENGKAJIAN DAN PENERAPAN TEKNOLOGI
+    - '981'
+    - BADAN PENGKAJIAN DAN PENERAPAN TEKNOLOGI
     - 75.843.689.292
     - (50.534.141.830)
     - 25.309,547 462
@@ -21508,7 +21922,8 @@ tables:
     - (30.735.257.843)
     - 6.056.609.183
   - - '56'
-    - 082 LEMBAGA PENERBANGAN DAN ANTARIXSA NASIONAL
+    - 082
+    - LEMBAGA PENERBANGAN DAN ANTARIXSA NASIONAL
     - 475.018.933
     - (2.375.094)
     - 472.643.839
@@ -21516,7 +21931,8 @@ tables:
     - (28.365.592)
     - 5.644.752.778
   - - '57'
-    - 083 BAOAN IMFORMASI GEOSPASIAL
+    - 083
+    - BAOAN IMFORMASI GEOSPASIAL
     - 28.192.973
     - (8.379.297)
     - 21.813,876
@@ -21524,7 +21940,8 @@ tables:
     - (89.509.877)
     - 1.646.567.559
   - - '58'
-    - 084 BADAN STANDARISASI NASIONAL
+    - 084
+    - BADAN STANDARISASI NASIONAL
     - 622.499.086
     - (240.167.836)
     - 382.331.250
@@ -21532,7 +21949,8 @@ tables:
     - (283.754.6941
     - 787.331.250
   - - '59'
-    - 085 BADAN PENGAWAS TENAGÀ NUKLIR
+    - 085
+    - BADAN PENGAWAS TENAGÀ NUKLIR
     - 12.269.760
     - (81.349)
     - 12.208.411
@@ -21540,7 +21958,8 @@ tables:
     - (626.065)
     - 51,051.289
   - - '60'
-    - 086 LEMBAGA ADMINISTRASI NEGARA
+    - 086
+    - LEMBAGA ADMINISTRASI NEGARA
     - 61.689.402
     - (308.447)
     - 61.380.955
@@ -21548,7 +21967,8 @@ tables:
     - (36.537.994)
     - 219.935.844
   - - '61'
-    - 087 ARSIP NASIONAL REPURLIK INDONESIA
+    - 087
+    - ARSIP NASIONAL REPURLIK INDONESIA
     - ''
     - ''
     - ''
@@ -21556,7 +21976,8 @@ tables:
     - ''
     - ''
   - - '62'
-    - 088 BADAN KEPEGAWAIAN NEGARA
+    - 088
+    - BADAN KEPEGAWAIAN NEGARA
     - 56.119.280
     - (3.816.428)
     - 52.302.852
@@ -21564,7 +21985,8 @@ tables:
     - (339.476.299)
     - 299.196.316
   - - '63'
-    - 089 BADAN PENGAWASAN KEUANGAN DAN PEMBANGUNAN
+    - 089
+    - BADAN PENGAWASAN KEUANGAN DAN PEMBANGUNAN
     - ''
     - ''
     - ''
@@ -21572,7 +21994,8 @@ tables:
     - ''
     - 260.427.796
   - - '64'
-    - 090 KEMENTERIAN PEROAGANGAN
+    - 090
+    - KEMENTERIAN PEROAGANGAN
     - 1.598.350,134
     - (128.777.334)
     - 1.469.572.200
@@ -21580,7 +22003,8 @@ tables:
     - (135.737.791)
     - 3.005.637.293
   - - '65'
-    - 092 KEMENTERIAN PEMUDA DAN OLAH RAGA
+    - 092
+    - KEMENTERIAN PEMUDA DAN OLAH RAGA
     - 15.734.716.385
     - (78.673.581)
     - 15.656.042.814
@@ -21588,7 +22012,8 @@ tables:
     - (112.500)
     - 22.387.500
   - - '66'
-    - 093 KOMISI PEMBERANTASAN KORUPSI
+    - 093
+    - KOMISI PEMBERANTASAN KORUPSI
     - 868.048.079.501
     - (10.942.180.026)
     - 857.105.839.575
@@ -21596,7 +22021,8 @@ tables:
     - (11.274.816.006)
     - 684.420.799.946
   - - '67'
-    - 095 EWAN PERWAKILAN DAERAH
+    - 095
+    - EWAN PERWAKILAN DAERAH
     - 133.586.149
     - (667.931)
     - 132.918.218
@@ -21604,7 +22030,8 @@ tables:
     - (863 020)
     - 171.740.962
   - - '68'
-    - 100 KOMISI YUDISIAL
+    - '100'
+    - KOMISI YUDISIAL
     - ''
     - ''
     - ''
@@ -21612,7 +22039,8 @@ tables:
     - ''
     - ''
   - - '69'
-    - 103 BADAN NASIONAL PENANGGULANGAN BENCANA
+    - '103'
+    - BADAN NASIONAL PENANGGULANGAN BENCANA
     - 125.076.119
     - (625.380)
     - 124.450.739
@@ -21620,7 +22048,8 @@ tables:
     - (130.975.117)
     - 26.064.048.275
   - - '70'
-    - BADAN NASJONAL PENEMPATAN DAM PERLINDUNGAN TENAGA KERJA 104 IMDONESIA
+    - '104'
+    - BADAN NASJONAL PENEMPATAN DAM PERLINDUNGAN TENAGA KERJA IMDONESIA
     - 16.034.200
     - '(80.171):'
     - 15.954.029
@@ -21628,7 +22057,8 @@ tables:
     - ''
     - ''
   - - '71'
-    - 106 LEMBAGA KEBIJAKAN PENGADAAN BARANG/JASA PEMERINTAH
+    - '106'
+    - LEMBAGA KEBIJAKAN PENGADAAN BARANG/JASA PEMERINTAH
     - ''
     - ''
     - ''
@@ -21636,7 +22066,8 @@ tables:
     - (888.715)
     - 176.854.209
   - - '72'
-    - 107 |BADAN SAR NASIONAL
+    - '107'
+    - '|BADAN SAR NASIONAL'
     - 30.005.138.000
     - (27.314.600.000)
     - 2.690.538.000
@@ -21650,7 +22081,8 @@ tables:
   header: 1
   rows:
   - - No. -
-    - BA KEMENTERIAN NEGARAJLEMBAGA
+    - BA
+    - KEMENTERIAN NEGARAJLEMBAGA
     - BRUTO
     - 31 DESEMBER 2020 (Auditad) PEMYISIHAN
     - NETTO
@@ -21658,7 +22090,8 @@ tables:
     - 31 DESEMBER 2019 (Audited) PENYISIHAN
     - (dalam Pupiah) NETTO
   - - '73'
-    - 108 KOMISI PENGAWAS PERSAINGAN USAHA
+    - '108'
+    - KOMISI PENGAWAS PERSAINGAN USAHA
     - 419.961.782.396
     - (391.490.775.127)
     - 28.471.007.269
@@ -21666,7 +22099,8 @@ tables:
     - (291.570.162.699)
     - 43.770.796.006
   - - '74'
-    - 109 BADAN PENGEMBANGAN WILAYAH SURABAYA MADURA
+    - '109'
+    - BADAN PENGEMBANGAN WILAYAH SURABAYA MADURA
     - ''
     - ''
     - ''
@@ -21674,7 +22108,8 @@ tables:
     - ''
     - ''
   - - '75'
-    - 110 OMBUDSMAN REPUBLIK INDONESIA
+    - '110'
+    - OMBUDSMAN REPUBLIK INDONESIA
     - ''
     - ''
     - '-'
@@ -21682,7 +22117,8 @@ tables:
     - (403.5211
     - 80.300.602
   - - '76'
-    - 111 IBADAN NASIONAL PENGEIDLA PERBATASAN
+    - '111'
+    - IBADAN NASIONAL PENGEIDLA PERBATASAN
     - 29.625.948
     - (146.135)
     - 29.478.813
@@ -21690,7 +22126,8 @@ tables:
     - (445.128)
     - 88.580.522
   - - '77'
-    - BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS & 112 'PELABUHAN BEBAS BATAM
+    - '112'
+    - BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS & 'PELABUHAN BEBAS BATAM
     - 1.613,847.101
     - ''
     - 1.613,847.101
@@ -21698,7 +22135,8 @@ tables:
     - '-'
     - 1.625,251.924
   - - '78'
-    - 113 BADAN NASIONAL PENANBGULANGAN TERORISME
+    - '113'
+    - BADAN NASIONAL PENANBGULANGAN TERORISME
     - ''
     - ''
     - ''
@@ -21706,7 +22144,8 @@ tables:
     - ''
     - 27.600.000
   - - '79'
-    - 114 SEKRETARIAT KABINET
+    - '114'
+    - SEKRETARIAT KABINET
     - ''
     - ''
     - ''
@@ -21714,7 +22153,8 @@ tables:
     - ''
     - ''
   - - '80'
-    - 115 BADAN PENGAWAS PEMILU
+    - '115'
+    - BADAN PENGAWAS PEMILU
     - 147.715.999
     - ''
     - 147.715.999
@@ -21722,7 +22162,8 @@ tables:
     - ''
     - ''
   - - '81'
-    - 116 LEMBAGA PENYIARAN PUBLIK RRI
+    - '116'
+    - LEMBAGA PENYIARAN PUBLIK RRI
     - 4,655.585.332
     - 11.461.609.589)
     - 3.193.975.743
@@ -21730,7 +22171,8 @@ tables:
     - (1.072.841.784)
     - 942.319.878
   - - '82'
-    - 117 LEMBAGA PENYIARAN PUBLIK TYRI
+    - '117'
+    - LEMBAGA PENYIARAN PUBLIK TYRI
     - 98.026.790.564
     - (89.858.223.912))
     - 8.168.566.652
@@ -21738,7 +22180,8 @@ tables:
     - (91.270.387.724)
     - 19.293.802.802
   - - '83'
-    - BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BERAS OAN 118 PELABUHAN BEBAS SABANG
+    - '118'
+    - BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BERAS OAN PELABUHAN BEBAS SABANG
     - 1.702.912.323
     - (1.546.314.008)|
     - 156.598.315
@@ -21746,7 +22189,8 @@ tables:
     - (1.544.599.791)
     - 104,977.549
   - - '84'
-    - 118 BADAN KEAMANAN LAUT
+    - '118'
+    - BADAN KEAMANAN LAUT
     - '-'
     - ''
     - ''
@@ -21754,7 +22198,8 @@ tables:
     - ''
     - ''
   - - '85'
-    - 120 KEMENTERIAN KOORDINATOR BIBANG KEMARITIMAN
+    - '120'
+    - KEMENTERIAN KOORDINATOR BIBANG KEMARITIMAN
     - 1.269.337.903
     - (6.346.890)
     - 1.262.991 213
@@ -21762,7 +22207,8 @@ tables:
     - (1.214.912)
     - 241.767.520
   - - '86'
-    - 121 BADAN EKONCMI KREATIF
+    - '121'
+    - BADAN EKONCMI KREATIF
     - ''
     - ''
     - ''
@@ -21770,7 +22216,8 @@ tables:
     - (1.115.893)
     - 222.062.549
   - - '87'
-    - 122 BADAN PEMBINAAN IDEOLOGI PANCASILA
+    - '122'
+    - BADAN PEMBINAAN IDEOLOGI PANCASILA
     - ''
     - ''
     - ''
@@ -21779,6 +22226,7 @@ tables:
     - 7.232.546,828
   - - JUMLAH PADA KIL
     - ''
+    - ''
     - 54.609.431.085.961
     - (40.750.702.680.467)
     - 13.850.728.385.494
@@ -21786,7 +22234,8 @@ tables:
     - (33.086.823.822.958)
     - 11.442.756.254.001
   - - '88'
-    - 999 BENOAHARA UMUM NEGARA
+    - '999'
+    - BENOAHARA UMUM NEGARA
     - 135.261.871.626.297
     - (100.687.013.994.261)
     - 34.594.857.632.036
@@ -21794,6 +22243,7 @@ tables:
     - (88.787.782.708.214)|
     - 32.939.390.460.350
   - - TOTAL
+    - ''
     - ''
     - 189.891.302.602.256
     - (141.437.716.674.728))
@@ -22217,135 +22667,168 @@ tables:
   header: 1
   rows:
   - - No.
-    - BA KEMENTERIAN NEGARA/LEMBAGA
+    - BA
+    - KEMENTERIAN NEGARA/LEMBAGA
     - 31 DESEMBER 2020 (Audited)
     - 31 DESEMBER 2019 (Audited)
   - - '32'
-    - KEMENTERIAN PENDAYAGUNAAN APARATUR NEGARA DAN 048 REFORMASI BIROKRASI
+    - 048
+    - KEMENTERIAN PENDAYAGUNAAN APARATUR NEGARA DAN REFORMASI BIROKRASI
     - 1.415.814.897
     - 1.361.041.177
   - - '33'
-    - 050 BADAN INTELIJEN NEGARA
+    - '050'
+    - BADAN INTELIJEN NEGARA
     - 147.750.671.037
     - 13.050.016.803
   - - '34'
-    - 051 LEMBAGA SANDI NEGARA
+    - '051'
+    - LEMBAGA SANDI NEGARA
     - 3.040.326.308
     - 815.092.601
   - - '35'
-    - 052 DEWAN KETAHANAN NASIONAL
+    - '052'
+    - DEWAN KETAHANAN NASIONAL
     - 36.530.500
     - '754.000'
   - - '36 '
-    - 054 BADAN PUSAT STATISTIK
+    - '054'
+    - BADAN PUSAT STATISTIK
     - 63.221.270.900
     - 78.536.117.950
   - - '37'
-    - 055 KEMENTERIAN PPN/BAPPENAS
+    - '055'
+    - KEMENTERIAN PPN/BAPPENAS
     - 6.322.466.604
     - 88.524.541.338
   - - '38'
-    - KEMENTERIAN AGRARIA DAN TATA RUANG/BADAN 056 PERTANAHAN NASIONAL
+    - '056'
+    - KEMENTERIAN AGRARIA DAN TATA RUANG/BADAN PERTANAHAN NASIONAL
     - 92.833.552.750
     - 113.094.198.603
   - - '39'
-    - 057 PERPUSTAKAAN NASIONAL REPUBLIK INDONESIA
+    - '057'
+    - PERPUSTAKAAN NASIONAL REPUBLIK INDONESIA
     - 19.093.413.836
     - 12.630.909.647
   - - '40'
-    - 059 KEMENTERIAN KOMUNIKASI DAN INFORMATIKA
+    - 059
+    - KEMENTERIAN KOMUNIKASI DAN INFORMATIKA
     - 9.080.289.589
     - 6.585.979,022
   - - '41'
-    - 060 KEPOLISIAN NEGARA REPUBLIK INDONESIA
+    - '060'
+    - KEPOLISIAN NEGARA REPUBLIK INDONESIA
     - 7.123.186.845.458,
     - 6.150.975.026.091
   - - '42'
-    - 063 BADAN PENGAWAS OBAT UAN MAKANAN
+    - '063'
+    - BADAN PENGAWAS OBAT UAN MAKANAN
     - 159.015.367.395
     - 158.059.162.101
   - - '43'
-    - 064 LEMBAGA KETAHANAN NASIONAL
+    - '064'
+    - LEMBAGA KETAHANAN NASIONAL
     - 1.131.481.797
     - 261.879.434
   - - '44'
-    - 065 BADAN KOORDINASI PENANAMAN MODAL
+    - '065'
+    - BADAN KOORDINASI PENANAMAN MODAL
     - 2.493.807.677
     - 2.910.569.434
   - - '45'
-    - 068 BADAN NARKOTIKA NASIONAL
+    - 068
+    - BADAN NARKOTIKA NASIONAL
     - 36.179.187.356
     - 26.909.822.005
   - - '46'
-    - KEMENTERIAN DESA, PEMBANGUNAN DAERAH TERTINGGAL 067 DAN TRANSMIGRASI
+    - '067'
+    - KEMENTERIAN DESA, PEMBANGUNAN DAERAH TERTINGGAL DAN TRANSMIGRASI
     - 50.165.326.511
     - 406.694.677.561
   - - '47'
-    - BADAN KEPENDUDUKAN DAN KELUARGA BERENCANA 068 NASIONAL
+    - 068
+    - BADAN KEPENDUDUKAN DAN KELUARGA BERENCANA NASIONAL
     - 425.044.910.595
     - 572.820.250.095
   - - '48'
-    - 074 KOMISI NASIONAL HAK ASASI MANUSIA
+    - '074'
+    - KOMISI NASIONAL HAK ASASI MANUSIA
     - 878.329.314
     - 309.804.498
   - - '49'
-    - 075 BADAN METEOROLOGI, KLIMATOLOGI, DAN GEOFISIKA
+    - '075'
+    - BADAN METEOROLOGI, KLIMATOLOGI, DAN GEOFISIKA
     - 148.076.388.492
     - 128.439.482.685
   - - '50'
-    - 076 KOMISI PEMILIHAN UMUM
+    - '076'
+    - KOMISI PEMILIHAN UMUM
     - 76.231.369.547
     - 84.739.247.412
   - - '51'
-    - 077 MAHKAMAH KONSTITUSI
+    - '077'
+    - MAHKAMAH KONSTITUSI
     - 2.233.315.110
     - 2.475.602.620
   - - '52'
-    - 078 PUSAT PELAPORAN DAN ANALISIS TRANSAKSI KEUANGAN
+    - 078
+    - PUSAT PELAPORAN DAN ANALISIS TRANSAKSI KEUANGAN
     - 2.278.726.134
     - 2.059.387.646
   - - '53'
-    - 079 LEMBAGA ILMU PENGETAHUAN INDGNESIA
+    - 079
+    - LEMBAGA ILMU PENGETAHUAN INDGNESIA
     - 8.867.361.894
     - 26.008.324.171
   - - '54'
-    - 080 BADAN TENAGA NUKLIR NASIONAL
+    - 080
+    - BADAN TENAGA NUKLIR NASIONAL
     - 77.182.244.253
     - 79.010.653.331
   - - '55'
-    - 081 BADAN PENGKAJIAN DAN PENERAPAN TEKNOLOGI
+    - 081
+    - BADAN PENGKAJIAN DAN PENERAPAN TEKNOLOGI
     - 34.899.655.695
     - 20.045.027.316
   - - '56'
-    - 082 LEMBAGA PENERBANGAN DAN ANTARIKSA NASIONAL
+    - 082
+    - LEMBAGA PENERBANGAN DAN ANTARIKSA NASIONAL
     - 58.885.651.059
     - 58.138.811.220
   - - '57'
-    - 083 BADAN INFORMASI GEOSPASIAL
+    - 083
+    - BADAN INFORMASI GEOSPASIAL
     - 28.541.317.633
     - 128.296,169.856
   - - '58'
-    - 084 BADAN STANDARISASI NASIONAL
+    - 084
+    - BADAN STANDARISASI NASIONAL
     - 461.418.615
     - 170.039.539
   - - '59'
-    - 085 BADAN PENGAWAS TENAGA NUKLIR
+    - 085
+    - BADAN PENGAWAS TENAGA NUKLIR
     - 2.959.219.556
     - 2.818.379.154
   - - '60'
-    - 086 LEMBAGA ADMINISTRASI NEGARA
+    - 086
+    - LEMBAGA ADMINISTRASI NEGARA
     - 3.050.982.738
     - 2.412.869.884
   - - '61'
-    - 087 ARSIP NASIONAL REPUBLIK INDONESIA
+    - 087
+    - ARSIP NASIONAL REPUBLIK INDONESIA
     - 2.450.555.292
     - 1.804.956.408
   - - '62'
-    - 088 BADAN KEPEGAWAIAN NEGARA
+    - 088
+    - BADAN KEPEGAWAIAN NEGARA
     - 11.732.536.375
     - 9.231.603.900
   - - '63'
-    - 089 BADAN PENGAWASAN KEUANGAN DAN PEMBANGUNAN
+    - 089
+    - BADAN PENGAWASAN KEUANGAN DAN PEMBANGUNAN
     - 14.232.759.987
     - 9.220.571.216
   spans: []
@@ -24774,7 +25257,8 @@ tables:
   last: 24
   header: 1
   rows:
-  - - No Perusahaan Negara -
+  - - 'No'
+    - Perusahaan Negara -
     - Status Laporan -
     - Aset Lancar
     - Aset Tidak Lancar -
@@ -24792,7 +25276,8 @@ tables:
     - Jumlah Ekuitas
     - Saham Negara (%)
     - Kepemilikan Negara
-  - - (1) (2)
+  - - (1)
+    - (2)
     - (3)
     - (5)
     - (6)
@@ -24810,7 +25295,8 @@ tables:
     - (18 = 16 + 17)
     - (19)
     - (20 = 16 x 19 )
-  - - PMP pada BUMN di bawah Pembinaan Kementerian
+  - - ''
+    - PMP pada BUMN di bawah Pembinaan Kementerian
     - ''
     - ''
     - ''
@@ -24828,7 +25314,8 @@ tables:
     - ''
     - ''
     - ''
-  - - Keuangan
+  - - ''
+    - Keuangan
     - ''
     - ''
     - ''
@@ -24846,7 +25333,8 @@ tables:
     - ''
     - ''
     - ''
-  - - 1 PT Sarana Multi Infrastruktur
+  - - '1'
+    - PT Sarana Multi Infrastruktur
     - Audited
     - ''
     - ''
@@ -24864,7 +25352,8 @@ tables:
     - 37.523.443.307.029
     - 100,00
     - 37.523.443.307.029
-  - - 2 PT Penjaminan Infrastruktur Indonesia
+  - - 2 PT
+    - Penjaminan Infrastruktur Indonesia
     - Audited
     - ''
     - ''
@@ -24882,7 +25371,8 @@ tables:
     - 13.343.432.178.000
     - 100,00
     - 13.343.432.178.000
-  - - 3 PT Sarana Multigriya Finansial
+  - - ''
+    - 3 PT Sarana Multigriya Finansial
     - Audited
     - ''
     - ''
@@ -24900,7 +25390,8 @@ tables:
     - 11.428.972.000.000
     - 100,00
     - 11.428.972.000.000
-  - - PT Geo Dipa Energi
+  - - ''
+    - PT Geo Dipa Energi
     - Audited
     - 743.469.613.368
     - 4.062.463.914.206
@@ -24918,7 +25409,8 @@ tables:
     - 3.826.335.432.779
     - 94,50
     - 3.571.118.859.413
-  - - Total Persero
+  - - '-'
+    - Total Persero
     - '-'
     - 743.469.613.368
     - 4.062.463.914.206
@@ -24936,7 +25428,8 @@ tables:
     - 66.122.182.917.808
     - ''
     - 65.866.966.344.442
-  - - Badan Usaha Lainnya
+  - - ''
+    - Badan Usaha Lainnya
     - ''
     - ''
     - ''
@@ -24954,7 +25447,8 @@ tables:
     - ''
     - ''
     - ''
-  - - 5 PT Tuban Petrochemical Industries
+  - - ''
+    - 5 PT Tuban Petrochemical Industries
     - Audited
     - ''
     - ''
@@ -24972,7 +25466,8 @@ tables:
     - 3.524.754.000.000
     - '46.99'
     - 1.583.286.228.900
-  - - 6 Lembaga Pembiayaan Ekspor Indonesia
+  - - ''
+    - 6 Lembaga Pembiayaan Ekspor Indonesia
     - Audited
     - ''
     - ''
@@ -24990,7 +25485,8 @@ tables:
     - 24.796.549.000.000
     - 100,00
     - 24.796.549.000.000
-  - - Total Badan Usaha Lainnya
+  - - '-'
+    - Total Badan Usaha Lainnya
     - ''
     - ''
     - ''
@@ -25009,6 +25505,7 @@ tables:
     - ''
     - 26.379.835.228.900
   - - ''
+    - ''
     - ''
     - 743.469.613.368
     - 4.062.463.914.206
@@ -25270,7 +25767,8 @@ tables:
   last: 33
   header: 1
   rows:
-  - - D PERUSAMAAN MEMORITAS
+  - - D
+    - PERUSAMAAN MEMORITAS
     - STATUS LAPURAN
     - PENDAPATAN USAMA
     - HP - SMAN USAMA
@@ -25289,6 +25787,7 @@ tables:
   - - ''
     - ''
     - ''
+    - ''
     - '2'
     - 3 = (1.2)
     - ''
@@ -25302,7 +25801,8 @@ tables:
     - 12-10-11
     - '13'
     - '14'
-  - - 21 PT Soclindo
+  - - '21'
+    - PT Soclindo
     - ''
     - ''
     - '-'
@@ -25321,6 +25821,7 @@ tables:
   - - ''
     - ''
     - ''
+    - ''
     - '-'
     - --
     - ''
@@ -25334,7 +25835,8 @@ tables:
     - ''
     - ''
     - ''
-  - - 22 IPT Aseen Bintulu Ferdiza
+  - - '22'
+    - IPT Aseen Bintulu Ferdiza
     - ''
     - ''
     - ''
@@ -25350,23 +25852,8 @@ tables:
     - ''
     - ''
     - ''
-  - - 23 PT Prasachia Pamunah Lembah Industn
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - '-'
-    - ''
-    - ''
-    - ''
-    - ''
-  - - 24 PT Kawwasan Industu Lampung
+  - - '23'
+    - PT Prasachia Pamunah Lembah Industn
     - ''
     - ''
     - ''
@@ -25382,7 +25869,25 @@ tables:
     - ''
     - ''
     - ''
-  - - 25 PT Bukıt Asam Tbk
+  - - '24'
+    - PT Kawwasan Industu Lampung
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - '-'
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '25'
+    - PT Bukıt Asam Tbk
     - Audlled 2020
     - 17 325 192
     - 14.804.857
@@ -25398,7 +25903,8 @@ tables:
     - 2 249 440
     - 2 386 819
     - 2.228.422
-  - - 26 PT Tamth Tbk
+  - - '26'
+    - PT Tamth Tbk
     - Audted 2020
     - 15 215 980
     - 14 998 526
@@ -25414,7 +25920,8 @@ tables:
     - (382 657)
     - (340 599)
     - (382.554)
-  - - 27 PTAneko Tumbang Tbk
+  - - '27'
+    - PTAneko Tumbang Tbk
     - Aukied 2020
     - 27 372 461
     - 25 340 158
@@ -25430,7 +25937,8 @@ tables:
     - 973 878
     - 1 149 353
     - 873 677
-  - - 28 PT Perusakaan Gas Megara Tbk
+  - - '28'
+    - PT Perusakaan Gas Megara Tbk
     - Achted 2020
     - 42 062 460
     - 37 311 861
@@ -25446,7 +25954,8 @@ tables:
     - 13.079 9291
     - 13 859 605)
     - 13 792 270)
-  - - 29 PT Istaka Karya Persare)
+  - - '29'
+    - PT Istaka Karya Persare)
     - SMT U2020
     - 23 172
     - 30 133
@@ -25462,7 +25971,8 @@ tables:
     - (11.9461
     - (11 946)
     - (11 946)
-  - - 30 PT (ndolarma Tbk
+  - - '30'
+    - PT (ndolarma Tbk
     - Unaudied 2020
     - 1 744 219
     - 1 600 075
@@ -25478,7 +25988,8 @@ tables:
     - 83 156
     - 47 638
     - 93 153
-  - - 31 PT Kanes Farma Tbk
+  - - '31'
+    - PT Kanes Farma Tbk
     - Audled 2020
     - 10.008 173
     - 9 675 054
@@ -25494,7 +26005,8 @@ tables:
     - (65.354)
     - 17,639
     - (65 189)
-  - - 32 PT Asuransi Jasa Indonesa
+  - - '32'
+    - PT Asuransi Jasa Indonesa
     - Unsudted 2020
     - 3 694 815
     - 3 795.052
@@ -25510,7 +26022,8 @@ tables:
     - (392.307)
     - (436.593)
     - (393 121)
-  - - 33 PT Jasa Rahaja
+  - - '33'
+    - PT Jasa Rahaja
     - Unaudied 2020
     - 6 394 779
     - 4 776 830
@@ -25526,7 +26039,8 @@ tables:
     - 1 258 063
     - 1 379 072
     - 1 251 892
-  - - 34 PT Jaminan Kradit Indonesse
+  - - '34'
+    - PT Jaminan Kradit Indonesse
     - Unnuited 2020
     - 3 957 006
     - 3 426 049
@@ -25542,7 +26056,8 @@ tables:
     - 547 661
     - 421 830
     - 547 $61
-  - - 35 PT Asuransı Kredir Indonessa
+  - - '35'
+    - PT Asuransı Kredir Indonessa
     - Unsodied 2020
     - 8 952 364
     - 7 883 220
@@ -25558,7 +26073,8 @@ tables:
     - 929 013
     - 801 327
     - 928 744
-  - - Total
+  - - ''
+    - Total
     - ''
     - 211.317.112
     - 198.629.865
@@ -25842,10 +26358,11 @@ tables:
 - page: 466
   first: 7
   last: 34
-  header: 2
+  header: 1
   rows:
   - - No.
-    - BA KEMERTERIAN NEGARAREMBAGA
+    - BA
+    - KEMERTERIAN NEGARAREMBAGA
     - BRUTO
     - 31 DESEMBER 2020 (Audited) PENYUSUTAR
     - NETO
@@ -25853,7 +26370,8 @@ tables:
     - 31 DESEMBER 2019 (Auditedi PENYUSUTAN
     - (dalam Rupiah) NETO
   - - '71'
-    - 106 LEMBAGA KEBIJAKAN PENGADAAN BARANGNASA PEMERINTAH
+    - '106'
+    - LEMBAGA KEBIJAKAN PENGADAAN BARANGNASA PEMERINTAH
     - ''
     - ''
     - ''
@@ -25861,7 +26379,8 @@ tables:
     - ''
     - ''
   - - '72'
-    - 107 BADAN SAR NASIONAL
+    - '107'
+    - BADAN SAR NASIONAL
     - 54.820.623.213
     - (12 770 029.3831
     - 42.050.593.830
@@ -25869,7 +26388,8 @@ tables:
     - (9.353.954.025)
     - 40.823.853.408
   - - '73'
-    - 108 KOMISI PENGAWAS PERSAINGAN USAHA
+    - '108'
+    - KOMISI PENGAWAS PERSAINGAN USAHA
     - ''
     - ''
     - ''
@@ -25877,7 +26397,8 @@ tables:
     - ''
     - ''
   - - '74'
-    - 109 BADAN PENBEMBANGAN WILAYAH SURABAYA MADURA
+    - '109'
+    - BADAN PENBEMBANGAN WILAYAH SURABAYA MADURA
     - 134.138.042.892
     - (27.889.098.740)
     - 106.248.944,152
@@ -25885,7 +26406,8 @@ tables:
     - (18 399.506.559)
     - 115.664,116 333
   - - '75'
-    - 110 OMBUOSMAN REPUBLK INOCNESIA
+    - '110'
+    - OMBUOSMAN REPUBLK INOCNESIA
     - 28.551.000
     - (6.938,176)
     - '21.612824'
@@ -25893,7 +26415,8 @@ tables:
     - ''
     - ''
   - - '76'
-    - 111 BADAN NASIONAL PENGELOLA PERBATASAN
+    - '111'
+    - BADAN NASIONAL PENGELOLA PERBATASAN
     - 428.307.268.190
     - (93.820.026.576)
     - 334.487.242.614
@@ -25901,7 +26424,8 @@ tables:
     - (20.290.582.550)
     - 159.012.885.567
   - - '77'
-    - BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS & PELABUHAN BEBAS 112 BATAM
+    - '112'
+    - BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS & PELABUHAN BEBAS BATAM
     - 11.262.645.199.993
     - (4.123.133.858.967)
     - 7.139.511.341.026
@@ -25909,7 +26433,8 @@ tables:
     - (2.585.700.D00.000)
     - 5.747.205.283.962
   - - '78'
-    - 113 BADAN NASIONAL PENANGGULANGAN TERORISME
+    - '113'
+    - BADAN NASIONAL PENANGGULANGAN TERORISME
     - 78.380.837.756
     - (10.548.556.008)
     - 67 832.281.748
@@ -25917,7 +26442,8 @@ tables:
     - (6.891.845.848)
     - 70.378.296.511
   - - '19'
-    - 114 SEKRETARIAT KABINET
+    - '114'
+    - SEKRETARIAT KABINET
     - ''
     - ''
     - ''
@@ -25925,7 +26451,8 @@ tables:
     - ''
     - ''
   - - '60'
-    - 115 BADAN PENGAWAS PEMNLU
+    - '115'
+    - BADAN PENGAWAS PEMNLU
     - 867.391.000
     - (393.109.178)
     - 474.281.822
@@ -25933,7 +26460,8 @@ tables:
     - (602.883.757)
     - 612.827.943
   - - '81'
-    - 116 LEMBAGA PENYIARAM PUBLIK RRI
+    - '116'
+    - LEMBAGA PENYIARAM PUBLIK RRI
     - 26.035.028.355
     - (12.584.288.675)
     - 13.440.729.690
@@ -25941,7 +26469,8 @@ tables:
     - (10,859.839.629)
     - 11.880.653.408
   - - '82'
-    - 117 LEMBAGA PENYIARAN PUBLIK TVRI
+    - '117'
+    - LEMBAGA PENYIARAN PUBLIK TVRI
     - 62.477.832,524
     - (27.167.378.774)
     - 35.310.453.750
@@ -25949,7 +26478,8 @@ tables:
     - (23.338.063.531)
     - 22.541.591.573
   - - '83'
-    - BADAN PENGUSANAAN KAWASAN PERDAGANGAN BEBAS DAN PELÁBUHAN BEBAS 118 SABANG
+    - '118'
+    - BADAN PENGUSANAAN KAWASAN PERDAGANGAN BEBAS DAN PELÁBUHAN BEBAS SABANG
     - 1.546.416.349.593
     - (219.002.479.525)
     - 1.327.413.870.068
@@ -25957,7 +26487,8 @@ tables:
     - (181.709.000.000)
     - 1.284.856.989.648
   - - '84'
-    - 119 BADAN KEAMANAN LAUT
+    - '119'
+    - BADAN KEAMANAN LAUT
     - 13.432.024.000
     - (4.364.133.717)
     - 9.067.890.283
@@ -25965,7 +26496,8 @@ tables:
     - (3.966.207.644)
     - 9 485.816.156
   - - '85'
-    - 120 KEMENTERIAN KOOROINATOR BIDANG KEMARITIMAN
+    - '120'
+    - KEMENTERIAN KOOROINATOR BIDANG KEMARITIMAN
     - ''
     - ''
     - ''
@@ -25973,7 +26505,8 @@ tables:
     - ''
     - ''
   - - '86'
-    - 121 BADAN EKONOMI KREATIF
+    - '121'
+    - BADAN EKONOMI KREATIF
     - ''
     - ''
     - ''
@@ -25981,7 +26514,8 @@ tables:
     - ''
     - ''
   - - '87'
-    - 122 BADAN PEMBINAAN IDEOLOGI PANCASILA
+    - '122'
+    - BADAN PEMBINAAN IDEOLOGI PANCASILA
     - ''
     - ''
     - ''
@@ -25990,6 +26524,7 @@ tables:
     - ''
   - - JUNLAN PADA KIL
     - ''
+    - ''
     - 940.071.581.409.683
     - (322,600.232.852.969)
     - 617.471.328.556.794
@@ -25997,7 +26532,8 @@ tables:
     - (234.036.761.235.998)
     - 817.514,145.778.623
   - - '88'
-    - 999 |SENDAHARA UMUM NEGARA
+    - '999'
+    - '|SENDAHARA UMUM NEGARA'
     - 823.449.447.255
     - (149.005.824.8931
     - 674.443.622.362
@@ -26005,6 +26541,7 @@ tables:
     - '(78.267.167.400:'
     - 534.295.171.897
   - - TOTAL
+    - ''
     - ''
     - 940.895.010.856.918
     - (322.749.238.677.762)|
@@ -26019,7 +26556,8 @@ tables:
   header: 1
   rows:
   - - No.
-    - BA KEMENTERIAN HEGARAJLEMBAGA
+    - BA
+    - KEMENTERIAN HEGARAJLEMBAGA
     - -BRUTO
     - 31 DESEMBER 2020 (Audited) PENYUSUTAN
     - -METO
@@ -26027,7 +26565,8 @@ tables:
     - J1 DESEMBER 2019 |Auditod) PENYUSUTAN
     - (dalam Rupiah) NETO
   - - '23'
-    - 033 KEMENTERIAN PEKERJAAN UMUM DAN PERUMANAN RAKYAT
+    - '033'
+    - KEMENTERIAN PEKERJAAN UMUM DAN PERUMANAN RAKYAT
     - 36.227.381.061.615
     - (6.025.579.448.085)
     - 30.201.801.613.530
@@ -26035,7 +26574,8 @@ tables:
     - (5.195.340.095.606)
     - 26.467.733.150.218
   - - '24'
-    - 034 KEMENTERIAN KOORDINATOR BIDANG POITTIK, HUKUM, DAN KEAMANAN
+    - '034'
+    - KEMENTERIAN KOORDINATOR BIDANG POITTIK, HUKUM, DAN KEAMANAN
     - 30.286.918.444
     - (3.000,000
     - 30.283.918.444
@@ -26043,7 +26583,8 @@ tables:
     - (3.000.000)
     - 27.150.228.550
   - - '25'
-    - 035 KEMENTERIAN KOORDINATOR BIDANG PEREKONOMIAN
+    - '035'
+    - KEMENTERIAN KOORDINATOR BIDANG PEREKONOMIAN
     - 842.598.787
     - ''
     - 842.598.787
@@ -26051,7 +26592,8 @@ tables:
     - '0'
     - 464.570.712
   - - '26'
-    - KEMENTERIAN KOORDINATOR BIDANG PEMBANGUNAN 036 MANUSIA DAN KEBUDAYAAN
+    - '036'
+    - KEMENTERIAN KOORDINATOR BIDANG PEMBANGUNAN MANUSIA DAN KEBUDAYAAN
     - 969.395.742
     - (137.445.000)
     - 831.950.742
@@ -26059,7 +26601,8 @@ tables:
     - (137.445.000)
     - 831.723.592
   - - '27'
-    - 040 KEMENTERIAN PARIWISATA
+    - '040'
+    - KEMENTERIAN PARIWISATA
     - 34.555.285.553
     - (1.482.772.2991
     - 33.072.513.254
@@ -26067,7 +26610,8 @@ tables:
     - (1.164.720.736)
     - 15.188.067.076
   - - '28'
-    - 041 KEMENTERIAN BADAN USAHA MILIK NEGARA
+    - '041'
+    - KEMENTERIAN BADAN USAHA MILIK NEGARA
     - 1.066,410.162
     - ''
     - 1.065.410.162
@@ -26075,7 +26619,8 @@ tables:
     - '0'
     - 1.066.410.162
   - - '29'
-    - 042 KEMENTERIAN RISET, TEKNOLOGI DAN PENDIOIKAN TINGGI
+    - '042'
+    - KEMENTERIAN RISET, TEKNOLOGI DAN PENDIOIKAN TINGGI
     - 35.667.832.662
     - (2.331.032.715)
     - 33.336.799.947
@@ -26083,7 +26628,8 @@ tables:
     - (58.924.420.649)
     - 1.018.074.404.989
   - - '30'
-    - 044 KEMENTERIAN KOPERASI DAN UKM
+    - '044'
+    - KEMENTERIAN KOPERASI DAN UKM
     - 3.480.898.885
     - (141.512.019)
     - 3.339.386.866
@@ -26091,7 +26637,8 @@ tables:
     - (54.245.083)
     - 3.362.354.802
   - - '31'
-    - KEMENTERIAN PEMBERDAYAAN PEREMPUAN DAN 047 PERLINDUNGAN ANAK
+    - '047'
+    - KEMENTERIAN PEMBERDAYAAN PEREMPUAN DAN PERLINDUNGAN ANAK
     - 315.310.076
     - (19.500.000)
     - 295.810.076
@@ -26099,7 +26646,8 @@ tables:
     - (17.625.000)
     - 297.685.076
   - - '32'
-    - KEMENTERIAN PENDAYAGUNAAN APARATUR NEGARA DAN 048 REFORMASI BIROKRASI
+    - 048
+    - KEMENTERIAN PENDAYAGUNAAN APARATUR NEGARA DAN REFORMASI BIROKRASI
     - 1.869.655.712
     - ''
     - 1.869.655.712
@@ -26107,7 +26655,8 @@ tables:
     - '0'
     - 1.066.687.595
   - - '33'
-    - 050 BADAN INTELIJEN NEGARA
+    - '050'
+    - BADAN INTELIJEN NEGARA
     - 3.519.354.367
     - (39.750.000|
     - 3.479.604.367
@@ -26115,7 +26664,8 @@ tables:
     - (39.750.000)
     - 3.287.619.145
   - - '34'
-    - 051 LEMBAGA SANDI NEÇARA
+    - '051'
+    - LEMBAGA SANDI NEÇARA
     - 7.488.984.404
     - (281.964.652)
     - 7.207.019.752
@@ -26123,7 +26673,8 @@ tables:
     - (206.963.026)
     - 6.873.445.045
   - - '35'
-    - 052 OEWAN KETAHANAN NASIOMAL
+    - '052'
+    - OEWAN KETAHANAN NASIOMAL
     - 568.097.704
     - ''
     - 568.097.704
@@ -26131,7 +26682,8 @@ tables:
     - '0'
     - 568.097.704
   - - '36'
-    - 054 BADAN PUSAT STATISTIK
+    - '054'
+    - BADAN PUSAT STATISTIK
     - 55.026.713.007
     - (155.798.570)
     - 54.872.914.437
@@ -26139,7 +26691,8 @@ tables:
     - (97.263.142)
     - 53.902.740.953
   - - '37'
-    - 055 KEMENTERIAN PPNIBAPPENAS
+    - '055'
+    - KEMENTERIAN PPNIBAPPENAS
     - 111.114.920.719
     - ''
     - 111.114,920.719
@@ -26147,7 +26700,8 @@ tables:
     - '0'
     - 101.395.867.321
   - - '38'
-    - KEMENTERIAN AGRARIA DAN TATA RUANGIBADAN 056 PERTANAHAN NASIONAL
+    - '056'
+    - KEMENTERIAN AGRARIA DAN TATA RUANGIBADAN PERTANAHAN NASIONAL
     - 1.738.722.790.707
     - (2.388.960.915)
     - 1.736.333.829.792
@@ -26161,7 +26715,8 @@ tables:
   header: 1
   rows:
   - - No.
-    - BA KEMENTERIAN NEGARAILEMBAGA
+    - BA
+    - KEMENTERIAN NEGARAILEMBAGA
     - BRUTO -
     - 31 DESEMBER 2020 (Audited) PENYUSUTAN
     - NETO -
@@ -26169,7 +26724,8 @@ tables:
     - 31 DESEMBER 2019 (Audited) PENYUSUTAN
     - (dalam Rupiah) NETO
   - - '39'
-    - 057 PERPUSTAKAAN NASİONAL REPUBLIK INDONESIA
+    - '057'
+    - PERPUSTAKAAN NASİONAL REPUBLIK INDONESIA
     - 224.244.432.837
     - (290.804.915)
     - 223.953.827.922
@@ -26177,7 +26733,8 @@ tables:
     - (124.291.683)
     - 211.284.191.535
   - - '40'
-    - 059 KEMENTERIAN KOMUNIKASI DAN INFORMATIKA
+    - 059
+    - KEMENTERIAN KOMUNIKASI DAN INFORMATIKA
     - 20.387.654.280
     - (353.540.114
     - 20.014.114.166
@@ -26185,7 +26742,8 @@ tables:
     - (333.416.365)
     - 30.145.052 188
   - - '41'
-    - 060 KEPDUISIAN NEGARA REPUBLIK INDONESIA
+    - '060'
+    - KEPDUISIAN NEGARA REPUBLIK INDONESIA
     - 69.594.500.306
     - (33.313.159.236)
     - 36.281.341.089
@@ -26193,7 +26751,8 @@ tables:
     - (17.968.460.196)
     - 58.236.066.659
   - - '42'
-    - 063 BADAN PENGAWAS OBAT DAN MAKANAN
+    - '063'
+    - BADAN PENGAWAS OBAT DAN MAKANAN
     - 19.135.872.279
     - (188.377,741)
     - 18.947.494.538
@@ -26201,7 +26760,8 @@ tables:
     - (123.343.794)
     - 18.676.785.496
   - - '43'
-    - 064 LEMBAGA KETAHANAN NASIONAL
+    - '064'
+    - LEMBAGA KETAHANAN NASIONAL
     - 11.891.001.623
     - (886.617.168)
     - 11.004.384.455,
@@ -26209,7 +26769,8 @@ tables:
     - (886.617.168)
     - 9.786.999.795
   - - '44'
-    - 065 BADAN KOORDINASI PENANAMAN MODAL
+    - '065'
+    - BADAN KOORDINASI PENANAMAN MODAL
     - 852.077.649
     - (444.976.050)|
     - 407.101.599.
@@ -26217,7 +26778,8 @@ tables:
     - (444.976.050)
     - 407.101.599
   - - '45'
-    - O66 BADAN NARKOTIKA NASIONAL
+    - O66
+    - BADAN NARKOTIKA NASIONAL
     - 24.967.844.252
     - (2.354.335.008)|
     - 22.613.509.244
@@ -26225,7 +26787,8 @@ tables:
     - (2.278.044.784)
     - 14.775,117.680
   - - '46'
-    - 067 KEMENTERIAN DESA, PEMBANGUNAN DAERAH TERTINGGAL
+    - '067'
+    - KEMENTERIAN DESA, PEMBANGUNAN DAERAH TERTINGGAL
     - 121.688.649.832
     - (8.852.125.742)
     - 112.836.724.190
@@ -26233,6 +26796,7 @@ tables:
     - (12.064.395.864)
     - 139.010.721.730
   - - ''
+    - ''
     - DAN TRANSMIGRASI
     - ''
     - ''
@@ -26241,7 +26805,8 @@ tables:
     - ''
     - ''
   - - '47'
-    - BADAN KEPENOUOUKAN DAN KELUARGA BERENCANA 068 NASIONAL
+    - 068
+    - BADAN KEPENOUOUKAN DAN KELUARGA BERENCANA NASIONAL
     - 2.774.825.396
     - '(95.079.813):'
     - 2.679.745.583|
@@ -26249,7 +26814,8 @@ tables:
     - (77.344.001)
     - 2.705.107.266
   - - '48'
-    - 074 KOMISI NASIONAL HAK ASASI MANUSIA
+    - '074'
+    - KOMISI NASIONAL HAK ASASI MANUSIA
     - 1.447.230.498
     - ''
     - 1.447.230.498
@@ -26257,7 +26823,8 @@ tables:
     - ''
     - 2.057.480.946
   - - '49'
-    - 075 BADAN METEOROLOGI, KUMATOLOGI, DAN GEOFISIKA
+    - '075'
+    - BADAN METEOROLOGI, KUMATOLOGI, DAN GEOFISIKA
     - 13.138.895.295
     - (843.340.450)
     - 12.295.554.845
@@ -26265,7 +26832,8 @@ tables:
     - (827.522.950)
     - 10.415.883.030
   - - '50'
-    - 076 KOMISI PEMLIHAN UMUM
+    - '076'
+    - KOMISI PEMLIHAN UMUM
     - 5.298.537.063
     - (906.130.543)
     - 4.392.406.520
@@ -26273,7 +26841,8 @@ tables:
     - (804.531.892)
     - 3.159.002.071
   - - '51'
-    - 077 MAHKAMAH KONSTITUSI
+    - '077'
+    - MAHKAMAH KONSTITUSI
     - 25.740.176.432
     - (1.094.243.335)
     - 24.645.933.0871
@@ -26281,7 +26850,8 @@ tables:
     - '650008804'
     - 25.045.088.275
   - - '52'
-    - 078 PUSAT PELAPORAN DAN ANALISIS THANSAKSI KEUANGAN
+    - 078
+    - PUSAT PELAPORAN DAN ANALISIS THANSAKSI KEUANGAN
     - 463,185.958
     - (27.406.250)|
     - 435.779.718
@@ -26289,7 +26859,8 @@ tables:
     - (22.552.500)
     - 359.954.487
   - - '53'
-    - 079 LEMBAGA ILMU PENGETAHUAN INDONESIA
+    - 079
+    - LEMBAGA ILMU PENGETAHUAN INDONESIA
     - 358.861.312.274
     - (159.191.959)
     - 358.702.120.315
@@ -26297,7 +26868,8 @@ tables:
     - (61.097.083)
     - 353.494.833.952
   - - '54'
-    - 080 BADAN TENAGA NUKLIR NASIONAL
+    - 080
+    - BADAN TENAGA NUKLIR NASIONAL
     - 27.750.055.481
     - (43.205.809)
     - 27.706.849.672
@@ -26305,7 +26877,8 @@ tables:
     - (109.684.797)
     - 29.550.740.614
   - - '55'
-    - 081 BADAN PENGKAJIAN DAN PENERAPAN TEKNOLDGI
+    - 081
+    - BADAN PENGKAJIAN DAN PENERAPAN TEKNOLDGI
     - 40.673.917.442
     - (1.186.110.364)
     - 38.487.807.078
@@ -26313,7 +26886,8 @@ tables:
     - (849.517.112)
     - 40.903.302.485
   - - '56'
-    - 082 LEMBAGA PENERBANGAN DAN ANTARIKSA NASIONAL
+    - 082
+    - LEMBAGA PENERBANGAN DAN ANTARIKSA NASIONAL
     - 18.246.137.680
     - (22 270.000)
     - 18.223.867.680 .
@@ -26321,7 +26895,8 @@ tables:
     - (22.270.000)
     - 13.373.983.680
   - - '57'
-    - 083 BADAN INFORMASI GEOSPASIAL
+    - 083
+    - BADAN INFORMASI GEOSPASIAL
     - 9.946.910.402
     - (36.400.000)
     - 9.910.510.402.
@@ -26329,7 +26904,8 @@ tables:
     - (36.400.000)
     - 9.771.956.342
   - - '58'
-    - 084 |BAUAN STANDARISASI NASIONAL
+    - 084
+    - '|BAUAN STANDARISASI NASIONAL'
     - 1.213.240.578
     - ''
     - 1.213.240.578
@@ -26343,7 +26919,8 @@ tables:
   header: 1
   rows:
   - - No.
-    - BA KEMENTERIAN NEGARA/LEMBAGA
+    - BA
+    - KEMENTERIAN NEGARA/LEMBAGA
     - BRUTO
     - 31 DESEMBER 2020 (Auditod! PENYUSUTAN
     - NETO
@@ -26351,7 +26928,8 @@ tables:
     - 31 DESEMBER 2019 (Auditod) PENYUSUTAN
     - (dalam Rupish) NETO
   - - '59'
-    - 095 BADAN PENGAWAS TENAGA NUKLIR
+    - 095
+    - BADAN PENGAWAS TENAGA NUKLIR
     - 1.285.450.732
     - (3.000.000)
     - 1.282.450.732
@@ -26359,7 +26937,8 @@ tables:
     - (3.000.000)
     - 5.367.705.973
   - - '60'
-    - 086 LEMBAGA ADMINISTRASI NEGARA
+    - 086
+    - LEMBAGA ADMINISTRASI NEGARA
     - 6 787.442,144
     - (112.971.314)
     - 6.674.470.830
@@ -26367,7 +26946,8 @@ tables:
     - (88.845.389)
     - 6.299.120.697
   - - '61'
-    - 087 ARSIP NASIONAL REPUBLIK INDONESIA
+    - 087
+    - ARSIP NASIONAL REPUBLIK INDONESIA
     - 26.865.394,160
     - (80.483.100)
     - 28.804.911.060
@@ -26375,7 +26955,8 @@ tables:
     - (60.483.100)
     - 26.804.911.060,
   - - '62'
-    - 088 BADAN KEPEGAWAIAN NEGARA
+    - 088
+    - BADAN KEPEGAWAIAN NEGARA
     - 13.625.162.893
     - (5.503.180,195)
     - '8.121.982.698 '
@@ -26383,7 +26964,8 @@ tables:
     - (573.622.512),
     - 13.304.760.381
   - - '63'
-    - 089 BADAN PENGAWASAN KEUANGAN DAM PEMBANGUNAN
+    - 089
+    - BADAN PENGAWASAN KEUANGAN DAM PEMBANGUNAN
     - 6.149.701.413
     - (757.664.259)
     - $.392.037.154
@@ -26391,7 +26973,8 @@ tables:
     - (590.236.381)
     - 4.598.972.578
   - - '64'
-    - 090 |KEMENTERIAN PERDAGANGAN
+    - 090
+    - '|KEMENTERIAN PERDAGANGAN'
     - 8.399.393.688
     - (372.056.403)
     - 8.027.337.285
@@ -26399,7 +26982,8 @@ tables:
     - (607.480.403)
     - 7.879.486.850
   - - '65'
-    - 092 KEMENTERIAN PEMUDA DAN OLÁH RAGA
+    - 092
+    - KEMENTERIAN PEMUDA DAN OLÁH RAGA
     - 40.051.809.406
     - (7.304.559.123)
     - 32.747.250.283
@@ -26407,7 +26991,8 @@ tables:
     - (5.903,779.375)
     - 33.067.224.662
   - - '66'
-    - 093 XOMISI PEMBERANTASAN KORUPSI
+    - 093
+    - XOMISI PEMBERANTASAN KORUPSI
     - 5.867,143.874
     - ''
     - 5.687.143.874
@@ -26415,7 +27000,8 @@ tables:
     - ''
     - 5.673,302.198
   - - '67'
-    - 095 DEWAN PERWAKILAN DAERAH
+    - 095
+    - DEWAN PERWAKILAN DAERAH
     - 16.561.605.546
     - (610.245.690)
     - 16.051.359.856
@@ -26423,7 +27009,8 @@ tables:
     - '-950178248'
     - 43.394.263.609
   - - '68'
-    - 100 KOMISI YUDISIA
+    - '100'
+    - KOMISI YUDISIA
     - 2.225.816.257
     - ''
     - 2.225.816.257
@@ -26432,6 +27019,7 @@ tables:
     - 2.225.816.257
   - - '89'
     - 103 BADAN NASIONAL PENANGGULANGAN BENCANA
+    - ''
     - 14.202.140.840
     - ''
     - 14.202.140.840
@@ -26439,7 +27027,8 @@ tables:
     - '0'
     - 14,183.138.780
   - - '70'
-    - 104 BADAN NASIONAL PENEMPATAN DAN PERLINDUNSAN
+    - '104'
+    - BADAN NASIONAL PENEMPATAN DAN PERLINDUNSAN
     - 10.354.507.673
     - (276.955.250)
     - 16.077.552.423
@@ -26447,6 +27036,7 @@ tables:
     - (276.955.250)
     - 15.737,555.158
   - - ''
+    - ''
     - TENAGA KERJA INDONESTA
     - ''
     - ''
@@ -26455,7 +27045,8 @@ tables:
     - ''
     - ''
   - - '71'
-    - LEMBAGA KEBIJAKAN PENGADAAN BARANG/JASA 106 PEMERINTAR
+    - '106'
+    - LEMBAGA KEBIJAKAN PENGADAAN BARANG/JASA PEMERINTAR
     - 696.058.235
     - 143.502.200
     - €52.556.035
@@ -26463,7 +27054,8 @@ tables:
     - (37.287.400)
     - 657.929.635
   - - '72'
-    - 107 BADAN SAR NASTONAL
+    - '107'
+    - BADAN SAR NASTONAL
     - 30.253.877.462
     - (2.889.977.951)
     - 27.363.699.511
@@ -26471,7 +27063,8 @@ tables:
     - '-2209353317'
     - 27.518.189.105
   - - '73'
-    - 108 KOMISI PENSAWAS PERSAINGAN USANA
+    - '108'
+    - KOMISI PENSAWAS PERSAINGAN USANA
     - 2.977.950.406
     - (5.637.500)
     - 2.972.312.906
@@ -26479,7 +27072,8 @@ tables:
     - (5.637,500)
     - 3.165.510.746
   - - '74'
-    - 109 IBADAN PENGEMBANSAN WILAYAH SURABAYA MADURA
+    - '109'
+    - IBADAN PENGEMBANSAN WILAYAH SURABAYA MADURA
     - 5.592.717.893
     - ''
     - 5.592.717.893
@@ -26487,7 +27081,8 @@ tables:
     - '0'
     - 5.592.717.893
   - - '75'
-    - 110 OMBUDSMAN REPUBLIK INDONESIA
+    - '110'
+    - OMBUDSMAN REPUBLIK INDONESIA
     - 4.225.119.385
     - (878.868.9141
     - 3.348.250.471
@@ -26495,7 +27090,8 @@ tables:
     - (606.667.282)
     - 3.618.452.123
   - - '76'
-    - 111 BADAN NASIONAL PENGELOLA PERBATASAN
+    - '111'
+    - BADAN NASIONAL PENGELOLA PERBATASAN
     - 14.217.438,382
     - (203,174. 110)
     - 14.014.264.272
@@ -26503,7 +27099,8 @@ tables:
     - (4.395.287)
     - 218.057.578
   - - '77'
-    - 112 BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS &
+    - '112'
+    - BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS &
     - 14.968.244.009
     - (567.715.750)
     - 14.398.528.259
@@ -26511,6 +27108,7 @@ tables:
     - (547.039,500)
     - 14.445.708.509
   - - ''
+    - ''
     - PELABUHAN BEBAS BATAM
     - ''
     - ''
@@ -26519,7 +27117,8 @@ tables:
     - ''
     - ''
   - - '78'
-    - 113 |BADAN NASIONA PENANGSULANGAN TERORISME
+    - '113'
+    - '|BADAN NASIONA PENANGSULANGAN TERORISME'
     - 4.497.207.735
     - ''
     - 4.497.207.735
@@ -26533,7 +27132,8 @@ tables:
   header: 1
   rows:
   - - No.
-    - BA KEMENTERIAN KEGARAJEMBAGA
+    - BA
+    - KEMENTERIAN KEGARAJEMBAGA
     - BRUTO
     - 31 DESEMBER 2020 (Audited) PENYUSUTAN
     - NETO
@@ -26541,7 +27141,8 @@ tables:
     - 31 DESEMBER 2013 (Audited) PENYUSUTAN
     - (dalam Ruprah) METO
   - - '79'
-    - 114 SEKRETARIAT KABINET
+    - '114'
+    - SEKRETARIAT KABINET
     - 742.783.023
     - ''
     - 742.783.023
@@ -26549,7 +27150,8 @@ tables:
     - '0'
     - 11.207.596.830
   - - '80'
-    - 115 BADAN PENGAWAS PEMILU
+    - '115'
+    - BADAN PENGAWAS PEMILU
     - 25 289.228.432
     - (3.156.694,889)
     - 22.132.533.543
@@ -26557,7 +27159,8 @@ tables:
     - (620.852.754)
     - 19.629.149.994
   - - '81'
-    - 116 LEMBAGA PENYIARAN PUBLIK RRI
+    - '116'
+    - LEMBAGA PENYIARAN PUBLIK RRI
     - 14.930.331.228
     - (6.006.633.798)
     - 8.923.697.430
@@ -26565,7 +27168,8 @@ tables:
     - (5.967.645.736)
     - 9.628.309.768
   - - '82'
-    - 117 LEMBAGA PENY!ARAN PUBLIK TVRI
+    - '117'
+    - LEMBAGA PENY!ARAN PUBLIK TVRI
     - 4.792.591.743
     - (1.415.699.042)
     - 3.376.892.701
@@ -26573,7 +27177,8 @@ tables:
     - (1.663.178.281)
     - 16.825.652.676
   - - '83'
-    - BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS DAN 118 PELABUHAN BEBAS SABANG
+    - '118'
+    - BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS DAN PELABUHAN BEBAS SABANG
     - 37.179.027.949
     - (136.874.651)
     - 37.042.153.298
@@ -26581,7 +27186,8 @@ tables:
     - (136.874.651)
     - 37.876.953.298
   - - '84'
-    - 119 BADAN KEAMANAN LAUT
+    - '119'
+    - BADAN KEAMANAN LAUT
     - 6.400.061.645
     - ''
     - 6.400.061.645
@@ -26589,7 +27195,8 @@ tables:
     - '0'
     - 22.897.683.772
   - - '85'
-    - 120 KEMENTERIAN KOORDINATOR BIDANG KEMARITIMAN
+    - '120'
+    - KEMENTERIAN KOORDINATOR BIDANG KEMARITIMAN
     - 9 575.417.031
     - (2.236.082.751)
     - 7.339.334.280
@@ -26597,7 +27204,8 @@ tables:
     - (56.963.200,00)
     - 77.334.691.634
   - - '86'
-    - 121 BADAN EKONOMI KREATIF
+    - '121'
+    - BADAN EKONOMI KREATIF
     - ''
     - ''
     - ''
@@ -26605,7 +27213,8 @@ tables:
     - ''
     - 13.751.130,817
   - - '87'
-    - '122 |BADAN PEMBINAAN IDEOLOG: PANCASILA'
+    - '122'
+    - '|BADAN PEMBINAAN IDEOLOG: PANCASILA'
     - 4.380.022.550
     - (138.669.795)
     - ''
@@ -26613,6 +27222,7 @@ tables:
     - '0'
     - ''
   - - JUMLAK PADA KIL
+    - ''
     - ''
     - 55.407.453.501.674
     - (7.868.572.594.131)
@@ -26622,6 +27232,7 @@ tables:
     - 43.684.219.631.522
   - - '38'
     - 999 BENDAHARA UMUM NEGARA
+    - ''
     - 86.210.919.219
     - (15.794.895.129)
     - 70.416.024.090
@@ -26629,6 +27240,7 @@ tables:
     - (15.182.303.213)
     - 68.163.831.478
   - - ''
+    - '-'
     - TOTAL
     - 55.493.664.420.893
     - (7.884.367.489.260)
@@ -26643,187 +27255,233 @@ tables:
   header: 1
   rows:
   - - No.
-    - BA KEMENTERIAN NEGARA/LEMBAGA
+    - BA
+    - KEMENTERIAN NEGARA/LEMBAGA
     - 31 DESEMBER 2020 (Audited)
     - 31 DESEMBER 2019 (Audited)
   - - '40'
-    - O59 KEMENTERIAN KOMUNIKASI DAN INFORMATIKA
+    - O59
+    - KEMENTERIAN KOMUNIKASI DAN INFORMATIKA
     - 337.624.000
     - 8.399.308.095
   - - '41'
-    - 060 KEPOLISIAN NEGARA REPUBLIK INOONESIA
+    - '060'
+    - KEPOLISIAN NEGARA REPUBLIK INOONESIA
     - 8.459.739.301.599
     - 3.307.508.125.235
   - - '42'
-    - 063 BADAN PENGAWAS OBAT DAN MAKANAN
+    - '063'
+    - BADAN PENGAWAS OBAT DAN MAKANAN
     - 61.378.604.946
     - 153.245,015.219
   - - '43'
-    - 064 LEMBAGA KETAHANAN NASIONAL
+    - '064'
+    - LEMBAGA KETAHANAN NASIONAL
     - '-'
     - ''
   - - '44'
-    - 065 BADAN KOORUINASI PENANAMAN MODAL
+    - '065'
+    - BADAN KOORUINASI PENANAMAN MODAL
     - ''
     - '-'
   - - '45'
-    - 066 BADAN NARKOTIKA NASIONAL
+    - '066'
+    - BADAN NARKOTIKA NASIONAL
     - 1.420.061.000
     - 1.142.185.000
   - - '46'
-    - 067 KEMENTERIAN DESA, PEMBANGUNAN DAERAH TERTINGGAL DAN
+    - '067'
+    - KEMENTERIAN DESA, PEMBANGUNAN DAERAH TERTINGGAL DAN
     - 30.177.239.114
     - 31.608.897.585
   - - ''
+    - ''
     - TRANSMIGRASI
     - ''
     - ''
   - - '47'
-    - 088 BADAN KEPENDUDUKAN DAN KELUARGA BERENCANA NASIONAL
+    - 088
+    - BADAN KEPENDUDUKAN DAN KELUARGA BERENCANA NASIONAL
     - 5.339.443.100
     - 1.618.524.600
   - - '48'
-    - 074 KOMISI NASIONAL HAK ASASI MANUSIA
+    - '074'
+    - KOMISI NASIONAL HAK ASASI MANUSIA
     - 477.116.500
     - ''
   - - '49'
-    - 075 BADAN METEOROLOGI, KLMATOLOGI, DAN GEOFISIKA
+    - '075'
+    - BADAN METEOROLOGI, KLMATOLOGI, DAN GEOFISIKA
     - 263.987.553.321
     - 67.464.562.161
   - - '50'
-    - 076 KOMISI PEMILIHAN UMUM
+    - '076'
+    - KOMISI PEMILIHAN UMUM
     - ''
     - ''
   - - '51'
-    - 077 MAHKAMAH KONSTITUSI
+    - '077'
+    - MAHKAMAH KONSTITUSI
     - ''
     - ''
   - - '52'
-    - 078 PUSAT PELAPORAN DAN ANALISIS TRANSAKSI KEUANGAN
+    - 078
+    - PUSAT PELAPORAN DAN ANALISIS TRANSAKSI KEUANGAN
     - ''
     - ''
   - - '53'
-    - 079 LEMBAGA LMU PENGETAHUAN INDONESIA
+    - 079
+    - LEMBAGA LMU PENGETAHUAN INDONESIA
     - 282.300.922.468
     - 132,035.123.866
   - - '54'
-    - 080 BADAN TENAGA NUKLIR NASIONAL
+    - 080
+    - BADAN TENAGA NUKLIR NASIONAL
     - 975.445.880
     - 11.244.701.582
   - - '55'
-    - 081 BADAN PENGKAJIAN DAN PENERAPAN TEKNOLOGI
+    - 081
+    - BADAN PENGKAJIAN DAN PENERAPAN TEKNOLOGI
     - 780.719.500
     - 730.911.500
   - - '56'
-    - 082 LEMBAGA PENERBANGAN DAN ANTARIKSA NASIONAL
+    - 082
+    - LEMBAGA PENERBANGAN DAN ANTARIKSA NASIONAL
     - 503.179.954.233
     - 400.425.130.743
   - - '57'
-    - 083 BADAN INFORMASI GEOSPASIAL
+    - 083
+    - BADAN INFORMASI GEOSPASIAL
     - 16.370.469.857
     - 3.270.000
   - - '58'
-    - 084 BADAN STANDARISASI NASIONAL
+    - 084
+    - BADAN STANDARISASI NASIONAL
     - ''
     - 104.724.121.000
   - - '59'
-    - 085 BADAN PENGAWAS TENAGA NUKLIR
+    - 085
+    - BADAN PENGAWAS TENAGA NUKLIR
     - 2.596.788.000
     - 2.596.788.000
   - - '60'
-    - 086 LEMBAGA ADMINISTRASI NEGARA
+    - 086
+    - LEMBAGA ADMINISTRASI NEGARA
     - ''
     - ''
   - - '61'
-    - 087 ARSIP NASIONAL REPURLIK INDONESIA
+    - 087
+    - ARSIP NASIONAL REPURLIK INDONESIA
     - '-'
     - ''
   - - '62'
-    - 088 BADAN KEPEGAWAIAN NEGARA
+    - 088
+    - BADAN KEPEGAWAIAN NEGARA
     - 224.384.887
     - 168.744.037
   - - '63'
-    - 089 BADAN PENGAWASAN KEUANGAN DAN PEMBANGUNAN
+    - 089
+    - BADAN PENGAWASAN KEUANGAN DAN PEMBANGUNAN
     - 20.888.135.286
     - 9.303.688.712
   - - '64'
-    - 090 KEMENTERIAN PERDAGANGAN
+    - 090
+    - KEMENTERIAN PERDAGANGAN
     - 5.112.393.685
     - 4.345.309.000
   - - '65'
-    - 092 KEMENTERIAN PEMUDA DAN OLAH RAGA
+    - 092
+    - KEMENTERIAN PEMUDA DAN OLAH RAGA
     - '-'
     - ''
   - - '66'
-    - 093 KOMISI PEMBERANTASAN KORUPSI
+    - 093
+    - KOMISI PEMBERANTASAN KORUPSI
     - ''
     - ''
   - - '67'
-    - 095 DEWAN PERWAKILAN DAERAH
+    - 095
+    - DEWAN PERWAKILAN DAERAH
     - 5.304.624.372
     - 5.304.624,372
   - - '68'
-    - 100 KOMISI YUDISIAL
+    - '100'
+    - KOMISI YUDISIAL
     - 120.234.730
     - 120.234.730
   - - '69'
-    - 103 BADAN NASIONAL PENANGGULANGAN BENCANA
+    - '103'
+    - BADAN NASIONAL PENANGGULANGAN BENCANA
     - ''
     - ''
   - - '70'
-    - 104 BADAN NASIONAL PENEMPATAN DAN PERLINDUNGAN TENAGA KERJA
+    - '104'
+    - BADAN NASIONAL PENEMPATAN DAN PERLINDUNGAN TENAGA KERJA
     - 2.943.351.573
     - 2.534.331,148
   - - ''
+    - ''
     - INDONESIA
     - ''
     - ''
   - - '71'
-    - 106 LEMBAGA KEBIJAKAN PENGADAAN BARANGIJASA PEMERINTAH
+    - '106'
+    - LEMBAGA KEBIJAKAN PENGADAAN BARANGIJASA PEMERINTAH
     - 295.054.071
     - 325.937.404
   - - '72'
-    - 107 |BADAN SAR NASIONAL
+    - '107'
+    - '|BADAN SAR NASIONAL'
     - 200.120.529.005
     - 583.716.510
   - - '73'
-    - 108 KOMISI PENGAWAS PERSAINGAN USAHA
+    - '108'
+    - KOMISI PENGAWAS PERSAINGAN USAHA
     - ''
     - ''
   - - '74'
-    - 109 BADAN PENGEMBANGAN WILAYAH SURABAYA MADURA
+    - '109'
+    - BADAN PENGEMBANGAN WILAYAH SURABAYA MADURA
     - 761.550.555
     - 221.669.000
   - - '75'
-    - 110 OMBUOSMAN REPUBLIK INDONESIA
+    - '110'
+    - OMBUOSMAN REPUBLIK INDONESIA
     - ''
     - ''
   - - '76'
-    - 111 BADAN NASIONAL PENGELOLA PERBATASAN
+    - '111'
+    - BADAN NASIONAL PENGELOLA PERBATASAN
     - 1.840.394.050
     - 1.840.394.050
   - - '77'
-    - 112 BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS & PELABUHAN
+    - '112'
+    - BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS & PELABUHAN
     - 593.771.435.699
     - 393.987.073.321
   - - ''
+    - ''
     - BEBAS BATAM
     - ''
     - ''
   - - '78'
-    - 113 BADAN NASIONAL PENANGGULANGAN TERORISME
+    - '113'
+    - BADAN NASIONAL PENANGGULANGAN TERORISME
     - 72.000.000
     - 72.000.000
   - - '79'
-    - 114 SEKRETARIAT KABINET
+    - '114'
+    - SEKRETARIAT KABINET
     - 98.500.000
     - ''
   - - '80'
-    - 115 BADAN PENGAWAS PEMILU
+    - '115'
+    - BADAN PENGAWAS PEMILU
     - '-'
     - ''
   - - '81'
-    - 116 LEMBAGA PENYIARAN PUBLIK RRI
+    - '116'
+    - LEMBAGA PENYIARAN PUBLIK RRI
     - 22.485.983.410
     - 5.672.605.314
   spans: []
@@ -26833,50 +27491,62 @@ tables:
   header: 1
   rows:
   - - No.
-    - BA KEMENTERIAN NEGARAJLEMBAGA
+    - BA
+    - KEMENTERIAN NEGARAJLEMBAGA
     - 31 DESEMBER 2020 (Audited)
     - 31 DESEMBER 2019 (Audited)
   - - '82'
-    - 117 LEMBAGA PENYIARAN PUBLIK TVRI
+    - '117'
+    - LEMBAGA PENYIARAN PUBLIK TVRI
     - 771.611.831
     - 463.125.675
   - - '83'
-    - 118 BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS DAN PELABUHAN
+    - '118'
+    - BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS DAN PELABUHAN
     - 102.876.824.151
     - 276.979.017.829
   - - ''
+    - ''
     - BEBAS SABANG
     - ''
     - ''
   - - '84'
-    - 119 BADAN KEAMANAN LAUT
+    - '119'
+    - BADAN KEAMANAN LAUT
     - 439.107.488.237
     - 344.032.060.237
   - - '85'
-    - 120 KEMENTERIAN KOORDINATOR BIDANG KEMARITIMAN
+    - '120'
+    - KEMENTERIAN KOORDINATOR BIDANG KEMARITIMAN
     - 2.552.740.000
     - 191.700.000
   - - '88'
-    - 121 BADAN EKONOMI KREATIF
+    - '121'
+    - BADAN EKONOMI KREATIF
     - ''
     - ''
   - - '87'
-    - 122 BADAN PEMBINAAN IDEOLOGI PANCASILA
+    - '122'
+    - BADAN PEMBINAAN IDEOLOGI PANCASILA
     - ''
     - ''
   - - JUMLAH PADA KIL
     - ''
+    - ''
     - 161.801.943.027.501
     - 137.280.116.874.059
   - - '88'
-    - 999 'BENDAHARA UMUM NEGARA
+    - '999'
+    - '''BENDAHARA UMUM NEGARA'
     - 10.813.332.400
     - 8.385.587.978
   - - ''
+    - ''
     - Penyesuaian (Eliminasi pada SPAN)
     - ''
     - ''
   - - TOTAL
+    - ''
     - ''
     - 161.912.756.359.901
     - 137.288.502.462.037
@@ -27355,7 +28025,8 @@ tables:
   header: 1
   rows:
   - - No.
-    - BA KEMENTERIAN NEGARAJLEMBAGA
+    - BA
+    - KEMENTERIAN NEGARAJLEMBAGA
     - BRUTO
     - 31 DESEMBER 2020 (Audited) PENYISIHAN
     - NETO
@@ -27363,7 +28034,8 @@ tables:
     - 31 DESEMBER 2019 (Audited) PENYISINAN
     - (dalam Rupiah) NETO
   - - '38'
-    - 057 PERPUSTAKAAN NASIONAL REPUBLIK INDONESIA
+    - '057'
+    - PERPUSTAKAAN NASIONAL REPUBLIK INDONESIA
     - 97,104.641
     - (485.523)
     - 96.619.118
@@ -27371,7 +28043,8 @@ tables:
     - (489.347)
     - 97.380.226
   - - '40'
-    - 059 KEMENTERIAN KOMUNIKASI DAN INFORMATIKA
+    - 059
+    - KEMENTERIAN KOMUNIKASI DAN INFORMATIKA
     - ''
     - ''
     - ''
@@ -27379,7 +28052,8 @@ tables:
     - ''
     - ''
   - - '41'
-    - 060 KEPOLISIAN NEGARA REPUBLIK INDONESIA
+    - '060'
+    - KEPOLISIAN NEGARA REPUBLIK INDONESIA
     - 10.906.096.428
     - (9.025.265.860)
     - 1.880.630.568
@@ -27387,7 +28061,8 @@ tables:
     - (9.023.075.344]
     - 1.444.917.465
   - - '42'
-    - 063 RADAN PENGAWAS OBAT DAN MAKANAN
+    - '063'
+    - RADAN PENGAWAS OBAT DAN MAKANAN
     - '433.372'
     - (2.167)
     - '431.205'
@@ -27395,7 +28070,8 @@ tables:
     - (26.367)
     - 5.247.029
   - - '43'
-    - 064 LEMBAGA KETAHANAN NASIONAL
+    - '064'
+    - LEMBAGA KETAHANAN NASIONAL
     - ''
     - ''
     - ''
@@ -27403,7 +28079,8 @@ tables:
     - ''
     - ''
   - - '44'
-    - 065 BADAN KOORDINASI PENANAMAN MODAL
+    - '065'
+    - BADAN KOORDINASI PENANAMAN MODAL
     - ''
     - ''
     - ''
@@ -27411,7 +28088,8 @@ tables:
     - ''
     - ''
   - - '45'
-    - 066 BADAN NARKOTIKA NASIONAL
+    - '066'
+    - BADAN NARKOTIKA NASIONAL
     - 756.321.114
     - (756.321.114)
     - ''
@@ -27419,7 +28097,8 @@ tables:
     - (752.121.114)
     - ''
   - - '46'
-    - 067 KEMENTERIAN DESA, PEMBANGUNAN DAERAH TERTINGGAL DAN TRANSMIGRASI
+    - '067'
+    - KEMENTERIAN DESA, PEMBANGUNAN DAERAH TERTINGGAL DAN TRANSMIGRASI
     - 32.714.267
     - ''
     - 32.714.267
@@ -27427,7 +28106,8 @@ tables:
     - ''
     - 31.644.572
   - - '47'
-    - 068 RADAN KEPENDUDUKAN DAN KELUARGA BERENCANA MASIONAL
+    - 068
+    - RADAN KEPENDUDUKAN DAN KELUARGA BERENCANA MASIONAL
     - 2.223.198
     - (11.116)
     - 2.212.082
@@ -27435,7 +28115,8 @@ tables:
     - (185.695)
     - 36.953.363
   - - '48'
-    - 074 KOMISI NASIONAL HAK ASASI MANUSIA
+    - '074'
+    - KOMISI NASIONAL HAK ASASI MANUSIA
     - 189.863.000
     - (189.883.000)
     - ''
@@ -27443,7 +28124,8 @@ tables:
     - (189.863.000)
     - '-'
   - - '48'
-    - 075 BADAN METEOROLOGI, KLIMATOLOGI, DAN GEOFISIKA
+    - '075'
+    - BADAN METEOROLOGI, KLIMATOLOGI, DAN GEOFISIKA
     - 2.000.000
     - (10.000)
     - 1.990.000
@@ -27451,7 +28133,8 @@ tables:
     - (10.000)
     - 1.990.000
   - - '50'
-    - 076 KOMISI PEMILIHAN UMUM
+    - '076'
+    - KOMISI PEMILIHAN UMUM
     - 12.129.845.056
     - (60.101.904)
     - 12.069.743.152
@@ -27459,7 +28142,8 @@ tables:
     - (56.578.859)
     - 11.312.691.970
   - - '51'
-    - 077 MAHKAMAH KONSTITUŞI
+    - '077'
+    - MAHKAMAH KONSTITUŞI
     - ''
     - ''
     - ''
@@ -27467,7 +28151,8 @@ tables:
     - ''
     - ''
   - - '52'
-    - 078 PUSAT PELAPORAN DAN ANALISIS TRANSAKSI KEUANGAN
+    - 078
+    - PUSAT PELAPORAN DAN ANALISIS TRANSAKSI KEUANGAN
     - ''
     - ''
     - ''
@@ -27475,7 +28160,8 @@ tables:
     - ''
     - ''
   - - '53'
-    - 079 LEMBAGA ILMU PENGETAHUAN INDONESIA
+    - 079
+    - LEMBAGA ILMU PENGETAHUAN INDONESIA
     - 9.350.090.207
     - (9.350.090.207)
     - ''
@@ -27483,7 +28169,8 @@ tables:
     - (9.540.934.923)
     - ''
   - - '54'
-    - 080 BADAN TENAGA NUKLIR NASIONAL
+    - 080
+    - BADAN TENAGA NUKLIR NASIONAL
     - 23.362.743.163
     - (19.763.460.029)
     - 3.599.283.134
@@ -27491,7 +28178,8 @@ tables:
     - (19.970.718.8311
     - 3 670.238.404
   - - '55'
-    - 081 BADAN PENGKAJIAN DAN PENERAPAN TEKNOLOGI
+    - 081
+    - BADAN PENGKAJIAN DAN PENERAPAN TEKNOLOGI
     - 81.958.836.331
     - (81.958.836.331)
     - ''
@@ -27499,7 +28187,8 @@ tables:
     - (29.251.294]
     - 74.457.594
   - - '56'
-    - 082 LEMBAGA PENERBANCAN DAN ANTARIKSA NASIONAL
+    - 082
+    - LEMBAGA PENERBANCAN DAN ANTARIKSA NASIONAL
     - 6.978.845.840
     - (6.252.654.5141
     - 726.191.326
@@ -27507,7 +28196,8 @@ tables:
     - (6.609.246.203)
     - 877.859.343
   - - '57'
-    - 083 BADAN INFORMASI GEOSPASIAL
+    - 083
+    - BADAN INFORMASI GEOSPASIAL
     - 10.370.722.119
     - (10.348.039.5991
     - 22.662.520
@@ -27753,10 +28443,11 @@ tables:
 - page: 480
   first: 7
   last: 24
-  header: 4
+  header: 1
   rows:
   - - No.
-    - BA KEMENTERIAN NEGARAJLEMBAGA
+    - BA
+    - KEMENTERIAN NEGARAJLEMBAGA
     - ERUTO
     - 31 DESEMBER 2020 (Audited) PENYISIHAN
     - NETO
@@ -27764,7 +28455,8 @@ tables:
     - 31 DESEMBER 2019 (Audited) -PENYISIHAN
     - (dalam Rupiah) NETO
   - - '77'
-    - 112 BADAN PENGUSANAAN KAWASAN PERDAGANGAN BEBAS & PELABUHAN BEBAS BATAM
+    - '112'
+    - BADAN PENGUSANAAN KAWASAN PERDAGANGAN BEBAS & PELABUHAN BEBAS BATAM
     - '-'
     - ''
     - ''
@@ -27772,7 +28464,8 @@ tables:
     - ''
     - ''
   - - '78'
-    - 113 BADAN NASIONAL PENANGGULANGAN TERORISME
+    - '113'
+    - BADAN NASIONAL PENANGGULANGAN TERORISME
     - ''
     - ''
     - ''
@@ -27780,7 +28473,8 @@ tables:
     - ''
     - ''
   - - '79'
-    - 114 SEKRETARIAT KABINET
+    - '114'
+    - SEKRETARIAT KABINET
     - ''
     - ''
     - ''
@@ -27788,7 +28482,8 @@ tables:
     - ''
     - ''
   - - '80'
-    - 115 BADAN PENGAWAS PEMILU
+    - '115'
+    - BADAN PENGAWAS PEMILU
     - 188.256.179
     - ''
     - 188.258.179 1
@@ -27796,7 +28491,8 @@ tables:
     - ''
     - 640.508.179
   - - '81'
-    - 116 LEMBAGA PENYIARAN PUBLIK RRI
+    - '116'
+    - LEMBAGA PENYIARAN PUBLIK RRI
     - 6.670.000
     - (33.350)
     - 6.636.650
@@ -27804,7 +28500,8 @@ tables:
     - (48.437)
     - 9 639.063
   - - '82'
-    - 117 LEMBAGA PENYIARAN PUBLIK TVRI
+    - '117'
+    - LEMBAGA PENYIARAN PUBLIK TVRI
     - 296,539.585
     - (1.379.860)
     - 295.159.725
@@ -27812,7 +28509,8 @@ tables:
     - (2.016.610)
     - 281.226.234
   - - '83'
-    - 118 BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS DAN PELABUHAN BEBAS SABANG
+    - '118'
+    - BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS DAN PELABUHAN BEBAS SABANG
     - ''
     - ''
     - ''
@@ -27820,7 +28518,8 @@ tables:
     - ''
     - ''
   - - '84'
-    - 119 BADAN KEAMANAN LAUT
+    - '119'
+    - BADAN KEAMANAN LAUT
     - ''
     - ''
     - ''
@@ -27828,7 +28527,8 @@ tables:
     - ''
     - ''
   - - '85'
-    - 120 KEMENTERIAN KOORDINATOR BIDANG KEMARITIMAN
+    - '120'
+    - KEMENTERIAN KOORDINATOR BIDANG KEMARITIMAN
     - ''
     - ''
     - ''
@@ -27836,7 +28536,8 @@ tables:
     - ''
     - ''
   - - '86'
-    - 121 BADAN EKONOMI KREATIF
+    - '121'
+    - BADAN EKONOMI KREATIF
     - ''
     - ''
     - ''
@@ -27844,7 +28545,8 @@ tables:
     - (2.568.598))
     - 511.150.902
   - - '87'
-    - 122 BADAN PEMBINAAN IDEOLOGI PANCASILA
+    - '122'
+    - BADAN PEMBINAAN IDEOLOGI PANCASILA
     - ''
     - ''
     - ''
@@ -27853,6 +28555,7 @@ tables:
     - ''
   - - JUMLAH PADA KIL
     - ''
+    - ''
     - 297.191.420.066
     - (235.901.717.244)
     - 60.289.702.823
@@ -27860,7 +28563,8 @@ tables:
     - (173.466.641.127)
     - 65.717.339.560
   - - '88'
-    - 999 BENDAHARA UMUM NEGARA
+    - '999'
+    - BENDAHARA UMUM NEGARA
     - ''
     - ''
     - ''
@@ -27868,6 +28572,7 @@ tables:
     - ''
     - ''
   - - TOTAL
+    - ''
     - ''
     - 297.191.420.066
     - (235.901.717.244)
@@ -28003,31 +28708,37 @@ tables:
   last: 18
   header: 0
   rows:
-  - - ''
+  - - •o -
     - ''
-    - Miss per Lember Saban Wins Per 31 Desember
+    - Che Sesiners Enim Derich Saham
+    - Jourdal Cembar
+    - Miss per Lember Saban Wins Per 31 Desember MUtes)
     - Magi Per 31 Desemper
     - ''
-    - (amo)
-  - - •o
-    - Che Sesiners Enim Derich Saham
-    - Jourdal Cembar MUtes)
     - ''
-    - ''
-    - Martiremen bepada raken) Dispan At) ТАнодира Стина Sutet Daten AHU
+    - (amo) Martiremen bepada raken) Dispan At) ТАнодира Стина Sutet Daten AHU
   - - ''
+    - ''
+    - ''
     - ''
     - Po 31 Baaanben 2020 2013
     - '3000'
     - Emten
     - ''
-  - - 27 PT Permudan Khalaksima Nul P1 Sarans Malpa.) Menuis
+    - ''
+  - - '27'
+    - PT Permudan Khalaksima Nul P1 Sarans Malpa.) Menuis
     - Perhalelam 0.00%
-    - 1218 Ap Re
+    - '1218'
+    - Ap Re
     - •
-    - 411 Pads baporen TW 3 tertatat tital mearnal snhan beriasarthon
+    - '411'
+    - Pads baporen TW 3 tertatat tital mearnal snhan beriasarthon
     - Jalan Jand Suelaman, harme Mael, Kompleks
   - - ''
+    - ''
+    - ''
+    - ''
     - ''
     - ''
     - ''
@@ -28037,9 +28748,15 @@ tables:
     - ''
     - ''
     - ''
+    - ''
+    - ''
+    - ''
     - 052- SMV/MM)/2020 tangga 7 kgestert 2020 Satualish drolosun,
     - AT 004, AW OS, Karanal Sigmas Kocs
   - - ''
+    - ''
+    - ''
+    - ''
     - ''
     - ''
     - ''
@@ -28049,19 +28766,28 @@ tables:
     - ''
     - ''
     - ''
+    - ''
+    - ''
+    - ''
     - SMY yang barasal don abs (PPM harya seganilah) 63 106,
     - ''
   - - ''
     - ''
     - ''
     - ''
+    - ''
+    - ''
+    - ''
     - Lorennat pada data saham ako PPA
     - ''
-  - - TOTAI
+  - - ''
+    - TOTAI
     - ''
-    - 337 710 121 909 No 1279 171212 464),
-    - 80 58 530 109
-    - 686,00
+    - ''
+    - 337 710 121 909 No 1279 171212 464), 80
+    - 58 530 109 686,00
+    - ''
+    - ''
     - ''
   spans: []
 - page: 500
@@ -28438,7 +29164,8 @@ tables:
   header: 1
   rows:
   - - No.
-    - BA KEMENTERIAN NEGARAJLEMBAGA
+    - BA
+    - KEMENTERIAN NEGARAJLEMBAGA
     - BRUTD
     - 31 DESEMBER 2020 (Audited) PENYUSUTANJANORTISASI
     - JUMLAR
@@ -28446,7 +29173,8 @@ tables:
     - 31 DESEMBER 2019 (Audited) PENYUSUTAM
     - (dalam Rupiah] JUMLAH
   - - '1'
-    - 001 MAJELIS PERMUSYAWARATAN RAKYAT
+    - '001'
+    - MAJELIS PERMUSYAWARATAN RAKYAT
     - 18.262.582.182
     - (2.596.154.736)
     - 15.666.427.446
@@ -28454,7 +29182,8 @@ tables:
     - (1.343.981.189)
     - 16.152.315,081
   - - '2'
-    - 002 DEWAN PERWAKILAN RAKYAT
+    - '002'
+    - DEWAN PERWAKILAN RAKYAT
     - 64.020.089.973
     - (53.454.951.93 1)
     - 10.565.138.042
@@ -28462,7 +29191,8 @@ tables:
     - (10.249.884.151)
     - 9.923.943.100
   - - '3'
-    - 004 BADAN PEMERIKSA KEUANGAN
+    - '004'
+    - BADAN PEMERIKSA KEUANGAN
     - 8.561.600.761
     - (7.351.450.013)
     - 1.210.150.748
@@ -28470,7 +29200,8 @@ tables:
     - (9.332.784.682)
     - 784.891.071
   - - '4'
-    - 005 MAHKAMAH AGUNG
+    - '005'
+    - MAHKAMAH AGUNG
     - 129.734.443.680
     - (117.252.465.600)
     - 12.481.978.060
@@ -28478,7 +29209,8 @@ tables:
     - (121.132.540.564)
     - 13.138.248.855
   - - '5'
-    - D0E KEJAKSAAN REPUBLIK INDONESIA
+    - D0E
+    - KEJAKSAAN REPUBLIK INDONESIA
     - 87.470.710.5791
     - (76.525.752.561),
     - 10.944.958.018
@@ -28486,7 +29218,8 @@ tables:
     - (67.550.375,113)
     - 10.554.928.180
   - - '6'
-    - 007 SEKRETARIAT NEGARA
+    - '007'
+    - SEKRETARIAT NEGARA
     - 233.824.540.001
     - (71.826.216.040)
     - 161.998.323.951
@@ -28494,7 +29227,8 @@ tables:
     - (123.472.178.418)
     - 141.065.277.110
   - - '7'
-    - 010 KEMENTERIAN DALAM NEGERI
+    - '010'
+    - KEMENTERIAN DALAM NEGERI
     - 195.507,375.570
     - (186,551.309.252)
     - 8.956.066.318
@@ -28502,7 +29236,8 @@ tables:
     - (219.184.986.354)
     - 247.217.465.336
   - - ''
-    - 011 KEMENTERIAN LUAR NEGERI
+    - '011'
+    - KEMENTERIAN LUAR NEGERI
     - 437.590.120.643
     - (152.210.417.324)
     - 285.379.703.319
@@ -28510,7 +29245,8 @@ tables:
     - (92.117.353.769)
     - 303.752.483.947
   - - '9'
-    - 012 KEMENTERIAN PERTAHANAN
+    - '012'
+    - KEMENTERIAN PERTAHANAN
     - 6.291.218.701.775
     - (3.591.209.386.053).
     - 2.700.009.315.722
@@ -28518,7 +29254,8 @@ tables:
     - (3.702.529.825.677)
     - 2.929.974.804.905
   - - '10'
-    - KEMENTERIAN HUKUM DAN HAK ASASI 013
+    - '013'
+    - KEMENTERIAN HUKUM DAN HAK ASASI
     - 426.406.705.940
     - (363.107.275.556)
     - 63.299.430.384
@@ -28526,6 +29263,7 @@ tables:
     - (256.181.205.310
     - 70.470.073.156
   - - ''
+    - ''
     - MANUSIA
     - ''
     - ''
@@ -28534,7 +29272,8 @@ tables:
     - ''
     - ''
   - - '11'
-    - 015 KEMENTERIAN KEUANGAN
+    - '015'
+    - KEMENTERIAN KEUANGAN
     - 891.638.853.844
     - (844.188.387.449)
     - 47.450.466,395
@@ -28542,7 +29281,8 @@ tables:
     - (1.204.620.241.889)
     - 76.192.400.700
   - - '12'
-    - 018 KEMENTERIAN PERTANIAN
+    - 018
+    - KEMENTERIAN PERTANIAN
     - 748.646.368.953
     - (285.669.537.866)
     - 462.976.831.087
@@ -28550,7 +29290,8 @@ tables:
     - (255.444.818.181)
     - 517.065.262.275
   - - '13'
-    - 019 KEMENTERIAN PERINOUSTRIAN
+    - 019
+    - KEMENTERIAN PERINOUSTRIAN
     - 914.305.978.521
     - (745.632.134.808)
     - 168.673.843.713
@@ -28558,7 +29299,8 @@ tables:
     - (817.822.719.132)
     - 273.452.552.105;
   - - '14'
-    - KEMENTERIAN ENERGI DAN SUMBER DAYA 020
+    - '020'
+    - KEMENTERIAN ENERGI DAN SUMBER DAYA
     - 326.261.563.168
     - (222.438.459.335)
     - 103.823.103.833
@@ -28566,6 +29308,7 @@ tables:
     - (372.778.505.891)
     - 558.175.439.554
   - - ''
+    - ''
     - MINERAL
     - ''
     - '-'
@@ -28574,7 +29317,8 @@ tables:
     - ''
     - ''
   - - '15'
-    - 022 KEMENTERIAN PERHUBUNGAN
+    - '022'
+    - KEMENTERIAN PERHUBUNGAN
     - 4.943.570.296.343
     - (1.913.879.355.578)
     - 3.029.690.940.765
@@ -28582,7 +29326,8 @@ tables:
     - (1.877.503.973.199)
     - 4.685.384.436.772
   - - '16'
-    - O23 KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN
+    - O23
+    - KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN
     - 1.046.886.405.682
     - (822.927.984.640)
     - 223.958.421.042
@@ -28590,7 +29335,8 @@ tables:
     - (533.697.385.376)
     - 38.662.667.653
   - - '17'
-    - 024 KEMENTERIAN KESEHATAN
+    - '024'
+    - KEMENTERIAN KESEHATAN
     - 12.842.175.264.211
     - (9.998.150.616.335)
     - 2.844.024.647.876
@@ -28598,7 +29344,8 @@ tables:
     - (9.180.365.484.936)
     - 3.917.959.552.059
   - - '18'
-    - 025 KEMENTERIAN AGAMA
+    - '025'
+    - KEMENTERIAN AGAMA
     - 394.842.973.855
     - (245.146.355.716)
     - 149.696.618.139
@@ -28612,7 +29359,8 @@ tables:
   header: 1
   rows:
   - - No.
-    - BA KEMENTERIAN NEGARAJLEMBAGA
+    - BA
+    - KEMENTERIAN NEGARAJLEMBAGA
     - BRUTO
     - 31 DESEMBER 2020 (Audited) PENYUSUTANJAMORTISASI
     - JUMLAH
@@ -28620,7 +29368,8 @@ tables:
     - 31 DESEMBER 2019 (Audited) PENYUSUTAN
     - (dalam Rupiah) JUMLAH
   - - '19'
-    - 026 KEMENTERIAN KETENAGAKERJAAN
+    - '026'
+    - KEMENTERIAN KETENAGAKERJAAN
     - 416.481.278.702
     - (373.586.606.308)
     - 42.894.672.394
@@ -28628,7 +29377,8 @@ tables:
     - (378.418.780,358)
     - 60.692.846.637
   - - '20'
-    - 027 KEMENTERIAN SOSIAL
+    - '027'
+    - KEMENTERIAN SOSIAL
     - 32.144.606.305
     - (28.642.422.752)
     - 3.502.183,553|
@@ -28636,7 +29386,8 @@ tables:
     - (23.497.248.286)
     - 2.800.726,358
   - - '21 '
-    - KEMENTERIAN UINSKUNGAN HIDUP DAN 029
+    - 029
+    - KEMENTERIAN UINSKUNGAN HIDUP DAN
     - 2.012.951.000.216
     - (546.948.521.348)
     - 1.466.002.478.867,
@@ -28644,6 +29395,7 @@ tables:
     - (520.048.478.151)
     - 1.473.329.472.790
   - - ''
+    - ''
     - KEHUTANAN
     - ''
     - ''
@@ -28652,7 +29404,8 @@ tables:
     - ''
     - ''
   - - '22 '
-    - 032 KEMENTERIAN KELAUTAN DAN PERIKANAN
+    - '032'
+    - KEMENTERIAN KELAUTAN DAN PERIKANAN
     - 419.627.207.466
     - (328.836.523.400)
     - 90,790.684.066
@@ -28660,7 +29413,8 @@ tables:
     - (295.012.299.155)
     - 52.653.829.472
   - - '23'
-    - 033 KEMENTERIAN PEKERJAAN UMUM DAN
+    - '033'
+    - KEMENTERIAN PEKERJAAN UMUM DAN
     - 32.119.006.615.739
     - (9.143.239.421.955)
     - 22.975.767.193.784
@@ -28668,6 +29422,7 @@ tables:
     - (10.838.067.676.213)
     - 31.452.809.155.785
   - - ''
+    - ''
     - PERUMAHAN RAKYAT
     - ''
     - ''
@@ -28676,7 +29431,8 @@ tables:
     - ''
     - ''
   - - '24'
-    - KEMENTERIAN KOORDINATOR BIDANG POLITIK, 034
+    - '034'
+    - KEMENTERIAN KOORDINATOR BIDANG POLITIK,
     - 6.701.980.160
     - (8.643.134.755)
     - 58.845.405
@@ -28684,6 +29440,7 @@ tables:
     - (131.472,623)
     - 897.302.843
   - - ''
+    - ''
     - HUKUM, OAN KEAMANAN
     - '-'
     - ''
@@ -28692,7 +29449,8 @@ tables:
     - ''
     - ''
   - - '25'
-    - KEMENTERIAN KDORDINATOR BIDANG 035
+    - '035'
+    - KEMENTERIAN KDORDINATOR BIDANG
     - 9.646.100.004
     - (9.447.297.881)
     - 198.802.123
@@ -28700,6 +29458,7 @@ tables:
     - (497.976.948)
     - 15.349.562
   - - ''
+    - ''
     - PEREKONOMIAN
     - ''
     - ''
@@ -28709,6 +29468,7 @@ tables:
     - ''
   - - ''
     - ''
+    - ''
     - 1.789.027.900
     - (1.789.027.900)
     - ''
@@ -28716,7 +29476,8 @@ tables:
     - ''
     - ''
   - - '26'
-    - 036 KEMENTERIAN KOORDINATOR BIDANG
+    - '036'
+    - KEMENTERIAN KOORDINATOR BIDANG
     - ''
     - ''
     - ''
@@ -28724,6 +29485,7 @@ tables:
     - (250.365.400)
     - ''
   - - ''
+    - ''
     - PEMBANGUNAN MANUSIA DAN KEBUDAYAAN
     - ''
     - ''
@@ -28733,6 +29495,7 @@ tables:
     - ''
   - - '27'
     - O4O KEMENTERIAN PARIWISATA
+    - ''
     - 78.172,284.187
     - (12.935.447.780)
     - 65.236.836,407
@@ -28740,7 +29503,8 @@ tables:
     - (15.202.583.970)
     - 49.390.311.351
   - - '28'
-    - 041 KEMENTERIAN BADAN USAHA MHLIK NEGARA
+    - '041'
+    - KEMENTERIAN BADAN USAHA MHLIK NEGARA
     - 50.942.645,557
     - (48.877.453.853)
     - 2.065.191.704
@@ -28748,7 +29512,8 @@ tables:
     - (68.021.600)
     - 83.411.900
   - - '29'
-    - 042 KEMENTERIAN HISET, TEKNOLOGI DAN
+    - '042'
+    - KEMENTERIAN HISET, TEKNOLOGI DAN
     - 49.063.126.905
     - (30.068.811.202)
     - 18.996.315.703|
@@ -28756,6 +29521,7 @@ tables:
     - (290.100.975.274)
     - 221.832.897.240
   - - ''
+    - ''
     - PENDIDIKAN TINGGI
     - ''
     - ''
@@ -28764,7 +29530,8 @@ tables:
     - ''
     - ''
   - - '30'
-    - 044 KEMENTERIAN KOPERASI DAN UKM
+    - '044'
+    - KEMENTERIAN KOPERASI DAN UKM
     - 19.539.728,532
     - 47.420.806.188)
     - 12.118.922.344
@@ -28772,7 +29539,8 @@ tables:
     - (23.273.631.440)
     - 14.867.341.854
   - - '31'
-    - KEMENTERIAN PEMBERDAYAAN PEREMPUAN 047
+    - '047'
+    - KEMENTERIAN PEMBERDAYAAN PEREMPUAN
     - 356.500.000
     - (356.500.000)
     - ''
@@ -28780,6 +29548,7 @@ tables:
     - (580.626.685)
     - ''
   - - ''
+    - ''
     - DAN PERLINDUNGAN ANAK
     - ''
     - '-'
@@ -28794,7 +29563,8 @@ tables:
   header: 1
   rows:
   - - No.
-    - BA KEMENTERIAN NEGARAJLEMBAGA
+    - BA
+    - KEMENTERIAN NEGARAJLEMBAGA
     - BRUTO
     - 31 DESEMBER 2020 (Audited) PENYUSUTANJAMORTISASI
     - JUMLAH
@@ -28803,6 +29573,7 @@ tables:
     - (dalam Rupiah) -JUMUAR
   - - ''
     - ''
+    - ''
     - 3.303.405.671
     - (3.267.873.618)
     - 35.532.053
@@ -28810,7 +29581,8 @@ tables:
     - ''
     - ''
   - - '32'
-    - 048 KEMENTERIAN PENDAYAGUNAAN APARATUR NEGARA DAN REFORMASI BIROKRASI
+    - 048
+    - KEMENTERIAN PENDAYAGUNAAN APARATUR NEGARA DAN REFORMASI BIROKRASI
     - ''
     - ''
     - ''
@@ -28818,7 +29590,8 @@ tables:
     - (2.555.693.000
     - 16.915.800
   - - '33'
-    - OSO BADAN INTELIJEN NEGARA
+    - OSO
+    - BADAN INTELIJEN NEGARA
     - 2.707.768.851
     - (2.699.423.143)
     - 8.345.708
@@ -28826,7 +29599,8 @@ tables:
     - (1.976.276.686)
     - 2.791.476.877
   - - '34'
-    - 051 LEMBAGA SANDINEGARA
+    - '051'
+    - LEMBAGA SANDINEGARA
     - 659.905.422.246
     - (388.734.019.330)
     - 271.171.402.916
@@ -28834,7 +29608,8 @@ tables:
     - (13.884.007.124)
     - 905.819.802
   - - '35'
-    - 052 DEWAN KETAHANAN NASIONAL
+    - '052'
+    - DEWAN KETAHANAN NASIONAL
     - 4.938.576.745
     - (4.809.273.147)
     - 129.305.598
@@ -28842,7 +29617,8 @@ tables:
     - (3.725.522.622)
     - 185.280.481
   - - '36'
-    - 054 BADAN PUSAT STATISTIK
+    - '054'
+    - BADAN PUSAT STATISTIK
     - 142.661.398.037
     - (116.214.789,580)
     - 26.446.608.457
@@ -28850,7 +29626,8 @@ tables:
     - (112.768.919.982)
     - 7.172,678.203
   - - '37'
-    - 055 KEMENTERIAN PPN/BAPPENAS
+    - '055'
+    - KEMENTERIAN PPN/BAPPENAS
     - 66.639.026.947
     - (6.310.727.678)
     - 60.328.299.269
@@ -28858,7 +29635,8 @@ tables:
     - (6.977.126.803
     - 61.203.417.619
   - - '38'
-    - KEMENTERIAN AGRARIA DAN TATA 056
+    - '056'
+    - KEMENTERIAN AGRARIA DAN TATA
     - 140.530.815.031
     - (134.415.018.162)
     - 6.115.796.869
@@ -28866,6 +29644,7 @@ tables:
     - (115.352.248.687)
     - 7.107.416.369
   - - ''
+    - ''
     - RUANG/BADAN PERTANARAN NASIQNAL
     - ''
     - ''
@@ -28874,7 +29653,8 @@ tables:
     - ''
     - ''
   - - '39'
-    - 057 PERPUSTAKAAN NASIONAL REPUBLIK INDONESIA
+    - '057'
+    - PERPUSTAKAAN NASIONAL REPUBLIK INDONESIA
     - 97.969.907.624
     - (26.200.500.235)
     - 71.769.407.389
@@ -28882,7 +29662,8 @@ tables:
     - (26.023.553.407)
     - 71.946.354.217
   - - '40'
-    - OS9 KEMENTERIAN KOMUNIKASI DAN INFORMATIKA
+    - OS9
+    - KEMENTERIAN KOMUNIKASI DAN INFORMATIKA
     - 38.453,594.812
     - (37.321.525,228)
     - 1.132.069.584
@@ -28890,7 +29671,8 @@ tables:
     - (25.955.358.055)
     - 1.948.327.289
   - - '41'
-    - 060 KEPOLISIAN NEGARA REPUBLIK INOONESIA
+    - '060'
+    - KEPOLISIAN NEGARA REPUBLIK INOONESIA
     - 1.385.908.294,484
     - (1.178.810.999.9421
     - 207.097.294.542
@@ -28898,7 +29680,8 @@ tables:
     - (915.394.862.554)
     - 159.655.142.980
   - - '42'
-    - O63 BADAN PENGAWAS OBAT DAN MAKANAN
+    - O63
+    - BADAN PENGAWAS OBAT DAN MAKANAN
     - 52.715.534.885
     - (48.435.068.623)
     - 4.280.468.262
@@ -28906,7 +29689,8 @@ tables:
     - (19.506.073.185)
     - 1.835.141.942
   - - '43'
-    - 064 LEMBAGA KETAHANAN NASIONAL
+    - '064'
+    - LEMBAGA KETAHANAN NASIONAL
     - 5.959.713.781
     - (5.192.592.914)
     - 767.120.867
@@ -28914,7 +29698,8 @@ tables:
     - (4.196.598.138)
     - 2.305.415.909
   - - '44'
-    - 065 BADAN KOORDINASI PENANAMAN MOOAL
+    - '065'
+    - BADAN KOORDINASI PENANAMAN MOOAL
     - 6.261.921.106
     - ''
     - 6.261.921.106
@@ -28922,7 +29707,8 @@ tables:
     - ''
     - ''
   - - '45'
-    - 066 BADAN NARKOTIKA NASIONAL
+    - '066'
+    - BADAN NARKOTIKA NASIONAL
     - 129.906.051.318
     - (111.977.961.143)
     - 17.928.090.175
@@ -28930,7 +29716,8 @@ tables:
     - (47.706.727.822)
     - 672.092.534
   - - '46'
-    - KEMENTERIAM DESA, PEMBANGUNAN DAERAH 067
+    - '067'
+    - KEMENTERIAM DESA, PEMBANGUNAN DAERAH
     - 1.550.857.892.252
     - (846.837.653.492)
     - 704.020.238.760
@@ -28938,6 +29725,7 @@ tables:
     - (919.988.872.487)
     - 931.353.664.819|
   - - ''
+    - ''
     - '|TERTINGGAL DAN TRANSMIGRASI'
     - '-'
     - ''
@@ -29120,7 +29908,8 @@ tables:
   header: 1
   rows:
   - - No.
-    - BA KEMENTERIAN NEGARAJLEMBAGA
+    - BA
+    - KEMENTERIAN NEGARAJLEMBAGA
     - BRUTO
     - 31 DESEMBER 2020 (Audited) PENYUSUTAWIAMORTISASI
     - JUMLAH
@@ -29128,7 +29917,8 @@ tables:
     - 31 DESEMBER 2019 (Audited) PENYUSUTAN
     - (dalarm Rupiah) JUMLAK
   - - '63'
-    - BADAN PENGAWASAN KEUANGAN DAN 089
+    - 089
+    - BADAN PENGAWASAN KEUANGAN DAN
     - 17.008.814.833
     - (13.420.156.884)
     - 3.588.657.949
@@ -29136,6 +29926,7 @@ tables:
     - (15.584.380.145)
     - 429.994.778
   - - ''
+    - ''
     - PEMBANGUNAN
     - ''
     - ''
@@ -29144,7 +29935,8 @@ tables:
     - ''
     - ''
   - - '64'
-    - 090 KEMENTERIAN PERDAGANGAN
+    - 090
+    - KEMENTERIAN PERDAGANGAN
     - 85.833.120.065
     - (74.985.423.069)
     - 10.846.696.996
@@ -29152,7 +29944,8 @@ tables:
     - (71.685.849.294)
     - 40.636.806.782
   - - '65'
-    - 092 KEMENTERIAN PEMUDA DAN OLAH RAGA
+    - 092
+    - KEMENTERIAN PEMUDA DAN OLAH RAGA
     - 134.763.086.898,
     - (57.083.981.282)
     - 77.679.105.616
@@ -29160,7 +29953,8 @@ tables:
     - (52.588.918.4511
     - 103.374.912.430
   - - '66'
-    - 093 KOMISI PEMBERANTASAN KORUPSI
+    - 093
+    - KOMISI PEMBERANTASAN KORUPSI
     - 44.129.215.236,
     - (42.174.910.417)
     - 1.954.304.819
@@ -29168,7 +29962,8 @@ tables:
     - (12.762.142.829)
     - 1.968.992.113
   - - '67'
-    - 095 DEWAN PERWAKILAN DAERAH
+    - 095
+    - DEWAN PERWAKILAN DAERAH
     - ''
     - ''
     - ''
@@ -29176,7 +29971,8 @@ tables:
     - (8.640.302.881)
     - 22.939.399
   - - '68'
-    - 100 KOMISI YUDISIAL
+    - '100'
+    - KOMISI YUDISIAL
     - 471.879.032
     - (412.729.153)
     - 59.149.879
@@ -29184,7 +29980,8 @@ tables:
     - (1.321.548.986)
     - 9.565.458
   - - '69'
-    - 103 BADAN NASIONAL PENANGGULANGAN BENCANA
+    - '103'
+    - BADAN NASIONAL PENANGGULANGAN BENCANA
     - 59.640.740.980
     - (58.906.719.810)
     - 734.021.170
@@ -29192,7 +29989,8 @@ tables:
     - (76.642.324.207)
     - 2.414.102.018
   - - '70'
-    - 104 BADAN NASIONAL PENEMPATAN DAN
+    - '104'
+    - BADAN NASIONAL PENEMPATAN DAN
     - 25.637.113.046
     - (25.216.636.183)
     - 420.476.863
@@ -29200,6 +29998,7 @@ tables:
     - (16.001.819.318)
     - 535.568.300
   - - ''
+    - ''
     - PERLINDUNGAN TENAGA KERJA INDONESIA
     - ''
     - ''
@@ -29208,7 +30007,8 @@ tables:
     - ''
     - ''
   - - '71'
-    - LEMBAGA KEBIJAKAN PENGADAAN 106
+    - '106'
+    - LEMBAGA KEBIJAKAN PENGADAAN
     - $.858.961,580
     - (9.581.437.065)
     - 277.524.515
@@ -29216,6 +30016,7 @@ tables:
     - (6.748.910.397)
     - 265.072.830
   - - ''
+    - ''
     - BARANG/JASA PEMERINTAH
     - ''
     - ''
@@ -29224,7 +30025,8 @@ tables:
     - ''
     - ''
   - - '72'
-    - 107 BADAN SAR NASIONAL
+    - '107'
+    - BADAN SAR NASIONAL
     - 153.930.294.695
     - (99.746.884.4751
     - 54.183.410.220
@@ -29232,7 +30034,8 @@ tables:
     - (29.827.749.756))
     - 55.141.140.302
   - - '73'
-    - 108 KOMISI PENGAWAS PERSAINGAN USAHA
+    - '108'
+    - KOMISI PENGAWAS PERSAINGAN USAHA
     - 55.650,000
     - ''
     - ''
@@ -29240,7 +30043,8 @@ tables:
     - ''
     - ''
   - - '74'
-    - BADAN PENGEMBANGAN WILAYAH SURABAYA 109 MAOURA
+    - '109'
+    - BADAN PENGEMBANGAN WILAYAH SURABAYA MAOURA
     - ''
     - ''
     - ''
@@ -29248,7 +30052,8 @@ tables:
     - 11.602.900.000)
     - ''
   - - '75'
-    - 110 OMBUDSMAN REPUBLIK INDONESIA
+    - '110'
+    - OMBUDSMAN REPUBLIK INDONESIA
     - 912.570.495
     - (812.177.648)
     - 100.392.847
@@ -29256,206 +30061,12 @@ tables:
     - (806.453.836)
     - 106.116.659
   - - '76'
-    - 111 BADAN NASIONAL PENGELOLA PERBATASAN
+    - '111'
+    - BADAN NASIONAL PENGELOLA PERBATASAN
     - 916.921.000
     - (813.309.358|
     - 103.611.642
     - 916.921.000
     - (744.234.928)
     - 172.686.072
-  spans: []
-- page: 512
-  first: 7
-  last: 32
-  header: 1
-  rows:
-  - - No.
-    - BA
-    - KEMENTERIAN NEGARAJLEMBAGA
-    - BRUTO
-    - 31 DESEMBER 2020 (Audned) PENYUSUTANJAMORTISAŠI
-    - -JUMLAH
-    - BRUTO
-    - 31 DESEMBER 2019 (Audited) PENYUSUTAN
-    - (dalam Rupiah) JUMLAN
-  - - ''
-    - ''
-    - BADAN PENGUSAHAAN KAWASAN
-    - 281.326.752.339
-    - (185.353.872.826)
-    - 95.972.879.513
-    - ''
-    - ''
-    - ''
-  - - '77'
-    - '112'
-    - PERDAGANGAN BEBAS & PELABUHAN BEBAS
-    - ''
-    - ''
-    - ''
-    - 243.038.329.815
-    - (149.799.540.762)
-    - 93.238.789.053
-  - - ''
-    - '-'
-    - BATAM
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - '78'
-    - '113'
-    - BADAN NASIONAL PENANGGULANGAN
-    - 20.000.000
-    - ''
-    - 20.000.000
-    - ''
-    - ''
-    - ''
-  - - ''
-    - ''
-    - TERORISME
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - '79'
-    - '114'
-    - '|SEKRETARIAT KABINET'
-    - 305.900.000
-    - ''
-    - 305.900.000
-    - 6.922.173.376
-    - (6.922.173,376)
-    - ''
-  - - '80'
-    - '115'
-    - BADAN PENGAWAS PEMILU
-    - 20.025.235.393
-    - (18.345.396.075)
-    - 3.579.839.318
-    - 10.435.239,541
-    - (8.833,531.774)
-    - 1.601,707.767
-  - - '81'
-    - '116'
-    - LEMBAGA PENYIARAN PUBUIK RRI
-    - 104.847.340.257,
-    - (102.673.857,937!
-    - 2.173.482,320
-    - 42.371.373.191
-    - (41.524.721.829)
-    - 846.651.362
-  - - '82'
-    - 117 I
-    - LEMBAGA PENYIARAN PUBLIK TVRI
-    - 198.787.260.364
-    - (178.743.190.987)
-    - 20.044.069.377
-    - 210.006.379.664
-    - (184.765.113.440%
-    - 25.241.266.224
-  - - ''
-    - ''
-    - BADAN PENGUSAHAAN KAWASAN
-    - 3.547.589.396
-    - (3.295.501.853)
-    - 252.087.543
-    - ''
-    - ''
-    - ''
-  - - '83'
-    - '118'
-    - PERDAGANGAN BEBAS DAN PELABUHAN BEBAS
-    - ''
-    - ''
-    - ''
-    - 3.547.589.396
-    - (2.791.326.766)
-    - 756.262.630
-  - - ''
-    - ''
-    - SABANG
-    - ''
-    - '-'
-    - ''
-    - ''
-    - ''
-    - ''
-  - - '84'
-    - '119'
-    - BADAN KEAMANAN LAUT
-    - 3.422.921.442
-    - (3.376.581.236)
-    - 46.360.206
-    - 2.676.092,322
-    - (2.483.053.473)
-    - 193.038.849
-  - - '85'
-    - '120'
-    - KEMENTERIAN KOORDINATOR BIDANG
-    - 1.065.184.499
-    - (817.342.438)
-    - 247.842.061
-    - ''
-    - ''
-    - ''
-  - - ''
-    - ''
-    - KEMARITIMAN
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - '86'
-    - 121 8
-    - BADAN EKONOMI KREATIF
-    - ''
-    - ''
-    - ''
-    - 1.790.322.969
-    - (593.627.041]
-    - 686.695.928
-  - - '87'
-    - '122'
-    - BADAN PEMBINAAN IDEOLOGI PANCASILA
-    - 602.000.000
-    - (89.583.333)
-    - ''
-    - ''
-    - ''
-    - ''
-  - - JUMLAH PADA KIL
-    - ''
-    - ''
-    - 71.429.632.975.833
-    - (34.575.481.476.742)
-    - 36.854.171.499.081
-    - 83.922.411.398.055
-    - (34.775.463.496.209)
-    - 48.148.910.414.346
-  - - '88'
-    - '999'
-    - BENDAHARA UMUM NEGARA
-    - 622.124.210.046.919
-    - 1280.741.881.826.004)
-    - 341.382.328.220.915
-    - 587.279.754.484.932
-    - (245.910.489.788.749)
-    - 341.369.264.696.183
-  - - TOTAL
-    - ''
-    - ''
-    - 693.553.843.022.752
-    - (315.317.343.302.746)
-    - 378.236.499.720.006
-    - 671.202.165.882.987
-    - (280.685.953.284.968)
-    - 390.516.175.110.529
   spans: []
