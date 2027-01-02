@@ -281,3 +281,22 @@ def test_the_heading_over_a_table_that_is_kept_is_no_table():
     kept = PageTable(page=1, first=2, last=5, header=0, rows=[["a", "b"]])
 
     assert place_tables(gray, pieces, [AREA], 1, [kept], _nothing) == []
+
+
+def test_a_lone_narrow_digit_stays_in_its_cell():
+    """2027-01-02: UU 18/2023 page 675 lost the "1" of "1 Unit", printed 11 pixels wide."""
+    gray, pieces = _page()
+    left, top, _, bottom, _ = pieces[3][1]
+    pieces[3][1] = (left, top, left + 11, bottom, "1")
+
+    [table] = place_tables(np.full_like(gray, 255), pieces, [AREA], 1, [], _nothing)
+
+    assert table.rows[3] == ["Penerimaan SDA", "1", "154,90"]
+
+
+def test_words_beside_a_table_that_are_no_margin_note_are_not_lost():
+    """2027-01-02: "sebesar Rp7,68 triliun" stood beside a table of UU 18/2023 and fell out of the text."""
+    gray, pieces = _page()
+    pieces[1].append((100, pieces[1][0][1], 300, pieces[1][0][3], "Rp7,68 triliun"))
+
+    assert place_tables(gray, pieces, [AREA], 1, [], _nothing) == []

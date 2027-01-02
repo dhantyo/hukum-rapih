@@ -126,6 +126,7 @@ def test_a_note_and_sentence_read_as_one_piece_are_cut_where_the_sentence_starts
 
     assert [[p[4] for p in line] for line in cut] == [["Jangk pongok", "Rp892.289.644.366.744 dan Rp693"], ["persen"]]
     assert [box[0] for box in boxes] == [131]
+    assert cut[0][1][0] > note.x1                # clear of the note, so it counts as text
 
 
 def test_a_heading_in_the_margin_is_a_note_and_an_items_number_is_not():

@@ -152,8 +152,9 @@ def _cut(line: list[Piece], notes: list[Region], read: Callable[[Piece], str]) -
         before, start = min(start, len(own)), max(start - len(own), 0)
         if before:
             parts.append((piece[0], piece[1], min(piece[2], note.x1), piece[3], " ".join(own[:before])))
-        if before < len(own):
-            parts.append((max(piece[0], note.x1 + 1), *piece[1:4], " ".join(own[before:])))
+        if before < len(own):                   # its box may lie over the note, but its words do not
+            left = max(piece[0], note.x1 + AROUND + 1)
+            parts.append((left, piece[1], max(piece[2], left + piece[3] - piece[1]), piece[3], " ".join(own[before:])))
     return parts
 
 

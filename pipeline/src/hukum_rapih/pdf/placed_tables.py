@@ -59,6 +59,7 @@ CLEAR_OF = 6                 # pixels a column starts before its first print
 FEW = 3                      # lines with second words that make a column of them
 STRAY = 0.2                  # share of the rows that may break a rule of columns
 CLOSE = 0.8                  # of the rows' pitch: words nearer to an amount are of its row
+SPECK_LETTERS = 2            # characters the OCR makes of a speck, at most
 WORD_WIDE = 40               # pixels of print that can be a word
 LIKE = 0.6                   # how like the reading of a cell its part of a line must be
 
@@ -77,6 +78,8 @@ def place_tables(gray: np.ndarray, rows: Sequence[list[Piece] | None], areas: Se
         inside = [None if at in taken or row is None else _inside(row, area) for at, row in enumerate(shift)]
         at = [k for k, row in enumerate(inside) if row]
         if len(at) < 2 or None in inside[at[0]:at[-1]]:     # a table is kept, or not all of it is known, here
+            continue
+        if any(p not in inside[k] and _letters(p[4]) > SPECK_LETTERS for k in at for p in shift[k]):   # words beside it, lost with it
             continue
         inside = inside[:at[-1] + 1]
         if any(shift[k] and _inside(shift[k], area) for k in taken):        # the part no table stands for yet
@@ -103,7 +106,12 @@ def _filled(table: PageTable) -> int:
 def _inside(row: list[Piece], area: Box) -> list[Piece]:
     """The pieces of a row that stand in the area; those of a margin note beside it do not."""
     return [p for p in row if area[1] - AROUND <= (p[1] + p[3]) / 2 <= area[3] + AROUND
-            and min(p[2], area[2]) - max(p[0], area[0]) > INTO]
+            and _reach(p, area) > min(INTO, (p[2] - p[0]) / 2)]
+
+
+def _reach(piece: Piece, box: Box) -> float:
+    """How far a piece of print runs into a box, from its side."""
+    return min(piece[2], box[2]) - max(piece[0], box[0])
 
 
 def _lit(gray: np.ndarray) -> np.ndarray:
@@ -268,7 +276,7 @@ def _place(level: np.ndarray, mask: np.ndarray, cells: list[Cell], piece: Piece,
     x0, y0, x1, y1, text = piece[:5]
     box = tuple(round(v) for v in (x0, y0, x1, y1))
     row = [c for c in cells if c.box[1] - INTO / 2 <= (y0 + y1) / 2 <= c.box[3] + INTO / 2]
-    touched = sorted((c for c in row if min(x1, c.box[2]) - max(x0, c.box[0]) > INTO), key=lambda c: c.box[0])
+    touched = sorted((c for c in row if _reach(piece, c.box) > min(INTO, (x1 - x0) / 2)), key=lambda c: c.box[0])     # a lone 1 is narrow
     if len(touched) > 1:
         widths = [_print_width(level, mask, (c.box[0], box[1], c.box[2], box[3])) for c in touched]
         touched = [c for c, width in zip(touched, widths, strict=True) if width] or touched[:1]
@@ -452,7 +460,7 @@ def _under_each_other(pieces: list[Piece]) -> list[tuple[float, float]]:
     """Where columns of ``pieces`` stand, from left to right: those that lie over each other."""
     columns: list[tuple[float, float]] = []
     for left, right in sorted((p[0], p[2]) for p in pieces):
-        if columns and left < columns[-1][1] - INTO:
+        if columns and left < columns[-1][1] - min(INTO, (columns[-1][1] - columns[-1][0]) / 2):
             columns[-1] = (columns[-1][0], max(columns[-1][1], right))
         else:
             columns.append((left, right))
