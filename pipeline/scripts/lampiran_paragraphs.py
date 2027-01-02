@@ -31,6 +31,7 @@ from hukum_rapih.pdf.paragraphs import (
     PagePrint,
     Paragraphs,
     notes_cut,
+    on_stored_rows,
     paragraphs_of,
     regions,
     stored_paragraphs,
@@ -42,15 +43,16 @@ from hukum_rapih.textstore import stored_pages
 
 
 def _prints(pdf: Path, numbers: list[int], pages: dict[int, Page]) -> list[PagePrint]:
-    """The pages ``numbers`` whose print gives the stored rows again; a page a model read by eye
-    (decision 0034) or a sheet of two pages does not."""
+    """The print of the pages ``numbers`` on their stored rows. A page a model read by eye (decision
+    0034) has other rows than its print, and a sheet of two pages is left as it is."""
     prints = []
     with pymupdf.open(pdf) as doc:
         for n in numbers:
             page, stored = doc[n - 1], pages[n]
             words = page_words(page, stored.ocr)
-            lines = printed_lines(words, slope_of(words, page.rect.width) if stored.ocr else 0.0)
-            if [" ".join(w[4] for w in line) for line in lines] != list(stored.rows):
+            slope = slope_of(words, page.rect.width) if stored.ocr else 0.0
+            lines = on_stored_rows(printed_lines(words, slope), stored.rows)
+            if stored.second or not any(lines):
                 continue
             furniture = stored.cut | {at for at, row in enumerate(stored.rows) if is_furniture(row)}
             marked = regions(page)

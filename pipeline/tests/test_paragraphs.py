@@ -13,6 +13,7 @@ from hukum_rapih.pdf.paragraphs import (
     lines_apart,
     margin_marked,
     notes_cut,
+    on_stored_rows,
     paragraphs_of,
     stored_paragraphs,
     with_paragraphs,
@@ -46,6 +47,23 @@ def _rows(*pages):
 ], ids=["cut by the paper", "a short line ends", "the next item", "a reference is no item"])
 def test_lines_the_paper_ended_are_one_paragraph(lines, paragraphs):
     assert _rows(_print(*lines)) == ([paragraphs] if paragraphs else [])
+
+
+def test_the_lines_of_a_centred_title_stay_apart():
+    """2027-01-02: UU 18/2023's "LAMPIRAN" / "KOORDINASI BIDANG PMK" became one line, which opened no Lampiran."""
+    title = Region(250, 0, 450, 30, "paragraph_title")
+    lines = [[_line(0, "LAMPIRAN", 310, 390)], [_line(1, "KOORDINASI BIDANG PMK", 250, 450)]]
+
+    assert paragraphs_of([PagePrint(1, lines, frozenset(), (title,))]) == []
+
+
+def test_a_row_the_page_does_not_print_again_parts_the_ones_around_it():
+    lines = [[_line(at, text)] for at, text in enumerate(("sebesar Rp5 dan", "BA BUN 17", "sebesar Rp6 dan", "sebesar Rp7"))]
+
+    rows = on_stored_rows(lines, ["sebesar Rp5 dan", "17", "sebesar Rp6 dan", "sebesar Rp7"])
+
+    assert rows == [lines[0], [], lines[2], lines[3]]
+    assert [p.paragraphs for p in paragraphs_of([PagePrint(1, rows, frozenset(), (TEXT,))])] == [[[2, 3]]]
 
 
 def test_the_rows_of_a_table_are_not_joined():

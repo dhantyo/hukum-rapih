@@ -107,12 +107,23 @@ def margin_marked(marked: list[Region]) -> list[Region]:
             and any(min(r.y1, c.y1) - max(r.y0, c.y0) > (r.y1 - r.y0) / 2 for c in column) else r for r in marked]
 
 
+def on_stored_rows(lines: list[list[Piece]], rows: Sequence[str]) -> list[list[Piece]]:
+    """The pieces of print of each of a page's stored ``rows``; none for a row that a fresh reading of
+    the page gives other words (two pieces level within a hair may change places)."""
+    found: list[list[Piece]] = [[] for _ in rows]
+    printed = [" ".join(p[4] for p in line) for line in lines]
+    for a, b, size in SequenceMatcher(None, printed, rows, autojunk=False).get_matching_blocks():
+        found[b:b + size] = lines[a:a + size]
+    return found
+
+
 def notes_cut(lines: list[list[Piece]], marked: Sequence[Region], read: Callable[[Piece], str]) -> list[list[Piece]]:
     """``lines`` with the margin note and the text on one line of a scan as one piece each. The OCR
     reads across the two ("Jangk pongok Rp892.289.644.366.744" in UU 18/2023), and its boxes do not
     tell them apart. ``read`` reads a part of the page: the text beside the note, which tells at
     which word of the line it starts."""
-    return [_cut(line, [r for r in marked if r.label == NOTE], read) for line in lines]
+    notes = [r for r in marked if r.label == NOTE]
+    return [_cut(line, notes, read) if line else line for line in lines]
 
 
 def _cut(line: list[Piece], notes: list[Region], read: Callable[[Piece], str]) -> list[Piece]:
@@ -145,8 +156,10 @@ class _Row(NamedTuple):
 
 def _wraps(row: _Row, following: _Row) -> bool:
     """The paper ended the line: the next one's first word did not fit on it. An item after the end
-    of a sentence is a new one even so."""
+    of a sentence is a new one even so, and so is a line of a centred title."""
     last, first = row.body[-1], following.body[0]
+    if _centred(row, following):
+        return False
     words = first[4].split()
     word = (first[2] - first[0]) * len(words[0]) / len(first[4])
     height = last[3] - last[1]
@@ -155,9 +168,16 @@ def _wraps(row: _Row, following: _Row) -> bool:
     return not fits and not new_item
 
 
+def _centred(row: _Row, following: _Row) -> bool:
+    """The lines have one middle but start apart ("LAMPIRAN" over "KOORDINASI BIDANG PMK")."""
+    (left, right), (next_left, next_right) = ((r.body[0][0], r.body[-1][2]) for r in (row, following))
+    height = row.body[0][3] - row.body[0][1]
+    return abs(left + right - next_left - next_right) / 2 < height / 3 and abs(left - next_left) > height
+
+
 class PagePrint(NamedTuple):
-    """A page to be read: its number, the pieces of print of each stored row, the rows that are its
-    header or footer, and the regions the model marks."""
+    """A page to be read: its number, the pieces of print of each stored row (``on_stored_rows``), the
+    rows that are its header or footer, and the regions the model marks."""
 
     number: int
     lines: list[list[Piece]]
@@ -196,7 +216,7 @@ def _split(page: PagePrint) -> tuple[list[dict[int, int]], list[list[_Row]]]:
         for piece, region in zip(pieces[:lead], of[:lead], strict=True):
             note = notes.setdefault(region, {})
             note[at] = note.get(at, 0) + len(piece[4].split())
-        if lead == len(pieces):
+        if pieces and lead == len(pieces):
             continue
         row = _Row(at, pieces[lead:], of[lead] if len(set(of[lead:])) == 1 else None)
         if row.region and row.region.label in PAGE_MARKS:

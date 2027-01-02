@@ -15,15 +15,15 @@ text store ([0033](0033-text-store.md)) and the tables beside it
   margin notes, tables, page numbers. `pdf/paragraphs.py` takes from it which stored rows lie in one
   region of text.
 - **Two rows of a region are one paragraph when the paper ended the first**: the next row's first word
-  did not fit on it. A new item (`b.`, `2)`) after the end of a sentence stays apart. Rows in a table,
-  or in no region of text, stay lines.
+  did not fit on it. A new item (`b.`, `2)`) after the end of a sentence stays apart, and so do the
+  lines of a centred title. Rows in a table, or in no region of text, stay lines.
 - **A paragraph goes on across a page** when its last line is full, ends no sentence, and the next
   page's first region of text goes on from it.
 - **A margin note is a line of its own, over the paragraph it stands beside.** The OCR often reads the
   two as one line, so the text beside the note is read again by itself to find where it starts.
 - **Only row numbers are kept**, in `data/sources/paragraphs`, with the PDF's sha256 and each page's
-  number of rows. The words come from the text store, none added and none left out. A page whose print
-  does not give its stored rows again is left as it was.
+  number of rows. The words come from the text store, none added and none left out. A row that a
+  fresh reading of its page does not give again is left as it was.
 - `lampiran-tables.yml` with `read: paragraphs` reads the files; a law takes them at its next reparse.
 
 ## Why
