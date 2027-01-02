@@ -13,7 +13,7 @@ from pathlib import Path
 
 STRUCTURE = Path(__file__).parents[1] / "src" / "hukum_rapih" / "pdf" / "structure.py"
 
-BASELINE_IFS = 31
+BASELINE_IFS = 28
 
 
 def _module() -> ast.Module:

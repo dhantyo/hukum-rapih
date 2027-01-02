@@ -1,22 +1,28 @@
 name: Lampiran tables
 
 # Reads the Lampiran tables of the stored files named (pipeline/scripts/lampiran_tables.py,
-# hukum_rapih/pdf/tables.py; plan step 6, rule S44) and commits them to
-# data/sources/tables on main, or with keep off uploads them to look at first. The PDFs are
-# fetched and dropped. A law takes its tables at its next reparse.
+# hukum_rapih/pdf/tables.py; plan step 6, rule S44) or their paragraphs and margin notes
+# (lampiran_paragraphs.py, pdf/paragraphs.py; rule S56) and commits them to data/sources/tables or
+# data/sources/paragraphs on main, or with keep off uploads them to look at first. The PDFs are
+# fetched and dropped. A law takes what was read at its next reparse.
 on:
   workflow_dispatch:
     inputs:
       only:
         description: "Stored file ids, space-separated (e.g. uu_23_2014)"
         required: true
+      read:
+        description: "What to read"
+        type: choice
+        options: [tables, paragraphs]
+        default: tables
       keep:
-        description: "Commit the tables; off: upload them as an artifact to look at first"
+        description: "Commit what was read; off: upload it as an artifact to look at first"
         type: boolean
         default: true
 
 permissions:
-  contents: write # pushes data/sources/tables
+  contents: write # pushes data/sources/tables and data/sources/paragraphs
 
 concurrency:
   group: lampiran-tables
@@ -29,17 +35,20 @@ jobs:
       fail-fast: false
       matrix:
         part: [0, 1, 2, 3]   # each reads every fourth file
+    env:
+      READ: ${{ inputs.read }}
     defaults:
       run:
         working-directory: pipeline
     steps:
       - uses: actions/checkout@v5
       - uses: astral-sh/setup-uv@v7
-      - name: Install (Indra OCR and OpenCV read the tables of scans)
-        run: |
-          uv sync --extra ocr
-          uv run python -c 'import indra_ocr; indra_ocr.load()'   # its models once, before the parallel workers
-      - name: Read the tables, committing them every BATCH files
+      - name: Install (Indra OCR reads scans, OpenCV their tables, PP-DocLayoutV2 the paragraphs)
+        run: |   # each model once, before the parallel workers
+          uv sync --extra ocr --extra layout
+          uv run python -c 'import indra_ocr; indra_ocr.load()'
+          [ "$READ" = tables ] || uv run python -c 'from hukum_rapih.pdf.paragraphs import model; model()'
+      - name: Read them, committing every BATCH files
         env:
           ONLY: ${{ inputs.only }}
           KEEP: ${{ inputs.keep }}
@@ -53,14 +62,15 @@ jobs:
           ids=()
           for ((k = PART; k < ${#all[@]}; k += 4)); do ids+=("${all[k]}"); done
           [ "${#ids[@]}" -gt 0 ] || exit 0
+          mkdir -p "../data/sources/$READ"
           bad=0   # files that could not be read fail the job, after the others are kept
           for ((k = 0; k < ${#ids[@]}; k += BATCH)); do
-            uv run python scripts/lampiran_tables.py "${ids[@]:k:BATCH}" | tee -a "$GITHUB_STEP_SUMMARY"
+            uv run python "scripts/lampiran_$READ.py" "${ids[@]:k:BATCH}" | tee -a "$GITHUB_STEP_SUMMARY"
             [ "${PIPESTATUS[0]}" -eq 0 ] || bad=1
             [ "$KEEP" = true ] || continue
-            git add ../data/sources/tables ../data/peraturan   # the tables, and their laws flagged for a reparse
+            git add "../data/sources/$READ" ../data/peraturan   # and the laws flagged for a reparse
             git diff --cached --quiet && continue
-            git commit -qm "tables: Lampiran tables of $(git diff --cached --name-only -- ../data/sources/tables | wc -l) file(s)"
+            git commit -qm "chore(data): Lampiran $READ of $(git diff --cached --name-only -- "../data/sources/$READ" | wc -l) file(s)"
             for attempt in 1 2 3 4 5 6 7 8; do   # the other parts push too
               git pull -q --no-rebase --no-edit origin "${GITHUB_REF_NAME}" && git push -q && break
               sleep $((attempt * 5 + PART))
@@ -71,5 +81,5 @@ jobs:
         if: ${{ !inputs.keep }}
         uses: actions/upload-artifact@v4
         with:
-          name: lampiran-tables-${{ matrix.part }}
-          path: data/sources/tables
+          name: lampiran-${{ inputs.read }}-${{ matrix.part }}
+          path: data/sources/${{ inputs.read }}

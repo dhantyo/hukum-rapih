@@ -13,6 +13,7 @@ from __future__ import annotations
 import os
 import sys
 import tempfile
+from collections.abc import Callable
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -32,6 +33,12 @@ def is_attachment(stored: StoredText) -> bool:
     """The file is joined after the law's own (decision 0023): all of it is Lampiran."""
     record = load_record(_record_of(stored))
     return any(stored.sha256 in (v.get("extra_pdf_sha256") or []) for v in record.get("versions") or [])
+
+
+def lampiran_numbers(stored: StoredText, pages: list[Page]) -> list[int]:
+    """The numbers of the file's Lampiran pages, from 1."""
+    start = 1 if is_attachment(stored) else lampiran_start(pages) or len(pages) + 1
+    return list(range(start, len(pages) + 1))
 
 
 def _page_tables(pdf: Path, numbers: list[int], pages: dict[int, Page]) -> list[PageTable]:
@@ -54,8 +61,7 @@ def tables_of(meta: Path, pdf: Path) -> Tables:
     """The tables on the Lampiran pages of the stored file ``meta``, read from its ``pdf``, a
     process for each core."""
     stored, pages = stored_pages(meta)
-    start = 1 if is_attachment(stored) else lampiran_start(pages) or len(pages) + 1
-    numbers = list(range(start, len(pages) + 1))
+    numbers = lampiran_numbers(stored, pages)
     cores = os.cpu_count() or 1
     chunks = [numbers[k::cores] for k in range(cores)]
     with ProcessPoolExecutor(cores) as pool:
@@ -64,11 +70,11 @@ def tables_of(meta: Path, pdf: Path) -> Tables:
     return Tables(id=meta.stem, sha256=stored.sha256, tables=sorted(found, key=lambda t: (t.page, t.first)))
 
 
-def flag(stored: StoredText) -> None:
-    """Mark the file's law for the next reparse, which takes the tables into its text."""
+def flag(stored: StoredText, why: str) -> None:
+    """Mark the file's law for the next reparse, which takes what was read into its text."""
     record = _record_of(stored)
     law = load_record(record)
-    law["recheck"] = "Lampiran tables read again (rule S44)"
+    law["recheck"] = why
     save_record(record, law)
 
 
@@ -77,7 +83,8 @@ def _record_of(stored: StoredText) -> Path:
     return DATA / "peraturan" / stored.jenis / stored.tahun / law / f"{law}.yaml"
 
 
-def main(file_ids: list[str]) -> None:
+def read_all(file_ids: list[str], read_file: Callable[[str], None]) -> None:
+    """Read each file; one that fails is reported, and fails the run once the others are read."""
     failed = 0
     for file_id in file_ids:
         try:
@@ -102,10 +109,10 @@ def read_file(file_id: str) -> None:
     kept = stored_tables(root, kind, year, file_id, stored.sha256)
     if tables.tables != kept:
         write_tables(root, kind, year, tables)
-        flag(stored)
+        flag(stored, "Lampiran tables read again (rule S44)")
     read = {t.page for t in tables.tables}
     print(f"{file_id}: {len(tables.tables)} table(s) on {len(read)} of {stored.pages} page(s)", flush=True)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    read_all(sys.argv[1:], read_file)

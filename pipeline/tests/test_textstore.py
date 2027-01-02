@@ -645,3 +645,19 @@ def test_a_sheet_with_two_pages_is_stored_whole_and_read_back_as_two(tmp_path, m
     stored, pages = textstore.stored_pages(meta)
     assert stored.pages == len(pages) == 2 and stored.sheets == {1: len(TEXT) + 2, 2: len(TEXT) + 2}
     assert [lines[1] for lines in textstore.lines_of(meta, {})] == [f"Pasal {n}" for n in range(1, 5)]
+
+
+def test_the_parser_gets_a_stored_lampirans_paragraphs(tmp_path, monkeypatch):
+    """2027-01-02: the annexes of UU 18/2023 were shown a printed line at a time (rule S56)."""
+    from hukum_rapih.pdf.paragraphs import PageParagraphs, Paragraphs, write_paragraphs
+
+    root = tmp_path / "data/sources/text"
+    archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", ["Aset per 31", "Desember 2022", "Rincian:"])})
+    list(textstore.run(root, ("pp",)))
+    kept = PageParagraphs(page=1, rows=3, paragraphs=[[0, 1]])
+    write_paragraphs(tmp_path / "data/sources/paragraphs", "pp", "2020",
+                     Paragraphs(id="pp_5_2020", sha256=stored(root, "pp_5_2020").sha256, pages=[kept]))
+
+    [lines] = textstore.lines_of(root / "pp/2020/pp_5_2020.yaml", {})
+
+    assert [line for line in lines if line] == ["Aset per 31 Desember 2022", "Rincian:"]
