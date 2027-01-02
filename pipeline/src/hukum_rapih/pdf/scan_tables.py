@@ -135,10 +135,8 @@ def _strokes(gray: np.ndarray, pale: int = PLAIN.pale) -> tuple[np.ndarray, np.n
     return cv2.dilate(across, np.ones((3, 15), np.uint8)), cv2.dilate(down, np.ones((15, 3), np.uint8))
 
 
-def straighten(gray: np.ndarray) -> np.ndarray:
-    """The page turned so that its horizontal rulings are level: on a slanted scan the borders of
-    one row lie at the height of the next row's, across the page (2026-12-26: Perpres 129/2018 lost
-    16 of a page's 17 rows)."""
+def slant(gray: np.ndarray) -> float:
+    """How far the horizontal rulings of a page fall in one pixel across; 0 when they are level."""
     across, _ = _strokes(gray)
     _, labels, stats, _ = cv2.connectedComponentsWithStats(across, connectivity=8)
     slopes = []
@@ -148,9 +146,17 @@ def straighten(gray: np.ndarray) -> np.ndarray:
             left, right = (np.nonzero(part)[0].mean() for part in (piece[:, :end], piece[:, -end:]))
             slopes.append((right - left) / (w - end))
     slope = float(np.median(slopes)) if slopes else 0.0
-    height, width = gray.shape
-    if abs(slope) * width < LEVEL:
+    return slope if abs(slope) * gray.shape[1] >= LEVEL else 0.0
+
+
+def straighten(gray: np.ndarray) -> np.ndarray:
+    """The page turned so that its horizontal rulings are level: on a slanted scan the borders of
+    one row lie at the height of the next row's, across the page (2026-12-26: Perpres 129/2018 lost
+    16 of a page's 17 rows)."""
+    slope = slant(gray)
+    if not slope:
         return gray
+    height, width = gray.shape
     turn = cv2.getRotationMatrix2D((width / 2, height / 2), np.degrees(np.arctan(slope)), 1)
     return cv2.warpAffine(gray, turn, (width, height), flags=cv2.INTER_CUBIC, borderValue=255)
 

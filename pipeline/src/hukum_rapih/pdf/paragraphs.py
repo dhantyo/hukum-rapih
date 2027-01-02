@@ -21,7 +21,16 @@ import yaml
 from pydantic import BaseModel
 
 from ..yamlio import load_yaml
-from .extract import Page
+from .extract import (
+    OCR_DPI,
+    Page,
+    indra_print,
+    is_furniture,
+    page_picture,
+    page_words,
+    printed_lines,
+)
+from .slant import slope_of
 from .tables import PageTable
 
 Piece = tuple                                   # of print: x0, y0, x1, y1, text, ...
@@ -118,7 +127,7 @@ def on_stored_rows(lines: list[list[Piece]], rows: Sequence[str]) -> list[list[P
 
 
 def notes_cut(lines: list[list[Piece]], marked: Sequence[Region], read: Callable[[Piece], str]) -> list[list[Piece]]:
-    """``lines`` with the margin note and the text on one line of a scan as one piece each. The OCR
+    """``lines`` with no piece of print that is both of a margin note and of the text beside it. The OCR
     reads across the two ("Jangk pongok Rp892.289.644.366.744" in UU 18/2023), and its boxes do not
     tell them apart. ``read`` reads a part of the page: the text beside the note, which tells at
     which word of the line it starts."""
@@ -137,8 +146,16 @@ def _cut(line: list[Piece], notes: list[Region], read: Callable[[Piece], str]) -
     words = " ".join(p[4] for p in line).split()
     start = max(range(len(words) + 1),
                 key=lambda k: SequenceMatcher(None, " ".join(words[k:]), beside, autojunk=False).ratio())
-    parts = [(x0, y0, note.x1, y1, " ".join(words[:start])), (note.x1 + 1, y0, x1, y1, " ".join(words[start:]))]
-    return [part for part in parts if part[4]]
+    parts: list[Piece] = []
+    for piece in line:                          # the words before ``start`` are the note's
+        own = piece[4].split()
+        before, start = min(start, len(own)), max(start - len(own), 0)
+        if before:
+            parts.append((piece[0], piece[1], min(piece[2], note.x1), piece[3], " ".join(own[:before])))
+        if before < len(own):                   # its box may lie over the note, but its words do not
+            left = max(piece[0], note.x1 + AROUND + 1)
+            parts.append((left, piece[1], max(piece[2], left + piece[3] - piece[1]), piece[3], " ".join(own[before:])))
+    return parts
 
 
 def _region_of(piece: Piece, marked: Sequence[Region]) -> Region | None:
@@ -188,6 +205,40 @@ class PagePrint(NamedTuple):
     lines: list[list[Piece]]
     furniture: frozenset[int]
     marked: Sequence[Region]
+
+
+def page_print(page, number: int, stored: Page) -> PagePrint | None:
+    """The print of a PyMuPDF page on its stored rows, and the regions the model marks; None for a sheet
+    of two pages, or one whose rows are not its print: a model read it by eye (decision 0034)."""
+    words = page_words(page, stored.ocr)
+    slope = slope_of(words, page.rect.width) if stored.ocr else 0.0
+    lines = on_stored_rows(printed_lines(words, slope), stored.rows)
+    if stored.second or not any(lines):
+        return None
+    marked = regions(page)
+    if stored.ocr:
+        lines = notes_cut(lines, marked, functools.partial(_read_box, page))
+    furniture = stored.cut | {at for at, row in enumerate(stored.rows) if is_furniture(row)}
+    return PagePrint(number, lines, frozenset(furniture), marked)
+
+
+def _read_box(page, box: Piece) -> str:
+    """What the OCR reads in a part of the page."""
+    import numpy as np
+
+    left, top, right, bottom = (round(v * OCR_DPI / 72) for v in box)
+    part = np.pad(page_picture(page)[max(top - 4, 0):bottom + 4, left:right], 20, constant_values=255)
+    return " ".join(text for _, text in indra_print(part))
+
+
+def table_print(page: PagePrint) -> tuple[list[list[Piece] | None], list[tuple[int, ...]]]:
+    """For ``placed_tables``: the pieces of print of each row without its margin note, None for a row not
+    found on the page, and the areas of the tables, in the pixels of the page's picture."""
+    scale = OCR_DPI / 72
+    rows = [[(*(v * scale for v in p[:4]), p[4]) for p in line
+             if not ((region := _region_of(p, page.marked)) and region.label == NOTE)] if line else None
+            for line in page.lines]
+    return rows, [tuple(round(v * scale) for v in r[:4]) for r in page.marked if r.label == "table"]
 
 
 def paragraphs_of(pages: Sequence[PagePrint]) -> list[PageParagraphs]:

@@ -57,7 +57,7 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - BPK's modern spelling in retyped old laws (`docs/sources.md`).
 - Era sample check: two UU per decade, rendered PDF pages compared with the parsed text by eye.
 - Scanned tables read before 2027-01-01 come from our own rulings only. With img2table (`pdf/library_grids.py`) 4 more of 112 sampled PP and Perpres pages give a table; reading those files again is `lampiran-tables.yml` by name.
-- Lampiran tables of scans (decision 0085): not read yet are tables printed sideways (a quarter of the sampled pages with a text layer), without rulings, or with shaded cells that mean something (a timeline).
+- Lampiran tables of scans (decisions 0085 and 0107): not read yet are tables printed sideways (a quarter of the sampled pages with a text layer), tables of words without rulings, or with shaded cells that mean something (a timeline). `placed_tables.py` has read only UU 3/2021 and UU 18/2023; other files take it when `lampiran-tables.yml` reads them again.
 - Lampiran paragraphs (decision 0106): only UU 3/2021 and UU 18/2023 are read. The other 1,616 laws with a Lampiran are shown a printed line at a time until `lampiran-tables.yml` with `read: paragraphs` reads their files.
 - Lines of slanted scans (`pdf/slant.py`, 2026-12-27): the 195 files with scanned rows of amounts outside a table were read again (2026-12-28). Other scanned files were not: in 50 sampled pages without such rows 2 changed. They are read by name (`text-store --only`).
 - Merged texts that are not complete (decision 0089 says so on the page). They lack an instruction or a wording that could not be read; `not_applied` and `unreadable` in each record's `history` say which.

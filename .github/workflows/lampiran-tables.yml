@@ -43,11 +43,11 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: astral-sh/setup-uv@v7
-      - name: Install (Indra OCR reads scans, OpenCV their tables, PP-DocLayoutV2 the paragraphs)
+      - name: Install (Indra OCR reads scans, OpenCV their tables, PP-DocLayoutV2 finds tables and paragraphs)
         run: |   # each model once, before the parallel workers
           uv sync --extra ocr --extra layout
           uv run python -c 'import indra_ocr; indra_ocr.load()'
-          [ "$READ" = tables ] || uv run python -c 'from hukum_rapih.pdf.paragraphs import model; model()'
+          uv run python -c 'from hukum_rapih.pdf.paragraphs import model; model()'
       - name: Read them, committing every BATCH files
         env:
           ONLY: ${{ inputs.only }}

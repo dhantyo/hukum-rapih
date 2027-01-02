@@ -2388,6 +2388,41 @@ tables:
     col: 1
     rows: 2
     cols: 1
+- page: 60
+  first: 27
+  last: 31
+  header: 1
+  rows:
+  - - 'No'
+    - Program
+    - Pagu (Rp)
+    - Realisasi (Rp)
+    - '%'
+  - - '1'
+    - Program Pengembangan dan Pengawasan
+    - 46.591.231.000
+    - '-'
+    - ''
+  - - '-'
+    - BUMN
+    - ''
+    - ''
+    - ''
+  - - '2'
+    - Program Dukungan Manajemen
+    - 151.835.290.000
+    - ''
+    - ''
+  - - Jumlah
+    - ''
+    - 198.426.521.000
+    - 196.555.127.045
+    - 99,06
+  spans:
+  - row: 4
+    col: 0
+    rows: 1
+    cols: 2
 - page: 63
   first: 10
   last: 16
@@ -2474,6 +2509,32 @@ tables:
     col: 1
     rows: 3
     cols: 1
+- page: 66
+  first: 27
+  last: 30
+  header: 1
+  rows:
+  - - 'No'
+    - Program
+    - Pagu (Rp)
+    - Realisasi (Rp)
+    - '%'
+  - - '1'
+    - Program PemeriksaanKeuangan Negara
+    - 3.342.975.298.000
+    - 3.330.060.759.623
+    - 99,61
+  - - '2'
+    - Program Dukungan Manajemen
+    - 659.368.205.000
+    - 658.517.831.756
+    - 99,87
+  - - ''
+    - Jumlah
+    - 4.002.343.503.000
+    - 3.988.578.591.379
+    - 99,66
+  spans: []
 - page: 69
   first: 12
   last: 40
@@ -4052,7 +4113,7 @@ tables:
     - 89,30
     - 11,00
   - - '2'
-    - Terpenuhinya sarana, prasarana, obat, BMHP, dan alat kesehatan yankes primer
+    - Terpenuhinya sarana, prasarana, obat, BMHP, dan alat kesehatan yankes
     - '1'
     - Persentase kabupaten/kota, dengan SPA puskesmas yang memenuhi standar
     - 114,06
@@ -4061,7 +4122,7 @@ tables:
     - 45,00
     - 69,06
   - - ''
-    - ''
+    - primer
     - '2'
     - Persentase kabupaten/kota dengan puskesmas yang memiliki ketersediaan obat sesuai standar
     - 101,52
@@ -4070,7 +4131,7 @@ tables:
     - 75,37
     - 26,15
   - - '3'
-    - Menguatnya tata kelola manajemen pelayanan dan kolaborasi publik-swasta
+    - Menguatnya tata kelola
     - '1'
     - PersentaseF KTP terakreditasi
     - 70,54
@@ -4079,7 +4140,7 @@ tables:
     - 95,20
     - 25,00
   - - ''
-    - ''
+    - manajemen pelayanan dan kolaborasi publik-swasta
     - '2'
     - Persentase klinik pratama dan praktek mandiri dokter yang melakukan pelayanan program prioritas
     - 100,00
@@ -4108,7 +4169,7 @@ tables:
     - 50,67
     - 49,33
   - - '6'
-    - Menguatnya dan terdistribusinya mutu RS, layanan unggulan dan pengembangan layanan lain
+    - Menguatnya dan terdistribusinya mutu RS,
     - '1'
     - Persentase kepuasan pasien di fasyankes rujukan
     - 155,80
@@ -4117,7 +4178,7 @@ tables:
     - 100,00
     - 0,00
   - - ''
-    - ''
+    - layanan unggulan dan pengembangan layanan lain
     - '2'
     - Jumlah Rumah Sakit yang memiliki layanan unggulan internasional
     - 100,00
@@ -4129,18 +4190,6 @@ tables:
   - row: 1
     col: 1
     rows: 13
-    cols: 1
-  - row: 14
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 16
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 20
-    col: 1
-    rows: 2
     cols: 1
 - page: 113
   first: 5
@@ -4239,8 +4288,7 @@ tables:
     - 78,99
     - 25,01
   - - '15'
-    - Meningkatnya sistem pelayanan kesehatan dalam ekosistem teknologi kesehatan yang terintegrasi dan
-      transparan dalam mendukung kebijakan kesehatanberbasis bukti
+    - Meningkatnya sistem pelayanan kesehatan dalam ekosistem teknologi kesehatan yang
     - '1'
     - Jumlah fasilitas kesehatan yang mengimplementasikan sistem data dan aplikasi kesehatan Indonesia
     - 117,78
@@ -4249,7 +4297,7 @@ tables:
     - 80,60
     - 37,17
   - - ''
-    - ''
+    - terintegrasi dan transparan dalam mendukung kebijakan kesehatanberbasis bukti
     - '2'
     - Jumlah sistem bioteknologi kesehatan terstandar dan terintegrasi yang diimplementasikan
     - 120,00
@@ -4288,10 +4336,6 @@ tables:
   - row: 0
     col: 1
     rows: 3
-    cols: 1
-  - row: 10
-    col: 1
-    rows: 2
     cols: 1
   - row: 14
     col: 0

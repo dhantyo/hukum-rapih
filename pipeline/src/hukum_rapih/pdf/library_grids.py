@@ -10,12 +10,14 @@ Box = tuple[int, int, int, int]                         # left, top, right, bott
 Grid = list[tuple[Box, tuple[int, int, int, int]]]      # each cell's box; its row, column, rows, columns
 
 
-def grids(gray: np.ndarray) -> list[Grid]:
-    """The cells of each table of the page, a cell over several rows or columns once."""
+def grids(gray: np.ndarray, unruled: bool = False) -> list[Grid]:
+    """The cells of each table of the page, a cell over several rows or columns once. ``unruled``:
+    columns told apart by the white between them, for the picture of a table alone; on a whole page
+    that finds columns in prose."""
     from img2table.document import Image
 
     picture = cv2.imencode(".png", gray)[1].tobytes()
-    return [_cells(table.content) for table in Image(src=picture).extract_tables(ocr=None)]
+    return [_cells(table.content) for table in Image(src=picture).extract_tables(ocr=None, borderless_tables=unruled)]
 
 
 def _cells(content: dict) -> Grid:
