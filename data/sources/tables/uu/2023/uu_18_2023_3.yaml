@@ -44436,7 +44436,7 @@ tables:
   - - Pengendalian banjir Muara Sungai Bogowonto yang dibangun (PEN)
     - 339.709.445.000
     - 339.709.445.000
-    - ''
+    - '1'
     - 1 Km
   - - Jaringan Irigasi Tersier (PEN)
     - 299.880.000.000
@@ -44994,7 +44994,7 @@ tables:
   last: 72
   header: 1
   rows:
-  - - Uraian 80
+  - - Uraian 80 -
     - Paue
     - alealtisasi
     - Tarnet RO
@@ -45006,18 +45006,13 @@ tables:
     - '35.000'
     - '34.705'
     - Orang
-  - - Kelompok Masyarakat yang ditingkatkan kapasitasnya melalui Transformasi
+  - - Kelompok Masyarakat yang ditingkatkan kapasitasnya melalui Transformasi Ekonomi Kampung Terpadu
+      (TEKAD)
     - 207.683.762.000
     - 141.734.697.792
     - '500'
     - '499'
     - Kelompok Masyarakat
-  - - Ekonomi Kampung Terpadu (TEKAD)
-    - ''
-    - ''
-    - ''
-    - '-'
-    - ''
   - - PBT PTSL Partisipasi Masyarakat dan Pihak Ketiga Kategori II
     - 167.683.530.000
     - 129.822.281.177
@@ -45033,7 +45028,7 @@ tables:
   - - Data Center Jaringan Informasi Geospasial Nasional
     - 71.851.374.000
     - 64.134.327.491
-    - ''
+    - '1'
     - ''
     - layanan
   - - Pelaksanakan Tugas dan Wewenang Gubernur sebagai wakil pemerintah pusat dengan kinerja baik
@@ -45111,7 +45106,7 @@ tables:
   - - Dukungan Manajamen P3PD
     - 19.640.590.000
     - 18.644.622.386
-    - ''
+    - '1'
     - ''
     - layanan
   - - Jalan Non-Status yang Dikembangkan di Kawasan Transmigrasi
@@ -45123,25 +45118,20 @@ tables:
   - - Jalan Yos Sudarso Tahap 1
     - 20.000.000.000
     - 15.265.089.000
-    - ''
+    - '1'
     - ''
     - Km
-  - - Desa Digital yang dikembangkan melalui Peningkatan Akuntabilitas Sosial
+  - - Desa Digital yang dikembangkan melalui Peningkatan Akuntabilitas Sosial dan Kompetensi Masyarakat
+      (P3PD)
     - 16.692.728.000
     - 15.221.442.977
     - '224'
     - '224'
     - Desa
-  - - dan Kompetensi Masyarakat (P3PD)
-    - ''
-    - ''
-    - ''
-    - ''
-    - '-'
   - - Layanan Perencanaan dan Pengelolaan Program P3PD
     - 15.000.000.000
     - 14.894.772.338
-    - ''
+    - '1'
     - ''
     - kegiatan
   - - Surat Pemberitahuan Keputusan Penyelesaian Sengketa Pertanahan
@@ -45237,7 +45227,7 @@ tables:
   - - Dokumen Persetujuan/Rekomendasi Kesesuaian Kegiatan Pemanfaatan Ruang
     - 7.749.400.000
     - 6.835.848.900
-    - ''
+    - '7'
     - ''
     - Rekomendasi Kebijakan
   - - Dokumen Persetujuan Substansi RDTR Kab/Kota di Pulau Jawa-Bali
@@ -45279,7 +45269,7 @@ tables:
   - - Fasilitasi Pelaksanaan dan Koordinasi Inpres 1 Tahun 2021
     - 5.581.462.000
     - 5.559.437.892
-    - ''
+    - '1'
     - ''
     - kegiatan
   - - Materi Teknis RDTR IKN
@@ -45291,7 +45281,7 @@ tables:
   - - Kapal Pandu (Multi Purpose) Pelabuhan BPKS
     - 5.958.465.000
     - 5.310.051.214
-    - ''
+    - '1'
     - ''
     - Unit
   - - Jembatan yang Dikembangkan di Kawasan Transmigrasi
@@ -45930,7 +45920,7 @@ tables:
   - - Penyediaan Fasilitas Penyelenggaraan Kesehatan Haji
     - 31.585.200.000
     - 29.902.502.378
-    - ''
+    - '1'
     - ''
     - layanan
   - - Forum Kerukunan Umat Beragama Yang Terfasilitasi
@@ -46144,13 +46134,434 @@ tables:
     - '5'
     - kegiatan|
   spans: []
+- page: 281
+  first: 5
+  last: 76
+  header: 1
+  rows:
+  - - 2 Uratan B0
+    - Pagury
+    - __ Realisast _
+    - Target RO
+    - Capatan R0
+    - _ Satuan.
+  - - Penyediaan Kapasitas Satelit (PEN)
+    - 5.777.801.650.000
+    - 5.756.500.618.544
+    - '29'
+    - '30'
+    - Gbps
+  - - Jalan Strategis (ProPN) (PEN)
+    - 6.204.645.706.000
+    - 5.530.197.302.202
+    - '1.383'
+    - '1.233'
+    - Km
+  - - Bantuan Stimulan Perumahan Swadaya (PEN)
+    - 3.790.001.500.000
+    - 3.786.685.410.000
+    - '186.172'
+    - '186.172'
+    - Unit
+  - - Pembangunan Jalan Bebas Hambatan
+    - 4.298.511.612.000
+    - 3.329.904.559.395
+    - '15'
+    - '15'
+    - Km
+  - - BTS/Lastmile (PEN)
+    - 3.551.998.472.000
+    - 2.384.438.610.633
+    - '2.392'
+    - '1.275'
+    - Unit
+  - - Pembangunan Jalan Strategis (ProPN) (PEN)
+    - 2.474.686.501.000
+    - 2.201.357.394.727
+    - '219'
+    - '202'
+    - Km
+  - - OM Palapa Ring (PEN)
+    - 2.041.442.116.000
+    - 2.030.043.391.644
+    - '57'
+    - '57'
+    - Unit
+  - - Jalan Akses Simpul Transportasi (ProPN) (PEN)
+    - 1.638.289.171.000
+    - 1.549.479.389.836
+    - '478'
+    - '467'
+    - Km
+  - - OM Akses Internet (PEN)
+    - 1.405.295.084.000
+    - 1.387.567.594.167
+    - '12.692'
+    - '12.692'
+    - Unit
+  - - BTS/Lastmile Papua dan Papua Barat (PEN)
+    - 2.947.551.004.000
+    - 1.370.698.685.295
+    - '2.299'
+    - '1.418'
+    - Unit
+  - - Jalan Trans Papua Merauke-Sorong (MP) (PEN)
+    - 1.425.183.026.000
+    - 1.274.843.298.902
+    - '183'
+    - '167'
+    - Km
+  - - Preservasi Pemeliharaan Rutin Jalan (Padat Karya) (PEN)
+    - 1.232.023.773.000
+    - 1.216.300.425.366
+    - '18.150'
+    - '18.150'
+    - Km
+  - - Pembangunan Jembatan Strategis (ProPN) (PEN)
+    - 1.100.611.869.000
+    - 1.024.575.008.820
+    - '9.889'
+    - '9.158'
+    - m
+  - - Dukungan KSPN Super Prioritas (PEN)
+    - 1.040.591.377.000
+    - 1.005.160.694.990
+    - '123'
+    - '115'
+    - Km
+  - - Rumah Khusus
+    - 1.007.384.365.000
+    - 997.008.631.071
+    - '6.166'
+    - '6.166'
+    - Unit
+  - - Sistem Pengelolaan Air Limbah Domestik Terpusat Skala Kota
+    - 1.001.057.820.000
+    - 963.384.473.771
+    - '10.909'
+    - '10.906'
+    - KK
+  - - Jalan Kawasan Prioritas (ProPN) (PEN)
+    - 970.794.391.000
+    - 925.335.413.384
+    - '234'
+    - '234'
+    - Km
+  - - Pengendalian Tata Kelola PSE dan Transaksi PSE
+    - 856.342.911.000
+    - 852.445.925.447
+    - '9'
+    - '21'
+    - Lembaga
+  - - Pembangunan Infrastruktur Permukiman Berbasis Masyarakat di Perkotaan (PEN)
+    - 846.373.216.000
+    - 829.895.533.367
+    - '379'
+    - '379'
+    - Hektar
+  - - Infrastruktur Air Minum Berbasis Masyarakat (PEN)
+    - 833.876.295.000
+    - 829.481.017.216
+    - '284.772'
+    - '284.772'
+    - Unit
+  - - Bendungan Sadawarna yang dibangun (PEN)
+    - 774.417.354.000
+    - 773.990.472.844
+    - '1'
+    - ''
+    - Unit
+  - - Bendungan Beringin Sila yang dibangun (PEN)
+    - 766.979.096.000
+    - 766.979.095.900
+    - '1'
+    - ''
+    - Unit
+  - - OM BTS/Lastmile (PEN)
+    - 965.844.843.000
+    - 745.640.915.514
+    - '2.661'
+    - '2.260'
+    - Unit
+  - - Bendungan Semantok yang dibangun (PEN)
+    - 728.248.478.000
+    - 727.525.188.703
+    - '1'
+    - ''
+    - Unit
+  - - Bendungan Temef yang dibangun (PEN)
+    - 717.176.679.000
+    - 717.176.679.000
+    - '1'
+    - ''
+    - Unit
+  - - Layanan Angkutan Tol Laut Prioritas Nasional
+    - 841.678.818.000
+    - 713.355.330.239
+    - '70'
+    - '70'
+    - layanan
+  - - Rumah Susun Hunian MBR/Pekerja
+    - 685.467.029.000
+    - 682.038.670.787
+    - '435'
+    - '435'
+    - Unit
+  - - Bendungan Ameroro yang dibangun (PEN)
+    - 674.575.862.000
+    - 674.575.862.000
+    - '1'
+    - ''
+    - Unit
+  - - Pipa Transmisi Gas Bumi Ruas Cirebon - Semarang
+    - 664.672.360.000
+    - 655.466.190.000
+    - '1'
+    - ''
+    - Ruas
+  - - Bendungan Bener yang dibangun (PEN)
+    - 633.657.569.000
+    - 633.654.214.137
+    - '1'
+    - ''
+    - Unit
+  - - Data Center Nasional
+    - 2.146.112.726.000
+    - 630.335.855.596
+    - '2'
+    - ''
+    - Unit
+  - - Bendungan Tiu Suntuk yang dibangun (PEN)
+    - 623.697.363.000
+    - 623.697.363.000
+    - ''
+    - ''
+    - Unit
+  - - OM BTS/Lastmile Papua dan Papua Barat (PEN)
+    - 903.698.053.000
+    - 611.740.041.005
+    - '3.221'
+    - '2.451'
+    - Unit
+  - - Pembangunan Jalan Akses Simpul Transportasi (ProPN) (PEN)
+    - 715.480.714.000
+    - 601.947.954.954
+    - '302'
+    - '296'
+    - Km
+  - - Perluasan SPAM Kabupaten/Kota
+    - 613.370.029.000
+    - 601.165.376.369
+    - '144.732'
+    - '144.732'
+    - Unit
+  - - Layanan Angkutan Umum Massal Perkotaan (Prioritas Nasional)
+    - 589.241.164.000
+    - 584.893.092.438
+    - '10'
+    - '10'
+    - layanan
+  - - Patimban Port Development Project Phase (I-2)
+    - 621.079.120.000
+    - 580.376.198.817
+    - '1'
+    - ''
+    - Unit
+  - - Preservasi Pemeliharaan Rutin Jalan
+    - 611.846.455.000
+    - 563.754.108.333
+    - '7.205'
+    - '6.763'
+    - Km
+  - - Sistem Pengelolaan Air Limbah Domestik Setempat Skala Individu (PEN)
+    - 563.694.849.000
+    - 561.506.942.449
+    - '50.700'
+    - '50.700'
+    - KK
+  - - Jalan Trans pada 18 Pulau Tertinggal, Terluar, dan Terdepan (MP) (PEN)
+    - 549.845.039.000
+    - 527.866.518.491
+    - '154'
+    - '150'
+    - Km
+  - - Pembangunan Jalan Trans Papua Merauke-Sorong (MP) (PEN)
+    - 535.146.183.000
+    - 525.170.740.100
+    - '86'
+    - '86'
+    - Km
+  - - Perawatan dan Pengoperasian Prasarana Perkeretaapian (IMO)
+    - 500.000.000.000
+    - 500.000.000.000
+    - '5.634'
+    - '5.634'
+    - Km
+  - - Literasi Digital
+    - 498.700.173.000
+    - 498.123.250.625
+    - 5.500.000
+    - 5.819.347
+    - Orang
+  - - Bendungan Cipanas yang dibangun (PEN)
+    - 497.904.552.000
+    - 497.904.552.000
+    - '1'
+    - ''
+    - Unit
+  - - Bendungan Kuwil Kawangkoan yang dibangun (PEN)
+    - 487.149.490.000
+    - 486.579.297.896
+    - ''
+    - ''
+    - Unit
+  - - Jalan Strategis (ProPN) (Padat Karya) (PEN)
+    - 470.926.482.000
+    - 464.212.273.183
+    - '214'
+    - '214'
+    - Km
+  - - Bantuan Pembiayaan Perumahan Berbasis Tabungan
+    - 546.970.000.000
+    - 460.943.053.015
+    - '13.672'
+    - '11.622'
+    - Rumah Tangga
+  - - Bendungan Leuwikeris yang dibangun (PEN)
+    - 514.866.672.000
+    - 459.308.383.338
+    - '1'
+    - ''
+    - Unit
+  - - Pembangunan SPAM Kabupaten/Kota
+    - 541.005.364.000
+    - 433.419.360.540
+    - '915'
+    - '785'
+    - Unit
+  - - Pembangunan Jembatan Trans Papua Merauke-Sorong (MP) (PEN)
+    - 500.970.185.000
+    - 420.922.174.576
+    - '951'
+    - '816'
+    - m
+  - - Pengamanan Pantai di Jakarta yang dibangun
+    - 439.826.613.000
+    - 416.768.117.746
+    - ''
+    - '1'
+    - Km
+  - - Pemugaran Permukiman Kumuh
+    - 412.162.738.000
+    - 407.156.106.287
+    - '752'
+    - '752'
+    - Hektar
+  - - Peningkatan Fasilitas Operasi Perkeretaapian pada lintas Jatinegara - Bogor dan Manggarai - Jakarta
+      Kota (PEN)
+    - 404.204.054.000
+    - 404.204.053.300
+    - '77'
+    - '77'
+    - Km
+  - - Infrastruktur Jaringan Gas Bumi untuk Rumah Tangga (PEN)
+    - 442.868.570.000
+    - 400.207.030.000
+    - '40'
+    - '40'
+    - SR
+  - - Pembangunan Jalur Ganda KA Mojokerto - Sepanjang (PEN)
+    - 389.346.300.000
+    - 389.346.300.000
+    - '33'
+    - '33'
+    - Km
+  - - Jalan Kawasan Industri Batang (PEN)
+    - 389.240.229.000
+    - 389.240.221.000
+    - '12'
+    - '12'
+    - Km
+  - - Rumah Susun Hunian ASN/TNI/POLRI
+    - 461.379.927.000
+    - 382.746.089.290
+    - '779'
+    - '724'
+    - Unit
+  - - Pembangunan Bandar Udara Siboru Fak-fak - PN
+    - 472.528.200.000
+    - 381.285.222.161
+    - ''
+    - ''
+    - Unit
+  - - Bendungan Tiga Dihaji yang dibangun (PEN)
+    - 377.828.214.000
+    - 377.828.214.000
+    - '1'
+    - ''
+    - Unit
+  - - Bendungan Way Apu yang dibangun (PEN)
+    - 367.119.788.000
+    - 367.119.788.000
+    - '1'
+    - ''
+    - Unit
+  - - Pemeliharaan Prasarana SAR (Prioritas Nasional)
+    - 368.640.378.000
+    - 359.267.444.026
+    - '22.098'
+    - '22.110'
+    - Unit
+  - - Bendungan Lau Simeme yang dibangun (PEN)
+    - 335.655.211.000
+    - 335.655.045.000
+    - '1'
+    - ''
+    - Unit
+  - - Pembangunan Jalur Ganda KA Kiaracondong - Cicalengka Tahap 1 Segmen Gedebage - Haurpugur (PEN)
+    - 314.611.691.000
+    - 314.611.659.888
+    - '13'
+    - '13'
+    - Km
+  - - Dukungan Ekosistem Siaran Layanan TV Digital
+    - 327.166.771.000
+    - 305.855.281.838
+    - 1.200.000
+    - 1.200.000
+    - Unit
+  - - Bendungan Sepaku Semoi yang dibangun (PEN)
+    - 298.399.233.000
+    - 298.399.233.000
+    - ''
+    - ''
+    - Unit
+  - - Konverter Kit BBM ke Bahan Bakar Gas untuk Nelayan Sasaran
+    - 293.732.730.000
+    - 291.475.500.000
+    - '30'
+    - '30'
+    - Paket
+  - - Pembangunan Pelabuhan Patimban (I)
+    - 293.849.340.000
+    - 288.719.916.698
+    - '1'
+    - ''
+    - Unit
+  - - '|Pengendalian banjir Kali Bekasi yang dibangun'
+    - 287.597.259.000
+    - 287.597.257.350
+    - '3'
+    - ''
+    - Km
+  spans: []
 - page: 285
   first: 5
   last: 76
   header: 1
   rows:
-  - - sbraran RO o st o
-    - Pann e
+  - - sbraran RO o st
+    - o Pann e
     - Reatisases
     - tatuet RO
     - Capanan RO
@@ -46323,30 +46734,19 @@ tables:
     - '213'
     - '215'
     - Unit
-  - - Fasilitasi dan Pembinaan Perencanaan, Program dan Anggaran Pengawasan
+  - - Fasilitasi dan Pembinaan Perencanaan, Program dan Anggaran Pengawasan Penyelenggaraan Pemilu di
+      Bawaslu Kabupaten/Kota
     - 282.927.795.000
     - 230.378.402.298
     - '475'
     - '478'
     - Lembaga
-  - - Penyelenggaraan Pemilu di Bawaslu Kabupaten/Kota
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - Pengawasan Pendaftaran dan Verifikasi Peserta Pemilu di Bawaslu
+  - - Pengawasan Pendaftaran dan Verifikasi Peserta Pemilu di Bawaslu Kabupaten/Kota
     - 292.646.126.000
     - 227.144.241.695
     - '460'
     - '466'
     - Lembaga
-  - - Kabupaten/Kota
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
   - - Operasi Kapal Pengawas
     - 226.094.429.000
     - 226.028.449.047
@@ -46356,7 +46756,7 @@ tables:
   - - Helikopter VIP dan dukungannya PLN TNI AU
     - 221.254.752.000
     - 221.254.750.932
-    - ''
+    - '1'
     - ''
     - Unit
   - - Rumah Dinas Prajurit
@@ -46368,7 +46768,7 @@ tables:
   - - Radar Medium Range
     - 187.499.996.000
     - 187.499.980.000
-    - ''
+    - '1'
     - ''
     - Unit
   - - Pesawat Udara
@@ -46455,22 +46855,17 @@ tables:
     - '122'
     - '122'
     - Unit
-  - - Fasilitasi dan Pembinaan Perencanaan, Program dan Anggaran Pengawasan
+  - - Fasilitasi dan Pembinaan Perencanaan, Program dan Anggaran Pengawasan Penyelenggaraan Pemilu di
+      Bawaslu Provinsi
     - 123.850.688.000
     - 109.401.168.128
     - '75'
     - '75'
     - Lembaga
-  - - Penyelenggaraan Pemilu di Bawaslu Provinsi
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
   - - Penangkis Serangan Udara (PSU)
     - 101.946.781.000
     - 101.360.340.364
-    - ''
+    - '1'
     - ''
     - Unit
   - - Armada Pengawasan SDKP yang Dirawat
@@ -46503,18 +46898,13 @@ tables:
     - '8'
     - ''
     - Unit
-  - - Fasilitasi dan Pembinaan Perencanaan, Program dan Anggaran Pengawasan
+  - - Fasilitasi dan Pembinaan Perencanaan, Program dan Anggaran Pengawasan Penyelenggaraan Pemilu di
+      Bawaslu
     - 115.277.111.000
     - 95.360.095.459
     - '22'
     - '22'
     - Lembaga
-  - - Penyelenggaraan Pemilu di Bawaslu
-    - '-'
-    - ''
-    - ''
-    - ''
-    - ''
   - - Pemenuhan Rumah Sakit Polri (PN)
     - 87.963.917.000
     - 87.963.279.677
@@ -46549,7 +46939,7 @@ tables:
     - 69.984.845.000
     - 69.984.844.800
     - '9'
-    - ''
+    - '9'
     - Unit
   - - Penyusunan Peraturan Pemilu
     - 76.208.073.000
@@ -46563,18 +46953,12 @@ tables:
     - '1.097'
     - 95.081.330
     - Unit
-  - - Pengembangan Perangkat Intelijen Pemantauan Serangan Siber dan Pusat
+  - - Pengembangan Perangkat Intelijen Pemantauan Serangan Siber dan Pusat Data SOC
     - 66.000.000.000
     - 65.786.925.000
     - ''
     - ''
     - Unit
-  - - Data SOC
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
   - - '|Digital Talent Scholarship di BPPTIK'
     - 67.654.871.000
     - 65.688.644.595
@@ -59699,7 +60083,7 @@ tables:
     - Mutasi Konversi
     - Saldo 31 Desember 2021 (Audited)
     - 'Saldo 31 Desember 2021. (Nilai konversi) '
-  - - ''
+  - - '1'
     - Jaya Perkasa Engineering, PT
     - Rupiah
     - ''
@@ -59717,7 +60101,7 @@ tables:
     - '-'
     - '-'
     - '-'
-  - - ''
+  - - '2'
     - Polysindo Eka Perkasa, PT
     - Rupiah
     - '-'
@@ -59915,7 +60299,7 @@ tables:
   - - '3'
     - '004'
     - BADAN PEMERIKSA KEUANGAN
-    - 72.930.700
+    - 72.930.700 -
     - '364.654'
     - 72.566.046
     - 72.930.700 -
@@ -59933,7 +60317,7 @@ tables:
   - - '5'
     - '006'
     - KEJAKSAAN REPUBLIK INDONESIA
-    - 2.400.000
+    - 2.400.000 -
     - '12.000'
     - 2.388.000
     - 17.692.450 -
@@ -59951,7 +60335,7 @@ tables:
   - - '7'
     - '010'
     - KEMENTERIAN DALAM NEGERI
-    - 19.592.241.337
+    - 19.592.241.337 -
     - 18.349.000.883
     - 1.243.240.454
     - 18.943.667.806 -
@@ -59963,7 +60347,7 @@ tables:
     - 1.882.662.183 -
     - 9.413.310
     - 1.873.248.873
-    - 2.139.635.709
+    - 2.139.635.709 -
     - 663.039.788
     - 1.476.595.921
   - - '9'
@@ -59990,7 +60374,7 @@ tables:
     - 190.693.964-
     - '953.469'
     - 189.740.495
-    - 132.733.698
+    - 132.733.698 -
     - '663.669'
     - 132.070.029
   - - '12'
@@ -59999,7 +60383,7 @@ tables:
     - 11.337.073.488 -
     - 7.314.078.348
     - 4.022.995.140
-    - 15.426.485.354
+    - 15.426.485.354 -
     - 11.223.910.722
     - 4.202.574.632
   - - '13'
@@ -60026,7 +60410,7 @@ tables:
     - ''
     - ''
     - '-'
-    - 8.986.964
+    - 8.986.964 -
     - '44.935'
     - 8.942.029
   - - ''
@@ -60098,7 +60482,7 @@ tables:
     - 10.402.123.226
     - 9.401.732.164
     - 1.000.391.062
-    - 10.702.254.707
+    - 10.702.254.707 -
     - 9.202.278.658
     - 1.499.976.049
   - - '22'
@@ -60113,7 +60497,7 @@ tables:
   - - '23'
     - '033'
     - KEMENTERIAN PEKERJAAN UMUM DAN PERUMAHAN RAKYAT
-    - 7.002.000
+    - 7.002.000 -
     - '35.010'
     - 6.966.990
     - 45.619.500 -
@@ -60221,7 +60605,7 @@ tables:
   - - '28'
     - '041'
     - KEMENTERIAN BADAN USAHA MILIK NEGARA
-    - 3.500.000
+    - 3.500.000 -
     - '17.500'
     - 3.482.500
     - 3.500.000-
@@ -60257,7 +60641,7 @@ tables:
   - - '30'
     - '044'
     - KEMENTERIAN KOPERASI DAN PENGUSAHA
-    - 3.600.000
+    - 3.600.000 - -
     - '18.000'
     - 3.582.000
     - 8.525.000 -
@@ -60446,7 +60830,7 @@ tables:
     - 1.140.749.548 -
     - 745.251.198
     - 395.498.350
-    - 1.181.249.548
+    - 1.181.249.548 -
     - 753.133.498
     - 428.116.050
   - - '-'
@@ -60500,7 +60884,7 @@ tables:
     - 17.995.625
     - '89.978'
     - 17.905.647
-    - 26.613.075
+    - 26.613.075 -
     - '133.065'
     - 26.480.010
   - - '46'
@@ -60563,7 +60947,7 @@ tables:
     - 27.000.000
     - 27.000.000
     - '-'
-    - 45.000.000
+    - 45.000.000 -
     - 45.000.000
     - '-'
   - - ''
@@ -60644,7 +61028,7 @@ tables:
     - ''
     - ''
     - ''
-    - 250.413.866
+    - 250.413.866 -
     - 1.252.069
     - 249.161.797
   - - '57'
@@ -60680,7 +61064,7 @@ tables:
     - ''
     - ''
     - ''
-    - 15.517.285
+    - 15.517.285 -
     - '77.586'
     - 15.439.699
   - - '61'
@@ -60731,7 +61115,7 @@ tables:
   - - '66'
     - 093
     - KOMISI PEMBERANTASAN KORUPSI
-    - 12.681.071
+    - 12.681.071 -
     - '63.405'
     - 12.617.666
     - 33.501.925
@@ -60842,7 +61226,7 @@ tables:
     - 3.480.000 -
     - '17.400'
     - 3.462.600
-    - 3.480.000
+    - 3.480.000 - -
     - '17.400'
     - 3.462.600
   - - '73'
@@ -60884,7 +61268,7 @@ tables:
   - - '76'
     - '111'
     - BADAN NASIONAL PENGELOLA PERBATASAN
-    - 3.422.684
+    - 3.422.684 -
     - '17.113'
     - 3.405.571
     - '-'
@@ -61080,9 +61464,9 @@ tables:
     - ''
     - ''
     - 165.927.835.826
-    - 55.231.797.777
+    - '- 55.231.797.777'
     - 110.696.038.049
-    - 202.192.066.573
+    - 202.192.066.573 -
     - 77.380.208.287
     - 124.811.858.286
   spans: []
@@ -64429,7 +64813,7 @@ tables:
   - - ''
     - ''
     - ''
-    - ''
+    - '1'
     - '2'
     - 3= (1-2)
     - '4'
@@ -66662,7 +67046,7 @@ tables:
     - '9'
     - '10'
     - '11'
-    - 12=7+8+9+10+1
+    - 12=7+8+9+10+1 1
     - '13'
     - 14=12+13
     - '15'
@@ -66837,7 +67221,7 @@ tables:
     - '5.210'
     - 2.876.528
     - 0,00%
-    - ''
+    - '1'
   - - '26'
     - PT Jasa Raharja
     - Unaudited 2022
@@ -66970,7 +67354,7 @@ tables:
     - (127)
     - 9.022.969
     - 0,00%
-    - ''
+    - '1'
   - - '33'
     - PT Sarinah
     - Audited 2022
@@ -66989,7 +67373,7 @@ tables:
     - '69'
     - '30.142'
     - 0,00%
-    - ''
+    - '1'
   spans: []
 - page: 400
   first: 6
