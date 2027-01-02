@@ -39,7 +39,7 @@ versions:
   - feba4b30b7f9a65c13cf22c66facb55e935b2b11fdb2354837c49a5e6ae2db4c
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 3059
+  ocr_fixed: 3060
   ocr_unknown: 14
   checks:
     version: 6
@@ -101,4 +101,3 @@ bpk:
     skip: []
     reason: law first, then Lampiran in page order 1-310, 311-822, 823-1077
 uji_materi: null
-recheck: Lampiran paragraphs read again (rule S56)
