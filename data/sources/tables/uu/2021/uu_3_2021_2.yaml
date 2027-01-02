@@ -2410,6 +2410,43 @@ tables:
     - 118.259.254.909.976
     - 110.856.185.961.726
   spans: []
+- page: 245
+  first: 23
+  last: 39
+  header: 0
+  rows:
+  - - Uraian
+    - Nilai
+  - - Keterlanjuran pembayaran pensiun (Uji Petik KC Semarang)
+    - 49.746.810
+  - - Keterlanjuran pembayaran pensiun (Uji Petik KC Bandung)
+    - 28.485.300
+  - - SUP Retur Bulan Desember 2020 taspen
+    - 14.676.643.627
+  - - SUP Kompensasi bulan Desember 2020 taspen
+    - 71.458.936.504
+  - - SUP lebih dari 3 bulan Desember 2020 taspen
+    - 177.117.839
+  - - Kelebihan pencairan belanja pensiun bulan Desember 2020 taspen
+    - 27.003.540.818
+  - - Kelebihan pendanaan bersama pensiun Ketigabelas tahun 2018 program penyesuaian pensiun Eks PNS Dephub
+      pada PT KAI (Persero) periode Oktober s.d. Desember 2020
+    - '887.016'
+  - - Potongan utang non TGR (setoran Kasneg Non Dapem dan Susulan Desember 2020)
+    - 5.548.212.647
+  - - Jasa Giro bulan Desember 2020 Taspen
+    - 1.673.661.600
+  - - Setor dan Retur bulan Desember 2020 Asabri
+    - 4.424.570.055
+  - - Jasa Giro bulan Desember 2020 asabri
+    - 195.743.535
+  - - Potongan utang non TGR (Non Dapem Desember 2020) asabri
+    - 302.299.727
+  - - Kelebihan Pencairan Belanja Pensiun Bulan Desember 2020 Asabri
+    - 7.642.359.213
+  - - Jumlah
+    - 133.182.204.691
+  spans: []
 - page: 246
   first: 8
   last: 14
@@ -2565,7 +2602,7 @@ tables:
     - 456.167.035.855
     - 531.825.371.224
   - - Jumlah
-    - 22.427.918.639.595
+    - 22.427.918.639,595
     - 23.110.067.194.249
   spans: []
 - page: 250
@@ -2920,7 +2957,7 @@ tables:
     - Dana Bergulir Diragukan Tertagih 2020
   - - PT. Jasa Marga Surabaya-Mojokerto/ Surabaya –Mojokerto
     - 177.572.865.231
-  - - PT. Pemalang Batang Tol Road | Pemalang – Batang
+  - - PT. Pemalang Batang Toll Road | Pemalang – Batang
     - 179.730.172.460
   - - PT. Trans Marga Jateng / Semarang – Solo (Bawen – Kartasura)
     - 113.488.299.560
@@ -2932,13 +2969,13 @@ tables:
     - 399.993.673.322
   - - PT. Transjabar Tol / Ciawi – Sukabumi
     - 694.700.739.153
-  - - PT. Marga Kunciran Cengkarengl Cengkareng-Batu Ceper- Kunciran
+  - - PT. Marga Kunciran Cengkareng/ Cengkareng-Batu Ceper- Kunciran
     - 765.536.356.328
-  - - PT. Marga Trans Nusantara / Kunciran – Serpong
+  - - PT. Marga Trans Nusantara | Kunciran – Serpong
     - 645.432.549.442
-  - - PT. Citra Waspphutowa | Depok – Antasari
+  - - PT. Citra Waspphutowa / Depok – Antasari
     - 580.448.216.382
-  - - PT. MTD-CPP Expressway| Cibitung-Cilincing
+  - - PT. MTD-CPP Expressway | Cibitung-Cilincing
     - 143.998.394.809
   - - PT Cimanggis Cibitung Toll Way | Cimanggis-Cibitung
     - 86.853.081.820
@@ -3094,6 +3131,36 @@ tables:
     col: 0
     rows: 1
     cols: 2
+- page: 265
+  first: 14
+  last: 27
+  header: 0
+  rows:
+  - - Penyertaan pada Badan Usaha Lainnya
+    - 31 Desember 2020 (Audited
+    - 31 Desember 2019 (Audited
+  - - Penyertaan pada Lembaga Pembiayaan Ekspor Indonesia
+    - 26.379.835.228.900
+    - 18.938.752.000.000
+  - - Penyertaan pada Perusahaan Penerbit Surat Berharga Syariah Negara
+    - 583.099.695
+    - 563.659.541
+  - - Penyertaan pada Perusahaan (Minoritas) Dalam Negeri
+    - 2.600.069.371.672
+    - 2.786.422.786.500
+  - - Penyertaan pada Perusahaan (Minoritas) Luar Negeri
+    - 1.749.021.240.000
+    - 1.723.724.000.000
+  - - Modal Awal BP Tapera (Ditjen Pembiayaan)
+    - 2.665.762.456.124
+    - 2.615.692.282.400
+  - - Penyertaan Pada PT. Tuban Petrochemical Industries (TPI) (UAKPA KND DJKN)
+    - '-'
+    - 1.504.424.880.000
+  - - Jumlah
+    - 33.395.271.396.391
+    - 27.569.579.608.441
+  spans: []
 - page: 266
   first: 4
   last: 10
@@ -3412,7 +3479,7 @@ tables:
     - (3.758.422.694.831)
     - (1.200.618.602.997)
   - - Jumlah
-    - 365.366.108.391.343
+    - 365.366.108,391.343
     - 192.908.799.354.854
   spans: []
 - page: 281
@@ -3604,6 +3671,28 @@ tables:
   - - Jumlah
     - 9.581.161.805.699
     - 53.731.897.004.834
+  spans: []
+- page: 289
+  first: 4
+  last: 14
+  header: 0
+  rows:
+  - - Dana Kelolaan BLU LMAN
+    - Milai
+  - - Saldo per 31 Desember 2019
+    - 45.742.466.421.161
+  - - a. Reklasifikasi dana investasi untuk pendanaan pengadaan tanah PSN ke pos dana jangka panjang
+    - (44.352.257.170.072)
+  - - b. Penggunaan dana untuk upgrade aset eks PPA
+    - (6.795.880.141)
+  - - c. Penggunaan dana untuk upgrade aset eks HTBI dan penebusan HTBI ke Bank Indonesia
+    - (56.103.767.388)
+  - - d. Penggunaan dana untuk upgrade aset eks Pertamina
+    - (2.969.070.792)
+  - - e. Pengembalian kelebihan pembayaran upgrade oleh penyedia jasa upgrade aset eks PPA
+    - (238.126.638)
+  - - Saldo per 31 Desember 2020
+    - 1.324.102.406.130
   spans: []
 - page: 290
   first: 5
@@ -3804,6 +3893,25 @@ tables:
     - '0'
   spans: []
 - page: 295
+  first: 3
+  last: 14
+  header: 0
+  rows:
+  - - Mutasi Aset Eks HTBI
+    - Nilai (dalam rupiah)
+  - - Saldo Awal 1 Januari 2020
+    - 556.202.513.381
+  - - Pengembangan[upgrade asset
+    - 327.190.838
+  - - Penebusan HT untuk 63 sertipikat aset eks bank beku operasi/bank beku kegiatan usaha kepada Bank
+      Indonesia
+    - 55.776.576.150
+  - - Mutasi kurang Aset eks HTBI berasal dari penarikan aset oleh Pengelola Barang
+    - (31.682.517.400)
+  - - Saldo Akhir 31 Desember 2020*
+    - 580.623.762.969
+  spans: []
+- page: 295
   first: 21
   last: 31
   header: 0
@@ -3879,6 +3987,56 @@ tables:
     - 5.407.988.624
   - - Saldo Akhir 31 Desember 2020
     - 17.224.950.542.877
+  spans: []
+- page: 298
+  first: 8
+  last: 31
+  header: 0
+  rows:
+  - - Aset Harta Benda Modal (HBM)
+    - 31 Desember 2020 (Audited)
+  - - Saldo Akhir 31 Desember 2019
+    - 462.116.330.419.664
+  - - 'Mutasi Tambah:'
+    - 34,548.320.301.266
+  - - Penambahan Aset Baru pada saat Place Into Service (PIS)
+    - 3.771.056.005.119
+  - - PIS Tahun Sebelumnya
+    - 6.800.164.894.663
+  - - Koreksi Tambah Rekon UAKPA
+    - 11.415.065.045.582
+  - - Transfer in
+    - 208.645.633.981
+  - - Selisih pembulatan
+    - 4.140.309
+  - - Koreksi Tambah SKK Migas
+    - 4.420.612.328.164
+  - - Subsequent Expenditure (SE)
+    - 568.443.870.568
+  - - Alih terima
+    - 7.360.337.315.143
+  - - Perbaikan Kurs
+    - 3.991.067.737
+  - - 'Mutasi Kurang:'
+    - 14.786.855.760.424
+  - - Koreksi Kurang Rekon UAKPA
+    - 2.660.247.297.505
+  - - Transfer Out
+    - 211.026.520.531
+  - - Selisih pembulatan
+    - '3.879'
+  - - Koreksi Kurang SKK Migas
+    - 4.512.380.955.132
+  - - Perbaikan Kurs
+    - 1.730.916.570
+  - - Dalam Proses Penghapusan/penjualan
+    - 13.788.158.829
+  - - Penghapusan
+    - 27.344.592.835
+  - - Alih Serah
+    - 7.360.337.315.143
+  - - Saldo Akhir 31 Desember 2020
+    - 481.877.794,960,506
   spans: []
 - page: 299
   first: 4
