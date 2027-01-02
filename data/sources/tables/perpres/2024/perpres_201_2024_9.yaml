@@ -4147,14 +4147,14 @@ tables:
     - 1.723.622
     - 2.461.305
     - '390.069'
-    - O 0
+    - '0'
   - - '71'
     - Kota Padang
     - '0'
     - 13.329.897
     - 13.712.602
     - '201.153'
-    - ''
+    - '0'
   spans:
   - row: 0
     col: 0
@@ -4182,10 +4182,6 @@ tables:
     cols: 1
   - row: 1
     col: 5
-    rows: 2
-    cols: 1
-  - row: 10
-    col: 6
     rows: 2
     cols: 1
 - page: 38
@@ -19470,6 +19466,124 @@ tables:
     col: 5
     rows: 2
     cols: 1
+- page: 173
+  first: 6
+  last: 22
+  header: 2
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - DANA PELAYANAN PERLINDUNGAN PEREMPUAN DAN ANAK
+    - DANA PENGUATAN KAPASITAS KELEMBAGAAN SENTRA IKM
+    - DANA KETAHANAN PANGAN DAN PERTANIAN
+    - ''
+    - ''
+    - TOTAL DAK NONFISIK T.A. 2025
+  - - ''
+    - ''
+    - ''
+    - ''
+    - PANGAN
+    - PERTANIAN
+    - BANTUAN OPERASIONAL PENYULUH PERTANIAN
+    - ''
+  - - (1)
+    - (2)
+    - (22)
+    - (23)
+    - (24)
+    - (25)
+    - (26)
+    - (27)
+  - - '280'
+    - Kota Palangkaraya
+    - '505.690'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 137.183.861
+  - - 281 Kab.
+    - Katingan
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 151.709.614
+  - - '282'
+    - Kab. Seruyan
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 113.958.457
+  - - '283'
+    - Kab. Sukamara
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 51.842.819
+  - - '284'
+    - Kab. Lamandau
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 78.124.214
+  - - '285'
+    - Kab. Gunung Mas
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 140.443.840
+  - - '286'
+    - Kab. Pulang Pisau
+    - '0'
+    - '0'
+    - '400.000'
+    - 1.897.600
+    - '0'
+    - 112.141.653
+  - - '287'
+    - '|Kab. Murung Raya'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 132.473.348
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
 - page: 174
   first: 6
   last: 19
@@ -28058,6 +28172,135 @@ tables:
     col: 4
     rows: 1
     cols: 2
+- page: 250
+  first: 6
+  last: 23
+  header: 4
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - BANTUAN OPERASIONAL SATUAN PENDIDIKAN (BOSP)
+    - ''
+    - ''
+    - BANTUAN OPERASIONAL PENYELENGGARAAN MUSEUM DAN TAMAN BUDAYA
+    - ''
+  - - ''
+    - ''
+    - BANTUAN OPERASIONAL PENYELENGGARAAN PENDIDIKAN KESETARAAN
+    - ''
+    - TOTAL BOSP
+    - ''
+    - ''
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - MUSEUM
+    - TAMAN BUDAYA
+  - - ''
+    - ''
+    - REGULER
+    - KINERJA
+    - ''
+    - ''
+    - ''
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+    - (10)
+    - (11)
+  - - '408'
+    - Provinsi Nusa Tenggara Timur
+    - '0'
+    - '0'
+    - 506.369.289
+    - 1.881.156
+    - 2.000.000
+  - - '409'
+    - Kab. Alor
+    - 1.719.990
+    - '90.000'
+    - 52.158.510
+    - '442.826'
+    - '0'
+  - - '410'
+    - Kab. Belu
+    - 1.114.700
+    - '45.000'
+    - 39.737.284
+    - '0'
+    - '0'
+  - - '411'
+    - Kab. Ende
+    - '229.000'
+    - '0'
+    - 48.783.157
+    - '0'
+    - '0'
+  - - '412'
+    - Kab. Flores Timur
+    - '804.000'
+    - '45.000'
+    - 46.938.029
+    - '0'
+    - '0'
+  - - '413'
+    - Kab. Kupang
+    - 1.272.100
+    - '135.000'
+    - 68.693.298
+    - '0'
+    - '0'
+  - - '414'
+    - Kab. Lembata
+    - '319.100'
+    - '0'
+    - 24.284.063
+    - '0'
+    - '0'
+  - - '415'
+    - Kab. Manggarai
+    - 1.740.080
+    - '45.000'
+    - 78.385.122
+    - '0'
+    - '0'
+  spans:
+  - row: 0
+    col: 0
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 4
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 2
+  - row: 1
+    col: 2
+    rows: 2
+    cols: 2
+  - row: 1
+    col: 4
+    rows: 3
+    cols: 1
+  - row: 2
+    col: 5
+    rows: 2
+    cols: 1
+  - row: 2
+    col: 6
+    rows: 2
+    cols: 1
 - page: 251
   first: 6
   last: 24
@@ -29859,6 +30102,124 @@ tables:
     col: 5
     rows: 2
     cols: 1
+- page: 268
+  first: 6
+  last: 22
+  header: 2
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - DANA PELAYANAN PERLINDUNGAN PEREMPUAN DAN ANAK
+    - DANA PENGUATAN KAPASITAS KELEMBAGAAN SENTRA IKM
+    - DANA KETAHANAN PANGAN DAN PERTANIAN
+    - ''
+    - ''
+    - TOTAL DAK NONFISIK T.A. 2025
+  - - ''
+    - ''
+    - ''
+    - ''
+    - PANGAN
+    - PERTANIAN
+    - BANTUAN OPERASIONAL PENYULUH PERTANIAN
+    - ''
+  - - (1)
+    - (2)
+    - (22)
+    - (23)
+    - (24)
+    - (25)
+    - (26)
+    - (27)
+  - - '432'
+    - Kab. Kepulauan Tanimbar
+    - '400.660'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 88.022.341
+  - - '433'
+    - Kab. Maluku Tengah
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 252.457.959
+  - - '434'
+    - Kab. Maluku Tenggara
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 101.448.607
+  - - '435'
+    - Kab. Buru
+    - '505.690'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 128.124.095
+  - - '436'
+    - Kota Ambon
+    - '505.690'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 170.785.359
+  - - 437 Kab.
+    - Seram Bagian Barat
+    - '400.660'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 159.491.386
+  - - '438'
+    - Kab. Seram Bagian Timur
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 127.783.907
+  - - '439'
+    - '|Kab. Kepulauan Aru'
+    - 400.660|
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 131.968.698|
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
 - page: 269
   first: 6
   last: 19
@@ -31221,7 +31582,7 @@ tables:
 - page: 281
   first: 6
   last: 24
-  header: 3
+  header: 2
   rows:
   - - 'NO'
     - NAMA DAERAH
@@ -31229,7 +31590,7 @@ tables:
     - ''
     - ''
     - DANA BANTUAN PENGEMBANGAN PROGRAM PERPUSTAKAAN DAERAH
-    - BANTUAN OPERASIONAL KELUARGA BERENCANA (16)
+    - BANTUAN OPERASIONAL KELUARGA BERENCANA
   - - ''
     - ''
     - TUNJANGAN PROFESI GURU
@@ -31243,7 +31604,7 @@ tables:
     - (13)
     - (14)
     - (15)
-    - ''
+    - (16)
   - - '456'
     - Kab. Halmahera Barat
     - 45.826.354
@@ -31319,7 +31680,7 @@ tables:
     cols: 1
   - row: 0
     col: 6
-    rows: 3
+    rows: 2
     cols: 1
 - page: 282
   first: 6
@@ -36533,6 +36894,124 @@ tables:
     col: 4
     rows: 2
     cols: 1
+- page: 328
+  first: 6
+  last: 22
+  header: 2
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - DANA PELAYANAN PERLINDUNGAN PEREMPUAN DAN ANAK
+    - DANA PENGUATAN KAPASITAS KELEMBAGAAN SENTRA IKM
+    - DANA KETAHANAN PANGAN DAN PERTANIAN
+    - ''
+    - ''
+    - TOTAL DAK NONFISIK T.A. 2025
+  - - ''
+    - ''
+    - ''
+    - ''
+    - PANGAN
+    - PERTANIAN
+    - BANTUAN OPERASIONAL PENYULUH PERTANIAN
+    - ''
+  - - (1)
+    - (2)
+    - (22)
+    - (23)
+    - (24)
+    - (25)
+    - (26)
+    - (27)
+  - - 528 |Kab.
+    - Puncak
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 36.373.550
+  - - '529'
+    - Kab. Intan Jaya
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 33.013.577
+  - - '530'
+    - Kab. Deiyai
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 71.548.575
+  - - '531'
+    - Provinsi Papua Pegunungan
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 5.348.424
+  - - 532 Kab.
+    - Jayawijaya
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 148.292.121
+  - - 533 Kab.
+    - Yahukimo
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 194.768.882
+  - - 534 Kab.
+    - Pegunungan Bintang
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 103.880.710
+  - - '535'
+    - '|Kab. Tolikara'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 99.353.007
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
+    rows: 2
+    cols: 1
 - page: 329
   first: 6
   last: 19
@@ -36979,6 +37458,124 @@ tables:
     cols: 1
   - row: 1
     col: 5
+    rows: 2
+    cols: 1
+- page: 333
+  first: 6
+  last: 22
+  header: 2
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - DANA PELAYANAN PERLINDUNGAN PEREMPUAN DAN ANAK
+    - DANA PENGUATAN KAPASITAS KELEMBAGAAN SENTRA IKM
+    - DANA KETAHANAN PANGAN DAN PERTANIAN
+    - ''
+    - ''
+    - TOTAL DAK NONFISIK T.A. 2025
+  - - ''
+    - ''
+    - ''
+    - ''
+    - PANGAN
+    - PERTANIAN
+    - BANTUAN OPERASIONAL PENYULUH PERTANIAN
+    - ''
+  - - (1)
+    - (2)
+    - (22)
+    - (23)
+    - (24)
+    - (25)
+    - (26)
+    - (27)
+  - - '536'
+    - Kab. Mamberamo Tengah
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 35.912.789
+  - - '537'
+    - Kab. Yalimo
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 52.295.155
+  - - '538'
+    - Kab. Lanny Jaya
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 115.120.805
+  - - '539'
+    - Kab. Nduga
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 40.434.100
+  - - '540'
+    - Provinsi Papua Barat Daya
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 9.739.824
+  - - '541'
+    - Kab. Sorong
+    - '400.660'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 158.251.423
+  - - '542'
+    - Kota Sorong
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 134.827.362
+  - - '543'
+    - Kab. Raja Ampat
+    - '400.660'
+    - '0'
+    - '0'
+    - '0'
+    - '0'
+    - 92.515.296
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 3
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 4
+    rows: 1
+    cols: 3
+  - row: 0
+    col: 7
     rows: 2
     cols: 1
 - page: 334
@@ -43762,6 +44359,88 @@ tables:
     col: 5
     rows: 2
     cols: 1
+- page: 416
+  first: 5
+  last: 25
+  header: 2
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - PINJAMAN LUAR NEGERI YANG DITERUSHIBAHKAN
+    - ''
+    - HIBAH LUAR NEGERI YANG DITERUSHIBAHKAN
+    - TOTAL HIBAH KEPADA DAERAH
+  - - ''
+    - ''
+    - MASS RAPID TRANSIT (MRT) PROJECT
+    - THE DEVELOPMENT OF INTEGRATED FARMING SYSTEM AT UPLAND AREAS PROJECT (UPLAND)
+    - BIO CARBON FUND INITIATIVE FOR SUSTAINABLE FOREST LANDSCAPE (BIO CF ISFL)
+    - ''
+  - - (1)
+    - (2)
+    - (3)
+    - (4)
+    - (5)
+    - (6=3+4+5)
+  - - '541'
+    - Kab. Sorong
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '542'
+    - Kota Sorong
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '543'
+    - Kab. Raja Ampat
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '544'
+    - Kab. Tambrauw
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '545'
+    - Kab. Maybrat
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - '546'
+    - Kab. Sorong Selatan
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+  - - ''
+    - JUMLAH NASIONAL
+    - 1.397.158.000
+    - 197.830.836
+    - 14.051.587
+    - 1.609.040.423
+  spans:
+  - row: 0
+    col: 0
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 1
+    rows: 2
+    cols: 1
+  - row: 0
+    col: 2
+    rows: 1
+    cols: 2
+  - row: 0
+    col: 5
+    rows: 2
+    cols: 1
 - page: 417
   first: 6
   last: 24
@@ -44708,6 +45387,87 @@ tables:
     col: 0
     rows: 1
     cols: 2
+- page: 424
+  first: 5
+  last: 19
+  header: 0
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - JUMLAH DESA
+    - ALOKASI DASAR
+    - ALOKASI FORMULA
+  - - (1)
+    - (2)
+    - (3)
+    - (5)
+    - (6)
+  - - '1'
+    - Kab. Aceh Barat
+    - '321'
+    - 161.315.953
+    - 52.145.193
+  - - '2'
+    - Kab. Aceh Besar
+    - '603'
+    - 310.412.307
+    - 90.784.290
+  - - '3'
+    - Kab. Aceh Selatan
+    - '260'
+    - 138.553.932
+    - 45.437.250
+  - - '4'
+    - Kab. Aceh Singkil
+    - '116'
+    - 63.725.536
+    - 22.624.209
+  - - '5'
+    - Kab. Aceh Tengah
+    - '295'
+    - 154.107.650
+    - 47.872.224
+  - - '6'
+    - Kab. Aceh Tenggara
+    - '385'
+    - 196.218.427
+    - 56.397.402
+  - - '7'
+    - Kab. Aceh Timur
+    - '513'
+    - 271.718.871
+    - 88.113.981
+  - - '8'
+    - Kab. Aceh Utara
+    - '852'
+    - 442.019.865
+    - 134.914.710
+  - - '9'
+    - Kab. Bireuen
+    - '609'
+    - 318.410.503
+    - 95.488.524
+  - - '10'
+    - Kab. Pidie
+    - '730'
+    - 372.373.363
+    - 108.981.225
+  - - '11'
+    - Kab. Simeulue
+    - '138'
+    - 71.319.664
+    - 24.613.701
+  - - '12'
+    - Kota Banda Aceh
+    - '90'
+    - 56.785.221
+    - 18.293.256
+  - - '13'
+    - Kota Sabang
+    - '18'
+    - 10.794.190
+    - 3.636.876
+  spans: []
 - page: 425
   first: 5
   last: 19
@@ -45121,12 +45881,12 @@ tables:
   - - 'NO'
     - NAMA DAERAH
     - JUMLAH DESA
-    - ALOKASI DASAR (5)
+    - ALOKASI DASAR
     - ALOKASI FORMULA
   - - (1)
     - (2)
     - (3)
-    - ''
+    - (5)
     - (6)
   - - '40'
     - Kab. Humbang Hasundutan
@@ -45193,11 +45953,7 @@ tables:
     - '92'
     - 63.024.976
     - 34.036.782
-  spans:
-  - row: 0
-    col: 3
-    rows: 2
-    cols: 1
+  spans: []
 - page: 431
   first: 5
   last: 19
@@ -45278,6 +46034,87 @@ tables:
     - '-'
     - 3.877.650
     - 100.939.408
+  spans: []
+- page: 432
+  first: 5
+  last: 19
+  header: 0
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - JUMLAH DESA
+    - ALOKASI DASAR
+    - ALOKASI FORMULA
+  - - (1)
+    - (2)
+    - (3)
+    - (5)
+    - (6)
+  - - '53'
+    - Kab. Kepulauan Mentawai
+    - '43'
+    - 25.704.220
+    - 17.240.958
+  - - '54'
+    - Kab. Padang Pariaman
+    - '103'
+    - 68.698.218
+    - 30.155.130
+  - - '55'
+    - Kab. Pasaman
+    - '62'
+    - 42.935.117
+    - 24.212.052
+  - - '56'
+    - Kab. Pesisir Selatan
+    - '182'
+    - 113.310.536
+    - 47.930.544
+  - - '57'
+    - Kab. Sijunjung
+    - '62'
+    - 40.522.870
+    - 20.937.708
+  - - '58'
+    - Kab. Solok
+    - '74'
+    - 49.483.516
+    - 30.537.573
+  - - '59'
+    - Kab. Tanah Datar
+    - '75'
+    - 50.760.701
+    - 22.330.629
+  - - '60'
+    - Kota Sawahlunto
+    - '27'
+    - 15.923.256
+    - 4.397.121
+  - - '61'
+    - Kota Pariaman
+    - '55'
+    - 31.247.519
+    - 7.453.560
+  - - '62'
+    - Kab. Pasaman Barat
+    - '90'
+    - 62.145.764
+    - 32.002.101
+  - - '63'
+    - Kab. Dharmasraya
+    - '52'
+    - 35.121.720
+    - 18.737.475
+  - - '64'
+    - Kab. Solok Selatan
+    - '39'
+    - 25.821.986
+    - 15.468.960
+  - - '65'
+    - '|Kab. Bengkalis'
+    - '136'
+    - 84.779.854
+    - 46.579.068
   spans: []
 - page: 433
   first: 5
@@ -46251,6 +47088,168 @@ tables:
     - 169.756.659
     - 76.313.937
   spans: []
+- page: 445
+  first: 5
+  last: 19
+  header: 0
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - ALOKASI AFIRMASI
+    - ALOKASI KINERJA
+    - TOTAL
+  - - (1)
+    - (2)
+    - (7)
+    - (8)
+    - (9)
+  - - '131'
+    - Kab. Majalengka
+    - '-'
+    - 12.925.500
+    - 329.095.620
+  - - '132'
+    - Kab. Purwakarta
+    - '-'
+    - 7.238.280
+    - 194.969.905
+  - - '133'
+    - Kab. Subang
+    - '-'
+    - 9.564.870
+    - 285.167.343
+  - - '134'
+    - Kab. Sukabumi
+    - '-'
+    - 14.993.580
+    - 454.448.431
+  - - '135'
+    - Kab. Sumedang
+    - '-'
+    - 10.598.910
+    - 275.579.585
+  - - '136'
+    - Kab. Tasikmalaya
+    - '-'
+    - 13.701.030
+    - 399.560.320
+  - - '137'
+    - Kota Banjar
+    - '-'
+    - '775.530'
+    - 18.552.134
+  - - '138'
+    - Kab. Bandung Barat
+    - '-'
+    - 6.462.750
+    - 245.021.177
+  - - '139'
+    - Kab. Pangandaran
+    - '-'
+    - 3.102.120
+    - 98.830.876
+  - - '140'
+    - Kab. Banjarnegara
+    - '-'
+    - 10.340.400
+    - 272.904.953
+  - - '141'
+    - Kab. Banyumas
+    - '-'
+    - 11.891.460
+    - 342.797.744
+  - - '142'
+    - Kab. Batang
+    - '-'
+    - 9.306.360
+    - 224.459.121
+  - - '143'
+    - Kab. Blora
+    - '-'
+    - 10.598.910
+    - 256.669.506
+  spans: []
+- page: 446
+  first: 5
+  last: 19
+  header: 0
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - JUMLAH DESA
+    - ALOKASI DASAR
+    - ALOKASI FORMULA
+  - - (1)
+    - (2)
+    - (3)
+    - (5)
+    - (6)
+  - - '144'
+    - Kab. Boyolali
+    - '261'
+    - 174.272.497
+    - 80.469.195
+  - - '145'
+    - Kab. Brebes
+    - '292'
+    - 208.973.944
+    - 125.007.879
+  - - '146'
+    - Kab. Cilacap
+    - '269'
+    - 193.133.942
+    - 121.811.280
+  - - '147'
+    - Kab. Demak
+    - '243'
+    - 167.096.691
+    - 85.019.988
+  - - '148'
+    - Kab. Grobogan
+    - '273'
+    - 189.933.836
+    - 106.420.527
+  - - '149'
+    - Kab. Jepara
+    - '184'
+    - 131.142.484
+    - 75.335.580
+  - - '150'
+    - Kab. Karanganyar
+    - '162'
+    - 113.162.311
+    - 59.107.245
+  - - '151'
+    - Kab. Kebumen
+    - '449'
+    - 285.731.201
+    - 132.206.232
+  - - '152'
+    - Kab. Kendal
+    - '266'
+    - 174.761.856
+    - 77.516.724
+  - - '153'
+    - Kab. Klaten
+    - '391'
+    - 252.394.281
+    - 102.780.753
+  - - '154'
+    - Kab. Kudus
+    - '123'
+    - 88.278.430
+    - 47.464.653
+  - - '155'
+    - Kab. Magelang
+    - '367'
+    - 237.354.336
+    - 106.980.819
+  - - '156'
+    - '|Kab. Pati'
+    - '401'
+    - 257.728.459
+    - 107.857.974
+  spans: []
 - page: 447
   first: 5
   last: 19
@@ -47072,12 +48071,12 @@ tables:
     - ALOKASI KINERJA
     - TOTAL
   - - (1)
-    - (2) Kab. Sanggau
+    - (2)
     - (7)
     - (8)
     - (9)
   - - '209'
-    - ''
+    - Kab. Sanggau
     - '-'
     - 5.170.200
     - 162.606.767
@@ -47141,11 +48140,7 @@ tables:
     - '-'
     - 4.136.160
     - 90.632.859
-  spans:
-  - row: 1
-    col: 1
-    rows: 2
-    cols: 1
+  spans: []
 - page: 458
   first: 5
   last: 19
@@ -47308,6 +48303,91 @@ tables:
     - 4.911.690
     - 100.609.081
   spans: []
+- page: 460
+  first: 5
+  last: 19
+  header: 1
+  rows:
+  - - NO NAMA DAERAH
+    - ''
+    - JUMLAH DESA
+    - ALOKASI DASAR
+    - ALOKASI FORMULA
+  - - (1)
+    - (2)
+    - (3)
+    - (5)
+    - (6)
+  - - '235'
+    - Kab. Tanah Laut
+    - '130'
+    - 79.461.948
+    - 28.905.138
+  - - '236'
+    - Kab. Tapin
+    - '126'
+    - 69.461.731
+    - 21.329.685
+  - - '237'
+    - Kab. Balangan
+    - '153'
+    - 81.498.620
+    - 23.084.565
+  - - '238'
+    - Kab. Tanah Bumbu
+    - '152'
+    - 89.468.326
+    - 34.039.935
+  - - '239'
+    - Kab. Berau
+    - '100'
+    - 56.624.835
+    - 40.769.661
+  - - '240'
+    - Kab. Kutai Kartanegara
+    - '193'
+    - 118.313.726
+    - 74.760.372
+  - - '241'
+    - Kab. Kutai Barat
+    - '190'
+    - 99.539.691
+    - 45.839.790
+  - - '242'
+    - Kab. Kutai Timur
+    - '139'
+    - 83.049.882
+    - 62.921.514
+  - - '243'
+    - Kab. Paser
+    - '139'
+    - 80.101.587
+    - 39.003.123
+  - - '244'
+    - Kab. Penajam Paser Utara
+    - '30'
+    - 19.218.769
+    - 9.018.621
+  - - '245'
+    - Kab. Mahakam Ulu
+    - '50'
+    - 26.000.690
+    - 24.384.225
+  - - '246'
+    - Kab. Bolaang Mongondow
+    - '200'
+    - 110.703.433
+    - 33.724.467
+  - - '247'
+    - Kab. Minahasa
+    - '227'
+    - 124.348.468
+    - 33.622.122
+  spans:
+  - row: 0
+    col: 0
+    rows: 1
+    cols: 2
 - page: 461
   first: 5
   last: 19
@@ -47396,12 +48476,12 @@ tables:
   rows:
   - - 'NO'
     - NAMA DAERAH
-    - JUMLAH DESA (3)
+    - JUMLAH DESA
     - ALOKASI DASAR
     - ALOKASI FORMULA
   - - (1)
     - (2)
-    - ''
+    - (3)
     - (5)
     - (6)
   - - '248'
@@ -47469,11 +48549,7 @@ tables:
     - '108'
     - 59.471.622
     - 22.797.030
-  spans:
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
+  spans: []
 - page: 463
   first: 5
   last: 19
@@ -48527,6 +49603,87 @@ tables:
     - 3.308.928
     - 78.306.129
   spans: []
+- page: 476
+  first: 5
+  last: 19
+  header: 0
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - JUMLAH DESA
+    - ALOKASI DASAR
+    - ALOKASI FORMULA
+  - - (1)
+    - (2)
+    - (3)
+    - (5)
+    - (6)
+  - - '339'
+    - Kab. Sumba Barat Daya
+    - '173'
+    - 101.681.830
+    - 52.336.689
+  - - '340'
+    - Kab. Sumba Tengah
+    - '65'
+    - 36.782.692
+    - 18.800.571
+  - - '341'
+    - Kab. Manggarai Timur
+    - '159'
+    - 91.238.928
+    - 45.584.226
+  - - '342'
+    - Kab. Sabu Raijua
+    - '58'
+    - 33.001.880
+    - 17.061.162
+  - - '343'
+    - Kab. Malaka
+    - '127'
+    - 72.816.120
+    - 29.249.409
+  - - '344'
+    - Kab. Kepulauan Tanimbar
+    - '80'
+    - 45.487.489
+    - 21.728.874
+  - - '345'
+    - Kab. Maluku Tengah
+    - '186'
+    - 108.100.292
+    - 53.520.207
+  - - '346'
+    - Kab. Maluku Tenggara
+    - '190'
+    - 96.658.404
+    - 36.277.404
+  - - '347'
+    - Kab. Buru
+    - '82'
+    - 46.299.690
+    - 22.923.048
+  - - '348'
+    - Kota Ambon
+    - '30'
+    - 20.290.885
+    - 12.286.296
+  - - '349'
+    - Kab. Seram Bagian Barat
+    - '92'
+    - 52.638.948
+    - 30.754.500
+  - - '350'
+    - Kab. Seram Bagian Timur
+    - '198'
+    - 101.448.383
+    - 43.612.755
+  - - '351'
+    - Kab. Kepulauan Aru
+    - '117'
+    - 59.240.155
+    - 33.745.839
+  spans: []
 - page: 477
   first: 5
   last: 19
@@ -48607,6 +49764,87 @@ tables:
     - 3.984.050
     - 3.722.544
     - 100.692.588
+  spans: []
+- page: 478
+  first: 5
+  last: 19
+  header: 0
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - JUMLAH DESA
+    - ALOKASI DASAR
+    - ALOKASI FORMULA
+  - - (1)
+    - (2)
+    - (3)
+    - (5)
+    - (6)
+  - - '352'
+    - Kota Tual
+    - '27'
+    - 15.521.218
+    - 6.877.164
+  - - '353'
+    - Kab. Maluku Barat Daya
+    - '117'
+    - 60.312.258
+    - 29.473.467
+  - - '354'
+    - Kab. Buru Selatan
+    - '81'
+    - 43.414.345
+    - 19.080.945
+  - - '355'
+    - Kab. Biak Numfor
+    - '254'
+    - 122.849.961
+    - 44.164.212
+  - - '356'
+    - Kab. Jayapura
+    - '139'
+    - 72.596.848
+    - 38.572.950
+  - - '357'
+    - Kab. Kepulauan Yapen
+    - '160'
+    - 79.851.869
+    - 32.601.369
+  - - '358'
+    - Kota Jayapura
+    - '14'
+    - 8.097.674
+    - 3.185.295
+  - - '359'
+    - Kab. Sarmi
+    - '92'
+    - 44.732.152
+    - 33.145.608
+  - - '360'
+    - Kab. Keerom
+    - '91'
+    - 46.470.258
+    - 28.909.290
+  - - '361'
+    - Kab. Waropen
+    - '100'
+    - 48.450.016
+    - 30.457.542
+  - - '362'
+    - Kab. Supiori
+    - '38'
+    - 19.854.335
+    - 6.418.425
+  - - '363'
+    - Kab. Mamberamo Raya
+    - '60'
+    - 30.865.795
+    - 43.622.127
+  - - '364'
+    - Kab. Halmahera Tengah
+    - '61'
+    - 34.220.197
+    - 13.738.938
   spans: []
 - page: 479
   first: 5
@@ -49013,19 +50251,100 @@ tables:
     - 2.068.080
     - 36.624.884
   spans: []
+- page: 484
+  first: 4
+  last: 18
+  header: 0
+  rows:
+  - - 'NO'
+    - NAMA DAERAH
+    - JUMLAH DESA
+    - ALOKASI DASAR
+    - ALOKASI FORMULA
+  - - (1)
+    - (2)
+    - (3)
+    - (5)
+    - (6)
+  - - '391'
+    - Kab. Lingga
+    - '75'
+    - 40.843.723
+    - 15.965.067
+  - - '392'
+    - Kab. Bintan
+    - '36'
+    - 21.119.331
+    - 8.396.202
+  - - '393'
+    - Kab. Fakfak
+    - '142'
+    - 68.588.621
+    - 31.874.319
+  - - '394'
+    - Kab. Manokwari
+    - '163'
+    - 80.534.114
+    - 30.241.284
+  - - '395'
+    - Kab. Teluk Bintuni
+    - '115'
+    - 56.350.730
+    - 44.546.721
+  - - '396'
+    - Kab. Teluk Wondama
+    - '75'
+    - 37.426.374
+    - 19.388.016
+  - - '397'
+    - Kab. Kaimana
+    - '84'
+    - 40.947.280
+    - 33.841.551
+  - - '398'
+    - Kab. Manokwari Selatan
+    - '57'
+    - 29.044.425
+    - 12.933.342
+  - - '399'
+    - Kab. Pegunungan Arfak
+    - '166'
+    - 78.402.080
+    - 38.385.510
+  - - '400'
+    - Kab. Majene
+    - '62'
+    - 35.497.374
+    - 13.451.247
+  - - '401'
+    - Kab. Mamuju
+    - '88'
+    - 52.019.630
+    - 26.132.814
+  - - '402'
+    - Kab. Polewali Mandar
+    - '144'
+    - 88.899.757
+    - 40.369.779
+  - - '403'
+    - '|Kab. Mamasa'
+    - '168'
+    - 89.466.341
+    - 32.937.123
+  spans: []
 - page: 485
   first: 5
   last: 19
   header: 0
   rows:
   - - 'NO'
-    - NAMA DAERAH (2)
-    - ALOKASI AFIRMASI (7)
+    - NAMA DAERAH
+    - ALOKASI AFIRMASI
     - ALOKASI KINERJA
     - TOTAL
   - - (1)
-    - ''
-    - ''
+    - (2)
+    - (7)
     - (8)
     - (9)
   - - '391'
@@ -49093,15 +50412,7 @@ tables:
     - 4.689.796
     - 6.721.260
     - 133.814.520
-  spans:
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
-  - row: 0
-    col: 2
-    rows: 2
-    cols: 1
+  spans: []
 - page: 486
   first: 5
   last: 19
@@ -49188,12 +50499,12 @@ tables:
   last: 19
   header: 0
   rows:
-  - - NO (1)
+  - - 'NO'
     - NAMA DAERAH
     - ALOKASI AFIRMASI
     - ALOKASI KINERJA
     - TOTAL
-  - - ''
+  - - (1)
     - (2)
     - (7)
     - (8)
@@ -49263,11 +50574,7 @@ tables:
     - 13.192.897
     - 6.824.664
     - 178.618.284
-  spans:
-  - row: 0
-    col: 0
-    rows: 2
-    cols: 1
+  spans: []
 - page: 488
   first: 5
   last: 19
@@ -50022,6 +51329,120 @@ tables:
     - Kota Cirebon
     - '-'
   spans: []
+- page: 497
+  first: 6
+  last: 41
+  header: 2
+  rows:
+  - - 'No'
+    - Nama Daerah
+    - Alokasi
+  - - (1)
+    - (2)
+    - (3)
+  - - '171'
+    - Kota Depok
+    - 6.837.475
+  - - '172'
+    - Kota Sukabumi
+    - '-'
+  - - '173'
+    - Kota Tasikmalaya
+    - '-'
+  - - '174'
+    - Kota Cimahi
+    - 15.105.852
+  - - '175'
+    - Kota Banjar
+    - 7.260.689
+  - - '176'
+    - Kab. Bandung Barat
+    - 8.244.609
+  - - '177'
+    - Kab. Pangandaran
+    - '-'
+  - - '178'
+    - Provinsi Jawa Tengah
+    - 8.436.080
+  - - '179'
+    - Kab. Banjarnegara
+    - '-'
+  - - '180'
+    - Kab. Banyumas
+    - 22.732.017
+  - - '181'
+    - Kab. Batang
+    - 7.298.922
+  - - '182'
+    - Kab. Blora
+    - 15.820.542
+  - - '183'
+    - Kab. Boyolali
+    - 7.108.181
+  - - '184'
+    - Kab. Brebes
+    - 6.915.077
+  - - '185'
+    - Kab. Cilacap
+    - 7.928.807
+  - - '186'
+    - Kab. Demak
+    - 14.923.696
+  - - '187'
+    - Kab. Grobogan
+    - 7.182.904
+  - - '188'
+    - Kab. Jepara
+    - 21.355.245
+  - - '189'
+    - Kab. Karanganyar
+    - 16.530.129
+  - - '190'
+    - Kab. Kebumen
+    - 24.263.191
+  - - '191'
+    - Kab. Kendal
+    - 14.773.497
+  - - '192'
+    - Kab. Klaten
+    - 15.899.300
+  - - '193'
+    - Kab. Kudus
+    - 21.938.998
+  - - '194'
+    - Kab. Magelang
+    - 14.058.655
+  - - '195'
+    - Kab. Pati
+    - 15.008.984
+  - - '196'
+    - Kab. Pekalongan
+    - 7.151.300
+  - - '197'
+    - Kab. Pemalang
+    - '-'
+  - - '198'
+    - Kab. Purbalingga
+    - '-'
+  - - '199'
+    - Kab. Purworejo
+    - 6.604.227
+  - - '200'
+    - Kab. Rembang
+    - 7.621.391
+  - - '201'
+    - Kab. Semarang
+    - 14.559.843
+  - - '202'
+    - Kab. Sragen
+    - 16.102.300
+  - - '203'
+    - Kab. Sukoharjo
+    - 13.734.253
+  - - '204'
+    - Kab. Tegal
+    - 7.233.792
+  spans: []
 - page: 498
   first: 6
   last: 41
@@ -50250,6 +51671,120 @@ tables:
     - Kab. Kayong Utara
     - '-'
   spans: []
+- page: 500
+  first: 6
+  last: 41
+  header: 2
+  rows:
+  - - 'No'
+    - Nama Daerah
+    - Alokasi
+  - - (1)
+    - (2)
+    - (3)
+  - - '273'
+    - Kab. Kubu Raya
+    - 7.046.356
+  - - '274'
+    - Provinsi Kalimantan Tengah
+    - '-'
+  - - '275'
+    - Kab. Barito Selatan
+    - '-'
+  - - '276'
+    - Kab. Barito Utara
+    - '-'
+  - - '277'
+    - Kab. Kapuas
+    - '-'
+  - - '278'
+    - Kab. Kotawaringin Barat
+    - 7.346.458
+  - - '279'
+    - Kab. Kotawaringin Timur
+    - 13.673.191
+  - - '280'
+    - Kota Palangkaraya
+    - 15.976.445
+  - - '281'
+    - Kab. Katingan
+    - '-'
+  - - '282'
+    - Kab. Seruyan
+    - 7.975.476
+  - - '283'
+    - Kab. Sukamara
+    - '-'
+  - - '284'
+    - Kab. Lamandau
+    - 21.194.308
+  - - '285'
+    - Kab. Gunung Mas
+    - 7.360.767
+  - - '286'
+    - Kab. Pulang Pisau
+    - 13.820.862
+  - - '287'
+    - Kab. Murung Raya
+    - '-'
+  - - '288'
+    - Kab. Barito Timur
+    - 14.414.214
+  - - '289'
+    - Provinsi Kalimantan Selatan
+    - 6.489.293
+  - - '290'
+    - Kab. Banjar
+    - 7.313.725
+  - - '291'
+    - Kab. Barito Kuala
+    - 7.375.996
+  - - '292'
+    - Kab. Hulu Sungai Selatan
+    - 30.308.875
+  - - '293'
+    - Kab. Hulu Sungai Tengah
+    - '-'
+  - - '294'
+    - Kab. Hulu Sungai Utara
+    - 15.226.701
+  - - '295'
+    - Kab. Kotabaru
+    - 6.963.589
+  - - '296'
+    - Kab. Tabalong
+    - 29.055.780
+  - - '297'
+    - Kab. Tanah Laut
+    - 7.592.690
+  - - '298'
+    - Kab. Tapin
+    - 22.851.828
+  - - '299'
+    - Kota Banjarbaru
+    - 6.460.322
+  - - '300'
+    - Kota Banjarmasin
+    - 14.345.869
+  - - '301'
+    - Kab. Balangan
+    - 22.296.663
+  - - '302'
+    - Kab. Tanah Bumbu
+    - 7.130.235
+  - - '303'
+    - Provinsi Kalimantan Timur
+    - 21.414.666
+  - - '304'
+    - Kab. Berau
+    - 6.999.290
+  - - '305'
+    - Kab. Kutai Kartanegara
+    - 15.680.125
+  - - '306'
+    - Kab. Kutai Barat
+    - '-'
+  spans: []
 - page: 501
   first: 6
   last: 41
@@ -50367,13 +51902,13 @@ tables:
 - page: 502
   first: 6
   last: 41
-  header: 0
+  header: 2
   rows:
   - - 'No'
-    - Nama Daerah (2)
+    - Nama Daerah
     - Alokasi
   - - (1)
-    - ''
+    - (2)
     - (3)
   - - '341'
     - Kab. Sigi
@@ -50477,11 +52012,7 @@ tables:
   - - '374'
     - Kota Kendari
     - 6.849.441
-  spans:
-  - row: 0
-    col: 1
-    rows: 2
-    cols: 1
+  spans: []
 - page: 506
   first: 6
   last: 41
