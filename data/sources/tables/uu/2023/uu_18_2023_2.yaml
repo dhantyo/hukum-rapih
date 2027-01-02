@@ -144,33 +144,46 @@ tables:
 - page: 5
   first: 12
   last: 25
-  header: 1
+  header: 2
   rows:
-  - - No Uraian
+  - - ''
+    - ''
+    - ''
+    - (Rp Triliun)
+  - - 'No'
+    - Uraian
     - 31 Desember 2022 (Audited)
-    - (Rp Triliun) 31 Desember 2021 (Audited)
-  - - 1 Pendapatan Operasional
+    - 31 Desember 2021 (Audited)
+  - - '1'
+    - Pendapatan Operasional
     - 2.913,65
     - 2.234,25
-  - - 2 Beban Operasional
+  - - '2'
+    - Beban Operasional
     - (3.150,20)
     - (2.957,41)
-  - - 3 Surplus/(Defisit) dari Kegiatan
+  - - '3'
+    - Surplus/(Defisit) dari Kegiatan
+    - ''
+    - ''
+  - - ''
+    - Operasional
     - (236,55)
     - (723,16)
-  - - Operasional
+  - - '4'
+    - Surplus/(Defisit) dari Kegiatan Non
     - ''
     - ''
-  - - 4 Surplus/(Defisit) dari Kegiatan Non
+  - - ''
+    - Operasional
     - (243,72)
     - 65,92
-  - - Operasional
-    - ''
-    - ''
-  - - 5 Surplus/(Defisit) dari Pos Luar Biasa
+  - - '5'
+    - Surplus/(Defisit) dari Pos Luar Biasa
     - '-'
     - '-'
-  - - 6 Surplus/(Defisit) LO
+  - - '6'
+    - Surplus/(Defisit) LO
     - (480,27)
     - (657,23)
   spans: []
@@ -254,28 +267,36 @@ tables:
   last: 21
   header: 1
   rows:
-  - - No. Uraian
+  - - No.
+    - Uraian
     - 31 Desember 2022 (Audited)
     - (Rp triliun) 31 Desember 2021 (Audited)
-  - - 1 Ekuitas Awal
+  - - '1'
+    - Ekuitas Awal
     - 3.916,34
     - 4.473,20
-  - - 2 Surplus/Defisit LO
+  - - '2'
+    - Surplus/Defisit LO
     - (480,27)
     - (657,23)
-  - - 3 Koreksi-Koreksi yang Langsung
+  - - '3'
+    - Koreksi-Koreksi yang Langsung
     - (31,28)
     - 100,02
-  - - Menambah/ Mengurangi Ekuitas
+  - - ''
+    - Menambah/ Mengurangi Ekuitas
     - ''
     - ''
-  - - 4 Transaksi Antar Entitas
+  - - '4'
+    - Transaksi Antar Entitas
     - (0,10)
     - 0,35
-  - - 5 Kenaikan/Penurunan Ekuitas
+  - - '5'
+    - Kenaikan/Penurunan Ekuitas
     - (511,45)
     - (556,85)
-  - - 6 Ekuitas Akhir
+  - - '6'
+    - Ekuitas Akhir
     - 3.404,89
     - 3.916,34
   spans: []
@@ -4318,55 +4339,68 @@ tables:
   rows:
   - - Uraian
     - Anggaran
-    - Tahun 2022 Persen-Realisasi
+    - Tahun 2022 Realisasi
+    - Persen-
     - Tahun 2021
   - - ''
+    - ''
     - ''
     - tase
     - ''
   - - Desa Reguler
     - ''
-    - 37.612.766.715.872 55,31%
+    - 37.612.766.715.872
+    - 55,31%
     - 46.116.090.872.507
   - - Dana Desa Tahap I
     - ''
-    - 15.073.454.285.040 22,17 %
+    - 15.073.454.285.040
+    - 22,17 %
     - ''
   - - Dana Desa Tahap II
     - ''
-    - 15.024.657.743.789 22,10 %
+    - 15.024.657.743.789
+    - 22,10 %
     - ''
   - - Dana Desa Tahap IlII
     - ''
-    - 7.514.654.687.043 11,05 %
+    - 7.514.654.687.043
+    - 11,05 %
     - ''
   - - Desa Mandiri
     - 68.000.000.000.000
-    - 2.067.551.408.559 3,04%
+    - 2.067.551.408.559
+    - 3,04%
     - 1.374.283.286.147
   - - Dana Desa Tahap I
     - ''
-    - 1.241.210.244.840 1,83 %
+    - 1.241.210.244.840
+    - 1,83 %
     - ''
   - - Dana Desa Tahap II
     - ''
-    - 826.341.163.719 1,12 %
+    - 826.341.163.719
+    - 1,12 %
     - ''
   - - BLT Desa
     - ''
-    - 26.943.101.100.000 39,62 %
+    - 26.943.101.100.000
+    - 39,62 %
     - 20.242.125.684.974
   - - Realokasi
     - ''
-    - 1.282.719.166.000 1,89 %
+    - 1.282.719.166.000
+    - 1,89 %
     - ''
   - - Covid-19 (earmark)
+    - ''
     - ''
     - ''
     - 4.121.210.167.401
   - - Total Dana Desa
     - 68.000.000.000.000
-    - 67.906.138.390.431 99,86%
+    - 67.906.138.390.431
+    - 99,86%
     - 71.853.710.011.029
   spans: []
 - page: 159
