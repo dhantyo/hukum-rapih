@@ -43,7 +43,7 @@ versions:
     version: 6
     failed: []
     word_coverage: 0.9999
-    ocr_unknown_rate: 0.0015
+    ocr_unknown_rate: 0.0014
 tanggal_pengundangan: '2020-04-03'
 tanggal_berlaku: '2020-04-03'
 lembaran_negara: 'LN.2020/NO.94, JDIH.SETNEG.GO.ID : 11 HLM.'
@@ -88,4 +88,3 @@ bpk:
     skip: []
     reason: by the file names on BPK (scripts/order_by_name.py)
 uji_materi: null
-recheck: Lampiran tables read again (rule S44)
