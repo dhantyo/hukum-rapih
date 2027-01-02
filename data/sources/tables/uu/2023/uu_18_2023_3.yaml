@@ -34,11 +34,8 @@ tables:
 - page: 1
   first: 31
   last: 34
-  header: 2
+  header: 1
   rows:
-  - - ''
-    - ''
-    - (uala nupial
   - - Uraian
     - Tahun 2022 (Audited)
     - Tahun 2021 (Audited)
@@ -51,11 +48,7 @@ tables:
   - - Jumlah Dana Bagi Hasil Pajak
     - 62.998.688.562.915
     - 71.777.109.535.555
-  spans:
-  - row: 0
-    col: 0
-    rows: 1
-    cols: 2
+  spans: []
 - page: 2
   first: 4
   last: 12
@@ -44393,124 +44386,155 @@ tables:
   - - Utsien R0.
     - Page
     - Realisasi
-    - Target R0 Canajan R0 Satuan
+    - Target R0
+    - Canajan R0 Satuan
   - - Pelayanan Kesehatan Hewan (PEN)
     - 1.980.199.175.000
     - 1.728.947.538.391
-    - 11.946.492 11.353.820 layanan
+    - 11.946.492
+    - 11.353.820 layanan
   - - Alat dan Mesin Pertanian Pra Panen Sub Sektor Tanaman Pangan
+    - ''
     - ''
     - ''
     - ''
   - - (PEN)
     - 480.519.532.000
     - 480.369.660.127
-    - 19.208 19.208 Unit
+    - '19.208'
+    - 19.208 Unit
   - - PUBLIKASI/LAPORAN SENSUS PERTANIAN
     - 476.867.248.000
     - 438.731.193.977
-    - 515 515 layanan
+    - '515'
+    - 515 layanan
   - - Sarana Pascapanen Tanaman Pangan
     - 427.236.999.000
     - 425.314.432.505
-    - 4.535 4.535 Unit
+    - '4.535'
+    - 4.535 Unit
   - - Core Tax System (PN)
     - 413.313.600.000
     - 407.361.610.185
-    - 20 20 Proses Bisnis (Development)
+    - '20'
+    - 20 Proses Bisnis (Development)
   - - Pembangunan/Revitalisasi Pasar Rakyat
     - 403.316.193.000
     - 380.731.892.117
-    - 84 118 Unit
+    - '84'
+    - 118 Unit
   - - Unit Pengolah Pupuk Organik (UPPO) (PEN)
     - 364.727.388.000
     - 363.861.137.357
-    - 994 994 Unit
+    - '994'
+    - 994 Unit
   - - Pembangunan, Rehabilitasi dan Renovasi Sarana Prasarana Pasar
     - 363.428.404.000
     - 362.853.927.169
-    - 13 13 Unit
+    - '13'
+    - 13 Unit
   - - Pengendalian banjir Muara Sungai Bogowonto yang dibangun (PEN)
     - 339.709.445.000
     - 339.709.445.000
+    - ''
     - 1 Km
   - - Jaringan Irigasi Tersier (PEN)
     - 299.880.000.000
     - 299.866.899.675
-    - 3.934 3.934 Unit
+    - '3.934'
+    - 3.934 Unit
   - - Tenaga Kerja Mandiri Pemula
     - 250.000.000.000
     - 250.000.000.000
-    - 125.000 125.000 Orang
+    - '125.000'
+    - 125.000 Orang
   - - Area penyaluran benih padi (PEN)
     - 247.577.097.000
     - 242.844.525.649
-    - 754.739 754.725 Unit
+    - '754.739'
+    - 754.725 Unit
   - - Pengamatan dan Identifikasi Penyakit Hewan (PEN)
     - 242.020.659.000
     - 236.926.268.035
-    - 456.514 544.080 Sampel
+    - '456.514'
+    - 544.080 Sampel
   - - Area penyaluran benih jagung (PEN)
     - 238.144.925.000
     - 236.074.358.452
-    - 376.250 376.250 Unit
+    - '376.250'
+    - 376.250 Unit
   - - Daerah irigasi Batang Asai yang dibangun (PEN)
     - 231.855.249.000
     - 231.849.479.672
-    - 27 27 Km
+    - '27'
+    - 27 Km
   - - Kawasan Padi (PEN)
     - 232.832.250.000
     - 211.992.015.215
-    - 103.600 102.505 Unit
+    - '103.600'
+    - 102.505 Unit
   - - Ternak Ruminansia Potong (PEN)
     - 267.751.852.000
     - 202.763.050.581
-    - 26.040 22.475 ekor
+    - '26.040'
+    - 22.475 ekor
   - - Optimalisasi Reproduksi (PEN)
     - 198.694.350.000
     - 194.538.225.523
-    - 3.000.000 3.432.328 ekor
+    - 3.000.000
+    - 3.432.328 ekor
   - - Daerah irigasi Baliase yang dibangun (PEN)
     - 188.090.102.000
     - 187.473.753.517
-    - 30 30 Km
+    - '30'
+    - 30 Km
   - - Kluster kawasan tambak Udang dan Bandeng yang dikembangkan
     - '-'
+    - ''
     - ''
     - ''
   - - (PEN)
     - 181.971.306.000
     - 181.896.034.338
-    - 25 25 Unit
+    - '25'
+    - 25 Unit
   - - Daerah irigasi Wawotobi-Ameroro yang direhabilitasi (PEN)
     - 172.996.574.000
     - 172.996.574.000
-    - 7 7 Km
+    - '7'
+    - 7 Km
   - - Benih Sebar Umbi /Rimpang Hortikultura (PEN)
     - 174.465.679.000
     - 168.810.598.351
-    - 4.001 3.930 Unit
+    - '4.001'
+    - 3.930 Unit
   - - Sertifikasi Karantina Pertanian
     - 161.678.000.000
     - 160.726.000.000
-    - 1.055.589 1.588.105 produk
+    - 1.055.589
+    - 1.588.105 produk
   - - Optimasi Lahan (PEN)
     - 162.078.561.000
     - 153.952.700.673
-    - 30.235 26.943 km2
+    - '30.235'
+    - 26.943 km2
   - - Daerah Irigasi Lakbok Utara yang direhabilitasi (PEN)
     - 154.254.811.000
     - 148.972.481.250
-    - 30 30 Km
+    - '30'
+    - 30 Km
   - - Kawasan Padi Kaya Gizi (Biofortifikasi) (PEN)
     - 153.000.000.000
     - 144.968.058.000
-    - 95.000 94.150 Unit
+    - '95.000'
+    - 94.150 Unit
   - - Daerah irigasi Kawasan Sawah Laweh Tarusan yang dibangun (PEN)
     - 168.823.549.000
     - 131.879.103.437
-    - 11 10 Km
+    - '11'
+    - 10 Km
   - - Fasilitasi Relokasi Perusahaan Asing ke Indonesia dan Peningkatan
+    - ''
     - ''
     - ''
     - ''
@@ -44518,138 +44542,172 @@ tables:
     - ''
     - ''
     - ''
+    - ''
   - - (PEN)
     - 138.600.000.000
     - 131.635.289.006
-    - 50 50 Badan Usaha
+    - '50'
+    - 50 Badan Usaha
   - - Pekarangan Pangan Lestari (PEN)
     - 113.000.000.000
     - 112.488.629.612
-    - 1.650 1.660 Kelompok Masyarakat
+    - '1.650'
+    - 1.660 Kelompok Masyarakat
   - - Sarana Pengolahan Tanaman Perkebunan (PEN)
     - 114.267.971.000
     - 112.374.658.716
-    - 227 224 Unit
+    - '227'
+    - 224 Unit
   - - Lahan Konservasi dan Rehabilitasi
     - 112.610.379.000
     - 111.294.634.058
-    - 60 60 Unit
+    - '60'
+    - 60 Unit
   - - Sarana produksi usaha yang disalurkan ke masyarakat (PEN)
     - 111.869.663.000
     - 107.510.694.837
-    - 594 869 Unit
+    - '594'
+    - 869 Unit
   - - Jalan Usaha Tani (PEN)
     - 103.937.737.000
     - 103.710.717.100
-    - 991 990 Unit
+    - '991'
+    - 990 Unit
   - - Daerah irigasi Slinga yang dibangun (PEN)
     - 129.500.231.000
     - 101.590.601.695
-    - 6 6 Km
+    - '6'
+    - 6 Km
   - - Pengendalian banjir DAS Serang yang dibangun (PEN)
     - 92.000.000.000
     - 92.000.000.000
-    - 4 4 Km
+    - '4'
+    - 4 Km
   - - Areal Pengendalian OPT Tanaman Pangan
     - 91.664.193.000
     - 91.601.042.608
-    - 31.633 31.633 Unit
+    - '31.633'
+    - 31.633 Unit
   - - Sarana Kawasan dan Kesehatan Ikan yang disalurkan ke masyarakat
     - 91.405.443.000
     - 91.382.050.942
-    - 1.218 1.218 Unit
+    - '1.218'
+    - 1.218 Unit
   - - Pengendalian banjir Sungai Bogowonto dan anak Sungainya yang
+    - ''
     - ''
     - ''
     - ''
   - - dibangun (PEN)
     - 90.882.249.000
     - 90.882.249.000
-    - 8 8 Km
+    - '8'
+    - 8 Km
   - - Kawasan Konservasi yang ditingkatkan efektivitas pengelolaannya
     - 91.871.821.000
     - 88.593.331.407
-    - 277 537 Rekomendasi Kebijakan
+    - '277'
+    - 537 Rekomendasi Kebijakan
   - - Panjang Batas Kawasan Hutan Yang Telah Diselesaikan
     - 88.710.131.000
     - 88.520.315.795
-    - 15 17 Rekomendasi Kebijakan
+    - '15'
+    - 17 Rekomendasi Kebijakan
   - - Kawasan Kopi (PEN)
     - 89.877.531.000
     - 88.460.163.500
-    - 18.393 18.393 Ha
+    - '18.393'
+    - 18.393 Ha
   - - Kelompok Pelaku Utama/Usaha yang Mendapatkan Pendampingan
+    - ''
     - ''
     - ''
     - ''
   - - dari Penyuluh KP (PEN)
     - 76.509.056.000
     - 76.058.282.044
-    - 45.000 45.754 Kelompok
+    - '45.000'
+    - 45.754 Kelompok
   - - '''Eksekusi Realisasi Investasi Penerima Fasilitas Penanaman Modal'
+    - ''
     - ''
     - ''
     - ''
   - - (Penambahan dari SP SABA 999.08)(PEN)
     - 75.200.000.000
     - 74.983.691.479
-    - 160 159 Badan Usaha
+    - '160'
+    - 159 Badan Usaha
   - - Sertifikasi Halal UMK (PEN)
     - 74.712.000.000
     - 74.710.945.000
-    - 324.834 324.834 Sertifikat
+    - '324.834'
+    - 324.834 Sertifikat
   - - Daerah irigasi Lematang yang dibangun (PEN)
     - 85.063.655.000
     - 73.341.905.730
-    - 5 5 Km
+    - '5'
+    - 5 Km
   - - Kawasan Kelapa (PEN)
     - 74.223.456.000
     - 73.020.822.173
-    - 13.080 13.080 Ha
+    - '13.080'
+    - 13.080 Ha
   - - Lahan Pertanian Pangan Produktif (Food Estate) (PEN)
     - 80.698.546.000
     - 72.839.480.604
-    - 6.378 6.004 km2
+    - '6.378'
+    - 6.004 km2
   - - Pakan Olahan dan bahan pakan (PEN)
     - 79.714.324.000
     - 72.648.737.262
-    - 5.662 5.662 Ton
+    - '5.662'
+    - 5.662 Ton
   - - e-RDKK untuk Pendataan Penerima Pupuk Bersubsidi
     - 74.341.141.000
     - 71.993.221.117
-    - 10.000.000 9.198.782 Orang
+    - 10.000.000
+    - 9.198.782 Orang
   - - Kawasan Kakao (PEN)
     - 72.557.242.000
     - 71.988.761.420
-    - 5.280 5.280 Нa
+    - '5.280'
+    - 5.280 Нa
   - - Daerah Irigasi Salugan yang dibangun (PEN)
     - 71.910.490.000
     - 71.910.484.950
+    - ''
     - 7 Km
   - - Bibit Ternak Unggul (PEN)
     - 70.879.123.000
     - 70.307.895.436
-    - 1.611.238 1.358.792 ekor
+    - 1.611.238
+    - 1.358.792 ekor
   - - Kawasan Jagung (PEN)
     - 72.522.250.000
     - 67.653.539.830
-    - 32.500 31.392 Unit
+    - '32.500'
+    - 31.392 Unit
   - - Partisipasi Pameran Dalam Negeri
     - 65.851.735.000
     - 65.600.280.832
-    - 5 1 Promosi
+    - '5'
+    - 1 Promosi
   - - Pendanaan untuk Penerima Manfaat yang Terfasilitasi Dana Program
+    - ''
     - ''
     - ''
     - ''
   - - Lingkungan Hidup (PN)
     - 66.054.515.000
     - 65.378.867.823
-    - 244 244 Milyar Rupiah
+    - '244'
+    - 244 Milyar Rupiah
   - - Kawasan Aneka Cabai (PEN)
     - 65.679.750.000
     - 65.145.680.051
-    - 5.500 5.500 Unit
+    - '5.500'
+    - 5.500 Unit
   spans: []
 - page: 274
   first: 4
@@ -44940,118 +44998,142 @@ tables:
     - Paue
     - alealtisasi
     - Tarnet RO
-    - 'Canaian R03 2. Sathan '
+    - Canaian R03
+    - '2. Sathan '
   - - Pendampingan Desa
     - 1.528.871.656.000
     - 1.523.937.345.404
     - '35.000'
-    - 34.705 Orang
+    - '34.705'
+    - Orang
   - - Kelompok Masyarakat yang ditingkatkan kapasitasnya melalui Transformasi
     - 207.683.762.000
     - 141.734.697.792
     - '500'
-    - 499 Kelompok Masyarakat
+    - '499'
+    - Kelompok Masyarakat
   - - Ekonomi Kampung Terpadu (TEKAD)
     - ''
     - ''
     - ''
     - '-'
+    - ''
   - - PBT PTSL Partisipasi Masyarakat dan Pihak Ketiga Kategori II
     - 167.683.530.000
     - 129.822.281.177
     - '909.933'
-    - 769.561 Bidang
+    - '769.561'
+    - Bidang
   - - Revitalisasi Dermaga Selatan Fase 1
     - 70.000.000.000
     - 69.672.497.402
     - '1'
+    - ''
     - Unit
   - - Data Center Jaringan Informasi Geospasial Nasional
     - 71.851.374.000
     - 64.134.327.491
+    - ''
     - ''
     - layanan
   - - Pelaksanakan Tugas dan Wewenang Gubernur sebagai wakil pemerintah pusat dengan kinerja baik
     - 67.625.134.000
     - 63.941.761.338
     - '9'
+    - ''
     - Rekomendasi Kebijakan
   - - PBT PTSL Partisipasi Masyarakat dan Pihak Ketiga Kategori IV
     - 77.122.341.000
     - 57.206.997.792
     - '611.536'
-    - 521.338 Bidang
+    - '521.338'
+    - Bidang
   - - Sarana Prasarana Desa Wisata yang Dibangun untuk Mendukung Destinasi Pariwisata
     - 46.250.000.000
     - 45.775.233.347
     - '101'
-    - 100 Unit
+    - '100'
+    - Unit
   - - SHAT PTSL PM Kategori 5
     - 43.545.098.000
     - 42.918.266.526
     - '485.434'
-    - 484.444 Bidang
+    - '484.444'
+    - Bidang
   - - Jalan RE. Martadinata Tahap 1
     - 41.870.263.000
     - 41.854.412.250
     - '3'
+    - ''
     - Km
   - - Pekerjaan Multi Years Pembangunan Terminal Kargo
     - 40.576.629.000
     - 40.375.751.560
+    - ''
     - ''
     - Unit
   - - SHAT PTSL PM Kategori 3
     - 39.516.787.000
     - 38.054.453.174
     - '298.618'
-    - 283.298 Bidang
+    - '283.298'
+    - Bidang
   - - PBT PTSL Partisipasi Masyarakat dan ASN Kategori V
     - 36.283.649.000
     - 34.087.921.485
     - '225.709'
-    - 223.719 Bidang
+    - '223.719'
+    - Bidang
   - - PBT K4 PTSL ASN Kategori 5
     - 31.181.595.000
     - 27.415.943.498
     - '393.426'
-    - 403.163 Bidang
+    - '403.163'
+    - Bidang
   - - Laporan Hasil Sidang Perkara Pertanahan
     - 30.362.366.000
     - 27.123.971.266
     - '733'
-    - 1.176 Perkara
+    - '1.176'
+    - Perkara
   - - Rehabilitasi Hutan dan Lahan di IKN dan DAS sekitarnya
     - 23.944.094.000
     - 23.669.768.708
     - '1.500'
-    - 1.064 Hektar
+    - '1.064'
+    - Hektar
   - - Diseminasi Informasi Percepatan Pembangunan Kesejahteraan Papua dan Papua Barat
     - 21.004.485.000
     - 20.891.147.477
     - '207'
-    - 209 layanan
+    - '209'
+    - layanan
   - - Dukungan Manajamen P3PD
     - 19.640.590.000
     - 18.644.622.386
+    - ''
     - ''
     - layanan
   - - Jalan Non-Status yang Dikembangkan di Kawasan Transmigrasi
     - 16.705.523.000
     - 16.609.174.496
     - '16'
-    - 16 Km
+    - '16'
+    - Km
   - - Jalan Yos Sudarso Tahap 1
     - 20.000.000.000
     - 15.265.089.000
+    - ''
     - ''
     - Km
   - - Desa Digital yang dikembangkan melalui Peningkatan Akuntabilitas Sosial
     - 16.692.728.000
     - 15.221.442.977
     - '224'
-    - 224 Desa
+    - '224'
+    - Desa
   - - dan Kompetensi Masyarakat (P3PD)
+    - ''
     - ''
     - ''
     - ''
@@ -45060,174 +45142,208 @@ tables:
     - 15.000.000.000
     - 14.894.772.338
     - ''
+    - ''
     - kegiatan
   - - Surat Pemberitahuan Keputusan Penyelesaian Sengketa Pertanahan
     - 15.860.687.000
     - 14.167.679.685
     - '894'
-    - 985 Perkara
+    - '985'
+    - Perkara
   - - Jalan Kawasan Terminal Batu Ampar 1 Km
     - 30.000.000.000
     - 10.893.861.557
     - '1'
+    - ''
     - Unit
   - - Pasar untuk mendukung Prukades dan Kegiatan Ekonomi yang dibangun
     - 10.700.000.000
     - 10.683.036.094
     - '20'
-    - 20 Unit
+    - '20'
+    - Unit
   - - Transmigran yang Mendapatkan Bantuan untuk Memenuhi Kebutuhan Pangan
     - 10.864.378.000
     - 10.503.615.421
     - '822'
-    - 910 Keluarga
+    - '910'
+    - Keluarga
   - - SHAT PTSL PM Kategori 4
     - 12.711.901.000
     - 9.974.566.458
     - '114.521'
-    - 75.715 Bidang
+    - '75.715'
+    - Bidang
   - - Aparatur Pemerintah Desa dan Pengurus Kelembagaan Desa yang ditingkatkan Kualitasnya
     - 9.947.607.000
     - 9.036.453.378
     - '500'
-    - 557 Orang
+    - '557'
+    - Orang
   - - PBT PTSL Partisipasi Masyarakat dan ASN Kategori III
     - 9.470.987.000
     - 8.980.514.961
     - '42.576'
-    - 39.000 Bidang
+    - '39.000'
+    - Bidang
   - - Desa yang telah memiliki batas wilayah sesuai ketentuan
     - 8.943.866.000
     - 8.867.420.051
     - '500'
-    - 520 Desa
+    - '520'
+    - Desa
   - - Sarana Perumahan yang dibangun di Kawasan Transmigrasi
     - 8.813.015.000
     - 8.800.454.197
     - '57'
-    - 43 Unit
+    - '43'
+    - Unit
   - - Daerah/Desa yang Terintegrasi Dengan Sistem
     - 9.866.003.000
     - 8.751.406.784
     - '100'
-    - 288 Desa
+    - '288'
+    - Desa
   - - Prasarana/Infrastruktur di Pesisir dan Pulau-Pulau Kecil/Terluar
     - 8.934.770.000
     - 8.713.522.747
     - '5'
+    - ''
     - Unit
   - - Jembatan yang Dibangun di Kawasan Transmigrasi
     - 8.032.889.000
     - 7.967.185.608
     - '410'
-    - 278 m
+    - '278'
+    - m
   - - Sistem Drainase yang dibangun di Kawasan Transmigrasi
     - 7.827.572.000
     - 7.720.686.000
     - '25'
-    - 27 Km
+    - '27'
+    - Km
   - - Bantuan Sarana produksi Pertanian di Satuan Permukiman dan Pusat SKP
     - 7.388.363.000
     - 7.329.474.295
     - '24'
-    - 21 Unit
+    - '21'
+    - Unit
   - - Pelatihan Aparat Pemerintahan Desa dan Pengurus Lembaga Kemasyarakatan Desa Lingkup Regional
     - 7.250.000.000
     - 7.242.929.258
     - '2.350'
-    - 2.350 Orang
+    - '2.350'
+    - Orang
   - - Dokumen Persetujuan/Rekomendasi Kesesuaian Kegiatan Pemanfaatan Ruang
     - 7.749.400.000
     - 6.835.848.900
+    - ''
     - ''
     - Rekomendasi Kebijakan
   - - Dokumen Persetujuan Substansi RDTR Kab/Kota di Pulau Jawa-Bali
     - 6.795.598.000
     - 6.585.534.974
     - '56'
-    - 23 Rekomendasi Kebijakan
+    - '23'
+    - Rekomendasi Kebijakan
   - - PBT PTSL Partisipasi Masyarakat dan ASN Kategori IV
     - 7.213.314.000
     - 6.407.508.395
     - '36.904'
-    - 30.362 Bidang
+    - '30.362'
+    - Bidang
   - - Fasilitasi Penyusunan RTR Daerah
     - 6.511.013.000
     - 6.340.793.396
     - '32'
-    - 32 Rekomendasi Kebijakan
+    - '32'
+    - Rekomendasi Kebijakan
   - - Peta Zona Nilai Tanah (Hektar)
     - 5.985.635.000
     - 5.941.778.090
     - 1.330.200
-    - 1.330.200 km2
+    - 1.330.200
+    - km2
   - - Jalan Non-Status yang dikembangkan di Satuan Permukiman dan Pusat SKP
     - 5.863.462.000
     - 5.846.140.067
     - '8'
+    - ''
     - Km
   - - Pelabuhan perikanan di lokasi SKPT yang dikelola dan operasional sesuai standar
     - 5.800.000.000
     - 5.735.173.481
     - '12'
-    - 12 Lembaga
+    - '12'
+    - Lembaga
   - - Fasilitasi Pelaksanaan dan Koordinasi Inpres 1 Tahun 2021
     - 5.581.462.000
     - 5.559.437.892
+    - ''
     - ''
     - kegiatan
   - - Materi Teknis RDTR IKN
     - 5.525.345.000
     - 5.347.027.219
     - '7'
-    - 7 Rekomendasi Kebijakan
+    - '7'
+    - Rekomendasi Kebijakan
   - - Kapal Pandu (Multi Purpose) Pelabuhan BPKS
     - 5.958.465.000
     - 5.310.051.214
+    - ''
     - ''
     - Unit
   - - Jembatan yang Dikembangkan di Kawasan Transmigrasi
     - 5.197.443.000
     - 5.196.281.636
     - '40'
-    - 26 m
+    - '26'
+    - m
   - - Materi Teknis dan Ranperkada RDTR Kab/Kota Arahan Prioritas Nasional Hasil Bantuan Teknis di Pulau
       Kalimantan
     - 4.683.907.000
     - 4.636.965.827
     - '3'
+    - ''
     - Rekomendasi Kebijakan
   - - Pengamanan Ibu Kota Negara (IKN) (PN)
     - 4.596.809.000
     - 4.582.743.800
     - '12'
-    - 12 layanan
+    - '12'
+    - layanan
   - - Dokumen Persetujuan Substansi RDTR Kab/Kota di Pulau Sumatera
     - 4.646.814.000
     - 4.544.944.060
     - '37'
-    - 35 Rekomendasi Kebijakan
+    - '35'
+    - Rekomendasi Kebijakan
   - - Materi Teknis dan Ranperkada RDTR Kab/Kota Arahan Prioritas Nasional Hasil Bantuan Teknis di Pulau
       Jawa-Bali
     - 4.641.433.000
     - 4.369.057.280
     - '3'
+    - ''
     - Rekomendasi Kebijakan
   - - pembangunan sarana dan prasarana perdagangan dan jasa, dan pariwisata
     - 4.257.421.000
     - 4.229.484.291
     - '2'
+    - ''
     - Unit
   - - Fasilitasi Pengurusan Sertifikat Hak Milik atas Tanah Transmigrasi
     - 4.198.269.000
     - 4.070.184.638
     - '4.570'
+    - ''
     - Orang
   - - Jalan Non-Status yang Dibangun di Kawasan Transmigrasi
     - 3.751.724.000
     - 3.738.393.472
     - '11'
-    - 20 Km
+    - '20'
+    - Km
   spans: []
 - page: 277
   first: 5
@@ -45238,38 +45354,46 @@ tables:
     - Pagu _
     - Realisasi _
     - Target RO
-    - Copaian RO Satuan
+    - Copaian RO
+    - Satuan
   - - Cakupan penduduk yang menjadi Penerima Bantuan luran (PBI) dalam
     - 43.731.320.684.000
     - 43.806.100.423.400
     - 96.800.000
-    - 96.800.000 Orang
+    - 96.800.000
+    - Orang
   - - JKN/KIS
     - ''
     - '-'
+    - ''
     - ''
     - ''
   - - Klaim Penggantian Biaya Perawatan Pasien Covid-19 (PEN)
     - 30.464.481.838.000
     - 29.155.960.068.509
     - '448.594'
-    - 852.780 Kasus
+    - '852.780'
+    - Kasus
   - - Keluarga Yang Mendapat Bantuan Sosial Bersyarat (PEN)
     - 28.709.816.300.000
     - 28.749.293.800.000
     - 10.000.000
-    - 10.000.000 Keluarga
+    - 10.000.000
+    - Keluarga
   - - KPM Yang Memperoleh Bantuan Sosial Sembako (PEN)
     - 15.167.037.800.000
     - 15.059.448.170.807
     - 18.800.000
-    - 18.800.000 Keluarga
+    - 18.800.000
+    - Keluarga
   - - KPM Yang Memperoleh Bantuan Sosial Pangan Sembako Pada Direktorat
     - 14.819.592.400.000
     - 14.686.961.000.000
     - 6.636.581
-    - 5.994.175 Keluarga
+    - 5.994.175
+    - Keluarga
   - - Penanganan Fakir Miskin Wilayah Il (PEN)
+    - ''
     - ''
     - ''
     - ''
@@ -45278,13 +45402,16 @@ tables:
     - 12.962.005.000.000
     - 13.049.354.574.024
     - 20.650.000
-    - 20.650.000 Keluarga
+    - 20.650.000
+    - Keluarga
   - - KPM Yang Memperoleh Bantuan Sosial Pangan Sembako Pada Direktorat
     - 12.225.457.000.000
     - 12.443.964.800.000
     - 6.999.407
-    - 6.999.407 Keluarga
+    - 6.999.407
+    - Keluarga
   - - Penanganan Fakir Miskin Wilayah I (PEN)
+    - ''
     - ''
     - ''
     - ''
@@ -45293,13 +45420,16 @@ tables:
     - 10.003.579.416.000
     - 9.924.973.162.857
     - '780.014'
-    - 780.014 Orang
+    - '780.014'
+    - Orang
   - - KPM Yang Memperoleh Bantuan Sosial Pangan Sembako Pada Direktorat
     - 8.924.324.600.000
     - 9.158.333.300.000
     - 5.164.012
-    - 5.164.012 Keluarga
+    - 5.164.012
+    - Keluarga
   - - Penanganan Fakir Miskin Wilayah III (PEN)
+    - ''
     - ''
     - ''
     - ''
@@ -45308,239 +45438,287 @@ tables:
     - 4.763.933.902.000
     - 4.704.727.507.667
     - '201.856'
-    - 24.785.511 Orang
+    - 24.785.511
+    - Orang
   - - Siswa SD/Paket A Yang Mendapatkan Program Indonesia Pintar
     - 4.220.841.000.000
     - 4.219.920.285.580
     - 10.360.614
-    - 10.360.614 Orang
+    - 10.360.614
+    - Orang
   - - Siswa MI Penerima BOS
     - 3.566.663.766.000
     - 3.559.790.070.162
     - 3.974.693
-    - 11.020.429 Orang
+    - 11.020.429
+    - Orang
   - - Siswa MTs Penerima BOS
     - 3.574.148.663.000
     - 3.557.230.462.303
     - 3.242.894
-    - 3.444.784 Orang
+    - 3.444.784
+    - Orang
   - - Paket Penyediaan Vaksin Covid-19 (PEN)
     - 4.919.737.300.000
     - 3.191.738.909.390
     - '34'
-    - 34 Provinsi
+    - '34'
+    - Provinsi
   - - Publikasi/Laporan Pendataan Awal Registrasi Sosial Ekonomi
     - 3.305.888.617.000
     - 3.175.572.910.364
     - '515'
-    - 515 layanan
+    - '515'
+    - layanan
   - - Siswa SMP/Paket B Yang Mendapatkan Program Indonesia Pintar
     - 2.723.925.730.000
     - 2.723.778.651.270
     - 4.369.968
-    - 4.369.968 Orang
+    - 4.369.968
+    - Orang
   - - Guru Dikdas Non-PNS yang Menerima Tunjangan Profesi
     - 2.483.712.000.000
     - 2.443.783.127.987
     - '98.000'
-    - 147.619 Orang
+    - '147.619'
+    - Orang
   - - Kontribusi iuran Peserta Bukan Penerima Upah (PBPU) dan Bukan Pekerja (BP) dengan Manfaat Pelayanan
       di Ruang Perawatan Kelas III
     - 2.467.235.175.000
     - 2.146.721.193.900
     - 48.345.915
-    - 57.792.772 Orang/Jiwa
+    - 57.792.772
+    - Orang/Jiwa
   - - Siswa MA Penerima BOS
     - 2.211.919.580.000
     - 2.132.965.249.232
     - 1.470.771
-    - 26.744.664 Orang
+    - 26.744.664
+    - Orang
   - - Guru Dikmen Non-PNS yang Menerima Tunjangan Profesi
     - 2.002.933.290.000
     - 1.953.120.197.300
     - '70.000'
-    - 107.596 Orang
+    - '107.596'
+    - Orang
   - - Dosen Non PNS yang Menerima Tunjangan Profesi
     - 1.973.460.499.000
     - 1.944.918.155.535
     - '51.309'
-    - 52.239 Orang
+    - '52.239'
+    - Orang
   - - Alat Kesehatan Layanan Unggulan (PEN)
     - 2.021.730.483.000
     - 1.933.137.227.879
     - '151'
-    - 151 Paket
+    - '151'
+    - Paket
   - - Alat Kesehatan (PEN)
     - 1.812.472.991.000
     - 1.757.384.366.152
     - '4.659'
-    - 4.650 Paket
+    - '4.650'
+    - Paket
   - - Paket Penyediaan Vaksin Imunisasi Rutin
     - 1.731.952.144.000
     - 1.706.249.732.151
+    - ''
     - ''
     - Paket
   - - Siswa SMK Yang Mendapatkan Program Indonesia Pintar
     - 1.538.172.340.000
     - 1.536.946.330.945
     - 1.829.167
-    - 1.994.177 Orang
+    - 1.994.177
+    - Orang
   - - Guru TK/TKLB Non-PNS yang Menerima Tunjangan Profesi
     - 1.533.856.500.000
     - 1.533.855.978.500
     - '49.500'
-    - 74.042 Orang
+    - '74.042'
+    - Orang
   - - Pembangunan Gedung Pendidikan Tinggi Melalui SBSN
     - 1.513.049.056.000
     - 1.468.311.883.062
     - '21'
-    - 21 Unit
+    - '21'
+    - Unit
   - - SMK yang Dikembangkan Menjadi Pusat Keunggulan
     - 1.443.590.693.000
     - 1.438.299.098.756
     - '1.370'
-    - 1.402 Lembaga
+    - '1.402'
+    - Lembaga
   - - Kepala Sekolah Non-PNS yang Menerima Tunjangan Profesi
     - 1.441.272.268.000
     - 1.399.674.648.100
     - '46.500'
-    - 68.629 Orang
+    - '68.629'
+    - Orang
   - - Sumber Daya Manusia yang dikelola
     - 1.430.792.583.000
     - 1.397.151.765.574
     - '78.000'
-    - 75.841 Orang
+    - '75.841'
+    - Orang
   - - Rehabilitasi dan Renovasi Sekolah Dasar dan Menengah
     - 1.267.524.955.000
     - 1.255.035.029.651
     - '889'
-    - 889 Unit
+    - '889'
+    - Unit
   - - Siswa SMA/Paket C Yang Mendapatkan Program Indonesia Pintar
     - 1.179.393.930.000
     - 1.179.245.405.080
     - 1.368.243
-    - 1.393.519 Orang
+    - 1.393.519
+    - Orang
   - - Bantuan Pengembangan BLK Komunitas
     - 1.031.013.320.000
     - 1.026.248.599.555
     - '850'
-    - 850 Lembaga
+    - '850'
+    - Lembaga
   - - Guru yang mengikuti Sertifikasi Guru
     - 930.789.486.000
     - 930.642.847.494
     - '40.002'
-    - 135.707 Orang
+    - '135.707'
+    - Orang
   - - Prasarana Madrasah yang ditingkatkan (SBSN)
     - 871.512.467.000
     - 856.842.788.248
     - '276'
-    - 275 Unit
+    - '275'
+    - Unit
   - - PUBLIKASI/LAPORAN SENSUS PENDUDUK
     - 846.997.712.000
     - 816.749.198.491
     - '515'
-    - 515 publikasi
+    - '515'
+    - publikasi
   - - Siswa RA Penerima BOP
     - 812.156.400.000
     - 809.662.976.129
     - 1.333.437
-    - 148.631.149 Orang
+    - 148.631.149
+    - Orang
   - - SMP yang mendapat pembinaan Afirmasi
     - 707.760.513.000
     - 706.124.199.435
     - '7.199'
-    - 7.199 Lembaga
+    - '7.199'
+    - Lembaga
   - - Prasarana Perguruan Tinggi Yang Dibangun (SBSN)
     - 1.132.802.248.000
     - 704.380.554.302
     - '24'
-    - 24 Unit
+    - '24'
+    - Unit
   - - Guru Non-PNS penerima Insentif
     - 668.739.000.000
     - 668.678.000.000
     - '226.514'
-    - 226.514 Orang
+    - '226.514'
+    - Orang
   - - SD Yang Mendapatkan Peralatan Pendidikan
     - 656.210.122.000
     - 656.131.176.536
     - '6.770'
-    - 6.770 Paket
+    - '6.770'
+    - Paket
   - - Gedung Pelayanan (PEN)
     - 715.476.080.000
     - 621.085.236.767
     - '11'
-    - 5 Kegiatan/Paket
+    - '5'
+    - Kegiatan/Paket
   - - Tunjangan Profesi Guru PAI Non PNS
     - 618.652.645.000
     - 601.714.591.653
     - '44.788'
-    - 1.187.054 Orang
+    - 1.187.054
+    - Orang
   - - Mahasiswa PTKI Penerima KIP Kuliah
     - 581.635.000.000
     - 580.520.388.720
     - '43.397'
-    - 1.506.507 Orang
+    - 1.506.507
+    - Orang
   - - Madrasah Yang Ditingkatkan Mutunya (PHLN)
     - 623.443.177.000
     - 580.420.832.936
     - '384'
-    - 10.342 Lembaga
+    - '10.342'
+    - Lembaga
   - - Siswa Madrasah MTs Penerima PIP
     - 558.814.500.000
     - 558.814.500.000
     - '745.086'
-    - 745.086 Orang
+    - '745.086'
+    - Orang
   - - Pembangunan Sarana Prasarana Pendidikan Dasar dan Menengah Baru
     - 549.764.872.000
     - 549.469.894.519
     - '1.686'
-    - 1.686 Unit
+    - '1.686'
+    - Unit
   - - Kejuaraan Multi event Olahraga Prestasidi Tingkat Nasional yang terfasilitasi
     - 527.941.606.000
     - 527.941.606.000
     - '1'
+    - ''
     - Lembaga
   - - Paket Penyediaan Vaksin Lainnya
     - 536.630.612.000
     - 510.175.197.569
     - '1'
+    - ''
     - Paket
   - - Olahragawan Olimpik dan Paralimpik Nasional yang terbina
     - 506.991.120.000
     - 500.744.892.735
     - '1.000'
-    - 1.363 Orang
+    - '1.363'
+    - Orang
   - - Gedung Perguruan Tinggi Vokasi yang Direvitalisasi (SBSN)
     - 527.527.162.000
     - 495.112.720.095
     - '18'
-    - 21 Unit
+    - '21'
+    - Unit
   - - Pembangunan Sarana Prasarana Madrasah dan Sekolah Keagamaan Baru
     - 480.292.628.500
     - 480.064.541.614
     - '4'
+    - ''
     - Unit
   - - Pembangunan dan Pengembangan RS UPT Vertikal (Surabaya dan Makassar
     - 748.162.030.000
     - 474.775.657.208
     - '2'
+    - ''
     - Paket
   - - Siswa Madrasah MI Penerima PIP
     - 422.823.150.000
     - 422.823.150.000
     - '939.607'
-    - 939.607 Orang
+    - '939.607'
+    - Orang
   - - Guru dan tenaga kependidikan yang mendapat pendampingan pembelajaran
     - 463.234.737.000
     - 408.732.034.791
     - '56.294'
-    - 74.891 Orang
+    - '74.891'
+    - Orang
   - - Kejuaraan Multi event olahraga prestasidi tingkat regional dan internasional
     - 425.411.595.000
     - 407.034.051.906
     - '2'
+    - ''
     - Lembaga
   - - yang terfasilitasi
+    - ''
     - ''
     - ''
     - ''
@@ -45549,22 +45727,26 @@ tables:
     - 465.215.978.000
     - 391.022.365.703
     - '9'
+    - ''
     - Paket
   - - Gedung Pelayanan Kesehatan Ibu dan Anak (IsDB)
     - 674.688.749.000
     - 387.489.771.529
     - '6'
+    - ''
     - RS
   - - Pembangunan, Rehabilitasi dan Renovasi Madrasah
     - 384.754.897.000
     - 384.167.150.797
     - '189'
-    - 189 Unit
+    - '189'
+    - Unit
   - - Prasarana Perguruan Tinggi Yang Dibangun (PHLN)
     - 976.064.042.000
     - 382.431.490.387
     - '27'
-    - 28 Unit
+    - '28'
+    - Unit
   spans: []
 - page: 279
   first: 5
@@ -45575,69 +45757,83 @@ tables:
     - Pagu _
     - __ Realisasi
     - Target RO
-    - Capaian R0 Satuan __
+    - Capaian R0
+    - Satuan __
   - - Penyuluh Agama Islam Non PNS Penerima Tunjangan
     - 539.945.650.000
     - 533.769.500.000
     - '52.893'
-    - 2.437.594 Orang
+    - 2.437.594
+    - Orang
   - - Layanan Nikah dan Rujuk
     - 407.037.620.000
     - 399.560.849.828
     - '553.173'
-    - 3.446.027 Orang
+    - 3.446.027
+    - Orang
   - - Asrama Haji yang Profesional Melayani
     - 341.356.330.000
     - 338.294.427.899
     - '16'
-    - 16 layanan
+    - '16'
+    - layanan
   - - KUA yang Profesional Melayani
     - 308.060.187.000
     - 305.172.559.195
     - '7.247'
-    - 17.365 Lokasi
+    - '17.365'
+    - Lokasi
   - - Cagar Budaya Yang Dilestarikan
     - 286.665.530.000
     - 281.482.381.506
     - '3.983'
-    - 10.181 Unit
+    - '10.181'
+    - Unit
   - - Petugas Haji yang Profesional
     - 271.039.222.000
     - 264.563.846.613
     - '16.688'
-    - 56.799 Orang
+    - '56.799'
+    - Orang
   - - Layanan Pendidikan dan Pelatihan
     - 193.750.964.000
     - 191.168.510.800
     - '61.927'
-    - 64.962 Orang
+    - '64.962'
+    - Orang
   - - Even Film dan Musik yang dikembangkan dan dimanfaatkan
     - 190.050.000.000
     - 189.998.115.152
     - '5'
+    - ''
     - kegiatan
   - - Pusat Layanan Haji dan Umrah Terpadu yang Profesional Melayani
     - 127.370.518.000
     - 127.102.511.976
     - '397'
-    - 403 layanan
+    - '403'
+    - layanan
   - - Karya Perfilman dan Musik Indonesia
     - 113.921.149.000
     - 113.904.125.384
     - '41'
-    - 51 layanan
+    - '51'
+    - layanan
   - - Penyuluh Agama Kristen Non PNS Penerima Tunjangan
     - 107.880.000.000
     - 106.766.000.000
     - '9.001'
-    - 9.825 Orang
+    - '9.825'
+    - Orang
   - - Perpustakaan yang mendapatkan program layanan perpustakaan berbasis
     - 95.137.744.000
     - 93.224.943.073
     - '863'
-    - 863 Lembaga
+    - '863'
+    - Lembaga
   - - inklusi sosial
     - '-'
+    - ''
     - ''
     - ''
     - ''
@@ -45645,229 +45841,275 @@ tables:
     - 93.354.310.000
     - 90.883.832.989
     - '139.821'
-    - 138.549 Keluarga
+    - '138.549'
+    - Keluarga
   - - Guru yang Difasilitasi dalam Penyelenggaraan Ujian PAI
     - 73.992.200.000
     - 73.305.424.214
     - '3.640'
-    - 3.642 Orang
+    - '3.642'
+    - Orang
   - - Rumah ibadah agama Islam yang difasilitasi untuk meningkatkan layanan
     - 58.965.756.000
     - 58.831.980.909
     - '1.162'
-    - 1.179 Lembaga
+    - '1.179'
+    - Lembaga
   - - Layanan Sosialisasi Kepada Kementerian/Lembaga/Daerah
     - 59.667.661.000
     - 58.097.613.087
     - '4'
+    - ''
     - Dokumen
   - - Bahan Perpustakaan yang diadakan
     - 50.275.931.000
     - 50.060.871.908
     - '410.443'
-    - 446.450 Paket
+    - '446.450'
+    - Paket
   - - Bantuan Ormas dan Lembaga Keagamaan Islam
     - 49.702.686.000
     - 49.378.796.315
     - '1.813'
-    - 3.071 Lembaga
+    - '3.071'
+    - Lembaga
   - - Bantuan Lembaga Agama dan Keagamaan Kristen
     - 46.984.944.000
     - 47.109.401.152
     - '358'
-    - 362 Lembaga
+    - '362'
+    - Lembaga
   - - Penyuluh Agama Katolik Non PNS Penerima Tunjangan
     - 47.416.867.000
     - 45.301.571.000
     - '4.004'
-    - 10.242 Orang
+    - '10.242'
+    - Orang
   - - E-Journal yang Dilanggan
     - 40.234.843.000
     - 40.229.222.003
     - '704.372'
-    - 704.923 Paket
+    - '704.923'
+    - Paket
   - - Fasilitasi Bidang Kebudayaan
     - 38.387.969.000
     - 38.254.700.476
     - '150'
-    - 270 Kelompok Masyarakat
+    - '270'
+    - Kelompok Masyarakat
   - - Masyarakat yang Mengapresiasi Museum
     - 33.421.193.000
     - 33.127.874.405
     - '345.960'
-    - 766.846 Orang
+    - '766.846'
+    - Orang
   - - Event Keagamaan dan Seni Budaya bernafaskan Agama Islam
     - 33.616.479.000
     - 33.066.869.847
     - '1.639'
-    - 2.808 kegiatan
+    - '2.808'
+    - kegiatan
   - - Pojok Baca Digital di Daerah
     - 32.363.165.000
     - 31.949.429.889
     - '135'
-    - 135 Lembaga
+    - '135'
+    - Lembaga
   - - Partisipan pelindungan bahasa
     - 31.904.131.000
     - 31.715.038.969
     - '3.765'
-    - 5.277 Orang
+    - '5.277'
+    - Orang
   - - Perpustakaan Umum yang dibantu
     - 30.362.678.000
     - 30.132.288.710
     - '99'
-    - 99 Lembaga
+    - '99'
+    - Lembaga
   - - Penyediaan Fasilitas Penyelenggaraan Kesehatan Haji
     - 31.585.200.000
     - 29.902.502.378
+    - ''
     - ''
     - layanan
   - - Forum Kerukunan Umat Beragama Yang Terfasilitasi
     - 29.178.297.000
     - 29.055.988.348
     - '565'
-    - 594 Lembaga
+    - '594'
+    - Lembaga
   - - Platform Produksi dan Distibusi Perfilman dan Musik Indonesia
     - 28.028.851.000
     - 27.993.302.180
+    - ''
     - ''
     - layanan
   - - Manajemen Talenta Nasional Bidang Seni Budaya Yang Dikembangkan
     - 28.406.172.000
     - 27.978.864.907
     - '5.100'
-    - 5.999 Orang
+    - '5.999'
+    - Orang
   - - Generasi muda terbina program literasi
     - 29.157.312.000
     - 25.046.608.140
     - '14.928'
-    - 18.589 Orang
+    - '18.589'
+    - Orang
   - - Layanan Administrasi Haji Dalam Negeri
     - 26.049.538.000
     - 24.770.912.466
     - '499.484'
-    - 45.260.083 Orang
+    - 45.260.083
+    - Orang
   - - Penghulu yang Ditingkatkan Kompetensinya
     - 25.021.453.000
     - 24.553.259.569
     - '21.188'
-    - 55.401 Orang
+    - '55.401'
+    - Orang
   - - Layanan Komunikasi melalui Media Massa
     - 25.363.050.000
     - 23.777.761.212
     - '4'
-    - 4 Dokumen
+    - '4'
+    - Dokumen
   - - Peningkatan Kecintaan Penggunaan Produk Dalam Negeri
     - 24.554.200.000
     - 23.392.845.153
     - '3'
-    - 5 Orang
+    - '5'
+    - Orang
   - - Masyarakat yang Mengapresiasi Cagar Budaya
     - 23.440.038.000
     - 22.941.291.692
     - '196.121'
-    - 243.444 orang
+    - '243.444'
+    - orang
   - - Desa Pemajuan Kebudayaan
     - 22.000.000.000
     - 21.938.294.098
     - '100'
-    - 120 Desa
+    - '120'
+    - Desa
   - - Dialog Kerukunan Intern Umat Beragama dan Moderasi Beragama Islam
     - 22.182.736.000
     - 21.778.510.457
     - '1.534'
-    - 1.608 Kelompok Masyarakat
+    - '1.608'
+    - Kelompok Masyarakat
   - - Penyuluh Agama Islam yang ditingkatkan Kompetensinya
     - 21.263.105.000
     - 20.942.602.656
     - '38.242'
-    - 38.444 Orang
+    - '38.444'
+    - Orang
   - - Warisan Budaya yang Dilindungi
     - 20.574.821.000
     - 20.462.297.027
     - '27'
-    - 41 Unit
+    - '41'
+    - Unit
   - - Penyuluh Agama Hindu Non PNS Penerima Tunjangan
     - 20.388.000.000
     - 20.356.000.000
     - '1.698'
-    - 4.174 Orang
+    - '4.174'
+    - Orang
   - - Layanan Syariah dan Hisab Rukyat
     - 20.147.135.000
     - 20.012.764.977
     - '4.448'
-    - 4.460 layanan
+    - '4.460'
+    - layanan
   - - Layanan Penguatan Karakter Terkait iklim keamanan satuan pendidikan
     - 19.978.712.000
     - 19.901.227.356
     - '3'
+    - ''
     - layanan
   - - Sistem Informasi Haji yang Handal
     - 20.256.137.000
     - 19.850.823.881
     - '56'
-    - 56 layanan
+    - '56'
+    - layanan
   - - Lembaga Zakat dan Wakaf yang dibina
     - 19.190.067.000
     - 19.060.906.058
     - '784'
-    - 771 Lembaga
+    - '771'
+    - Lembaga
   - - Karya Budaya Yang Dilestarikan
     - 18.962.436.000
     - 18.589.670.919
     - '640'
-    - 766 layanan
+    - '766'
+    - layanan
   - - Rumah ibadah Agama Hindu yang difasilitasi untuk meningkatkan layanan
     - 18.179.043.000
     - 18.142.370.285
     - '233'
-    - 243 Lokasi
+    - '243'
+    - Lokasi
   - - Jemaah Haji Reguler yang Terbina
     - 18.534.408.000
     - 17.436.658.606
     - '124.612'
-    - 139.410 Orang
+    - '139.410'
+    - Orang
   - - Even Nilai Budaya Yang Dikembangkan dan Dimanfaatkan
     - 17.586.814.000
     - 17.173.384.312
     - '116'
-    - 142 kegiatan
+    - '142'
+    - kegiatan
   - - Pembudayaan kegemaran membaca dan literasi
     - 17.122.995.000
     - 16.739.119.483
     - '55.000'
-    - 60.721 Orang
+    - '60.721'
+    - Orang
   - - Aktor Kerukunan Yang Berkualitas
     - 16.596.344.000
     - 16.398.708.580
     - '7.867'
-    - 8.068 Orang
+    - '8.068'
+    - Orang
   - - Perpustakaan khusus yang dibantu
     - 17.398.876.000
     - 16.034.861.529
     - '572'
-    - 547 Lembaga
+    - '547'
+    - Lembaga
   - - Layanan Penguatan Karakter Terkait Profil Pelajar Pancasila
     - 16.021.769.000
     - 15.942.700.895
     - '6'
-    - 8 layanan
+    - '8'
+    - layanan
   - - Rumah Ibadah agama Kristen yang difasilitasi untuk meningkatkan layanan
     - 15.500.000.000
     - 15.450.000.000
     - '176'
-    - 199 Lembaga
+    - '199'
+    - Lembaga
   - - Bantuan Operasional BWI
     - 15.061.500.000
     - 15.023.500.000
     - '214'
-    - 329 Lembaga
+    - '329'
+    - Lembaga
   - - Peserta Pelatihan Tenaga Teknis Pendidikan Eksternal yang Kompeten dan
     - 15.240.810.000
     - 15.016.133.454
     - '3.645'
-    - 3.762 Orang
+    - '3.762'
+    - Orang
   - - Berwawasan Keagamaan yang Moderat
     - '-'
+    - ''
     - ''
     - ''
     - ''
@@ -45875,380 +46117,471 @@ tables:
     - 15.000.000.000
     - 14.767.707.555
     - '3.075'
-    - 5.478 Orang
+    - '5.478'
+    - Orang
   - - Kurikulum dan Sistem Penjaminan Mutu Pelatihan Tenaga Teknis Pendidikan
     - 14.703.898.000
     - 14.377.284.955
     - '152'
-    - 152 NSPK
+    - '152'
+    - NSPK
   - - Penyuluh Agama Buddha Non PNS Penerima Tunjangan
     - 14.168.000.000
     - 14.160.000.000
     - '1.182'
-    - 1.249 Orang
+    - '1.249'
+    - Orang
   - - Even Prioritas Bidang Kebudayaan
     - 14.128.338.000
     - 14.098.108.036
     - '1'
+    - ''
     - kegiatan
   - - '|Event Diplomasi Cagar Budaya Dan Objek Pemajuan Kebudayaan'
     - 13.903.691.000
     - 13.893.585.237
     - '2'
-    - 5 kegiatan|
+    - '5'
+    - kegiatan|
   spans: []
 - page: 285
   first: 5
   last: 76
   header: 1
   rows:
-  - - sbraran RO o st
-    - o Pann e
-    - Reatisases tatuet RO
-    - ''
-    - Capanan RO Satuar
+  - - sbraran RO o st o
+    - Pann e
+    - Reatisases
+    - tatuet RO
+    - Capanan RO
+    - Satuar
   - - Pengadaan Alutsista PLN TNI AU
     - 11.731.352.156.000
     - 10.640.879.299.189
     - '12'
-    - 9 Unit
+    - '9'
+    - Unit
   - - Pemenuhan Almatsus (Sumber PHLN dan PDN) (PN)
     - 6.058.798.982.000
     - 5.444.502.559.212
     - '77'
-    - 62 Unit
+    - '62'
+    - Unit
   - - Pesawat Terbang
     - 4.102.539.430.000
     - 4.097.286.300.125
     - '203'
-    - 203 Unit
+    - '203'
+    - Unit
   - - KRI, KAL dan Alpung
     - 2.860.946.191.000
     - 2.858.540.395.025
     - '199'
-    - 199 Unit
+    - '199'
+    - Unit
   - - Pengadaan ALutsista PDN TNI AL
     - 2.807.317.200.000
     - 2.705.236.422.946
     - '25'
-    - 25 Unit
+    - '25'
+    - Unit
   - - Pengadaan Alutsista PDN TNI AD
     - 2.813.255.419.000
     - 2.672.559.060.102
     - '35'
-    - 35 Unit
+    - '35'
+    - Unit
   - - Pengadaan Alutsista PLN TNI AL
     - 2.994.382.214.000
     - 2.091.003.686.346
     - '15'
-    - 14 Unit
+    - '14'
+    - Unit
   - - Pengadaan Alutsista PDN TNI AU
     - 2.037.470.409.000
     - 1.972.405.421.502
     - '32'
-    - 32 Unit
+    - '32'
+    - Unit
   - - Pengadaan Alutsista PLN TNI AD
     - 2.305.987.771.000
     - 1.758.074.342.371
     - '8'
-    - 6 Unit
+    - '6'
+    - Unit
   - - Pengadaan Alutsista PDN Mabes TNI
     - 1.046.830.842.000
     - 1.036.000.842.000
     - '24'
-    - 24 Unit
+    - '24'
+    - Unit
   - - Rumdis Prajurit TNI AD (SBSN)
     - 933.365.480.000
     - 933.365.480.000
     - '51'
-    - 51 Unit
+    - '51'
+    - Unit
   - - Pengadaan/penggantian materiil non alutsista kegiatan prioritas
     - 666.766.835.000
     - 666.744.322.059
     - '4'
+    - ''
     - Unit
   - - Amunisi
     - 570.512.039.000
     - 569.974.543.384
     - 1.456.633
-    - 1.456.633 Unit
+    - 1.456.633
+    - Unit
   - - Pendaftaran dan Verifikasi Partai Politik Peserta Pemilu
     - 448.718.909.000
     - 420.321.638.770
     - '1.097'
-    - 588.853.576 Lembaga
+    - 588.853.576
+    - Lembaga
   - - Softloan Pengembangan Rumah Sakit TNI AD
     - 512.640.167.000
     - 390.058.871.775
     - '9'
+    - ''
     - Unit
   - - Senri Senrat
     - 359.201.105.000
     - 359.077.104.000
     - '14'
-    - 14 Unit
+    - '14'
+    - Unit
   - - Penataan Bangunan Kawasan Pos Lintas Batas Negara
     - 331.956.612.000
     - 331.914.743.159
     - '8'
-    - 8 Unit
+    - '8'
+    - Unit
   - - Mukal 5,56 mm Mu 5 TJ (Wanbao) TNI AD
     - 336.000.018.000
     - 327.621.000.000
+    - ''
     - ''
     - Unit
   - - Perumahan Prajurit TNI AL
     - 316.392.321.000
     - 316.324.821.000
     - '164'
-    - 164 Unit
+    - '164'
+    - Unit
   - - Laporan Layanan Operasional Panwaslu Kecamatan
     - 352.963.260.000
     - 308.760.634.126
     - '818'
-    - 1819 laporan
+    - '1819'
+    - laporan
   - - Pemenuhan Rumah Negara Polri (sumber dana SBSN) (PN)
     - 308.896.639.000
     - 307.522.017.518
     - '473'
-    - 473 Unit
+    - '473'
+    - Unit
   - - Pengadaan Alutsista PLN Mabes TNI
     - 372.306.481.000
     - 301.229.011.162
     - '4'
-    - 3 Unit
+    - '3'
+    - Unit
   - - Strategic Advance Monitoring Center Phase IV (PN)
     - 300.000.000.000
     - 299.883.979.500
     - '1'
+    - ''
     - Unit
   - - Radar
     - 286.568.219.000
     - 286.568.219.000
     - '52'
-    - 52 Unit
+    - '52'
+    - Unit
   - - Perencanaan dan Penganggaran Pemilu
     - 294.429.263.000
     - 284.883.654.768
     - '1.097'
-    - 71.543.125 Lembaga
+    - 71.543.125
+    - Lembaga
   - - Operasi Militer Selain Perang (OMSP)
     - 276.950.537.000
     - 270.107.641.303
     - '128'
-    - 128 operasi
+    - '128'
+    - operasi
   - - Pengadaan Materiel Alutsista
     - 269.940.598.000
     - 269.936.097.380
     - '14'
-    - 14 Unit
+    - '14'
+    - Unit
   - - Pemenuhan Rumah Negara Polri (Sumber Dana Rupiah Murni) (PN)
     - 240.339.810.000
     - 238.905.480.210
     - '213'
-    - 215 Unit
+    - '215'
+    - Unit
   - - Fasilitasi dan Pembinaan Perencanaan, Program dan Anggaran Pengawasan
     - 282.927.795.000
     - 230.378.402.298
     - '475'
-    - 478 Lembaga
+    - '478'
+    - Lembaga
   - - Penyelenggaraan Pemilu di Bawaslu Kabupaten/Kota
     - ''
     - ''
     - ''
     - ''
-  - - Pengawasan Pendaftaran dan Verifikasi Peserta Pemilu di Bawaslu Kabupaten/Kota
+    - ''
+  - - Pengawasan Pendaftaran dan Verifikasi Peserta Pemilu di Bawaslu
     - 292.646.126.000
     - 227.144.241.695
     - '460'
-    - 466 Lembaga
+    - '466'
+    - Lembaga
+  - - Kabupaten/Kota
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
   - - Operasi Kapal Pengawas
     - 226.094.429.000
     - 226.028.449.047
     - '836'
-    - 879 hari operasi
+    - '879'
+    - hari operasi
   - - Helikopter VIP dan dukungannya PLN TNI AU
     - 221.254.752.000
     - 221.254.750.932
+    - ''
     - ''
     - Unit
   - - Rumah Dinas Prajurit
     - 212.612.932.000
     - 212.612.932.000
     - '216'
-    - 216 Unit
+    - '216'
+    - Unit
   - - Radar Medium Range
     - 187.499.996.000
     - 187.499.980.000
+    - ''
     - ''
     - Unit
   - - Pesawat Udara
     - 186.789.247.000
     - 186.532.281.310
     - '54'
-    - 54 Unit
+    - '54'
+    - Unit
   - - Gedung/Bangunan dan Fasilitas Lainnya
     - 158.795.986.000
     - 158.794.451.000
     - '26'
-    - 26 Unit
+    - '26'
+    - Unit
   - - PSU
     - 155.427.006.000
     - 155.427.006.000
     - '3'
+    - ''
     - Unit
   - - Digital Talent Scholarship
     - 173.767.148.000
     - 152.761.011.873
     - '91.900'
-    - 167.591 Orang
+    - '167.591'
+    - Orang
   - - Pembangunan Satuan Prioritas
     - 152.661.000.000
     - 152.661.000.000
     - '16'
-    - 16 Unit
+    - '16'
+    - Unit
   - - Softloan Pengembangan Rumah Sakit TNI AU
     - 212.257.180.000
     - 147.337.303.070
     - '4'
+    - ''
     - Unit
   - - Pelayanan dan Pelindungan WNI di Luar Negeri (Perwakilan RI)
     - 142.909.145.000
     - 132.822.300.108
     - 1.509.280
-    - 1.366.247 Orang
+    - 1.366.247
+    - Orang
   - - Ranpur/Rantis
     - 131.631.994.000
     - 131.551.694.600
     - '10'
-    - 10 Unit
+    - '10'
+    - Unit
   - - Bantuan Keuangan ke Partai Politik
     - 126.376.418.000
     - 126.376.418.000
     - '9'
+    - ''
     - Suara Sah
   - - Sosialisasi/Penyuluhan/ Bimbingan Teknis Tahapan
     - 133.683.244.000
     - 126.273.881.611
     - '1.107'
-    - 187.364.857 Lembaga
+    - 187.364.857
+    - Lembaga
   - - Senjata dan Peralatan Elektronika
     - 125.020.018.000
     - 123.595.375.000
     - '1.176'
-    - 1.176 Unit
+    - '1.176'
+    - Unit
   - - Softloan Pengembangan Rumah Sakit TNI AL
     - 187.184.166.000
     - 121.465.983.726
     - '4'
+    - ''
     - Unit
   - - Pengadaan Alutsista PDN Kemhan
     - 118.445.741.000
     - 118.445.740.970
     - '2'
+    - ''
     - Unit
   - - Rumdis Prajurit (SBSN)
     - 112.046.400.000
     - 112.026.866.000
     - '122'
-    - 122 Unit
-  - - Fasilitasi dan Pembinaan Perencanaan, Program dan Anggaran Pengawasan Penyelenggaraan Pemilu di
-      Bawaslu Provinsi
+    - '122'
+    - Unit
+  - - Fasilitasi dan Pembinaan Perencanaan, Program dan Anggaran Pengawasan
     - 123.850.688.000
     - 109.401.168.128
     - '75'
-    - 75 Lembaga
+    - '75'
+    - Lembaga
+  - - Penyelenggaraan Pemilu di Bawaslu Provinsi
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
   - - Penangkis Serangan Udara (PSU)
     - 101.946.781.000
     - 101.360.340.364
+    - ''
     - ''
     - Unit
   - - Armada Pengawasan SDKP yang Dirawat
     - 101.086.805.000
     - 101.050.930.488
     - '117'
-    - 126 Unit
+    - '126'
+    - Unit
   - - Tactical Advanced TDD Active System (PN)
     - 100.475.230.000
     - 100.463.230.000
+    - ''
     - ''
     - Unit
   - - UAV
     - 98.472.189.000
     - 98.472.189.000
     - '8'
-    - 8 Unit
+    - '8'
+    - Unit
   - - Pangkalan Militer TNI AL
     - 98.796.241.000
     - 98.382.096.500
     - '11'
-    - 11 Unit
+    - '11'
+    - Unit
   - - Dermaga KRI dan Sarpras Pangkalan
     - 97.816.678.000
     - 97.816.678.000
     - '8'
+    - ''
     - Unit
-  - - Fasilitasi dan Pembinaan Perencanaan, Program dan Anggaran Pengawasan Penyelenggaraan Pemilu di
-      Bawaslu
+  - - Fasilitasi dan Pembinaan Perencanaan, Program dan Anggaran Pengawasan
     - 115.277.111.000
     - 95.360.095.459
     - '22'
-    - 22 Lembaga
+    - '22'
+    - Lembaga
+  - - Penyelenggaraan Pemilu di Bawaslu
+    - '-'
+    - ''
+    - ''
+    - ''
+    - ''
   - - Pemenuhan Rumah Sakit Polri (PN)
     - 87.963.917.000
     - 87.963.279.677
+    - ''
     - ''
     - Unit
   - - Pembentukan/Seleksi Badan Penyelenggara Adhok Pemilu
     - 93.290.345.000
     - 87.501.243.593
     - '1.098'
-    - 139.645.582 Lembaga
+    - 139.645.582
+    - Lembaga
   - - Seleksi Anggota Badan Pengawas Pemilu dan Pengawas Pemilu Ad-Hoc
     - 102.458.038.000
     - 86.548.521.528
     - '820'
-    - 822 Lembaga
+    - '822'
+    - Lembaga
   - - Penanganan Tindak Pidana Terorisme (PN)
     - 84.628.481.000
     - 84.627.706.600
     - '10'
-    - 10 Perkara
+    - '10'
+    - Perkara
   - - OPERASI LAUT DALAM NEGERI
     - 89.149.500.000
     - 80.494.050.694
     - '10'
-    - 10 operasi
+    - '10'
+    - operasi
   - - Pengadaan Senjata
     - 69.984.845.000
     - 69.984.844.800
     - '9'
+    - ''
     - Unit
   - - Penyusunan Peraturan Pemilu
     - 76.208.073.000
     - 69.075.807.186
     - '1.112'
-    - 40.614.318 Lembaga
+    - 40.614.318
+    - Lembaga
   - - Sarana IT Pemilu
     - 69.171.893.000
     - 67.407.419.702
     - '1.097'
-    - 95.081.330 Unit
-  - - Pengembangan Perangkat Intelijen Pemantauan Serangan Siber dan Pusat Data SOC
+    - 95.081.330
+    - Unit
+  - - Pengembangan Perangkat Intelijen Pemantauan Serangan Siber dan Pusat
     - 66.000.000.000
     - 65.786.925.000
     - ''
+    - ''
     - Unit
+  - - Data SOC
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
   - - '|Digital Talent Scholarship di BPPTIK'
     - 67.654.871.000
     - 65.688.644.595
     - '34.500'
-    - 38.351 Orang
-  spans:
-  - row: 0
-    col: 2
-    rows: 1
-    cols: 2
+    - '38.351'
+    - Orang
+  spans: []
 - page: 288
   first: 8
   last: 16
@@ -59553,7 +59886,8 @@ tables:
   header: 1
   rows:
   - - 'No'
-    - BA KEMENTERIAN NEGARA/LEMBAGA
+    - BA
+    - KEMENTERIAN NEGARA/LEMBAGA
     - BRUTO
     - 31 DESEMBER 2022 (Audited) PENYISIHAN
     - NETTO
@@ -59561,7 +59895,8 @@ tables:
     - 31 DESEMBER 2021 (Audited) PENYISIHAN
     - (dalam Rupiah) NETTO
   - - '1'
-    - 001 MAJELIS PERMUSYAWARATAN RAKYAT
+    - '001'
+    - MAJELIS PERMUSYAWARATAN RAKYAT
     - 363.312.804
     - 1.816.564
     - 361.496.240
@@ -59569,7 +59904,8 @@ tables:
     - '47.250'
     - 9.402.750
   - - '2'
-    - 002 DEWAN PERWAKILAN RAKYAT
+    - '002'
+    - DEWAN PERWAKILAN RAKYAT
     - ''
     - '-'
     - ''
@@ -59577,7 +59913,8 @@ tables:
     - ''
     - ''
   - - '3'
-    - 004 BADAN PEMERIKSA KEUANGAN
+    - '004'
+    - BADAN PEMERIKSA KEUANGAN
     - 72.930.700
     - '364.654'
     - 72.566.046
@@ -59585,7 +59922,8 @@ tables:
     - '364.654'
     - 72.566.046
   - - '4'
-    - 005 MAHKAMAH AGUNG
+    - '005'
+    - MAHKAMAH AGUNG
     - ''
     - ''
     - ''
@@ -59593,7 +59931,8 @@ tables:
     - '553.468'
     - 110.140.154
   - - '5'
-    - 006 KEJAKSAAN REPUBLIK INDONESIA
+    - '006'
+    - KEJAKSAAN REPUBLIK INDONESIA
     - 2.400.000
     - '12.000'
     - 2.388.000
@@ -59601,7 +59940,8 @@ tables:
     - '88.462'
     - 17.603.988
   - - '6'
-    - 007 KEMENTERIAN SEKRETARIAT NEGARA
+    - '007'
+    - KEMENTERIAN SEKRETARIAT NEGARA
     - 24.000.000 -
     - '120.000'
     - 23.880.000
@@ -59609,7 +59949,8 @@ tables:
     - ''
     - ''
   - - '7'
-    - 010 KEMENTERIAN DALAM NEGERI
+    - '010'
+    - KEMENTERIAN DALAM NEGERI
     - 19.592.241.337
     - 18.349.000.883
     - 1.243.240.454
@@ -59617,7 +59958,8 @@ tables:
     - 18.345.983.015
     - 597.684.791
   - - '8'
-    - 011 KEMENTERIAN LUAR NEGERI
+    - '011'
+    - KEMENTERIAN LUAR NEGERI
     - 1.882.662.183 -
     - 9.413.310
     - 1.873.248.873
@@ -59625,7 +59967,8 @@ tables:
     - 663.039.788
     - 1.476.595.921
   - - '9'
-    - 012 KEMENTERIAN PERTAHANAN
+    - '012'
+    - KEMENTERIAN PERTAHANAN
     - 94.668.259.772
     - 900.955.595
     - 93.767.304.177
@@ -59633,7 +59976,8 @@ tables:
     - 914.395.595
     - 93.767.304.177
   - - '10'
-    - 013 KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA RI
+    - '013'
+    - KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA RI
     - 317.384.444 -
     - 1.586.922
     - 315.797.522
@@ -59641,7 +59985,8 @@ tables:
     - 1.128.360
     - 224.543.648
   - - '11'
-    - 015 KEMENTERIAN KEUANGAN
+    - '015'
+    - KEMENTERIAN KEUANGAN
     - 190.693.964-
     - '953.469'
     - 189.740.495
@@ -59649,7 +59994,8 @@ tables:
     - '663.669'
     - 132.070.029
   - - '12'
-    - 018 KEMENTERIAN PERTANIAN
+    - 018
+    - KEMENTERIAN PERTANIAN
     - 11.337.073.488 -
     - 7.314.078.348
     - 4.022.995.140
@@ -59657,7 +60003,8 @@ tables:
     - 11.223.910.722
     - 4.202.574.632
   - - '13'
-    - 019 KEMENTERIAN PERINDUSTRIAN
+    - 019
+    - KEMENTERIAN PERINDUSTRIAN
     - ''
     - ''
     - ''
@@ -59665,6 +60012,7 @@ tables:
     - ''
     - ''
   - - ''
+    - ''
     - KEMENTERIAN ENERGI DAN SUMBER DAYA
     - ''
     - ''
@@ -59676,11 +60024,13 @@ tables:
     - '020'
     - ''
     - ''
+    - ''
     - '-'
     - 8.986.964
     - '44.935'
     - 8.942.029
   - - ''
+    - ''
     - MINERAL
     - ''
     - ''
@@ -59689,7 +60039,8 @@ tables:
     - ''
     - ''
   - - '15'
-    - 022 KEMENTERIAN PERHUBUNGAN
+    - '022'
+    - KEMENTERIAN PERHUBUNGAN
     - 24.000.000
     - '120.000'
     - 23.880.000
@@ -59697,7 +60048,8 @@ tables:
     - '120.000'
     - 23.880.000
   - - '16'
-    - 023 KEMENTERIAN PENDIDIKAN, KEBUDAYAAN, RISET DAN TEKNOLOGI
+    - '023'
+    - KEMENTERIAN PENDIDIKAN, KEBUDAYAAN, RISET DAN TEKNOLOGI
     - 30.188.959 -
     - '86.877'
     - 30.102.082
@@ -59705,7 +60057,8 @@ tables:
     - 2.495.702
     - 496.644.698
   - - '17'
-    - 024 KEMENTERIAN KESEHATAN
+    - '024'
+    - KEMENTERIAN KESEHATAN
     - 54.000.000-
     - '270.000'
     - 53.730.000
@@ -59713,7 +60066,8 @@ tables:
     - 1.291.971
     - 117.376.249
   - - '18'
-    - 025 KEMENTERIAN AGAMA
+    - '025'
+    - KEMENTERIAN AGAMA
     - '-'
     - ''
     - '-'
@@ -59721,7 +60075,8 @@ tables:
     - '-'
     - 3.100.000
   - - '19'
-    - 026 KEMENTERIAN KETENAGAKERJAAN
+    - '026'
+    - KEMENTERIAN KETENAGAKERJAAN
     - 143.750.000-
     - '718.750'
     - 143.031.250
@@ -59729,7 +60084,8 @@ tables:
     - 5.472.802.719
     - 7.196.370.835
   - - '20'
-    - 027 KEMENTERIAN SOSIAL
+    - '027'
+    - KEMENTERIAN SOSIAL
     - 1.229.204.135 -
     - 6.146.021
     - 1.223.058.114
@@ -59737,7 +60093,8 @@ tables:
     - 7.057.359
     - 1.404.414.455
   - - '21'
-    - 029 KEMENTERIAN LINGKUNGAN HIDUP DAN KEHUTANAN
+    - 029
+    - KEMENTERIAN LINGKUNGAN HIDUP DAN KEHUTANAN
     - 10.402.123.226
     - 9.401.732.164
     - 1.000.391.062
@@ -59745,7 +60102,8 @@ tables:
     - 9.202.278.658
     - 1.499.976.049
   - - '22'
-    - 032 KEMENTERIAN KELAUTAN DAN PERIKANAN
+    - '032'
+    - KEMENTERIAN KELAUTAN DAN PERIKANAN
     - '-'
     - ''
     - ''
@@ -59753,7 +60111,8 @@ tables:
     - '-'
     - ''
   - - '23'
-    - 033 KEMENTERIAN PEKERJAAN UMUM DAN PERUMAHAN RAKYAT
+    - '033'
+    - KEMENTERIAN PEKERJAAN UMUM DAN PERUMAHAN RAKYAT
     - 7.002.000
     - '35.010'
     - 6.966.990
@@ -59761,6 +60120,7 @@ tables:
     - '228.098'
     - 45.391.402
   - - ''
+    - ''
     - KEMENTERIAN KOORDINATOR BIDANG POLITIK,
     - ''
     - '-'
@@ -59771,12 +60131,14 @@ tables:
   - - '24'
     - '034'
     - ''
+    - ''
     - '-'
     - ''
     - '-'
     - ''
     - ''
   - - ''
+    - ''
     - HUKUM DAN KEAMANAN
     - ''
     - '-'
@@ -59785,6 +60147,7 @@ tables:
     - ''
     - ''
   - - ''
+    - ''
     - KEMENTERIAN KOORDINATOR BIDANG
     - ''
     - ''
@@ -59797,10 +60160,12 @@ tables:
     - ''
     - ''
     - ''
+    - ''
     - '-'
     - ''
     - ''
   - - ''
+    - ''
     - PEREKONOMIAN
     - ''
     - ''
@@ -59809,6 +60174,7 @@ tables:
     - ''
     - ''
   - - ''
+    - ''
     - KEMENTERIAN KOORDINATOR BIDANG
     - '-'
     - ''
@@ -59818,6 +60184,7 @@ tables:
     - ''
   - - '26'
     - '036'
+    - ''
     - '-'
     - ''
     - ''
@@ -59825,6 +60192,7 @@ tables:
     - ''
     - '-'
   - - ''
+    - ''
     - PEMBANGUNAN MANUSIA DAN KEBUDAYAAN
     - '-'
     - ''
@@ -59833,7 +60201,8 @@ tables:
     - ''
     - '-'
   - - '27'
-    - 040 KEMENTERIAN PARIWISATA DAN EKONOMI WAR P
+    - '040'
+    - KEMENTERIAN PARIWISATA DAN EKONOMI WAR P
     - 962.439.000 -
     - 4.812.195
     - 957.626.805
@@ -59841,6 +60210,7 @@ tables:
     - 4.937.195
     - 982.501.805
   - - ''
+    - ''
     - KREATIF
     - ''
     - ''
@@ -59849,7 +60219,8 @@ tables:
     - ''
     - ''
   - - '28'
-    - 041 KEMENTERIAN BADAN USAHA MILIK NEGARA
+    - '041'
+    - KEMENTERIAN BADAN USAHA MILIK NEGARA
     - 3.500.000
     - '17.500'
     - 3.482.500
@@ -59857,6 +60228,7 @@ tables:
     - '17.500'
     - 3.482.500
   - - ''
+    - ''
     - KEMENTERIAN RISET DAN TEKNOLOGI/BADAN
     - '-'
     - ''
@@ -59866,6 +60238,7 @@ tables:
     - ''
   - - '29'
     - '042'
+    - ''
     - '-'
     - ''
     - '-'
@@ -59873,6 +60246,7 @@ tables:
     - ''
     - ''
   - - ''
+    - ''
     - RISET DAN INOVASI NASIONAL (BRIN)
     - '-'
     - ''
@@ -59881,7 +60255,8 @@ tables:
     - ''
     - ''
   - - '30'
-    - 044 KEMENTERIAN KOPERASI DAN PENGUSAHA KECIL DAN MENENGAH
+    - '044'
+    - KEMENTERIAN KOPERASI DAN PENGUSAHA
     - 3.600.000
     - '18.000'
     - 3.582.000
@@ -59889,6 +60264,16 @@ tables:
     - '42.625'
     - 8.482.375
   - - ''
+    - '-'
+    - KECIL DAN MENENGAH
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - ''
     - KEMENTERIAN PEMBERDAYAAN PEREMPUAN
     - '-'
     - ''
@@ -59898,6 +60283,7 @@ tables:
     - ''
   - - '31'
     - '047'
+    - ''
     - '-'
     - ''
     - ''
@@ -59905,6 +60291,7 @@ tables:
     - ''
     - ''
   - - ''
+    - ''
     - DAN PERLINDUNGAN ANAK
     - '-'
     - ''
@@ -59912,8 +60299,27 @@ tables:
     - ''
     - ''
     - ''
+  - - ''
+    - '-'
+    - KEMENTERIAN PENDAYAGUNAAN APARATUR
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
   - - '32'
-    - 048 KEMENTERIAN PENDAYAGUNAAN APARATUR NEGARA DAN REFORMASI BIROKRASI
+    - 048
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - '-'
+    - NEGARA DAN REFORMASI BIROKRASI
     - ''
     - ''
     - ''
@@ -59921,7 +60327,8 @@ tables:
     - ''
     - ''
   - - '33'
-    - 050 BADAN INTELIJEN NEGARA
+    - '050'
+    - BADAN INTELIJEN NEGARA
     - '-'
     - '-'
     - ''
@@ -59929,7 +60336,8 @@ tables:
     - '-'
     - ''
   - - '34'
-    - 051 BADAN SIBER DAN SANDI NEGARA
+    - '051'
+    - BADAN SIBER DAN SANDI NEGARA
     - ''
     - ''
     - ''
@@ -59937,7 +60345,8 @@ tables:
     - ''
     - ''
   - - '35'
-    - 052 DEWAN KETAHANAN NASIONAL
+    - '052'
+    - DEWAN KETAHANAN NASIONAL
     - 3.321.785 -
     - '16.609'
     - 3.305.176
@@ -59945,7 +60354,8 @@ tables:
     - ''
     - ''
   - - '36'
-    - 054 BADAN PUSAT STATISTIK
+    - '054'
+    - BADAN PUSAT STATISTIK
     - 19.199.873.303
     - 17.578.304.708
     - 1.621.568.595
@@ -59953,6 +60363,7 @@ tables:
     - 20.256.262.658
     - 4.835.132.643
   - - ''
+    - ''
     - KEMENTERIAN PERENCANAAN PEMBANGUNAN
     - ''
     - ''
@@ -59965,10 +60376,12 @@ tables:
     - ''
     - ''
     - ''
+    - ''
     - '-'
     - ''
     - '-'
   - - ''
+    - ''
     - NASIONAL
     - ''
     - ''
@@ -59977,7 +60390,8 @@ tables:
     - ''
     - '-'
   - - '38'
-    - 056 KEMENTERIAN AGRARIA DAN TATA RUANG/BPN
+    - '056'
+    - KEMENTERIAN AGRARIA DAN TATA RUANG/BPN
     - 40.500.000 -
     - '202.500'
     - 40.297.500
@@ -59985,6 +60399,7 @@ tables:
     - '483.684'
     - 96.253.150
   - - ''
+    - ''
     - PERPUSTAKAAN NASIONAL REPUBLIK
     - ''
     - '-'
@@ -59995,12 +60410,14 @@ tables:
   - - '39'
     - '057'
     - ''
+    - ''
     - '-'
     - ''
     - ''
     - ''
     - ''
   - - ''
+    - ''
     - '|INDONESIA'
     - ''
     - '-'
@@ -60015,7 +60432,8 @@ tables:
   header: 1
   rows:
   - - 'No'
-    - BA KEMENTERIAN NEGARA/LEMBAGA
+    - BA
+    - KEMENTERIAN NEGARA/LEMBAGA
     - BRUTO
     - 31 DESEMBER 2022 (Audited) PENYISIHAN
     - NETTO
@@ -60023,7 +60441,8 @@ tables:
     - 31 DESEMBER 2021 (Audited) PENYISIHAN
     - (dalam Rupiah) NETTO
   - - '40'
-    - 059 KEMENTERIAN KOMUNIKASI DAN
+    - 059
+    - KEMENTERIAN KOMUNIKASI DAN
     - 1.140.749.548 -
     - 745.251.198
     - 395.498.350
@@ -60031,6 +60450,7 @@ tables:
     - 753.133.498
     - 428.116.050
   - - '-'
+    - ''
     - INFORMATIKA
     - ''
     - ''
@@ -60039,7 +60459,8 @@ tables:
     - ''
     - ''
   - - '41'
-    - 060 KEPOLISIAN NEGARA REPUBLIK INDONESIA
+    - '060'
+    - KEPOLISIAN NEGARA REPUBLIK INDONESIA
     - 622.144.669 -
     - 7.710.624
     - 614.434.045
@@ -60047,7 +60468,8 @@ tables:
     - 4.548.096
     - 905.071.078
   - - '42'
-    - 063 BADAN PENGAWAS OBAT DAN MAKANAN
+    - '063'
+    - BADAN PENGAWAS OBAT DAN MAKANAN
     - ''
     - ''
     - '-'
@@ -60055,7 +60477,8 @@ tables:
     - '2.167'
     - '431.205'
   - - '43'
-    - 064 LEMBAGA KETAHANAN NASIONAL
+    - '064'
+    - LEMBAGA KETAHANAN NASIONAL
     - ''
     - ''
     - ''
@@ -60063,7 +60486,8 @@ tables:
     - '-'
     - ''
   - - '44'
-    - 065 KEMENTERIAN INVESTASI/BKPM
+    - '065'
+    - KEMENTERIAN INVESTASI/BKPM
     - ''
     - ''
     - ''
@@ -60071,7 +60495,8 @@ tables:
     - '-'
     - '-'
   - - '45'
-    - 066 BADAN NARKOTIKA NASIONAL
+    - '066'
+    - BADAN NARKOTIKA NASIONAL
     - 17.995.625
     - '89.978'
     - 17.905.647
@@ -60079,7 +60504,8 @@ tables:
     - '133.065'
     - 26.480.010
   - - '46'
-    - 067 KEMENTERIAN DESA, PEMBANGUNAN DAERAH TERTINGGAL DAN TRANSMIGRASI
+    - '067'
+    - KEMENTERIAN DESA, PEMBANGUNAN DAERAH TERTINGGAL DAN TRANSMIGRASI
     - ''
     - ''
     - ''
@@ -60087,7 +60513,8 @@ tables:
     - 11.686.710
     - 134.080.390
   - - '47'
-    - 068 BADAN KEPENDUDUKAN DAN KELUARGA BERENCANA NASIONAL
+    - 068
+    - BADAN KEPENDUDUKAN DAN KELUARGA BERENCANA NASIONAL
     - ''
     - ''
     - ''
@@ -60095,7 +60522,8 @@ tables:
     - '13.366'
     - 2.659.832
   - - '48'
-    - 074 KOMISI NASIONAL HAK ASASI MANUSIA
+    - '074'
+    - KOMISI NASIONAL HAK ASASI MANUSIA
     - 22.863.204 -
     - '114.316'
     - 22.748.888
@@ -60103,7 +60531,8 @@ tables:
     - '-'
     - '-'
   - - '49'
-    - 075 BADAN METEOROLOGI, KLIMATOLOGI DAN
+    - '075'
+    - BADAN METEOROLOGI, KLIMATOLOGI DAN
     - ''
     - ''
     - ''
@@ -60111,6 +60540,7 @@ tables:
     - '-'
     - '-'
   - - ''
+    - ''
     - GEOFISIKA
     - ''
     - ''
@@ -60119,7 +60549,8 @@ tables:
     - '-'
     - '-'
   - - '50'
-    - 076 KOMISI PEMILIHAN UMUM
+    - '076'
+    - KOMISI PEMILIHAN UMUM
     - '2'
     - ''
     - '2'
@@ -60127,7 +60558,8 @@ tables:
     - 29.510.411
     - 2.631.447.470
   - - '51'
-    - 077 MAHKAMAH KONSTITUSI RI
+    - '077'
+    - MAHKAMAH KONSTITUSI RI
     - 27.000.000
     - 27.000.000
     - '-'
@@ -60135,6 +60567,7 @@ tables:
     - 45.000.000
     - '-'
   - - ''
+    - ''
     - PUSAT PELAPORAN DAN ANALISIS TRANSAKSI
     - ''
     - '-'
@@ -60145,12 +60578,14 @@ tables:
   - - '52'
     - 078
     - ''
+    - ''
     - '-'
     - ''
     - ''
     - ''
     - ''
   - - ''
+    - ''
     - KEUANGAN
     - ''
     - '-'
@@ -60159,7 +60594,8 @@ tables:
     - ''
     - ''
   - - '53'
-    - 079 LEMBAGA ILMU PENGETAHUAN INDONESIA
+    - 079
+    - LEMBAGA ILMU PENGETAHUAN INDONESIA
     - ''
     - ''
     - ''
@@ -60167,7 +60603,8 @@ tables:
     - 9.150.720.066
     - 6.746.956
   - - '54'
-    - 080 BADAN TENAGA NUKLIR NASIONAL
+    - 080
+    - BADAN TENAGA NUKLIR NASIONAL
     - ''
     - ''
     - '-'
@@ -60175,7 +60612,8 @@ tables:
     - '25.000'
     - 4.975.000
   - - '55'
-    - 081 BADAN PENGKAJIAN DAN PENERAPAN
+    - 081
+    - BADAN PENGKAJIAN DAN PENERAPAN
     - ''
     - ''
     - ''
@@ -60183,6 +60621,7 @@ tables:
     - ''
     - '-'
   - - ''
+    - ''
     - ''
     - ''
     - ''
@@ -60191,6 +60630,7 @@ tables:
     - 292.450.000
     - '-'
   - - ''
+    - ''
     - TEKNOLOGI
     - ''
     - ''
@@ -60199,7 +60639,8 @@ tables:
     - ''
     - '-'
   - - '56'
-    - 082 LEMBAGA PENERBANGAN DAN ANTARIKSA NASIONAL
+    - 082
+    - LEMBAGA PENERBANGAN DAN ANTARIKSA NASIONAL
     - ''
     - ''
     - ''
@@ -60207,7 +60648,8 @@ tables:
     - 1.252.069
     - 249.161.797
   - - '57'
-    - 083 BADAN KOORDINASI SURVEI DAN PEMETAAN NASIONAL
+    - 083
+    - BADAN KOORDINASI SURVEI DAN PEMETAAN NASIONAL
     - 26.338.640
     - '131.693'
     - 26.206.947
@@ -60215,7 +60657,8 @@ tables:
     - '75.173'
     - 14.959.467
   - - '58'
-    - 084 BADAN STANDARDISASI NASIONAL
+    - 084
+    - BADAN STANDARDISASI NASIONAL
     - ''
     - ''
     - ''
@@ -60223,7 +60666,8 @@ tables:
     - '-'
     - ''
   - - '59'
-    - 085 BADAN PENGAWAS TENAGA NUKLIR
+    - 085
+    - BADAN PENGAWAS TENAGA NUKLIR
     - ''
     - ''
     - ''
@@ -60231,7 +60675,8 @@ tables:
     - ''
     - '-'
   - - '60'
-    - 086 LEMBAGA ADMINISTRASI NEGARA
+    - 086
+    - LEMBAGA ADMINISTRASI NEGARA
     - ''
     - ''
     - ''
@@ -60239,7 +60684,8 @@ tables:
     - '77.586'
     - 15.439.699
   - - '61'
-    - 087 ARSIP NASIONAL REPUBLIK INDONESIA
+    - 087
+    - ARSIP NASIONAL REPUBLIK INDONESIA
     - '-'
     - ''
     - ''
@@ -60247,7 +60693,8 @@ tables:
     - ''
     - '-'
   - - '62'
-    - 088 BADAN KEPEGAWAIAN NEGARA
+    - 088
+    - BADAN KEPEGAWAIAN NEGARA
     - ''
     - '-'
     - ''
@@ -60255,7 +60702,8 @@ tables:
     - ''
     - '-'
   - - '63'
-    - 089 BADAN PENGAWASAN KEUANGAN DAN PEMBANGUNAN
+    - 089
+    - BADAN PENGAWASAN KEUANGAN DAN PEMBANGUNAN
     - 231.805.832
     - 1.159.029
     - 230.646.803
@@ -60263,7 +60711,8 @@ tables:
     - 198.721.525
     - 419.738.475
   - - '64'
-    - 090 KEMENTERIAN PERDAGANGAN
+    - 090
+    - KEMENTERIAN PERDAGANGAN
     - 111.111.794
     - '555.559'
     - 110.556.235
@@ -60271,7 +60720,8 @@ tables:
     - '609.332'
     - 121.256.992
   - - '65'
-    - 092 KEMENTERIAN PEMUDA DAN OLAH RAGA
+    - 092
+    - KEMENTERIAN PEMUDA DAN OLAH RAGA
     - ''
     - ''
     - ''
@@ -60279,7 +60729,8 @@ tables:
     - ''
     - ''
   - - '66'
-    - 093 KOMISI PEMBERANTASAN KORUPSI
+    - 093
+    - KOMISI PEMBERANTASAN KORUPSI
     - 12.681.071
     - '63.405'
     - 12.617.666
@@ -60287,7 +60738,8 @@ tables:
     - '167.510'
     - 33.334.415
   - - '67'
-    - 095 DEWAN PERWAKILAN DAERAH (DPD)
+    - 095
+    - DEWAN PERWAKILAN DAERAH (DPD)
     - '-'
     - '-'
     - ''
@@ -60295,7 +60747,8 @@ tables:
     - '506.429'
     - 100.779.286
   - - '68'
-    - 100 KOMISI YUDISIAL RI
+    - '100'
+    - KOMISI YUDISIAL RI
     - ''
     - ''
     - ''
@@ -60303,6 +60756,7 @@ tables:
     - ''
     - '-'
   - - ''
+    - ''
     - BADAN NASIONAL PENANGGULANGAN
     - ''
     - '-'
@@ -60313,12 +60767,14 @@ tables:
   - - '69'
     - '103'
     - ''
+    - ''
     - '-'
     - '-'
     - ''
     - ''
     - ''
   - - ''
+    - ''
     - BENCANA
     - ''
     - '-'
@@ -60327,6 +60783,7 @@ tables:
     - ''
     - ''
   - - ''
+    - ''
     - BADAN PELINDUNGAN PEKERJA MIGRAN
     - '-'
     - '-'
@@ -60336,6 +60793,7 @@ tables:
     - ''
   - - '70'
     - '104'
+    - ''
     - '-'
     - '-'
     - ''
@@ -60343,6 +60801,7 @@ tables:
     - '-'
     - ''
   - - ''
+    - ''
     - INDONESIA
     - '-'
     - '-'
@@ -60351,6 +60810,7 @@ tables:
     - '-'
     - ''
   - - ''
+    - ''
     - LEMBAGA KEBIJAKAN PENGADAAN
     - ''
     - ''
@@ -60363,10 +60823,12 @@ tables:
     - ''
     - ''
     - ''
+    - ''
     - '-'
     - ''
     - ''
   - - ''
+    - ''
     - BARANG/JASA PEMERINTAH
     - ''
     - ''
@@ -60375,7 +60837,8 @@ tables:
     - ''
     - ''
   - - '72'
-    - 107 BADAN NASIONAL PENCARIAN DAN PERTOLONGAN (BASARNAS)
+    - '107'
+    - BADAN NASIONAL PENCARIAN DAN PERTOLONGAN (BASARNAS)
     - 3.480.000 -
     - '17.400'
     - 3.462.600
@@ -60383,7 +60846,8 @@ tables:
     - '17.400'
     - 3.462.600
   - - '73'
-    - 108 KOMISI PENGAWAS PERSAINGAN USAHA
+    - '108'
+    - KOMISI PENGAWAS PERSAINGAN USAHA
     - 543.000.969 -
     - 400.715.969
     - 142.285.000
@@ -60398,7 +60862,9 @@ tables:
     - ''
     - ''
     - ''
+    - ''
   - - ''
+    - ''
     - SURAMADU
     - ''
     - ''
@@ -60407,7 +60873,8 @@ tables:
     - ''
     - ''
   - - '75'
-    - 110 OMBUDSMAN REPUBLIK INDONESIA
+    - '110'
+    - OMBUDSMAN REPUBLIK INDONESIA
     - ''
     - ''
     - ''
@@ -60415,7 +60882,8 @@ tables:
     - ''
     - ''
   - - '76'
-    - 111 BADAN NASIONAL PENGELOLA PERBATASAN
+    - '111'
+    - BADAN NASIONAL PENGELOLA PERBATASAN
     - 3.422.684
     - '17.113'
     - 3.405.571
@@ -60423,7 +60891,8 @@ tables:
     - ''
     - ''
   - - '77'
-    - BADAN PENGUSAHA KAWASAN 112 PERDAGANGAN BEBAS DAN PELABUHAN BEBAS BATAM
+    - '112'
+    - BADAN PENGUSAHA KAWASAN PERDAGANGAN BEBAS DAN PELABUHAN BEBAS BATAM
     - ''
     - ''
     - ''
@@ -60431,6 +60900,7 @@ tables:
     - '-'
     - ''
   - - ''
+    - ''
     - BADAN NASIONAL PENANGGULANGAN
     - ''
     - ''
@@ -60444,9 +60914,11 @@ tables:
     - ''
     - ''
     - ''
+    - ''
     - '-'
     - '-'
   - - ''
+    - ''
     - TERORISME
     - ''
     - ''
@@ -60458,10 +60930,11 @@ tables:
 - page: 370
   first: 7
   last: 30
-  header: 2
+  header: 1
   rows:
   - - 'No'
-    - BA KEMENTERIAN NEGARA/LEMBAGA
+    - BA
+    - KEMENTERIAN NEGARA/LEMBAGA
     - BRUTO
     - 31 DESEMBER 2022 (Audited) PENYISIHAN
     - NETTO
@@ -60469,7 +60942,8 @@ tables:
     - 31 DESEMBER 2021 (Audited) PENYISIHAN
     - (dalam Rupiah) NETTO
   - - '79'
-    - 114 SEKRETARIAT KABINET
+    - '114'
+    - SEKRETARIAT KABINET
     - ''
     - ''
     - ''
@@ -60477,7 +60951,8 @@ tables:
     - ''
     - '-'
   - - '80'
-    - 115 BADAN PENGAWASAN PEMILIHAN UMUM
+    - '115'
+    - BADAN PENGAWASAN PEMILIHAN UMUM
     - 1.754.018.719-
     - 24.780.372
     - 1.729.238.347
@@ -60485,6 +60960,7 @@ tables:
     - 9.667.264
     - 1.923.785.421
   - - ''
+    - ''
     - LEMBAGA PENYIARAN PUBLIK RADIO REPUBLIK
     - ''
     - ''
@@ -60494,6 +60970,7 @@ tables:
     - ''
   - - '81'
     - '116'
+    - ''
     - 451.342.308
     - '- 451.342.308'
     - '-'
@@ -60501,6 +60978,7 @@ tables:
     - 255.176.794
     - 209.922.356
   - - ''
+    - ''
     - INDONESIA
     - ''
     - ''
@@ -60509,7 +60987,8 @@ tables:
     - ''
     - ''
   - - '82'
-    - 117 LEMBAGA PENYIARAN PUBLIK TELEVISI REPUBLIK INDONESIA
+    - '117'
+    - LEMBAGA PENYIARAN PUBLIK TELEVISI REPUBLIK INDONESIA
     - 55.756.828
     - '- 318.419'
     - 55.438.409
@@ -60517,7 +60996,8 @@ tables:
     - '316.399'
     - 62.963.429
   - - '83'
-    - BADAN PENGUSAHAAN KAWASAN 118 PERDAGANGAN BEBAS DAN PELABUHAN BEBAS SABANG
+    - '118'
+    - BADAN PENGUSAHAAN KAWASAN PERDAGANGAN BEBAS DAN PELABUHAN BEBAS SABANG
     - ''
     - ''
     - ''
@@ -60525,7 +61005,8 @@ tables:
     - ''
     - ''
   - - '84'
-    - 119 BADAN KEAMANAN LAUT
+    - '119'
+    - BADAN KEAMANAN LAUT
     - ''
     - ''
     - ''
@@ -60533,6 +61014,7 @@ tables:
     - ''
     - '-'
   - - ''
+    - ''
     - KEMENTERIAN KOORDINATOR BIDANG
     - '-'
     - ''
@@ -60542,6 +61024,7 @@ tables:
     - ''
   - - '85'
     - '120'
+    - ''
     - '-'
     - ''
     - ''
@@ -60549,6 +61032,7 @@ tables:
     - ''
     - ''
   - - ''
+    - ''
     - KEMARITIMAN DAN INVESTASI
     - '-'
     - ''
@@ -60557,7 +61041,8 @@ tables:
     - ''
     - ''
   - - '86'
-    - 122 BADAN PEMBINAAN IDEOLOGI PANCASILA
+    - '122'
+    - BADAN PEMBINAAN IDEOLOGI PANCASILA
     - '-'
     - '-'
     - ''
@@ -60565,6 +61050,7 @@ tables:
     - '-'
     - ''
   - - ''
+    - ''
     - (BPIP)
     - '-'
     - '-'
@@ -60573,7 +61059,8 @@ tables:
     - '-'
     - ''
   - - '87'
-    - 123 LEMBAGA PERLINDUNGAN SAKSI DAN KORBAN
+    - '123'
+    - LEMBAGA PERLINDUNGAN SAKSI DAN KORBAN
     - ''
     - ''
     - ''
@@ -60581,7 +61068,8 @@ tables:
     - '-'
     - '-'
   - - '88'
-    - 124 BADAN RISET DAN INOVASI NASIONAL
+    - '124'
+    - BADAN RISET DAN INOVASI NASIONAL
     - 349.662.833
     - '- 1.748.315'
     - 347.914.518
@@ -60589,6 +61077,7 @@ tables:
     - ''
     - '-'
   - - TOTAL
+    - ''
     - ''
     - 165.927.835.826
     - 55.231.797.777
@@ -62150,8 +62639,10 @@ tables:
     - ''
     - ''
     - ''
+    - ''
     - (dalam jutaan rupiah)
   - - ''
+    - ''
     - ''
     - ''
     - ''
@@ -62181,11 +62672,13 @@ tables:
     - ''
     - ''
     - ''
+    - ''
     - KEPENTINGAN
     - ''
     - ''
     - ''
   - - ''
+    - ''
     - STATUS
     - ''
     - ''
@@ -62202,7 +62695,8 @@ tables:
     - ''
     - Saham Negara
     - KEPEMILIKAN
-  - - NO BUMN
+  - - 'NO'
+    - BUMN
     - ''
     - ASET LANCAR
     - ASET TIDAK LANCAR
@@ -62220,6 +62714,7 @@ tables:
     - ''
     - ''
   - - ''
+    - ''
     - LAPORAN
     - ''
     - ''
@@ -62249,6 +62744,7 @@ tables:
     - ''
     - ''
     - ''
+    - ''
     - PENGENDALI
     - ''
     - ''
@@ -62265,12 +62761,14 @@ tables:
     - ''
     - ''
     - ''
+    - ''
     - ENTITAS
     - ''
     - ''
     - ''
     - ''
-  - - 38 PT Bank Mandiri (Persero) Tbk
+  - - '38'
+    - PT Bank Mandiri (Persero) Tbk
     - Audited 2022
     - ''
     - ''
@@ -62287,7 +62785,8 @@ tables:
     - 252.245.455
     - 52,00
     - 119.432.968
-  - - 39 PT Bank Rakyat Indonesia (Persero) Tbk
+  - - '39'
+    - PT Bank Rakyat Indonesia (Persero) Tbk
     - Audited 2022
     - ''
     - ''
@@ -62304,7 +62803,8 @@ tables:
     - 303.395.317
     - 53,19
     - 159.194.484
-  - - 40 PT Bank Tabungan Negara (Persero)
+  - - '40'
+    - PT Bank Tabungan Negara (Persero)
     - Audited 2022
     - ''
     - ''
@@ -62321,7 +62821,8 @@ tables:
     - 25.909.353
     - 60,00
     - 15.545.612
-  - - Tbk
+  - - ''
+    - Tbk
     - ''
     - ''
     - ''
@@ -62338,7 +62839,8 @@ tables:
     - ''
     - ''
     - ''
-  - - 41 PT ASABRI (Persero)
+  - - '41'
+    - PT ASABRI (Persero)
     - Audited 2022
     - ''
     - ''
@@ -62355,7 +62857,8 @@ tables:
     - (1.579.441)
     - 100,00
     - ''
-  - - 42 PT Asuransi Jiwasraya (Persero)
+  - - '42'
+    - PT Asuransi Jiwasraya (Persero)
     - Audited 2022
     - ''
     - ''
@@ -62372,7 +62875,8 @@ tables:
     - (3.117.534)
     - 100,00
     - ''
-  - - 43 PT Reasuransi Indonesia Utama (Persero)
+  - - '43'
+    - PT Reasuransi Indonesia Utama (Persero)
     - Audited 2022
     - ''
     - ''
@@ -62389,7 +62893,8 @@ tables:
     - 2.565.043
     - 100,00
     - 2.565.024
-  - - 44 PT Taspen (Persero)
+  - - '44'
+    - PT Taspen (Persero)
     - Audited 2022
     - ''
     - ''
@@ -62406,7 +62911,8 @@ tables:
     - 11.009.550
     - 100,00
     - 10.914.456
-  - - 45 PT Garuda Indonesia (Persero) Tbk
+  - - '45'
+    - PT Garuda Indonesia (Persero) Tbk
     - Audited 2022
     - 12.491.590
     - 84.724.701
@@ -62423,7 +62929,8 @@ tables:
     - (23.935.266)
     - 64,54
     - ''
-  - - 46 PT Pelayaran Nasional Indonesia (Persero)
+  - - '46'
+    - PT Pelayaran Nasional Indonesia (Persero)
     - Audited 2022
     - 4.564.964
     - 3.149.015
@@ -62440,7 +62947,8 @@ tables:
     - 6.685.825
     - 100,00
     - 6.682.427
-  - - 47 PT Kereta Api Indonesia (Persero)
+  - - '47'
+    - PT Kereta Api Indonesia (Persero)
     - Unaudited 2022
     - 15.409.097
     - 57.065.527
@@ -62457,7 +62965,8 @@ tables:
     - 29.492.744
     - 100,00
     - 29.435.790
-  - - 48 PT Bahana Pembinaan Usaha Indonesia (Persero)
+  - - '48'
+    - PT Bahana Pembinaan Usaha Indonesia (Persero)
     - Unaudited 2022
     - ''
     - ''
@@ -62474,7 +62983,8 @@ tables:
     - 41.658.162
     - 100,00
     - 40.767.901
-  - - 49 PT Biro Klasifikasi Indonesia (Persero)
+  - - '49'
+    - PT Biro Klasifikasi Indonesia (Persero)
     - Audited 2022
     - 4.680.051
     - 3.266.267
@@ -62491,7 +63001,8 @@ tables:
     - 6.120.230
     - 100,00
     - 5.785.286
-  - - 50 PT Danareksa (Persero)
+  - - '50'
+    - PT Danareksa (Persero)
     - Audited 2022
     - 13.965.479
     - 39.525.526
@@ -62508,7 +63019,8 @@ tables:
     - 36.253.871
     - 100,00
     - 25.187.427
-  - - 51 PT PANN (Persero)
+  - - '51'
+    - PT PANN (Persero)
     - TW 1/ 2022
     - ''
     - ''
@@ -62525,7 +63037,8 @@ tables:
     - (5.807.943)
     - 93,04
     - ''
-  - - 52 PT ASDP Indonesia Ferry (Persero)
+  - - '52'
+    - PT ASDP Indonesia Ferry (Persero)
     - Unaudited 2022
     - 1.744.660
     - 8.062.545
@@ -62542,7 +63055,8 @@ tables:
     - 7.267.048
     - 100,00
     - 7.117.116
-  - - 53 PT Djakarta Loyd (Persero)
+  - - '53'
+    - PT Djakarta Loyd (Persero)
     - Unaudited 2022
     - '168.884'
     - '688.130'
@@ -62559,7 +63073,8 @@ tables:
     - '197.528'
     - 78,65
     - '155.355'
-  - - 54 PT Iglas (Persero) (dalam likuidasi)
+  - - '54'
+    - PT Iglas (Persero) (dalam likuidasi)
     - TW III / 2022
     - '594'
     - '11.763'
@@ -62578,7 +63093,7 @@ tables:
     - ''
   spans:
   - row: 3
-    col: 5
+    col: 6
     rows: 1
     cols: 2
 - page: 381
@@ -64325,267 +64840,6 @@ tables:
     - 332.341.985
     - 320.615.502
     - 300.384.111
-  spans: []
-- page: 389
-  first: 5
-  last: 39
-  header: 1
-  rows:
-  - - No Perusahaan Negara ,
-    - Pendapatan Usaha
-    - HPP dan Beban Usaha
-    - Laba (Rugi) Usaha -
-    - Pendapatan Lain-Lain
-    - Beban Lain-Lain
-    - Laba (Rugi) Sebelum Bunga dan Pajak
-    - Beban Bunga
-    - Laba (Rugi) Sebelum Pajak
-    - Beban (Manfaat) Pajak
-    - Laba (Rugi) Tahun Berjalan
-    - Pendapatan (Beban) Komprehensif
-    - Laba (Rugi) Komprehensif
-    - Laba (Rugi) Tahun Berjalan Diatribusikan kepada Entitas Non Pengendali
-    - Laba (Rugi) Komprehensif Diatribusikan kepada Entitas Pengendali
-  - - (1) (2) (3)
-    - (5)
-    - (6)
-    - (7 = 5-6)
-    - (8)
-    - (9)
-    - (10 = 7 + 8 - 9 )
-    - (11)
-    - (12 = 10 - 11)
-    - (13)
-    - (14 = 12 -13)
-    - (15)
-    - (16 = 14 + 15)
-    - (17)
-    - (18)
-  - - Persero
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - PT Sarana Multi Audited Infrastruktur
-    - 6.201.211.417.867
-    - 3.655.088.389.683
-    - 2.546.123.028.184
-    - 67.507.685.767
-    - 20.334.286.049
-    - 2.593.296.427.902
-    - ''
-    - 2.593.296.427.902
-    - 429.549.053.377
-    - 2.163.747.374.525
-    - (87.746.894.246)
-    - 2.076.000.480.279
-    - 2.163.747.374.525
-    - 2.076.000.480.279
-  - - PT Penjaminan 2 Infrastruktur Audited Indonesia
-    - 1.088.852.311.000
-    - 386.215.841.000
-    - 702.636.470.000
-    - ''
-    - '-'
-    - 702.636.470.000
-    - '-'
-    - 702.636.470.000
-    - (11.537.151.000)
-    - 714.173.621.000
-    - (278.068.916.000)
-    - 436.104.705.000
-    - 714.173.621.000
-    - 436.104.705.000
-  - - 3 PT Sarana Multigriya Finansial wde
-    - 1.778.362.000.000
-    - 1.259.950.000.000
-    - 518.412.000.000
-    - ''
-    - ''
-    - 518.412.000.000
-    - ''
-    - 518.412.000.000
-    - 100.727.000.000
-    - 417.685.000.000
-    - (3.046.000.000)
-    - 414.639.000.000
-    - 417.685.000.000
-    - 414.639.000.000
-  - - 4 PT Geo Dipa Energi Audited
-    - 964.368.245.040
-    - 694.733.818.190
-    - 269.634.426.850
-    - ''
-    - 26.332.567.836
-    - 243.301.859.014
-    - ''
-    - 243.301.859.014
-    - 86.167.076.298
-    - 157.134.782.716
-    - (3.140.703.242)
-    - 153.994.079.474
-    - 157.134.782.716
-    - 153.994.079.474
-  - - Total Persero
-    - 10.032.793.973.907
-    - 5.995.988.048.873
-    - 4.036.805.925.034
-    - 67.507.685.767
-    - 46.666.853.885
-    - 4.057.646.756.916
-    - '-'
-    - 4.057.646.756.916
-    - 604.905.978.675
-    - 3.452.740.778.241
-    - (372.002.513.488)
-    - 3.080.738.264.753
-    - 3.452.740.778.241
-    - 3.080.738.264.753
-  - - Badan Usaha
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - Lainnya
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - PT Tuban 1 Petrochemical Audited Industries
-    - 4.098.446.000.000
-    - 3.919.364.000.000
-    - 179.082.000.000
-    - 313.699.000.000
-    - 80.261.000.000
-    - 412.520.000.000
-    - ''
-    - 412.520.000.000
-    - 93.536.000.000
-    - 318.984.000.000
-    - 299.450.000.000
-    - 618.434.000.000
-    - 298.702.000.000
-    - 572.137.000.000
-  - - Lembaga 2  Pembiayaan Ekspor Audited Indonesia
-    - 3.945.858.000.000
-    - 5.854.643.000.000
-    - (1.908.785.000.000)
-    - 16.420.000.000
-    - ''
-    - (1.892.365.000.000)
-    - ''
-    - (1.892.365.000.000)
-    - 1.222.189.000.000
-    - (3.114.554.000.000)
-    - (26.784.000.000)
-    - (3.141.338.000.000)
-    - (3.114.554.000.000)
-    - (3.141.338.000.000)
-  - - 3 Lembaga
-    - ''
-    - ''
-    - ''
-    - ''
-    - '-'
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - Audited
-    - 3.446.786.000.000
-    - 805.638.000.000
-    - 2.641.148.000.000
-    - ''
-    - '-'
-    - 2.641.148.000.000
-    - ''
-    - 2.641.148.000.000
-    - 20.747.000.000
-    - 2.620.401.000.000
-    - 15.269.820.000.000
-    - 17.890.221.000.000
-    - 2.620.401.000.000
-    - 17.890.221.000.000
-  - - Pengelola Investasi
-    - ''
-    - ''
-    - ''
-    - ''
-    - '-'
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-    - ''
-  - - Total Badan Usaha Lainnya
-    - 11.491.090.000.000
-    - 10.579.645.000.000
-    - 911.445.000.000
-    - 330.119.000.000
-    - 80.261.000.000
-    - 1.161.303.000.000
-    - ''
-    - 1.161.303.000.000
-    - 1.336.472.000.000
-    - (175.169.000.000)
-    - 15.542.486.000.000
-    - 15.367.317.000.000
-    - (195.451.000.000)
-    - 15.321.020.000.000
-  - - ''
-    - 21.523.883.973.907
-    - 16.575.633.048.873
-    - 4.948.250.925.034
-    - 397.626.685.767
-    - 126.927.853.885
-    - 5.218.949.756.916
-    - '-'
-    - 5.218.949.756.916
-    - 1.941.377.978.675
-    - 3.277.571.778.241
-    - 15.170.483.486.512
-    - 18.448.055.264.753
-    - 3.257.289.778.241
-    - 18.401.758.264.753
   spans: []
 - page: 390
   first: 5
