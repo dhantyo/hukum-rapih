@@ -139,6 +139,7 @@ pages:
   paragraphs:
   - [3, 4]
   - [15, 16]
+  - [17, 18]
   - [19, 20]
   - [22, 23, 24]
   - [26, 27]
@@ -171,7 +172,7 @@ pages:
 - page: 22
   rows: 45
   paragraphs:
-  - [2, 3, 4, 5, 6, 7, 8]
+  - [2, 3, 4, 5, 6, 7]
   - [11, 12]
   - [31, 32, 33]
   - [34, 35]
@@ -188,6 +189,7 @@ pages:
   - [14, 15]
   - [16, 17]
   - [18, 19, 20]
+  - [21, 22]
 - page: 24
   rows: 43
   paragraphs:
@@ -306,6 +308,7 @@ pages:
   - [22, 23, 24]
   - [31, 32]
   - [34, 35, 36, 37]
+  - [39, 40]
 - page: 37
   rows: 41
   paragraphs:
@@ -1416,6 +1419,7 @@ pages:
   paragraphs:
   - [21, 22]
   - [36, 37]
+  - [46, 47]
   - [48, 49]
   - [50, 51, 52]
 - page: 148
@@ -1545,50 +1549,12 @@ pages:
   rows: 39
   notes:
   - {6: 2}
-- page: 367
-  rows: 15
-  paragraphs:
-  - [4, 5]
 - page: 386
   rows: 26
   paragraphs:
   - [5, 6]
-- page: 388
-  rows: 32
-  paragraphs:
-  - [5, 6]
-- page: 389
-  rows: 36
-  paragraphs:
-  - [5, 6]
-- page: 390
-  rows: 33
-  paragraphs:
-  - [5, 6]
-- page: 391
-  rows: 33
-  paragraphs:
-  - [5, 6]
-- page: 392
-  rows: 34
-  paragraphs:
-  - [5, 6]
-- page: 411
-  rows: 35
-  paragraphs:
-  - [4, 5]
-- page: 412
-  rows: 35
-  paragraphs:
-  - [4, 5]
-- page: 417
-  rows: 23
-  paragraphs:
-  - [4, 5]
 - page: 449
   rows: 13
-  paragraphs:
-  - [4, 5]
   notes:
   - {3: 7}
 - page: 454
@@ -1599,38 +1565,6 @@ pages:
   rows: 14
   notes:
   - {3: 7}
-- page: 459
-  rows: 36
-  paragraphs:
-  - [4, 5]
-- page: 460
-  rows: 36
-  paragraphs:
-  - [4, 5]
-- page: 462
-  rows: 30
-  paragraphs:
-  - [4, 5]
-- page: 490
-  rows: 20
-  paragraphs:
-  - [4, 5]
-- page: 492
-  rows: 97
-  paragraphs:
-  - [4, 5]
-- page: 493
-  rows: 37
-  paragraphs:
-  - [4, 5]
-- page: 500
-  rows: 17
-  paragraphs:
-  - [4, 5]
-- page: 501
-  rows: 15
-  paragraphs:
-  - [4, 5]
 - page: 502
   rows: 25
   paragraphs:
