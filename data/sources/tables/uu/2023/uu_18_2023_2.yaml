@@ -2916,6 +2916,44 @@ tables:
     col: 0
     rows: 1
     cols: 2
+- page: 187
+  first: 10
+  last: 17
+  header: 0
+  rows:
+  - - No.
+    - Keperluan/BUMN
+    - Jumlah
+  - - '1.'
+    - Saldo RIPPEN 31 Desember 2021
+    - 10.548.662.639.589
+  - - '2.'
+    - Setoran ke RKUN atas sisa alokasi PT Garuda Indonesia (Persero)
+    - (7.500.000.000.000)
+  - - '3.'
+    - Setoran ke RKUN atas penyaluran dana IP PEN ke PT Perkebunan Nusantara Ill (Persero)
+    - (685.588.236.151)
+  - - ''
+    - ''
+    - (290.343.076.582)
+  - - ''
+    - ''
+    - (225.212.187.267)
+  - - '4'
+    - Dana PMN untuk PT Waskita Karya
+    - 3.000.000.000.000
+  - - Jumlah
+    - ''
+    - 4.847.519.139.589
+  spans:
+  - row: 3
+    col: 1
+    rows: 3
+    cols: 1
+  - row: 7
+    col: 0
+    rows: 1
+    cols: 2
 - page: 188
   first: 11
   last: 16
@@ -8717,6 +8755,40 @@ tables:
     col: 0
     rows: 1
     cols: 2
+- page: 350
+  first: 16
+  last: 24
+  header: 0
+  rows:
+  - - No.
+    - Keterangan
+    - Jumlah
+  - - '1.'
+    - Saldo RIPPEN 31 Desember 2021
+    - 10.548.662.639.589
+  - - '2.'
+    - Setoran ke RKUN atas sisa alokasi PT Garuda Indonesia (Persero)
+    - (7.500.000.000.000)
+  - - '3.'
+    - Setoran ke RKUN atas penyaluran dana IP PEN ke PT Perkebunan Nusantara Ill (Persero)
+    - (685.588.236.151)
+  - - ''
+    - ''
+    - (290.343.076.582)
+  - - ''
+    - ''
+    - (225.212.187.267)
+  - - '4.'
+    - Dana titipan
+    - 3.000.000.000.000
+  - - Saldo RIP S S S S S S S a al d Id d do lo H
+    - PEN per 31 Desember 2022
+    - 4.847.519.139.589
+  spans:
+  - row: 3
+    col: 1
+    rows: 3
+    cols: 1
 - page: 351
   first: 37
   last: 41
