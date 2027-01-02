@@ -49,12 +49,19 @@ def test_lines_the_paper_ended_are_one_paragraph(lines, paragraphs):
     assert _rows(_print(*lines)) == ([paragraphs] if paragraphs else [])
 
 
-def test_the_lines_of_a_centred_title_stay_apart():
+@pytest.mark.parametrize(("first", "second", "paragraphs"), [
+    (("LAMPIRAN", 310, 390), ("KOORDINASI BIDANG PMK", 250, 450), []),
+    (("UNDANG-UNDANG REPUBLIK INDONESIA", 250, 450), ("NOMOR 3 TAHUN 2021", 252, 448), []),
+    (("Daftar Badan Layanan Umum", 265, 435), ("Per 31 Desember 2020 dan 2019", 250, 450), []),
+    (("menurut Peraturan Presiden ini", 265, 435), ("ditetapkan dengan surat keputusan", 250, 450), [[0, 1]]),
+], ids=["centred", "capitals of one width", "centred, not in capitals", "a sentence"])
+def test_the_lines_of_a_title_stay_apart(first, second, paragraphs):
     """2027-01-02: UU 18/2023's "LAMPIRAN" / "KOORDINASI BIDANG PMK" became one line, which opened no Lampiran."""
-    title = Region(250, 0, 450, 30, "paragraph_title")
-    lines = [[_line(0, "LAMPIRAN", 310, 390)], [_line(1, "KOORDINASI BIDANG PMK", 250, 450)]]
+    region = Region(250, 0, 450, 30, "paragraph_title")
 
-    assert paragraphs_of([PagePrint(1, lines, frozenset(), (title,))]) == []
+    found = _rows(PagePrint(1, [[_line(0, *first)], [_line(1, *second)]], frozenset(), (region,)))
+
+    assert found == ([paragraphs] if paragraphs else [])
 
 
 def test_a_row_the_page_does_not_print_again_parts_the_ones_around_it():

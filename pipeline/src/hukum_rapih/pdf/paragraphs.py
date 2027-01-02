@@ -156,9 +156,9 @@ class _Row(NamedTuple):
 
 def _wraps(row: _Row, following: _Row) -> bool:
     """The paper ended the line: the next one's first word did not fit on it. An item after the end
-    of a sentence is a new one even so, and so is a line of a centred title."""
+    of a sentence is a new one even so, and so is a line of a title."""
     last, first = row.body[-1], following.body[0]
-    if _centred(row, following):
+    if _title_lines(row, following):
         return False
     words = first[4].split()
     word = (first[2] - first[0]) * len(words[0]) / len(first[4])
@@ -168,11 +168,16 @@ def _wraps(row: _Row, following: _Row) -> bool:
     return not fits and not new_item
 
 
-def _centred(row: _Row, following: _Row) -> bool:
-    """The lines have one middle but start apart ("LAMPIRAN" over "KOORDINASI BIDANG PMK")."""
+def _title_lines(row: _Row, following: _Row) -> bool:
+    """Lines of a title, each on its own: both in capitals, or with one middle and apart at the start
+    ("LAMPIRAN" over "KOORDINASI BIDANG PMK"). A sentence goes on in lower case."""
+    text, next_text = (" ".join(p[4] for p in r.body) for r in (row, following))
+    if next_text[:1].islower():
+        return False
     (left, right), (next_left, next_right) = ((r.body[0][0], r.body[-1][2]) for r in (row, following))
     height = row.body[0][3] - row.body[0][1]
-    return abs(left + right - next_left - next_right) / 2 < height / 3 and abs(left - next_left) > height
+    centred = abs(left + right - next_left - next_right) / 2 < height / 3 and abs(left - next_left) > height
+    return centred or (text.isupper() and next_text.isupper())
 
 
 class PagePrint(NamedTuple):

@@ -16,7 +16,7 @@ text store ([0033](0033-text-store.md)) and the tables beside it
   region of text.
 - **Two rows of a region are one paragraph when the paper ended the first**: the next row's first word
   did not fit on it. A new item (`b.`, `2)`) after the end of a sentence stays apart, and so do the
-  lines of a centred title. Rows in a table, or in no region of text, stay lines.
+  lines of a title, centred or in capitals. Rows in a table, or in no region of text, stay lines.
 - **A paragraph goes on across a page** when its last line is full, ends no sentence, and the next
   page's first region of text goes on from it.
 - **A margin note is a line of its own, over the paragraph it stands beside.** The OCR often reads the
