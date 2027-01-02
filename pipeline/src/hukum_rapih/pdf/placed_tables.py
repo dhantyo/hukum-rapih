@@ -53,6 +53,7 @@ MARKER = re.compile(r"(?:\w{1,3}|\d+(?:\.\d+)*)[.)]?|[-•]")      # of an item:
 GUTTER = 12                  # pixels round a column's border in which a ruling may run
 MOSTLY_RULED = 0.8           # share of the rows with a ruling between them, for the rulings to tell rows
 TWO_LINES = 50               # pixels between the amounts of a row whose name takes two lines, at most
+ENOUGH = 0.4                 # share of the printed lines that must have an amount to tell the rows by them
 LOOSE = 40                   # pixels the OCR's box of a line may reach past its print
 CLEAR_OF = 6                 # pixels a column starts before its first print
 FEW = 3                      # lines with second words that make a column of them
@@ -78,6 +79,9 @@ def place_tables(gray: np.ndarray, rows: Sequence[list[Piece] | None], areas: Se
         if len(at) < 2 or None in inside[at[0]:at[-1]]:     # a table is kept, or not all of it is known, here
             continue
         inside = inside[:at[-1] + 1]
+        if any(shift[k] and _inside(shift[k], area) for k in taken):        # the part no table stands for yet
+            left = [p for row in inside if row for p in row]
+            area = (area[0], round(min(p[1] for p in left)), area[2], round(max(p[3] for p in left)))
         ruled, unruled = (_grids_in(level, area, kind) for kind in (False, True))
         tried = [_placed(level, cells, inside, number, read) for cells in ruled]
         if not any(tried):
@@ -186,9 +190,11 @@ def _checked(cells: list[Cell], inside: list[list[Piece]], number: int, first: i
     held = " ".join(cell for row in table.rows for cell in row)
     together = any(rows_run_together(cell) for row in table.rows for cell in row)
     whole = agree(held, printed) and _letters(held) >= _letters(printed)
-    if _has_torn_number(table) or any(TWO_NOTES.fullmatch(cell) for row in table.rows for cell in row):
+    if len(table.rows) > len(inside) or _has_torn_number(table) or any(TWO_NOTES.fullmatch(cell) for row in table.rows for cell in row):
         return None
     within = sum(bool(AMOUNT_IN_WORDS.search(cell)) for row in table.rows for cell in row)
+    if any(sum(bool(AMOUNT_IN_WORDS.search(cell)) for cell in row) > 1 for row in table.rows):     # a row in the heading
+        return None
     return table if whole and _has_its_columns(table) and not together and within <= STRAY * len(table.rows) and len(table.rows[0]) > 1 and len(table.rows) > 1 else None
 
 
@@ -313,7 +319,7 @@ def _by_lines(level: np.ndarray, area: Box, inside: list[list[Piece]], number: i
     first = next(k for k, row in enumerate(inside) if row)
     lines = [[part for piece in row for part in _sign_apart(piece)] for row in inside[first:] if row]
     with_amount = [k for k, row in enumerate(lines) if any(_ends_in_number(p[4]) for p in row)]
-    if len(with_amount) < 2:
+    if len(with_amount) < max(2, ENOUGH * (len(lines) - with_amount[0] if with_amount else 0)):     # a table of words
         return None
     mask = rulings(level)
     columns = _columns(area, lines, with_amount, mask)
@@ -400,6 +406,9 @@ def _columns(area: Box, lines: list[list[Piece]], with_amount: list[int], mask: 
         if len(later) >= FEW and later[-1] - later[0] < (before - after) / 4 \
                 and not any(p[0] + LOOSE < later[0] < p[2] - LOOSE for row in between for p in row):
             starts.add(later[0] - CLEAR_OF)
+        own = sorted(p[0] for row in between for p in row if p[0] > after - LOOSE)
+        if len(own) >= FEW and any(after == right for _, right in amounts):        # words after a column of amounts
+            starts.add(max(own[0], after) - CLEAR_OF)
     left, right = min(area[0], *(p[0] for p in body)) - AROUND, max(area[2], *(p[2] for p in body)) + AROUND
     words_left = any(p[0] < min(starts, default=right) - LOOSE for p in body)
     borders = [left, *sorted(x for x in starts if x > left)] if words_left else sorted(starts)

@@ -243,3 +243,41 @@ def test_amounts_stand_under_a_heading_of_their_own(heading, kept):
         cells += [_filled(row, 0, (10, 60 * row + 10, "Badan")), *(_filled(row, c, (500 * c + 10, 60 * row + 10, "13.646")) for c in (1, 2))]
 
     assert bool(_checked(cells, _pieces(cells), 1, 0)) is kept
+
+
+def test_words_after_a_column_of_amounts_are_a_column():
+    """UU 18/2023 page 675: "34.705" and its unit "Orang" stood in one cell."""
+    lines = [_line(k, (400, 700, "Pendampingan Desa"), (1000, 1200, "34.705"), (1300, 1390, "Orang")) for k in range(3)]
+
+    assert [left for left, _ in _columns((390, 0, 1400, 200), lines, [0, 1, 2], BLANK)[1:]] == [994, 1294]
+
+
+def test_a_first_row_in_the_heading_leaves_the_table_as_lines():
+    """UU 3/2021 page 128: "TA 2020 (Audited) 33.026.736" in one cell, for a ruling lost in black."""
+    cells = [_filled(0, 0, (10, 10, "Uraian PPh Migas")), _filled(0, 1, (510, 10, "TA 2020 (Audited)"), (510, 30, "33.026.736")),
+             _filled(0, 2, (1010, 10, "TA 2019 (Audited)"), (1010, 30, "59.150.314"))]
+    for row in range(1, 12):
+        cells += [_filled(row, 0, (10, 60 * row + 10, "Badan")), *(_filled(row, c, (500 * c + 10, 60 * row + 10, "13.646")) for c in (1, 2))]
+
+    assert _checked(cells, _pieces(cells), 1, 0) is None
+
+
+def test_a_table_of_words_with_few_amounts_stays_lines():
+    """UU 18/2023 page 1358: each printed line of its long cells became a row."""
+    rows = [_line(k, (400, 700, "Presentase kabupaten")) for k in range(1, 10)]
+
+    assert place_tables(np.full((3300, 2550), 255, np.uint8), [_line(0, (400, 700, "Meningkatnya"), (1400, 1600, "100,00")), *rows,
+                                                                _line(10, (400, 700, "Jumlah"), (1400, 1600, "109,00"))],
+                        [(380, -10, 1700, 700)], 1, [], _nothing) == []
+
+
+def test_the_heading_over_a_table_that_is_kept_is_no_table():
+    """2027-01-02: UU 18/2023 page 1358 had its table twice, the second from its two heading lines."""
+    gray, pieces = _page()
+    for y in range(TOP - 15, TOP + 7 * PITCH, PITCH):
+        gray[y:y + 3, 385:1880] = 0
+    for x in (385, 1150, 1550, 1877):
+        gray[TOP - 15:TOP - 15 + 6 * PITCH, x:x + 3] = 0
+    kept = PageTable(page=1, first=2, last=5, header=0, rows=[["a", "b"]])
+
+    assert place_tables(gray, pieces, [AREA], 1, [kept], _nothing) == []
