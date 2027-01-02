@@ -49,9 +49,14 @@ def _page_tables(pdf: Path, numbers: list[int], pages: dict[int, Page]) -> list[
             rows = list(pages[n].rows)
             if pages[n].ocr:
                 from hukum_rapih.pdf.extract import indra_print, page_picture
+                from hukum_rapih.pdf.paragraphs import page_print, table_print
+                from hukum_rapih.pdf.placed_tables import place_tables
                 from hukum_rapih.pdf.scan_tables import read_scan
 
-                found += read_scan(page_picture(doc[n - 1]), rows, n, indra_print)
+                picture = page_picture(doc[n - 1])
+                read = read_scan(picture, rows, n, indra_print)
+                printed = page_print(doc[n - 1], n, pages[n])
+                found += read + (place_tables(picture, *table_print(printed), n, read, indra_print) if printed else [])
             else:
                 found += read_tables(doc[n - 1], rows)
     return found

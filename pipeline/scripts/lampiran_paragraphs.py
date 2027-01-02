@@ -7,67 +7,31 @@ together to data/sources/paragraphs/<kind>/<year>/<file>.yaml.
 
 from __future__ import annotations
 
-import functools
 import os
 import sys
 import tempfile
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-import numpy as np
 import pymupdf
 from lampiran_tables import DATA, flag, lampiran_numbers, read_all
 
-from hukum_rapih.pdf.extract import (
-    OCR_DPI,
-    Page,
-    indra_print,
-    is_furniture,
-    page_picture,
-    page_words,
-    printed_lines,
-)
+from hukum_rapih.pdf.extract import Page
 from hukum_rapih.pdf.paragraphs import (
     PagePrint,
     Paragraphs,
-    notes_cut,
-    on_stored_rows,
+    page_print,
     paragraphs_of,
-    regions,
     stored_paragraphs,
     write_paragraphs,
 )
-from hukum_rapih.pdf.slant import slope_of
 from hukum_rapih.text_queue import fetch
 from hukum_rapih.textstore import stored_pages
 
 
 def _prints(pdf: Path, numbers: list[int], pages: dict[int, Page]) -> list[PagePrint]:
-    """The print of the pages ``numbers`` on their stored rows. A page a model read by eye (decision
-    0034) has other rows than its print, and a sheet of two pages is left as it is."""
-    prints = []
     with pymupdf.open(pdf) as doc:
-        for n in numbers:
-            page, stored = doc[n - 1], pages[n]
-            words = page_words(page, stored.ocr)
-            slope = slope_of(words, page.rect.width) if stored.ocr else 0.0
-            lines = on_stored_rows(printed_lines(words, slope), stored.rows)
-            if stored.second or not any(lines):
-                continue
-            furniture = stored.cut | {at for at, row in enumerate(stored.rows) if is_furniture(row)}
-            marked = regions(page)
-            if stored.ocr:
-                lines = notes_cut(lines, marked, functools.partial(_read_box, page))
-            prints.append(PagePrint(n, lines, frozenset(furniture), marked))
-    return prints
-
-
-def _read_box(page: pymupdf.Page, box: tuple[float, float, float, float]) -> str:
-    """What the OCR reads in a part of the page."""
-    scale = OCR_DPI / 72
-    left, top, right, bottom = (round(v * scale) for v in box)
-    part = np.pad(page_picture(page)[max(top - 4, 0):bottom + 4, left:right], 20, constant_values=255)
-    return " ".join(text for _, text in indra_print(part))
+        return [found for n in numbers if (found := page_print(doc[n - 1], n, pages[n]))]
 
 
 def read_file(file_id: str) -> None:
